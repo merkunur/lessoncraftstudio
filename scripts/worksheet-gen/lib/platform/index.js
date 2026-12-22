@@ -152,7 +152,8 @@ module.exports = {
   exists: (p) => fs.existsSync(p),
   fileHref: (p) => url.pathToFileURL(p).href,
   sha1Bytes: (s) => crypto.createHash('sha1').update(s).digest(),
-  vocab: () => require('../../../publish-cli/deck-rich-alt.js').loadVocab(),
+  // sv mango: the pages print the Swedish plural mangor, the vocabulary file (operator-locked) stores «Mangos» (2026-12-22)
+  vocab: () => { const v = require('../../../publish-cli/deck-rich-alt.js').loadVocab(); if (v.mango && v.mango.sv && v.mango.sv[1] === 'Mangos') v.mango.sv = ['Mango', 'Mangor', v.mango.sv[2]]; return v; },
   requireData: (p) => require(p),
   slugify: (v) => require('../../../publish-cli/slug.js').slugify(v),
   miniCore(file, win) {

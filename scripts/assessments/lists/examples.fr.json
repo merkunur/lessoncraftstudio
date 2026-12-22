@@ -1,0 +1,130 @@
+{
+ "$comment": "The example frames printed on French maths sheets (type → lines), for lib/worked-example.js: a check never asks the calculation of an example. Written by hand from the page modules; add the lines of a new sheet.",
+ "G2-151": [
+  "Une plaque : 100 timbres. Un carnet : 10 timbres. Un petit carré : 1 timbre.",
+  "1 centaine = 10 dizaines. Donc 235, c’est 23 dizaines et 5 unités."
+ ],
+ "G2-152": [
+  "352 est supérieur à 325 : il est plus grand. 325 est inférieur à 352 : il est plus petit."
+ ],
+ "G2-153": [
+  "Motif de 2 signes : le 2e, le 4e, le 6e… sont pareils. Tous les rangs pairs portent le même signe."
+ ],
+ "G2-155": [
+  "Le double de 15 est 30 : 15 + 15 = 30. La moitié de 30 est 15."
+ ],
+ "G2-156": [
+  "Pour calculer 24 × 10, les 24 unités deviennent 24 dizaines. Donc 24 × 10 = 240."
+ ],
+ "G2-157": [
+  "Pour calculer 134 + 19, je fais 134 + 20 = 154, puis 154 − 1 = 153.",
+  "Pour ajouter 29, j’ajoute 30, puis j’enlève 1.",
+  "Pour enlever 9, j’enlève 10, puis j’ajoute 1."
+ ],
+ "G2-158": [
+  "13 × 4 = 10 × 4 + 3 × 4 = 40 + 12 = 52",
+  "16 × 5 = 10 × 5 + 6 × 5 = 50 + 30 = 80"
+ ],
+ "G2-160": [
+  "1 m = 100 cm",
+  "1 km = 1 000 m",
+  "1 m 46 cm = 100 cm + 46 cm = 146 cm"
+ ],
+ "G2-161": [
+  "1 kg = 1 000 g. Un litre d’eau pèse 1 kg. Un trombone pèse environ 1 g."
+ ],
+ "G2-162": [
+  "1 € = 100 c (cent centimes). « c » veut dire centime."
+ ],
+ "G2-163": [
+  "3,45 € se lit « trois euros quarante-cinq » : 3 € et 45 c."
+ ],
+ "G2-636": [
+  "Largeur d’un doigt : 1 cm. Grand pas d’adulte : 1 m. Hauteur d’une porte : 2 m."
+ ],
+ "G2-633": [
+  "1 h = 60 min. Une demi-heure = 30 min. De 14 h à 15 h 30, il y a 1 h 30 min.",
+  "Un quart d’heure = 15 min. De 15 h 45 à 16 h : 15 min. De 16 h à 16 h 15 : 15 min. En tout : 30 min."
+ ],
+ "G3-170": [
+  "Un gros cube : 1 000. Une plaque : 100. Une barre : 10. Un petit cube : 1."
+ ],
+ "G3-171": [
+  "1 millier = 10 centaines = 100 dizaines = 1 000 unités"
+ ],
+ "G3-173": [
+  "256 + 38, c’est 256 + 40 = 296, puis 296 − 2 = 294.",
+  "342 − 29, c’est 342 − 30 = 312, puis 312 + 1 = 313."
+ ],
+ "G3-174": [
+  "Multiplier par 4, c’est doubler deux fois.   23 → 46 → 92",
+  "Multiplier par 8, c’est doubler trois fois.   15 → 30 → 60 → 120"
+ ],
+ "G3-176": [
+  "1 m = 10 dm = 100 cm = 1 000 mm",
+  "1 dm = 10 cm et 1 cm = 10 mm",
+  "215 cm = 200 cm + 10 cm + 5 cm = 2 m 1 dm 5 cm"
+ ],
+ "G3-177": [
+  "De la plus petite unité à la plus grande : mm, cm, dm, m, km. 1 km = 1 000 m."
+ ],
+ "G3-178": [
+  "1 kg = 1 000 g et 1 t = 1 000 kg. Une petite voiture pèse environ 1 t.",
+  "5 350 kg = 5 000 kg + 350 kg = 5 t 350 kg"
+ ],
+ "G3-180": [
+  "1 L = 10 dL = 100 cL (litre, décilitre, centilitre)",
+  "780 cL = 700 cL + 80 cL = 7 L 80 cL"
+ ],
+ "G3-181": [
+  "Pour calculer 5 € − 3,68 €, j’écris 5,00 − 3,68 = 1,32. On me rend 1,32 €."
+ ],
+ "G3-184": [
+  "Le double de 80 est 160. La moitié de 1 400 est 700."
+ ],
+ "G3-989": [
+  "Je calcule 4 × 23. 4 × 3 = 12, j’écris 2 et je retiens 1. 4 × 2 = 8, et 1 de retenue, cela fait 9. 4 × 23 = 92.",
+  "Pour 16 × 548, je calcule 6 × 548 = 3 288, puis 10 × 548 = 5 480. En tout, 3 288 + 5 480 = 8 768."
+ ],
+ "G3-635": [
+  "Quand on multiplie par 10, les chiffres glissent d’un rang vers la gauche. Quand on multiplie par 100, ils glissent de deux rangs.",
+  "9 × 40 = 9 × 4 dizaines = 36 dizaines = 360"
+ ],
+ "G3-636": [
+  "23 × 7 = 20 × 7 + 3 × 7 = 140 + 21 = 161"
+ ],
+ "G3-639": [
+  "1 km = 1 000 m. 5 km 750 m = 5 000 m + 750 m = 5 750 m"
+ ],
+ "G3-294": [
+  "1 kg = 1 000 g. Un trombone pèse environ 1 g, une brique de lait environ 1 kg."
+ ],
+ "G3-994": [
+  "Le patron d’un cube : 6 carrés qui forment les 6 faces quand on plie, sans se recouvrir."
+ ],
+ "G1-905": [
+  "Je suis le 6e. Devant moi, il y a 5 élèves."
+ ],
+ "G1-906": [
+  "Pour calculer 24 + 9, je fais 24 + 10 = 34, puis 34 − 1 = 33. Donc 24 + 9 = 33.",
+  "Pour ajouter 9, j’ajoute 10, puis j’enlève 1."
+ ],
+ "G1-907": [
+  "Pour calculer 60 − 7, je casse une dizaine. 60, c’est 50 et 10. 10 − 7 = 3. Donc 60 − 7 = 53."
+ ],
+ "G1-909": [
+  "Dans 1 m, il y a 100 cm."
+ ],
+ "G1-912": [
+  "Prix : 17 €. Je donne 20 €. De 17 à 20, il y a 3 : on me rend 3 €."
+ ],
+ "G1-921": [
+  "10 pièces de 1 € ont la même valeur qu’un billet de 10 €."
+ ],
+ "G1-922": [
+  "Pour chercher, je peux dessiner les groupes ou additionner : 2 sachets de 10 billes, c’est 10 + 10 = 20."
+ ],
+ "G2-168": [
+  "8 + 6 = 14. Je sais donc aussi que 14, c’est 8 + 6 et que 14 − 8 = 6."
+ ]
+}

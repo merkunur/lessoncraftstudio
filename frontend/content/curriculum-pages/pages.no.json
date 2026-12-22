@@ -980,17 +980,17 @@
    "year": "2026",
    "officialDocument": "https://www.udir.no/lk20/nor01-08",
    "grade": "1-2",
-   "gradeLabel": "1. trinn",
+   "gradeLabel": "1. og 2. trinn",
    "subject": "ela",
-   "title": "Kompetansemål i norsk etter 2. trinn, med øktene våre til 1. trinn",
-   "metaTitle": "Kompetansemål norsk etter 2. trinn (LK20), med økter",
-   "metaDescription": "Kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. trinn: bokstaver, lesing, skriving og samtale.",
+   "title": "Kompetansemål i norsk etter 2. trinn, med økter til 1. og 2. trinn",
+   "metaTitle": "Kompetansemål norsk 1.–2. trinn (LK20), med økter",
+   "metaDescription": "Alle kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: lesing, skriving, rettskriving og muntlig.",
    "counts": {
     "objectives": 14,
-    "taught": 12,
+    "taught": 14,
     "near": 0,
     "open": 0,
-    "lessons": 72,
+    "lessons": 153,
     "parts": 1,
     "partsTaught": 1
    },
@@ -1005,7 +1005,7 @@
        "state": "taught",
        "counts": {
         "objectives": 14,
-        "taught": 12
+        "taught": 14
        },
        "units": [
         {
@@ -1380,6 +1380,442 @@
           {
            "n": 4,
            "title": "Fellesord: hva hører sammen?"
+          }
+         ]
+        },
+        {
+         "unit": "lyder-og-ord-2-trinn-repetisjon",
+         "unitTitle": "Lyder, stavelser og ord: vi er i gang igjen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les to setninger, og gjør det som står"
+          },
+          {
+           "n": 2,
+           "title": "Finn på rimord selv"
+          },
+          {
+           "n": 3,
+           "title": "To eller tre stavelser?"
+          },
+          {
+           "n": 4,
+           "title": "Ukens lyd: ng og ll"
+          },
+          {
+           "n": 5,
+           "title": "Skriv ordet til bildet"
+          }
+         ]
+        },
+        {
+         "unit": "snakke-og-lytte-2-trinn",
+         "unitTitle": "Snakke, lytte og velge gode ord",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bygg videre på det andre sier"
+          },
+          {
+           "n": 2,
+           "title": "Fortell om noe som har hendt"
+          },
+          {
+           "n": 3,
+           "title": "Tegn det jeg sier: tydelige beskjeder"
+          },
+          {
+           "n": 4,
+           "title": "Hvordan spør jeg? Vennlig og tydelig"
+          },
+          {
+           "n": 5,
+           "title": "Ord gjør noe med andre"
+          }
+         ]
+        },
+        {
+         "unit": "dobbel-konsonant-2-trinn",
+         "unitTitle": "Lang og kort vokal, enkel og dobbel konsonant",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lang eller kort vokal? Lytt og merk"
+          },
+          {
+           "n": 5,
+           "title": "Ordpar: tak og takk, bake og bakke"
+          },
+          {
+           "n": 8,
+           "title": "Diktat: lang og kort vokal"
+          }
+         ]
+        },
+        {
+         "unit": "setninger-og-tegn-2-trinn",
+         "unitTitle": "Setninger, tegn og store bokstaver",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sett ordene i rekkefølge: hvilket ord står først?"
+          },
+          {
+           "n": 2,
+           "title": "Hvor slutter setningen? Stor bokstav og punktum"
+          },
+          {
+           "n": 3,
+           "title": "Punktum, spørsmålstegn eller utropstegn?"
+          },
+          {
+           "n": 4,
+           "title": "Forteller eller spør setningen? Velg tegn til slutt"
+          },
+          {
+           "n": 5,
+           "title": "Stor bokstav i navn på folk og steder"
+          },
+          {
+           "n": 6,
+           "title": "Spørreord: hvem, hva, hvor, når, hvorfor og hvordan"
+          }
+         ]
+        },
+        {
+         "unit": "lesestrategier-2-trinn",
+         "unitTitle": "Lesestrategier: før, under og etter lesingen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lesemakkere: vi leser sammen"
+          },
+          {
+           "n": 2,
+           "title": "Lesebuer: les med flyt"
+          },
+          {
+           "n": 3,
+           "title": "Før jeg leser: hva tror jeg skal skje?"
+          },
+          {
+           "n": 4,
+           "title": "Når et ord er vanskelig"
+          },
+          {
+           "n": 5,
+           "title": "Bilder i hodet: les og tegn"
+          },
+          {
+           "n": 6,
+           "title": "Svaret på linja og mellom linjene"
+          },
+          {
+           "n": 7,
+           "title": "Fortell det viktigste med tre setninger"
+          }
+         ]
+        },
+        {
+         "unit": "sj-lyden-og-kj-lyden-2-trinn",
+         "unitTitle": "Lydene sj og kj",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "K, g og sk foran i og y: kino, gi og ski"
+          },
+          {
+           "n": 2,
+           "title": "Sj-lyden: sj, skj og sk"
+          },
+          {
+           "n": 3,
+           "title": "Kj-lyden: kj, k og tj"
+          },
+          {
+           "n": 4,
+           "title": "Sj eller kj? Sorter ordene"
+          },
+          {
+           "n": 6,
+           "title": "Småbok med sj-lyden og kj-lyden"
+          }
+         ]
+        },
+        {
+         "unit": "leseforstaelse-2-trinn-les-og-svar",
+         "unitTitle": "Lese og svare: små fortellinger",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les og svar: Oliver lærer å sykle og Mia mater fuglene"
+          },
+          {
+           "n": 2,
+           "title": "Les og svar: akebakken og bollene"
+          },
+          {
+           "n": 3,
+           "title": "Les og svar: på biblioteket og på fisketur"
+          },
+          {
+           "n": 4,
+           "title": "Sett inn riktig ord i fortellingen"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-og-bibliotek-2-trinn",
+         "unitTitle": "Eventyr, teater og bøker fra biblioteket",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "To utgaver av et eventyr"
+          },
+          {
+           "n": 2,
+           "title": "Spill en figur: stemme og bevegelse"
+          },
+          {
+           "n": 3,
+           "title": "Vi besøker biblioteket"
+          },
+          {
+           "n": 4,
+           "title": "Forfatter og illustratør: hvem har laget boka?"
+          },
+          {
+           "n": 5,
+           "title": "Leseloggen min: hva jeg leser"
+          }
+         ]
+        },
+        {
+         "unit": "substantiv-verb-adjektiv-2-trinn",
+         "unitTitle": "Substantiv og adjektiv: navn på ting og hvordan de er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "En katt og katten: ubestemt og bestemt"
+          },
+          {
+           "n": 4,
+           "title": "Én ball, tre baller: flere enn én"
+          },
+          {
+           "n": 5,
+           "title": "Stor, større, størst"
+          }
+         ]
+        },
+        {
+         "unit": "skrive-fortelling-2-trinn",
+         "unitTitle": "Skrive en fortelling",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skriv til bildet"
+          },
+          {
+           "n": 2,
+           "title": "Skriv til bildeserien: først, så, etterpå, til slutt"
+          },
+          {
+           "n": 3,
+           "title": "Begynnelse, hendelse og slutt"
+          },
+          {
+           "n": 4,
+           "title": "Beskriv en person: ser ut og er"
+          },
+          {
+           "n": 6,
+           "title": "Skriv fortellingen: først, så og plutselig"
+          },
+          {
+           "n": 7,
+           "title": "Les for en venn og gjør teksten bedre"
+          }
+         ]
+        },
+        {
+         "unit": "stumme-bokstaver-2-trinn-jeg-land-hvit",
+         "unitTitle": "Bokstaver vi ikke hører, og lyder med flere skrivemåter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "J-lyden: j, gj, hj og g"
+          },
+          {
+           "n": 5,
+           "title": "Hei, jeg og regn: ei-lyden på flere måter"
+          },
+          {
+           "n": 6,
+           "title": "Sokk, klokke og også: å-lyd som skrives med o"
+          },
+          {
+           "n": 8,
+           "title": "Setningsdiktat: hør, skriv og rett"
+          },
+          {
+           "n": 9,
+           "title": "Småbok med stumme bokstaver"
+          }
+         ]
+        },
+        {
+         "unit": "faktatekst-om-dyr-2-trinn",
+         "unitTitle": "Dyr og fakta: lese, lete og sammenligne",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvem er jeg? Et mystisk dyr"
+          },
+          {
+           "n": 2,
+           "title": "Faktaark om et dyr"
+          },
+          {
+           "n": 3,
+           "title": "Fra faktaark til egne setninger"
+          },
+          {
+           "n": 4,
+           "title": "To dyr: hva er likt, og hva er ulikt?"
+          },
+          {
+           "n": 5,
+           "title": "Finn fakta i en faktabok"
+          },
+          {
+           "n": 6,
+           "title": "Les en nettside: lenker, bilder og film"
+          }
+         ]
+        },
+        {
+         "unit": "skrive-faktatekst-og-framforing-2-trinn",
+         "unitTitle": "Mitt dyr: faktatekst, plakat og framføring",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skriv en faktatekst med overskrifter"
+          },
+          {
+           "n": 2,
+           "title": "Lag en plakat med tekst og bilde"
+          },
+          {
+           "n": 3,
+           "title": "Min første framføring: yndlingsdyret mitt"
+          },
+          {
+           "n": 4,
+           "title": "Lytt og gi en kommentar"
+          }
+         ]
+        },
+        {
+         "unit": "sammensatte-ord-og-synonymer-2-trinn",
+         "unitTitle": "Ord og ordbygging",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Synonymer: to ord som betyr nesten det samme"
+          },
+          {
+           "n": 3,
+           "title": "Andre ord for «sa»"
+          },
+          {
+           "n": 4,
+           "title": "Sammensatte ord"
+          },
+          {
+           "n": 5,
+           "title": "Orddetektiven: er ordet satt sammen?"
+          },
+          {
+           "n": 6,
+           "title": "Ett ord eller to? Pass på orddelingen"
+          },
+          {
+           "n": 7,
+           "title": "Ord i samme familie"
+          },
+          {
+           "n": 8,
+           "title": "Ett ord, to betydninger"
+          }
+         ]
+        },
+        {
+         "unit": "dikt-dialekter-og-nynorsk-2-trinn",
+         "unitTitle": "Dikt, dialekter og nynorsk",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Diktet klinger: rim, rytme og gjentakelse"
+          },
+          {
+           "n": 2,
+           "title": "Vers, linje og rim i et dikt"
+          },
+          {
+           "n": 3,
+           "title": "Lær et dikt utenat"
+          },
+          {
+           "n": 4,
+           "title": "Slik sier vi det, slik skriver vi det"
+          },
+          {
+           "n": 5,
+           "title": "Ikke, ikkje eller itj? Dialektene våre"
+          },
+          {
+           "n": 6,
+           "title": "Les og lytt på nynorsk: Ein tur i fjøra"
+          }
+         ]
+        },
+        {
+         "unit": "invitasjon-brev-og-oppskrift-2-trinn",
+         "unitTitle": "Oppskrift, invitasjon og brev",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Les og følg en oppskrift"
+          },
+          {
+           "n": 3,
+           "title": "Skriv en oppskrift: slik gjør du"
+          },
+          {
+           "n": 4,
+           "title": "Skriv en invitasjon"
+          },
+          {
+           "n": 5,
+           "title": "Skriv et brev"
           }
          ]
         },

@@ -206,6 +206,13 @@ add('K-302', 'flere', 13, [...kinds('en', w('bil:biler:bilene båt:båter:båten
   ...kinds('flere', w('ball:baller:ballen lue:luer:lua rev:rever:reven hest:hester:hesten fisk:fisker:fisken sokk:sokker:sokken hatt:hatter:hatten ku:kuer:kua seng:senger:senga').map((x) => x.split(':')).map(([a, b, c]) => ({ pic: a, ganger: 3, opts: [b, a, c] })))]);
 add('K-288', 'en-et', 0, [['en', ['bil hus tre', 'hatt piano lam', 'panda tog teppe', 'fisk eple telt', 'ring fjell brev']], ['et', ['hus stol ball', 'tre katt buss', 'lam frosk bjørn', 'tog rakett bil', 'brev penn sokk', 'eple banan pære', 'fly pingvin hest', 'glass gaffel ring', 'piano gitar fiolin', 'telt lampe hatt']]].flatMap(([k, l]) => l.map((x) => ({ tag: k, kind: k, pics: w(x) }))));
 
+/* ================================================= the start of 2. trinn (no-units-2, 2026-12-22): cards of its own, for the placement check of the same August asks the others */
+add('G1-350', 'mangler-2', 13, kinds('w', [[['Jeg pusser tennene med en', '.'], 'børste pute lampe'], [['En fisk kan', '.'], 'svømme lese sykle'], [['Jeg har på meg lue når det er', '.'], 'kaldt varmt gult'], [['Vi spiser suppe med en', '.'], 'skje saks kost'], [['Reven bor i', '.'], 'skogen senga sekken'], [['Jeg skriver med en', '.'], 'blyant banan støvel']].map(([s, o]) => ({ setn: s, opts: w(o) }))));
+add('G1-739', 'svar-2', 13, [
+  ...kinds('hva', [[['Nora er på stranda. Hun finner et skjell.', 'Broren hennes finner en krabbe.'], 'Hva finner Nora?', ['et skjell', 'en krabbe', 'en ball']], [['Ali og Mia er i butikken. Ali kjøper et eple.', 'Mia kjøper et brød.'], 'Hva kjøper Mia?', ['et brød', 'et eple', 'en is']], [['Læreren leser for oss. Boka handler om en ulv.', 'Etterpå tegner vi et hus.'], 'Hva handler boka om?', ['en ulv', 'et hus', 'en lærer']]]),
+  ...kinds('hvor eller hvem', [[['Farfar sitter på benken. Katten ligger under den.', 'Hunden er inne.'], 'Hvor er hunden?', ['inne', 'på benken', 'under benken']], [['Sara og Emil er ute. Sara klatrer i et tre.', 'Emil leker i sanden.'], 'Hvem klatrer?', ['Sara', 'Emil', 'farfar']], [['Bestemor er på besøk. Hun sover på sofaen.', 'Omar sover i senga si.'], 'Hvor sover bestemor?', ['på sofaen', 'i senga', 'i et telt']]])].map((x) => ({ kind: x.kind, tekst: x[0], q: x[1], opts: x[2] })));
+add('G1-706', 'ng-nk-2', 13, HULL(['ng', 'nk', 'k'])('fi[ng]er tu[ng]e be[nk]'));
+
 /* no eple: «tre eple» is how many dialects say it, so the ear cannot find the answer (K-302: one thing in the plural is always an en-word here) */
 
 /* a form of three or four cards takes one card of each kind: a kind that may come twice is split in two */

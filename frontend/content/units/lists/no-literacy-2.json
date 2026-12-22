@@ -1,71 +1,120 @@
 {
- "$comment": "2. trinn, Norsk: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "$comment": "2. trinn, norsk: the Norwegian school year in the order of the class year (2026-12-22, batch no-units-2). Every lesson names its pages; which copy goes to whom stands in scripts/units/year/place-ready-no-units-2.options.js. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md.",
  "units": [
   {
-   "id": "no2-nor-lesestrategier",
-   "slug": "lesestrategier-2-trinn",
-   "title": "Lesestrategier: før, under og etter lesingen",
+   "id": "no2-nor-repetisjon",
+   "slug": "lyder-og-ord-2-trinn-repetisjon",
+   "title": "Lyder, stavelser og ord: vi er i gang igjen",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Lesestrategier 2. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med enkle lesestrategier: lesebuer, gjette, finne ut av vanskelige ord, se bilder i hodet og fortelle det viktigste.",
+   "metaTitle": "Repetisjon 2. trinn norsk: lyder og ord | Opplegg",
+   "metaDescription": "Norsk 2. trinn, skolestart: {L} økter over {W} uker der elevene frisker opp lyder, rim, stavelser, alfabetet og ord de kan lese og skrive fra 1. trinn.",
    "weeks": 3,
    "points": [
     {
-     "point": "2:reading-in-phrases",
+     "point": "1:read-and-follow",
+     "id": "to-setninger-i-hver-rute",
      "types": [
-      "G2-710"
+      "G1-409"
      ],
-     "title": "Lesebuer: les med flyt",
+     "title": "To setninger i hver rute: les og fargelegg",
      "line": "KM14140"
     },
     {
-     "point": "2:predict-and-check",
+     "point": "1:rhyming",
+     "id": "finn-pa-egne-rimord",
      "types": [
-      "G2-711"
+      "G1-346"
      ],
-     "title": "Før jeg leser: hva tror jeg skal skje?",
-     "line": "KM14140"
+     "title": "Finn på rimord selv",
+     "line": "KM14145"
     },
     {
-     "point": "2:hard-words-detective",
+     "point": "1:syllables-split",
+     "id": "to-eller-tre-stavelser",
      "types": [
-      "G2-712"
+      "G1-328"
      ],
-     "title": "Når et ord er vanskelig",
-     "line": "KM14140 KM14148"
+     "title": "To eller tre stavelser?",
+     "line": "KM14145"
     },
     {
-     "point": "2:pictures-in-the-head",
+     "point": "1:digraphs",
      "types": [
-      "G2-713"
+      "G1-311"
      ],
-     "title": "Bilder i hodet",
-     "line": "KM14140 KM14141"
+     "title": "Ukens lyd: ng og ll",
+     "line": "KM14146 KM14145"
     },
     {
-     "point": "2:questions-on-and-between-lines",
+     "point": "1:spell-picture-words",
+     "id": "skriv-ordet-forste-bokstav",
      "types": [
-      "G2-714"
+      "G1-259",
+      "G1-291"
      ],
-     "title": "Svaret på linja og mellom linjene",
-     "line": "KM14140"
+     "title": "Skriv ordet til bildet",
+     "line": "KM14146"
     },
     {
-     "point": "2:tell-the-most-important",
+     "point": "1:alphabetical-order",
      "types": [
-      "G2-715"
+      "G1-262"
      ],
-     "title": "Fortell det viktigste",
-     "line": "KM14140 KM14143"
+     "title": "Alfabetet: hvilket ord kommer først?",
+     "line": "KM14151 KM14148"
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-muntlig",
+   "slug": "snakke-og-lytte-2-trinn",
+   "title": "Snakke, lytte og velge gode ord",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Snakke og lytte 2. trinn: samtale og fortelling | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene samtaler i gruppe, forteller om en hendelse, gir beskjeder og finner ut hva ord gjør med andre.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "title": "Samtale i gruppe: bygg videre og spør",
+     "line": "KM14142"
     },
     {
-     "point": "2:partner-reading",
+     "point": "2:tell-an-event-orally",
      "types": [
-      "G2-654"
+      "G2-728"
      ],
-     "title": "Lesemakkere: vi leser sammen",
-     "line": "KM14140"
+     "title": "Fortell om noe som har hendt",
+     "line": "KM14143"
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "title": "Tegn det jeg sier",
+     "line": "KM14142 KM14143"
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "title": "Hvordan spør jeg? Vennlig og tydelig",
+     "line": "KM14149"
+    },
+    {
+     "point": "2:words-do-something",
+     "title": "Samme beskjed, andre ord",
+     "line": "KM14149",
+     "types": [
+      "G2-181"
+     ]
     }
    ]
   },
@@ -93,6 +142,16 @@
       "G2-704"
      ],
      "title": "Kort vokal, dobbel konsonant",
+     "line": "KM14146"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "ukas-rettskrivingsregel",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "title": "Ukas rettskrivingsregel: dobbel konsonant",
      "line": "KM14146"
     },
     {
@@ -130,16 +189,6 @@
      "line": "KM14146"
     },
     {
-     "point": "2:spelling-rules",
-     "id": "ukas-rettskrivingsregel",
-     "types": [
-      "G2-315",
-      "G2-326"
-     ],
-     "title": "Ukas rettskrivingsregel",
-     "line": "KM14146"
-    },
-    {
      "point": "2:dictation-vowel-length",
      "types": [
       "G2-709"
@@ -159,6 +208,15 @@
    "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med stor bokstav, punktum, spørsmålstegn og utropstegn, navn, bindeord og setninger som bygges ut.",
    "weeks": 3,
    "points": [
+    {
+     "point": "1:unscramble-sentence",
+     "id": "finn-ordet-som-star-forst",
+     "types": [
+      "G1-302"
+     ],
+     "title": "Sett ordene i rekkefølge: hvilket ord står først?",
+     "line": "KM14144"
+    },
     {
      "point": "2:sentence-boundaries",
      "types": [
@@ -222,21 +280,89 @@
    ]
   },
   {
+   "id": "no2-nor-lesestrategier",
+   "slug": "lesestrategier-2-trinn",
+   "title": "Lesestrategier: før, under og etter lesingen",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lesestrategier 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med enkle lesestrategier: lesebuer, gjette, finne ut av vanskelige ord, se bilder i hodet og fortelle det viktigste.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "title": "Lesemakkere: vi leser sammen",
+     "line": "KM14140"
+    },
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-710"
+     ],
+     "title": "Lesebuer: les med flyt",
+     "line": "KM14140"
+    },
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "title": "Før jeg leser: hva tror jeg skal skje?",
+     "line": "KM14140"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "title": "Når et ord er vanskelig",
+     "line": "KM14140 KM14148"
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "title": "Bilder i hodet",
+     "line": "KM14140 KM14141"
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "title": "Svaret på linja og mellom linjene",
+     "line": "KM14140"
+    },
+    {
+     "point": "2:tell-the-most-important",
+     "types": [
+      "G2-715"
+     ],
+     "title": "Fortell det viktigste",
+     "line": "KM14140 KM14143"
+    }
+   ]
+  },
+  {
    "id": "no2-nor-sj-kj",
    "slug": "sj-lyden-og-kj-lyden-2-trinn",
-   "title": "Sj-lyden og kj-lyden",
+   "title": "Lydene sj og kj",
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Kj-lyden og sj-lyden 2. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med sj, skj og sk, kj, k og tj, og hva k, g og sk sier foran i og y. Ord med bilder, sortering og regeldetektiv.",
-   "weeks": 2,
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med sj, skj og sk, kj, k og tj, og hva k, g og sk sier foran i og y. Ord med bilder, sortering og en småbok.",
+   "weeks": 3,
    "points": [
     {
      "point": "2:hard-and-soft-vowels",
      "types": [
       "G2-719"
      ],
-     "title": "Hva sier k, g og sk foran i og y?",
+     "title": "K, g og sk foran i og y: kino, gi og ski",
      "line": "KM14146"
     },
     {
@@ -264,34 +390,35 @@
      "line": "KM14146 KM14145"
     },
     {
-     "point": "1:digraphs",
-     "types": [
-      "G1-311"
-     ],
-     "title": "Ukens lyd",
-     "line": "KM14146 KM14145"
-    },
-    {
      "point": "2:spelling-rules",
      "id": "regeldetektiven",
      "types": [
       "G2-325",
       "G2-324"
      ],
-     "title": "Regeldetektiven",
+     "title": "Regeldetektiven: hvilke bokstaver er riktige?",
      "line": "KM14146"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "smabok-med-sj-og-kj",
+     "types": [
+      "K-628"
+     ],
+     "title": "Småbok med sj-lyden og kj-lyden",
+     "line": "KM14140"
     }
    ]
   },
   {
    "id": "no2-nor-leseforstaelse",
    "slug": "leseforstaelse-2-trinn-les-og-svar",
-   "title": "Lese, forstå og velge bøker",
+   "title": "Lese og svare: små fortellinger",
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Leseforståelse 2. trinn: Les og svar | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene leser små fortellinger og svarer, sammenligner to utgaver av et eventyr, spiller en figur og fører leselogg.",
-   "weeks": 4,
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene leser små fortellinger, finner svarene i teksten og fyller inn ord som mangler.",
+   "weeks": 3,
    "points": [
     {
      "point": "2:read-and-answer",
@@ -299,7 +426,7 @@
       "G2-254",
       "G2-269"
      ],
-     "title": "Les og svar: fuglene i hagen",
+     "title": "Les og svar: Oliver lærer å sykle",
      "line": "KM14140"
     },
     {
@@ -329,7 +456,19 @@
      ],
      "title": "Fyll inn ordene i fortellingen",
      "line": "KM14140"
-    },
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-eventyr-bibliotek",
+   "slug": "eventyr-og-bibliotek-2-trinn",
+   "title": "Eventyr, teater og bøker fra biblioteket",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Eventyr og bibliotek 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene sammenligner to utgaver av et eventyr, spiller en figur, låner bøker og skriver leselogg.",
+   "weeks": 3,
+   "points": [
     {
      "point": "2:two-versions-of-a-tale",
      "types": [
@@ -355,12 +494,81 @@
      "line": "KM14151"
     },
     {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "title": "Forfatter og illustratør: hvem har laget boka?",
+     "line": "KM14139 KM14151"
+    },
+    {
      "point": "2:reading-journal",
      "types": [
       "G2-665"
      ],
      "title": "Leseloggen min",
      "line": "KM14151 KM14140"
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-ordklasser",
+   "slug": "substantiv-verb-adjektiv-2-trinn",
+   "title": "Substantiv og adjektiv: navn på ting og hvordan de er",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Substantiv og adjektiv 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med substantiv, verb og adjektiv, en og et, bestemt form, flertall og gradbøying: stor, større, størst.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "title": "Substantiv, verb og adjektiv",
+     "line": "KM14148 KM14159"
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "title": "En eller et?",
+     "line": "KM14148 KM14159"
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-717"
+     ],
+     "title": "En katt og katten: ubestemt og bestemt",
+     "line": "KM14148 KM14159"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "title": "Én ball, tre baller: flere enn én",
+     "line": "KM14148 KM14159"
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "title": "Stor, større, størst",
+     "line": "KM14148 KM14159"
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-285"
+     ],
+     "title": "Sorter ordene: substantiv, verb eller adjektiv?",
+     "line": "KM14159"
     }
    ]
   },
@@ -440,7 +648,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Stumme bokstaver 2. trinn: hv, stum d og t | Opplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med hv, stum d, t og g, j-lyden, ei-lyden i jeg og regn, sokk med o, huskeord og setningsdiktat.",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med hv, stum d, t og g, j-lyden, ei-lyden i jeg og regn, sokk med o, huskeord, setningsdiktat og en småbok.",
    "weeks": 3,
    "points": [
     {
@@ -453,9 +661,11 @@
     },
     {
      "point": "2:hv-words",
-     "needs": "no-literacy-8",
-     "title": "Hva, hvem, hvor og hvit: ord med hv",
-     "line": "KM14146 KM14148"
+     "title": "Hva, hvem og hvor: ord med hv",
+     "line": "KM14146 KM14148",
+     "types": [
+      "G2-176"
+     ]
     },
     {
      "point": "2:silent-letters",
@@ -467,21 +677,27 @@
     },
     {
      "point": "2:silent-t-and-g",
-     "needs": "no-literacy-9",
      "title": "Huset, det og hyggelig: stum t og g",
-     "line": "KM14146"
+     "line": "KM14146",
+     "types": [
+      "G2-177"
+     ]
     },
     {
      "point": "2:ei-sound-eg-egn",
-     "needs": "no-literacy-10",
      "title": "Hei, jeg og regn: ei-lyden på flere måter",
-     "line": "KM14146 KM14145"
+     "line": "KM14146 KM14145",
+     "types": [
+      "G2-178"
+     ]
     },
     {
      "point": "2:short-o-for-aa",
-     "needs": "no-literacy-11",
-     "title": "Sokk, klokke og også: når å-lyden skrives med o",
-     "line": "KM14146 KM14145"
+     "title": "Sokk, klokke og også: å-lyd som skrives med o",
+     "line": "KM14146 KM14145",
+     "types": [
+      "G2-179"
+     ]
     },
     {
      "point": "2:spell-frequent-words",
@@ -493,37 +709,158 @@
     },
     {
      "point": "2:sentence-dictation",
-     "needs": "no-literacy-12",
      "title": "Setningsdiktat: hør, skriv og rett",
-     "line": "KM14146 KM14147 KM14144"
+     "line": "KM14146 KM14147 KM14144",
+     "types": [
+      "G2-180"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "smabok-med-stumme-bokstaver",
+     "types": [
+      "K-628"
+     ],
+     "title": "Småbok med stumme bokstaver",
+     "line": "KM14140"
     }
    ]
   },
   {
-   "id": "no2-nor-muntlig",
-   "slug": "muntlig-framforing-2-trinn",
-   "title": "Snakke, lytte og legge fram",
+   "id": "no2-nor-verb-pronomen",
+   "slug": "verb-og-pronomen-2-trinn",
+   "title": "Verb og pronomen i setninger",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Muntlig 2. trinn: Første framføring | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene samtaler i gruppe, forteller om en hendelse, har sin første framføring og ser hva ord gjør med andre.",
+   "metaTitle": "Verb og pronomen 2. trinn: han, hun, de | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene bytter navn med han, hun og de, finner verbet i setningen og hører forskjell på nå og i går.",
    "weeks": 3,
    "points": [
     {
-     "point": "2:build-on-others-talk",
+     "point": "1:pronouns",
      "types": [
-      "G2-727"
+      "G1-352",
+      "G1-371"
      ],
-     "title": "Samtale i gruppe: bygg videre og spør",
-     "line": "KM14142"
+     "title": "Han, hun eller de?",
+     "line": "KM14148"
     },
     {
-     "point": "2:tell-an-event-orally",
+     "point": "2:pronouns",
+     "id": "hans-hennes-eller-deres",
      "types": [
-      "G2-728"
+      "G2-354"
      ],
-     "title": "Fortell om noe som har hendt",
+     "title": "Hans, hennes eller deres?",
+     "line": "KM14148"
+    },
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338"
+     ],
+     "title": "Finn verbet: å løpe, å hoppe",
+     "line": "KM14159"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "na-eller-i-gar",
+     "types": [
+      "G2-337"
+     ],
+     "title": "Nå eller i går? Velg riktig form av verbet",
+     "line": "KM14148"
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-dyr",
+   "slug": "faktatekst-om-dyr-2-trinn",
+   "title": "Dyr og fakta: lese, lete og sammenligne",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Faktatekst 2. trinn: Lese om dyr | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med dyregåter, faktaark, faktabøker og nettsider: elevene finner fakta og skriver sine første egne faktasetninger.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "title": "Hvem er jeg? Et mystisk dyr",
+     "line": "KM14140"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "title": "Faktaark om et dyr",
+     "line": "KM14140 KM14143"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "fra-faktaark-til-egne-setninger",
+     "types": [
+      "G2-341",
+      "G2-318"
+     ],
+     "title": "Fra faktaark til egne setninger",
      "line": "KM14143"
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "title": "To dyr: hva er likt, og hva er ulikt?",
+     "line": "KM14140"
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-738"
+     ],
+     "title": "Finn fakta i en faktabok",
+     "line": "KM14140 KM14139"
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "title": "Les en nettside: lenker, bilder og film",
+     "line": "KM14140"
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-dyr-framforing",
+   "slug": "skrive-faktatekst-og-framforing-2-trinn",
+   "title": "Mitt dyr: faktatekst, plakat og framføring",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Skrive faktatekst 2. trinn: plakat og framføring | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene skriver en faktatekst med overskrifter, lager plakat, har sin første framføring og gir kommentarer.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "title": "Skriv en faktatekst med overskrifter",
+     "line": "KM14143 KM14147"
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "title": "Lag en plakat med tekst og bilde",
+     "line": "KM14152"
     },
     {
      "point": "2:present-with-cue-cards",
@@ -540,107 +877,6 @@
      ],
      "title": "Lytt og gi en kommentar",
      "line": "KM14142"
-    },
-    {
-     "point": "2:give-oral-instructions",
-     "types": [
-      "G2-732"
-     ],
-     "title": "Tegn det jeg sier",
-     "line": "KM14142 KM14143"
-    },
-    {
-     "point": "2:polite-requests",
-     "types": [
-      "G2-659"
-     ],
-     "title": "Hvordan spør jeg? Vennlig og tydelig",
-     "line": "KM14149"
-    },
-    {
-     "point": "2:words-do-something",
-     "needs": "no-literacy-13",
-     "title": "Samme beskjed, andre ord",
-     "line": "KM14149"
-    }
-   ]
-  },
-  {
-   "id": "no2-nor-ordklasser",
-   "slug": "substantiv-verb-adjektiv-2-trinn",
-   "title": "Substantiv, verb og adjektiv",
-   "grade": "2",
-   "subject": "literacy",
-   "metaTitle": "Ordklasser 2. trinn: Substantiv, verb, adjektiv | Opplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med substantiv, verb og adjektiv, en, ei og et, bestemt form, flertall, gradbøying og pronomenene han, hun, den og det.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "1:word-classes",
-     "types": [
-      "G1-293",
-      "G1-300"
-     ],
-     "title": "Substantiv, verb og adjektiv",
-     "line": "KM14148 KM14159"
-    },
-    {
-     "point": "1:articles",
-     "types": [
-      "G1-522"
-     ],
-     "title": "En, ei eller et?",
-     "line": "KM14148 KM14159"
-    },
-    {
-     "point": "2:articles-definite-indefinite",
-     "types": [
-      "G2-717"
-     ],
-     "title": "En katt og katten: ubestemt og bestemt",
-     "line": "KM14148 KM14159"
-    },
-    {
-     "point": "2:plural-nouns",
-     "types": [
-      "G2-349"
-     ],
-     "title": "Flere enn én",
-     "line": "KM14148 KM14159"
-    },
-    {
-     "point": "2:compare-with-adjectives",
-     "types": [
-      "G2-718"
-     ],
-     "title": "Stor, større, størst",
-     "line": "KM14148 KM14159"
-    },
-    {
-     "point": "2:word-classes",
-     "types": [
-      "G2-486"
-     ],
-     "title": "En stor eller et stort?",
-     "line": "KM14159"
-    },
-    {
-     "point": "2:verb-forms",
-     "types": [
-      "G2-338",
-      "G2-337"
-     ],
-     "title": "Finn verbet: å løpe, å hoppe",
-     "line": "KM14159"
-    },
-    {
-     "point": "1:pronouns",
-     "types": [
-      "G1-352",
-      "G1-371"
-     ],
-     "title": "Han, hun, den eller de",
-     "line": "KM14148"
     }
    ]
   },
@@ -651,17 +887,17 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Sammensatte ord og synonymer 2. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med alfabetisk rekkefølge, synonymer, sammensatte ord, orddeling, ord i slekt og andre ord for «sa».",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med ordlister, synonymer, sammensatte ord, orddeling, ord i slekt og andre ord for «sa».",
    "weeks": 3,
    "points": [
     {
      "point": "1:alphabetical-order",
+     "id": "samme-forste-bokstav",
      "types": [
-      "G1-262",
       "G1-264"
      ],
-     "title": "Alfabetisk rekkefølge",
-     "line": "KM14151 KM14148"
+     "title": "Alfabetisk rekkefølge: samme første bokstav",
+     "line": "KM14148"
     },
     {
      "point": "2:synonyms",
@@ -671,6 +907,14 @@
      ],
      "title": "Synonymer",
      "line": "KM14148"
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "title": "Andre ord for «sa»",
+     "line": "KM14148 KM14149"
     },
     {
      "point": "2:compound-words",
@@ -696,7 +940,7 @@
      "types": [
       "G2-001"
      ],
-     "title": "Samlet eller delt? Pass på orddelingen",
+     "title": "Ett ord eller to? Pass på orddelingen",
      "line": "KM14148 KM14146"
     },
     {
@@ -714,14 +958,6 @@
      ],
      "title": "Ett ord, to betydninger",
      "line": "KM14148"
-    },
-    {
-     "point": "2:synonyms~doing-stage",
-     "types": [
-      "G2-374"
-     ],
-     "title": "Andre ord for «sa»",
-     "line": "KM14148 KM14149"
     }
    ]
   },
@@ -733,7 +969,7 @@
    "subject": "literacy",
    "metaTitle": "Dialekter og nynorsk 2. trinn: Dikt | Undervisningsopplegg",
    "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med rim og rytme i dikt, dialektene våre, forskjellen på tale og skrift og en liten tekst på nynorsk.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "2:rhyme-repeat-and-beat",
@@ -769,85 +1005,46 @@
     },
     {
      "point": "2:dialects-ikke",
-     "needs": "no-literacy-14",
      "title": "Ikke, ikkje eller itj? Dialektene våre",
-     "line": "KM14150"
+     "line": "KM14150",
+     "types": [
+      "G2-182"
+     ]
     },
     {
      "point": "2:read-nynorsk-text",
-     "needs": "no-literacy-15",
      "title": "Les og lytt på nynorsk: Ein tur i fjøra",
-     "line": "KM14139 KM14148"
+     "line": "KM14139 KM14148",
+     "types": [
+      "G2-183"
+     ]
     }
    ]
   },
   {
-   "id": "no2-nor-fakta",
-   "slug": "faktatekster-og-instruksjoner-2-trinn",
-   "title": "Faktatekster og instruksjoner",
+   "id": "no2-nor-brev",
+   "slug": "invitasjon-brev-og-oppskrift-2-trinn",
+   "title": "Oppskrift, invitasjon og brev",
    "grade": "2",
    "subject": "literacy",
-   "metaTitle": "Faktatekst 2. trinn: Lese og skrive | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med dyregåter, faktaark, faktabøker, nettsider og egne tekster, og med å lese og skrive en god instruks.",
+   "metaTitle": "Skrive oppskrift, invitasjon og brev 2. trinn | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene følger og skriver oppskrifter, inviterer til fest, skriver brev og øver på å skrive av uten feil.",
    "weeks": 3,
    "points": [
     {
-     "point": "2:mystery-animal",
+     "point": "2:copy-correctly",
      "types": [
-      "G2-343"
+      "G2-642"
      ],
-     "title": "Hvem er jeg? Et mystisk dyr",
-     "line": "KM14140"
-    },
-    {
-     "point": "2:animal-fact-file",
-     "types": [
-      "G2-339",
-      "G2-340"
-     ],
-     "title": "Faktaark om et dyr",
-     "line": "KM14140 KM14143"
-    },
-    {
-     "point": "2:animal-fact-file",
-     "id": "fra-faktaark-til-egne-setninger",
-     "types": [
-      "G2-341",
-      "G2-318"
-     ],
-     "title": "Fra faktaark til egne setninger",
-     "line": "KM14143"
-    },
-    {
-     "point": "2:text-features",
-     "types": [
-      "G2-738"
-     ],
-     "title": "Finn fakta i en faktabok",
-     "line": "KM14140 KM14139"
-    },
-    {
-     "point": "1:parts-of-digital-texts",
-     "types": [
-      "G1-890"
-     ],
-     "title": "Les en nettside: lenker, bilder og film",
-     "line": "KM14140"
-    },
-    {
-     "point": "2:draft-facts-closing",
-     "types": [
-      "G2-739"
-     ],
-     "title": "Skriv en faktatekst med overskrifter",
-     "line": "KM14143 KM14147"
+     "title": "Skriv av uten feil",
+     "line": "KM14147"
     },
     {
      "point": "2:steps-in-order",
      "types": [
       "G2-740"
      ],
-     "title": "Les og følg en instruks",
+     "title": "Les og følg en oppskrift",
      "line": "KM14140"
     },
     {
@@ -857,19 +1054,7 @@
      ],
      "title": "Skriv en oppskrift: slik gjør du",
      "line": "KM14143 KM14147"
-    }
-   ]
-  },
-  {
-   "id": "no2-nor-brev",
-   "slug": "invitasjon-brev-og-plakat-2-trinn",
-   "title": "Invitasjon, brev og plakat",
-   "grade": "2",
-   "subject": "literacy",
-   "metaTitle": "Skrive brev og invitasjon 2. trinn | Undervisningsopplegg",
-   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene skriver invitasjon og brev, lager en plakat med bilde og tekst og blir kjent med den som har laget boka.",
-   "weeks": 2,
-   "points": [
+    },
     {
      "point": "2:write-an-invitation",
      "types": [
@@ -885,48 +1070,28 @@
      ],
      "title": "Skriv et brev",
      "line": "KM14143 KM14147"
-    },
-    {
-     "point": "2:animal-poster",
-     "types": [
-      "G2-661"
-     ],
-     "title": "Lag en plakat med tekst og bilde",
-     "line": "KM14152"
-    },
-    {
-     "point": "2:book-profile",
-     "types": [
-      "G2-716"
-     ],
-     "title": "Forfatter og illustratør: hvem har laget boka?",
-     "line": "KM14139 KM14151"
-    },
-    {
-     "point": "2:copy-correctly",
-     "types": [
-      "G2-642"
-     ],
-     "title": "Skriv av uten feil",
-     "line": "KM14147"
     }
    ]
   }
  ],
  "plans": {
   "2": [
-   "no2-nor-lesestrategier",
+   "no2-nor-repetisjon",
+   "no2-nor-muntlig",
    "no2-nor-vokallengde",
    "no2-nor-setninger",
+   "no2-nor-lesestrategier",
    "no2-nor-sj-kj",
    "no2-nor-leseforstaelse",
+   "no2-nor-eventyr-bibliotek",
+   "no2-nor-ordklasser",
    "no2-nor-skrive",
    "no2-nor-stumme",
-   "no2-nor-muntlig",
-   "no2-nor-ordklasser",
+   "no2-nor-verb-pronomen",
+   "no2-nor-dyr",
+   "no2-nor-dyr-framforing",
    "no2-nor-ordkunnskap",
    "no2-nor-dikt-dialekt",
-   "no2-nor-fakta",
    "no2-nor-brev"
   ]
  }

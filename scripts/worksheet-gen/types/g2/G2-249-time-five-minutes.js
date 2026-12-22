@@ -5,7 +5,7 @@
 'use strict';
 const { cardGrid } = require('../../templates/layouts/card-grid.js');
 const clock = require('../../primitives/clock.js');
-const { makeClockType, levelsFor } = require('../_shared/clock-tasks.js');
+const { makeClockType, levelsFor, withFrTimes } = require('../_shared/clock-tasks.js');
 // Level Set 2026-10-14: every Level Set page (and every screen / key) is built by the shared telling-time factory; the
 // published level-2 page keeps this file's own builder untouched below
 const LS = makeClockType({ id: 'G2-249', slug: 'telling-time-5-minutes', mode: 'read-circle', gradeBand: 'G23', i18n: {} });
@@ -127,3 +127,5 @@ module.exports = {
     });
   },
 };
+
+withFrTimes(module.exports); // French prints 8 h 30, not 8:30

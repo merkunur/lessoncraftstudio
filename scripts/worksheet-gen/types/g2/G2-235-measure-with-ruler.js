@@ -67,6 +67,7 @@ module.exports = {
     // artH = (heightFrac/widthFrac) × lengthCm × pxPerCm must stay ≤ bandMax
     const wide = [];
     for (const n of rng.shuffle(pool)) {
+      if (require('../../lib/in-place-grid.js').dropped(theme, n.noun)) continue;   // (a listed page's own drop, 2026-12-22)
       const ext = artExtentSync(theme, n.noun);
       const maxLen = Math.min(d.cmMax - 1, Math.floor(bandMax * ext.widthFrac / (pxPerCmConst * ext.heightFrac)));
       if (maxLen >= 3) wide.push({ ...n, ext, maxLen });

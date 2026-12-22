@@ -333,7 +333,8 @@
    "subject": "literacy",
    "slug": "nivakartlegging-lese-ord",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -400,9 +401,321 @@
      "title": "Les en kort fortelling, og finn svaret",
      "type": "G1-739",
      "grade": "1"
+    },
+    {
+     "unit": "no2-nor-lesestrategier",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 6,
+     "title": "Svaret på linja og mellom linjene",
+     "type": "G2-714",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lesson": "2:read-and-answer#les-og-svar-akebakken-og-bollene",
+     "n": 2,
+     "title": "Les og svar: akebakken og bollene",
+     "type": "G2-270",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 1,
+       "title": "Les og svar: Oliver lærer å sykle og Mia mater fuglene",
+       "type": "G2-254"
+      },
+      {
+       "lesson": "2:read-and-answer#les-og-svar-biblioteket-og-fisketuren",
+       "n": 3,
+       "title": "Les og svar: på biblioteket og på fisketur",
+       "type": "G2-272"
+      }
+     ]
+    }
+   ],
+   "looseOfYear": "(no-units-2 2026-12-22, measured) The checks of the year of 1. and 2. trinn ask the last free boxes of the sentence and story pages of 1. trinn, which this ladder already used. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
+  },
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "nivakartlegging-bokstaver-og-lyder",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 1,
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "n": 1,
+     "title": "A, T og N",
+     "type": "G1-714",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#u-f-og-k",
+       "n": 5,
+       "title": "U, F og K",
+       "type": "G1-719"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "1:letter-sound-intro#h-j-og-p",
+     "n": 2,
+     "title": "H, J og P",
+     "type": "G1-724",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "K:letter-identification#b-d-og-p-lette-a",
+     "n": 4,
+     "title": "B, d og p: lette å blande",
+     "type": "G1-726",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-vokal-diftong",
+     "lesson": "1:letter-sound-intro#ei-oy-og-au-to-vokaler",
+     "n": 4,
+     "title": "Ei, øy og au: to vokaler sammen",
+     "type": "G1-702",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#ng-og-nk-seng-og-benk",
+       "n": 5,
+       "title": "Ng og nk: seng og benk",
+       "type": "G1-706"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "n": 4,
+     "title": "Ukens lyd: ng og ll",
+     "type": "G1-311",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-nor-sj-kj",
+     "lesson": "2:sj-or-tj",
+     "n": 4,
+     "title": "Sj eller kj? Sorter ordene",
+     "type": "G2-723",
+     "grade": "2"
+    }
+   ],
+   "looseOfUnits": "(no-units-2 2026-12-22, measured) Two letters a week and their picture words are a closed set: the unit checks and the checks of the year ask 12 of the 17 boxes of ei, øy and au. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "nivakartlegging-hoyfrekvente-ord",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:tricky-words-said-was-of-could#hjerteordene-det-pa-her-ikke-har",
+     "n": 6,
+     "title": "Hjerteordene det, på, her, ikke, har, med og til",
+     "type": "G1-717",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil",
+     "n": 5,
+     "title": "Hjerteordene han, hun, hva, hvor, vil, kan og de",
+     "type": "G1-721",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-vokal-diftong",
+     "lesson": "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god",
+     "n": 6,
+     "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
+     "type": "G1-728",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "K:sight-words-reading",
+     "n": 4,
+     "title": "Høyfrekvente ord: du og var",
+     "type": "K-389",
+     "grade": "1"
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:spell-frequent-words",
+     "n": 7,
+     "title": "Huskeord: små ord jeg skriver ofte",
+     "type": "G2-921",
+     "grade": "2"
+    }
+   ],
+   "looseOfUnits": "(no-units-2 2026-12-22, measured) A lesson teaches five to seven heart words, and the unit check asks most of them. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "nivakartlegging-rettskriving",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "no1-nor-vokal-diftong",
+     "lesson": "1:first-double-consonants",
+     "n": 2,
+     "title": "Katt, ball og hytte: to like bokstaver",
+     "type": "G1-806",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "1:spell-picture-words#diktat-skriv-ordene-du-horer",
+     "n": 8,
+     "title": "Diktat: skriv ordene du hører",
+     "type": "G1-723",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 2,
+       "title": "Skriv ordet: ordbank og bokstavruter",
+       "type": "G1-301"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-vokallengde",
+     "lesson": "2:spelling-rules",
+     "n": 2,
+     "title": "Kort vokal, dobbel konsonant",
+     "type": "G2-704",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#kort-vokal-foran-to-ulike-konsonanter",
+       "n": 4,
+       "title": "Kort vokal foran to ulike konsonanter: fisk, lampe, fest",
+       "type": "G2-705"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-sj-kj",
+     "lesson": "2:sj-sound",
+     "n": 2,
+     "title": "Sj-lyden: sj, skj og sk",
+     "type": "G2-720",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:j-sound",
+     "n": 1,
+     "title": "J-lyden: j, gj, hj og g",
+     "type": "G2-722",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:ei-sound-eg-egn",
+     "n": 5,
+     "title": "Hei, jeg og regn: ei-lyden på flere måter",
+     "type": "G2-178",
+     "grade": "2"
     }
    ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "nivakartlegging-skrive-setninger",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "no1-nor-setninger",
+     "lesson": "K:capital-letter",
+     "n": 1,
+     "title": "Setninger med stor bokstav og punktum",
+     "type": "G1-718",
+     "grade": "1"
+    },
+    {
+     "unit": "no1-nor-skrive",
+     "lesson": "K:spaces-between-words",
+     "n": 1,
+     "title": "Mellomrom mellom ordene",
+     "type": "G1-730",
+     "grade": "1"
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lesson": "2:sentence-boundaries",
+     "n": 2,
+     "title": "Hvor slutter setningen? Stor bokstav og punktum",
+     "type": "G2-274",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lesson": "1:joining-words",
+     "n": 7,
+     "title": "Og, men, for og så: bind setningene sammen",
+     "type": "G1-594",
+     "grade": "2"
+    },
+    {
+     "unit": "no2-nor-skrive",
+     "lesson": "2:revise-edit-story",
+     "n": 7,
+     "title": "Les for en venn og gjør teksten bedre",
+     "type": "G2-737",
+     "grade": "2"
+    }
+   ],
+   "writing": "placement-sentence-writing"
   }
  ],
- "rulings": {}
+ "rulings": {
+  "placement-letters-sounds": {
+   "looseOfUnits": "(no-units-2 2026-12-22, measured) Two letters a week and their picture words are a closed set: the unit checks and the checks of the year ask 12 of the 17 boxes of ei, øy and au. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
+  },
+  "placement-sight-words": {
+   "looseOfUnits": "(no-units-2 2026-12-22, measured) A lesson teaches five to seven heart words, and the unit check asks most of them. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
+  },
+  "placement-blending-decoding": {
+   "looseOfYear": "(no-units-2 2026-12-22, measured) The checks of the year of 1. and 2. trinn ask the last free boxes of the sentence and story pages of 1. trinn, which this ladder already used. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
+  }
+ }
 }

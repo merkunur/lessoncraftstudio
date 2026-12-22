@@ -57,7 +57,7 @@ module.exports = {
           'Montrez deux bandes de papier, une longue et une courte, posées l\'une au-dessus de l\'autre et bien alignées. Demandez : « Laquelle dépasse ? » Faites ensuite la première rangée ensemble.',
           'L\'élève marque sur une bande de papier la longueur de la première image et la reporte sur les autres. Il garde la plus longue.'),
         'K-035': T('« Cette fois, on regarde la hauteur. Imaginez que les images se mettent debout, comme vous. Laquelle est la PLUS HAUTE ? Entourez-la. »',
-          'Faites venir trois élèves côte à côte et comparez : « Qui est le plus grand, le plus haut ? » Rappelez qu\'il faut avoir les pieds sur la même ligne. Faites ensuite la première rangée ensemble.',
+          'Mettez debout sur une table une gourde, un livre et un pot de colle : « Lequel est le plus haut ? » Montez ensuite le plus petit sur une boîte : est-ce juste ? Non, ils doivent tous partir de la table. Faites ensuite la première rangée ensemble.',
           'Posez une règle ou une bande de papier bien droite au-dessus des images : celle qui touche la première est la plus haute.'),
       },
     },

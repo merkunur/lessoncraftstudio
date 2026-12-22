@@ -960,7 +960,9 @@ const TYPE = {
     const tpl = L && L.titles && L.titles[this.id];
     if (!tpl) throw new Error(`${ID}: ${loc} has no level-set title template for ${this.id}`);
     const { makeRng } = require('../../lib/rng.js');
-    const m = this.build({ difficulty, locale: loc }, { rng: makeRng('title'), variant: variant || 2, seedVariant }).meta;
+    // (2026-12-22) the title only needs the page's own teams, never its pictures: a throw-away draw the picture check refuses
+    // (fr copy 3: the boat without its word) is drawn again; the first seed stays 'title', so every other title is unchanged
+    const m = ['title', 'title|2', 'title|3', 'title|4'].reduce((r, s, i) => { if (r) return r; try { return this.build({ difficulty, locale: loc }, { rng: makeRng(s), variant: variant || 2, seedVariant }).meta; } catch (e) { if (i === 3) throw e; return null; } }, null);
     const teams = m.teams || [m.target];
     const list = (xs, w) => (xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' ' + w + ' ' + xs[xs.length - 1]);
     const title = tpl.replace('{TEAMS_AND}', list(teams, L.and)).replace('{TEAMS_OR}', list(teams, L.or)).replace('{K_OR}', list(teams, L.or)).replace('{K_AND}', list(teams, L.and)).replace('{TARGET}', m.target || teams[0]);
@@ -976,7 +978,9 @@ const TYPE = {
       const stale = [...new Set([...pubSets.exemplar, ...pubSets.k])].filter((t) => !asked.has(t) && word(t).test(instruction) && !(loc === 'fr' && t === 'ou'));
       if (stale.length) throw new Error(`${this.id} ${loc}: the instruction still names ${stale.join(', ')}: ${instruction}`);
     }
-    return { ...strings, title, instruction };
+    // (fr-defects, 2026-12-22) a heading of its own, « ou » et « on », follows the page's two sounds as the title does
+    const own = strings.printTitle ? { printTitle: tpl.replace('{TEAMS_AND}', list(teams.map((t) => `« ${t} »`), L.and)).replace('{K_AND}', list(teams.map((t) => `« ${t} »`), L.and)) } : {};
+    return { ...strings, title, instruction, ...own };
   },
 
   /** THE ITEM BANK (Part 7.6; docs/daily-teaching-system/PART-7-DESIGN.md), for three of the family's pages (the gap,

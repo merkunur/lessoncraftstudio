@@ -9542,5 +9542,29 @@
   "reseed": 1,
   "why": "2026-12-22 (Swedish defect batch): with the new forest drawing the cut-off part of row 4 is 17 px high, under the page check's floor; the page is drawn from another seed of its own",
   "loc": "sv"
+ },
+ "G2-278|fr|farm animals bw|2||142|": {
+  "grid": {
+   "nouns": 5
+  },
+  "why": "native review of the French pages 2026-12-22: the camel is no farm animal; five animals of the farm read for the page are left (the level draws 6)",
+  "slug": "production-d-ecrit-animaux-de-la-ferme-nb-g2278-142",
+  "loc": "fr"
+ },
+ "G1-316|fr|miscellaneous|3||2|": {
+  "grid": {
+   "n": 9
+  },
+  "why": "2026-12-22: the autumn pool has 9 French words read for the page, the level asks 10: lines of 9",
+  "slug": "nombres-ordinaux-difficile-divers-g1316-2",
+  "loc": "fr"
+ },
+ "G2-235|fr|music|1||5|": {
+  "drop": [
+   "music/keyboard"
+  ],
+  "why": "2026-12-22 (French defect batch): the keyboard, 3 units long, fills 25 % of its card, under the card-fill rule (younger than the page); the page takes another instrument",
+  "slug": "mesures-facile-musique-g2235-5",
+  "loc": "fr"
  }
 }

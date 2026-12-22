@@ -2089,6 +2089,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 13",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Construeren"
       }
      ],
      "paper": [
@@ -2201,6 +2207,12 @@
      "objective": "De leerlingen trekken een lijn van elk plaatje naar de bak waar het in hoort.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Opereren met vormen en figuren"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 12",
@@ -2248,6 +2260,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 12",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
       }
      ],
      "paper": [
@@ -2524,6 +2548,12 @@
      "title": "Eén voor jou, één voor mij: eerlijk delen",
      "objective": "De leerlingen verdelen een stapel eerlijk over de bakken en schrijven op hoeveel elke bak krijgt.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Vermenigvuldigen en delen met hele getallen (tot tenminste 20)"
+      },
       {
        "rel": "prepares",
        "framework": "Kerndoelen",
@@ -6482,6 +6512,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -6597,6 +6633,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -6648,6 +6690,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -6700,6 +6748,12 @@
        "title": "Tijd"
       },
       {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
@@ -6744,6 +6798,12 @@
        "rel": "teaches",
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
+       "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
        "title": "Tijd"
       },
       {
@@ -7143,6 +7203,18 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 12",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
+      },
+      {
+       "rel": "prepares",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Verbanden"
       }
      ],
      "paper": [
@@ -10282,6 +10354,12 @@
      "objective": "De leerlingen verdelen een stapel eerlijk over de bakken en schrijven op hoeveel elk krijgt, en tellen hoeveel gelijke groepen de ringen in een stapel maken.",
      "standards": [
       {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Vermenigvuldigen en delen met hele getallen (tot tenminste 20)"
+      },
+      {
        "rel": "prepares",
        "framework": "Kerndoelen",
        "code": "kerndoel 10",
@@ -10676,6 +10754,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
        "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -10740,6 +10824,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 51",
        "title": "Tijd"
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Tijd"
       }
      ],
      "paper": [
@@ -10791,6 +10881,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Geld"
       }
      ],
      "paper": [
@@ -10851,6 +10947,12 @@
        "framework": "Kerndoelen",
        "code": "kerndoel 11",
        "title": null
+      },
+      {
+       "rel": "reviews",
+       "framework": "SLO Jonge kind",
+       "code": null,
+       "title": "Geld"
       }
      ],
      "paper": [

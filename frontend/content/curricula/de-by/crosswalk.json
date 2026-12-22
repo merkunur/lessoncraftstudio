@@ -4033,6 +4033,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "D1/2.4.2.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:same-or-different-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4584,6 +4594,21 @@
    "rows": [
     {
      "id": "D1/2.4.2.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "D1/2.4.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "D1/2.1.2.5",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -9435,6 +9460,16 @@
    "none": "no Bavarian HSU expectation of 1/2 or 3/4 names light and shadow",
    "by": "authored"
   },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:safe-scientists": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9453,6 +9488,26 @@
     {
      "id": "HSU1/2.2.1.1",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i1",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -9555,6 +9610,16 @@
   },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:rain-gauge": {
@@ -9664,6 +9729,16 @@
    "rows": [
     {
      "id": "HSU1/2.3.1.i1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.3",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -9822,6 +9897,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:good-science-listeners": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9857,8 +9942,48 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.i1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.2.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "D1/2.1.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:sink-float": {
@@ -9872,6 +9997,16 @@
      "id": "HSU3/4.3.3.i1",
      "rel": "prepares",
      "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -10024,6 +10159,20 @@
    ],
    "by": "authored"
   },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bend-or-turn": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the movements a joint allows",
+   "by": "authored"
+  },
   "1:weather": {
    "rows": [
     {
@@ -10043,6 +10192,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.3.3.i3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -10053,6 +10217,21 @@
     {
      "id": "HSU1/2.4.1.2",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:feel-nature": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.2.1.2",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -10173,6 +10352,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU1/2.3.1.i1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:like-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10197,8 +10391,38 @@
    ],
    "by": "authored"
   },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.5.1.5",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.3.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:terrarium-living-nonliving": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:food-chains": {
@@ -10342,6 +10566,21 @@
    ],
    "by": "authored"
   },
+  "1:where-food-comes-from": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.7",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.3.1.9",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:animal-tracks": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10402,6 +10641,21 @@
     },
     {
      "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:raw-material-to-object": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.7",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU1/2.3.1.7",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -10601,10 +10855,50 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:organs-in-my-body": {
    "rows": [
     {
      "id": "HSU1/2.2.1.i1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "M1/2.3.1.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.i4",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -10639,6 +10933,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:take-apart-build": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10668,6 +10977,16 @@
   },
   "2:melt-freeze-back": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.i1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:changes-cannot-undo": {
@@ -10705,6 +11024,36 @@
    ],
    "by": "authored"
   },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.3.3.i1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.i1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.3.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-is-liquid": {
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
@@ -10721,6 +11070,51 @@
   },
   "2:save-water-energy": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "2:with-or-without-electricity": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.3.2.6",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:clean-air": {
@@ -10791,6 +11185,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10845,6 +11254,21 @@
     {
      "id": "HSU1/2.3.1.i3",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:relations-between-living-things": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.4",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU1/2.3.1.3",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -11088,6 +11512,61 @@
    ],
    "by": "authored"
   },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.3.1.i2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.i2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.3.1.4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.3.1.i2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:pond-dipping-field-sheet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11121,6 +11600,10 @@
   },
   "3:skeleton-muscles": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:model-of-an-arm": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the muscles that bend and stretch the arm",
    "by": "authored"
   },
   "3:measure-pulse": {
@@ -11306,6 +11789,31 @@
    ],
    "by": "authored"
   },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.5",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "M3/4.4.1.3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:linnaeus": {
    "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
    "by": "authored"
@@ -11348,6 +11856,21 @@
     {
      "id": "HSU3/4.3.1.1",
      "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.5",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.3.1.i4",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],
@@ -11498,6 +12021,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "M3/4.3.1.1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "M3/4.3.2.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ramps-speed-energy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11615,6 +12153,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "D3/4.3.1.4",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "D3/4.3.3.3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:computer-in-out-store": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11674,6 +12227,36 @@
   },
   "3:states-of-matter-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.i1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "M3/4.3.1.1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "M3/4.3.2.2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.3.3.i1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:combine-materials": {
@@ -11807,12 +12390,32 @@
    ],
    "by": "authored"
   },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "M1/2.2.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:treasure-map-for-a-friend": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:places-on-the-school-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.4",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:land-and-water": {
@@ -11825,6 +12428,16 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:town-and-country": {
@@ -11903,6 +12516,56 @@
    ],
    "by": "authored"
   },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.i2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "D1/2.2.4.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:long-ago-today": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11913,6 +12576,16 @@
      "id": "HSU1/2.4.2.3",
      "rel": "prepares",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -11997,6 +12670,16 @@
     },
     {
      "id": "HSU1/2.5.3.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.2",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -12173,6 +12856,55 @@
     {
      "id": "HSU1/2.5.1.i3",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.5.1.5",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.5.1.i3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:find-france-on-the-map": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -12387,6 +13119,46 @@
    ],
    "by": "authored"
   },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.4.1.i2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:before-after-same-time": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "M1/2.3.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:media-in-my-day": {
    "rows": [
     {
@@ -12411,6 +13183,21 @@
     },
     {
      "id": "HSU1/2.4.2.i1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:time-comes-back-time-goes-on": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.i2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.4.1.2",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -12466,6 +13253,20 @@
    "none": "the symbols of the Swedish state: no goal of this curriculum names them",
    "by": "authored"
   },
+  "1:la-marseillaise": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:remembrance-days": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12486,6 +13287,21 @@
      "id": "HSU1/2.1.1.3",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.1.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -12675,6 +13491,60 @@
    ],
    "by": "authored"
   },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.i3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-or-climate": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:france-in-three-zones": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for French territories in the climate zones; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.3",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.2.i1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.3.3.i2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:places-change": {
    "rows": [
     {
@@ -12798,6 +13668,20 @@
    ],
    "by": "authored"
   },
+  "2:liberty-equality-fraternity": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "2:french-language-of-the-republic": {
+   "rows": [
+    {
+     "id": "D1/2.4.2.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-accounts": {
    "rows": [
     {
@@ -12824,6 +13708,26 @@
   },
   "2:make-a-timeline": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:my-school-memory-book": {
@@ -12940,6 +13844,21 @@
    ],
    "by": "authored"
   },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU1/2.4.2.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:school-hundred-years-ago": {
    "rows": [
     {
@@ -12957,6 +13876,10 @@
   },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:freedom-of-conscience": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the freedom to believe or not to believe",
    "by": "authored"
   },
   "2:five-national-minorities": {
@@ -13349,6 +14272,61 @@
    ],
    "by": "authored"
   },
+  "3:five-biggest-cities-of-france": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:overseas-france": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.5.2.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:where-people-live-landscapes": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.3",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.5.2.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13418,6 +14396,21 @@
     },
     {
      "id": "HSU3/4.5.2.i2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.4.3.i1",
      "rel": "teaches",
      "grade": "3-4"
     }
@@ -13615,6 +14608,10 @@
    ],
    "by": "authored"
   },
+  "3:the-three-words-together": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:community-role-play": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13689,6 +14686,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.4.2.i2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ice-melts-first-people-north": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13720,6 +14742,62 @@
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:map-of-the-roman-empire": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:daily-life-in-rome": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for daily life in ancient Rome",
+   "by": "authored"
+  },
+  "3:monuments-of-rome": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the buildings of a Roman town",
+   "by": "authored"
+  },
+  "3:roman-society": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the unequal society of ancient Rome",
+   "by": "authored"
+  },
+  "3:alesia-caesar-augustus": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the siege of Alesia and the Roman conquest of Gaul; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:towns-of-roman-gaul": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for a town and a villa of Roman Gaul; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:gaulish-roman-or-both": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the mixing of Gaulish and Roman ways of life; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hugues-capet-987": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the election of Hugh Capet, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:coronation-at-reims": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the coronation at Reims, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:royal-lands-on-three-maps": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:figures-of-the-kingdom": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -14356,6 +15434,21 @@
    ],
    "by": "authored"
   },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.i1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.2.2.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:movement-course": {
    "none": "physical education is not among the subjects registered for this curriculum",
    "by": "authored"
@@ -14421,6 +15514,31 @@
     },
     {
      "id": "HSU3/4.2.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.7",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "HSU3/4.2.2.2",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -14719,6 +15837,21 @@
    ],
    "by": "authored"
   },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.2.2.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14777,6 +15910,21 @@
      "id": "D1/2.1.3.3",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.2.2.3",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -14876,12 +16024,42 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.2.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:respectful-words-kindness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:learning-strategies": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-attention": {
+   "rows": [
+    {
+     "id": "D1/2.1.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "D1/2.1.4.6",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:my-two-trusted-adults": {
@@ -15671,6 +16849,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:words-affect-others": {
    "rows": [
     {
@@ -15721,6 +16909,36 @@
    "rows": [
     {
      "id": "HSU1/2.1.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.2.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.1.1.5",
      "rel": "prepares",
      "grade": "1-2"
     }

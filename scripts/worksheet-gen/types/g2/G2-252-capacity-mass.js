@@ -91,7 +91,8 @@ module.exports = {
       const le = d.labelEvery || 2;
       // Year pages I: a face may read the jug in decilitres (a litre jug with ten marks). 2026-11-19 (review en-1119-math): an
       // English page writes the US symbol mL (the stamp says so: data-lcs-jugunit), every other language keeps ml
-      const ju = d.jugUnit || (String(locale || 'en').slice(0, 2) === 'en' ? 'mL' : 'ml');
+      const L2 = String(locale || 'en').slice(0, 2);
+      const ju = L2 === 'fr' && d.jugUnit === 'dl' ? 'dL' : d.jugUnit || (L2 === 'en' || L2 === 'fr' ? 'mL' : 'ml');   // (fr: the capital L of the French programme, 2026-12-22)
       const jg = jug({ value: v, max: d.jugMax, step: d.jugStep, labelEvery: d.labelEvery || 2, unit: ju, w: JUG.w, h: JUG.h });
       const near = Math.round(v / (d.jugStep * le)) * d.jugStep * le;
       S.push({ kind: 'num', unit: ju, q: `jug:${v}`, ask: v, ans: v, step: d.jugStep, slips: [v + d.jugStep, v - d.jugStep, near !== v ? near : v + d.jugStep * le, v + d.jugStep * le],

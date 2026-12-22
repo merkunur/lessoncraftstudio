@@ -32,6 +32,25 @@ const PLATE = {
   ],
 };
 const plate = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: PLATE, i18n: spec.i18n });
+// fr, 2026-12-22 (native review): the food families of the French school (repères du PNNS): fruits et légumes · pain, pâtes, riz, pommes de
+// terre · viande, poisson, œufs · lait, yaourts, fromages. No bagel, muffin, oatmeal or bacon: no everyday food in France.
+const FAMILLES = {
+  bins: [
+    { key: 'green', label: { en: 'Fruit and vegetables', fr: 'Fruits et légumes' } },
+    { key: 'carbs', label: { en: 'Bread, pasta, rice, potatoes', fr: 'Pain, pâtes, riz, pommes de terre' } },
+    { key: 'protein', label: { en: 'Meat, fish, eggs', fr: 'Viande, poisson, œufs' } },
+    { key: 'dairy', label: { en: 'Milk, yoghurt, cheese', fr: 'Lait, yaourts, fromages' } },
+  ],
+  items: [
+    ...PLATE.items.filter((it) => it.bin === 'green'),
+    // (the library's packet of rice reads as a carton of milk: it stays out)
+    ...PLATE.items.filter((it) => it.bin === 'carbs' && it.noun !== 'oatmeal'),
+    ...PLATE.items.filter((it) => it.bin === 'protein'),
+    ...['milk', 'yoghurt', 'cheese'].map((noun) => ({ theme: 'breakfast', noun, bin: 'dairy' })),
+  ],
+};
+const familles = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: FAMILLES, i18n: spec.i18n });
 const fourGroups = spec.build;
-spec.build = function (coord, ctx) { return String(coord.locale || 'en').slice(0, 2) === 'sv' ? plate.build(coord, ctx) : fourGroups.call(this, coord, ctx); };
+const OWN = { sv: plate, fr: familles };
+spec.build = function (coord, ctx) { const own = OWN[String(coord.locale || 'en').slice(0, 2)]; return own ? own.build(coord, ctx) : fourGroups.call(this, coord, ctx); };
 module.exports = spec;

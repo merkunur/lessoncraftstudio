@@ -56,10 +56,10 @@ const KICK_SCOOTER = ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
 // pictures that do not belong to their theme in a language. sv, 2026-12-22 (defect queue): a farm page never shows a crab or a camel; the
 // pocket gopher lives in no Swedish wood. The other languages carry the same farm theme: they follow with their own batch (add the
 // locale here, then rebuild its pages). offTheme() is for the types that take a theme without entriesFor (K-236)
-const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, ['sv']])), 'forest creatures/gopher': ['sv'], 'forest creatures/raccoon': ['sv'], 'forest creatures/eagle': ['sv'],   // (the eagle is the American bald eagle)
+const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr']])), 'forest creatures/gopher': ['sv', 'fr'], 'forest creatures/raccoon': ['sv', 'fr'], 'forest creatures/eagle': ['sv', 'fr'],// (the eagle is the American bald eagle)
   // the drawing is another animal: a smooth green frog called «padda», an alpine chough with a red beak called «kråka» (art/WISHES.md)
-  'forest creatures/toad': ['sv'], 'birds 2/crow': ['sv'], 'miscellaneous/crow': ['sv'],   // (misc: a blackbird)
-  'colors/orange': ['sv'], 'colors/peach': ['sv'] };   // (a drop of paint called «apelsin», «persika»)
+  'forest creatures/toad': ['sv', 'fr'], 'birds 2/crow': ['sv'], 'miscellaneous/crow': ['sv'],   // (misc: a blackbird; fr shows its own black crow, lib/colour-art.js LOC_PICTURES)
+  'colors/orange': ['sv', 'fr'], 'colors/peach': ['sv', 'fr'] };   // (a drop of paint called «apelsin», «persika»)
 const offTheme = (theme, noun, loc) => (OFF_THEME[(String(theme) + '/' + String(noun)).toLowerCase()] || []).includes(loc);
 const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER, ...OFF_THEME };
 // 2026-11-30 (BRIEF-4 items 18-21, lib/picture-rules-r4.js NAMED_PIC): a dartboard printed «pil» / «Dartpfeil», a bat

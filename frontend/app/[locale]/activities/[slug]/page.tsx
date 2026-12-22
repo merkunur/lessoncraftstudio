@@ -317,7 +317,7 @@ const PRACTICE_HEADING: Record<string, string> = {
   it: 'Esercita questo standard',
   pt: 'Pratique este padrão',
   nl: 'Oefen deze standaard',
-  sv: 'Öva på denna standard',
+  sv: 'Öva mer på samma innehåll',
   da: 'Øv denne standard',
   no: 'Øv på denne standarden',
   fi: 'Harjoittele tätä standardia',

@@ -4692,8 +4692,15 @@
    "by": "authored"
   },
   "K:make-a-list": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.12",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:spoken-written-words": {
    "rows": [
@@ -4771,7 +4778,34 @@
    "by": "authored"
   },
   "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.4-6.4.4",
+     "rel": "prepares",
+     "grade": "4-6"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:same-or-different-words": {
@@ -4801,8 +4835,15 @@
    "by": "authored"
   },
   "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:how-many-words": {
    "rows": [
@@ -5173,8 +5214,15 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.9",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -5278,8 +5326,20 @@
    "by": "authored"
   },
   "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "LPFO.2.2.10",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:story-who-where": {
    "rows": [
@@ -5414,8 +5474,15 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.10",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:tale-characters": {
    "rows": [
@@ -5574,8 +5641,15 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.8",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:talk-rules": {
    "rows": [
@@ -5603,12 +5677,26 @@
    "by": "authored"
   },
   "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5647,8 +5735,15 @@
    "by": "authored"
   },
   "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5737,8 +5832,15 @@
    "by": "authored"
   },
   "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5834,8 +5936,15 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:speak-clearly": {
    "rows": [
@@ -5854,8 +5963,15 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -6121,6 +6237,26 @@
     },
     {
      "id": "LPFO.1.2.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "F.1.8",
+     "rel": "prepares",
+     "grade": "F"
+    },
+    {
+     "id": "SV.4-6.4.4",
+     "rel": "prepares",
+     "grade": "4-6"
+    },
+    {
+     "id": "LPFO.2.2.11",
      "rel": "prepares",
      "grade": "P"
     }
@@ -6703,8 +6839,15 @@
    "by": "authored"
   },
   "K:my-own-message": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "LPFO.2.2.12",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:what-to-share-online": {
    "rows": [
@@ -10748,6 +10891,26 @@
    ],
    "by": "authored"
   },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:safe-scientists": {
    "rows": [
     {
@@ -10803,6 +10966,46 @@
     },
     {
      "id": "LPFO.2.2.7",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "F.2.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.4.10",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "LPFO.2.2.25",
      "rel": "teaches",
      "grade": "P"
     }
@@ -11004,6 +11207,26 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:rain-gauge": {
    "rows": [
@@ -11357,6 +11580,26 @@
     },
     {
      "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.4.7",
+     "rel": "prepares",
+     "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.20",
      "rel": "teaches",
      "grade": "P"
     }
@@ -11822,6 +12065,26 @@
    ],
    "by": "authored"
   },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:good-science-listeners": {
    "rows": [
     {
@@ -11964,6 +12227,46 @@
    ],
    "by": "authored"
   },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "NO.1-3.4.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:build-towers-bridges": {
    "rows": [
     {
@@ -11984,6 +12287,51 @@
     {
      "id": "LPFO.2.2.24",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.25",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -12014,6 +12362,26 @@
     {
      "id": "LPFO.2.2.23",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -12366,6 +12734,26 @@
    ],
    "by": "authored"
   },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bend-or-turn": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:weather": {
    "rows": [
     {
@@ -12385,6 +12773,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -12394,6 +12792,16 @@
     },
     {
      "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:feel-nature": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -12543,6 +12951,21 @@
    ],
    "by": "authored"
   },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:like-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12567,8 +12990,38 @@
    ],
    "by": "authored"
   },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:terrarium-living-nonliving": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:food-chains": {
@@ -12779,6 +13232,21 @@
    ],
    "by": "authored"
   },
+  "1:where-food-comes-from": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:animal-tracks": {
    "rows": [
     {
@@ -12857,6 +13325,16 @@
     {
      "id": "TK.1-3.2.3",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:raw-material-to-object": {
+   "rows": [
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -13108,11 +13586,61 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:organs-in-my-body": {
    "rows": [
     {
      "id": "NO.1-3.2.1",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -13171,6 +13699,26 @@
   },
   "2:materials-solve-problems": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:take-apart-build": {
@@ -13242,6 +13790,16 @@
    ],
    "by": "authored"
   },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:changes-cannot-undo": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13283,6 +13841,31 @@
    ],
    "by": "authored"
   },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-is-liquid": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13299,6 +13882,66 @@
   },
   "2:save-water-energy": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:with-or-without-electricity": {
+   "rows": [
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "TK.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.4-6.3.2",
+     "rel": "prepares",
+     "grade": "4-6"
+    }
+   ],
    "by": "authored"
   },
   "2:clean-air": {
@@ -13380,6 +14023,21 @@
    ],
    "by": "authored"
   },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:simple-machines": {
    "rows": [
     {
@@ -13441,6 +14099,16 @@
    "by": "authored"
   },
   "2:food-chains": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:relations-between-living-things": {
    "rows": [
     {
      "id": "NO.1-3.1.3",
@@ -13662,6 +14330,51 @@
    ],
    "by": "authored"
   },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:pond-dipping-field-sheet": {
    "rows": [
     {
@@ -13732,6 +14445,16 @@
    "by": "authored"
   },
   "3:skeleton-muscles": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:model-of-an-arm": {
    "rows": [
     {
      "id": "NO.1-3.2.1",
@@ -13902,6 +14625,31 @@
    ],
    "by": "authored"
   },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "MA.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:linnaeus": {
    "rows": [
     {
@@ -13941,6 +14689,16 @@
   },
   "3:mealworm-life-cycle": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:traits-from-parents": {
@@ -14149,6 +14907,21 @@
    ],
    "by": "authored"
   },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ramps-speed-energy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14282,6 +15055,21 @@
    ],
    "by": "authored"
   },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.2.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:computer-in-out-store": {
    "rows": [
     {
@@ -14346,6 +15134,26 @@
    "rows": [
     {
      "id": "NO.1-3.4.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "NO.1-3.4.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "MA.1-3.3.3",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -14542,6 +15350,26 @@
    ],
    "by": "authored"
   },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:treasure-map-for-a-friend": {
    "rows": [
     {
@@ -14574,6 +15402,26 @@
      "id": "F.4.6",
      "rel": "prepares",
      "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "IDH.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
     },
     {
      "id": "LPFO.2.2.18",
@@ -14635,6 +15483,21 @@
      "id": "LPFO.2.2.12",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -14855,6 +15718,106 @@
    ],
    "by": "authored"
   },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:long-ago-today": {
    "rows": [
     {
@@ -14904,6 +15867,26 @@
     },
     {
      "id": "LPFO.1.7.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "prepares",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
      "rel": "teaches",
      "grade": "P"
     }
@@ -15216,6 +16199,31 @@
     {
      "id": "LPFO.2.2.24",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "F.2.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.3.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "BL.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -15637,6 +16645,56 @@
    ],
    "by": "authored"
   },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MA.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:find-france-on-the-map": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:texas-us-map-globe": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15894,6 +16952,41 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:before-after-same-time": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:media-in-my-day": {
    "rows": [
     {
@@ -15910,6 +17003,16 @@
    "by": "authored"
   },
   "1:my-timeline": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:time-comes-back-time-goes-on": {
    "rows": [
     {
      "id": "SO.1-3.4.4",
@@ -15973,6 +17076,14 @@
    ],
    "by": "authored"
   },
+  "1:la-marseillaise": {
+   "none": "no content of the Swedish syllabuses registered here asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:remembrance-days": {
+   "none": "no content of the Swedish syllabuses registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "rows": [
     {
@@ -15992,6 +17103,21 @@
     {
      "id": "SO.1-3.1.4",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -16204,6 +17330,71 @@
    ],
    "by": "authored"
   },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-or-climate": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:france-in-three-zones": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:places-change": {
    "rows": [
     {
@@ -16353,6 +17544,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:liberty-equality-fraternity": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:french-language-of-the-republic": {
+   "rows": [
+    {
+     "id": "SV.4-6.4.4",
+     "rel": "prepares",
+     "grade": "4-6"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16380,6 +17591,36 @@
     },
     {
      "id": "SO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.1",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -16493,6 +17734,21 @@
    ],
    "by": "authored"
   },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:school-hundred-years-ago": {
    "rows": [
     {
@@ -16518,6 +17774,16 @@
     {
      "id": "SO.1-3.1.3",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -16937,6 +18203,51 @@
    ],
    "by": "authored"
   },
+  "3:five-biggest-cities-of-france": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:overseas-france": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:where-people-live-landscapes": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16967,6 +18278,16 @@
   },
   "3:museum-and-archive": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:history-in-media": {
@@ -17087,6 +18408,21 @@
    ],
    "by": "authored"
   },
+  "3:the-three-words-together": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:community-role-play": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17168,6 +18504,31 @@
    ],
    "by": "authored"
   },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ice-melts-first-people-north": {
    "rows": [
     {
@@ -17231,6 +18592,62 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:map-of-the-roman-empire": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:daily-life-in-rome": {
+   "none": "no content of the Swedish syllabuses registered here asks for daily life in ancient Rome",
+   "by": "authored"
+  },
+  "3:monuments-of-rome": {
+   "none": "no content of the Swedish syllabuses registered here asks for the buildings of a Roman town",
+   "by": "authored"
+  },
+  "3:roman-society": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alesia-caesar-augustus": {
+   "none": "no content of the Swedish syllabuses registered here asks for the siege of Alesia and the Roman conquest of Gaul; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:towns-of-roman-gaul": {
+   "none": "no content of the Swedish syllabuses registered here asks for a town and a villa of Roman Gaul; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:gaulish-roman-or-both": {
+   "none": "no content of the Swedish syllabuses registered here asks for the mixing of Gaulish and Roman ways of life; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hugues-capet-987": {
+   "none": "no content of the Swedish syllabuses registered here asks for the election of Hugh Capet, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:coronation-at-reims": {
+   "none": "no content of the Swedish syllabuses registered here asks for the coronation at Reims, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:royal-lands-on-three-maps": {
+   "none": "no content of the Swedish syllabuses registered here asks for the growth of the royal lands, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:figures-of-the-kingdom": {
+   "none": "no content of the Swedish syllabuses registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -18450,6 +19867,16 @@
    ],
    "by": "authored"
   },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:movement-course": {
    "rows": [
     {
@@ -18570,6 +19997,36 @@
     {
      "id": "NO.1-3.2.1",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -18891,6 +20348,16 @@
    ],
    "by": "authored"
   },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18941,6 +20408,16 @@
     },
     {
      "id": "SV.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -19056,12 +20533,37 @@
    ],
    "by": "authored"
   },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:respectful-words-kindness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:learning-strategies": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-attention": {
+   "rows": [
+    {
+     "id": "SV.1-3.4.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:my-two-trusted-adults": {
@@ -20205,6 +21707,26 @@
    ],
    "by": "authored"
   },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:words-affect-others": {
    "rows": [
     {
@@ -20368,6 +21890,26 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
   }
  }
 }

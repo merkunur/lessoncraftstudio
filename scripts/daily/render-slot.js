@@ -29,7 +29,7 @@ const read = (i) => { try { return JSON.parse(fs.readFileSync(slot(i), 'utf8'));
 function take(i) {
   if (fs.existsSync(slot(i))) {
     const s = read(i);
-    const age = Date.now() - fs.statSync(slot(i)).mtimeMs;
+    let age; try { age = Date.now() - fs.statSync(slot(i)).mtimeMs; } catch (e) { return false; }   // the holder finished in between
     if (s ? alive(s.pid) : age < 5000) return false;
     // two waiters may see the same dead job: the rename lets only one of them clear it
     const gone = slot(i) + '.' + process.pid;

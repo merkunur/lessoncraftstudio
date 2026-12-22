@@ -18,28 +18,29 @@ const LOGIQUE = 'a logic grid is reasoning from clues; it neither collects nor p
 const DONNEES = 'part-organisation-et-gestion-de-donnees', N = 'part-nombres-calcul-et-resolution-de-problemes-';
 const BY_LESSON = {
   gs: { place: [
-    ['frk-longueurs-et-masses', 6, 'MM.M5.31', 'prepares', 'the child compares two everyday things by their mass; ordering three comes after it'],
+    ['frk-longueurs-et-masses', 7, 'MM.M5.31', 'prepares', 'the child compares two everyday things by their mass; ordering three comes after it'],
     ['frk-longueurs-et-masses', 1, 'MM.M5.28', 'with', 'comparing sizes leads into comparing lengths'], ['frk-longueurs-et-masses', 2, 'MM.M5.28', 'with', 'long and short, compared directly'], ['frk-longueurs-et-masses', 3, 'MM.M5.28', 'with', 'comparing sizes leads into comparing lengths'],
-    ['frk-problemes', 3, 'MM.M5.17', 'teaches', 'a part-part-whole problem: two colours, how many in all'], ['frk-problemes', 4, 'MM.M5.18', 'teaches', 'things come or go: the child draws the problem and finds the number'], ['frk-problemes', 5, 'MM.M5.22', 'teaches', 'sharing equally: the value of one part'],
+    ['frk-problemes', 4, 'MM.M5.17', 'teaches', 'a part-part-whole problem: two colours, how many in all'], ['frk-problemes', 5, 'MM.M5.18', 'teaches', 'things come or go: the child draws the problem and finds the number'], ['frk-problemes', 7, 'MM.M5.22', 'teaches', 'sharing equally: the value of one part'],
     ['frk-solides-assemblages', 1, 'MM.M5.24', 'with', 'sorting flat shapes from solids'], ['frk-solides-assemblages', 2, 'MM.M5.23', 'teaches', 'cube, box, ball, cylinder, cone and pyramid are recognised and matched with everyday things'],
   ] },
   cp: { place: [
-    ['frk-solides-assemblages', 2, 'M.CP.49', 'teaches', 'recognising cube, ball, cone, cylinder and box'], ['fr1-solides-suites-donnees', 1, 'M.CP.51', 'teaches', 'counting the faces of a cube and a box'],
+    ['frk-solides-assemblages', 2, 'M.CP.49', 'teaches', 'recognising cube, ball, cone, cylinder and box'], ['fr1-solides-suites-donnees', 2, 'M.CP.51', 'teaches', 'counting the faces of a cube and a box'],
   ], omit: [['fr1-enquetes-logiques', 5, DONNEES, LOGIQUE], ['fr2-indices-et-raisons', 3, DONNEES, LOGIQUE], ['fr2-indices-et-raisons', 4, DONNEES, LOGIQUE], ...[1, 2, 3, 4].map((n) => ['fr3-atelier-logique', n, DONNEES, LOGIQUE])] },
   ce1: { place: [
-    ['fr1-calculer-jusqu-a-100', 6, 'M.CE1.22', 'with', 'adding with rods and dots, the step before the written addition'], ['fr1-calculer-jusqu-a-100', 7, 'M.CE1.22', 'with', 'adding with carrying in the place value table'], ['fr2-additionner-soustraire-100', 4, 'M.CE1.22', 'with', 'subtracting by breaking a ten'],
+    ['fr1-calculer-jusqu-a-100', 8, 'M.CE1.22', 'with', 'adding with rods and dots, the step before the written addition'], ['fr1-calculer-jusqu-a-100', 9, 'M.CE1.22', 'with', 'adding with carrying in the place value table'], ['fr2-additionner-soustraire-100', 5, 'M.CE1.22', 'with', 'subtracting by breaking a ten'],
   ], omit: [
-    ['fr1-calculer-jusqu-a-100', 6, N + 'les-nombres-entiers', 'an operation'], ['fr1-calculer-jusqu-a-100', 7, N + 'les-nombres-entiers', 'an operation'], ['fr2-additionner-soustraire-100', 4, N + 'les-nombres-entiers', 'an operation'],
+    ['fr1-calculer-jusqu-a-100', 8, N + 'les-nombres-entiers', 'an operation'], ['fr1-calculer-jusqu-a-100', 9, N + 'les-nombres-entiers', 'an operation'], ['fr2-additionner-soustraire-100', 5, N + 'les-nombres-entiers', 'an operation'],
     ['fr2-indices-et-raisons', 4, DONNEES, LOGIQUE], ['fr3-atelier-logique', 2, DONNEES, LOGIQUE],
   ] },
   ce2: { place: [
-    ['fr3-grandeurs-monnaie', 2, 'M.CE2.45', 'prepares', 'reading a scale in grams and kilograms; the tonne and the choice of the unit are not taught'],
-    ['fr2-figures-solides', 4, 'M.CE2.62', 'teaches', 'describing a cube, a box and a pyramid by faces, edges and corners (taken up again from CE1)'],
+    ['fr3-grandeurs-monnaie', 6, 'M.CE2.50', 'with', 'reading a scale in grams and kilograms, beside the weighing lesson'], ['fr3-grandeurs-monnaie', 9, 'M.CE2.52', 'with', 'reading a jug in decilitres, before litre, decilitre and centilitre'],
+    ['fr3-grandeurs-monnaie', 1, 'M.CE2.55', 'with', 'money problems with several articles'], ['fr3-grandeurs-monnaie', 2, 'M.CE2.55', 'with', 'money problems: the difference between two prices'],
+    ['fr2-figures-solides', 6, 'M.CE2.62', 'teaches', 'describing a cube, a box and a pyramid by faces, edges and corners (taken up again from CE1)'],
     ['fr3-tables-multiplication', 7, 'M.CE2.23', 'teaches', 'multiplying by 10'], ['fr3-tables-multiplication', 7, 'M.CE2.27', 'teaches', 'a number below 10 times a whole number of tens'],
     ['fr3-tables-multiplication', 5, 'M.CE2.26', 'teaches', 'times 4 and times 8 as double of the double'], ['fr3-tables-multiplication', 8, 'M.CE2.28', 'teaches', 'splitting the bigger factor into two'],
     ['fr3-fractions', 5, 'M.CE2.12', 'with', 'a fraction of a collection'],
   ], omit: [
-    ['fr3-grandeurs-monnaie', 1, N + 'les-nombres-entiers', 'reading a temperature; the programme has no heading for it'], ['fr3-fractions', 5, N + 'les-quatre-operations', 'a lesson about fractions'],
+    ['fr3-grandeurs-monnaie', 4, N + 'les-nombres-entiers', 'reading a temperature; the programme has no heading for it'], ['fr3-fractions', 5, N + 'les-quatre-operations', 'a lesson about fractions'],
     ['fr3-atelier-logique', 3, DONNEES, LOGIQUE], ['fr3-atelier-logique', 4, DONNEES, LOGIQUE],
   ] },
 };
@@ -73,6 +74,7 @@ const PAGES = [
     metaDescription: 'Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun.' },
   francais('cp', '1', 'CP', 'cp'),
   francais('ce1', '2', 'CE1', 'ce1'),
+  francais('ce2', '3', 'CE2', 'ce2'),
 ];
 module.exports = PAGES;
 if (require.main === module) require('./_write-defs.js')('fr', PAGES);

@@ -10667,6 +10667,321 @@
    "skill": "Decide when to ask before using a picture, know what copyright is and name the source of a picture"
   },
   {
+   "tp": "1:joints-and-bones",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:joints-and-bones",
+   "skill": "Name the main joints of the body and four bones and say what the bones do"
+  },
+  {
+   "tp": "1:bend-or-turn",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:bend-or-turn",
+   "skill": "Tell whether a joint bends, straightens or turns"
+  },
+  {
+   "tp": "1:daily-rhythm",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:daily-rhythm",
+   "skill": "Colour a strip of the day by what the body does and read it"
+  },
+  {
+   "tp": "1:draw-what-you-observe",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:draw-what-you-observe",
+   "skill": "Make an observation drawing of a small animal: what you see, not what you imagine"
+  },
+  {
+   "tp": "1:living-things-on-a-plan",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:living-things-on-a-plan",
+   "skill": "Show on a plan of the school yard where living things live"
+  },
+  {
+   "tp": "1:feel-nature",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:feel-nature",
+   "skill": "Sit quietly outdoors and note what you see, hear, smell, touch and feel"
+  },
+  {
+   "tp": "1:living-nonliving-or-made-by-living",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:living-nonliving-or-made-by-living",
+   "skill": "Sort things into three boxes: living, non-living, made by a living thing"
+  },
+  {
+   "tp": "1:temperature-log",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:temperature-log",
+   "skill": "Read a thermometer at the same time every day, record the temperature and compare"
+  },
+  {
+   "tp": "1:raw-material-to-object",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:raw-material-to-object",
+   "skill": "Follow a raw material through its making to the finished object"
+  },
+  {
+   "tp": "1:where-food-comes-from",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:where-food-comes-from",
+   "skill": "Sort foods by where they come from: animal, plant or mineral"
+  },
+  {
+   "tp": "1:rights-and-duties-at-school",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:rights-and-duties-at-school",
+   "skill": "Match each right at school with the duty that goes with it"
+  },
+  {
+   "tp": "1:compare-two-classroom-plans",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:compare-two-classroom-plans",
+   "skill": "Compare the plans of two classrooms: what is the same, what is different"
+  },
+  {
+   "tp": "1:many-kinds-of-calendars",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:many-kinds-of-calendars",
+   "skill": "Know the calendars of the classroom and choose the right one for a question"
+  },
+  {
+   "tp": "1:la-marseillaise",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:la-marseillaise",
+   "skill": "Recognise the French national anthem: where it is heard and how we listen"
+  },
+  {
+   "tp": "1:remembrance-days",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:remembrance-days",
+   "skill": "Know 11 November, 8 May and 14 July: a day to remember, a day to celebrate"
+  },
+  {
+   "tp": "1:seasons-where-i-live",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:seasons-where-i-live",
+   "skill": "Compare the seasons in two places of France: Lille and La Réunion"
+  },
+  {
+   "tp": "1:time-comes-back-time-goes-on",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:time-comes-back-time-goes-on",
+   "skill": "Tell what comes back again and again from what happens only once"
+  },
+  {
+   "tp": "1:tools-that-measure-time",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:tools-that-measure-time",
+   "skill": "Name the tools that tell the time or measure how long something takes"
+  },
+  {
+   "tp": "1:before-after-same-time",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:before-after-same-time",
+   "skill": "Read two parallel strips and say what happens before, after and at the same time"
+  },
+  {
+   "tp": "1:bodies-of-girls-and-boys",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:bodies-of-girls-and-boys",
+   "skill": "Tell what all bodies have in common and what is different, and question clichés about girls and boys"
+  },
+  {
+   "tp": "1:my-privacy",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:my-privacy",
+   "skill": "Know what belongs to my privacy: my body, my thoughts, my writings"
+  },
+  {
+   "tp": "1:from-globe-to-planisphere",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:from-globe-to-planisphere",
+   "skill": "Compare the globe and the flat map of the world and find the same land on both"
+  },
+  {
+   "tp": "1:find-france-on-the-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:find-france-on-the-map",
+   "skill": "Find France on the map of Europe and of the world, with its overseas lands"
+  },
+  {
+   "tp": "K:joints-where-i-bend",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:joints-where-i-bend",
+   "skill": "Find and name the joints: where my body bends"
+  },
+  {
+   "tp": "K:body-in-motion",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:body-in-motion",
+   "skill": "Show how the body moves with a jointed paper puppet"
+  },
+  {
+   "tp": "K:follow-a-build-sheet",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:follow-a-build-sheet",
+   "skill": "Follow a picture build sheet to make a paper windmill"
+  },
+  {
+   "tp": "K:water-liquid-or-solid",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:water-liquid-or-solid",
+   "skill": "Sort liquid water and solid water: ice, snow and frost"
+  },
+  {
+   "tp": "K:what-dissolves",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:what-dissolves",
+   "skill": "Test what dissolves in water and what stays at the bottom"
+  },
+  {
+   "tp": "K:air-is-there",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:air-is-there",
+   "skill": "Discover air with a bag, a straw and a balloon"
+  },
+  {
+   "tp": "K:see-through-or-not",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:see-through-or-not",
+   "skill": "Sort materials you can see through and materials you cannot"
+  },
+  {
+   "tp": "K:keeps-water-out",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:keeps-water-out",
+   "skill": "Test which materials keep water out"
+  },
+  {
+   "tp": "K:one-material-sinks-or-floats",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:one-material-sinks-or-floats",
+   "skill": "Predict whether an object floats from what it is made of"
+  },
+  {
+   "tp": "K:home-for-minibeasts",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:home-for-minibeasts",
+   "skill": "Build a shelter and watch which minibeasts move in"
+  },
+  {
+   "tp": "K:give-the-steps",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:give-the-steps",
+   "skill": "Give a partner clear building instructions with place words"
+  },
+  {
+   "tp": "K:yesterday-today-tomorrow",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:yesterday-today-tomorrow",
+   "skill": "Use yesterday, today and tomorrow with a picture week"
+  },
+  {
+   "tp": "K:say-the-date",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:say-the-date",
+   "skill": "Say the date: the day, the number and the month"
+  },
+  {
+   "tp": "K:friendship-and-other-feelings",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:friendship-and-other-feelings",
+   "skill": "Recognize friendship, love and tenderness in small stories"
+  },
+  {
+   "tp": "K:my-left-my-right",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:my-left-my-right",
+   "skill": "Know left and right on oneself and on a page"
+  },
+  {
+   "tp": "K:gym-course-on-paper",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:gym-course-on-paper",
+   "skill": "Read a gym course on paper and tell it with place words"
+  },
+  {
+   "tp": "K:months-and-birthdays",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:months-and-birthdays",
+   "skill": "Put the months in order and read a birthday chart"
+  },
+  {
+   "tp": "K:school-year-frieze",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:school-year-frieze",
+   "skill": "Tell the school year in order with a picture frieze"
+  },
+  {
+   "tp": "K:already-done-when",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:already-done-when",
+   "skill": "Tell what had already happened before the end of a story"
+  },
+  {
+   "tp": "K:very-long-ago",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:very-long-ago",
+   "skill": "Put pictures in order from very long ago to today"
+  },
+  {
+   "tp": "K:homes-near-school",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:homes-near-school",
+   "skill": "Recognize different homes and the landscape they stand in"
+  },
+  {
+   "tp": "K:near-and-far-in-a-picture",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:near-and-far-in-a-picture",
+   "skill": "See and draw what is near and what is far in a landscape"
+  },
+  {
    "tp": "K:listen-to-an-explanation",
    "grade": "K",
    "strand": "Speaking and Listening",
@@ -10763,6 +11078,454 @@
    "strand": "Foundational Skills",
    "code": "READINESS:finish-the-rhyme",
    "skill": "Finish a two-line rhyme with a word that rhymes and make up a rhyme of one’s own"
+  },
+  {
+   "tp": "2:measure-my-growth",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:measure-my-growth",
+   "skill": "Measure height, foot and hand twice a year, find the difference and read a growth curve"
+  },
+  {
+   "tp": "2:milk-teeth-and-adult-teeth",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:milk-teeth-and-adult-teeth",
+   "skill": "Count milk teeth and permanent teeth, name the kinds and tell in what order a tooth is replaced"
+  },
+  {
+   "tp": "2:inside-a-tooth",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:inside-a-tooth",
+   "skill": "Label the cut through a tooth and match each part to its job"
+  },
+  {
+   "tp": "2:woodlouse-choice",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:woodlouse-choice",
+   "skill": "Run a choice experiment with woodlice, count, and conclude; change one thing at a time"
+  },
+  {
+   "tp": "2:animal-senses",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:animal-senses",
+   "skill": "Match the organ of an animal to a sense and to what the animal perceives"
+  },
+  {
+   "tp": "2:relations-between-living-things",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:relations-between-living-things",
+   "skill": "Sort pairs of living things by what one finds with the other: food, shelter, protection, transport"
+  },
+  {
+   "tp": "2:freeze-and-weigh",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:freeze-and-weigh",
+   "skill": "Weigh water before and after freezing: the mass stays the same, the volume grows"
+  },
+  {
+   "tp": "2:pour-and-squeeze-air",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:pour-and-squeeze-air",
+   "skill": "Pour air from one cup to another under water and squeeze it in a syringe"
+  },
+  {
+   "tp": "2:wind-is-moving-air",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:wind-is-moving-air",
+   "skill": "Build a weather vane and read from it where the wind comes from"
+  },
+  {
+   "tp": "2:with-or-without-electricity",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:with-or-without-electricity",
+   "skill": "Compare two objects for the same need, one electric and one not, and tell what electricity brings"
+  },
+  {
+   "tp": "2:battery-or-socket",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:battery-or-socket",
+   "skill": "Sort devices by what gives them electricity: battery cell, rechargeable battery or mains socket"
+  },
+  {
+   "tp": "2:conductor-or-insulator",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:conductor-or-insulator",
+   "skill": "Test objects in a circuit and write the rule: metals conduct, wood, plastic and glass do not"
+  },
+  {
+   "tp": "2:light-up-a-model",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:light-up-a-model",
+   "skill": "Choose the components, follow the diagram and check a small street light against its list of requirements"
+  },
+  {
+   "tp": "2:parts-of-an-object",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:parts-of-an-object",
+   "skill": "Name the parts of an object, their material and their job"
+  },
+  {
+   "tp": "2:balanced-menu",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:balanced-menu",
+   "skill": "Read the menus of a school week by food family and propose a change"
+  },
+  {
+   "tp": "2:my-attention",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:my-attention",
+   "skill": "Play a short attention game in quiet and with noise, compare and choose two helps"
+  },
+  {
+   "tp": "2:in-your-shoes",
+   "grade": "2",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:in-your-shoes",
+   "skill": "Take the other person’s point of view and choose a helping act"
+  },
+  {
+   "tp": "2:liberty-equality-fraternity",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:liberty-equality-fraternity",
+   "skill": "Match the three words of the motto to scenes of school life"
+  },
+  {
+   "tp": "2:freedom-of-conscience",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:freedom-of-conscience",
+   "skill": "Know that everyone is free to believe or not to believe"
+  },
+  {
+   "tp": "2:french-language-of-the-republic",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:french-language-of-the-republic",
+   "skill": "Know what a shared language is for, and that other languages are a wealth"
+  },
+  {
+   "tp": "2:five-periods-of-history",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:five-periods-of-history",
+   "skill": "Put the five great periods of history in order"
+  },
+  {
+   "tp": "2:figures-of-history",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:figures-of-history",
+   "skill": "Read two short portraits and place the people in their period"
+  },
+  {
+   "tp": "2:big-cities-of-the-world",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:big-cities-of-the-world",
+   "skill": "Locate one big city on each inhabited continent"
+  },
+  {
+   "tp": "2:dig-layer-by-layer",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:dig-layer-by-layer",
+   "skill": "Read a section of a dig: the deeper, the older"
+  },
+  {
+   "tp": "2:weather-or-climate",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:weather-or-climate",
+   "skill": "Tell today’s weather from the usual climate of a region"
+  },
+  {
+   "tp": "2:france-in-three-zones",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:france-in-three-zones",
+   "skill": "Place French territories in the three climate zones"
+  },
+  {
+   "tp": "2:forest-savanna-meadow-desert",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:forest-savanna-meadow-desert",
+   "skill": "Compare four kinds of vegetation by water and warmth"
+  },
+  {
+   "tp": "2:river-or-tributary",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:river-or-tributary",
+   "skill": "Follow the water from the spring to the sea"
+  },
+  {
+   "tp": "2:every-body-is-unique",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:every-body-is-unique",
+   "skill": "See that every body is unique and changes while growing"
+  },
+  {
+   "tp": "2:my-coat-of-arms",
+   "grade": "2",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:my-coat-of-arms",
+   "skill": "Show your strengths, tastes and plans on a coat of arms"
+  },
+  {
+   "tp": "2:friendship-love-affection",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:friendship-love-affection",
+   "skill": "Name the bond between people and what all good bonds share"
+  },
+  {
+   "tp": "3:level-water",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:level-water",
+   "skill": "Draw and check the level surface of still water in tilted containers"
+  },
+  {
+   "tp": "3:living-thing-id-card",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:living-thing-id-card",
+   "skill": "Read a short text and fill in the identity card of a living thing"
+  },
+  {
+   "tp": "3:sort-by-what-they-have",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:sort-by-what-they-have",
+   "skill": "Group animals by the features they have, using nested boxes"
+  },
+  {
+   "tp": "3:life-in-the-soil",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:life-in-the-soil",
+   "skill": "Sort small soil animals by number of legs and explain the work of the earthworm"
+  },
+  {
+   "tp": "3:organs-that-move-animals",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:organs-that-move-animals",
+   "skill": "Match wings, legs and fins with ways of moving and read a two-way table"
+  },
+  {
+   "tp": "3:model-of-an-arm",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:model-of-an-arm",
+   "skill": "Build a cardboard arm and explain how two muscles work in turn"
+  },
+  {
+   "tp": "3:same-volume-new-shape",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:same-volume-new-shape",
+   "skill": "Pour the same water into other containers, read a graduated jug and order capacities"
+  },
+  {
+   "tp": "3:build-an-hourglass",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:build-an-hourglass",
+   "skill": "Build an hourglass, time it three times and change one thing at a time"
+  },
+  {
+   "tp": "3:from-seed-to-fruit",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:from-seed-to-fruit",
+   "skill": "Order the life of a flowering plant and explain how the flower becomes a fruit"
+  },
+  {
+   "tp": "3:graph-a-growing-plant",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:graph-a-growing-plant",
+   "skill": "Measure a bean plant every week, draw the graph and read it"
+  },
+  {
+   "tp": "3:moult-or-steady-growth",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:moult-or-steady-growth",
+   "skill": "Tell animals that grow steadily from animals that grow by moulting"
+  },
+  {
+   "tp": "3:type-correct-save",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:type-correct-save",
+   "skill": "Type a short text on a French keyboard, correct it and save it"
+  },
+  {
+   "tp": "3:first-farmers",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:first-farmers",
+   "skill": "Describe how farming, herds and villages changed life in the Neolithic"
+  },
+  {
+   "tp": "3:otzi-and-first-metals",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:otzi-and-first-metals",
+   "skill": "Use the objects of the Iceman to learn how people lived with the first metals"
+  },
+  {
+   "tp": "3:five-biggest-cities-of-france",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:five-biggest-cities-of-france",
+   "skill": "Locate the five biggest urban areas of France and compare their populations"
+  },
+  {
+   "tp": "3:overseas-france",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:overseas-france",
+   "skill": "Locate the French territories overseas on a map of the world"
+  },
+  {
+   "tp": "3:the-three-words-together",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:the-three-words-together",
+   "skill": "Explain how the three words of the French motto need each other"
+  },
+  {
+   "tp": "3:daily-life-in-rome",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:daily-life-in-rome",
+   "skill": "Describe how people lived, ate, moved about and had fun in ancient Rome"
+  },
+  {
+   "tp": "3:monuments-of-rome",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:monuments-of-rome",
+   "skill": "Name the monuments of a Roman town and say what each was for"
+  },
+  {
+   "tp": "3:roman-society",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:roman-society",
+   "skill": "Compare the rights of citizens, women, foreigners and slaves in Rome"
+  },
+  {
+   "tp": "3:map-of-the-roman-empire",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:map-of-the-roman-empire",
+   "skill": "Read a map of the Roman Empire around the Mediterranean Sea"
+  },
+  {
+   "tp": "3:alesia-caesar-augustus",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:alesia-caesar-augustus",
+   "skill": "Tell what happened at Alesia in 52 BC and why a winner’s story needs care"
+  },
+  {
+   "tp": "3:towns-of-roman-gaul",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:towns-of-roman-gaul",
+   "skill": "Name the parts of a town and of a farm estate in Roman Gaul"
+  },
+  {
+   "tp": "3:gaulish-roman-or-both",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:gaulish-roman-or-both",
+   "skill": "Sort things and habits of Roman Gaul and explain how two cultures mixed"
+  },
+  {
+   "tp": "3:site-visit-sheet",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:site-visit-sheet",
+   "skill": "Prepare a visit to an old site or a museum and keep a record of it"
+  },
+  {
+   "tp": "3:where-people-live-landscapes",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:where-people-live-landscapes",
+   "skill": "Read a view of a place where people live and make a simple sketch of it"
+  },
+  {
+   "tp": "3:compare-two-neighbourhoods",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:compare-two-neighbourhoods",
+   "skill": "Compare two places where people live with the same four questions"
+  },
+  {
+   "tp": "3:hugues-capet-987",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:hugues-capet-987",
+   "skill": "Tell how Hugh Capet became king in 987 and why his family kept the crown"
+  },
+  {
+   "tp": "3:coronation-at-reims",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:coronation-at-reims",
+   "skill": "Describe the coronation of a French king and the meaning of the royal objects"
+  },
+  {
+   "tp": "3:royal-lands-on-three-maps",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:royal-lands-on-three-maps",
+   "skill": "Compare three maps and tell how the king’s own lands grew"
+  },
+  {
+   "tp": "3:figures-of-the-kingdom",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:figures-of-the-kingdom",
+   "skill": "Read a portrait of a historical figure and keep the main facts in a file"
+  },
+  {
+   "tp": "K:one-rhyme-two-ways",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:one-rhyme-two-ways",
+   "skill": "Say one rhyme in two forms of the language and hear which words sound the same and which sound different"
+  },
+  {
+   "tp": "K:ways-of-speaking",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:ways-of-speaking",
+   "skill": "Notice that people speak the same language in different ways and that every way is a good one"
   }
  ]
 }

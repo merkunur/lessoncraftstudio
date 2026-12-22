@@ -3034,3 +3034,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - New goals without rows in the other registries: `placeholder.js` writes "not yet read" rows in the release copy only; batch crosswalk-new-5 replaces them.
 - order.json has NO subject `sel`: a half-filled one turns gate G1 red (every sel goal must then be listed). Goals of the strand Social-Emotional Learning need no place.
 - In fix rounds: fr maths years (week order by the programme's periods), nl groep 4 taal, fr CE1 world pages. New agents: nl groep 2 taal units, no preschool and 3. trinn language pages.
+
+## 2026-12-22 (11) — PARALLEL ROUND 13 (SWEDISH COMPLETE; French GS and theme-year pages)
+
+- Readers: 300 live in sv, fr, no, nl (nothing open). Release 7062f2cfb: the last 84 Swedish lessons, 16 unit checks, checks of the year, placement for the tables, 10 substitute weeks; teacher files (1,860) and screen forms (430) uploaded. `status.js`: every Swedish row ✅ (186 of 186 curriculum lines, 158 of 158 checks, 0 gaps). Still coming for sv: the defect batch (sv-defects-2) and STRINGS.sv.md.
+- Pages published: yqb (fr CP monde, 1,200), yqn (fr preschool themes, 465), then yqa (fr GS monde, 1,350).
+- crosswalk-new-5: 136 newest goals have rows in all 15 registries (nl +20, fr +91 lines closed), no placeholders left for them.
+- A live check right after a deploy reads old copies of the hubs (28 false failures): ask the server itself (127.0.0.1:3000) before looking for a fault.
+- In-place renewals: read visibility per page from the database first (`stage-p/publish/vis.sh <slugs> <loc>`), put it into the list as `indexable`; `guessfix-regen.js` then splits the ZIPs into visible and hidden pages. fr: 2,087 pages (280 visible).
+- Reviewed and in their fix round: fr CE2 world (yqd), no 2. trinn norsk units, no preschool language pages (ykb). New: nl groep 5 taal units, nl groep 3 and no 1. trinn world pages.

@@ -51,6 +51,21 @@ const OP = (ch) => `<span style="font-family:'Baloo 2';font-weight:700;font-size
 const QBOX = `<span data-lcs-qbox style="display:inline-flex;align-items:center;justify-content:center;width:60px;height:50px;box-sizing:border-box;border:3px dashed #F2784B;border-radius:12px;font-family:'Baloo 2';font-weight:700;font-size:28px;color:#F2784B">?</span>`;
 const SCREEN = () => require('../../lib/arrays-screen.js');
 
+// a picture that shows TWO of the thing has two right counts («4 + 4» gloves, or 8 pairs?): the French pages (native review, 2026-12-22) take another
+// picture of the theme in its place, as they do for a picture that does not belong to the theme (lib/b2-common.js offTheme). The draw itself is untouched.
+const PAIRS = new Set(['apparel bw/boots', 'apparel bw/mittens', 'weather/mittens', 'winter/mittens', 'summer/flip-flops', 'beach/flip-flops', 'clothing/flip-flops', 'beach bw/flip-flops',
+  'summer/sandals', 'beach/sandals', 'hospital/gloves', 'objects bw/gloves', 'tools bw/gloves', 'hospital/crutches', 'clothing/boots', 'camping/boots', 'winter/boots', 'weather/boots',
+  'clothing/slippers', 'objects bw/sneakers', 'fruits/cherry', 'fruits bw/cherry']);
+function onePerPicture(nouns, pool, theme, locale) {
+  const loc = String(locale || 'en').slice(0, 2);
+  if (loc !== 'fr') return nouns;
+  const { offTheme } = require('../../lib/b2-common.js');
+  const bad = (n) => PAIRS.has((theme + '/' + n.noun).toLowerCase()) || offTheme(theme, n.noun, loc);
+  if (!nouns.some(bad)) return nouns;
+  const free = pool.filter((n) => !bad(n) && !nouns.some((x) => x.noun === n.noun));
+  return nouns.map((n) => (bad(n) && free.length ? free.shift() : n));
+}
+
 function iconArrayHtml(theme, noun, r, c, px, extraAttr) {
   const rows = [];
   for (let rr = 0; rr < r; rr++) {
@@ -126,7 +141,7 @@ function makeArrayType(cfg) {
       const MUL = mulGlyph(locale);   // 2026-10-31: was a hard-coded '×' (de/sv/da/no/fi schools write ·)   // C1 2026-09-14: was a hard-coded '÷' (a MINUS in older sv notation)
       // makers: the teacher may swap a card's picture (lib/slot.js — the random stream and the catalogue page are untouched)
       const nounPool = this.themeAxis.applicable ? labelSafeNouns(theme) : null;
-      const nouns = nounPool ? pictureSlot.pictures(ctx, rng.sample(nounPool, d.cards), nounPool, theme) : null;
+      const nouns = nounPool ? pictureSlot.pictures(ctx, onePerPicture(rng.sample(nounPool, d.cards), nounPool, theme, locale), nounPool, theme) : null;
       const cards = [];
       const used = new Set();
       for (let i = 0; i < d.cards; i++) {
@@ -253,7 +268,8 @@ function makeArrayType(cfg) {
           used.add(r + 'x' + c);
           // retries (arrFit) also size the pictures by the ROWS: a 5-row array at 34 px filled the card edge to edge, and on a
           // key whose title wraps (fi "Kertolaskuperheet — Vastaukset", 2026-10-31) its last row was clipped into the footer
-          const fit = (ctx && ctx.arrFit) || 0;
+          // (fr, 2026-12-22: "Multiplier et diviser — Corrigé" wraps on every key: the second tighter fit is its normal one)
+          const fit = (ctx && ctx.arrFit) || (locale === 'fr' ? 2 : 0);
           const px = fit ? Math.min(34, Math.floor(190 / c), Math.floor((fit === 1 ? 150 : 135) / r)) : Math.min(34, Math.floor(190 / c));
           const line = (x, op, y, ans) =>
             `<span style="display:inline-flex;align-items:center;gap:6px" data-lcs-fact="${x}${op}${y}=${ans}">` +
@@ -262,7 +278,7 @@ function makeArrayType(cfg) {
             iconArrayHtml(theme, nouns[i].noun, r, c, px) +
             // gap 10 → 8 (2026-09-14): four 40 px boxes + three 10 px gaps put the last box 3 px into the
             // attribution band (lint added 2026-09-03, after these decks shipped); 8 keeps the column clear.
-            `<span style="display:inline-flex;flex-direction:column;gap:${8 - 2 * ((ctx && ctx.arrFit) || 0)}px">` +
+            `<span style="display:inline-flex;flex-direction:column;gap:${8 - 2 * fit}px">` +
             line(r, '*', c, r * c) + line(c, '*', r, r * c) + line(r * c, '/', r, c) + line(r * c, '/', c, r) +
             `</span></div>`;
           // the screen asks the card's four facts one by one, each beside the same array
@@ -297,7 +313,9 @@ function makeArrayType(cfg) {
           qa.push({ visual: areaGridSvg(r, c, cell), eq: NUM(r) + OP(MUL) + NUM(c) + OP('=') + QBOX, q: `${r}*${c}`, a: r * c, d: [2 * (r + c), r * c + c, r * c - r, r + c] });
         } else if (mode === 'commutative') {
           let r, c, g = 0;
-          do { r = rng.int(L.rLo, L.rHi); c = rng.int(L.cLo, L.cHi); g++; } while ((r === c || used.has(r + 'x' + c)) && g < 30);
+          // (fr, 2026-12-22: level 1 had only three unequal pairs for four cards, so one card was 3 × 3 = 3 × 3, "rangé autrement")
+          const cHi = locale === 'fr' && L.cHi === 4 ? 5 : L.cHi;
+          do { r = rng.int(L.rLo, L.rHi); c = rng.int(L.cLo, cHi); g++; } while ((r === c || used.has(r + 'x' + c)) && g < (locale === 'fr' ? 200 : 30));
           used.add(r + 'x' + c);
           const px = c > 6 ? Math.floor(22 * 6 / c) : 22;
           stage = `<div class="ws-card-stage" style="gap:20px;justify-content:space-between;padding:6px 12px" data-lcs-r="${r}" data-lcs-c="${c}">` +

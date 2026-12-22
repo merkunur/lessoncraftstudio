@@ -12,7 +12,9 @@ const { measureKeyPage, judgeKey } = require('../qa/key-text-measure.js');   // 
 const fs = require('fs');
 const { buildPage } = require('../page/shell.js');
 const { makeRng, instanceSeed } = require('../lib/rng.js');
-const { runLints } = require('../qa/lints.js');
+const { frPrint, asPrinted } = require('../lib/fr-print.js');   // the typographic apostrophe of a French page, in the PDF and the pictures only
+const lints0 = require('../qa/lints.js');
+const runLints = (page, x) => asPrinted(page, page.__lcsRaw ? 'fr' : null, () => lints0.runLints(page, x));
 const { resolveUnitTokens } = require('../lib/unit-axis.js');
 
 /**
@@ -20,7 +22,8 @@ const { resolveUnitTokens } = require('../lib/unit-axis.js');
  * @returns {object} { html, qa: {lints, verify}, pdfPath, pngPath, meta }
  */
 async function renderInstance(o) {
-  const { type, theme, difficulty, locale, page } = o;
+  const { type, theme, difficulty, locale } = o;
+  const page = frPrint(o.page, locale);
   const pageSize = o.pageSize || (locale === 'en' ? 'letter' : 'a4');
   const unit = o.unit || null;
   const rng = makeRng(instanceSeed({ typeId: type.id, theme, difficulty, seedEpoch: o.seedEpoch || 1, variant: o.seedVariant || o.variant, unit }));

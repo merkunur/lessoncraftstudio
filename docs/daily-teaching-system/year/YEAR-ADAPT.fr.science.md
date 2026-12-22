@@ -285,7 +285,7 @@ Most lessons have one page and no French tool or activity: each gets a hands-on 
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
-| 1 | 1:habitats-needs#herbivore-carnivore-omnivore | G1-206 | existing | Herbivore, carnivore, omnivore | QM.2.C4 · ST.CE1.V3 |
+| 1 | 1:habitats-needs#herbivore-carnivore-omnivore | G1-206 | existing | Herbivore ou carnivore ? | QM.2.C4 · ST.CE1.V3 |
 | 2 | 2:body-parts-food-water-air#un-corps-pour-se-nourrir | G2-857 | sibling | Bec, trompe, dents : un corps pour se nourrir | QM.2.C4 · QM.2.A1 · ST.CE1.V3 |
 | 3 | 2:animal-senses#les-sens-des-animaux | fr-science-35 | NEEDS | Œil, oreille, antenne, moustaches : les sens des animaux | QM.2.A1 · ST.CE1.V4 |
 | 4 | 1:five-senses#et-moi-mes-organes-des-sens | G1-360, G1-361 | existing | Et moi ? Mes organes des sens | QM.2.A1 · ST.CE1.V4 |

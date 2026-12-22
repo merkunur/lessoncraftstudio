@@ -2,7 +2,12 @@
  "$comment": "The ladders of the Norwegian placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check.",
  "$keepOrder": [
   "counting-number-sense",
-  "multiplication-facts"
+  "multiplication-facts",
+  "letters-sounds",
+  "blending-decoding",
+  "sight-words",
+  "spelling-patterns",
+  "sentence-writing"
  ],
  "counting-number-sense": [
   [
@@ -140,6 +145,114 @@
   [
    "no1-nor-fortellinger",
    "1:story-key-details"
+  ],
+  [
+   "no2-nor-lesestrategier",
+   "2:questions-on-and-between-lines"
+  ],
+  [
+   "no2-nor-leseforstaelse",
+   "2:read-and-answer#les-og-svar-akebakken-og-bollene"
+  ]
+ ],
+ "letters-sounds": [
+  [
+   "no1-nor-bokstaver-1",
+   "1:letter-sound-intro"
+  ],
+  [
+   "no1-nor-bokstaver-2",
+   "1:letter-sound-intro#a-t-og-n"
+  ],
+  [
+   "no1-nor-bokstaver-3",
+   "1:letter-sound-intro#h-j-og-p"
+  ],
+  [
+   "no1-nor-bokstaver-3",
+   "K:letter-identification#b-d-og-p-lette-a"
+  ],
+  [
+   "no1-nor-vokal-diftong",
+   "1:letter-sound-intro#ei-oy-og-au-to-vokaler"
+  ],
+  [
+   "no2-nor-repetisjon",
+   "1:digraphs"
+  ],
+  [
+   "no2-nor-sj-kj",
+   "2:sj-or-tj"
+  ]
+ ],
+ "sight-words": [
+  [
+   "no1-nor-bokstaver-2",
+   "1:tricky-words-said-was-of-could#hjerteordene-det-pa-her-ikke-har"
+  ],
+  [
+   "no1-nor-bokstaver-3",
+   "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil"
+  ],
+  [
+   "no1-nor-vokal-diftong",
+   "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god"
+  ],
+  [
+   "no1-nor-ord",
+   "K:sight-words-reading"
+  ],
+  [
+   "no2-nor-stumme",
+   "2:spell-frequent-words"
+  ]
+ ],
+ "spelling-patterns": [
+  [
+   "no1-nor-vokal-diftong",
+   "1:first-double-consonants"
+  ],
+  [
+   "no1-nor-ord",
+   "1:spell-picture-words#diktat-skriv-ordene-du-horer"
+  ],
+  [
+   "no2-nor-vokallengde",
+   "2:spelling-rules"
+  ],
+  [
+   "no2-nor-sj-kj",
+   "2:sj-sound"
+  ],
+  [
+   "no2-nor-stumme",
+   "2:j-sound"
+  ],
+  [
+   "no2-nor-stumme",
+   "2:ei-sound-eg-egn"
+  ]
+ ],
+ "sentence-writing": [
+  [
+   "no1-nor-setninger",
+   "K:capital-letter"
+  ],
+  [
+   "no1-nor-skrive",
+   "K:spaces-between-words"
+  ],
+  [
+   "no2-nor-setninger",
+   "2:sentence-boundaries"
+  ],
+  [
+   "no2-nor-setninger",
+   "1:joining-words"
+  ],
+  [
+   "no2-nor-skrive",
+   "2:revise-edit-story"
   ]
  ]
 }

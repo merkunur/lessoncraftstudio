@@ -117,6 +117,10 @@ function fixAnswers(canonical) {
   });
 }
 
+/** (fr-defects, 2026-12-22) a frame that is as right with « ! » as with « . » (« Mes chats sont magnifiques. ») asks the child to
+ *  guess: a page of missing marks prints the frame's `fixText` instead; the word-order page (unscramble) keeps `text`. */
+const forFix = (f) => (f.fixText ? { ...f, text: f.fixText } : f);
+
 module.exports = {
   fixAnswers,
   id: 'G2-274',
@@ -177,7 +181,7 @@ module.exports = {
     const entries = entriesFor(theme, loc).filter(countable)
       .filter((e) => published || tables.every((t) => t[e.vocabKey]));
     const extra = published ? [] : (levelSetFrames()[loc] || []);
-    const pool = bank.frames.concat(extra).filter((f) => f.kind === 'simple' && (f.uses || []).includes('fix'))
+    const pool = bank.frames.concat(extra).map(forFix).filter((f) => f.kind === 'simple' && (f.uses || []).includes('fix'))
       .filter((f) => { const end = SB.endMark(f.text); if (!d.ends.includes(end)) return false; if (end === '!' && !f.exclaimStrict) return false; return true; })
       // ⚠ A question the child must MARK has to be recognisable as a question
       // once its mark is stripped. English/Germanic/Nordic questions invert
@@ -354,7 +358,7 @@ module.exports = {
     // 2026-11-15 (sv reviewer of the unit checks): where the level's checklist names the names, every card has exactly ONE
     // name — form A had none and form B two ("oscar ritar tre limer till liam"), so B was the harder form
     const oneName = (d0.chips || []).includes('name') && !d0.joinPairs;
-    const frameText = new Map([...((SENTENCES[loc] || {}).frames || []), ...(levelSetFrames()[loc] || [])].map((f) => [f.id, f.text]));
+    const frameText = new Map([...((SENTENCES[loc] || {}).frames || []), ...(levelSetFrames()[loc] || [])].map((f) => [f.id, f.fixText || f.text]));
     const names = (lane) => ((frameText.get((lane.match(/data-lcs-frame="([^"]*)"/) || [])[1]) || '').match(/\{name\}/g) || []).length;
     // (six when the level's frames cannot fill seven: the name-free frames of a language are few)
     let built = null, n = 0, chips = null;

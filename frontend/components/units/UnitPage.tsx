@@ -288,7 +288,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
   const guideHref = teacherFileHref(locale, unitGuideFile(unit));
   const pdfs = unitPdfList(locale, unit);
   const checklistHref = theme ? teacherFileHref(locale, unitChecklistFile(unit)) : null;
-  const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui[`unitEnd_${unit.endDays}`] ? ui[`unitEnd_${unit.endDays}`] : check ? ui.unitEnd : ui.unitEndOwn;
+  const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui[`unitEnd_${unit.endDays}`] ? ui[`unitEnd_${unit.endDays}`] : check ? ((unit.grade === 'K' && ui.unitEnd_K) || ui.unitEnd) : ui.unitEndOwn;
 
   const teaches = [...new Set(unit.lessons.flatMap((l) => l.standards.filter((s) => s.rel === 'teaches' && s.code).map((s) => `${s.framework} ${s.code}`)))];
   const jsonLd = {

@@ -1,0 +1,1765 @@
+{
+ "$comment": "French theme year (batch fr-units-p, 2026-12-22): the teaching points → the objectives of the maternelle programmes (before 4 and from 4 years) the activities of the 36 themes teach. Read by scripts/curricula/build-fr.js through maternelle-fr.js, after the other authored files; an objective already there is not repeated.",
+ "points": {
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "ML.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.35",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.26",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.19",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La rentrée\" (Bienvenue à l’école), \"Mon anniversaire\" (Bonjour, c’est moi !), \"Triste ou content ?\" (Triste ou content : mes émotions) and 32 more themes."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "ML.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Dans la classe : j’apprends les mots\" (Bienvenue à l’école), \"Figue, fraise, mûre, citron\" (Les pommes du verger), \"Les animaux de la forêt\" (La forêt en automne) and 9 more themes."
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "ML.M3.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les outils de la classe\" (Bienvenue à l’école)."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Combien sommes-nous ce matin ?\" (Bienvenue à l’école), \"Qui est là pour le dernier jour ?\" (Vive l’été, je grandis !)."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Mon portemanteau, mon image\" (Bienvenue à l’école)."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le chien et son ballon : on trouve le chemin\" (Bienvenue à l’école), \"L’écureuil retrouve sa réserve\" (Les animaux en hiver), \"Chaque petit retrouve sa maman\" (À la ferme : les petits et leurs mamans) and 3 more themes."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.29",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.28",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.2.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.30",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"En classe : je repasse, je colorie\" (Bienvenue à l’école), \"Jusqu’à la pomme : ponts et vagues\" (Les pommes du verger), \"Les feuilles d’automne : des pointes\" (La forêt en automne) and 21 more themes."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"J’ai trois ans, j’ai quatre ans\" (Bonjour, c’est moi !), \"La table de récolte\" (Les pommes du verger), \"Le panier de légumes\" (La semaine du goût)."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "EV.M4.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je sais faire !\" (Bonjour, c’est moi !), \"Je sais faire, et avant je ne savais pas\" (Vive l’été, je grandis !)."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "C1.2.1.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.2.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Glisser, galoper, bondir, sauter\" (Bonjour, c’est moi !), \"Le jeu du miroir\" (Mon corps et mes cinq sens)."
+  },
+  "K:character-feelings": {
+   "rows": [
+    {
+     "id": "C1.3.3.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Que ressent-il ? Que veut-il ?\" (Triste ou content : mes émotions)."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Pareil ou pas pareil ?\" (Triste ou content : mes émotions)."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "EV.M4.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Mes adultes de confiance\" (Triste ou content : mes émotions), \"Un secret qui pèse, je le dis\" (Mes droits, ma famille)."
+  },
+  "K:how-to-draw": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"L’ours en peluche, trait après trait\" (Triste ou content : mes émotions), \"Un dessin avec des ronds\" (Les pommes du verger), \"Le renne : je termine le dessin\" (Le temps de Noël et des lumières)."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Grand jouet, petit jouet\" (Jouer ensemble), \"Long ou court ?\" (Au jardin)."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "MM.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Qu’est-ce qui a disparu ?\" (Jouer ensemble)."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Jouer à deux\" (Jouer ensemble), \"Toi et moi : pareils et différents\" (Des langues et des amis)."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "C1.2.4.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.4.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.4.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.4.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.4.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.4.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"On joue tous ensemble dans la cour\" (Jouer ensemble), \"Loup, y es-tu ?\" (Le grand méchant loup)."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La compote de pommes\" (Les pommes du verger), \"La pâte à crêpes\" (La Chandeleur : des crêpes !)."
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "MM.M3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.25",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le tapis de la forêt : le motif continue\" (La forêt en automne)."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Feuille, graine ou fruit ?\" (La forêt en automne)."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Un champignon : je montre à un adulte\" (La forêt en automne)."
+  },
+  "K:shared-meal": {
+   "rows": [
+    {
+     "id": "C1.0.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je mets la table\" (La semaine du goût)."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Où vont les épluchures ?\" (La semaine du goût)."
+  },
+  "K:tale-characters": {
+   "rows": [
+    {
+     "id": "ML.M3.19",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.25",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Qui est-ce ? Les personnages des contes\" (Le grand méchant loup)."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "C1.3.2.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Grosse voix, petite voix\" (Le grand méchant loup)."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"À la ferme ou dans la nature ?\" (Le grand méchant loup)."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "C1.3.3.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.26",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les Trois Petits Cochons : je raconte\" (Les trois petits cochons et leur maison)."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Construire comme sur l’image\" (Les trois petits cochons et leur maison), \"Le chantier des petits architectes\" (Des formes et des constructions)."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Une maison qui tient debout\" (Les trois petits cochons et leur maison)."
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"À la maison, je n’y touche pas\" (Les trois petits cochons et leur maison)."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "MM.M4.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les gens de ma famille\" (Mes droits, ma famille)."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"J’ai des droits, comme tous les enfants\" (Mes droits, ma famille)."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "EV.M3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je demande avant : ma bulle, ta bulle\" (Mes droits, ma famille)."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"À chacun son ombre\" (Le jour et la nuit)."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "MM.M4.26",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.28",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La guirlande de lanternes\" (Le jour et la nuit)."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le jour ou la nuit ?\" (Le jour et la nuit)."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"On me voit dans le noir\" (Le jour et la nuit)."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "MM.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Un pour chacun\" (À la boulangerie)."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "ML.M3.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les sablés : la recette dans l’ordre\" (À la boulangerie)."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "ML.M4.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M3.25",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le livre : devant, derrière, dedans\" (Des livres et des histoires)."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "ML.M3.26",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.33",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je dicte, tu écris\" (Des livres et des histoires)."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je colorie juste ce qu’il faut\" (Des livres et des histoires)."
+  },
+  "K:put-materials-back": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.24",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Chaque livre retrouve sa place\" (Des livres et des histoires)."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "ML.M4.29",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"De gauche à droite\" (Des livres et des histoires)."
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "MM.M4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"On range le sapin : dans la boîte ou encore dans l’arbre ?\" (Le temps de Noël et des lumières)."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Des décorations de la nature, des décorations fabriquées\" (Le temps de Noël et des lumières)."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "C1.3.2.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Comptines de janvier : ça rime !\" (La galette des rois)."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "MM.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Une fève de plus\" (La galette des rois)."
+  },
+  "2:share-and-group": {
+   "rows": [
+    {
+     "id": "MM.M4.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Une part pour toi, une part pour moi\" (La galette des rois)."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "C1.0.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"On vote : quelle galette ?\" (La galette des rois)."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "MM.M4.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Petit, moyen, grand\" (L’hiver, la neige, la glace), \"Du plus petit au plus grand\" (Boucle d’or et les histoires d’ours)."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "MM.M4.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Deux par deux : les moufles\" (Je m’habille tout seul), \"Deux par deux : les bottes\" (L’eau et la mare)."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"D’abord les chaussettes, ensuite les bottes\" (Je m’habille tout seul)."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"L’arbre des quatre saisons\" (L’hiver, la neige, la glace), \"Habits d’été, habits d’hiver\" (Je m’habille tout seul)."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "ML.M4.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Devine à qui je pense\" (Les animaux en hiver)."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"À la mangeoire : combien d’oiseaux ?\" (Les animaux en hiver)."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Qui est passé par là ?\" (Les animaux en hiver)."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Que font les animaux en hiver ?\" (Les animaux en hiver)."
+  },
+  "K:say-what-i-did": {
+   "rows": [
+    {
+     "id": "ML.M3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je vais faire, je fais, j’ai fait\" (La Chandeleur : des crêpes !)."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La louche, le bol, la marmite\" (La Chandeleur : des crêpes !), \"Quel récipient contient le plus d’eau ?\" (L’eau et la mare)."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "C1.2.2.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le parcours de la crêpe\" (La Chandeleur : des crêpes !), \"Le grand parcours de la salle de motricité\" (En pleine forme)."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "C1.3.3.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je joue le conte en marionnettes\" (Carnaval !), \"Notre petit spectacle\" (La fête de la musique)."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "MM.M4.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Des masques ronds, carrés, triangulaires\" (Carnaval !)."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "C1.3.1.M4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Un masque pareil des deux côtés\" (Carnaval !)."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "C1.5.2.M3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Quel est ce bruit ?\" (Mon corps et mes cinq sens)."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Combien ? Vite !\" (Mon corps et mes cinq sens)."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "MM.M4.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je lance le dé, je bouge\" (En pleine forme), \"Un, deux, trois : le rythme dans le corps\" (La fête de la musique)."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "EV.M3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je me lave les mains\" (En pleine forme)."
+  },
+  "K:sleep-play": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Dormir, jouer, se reposer\" (En pleine forme)."
+  },
+  "K:patterns-around-us": {
+   "rows": [
+    {
+     "id": "MM.M4.28",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.26",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Des colliers à continuer\" (Des formes et des constructions)."
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "MM.M4.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le jeu de l’oie\" (Des formes et des constructions)."
+  },
+  "K:faces-of-solids": {
+   "rows": [
+    {
+     "id": "MM.M4.19",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Il roule ou il ne roule pas ?\" (Des formes et des constructions)."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "C1.3.1.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Que devient le rond ?\" (Des formes et des constructions)."
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "MM.M4.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Quelle tige est la plus haute ?\" (Le printemps arrive)."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"De quoi la plante a-t-elle besoin ?\" (Le printemps arrive)."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les hirondelles reviennent\" (Le printemps arrive)."
+  },
+  "K:say-who": {
+   "rows": [
+    {
+     "id": "ML.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Il, elle : qui fait quoi ?\" (À la ferme : les petits et leurs mamans)."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "MM.M4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Plus ou moins d’animaux ?\" (À la ferme : les petits et leurs mamans), \"Forme des paires : plus, moins ou autant\" (Les petites bêtes)."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "EV.M4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les bébés animaux\" (À la ferme : les petits et leurs mamans)."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "MM.M3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.28",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Des rayures sur l’œuf\" (Des œufs et des lapins)."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Vivant ou pas vivant ?\" (Des œufs et des lapins)."
+  },
+  "K:colour-by-number": {
+   "rows": [
+    {
+     "id": "MM.M3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le lapin caché dans les nombres\" (Des œufs et des lapins)."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "MM.M4.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.27",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La couronne de fleurs\" (Au jardin)."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "C1.0.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Semer, arroser, récolter\" (Au jardin)."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "ML.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Une souris verte\" (Les petites bêtes), \"Dans sa maison un grand cerf\" (La fête de la musique)."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "MM.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Combien de pattes ?\" (Les petites bêtes)."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M4.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Les écrits de la rue\" (Dans la rue : roues et panneaux)."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "MM.M4.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Premier, deuxième, troisième\" (Dans la rue : roues et panneaux)."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le feu rouge, le feu vert\" (Dans la rue : roues et panneaux)."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Sur la route, sur l’eau, dans l’air\" (Dans la rue : roues et panneaux)."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "MM.M4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Trois et deux, deux et trois\" (Les pompiers et les métiers)."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le matériel des pompiers\" (Les pompiers et les métiers)."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"J’appelle les secours\" (Les pompiers et les métiers)."
+  },
+  "K:story-that-repeats": {
+   "rows": [
+    {
+     "id": "ML.M3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Le conte qui grandit\" (Boucle d’or et les histoires d’ours)."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "MM.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Y en a-t-il autant ?\" (Boucle d’or et les histoires d’ours)."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Trop chaud, trop froid\" (Boucle d’or et les histoires d’ours)."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Flotte ou coule ?\" (L’eau et la mare)."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La maison de la grenouille\" (L’eau et la mare)."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "ML.M3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.3.M3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Chansons de nos langues\" (Des langues et des amis), \"Le bal des chansons\" (La fête de la musique)."
+  },
+  "K:same-tale-two-languages": {
+   "rows": [
+    {
+     "id": "ML.M3.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"La même histoire en deux langues\" (Des langues et des amis)."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "MM.M3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.26",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Qu’est-ce qui vient après ?\" (Des langues et des amis)."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Tu veux jouer avec moi ?\" (Des langues et des amis)."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "C1.3.2.M3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je fabrique un instrument\" (La fête de la musique)."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "MM.M4.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M4.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Relie les points dans l’ordre\" (La mer)."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "C1.2.2.M3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Toujours un adulte près de l’eau\" (La mer)."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "ML.M4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Je raconte ce que j’ai vécu\" (Vive l’été, je grandis !)."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "ML.M4.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for petite and moyenne section the class works on these objectives with real things, play and talk, then with the sheet: \"Grandir, c’est quoi ?\" (Vive l’été, je grandis !)."
+  }
+ }
+}

@@ -3350,6 +3350,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:same-or-different-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3836,6 +3846,16 @@
    "by": "authored"
   },
   "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:ways-of-speaking": {
    "rows": [
     {
      "id": "BH.0.K1",
@@ -6805,6 +6825,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:safe-scientists": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6824,6 +6859,31 @@
      "id": "NT.2.K2",
      "rel": "prepares",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "BH.0.K5",
+     "rel": "prepares",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -6887,6 +6947,21 @@
   },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:rain-gauge": {
@@ -6965,6 +7040,16 @@
   },
   "K:garden-minibeasts": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:what-a-model-shows": {
@@ -7097,6 +7182,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:good-science-listeners": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7127,11 +7227,86 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "BH.0.K4",
+     "rel": "prepares",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sink-float": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:one-material-sinks-or-floats": {
    "rows": [
     {
      "id": "BH.0.K3",
@@ -7242,6 +7417,26 @@
    ],
    "by": "authored"
   },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "NT.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bend-or-turn": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:weather": {
    "rows": [
     {
@@ -7256,6 +7451,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "MAT.3.K4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -7265,6 +7475,16 @@
     },
     {
      "id": "NT.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:feel-nature": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -7341,6 +7561,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "NT.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:like-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7355,8 +7590,33 @@
    ],
    "by": "authored"
   },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "NT.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:terrarium-living-nonliving": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:food-chains": {
@@ -7462,6 +7722,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:where-food-comes-from": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:animal-tracks": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7493,6 +7763,16 @@
    "by": "authored"
   },
   "1:materials-recycling": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:raw-material-to-object": {
    "rows": [
     {
      "id": "NT.2.K3",
@@ -7648,12 +7928,62 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:organs-in-my-body": {
    "rows": [
     {
      "id": "NT.2.K2",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SSF.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "NT.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -7686,6 +8016,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:take-apart-build": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7704,6 +8049,16 @@
   },
   "2:melt-freeze-back": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:changes-cannot-undo": {
@@ -7730,6 +8085,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-is-liquid": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7740,6 +8115,56 @@
   },
   "2:save-water-energy": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:with-or-without-electricity": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "NT.4.K1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:clean-air": {
@@ -7783,6 +8208,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7813,6 +8248,16 @@
   },
   "2:food-chains": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:relations-between-living-things": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:what-rots": {
@@ -7963,6 +8408,56 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "NT.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.4.K1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "NT.4.K1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "NT.4.K1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:pond-dipping-field-sheet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7985,6 +8480,16 @@
   },
   "3:skeleton-muscles": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:model-of-an-arm": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:measure-pulse": {
@@ -8078,6 +8583,36 @@
    ],
    "by": "authored"
   },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "NT.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "MAT.3.K4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:linnaeus": {
    "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
    "by": "authored"
@@ -8106,6 +8641,16 @@
   },
   "3:mealworm-life-cycle": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:traits-from-parents": {
@@ -8198,6 +8743,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NT.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ramps-speed-energy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8256,6 +8816,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:computer-in-out-store": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8278,6 +8848,31 @@
   },
   "3:states-of-matter-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "NT.4.K1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:combine-materials": {
@@ -8396,12 +8991,37 @@
    ],
    "by": "authored"
   },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:treasure-map-for-a-friend": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:places-on-the-school-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K5",
+     "rel": "prepares",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:land-and-water": {
@@ -8414,6 +9034,10 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:homes-near-school": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the homes people live in and their landscapes",
    "by": "authored"
   },
   "K:town-and-country": {
@@ -8463,11 +9087,81 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "prepares",
+     "grade": "0"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:long-ago-today": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:very-long-ago": {
    "rows": [
     {
      "id": "HIS.4.K1",
@@ -8537,6 +9231,16 @@
      "id": "NT.2.K3",
      "rel": "prepares",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
     }
    ],
    "by": "authored"
@@ -8635,6 +9339,40 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "NT.2.K2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:find-france-on-the-map": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:texas-us-map-globe": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8731,12 +9469,46 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "MAT.3.O3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:before-after-same-time": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the order and the simultaneity of two courses of events",
+   "by": "authored"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "MAT.3.O3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:media-in-my-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:my-timeline": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:time-comes-back-time-goes-on": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "1:festivals-of-the-year": {
@@ -8759,6 +9531,14 @@
    "none": "the symbols of the Swedish state: no goal of this curriculum names them",
    "by": "authored"
   },
+  "1:la-marseillaise": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:remembrance-days": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8769,6 +9549,10 @@
   },
   "1:rules-in-places": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:rights-and-duties-at-school": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the rights and duties of children at school",
    "by": "authored"
   },
   "1:everyone-can": {
@@ -8907,6 +9691,56 @@
    ],
    "by": "authored"
   },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-or-climate": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:france-in-three-zones": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:places-change": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8973,6 +9807,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:liberty-equality-fraternity": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "2:french-language-of-the-republic": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the language of the Republic; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8987,6 +9829,31 @@
   },
   "2:make-a-timeline": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:my-school-memory-book": {
@@ -9059,6 +9926,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:school-hundred-years-ago": {
    "rows": [
     {
@@ -9071,6 +9948,10 @@
   },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:freedom-of-conscience": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the freedom to believe or not to believe",
    "by": "authored"
   },
   "2:five-national-minorities": {
@@ -9283,6 +10164,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:five-biggest-cities-of-france": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:overseas-france": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:where-people-live-landscapes": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for reading and sketching a lived-in landscape",
+   "by": "authored"
+  },
+  "3:compare-two-neighbourhoods": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for comparing two neighbourhoods",
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9313,6 +10210,21 @@
   },
   "3:museum-and-archive": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "HIS.4.K3",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "3:history-in-media": {
@@ -9411,6 +10323,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:the-three-words-together": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:community-role-play": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9447,6 +10363,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ice-melts-first-people-north": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9467,6 +10403,98 @@
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:map-of-the-roman-empire": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the map of the Roman Empire",
+   "by": "authored"
+  },
+  "3:daily-life-in-rome": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:monuments-of-rome": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:roman-society": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alesia-caesar-augustus": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:towns-of-roman-gaul": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:gaulish-roman-or-both": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:hugues-capet-987": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coronation-at-reims": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the coronation at Reims, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:royal-lands-on-three-maps": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the growth of the royal lands, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:figures-of-the-kingdom": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -9893,6 +10921,16 @@
    ],
    "by": "authored"
   },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:movement-course": {
    "none": "physical education is not among the subjects registered for this curriculum",
    "by": "authored"
@@ -9951,6 +10989,26 @@
   },
   "1:my-body-belongs-to-me": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:online-feels-wrong-get-help": {
@@ -10109,6 +11167,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10145,6 +11213,16 @@
      "id": "DAN.2.K4",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -10209,12 +11287,32 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:respectful-words-kindness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:learning-strategies": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-attention": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:my-two-trusted-adults": {
@@ -10830,6 +11928,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "BH.0.K6",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:words-affect-others": {
    "rows": [
     {
@@ -10878,6 +11991,26 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   }
  }

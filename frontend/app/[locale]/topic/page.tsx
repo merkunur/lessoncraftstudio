@@ -170,9 +170,9 @@ const LANDING_STRINGS: Record<string, {
     sectionThemes: "Teman",
     sectionLevels: "Årskurser",
     showAllThemes: (n) => `Visa alla ${n} teman`,
-    emptyState: "Katalog på väg — innehåll publiceras språk för språk.",
+    emptyState: "Här finns inget innehåll än.",
     metaTitle: "Ämnen",
-    metaDescription: "Bläddra i K-3-arbetsblad och aktiviteter efter ämne, tema eller årskurs.",
+    metaDescription: "Arbetsblad och aktiviteter för förskola, förskoleklass och åk 1–3, ordnade efter ämne, tema och årskurs.",
   },
   da: {
     pageTitle: "Emner",

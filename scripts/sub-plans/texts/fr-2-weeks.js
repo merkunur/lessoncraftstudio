@@ -102,7 +102,7 @@ module.exports = {
     '2:hundred-more-less': T('« Au milieu, il y a un nombre. À gauche, enlevez-lui 100 ; à droite, ajoutez-lui 100. Un seul chiffre change : lequel ? »',
       'Écrivez 456 au tableau et trouvez ensemble 356 et 556. Demandez : « Quel chiffre change ? Lesquels restent ? » Faites la première ligne ensemble.',
       'L\'élève entoure le chiffre des centaines, compte une centaine de plus ou de moins, puis recopie les deux autres chiffres. S\'il ne reste aucune centaine, le nombre n\'a plus que deux chiffres.'),
-    '2:hundreds-chart-moves': T('« Imaginez le tableau des nombres jusqu\'à 100. Partez du nombre et suivez les flèches : en bas, 10 de plus ; en haut, 10 de moins ; à droite, 1 de plus ; à gauche, 1 de moins. »',
+    '2:hundreds-chart-moves': T('« Imaginez le tableau des nombres jusqu\'à 100. Partez du nombre et suivez les flèches : vers le bas, 10 de plus ; vers le haut, 10 de moins ; vers la droite, 1 de plus ; vers la gauche, 1 de moins. »',
       'Écrivez au tableau 34 et trois flèches : bas, droite, haut. Avancez ensemble : 44, 45, 35. Rappelez les quatre règles écrites en haut de la page. Faites le premier exercice ensemble.',
       'L\'élève écrit le nouveau nombre sous chaque flèche. S\'il y a dans la classe un tableau des nombres, il suit les flèches avec le doigt.'),
     '2:logic-grid': {

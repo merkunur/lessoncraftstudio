@@ -185,9 +185,9 @@ function assemble(loc, opt = {}) {
     if (L.standards) for (const id of L.standards) if (!(e.rows || []).some((r) => r.id === id)) bad(lw + ': ' + id + ' is not an objective of this teaching point in the registry');
     // (2026-12-14) a preschool objective (grade P: Head Start ELOF, BNCC educação infantil) is shown only in a preschool
     // unit: on a kindergarten lesson "reviews Head Start ELOF P-MATH 8" is noise beside the school standard it teaches
-    const preschoolOnly = (r) => { const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0); };
+    const preschoolOnly = (r) => { if (r.theme && unitYear !== 0) return false; const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0); };
     const rows = (e.rows || []).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
-    return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null, ...(L.goal ? { goal: L.goal } : {}) }; })
+    return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: (L.headings && L.headings[r.id]) || s.titles[s.titles.length - 1] || null, ...(L.goal ? { goal: L.goal } : {}) }; })
       // two rows that read the same (two objectives under one heading, in a registry without codes) are shown once
       .filter((x, i, all) => all.findIndex((y) => y.rel === x.rel && y.framework === x.framework && y.code === x.code && y.title === x.title) === i);
   }
@@ -531,7 +531,7 @@ function assemble(loc, opt = {}) {
 // and before a colon, a narrow one (U+202F) before ? ! and ;, and the typographic apostrophe. Only a space that is there
 // changes its kind: none is added, so 8:30, an address or an id stays as it is; and only the running-text fields are read.
 const FR_TEXT = new Set(['title', 'metaTitle', 'metaDescription', 'objective', 'routine', 'mistake', 'words', 'watch', 'name', 'lessons', 'week', 'check']);
-const frText = (s) => s.replace(/«[ \u00a0\u202f]/g, '«\u00a0').replace(/[ \u00a0\u202f]»/g, '\u00a0»').replace(/(?<!«)[ \u00a0\u202f]:/g, '\u00a0:').replace(/(?<!«)[ \u00a0\u202f](?=[?!;])/g, '\u202f').replace(/'/g, '\u2019');
+const frText = (s) => require('../daily/fr-spaces.js').frSums(s).replace(/«[ \u00a0\u202f]/g, '«\u00a0').replace(/[ \u00a0\u202f]»/g, '\u00a0»').replace(/(?<!«)[ \u00a0\u202f]:/g, '\u00a0:').replace(/(?<!«)[ \u00a0\u202f](?=[?!;])/g, '\u202f').replace(/'/g, '\u2019');
 const frTypo = (v, key) => (typeof v === 'string' ? (FR_TEXT.has(key) ? frText(v) : v) : Array.isArray(v) ? v.map((x) => frTypo(x, key)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, frTypo(x, k)])) : v);
 
 const fileText = (f) => JSON.stringify(f, null, 1) + '\n';

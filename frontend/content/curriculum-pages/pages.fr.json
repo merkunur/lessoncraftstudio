@@ -23,12 +23,12 @@
    "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 35,
-    "taught": 22,
-    "near": 1,
+    "taught": 35,
+    "near": 0,
     "open": 0,
-    "lessons": 72,
+    "lessons": 82,
     "parts": 7,
-    "partsTaught": 6
+    "partsTaught": 7
    },
    "groups": [
     {
@@ -41,7 +41,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 11
+        "taught": 12
        },
        "units": [
         {
@@ -141,26 +141,30 @@
           },
           {
            "n": 4,
-           "title": "Décomposer 8 et 9"
+           "title": "Trois et deux, deux et trois : on retourne la barre"
           },
           {
            "n": 5,
-           "title": "Les maisons des nombres"
+           "title": "Décomposer 8 et 9"
           },
           {
            "n": 6,
+           "title": "Les maisons des nombres"
+          },
+          {
+           "n": 7,
            "title": "Combien sont cachés sous le gobelet ?"
           },
           {
-           "n": 8,
+           "n": 9,
            "title": "Les compléments à 10"
           },
           {
-           "n": 9,
+           "n": 10,
            "title": "Les compléments à 10 avec des points"
           },
           {
-           "n": 10,
+           "n": 11,
            "title": "Colorier les parties, trouver le tout"
           }
          ]
@@ -187,23 +191,23 @@
            "title": "Relier les points de 10 à 1"
           },
           {
-           "n": 5,
+           "n": 6,
            "title": "Surcompter à partir de la boîte"
           },
           {
-           "n": 6,
+           "n": 7,
            "title": "Compter à partir d’un nombre"
           },
           {
-           "n": 7,
+           "n": 8,
            "title": "Points à relier de 1 à 10"
           },
           {
-           "n": 8,
+           "n": 9,
            "title": "Au-delà de 10 : points à relier jusqu’à 30"
           },
           {
-           "n": 11,
+           "n": 12,
            "title": "Écrire les nombres de 1 à 10"
           }
          ]
@@ -267,7 +271,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 2
+        "taught": 4
        },
        "units": [
         {
@@ -280,15 +284,19 @@
            "title": "Les nombres manquants sur la bande numérique"
           },
           {
-           "n": 6,
+           "n": 5,
+           "title": "Le jeu de l’oie : avancer, reculer"
+          },
+          {
+           "n": 7,
            "title": "Compter à partir d’un nombre"
           },
           {
-           "n": 9,
+           "n": 10,
            "title": "Premier, deuxième, troisième"
           },
           {
-           "n": 10,
+           "n": 11,
            "title": "Trouver le rang"
           }
          ]
@@ -318,7 +326,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 3
+        "taught": 6
        },
        "units": [
         {
@@ -339,28 +347,39 @@
            "title": "Décomposer 6 et 7 en coloriant"
           },
           {
-           "n": 4,
+           "n": 5,
            "title": "Décomposer 8 et 9"
           },
           {
-           "n": 5,
+           "n": 6,
            "title": "Les maisons des nombres"
           },
           {
-           "n": 6,
+           "n": 7,
            "title": "Combien sont cachés sous le gobelet ?"
           },
           {
-           "n": 8,
+           "n": 9,
            "title": "Les compléments à 10"
           },
           {
-           "n": 9,
+           "n": 10,
            "title": "Les compléments à 10 avec des points"
           },
           {
-           "n": 10,
+           "n": 11,
            "title": "Colorier les parties, trouver le tout"
+          }
+         ]
+        },
+        {
+         "unit": "la-suite-des-nombres-et-le-rang-grande-section",
+         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Le jeu de l’oie : avancer, reculer"
           }
          ]
         },
@@ -379,15 +398,34 @@
           },
           {
            "n": 3,
-           "title": "Deux couleurs : combien en tout ?"
+           "title": "Avant, après : que s’est-il passé ?"
           },
           {
            "n": 4,
-           "title": "Dessiner pour résoudre"
+           "title": "Deux couleurs : combien en tout ?"
           },
           {
            "n": 5,
+           "title": "Dessiner pour résoudre"
+          },
+          {
+           "n": 6,
+           "title": "Une de plus, deux de moins, et combien en tout ?"
+          },
+          {
+           "n": 7,
            "title": "Partager équitablement"
+          }
+         ]
+        },
+        {
+         "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 12,
+           "title": "Partager équitablement, faire des groupes"
           }
          ]
         }
@@ -400,7 +438,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -432,7 +470,7 @@
         },
         {
          "unit": "solides-et-assemblages-grande-section",
-         "unitTitle": "Solides et assemblages",
+         "unitTitle": "Solides, assemblages et premiers traits à la règle",
          "unitGrade": "K",
          "lessons": [
           {
@@ -445,11 +483,19 @@
           },
           {
            "n": 3,
-           "title": "Tangram : deux et trois pièces"
+           "title": "Il roule, il a une pointe, il a des faces plates"
           },
           {
            "n": 4,
+           "title": "Tangram : deux et trois pièces"
+          },
+          {
+           "n": 5,
            "title": "Tangram : sept pièces"
+          },
+          {
+           "n": 6,
+           "title": "Ma première règle : je trace des traits droits"
           }
          ]
         },
@@ -459,7 +505,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 2,
+           "n": 5,
            "title": "Tangram : reconstituer des ombres"
           }
          ]
@@ -473,7 +519,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -500,6 +546,10 @@
           {
            "n": 5,
            "title": "Des suites qui grandissent"
+          },
+          {
+           "n": 6,
+           "title": "Des colliers à continuer et à inventer"
           }
          ]
         },
@@ -509,7 +559,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 3,
+           "n": 6,
            "title": "Suites : il en manque deux"
           }
          ]
@@ -528,7 +578,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -555,6 +605,10 @@
           {
            "n": 5,
            "title": "Du plus bas au plus haut"
+          },
+          {
+           "n": 6,
+           "title": "La bande de papier qui voyage"
           }
          ]
         }
@@ -564,12 +618,11 @@
        "code": "",
        "title": "La masse",
        "key": "part-explorer-des-grandeurs-la-longueur-la-masse-la-masse",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 0
+        "taught": 2
        },
-       "rel": "prepares",
        "units": [
         {
          "unit": "comparer-des-longueurs-et-des-masses-grande-section",
@@ -577,8 +630,12 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 6,
+           "n": 7,
            "title": "Lourd ou léger ?"
+          },
+          {
+           "n": 8,
+           "title": "Trois paquets sur la balance"
           }
          ]
         }
@@ -609,12 +666,12 @@
    "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 68,
-    "taught": 36,
-    "near": 1,
+    "taught": 66,
+    "near": 0,
     "open": 0,
-    "lessons": 84,
+    "lessons": 104,
     "parts": 14,
-    "partsTaught": 13
+    "partsTaught": 14
    },
    "groups": [
     {
@@ -627,7 +684,7 @@
        "state": "taught",
        "counts": {
         "objectives": 13,
-        "taught": 10
+        "taught": 13
        },
        "units": [
         {
@@ -636,11 +693,11 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 9,
+           "n": 10,
            "title": "Premier, deuxième, troisième"
           },
           {
-           "n": 10,
+           "n": 11,
            "title": "Trouver le rang"
           }
          ]
@@ -680,6 +737,10 @@
           {
            "n": 10,
            "title": "Les nombres ordinaux : premier, deuxième, troisième…"
+          },
+          {
+           "n": 11,
+           "title": "Je suis le 6e : combien sont devant moi ?"
           }
          ]
         },
@@ -709,18 +770,22 @@
           },
           {
            "n": 3,
-           "title": "Le tableau des nombres jusqu’à 50"
+           "title": "Préparer 44 jetons sans les compter un par un"
           },
           {
            "n": 4,
+           "title": "Le tableau des nombres jusqu’à 50"
+          },
+          {
+           "n": 5,
            "title": "Le tableau des nombres jusqu’à 99"
           },
           {
-           "n": 6,
+           "n": 7,
            "title": "Les nombres en lettres jusqu’à 100"
           },
           {
-           "n": 7,
+           "n": 8,
            "title": "Comparer et ranger les nombres à deux chiffres"
           }
          ]
@@ -742,7 +807,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
+         "unitTitle": "Additionner et soustraire : calcul mental et calcul réfléchi",
          "unitGrade": "2",
          "lessons": [
           {
@@ -760,7 +825,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -825,6 +890,17 @@
          ]
         },
         {
+         "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 11,
+           "title": "Poser une addition : la dizaine que l’on retient"
+          }
+         ]
+        },
+        {
          "unit": "resoudre-des-problemes-cp",
          "unitTitle": "Résoudre des problèmes",
          "unitGrade": "1",
@@ -832,10 +908,6 @@
           {
            "n": 5,
            "title": "Problèmes à trois nombres"
-          },
-          {
-           "n": 6,
-           "title": "Des groupes égaux : premiers problèmes multiplicatifs"
           }
          ]
         },
@@ -883,7 +955,7 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 7,
+           "n": 8,
            "title": "Combien pour faire 10 ?"
           }
          ]
@@ -1005,7 +1077,7 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 8,
+           "n": 9,
            "title": "1 de plus, 1 de moins, 10 de plus, 10 de moins"
           }
          ]
@@ -1032,14 +1104,14 @@
            "title": "Passer la dizaine"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "La droite numérique vide"
           }
          ]
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
+         "unitTitle": "Additionner et soustraire : calcul mental et calcul réfléchi",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1065,7 +1137,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 4
+        "taught": 6
        },
        "units": [
         {
@@ -1074,7 +1146,7 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 7,
+           "n": 8,
            "title": "Combien pour faire 10 ?"
           }
          ]
@@ -1143,6 +1215,14 @@
           },
           {
            "n": 5,
+           "title": "Ajouter 9 : un saut de dix, un pas en arrière"
+          },
+          {
+           "n": 6,
+           "title": "50 − 6 : casser une dizaine"
+          },
+          {
+           "n": 7,
            "title": "La droite numérique vide"
           }
          ]
@@ -1168,7 +1248,7 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
+         "unitTitle": "Additionner et soustraire : calcul mental et calcul réfléchi",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1180,7 +1260,7 @@
            "title": "Additionner les dizaines et les unités"
           },
           {
-           "n": 7,
+           "n": 8,
            "title": "S’entraîner : pyramides et labyrinthes"
           }
          ]
@@ -1194,7 +1274,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -1203,11 +1283,11 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 3,
+           "n": 4,
            "title": "Deux couleurs : combien en tout ?"
           },
           {
-           "n": 4,
+           "n": 5,
            "title": "Dessiner pour résoudre"
           }
          ]
@@ -1243,6 +1323,14 @@
           {
            "n": 4,
            "title": "Le schéma en barres"
+          },
+          {
+           "n": 6,
+           "title": "Il se passe deux choses : deux calculs"
+          },
+          {
+           "n": 7,
+           "title": "Des groupes égaux : combien en tout, combien de groupes ?"
           }
          ]
         },
@@ -1271,12 +1359,12 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 2
+        "taught": 7
        },
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l’heure",
+         "unitTitle": "Longueurs, masses et heures",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1290,6 +1378,14 @@
           {
            "n": 3,
            "title": "Mesurer avec la règle graduée"
+          },
+          {
+           "n": 4,
+           "title": "Quel segment est le plus long ? Bande de papier et règle"
+          },
+          {
+           "n": 5,
+           "title": "Le mètre et le centimètre : m ou cm ?"
           }
          ]
         },
@@ -1310,21 +1406,20 @@
        "code": "",
        "title": "Les masses",
        "key": "part-grandeurs-et-mesures-les-masses",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 0
+        "taught": 2
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "comparer-des-longueurs-et-des-masses-grande-section",
-         "unitTitle": "Comparer des longueurs et des masses",
-         "unitGrade": "K",
+         "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
+         "unitTitle": "Longueurs, masses et heures",
+         "unitGrade": "1",
          "lessons": [
           {
            "n": 6,
-           "title": "Lourd ou léger ?"
+           "title": "Lourd, léger, même masse"
           }
          ]
         }
@@ -1337,21 +1432,37 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 2
+        "taught": 5
        },
        "units": [
         {
          "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
+         "unitTitle": "La monnaie : compter, payer et rendre des euros",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 1,
-           "title": "Compter la monnaie"
+           "title": "Pièces et billets : combien d’argent y a-t-il ?"
           },
           {
            "n": 2,
-           "title": "Compter toutes les pièces, comparer deux porte-monnaie"
+           "title": "Dix pièces de 1 € ou un billet : échanger"
+          },
+          {
+           "n": 3,
+           "title": "Deux porte-monnaie : lequel contient le plus ?"
+          },
+          {
+           "n": 4,
+           "title": "Payer avec le moins de billets et de pièces"
+          },
+          {
+           "n": 5,
+           "title": "Une même somme, deux façons"
+          },
+          {
+           "n": 6,
+           "title": "Rendre la monnaie en avançant"
           }
          ]
         },
@@ -1361,7 +1472,7 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 5,
+           "n": 6,
            "title": "Compter les pièces en centimes"
           }
          ]
@@ -1375,21 +1486,25 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l’heure",
+         "unitTitle": "Longueurs, masses et heures",
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 4,
+           "n": 7,
            "title": "Lire l’heure : les heures entières"
           },
           {
-           "n": 5,
+           "n": 8,
            "title": "Placer les aiguilles : les heures entières"
+          },
+          {
+           "n": 9,
+           "title": "Quelle heure est-il quand je goûte ?"
           }
          ]
         },
@@ -1437,12 +1552,12 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 2
+        "taught": 4
        },
        "units": [
         {
          "unit": "solides-et-assemblages-grande-section",
-         "unitTitle": "Solides et assemblages",
+         "unitTitle": "Solides, assemblages et premiers traits à la règle",
          "unitGrade": "K",
          "lessons": [
           {
@@ -1458,7 +1573,15 @@
          "lessons": [
           {
            "n": 1,
+           "title": "Cube, pavé, boule, cylindre, cône"
+          },
+          {
+           "n": 2,
            "title": "Compter les faces planes des solides"
+          },
+          {
+           "n": 3,
+           "title": "Fabriquer un cube et un pavé avec leurs faces"
           }
          ]
         }
@@ -1471,12 +1594,12 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 3
+        "taught": 7
        },
        "units": [
         {
          "unit": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-         "unitTitle": "Se repérer dans l’espace, reconnaître les figures planes",
+         "unitTitle": "Se repérer dans la classe, reconnaître et tracer les figures planes",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1486,6 +1609,14 @@
           {
            "n": 4,
            "title": "Décrire une figure : sommets et côtés"
+          },
+          {
+           "n": 5,
+           "title": "Trois points sur une même ligne : la règle vérifie"
+          },
+          {
+           "n": 6,
+           "title": "Tracer une figure de point en point"
           }
          ]
         },
@@ -1495,14 +1626,14 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 2,
+           "n": 5,
            "title": "Tangram : reconstituer des ombres"
           }
          ]
         },
         {
          "unit": "figures-planes-angle-droit-et-solides-ce1",
-         "unitTitle": "Figures planes, angle droit et solides",
+         "unitTitle": "Figures planes, tracés aux instruments et solides",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1520,12 +1651,12 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 1
+        "taught": 6
        },
        "units": [
         {
          "unit": "se-reperer-et-reconnaitre-les-figures-planes-cp",
-         "unitTitle": "Se repérer dans l’espace, reconnaître les figures planes",
+         "unitTitle": "Se repérer dans la classe, reconnaître et tracer les figures planes",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1535,6 +1666,25 @@
           {
            "n": 2,
            "title": "Gauche, droite, haut, milieu, bas"
+          },
+          {
+           "n": 8,
+           "title": "Le plan de la classe : qui est assis où ?"
+          },
+          {
+           "n": 9,
+           "title": "Le robot de la classe : avance, pivote"
+          }
+         ]
+        },
+        {
+         "unit": "solides-suites-et-donnees-cp",
+         "unitTitle": "Solides, suites et données",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Construire comme sur le modèle"
           }
          ]
         }
@@ -1561,11 +1711,11 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 5,
+           "n": 8,
            "title": "Trier, compter et lire un graphique imagé"
           },
           {
-           "n": 6,
+           "n": 9,
            "title": "Lire et construire un diagramme en barres"
           }
          ]
@@ -1597,12 +1747,12 @@
    "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 82,
-    "taught": 37,
-    "near": 1,
+    "taught": 82,
+    "near": 0,
     "open": 0,
-    "lessons": 86,
+    "lessons": 105,
     "parts": 15,
-    "partsTaught": 14
+    "partsTaught": 15
    },
    "groups": [
     {
@@ -1615,7 +1765,7 @@
        "state": "taught",
        "counts": {
         "objectives": 15,
-        "taught": 7
+        "taught": 15
        },
        "units": [
         {
@@ -1637,23 +1787,35 @@
           },
           {
            "n": 4,
-           "title": "La valeur des chiffres"
+           "title": "Plaques de 100, carnets de 10 : préparer 474 timbres"
           },
           {
            "n": 5,
-           "title": "Décomposer et recomposer les nombres"
+           "title": "La valeur des chiffres"
           },
           {
            "n": 6,
-           "title": "Compter de 5 en 5, de 10 en 10"
+           "title": "Décomposer et recomposer les nombres"
           },
           {
            "n": 7,
-           "title": "Comparer et ranger les nombres à trois chiffres"
+           "title": "Compter de 5 en 5, de 10 en 10"
           },
           {
            "n": 8,
+           "title": "Comparer et ranger les nombres à trois chiffres"
+          },
+          {
+           "n": 9,
+           "title": "Inférieur, supérieur, compris entre"
+          },
+          {
+           "n": 10,
            "title": "La droite graduée qui ne commence pas à zéro"
+          },
+          {
+           "n": 12,
+           "title": "Le quarante-huitième : les rangs jusqu’à cent"
           }
          ]
         },
@@ -1677,7 +1839,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 4
+        "taught": 6
        },
        "units": [
         {
@@ -1703,10 +1865,14 @@
           },
           {
            "n": 9,
-           "title": "Comparer des fractions"
+           "title": "Un cinquième plus deux cinquièmes"
           },
           {
            "n": 10,
+           "title": "Comparer des fractions"
+          },
+          {
+           "n": 11,
            "title": "Trouver l’unité à partir d’une part"
           }
          ]
@@ -1744,45 +1910,34 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 6,
+           "n": 8,
            "title": "Additionner avec le matériel : dizaines et unités"
           },
           {
-           "n": 7,
+           "n": 9,
            "title": "Additionner avec retenue"
           },
           {
-           "n": 8,
+           "n": 10,
            "title": "Poser une addition en colonnes"
           }
          ]
         },
         {
-         "unit": "resoudre-des-problemes-cp",
-         "unitTitle": "Résoudre des problèmes",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 6,
-           "title": "Des groupes égaux : premiers problèmes multiplicatifs"
-          }
-         ]
-        },
-        {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
+         "unitTitle": "Additionner et soustraire : calcul mental et calcul réfléchi",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 5,
            "title": "Soustraire en cassant une dizaine"
           },
           {
-           "n": 5,
+           "n": 6,
            "title": "Additions et soustractions posées"
           },
           {
-           "n": 6,
+           "n": 7,
            "title": "Additionner trois ou quatre nombres posés"
           }
          ]
@@ -1825,7 +1980,7 @@
           },
           {
            "n": 5,
-           "title": "Tourner le quadrillage : 3 × 7 = 7 × 3"
+           "title": "Tourner le quadrillage : 3 × 7 = 7 × 3"
           }
          ]
         },
@@ -1860,9 +2015,20 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
+        {
+         "unit": "calcul-mental-tables-d-addition-ce1",
+         "unitTitle": "Calcul mental : les tables d’addition",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "8 + 6, c’est 14 ; et 14, c’est 8 et combien ?"
+          }
+         ]
+        },
         {
          "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
          "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
@@ -1871,12 +2037,16 @@
           {
            "n": 7,
            "title": "Les tables de 2, de 5 et de 10"
+          },
+          {
+           "n": 9,
+           "title": "25, 50, 75, 100 : des résultats à savoir par cœur"
           }
          ]
         },
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+         "unitTitle": "Les nombres jusqu’à 10 000",
          "unitGrade": "3",
          "lessons": [
           {
@@ -1925,12 +2095,12 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
+         "unitTitle": "Additionner et soustraire : calcul mental et calcul réfléchi",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1949,6 +2119,17 @@
            "title": "100 de plus, 100 de moins"
           }
          ]
+        },
+        {
+         "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Multiplier par 10 : les unités deviennent des dizaines"
+          }
+         ]
         }
        ]
       },
@@ -1959,7 +2140,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 2
+        "taught": 5
        },
        "units": [
         {
@@ -1987,12 +2168,27 @@
         },
         {
          "unit": "additionner-et-soustraire-jusqu-a-100-ce1",
-         "unitTitle": "Additionner et soustraire jusqu’à 100",
+         "unitTitle": "Additionner et soustraire : calcul mental et calcul réfléchi",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 3,
            "title": "Additionner les dizaines et les unités"
+          },
+          {
+           "n": 4,
+           "title": "Ajouter 9, 19 ou 29, soustraire 9"
+          }
+         ]
+        },
+        {
+         "unit": "la-multiplication-tables-de-2-5-et-10-ce1",
+         "unitTitle": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Calculer 13 × 7 en coupant 13 en 10 et 3"
           }
          ]
         },
@@ -2016,7 +2212,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -2025,23 +2221,8 @@
          "unitGrade": "K",
          "lessons": [
           {
-           "n": 5,
+           "n": 7,
            "title": "Partager équitablement"
-          }
-         ]
-        },
-        {
-         "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 3,
-           "title": "Payer le prix exact"
-          },
-          {
-           "n": 4,
-           "title": "Jouer à la marchande"
           }
          ]
         },
@@ -2074,7 +2255,11 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 8,
+           "n": 11,
+           "title": "Multiplier d’abord, ajouter ou soustraire ensuite"
+          },
+          {
+           "n": 12,
            "title": "Partager équitablement, faire des groupes"
           }
          ]
@@ -2085,11 +2270,11 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 2,
+           "n": 3,
            "title": "De combien plus long ?"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Problèmes de longueurs"
           }
          ]
@@ -2100,11 +2285,11 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 6,
+           "n": 9,
            "title": "Problèmes de monnaie : le total"
           },
           {
-           "n": 7,
+           "n": 10,
            "title": "Rendre la monnaie"
           }
          ]
@@ -2115,11 +2300,11 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 1,
            "title": "Problèmes de monnaie : trois articles"
           },
           {
-           "n": 5,
+           "n": 2,
            "title": "Problèmes de monnaie : la différence"
           }
          ]
@@ -2138,12 +2323,12 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 2
+        "taught": 7
        },
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l’heure",
+         "unitTitle": "Longueurs, masses et heures",
          "unitGrade": "1",
          "lessons": [
           {
@@ -2159,11 +2344,23 @@
          "lessons": [
           {
            "n": 2,
-           "title": "De combien plus long ?"
+           "title": "À peu près combien ? Estimer avant de mesurer"
           },
           {
            "n": 3,
+           "title": "De combien plus long ?"
+          },
+          {
+           "n": 4,
            "title": "Problèmes de longueurs"
+          },
+          {
+           "n": 5,
+           "title": "Quelle unité pour mesurer cela ?"
+          },
+          {
+           "n": 6,
+           "title": "Mètre, centimètre, kilomètre : écrire une longueur"
           }
          ]
         }
@@ -2176,7 +2373,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 1
+        "taught": 5
        },
        "units": [
         {
@@ -2185,8 +2382,12 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 7,
            "title": "Lire la balance en grammes"
+          },
+          {
+           "n": 8,
+           "title": "Gramme et kilogramme : 1 kg = 1 000 g"
           }
          ]
         },
@@ -2196,7 +2397,7 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 2,
+           "n": 6,
            "title": "Lire les graduations : masses et contenances"
           }
          ]
@@ -2210,35 +2411,28 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 1
+        "taught": 6
        },
        "units": [
-        {
-         "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 3,
-           "title": "Payer le prix exact"
-          },
-          {
-           "n": 4,
-           "title": "Jouer à la marchande"
-          }
-         ]
-        },
         {
          "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
          "unitTitle": "Lire l’heure et rendre la monnaie",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 6,
+           "n": 7,
+           "title": "Euros et centimes : 100 centimes font 1 euro"
+          },
+          {
+           "n": 8,
+           "title": "2,05 € : que dit la virgule ?"
+          },
+          {
+           "n": 9,
            "title": "Problèmes de monnaie : le total"
           },
           {
-           "n": 7,
+           "n": 10,
            "title": "Rendre la monnaie"
           }
          ]
@@ -2249,11 +2443,11 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 1,
            "title": "Problèmes de monnaie : trois articles"
           },
           {
-           "n": 5,
+           "n": 2,
            "title": "Problèmes de monnaie : la différence"
           }
          ]
@@ -2267,20 +2461,20 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l’heure",
+         "unitTitle": "Longueurs, masses et heures",
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 4,
+           "n": 7,
            "title": "Lire l’heure : les heures entières"
           },
           {
-           "n": 5,
+           "n": 8,
            "title": "Placer les aiguilles : les heures entières"
           }
          ]
@@ -2305,6 +2499,10 @@
           {
            "n": 4,
            "title": "Heures du matin, heures de l’après-midi"
+          },
+          {
+           "n": 5,
+           "title": "Combien de temps dure… ?"
           }
          ]
         },
@@ -2324,6 +2522,10 @@
           {
            "n": 4,
            "title": "L’heure en lettres"
+          },
+          {
+           "n": 5,
+           "title": "Combien de temps est passé ?"
           }
          ]
         }
@@ -2341,12 +2543,12 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
          "unit": "solides-et-assemblages-grande-section",
-         "unitTitle": "Solides et assemblages",
+         "unitTitle": "Solides, assemblages et premiers traits à la règle",
          "unitGrade": "K",
          "lessons": [
           {
@@ -2365,23 +2567,27 @@
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Compter les faces planes des solides"
           }
          ]
         },
         {
          "unit": "figures-planes-angle-droit-et-solides-ce1",
-         "unitTitle": "Figures planes, angle droit et solides",
+         "unitTitle": "Figures planes, tracés aux instruments et solides",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 3,
+           "n": 5,
            "title": "Les solides autour de nous"
           },
           {
-           "n": 4,
+           "n": 6,
            "title": "Faces, arêtes et sommets"
+          },
+          {
+           "n": 7,
+           "title": "Le tableau des solides : faces, sommets, arêtes"
           }
          ]
         }
@@ -2394,12 +2600,12 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 2
+        "taught": 7
        },
        "units": [
         {
          "unit": "figures-planes-angle-droit-et-solides-ce1",
-         "unitTitle": "Figures planes, angle droit et solides",
+         "unitTitle": "Figures planes, tracés aux instruments et solides",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2409,16 +2615,24 @@
           {
            "n": 2,
            "title": "L’angle droit : vérifier avec l’équerre"
+          },
+          {
+           "n": 3,
+           "title": "Point, segment, milieu, angle droit : les mots exacts"
+          },
+          {
+           "n": 4,
+           "title": "Tracer avec la règle, l’équerre et le compas"
           }
          ]
         },
         {
          "unit": "perimetre-et-figures-planes-ce2",
-         "unitTitle": "Périmètre et figures planes",
+         "unitTitle": "Longueurs, périmètre et figures planes",
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 3,
+           "n": 7,
            "title": "L’angle droit à l’équerre, avant les quadrilatères"
           }
          ]
@@ -2429,32 +2643,35 @@
        "code": "",
        "title": "Le repérage dans l’espace",
        "key": "part-espace-et-geometrie-le-reperage-dans-l-espace",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 0
+        "taught": 5
        },
-       "rel": "prepares",
        "units": [
         {
          "unit": "figures-planes-angle-droit-et-solides-ce1",
-         "unitTitle": "Figures planes, angle droit et solides",
+         "unitTitle": "Figures planes, tracés aux instruments et solides",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 5,
-           "title": "Compter les cubes d’un assemblage"
+           "n": 9,
+           "title": "Le plan dit combien de cubes sont empilés"
           }
          ]
         },
         {
          "unit": "tableaux-diagrammes-et-quadrillages-ce1",
-         "unitTitle": "Tableaux, diagrammes et quadrillages",
+         "unitTitle": "Diagrammes, quadrillages, plans et déplacements",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
-           "title": "Se repérer sur un quadrillage"
+           "n": 5,
+           "title": "Le plan de l’école et du quartier"
+          },
+          {
+           "n": 6,
+           "title": "Programmer le robot, trouver l’erreur"
           }
          ]
         }
@@ -2477,7 +2694,7 @@
        "units": [
         {
          "unit": "tableaux-diagrammes-et-quadrillages-ce1",
-         "unitTitle": "Tableaux, diagrammes et quadrillages",
+         "unitTitle": "Diagrammes, quadrillages, plans et déplacements",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2517,12 +2734,12 @@
    "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 76,
-    "taught": 29,
-    "near": 3,
+    "taught": 75,
+    "near": 0,
     "open": 0,
-    "lessons": 62,
+    "lessons": 89,
     "parts": 15,
-    "partsTaught": 12
+    "partsTaught": 15
    },
    "groups": [
     {
@@ -2535,24 +2752,36 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 3
+        "taught": 9
        },
        "units": [
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+         "unitTitle": "Les nombres jusqu’à 10 000",
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 2,
-           "title": "Comparer les nombres à quatre chiffres"
-          },
-          {
            "n": 3,
-           "title": "Trouver la règle d’une suite de nombres"
+           "title": "4 milliers, 27 centaines : dénombrer de grandes collections"
           },
           {
            "n": 4,
+           "title": "Un nombre, plusieurs écritures"
+          },
+          {
+           "n": 5,
+           "title": "Comparer les nombres à quatre chiffres"
+          },
+          {
+           "n": 6,
+           "title": "Comparer, encadrer, ranger jusqu’à 10 000"
+          },
+          {
+           "n": 7,
+           "title": "Trouver la règle d’une suite de nombres"
+          },
+          {
+           "n": 8,
            "title": "Compter de 25 en 25, de 50 en 50, de 100 en 100"
           }
          ]
@@ -2566,7 +2795,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -2575,7 +2804,7 @@
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 9,
+           "n": 10,
            "title": "Comparer des fractions"
           }
          ]
@@ -2604,6 +2833,10 @@
           {
            "n": 5,
            "title": "La fraction d’une collection"
+          },
+          {
+           "n": 6,
+           "title": "Additionner des fractions : des parts de même taille"
           }
          ]
         }
@@ -2616,7 +2849,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
@@ -2632,20 +2865,24 @@
         },
         {
          "unit": "additions-et-soustractions-posees-ce2",
-         "unitTitle": "Additions et soustractions posées",
+         "unitTitle": "Additionner et soustraire : calcul posé et calcul mental",
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Additions et soustractions posées avec retenue"
           },
           {
-           "n": 2,
+           "n": 3,
            "title": "Soustractions posées avec des zéros"
           },
           {
-           "n": 3,
+           "n": 4,
            "title": "Opérations posées : révision"
+          },
+          {
+           "n": 5,
+           "title": "Terme, somme, différence"
           }
          ]
         },
@@ -2657,6 +2894,21 @@
           {
            "n": 1,
            "title": "Les sauts de multiplication"
+          }
+         ]
+        },
+        {
+         "unit": "multiplier-de-grands-nombres-ce2",
+         "unitTitle": "Multiplier de grands nombres : calcul mental et multiplication posée",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Poser une multiplication par un nombre à un chiffre"
+          },
+          {
+           "n": 5,
+           "title": "Multiplier par un nombre à deux chiffres"
           }
          ]
         },
@@ -2693,15 +2945,15 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 1,
+           "n": 2,
            "title": "Problèmes de multiplication et de division en images"
           },
           {
-           "n": 2,
+           "n": 3,
            "title": "Partager ou grouper ? Problèmes mélangés"
           },
           {
-           "n": 5,
+           "n": 7,
            "title": "Multiplier puis grouper"
           }
          ]
@@ -2715,7 +2967,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -2731,12 +2983,27 @@
         },
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+         "unitTitle": "Les nombres jusqu’à 10 000",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
            "title": "Calcul mental : les tables, rituel quotidien"
+          },
+          {
+           "n": 2,
+           "title": "Les tables d’addition : où en est la classe ?"
+          }
+         ]
+        },
+        {
+         "unit": "additions-et-soustractions-posees-ce2",
+         "unitTitle": "Additionner et soustraire : calcul posé et calcul mental",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Le carré magique : la même somme partout"
           }
          ]
         },
@@ -2768,6 +3035,10 @@
           {
            "n": 8,
            "title": "Décomposer une multiplication difficile"
+          },
+          {
+           "n": 9,
+           "title": "Faire 60, faire 100 : des produits à connaître"
           }
          ]
         },
@@ -2804,6 +3075,17 @@
            "title": "Multiplier par 10 et par des dizaines entières"
           }
          ]
+        },
+        {
+         "unit": "multiplier-de-grands-nombres-ce2",
+         "unitTitle": "Multiplier de grands nombres : calcul mental et multiplication posée",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "35 × 100 et 9 × 40 : les chiffres changent de rang"
+          }
+         ]
         }
        ]
       },
@@ -2814,9 +3096,20 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 3
+        "taught": 5
        },
        "units": [
+        {
+         "unit": "additions-et-soustractions-posees-ce2",
+         "unitTitle": "Additionner et soustraire : calcul posé et calcul mental",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ajouter 38, soustraire 29 : passer par la dizaine"
+          }
+         ]
+        },
         {
          "unit": "les-tables-de-multiplication-ce2",
          "unitTitle": "Les tables de multiplication",
@@ -2835,6 +3128,25 @@
            "title": "Décomposer une multiplication difficile"
           }
          ]
+        },
+        {
+         "unit": "multiplier-de-grands-nombres-ce2",
+         "unitTitle": "Multiplier de grands nombres : calcul mental et multiplication posée",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "35 × 100 et 9 × 40 : les chiffres changent de rang"
+          },
+          {
+           "n": 2,
+           "title": "Multiplier par 4 et par 8 en doublant"
+          },
+          {
+           "n": 3,
+           "title": "Calculer 23 × 7 en deux morceaux"
+          }
+         ]
         }
        ]
       },
@@ -2845,7 +3157,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 3
+        "taught": 6
        },
        "units": [
         {
@@ -2855,23 +3167,35 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Problèmes de multiplication et de division en images"
+           "title": "« De plus » ne veut pas toujours dire ajouter"
           },
           {
            "n": 2,
-           "title": "Partager ou grouper ? Problèmes mélangés"
+           "title": "Problèmes de multiplication et de division en images"
           },
           {
            "n": 3,
-           "title": "Problèmes en deux étapes jusqu’à 1 000"
+           "title": "Partager ou grouper ? Problèmes mélangés"
           },
           {
            "n": 4,
-           "title": "Problèmes en deux étapes : multiplier et diviser"
+           "title": "3 de plus ou 3 fois plus ?"
           },
           {
            "n": 5,
+           "title": "Problèmes en deux étapes jusqu’à 1 000"
+          },
+          {
+           "n": 6,
+           "title": "Problèmes en deux étapes : multiplier et diviser"
+          },
+          {
+           "n": 7,
            "title": "Multiplier puis grouper"
+          },
+          {
+           "n": 8,
+           "title": "Combien de tenues ? Le tableau et l’arbre"
           }
          ]
         }
@@ -2889,20 +3213,36 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 1
+        "taught": 10
        },
        "units": [
         {
          "unit": "perimetre-et-figures-planes-ce2",
-         "unitTitle": "Périmètre et figures planes",
+         "unitTitle": "Longueurs, périmètre et figures planes",
          "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
-           "title": "Le tour du contour : le périmètre"
+           "title": "Du mètre au millimètre"
           },
           {
            "n": 2,
+           "title": "« Mon crayon mesure 18 mm » : chercher l’erreur"
+          },
+          {
+           "n": 3,
+           "title": "1 km = 1 000 m : trajets et promenades"
+          },
+          {
+           "n": 4,
+           "title": "Le tour du contour : le périmètre"
+          },
+          {
+           "n": 5,
+           "title": "Le périmètre : reporter les côtés au compas"
+          },
+          {
+           "n": 6,
            "title": "Même tour, autre forme"
           }
          ]
@@ -2913,12 +3253,11 @@
        "code": "",
        "title": "Les masses",
        "key": "part-grandeurs-et-mesures-les-masses",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 0
+        "taught": 6
        },
-       "rel": "prepares",
        "units": [
         {
          "unit": "masses-contenances-et-monnaie-ce2",
@@ -2926,8 +3265,16 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 2,
+           "n": 5,
+           "title": "Peser : des repères, puis la balance"
+          },
+          {
+           "n": 6,
            "title": "Lire les graduations : masses et contenances"
+          },
+          {
+           "n": 7,
+           "title": "Gramme, kilogramme, tonne"
           }
          ]
         }
@@ -2937,12 +3284,11 @@
        "code": "",
        "title": "Les contenances",
        "key": "part-grandeurs-et-mesures-les-contenances",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 0
+        "taught": 3
        },
-       "rel": "extends",
        "units": [
         {
          "unit": "masses-contenances-et-monnaie-ce2",
@@ -2950,8 +3296,12 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 3,
+           "n": 9,
            "title": "Lire le verre doseur en décilitres"
+          },
+          {
+           "n": 10,
+           "title": "Litre, décilitre, centilitre"
           }
          ]
         }
@@ -2961,55 +3311,28 @@
        "code": "",
        "title": "La monnaie",
        "key": "part-grandeurs-et-mesures-la-monnaie",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 0
+        "taught": 3
        },
-       "rel": "prepares",
        "units": [
-        {
-         "unit": "la-monnaie-euros-pieces-et-billets-cp",
-         "unitTitle": "La monnaie : compter et payer avec des pièces",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 3,
-           "title": "Payer le prix exact"
-          },
-          {
-           "n": 4,
-           "title": "Jouer à la marchande"
-          }
-         ]
-        },
-        {
-         "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
-         "unitTitle": "Lire l’heure et rendre la monnaie",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 6,
-           "title": "Problèmes de monnaie : le total"
-          },
-          {
-           "n": 7,
-           "title": "Rendre la monnaie"
-          }
-         ]
-        },
         {
          "unit": "masses-contenances-et-monnaie-ce2",
          "unitTitle": "Masses, contenances, graduations et monnaie",
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 1,
            "title": "Problèmes de monnaie : trois articles"
           },
           {
-           "n": 5,
+           "n": 2,
            "title": "Problèmes de monnaie : la différence"
+          },
+          {
+           "n": 3,
+           "title": "La virgule sous la virgule : additionner des prix"
           }
          ]
         }
@@ -3027,11 +3350,11 @@
        "units": [
         {
          "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
-         "unitTitle": "Mesurer des longueurs, lire l’heure",
+         "unitTitle": "Longueurs, masses et heures",
          "unitGrade": "1",
          "lessons": [
           {
-           "n": 5,
+           "n": 8,
            "title": "Placer les aiguilles : les heures entières"
           }
          ]
@@ -3092,17 +3415,40 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 1
+        "taught": 6
        },
        "units": [
         {
          "unit": "figures-planes-angle-droit-et-solides-ce1",
-         "unitTitle": "Figures planes, angle droit et solides",
+         "unitTitle": "Figures planes, tracés aux instruments et solides",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 4,
+           "n": 6,
            "title": "Faces, arêtes et sommets"
+          }
+         ]
+        },
+        {
+         "unit": "solides-et-patrons-ce2",
+         "unitTitle": "Les solides et leurs patrons",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Six solides et leurs faces planes"
+          },
+          {
+           "n": 2,
+           "title": "Qui suis-je ? Faces, arêtes, sommets"
+          },
+          {
+           "n": 3,
+           "title": "Est-ce le patron d’un cube ?"
+          },
+          {
+           "n": 4,
+           "title": "Faces opposées, patron du pavé"
           }
          ]
         }
@@ -3115,17 +3461,21 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 4
+        "taught": 7
        },
        "units": [
         {
          "unit": "perimetre-et-figures-planes-ce2",
-         "unitTitle": "Périmètre et figures planes",
+         "unitTitle": "Longueurs, périmètre et figures planes",
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 4,
+           "n": 8,
            "title": "Les quadrilatères : carré et rectangle"
+          },
+          {
+           "n": 9,
+           "title": "Suivre et écrire un programme de construction"
           }
          ]
         },
@@ -3170,7 +3520,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -3179,15 +3529,19 @@
          "unitGrade": "3",
          "lessons": [
           {
-           "n": 6,
+           "n": 9,
+           "title": "Une ligne, une colonne, une case"
+          },
+          {
+           "n": 10,
            "title": "Diagrammes en barres : l’échelle de 5 en 5"
           },
           {
-           "n": 7,
+           "n": 11,
            "title": "Chaque image vaut 5"
           },
           {
-           "n": 8,
+           "n": 12,
            "title": "Construire le diagramme à partir du tableau"
           }
          ]
@@ -3880,7 +4234,7 @@
     "taught": 65,
     "near": 0,
     "open": 0,
-    "lessons": 116,
+    "lessons": 117,
     "parts": 17,
     "partsTaught": 17
    },
@@ -4350,6 +4704,17 @@
           {
            "n": 3,
            "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
           }
          ]
         }
@@ -5402,6 +5767,17 @@
            "title": "Je reconstruis la phrase et je change des mots"
           }
          ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
+          }
+         ]
         }
        ]
       },
@@ -5491,7 +5867,7 @@
     "taught": 57,
     "near": 0,
     "open": 0,
-    "lessons": 107,
+    "lessons": 122,
     "parts": 17,
     "partsTaught": 17
    },
@@ -5879,6 +6255,21 @@
            "title": "La dictée du bout de l’année"
           }
          ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un sujet, deux sujets : j’accorde le verbe"
+          },
+          {
+           "n": 2,
+           "title": "Le sujet se cache : les roues du vélo tournent"
+          }
+         ]
         }
        ]
       },
@@ -6067,6 +6458,17 @@
            "title": "Un point fort, un conseil"
           }
          ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Garder l’attention de son public"
+          }
+         ]
         }
        ]
       },
@@ -6099,6 +6501,17 @@
           {
            "n": 6,
            "title": "Les rôles dans un échange"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Au copain, au directeur : les niveaux de langue"
           }
          ]
         }
@@ -6164,6 +6577,21 @@
            "title": "Je cherche un mot dans le dictionnaire"
           }
          ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 3,
+           "title": "Lire et écrire un article de dictionnaire"
+          }
+         ]
         }
        ]
       },
@@ -6216,6 +6644,25 @@
           {
            "n": 8,
            "title": "Familier, courant, soutenu : à qui est-ce que je parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 4,
+           "title": "Animal, chien, caniche : du général au précis"
+          },
+          {
+           "n": 5,
+           "title": "Au copain, au directeur : les niveaux de langue"
           }
          ]
         }
@@ -6490,6 +6937,32 @@
            "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
           }
          ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          },
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je révise : infinitif, être, avoir et verbes en -er"
+          }
+         ]
         }
        ]
       },
@@ -6611,6 +7084,1237 @@
           {
            "n": 3,
            "title": "Du présent au passé composé"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je révise : infinitif, être, avoir et verbes en -er"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce2",
+         "unitTitle": "L’imparfait et le futur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "L’imparfait : mêmes terminaisons pour tous les verbes"
+          },
+          {
+           "n": 3,
+           "title": "J’étais, j’avais : être et avoir à l’imparfait"
+          },
+          {
+           "n": 5,
+           "title": "Le futur : -ai, -as, -a, -ons, -ez, -ont"
+          },
+          {
+           "n": 6,
+           "title": "Je serai, j’aurai : être et avoir au futur"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un sujet, deux sujets : j’accorde le verbe"
+          },
+          {
+           "n": 2,
+           "title": "Le sujet se cache : les roues du vélo tournent"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-avec-avoir-et-etre-ce2",
+         "unitTitle": "Le passé composé avec avoir et être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "J’ai été, j’ai eu : être et avoir au passé composé"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francais-ce2",
+   "slug": "attendus-francais-ce2",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2024-francais-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de français du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+   "grade": "3",
+   "gradeLabel": "CE2",
+   "subject": "ela",
+   "title": "Attendus de CE2 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE2 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE2 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "counts": {
+    "objectives": 52,
+    "taught": 51,
+    "near": 0,
+    "open": 0,
+    "lessons": 101,
+    "parts": 17,
+    "partsTaught": 17
+   },
+   "groups": [
+    {
+     "title": "Lecture",
+     "items": [
+      {
+       "code": "",
+       "title": "Identifier les mots de manière de plus en plus aisée",
+       "key": "part-lecture-identifier-les-mots-de-maniere-de-plus-en-plus-aisee",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "fluence-liaisons-lecture-expressive-ce2",
+         "unitTitle": "Lire plus vite, avec les liaisons et l’expression",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je lis sans hésiter les mots longs"
+          },
+          {
+           "n": 2,
+           "title": "Les lettres muettes : h, t, d, s, x, p"
+          },
+          {
+           "n": 4,
+           "title": "Je mesure ma vitesse : vers 90 mots par minute"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Lire à voix haute",
+       "key": "part-lecture-lire-a-voix-haute",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "fluence-liaisons-lecture-expressive-ce2",
+         "unitTitle": "Lire plus vite, avec les liaisons et l’expression",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Les‿amis, un‿ours : je fais les liaisons"
+          },
+          {
+           "n": 4,
+           "title": "Je mesure ma vitesse : vers 90 mots par minute"
+          },
+          {
+           "n": 5,
+           "title": "Lire en tandem : le lecteur et l’entraîneur"
+          },
+          {
+           "n": 6,
+           "title": "Je prépare une lecture expressive"
+          }
+         ]
+        },
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Jouer une saynète : Le Lion et le Rat"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Comprendre un texte",
+       "key": "part-lecture-comprendre-un-texte",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "comprendre-un-recit-ce2",
+         "unitTitle": "Comprendre un récit de vingt lignes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense"
+          },
+          {
+           "n": 2,
+           "title": "Le renard, il, l’animal, ce rusé : la chaîne des reprises"
+          },
+          {
+           "n": 3,
+           "title": "Dans le texte ou entre les lignes ?"
+          },
+          {
+           "n": 4,
+           "title": "Le mot inconnu : la phrase m’aide"
+          },
+          {
+           "n": 6,
+           "title": "Où est-ce que ça bloque ? Je choisis ma stratégie"
+          },
+          {
+           "n": 7,
+           "title": "La morale de la fable"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Raconter, informer ou dire de faire ?"
+          },
+          {
+           "n": 3,
+           "title": "Trouver l’essentiel de chaque paragraphe"
+          },
+          {
+           "n": 4,
+           "title": "Relier le texte, la carte et le graphique"
+          }
+         ]
+        },
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Récit, poème ou pièce de théâtre ?"
+          },
+          {
+           "n": 2,
+           "title": "Rimes, répétitions et comparaisons"
+          },
+          {
+           "n": 5,
+           "title": "Conte, fable ou légende ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Devenir lecteur",
+       "key": "part-lecture-devenir-lecteur",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Contes d’ici et d’ailleurs : je compare"
+          },
+          {
+           "n": 7,
+           "title": "À la médiathèque : la cote et le rayon"
+          },
+          {
+           "n": 8,
+           "title": "Je lis un roman : mon carnet de lecteur"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Écriture",
+     "items": [
+      {
+       "code": "",
+       "title": "Apprendre à écrire en écriture cursive",
+       "key": "part-ecriture-apprendre-a-ecrire-en-ecriture-cursive",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Des phrases entières en cursive, avec les majuscules"
+          },
+          {
+           "n": 2,
+           "title": "Mon écriture est-elle lisible ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Encoder puis écrire sous dictée",
+       "key": "part-ecriture-encoder-puis-ecrire-sous-dictee",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Dictée préparée : les verbes au présent"
+          }
+         ]
+        },
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Toujours, beaucoup, parce que : les mots invariables"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "a ou à, et ou est : le mot témoin décide"
+          },
+          {
+           "n": 4,
+           "title": "son ou sont, on ou ont"
+          },
+          {
+           "n": 7,
+           "title": "La dictée des accords : je prépare, j’écris, je relis"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Copier et acquérir des stratégies de copie",
+       "key": "part-ecriture-copier-et-acquerir-des-strategies-de-copie",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Copier un poème, une lettre, un tableau"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Mettre le récit au propre et le faire lire"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Produire des écrits",
+       "key": "part-ecriture-produire-des-ecrits",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Soudain, pendant ce temps, enfin : relier ses phrases"
+          },
+          {
+           "n": 6,
+           "title": "Réviser son récit avec un camarade"
+          },
+          {
+           "n": 7,
+           "title": "Mettre le récit au propre et le faire lire"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Écrire une page documentaire"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-avec-avoir-et-etre-ce2",
+         "unitTitle": "Le passé composé avec avoir et être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Raconter la sortie de classe au passé composé"
+          }
+         ]
+        },
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "J’écris un poème avec un vers qui revient"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "À qui j’écris ? Je pense à mon lecteur"
+          },
+          {
+           "n": 2,
+           "title": "Une lettre à la mairie : demander poliment"
+          },
+          {
+           "n": 3,
+           "title": "Écrire une fiche de fabrication"
+          },
+          {
+           "n": 4,
+           "title": "Ma critique de livre"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Oral",
+     "items": [
+      {
+       "code": "",
+       "title": "Écouter pour comprendre",
+       "key": "part-oral-ecouter-pour-comprendre",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Écouter cinq minutes et relier les informations"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Dire pour être compris",
+       "key": "part-oral-dire-pour-etre-compris",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "ecrire-une-lettre-un-recit-parler-ce1",
+         "unitTitle": "Écrire et parler pour quelqu’un",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Un point fort, un conseil"
+          }
+         ]
+        },
+        {
+         "unit": "lire-un-documentaire-et-faire-un-expose-ce2",
+         "unitTitle": "Lire pour apprendre et présenter un exposé",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Préparer un exposé et le présenter"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Un avis, des arguments"
+          },
+          {
+           "n": 8,
+           "title": "Garder l’attention de son public"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Participer à des échanges",
+       "key": "part-oral-participer-a-des-echanges",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "poesie-theatre-contes-et-legendes-ce2",
+         "unitTitle": "Poésie, théâtre, contes et légendes",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Jouer une saynète : Le Lion et le Rat"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Le débat : tenir compte de ce qui a été dit"
+          },
+          {
+           "n": 7,
+           "title": "Mener une interview"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Vocabulaire",
+     "items": [
+      {
+       "code": "",
+       "title": "Enrichir son vocabulaire dans toutes les disciplines",
+       "key": "part-vocabulaire-enrichir-son-vocabulaire-dans-toutes-les-disciplines",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Donner sa langue au chat : le sens figuré"
+          },
+          {
+           "n": 7,
+           "title": "Je cherche un mot dans le dictionnaire"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Les guillemets : qui parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ils vont, je viens : quel infinitif chercher ?"
+          }
+         ]
+        },
+        {
+         "unit": "radical-prefixe-suffixe-ce2",
+         "unitTitle": "Construire des mots : radical, préfixe, suffixe",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le bon mot de la famille dans la phrase"
+          },
+          {
+           "n": 3,
+           "title": "Danser, danseuse : les noms de métiers"
+          },
+          {
+           "n": 4,
+           "title": "Gentil, gentillesse : fabriquer un nom"
+          },
+          {
+           "n": 5,
+           "title": "Lavable, maisonnette : le sens du suffixe"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Décrire le lieu : ce que l’on voit, entend et sent"
+          },
+          {
+           "n": 4,
+           "title": "Faire parler ses personnages"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 3,
+           "title": "Lire et écrire un article de dictionnaire"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Établir des relations entre les mots",
+       "key": "part-vocabulaire-etablir-des-relations-entre-les-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Du mot général au mot précis : les mots-étiquettes"
+          },
+          {
+           "n": 5,
+           "title": "Aller et regarder : deux familles de sens"
+          },
+          {
+           "n": 8,
+           "title": "Familier, courant, soutenu : à qui est-ce que je parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "radical-prefixe-suffixe-ce2",
+         "unitTitle": "Construire des mots : radical, préfixe, suffixe",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le bon mot de la famille dans la phrase"
+          },
+          {
+           "n": 2,
+           "title": "Préfixe, radical, suffixe : je démonte le mot"
+          },
+          {
+           "n": 3,
+           "title": "Danser, danseuse : les noms de métiers"
+          },
+          {
+           "n": 4,
+           "title": "Gentil, gentillesse : fabriquer un nom"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Animal, chien, caniche : du général au précis"
+          },
+          {
+           "n": 5,
+           "title": "Au copain, au directeur : les niveaux de langue"
+          },
+          {
+           "n": 7,
+           "title": "Mon carnet de mots"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "À qui j’écris ? Je pense à mon lecteur"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Réemployer le vocabulaire étudié",
+       "key": "part-vocabulaire-reemployer-le-vocabulaire-etudie",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "synonymes-sens-figure-dictionnaire-ce1",
+         "unitTitle": "Le sens des mots",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Aller et regarder : deux familles de sens"
+          },
+          {
+           "n": 6,
+           "title": "Donner sa langue au chat : le sens figuré"
+          },
+          {
+           "n": 8,
+           "title": "Familier, courant, soutenu : à qui est-ce que je parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "La mer, la mère, le maire : le sens décide"
+          }
+         ]
+        },
+        {
+         "unit": "sens-figure-niveaux-de-langue-dictionnaire-ce2",
+         "unitTitle": "Sens propre, sens figuré, niveaux de langue",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avoir un cœur d’or : sens propre et sens figuré"
+          },
+          {
+           "n": 2,
+           "title": "Une feuille, une note : un mot, plusieurs sens"
+          },
+          {
+           "n": 5,
+           "title": "Au copain, au directeur : les niveaux de langue"
+          },
+          {
+           "n": 6,
+           "title": "Une minute, un thème : le plus de mots possible"
+          }
+         ]
+        },
+        {
+         "unit": "lettre-critique-de-livre-debat-ce2",
+         "unitTitle": "Écrire pour être lu, parler pour convaincre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Une lettre à la mairie : demander poliment"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Mémoriser l’orthographe des mots",
+       "key": "part-vocabulaire-memoriser-l-orthographe-des-mots",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Dictée préparée : les verbes au présent"
+          }
+         ]
+        },
+        {
+         "unit": "copie-et-ecriture-cursive-ce2",
+         "unitTitle": "Copier vite et bien, soigner la présentation",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Toujours, beaucoup, parce que : les mots invariables"
+          },
+          {
+           "n": 5,
+           "title": "Les accents : pourquoi pas d’accent dans belle ?"
+          }
+         ]
+        },
+        {
+         "unit": "radical-prefixe-suffixe-ce2",
+         "unitTitle": "Construire des mots : radical, préfixe, suffixe",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Préfixe, radical, suffixe : je démonte le mot"
+          },
+          {
+           "n": 3,
+           "title": "Danser, danseuse : les noms de métiers"
+          },
+          {
+           "n": 6,
+           "title": "Dent, dentiste : la famille m’aide à écrire"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "a ou à, et ou est : le mot témoin décide"
+          },
+          {
+           "n": 4,
+           "title": "son ou sont, on ou ont"
+          },
+          {
+           "n": 5,
+           "title": "La mer, la mère, le maire : le sens décide"
+          },
+          {
+           "n": 6,
+           "title": "Femme, oignon, longtemps : les mots irréguliers"
+          },
+          {
+           "n": 7,
+           "title": "La dictée des accords : je prépare, j’écris, je relis"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Grammaire et orthographe",
+     "items": [
+      {
+       "code": "",
+       "title": "Se repérer dans la phrase simple",
+       "key": "part-grammaire-et-orthographe-se-reperer-dans-la-phrase-simple",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "sons-c-qu-g-oi-eu-z-cp",
+         "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Point, point d’interrogation, point d’exclamation"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-ponctuation-types-de-phrases-ce1",
+         "unitTitle": "La phrase : ponctuation, types et formes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Je raconte, je demande, j’ordonne : les types de phrases"
+          }
+         ]
+        },
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je découpe et je déplace les groupes de la phrase"
+          },
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          },
+          {
+           "n": 3,
+           "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase"
+          },
+          {
+           "n": 4,
+           "title": "Déclarative, interrogative, impérative"
+          },
+          {
+           "n": 5,
+           "title": "Ne… jamais, ne… plus, ne… rien ; Quelle chance !"
+          },
+          {
+           "n": 6,
+           "title": "Les guillemets : qui parle ?"
+          }
+         ]
+        },
+        {
+         "unit": "classes-de-mots-et-accords-ce2",
+         "unitTitle": "Classes de mots et accords dans le groupe nominal",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La chasse aux mots : sept classes, sept couleurs"
+          },
+          {
+           "n": 2,
+           "title": "Lentement, souvent, ici : l’adverbe"
+          }
+         ]
+        },
+        {
+         "unit": "ecrire-un-recit-ce2",
+         "unitTitle": "Écrire un récit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Faire parler ses personnages"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir, comprendre et mettre en œuvre l’orthographe grammaticale",
+       "key": "part-grammaire-et-orthographe-decouvrir-comprendre-et-mettre-en-oeuvre-l-orthographe-grammaticale",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "present-etre-avoir-verbes-en-er-ce1",
+         "unitTitle": "Le verbe au présent : être, avoir, les verbes en -er",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Qui est-ce qui ? Le groupe sujet et le verbe"
+          },
+          {
+           "n": 7,
+           "title": "Le chien aboie, les chiens aboient"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce1",
+         "unitTitle": "Hier, demain : l’imparfait et le futur",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Passé, présent ou futur ?"
+          }
+         ]
+        },
+        {
+         "unit": "phrase-simple-sujet-verbe-complements-ce2",
+         "unitTitle": "La phrase simple : sujet, verbe, compléments",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe"
+          }
+         ]
+        },
+        {
+         "unit": "present-verbes-du-3e-groupe-ce2",
+         "unitTitle": "Le présent : faire, aller, dire, venir, voir, pouvoir, vouloir, prendre",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ils vont, je viens : quel infinitif chercher ?"
+          },
+          {
+           "n": 3,
+           "title": "Faire et dire au présent : vous faites, vous dites"
+          },
+          {
+           "n": 4,
+           "title": "Aller et venir au présent"
+          },
+          {
+           "n": 5,
+           "title": "Voir et prendre au présent"
+          },
+          {
+           "n": 6,
+           "title": "Pouvoir et vouloir au présent : je peux, tu veux"
+          }
+         ]
+        },
+        {
+         "unit": "classes-de-mots-et-accords-ce2",
+         "unitTitle": "Classes de mots et accords dans le groupe nominal",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Un journal, des journaux ; un bijou, des bijoux"
+          },
+          {
+           "n": 4,
+           "title": "heureux, heureuse ; vif, vive : les féminins difficiles"
+          },
+          {
+           "n": 5,
+           "title": "J’accorde tout le groupe : ces grandes maisons blanches"
+          },
+          {
+           "n": 6,
+           "title": "Le détective des accords : je corrige un texte"
+          }
+         ]
+        },
+        {
+         "unit": "imparfait-et-futur-ce2",
+         "unitTitle": "L’imparfait et le futur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La frise du temps : passé, présent, futur"
+          },
+          {
+           "n": 4,
+           "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers"
+          },
+          {
+           "n": 7,
+           "title": "J’irai, tu viendras : le futur des verbes irréguliers"
+          },
+          {
+           "n": 8,
+           "title": "Je transpose un texte : au futur, à l’imparfait, avec nous"
+          }
+         ]
+        },
+        {
+         "unit": "accord-sujet-verbe-et-homophones-ce2",
+         "unitTitle": "L’accord du verbe et les petits mots qui se ressemblent",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un sujet, deux sujets : j’accorde le verbe"
+          },
+          {
+           "n": 2,
+           "title": "Le sujet se cache : les roues du vélo tournent"
+          }
+         ]
+        },
+        {
+         "unit": "passe-compose-avec-avoir-et-etre-ce2",
+         "unitTitle": "Le passé composé avec avoir et être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le passé composé : avoir ou être ?"
+          },
+          {
+           "n": 3,
+           "title": "J’ai fait, tu as pris : des participes à connaître"
+          },
+          {
+           "n": 4,
+           "title": "Elle est allée, ils sont venus : l’accord avec être"
           }
          ]
         }

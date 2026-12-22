@@ -4909,11 +4909,17 @@
       "secret-code": {
         "slug": {
           "en": "secret-code",
-          "sv": "hemlig-kod"
+          "sv": "hemlig-kod",
+          "fr": "code-secret",
+          "nl": "geheimschrift",
+          "no": "hemmelig-kode"
         },
         "name": {
           "en": "Secret Code",
-          "sv": "Hemlig kod"
+          "sv": "Hemlig kod",
+          "fr": "Code secret",
+          "nl": "Geheimschrift",
+          "no": "Hemmelig kode"
         }
       }
     },

@@ -52,7 +52,7 @@ module.exports = {
       note: {
         mistake: "Les élèves comptent juste mais ne savent pas encore écrire le chiffre, ou recomptent quand on leur demande combien. Dans la grille, ils comptent case par case sans profiter de la rangée pleine de cinq.",
         words: "« Je touche, je dis, et le dernier nombre, je l'écris. » Sur la grille : « La rangée du haut est pleine : ça fait cinq. Six, sept. » Gardez la bande numérique affichée ou collée sur la table : « Compte jusqu'à sept sur la bande : voilà comment il s'écrit. »",
-        watch: "Séparez deux difficultés : dénombrer et écrire. Un 3 ou un 7 à l'envers relève du geste d'écriture, pas du dénombrement. L'élève qui part de cinq pour la rangée pleine est prêt à constituer lui-même des collections.",
+        watch: "Séparez deux difficultés : dénombrer et écrire. L’élève qui n’écrit pas encore le chiffre montre la carte ou colle une étiquette. Un 3 ou un 7 à l'envers relève du geste d'écriture, pas du dénombrement. L'élève qui part de cinq pour la rangée pleine est prêt à constituer lui-même des collections.",
       },
     },
     'K:count-out-n': {
@@ -525,7 +525,7 @@ module.exports = {
       note: {
         mistake: "Les élèves comptent tous les points, barrés ou non, et réécrivent le nombre de départ. D'autres comptent les points barrés et écrivent combien on en a enlevé, pas combien il en reste.",
         words: "« Sept points. Deux sont barrés : ils sont partis. Compte ceux qui sont encore là. » Demandez : « Quel nombre dit combien il en reste ? » La fiche écrit le calcul avec − et = : lisez-le « sept, j'en enlève deux, il en reste cinq », sans nommer les signes.",
-        watch: "Regardez quels points l'élève touche en comptant. Avec de vrais jetons sur une grille de dix en papier, faites glisser hors de la grille ceux qu'on enlève : il ne reste dessus que ceux qui restent. Celui qui répond sans recompter le tout est prêt pour les petits problèmes racontés.",
+        watch: "L'élève qui n'écrit pas encore le chiffre montre la carte ou colle une étiquette. Regardez quels points l'élève touche en comptant. Avec de vrais jetons sur une grille de dix en papier, faites glisser hors de la grille ceux qu'on enlève : il ne reste dessus que ceux qui restent. Celui qui répond sans recompter le tout est prêt pour les petits problèmes racontés.",
       },
     },
     '1:word-problems': {

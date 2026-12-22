@@ -7,7 +7,7 @@
 module.exports = {
   /** G2-703: long and short vowels, all with a picture of their own */
   LANG: ['båt', 'sol', 'løk', 'bil', 'hus', 'mus', 'bok', 'rev', 'måne', 'pære', 'lue', 'kniv', 'brev', 'kake', 'fly', 'drage'],
-  KORT: ['katt', 'sopp', 'hytte', 'hatt', 'sokk', 'ball', 'buss', 'munn', 'kopp', 'bøtte', 'egg', 'fisk', 'hest', 'nøkkel', 'edderkopp', 'lampe'],
+  KORT: ['katt', 'sopp', 'hytte', 'hatt', 'sokk', 'ball', 'buss', 'munn', 'tann', 'bøtte', 'egg', 'fisk', 'hest', 'nøkkel', 'edderkopp', 'lampe'],
   LESLANG: ['mase', 'rope', 'bake', 'fin', 'sur', 'dyr', 'måte', 'søt', 'bade', 'lese', 'blå', 'ute', 'male', 'krone', 'hale', 'røre'],
   LESKORT: ['masse', 'hoppe', 'bakke', 'finn', 'surre', 'fylle', 'måtte', 'søtt', 'pakke', 'vaske', 'kaste', 'vente', 'hilse', 'kasse', 'danse', 'rolle'],
   /** G2-704: [word, with one consonant or two the wrong way, the letters that are missing, the word with a gap] */

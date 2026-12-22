@@ -379,5 +379,8 @@ const addPreschoolRows = (rows, nodes, problems) => addRows('crosswalk-preschool
 const addEmcRows = (rows, nodes, problems) => addRows('crosswalk-emc-authored.json', (n) => n.f === EMC.key, rows, nodes, problems);
 const addPsRows = (rows, nodes, problems) => addRows('crosswalk-ps-authored.json', (n) => /^M[LM]\.M3\./.test(n.id), rows, nodes, problems);
 const addEvarRows = (rows, nodes, problems) => addRows('crosswalk-evar-authored.json', (n) => n.f === EVAR.key, rows, nodes, problems);
+// the theme year of petite and moyenne section (batch fr-units-p): objectives before 4 and from 4 years its activities teach
+// (marked `theme`: taught in the theme year, so a lesson of the grande section on the same point does not show them)
+const addThemeYearRows = (rows, nodes, problems) => { const had = new Map(Object.entries(rows || {}).map(([p, e]) => [p, (e.rows || []).length])); const o = addRows('crosswalk-theme-year-authored.json', (n) => /^(M[LM]|EV)\.M[34]\./.test(n.id) || n.f.startsWith(MAT.key), rows, nodes, problems); for (const [p, e] of Object.entries(rows || {})) (e.rows || []).slice(had.get(p) || 0).forEach((r) => { r.theme = true; }); return o; };
 
-module.exports = { maternelle, emcCycle2, evar, addPreschoolRows, addEmcRows, addPsRows, addEvarRows };
+module.exports = { maternelle, emcCycle2, evar, addPreschoolRows, addEmcRows, addPsRows, addEvarRows, addThemeYearRows };

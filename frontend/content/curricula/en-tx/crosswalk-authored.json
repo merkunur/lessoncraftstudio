@@ -23478,6 +23478,1186 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
    "review": "crosswalk-new-5 2026-12-22"
+  },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "HE.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the main joints on a drawing of the body and says for four bones what they protect or hold up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:bend-or-turn": {
+   "rows": [
+    {
+     "id": "HE.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tries each joint on the own body and says whether it bends, straightens or turns. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "HE.1.8.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.1.2.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child colours a strip of the day by sleep, movement, thinking, eating and rest, reads it and counts the hours of sleep.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.1.F",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.13.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child looks at a snail through a lens, draws only what is seen, labels the parts and corrects a drawing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "SS.1.4.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.12.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child places living things of the school yard on a plan with a legend and says why each lives there; at the last level the child draws the plan. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:feel-nature": {
+   "rows": [
+    {
+     "id": "SCI.1.1.E",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sits still outdoors and notes what is seen, heard, smelled and touched and how it feels. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "rows": [
+    {
+     "id": "SCI.1.12.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts things into three boxes: living, not living, made by a living thing (feather, honey, shell).",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.1.F",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.10.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.10.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a thermometer at the same hour every day, writes the week in a table and finds the warmest and the coldest day. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:raw-material-to-object": {
+   "rows": [
+    {
+     "id": "SS.2.7.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps from sand to glass, clay to roof tile and wool to pullover in order and names the raw material. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:where-food-comes-from": {
+   "rows": [
+    {
+     "id": "HE.1.6.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts foods by origin (animal, plant, mineral) and by raw or processed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "SS.1.12.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.10.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches every right at school with the duty that goes with it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "SS.1.4.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.3.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the plans of two classrooms, finds what is the same and what is different, and draws a plan.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "SS.1.17.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a day block, a wheel of days, a timetable and a month calendar and chooses the right one for a question.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:la-marseillaise": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:remembrance-days": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "SCI.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares the seasons of Lille and La Réunion on the same date and describes those of the own place.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:time-comes-back-time-goes-on": {
+   "rows": [
+    {
+     "id": "SS.1.17.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells what comes back (day, week, seasons) from what goes on for good and uses a wheel or a line for it.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:tools-that-measure-time": {
+   "none": "the Texas standards ask a first grader to tell the time on a clock, not to name the tools of time or what each is for",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:before-after-same-time": {
+   "rows": [
+    {
+     "id": "SS.1.16.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads two strips of the same morning and says what happens before, after and at the same time.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the differences between the bodies of girls and boys",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "HE.1.10.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.1.13.D",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what is private (body, thoughts, diary), knocks and waits, and tells an adult about a bad secret.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "SS.1.4.B",
+     "rel": "prepares"
+    },
+    {
+     "id": "SS.2.4.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the sea on a flat map and finds the same land on the globe and on the map. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:find-france-on-the-map": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "PK4.I.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child bends the own body, shows and names the joints on itself and on a drawing and says bent or straight. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "PK4.I.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.IX.B.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a jointed paper puppet, gives it the poses of the own body and draws poses.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "PK4.IX.B.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.8.D.iii",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a picture sheet, prepares the material, follows the steps, makes a paper windmill and finds two swapped steps.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts water around it into liquid and solid and predicts what ice becomes in the warm and water in the cold. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child mixes sugar, salt, sand and rice with water, watches what is no longer seen and what stays at the bottom, and sorts the results.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "SCI.K.10.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child does small experiments with a bag, a straw and a balloon and says what the air has done.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.8.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child holds things in front of a picture, sorts what is transparent and what is opaque and chooses a material for a hut.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child drops water on materials, sees whether it stays on top or passes, and chooses the right material for a need.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "PK4.VI.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.6.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests solid things of wood, metal and cork in water, sees that one material gives one result and predicts for a new thing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "PK4.VI.B.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.12.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a shelter of natural material for the small animals of the yard and keeps a log for four weeks of who moves in.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "PK4.V.C.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.II.B.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.3.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a partner who cannot see it how to build a figure, with place words; the two buildings are compared.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the week of the class in pictures and says what was done yesterday, is done today and will be done tomorrow.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears the date, finds the day, the number and the month, and says the date of tomorrow and of yesterday. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "PK4.I.D.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.I.C.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears small moments of tenderness, tells friendship, love and tenderness apart and says what a friend does. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "PK4.V.C.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.I.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces both hands, knows left and right on itself, puts things left or right of a child and finds its way on a page. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "PK4.V.C.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.IX.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.3.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child does a gym course, reads its plan from left to right, puts the pictures in order and tells it with place words.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "K.8.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sings the twelve months in order, fills the train of the year and reads how many children have a birthday in a month. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells the year of the class, puts its big moments in order and finds a picture that is out of place.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees the end of a story, finds what was already done before, puts the pictures in order and tells it with before and already.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts dinosaurs, cave paintings, a castle, grandmother as a child and itself in order from very long ago to now. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "SS.K.4.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "SS.K.4.B",
+     "rel": "prepares"
+    },
+    {
+     "id": "PK4.VII.B.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells town from country, matches a home with its landscape, names shutters, balconies and roofs and draws a home. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "PK4.VIII.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.V.C.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees that what is far is drawn smaller and higher, says in front, in the middle, far away, and draws a landscape.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "PK4.III.B.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears an old rhyme in two forms of the language, says whether a word sounds the same or different and shares out the fish of the rhyme. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:ways-of-speaking": {
+   "none": "the Texas guidelines ask a child to match language to a situation, not to compare the ways a language is spoken",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "2.9.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.2.4.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child measures hand, foot and height, finds how much it has grown and reads a growth curve. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "HE.2.2.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child counts milk teeth and permanent teeth, names the kinds and matches each to its job. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "HE.2.2.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child labels the cut through a tooth, matches each part to its job and puts the pictures of a decaying tooth in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "SCI.2.1.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.12.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts and counts on which side woodlice stay, concludes and tells which one thing was changed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "SCI.2.13.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the organ of an animal to a sense and compares it with its own senses. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:relations-between-living-things": {
+   "rows": [
+    {
+     "id": "SCI.2.12.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.12.C",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.12.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what one living thing finds with another: food, shelter, protection, transport. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "SCI.2.6.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.6.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts, reads the scales and the water level before and after freezing and concludes: same mass, more room. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "SCI.K.10.C",
+     "rel": "extends"
+    },
+    {
+     "id": "SCI.3.6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child moves air from cup to cup under water, squeezes it in a syringe and compares air with water. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "SCI.K.10.C",
+     "rel": "extends"
+    },
+    {
+     "id": "SCI.1.10.D",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child builds a weather vane and reads from it where the wind comes from. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:with-or-without-electricity": {
+   "rows": [
+    {
+     "id": "SCI.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches two objects for the same need, one electric and one not, and says what still works without current. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "SCI.2.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "PK4.VI.A.4",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child sorts devices by what gives them current: battery, rechargeable battery or socket. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "SCI.2.6.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts and tests objects in a circuit and says which materials let the current pass. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "SCI.3.8.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a circuit, follows a diagram, draws the wires and checks the street light against its list. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "SCI.2.5.F",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.6.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child letters the parts of a coat and a helmet, says what each part does and what happens when one part changes. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "HE.2.6.C",
+     "rel": "prepares"
+    },
+    {
+     "id": "HE.3.6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the food families in the menus of a week and plans two meals that balance it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:my-attention": {
+   "rows": [
+    {
+     "id": "HE.2.5.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child plays the same attention game in quiet and with noise, compares and writes a plan with what helps.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "HE.2.3.G",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child takes the point of view of someone in a scene and chooses a helping act.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:liberty-equality-fraternity": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:freedom-of-conscience": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the freedom to believe or not to believe",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:french-language-of-the-republic": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the language of the Republic; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "SS.2.16.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child completes a time line with the five great periods, numbers them and places dates. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "SS.2.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SS.3.13.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads or hears two short portraits, says what the people did and places them in their period. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "SS.2.4.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds six big cities on a map of the world, matches each to its continent and presents one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "SS.2.16.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "SS.2.15.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the section of a dig: the deeper, the older; it finds the layer of an object and fills in a find sheet. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:weather-or-climate": {
+   "rows": [
+    {
+     "id": "SS.3.3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells the weather of today from the usual climate, completes the definitions and reads two climate graphs. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:france-in-three-zones": {
+   "rows": [
+    {
+     "id": "SS.3.3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child places French lands in the cold, temperate and hot zone and packs two suitcases for January. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "SCI.2.12.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names four landscapes, completes a table of plants and water and explains the plants by water and warmth. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "SS.2.4.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "SS.3.3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows the water from the spring to the sea, labels the stages and decides: a river that reaches the sea or one that joins another. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "HE.2.4.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what changes and what stays when one grows, writes what the own body can do and mends a teasing.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "HE.2.4.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws and writes its strengths, tastes and a plan on a coat of arms and an effort it is proud of. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "HE.2.3.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.2.10.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the bond in a scene, says what all good bonds share and that a bond can change and one can say no. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "SCI.3.6.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws the level surface of still water in upright and tilted bottles and finds the wrong drawings. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "SCI.3.13.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child takes facts from a text and completes the identity card of a living thing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "SCI.3.13.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what each animal has and sorts the animals into nested boxes by these features. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "SCI.3.10.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts the small animals of the soil with a key and explains what earthworms do for the soil. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "SCI.3.13.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches wing, leg and fin to walking, flying and swimming and explains animals that move in several ways.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:model-of-an-arm": {
+   "rows": [
+    {
+     "id": "HE.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the steps to build a cardboard arm, names its parts and explains why two muscles are needed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "3.7.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.7.D",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.6.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares water poured into other glasses, reads graduated glasses and orders containers in liters and centiliters. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "SCI.3.5.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the steps to build an hourglass, reads timed trials and finds the setting for one minute. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "SCI.3.13.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders and names the stages of a flowering plant from the seed to the new seed.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "SCI.3.1.F",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.1.E",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child measures a bean plant, plots its growth and compares two plants. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "SCI.3.13.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads growth curves and sorts animals that grow steadily or by moulting.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "ELAR.3.11.E",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the keys and what they do, corrects a text, types it, saves it and lays out a poster. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "SS.3.1.A",
+     "rel": "prepares"
+    },
+    {
+     "id": "SS.3.3.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares life before and after the start of farming and explains what storing grain changed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws clues from the things found with the ice man and separates proof from imagination. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:five-biggest-cities-of-france": {
+   "rows": [
+    {
+     "id": "SS.3.4.B",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child places the five biggest urban areas on the map, orders them by population and measures distances with the scale.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:overseas-france": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:the-three-words-together": {
+   "rows": [
+    {
+     "id": "SS.3.9.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child explains liberty, equality and fraternity, finds the missing one in a scene and mends the situation. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:daily-life-in-rome": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for daily life in ancient Rome",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:monuments-of-rome": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the buildings of a Roman town",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:roman-society": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the unequal society of ancient Rome",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:map-of-the-roman-empire": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the map of the Roman Empire",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:alesia-caesar-augustus": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the siege of Alesia and the Roman conquest of Gaul; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:towns-of-roman-gaul": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for a town and a villa of Roman Gaul; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:gaulish-roman-or-both": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the mixing of Gaulish and Roman ways of life; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "SS.3.14.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a detail of an old place or a museum object, fills in its card and writes a panel for visitors.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:where-people-live-landscapes": {
+   "rows": [
+    {
+     "id": "SS.3.4.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child letters a picture of a lived-in place, colors a sketch with its legend and draws and describes a sketch of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "SS.3.3.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two lived-in places with the same four criteria and describes its own neighbourhood. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hugues-capet-987": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the election of Hugh Capet, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:coronation-at-reims": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the coronation at Reims, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:royal-lands-on-three-maps": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the growth of the royal lands, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:figures-of-the-kingdom": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
   }
  }
 }

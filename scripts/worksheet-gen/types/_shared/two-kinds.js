@@ -132,7 +132,9 @@ function makeTwoKindsType({ id, slug, gradeBand, i18n }) {
     levelSetWords(m) { return ((m && m.problems) || []).map((p) => p.noun); },
 
     build(args, ctx) {
-      const lv = Number(args.difficulty) || 2, d = LEVELS[lv] || LEVELS[2], rng = ctx.rng, L = loc2(args.locale), theme = args.theme;
+      const lv = Number(args.difficulty) || 2, rng = ctx.rng, L = loc2(args.locale), theme = args.theme;
+      // (fr-defects, 2026-12-22) French stories take two lines: with pictures of 54 px the color dots under the boxes were cut off at the card's edge
+      const d = L === 'fr' && lv === 2 ? { ...LEVELS[2], icon: 40 } : LEVELS[lv] || LEVELS[2];
       const F = KF[L];
       if (!F) throw new Error(`two-kinds: no frames for ${L}`);
       const mark = !!(ctx && ctx.answerKey);
@@ -274,6 +276,7 @@ function makeTwoKindsType({ id, slug, gradeBand, i18n }) {
           if (boxes.length !== 3) fails.push(`${P}: ${boxes.length} boxes in the frame`);
           const eqDots = eq ? [...eq.querySelectorAll('[data-lcs-dot]')].map((e) => e.dataset.lcsDot) : [];
           if (eqDots.join() !== [c1, c2].join()) fails.push(`${P}: the dots under the frame are ${eqDots.join()}`);
+          if (L === 'fr') eq.querySelectorAll('[data-lcs-dot]').forEach((e) => { if (rectOf(e).bottom > cb.bottom - 3) fails.push(`${P}: a color dot is cut off at the card's edge`); });
           const want = EQ[L] || ['+', '='];
           const signs = eq ? [...eq.querySelectorAll('[data-lcs-sign]')].map((e) => e.textContent) : [];
           if (signs.join('|') !== want.join('|')) fails.push(`${P}: the frame reads ${signs.join(' _ ')}, not ${want.join(' _ ')}`);

@@ -267,7 +267,7 @@ function buildDeckHtml(o) {
     '<body>',
     '<main id="lcs-app" aria-label="__APP_ARIA_LABEL__">',
     '  <h1>' + esc(strings.printTitle || strings.title) + (themeName ? ' — ' + esc(themeName) : '') + '</h1>',
-    '  <p class="lcs-instruction">' + esc(ia ? ia.instruction : strings.instruction) + '</p>',
+    '  <p class="lcs-instruction">' + esc(locale === 'fr' ? require('../lib/fr-print.js').curl(ia ? ia.instruction : strings.instruction) : ia ? ia.instruction : strings.instruction) + '</p>',
     '  <div class="lcs-worksheet">',
     (ia ? '    ' + ia.stageOpen : null),
     '    <img class="lcs-worksheet__img" id="lcs-worksheet-img" alt="__WORKSHEET_MAIN_ALT__" width="' + shown.width + '" height="' + shown.height + '" src="' + shown.dataUri + '">',

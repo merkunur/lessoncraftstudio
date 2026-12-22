@@ -751,6 +751,7 @@ module.exports = {
   _buildWith({ block, config, plan: planSeam, composer = 'law' }, { locale }, ctx) {
     const d = config;
     const loc = locale;
+    SP.useLocale(loc);   // a language may print its own drawing of a story
     if (!d) throw new Error('K-379: no config (the guard needs the resolved config, never the level index)');
     // Phase E: a face config carries its own mode; 'base' (the default path below) stays byte-identical
     if (d.mode !== 'base') {

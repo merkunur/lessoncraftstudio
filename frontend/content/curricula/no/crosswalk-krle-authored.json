@@ -751,6 +751,24 @@
     }
    ],
    "why": "Tells that the Sami are an indigenous people, finds Sápmi on the map and learns about drum and holy places."
+  },
+  "2:liberty-equality-fraternity": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts scenes of school life under liberty, equality and fraternity, the three words of the French motto. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges whether scenes respect that everyone is free to believe or not and explains sentences of the French school charter. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

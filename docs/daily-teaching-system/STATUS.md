@@ -47,20 +47,20 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 
 ## Swedish (sv)
 
-**Not complete. Open: Curriculum lines · Unit checks · Year coverage**
+**Complete.**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 37, literacy 56, science 32, social 29, thinking 4, theme 36 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 194 of 203 units, 1208 of 1327 lessons | ✅ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 185 of 186 objectives taught or ruled out in 8 frameworks | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 142 of 158 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 186 of 186 objectives taught or ruled out in 8 frameworks | ✅ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 158 of 158 | ✅ |
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
-| Placement checks | 8 | ✅ |
+| Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | math 137, literacy 141, science 130, social 126 | ✅ |
 | Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 14 gaps: check 13, placement 1. | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, batch-sv-3b, batch-sv-a, batch-sv-b, BRIEF-DESIGN.sv.md, BRIEF-MATCH.sv.md, checks-sv, f4-sv-1, f4-sv-2, f4-sv-3, FINDINGS-DESIGN.sv.md, LINES-sv-1.md, LINES-sv-2.md, LINES-sv-3.md, LINES-sv-K.md, noso-sv, readers-sv, subdays-sv
@@ -73,7 +73,7 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | literacy 57, math 44, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 105 of 203 units, 765 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 105 of 203 units, 766 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 551 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 86 of 105 | ❌ |
 | Checks of the year | math 12, literacy 9 | ✅ |
@@ -87,7 +87,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Norwegian (no)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
@@ -95,12 +95,12 @@ Prepared work in lcs-stage-d/stage-f: none
 | Units (live, by subject) | math 38, literacy 14, thinking 4 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 56 of 203 units, 376 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 101/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
 | Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 49 of 210 objectives taught or ruled out in 7 frameworks; no units: lk20-naturfag, lk20-samfunnsfag, lk20-mat-og-helse, lk20-krle | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 42 of 56 | ❌ |
-| Checks of the year | math 12 | ✅ |
-| Placement checks | 4 | ✅ |
-| Sub plans (Vertretung etc.) | math 157 | ✅ |
-| Checklist / curriculum pages | 2 live; owed by the taught subjects: no/lk20-norsk | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 206 gaps: check 38, placement 9, subday 147, year 12. | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 54 of 56 | ❌ |
+| Checks of the year | math 12, literacy 3 | ✅ |
+| Placement checks | 5 | ✅ |
+| Sub plans (Vertretung etc.) | math 157, literacy 41 | ✅ |
+| Checklist / curriculum pages | 3 live; owed by the taught subjects: none | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 8 gaps: check 2, placement 4, subday 2. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -113,14 +113,14 @@ Prepared work in lcs-stage-d/stage-f: none
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | math 43, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 47 of 203 units, 296 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 69 of 620 objectives taught or ruled out in 4 frameworks; no units: kerndoelen-2026-nederlands, kerndoelen-2006-orientatie | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 47 of 203 units, 314 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 98 of 620 objectives taught or ruled out in 4 frameworks; no units: kerndoelen-2026-nederlands, kerndoelen-2006-orientatie | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 47 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | math 11 | ✅ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: nl/kerndoelen-2026-rekenen-wiskunde | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 213 gaps: check 43, placement 9, subday 149, year 12. | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 235 gaps: check 62, placement 9, subday 149, year 15. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none

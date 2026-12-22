@@ -341,6 +341,44 @@ STORIES.fence = (() => {
   };
 })();
 
+/**
+ * fence-red — the same story, drawn so that it can be read in one direction only (Swedish pages, 2026-12-22: the white and
+ * orange fence could also be read as paint coming off). A bare grey wooden fence, a big full tin of red paint with drips;
+ * the plank under the brush is half done; at the end the tin is empty and the brush lies across it.
+ */
+STORIES['fence-red'] = (() => {
+  const XS = [30, 46, 62, 78, 94, 110];
+  const plank = (x, painted) => path(`M${x} 96 L${x} 52 L${x + 6} 44 L${x + 12} 52 L${x + 12} 96Z`, painted ? 'red' : 'grey', { sw: 1.6, irr: painted ? 'painted' : undefined }) +
+    path(painted ? `M${x + 3} 92 L${x + 3} 54` : `M${x + 4} 92 V58 M${x + 8} 88 V54`, 'none', { st: painted ? 'redDeep' : 'greyDeep', sw: painted ? 1.4 : 1, op: painted ? '0.7' : undefined });
+  // the plank being painted: wet paint from the point down to an uneven edge
+  const half = (x) => path(`M${x} 74 L${x} 52 L${x + 6} 44 L${x + 12} 52 L${x + 12} 70 Q${x + 10.5} 76 ${x + 9} 71 Q${x + 7} 68 ${x + 5.5} 74 Q${x + 3.5} 80 ${x + 2.4} 74 Q${x + 1} 71 ${x} 74Z`, 'red', { sw: 1.2 });
+  const tin = (full) => rect(4, 86, 22, 22, 'white', { r: 2 }) + path('M4 94 H26 M4 102 H26', 'none', { st: 'greyDeep', sw: 1 }) + ell(15, 86, 11, 3.6, full ? 'red' : 'greyDeep', { sw: 1.4 }) +
+    (full ? path('M6 88 Q6.5 96 8 88.6 Q9 100 11 89.2 Q12 94 13.4 89.4Z', 'red', { sw: 0.8 }) : path('M7 88 L7 91 M11 89 L11 93', 'none', { st: 'red', sw: 1.8 }));
+  const brush = (x, y) => rect(x, y + 5, 3.4, 15, 'brown', { r: 1, sw: 1 }) + rect(x - 1.2, y, 5.8, 6, 'red', { r: 1.4, sw: 1 });
+  const lying = path('M2 83 L23 79.5', 'none', { st: 'brown', sw: 3.4 }) + path('M22 77.4 L29 76.2 L29.8 81 L22.8 82.2Z', 'red', { sw: 1 });
+  const painter = (x, working) => {
+    const c = CAST.leo, r = 7.5, hy = 62;
+    return shadow(x, 108, 10, 2) + rect(x - 5, 92, 4, 15, 'blueDeep', { r: 1.5, sw: 1.1 }) + rect(x + 1, 92, 4, 15, 'blueDeep', { r: 1.5, sw: 1.1 }) +
+      path(`M${x - 8} 94 Q${x - 9} 74 ${x} 72 Q${x + 9} 74 ${x + 8} 94Z`, c.shirt) +
+      (working ? path(`M${x - 6} 76 Q${x - 14} 70 ${x - 16} 62`, 'none', { st: c.shirtDeep, sw: 4.6 }) + brush(x - 18, 41) + circ(x - 16, 60, 2.4, c.skin)
+        : path(`M${x - 6} 77 L${x - 9} 90 M${x + 6} 77 L${x + 9} 90`, 'none', { st: c.shirtDeep, sw: 4.4 }) + circ(x - 9, 91, 2.4, c.skin) + circ(x + 9, 91, 2.4, c.skin)) +
+      face(x, hy, r, 'leo');
+  };
+  return {
+    ranks: 4,
+    stage: () => garden() + path('M24 66 H134 M24 84 H134', 'none', { st: 'brownDeep', sw: 3 }),
+    prop: (rank) => {
+      const n = [0, 2, 4, 6][rank - 1];
+      const x = [XS[0] + 21, XS[2] + 21, XS[4] + 21, 140][rank - 1];   // the brush stands on the next plank; at the end the painter stands beside the fence
+      return XS.map((x, i) => plank(x, i < n)).join('') + (rank === 2 || rank === 3 ? half(XS[n]) : '') + tin(rank < 4) + (rank === 4 ? lying : '') + painter(x, rank < 4);
+    },
+    bbox: () => [2, 36, 152, 112],
+  };
+})();
+
+/** the drawings a language prints instead of the shared ones (story-panel.js useLocale); every other language is untouched */
+const LOCAL = { sv: { fence: 'fence-red' } };
+
 /** snowman — a small snowball, a big one, two stacked, then the dressed snowman; tracks show where the balls rolled (irr track 0/1/2/3). */
 STORIES.snowman = (() => {
   const ball = (cx, cy, r) => circ(cx, cy, r, 'snow', { st: 'line', sw: 1.6 }) + path(`M${cx - r * 0.5} ${cy + r * 0.55} Q${cx + r * 0.2} ${cy + r * 0.85} ${cx + r * 0.7} ${cy + r * 0.3}`, 'none', { st: 'snowShade', sw: r * 0.35 });
@@ -486,4 +524,4 @@ STORIES.hopscotch = (() => {
   };
 })();
 
-module.exports = { PAL, STORIES, CAST, childAtTable, face, kitchen, desk, garden, plate };
+module.exports = { LOCAL, PAL, STORIES, CAST, childAtTable, face, kitchen, desk, garden, plate };

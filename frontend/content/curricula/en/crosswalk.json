@@ -3852,6 +3852,16 @@
    "none": "not yet read against this curriculum",
    "by": "review"
   },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:same-or-different-words": {
    "rows": [
     {
@@ -4733,6 +4743,10 @@
   "K:bilingual-cards": {
    "none": "the point names no standard of these documents (\"readiness: bilingual vocabulary\")",
    "by": "code"
+  },
+  "K:ways-of-speaking": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the ways people speak one language",
+   "by": "review"
   },
   "K:segment-phonemes": {
    "rows": [
@@ -9473,6 +9487,26 @@
    "none": "the point names no standard of these documents (\"READINESS:flashlight-shadows\")",
    "by": "code"
   },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "1-PS4-3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:safe-scientists": {
    "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
    "by": "review"
@@ -9495,6 +9529,26 @@
      "id": "1-LS1-1",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "P-PMP 3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "review"
@@ -9613,6 +9667,21 @@
     }
    ],
    "by": "code"
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
   },
   "K:rain-gauge": {
    "rows": [
@@ -9764,6 +9833,26 @@
   "K:garden-minibeasts": {
    "none": "the point names no standard of these documents (\"READINESS:garden-minibeasts\")",
    "by": "code"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "K-LS1-1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K-ESS3-1",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:what-a-model-shows": {
    "none": "NGSS names \"distinguish between a model and the actual object it represents\" as a K-2 practice, not as a performance expectation.",
@@ -9974,6 +10063,26 @@
    "none": "NGSS takes up magnets in grade 3 (3-PS2-3, taught by 3:what-magnets-pull); K-PS2-1 compares pushes and pulls of different strengths.",
    "by": "review"
   },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SCI 6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "2-PS1-2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "K:good-science-listeners": {
    "rows": [
     {
@@ -10022,12 +10131,102 @@
    "none": "the point names no standard of these documents (\"READINESS:snow-ice-melt\")",
    "by": "code"
   },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "2-PS1-4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SCI 6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:build-towers-bridges": {
    "none": "the point names no standard of these documents (\"READINESS:build-towers-bridges\")",
    "by": "code"
   },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "P-PMP 3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "K.G.A.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:sink-float": {
    "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "2-PS1-1",
      "rel": "prepares",
@@ -10169,6 +10368,26 @@
    ],
    "by": "review"
   },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "1:bend-or-turn": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "1:weather": {
    "rows": [
     {
@@ -10183,6 +10402,21 @@
    "none": "the point names no standard of these documents (\"DE SU.1-2.4.3.1\")",
    "by": "code"
   },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "K-ESS2-1",
+     "rel": "extends",
+     "grade": "K"
+    },
+    {
+     "id": "3-ESS2-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -10191,6 +10425,10 @@
      "grade": "1"
     }
    ],
+   "by": "review"
+  },
+  "1:feel-nature": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a quiet outing with the senses and the feelings it brings",
    "by": "review"
   },
   "1:life-cycles": {
@@ -10275,6 +10513,16 @@
    ],
    "by": "code"
   },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "1:like-parents": {
    "rows": [
     {
@@ -10300,6 +10548,21 @@
    ],
    "by": "code"
   },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:terrarium-living-nonliving": {
    "rows": [
     {
@@ -10308,6 +10571,10 @@
      "grade": "K"
     }
    ],
+   "by": "review"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for sorting things by living, non-living or made by a living thing",
    "by": "review"
   },
   "1:food-chains": {
@@ -10478,6 +10745,10 @@
    "none": "the point names no standard of these documents (\"READINESS:animal-products\")",
    "by": "code"
   },
+  "1:where-food-comes-from": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the animal, plant or mineral origin of food",
+   "by": "review"
+  },
   "1:animal-tracks": {
    "none": "the point names no standard of these documents (\"READINESS:animal-tracks\")",
    "by": "code"
@@ -10540,6 +10811,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:raw-material-to-object": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "1:deposit-return": {
    "rows": [
@@ -10760,7 +11041,62 @@
    "none": "NGSS ties external parts to survival in 1-LS1-1 as a design task and in 4-LS1-1 (grade 4); none fits this page.",
    "by": "review"
   },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "4-LS1-2",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "1-LS1-1",
+     "rel": "extends",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "2:organs-in-my-body": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "2.MD.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.MD.A.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.MD.D.10",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "2:inside-a-tooth": {
    "rows": [
     {
      "id": "4-LS1-1",
@@ -10834,6 +11170,21 @@
    ],
    "by": "review"
   },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "2-PS1-2",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "2:take-apart-build": {
    "rows": [
     {
@@ -10871,6 +11222,21 @@
     }
    ],
    "by": "code"
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "2-PS1-4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "5-PS1-2",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
   },
   "2:changes-cannot-undo": {
    "rows": [
@@ -10920,6 +11286,31 @@
    "none": "the point names no standard of these documents (\"READINESS:air-takes-space\")",
    "by": "code"
   },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "5-PS1-1",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "K-ESS2-1",
+     "rel": "extends",
+     "grade": "K"
+    },
+    {
+     "id": "3-ESS2-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "2:water-is-liquid": {
    "none": "the point names no standard of these documents (\"READINESS:water-is-liquid\")",
    "by": "code"
@@ -10931,6 +11322,45 @@
   "2:save-water-energy": {
    "none": "the point names no standard of these documents (\"READINESS:save-water-energy\")",
    "by": "code"
+  },
+  "2:with-or-without-electricity": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for comparing objects that work with and without electricity",
+   "by": "review"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "4-PS3-2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "4-PS3-2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "4-PS3-2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "2:clean-air": {
    "none": "the point names no standard of these documents (\"DE:clean-air\")",
@@ -10968,6 +11398,21 @@
    "none": "the point names no standard of these documents (\"READINESS:small-animals-in-the-grass\")",
    "by": "code"
   },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "3-LS4-3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "2:simple-machines": {
    "none": "the point names no standard of these documents (\"READINESS:simple-machines\")",
    "by": "code"
@@ -10999,6 +11444,21 @@
   "2:food-chains": {
    "none": "the point names no standard of these documents (\"READINESS:food-chains\")",
    "by": "code"
+  },
+  "2:relations-between-living-things": {
+   "rows": [
+    {
+     "id": "2-LS2-2",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:what-rots": {
    "rows": [
@@ -11195,6 +11655,46 @@
    "none": "the point names no standard of these documents (\"DE:animals-in-water\")",
    "by": "code"
   },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "5-LS2-1",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:pond-dipping-field-sheet": {
    "none": "the point names no standard of these documents (\"READINESS:pond-dipping-field-sheet\")",
    "by": "code"
@@ -11218,6 +11718,16 @@
   "3:skeleton-muscles": {
    "none": "the point names no standard of these documents (\"READINESS:skeleton-muscles\")",
    "by": "code"
+  },
+  "3:model-of-an-arm": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:measure-pulse": {
    "none": "the point names no standard of these documents (\"READINESS:measure-pulse\")",
@@ -11352,6 +11862,31 @@
    ],
    "by": "code"
   },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "3.MD.B.4",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "3-LS3-2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:linnaeus": {
    "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
    "by": "review"
@@ -11387,6 +11922,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:traits-from-parents": {
    "rows": [
@@ -11555,6 +12100,21 @@
    "none": "the point names no standard of these documents (\"READINESS:fair-test-ramp\")",
    "by": "code"
   },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "3-5-ETS1-3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.MD.A.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:ramps-speed-energy": {
    "rows": [
     {
@@ -11654,6 +12214,16 @@
    "none": "the point names no standard of these documents (\"DE SU.5.1.k3\")",
    "by": "code"
   },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "W.3.6",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:computer-in-out-store": {
    "none": "the point names no standard of these documents (\"READINESS:computer-in-out-store\")",
    "by": "code"
@@ -11685,6 +12255,26 @@
      "id": "2-PS1-4",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "5-PS1-1",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -11846,6 +12436,16 @@
    ],
    "by": "review"
   },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:treasure-map-for-a-friend": {
    "none": "the point names no standard of these documents (\"DE BG 7.3.5\")",
    "by": "code"
@@ -11856,6 +12456,21 @@
      "id": "D2.Geo.2.K-2",
      "rel": "teaches",
      "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "K.G.A.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "review"
@@ -11895,6 +12510,16 @@
     },
     {
      "id": "D2.Geo.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
      "rel": "prepares",
      "grade": "K-2"
     }
@@ -11965,6 +12590,55 @@
    "none": "the point names no standard of these documents (\"DE BG 3.6.5\")",
    "by": "code"
   },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:say-the-date": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for saying the date",
+   "by": "review"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "K.MD.B.3",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "P-LIT 4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:long-ago-today": {
    "rows": [
     {
@@ -11980,6 +12654,21 @@
     {
      "id": "D2.His.2.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.His.2.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -12143,6 +12832,16 @@
      "rel": "prepares",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "review"
@@ -12367,6 +13066,50 @@
    ],
    "by": "review"
   },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:find-france-on-the-map": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
+   "by": "review"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "1-ESS1-2",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "3-ESS2-2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "1:texas-us-map-globe": {
    "rows": [
     {
@@ -12551,6 +13294,35 @@
    "none": "the point names no standard of these documents (\"READINESS:my-day\")",
    "by": "code"
   },
+  "1:many-kinds-of-calendars": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for reading a calendar",
+   "by": "review"
+  },
+  "1:before-after-same-time": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "1.MD.B.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:media-in-my-day": {
    "none": "the point names no standard of these documents (\"DE:media-in-my-day\")",
    "by": "code"
@@ -12560,6 +13332,16 @@
     {
      "id": "D2.His.1.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:time-comes-back-time-goes-on": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -12585,6 +13367,14 @@
    "none": "the symbols of the Swedish state: no goal of this curriculum names them",
    "by": "review"
   },
+  "1:la-marseillaise": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "by": "review"
+  },
+  "1:remembrance-days": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "by": "review"
+  },
   "1:advent-lucia-christmas": {
    "none": "the point names no standard of these documents (\"READINESS:advent-lucia-christmas\")",
    "by": "code"
@@ -12598,6 +13388,21 @@
     {
      "id": "D2.Civ.3.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "D2.Civ.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Civ.7.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -12841,6 +13646,81 @@
    ],
    "by": "review"
   },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "2:weather-or-climate": {
+   "rows": [
+    {
+     "id": "3-ESS2-1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "3-ESS2-2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "2:france-in-three-zones": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "3-ESS2-2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "3-LS4-3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "2-ESS2-2",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "2-ESS2-3",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:places-change": {
    "rows": [
     {
@@ -12967,6 +13847,20 @@
    ],
    "by": "review"
   },
+  "2:liberty-equality-fraternity": {
+   "rows": [
+    {
+     "id": "D2.Civ.8.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:french-language-of-the-republic": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the language of the Republic; where this curriculum names such things, it names those of its own country",
+   "by": "review"
+  },
   "2:two-accounts": {
    "rows": [
     {
@@ -13002,6 +13896,31 @@
     {
      "id": "D2.His.1.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "D2.His.3.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -13136,6 +14055,26 @@
    ],
    "by": "review"
   },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "D2.His.9.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.His.10.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "4-ESS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "2:school-hundred-years-ago": {
    "rows": [
     {
@@ -13149,6 +14088,16 @@
   "2:equal-worth": {
    "none": "the point names no standard of these documents (\"READINESS:equal-worth\")",
    "by": "code"
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "D2.Civ.8.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "2:five-national-minorities": {
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
@@ -13525,6 +14474,46 @@
    "none": "the point names no standard of these documents (\"DE:map-types\")",
    "by": "code"
   },
+  "3:five-biggest-cities-of-france": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:overseas-france": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:where-people-live-landscapes": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:changing-laws": {
    "rows": [
     {
@@ -13603,6 +14592,21 @@
   "3:museum-and-archive": {
    "none": "the point names no standard of these documents (\"DE:museum-and-archive\")",
    "by": "code"
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "D2.His.9.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:history-in-media": {
    "none": "the point names no standard of these documents (\"DE:history-in-media\")",
@@ -13805,6 +14809,21 @@
    "none": "the point names no standard of these documents (\"DE:mayor-and-council\")",
    "by": "code"
   },
+  "3:the-three-words-together": {
+   "rows": [
+    {
+     "id": "D2.Civ.8.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Civ.7.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:community-role-play": {
    "none": "the point names no standard of these documents (\"DE SU.6.2.k3\")",
    "by": "code"
@@ -13877,6 +14896,36 @@
    "none": "the point names no standard of these documents (\"READINESS:first-humans\")",
    "by": "code"
   },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.14.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "D2.His.16.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.9.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:ice-melts-first-people-north": {
    "none": "the point names no standard of these documents (\"READINESS:ice-melts-first-people-north\")",
    "by": "code"
@@ -13903,6 +14952,121 @@
   "3:timeline-thousands-of-years": {
    "none": "the point names no standard of these documents (\"READINESS:timeline-thousands-of-years\")",
    "by": "code"
+  },
+  "3:map-of-the-roman-empire": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:daily-life-in-rome": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:monuments-of-rome": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:roman-society": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:alesia-caesar-augustus": {
+   "rows": [
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.6.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:towns-of-roman-gaul": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:gaulish-roman-or-both": {
+   "rows": [
+    {
+     "id": "D2.His.14.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:hugues-capet-987": {
+   "rows": [
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:coronation-at-reims": {
+   "rows": [
+    {
+     "id": "D2.His.5.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:royal-lands-on-three-maps": {
+   "rows": [
+    {
+     "id": "D2.Geo.5.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:figures-of-the-kingdom": {
+   "rows": [
+    {
+     "id": "D2.His.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:bronze-age-rock-carvings": {
    "none": "the point names no standard of these documents (\"READINESS:bronze-age-rock-carvings\")",
@@ -14639,6 +15803,16 @@
    ],
    "by": "review"
   },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:movement-course": {
    "none": "physical education is not among the subjects registered for this curriculum",
    "by": "review"
@@ -14775,6 +15949,25 @@
   "1:my-body-belongs-to-me": {
    "none": "the point names no standard of these documents (\"DE:my-body-belongs-to-me\")",
    "by": "code"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the differences between the bodies of girls and boys",
+   "by": "review"
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "NHES.4.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
   },
   "1:online-feels-wrong-get-help": {
    "rows": [
@@ -15061,6 +16254,21 @@
    ],
    "by": "review"
   },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:portions-of-each-food-group": {
    "rows": [
     {
@@ -15120,6 +16328,21 @@
      "id": "NHES.4.2.2",
      "rel": "prepares",
      "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "3-LS3-1",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -15273,6 +16496,16 @@
    ],
    "by": "review"
   },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "NHES.4.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:respectful-words-kindness": {
    "rows": [
     {
@@ -15288,6 +16521,16 @@
     {
      "id": "NHES.8.2.1",
      "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:my-attention": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "prepares",
      "grade": "P-2"
     }
    ],
@@ -16298,6 +17541,21 @@
    "by": "review",
    "noneSchool": "Caring for classroom materials is a goal of the Head Start ELOF (P-ATL 3); no Kindergarten standard of the Common Core or the national health standards names it."
   },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SE 3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:words-affect-others": {
    "rows": [
     {
@@ -16405,6 +17663,31 @@
   "K:kita-group-rules": {
    "none": "the point names no standard of these documents (\"READINESS:kita-group-rules\")",
    "by": "code"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "prepares",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "D2.Civ.10.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   }
  }
 }

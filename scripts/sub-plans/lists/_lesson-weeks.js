@@ -166,16 +166,19 @@ for (const [what, grade, subject] of ORDER) {
         problems.push(grade + ' ' + subject + ' week ' + w + ': no point is left for the phase ' + kinds + ': ' + why.join(', '));
         continue;
       }
-      const e = best.e;
+      // cfg.workshop: this block is played with things of the classroom; the sheet it names is a spare one (French grande section, REVIEW-3)
+      const shop = cfg.workshop ? cfg.workshop(grade, subject, w, best.e.kind) : null;
+      const reserve = shop ? shop.spare.map((x) => x.split(' ')).find(([p, y]) => hasPage(used, y) && !today.has(p) && !prev.has(p) && !familyClash(y, todayTypes)) : null, e = reserve ? { ...best.e, point: reserve[0], type: reserve[1] } : best.e;
+      if (shop && !reserve) problems.push(grade + ' ' + subject + ' week ' + w + ': no spare sheet is left for the workshop « ' + shop.title + ' »');
       if (main && best.fresh) R.fresh++;
-      const together = cfg.oral ? cfg.oral(grade, subject, w, e.kind) : null, pause = cfg.pause ? cfg.pause(grade, subject, w, e.kind) : null;   // cfg.pause: a movement break after this sheet (groep 2)
+      const together = shop ? shop.title : cfg.oral ? cfg.oral(grade, subject, w, e.kind) : null, pause = cfg.pause ? cfg.pause(grade, subject, w, e.kind) : null;   // cfg.pause: a movement break after this sheet (groep 2)
       const pg = takePages(used, e.type, null, e.pin, !!together);
       today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
       kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
       typeUses.set(e.type, (typeUses.get(e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
       // (nl-units-1, 2026-12-22) cfg.keyOf: the name a block carries on the page where the pool's kind would be wrong (a picture task under "reading")
-      blocks.push({ key: (cfg.keyOf && cfg.keyOf(subject, e)) || e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}), ...(together ? { spare: true, together } : {}), ...(pause ? { pause } : {}) });
+      blocks.push({ key: (cfg.keyOf && cfg.keyOf(subject, e)) || e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}), ...(together ? { spare: true, together } : {}), ...(shop ? { workshop: { kit: shop.kit, say: shop.say, first: shop.first, stuck: shop.stuck } } : {}), ...(pause ? { pause } : {}) });
       plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });
       R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
     }
@@ -183,7 +186,7 @@ for (const [what, grade, subject] of ORDER) {
     R.days++;
     out.push({
       id, slug: cfg.slug(S, G) + '-' + cfg.weekSlug + '-' + w, status: (before.get(id) || {}).status || 'live', grade, position: 'week', week: w, form: 'lesson', subject,
-      ...cfg.week(S, G, w, blocks.length),
+      ...cfg.week(S, G, w, blocks.length, blocks),
       blocks,
     });
   }

@@ -56,6 +56,10 @@
  *   T20 part line   (2026-12-15) every part of an English check whose worksheet type gives cards from the en-check-items
  *                   files has its own direction in scripts/assessments/lists/en.json `instruction` (else the part prints
  *                   the worksheet's page direction, which names tasks the cards do not ask)
+ *   T21 own numbers (REVIEW-3, fr 2026-12-22) in a language with a list of its sheets' examples (lists/examples.<loc>.json) no box of a
+ *                   maths check, of either form, asks the calculation its lesson works out or its sheet shows as the example
+ *                   (lib/worked-example.js; what the boxes print: worked/<loc>.json, written by worked.js)
+ *   T22 bilan       (REVIEW-3, fr 2026-12-22) in grande section the French checks say « bilan », never « évaluation »
  *   (T8: the strings of the checks of the year — keys year…, tpYear… — are ENGLISH FIRST: a language without checks of
  *    the year does not need them; a language with them needs every one)
  *   (T1 counts the writing part as a part: two cut parts and a writing part are three)
@@ -103,6 +107,11 @@ function load() {
     d[loc].placeBlueprint = fs.existsSync(bp) ? readJson(bp) : { checks: [] };
     if (d[loc].unitTasks === undefined) d[loc].unitTasks = fs.existsSync(ut) ? readJson(ut).units : null;
   }
+  // (T21) the examples printed on the sheets of a language and what the boxes of its maths checks print
+  for (const loc of Object.keys(d).filter((k) => k !== '_en')) {
+    const ef = path.join(__dirname, 'lists', 'examples.' + loc + '.json'), wf = path.join(__dirname, 'worked', loc + '.json');
+    if (fs.existsSync(ef)) { d[loc].examples = readJson(ef); d[loc].worked = fs.existsSync(wf) ? readJson(wf).checks : {}; }
+  }
   // (T20) the card types of English and the part directions of its checks
   if (d.en) {
     const SH = path.join(__dirname, '..', 'worksheet-gen', 'types', '_shared');
@@ -119,6 +128,23 @@ function load() {
 const ENGLISH_FIRST = (k) => /^(year|tpYear|place|tpPlace)/.test(k);
 const crypto = require('crypto');
 const formsHash = (c) => crypto.createHash('sha1').update(JSON.stringify([c.forms.A.cards, c.forms.B.cards])).digest('hex').slice(0, 16);
+/** (T21) no box asks the worked example of its lesson or of its sheet */
+const WE = require('./lib/worked-example.js');
+const BILAN = ['formTitle', 'formA', 'formB', 'formsNote', 'sectionTitle', 'sectionLead', 'sectionHonest', 'notCovered', 'hubCheckName', 'tpEyebrow', 'tpHowTitle', 'tpReadA', 'tpReadB', 'yearCheckTitle', 'yearCrumb', 'yearPageTitle', 'yearPageMetaTitle', 'yearPageEyebrow', 'yearHubLink', 'tpYearEyebrow'];
+function workedFails(loc, L, fail) {
+  const byId = new Map(L.units.map((u) => [u.id, u]));
+  const all = (L.checks || []).filter((c) => (byId.get(c.unit) || {}).subject === 'math').map((c) => [c.unit, c]).concat([...(L.year || []), ...(L.placement || [])].filter((c) => c.subject === 'math').map((c) => [c.id, c]));
+  for (const [id, c] of all) {
+    const w = L.worked[id];
+    if (!w || w.of !== formsHash(c)) { fail('T21', loc + ' check ' + id + ': the list of what its boxes print is missing or of an older build (run worked.js --loc=' + loc + ')'); continue; }
+    for (const p of w.parts) {
+      const l = ((byId.get(p.unit) || {}).lessons || []).find((x) => x.n === p.lesson);
+      if (!l) { fail('T21', loc + ' check ' + id + ' part ' + p.part + ': no lesson ' + p.lesson + ' in ' + p.unit); continue; }
+      const facts = WE.workedOf(l, L.examples[p.type]);
+      for (const k of ['A', 'B']) for (const b of p[k]) { const hit = WE.clashOf(facts, b); if (hit) fail('T21', loc + ' check ' + id + ' form ' + k + ' part ' + p.part + ' asks the worked example ' + hit.say + ': ' + b.slice(0, 80)); }
+    }
+  }
+}
 const fillS = (s, v) => String(s || '').replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 /** the class day on which each unit of a plan ends, and the plan's class days (a lesson its days, else 2; 3 more a unit) */
 function planDays(plan, units) {
@@ -353,7 +379,7 @@ function yearFails(loc, L, fail) {
   // the page of each grade and subject: its title and its description (what a search engine shows)
   for (const [gs, slug] of slugOf) {
     const [g, s] = gs.split('-');
-    const title = fillS(ui['yearPageMetaTitle_' + s] || ui.yearPageMetaTitle, { grade: ui['yearGrade_' + g], subject: ui['yearSubject_' + s] }), desc = ui['yearMeta_' + g + '_' + s] || '';
+    const title = fillS(ui['yearPageMetaTitle_' + s] || ui['yearPageMetaTitle_' + g] || ui.yearPageMetaTitle, { grade: ui['yearGrade_' + g], subject: ui['yearSubject_' + s] }), desc = ui['yearMeta_' + g + '_' + s] || '';
     if (/\{\w+\}/.test(title) || title.length > 65) fail('T15', w0 + ' page ' + slug + ': the title "' + title + '" is longer than 65 characters or has an unfilled name');
     if (desc.length < 120 || desc.length > 160) fail('T15', w0 + ' page ' + slug + ': the description has ' + desc.length + ' characters (120 to 160)');
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) fail('T15', w0 + ' page ' + slug + ': not a plain slug');
@@ -424,6 +450,9 @@ function run(d) {
     // (Stage C-2) T11: the checks of the year of a language that has them
     // (T20) a card part of an English check has its own direction
     if (L.cardTypes) for (const c of [...(L.checks || []), ...(L.year || []), ...(L.placement || [])]) for (const p of (c.parts || c.steps || [])) for (const t of [p.type, ...(p.types || [])].filter(Boolean)) if (L.cardTypes.has(t) && !L.partLines[t]) fail('T20', loc + ' check ' + (c.unit || c.id) + ' part ' + (p.part || p.step || '?') + ': the card type ' + t + ' has no direction in scripts/assessments/lists/en.json');
+    if (L.examples) workedFails(loc, L, fail);
+    if (loc === 'fr') for (const k of BILAN) if (!L.ui[k + '_K'] || /[ée]valuation/i.test(L.ui[k + '_K'])) fail('T22', 'fr ui.' + k + '_K: a check of grande section is a « bilan »');
+    if (loc === 'fr') for (const k of Object.keys(L.ui)) if (/_K(_|$)/.test(k) && /[ée]valuation/i.test(L.ui[k])) fail('T22', 'fr ui.' + k + ' says « évaluation »');
     if (L.year) yearFails(loc, L, fail);
     // (Stage C-3) T16-T18: the placement checks of a language that has them
     if (L.placement) placementFails(loc, L, fail);
@@ -603,6 +632,13 @@ const POISONS = wordPoisons.concat([
   ['a German file of checks of the year without their strings', 'T8', (d) => { if (d.de) { d.de.year = d.de.year || []; delete d.de.ui.yearPageLead; } else delete d.en.ui.tpGridLead; }],
   // (2026-12-09) a language that has a plan of science must have the words of the science checks of the year
   ['a language with a science plan without the words of its science checks of the year', 'T8', (d) => { if (d.de) d.de.plans = (d.de.plans || []).concat([{ subject: 'science', grade: '1' }]); else delete d.en.ui.tpGridLead; }],
+  // (REVIEW-3, fr 2026-12-22)
+  ['a French form A that asks the example of the sheet (24 + 9)', 'T21', (d) => { d.fr.worked['fr1-calculer-jusqu-a-100'].parts.find((p) => p.type === 'G1-906').A[0] = '24 + 9 = | 33'; }],
+  ['a French form B with the prices of the lesson', 'T21', (d) => { d.fr.worked['fr1-monnaie'].parts.find((p) => p.B.some((b) => /On te rend/.test(b))).B[0] = 'Le cahier coûte 6 €. Tu donnes un billet de 10 €. On te rend €. | 4'; }],
+  ['a number of the lesson written in letters', 'T21', (d) => { d.fr.worked['fr3-nombres-jusqu-a-10000'].parts.find((p) => p.type === 'G3-171').B[1] = 'deux-mille-vingt-cinq : | 2 025'; }],
+  ['a list of boxes of an older build', 'T21', (d) => { d.fr.worked['fr1-monnaie'].of = 'x'; }],
+  ['a grande section sheet called « évaluation »', 'T22', (d) => { d.fr.ui.formTitle_K = '{unit} : évaluation {form}'; }],
+  ['a grande section page without its own word', 'T22', (d) => { delete d.fr.ui.yearPageTitle_K; }],
   // (2026-12-15) a card type of a check without its own part direction
   ['a card type of a check without its part direction', 'T20', (d) => { const t = d.en.checks.flatMap((c) => c.parts.map((p) => p.type)).find((x) => d.en.cardTypes.has(x)); delete d.en.partLines[t]; }],
 ]);
@@ -682,18 +718,20 @@ if (require.main === module) {
   for (const f of fails) console.log('FAIL  ' + f);
   if (fails.length) { console.log(fails.length + ' problem(s)'); process.exit(1); }
   if (process.argv.includes('--poison')) {
-    for (const [name, gate, breakIt] of POISONS) {
+    const ONLY = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7);   // --only=nl: the poisons whose name holds one of these words (a|b)
+    const wanted = ([name]) => !ONLY || ONLY.split('|').some((w) => name.includes(w));
+    for (const [name, gate, breakIt] of POISONS.filter(wanted)) {
       const copy = load();
       breakIt(copy);
       if (!run(copy).some((f) => f.startsWith(gate + '  '))) { console.log('POISON NOT CAUGHT  ' + name + ' (' + gate + ')'); process.exit(1); }
     }
-    for (const [name, gate, change] of CONTROLS) {
+    for (const [name, gate, change] of CONTROLS.filter(wanted)) {
       const copy = load();
       change(copy);
       const got = run(copy).filter((f) => f.startsWith(gate + '  '));
       if (got.length) { console.log('CONTROL FIRES  ' + name + ' (' + gate + '): ' + got[0]); process.exit(1); }
     }
-    console.log('unit checks: ' + POISONS.length + ' poisons, each caught by its gate; ' + CONTROLS.length + ' controls, none caught');
+    console.log('unit checks: ' + POISONS.filter(wanted).length + ' poisons, each caught by its gate; ' + CONTROLS.filter(wanted).length + ' controls, none caught');
   }
   let n = 0, live = 0; for (const [loc, L] of Object.entries(d)) if (loc !== '_en') { n += L.checks.length; live += L.checks.filter((c) => c.status === 'live').length; }
   let yn = 0, ylive = 0, pn = 0; for (const [loc, L] of Object.entries(d)) if (loc !== '_en') { if (L.year) { yn += L.year.length; ylive += L.year.filter((c) => c.status === 'live').length; } if (L.placement) pn += L.placement.length; }

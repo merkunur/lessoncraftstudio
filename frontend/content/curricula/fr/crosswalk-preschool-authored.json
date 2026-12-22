@@ -2013,6 +2013,261 @@
     }
    ],
    "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child bends the own body, shows and names the joints on itself and on a drawing and says bent or straight. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a jointed paper puppet, gives it the poses of the own body and draws poses."
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a picture sheet, prepares the material, follows the steps, makes a paper windmill and finds two swapped steps."
+  },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts water around it into liquid and solid and predicts what ice becomes in the warm and water in the cold. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child mixes sugar, salt, sand and rice with water, watches what is no longer seen and what stays at the bottom, and sorts the results."
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child does small experiments with a bag, a straw and a balloon and says what the air has done."
+  },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child holds things in front of a picture, sorts what is transparent and what is opaque and chooses a material for a hut. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child drops water on materials, sees whether it stays on top or passes, and chooses the right material for a need. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tests solid things of wood, metal and cork in water, sees that one material gives one result and predicts for a new thing."
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a shelter of natural material for the small animals of the yard and keeps a log for four weeks of who moves in."
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a partner who cannot see it how to build a figure, with place words; the two buildings are compared."
+  },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the week of the class in pictures and says what was done yesterday, is done today and will be done tomorrow."
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears the date, finds the day, the number and the month, and says the date of tomorrow and of yesterday. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces both hands, knows left and right on itself, puts things left or right of a child and finds its way on a page. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child does a gym course, reads its plan from left to right, puts the pictures in order and tells it with place words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sings the twelve months in order, fills the train of the year and reads how many children have a birthday in a month."
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells the year of the class, puts its big moments in order and finds a picture that is out of place. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees the end of a story, finds what was already done before, puts the pictures in order and tells it with before and already."
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts dinosaurs, cave paintings, a castle, grandmother as a child and itself in order from very long ago to now. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.14",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.5.2.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells town from country, matches a home with its landscape, names shutters, balconies and roofs and draws a home. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees that what is far is drawn smaller and higher, says in front, in the middle, far away, and draws a landscape."
+  },
+  "K:listen-to-an-explanation": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears the explanation of a task, circles the things needed and says or numbers what to do first and next. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:decorate-a-word": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child colours and decorates the open letters of a word so that one sees what it means, and at last the own name."
   }
  }
 }

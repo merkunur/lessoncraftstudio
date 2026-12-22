@@ -24,7 +24,7 @@ const LS_AMBIGUOUS = {
   fr: ["carré", "violette", "jumelles", "pince", "gomme", "balance", "calao", "ancolie", "phlox", "zinnia", "canneberge", "conifère", "lamantin", "liberté", "halloween"],
   it: ["letto", "raccolto", "mento", "riccio", "impermeabile", "ovale", "culla", "maiasaura", "capasanta", "muffola", "porridge", "libertà"],
   pt: ["saia", "olho", "cômoda", "balança", "entrega", "torta", "violeta", "cobra", "gerbo", "tentilhão", "calêndula", "miosótis", "áster", "glicínia", "flox", "mitene", "maiassaura", "deinonico", "plesiossauro", "iguanodonte", "halloween", "liberdade", "sincelo"],
-  nl: ["bij", "sla", "schop", "kleed", "plas", "vis", "raap", "wieg", "carnotaurus", "maiasaura", "blauweregen", "akelei", "drieblad", "squash", "bezorging", "vrijheid"],
+  nl: ["bij", "sla", "schop", "kleed", "plas", "vis", "raap", "wieg", "carnotaurus", "maiasaura", "blauweregen", "akelei", "drieblad", "squash", "bezorging", "vrijheid", "kaarten"],
   sv: ["blomma", "flagga", "lås", "vintergröna", "tiger", "maiasaura", "dimetrodon", "persimon", "sjuhörning", "blåregn", "skalare", "frihet"],
   da: ["lærer", "pakke", "fløjte", "bølge", "ske", "sand", "regn", "stol", "brød", "akeleje", "floks", "asters", "syvkant", "paletkniv", "oviraptor", "iguanodon", "frihed"],
   no: ["huske", "pakke", "lim", "pipe", "sprøyte", "fløyte", "tromme", "stige", "bølge", "hylle", "carnotaurus", "oviraptor", "iguanodon", "kardinal", "akeleie", "sjøku", "zinnia", "sykehusklær", "rudolf", "frihet"],
@@ -46,6 +46,9 @@ const LS_BANK_DROP = {
 let _wcs = null;
 const WCS = () => (_wcs = _wcs || require('../../lib/word-classes-screen.js'));
 
+// (nl-units-2, 2026-12-22, review of groep 4) verbs that are a thing as often ("het eten", "het drinken"): a picture-less chip has two
+// bins. The pools stay as they are, so no other word of any page moves: the chip alone is changed after the draw.
+const LS_VERB_SWAP = { nl: ['eten', 'drinken'] };
 module.exports = {
   id: 'G2-275',
   slug: 'word-classes-sort',
@@ -132,6 +135,14 @@ module.exports = {
       swap(adjs, W.adjectives.filter(tierOk), (a) => drop.has(a.w.toLowerCase()), (a) => a.w.toLowerCase());
     }
     if (verbs.length < d.per || adjs.length < d.per) throw new Error(`G2-275: bank ${loc} short of verbs/adjectives at d${difficulty}`);
+    const two = new Set(LS_VERB_SWAP[loc] || []);
+    verbs.forEach((x, i) => {
+      if (!two.has(x.w)) return;
+      const key = (w) => require('../../lib/rng.js').makeRng(String(rng.seed) + '|swap|' + w).next();
+      const r = W.verbs.filter(tierOk).filter((y) => !two.has(y.w) && !drop.has(y.w.toLowerCase()) && !verbs.some((z) => z.w === y.w)).sort((a, b) => key(a.w) - key(b.w))[0];
+      if (!r) throw new Error(`G2-275: no clean replacement for "${x.w}" in ${theme}/${loc}`);
+      verbs[i] = r;
+    });
     // `classes` narrows the sort. A three-way sort against an adjective bin is a
     // harder discrimination than a two-way one, and the two-way noun/verb sort is
     // where the sequence STARTS (L.1.1.b names nouns and verbs; adjectives arrive
@@ -146,7 +157,7 @@ module.exports = {
       const tag = (v) => ({ ...v, word: v.w });
       const amb = new Set(((LS_AMBIGUOUS[loc]) || []).map((x) => x.toLowerCase()));
       if (classes.includes('noun')) pickN.splice(0, pickN.length, ...slot.pictures(ctx, pickN, nouns.filter((e) => !amb.has(e.word.toLowerCase())), theme, 'noun', { derives: ['examples.noun'] }));
-      if (classes.includes('verb')) verbs.splice(0, verbs.length, ...slot.words(ctx, verbs.map(tag), W.verbs.filter(tierOk).filter((v) => !drop.has(v.w.toLowerCase())).map(tag), 'verb', { derives: ['examples.verb'] }));
+      if (classes.includes('verb')) verbs.splice(0, verbs.length, ...slot.words(ctx, verbs.map(tag), W.verbs.filter(tierOk).filter((v) => !drop.has(v.w.toLowerCase()) && !two.has(v.w)).map(tag), 'verb', { derives: ['examples.verb'] }));
       if (classes.includes('adj')) adjs.splice(0, adjs.length, ...slot.words(ctx, adjs.map(tag), W.adjectives.filter(tierOk).filter((a) => !drop.has(a.w.toLowerCase())).map(tag), 'adj', { derives: ['examples.adj'] }));
     }
     const chips = rng.shuffle([
@@ -164,7 +175,7 @@ module.exports = {
     const examples = {};
     if (d.examples) {
       const onPage = new Set(chips.map((c) => c.word.toLowerCase()));
-      const pools = { noun: nouns.filter((e) => !onPage.has(e.word.toLowerCase())).map((e) => e.word), verb: W.verbs.filter(tierOk).map((v) => v.w).filter((w) => !onPage.has(w.toLowerCase())), adj: W.adjectives.filter(tierOk).map((a) => a.w).filter((w) => !onPage.has(w.toLowerCase())) };
+      const pools = { noun: nouns.filter((e) => !onPage.has(e.word.toLowerCase())).map((e) => e.word), verb: W.verbs.filter(tierOk).map((v) => v.w).filter((w) => !onPage.has(w.toLowerCase()) && !two.has(w)), adj: W.adjectives.filter(tierOk).map((a) => a.w).filter((w) => !onPage.has(w.toLowerCase())) };
       for (const c of classes) { const p = pools[c]; if (!p.length) throw new Error(`G2-275: no worked example for ${c} in ${theme}/${loc}`); examples[c] = steady(c, p); }
     }
     const chipHtml = chips.map((c) =>

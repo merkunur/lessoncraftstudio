@@ -1086,6 +1086,110 @@
     }
    ],
    "why": "The child orders how to help somebody in the water without going in: call, lie down, reach out something long and hold on, and writes what to say to the emergency number."
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "EV.CE1.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches every right at school with the duty that goes with it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "EV.CP.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names with the correct words what the bodies of girls and boys have in common and what is different, and rejects ideas such as \"that is for girls\". A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "EV.CP.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what is private (body, thoughts, diary), knocks and waits, and tells an adult about a bad secret. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "EV.M5.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears small moments of tenderness, tells friendship, love and tenderness apart and says what a friend does. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child measures hand, foot and height, finds how much it has grown and reads a growth curve."
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what changes and what stays when one grows, writes what the own body can do and mends a teasing."
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws and writes its strengths, tastes and a plan on a coat of arms and an effort it is proud of."
+  },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "EV.CE1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the bond in a scene, says what all good bonds share and that a bond can change and one can say no."
   }
  }
 }

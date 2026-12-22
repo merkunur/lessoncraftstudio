@@ -363,7 +363,7 @@
      "line": "C1.5.1.M5.8 C1.5.1.M5.10"
     },
     {
-     "point": "K:long-or-short-time",
+     "point": "K:how-long-does-it-take",
      "needs": "fr-social-9",
      "id": "avec-le-sablier",
      "title": "Long ou court ? Avec le sablier",
@@ -432,7 +432,7 @@
      "line": "EV.M5.3.1 EV.M5.3.2"
     },
     {
-     "point": "K:girls-and-boys-alike",
+     "point": "K:things-for-everyone",
      "needs": "fr-social-11",
      "id": "filles-et-garcons",
      "title": "Filles et garçons : ce qui est pareil, ce qui est différent",

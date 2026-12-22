@@ -27,6 +27,8 @@ export interface SubBlock {
   /** the closing block of a Swedish NO or SO lesson (2026-12-22): the class ends together (`together`), and the page is a spare for children who finish early */
   spare?: boolean;
   together?: string;
+  /** a main block without a sheet (French grande section, 2026-12-22): played with things of the classroom; `together` is its name and the page a spare one */
+  workshop?: { kit: string; say: string; first: string; stuck: string };
   /** a förskoleklass lesson (2026-12-22): the movement break after this page; its opening block is `spare` too (play in the ring) */
   pause?: string;
   /** an extra page the adult reads aloud: done together with the children who are ready */

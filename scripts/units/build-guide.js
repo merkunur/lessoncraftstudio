@@ -75,7 +75,7 @@ function checklistSection(unit) {
   // Swedish förskola documents what the group does and says, never a child against a goal: a row for each activity (guideChecklistCols)
   if (ui.guideChecklistCols) {
     const cols = ui.guideChecklistCols.split('|');
-    return '<section class="page record checklist group"><h2>' + esc(ui.guideChecklist) + ': ' + esc(unit.title) + '</h2><p class="lead">' + esc(ui.guideChecklistLead) + '</p><table><thead><tr>' + cols.map((c) => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' + unit.lessons.map((l) => '<tr><td class="name"><b>' + esc(l.title) + '</b><br>' + esc(l.check) + '</td>' + cols.slice(1).map(() => '<td></td>').join('') + '</tr>').join('') + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideChecklist) + '</footer></section>';
+    return '<section class="page record checklist group"><h2>' + esc(ui.guideChecklist) + COLON + ' ' + esc(unit.title) + '</h2><p class="lead">' + esc(ui.guideChecklistLead) + '</p><table><thead><tr>' + cols.map((c) => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' + unit.lessons.map((l) => '<tr><td class="name"><b>' + esc(l.title) + '</b><br>' + esc(l.check) + '</td>' + cols.slice(1).map(() => '<td></td>').join('') + '</tr>').join('') + '</tbody></table><footer>' + esc(unit.title) + ' · ' + esc(ui.guideChecklist) + '</footer></section>';
   }
   const rows = Array.from({ length: 24 }, () => '<tr><td class="name"></td>' + unit.lessons.map(() => '<td></td>').join('') + '</tr>').join('');
   // (TX7, 2026-12-16) more than 7 blocks: the column heads a step smaller and the name column narrower, so the sheet holds
@@ -100,7 +100,7 @@ function html(unit) {
   // a planned school year (pacing.js): the lessons that count, the place of the others, the days at the end (as UnitPage.tsx)
   const counted = unit.lessons.filter((l) => !l.extra && !l.start).length, extra = unit.lessons.length - counted;
   const place = (l) => { const pair = unit.lessons.find((x) => x.withLesson === l.n); return l.extra ? ui.lessonExtra : l.start ? l.start : l.withLesson ? fill(ui.lessonWith, { n: l.withLesson }) : pair ? fill(ui.lessonHasWith, { n: l.days, with: pair.n }) : ''; };
-  const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui['unitEnd_' + unit.endDays] ? ui['unitEnd_' + unit.endDays] : hasCheck(unit.id) ? ui.unitEnd : ui.unitEndOwn;
+  const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui['unitEnd_' + unit.endDays] ? ui['unitEnd_' + unit.endDays] : hasCheck(unit.id) ? (String(unit.grade) === 'K' && ui.unitEnd_K) || ui.unitEnd : ui.unitEndOwn;
   const cover = '<section class="page cover"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ...(unit.subject === 'theme' ? [ui.unitWord] : [subject, ui.unitWord])].join(' · ')) + '</p><h1>' + esc(unit.title) + '</h1><p class="kind">' + esc(ui.guideTitle) + '</p>'
     + '<p class="facts">' + esc(fill(ui.factLessons, { n: counted })) + (extra && ui.factExtra ? ' · ' + esc(fill(ui.factExtra, { n: extra })) : '') + ' · ' + esc(unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })) + '</p>'
     + (unitEnd ? '<p class="facts">' + esc(unitEnd) + '</p>' : '') + (unit.remark ? '<p class="facts"><b>' + esc(unit.remark) + '</b></p>' : '')

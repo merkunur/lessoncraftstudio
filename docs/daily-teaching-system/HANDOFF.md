@@ -5,13 +5,13 @@
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (12 render places). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 12 (LOG 2026-12-22 (10)): Swedish year, French GS/CP/CE1 language, Norwegian maths checks and 1. trinn norsk live.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   **State after round 13 (LOG 2026-12-22 (11)): SWEDISH COMPLETE (only its defect batch and page texts left), French GS/CP/CE1 language, Norwegian maths checks and 1. trinn norsk live.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
    (read it first, also its sections "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
    - **Readers: COMPLETE, 300 live in each of sv, fr, no, nl.** Publishing recipe (also for Finnish): `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
      the trial is clean; in place: `updman.js` + `pub-upd-own.sh`; `wait-idle.sh` before every queue) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`
      → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy. To do then: `stage-p/progress/publish-todo.md`.
-   - **Pages ONLINE:** sv complete (förskola to åk 3); fr GS to CE2 language, maths gaps, CP world (yqb); nl groep 2 to 5 taal, groep 2 maths; no 1. and 2. trinn (yka, ykc).
-     In work: fr preschool themes (yqn, being published), fr world GS/CE1/CE2 (yqa, yqc, yqd), no K and 3 (ykb, ykd). Next: nl + no world (yqe-yql), no maths gaps, preschool themes in nl, no.
+   - **Pages ONLINE:** sv complete (förskola to åk 3); fr GS to CE2 language, maths gaps, GS + CP world (yqa, yqb), theme year (yqn); nl groep 2 to 5 taal, groep 2 maths; no 1. and 2. trinn (yka, ykc).
+     In work: fr world CE1/CE2 (yqc, yqd), no K and 3 (ykb, ykd), nl + no first-grade world (yqf, yqj). Next: nl + no world (yqe-yql), no maths gaps, preschool themes in nl, no.
    - **Curriculum rows of old points** (LOG 2026-12-22 (4)): `stage-p/crosswalk-3/`; and 69 new points wait for their place in order.json (then build-points.js).
    - **Units:** sv ONLINE, last lessons + open goals: sv-units-last (almost closed). fr GS, CP, CE1 online, CE2 and the 36-week maths years in the next French release, theme year ready to place; nl groep 3 waits for the maths checks, groep 4 in its fix round, groep 2 in work, groep 5 next; no 1. trinn online, 2. in work. Then world units fr, nl, no.
    - **Checks:** fr, nl, no maths checks, sub days, checklists, interface texts in their last fix rounds (`progress/<l>-math-checks.md`). OWED on the server: `progress/publish-todo.md` (Swedish teacher files + screen forms).

@@ -458,7 +458,7 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 |---|---|---|---|---|---|
 | 1 | 2:noun-group-agreement#le-feminin | fr-literacy-36 (féminin) | NEEDS | Un voisin bavard, une voisine bavarde : le féminin | F.CE1.22 · F.CE1.57 |
 | 2 | 2:noun-group-agreement#le-pluriel | fr-literacy-36 (pluriel) | NEEDS | Des ballons rouges : le s du pluriel partout | F.CE1.22 · F.CE1.57 |
-| 3 | 2:spelling-rules#pluriel-en-x | G2-328, G2-327 | existing | Un bateau, des bateaux : le pluriel en -x | F.CE1.22 · F.CE1.49 |
+| 3 | 2:spelling-rules#pluriel-en-x | G2-328 | existing | Un bateau, des bateaux : le pluriel en -x | F.CE1.22 · F.CE1.49 |
 | 4 | 2:plural-nouns#le-pluriel-dans-la-phrase | G2-349 | existing | J'écris les noms au pluriel dans la phrase | F.CE1.22 |
 | 5 | 2:noun-group-agreement#la-chaine-d-accords | fr-literacy-36 (chaîne complète) | NEEDS | La chaîne d'accords : une fleur bleue, des fleurs bleues | F.CE1.57 · F.CE1.22 |
 | 6 | 2:lengthen-to-spell#la-lettre-muette-a-la-fin | G2-643 | sibling | grand, grande : je trouve la lettre muette | F.CE1.52 |

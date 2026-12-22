@@ -12361,6 +12361,564 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
    "review": "crosswalk-new-5 2026-12-22"
+  },
+  "1:joints-and-bones": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for joints or bones",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:bend-or-turn": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the movements a joint allows",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:daily-rhythm": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the rhythm of activity and rest over a day",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:draw-what-you-observe": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an observation drawing of a living animal",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child places living things of the school yard on a plan with a legend and says why each lives there; at the last level the child draws the plan.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:feel-nature": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a quiet outing with the senses and the feelings it brings",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for sorting things by living, non-living or made by a living thing",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "M.5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a thermometer at the same hour every day, writes the week in a table and finds the warmest and the coldest day. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:raw-material-to-object": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks how things are made",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:where-food-comes-from": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the animal, plant or mineral origin of food",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:rights-and-duties-at-school": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the rights and duties of children at school",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the plans of two classrooms, finds what is the same and what is different, and draws a plan.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "M.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a day block, a wheel of days, a timetable and a month calendar and chooses the right one for a question. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:la-marseillaise": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:remembrance-days": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:seasons-where-i-live": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the seasons of a place",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:time-comes-back-time-goes-on": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for cyclic and linear time",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names clock, watch, alarm clock, hourglass and timer and tells which show the hour and which measure how long. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:before-after-same-time": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the order and the simultaneity of two courses of events",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the differences between the bodies of girls and boys",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:my-privacy": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the privacy of a child",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:from-globe-to-planisphere": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the globe and the map of the world",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "1:find-france-on-the-map": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a partner who cannot see it how to build a figure, with place words; the two buildings are compared. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "M.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears the date, finds the day, the number and the month, and says the date of tomorrow and of yesterday. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces both hands, knows left and right on itself, puts things left or right of a child and finds its way on a page. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sees the end of a story, finds what was already done before, puts the pictures in order and tells it with before and already. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:very-long-ago": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an order of times from very long ago to today",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:homes-near-school": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the homes people live in and their landscapes",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "D.5.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears an old rhyme in two forms of the language, says whether a word sounds the same or different and shares out the fish of the rhyme. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "D.5.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears how people say \"I\" in different ways, says who is speaking and finds out how it is said at home. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:joints-where-i-bend": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:body-in-motion": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:follow-a-build-sheet": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:water-liquid-or-solid": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:what-dissolves": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:air-is-there": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:see-through-or-not": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:keeps-water-out": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:one-material-sinks-or-floats": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:home-for-minibeasts": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:yesterday-today-tomorrow": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:friendship-and-other-feelings": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:gym-course-on-paper": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:months-and-birthdays": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:school-year-frieze": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:near-and-far-in-a-picture": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child measures hand, foot and height, finds how much it has grown and reads a growth curve.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the milk teeth and the permanent teeth",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:inside-a-tooth": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the inside of a tooth",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "M.5.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts and counts on which side woodlice stay, concludes and tells which one thing was changed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:animal-senses": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the senses of animals",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:relations-between-living-things": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what living things find with each other",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child predicts, reads the scales and the water level before and after freezing and concludes: same mass, more room. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:pour-and-squeeze-air": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for experiments with air",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:wind-is-moving-air": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the weather vane and the wind",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:with-or-without-electricity": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for comparing objects that work with and without electricity",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:battery-or-socket": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for where devices get their electricity from",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:conductor-or-insulator": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for which materials conduct electricity",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:light-up-a-model": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for building a small circuit for a model",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:parts-of-an-object": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the parts of an object and their jobs",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:balanced-menu": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a balanced menu",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:my-attention": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for attention and what helps to keep it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:in-your-shoes": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for taking the point of view of another child",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:liberty-equality-fraternity": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:freedom-of-conscience": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the freedom to believe or not to believe",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:french-language-of-the-republic": {
+   "rows": [
+    {
+     "id": "D.5.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what a common language is for, reads the sentence of the French constitution and respects other languages. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:five-periods-of-history": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the great periods of history",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:figures-of-history": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for short portraits of people of the past",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:big-cities-of-the-world": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for big cities of the world",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:dig-layer-by-layer": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the layers of an archaeological dig",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:weather-or-climate": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the difference between weather and climate",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:france-in-three-zones": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for French territories in the climate zones; where this curriculum names such things, it names those of its own country",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the kinds of vegetation of the world",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:river-or-tributary": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the way of a river from the spring to the sea",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:every-body-is-unique": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the uniqueness and the growth of every body",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:my-coat-of-arms": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for showing the own strengths and tastes",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:friendship-love-affection": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the bonds between people",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:level-water": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the level surface of still water",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:living-thing-id-card": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an identity card of a living thing",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:sort-by-what-they-have": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for sorting animals by what they have",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:life-in-the-soil": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the small animals of the soil",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:organs-that-move-animals": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the body parts animals move with",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:model-of-an-arm": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the muscles that bend and stretch the arm",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "M.2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares water poured into other glasses, reads graduated glasses and orders containers in liters and centiliters.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the steps to build an hourglass, reads timed trials and finds the setting for one minute.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:from-seed-to-fruit": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the life of a flowering plant from seed to seed",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "M.5.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child measures a bean plant, plots its growth and compares two plants.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:moult-or-steady-growth": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for growth with and without moulting",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "D.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the keys and what they do, corrects a text, types it, saves it and lays out a poster. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:first-farmers": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the first farmers of the New Stone Age",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:otzi-and-first-metals": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what a find tells about a man of the copper age",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:five-biggest-cities-of-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:overseas-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:the-three-words-together": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:daily-life-in-rome": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for daily life in ancient Rome",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:monuments-of-rome": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the buildings of a Roman town",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:roman-society": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the unequal society of ancient Rome",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:map-of-the-roman-empire": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the map of the Roman Empire",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:alesia-caesar-augustus": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the siege of Alesia and the Roman conquest of Gaul; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:towns-of-roman-gaul": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a town and a villa of Roman Gaul; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:gaulish-roman-or-both": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the mixing of Gaulish and Roman ways of life; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:site-visit-sheet": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a visit to an old place or a museum",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:where-people-live-landscapes": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for reading and sketching a lived-in landscape",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:compare-two-neighbourhoods": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for comparing two neighbourhoods",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hugues-capet-987": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the election of Hugh Capet, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:coronation-at-reims": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the coronation at Reims, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:royal-lands-on-three-maps": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the growth of the royal lands, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:figures-of-the-kingdom": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
   }
  }
 }

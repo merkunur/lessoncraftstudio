@@ -22,39 +22,44 @@
 module.exports = {
   1: {
     math: {
-      morning: '1:fluency-within-20 G1-214 from4; K:subitize K-018; K:count-how-many K-002; K:count-forward-missing K-019; K:before-after-back K-021;'
-        + 'K:before-after-back K-022; K:before-after-back K-023; 1:make-10 G1-106 from3; 1:missing-number-equations G1-218 from18; 1:fluency-within-20 G1-216 from20;'
-        + 'K:count-forward-missing K-020 from10; 1:skip-counting G1-123 from26; 1:skip-counting G1-124 from26; 1:skip-counting G1-125 from26; 1:one-ten-more-less G1-131 from28;'
-        + '1:one-ten-more-less G1-132 from28; K:number-bonds-20 K-275 from15; 1:mental-math-to-100 G1-558 from32; 1:mental-math-to-100 G1-559 from33; 1:doubles-halves G1-287 from13;'
-        + '1:number-line-placement G1-274 from2; 1:doubles-halves G1-298 from16; 1:tens-and-ones G1-564 from9; 1:number-words G1-223 from12',
+      morning: '1:fluency-within-20 G1-214 from4; K:subitize K-018; K:count-how-many K-002 from6; K:count-forward-missing K-019 from8; K:before-after-back K-021;'
+        + 'K:before-after-back K-022; K:before-after-back K-023; 1:make-10 G1-106 from3; 1:missing-number-equations G1-218 from20;'
+        + '1:fluency-within-20 G1-216 from20; K:count-forward-missing K-020 from10; 1:skip-counting G1-123 from26; 1:skip-counting G1-124 from26;'
+        + '1:skip-counting G1-125 from26; 1:one-ten-more-less G1-131 from28; 1:one-ten-more-less G1-132 from28; K:number-bonds-20 K-275 from15;'
+        + '1:mental-math-to-100 G1-558 from32; 1:mental-math-to-100 G1-559 from33; 1:doubles-halves G1-287 from13; 1:number-line-placement G1-274 from2;'
+        + '1:doubles-halves G1-298 from16; 1:tens-and-ones G1-564 from9; 1:number-words G1-223 from12',
       math: 'K:number-bonds-k K-243; K:number-bonds-k K-274; K:number-bonds-k K-276; 1:add-within-10-models G1-101 from2; 1:add-within-10-models G1-110 from2;'
-        + '1:add-within-10-models G1-105 from2; 1:subtract-cross-out G1-103 from2; 1:subtract-cross-out G1-104 from2; 1:write-the-equation G1-444 from3; 1:make-10 G1-106 from3;'
-        + 'K:number-bonds-k K-635; K:position-words K-064 from5; K:position-words K-065 from5; K:position-words K-066 from5; 1:shape-attributes G1-381 from6;'
-        + '1:shape-attributes G1-382 from6; 1:shape-attributes G1-383 from7; K:teen-numbers K-627 from8; K:teen-numbers K-634 from8; K:teen-numbers K-448 from8;'
-        + 'K:teen-numbers K-637 from8; K:count-how-many K-640 from9; 1:tens-and-ones G1-564 from9; 1:number-of-the-day G1-255 from10; 1:ordinal-numbers G1-315 from12;'
-        + '1:ordinal-numbers G1-317 from12; 1:doubles-halves G1-287 from13; 1:doubles-halves G1-288 from13; 1:near-doubles G1-449 from14; 1:count-on-back-hops G1-116 from15;'
-        + '1:count-on-back-hops G1-117 from15; 1:add-three-addends G1-112 from15; 1:add-three-addends G1-445 from15; 1:fact-families G1-219 from17; 1:fact-families G1-221 from17;'
-        + '1:fact-families G1-566 from18; 1:missing-number-equations G1-218 from18; 1:missing-number-equations G1-115 from18; 1:true-false-equations G1-443 from19; 1:number-walls G1-266 from20;'
-        + '1:number-walls G1-268 from20; 1:measure-length-units G1-139 from21; 1:measure-length-units G1-140 from21; 1:time-read G1-148 from23;'
-        + '1:time-set-hands G1-233 from23; 1:tens-and-ones G1-563 from24; 1:tens-and-ones G1-120 from25; 1:hundreds-chart K-633 from25; 1:hundreds-chart G1-129 from26;'
-        + '1:hundreds-chart G1-310 from26; 1:skip-counting G1-123 from26; 1:compare-order-two-digit G1-137 from27; 1:one-ten-more-less G1-131 from28; 1:one-ten-more-less G1-132 from28;'
-        + '1:coins G1-228 from29; 1:coins G1-211 from29; 1:coins G1-229 from30; 1:coins G1-232 from30; 2:shopping-money G2-472 from30;'
-        + '2:shopping-money G2-276 from31; 1:mental-math-to-100 G1-565 from32; 1:mental-math-to-100 G1-557 from33; 1:mental-math-to-100 G1-559 from33; 1:open-number-line G1-438 from34;'
-        + '2:add-with-blocks G1-573 from34; 2:column-method G2-255 from35; 1:bar-model G1-448 from38; 2:equal-groups-times G2-213 from38; 2:3d-faces-edges-vertices G2-242 from39;'
-        + '1:picture-graphs-sort-count G1-146 from41; 1:picture-graphs-sort-count G1-141 from41; 1:bar-graphs G1-143 from42; 1:bar-graphs G1-147 from42',
-      numbers: 'K:compare-groups K-606; K:compare-groups K-641; K:count-sides K-076; K:count-sides K-075; K:compare-groups K-010;'
-        + '1:number-line-placement G1-274 from2; 1:number-line-placement G1-138 from2; K:position-words K-067 from5; 1:ordinal-numbers G1-316 from12; 1:ordinal-numbers G1-317 from12;'
-        + '1:number-words G1-223 from12; 1:number-words G1-225 from12; 1:number-line-placement G1-275 from11; 1:number-line-placement G1-276 from11; 1:number-words G1-224 from27;'
-        + '1:number-words G1-226 from27; 1:compare-order-two-digit G1-135 from27; 1:tens-and-ones G1-121 from25; K:fact-fluency-colour-code K-267 from19; K:fact-fluency-colour-code K-268 from19;'
-        + '1:doubles-halves G1-288 from13; 1:patterns-missing G1-155 from40; 1:sort-three-groups G1-160 from41; 1:number-line-placement G1-277 from26; 1:shape-attributes G1-382 from6',
-      problems: '1:word-problems G1-238 from14; 1:word-problems G1-239 from14; 1:word-problems G1-240 from36; 1:word-problems G1-213 from36; 1:word-problems G1-567 from37;'
-        + '1:add-three-addends G1-570 from38; 1:coins G1-232 from30',
-      logic: 'K:matrix-logic K-068; 1:picture-sudoku G1-158; K:shadow-closure K-069; K:grid-copy K-286',
-      closing: 'K:mazes K-411; K:mazes K-413; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422;'
-        + '1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413;'
-        + '1:find-the-differences G1-415; 1:make-10 G1-427 from3; K:dot-to-dot-sequence K-294; K:dot-to-dot-sequence K-295 from11; K:dot-to-dot-sequence K-285;'
-        + '1:count-on-back-hops G1-294 from16; 1:skip-counting G1-285 from26; K:spot-the-difference K-399; K:spot-the-difference K-398; 1:picture-sudoku G1-158;'
-        + 'K:grid-copy K-502; K:dot-to-dot-sequence K-296 from25',
+        + '1:add-within-10-models G1-105 from2; 1:subtract-cross-out G1-103 from2; 1:subtract-cross-out G1-104 from2; 1:write-the-equation G1-444 from3;'
+        + '1:make-10 G1-106 from3; K:number-bonds-k K-635; K:position-words K-064 from2; K:position-words K-065 from3; K:position-words K-066 from3;'
+        + '1:shape-attributes G1-381 from4; 1:shape-attributes G1-383 from5; K:teen-numbers K-627 from5; K:teen-numbers K-634 from5; K:teen-numbers K-448 from5;'
+        + 'K:teen-numbers K-637 from5; K:count-how-many K-640 from6; 1:tens-and-ones G1-564 from7; 1:number-of-the-day G1-255 from7;'
+        + '1:ordinal-numbers G1-315 from9; 1:ordinal-numbers G1-317 from9; 1:doubles-halves G1-287 from12; 1:doubles-halves G1-288 from12;'
+        + '1:near-doubles G1-449 from13; 1:count-on-back-hops G1-116 from14; 1:count-on-back-hops G1-117 from14; 1:add-three-addends G1-112 from15;'
+        + '1:add-three-addends G1-445 from15; 1:fact-families G1-219 from18; 1:fact-families G1-221 from18; 1:fact-families G1-566 from19;'
+        + '1:missing-number-equations G1-218 from20; 1:missing-number-equations G1-115 from20; 1:true-false-equations G1-443 from21; 1:number-walls G1-266 from22;'
+        + '1:number-walls G1-268 from22; 1:measure-length-units G1-139 from29; 1:measure-length-units G1-140 from28; 1:time-read G1-148 from34;'
+        + '1:time-set-hands G1-233 from34; 1:tens-and-ones G1-563 from11; 1:tens-and-ones G1-120 from12; 1:hundreds-chart K-633 from13;'
+        + '1:hundreds-chart G1-129 from14; 1:hundreds-chart G1-310 from14; 1:skip-counting G1-123 from15; 1:compare-order-two-digit G1-137 from17;'
+        + '1:one-ten-more-less G1-131 from18; 1:one-ten-more-less G1-132 from18; 1:mental-math-to-100 G1-565 from25; 1:mental-math-to-100 G1-557 from26;'
+        + '1:mental-math-to-100 G1-559 from25; 1:open-number-line G1-438 from28; 2:add-with-blocks G1-573 from29; 2:column-method G2-255 from30;'
+        + '1:bar-model G1-448 from21; 2:3d-faces-edges-vertices G2-242 from32; 1:picture-graphs-sort-count G1-146 from35;'
+        + '1:picture-graphs-sort-count G1-141 from35; 1:bar-graphs G1-143 from36; 1:bar-graphs G1-147 from36; 1:change-money G1-912 from20; 1:coins G1-921 from21;'
+        + '1:mental-math-to-100 G1-906 from26; 1:mental-math-to-100 G1-907 from27; 1:ordinal-numbers G1-905 from10; 1:solids-and-their-faces G1-914 from32;'
+        + '1:time-read G1-913 from35; 1:metre-and-centimetre G1-909 from32; 1:equal-group-stories G1-922 from26',
+      numbers: 'K:compare-groups K-641; K:count-sides K-076; K:compare-groups K-010; 1:number-line-placement G1-138 from2; K:position-words K-067 from2;'
+        + '1:ordinal-numbers G1-316 from9; 1:ordinal-numbers G1-317 from9; 1:number-words G1-223 from9; 1:number-words G1-225 from9;'
+        + '1:number-line-placement G1-275 from8; 1:number-line-placement G1-276 from8; 1:number-words G1-224 from16; 1:number-words G1-226 from16;'
+        + '1:compare-order-two-digit G1-135 from17; 1:tens-and-ones G1-121 from12; K:fact-fluency-colour-code K-267 from22;'
+        + 'K:fact-fluency-colour-code K-268 from22; 1:doubles-halves G1-288 from12; 1:patterns-missing G1-155 from34; 1:sort-three-groups G1-160 from35;'
+        + '1:number-line-placement G1-277 from2; 1:change-money G1-912 from20; 1:coins G1-921 from21; 1:ordinal-numbers G1-905 from10; 1:time-read G1-913 from35;'
+        + '1:metre-and-centimetre G1-909 from32; 1:solids-and-their-faces G1-914 from32',
+      problems: '1:word-problems G1-238 from4; 1:word-problems G1-239 from4; 1:word-problems G1-240 from15; 1:word-problems G1-213 from15; 1:word-problems G1-567 from17;'
+        + '1:add-three-addends G1-570 from23; 1:equal-group-stories G1-922 from26; 1:two-step-word-problems G1-908 from24',
+      logic: 'K:matrix-logic K-068',
+      closing: 'K:mazes K-411; K:mazes K-413; 1:mazes G1-420; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412;'
+        + '1:find-the-differences G1-413; 1:make-10 G1-427 from3; K:dot-to-dot-sequence K-294; K:dot-to-dot-sequence K-295 from11; K:dot-to-dot-sequence K-285;'
+        + '1:count-on-back-hops G1-294 from14; 1:skip-counting G1-285 from15; K:spot-the-difference K-399; K:spot-the-difference K-398; K:grid-copy K-502;'
+        + 'K:dot-to-dot-sequence K-296 from25; 1:shapes-on-dot-paper G1-918 from9',
     },
     /* français du CP (fr-units-1) */
     literacy: {
@@ -107,116 +112,130 @@ module.exports = {
     },
     math: {
       morning: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-217; 1:doubles-halves G1-298 from2; 1:doubles-halves G1-299 from2; 1:fluency-within-20 G1-214 to15;'
-        + '1:one-ten-more-less G1-132; 2:hundred-more-less G2-226 from16; 2:skip-count-3-4 G2-207 from25; 2:skip-count-3-4 G2-208 from25; 3:times-tables G3-364 from26;'
-        + '3:times-tables G3-365 from26; 3:times-tables G3-366 from26; 1:open-number-line G2-501 from10; 1:mental-math-to-100 G1-446 from10; 1:mental-math-to-100 G1-558;'
-        + '1:skip-counting G1-123; 1:skip-counting G1-124; 1:one-ten-more-less G1-131; 2:bundle-ten-ones G2-404 from4; 1:missing-number-equations G1-215;'
-        + '1:mental-math-to-100 G1-559; K:number-bonds-20 K-275; 1:fact-families G1-209',
-      math: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-556; 1:fluency-within-20 G1-439 to15; 1:fact-families G1-220 from3; 1:fact-families G1-222 from3;'
-        + '2:bundle-ten-ones G1-560 from4; 2:bundle-ten-ones G2-404 from4; 2:read-build-3-digit G2-222 from5; 2:read-build-3-digit G2-224 from5; 2:expanded-form-digit-value G2-223 from5;'
-        + '2:expanded-form-digit-value G2-401 from6; 2:number-line-not-from-zero G2-305 from7; 2:number-line-not-from-zero G2-310 from7; 2:number-line-not-from-zero G2-395 from7; 2:compare-order-3-digit G2-219 from7;'
-        + '2:compare-order-3-digit G2-220 from7; 2:round-to-ten G2-346 from8; 2:round-to-ten G2-221 from8; 2:hundreds-chart-moves G2-321 from9; 2:hundreds-chart-moves G2-322 from9;'
-        + '1:open-number-line G2-500 from10; 1:open-number-line G2-501 from10; 1:mental-math-to-100 G2-504 from10; 2:subtract-with-blocks G2-513 from11; 2:column-method G2-256 from11;'
-        + '2:column-method G2-251 from11; 2:column-method G2-514 from12; 2:add-sub-within-100-practice G2-313 from12; 2:column-method G2-257 from18; 2:column-method G2-502 from17;'
-        + '2:column-method G2-259 from18; 3:column-regrouping G3-361 from17; 2:hundred-more-less G2-226 from16; 3:right-angles G3-341 from19; 2:2d-attributes G2-241 from19;'
-        + '2:solids-in-real-life G2-243 from20; 2:3d-faces-edges-vertices G2-245 from20; 2:3d-faces-edges-vertices G2-246 from20; 3:volume-cubes G3-346 from21; 2:equal-groups-times G2-209 from22;'
-        + '2:equal-groups-times G2-210 from22; 2:arrays G2-211 from23; 2:arrays G2-212 from23; 3:mult-equal-groups G3-301 from24; 3:mult-equal-groups G3-302 from24;'
-        + '3:commutative G3-314 from24; 2:skip-count-3-4 G2-207 from25; 2:skip-count-3-4 G2-208 from25; 2:share-and-group G2-216 from26; 2:share-and-group G2-217 from26;'
-        + '1:odd-even-pairs G1-370 from28; 2:odd-even G2-352 from29; 2:fraction-of-a-set G2-233 from29; 2:equal-shares-shapes G2-232 from30; 2:equal-shares-shapes G2-228 from30;'
-        + '2:equal-shares-shapes G2-229 from30; 3:partition-equal-areas G3-343 from31; 3:fraction-unit-build G3-315 from32; 3:fraction-unit-build G3-316 from32; 3:compare-fractions G3-319 from32;'
-        + '2:compare-lengths G2-236 from34; 2:mass-grams G2-261 from35; 1:time-read G1-149 from36; 1:time-set-hands G1-234 from37; 1:time-set-hands G1-235 from37;'
-        + '2:time-5-min-quarter G2-250 from38; 3:time-12-24 G3-355 from38; 1:coins G1-230 from39; 1:coins G1-231 from39; 2:shopping-money G2-291 from39;'
-        + '2:shopping-money G2-289 from39; 2:shopping-money G2-293 from40; 2:shopping-money G2-294 from40; 2:bar-graphs G2-239 from41; 2:bar-graphs G2-237 from41;'
-        + '2:scaled-pictograph G2-238 from42; 2:grid-coordinates G2-279 from43; 2:grid-coordinates G2-308 from43; 1:fact-families G1-566; 1:add-three-addends G1-445;'
-        + '1:tens-and-ones G1-563; 2:add-with-blocks G1-573',
-      numbers: '2:expanded-form-digit-value G2-225 from5; 2:2d-attributes G2-241 from19; 2:compare-order-3-digit G2-219 from7; 2:number-line-not-from-zero G2-305 from7; 2:compare-order-3-digit G2-220 from7;'
-        + '1:add-three-addends G1-445; 1:true-false-equations G1-443; 1:fact-families G1-222 from3; 2:hundreds-chart-moves G2-322 from9; K:odd-even-pairing K-016 from27;'
-        + '2:equal-shares-shapes G2-232 from30; 1:compare-order-two-digit G1-137; 1:number-line-placement G1-276; 1:number-line-placement G1-277; 1:skip-counting G1-278;'
-        + '1:skip-counting G1-279; 1:time-read G1-148 to15; 1:time-set-hands G1-212 to15; 2:arrays G2-212 from23; 3:right-angles G3-341 from19;'
-        + '1:coins G1-228; 1:coins G1-229; 2:shopping-money G2-472; 1:hundreds-chart G1-310; 1:number-words G1-226;'
-        + '1:number-words G1-227; 2:odd-even G2-351 from29; 2:equal-shares-shapes G2-230; 2:equal-shares-shapes G2-231; 1:measure-length-units G1-139;'
-        + '1:measure-length-units G1-140',
-      problems: '2:two-step-word-problems G2-509 from13; 2:two-step-word-problems G2-506 from13; 2:two-step-word-problems G2-510 from13; 2:two-step-word-problems G2-512 from15; 2:two-step-word-problems G2-511 from15;'
-        + '1:word-problems G1-511 from14; 1:word-problems G1-240 to15; 1:word-problems G1-241 to15; 1:word-problems G1-567; 1:word-problems G1-568;'
-        + '2:compare-lengths G2-518 from35',
-      logic: '1:logic-picture-clues G1-349; 2:logic-grid G2-319; 1:picture-sudoku G1-158; K:matrix-logic K-068 to15',
-      closing: '1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424;'
-        + '1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-415; 2:find-differences G2-389;'
-        + '2:skip-count-5-10-100 G2-304 from6; 2:skip-count-5-10-100 G2-314 from6; 2:skip-count-5-10-100 G2-392 from6; 2:add-sub-within-100-practice G2-393 from12; 1:make-10 G1-427 to15;'
-        + '1:skip-counting G1-285; 1:count-on-back-hops G1-294; 1:picture-sudoku G1-158; K:grid-copy K-502; 2:grid-coordinates G2-279 from43;'
+        + '1:one-ten-more-less G1-132; 2:hundred-more-less G2-226 from27; 2:skip-count-3-4 G2-207 from25; 2:skip-count-3-4 G2-208 from25;'
+        + '3:times-tables G3-364 from26; 3:times-tables G3-365 from26; 3:times-tables G3-366 from26; 1:open-number-line G2-501 from10;'
+        + '1:mental-math-to-100 G1-446 from10; 1:mental-math-to-100 G1-558 from7; 1:skip-counting G1-123; 1:skip-counting G1-124; 1:one-ten-more-less G1-131;'
+        + '2:bundle-ten-ones G2-404 from4; 1:missing-number-equations G1-215; 1:mental-math-to-100 G1-559 from7; K:number-bonds-20 K-275;'
+        + '1:fact-families G1-209 from3',
+      math: '1:fluency-within-20 G1-216; 1:fluency-within-20 G1-556 from2; 1:fluency-within-20 G1-439 to15; 1:fact-families G1-220 from3;'
+        + '1:fact-families G1-222 from3; 2:bundle-ten-ones G1-560; 2:bundle-ten-ones G2-404 from2; 2:expanded-form-digit-value G2-223 from4;'
+        + '2:expanded-form-digit-value G2-401 from4; 2:number-line-not-from-zero G2-305 from7; 2:number-line-not-from-zero G2-310 from7;'
+        + '2:number-line-not-from-zero G2-395 from7; 2:compare-order-3-digit G2-219 from6; 2:compare-order-3-digit G2-220 from6; 2:round-to-ten G2-346 from8;'
+        + '2:round-to-ten G2-221 from8; 2:hundreds-chart-moves G2-321 from6; 2:hundreds-chart-moves G2-322 from6; 1:open-number-line G2-500 from7;'
+        + '1:open-number-line G2-501 from7; 1:mental-math-to-100 G2-504 from7; 2:subtract-with-blocks G2-513 from9; 2:column-method G2-256 from10;'
+        + '2:column-method G2-251 from10; 2:column-method G2-514 from11; 2:add-sub-within-100-practice G2-313 from12; 2:column-method G2-257 from29;'
+        + '2:column-method G2-502 from29; 2:column-method G2-259 from29; 3:column-regrouping G3-361 from28; 2:hundred-more-less G2-226 from27;'
+        + '3:right-angles G3-341 from26; 2:2d-attributes G2-241 from25; 2:solids-in-real-life G2-243 from29; 2:3d-faces-edges-vertices G2-245 from31;'
+        + '2:3d-faces-edges-vertices G2-246 from31; 3:volume-cubes G3-346 from33; 2:equal-groups-times G2-209 from14; 2:equal-groups-times G2-210 from14;'
+        + '2:arrays G2-211 from16; 2:arrays G2-212 from16; 3:mult-equal-groups G3-301 from18; 3:mult-equal-groups G3-302 from18; 3:commutative G3-314 from19;'
+        + '2:skip-count-3-4 G2-207 from20; 2:skip-count-3-4 G2-208 from20; 2:share-and-group G2-216 from26; 2:share-and-group G2-217 from26;'
+        + '1:odd-even-pairs G1-370 from12; 2:odd-even G2-352 from13; 2:fraction-of-a-set G2-233 from14; 2:equal-shares-shapes G2-232 from15;'
+        + '2:equal-shares-shapes G2-228 from17; 2:equal-shares-shapes G2-229 from17; 3:partition-equal-areas G3-343 from18; 3:fraction-unit-build G3-315 from20;'
+        + '3:fraction-unit-build G3-316 from20; 3:compare-fractions G3-319 from22; 2:compare-lengths G2-236 from31; 2:mass-grams G2-261 from35;'
+        + '1:time-read G1-149 from6; 1:time-set-hands G1-234 from7; 1:time-set-hands G1-235 from7; 2:time-5-min-quarter G2-250 from10; 3:time-12-24 G3-355 from11;'
+        + '1:coins G1-230 from14; 1:coins G1-231 from14; 2:shopping-money G2-291 from19; 2:shopping-money G2-289 from19; 2:shopping-money G2-293 from21;'
+        + '2:shopping-money G2-294 from21; 2:bar-graphs G2-239 from32; 2:bar-graphs G2-237 from32; 2:scaled-pictograph G2-238 from33;'
+        + '2:grid-coordinates G2-279 from34; 2:grid-coordinates G2-308 from34; 1:fact-families G1-566 from3; 1:add-three-addends G1-445; 1:tens-and-ones G1-563;'
+        + '2:add-with-blocks G1-573; 2:add-9-19-29 G2-157 from8; 2:multiply-by-10 G2-156 from22; 2:compare-order-3-digit G2-152 from6;'
+        + '2:fractions-same-denominator G2-154 from21; 2:choose-units G2-160 from33; 2:mass-grams G2-161 from35; 2:shopping-money G2-162 from15',
+      numbers: '2:expanded-form-digit-value G2-225 from4; 2:2d-attributes G2-241 from25; 2:compare-order-3-digit G2-219 from6; 2:number-line-not-from-zero G2-305 from7;'
+        + '2:compare-order-3-digit G2-220 from6; 1:add-three-addends G1-445; 1:true-false-equations G1-443; 1:fact-families G1-222 from3;'
+        + '2:hundreds-chart-moves G2-322 from6; K:odd-even-pairing K-016 from11; 2:equal-shares-shapes G2-232 from15; 1:compare-order-two-digit G1-137;'
+        + '1:number-line-placement G1-276; 1:number-line-placement G1-277; 1:skip-counting G1-278; 1:skip-counting G1-279; 1:time-read G1-148 from6 to15;'
+        + '1:time-set-hands G1-212 from7 to15; 2:arrays G2-212 from16; 3:right-angles G3-341 from26; 1:coins G1-228 from14; 1:coins G1-229 from14;'
+        + '2:shopping-money G2-472 from15; 1:hundreds-chart G1-310; 1:number-words G1-226; 1:number-words G1-227; 2:odd-even G2-351 from13;'
+        + '2:equal-shares-shapes G2-230 from15; 2:equal-shares-shapes G2-231 from15; 1:measure-length-units G1-139 from29; 1:measure-length-units G1-140 from29;'
+        + '2:ordinal-numbers-to-100 G2-153 from9; 2:choose-units G2-160 from33; 2:mass-grams G2-161 from35; 2:shopping-money G2-162 from15',
+      problems: '2:two-step-word-problems G2-509 from14; 2:two-step-word-problems G2-506 from14; 2:two-step-word-problems G2-510 from16;'
+        + '2:two-step-word-problems G2-512 from21; 2:two-step-word-problems G2-511 from23; 1:word-problems G1-511 from19; 1:word-problems G1-240 from19;'
+        + '1:word-problems G1-241 from19; 1:word-problems G1-567 from19; 1:word-problems G1-568 from19; 2:compare-lengths G2-518 from32',
+      logic: '1:logic-picture-clues G1-349; 2:logic-grid G2-319; K:matrix-logic K-068 to15',
+      closing: '1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:find-the-differences G1-412; 1:find-the-differences G1-415; 2:find-differences G2-389;'
+        + '2:skip-count-5-10-100 G2-304 from5; 2:skip-count-5-10-100 G2-314 from5; 2:skip-count-5-10-100 G2-392 from5; 2:add-sub-within-100-practice G2-393 from12;'
+        + '1:make-10 G1-427 to15; 1:skip-counting G1-285; 1:count-on-back-hops G1-294; K:grid-copy K-502; 2:grid-coordinates G2-279 from34;'
         + '2:find-differences G2-388; 1:logic-picture-clues G1-349',
     },
   },
   3: {
+    // français CE2 (fr-units-3, 2026-12-22): two sheets a lesson; no sheet of the CP
+    literacy: {
+      morning: "2:digraphs G2-372 once; 2:digraphs G2-372 once; 2:synonyms G2-373 once; 2:synonyms G2-373 once; 2:root-words G2-375 once to24; 2:root-words G2-375 once to24; 2:spelling-rules G2-052 once to16; 2:spelling-rules G2-052 once to16; 2:lengthen-to-spell G2-643 once; 2:lengthen-to-spell G2-643 once; 2:word-classes G2-275 once to20; 2:word-classes G2-275 once to20; 2:articles-definite-indefinite G2-639 once to20; 2:articles-definite-indefinite G2-639 once to20; 2:question-words G2-357 once; 2:question-words G2-357 once; 2:prefixes G2-376 once; 2:prefixes G2-376 once; 2:word-classes G2-285 once; 2:word-classes G2-285 once; 2:spell-by-syllables G2-873 once from7; 2:spell-by-syllables G2-873 once from7; 2:silent-letters G2-872 once from7; 2:silent-letters G2-872 once from7; 3:person-words G3-398 once from21; 3:person-words G3-398 once from21; 3:root-words-in-context G3-399 once from21; 3:root-words-in-context G3-399 once from21; 3:frequent-words-by-heart G3-436 once from16; 3:accents-in-closed-syllables G3-059 once from15; 3:suffixes-able-ment-ness-ful-less G3-516 once from21; 3:prefix-stem-suffix G3-450 once from21; 3:noun-suffixes-ung-heit-keit G3-653 once from21; 3:dictionary-glossary G3-772 once from31; 3:dictionary-glossary G3-772 once from31; 3:dictionary-glossary G3-772 once from31; 2:two-meanings-in-sentences G2-724 once from31; 2:two-meanings-in-sentences G2-724 once from31",
+      reading: "2:read-and-answer G2-254 once to12; 2:pronouns G2-354 once to9; 2:questions-on-and-between-lines G2-714 once to9; 3:check-statements-against-text G3-465 once to27; 3:check-statements-against-text G3-465 once to27; 2:hard-words-detective G2-712 once to9; 2:cloze-context G2-350 once to12; 2:predict-and-check G2-711 once to12; 3:subject G3-661 once from5; 2:expansion-test G2-892 once from5; 2:sentence-types G3-451 once from5; 2:sentence-types G3-451 once from5; 3:liaisons G3-051 once from7; 3:liaisons G3-051 once from7; 3:liaisons G3-051 once from7; 3:characters-actions G3-679 once from10; 3:characters-actions G3-679 once from10; 3:characters-actions G3-679 once from10; 3:who-is-it-chain G3-053 once from10; 3:who-is-it-chain G3-053 once from10; 3:who-is-it-chain G3-053 once from10; 3:story-evidence G3-738 once from10; 3:story-evidence G3-738 once from10; 3:context-clues G3-973 once from10; 3:context-clues G3-973 once from10; 3:context-clues G3-973 once from10; 3:central-message G3-978 once from10; 3:central-message G3-978 once from10; 3:central-message G3-978 once from10; 3:parts-of-speech G3-743 once from15; 3:parts-of-speech G3-743 once from15; 3:adverbs G3-056 once from15; 3:adverbs G3-056 once from15; 3:text-purposes G3-673 once from28; 3:text-purposes G3-673 once from28; 3:main-idea-key-details G3-672 once from28; 3:main-idea-key-details G3-672 once from28; 3:maps-diagrams-photos G3-975 once from28; 3:maps-diagrams-photos G3-975 once from28; 3:take-notes-and-sort G3-974 once from28; 3:take-notes-and-sort G3-974 once from28; 3:literal-nonliteral G3-576 once from31; 3:literal-nonliteral G3-576 once from31; 2:two-meanings-in-sentences G2-724 once from31; 3:dictionary-glossary G3-665 once from31; 3:dictionary-glossary G3-665 once from31",
+      writing: "2:sentence-boundaries G2-274 once to14; 2:sentence-boundaries G2-311 once to14; 2:question-words G2-356 once to14; 2:plural-nouns G2-349 once to14; 2:verb-forms G2-337 once to14; 2:describe-precisely-with-adjectives G2-983 once to14; 3:subject-verb-agreement G2-056 once to14; 2:rewrite-with-a-constraint G2-058 once to14; 3:negative-and-exclamative G3-052 once from5; 3:negative-and-exclamative G3-052 once from5; 3:negative-and-exclamative G3-052 once from5; 3:dialogue-and-description G3-663 once from5; 3:dialogue-and-description G3-663 once from5; 3:dialogue-and-description G3-663 once from5; 3:third-group-verbs G3-054 once from12 pg:fairedire; 3:third-group-verbs G3-054 once from12 pg:allervenir; 3:third-group-verbs G3-054 once from12 pg:voirprendre; 3:third-group-verbs G3-054 once from12 pg:pouvoirvouloir; 3:third-group-verbs G3-054 once from19 pg:imparfait; 3:third-group-verbs G3-054 once from19 pg:futur; 3:third-group-verbs G3-054 once from31 pg:pcavoir; 3:look-up-base-form G3-666 once from12; 3:look-up-base-form G3-666 once from12; 3:frequent-words-by-heart G3-436 once from15; 3:accents-in-closed-syllables G3-059 once from15; 3:copy-with-layout G3-058 once from15; 3:copy-with-layout G3-058 once from15; 3:plural-nouns G3-057 once from15; 3:plural-nouns G3-057 once from15; 3:endings-that-agree G3-452 once from15; 3:endings-that-agree G3-452 once from15; 3:proofread-own-text G3-668 once from15; 3:proofread-own-text G3-668 once from15; 3:transform-a-text G3-060 once from19; 3:transform-a-text G3-060 once from19; 3:prefix-stem-suffix G3-450 once from21; 3:noun-suffixes-ung-heit-keit G3-653 once from21; 3:suffixes-able-ment-ness-ful-less G3-516 once from21; 3:derive-from-the-word-stem G3-446 once from21; 3:dialogue-and-description G3-664 once from23; 3:time-words-in-stories G3-977 once from23; 3:describe-the-setting G3-745 once from23; 3:describe-the-setting G3-745 once from23; 3:homophones G3-062 once from26 pg:aest; 3:homophones G3-062 once from26 pg:sonon; 3:subject-verb-agreement G3-061 once from26; 3:subject-verb-agreement G3-061 once from26; 3:words-that-sound-alike G3-771 once from26; 3:words-that-sound-alike G3-771 once from26; 3:perfect-tense G3-656 once from31; 2:language-levels G3-063 once from31; 2:language-levels G3-063 once from31",
+      closing: "2:synonyms G2-373 once from15; 2:synonyms G2-373 once from15; 2:cursive-writing G2-385 once; 2:cursive-writing G2-385 once; 3:root-words-in-context G3-399 once from21; 3:root-words-in-context G3-399 once from21; 3:logic-grids G3-379 once from16; 3:logic-grids G3-379 once from16; 3:logic-grids G3-379 once from16; 3:two-attribute-sort G3-353 once; 3:two-attribute-sort G3-353 once; 3:two-attribute-sort G3-353 once; 3:cursive-sentences G3-401 once from15; 3:cursive-sentences G3-401 once from15; 3:cursive-sentences G3-401 once from15; 2:logic-grid G2-345 once; 2:logic-grid G2-345 once; 2:logic-grid G2-345 once; 2:grid-coordinates G2-302 once; 2:grid-coordinates G2-302 once; 2:grid-coordinates G2-302 once; 2:grid-coordinates G2-308 once; 2:grid-coordinates G2-308 once; 2:grid-coordinates G2-308 once; 2:cursive-writing G2-386 once; 2:cursive-writing G2-386 once; 2:logic-grid G2-319 once; 2:logic-grid G2-319 once; 2:logic-grid G2-319 once; 2:logic-grid G2-344 once; 2:logic-grid G2-344 once; 2:logic-grid G2-344 once; 2:grid-coordinates G2-279 once; 2:grid-coordinates G2-279 once; 2:grid-coordinates G2-279 once; 2:grid-coordinates G2-303 once; 2:grid-coordinates G2-303 once; 2:grid-coordinates G2-303 once; 3:logic-grids G3-378 once; 3:logic-grids G3-378 once; 2:find-differences G2-388 once; 2:find-differences G2-388 once; 2:find-differences G2-389 once; 2:find-differences G2-389 once; 2:find-differences G2-389 once; 2:cursive-writing G2-384 once; 2:cursive-writing G2-384 once; 2:describe-a-picture G2-299 once; 2:describe-a-picture G2-299 once; 2:describe-a-picture G2-299 once; 2:describe-a-picture G2-300 once; 2:describe-a-picture G2-300 once; 3:latin-square-sudoku G3-348 once; 3:latin-square-sudoku G3-348 once; 3:latin-square-sudoku G3-348 once; 3:two-attribute-sort~logic-cabinet G3-351 once; 3:two-attribute-sort~logic-cabinet G3-351 once; 3:two-attribute-sort~logic-cabinet G3-351 once; 2:describe-a-picture G2-278 once; 2:describe-a-picture G2-278 once; 2:describe-a-picture G2-278 once; 3:word-fields G3-397 once from21; 3:word-fields G3-397 once from21; 2:synonyms G2-358 once; 2:synonyms G2-358 once; 2:read-cursive G2-387 once; 2:read-cursive G2-387 once; 2:synonyms~doing-stage G2-374 once from10; 2:synonyms~doing-stage G2-374 once from10",
+    },
     math: {
       morning: '3:times-tables G3-358; 2:hundred-more-less G2-226; 3:times-tables G3-364 to22; 3:times-tables G3-365 to22; 3:times-tables G3-366 to22;'
         + '3:times-tables G3-367 from9; 3:times-tables G3-368 from9; 3:times-tables G3-402 from9; 3:times-tables G3-403 from9; 3:times-tables G3-404 from10;'
-        + '3:times-tables G3-405 from10; 3:times-tables G3-491 from11; 3:arithmetic-patterns G3-326 from4; 3:arithmetic-patterns G3-327 from4; 3:arithmetic-patterns G3-329 from4;'
-        + '1:mental-math-to-100 G1-446; 2:round-to-ten G2-346; 2:skip-count-3-4 G2-207; 2:skip-count-3-4 G2-208; 3:parity-of-sums G3-386 from7;'
-        + '3:mult-number-line G3-308 from8; 3:commutative G3-410 from10; 1:doubles-halves G1-298',
-      math: '3:times-tables G3-358; 3:compare-4-digit G3-325; 3:arithmetic-patterns G3-326 from2; 3:arithmetic-patterns G3-327 from2; 3:arithmetic-patterns G3-329 from3;'
-        + '3:rounding G3-323 from3; 3:rounding G3-388 from3; 3:rounding G3-391 from4; 3:rounding G3-387 from4; 3:column-regrouping G3-357 from5;'
-        + '3:column-regrouping G3-359 from5; 3:column-regrouping G3-360 from5; 3:column-regrouping G3-362 from6; 3:column-regrouping G3-363 from6; 3:balance-equations G3-350 from7;'
-        + '3:parity-of-sums G3-386 from7; 3:mult-number-line G3-308 from8; 3:times-tables G3-482 from9; 3:times-tables G3-407 from11; 3:times-tables G3-491 from11;'
-        + '3:times-tables G3-483 from12; 3:division-sharing G3-309 from13; 3:division-repeated-subtraction G3-310 from13; 3:mult-div-relationship G3-312 from14; 3:mult-div-relationship G3-311 from14;'
-        + '3:mult-div-relationship G3-369 from14; 3:division-remainder G3-377 from14; 3:division-remainder G3-380 from14; 3:division-remainder G3-382 from15; 3:division-remainder G3-381 from15;'
-        + '3:division-remainder G3-383; 3:muldiv-word-problems G3-371 from16; 3:muldiv-word-problems G3-372 from16; 3:muldiv-word-problems G3-373 from16; 3:muldiv-word-problems G3-374 from16;'
-        + '3:muldiv-word-problems G3-376 from16; 3:muldiv-word-problems G3-375 from18; 3:scaled-graphs G3-332 from18; 3:scaled-graphs G3-333 from18; 3:scaled-graphs G3-334 from19;'
-        + '2:time-5-min-quarter G2-249 from20; 3:time-to-minute G3-354 from21; 1:time-set-hands G1-236 from21; 1:time-set-hands G1-237 from21; 3:elapsed-duration G3-344 from22;'
-        + '3:add-subtract-time G3-356 from23; 3:thermometer G3-345 from24; 2:mass-grams G2-262 from24; 2:mass-grams G2-252 from24; 2:read-jugs G2-260 from25;'
-        + '2:shopping-money G2-292 from25; 2:shopping-money G2-290 from25; 2:shopping-money G2-295 from26; 3:perimeter G3-337 from27; 3:same-perimeter G3-339 from27;'
-        + '3:right-angles G3-341 from28; 3:classify-quadrilaterals G3-340 from29; 2:symmetry-complete G2-253 from31; 2:symmetry-complete G2-265 from31; 2:symmetry-complete G2-268 from31;'
-        + '3:symmetry G3-342 from32; 3:fraction-number-line G3-317 from33; 3:fraction-number-line G3-406 from33; 3:line-plot-halves G3-335 from34; 3:equivalent-fractions G3-318 from34;'
-        + '3:equivalent-fractions G3-322 from34; 3:fraction-of-set G3-320 from35; 2:column-method G2-257; 2:column-method G2-251; 2:subtract-with-blocks G2-513',
-      numbers: '3:volume-cubes G3-346; 2:time-5-min-quarter G2-250; 3:commutative G3-314; 3:fraction-unit-build G3-315; 3:fraction-unit-build G3-316;'
-        + '3:compare-fractions G3-319; 3:partition-equal-areas G3-343; 2:expanded-form-digit-value G2-401; 2:number-line-not-from-zero G2-395; 2:number-line-not-from-zero G2-310;'
-        + '2:mass-grams G2-261; 3:time-12-24 G3-355; 2:arrays G2-212; 3:right-angles G3-341 from28; 2:symmetry-line G2-248 from30;'
-        + '2:symmetry-line G2-247 from30; 3:line-plot-halves G3-335 from34; 3:classify-quadrilaterals G3-340 from29; 2:scaled-pictograph G2-238; 2:hundreds-chart-moves G2-322;'
-        + '2:odd-even G2-352; 3:fraction-number-line G3-481 from33; 1:time-read G1-477 from22; 2:read-jugs G2-503 from25',
-      problems: '2:two-step-word-problems G2-511; 2:two-step-word-problems G2-509; 2:two-step-word-problems G2-512; 2:two-step-word-problems G2-506; 3:muldiv-word-problems G3-370 from16;'
-        + '3:two-step-word-problems G3-485 from17; 3:two-step-word-problems G3-486 from17; 2:shopping-money G2-293; 2:compare-lengths G2-518',
-      logic: '3:two-attribute-sort G3-353; 2:logic-grid G2-319; 2:logic-grid G2-344; 3:logic-grids G3-378; 1:picture-sudoku G1-158;'
-        + '2:logic-grid G2-345',
-      closing: '1:mazes G1-420; 1:mazes G1-422; 1:mazes G1-424; 1:mazes G1-425; 1:mazes G1-421;'
-        + '1:mazes G1-423; 2:find-differences G2-388; 2:find-differences G2-389; 1:find-the-differences G1-413; 1:find-the-differences G1-415;'
-        + '2:grid-coordinates G2-279; 2:grid-coordinates G2-303; 2:grid-coordinates G2-308; 2:symmetry-complete G1-432 from30; 2:symmetry-complete G2-264 from30;'
-        + '2:symmetry-complete G2-253 from31; 2:symmetry-complete G2-266 from31; 2:symmetry-complete G2-267 from31; 3:two-attribute-sort G3-353; 2:logic-grid G2-344;'
-        + '3:logic-grids G3-378; 3:logic-grids G3-379; 2:logic-grid G2-319; 1:logic-picture-clues G1-349; 1:picture-sudoku G1-158;'
-        + '2:grid-coordinates G2-302',
+        + '3:times-tables G3-405 from10; 3:times-tables G3-491 from11; 3:arithmetic-patterns G3-326 from6; 3:arithmetic-patterns G3-327 from6;'
+        + '3:arithmetic-patterns G3-329 from7; 1:mental-math-to-100 G1-446; 2:round-to-ten G2-346; 2:skip-count-3-4 G2-207; 2:skip-count-3-4 G2-208;'
+        + '3:parity-of-sums G3-386 from15; 3:mult-number-line G3-308 from8; 3:commutative G3-410 from10; 1:doubles-halves G1-298; 3:times-tables G3-184 from11',
+      math: '3:times-tables G3-358; 3:arithmetic-patterns G3-326 from6; 3:arithmetic-patterns G3-327 from6; 3:arithmetic-patterns G3-329 from7;'
+        + '3:rounding G3-323 from7; 3:rounding G3-388 from7; 3:rounding G3-391 from8; 3:rounding G3-387 from8; 3:column-regrouping G3-357 from7;'
+        + '3:column-regrouping G3-359 from7; 3:column-regrouping G3-360 from7; 3:column-regrouping G3-362 from9; 3:column-regrouping G3-363 from10;'
+        + '3:parity-of-sums G3-386 from15; 3:mult-number-line G3-308 from4; 3:times-tables G3-482 from6; 3:times-tables G3-407 from9; 3:times-tables G3-491 from10;'
+        + '3:times-tables G3-483 from11; 3:division-sharing G3-309 from14; 3:division-repeated-subtraction G3-310 from14; 3:mult-div-relationship G3-312 from15;'
+        + '3:mult-div-relationship G3-311 from15; 3:mult-div-relationship G3-369 from15; 3:division-remainder G3-377 from16; 3:division-remainder G3-380 from16;'
+        + '3:division-remainder G3-382 from17; 3:division-remainder G3-381 from17; 3:division-remainder G3-383 from16; 3:muldiv-word-problems G3-371 from14;'
+        + '3:muldiv-word-problems G3-372 from14; 3:muldiv-word-problems G3-373 from14; 3:muldiv-word-problems G3-374 from16; 3:muldiv-word-problems G3-376 from16;'
+        + '3:muldiv-word-problems G3-375 from24; 3:scaled-graphs G3-332 from30; 3:scaled-graphs G3-333 from32; 3:scaled-graphs G3-334 from34;'
+        + '2:time-5-min-quarter G2-249 from31; 3:time-to-minute G3-354 from32; 1:time-set-hands G1-236 from33; 1:time-set-hands G1-237 from33;'
+        + '3:elapsed-duration G3-344 from35; 3:add-subtract-time G3-356 from35; 3:thermometer G3-345 from15; 2:mass-grams G2-262 from18;'
+        + '2:mass-grams G2-252 from18; 2:read-jugs G2-260 from21; 2:shopping-money G2-292 from11; 2:shopping-money G2-290 from11; 2:shopping-money G2-295 from13;'
+        + '3:perimeter G3-337 from31; 3:same-perimeter G3-339 from33; 3:classify-quadrilaterals G3-340 from35; 2:symmetry-complete G2-253 from26;'
+        + '2:symmetry-complete G2-265 from26; 2:symmetry-complete G2-268 from27; 3:symmetry G3-342 from28; 3:fraction-number-line G3-317 from19;'
+        + '3:fraction-number-line G3-406 from20; 3:equivalent-fractions G3-318 from21; 3:equivalent-fractions G3-322 from21; 3:fraction-of-set G3-320 from22;'
+        + '2:column-method G2-257; 2:column-method G2-251; 2:subtract-with-blocks G2-513; 3:mental-math-hundreds-tens G3-173 from5;'
+        + '3:multiply-multiples-of-10 G3-635 from24; 3:clever-calculating G3-174 from25; 3:multiply-in-steps G3-636 from26; 3:gram-kilogram-tonne G3-178 from19;'
+        + '3:add-subtract-prices G3-181 from14; 3:fractions-sums-of-unit-fractions G3-912 from23',
+      numbers: '2:time-5-min-quarter G2-250 from31; 3:commutative G3-314 from8; 3:fraction-unit-build G3-315; 3:fraction-unit-build G3-316; 3:compare-fractions G3-319;'
+        + '3:partition-equal-areas G3-343; 2:expanded-form-digit-value G2-401; 2:number-line-not-from-zero G2-395; 2:number-line-not-from-zero G2-310;'
+        + '2:mass-grams G2-261 from18; 3:time-12-24 G3-355; 2:arrays G2-212; 2:symmetry-line G2-248 from24; 2:symmetry-line G2-247 from24;'
+        + '3:classify-quadrilaterals G3-340 from35; 2:scaled-pictograph G2-238; 2:hundreds-chart-moves G2-322; 2:odd-even G2-352;'
+        + '3:fraction-number-line G3-481 from20; 1:time-read G1-477 from34; 2:read-jugs G2-503 from21; 3:mental-math-hundreds-tens G3-173 from5;'
+        + '3:gram-kilogram-tonne G3-178 from19; 3:multiply-multiples-of-10 G3-635 from24; 3:add-subtract-prices G3-181 from14',
+      problems: '2:two-step-word-problems G2-511; 2:two-step-word-problems G2-509; 2:two-step-word-problems G2-512; 2:two-step-word-problems G2-506;'
+        + '3:muldiv-word-problems G3-370 from14; 3:two-step-word-problems G3-485 from20; 3:two-step-word-problems G3-486 from22; 2:shopping-money G2-293 from11;'
+        + '2:compare-lengths G2-518; 3:times-as-many G3-910 from18',
+      logic: '2:logic-grid G2-319; 1:picture-sudoku G1-158',
+      closing: '1:mazes G1-420; 1:mazes G1-422; 1:mazes G1-424; 1:mazes G1-425; 1:mazes G1-421; 1:mazes G1-423; 2:find-differences G2-388; 2:find-differences G2-389;'
+        + '1:find-the-differences G1-413; 1:find-the-differences G1-415; 2:grid-coordinates G2-279; 2:grid-coordinates G2-303; 2:grid-coordinates G2-308;'
+        + '2:symmetry-complete G1-432 from25; 2:symmetry-complete G2-264 from25; 2:symmetry-complete G2-253 from26; 2:symmetry-complete G2-266 from27;'
+        + '2:symmetry-complete G2-267 from25; 2:logic-grid G2-319; 1:logic-picture-clues G1-349; 1:picture-sudoku G1-158; 2:grid-coordinates G2-302;'
+        + '3:latin-square-sudoku G3-348',
     },
   },
   K: {
     math: {
-      morning: 'K:same-different-visual K-039; K:same-different-visual K-044; K:subitize K-018 from5; K:subitize K-017 from2; K:count-how-many K-002 from9;'
-        + 'K:numeral-formation K-251 from3; K:numeral-formation K-249 from3; K:numeral-formation K-250 from11; K:numeral-formation K-237 from11 to27; K:compare-size-extremes K-032 from12;'
-        + 'K:compare-size-extremes K-035 from12; K:compare-size-extremes K-037 from12; K:compare-size-extremes K-040 from12; K:count-forward-missing K-019 from23; K:dot-to-dot-sequence K-294 from25;'
-        + 'K:same-different-visual K-080; K:compare-groups K-606 from10; K:count-how-many K-006 from9; K:numeral-formation K-252 from27; K:numeral-formation K-467 from27;'
-        + 'K:before-after-back K-308 from24; K:compare-groups K-008 from8; K:compare-groups K-009 from8',
-      math: 'K:count-how-many K-002; K:count-how-many K-004 from3; K:count-how-many K-006 from3; K:count-how-many K-007; K:count-how-many K-024 from4;'
-        + 'K:count-how-many K-027 from4; K:count-out-n K-011 from3; K:count-out-n K-005 from3; K:one-to-one K-012; K:conservation K-445 from4;'
-        + 'K:draw-shapes K-372 from4; K:scene-search K-059 from6; K:count-sides K-075 from7;'
-        + 'K:count-sides K-076 from7; K:compare-groups K-641 from8; K:compare-groups K-008 from8; K:compare-groups K-009 from8; K:compare-groups K-010 from9;'
-        + 'K:one-more-one-less K-443 from9; K:compare-size-extremes K-032 from12; K:compare-size-extremes K-035 from12; K:order-by-size K-034 from13; K:order-by-size K-033 from13;'
-        + 'K:order-by-size K-036 from14; K:heavy-light K-038 from14; K:number-bonds-k K-273 from15; K:number-bonds-k K-414 from16; K:number-bonds-k K-415 from16;'
-        + 'K:number-bonds-k K-416 from16; K:number-bonds-k K-417 from16; K:number-bonds-k K-635 from17; K:number-bonds-k K-274 from18; K:number-bonds-k K-243 from18;'
-        + 'K:number-bonds-k K-277 from19; K:number-bonds-k K-454 from19; K:number-bonds-k K-276 from19; K:number-bonds-k K-456 from17; 1:make-10 K-457 from18;'
-        + 'K:patterns K-046 from20; K:patterns K-047 from20; K:patterns K-048 from20; K:patterns K-049 from21; K:patterns K-053 from22;'
-        + 'K:count-forward-missing K-632 from25; K:before-after-back K-021 from23; K:before-after-back K-022 from23; K:before-after-back K-023 from24; K:count-on K-444 from24;'
-        + 'K:ordinal-position K-336 from27; K:ordinal-position K-320 from27; K:ordinal-position K-031 from26; K:ordinal-position K-030 from26; K:combine-groups K-028 from28;'
-        + 'K:take-away K-451 from28; 2:share-and-group K-639 from30; K:classify-count-kinds K-013 from31; K:tally-marks K-014 from32; K:estimate K-029 from32;'
-        + '2:flat-or-solid G2-244 from33; 2:solids-in-real-life K-644 from34',
-      numbers: 'K:one-to-one K-012; K:count-how-many K-007; K:scene-search K-059 from6; K:scene-search K-070 from6; K:subitize K-018 from2;'
-        + 'K:count-sides K-075 from7; K:compare-groups K-010 from9; K:compare-size-extremes K-079 from13; K:compare-size-extremes K-037 from12; K:compare-size-extremes K-040 from12;'
-        + 'K:classify-count-kinds K-060 from31; K:tally-marks K-015 from32; K:tally-marks K-025 from32; K:compare-groups K-606 from10; K:count-forward-missing K-019 from23;'
-        + 'K:count-forward-missing K-020 from28; K:before-after-back K-022 from23; K:ordinal-position K-320 from27; K:ordinal-position K-030 from26; K:number-bonds-k K-635 from17;'
-        + 'K:number-bonds-k K-277 from19; K:number-bonds-k K-454 from19; K:heavy-light K-038 from14; K:shape-naming K-265 from5;'
-        + 'K:dot-to-dot-sequence K-295 from26; K:numeral-formation K-467 from27; K:compare-groups K-346 from10',
+      morning: 'K:same-different-visual K-039; K:subitize K-018 from8; K:subitize K-017 from6; K:count-how-many K-002 from9; K:numeral-formation K-251 from9;'
+        + 'K:numeral-formation K-249 from10; K:numeral-formation K-250 from11; K:numeral-formation K-237 from11 to27; K:compare-size-extremes K-032 from28;'
+        + 'K:compare-size-extremes K-035 from28; K:compare-size-extremes K-037 from29; K:compare-size-extremes K-040 from29; K:count-forward-missing K-019 from23;'
+        + 'K:dot-to-dot-sequence K-294 from25; K:same-different-visual K-080; K:compare-groups K-606 from10; K:count-how-many K-006 from9;'
+        + 'K:numeral-formation K-252 from27; K:numeral-formation K-467 from27; K:before-after-back K-308 from24; K:compare-groups K-008 from8;'
+        + 'K:compare-groups K-009 from8; K:shadow-closure K-057 to7; K:spot-the-difference K-398 to7',
+      math: 'K:count-how-many K-002 from2; K:count-how-many K-004 from3; K:count-how-many K-006 from3; K:count-how-many K-024 from5; K:count-how-many K-027 from5;'
+        + 'K:conservation K-445 from6; K:draw-shapes K-372 from4; K:count-sides K-076 from6; K:compare-groups K-641 from7; K:compare-groups K-008 from8;'
+        + 'K:compare-groups K-009 from8; K:compare-groups K-010 from8; K:one-more-one-less K-443 from9; K:compare-size-extremes K-032 from28;'
+        + 'K:order-by-size K-033 from31; K:order-by-size K-036 from32; K:number-bonds-k K-414 from13; K:number-bonds-k K-415 from13; K:number-bonds-k K-416 from15;'
+        + 'K:number-bonds-k K-417 from15; K:number-bonds-k K-635 from16; K:number-bonds-k K-274 from17; K:number-bonds-k K-243 from17;'
+        + 'K:number-bonds-k K-277 from18; K:number-bonds-k K-276 from19; K:number-bonds-k K-456 from15; 1:make-10 K-457 from17; K:patterns K-049 from23;'
+        + 'K:patterns K-053 from25; K:count-forward-missing K-632 from24; K:before-after-back K-021 from21; K:before-after-back K-022 from21;'
+        + 'K:before-after-back K-023 from21; K:ordinal-position K-336 from26; K:ordinal-position K-320 from26; K:ordinal-position K-031 from25;'
+        + 'K:ordinal-position K-030 from25; K:combine-groups K-028 from10; K:take-away K-451 from11; 2:share-and-group K-639 from18; K:tally-marks K-014 from32;'
+        + 'K:estimate K-029 from33; 2:flat-or-solid G2-244 from29; 2:solids-in-real-life K-644 from30; K:one-to-one K-012 to1; K:scene-search K-059 from4 to4;'
+        + 'K:number-bonds-k K-167 from14; K:find-the-change K-161 from12; K:two-more-two-fewer K-162 from16; K:faces-of-solids K-822 from31',
+      numbers: 'K:scene-search K-070 from4; K:subitize K-018 from2; K:compare-groups K-010 from8; K:compare-size-extremes K-079 from30;'
+        + 'K:compare-size-extremes K-037 from29; K:compare-size-extremes K-040 from29; K:classify-count-kinds K-060 from31; K:tally-marks K-015 from32;'
+        + 'K:tally-marks K-025 from32; K:count-forward-missing K-019 from20; K:count-forward-missing K-020 from20; K:before-after-back K-022 from21;'
+        + 'K:ordinal-position K-320 from26; K:ordinal-position K-030 from25; K:number-bonds-k K-635 from16; K:number-bonds-k K-277 from18;'
+        + 'K:shape-naming K-265 from3; K:dot-to-dot-sequence K-295 from25; K:numeral-formation K-467 from27; K:compare-groups K-346 from10;'
+        + 'K:moves-on-a-track K-160 from22; K:two-more-two-fewer K-162 from16; K:faces-of-solids K-822 from31',
       logic: 'K:matrix-logic K-068; K:shadow-closure K-069; K:shadow-closure K-057; K:same-different-visual K-058; K:same-different-visual K-062;'
-        + 'K:same-different-visual K-078; K:grid-copy K-286; K:category-odd-one-out K-043',
-      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:mazes K-413; K:mazes K-408;'
-        + 'K:spot-the-difference K-061; K:spot-the-difference K-398; K:spot-the-difference K-399; K:shadow-closure K-057; K:same-different-visual K-062;'
-        + 'K:same-different-visual K-058; K:dot-to-dot-sequence K-285 from25; K:dot-to-dot-sequence K-296 from26; K:patterns K-077 from21; K:patterns K-050 from21;'
-        + 'K:patterns K-052 from21; K:colour-by-number K-266 from32; K:mazes K-411 from28; K:mazes K-242; K:spot-the-difference K-400;'
-        + 'K:grid-copy K-286; K:shadow-closure K-069; K:grid-copy K-502',
+        + 'K:same-different-visual K-078; K:grid-copy K-286',
+      closing: 'K:mazes K-406; K:mazes K-407; K:mazes K-413; K:mazes K-408; K:spot-the-difference K-061; K:spot-the-difference K-398; K:shadow-closure K-057;'
+        + 'K:same-different-visual K-062; K:same-different-visual K-058; K:dot-to-dot-sequence K-285 from24; K:dot-to-dot-sequence K-296 from25;'
+        + 'K:patterns K-077 from23; K:patterns K-050 from24; K:patterns K-052 from24; K:colour-by-number K-266 from35; K:mazes K-411 from28; K:mazes K-242;'
+        + 'K:spot-the-difference K-400; K:grid-copy K-286; K:shadow-closure K-069; K:grid-copy K-502; K:patterns-around-us K-166 from27',
     },
     // français (fr-units-k, 2026-12-22): from<n> = the week in which the type's own lesson is done. Left out: cards and scissors (K-324, K-347,
     // K-350, K-348, K-240, K-264, K-381, K-537), the class's own names or families (K-921, K-323, K-342), dictation one by one (K-907), two

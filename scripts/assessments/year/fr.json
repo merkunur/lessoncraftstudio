@@ -94,44 +94,25 @@
      ]
     },
     {
-     "unit": "frk-longueurs-et-masses",
-     "lesson": "K:compare-size-extremes",
-     "n": 1,
-     "title": "Le plus grand, le plus haut",
-     "type": "K-032",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:heavy-light",
-       "n": 6,
-       "title": "Lourd ou léger ?",
-       "type": "K-038"
-      },
-      {
-       "lesson": "K:compare-size-extremes#longueurs-et-masses",
-       "n": 2,
-       "title": "Long et court",
-       "type": "K-037"
-      },
-      {
-       "lesson": "K:order-by-size",
-       "n": 4,
-       "title": "Petit, moyen, grand",
-       "type": "K-033"
-      }
-     ]
+     "unit": "frk-problemes",
+     "lesson": "2:share-and-group",
+     "n": 7,
+     "title": "Partager équitablement",
+     "type": "K-639",
+     "rank": null,
+     "placed": "Sharing equally is the problem a child of grande section meets last; taking away has few tasks and the unit check prints them."
     },
     {
      "unit": "frk-composer-decomposer",
      "lesson": "K:number-bonds-k#composer-decomposer-6",
-     "n": 8,
+     "n": 9,
      "title": "Les compléments à 10",
      "type": "K-274",
      "rank": 1,
      "alts": [
       {
        "lesson": "K:number-bonds-k#composer-decomposer-8",
-       "n": 10,
+       "n": 11,
        "title": "Colorier les parties, trouver le tout",
        "type": "K-276"
       },
@@ -143,9 +124,37 @@
       },
       {
        "lesson": "K:number-bonds-k#composer-decomposer-5",
-       "n": 6,
+       "n": 7,
        "title": "Combien sont cachés sous le gobelet ?",
        "type": "K-635"
+      }
+     ]
+    },
+    {
+     "unit": "frk-suite-des-nombres",
+     "lesson": "K:before-after-back",
+     "n": 2,
+     "title": "Avant et après",
+     "type": "K-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-on",
+       "n": 6,
+       "title": "Surcompter à partir de la boîte",
+       "type": "K-444"
+      },
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 1,
+       "title": "Les nombres manquants sur la bande numérique",
+       "type": "K-019"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 10,
+       "title": "Premier, deuxième, troisième",
+       "type": "K-030"
       }
      ]
     },
@@ -178,41 +187,41 @@
      ]
     },
     {
-     "unit": "frk-suite-des-nombres",
-     "lesson": "K:before-after-back",
-     "n": 2,
-     "title": "Avant et après",
-     "type": "K-021",
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:count-on",
-       "n": 5,
-       "title": "Surcompter à partir de la boîte",
-       "type": "K-444"
+       "lesson": "K:heavy-light",
+       "n": 7,
+       "title": "Lourd ou léger ?",
+       "type": "K-038"
       },
       {
-       "lesson": "K:count-forward-missing",
-       "n": 1,
-       "title": "Les nombres manquants sur la bande numérique",
-       "type": "K-019"
+       "lesson": "K:compare-size-extremes#longueurs-et-masses",
+       "n": 2,
+       "title": "Long et court",
+       "type": "K-037"
       },
       {
-       "lesson": "K:ordinal-position",
-       "n": 9,
-       "title": "Premier, deuxième, troisième",
-       "type": "K-030"
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Petit, moyen, grand",
+       "type": "K-033"
       }
      ]
     },
     {
-     "unit": "frk-problemes",
-     "lesson": "2:share-and-group",
-     "n": 5,
-     "title": "Partager équitablement",
-     "type": "K-639",
+     "unit": "frk-solides-assemblages",
+     "lesson": "2:flat-or-solid",
+     "n": 1,
+     "title": "Plat ou en volume ?",
+     "type": "G2-244",
      "rank": null,
-     "placed": "Sharing equally is the problem a child of grande section meets last; taking away has few tasks and the unit check prints them."
+     "placed": "Flat shapes and solids told apart: the word of the programme of grande section."
     },
     {
      "unit": "frk-trier-representer",
@@ -241,15 +250,6 @@
        "type": "K-060"
       }
      ]
-    },
-    {
-     "unit": "frk-solides-assemblages",
-     "lesson": "2:flat-or-solid",
-     "n": 1,
-     "title": "Plat ou en volume ?",
-     "type": "G2-244",
-     "rank": null,
-     "placed": "Flat shapes and solids told apart: the word of the programme of grande section."
     }
    ]
   },
@@ -366,37 +366,37 @@
      ]
     },
     {
-     "unit": "frk-longueurs-et-masses",
-     "lesson": "K:compare-size-extremes",
-     "n": 1,
-     "title": "Le plus grand, le plus haut",
-     "type": "K-032",
+     "unit": "frk-problemes",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Enlever : combien en reste-t-il ?",
+     "type": "K-451",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:heavy-light",
-       "n": 6,
-       "title": "Lourd ou léger ?",
-       "type": "K-038"
+       "lesson": "2:share-and-group",
+       "n": 7,
+       "title": "Partager équitablement",
+       "type": "K-639"
       },
       {
-       "lesson": "K:compare-size-extremes#longueurs-et-masses",
-       "n": 2,
-       "title": "Long et court",
-       "type": "K-037"
+       "lesson": "K:combine-groups",
+       "n": 1,
+       "title": "Combien en tout ?",
+       "type": "K-028"
       },
       {
-       "lesson": "K:order-by-size",
+       "lesson": "1:word-problems",
        "n": 4,
-       "title": "Petit, moyen, grand",
-       "type": "K-033"
+       "title": "Deux couleurs : combien en tout ?",
+       "type": "K-643"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 83,
-    "of": 166,
+    "half": 92,
+    "of": 184,
     "units": [
      {
       "unit": "frk-denombrer-jusqu-a-10",
@@ -411,8 +411,8 @@
       "lastDay": 53
      },
      {
-      "unit": "frk-longueurs-et-masses",
-      "lastDay": 68
+      "unit": "frk-problemes",
+      "lastDay": 70
      }
     ]
    }
@@ -453,15 +453,6 @@
      "level": 1
     },
     {
-     "unit": "frk-longueurs-et-masses",
-     "lesson": "K:compare-size-extremes",
-     "n": 1,
-     "title": "Le plus grand, le plus haut",
-     "type": "K-032",
-     "rank": null,
-     "ruled": "Finding the biggest one is what a child brings from moyenne section; no reading and no writing."
-    },
-    {
      "unit": "frk-motifs",
      "lesson": "K:patterns",
      "n": 1,
@@ -469,6 +460,15 @@
      "type": "K-046",
      "rank": null,
      "ruled": "Going on with a pattern of two pictures is a goal of moyenne section in the French programme."
+    },
+    {
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
+     "rank": null,
+     "ruled": "Finding the biggest one is what a child brings from moyenne section; no reading and no writing."
     }
    ],
    "from": "entry",
@@ -1098,24 +1098,6 @@
      ]
     },
     {
-     "unit": "fr1-tables-addition",
-     "lesson": "1:fluency-within-20#tables-addition",
-     "n": 1,
-     "title": "D’abord jusqu’à la dizaine",
-     "type": "G1-439",
-     "rank": null,
-     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): sums from 11 to 18."
-    },
-    {
-     "unit": "fr1-longueurs-et-heures",
-     "lesson": "1:time-set-hands",
-     "n": 5,
-     "title": "Placer les aiguilles : les heures entières",
-     "type": "G1-233",
-     "rank": null,
-     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): full hours."
-    },
-    {
      "unit": "fr1-nombres-jusqu-a-100",
      "lesson": "1:tens-and-ones#nombres-jusqu-a-100-2",
      "n": 2,
@@ -1123,24 +1105,6 @@
      "type": "G1-120",
      "rank": null,
      "placed": "The end of CP is asked at the level of the end of CP (programme 2025): numbers from 70 to 99."
-    },
-    {
-     "unit": "fr1-monnaie",
-     "lesson": "1:coins",
-     "n": 1,
-     "title": "Compter la monnaie",
-     "type": "G1-228",
-     "rank": null,
-     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): coins and notes in euros."
-    },
-    {
-     "unit": "fr1-calculer-jusqu-a-100",
-     "lesson": "2:column-method",
-     "n": 8,
-     "title": "Poser une addition en colonnes",
-     "type": "G2-255",
-     "rank": null,
-     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): the written addition of two-digit numbers."
     },
     {
      "unit": "fr1-problemes",
@@ -1152,9 +1116,45 @@
      "placed": "The end of CP is asked at the level of the end of CP (programme 2025): finding the missing part."
     },
     {
+     "unit": "fr1-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition",
+     "n": 1,
+     "title": "D’abord jusqu’à la dizaine",
+     "type": "G1-439",
+     "rank": null,
+     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): sums from 11 to 18."
+    },
+    {
+     "unit": "fr1-monnaie",
+     "lesson": "1:change-money",
+     "n": 1,
+     "title": "Pièces et billets : combien d’argent y a-t-il ?",
+     "type": "G1-912",
+     "rank": null,
+     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): coins and notes in whole euros."
+    },
+    {
+     "unit": "fr1-calculer-jusqu-a-100",
+     "lesson": "2:column-method",
+     "n": 10,
+     "title": "Poser une addition en colonnes",
+     "type": "G2-255",
+     "rank": null,
+     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): the written addition of two-digit numbers."
+    },
+    {
+     "unit": "fr1-longueurs-et-heures",
+     "lesson": "1:time-set-hands",
+     "n": 8,
+     "title": "Placer les aiguilles : les heures entières",
+     "type": "G1-233",
+     "rank": null,
+     "placed": "The end of CP is asked at the level of the end of CP (programme 2025): full hours."
+    },
+    {
      "unit": "fr1-solides-suites-donnees",
      "lesson": "1:bar-graphs",
-     "n": 6,
+     "n": 9,
      "title": "Lire et construire un diagramme en barres",
      "type": "G1-143",
      "rank": null,
@@ -1233,6 +1233,12 @@
        "n": 4,
        "title": "Décrire une figure : sommets et côtés",
        "type": "G1-383"
+      },
+      {
+       "lesson": "1:code-a-path",
+       "n": 9,
+       "title": "Le robot de la classe : avance, pivote",
+       "type": "G1-920"
       }
      ]
     },
@@ -1274,18 +1280,37 @@
      "placed": "Moving on the number line to 20, forwards and backwards."
     },
     {
-     "unit": "fr1-tables-addition",
-     "lesson": "1:missing-number-equations",
-     "n": 4,
-     "title": "Le nombre manquant",
-     "type": "G1-218",
-     "rank": null,
-     "placed": "One missing number in an addition and one in a subtraction."
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:tens-and-ones#nombres-jusqu-a-100-2",
+     "n": 2,
+     "title": "Dizaines et unités",
+     "type": "G1-120",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:skip-counting",
+       "n": 6,
+       "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
+       "type": "G1-123"
+      },
+      {
+       "lesson": "1:hundreds-chart#nombres-jusqu-a-100",
+       "n": 5,
+       "title": "Le tableau des nombres jusqu’à 99",
+       "type": "G1-129"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 8,
+       "title": "Comparer et ranger les nombres à deux chiffres",
+       "type": "G1-137"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 105,
-    "of": 210,
+    "half": 120,
+    "of": 240,
     "units": [
      {
       "unit": "fr1-nombres-jusqu-a-10",
@@ -1293,19 +1318,19 @@
      },
      {
       "unit": "fr1-espace-figures-planes",
-      "lastDay": 34
+      "lastDay": 43
      },
      {
       "unit": "fr1-nombres-jusqu-a-20",
-      "lastDay": 62
+      "lastDay": 70
      },
      {
       "unit": "fr1-calculer-jusqu-a-20",
-      "lastDay": 78
+      "lastDay": 86
      },
      {
-      "unit": "fr1-tables-addition",
-      "lastDay": 99
+      "unit": "fr1-nombres-jusqu-a-100",
+      "lastDay": 110
      }
     ]
    }
@@ -1378,44 +1403,44 @@
      "placed": "As many, more, fewer: groups are compared before written numbers."
     },
     {
-     "unit": "frk-longueurs-et-masses",
-     "lesson": "K:compare-size-extremes",
-     "n": 1,
-     "title": "Le plus grand, le plus haut",
-     "type": "K-032",
+     "unit": "frk-problemes",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Enlever : combien en reste-t-il ?",
+     "type": "K-451",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:heavy-light",
-       "n": 6,
-       "title": "Lourd ou léger ?",
-       "type": "K-038"
+       "lesson": "2:share-and-group",
+       "n": 7,
+       "title": "Partager équitablement",
+       "type": "K-639"
       },
       {
-       "lesson": "K:compare-size-extremes#longueurs-et-masses",
-       "n": 2,
-       "title": "Long et court",
-       "type": "K-037"
+       "lesson": "K:combine-groups",
+       "n": 1,
+       "title": "Combien en tout ?",
+       "type": "K-028"
       },
       {
-       "lesson": "K:order-by-size",
+       "lesson": "1:word-problems",
        "n": 4,
-       "title": "Petit, moyen, grand",
-       "type": "K-033"
+       "title": "Deux couleurs : combien en tout ?",
+       "type": "K-643"
       }
      ]
     },
     {
      "unit": "frk-composer-decomposer",
      "lesson": "K:number-bonds-k#composer-decomposer-6",
-     "n": 8,
+     "n": 9,
      "title": "Les compléments à 10",
      "type": "K-274",
      "rank": 1,
      "alts": [
       {
        "lesson": "K:number-bonds-k#composer-decomposer-8",
-       "n": 10,
+       "n": 11,
        "title": "Colorier les parties, trouver le tout",
        "type": "K-276"
       },
@@ -1427,9 +1452,37 @@
       },
       {
        "lesson": "K:number-bonds-k#composer-decomposer-5",
-       "n": 6,
+       "n": 7,
        "title": "Combien sont cachés sous le gobelet ?",
        "type": "K-635"
+      }
+     ]
+    },
+    {
+     "unit": "frk-suite-des-nombres",
+     "lesson": "K:before-after-back",
+     "n": 2,
+     "title": "Avant et après",
+     "type": "K-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-on",
+       "n": 6,
+       "title": "Surcompter à partir de la boîte",
+       "type": "K-444"
+      },
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 1,
+       "title": "Les nombres manquants sur la bande numérique",
+       "type": "K-019"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 10,
+       "title": "Premier, deuxième, troisième",
+       "type": "K-030"
       }
      ]
     },
@@ -1462,58 +1515,30 @@
      ]
     },
     {
-     "unit": "frk-suite-des-nombres",
-     "lesson": "K:before-after-back",
-     "n": 2,
-     "title": "Avant et après",
-     "type": "K-021",
+     "unit": "frk-longueurs-et-masses",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Le plus grand, le plus haut",
+     "type": "K-032",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:count-on",
-       "n": 5,
-       "title": "Surcompter à partir de la boîte",
-       "type": "K-444"
+       "lesson": "K:heavy-light",
+       "n": 7,
+       "title": "Lourd ou léger ?",
+       "type": "K-038"
       },
       {
-       "lesson": "K:count-forward-missing",
-       "n": 1,
-       "title": "Les nombres manquants sur la bande numérique",
-       "type": "K-019"
+       "lesson": "K:compare-size-extremes#longueurs-et-masses",
+       "n": 2,
+       "title": "Long et court",
+       "type": "K-037"
       },
       {
-       "lesson": "K:ordinal-position",
-       "n": 9,
-       "title": "Premier, deuxième, troisième",
-       "type": "K-030"
-      }
-     ]
-    },
-    {
-     "unit": "frk-problemes",
-     "lesson": "K:take-away",
-     "n": 2,
-     "title": "Enlever : combien en reste-t-il ?",
-     "type": "K-451",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "K:combine-groups",
-       "n": 1,
-       "title": "Combien en tout ?",
-       "type": "K-028"
-      },
-      {
-       "lesson": "1:word-problems",
-       "n": 3,
-       "title": "Deux couleurs : combien en tout ?",
-       "type": "K-643"
-      },
-      {
-       "lesson": "2:share-and-group",
-       "n": 5,
-       "title": "Partager équitablement",
-       "type": "K-639"
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Petit, moyen, grand",
+       "type": "K-033"
       }
      ]
     }
@@ -1521,13 +1546,13 @@
    "from": "end-of-K",
    "cut": [
     {
-     "unit": "frk-trier-representer",
-     "lesson": "K:tally-marks",
+     "unit": "frk-solides-assemblages",
+     "lesson": "2:solids-in-real-life",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
     },
     {
-     "unit": "frk-solides-assemblages",
-     "lesson": "2:solids-in-real-life",
+     "unit": "frk-trier-representer",
+     "lesson": "K:tally-marks",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
     }
    ]
@@ -2112,6 +2137,12 @@
        "type": "G1-220"
       },
       {
+       "lesson": "2:addition-tables-both-ways",
+       "n": 5,
+       "title": "8 + 6, c’est 14 ; et 14, c’est 8 et combien ?",
+       "type": "G2-168"
+      },
+      {
        "lesson": "1:fluency-within-20#tables-addition-3",
        "n": 2,
        "title": "Soustraire en passant par la dizaine",
@@ -2122,11 +2153,57 @@
     {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
-     "n": 5,
+     "n": 6,
      "title": "Décomposer et recomposer les nombres",
      "type": "G2-401",
      "rank": null,
      "placed": "Hundreds, tens and ones written as a sum."
+    },
+    {
+     "unit": "fr2-heure-monnaie",
+     "lesson": "1:time-set-hands#heure-monnaie",
+     "n": 2,
+     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
+     "type": "G1-234",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:time-5-min-quarter",
+       "n": 3,
+       "title": "Et quart, et demie, moins le quart ?",
+       "type": "G2-250"
+      },
+      {
+       "lesson": "1:coins#heure-monnaie",
+       "n": 6,
+       "title": "Compter les pièces en centimes",
+       "type": "G1-231"
+      },
+      {
+       "lesson": "2:shopping-money#heure-monnaie-2",
+       "n": 10,
+       "title": "Rendre la monnaie",
+       "type": "G2-293"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-heure-monnaie",
+     "lesson": "2:shopping-money#heure-monnaie",
+     "n": 9,
+     "title": "Problèmes de monnaie : le total",
+     "type": "G2-291",
+     "rank": null,
+     "ruled": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): a total in euros and cents."
+    },
+    {
+     "unit": "fr2-pair-impair-fractions",
+     "lesson": "3:compare-fractions",
+     "n": 10,
+     "title": "Comparer des fractions",
+     "type": "G3-319",
+     "rank": null,
+     "placed": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): comparing two fractions."
     },
     {
      "unit": "fr2-problemes-100",
@@ -2157,24 +2234,6 @@
      ]
     },
     {
-     "unit": "fr2-calcul-pose-1000",
-     "lesson": "2:column-method#calcul-pose-1000-2",
-     "n": 4,
-     "title": "Opérations posées : révision",
-     "type": "G2-259",
-     "rank": null,
-     "placed": "Written additions and subtractions with three digits."
-    },
-    {
-     "unit": "fr2-figures-solides",
-     "lesson": "3:volume-cubes",
-     "n": 5,
-     "title": "Compter les cubes d’un assemblage",
-     "type": "G3-346",
-     "rank": null,
-     "placed": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): counting the cubes of a building, hidden ones too."
-    },
-    {
      "unit": "fr2-multiplication",
      "lesson": "3:times-tables",
      "n": 7,
@@ -2184,59 +2243,31 @@
      "placed": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): products of the tables of 2, 5 and 10."
     },
     {
-     "unit": "fr2-pair-impair-fractions",
-     "lesson": "3:compare-fractions",
-     "n": 9,
-     "title": "Comparer des fractions",
-     "type": "G3-319",
+     "unit": "fr2-figures-solides",
+     "lesson": "3:volume-cubes",
+     "n": 8,
+     "title": "Compter les cubes d’un assemblage",
+     "type": "G3-346",
      "rank": null,
-     "placed": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): comparing two fractions."
+     "placed": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): counting the cubes of a building, hidden ones too."
+    },
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:column-method#calcul-pose-1000-2",
+     "n": 4,
+     "title": "Opérations posées : révision",
+     "type": "G2-259",
+     "rank": null,
+     "placed": "Written additions and subtractions with three digits."
     },
     {
      "unit": "fr2-longueurs-masses",
      "lesson": "2:mass-grams",
-     "n": 4,
+     "n": 7,
      "title": "Lire la balance en grammes",
      "type": "G2-261",
      "rank": null,
      "placed": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): reading a mass."
-    },
-    {
-     "unit": "fr2-heure-monnaie",
-     "lesson": "1:time-set-hands#heure-monnaie",
-     "n": 2,
-     "title": "Placer les aiguilles : et demie, et quart, moins le quart",
-     "type": "G1-234",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:time-5-min-quarter",
-       "n": 3,
-       "title": "Et quart, et demie, moins le quart ?",
-       "type": "G2-250"
-      },
-      {
-       "lesson": "1:coins#heure-monnaie",
-       "n": 5,
-       "title": "Compter les pièces en centimes",
-       "type": "G1-231"
-      },
-      {
-       "lesson": "2:shopping-money#heure-monnaie-2",
-       "n": 7,
-       "title": "Rendre la monnaie",
-       "type": "G2-293"
-      }
-     ]
-    },
-    {
-     "unit": "fr2-heure-monnaie",
-     "lesson": "2:shopping-money#heure-monnaie",
-     "n": 6,
-     "title": "Problèmes de monnaie : le total",
-     "type": "G2-291",
-     "rank": null,
-     "ruled": "The end of CE1 is asked at the level of the end of CE1 (programme 2025): a total in euros and cents."
     },
     {
      "unit": "fr2-donnees-quadrillages",
@@ -2257,6 +2288,12 @@
        "n": 4,
        "title": "Se repérer sur un quadrillage",
        "type": "G2-279"
+      },
+      {
+       "lesson": "2:program-a-path",
+       "n": 6,
+       "title": "Programmer le robot, trouver l’erreur",
+       "type": "G2-167"
       }
      ]
     }
@@ -2286,16 +2323,44 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:doubles-halves#tables-addition",
-       "n": 3,
-       "title": "Doubles et moitiés sans images",
-       "type": "G1-298"
+       "lesson": "1:fact-families#tables-addition-2",
+       "n": 4,
+       "title": "Familles d’opérations jusqu’à 20",
+       "type": "G1-220"
       },
+      {
+       "lesson": "2:addition-tables-both-ways",
+       "n": 5,
+       "title": "8 + 6, c’est 14 ; et 14, c’est 8 et combien ?",
+       "type": "G2-168"
+      },
+      {
+       "lesson": "1:fluency-within-20#tables-addition-3",
+       "n": 2,
+       "title": "Soustraire en passant par la dizaine",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:doubles-halves#tables-addition",
+     "n": 3,
+     "title": "Doubles et moitiés sans images",
+     "type": "G1-298",
+     "rank": 2,
+     "alts": [
       {
        "lesson": "1:fact-families#tables-addition-2",
        "n": 4,
        "title": "Familles d’opérations jusqu’à 20",
        "type": "G1-220"
+      },
+      {
+       "lesson": "2:addition-tables-both-ways",
+       "n": 5,
+       "title": "8 + 6, c’est 14 ; et 14, c’est 8 et combien ?",
+       "type": "G2-168"
       },
       {
        "lesson": "1:fluency-within-20#tables-addition-3",
@@ -2308,7 +2373,7 @@
     {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
-     "n": 5,
+     "n": 6,
      "title": "Décomposer et recomposer les nombres",
      "type": "G2-401",
      "rank": null,
@@ -2330,7 +2395,7 @@
       },
       {
        "lesson": "2:column-method#additionner-soustraire-100",
-       "n": 5,
+       "n": 6,
        "title": "Additions et soustractions posées",
        "type": "G2-256"
       },
@@ -2342,62 +2407,34 @@
       },
       {
        "lesson": "2:subtract-with-blocks",
-       "n": 4,
+       "n": 5,
        "title": "Soustraire en cassant une dizaine",
        "type": "G2-513"
       }
      ]
     },
     {
-     "unit": "fr2-problemes-100",
-     "lesson": "2:two-step-word-problems",
-     "n": 1,
-     "title": "Problèmes jusqu’à 100 avec un schéma en barres",
-     "type": "G2-509",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:two-step-word-problems#problemes-100",
-       "n": 2,
-       "title": "Combien au début ?",
-       "type": "G2-510"
-      },
-      {
-       "lesson": "1:word-problems#problemes-100",
-       "n": 3,
-       "title": "Problèmes de comparaison : combien de plus, de moins ?",
-       "type": "G1-511"
-      },
-      {
-       "lesson": "2:two-step-word-problems#problemes-100-3",
-       "n": 5,
-       "title": "Problèmes en deux étapes",
-       "type": "G2-511"
-      }
-     ]
+     "unit": "fr2-heure-monnaie",
+     "lesson": "2:time-5-min-quarter",
+     "n": 3,
+     "title": "Et quart, et demie, moins le quart ?",
+     "type": "G2-250",
+     "rank": null,
+     "placed": "Reading half past and quarter to; setting the hands is asked at the end of the year."
     },
     {
-     "unit": "fr2-calcul-pose-1000",
-     "lesson": "2:column-method#calcul-pose-1000-2",
-     "n": 4,
-     "title": "Opérations posées : révision",
-     "type": "G2-259",
+     "unit": "fr2-pair-impair-fractions",
+     "lesson": "2:odd-even",
+     "n": 3,
+     "title": "Pair ou impair jusqu’à 100",
+     "type": "G2-351",
      "rank": null,
-     "placed": "Written additions and subtractions with three digits."
-    },
-    {
-     "unit": "fr2-figures-solides",
-     "lesson": "2:2d-attributes",
-     "n": 1,
-     "title": "Trier les figures selon leurs côtés",
-     "type": "G2-241",
-     "rank": null,
-     "placed": "Counting the sides of a polygon; the cubes stand in the check of the end of the year."
+     "placed": "Even or odd to 100; comparing fractions is asked at the end of the year."
     }
    ],
    "taughtBy": {
-    "half": 102,
-    "of": 204,
+    "half": 120,
+    "of": 240,
     "units": [
      {
       "unit": "fr2-tables-addition",
@@ -2405,23 +2442,19 @@
      },
      {
       "unit": "fr2-nombres-jusqu-a-1000",
-      "lastDay": 39
+      "lastDay": 45
      },
      {
       "unit": "fr2-additionner-soustraire-100",
-      "lastDay": 58
+      "lastDay": 66
      },
      {
-      "unit": "fr2-problemes-100",
-      "lastDay": 72
+      "unit": "fr2-heure-monnaie",
+      "lastDay": 92
      },
      {
-      "unit": "fr2-calcul-pose-1000",
-      "lastDay": 85
-     },
-     {
-      "unit": "fr2-figures-solides",
-      "lastDay": 101
+      "unit": "fr2-pair-impair-fractions",
+      "lastDay": 120
      }
     ]
    }
@@ -2462,6 +2495,24 @@
      "placed": "Forwards and backwards on the number line, results from 11 to 20."
     },
     {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:skip-counting",
+     "n": 6,
+     "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
+     "type": "G1-123",
+     "rank": null,
+     "placed": "Counting by tens from any number."
+    },
+    {
+     "unit": "fr1-problemes",
+     "lesson": "1:word-problems#problemes-3",
+     "n": 2,
+     "title": "Trouver la partie manquante",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "Solving one-step problems is a core skill on arrival in CE1."
+    },
+    {
      "unit": "fr1-tables-addition",
      "lesson": "1:missing-number-equations",
      "n": 4,
@@ -2471,40 +2522,22 @@
      "placed": "One missing number in an addition and one in a subtraction."
     },
     {
+     "unit": "fr1-monnaie",
+     "lesson": "1:change-money#payer",
+     "n": 4,
+     "title": "Payer avec le moins de billets et de pièces",
+     "type": "G1-912",
+     "rank": null,
+     "placed": "Paying a price exactly, in whole euros, is a goal of the end of CP."
+    },
+    {
      "unit": "fr1-longueurs-et-heures",
      "lesson": "1:measure-length-units#longueurs-et-heures",
      "n": 2,
      "title": "Mesurer sans trou ni chevauchement",
      "type": "G1-139",
      "rank": null,
-     "placed": "Measuring a line in centimetres."
-    },
-    {
-     "unit": "fr1-nombres-jusqu-a-100",
-     "lesson": "1:skip-counting",
-     "n": 5,
-     "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
-     "type": "G1-123",
-     "rank": null,
-     "placed": "Counting by tens from any number."
-    },
-    {
-     "unit": "fr1-monnaie",
-     "lesson": "2:shopping-money",
-     "n": 3,
-     "title": "Payer le prix exact",
-     "type": "G2-472",
-     "rank": null,
-     "placed": "Paying a price exactly."
-    },
-    {
-     "unit": "fr1-problemes",
-     "lesson": "1:word-problems#problemes-3",
-     "n": 2,
-     "title": "Trouver la partie manquante",
-     "type": "G1-567",
-     "rank": null,
-     "ruled": "Solving one-step problems is a core skill on arrival in CE1; the unit is taught last in CP and the limit of eight parts had cut it."
+     "ruled": "Measuring a line in centimetres. The unit is taught late in CP and the limit of eight parts had cut it."
     }
    ],
    "from": "end-of-1",
@@ -2515,8 +2548,8 @@
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     },
     {
-     "unit": "fr1-problemes",
-     "lesson": "1:bar-model",
+     "unit": "fr1-longueurs-et-heures",
+     "lesson": "1:measure-length-units#longueurs-et-heures",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     },
     {
@@ -3172,53 +3205,77 @@
    "plan": "plan-3-math",
    "parts": [
     {
-     "unit": "fr3-nombres-jusqu-a-10000",
-     "lesson": "3:compare-4-digit",
-     "n": 2,
-     "title": "Comparer les nombres à quatre chiffres",
-     "type": "G3-325",
+     "unit": "fr3-solides-patrons",
+     "lesson": "3:faces-edges-vertices#nommer-les-solides",
+     "n": 1,
+     "title": "Six solides et leurs faces planes",
+     "type": "G3-911",
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:arithmetic-patterns",
-       "n": 3,
-       "title": "Trouver la règle d’une suite de nombres",
-       "type": "G3-326"
+       "lesson": "3:faces-edges-vertices#compter-et-deviner",
+       "n": 2,
+       "title": "Qui suis-je ? Faces, arêtes, sommets",
+       "type": "G3-911"
       },
       {
-       "lesson": "3:rounding",
-       "n": 5,
-       "title": "Arrondir à la centaine",
-       "type": "G3-323"
+       "lesson": "3:cube-nets-and-tipping#faces-opposees-et-pave",
+       "n": 4,
+       "title": "Faces opposées, patron du pavé",
+       "type": "G3-994"
+      },
+      {
+       "lesson": "3:cube-nets-and-tipping#patron-du-cube",
+       "n": 3,
+       "title": "Est-ce le patron d’un cube ?",
+       "type": "G3-994"
       }
      ]
     },
     {
-     "unit": "fr3-calcul-pose",
-     "lesson": "3:column-regrouping#calcul-pose",
-     "n": 1,
-     "title": "Additions et soustractions posées avec retenue",
-     "type": "G3-357",
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:compare-4-digit",
+     "n": 5,
+     "title": "Comparer les nombres à quatre chiffres",
+     "type": "G3-325",
      "rank": null,
-     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): written additions and subtractions with carrying."
+     "placed": "Comparing numbers up to 10 000 is the goal of the end of CE2."
     },
     {
      "unit": "fr3-tables-multiplication",
      "lesson": "3:times-tables#tables-multiplication-3",
      "n": 4,
      "title": "Les tables de 8 et de 9",
-     "type": "G3-405",
+     "type": "G3-404",
      "rank": null,
      "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): the tables of 8 and 9."
     },
     {
-     "unit": "fr3-tables-multiplication",
-     "lesson": "3:times-tables#tables-multiplication-6",
-     "n": 8,
-     "title": "Décomposer une multiplication difficile",
-     "type": "G3-483",
+     "unit": "fr3-calcul-pose",
+     "lesson": "3:column-regrouping#calcul-pose",
+     "n": 2,
+     "title": "Additions et soustractions posées avec retenue",
+     "type": "G3-357",
      "rank": null,
-     "ruled": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): multiplying a two-digit number by a one-digit number."
+     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): written additions and subtractions with carrying."
+    },
+    {
+     "unit": "fr3-grandeurs-monnaie",
+     "lesson": "3:thermometer",
+     "n": 4,
+     "title": "Lire un thermomètre",
+     "type": "G3-345",
+     "rank": null,
+     "placed": "Reading a scale at the end of the year; prices are asked in the unit check."
+    },
+    {
+     "unit": "fr3-problemes-donnees",
+     "lesson": "3:two-step-word-problems",
+     "n": 5,
+     "title": "Problèmes en deux étapes jusqu’à 1 000",
+     "type": "G3-485",
+     "rank": null,
+     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): a problem in two steps."
     },
     {
      "unit": "fr3-division",
@@ -3230,13 +3287,65 @@
      "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): exact divisions from the tables."
     },
     {
-     "unit": "fr3-problemes-donnees",
-     "lesson": "3:two-step-word-problems",
-     "n": 3,
-     "title": "Problèmes en deux étapes jusqu’à 1 000",
-     "type": "G3-485",
+     "unit": "fr3-fractions",
+     "lesson": "3:fraction-number-line#fractions",
+     "n": 2,
+     "title": "Écrire et placer une fraction sur la droite",
+     "type": "G3-481",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:fractions-sums-of-unit-fractions#additionner-et-soustraire",
+       "n": 6,
+       "title": "Additionner des fractions : des parts de même taille",
+       "type": "G3-912"
+      },
+      {
+       "lesson": "3:fraction-number-line",
+       "n": 1,
+       "title": "Les fractions sur la droite graduée",
+       "type": "G3-317"
+      },
+      {
+       "lesson": "3:line-plot-halves",
+       "n": 3,
+       "title": "Les demis : des mesures non entières",
+       "type": "G3-335"
+      },
+      {
+       "lesson": "3:equivalent-fractions",
+       "n": 4,
+       "title": "Fractions égales : même quantité, autre nom",
+       "type": "G3-318"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-symetrie",
+     "lesson": "2:symmetry-line",
+     "n": 1,
+     "title": "Axe de symétrie ou pas ?",
+     "type": "G2-247",
      "rank": null,
-     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): a problem in two steps."
+     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): recognising an axis of symmetry."
+    },
+    {
+     "unit": "fr3-multiplier-de-grands-nombres",
+     "lesson": "3:multiply-in-steps#dizaines-et-unites",
+     "n": 3,
+     "title": "Calculer 23 × 7 en deux morceaux",
+     "type": "G3-636",
+     "rank": null,
+     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): multiplying a two-digit number by a one-digit number."
+    },
+    {
+     "unit": "fr3-perimetre-figures",
+     "lesson": "3:perimeter",
+     "n": 4,
+     "title": "Le tour du contour : le périmètre",
+     "type": "G3-337",
+     "rank": null,
+     "placed": "The perimeter of a polygon is the goal of the end of CE2; converting lengths is a tool for it."
     },
     {
      "unit": "fr3-heure-durees",
@@ -3265,99 +3374,6 @@
        "type": "G3-356"
       }
      ]
-    },
-    {
-     "unit": "fr3-grandeurs-monnaie",
-     "lesson": "3:thermometer",
-     "n": 1,
-     "title": "Lire un thermomètre",
-     "type": "G3-345",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "2:mass-grams#grandeurs-monnaie",
-       "n": 2,
-       "title": "Lire les graduations : masses et contenances",
-       "type": "G2-262"
-      },
-      {
-       "lesson": "2:read-jugs",
-       "n": 3,
-       "title": "Lire le verre doseur en décilitres",
-       "type": "G2-503"
-      },
-      {
-       "lesson": "2:shopping-money#grandeurs-monnaie",
-       "n": 4,
-       "title": "Problèmes de monnaie : trois articles",
-       "type": "G2-292"
-      }
-     ]
-    },
-    {
-     "unit": "fr3-perimetre-figures",
-     "lesson": "3:perimeter",
-     "n": 1,
-     "title": "Le tour du contour : le périmètre",
-     "type": "G3-337",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "3:same-perimeter",
-       "n": 2,
-       "title": "Même tour, autre forme",
-       "type": "G3-339"
-      },
-      {
-       "lesson": "3:right-angles#perimetre-figures",
-       "n": 3,
-       "title": "L’angle droit à l’équerre, avant les quadrilatères",
-       "type": "G3-341"
-      },
-      {
-       "lesson": "3:classify-quadrilaterals",
-       "n": 4,
-       "title": "Les quadrilatères : carré et rectangle",
-       "type": "G3-340"
-      }
-     ]
-    },
-    {
-     "unit": "fr3-symetrie",
-     "lesson": "2:symmetry-line",
-     "n": 1,
-     "title": "Axe de symétrie ou pas ?",
-     "type": "G2-247",
-     "rank": null,
-     "placed": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): recognising an axis of symmetry."
-    },
-    {
-     "unit": "fr3-fractions",
-     "lesson": "3:fraction-number-line#fractions",
-     "n": 2,
-     "title": "Écrire et placer une fraction sur la droite",
-     "type": "G3-481",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "3:fraction-number-line",
-       "n": 1,
-       "title": "Les fractions sur la droite graduée",
-       "type": "G3-317"
-      },
-      {
-       "lesson": "3:line-plot-halves",
-       "n": 3,
-       "title": "Les demis : des mesures non entières",
-       "type": "G3-335"
-      },
-      {
-       "lesson": "3:equivalent-fractions",
-       "n": 4,
-       "title": "Fractions égales : même quantité, autre nom",
-       "type": "G3-318"
-      }
-     ]
     }
    ]
   },
@@ -3370,67 +3386,53 @@
    "plan": "plan-3-math",
    "parts": [
     {
-     "unit": "fr3-nombres-jusqu-a-10000",
-     "lesson": "3:compare-4-digit",
+     "unit": "fr3-solides-patrons",
+     "lesson": "3:faces-edges-vertices#compter-et-deviner",
      "n": 2,
-     "title": "Comparer les nombres à quatre chiffres",
-     "type": "G3-325",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "3:rounding",
-       "n": 5,
-       "title": "Arrondir à la centaine",
-       "type": "G3-323"
-      }
-     ]
-    },
-    {
-     "unit": "fr3-nombres-jusqu-a-10000",
-     "lesson": "3:arithmetic-patterns",
-     "n": 3,
-     "title": "Trouver la règle d’une suite de nombres",
-     "type": "G3-326",
+     "title": "Qui suis-je ? Faces, arêtes, sommets",
+     "type": "G3-911",
      "rank": 2,
      "alts": [
       {
-       "lesson": "3:rounding",
-       "n": 5,
-       "title": "Arrondir à la centaine",
-       "type": "G3-323"
-      }
-     ]
-    },
-    {
-     "unit": "fr3-calcul-pose",
-     "lesson": "3:column-regrouping#calcul-pose",
-     "n": 1,
-     "title": "Additions et soustractions posées avec retenue",
-     "type": "G3-357",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "3:parity-of-sums",
-       "n": 5,
-       "title": "Somme paire ou impaire ? Décider sans calculer",
-       "type": "G3-386"
+       "lesson": "3:faces-edges-vertices#nommer-les-solides",
+       "n": 1,
+       "title": "Six solides et leurs faces planes",
+       "type": "G3-911"
       },
       {
-       "lesson": "3:balance-equations",
+       "lesson": "3:cube-nets-and-tipping#faces-opposees-et-pave",
        "n": 4,
-       "title": "Faire l’équilibre",
-       "type": "G3-350"
+       "title": "Faces opposées, patron du pavé",
+       "type": "G3-994"
       }
      ]
     },
     {
-     "unit": "fr3-calcul-pose",
-     "lesson": "3:column-regrouping#calcul-pose-2",
-     "n": 2,
-     "title": "Soustractions posées avec des zéros",
-     "type": "G3-362",
+     "unit": "fr3-solides-patrons",
+     "lesson": "3:cube-nets-and-tipping#patron-du-cube",
+     "n": 3,
+     "title": "Est-ce le patron d’un cube ?",
+     "type": "G3-994",
      "rank": null,
-     "ruled": "The written subtraction beside the written addition."
+     "placed": "The net of the cube; naming the solids is asked at the end of the year."
+    },
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:thousand-bundled#plusieurs-ecritures",
+     "n": 4,
+     "title": "Un nombre, plusieurs écritures",
+     "type": "G3-171",
+     "rank": null,
+     "placed": "A number of four digits in thousands, hundreds and tens is the goal of the unit."
+    },
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:compare-4-digit",
+     "n": 5,
+     "title": "Comparer les nombres à quatre chiffres",
+     "type": "G3-325",
+     "rank": null,
+     "ruled": "Comparing numbers of four digits."
     },
     {
      "unit": "fr3-tables-multiplication",
@@ -3442,34 +3444,47 @@
      "placed": "The tables of 6 and 7."
     },
     {
-     "unit": "fr3-division",
-     "lesson": "3:division-sharing",
-     "n": 1,
-     "title": "Partager équitablement : la division",
-     "type": "G3-309",
+     "unit": "fr3-calcul-pose",
+     "lesson": "3:column-regrouping#calcul-pose-2",
+     "n": 3,
+     "title": "Soustractions posées avec des zéros",
+     "type": "G3-362",
      "rank": null,
-     "placed": "Exact divisions from the tables."
+     "ruled": "The written subtraction beside the written addition."
+    },
+    {
+     "unit": "fr3-grandeurs-monnaie",
+     "lesson": "3:gram-kilogram-tonne",
+     "n": 7,
+     "title": "Gramme, kilogramme, tonne",
+     "type": "G3-178",
+     "rank": null,
+     "placed": "Grams, kilograms and tonnes are new in CE2."
     }
    ],
    "taughtBy": {
-    "half": 87.5,
-    "of": 175,
+    "half": 121,
+    "of": 242,
     "units": [
      {
-      "unit": "fr3-nombres-jusqu-a-10000",
-      "lastDay": 20
+      "unit": "fr3-solides-patrons",
+      "lastDay": 11
      },
      {
-      "unit": "fr3-calcul-pose",
-      "lastDay": 36
+      "unit": "fr3-nombres-jusqu-a-10000",
+      "lastDay": 37
      },
      {
       "unit": "fr3-tables-multiplication",
-      "lastDay": 60
+      "lastDay": 63
      },
      {
-      "unit": "fr3-division",
-      "lastDay": 76
+      "unit": "fr3-calcul-pose",
+      "lastDay": 84
+     },
+     {
+      "unit": "fr3-grandeurs-monnaie",
+      "lastDay": 110
      }
     ]
    },
@@ -3510,6 +3525,12 @@
        "type": "G1-220"
       },
       {
+       "lesson": "2:addition-tables-both-ways",
+       "n": 5,
+       "title": "8 + 6, c’est 14 ; et 14, c’est 8 et combien ?",
+       "type": "G2-168"
+      },
+      {
        "lesson": "1:fluency-within-20#tables-addition-3",
        "n": 2,
        "title": "Soustraire en passant par la dizaine",
@@ -3520,7 +3541,7 @@
     {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
-     "n": 5,
+     "n": 6,
      "title": "Décomposer et recomposer les nombres",
      "type": "G2-401",
      "rank": null,
@@ -3542,7 +3563,7 @@
       },
       {
        "lesson": "2:column-method#additionner-soustraire-100",
-       "n": 5,
+       "n": 6,
        "title": "Additions et soustractions posées",
        "type": "G2-256"
       },
@@ -3554,11 +3575,20 @@
       },
       {
        "lesson": "2:subtract-with-blocks",
-       "n": 4,
+       "n": 5,
        "title": "Soustraire en cassant une dizaine",
        "type": "G2-513"
       }
      ]
+    },
+    {
+     "unit": "fr2-pair-impair-fractions",
+     "lesson": "3:compare-fractions",
+     "n": 10,
+     "title": "Comparer des fractions",
+     "type": "G3-319",
+     "rank": null,
+     "placed": "Comparing two fractions of the same denominator or with numerator 1."
     },
     {
      "unit": "fr2-problemes-100",
@@ -3570,13 +3600,13 @@
      "placed": "Finding what there was at the beginning."
     },
     {
-     "unit": "fr2-calcul-pose-1000",
-     "lesson": "2:column-method#calcul-pose-1000-2",
-     "n": 4,
-     "title": "Opérations posées : révision",
-     "type": "G2-259",
+     "unit": "fr2-multiplication",
+     "lesson": "2:skip-count-3-4",
+     "n": 6,
+     "title": "Compter de 3 en 3, de 4 en 4",
+     "type": "G2-207",
      "rank": null,
-     "placed": "Written additions and subtractions with three digits."
+     "placed": "Counting by threes and fours leads into the tables of CE2."
     },
     {
      "unit": "fr2-figures-solides",
@@ -3588,40 +3618,682 @@
      "placed": "Polygons and their number of sides."
     },
     {
-     "unit": "fr2-multiplication",
-     "lesson": "2:skip-count-3-4",
-     "n": 6,
-     "title": "Compter de 3 en 3, de 4 en 4",
-     "type": "G2-207",
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:column-method#calcul-pose-1000-2",
+     "n": 4,
+     "title": "Opérations posées : révision",
+     "type": "G2-259",
      "rank": null,
-     "placed": "Counting by threes and fours leads into the tables of CE2."
-    },
-    {
-     "unit": "fr2-pair-impair-fractions",
-     "lesson": "3:compare-fractions",
-     "n": 9,
-     "title": "Comparer des fractions",
-     "type": "G3-319",
-     "rank": null,
-     "placed": "Comparing two fractions of the same denominator or with numerator 1."
+     "ruled": "Written additions and subtractions with three digits."
     }
    ],
    "from": "end-of-2",
    "cut": [
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:hundred-more-less",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
     {
      "unit": "fr2-longueurs-masses",
      "lesson": "1:measure-length-units#longueurs-masses",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     },
     {
-     "unit": "fr2-heure-monnaie",
-     "lesson": "1:time-set-hands#heure-monnaie",
-     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
-    },
-    {
      "unit": "fr2-donnees-quadrillages",
      "lesson": "2:bar-graphs",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr2-heure-monnaie",
+     "lesson": "1:time-set-hands#heure-monnaie",
+     "reason": "The clock is taught again in the first weeks of CE2; the place goes to the fractions of CE1."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluations-francais-ce2",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lesson": "2:sentence-types#types-de-phrases",
+     "n": 4,
+     "title": "Déclarative, interrogative, impérative",
+     "type": "G3-451",
+     "rank": null,
+     "placed": "The three types of sentences are a goal of the end of CE2; the complements are asked in the middle of the year.",
+     "alts": [
+      {
+       "lesson": "2:expansion-test#les-complements",
+       "n": 3,
+       "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase",
+       "type": "G2-892"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lesson": "3:story-evidence#dans-le-texte-ou-entre-les-lignes",
+     "n": 3,
+     "title": "Dans le texte ou entre les lignes ?",
+     "type": "G3-738",
+     "rank": null,
+     "placed": "Reading between the lines is the goal of the end of CE2.",
+     "alts": [
+      {
+       "lesson": "3:characters-actions#dans-la-peau-du-personnage",
+       "n": 1,
+       "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense",
+       "type": "G3-679"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:parts-of-speech#la-chasse-aux-mots",
+     "n": 1,
+     "title": "La chasse aux mots : sept classes, sept couleurs",
+     "type": "G3-743",
+     "rank": null,
+     "ruled": "Naming the seven classes of words is a goal of the end of CE2, beside the agreement."
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:endings-that-agree#j-accorde-tout-le-groupe",
+     "n": 5,
+     "title": "J’accorde tout le groupe : ces grandes maisons blanches",
+     "type": "G3-452",
+     "rank": null,
+     "placed": "The agreement of the whole noun group is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lesson": "3:third-group-verbs#futur-verbes-irreguliers",
+     "n": 7,
+     "title": "J’irai, tu viendras : le futur des verbes irréguliers",
+     "type": "G3-054",
+     "rank": null,
+     "placed": "The futur of the irregular verbs; the imparfait is asked in the middle of the year.",
+     "alts": [
+      {
+       "lesson": "3:third-group-verbs#imparfait-verbes-irreguliers",
+       "n": 4,
+       "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers",
+       "type": "G3-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-construire-des-mots",
+     "lesson": "3:prefix-stem-suffix#prefixe-radical-suffixe",
+     "n": 2,
+     "title": "Préfixe, radical, suffixe : je démonte le mot",
+     "type": "G3-450",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:noun-suffixes-ung-heit-keit#des-noms-avec-suffixes",
+       "n": 4,
+       "title": "Gentil, gentillesse : fabriquer un nom",
+       "type": "G3-653"
+      },
+      {
+       "lesson": "3:suffixes-able-ment-ness-ful-less#lavable-mangeable",
+       "n": 5,
+       "title": "Lavable, maisonnette : le sens du suffixe",
+       "type": "G3-516"
+      },
+      {
+       "lesson": "3:derive-from-the-word-stem#ecrire-grace-a-la-famille",
+       "n": 6,
+       "title": "Dent, dentiste : la famille m’aide à écrire",
+       "type": "G3-446"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:subject-verb-agreement#le-sujet-se-cache",
+     "n": 2,
+     "title": "Le sujet se cache : les roues du vélo tournent",
+     "type": "G3-061",
+     "rank": null,
+     "placed": "The verb agrees also when another noun stands before it."
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:homophones#a-a-et-est",
+     "n": 3,
+     "title": "a ou à, et ou est : le mot témoin décide",
+     "type": "G3-062",
+     "rank": null,
+     "ruled": "a or à, et or est: the homophones come back in every text and in every dictation."
+    },
+    {
+     "unit": "fr3-lit-lire-et-exposer",
+     "lesson": "3:main-idea-key-details#trouver-l-essentiel",
+     "n": 3,
+     "title": "Trouver l’essentiel de chaque paragraphe",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "The title of a paragraph shows that a documentary text is understood.",
+     "alts": [
+      {
+       "lesson": "3:text-purposes#raconter-informer-dire-de-faire",
+       "n": 1,
+       "title": "Raconter, informer ou dire de faire ?",
+       "type": "G3-673"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-jouer-avec-les-mots",
+     "lesson": "3:dictionary-glossary#l-article-de-dictionnaire",
+     "n": 3,
+     "title": "Lire et écrire un article de dictionnaire",
+     "type": "G3-665",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:literal-nonliteral#expressions-imagees",
+       "n": 1,
+       "title": "Avoir un cœur d’or : sens propre et sens figuré",
+       "type": "G3-576"
+      },
+      {
+       "lesson": "2:two-meanings-in-sentences#un-mot-plusieurs-sens",
+       "n": 2,
+       "title": "Une feuille, une note : un mot, plusieurs sens",
+       "type": "G2-724"
+      },
+      {
+       "lesson": "2:language-levels#changer-de-niveau-de-langue",
+       "n": 5,
+       "title": "Au copain, au directeur : les niveaux de langue",
+       "type": "G3-063"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-passe-compose",
+     "lesson": "3:third-group-verbs#elle-est-allee",
+     "n": 4,
+     "title": "Elle est allée, ils sont venus : l’accord avec être",
+     "type": "G3-054",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:perfect-tense#avoir-ou-etre",
+       "n": 1,
+       "title": "Le passé composé : avoir ou être ?",
+       "type": "G3-656"
+      },
+      {
+       "lesson": "2:verb-tenses#etre-avoir-passe-compose",
+       "n": 2,
+       "title": "J’ai été, j’ai eu : être et avoir au passé composé",
+       "type": "G2-059"
+      },
+      {
+       "lesson": "3:third-group-verbs#j-ai-fait-j-ai-pris",
+       "n": 3,
+       "title": "J’ai fait, tu as pris : des participes à connaître",
+       "type": "G3-054"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "2:spell-by-syllables#mots-longs",
+     "reason": "Reading speed and expression are heard: the reading task of the unit check (about 90 words in a minute) does this better than a card."
+    },
+    {
+     "unit": "fr3-lit-present-verbes-irreguliers",
+     "lesson": "3:third-group-verbs#present-faire-dire",
+     "reason": "The present is asked in the middle of the year; the end asks futur and passé composé, which come later."
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:accents-in-closed-syllables#les-accents",
+     "reason": "Accents are asked in the middle of the year; copying is judged in the unit check with its rubric."
+    },
+    {
+     "unit": "fr3-lit-ecrire-un-recit",
+     "lesson": "3:plan-a-story#je-planifie",
+     "reason": "The written story is judged in the unit check with its rubric; a card alone says little about it."
+    },
+    {
+     "unit": "fr3-lit-poesie-theatre-legendes",
+     "lesson": "3:poem-rhyme-simile-repetition#rimes-et-images",
+     "reason": "Rhyme and comparison are not what decides the entry into CM1; the reading aloud is heard in the unit check."
+    },
+    {
+     "unit": "fr3-lit-ecrire-pour-etre-lu-debattre",
+     "lesson": "3:write-for-a-reader#a-qui-j-ecris",
+     "reason": "The written letter is judged in the unit check with its rubric."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluations-francais-ce2",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "3:liaisons#les-liaisons",
+     "n": 3,
+     "title": "Les‿amis, un‿ours : je fais les liaisons",
+     "type": "G3-051",
+     "rank": null,
+     "placed": "Liaisons are seen on a card; speed is heard in the unit check.",
+     "alts": [
+      {
+       "lesson": "2:spell-by-syllables#mots-longs",
+       "n": 1,
+       "title": "Je lis sans hésiter les mots longs",
+       "type": "G2-873"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lesson": "2:expansion-test#les-complements",
+     "n": 3,
+     "title": "Où ? Quand ? Quoi ? Les compléments enrichissent la phrase",
+     "type": "G2-892",
+     "rank": null,
+     "placed": "The complements; the types of sentences are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:subject#le-groupe-sujet",
+       "n": 2,
+       "title": "Qui est-ce qui ? Le groupe sujet, même loin du verbe",
+       "type": "G3-661"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lesson": "3:who-is-it-chain#le-renard-il-ce-ruse",
+     "n": 2,
+     "title": "Le renard, il, l’animal, ce rusé : la chaîne des reprises",
+     "type": "G3-053",
+     "rank": null,
+     "placed": "Following a character through names and pronouns; reading between the lines is asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:characters-actions#dans-la-peau-du-personnage",
+       "n": 1,
+       "title": "Dans la peau du personnage : ce qu’il sent, ce qu’il pense",
+       "type": "G3-679"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-present-verbes-irreguliers",
+     "lesson": "3:third-group-verbs#present-faire-dire",
+     "n": 3,
+     "title": "Faire et dire au présent : vous faites, vous dites",
+     "type": "G3-054",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:third-group-verbs#present-voir-prendre",
+       "n": 5,
+       "title": "Voir et prendre au présent",
+       "type": "G3-054"
+      },
+      {
+       "lesson": "3:third-group-verbs#present-pouvoir-vouloir",
+       "n": 6,
+       "title": "Pouvoir et vouloir au présent : je peux, tu veux",
+       "type": "G3-054"
+      },
+      {
+       "lesson": "3:third-group-verbs#present-aller-venir",
+       "n": 4,
+       "title": "Aller et venir au présent",
+       "type": "G3-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:accents-in-closed-syllables#les-accents",
+     "n": 5,
+     "title": "Les accents : pourquoi pas d’accent dans belle ?",
+     "type": "G3-059",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:check-my-handwriting#mon-ecriture-est-elle-lisible",
+       "n": 2,
+       "title": "Mon écriture est-elle lisible ?",
+       "type": "G3-459"
+      },
+      {
+       "lesson": "3:frequent-words-by-heart#mots-invariables",
+       "n": 4,
+       "title": "Toujours, beaucoup, parce que : les mots invariables",
+       "type": "G3-436"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:plural-nouns#des-journaux-des-bijoux",
+     "n": 3,
+     "title": "Un journal, des journaux ; un bijou, des bijoux",
+     "type": "G3-057",
+     "rank": null,
+     "placed": "The plural of nouns in -al, -eau, -ou is learnt just before; classes and agreement are asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "3:plural-nouns#les-feminins-difficiles",
+       "n": 4,
+       "title": "heureux, heureuse ; vif, vive : les féminins difficiles",
+       "type": "G3-057"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lesson": "3:third-group-verbs#imparfait-verbes-irreguliers",
+     "n": 4,
+     "title": "Je faisais, nous prenions : l’imparfait des verbes irréguliers",
+     "type": "G3-054",
+     "rank": null,
+     "placed": "The imparfait of the irregular verbs, with the endings that all verbs share, learnt in the weeks before; the futur is asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:verb-tenses#etre-avoir-imparfait",
+       "n": 3,
+       "title": "J’étais, j’avais : être et avoir à l’imparfait",
+       "type": "G2-059"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 123.5,
+    "of": 247,
+    "units": [
+     {
+      "unit": "fr3-lit-lire-vite-et-avec-expression",
+      "lastDay": 15
+     },
+     {
+      "unit": "fr3-lit-phrase-sujet-verbe-complements",
+      "lastDay": 30
+     },
+     {
+      "unit": "fr3-lit-comprendre-un-recit",
+      "lastDay": 47
+     },
+     {
+      "unit": "fr3-lit-present-verbes-irreguliers",
+      "lastDay": 64
+     },
+     {
+      "unit": "fr3-lit-copier-et-presenter",
+      "lastDay": 77
+     },
+     {
+      "unit": "fr3-lit-classes-de-mots-et-accords",
+      "lastDay": 92
+     },
+     {
+      "unit": "fr3-lit-imparfait-et-futur",
+      "lastDay": 111
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluations-francais-ce2",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lesson": "2:one-sound-several-spellings#e-ferme-e-ouvert",
+     "n": 2,
+     "title": "[é] ou [è] : é, er, ez ; è, ê, ai, ei, et",
+     "type": "G2-051",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#c-cedille-g-ge-gu",
+       "n": 7,
+       "title": "c ou ç, g, ge ou gu ?",
+       "type": "G2-052"
+      },
+      {
+       "lesson": "2:spelling-rules#m-devant-m-b-p",
+       "n": 5,
+       "title": "m devant m, b, p",
+       "type": "G2-315"
+      },
+      {
+       "lesson": "2:spelling-rules#s-ou-ss",
+       "n": 6,
+       "title": "Poison ou poisson : s ou ss ?",
+       "type": "G2-326"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-phrase-et-ponctuation",
+     "lesson": "2:sentence-types#les-trois-types-de-phrases",
+     "n": 3,
+     "title": "Je raconte, je demande, j’ordonne : les types de phrases",
+     "type": "G2-062",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:sentence-boundaries#majuscule-et-point",
+       "n": 1,
+       "title": "Où commence la phrase ? Où finit-elle ?",
+       "type": "G2-274"
+      },
+      {
+       "lesson": "2:question-words#ecrire-une-question",
+       "n": 4,
+       "title": "J’écris une question : qui, que, où, quand, comment, pourquoi",
+       "type": "G2-356"
+      },
+      {
+       "lesson": "2:negative-exclamative#forme-negative-et-exclamative",
+       "n": 5,
+       "title": "Forme négative, forme exclamative",
+       "type": "G2-054"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-lire-et-comprendre-des-recits",
+     "lesson": "2:read-and-answer#lecture-et-questions",
+     "n": 2,
+     "title": "Je lis et je réponds aux questions",
+     "type": "G2-254",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pronouns#de-qui-parle-t-on",
+       "n": 3,
+       "title": "Il, elle, ils, elles : de qui parle-t-on ?",
+       "type": "G2-353"
+      },
+      {
+       "lesson": "2:questions-on-and-between-lines#ecrit-ou-a-deviner",
+       "n": 4,
+       "title": "C’est écrit ou c’est à deviner ?",
+       "type": "G2-714"
+      },
+      {
+       "lesson": "2:hard-words-detective#un-mot-difficile",
+       "n": 6,
+       "title": "J’enquête sur un mot difficile",
+       "type": "G2-712"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-classes-de-mots",
+     "lesson": "2:word-classes#nom-verbe-adjectif",
+     "n": 1,
+     "title": "Nom, verbe, adjectif",
+     "type": "G2-275",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:capitals-special-names#nom-commun-nom-propre",
+       "n": 2,
+       "title": "Nom commun, nom propre",
+       "type": "G2-726"
+      },
+      {
+       "lesson": "2:articles-definite-indefinite#les-determinants",
+       "n": 3,
+       "title": "Le, un, mon, ce, trois : les déterminants",
+       "type": "G2-639"
+      },
+      {
+       "lesson": "2:pronouns#son-sa-leur",
+       "n": 4,
+       "title": "Son, sa ou leur ?",
+       "type": "G2-354"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-verbe-au-present",
+     "lesson": "2:verb-forms#la-bonne-terminaison",
+     "n": 5,
+     "title": "J’écris la bonne terminaison dans la phrase",
+     "type": "G2-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:verb-forms#etre-et-avoir-au-present",
+       "n": 4,
+       "title": "Être et avoir au présent",
+       "type": "G2-336"
+      },
+      {
+       "lesson": "3:subject#groupe-sujet-et-verbe",
+       "n": 6,
+       "title": "Qui est-ce qui ? Le groupe sujet et le verbe",
+       "type": "G3-661"
+      },
+      {
+       "lesson": "3:subject-verb-agreement#l-accord-du-verbe",
+       "n": 7,
+       "title": "Le chien aboie, les chiens aboient",
+       "type": "G2-056"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lesson": "2:noun-group-agreement#la-chaine-d-accords",
+     "n": 5,
+     "title": "La chaîne d’accords complète",
+     "type": "G2-057",
+     "rank": null,
+     "placed": "The whole chain of agreement was the goal of the end of CE1.",
+     "alts": [
+      {
+       "lesson": "2:noun-group-agreement#le-feminin",
+       "n": 1,
+       "title": "Un cousin blond, une cousine blonde : le féminin",
+       "type": "G2-057"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "2:change-the-tense#changer-le-temps",
+     "n": 6,
+     "title": "Je change le temps de la phrase",
+     "type": "G2-060",
+     "rank": null,
+     "ruled": "The tenses of CE1 (imparfait and futur of the verbs in -er) are the base of the conjugation of CE2."
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "3:superordinate-words#mots-etiquettes",
+     "n": 4,
+     "title": "Du mot général au mot précis : les mots-étiquettes",
+     "type": "G3-442",
+     "rank": null,
+     "ruled": "Ordering words from general to precise: the vocabulary of CE1 that CE2 goes on with."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fr2-lit-contes-fables-poesie",
+     "lesson": "2:fairy-tale-features#il-etait-une-fois",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-familles-prefixes-suffixes",
+     "lesson": "2:root-words#le-radical-commun",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "3:past-tense-verbs#passe-present-futur",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-lire-un-documentaire",
+     "lesson": "1:story-or-information#histoire-ou-documentaire",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "2:synonyms#les-synonymes",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-passe-compose",
+     "lesson": "2:verb-tenses#un-temps-en-deux-mots",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-lit-ecrire-et-parler-pour-quelqu-un",
+     "lesson": "2:friendly-letter#ecrire-une-lettre",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#majuscules-cursives",
+     "reason": "Handwriting is seen in the notebooks from the first day of CE2."
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "reason": "A first text written by hand in September says more than a card about linking words."
     }
    ]
   }
@@ -3638,9 +4310,9 @@
    ],
    "add": [
     {
-     "unit": "fr1-problemes",
-     "lesson": "1:word-problems#problemes-3",
-     "reason": "Solving one-step problems is a core skill on arrival in CE1; the unit is taught last in CP and the limit of eight parts had cut it."
+     "unit": "fr1-longueurs-et-heures",
+     "lesson": "1:measure-length-units#longueurs-et-heures",
+     "reason": "Measuring a line in centimetres. The unit is taught late in CP and the limit of eight parts had cut it."
     }
    ],
    "place": [
@@ -3673,25 +4345,25 @@
      "reason": "One missing number in an addition and one in a subtraction."
     },
     {
-     "unit": "fr1-longueurs-et-heures",
-     "lessons": [
-      "1:measure-length-units#longueurs-et-heures"
-     ],
-     "reason": "Measuring a line in centimetres."
-    },
-    {
-     "unit": "fr1-monnaie",
-     "lessons": [
-      "2:shopping-money"
-     ],
-     "reason": "Paying a price exactly."
-    },
-    {
      "unit": "fr1-nombres-jusqu-a-100",
      "lessons": [
       "1:skip-counting"
      ],
      "reason": "Counting by tens from any number."
+    },
+    {
+     "unit": "fr1-monnaie",
+     "lessons": [
+      "1:change-money#payer"
+     ],
+     "reason": "Paying a price exactly, in whole euros, is a goal of the end of CP."
+    },
+    {
+     "unit": "fr1-problemes",
+     "lessons": [
+      "1:word-problems#problemes-3"
+     ],
+     "reason": "Solving one-step problems is a core skill on arrival in CE1."
     }
    ]
   },
@@ -3747,13 +4419,6 @@
       "1:count-on-back-hops"
      ],
      "reason": "Moving on the number line to 20, forwards and backwards."
-    },
-    {
-     "unit": "fr1-tables-addition",
-     "lessons": [
-      "1:missing-number-equations"
-     ],
-     "reason": "One missing number in an addition and one in a subtraction."
     }
    ]
   },
@@ -3804,9 +4469,9 @@
     {
      "unit": "fr1-monnaie",
      "lessons": [
-      "1:coins"
+      "1:change-money"
      ],
-     "reason": "The end of CP is asked at the level of the end of CP (programme 2025): coins and notes in euros."
+     "reason": "The end of CP is asked at the level of the end of CP (programme 2025): coins and notes in whole euros."
     },
     {
      "unit": "fr1-calculer-jusqu-a-100",
@@ -3834,13 +4499,6 @@
   "year-2-math-middle": {
    "place": [
     {
-     "unit": "fr2-figures-solides",
-     "lessons": [
-      "2:2d-attributes"
-     ],
-     "reason": "Counting the sides of a polygon; the cubes stand in the check of the end of the year."
-    },
-    {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lessons": [
       "2:expanded-form-digit-value#nombres-jusqu-a-1000"
@@ -3848,11 +4506,18 @@
      "reason": "Hundreds, tens and ones written as a sum."
     },
     {
-     "unit": "fr2-calcul-pose-1000",
+     "unit": "fr2-heure-monnaie",
      "lessons": [
-      "2:column-method#calcul-pose-1000-2"
+      "2:time-5-min-quarter"
      ],
-     "reason": "Written additions and subtractions with three digits."
+     "reason": "Reading half past and quarter to; setting the hands is asked at the end of the year."
+    },
+    {
+     "unit": "fr2-pair-impair-fractions",
+     "lessons": [
+      "2:odd-even"
+     ],
+     "reason": "Even or odd to 100; comparing fractions is asked at the end of the year."
     }
    ]
   },
@@ -3919,13 +4584,6 @@
   "year-3-math-beginning": {
    "place": [
     {
-     "unit": "fr2-pair-impair-fractions",
-     "lessons": [
-      "3:compare-fractions"
-     ],
-     "reason": "Comparing two fractions of the same denominator or with numerator 1."
-    },
-    {
      "unit": "fr2-problemes-100",
      "lessons": [
       "2:two-step-word-problems#problemes-100"
@@ -3947,18 +4605,32 @@
      "reason": "Hundreds, tens and ones written as a sum."
     },
     {
-     "unit": "fr2-calcul-pose-1000",
-     "lessons": [
-      "2:column-method#calcul-pose-1000-2"
-     ],
-     "reason": "Written additions and subtractions with three digits."
-    },
-    {
      "unit": "fr2-multiplication",
      "lessons": [
       "2:skip-count-3-4"
      ],
      "reason": "Counting by threes and fours leads into the tables of CE2."
+    },
+    {
+     "unit": "fr2-pair-impair-fractions",
+     "lessons": [
+      "3:compare-fractions"
+     ],
+     "reason": "Comparing two fractions of the same denominator or with numerator 1."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fr2-heure-monnaie",
+     "lesson": "1:time-set-hands#heure-monnaie",
+     "reason": "The clock is taught again in the first weeks of CE2; the place goes to the fractions of CE1."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:column-method#calcul-pose-1000-2",
+     "reason": "Written additions and subtractions with three digits."
     }
    ]
   },
@@ -3972,11 +4644,25 @@
      "reason": "The tables of 6 and 7."
     },
     {
-     "unit": "fr3-division",
+     "unit": "fr3-solides-patrons",
      "lessons": [
-      "3:division-sharing"
+      "3:cube-nets-and-tipping#patron-du-cube"
      ],
-     "reason": "Exact divisions from the tables."
+     "reason": "The net of the cube; naming the solids is asked at the end of the year."
+    },
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lessons": [
+      "3:thousand-bundled#plusieurs-ecritures"
+     ],
+     "reason": "A number of four digits in thousands, hundreds and tens is the goal of the unit."
+    },
+    {
+     "unit": "fr3-grandeurs-monnaie",
+     "lessons": [
+      "3:gram-kilogram-tonne"
+     ],
+     "reason": "Grams, kilograms and tonnes are new in CE2."
     }
    ],
    "drop": [
@@ -3991,6 +4677,11 @@
      "unit": "fr3-calcul-pose",
      "lesson": "3:column-regrouping#calcul-pose-2",
      "reason": "The written subtraction beside the written addition."
+    },
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:compare-4-digit",
+     "reason": "Comparing numbers of four digits."
     }
    ]
   },
@@ -4030,13 +4721,34 @@
       "3:two-step-word-problems"
      ],
      "reason": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): a problem in two steps."
-    }
-   ],
-   "add": [
+    },
     {
-     "unit": "fr3-tables-multiplication",
-     "lesson": "3:times-tables#tables-multiplication-6",
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lessons": [
+      "3:compare-4-digit"
+     ],
+     "reason": "Comparing numbers up to 10 000 is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-perimetre-figures",
+     "lessons": [
+      "3:perimeter"
+     ],
+     "reason": "The perimeter of a polygon is the goal of the end of CE2; converting lengths is a tool for it."
+    },
+    {
+     "unit": "fr3-multiplier-de-grands-nombres",
+     "lessons": [
+      "3:multiply-in-steps#dizaines-et-unites"
+     ],
      "reason": "The end of CE2 is asked at the level of the end of CE2 (programme 2025): multiplying a two-digit number by a one-digit number."
+    },
+    {
+     "unit": "fr3-grandeurs-monnaie",
+     "lessons": [
+      "3:thermometer"
+     ],
+     "reason": "Reading a scale at the end of the year; prices are asked in the unit check."
     }
    ]
   },
@@ -4332,6 +5044,182 @@
       "1:agreement-chain#la-chaine-d-accords"
      ],
      "reason": "The plural of determiner, adjective and noun: the first agreement of the CE1 year builds on it."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "drop": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "2:spell-by-syllables#mots-longs",
+     "reason": "Reading speed and expression are heard: the reading task of the unit check (about 90 words in a minute) does this better than a card."
+    },
+    {
+     "unit": "fr3-lit-present-verbes-irreguliers",
+     "lesson": "3:third-group-verbs#present-faire-dire",
+     "reason": "The present is asked in the middle of the year; the end asks futur and passé composé, which come later."
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:accents-in-closed-syllables#les-accents",
+     "reason": "Accents are asked in the middle of the year; copying is judged in the unit check with its rubric."
+    },
+    {
+     "unit": "fr3-lit-ecrire-un-recit",
+     "lesson": "3:plan-a-story#je-planifie",
+     "reason": "The written story is judged in the unit check with its rubric; a card alone says little about it."
+    },
+    {
+     "unit": "fr3-lit-poesie-theatre-legendes",
+     "lesson": "3:poem-rhyme-simile-repetition#rimes-et-images",
+     "reason": "Rhyme and comparison are not what decides the entry into CM1; the reading aloud is heard in the unit check."
+    },
+    {
+     "unit": "fr3-lit-ecrire-pour-etre-lu-debattre",
+     "lesson": "3:write-for-a-reader#a-qui-j-ecris",
+     "reason": "The written letter is judged in the unit check with its rubric."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:parts-of-speech#la-chasse-aux-mots",
+     "reason": "Naming the seven classes of words is a goal of the end of CE2, beside the agreement."
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:homophones#a-a-et-est",
+     "reason": "a or à, et or est: the homophones come back in every text and in every dictation."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lessons": [
+      "2:sentence-types#types-de-phrases",
+      "2:expansion-test#les-complements"
+     ],
+     "reason": "The three types of sentences are a goal of the end of CE2; the complements are asked in the middle of the year."
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lessons": [
+      "3:story-evidence#dans-le-texte-ou-entre-les-lignes",
+      "3:characters-actions#dans-la-peau-du-personnage"
+     ],
+     "reason": "Reading between the lines is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lessons": [
+      "3:endings-that-agree#j-accorde-tout-le-groupe",
+      "3:parts-of-speech#la-chasse-aux-mots"
+     ],
+     "reason": "The agreement of the whole noun group is the goal of the end of CE2."
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lessons": [
+      "3:third-group-verbs#futur-verbes-irreguliers",
+      "3:third-group-verbs#imparfait-verbes-irreguliers"
+     ],
+     "reason": "The futur of the irregular verbs; the imparfait is asked in the middle of the year."
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lessons": [
+      "3:subject-verb-agreement#le-sujet-se-cache",
+      "3:homophones#a-a-et-est"
+     ],
+     "reason": "The verb agrees also when another noun stands before it."
+    },
+    {
+     "unit": "fr3-lit-lire-et-exposer",
+     "lessons": [
+      "3:main-idea-key-details#trouver-l-essentiel",
+      "3:text-purposes#raconter-informer-dire-de-faire"
+     ],
+     "reason": "The title of a paragraph shows that a documentary text is understood."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "place": [
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lessons": [
+      "3:liaisons#les-liaisons",
+      "2:spell-by-syllables#mots-longs"
+     ],
+     "reason": "Liaisons are seen on a card; speed is heard in the unit check."
+    },
+    {
+     "unit": "fr3-lit-phrase-sujet-verbe-complements",
+     "lessons": [
+      "2:expansion-test#les-complements",
+      "3:subject#le-groupe-sujet"
+     ],
+     "reason": "The complements; the types of sentences are asked at the end of the year."
+    },
+    {
+     "unit": "fr3-lit-comprendre-un-recit",
+     "lessons": [
+      "3:who-is-it-chain#le-renard-il-ce-ruse",
+      "3:characters-actions#dans-la-peau-du-personnage"
+     ],
+     "reason": "Following a character through names and pronouns; reading between the lines is asked at the end of the year."
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lessons": [
+      "3:plural-nouns#des-journaux-des-bijoux",
+      "3:plural-nouns#les-feminins-difficiles"
+     ],
+     "reason": "The plural of nouns in -al, -eau, -ou is learnt just before; classes and agreement are asked at the end of the year."
+    },
+    {
+     "unit": "fr3-lit-imparfait-et-futur",
+     "lessons": [
+      "3:third-group-verbs#imparfait-verbes-irreguliers",
+      "2:verb-tenses#etre-avoir-imparfait"
+     ],
+     "reason": "The imparfait of the irregular verbs, with the endings that all verbs share, learnt in the weeks before; the futur is asked at the end of the year."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "fr2-lit-cursive-et-copie",
+     "lesson": "2:cursive-writing#majuscules-cursives",
+     "reason": "Handwriting is seen in the notebooks from the first day of CE2."
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "2:retell-with-starters#d-abord-ensuite-enfin",
+     "reason": "A first text written by hand in September says more than a card about linking words."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr2-lit-futur-et-imparfait",
+     "lesson": "2:change-the-tense#changer-le-temps",
+     "reason": "The tenses of CE1 (imparfait and futur of the verbs in -er) are the base of the conjugation of CE2."
+    },
+    {
+     "unit": "fr2-lit-le-sens-des-mots",
+     "lesson": "3:superordinate-words#mots-etiquettes",
+     "reason": "Ordering words from general to precise: the vocabulary of CE1 that CE2 goes on with."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lessons": [
+      "2:noun-group-agreement#la-chaine-d-accords",
+      "2:noun-group-agreement#le-feminin"
+     ],
+     "reason": "The whole chain of agreement was the goal of the end of CE1."
     }
    ]
   }

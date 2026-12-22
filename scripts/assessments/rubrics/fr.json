@@ -563,5 +563,489 @@
     }
    }
   ]
+ },
+ "fr3-lit-lire-vite-et-avec-expression": {
+  "type": "G3-267",
+  "level": 2,
+  "taskA": "lecture:grenier",
+  "taskB": "lecture:plage",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lis ce texte à voix haute. Ton enseignant t’écoute.",
+  "childNote": "Lis d’abord le titre et la première phrase dans ta tête. Tu peux recommencer une phrase.",
+  "teacherNote": "Écoutez les élèves un par un, à l’écart, trois ou quatre par jour. Le texte compte environ 110 mots. Pour connaître la vitesse, comptez les mots lus correctement pendant la première minute, puis laissez l’élève finir. Le programme vise 90 mots par minute à la fin du CE2 : en début d’année, on en est encore loin et c’est normal. Donnez le nombre à l’élève seulement pour le comparer avec le sien, plus tard. Si un mot bloque, attendez quelques secondes, puis dites-le.",
+  "points": [
+   {
+    "id": "mots-exacts",
+    "name": "Lire les mots avec exactitude",
+    "kind": "content",
+    "label": "Exactitude",
+    "notYet": {
+     "shows": "L’élève devine beaucoup de mots ou s’arrête à chaque mot long.",
+     "example": "Il lit « étage » pour « étrange » et continue."
+    },
+    "nearly": {
+     "shows": "La plupart des mots sont justes ; plusieurs mots longs demandent deux essais.",
+     "example": "Il lit « es-ca… escaliers » et repart."
+    },
+    "secure": {
+     "shows": "Presque tous les mots sont justes ; l’élève se corrige seul.",
+     "example": "Il lit « vieilles », s’arrête, puis dit « vieux »."
+    },
+    "next": {
+     "notYet": "Leçon 1, « Je lis sans hésiter les mots longs » : reprenez trois mots longs par jour, découpés en syllabes.",
+     "nearly": "Leçon 1 : l’élève lit d’abord les mots longs du texte, puis le texte.",
+     "secure": "Leçon 1 : l’élève explique à un camarade comment il découpe un mot nouveau."
+    }
+   },
+   {
+    "id": "vitesse",
+    "name": "Lire assez vite pour comprendre",
+    "kind": "content",
+    "label": "Vitesse",
+    "notYet": {
+     "shows": "La lecture avance mot par mot ; l’élève ne peut pas dire de quoi parle le texte.",
+     "example": "Il oublie le début de la phrase avant la fin."
+    },
+    "nearly": {
+     "shows": "L’élève lit par petits groupes de mots, avec des arrêts, et raconte une partie de l’histoire.",
+     "example": "Il lit « on dirait que quelqu’un » d’une traite, puis bute sur « marche »."
+    },
+    "secure": {
+     "shows": "La lecture est régulière ; l’élève peut dire ce qui arrive à la fin.",
+     "example": "Il raconte : « C’était une chouette blessée. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Lire en tandem : le lecteur et l’entraîneur » : lisez une phrase, l’élève la relit après vous.",
+     "nearly": "Leçon 4, « Je mesure ma vitesse : vers 90 mots par minute » : l’élève relit le même texte trois fois dans la semaine et compare avec lui-même.",
+     "secure": "Leçon 4 : l’élève choisit un texte un peu plus difficile."
+    }
+   },
+   {
+    "id": "ponctuation-liaisons",
+    "name": "Respecter la ponctuation et les liaisons",
+    "kind": "conventions",
+    "label": "Ponctuation et liaisons",
+    "notYet": {
+     "shows": "L’élève ne s’arrête ni aux points ni aux virgules.",
+     "example": "« …sa chambre on dirait que… »"
+    },
+    "nearly": {
+     "shows": "L’élève s’arrête aux points, mais il oublie les virgules ou les liaisons.",
+     "example": "Il lit « deux / yeux » sans liaison."
+    },
+    "secure": {
+     "shows": "On entend les points, les virgules et les liaisons ; la voix change quand le personnage parle.",
+     "example": "« deux‿yeux dorés brillent » ; « Qui est là ? » se lit comme une question."
+    },
+    "next": {
+     "notYet": "Leçon 6, « Je prépare une lecture expressive » : tracez avec l’élève une barre après chaque point et chaque virgule.",
+     "nearly": "Leçon 3, « Les‿amis, un‿ours : je fais les liaisons » : l’élève marque les liaisons d’un trait avant de lire.",
+     "secure": "Leçon 6 : l’élève prépare un texte et le lit à un petit groupe."
+    }
+   }
+  ]
+ },
+ "fr3-lit-copier-et-presenter": {
+  "type": "G3-058",
+  "level": 2,
+  "taskA": "copie3:mamie",
+  "taskB": "copie3:papi",
+  "lines": 8,
+  "instruction": "Lis cette lettre. Copie-la en cursive, avec la même mise en page.",
+  "teacherNote": "Lisez la lettre avec les élèves et faites nommer ses parties avant de commencer. Le modèle est imprimé : passer à la cursive fait partie du travail. L’élève regarde le modèle aussi souvent qu’il veut. Passez dans les rangs : on voit s’il copie lettre par lettre ou par groupes de mots.",
+  "points": [
+   {
+    "id": "copie-exacte",
+    "name": "Copier tous les mots, sans erreur",
+    "kind": "content",
+    "label": "Copie",
+    "notYet": {
+     "shows": "Il manque des mots ou une phrase entière.",
+     "example": "« Il porte chapeau ! »"
+    },
+    "nearly": {
+     "shows": "Tous les mots sont là ou presque ; il reste deux ou trois lettres ou accents oubliés.",
+     "example": "« Ce matin, la neige est tombé. »"
+    },
+    "secure": {
+     "shows": "La lettre est complète, avec ses accents et sa ponctuation.",
+     "example": "« Il porte ton vieux chapeau ! »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Des phrases entières en cursive, avec les majuscules » : reprenez avec deux phrases, un groupe de mots à la fois.",
+     "nearly": "Leçon 1 : l’élève relit chaque phrase avec le modèle, en suivant du doigt.",
+     "secure": "Leçon 1 : l’élève copie un texte plus long, une dizaine de lignes."
+    }
+   },
+   {
+    "id": "cursive",
+    "name": "Écrire en cursive lisible, avec les majuscules",
+    "kind": "conventions",
+    "label": "Geste d’écriture",
+    "notYet": {
+     "shows": "L’élève écrit en scripte, ou ses lettres ne sont pas posées sur la ligne.",
+     "example": "Les lettres flottent, plusieurs mots se touchent."
+    },
+    "nearly": {
+     "shows": "La cursive est lisible, mais des majuscules restent en scripte ou trop petites.",
+     "example": "Le « M » de « Mamie » a la taille d’un « a »."
+    },
+    "secure": {
+     "shows": "Toute la lettre est en cursive et se lit sans effort ; les majuscules montent plus haut.",
+     "example": "Le « L » de « Lundi » monte jusqu’à la troisième ligne fine."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Mon écriture est-elle lisible ? » : l’élève choisit un seul but et le vérifie sur trois lignes.",
+     "nearly": "Leçon 1 : reprenez deux majuscules, en grand d’abord.",
+     "secure": "Leçon 2 : l’élève aide un camarade avec les quatre critères."
+    }
+   },
+   {
+    "id": "mise-en-page",
+    "name": "Respecter la mise en page de la lettre",
+    "kind": "conventions",
+    "label": "Présentation",
+    "notYet": {
+     "shows": "Tout est écrit à la suite, d’un bord à l’autre.",
+     "example": "« Chère Mamie, Ce matin, la neige… »"
+    },
+    "nearly": {
+     "shows": "La date ou la signature est bien placée, mais le texte colle à la formule ou l’alinéa manque.",
+     "example": "La date est à droite, mais « Malo » suit « Je t’embrasse, »."
+    },
+    "secure": {
+     "shows": "Chaque partie est à sa place : date, formule, alinéa, signature.",
+     "example": "La copie a la même silhouette que le modèle."
+    },
+    "next": {
+     "notYet": "Leçon 3, « Copier un poème, une lettre, un tableau » : l’élève entoure les parties du modèle et marque leur place au crayon.",
+     "nearly": "Leçon 3 : l’élève compare les deux feuilles côte à côte, à la règle.",
+     "secure": "Leçon 3 : l’élève copie un poème ou un tableau."
+    }
+   }
+  ]
+ },
+ "fr3-lit-ecrire-un-recit": {
+  "type": "G3-702",
+  "level": 2,
+  "taskA": "recit3:sorciere",
+  "taskB": "recit3:marin",
+  "lines": 10,
+  "instruction": "Écris cette histoire en une dizaine de lignes : le début, le problème, la solution, la fin.",
+  "teacherNote": "L’élève note d’abord son plan en quelques mots sur une feuille à part, puis il écrit. Prévoyez deux moments, l’un pour écrire, l’autre pour relire. Vous n’épelez pas les mots, mais il peut chercher dans son cahier, le dictionnaire ou les affiches. La longueur d’une ligne change d’un enfant à l’autre : comptez plutôt sept ou huit phrases.",
+  "points": [
+   {
+    "id": "recit-complet",
+    "name": "Raconter du début à la fin",
+    "kind": "content",
+    "label": "Récit",
+    "notYet": {
+     "shows": "Il manque le problème ou la fin ; on ne suit pas l’histoire.",
+     "example": "« La sorcière est au marché. Il y a des pommes. »"
+    },
+    "nearly": {
+     "shows": "Le problème est là, mais il disparaît sans que l’on sache comment.",
+     "example": "« Le balai ne vole plus. Après, il vole. Fin. »"
+    },
+    "secure": {
+     "shows": "On suit l’histoire : la solution répond au problème et la fin dit ce qui a changé.",
+     "example": "« Le balai avait seulement froid. Elle lui tricote une écharpe et ils s’envolent. »"
+    },
+    "next": {
+     "notYet": "Leçon 2, « Le plan : début, problème, solution, fin » : l’élève complète quatre cases, une idée par case.",
+     "nearly": "Leçon 2 : demandez « Qui l’aide ? Comment ? » et faites ajouter deux phrases.",
+     "secure": "Leçon 3, « Décrire le lieu : ce que l’on voit, entend et sent » : l’élève ajoute trois phrases sur le lieu."
+    }
+   },
+   {
+    "id": "liens-paroles",
+    "name": "Relier les phrases et faire parler",
+    "kind": "content",
+    "label": "Liens et paroles",
+    "notYet": {
+     "shows": "Les phrases se suivent sans lien, ou « et puis » les relie toutes.",
+     "example": "« Et puis elle crie et puis elle tombe et puis… »"
+    },
+    "nearly": {
+     "shows": "Quelques mots de temps sont là ; les paroles manquent ou n’ont pas de guillemets.",
+     "example": "« Soudain le balai s’arrête. Elle dit avance ! »"
+    },
+    "secure": {
+     "shows": "Des mots variés relient les actions et une parole au moins est entre guillemets.",
+     "example": "« Soudain, le balai s’arrête. “Avance !” crie-t-elle. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Soudain, pendant ce temps, enfin : relier ses phrases » : l’élève remplace deux « et puis ».",
+     "nearly": "Leçon 4, « Faire parler ses personnages » : l’élève entoure ce que dit le personnage et pose les guillemets.",
+     "secure": "Leçon 4 : l’élève écrit une réponse de trois répliques."
+    }
+   },
+   {
+    "id": "langue-relecture",
+    "name": "Relire : phrases, accords, paragraphes",
+    "kind": "conventions",
+    "label": "Langue écrite",
+    "notYet": {
+     "shows": "Les phrases ne sont pas séparées, ou beaucoup de mots sont illisibles.",
+     "example": "« la sorciere prend son balai il vole pas »"
+    },
+    "nearly": {
+     "shows": "Les phrases sont séparées, mais plusieurs verbes ou groupes au pluriel sont faux.",
+     "example": "« Les marchand rit. »"
+    },
+    "secure": {
+     "shows": "Les phrases, les verbes et les accords sont justes presque partout ; quelques mots difficiles restent faux.",
+     "example": "« Les marchands rient. Elle attrappe son balai. »"
+    },
+    "next": {
+     "notYet": "Leçon 6, « Réviser son récit avec un camarade » : l’élève relit à voix haute et pose les points.",
+     "nearly": "Leçon 6 : l’élève relit une fois pour les verbes, une fois pour les pluriels.",
+     "secure": "Leçon 7, « Mettre le récit au propre et le faire lire » : l’élève découpe son texte en paragraphes et le recopie."
+    }
+   }
+  ]
+ },
+ "fr3-lit-poesie-theatre-legendes": {
+  "type": "G3-689",
+  "level": 2,
+  "taskA": "lecture:pie",
+  "taskB": "lecture:ane",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Prépare cette fable, puis lis-la à voix haute avec l’expression.",
+  "childNote": "Lis-la d’abord dans ta tête. Cherche qui parle et comment.",
+  "teacherNote": "Laissez cinq minutes de préparation : l’élève peut écrire des signes sur sa feuille. Écoutez les élèves un par un ou devant un petit groupe, comme ils préfèrent. Ici, la vitesse ne compte pas : on écoute le sens et l’expression.",
+  "points": [
+   {
+    "id": "voix-personnages",
+    "name": "Donner une voix aux personnages",
+    "kind": "content",
+    "label": "Personnages",
+    "notYet": {
+     "shows": "Le texte est lu sur un seul ton ; on ne sait pas qui parle.",
+     "example": "« Quelle merveille » est lu comme le reste."
+    },
+    "nearly": {
+     "shows": "La voix change pour un personnage ou à un moment seulement.",
+     "example": "Le personnage principal est joyeux, mais il le reste jusqu’au bout."
+    },
+    "secure": {
+     "shows": "On reconnaît chaque personnage et ce qu’il ressent.",
+     "example": "La voix est fière au début, déçue après la chute."
+    },
+    "next": {
+     "notYet": "Leçon 4, « Jouer une saynète : Le Lion et le Rat » : l’élève dit une seule réplique de trois façons.",
+     "nearly": "Leçon 4 : l’élève souligne chaque personnage d’une couleur et note son humeur.",
+     "secure": "Leçon 4 : l’élève joue la scène avec deux camarades."
+    }
+   },
+   {
+    "id": "incises-ponctuation",
+    "name": "Suivre la ponctuation et les incises",
+    "kind": "conventions",
+    "label": "Ponctuation",
+    "notYet": {
+     "shows": "Les phrases s’enchaînent sans arrêt.",
+     "example": "« …en branche saluez-moi crie-t-elle… »"
+    },
+    "nearly": {
+     "shows": "L’élève s’arrête aux points, mais les paroles et le récit ont la même voix.",
+     "example": "« s’écrie-t-elle » est crié comme la parole."
+    },
+    "secure": {
+     "shows": "On entend les questions, les exclamations, les points de suspension, et l’incise se lit plus bas.",
+     "example": "« Oh non ! » est gémi, « gémit la pie » est dit simplement."
+    },
+    "next": {
+     "notYet": "Leçon 4 : tracez avec l’élève une barre à chaque arrêt.",
+     "nearly": "Leçon 4 : l’élève lit les paroles, vous lisez le récit, puis l’inverse.",
+     "secure": "Leçon 4 : l’élève enregistre sa lecture avec l’appareil de la classe et la réécoute."
+    }
+   },
+   {
+    "id": "adresse-public",
+    "name": "S’adresser à ceux qui écoutent",
+    "kind": "content",
+    "label": "Public",
+    "notYet": {
+     "shows": "La voix ne s’entend pas à deux mètres, ou l’élève cache son visage.",
+     "example": "Il lit très vite, la feuille devant la bouche."
+    },
+    "nearly": {
+     "shows": "On entend presque tout ; l’élève regarde rarement ceux qui écoutent.",
+     "example": "Il lève les yeux à la dernière phrase."
+    },
+    "secure": {
+     "shows": "On entend chaque mot ; l’élève regarde ses auditeurs et laisse une pause avant la fin.",
+     "example": "Il s’arrête après « La pie réfléchit », puis reprend."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Rimes, répétitions et comparaisons » : l’élève dit d’abord deux vers qu’il aime à une seule personne.",
+     "nearly": "Leçon 3, « J’écris un poème avec un vers qui revient » : l’élève lit son poème à un petit groupe.",
+     "secure": "Leçon 4 : l’élève choisit un conte et le lit à des élèves plus jeunes."
+    }
+   }
+  ]
+ },
+ "fr3-lit-ecrire-pour-etre-lu-debattre": {
+  "type": "G3-457",
+  "level": 2,
+  "taskA": "lettre3:banc",
+  "taskB": "lettre3:boite",
+  "lines": 10,
+  "instruction": "Écris la lettre : à qui, qui vous êtes, votre demande, deux raisons, un merci, la signature.",
+  "teacherNote": "Lisez la demande avec l’élève et laissez-le chercher ses deux raisons à voix haute. Il signe « la classe de CE2 ». Vous n’épelez pas les mots ; il peut utiliser ses affiches et le dictionnaire. Pour le nom de la commune, un nom inventé convient.",
+  "points": [
+   {
+    "id": "demande-raisons",
+    "name": "Demander et donner deux raisons",
+    "kind": "content",
+    "label": "Demande",
+    "notYet": {
+     "shows": "On ne comprend pas ce que la classe demande, ou aucune raison n’est donnée.",
+     "example": "« On veut un banc. »"
+    },
+    "nearly": {
+     "shows": "La demande est claire ; il y a une seule raison, ou deux fois la même.",
+     "example": "« Nous voudrions un banc parce que c’est bien. »"
+    },
+    "secure": {
+     "shows": "La demande est claire et deux raisons différentes montrent à quoi elle sert.",
+     "example": "« Les plus jeunes pourraient s’y reposer et nous pourrions lire à l’ombre. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Un avis, des arguments » : l’élève répond à « À qui cela servira-t-il ? ».",
+     "nearly": "Leçon 5 : l’élève ajoute « En effet… » et une raison nouvelle.",
+     "secure": "Leçon 5 : l’élève répond d’avance à une objection : « C’est vrai que…, mais… »."
+    }
+   },
+   {
+    "id": "politesse-lecteur",
+    "name": "S’adresser poliment à son lecteur",
+    "kind": "content",
+    "label": "Lecteur",
+    "notYet": {
+     "shows": "La lettre tutoie ou exige.",
+     "example": "« Donne-nous un banc ! »"
+    },
+    "nearly": {
+     "shows": "L’élève emploie « vous », mais la formule du début ou de la fin manque, ou la demande reste un ordre.",
+     "example": "« Vous devez mettre un banc. »"
+    },
+    "secure": {
+     "shows": "La lettre commence et finit par une formule, dit qui écrit et demande avec « Pourriez-vous ».",
+     "example": "« Pourriez-vous installer un banc dans notre cour ? »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « À qui j’écris ? Je pense à mon lecteur » : l’élève dit la phrase à un copain, puis à la mairie.",
+     "nearly": "Leçon 2, « Une lettre à la mairie : demander poliment » : l’élève récrit sa demande avec « Pourriez-vous ».",
+     "secure": "Leçon 1 : l’élève écrit la même nouvelle aux familles."
+    }
+   },
+   {
+    "id": "langue-mise-en-page",
+    "name": "Soigner la langue et la mise en page",
+    "kind": "conventions",
+    "label": "Langue écrite",
+    "notYet": {
+     "shows": "Tout se suit, sans points ni lignes séparées.",
+     "example": "« madame la maire on est la classe de ce2 »"
+    },
+    "nearly": {
+     "shows": "Les parties sont séparées ; plusieurs verbes ou accords sont faux.",
+     "example": "« Les élève voudrait un banc. »"
+    },
+    "secure": {
+     "shows": "Chaque partie a sa place ; les phrases et les accords sont justes presque partout.",
+     "example": "« Nous sommes les élèves de CE2. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève range les cinq morceaux d’une lettre et les recopie.",
+     "nearly": "Leçon 2 : l’élève relit une fois pour les verbes, une fois pour les pluriels.",
+     "secure": "Leçon 2 : l’élève recopie la lettre au propre et prépare l’enveloppe."
+    }
+   }
+  ]
+ },
+ "fr3-lit-passe-compose": {
+  "type": "G3-703",
+  "level": 2,
+  "taskA": "compte3:verger",
+  "taskB": "compte3:moulin",
+  "lines": 8,
+  "instruction": "Avec ces notes, écris le compte rendu de la sortie, au passé composé.",
+  "teacherNote": "Lisez les notes avec les élèves et faites raconter la sortie à deux, une minute chacun, avant de commencer. L’élève écrit cinq ou six phrases avec « nous » ou « la classe ». Il peut regarder l’affiche des participes. Vous n’épelez pas les mots.",
+  "points": [
+   {
+    "id": "raconter-ordre",
+    "name": "Dire qui, quand, où et ce qui s’est passé",
+    "kind": "content",
+    "label": "Compte rendu",
+    "notYet": {
+     "shows": "Le lecteur ne sait ni où ni quand cela se passe, ou il manque presque tous les moments.",
+     "example": "« On a vu un écureuil. C’était bien. »"
+    },
+    "nearly": {
+     "shows": "Le lieu et le jour sont donnés, mais un ou deux moments manquent ou ne sont pas dans l’ordre.",
+     "example": "« Mardi, nous avons fait du jus. Après, on a ramassé des pommes. »"
+    },
+    "secure": {
+     "shows": "Le début dit qui, quand et où ; les moments se suivent dans l’ordre.",
+     "example": "« Mardi matin, la classe de CE2 est allée au verger en car. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « Raconter la sortie de classe au passé composé » : l’élève répond à voix haute à qui, quand, où, puis écrit sa première phrase.",
+     "nearly": "Leçon 4 : l’élève numérote les notes et coche chaque moment écrit.",
+     "secure": "Leçon 4 : l’élève ajoute le moment qu’il a préféré et dit pourquoi."
+    }
+   },
+   {
+    "id": "passe-compose-forme",
+    "name": "Former le passé composé",
+    "kind": "content",
+    "label": "Passé composé",
+    "notYet": {
+     "shows": "L’auxiliaire manque souvent, ou les verbes restent au présent.",
+     "example": "« Nous ramassé des pommes. »"
+    },
+    "nearly": {
+     "shows": "Les deux morceaux sont là ; l’auxiliaire ou un participe difficile est faux.",
+     "example": "« La classe a allé au verger. »"
+    },
+    "secure": {
+     "shows": "Avoir et être sont bien choisis et les participes sont justes presque partout.",
+     "example": "« Nous avons vu un écureuil et nous avons fait du jus. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Le passé composé : avoir ou être ? » : l’élève entoure les deux morceaux du verbe dans trois phrases.",
+     "nearly": "Leçon 2, « J’ai fait, tu as pris : des participes à connaître » : l’élève relit la liste des participes et corrige deux verbes.",
+     "secure": "Leçon 3, « Elle est allée, ils sont venus : l’accord avec être » : l’élève récrit sa première phrase avec « nous »."
+    }
+   },
+   {
+    "id": "langue",
+    "name": "Écrire des phrases correctes",
+    "kind": "conventions",
+    "label": "Langue écrite",
+    "notYet": {
+     "shows": "Les phrases ne sont pas séparées.",
+     "example": "« on est allé en car on a vu un écureuil »"
+    },
+    "nearly": {
+     "shows": "Majuscules et points sont là ; il reste des erreurs d’accord dans les groupes de mots.",
+     "example": "« Nous avons ramassé des pomme. »"
+    },
+    "secure": {
+     "shows": "Les phrases et les accords sont justes presque partout.",
+     "example": "« Nous avons ramassé de belles pommes rouges. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : l’élève lit son texte à voix haute et met un point à chaque arrêt.",
+     "nearly": "Leçon 4 : l’élève relit une fois en ne regardant que les noms au pluriel.",
+     "secure": "Leçon 4 : l’élève recopie son compte rendu pour l’affichage de la classe."
+    }
+   }
+  ]
  }
 }

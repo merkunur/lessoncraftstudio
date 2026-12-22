@@ -67,7 +67,7 @@
      "slot": 5,
      "unit": "fr1-nombres-jusqu-a-100",
      "unitSlug": "nombres-jusqu-a-100-cp",
-     "lesson": 4,
+     "lesson": 5,
      "key": "1:hundreds-chart#nombres-jusqu-a-100",
      "title": "Le tableau des nombres jusqu’à 99",
      "type": "G1-129",
@@ -79,7 +79,7 @@
      "slot": 6,
      "unit": "fr1-nombres-jusqu-a-100",
      "unitSlug": "nombres-jusqu-a-100-cp",
-     "lesson": 5,
+     "lesson": 6,
      "key": "1:skip-counting",
      "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
      "type": "G1-123",
@@ -91,7 +91,7 @@
      "slot": 7,
      "unit": "fr1-nombres-jusqu-a-100",
      "unitSlug": "nombres-jusqu-a-100-cp",
-     "lesson": 7,
+     "lesson": 8,
      "key": "1:compare-order-two-digit",
      "title": "Comparer et ranger les nombres à deux chiffres",
      "type": "G1-137",
@@ -103,7 +103,7 @@
      "slot": 8,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
-     "lesson": 7,
+     "lesson": 8,
      "key": "2:compare-order-3-digit",
      "title": "Comparer et ranger les nombres à trois chiffres",
      "type": "G2-219",
@@ -113,7 +113,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "5978ca39e2035172",
@@ -332,7 +332,7 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "db6335ad535940ed",
@@ -567,18 +567,6 @@
     {
      "step": 1,
      "slot": 1,
-     "unit": "frk-composer-decomposer",
-     "unitSlug": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-     "lesson": 8,
-     "key": "K:number-bonds-k#composer-decomposer-6",
-     "title": "Les compléments à 10",
-     "type": "K-274",
-     "grade": "K",
-     "tasks": 2
-    },
-    {
-     "step": 2,
-     "slot": 2,
      "unit": "frk-problemes",
      "unitSlug": "problemes-ajouter-retirer-partager-grande-section",
      "lesson": 1,
@@ -587,6 +575,18 @@
      "type": "K-028",
      "grade": "K",
      "tasks": 1
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "frk-composer-decomposer",
+     "unitSlug": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
+     "lesson": 9,
+     "key": "K:number-bonds-k#composer-decomposer-6",
+     "title": "Les compléments à 10",
+     "type": "K-274",
+     "grade": "K",
+     "tasks": 2
     },
     {
      "step": 3,
@@ -651,17 +651,17 @@
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
+      [
+       "ae88e89557ccf196"
+      ],
       [
        "47e19efe58796ad1",
        "ad9754026e918932"
       ],
       [
-       "4f857feb5a16795d"
-      ],
-      [
-       "91c2c0cd8e56849f"
+       "76ffd531dfe36cd4"
       ],
       [
        "2c6130816c234bfc"
@@ -680,14 +680,14 @@
      ],
      "tasks": [
       [
+       "8f1d13e1b5985154"
+      ],
+      [
        "c039aec3b7ed7a81",
        "44e31b4f5dee3e6b"
       ],
       [
-       "04e724b6b67cb244"
-      ],
-      [
-       "b65cf5b1187101e9"
+       "bbc39d0d8c51a5a7"
       ],
       [
        "b1b835efa27ee908"
@@ -706,17 +706,17 @@
      ],
      "more": [
       [
+       [
+        "tk:f7e5235c94b7e032"
+       ]
+      ],
+      [
        [],
        []
       ],
       [
        [
-        "tk:e0f64e85bab8ef92"
-       ]
-      ],
-      [
-       [
-        "tk:7945768200b0a17d"
+        "tk:8a21e0beadd7484a"
        ]
       ],
       [
@@ -748,10 +748,10 @@
      ],
      "pos": [
       [
-       null,
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -774,14 +774,14 @@
      ],
      "kinds": [
       [
+       "+ = ?"
+      ],
+      [
        "w ? w",
        "w ? w"
       ],
       [
-       "+ = ?"
-      ],
-      [
-       "w − w = ?"
+       "own · 2"
       ],
       [
        "own + 1/1 r1 · 3"
@@ -800,14 +800,14 @@
      ],
      "sizes": [
       [
+       7
+      ],
+      [
        10,
        8
       ],
       [
-       8
-      ],
-      [
-       8
+       0
       ],
       [
        0
@@ -826,17 +826,17 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 2,
      "cards": [
       [
+       "91504a237510ceb4"
+      ],
+      [
        "c1bcf4d6bf2022af",
-       "27f2ed8773742b25"
+       "91c2c0cd8e56849f"
       ],
       [
-       "32a7946f62a24d66"
-      ],
-      [
-       "b1270ad3bd365d1d"
+       "1b4a97482b2bfabb"
       ],
       [
        "989265cab449a48c"
@@ -846,23 +846,23 @@
        "446e195eaf413358"
       ],
       [
-       "e4c51bb4e39c5b5b"
+       "57bd049a5a531487"
       ],
       [
        "5426f66d60d6f57c",
-       "d7ad52cfb02874d7"
+       "224ca65d455931dc"
       ]
      ],
      "tasks": [
       [
+       "b52c5ed18cc96391"
+      ],
+      [
        "bd920432fe1a7ec9",
-       "7c09fc49b4f1867d"
+       "be882c80fcaca780"
       ],
       [
-       "5f196a2be8a0b6fd"
-      ],
-      [
-       "99705928e9f0dd8f"
+       "ec68aa8c32b084af"
       ],
       [
        "0cacd33dcc3f6701"
@@ -872,26 +872,26 @@
        "c063c79a230287c5"
       ],
       [
-       "827d561fce7d8c95"
+       "d46e4c54fae5f087"
       ],
       [
        "fea2a87c0fe0a4de",
-       "0ea67bff085dfa19"
+       "b1fe5b9ccfc79ead"
       ]
      ],
      "more": [
+      [
+       [
+        "tk:9822eafe98289e89"
+       ]
+      ],
       [
        [],
        []
       ],
       [
        [
-        "tk:c721905f3d9870ba"
-       ]
-      ],
-      [
-       [
-        "tk:d7a106b593b460f0"
+        "tk:95962ca4895d5e80"
        ]
       ],
       [
@@ -909,7 +909,7 @@
       ],
       [
        [
-        "tk:0ccfb72b06042621"
+        "tk:85d5f1cd2f1608d6"
        ]
       ],
       [
@@ -917,16 +917,16 @@
         "tk:016ba32369b407bc"
        ],
        [
-        "tk:695dd76c7ff1b1fe"
+        "tk:7095daeb10a970e7"
        ]
       ]
      ],
      "pos": [
       [
-       null,
        null
       ],
       [
+       null,
        null
       ],
       [
@@ -949,14 +949,14 @@
      ],
      "kinds": [
       [
+       "+ = ?"
+      ],
+      [
        "w ? w",
        "w ? w"
       ],
       [
-       "+ = ?"
-      ],
-      [
-       "w − w = ?"
+       "own · 2"
       ],
       [
        "own + 1/1 r1 · 3"
@@ -975,14 +975,14 @@
      ],
      "sizes": [
       [
+       8
+      ],
+      [
        10,
-       7
+       8
       ],
       [
-       9
-      ],
-      [
-       7
+       0
       ],
       [
        0
@@ -1043,7 +1043,7 @@
      "slot": 3,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
-     "lesson": 5,
+     "lesson": 6,
      "key": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
      "title": "Décomposer et recomposer les nombres",
      "type": "G2-401",
@@ -1055,7 +1055,7 @@
      "slot": 4,
      "unit": "fr2-nombres-jusqu-a-1000",
      "unitSlug": "nombres-jusqu-a-1000-ce1",
-     "lesson": 9,
+     "lesson": 11,
      "key": "2:round-to-ten",
      "title": "Encadrer entre deux dizaines, arrondir",
      "type": "G2-346",
@@ -1079,7 +1079,7 @@
      "slot": 6,
      "unit": "fr3-nombres-jusqu-a-10000",
      "unitSlug": "nombres-jusqu-a-10000-ce2",
-     "lesson": 2,
+     "lesson": 5,
      "key": "3:compare-4-digit",
      "title": "Comparer les nombres à quatre chiffres",
      "type": "G3-325",

@@ -56,7 +56,10 @@ function storyById(id) {
 const STORY_IDS = () => bankCommon().stories.map((s) => s.id);
 /** The redrawn art (primitives/story-art.js, 2026-10-01): a story with art is drawn from it, not from its ops. */
 let _art = null;
-function artOf(s) { if (!_art) _art = require('./story-art.js'); return s && typeof s.id === 'string' && !s.legacyArt ? _art.STORIES[s.id] || null : null; }
+function artOf(s) { if (!_art) _art = require('./story-art.js'); return s && typeof s.id === 'string' && !s.legacyArt ? _art.STORIES[(_art.LOCAL[_loc] || {})[s.id] || s.id] || null : null; }
+/** The language whose own drawings the next panels use (the type sets it at the start of every build). */
+let _loc = null;
+function useLocale(loc) { _loc = loc || null; }
 /** The art's view window: the union of every rank's prop box, padded, at the card's aspect, zoomed in at EVERY size. */
 /** The top colour of a drawn scene (its first painted rect: the sky or the wall) — the card colour above it. */
 function artSky(id) {
@@ -310,4 +313,4 @@ function setOnly({ story, w }) {
   return { svg: svgRoot({ width: fmt(w), height: fmt(h), viewBox: `0 0 ${VIEW_W} ${VIEW_H}`, label: '' }, el('rect', { x: 0, y: 0, width: VIEW_W, height: VIEW_H, rx: 10, fill: HEX.white }) + el('g', { 'data-lcs-set': '1' }, renderLayer(s.set, { w, idBase: 'ss-seto-' + s.id, n: 0 })), { style: 'display:block' }), width: w, height: h };
 }
 
-module.exports = { artOf, artWindow, artSky, viewWindow, storyPanel, setOnly, STORY_IDS, MIN_W, VIEW_W, VIEW_H, opBBox, opPoints, irrOps, strokePx, pathPoints, storyById };
+module.exports = { useLocale, artOf, artWindow, artSky, viewWindow, storyPanel, setOnly, STORY_IDS, MIN_W, VIEW_W, VIEW_H, opBBox, opPoints, irrOps, strokePx, pathPoints, storyById };

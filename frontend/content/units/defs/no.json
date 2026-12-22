@@ -3001,6 +3001,1876 @@
    ]
   },
   {
+   "id": "no2-nor-repetisjon",
+   "slug": "lyder-og-ord-2-trinn-repetisjon",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lyder, stavelser og ord: vi er i gang igjen",
+   "metaTitle": "Repetisjon 2. trinn norsk: lyder og ord | Opplegg",
+   "metaDescription": "Norsk 2. trinn, skolestart: {L} økter over {W} uker der elevene frisker opp lyder, rim, stavelser, alfabetet og ord de kan lese og skrive fra 1. trinn.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#to-setninger-i-hver-rute",
+     "types": [
+      "G1-409"
+     ],
+     "tool": null,
+     "activity": "otto-picture-book.which-picture.rl-k-7",
+     "prefer": [
+      "les-og-fargelegg-kjokken-sh-g1409-4",
+      "les-og-fargelegg-lett-natur-sh-g1409",
+      "les-og-fargelegg-vanskelig-verktoy-sh-g1409-2",
+      "les-og-fargelegg-strand-sh-g1409-5"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#finn-pa-egne-rimord",
+     "types": [
+      "G1-346"
+     ],
+     "tool": null,
+     "activity": "rhyme-shop.rhyme.rf-k-2-a",
+     "prefer": [
+      "rimord-g1346",
+      "rimord-lett-g1346-7",
+      "rimord-vanskelig-g1346-12",
+      "rimord-g1346-3-att"
+     ]
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#to-eller-tre-stavelser",
+     "types": [
+      "G1-328"
+     ],
+     "tool": "syllable-splitter",
+     "activity": "domino-two-part.two-syllable.rf-1-3-e",
+     "prefer": [
+      "dele-ord-i-stavelser-i-supermarkedet-g1328",
+      "dele-ord-i-stavelser-lett-yrker-g1328-3",
+      "dele-ord-i-stavelser-vanskelig-dyrehagedyr-g1328",
+      "dele-ord-i-stavelser-skogsdyr-g1328-4"
+     ]
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-311"
+     ],
+     "tool": "dictation-desk",
+     "activity": "cvc-builder.build-blend-word.rf-1-3",
+     "titles": {
+      "G1-311": "Ukens lyd: ng"
+     },
+     "prefer": [
+      "ukens-bokstav-g1311",
+      "ukens-bokstav-g1311-2-ll"
+     ]
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#skriv-ordet-forste-bokstav",
+     "types": [
+      "G1-259",
+      "G1-291"
+     ],
+     "tool": "letter-tiles",
+     "activity": "word-clinic.spell-by-ear.l-1-2-e",
+     "exitType": "G1-259",
+     "prefer": [
+      "skriv-ordet-kjoretoy-g1259",
+      "skriv-ordet-lett-dyr-g1259-3",
+      "skriv-ordet-vanskelig-skogsdyr-g1259",
+      "skriv-ordet-sport-sh-g1259-2",
+      "skriv-ordet-dyr-g1291",
+      "skriv-ordet-lett-skogsdyr-g1291",
+      "skriv-ordet-vanskelig-ting-som-flyr-g1291"
+     ]
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-262"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alfabetisk-rekkefolge-frukter-g1262",
+      "alfabetisk-rekkefolge-lett-rundt-i-huset-g1262",
+      "alfabetisk-rekkefolge-vanskelig-yrker-g1262",
+      "alfabetisk-rekkefolge-sykehus-g1262-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-muntlig",
+   "slug": "snakke-og-lytte-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Snakke, lytte og velge gode ord",
+   "metaTitle": "Snakke og lytte 2. trinn: samtale og fortelling | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene samtaler i gruppe, forteller om en hendelse, gir beskjeder og finner ut hva ord gjør med andre.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g2727",
+      "folelsene-mine-lett-g2727-6",
+      "folelsene-mine-vanskelig-g2727-11",
+      "folelsene-mine-g2727-2",
+      "folelsene-mine-g2727-3"
+     ]
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "prefer": [
+      "bildeserier-g2728",
+      "bildeserier-lett-g2728-6",
+      "bildeserier-vanskelig-g2728-11",
+      "bildeserier-g2728-2",
+      "bildeserier-g2728-3"
+     ]
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "plassering-ord-g2732",
+      "plassering-ord-lett-g2732-6",
+      "plassering-ord-vanskelig-g2732-11",
+      "plassering-ord-g2732-2",
+      "plassering-ord-g2732-3"
+     ]
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g2659",
+      "folelsene-mine-lett-g2659-6",
+      "folelsene-mine-vanskelig-g2659-11",
+      "folelsene-mine-g2659-2",
+      "folelsene-mine-g2659-3"
+     ]
+    },
+    {
+     "point": "2:words-do-something",
+     "types": [
+      "G2-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2181",
+      "leseforstaelse-lett-g2181-6",
+      "leseforstaelse-vanskelig-g2181-11",
+      "leseforstaelse-g2181-2",
+      "leseforstaelse-g2181-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-vokallengde",
+   "slug": "dobbel-konsonant-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lang og kort vokal, enkel og dobbel konsonant",
+   "metaTitle": "Dobbel konsonant 2. trinn: Lang og kort vokal | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene hører lang og kort vokal, skriver enkel eller dobbel konsonant, velger k eller kk og tar diktat.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:short-or-long-vowel",
+     "types": [
+      "G2-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "spraaklig-bevissthet-g2703",
+      "spraaklig-bevissthet-lett-g2703-6",
+      "spraaklig-bevissthet-vanskelig-g2703-11",
+      "spraaklig-bevissthet-g2703-2",
+      "spraaklig-bevissthet-g2703-3"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2704",
+      "rettskriving-lett-g2704-6",
+      "rettskriving-vanskelig-g2704-11",
+      "rettskriving-g2704-2",
+      "rettskriving-g2704-3"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#ukas-rettskrivingsregel",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-315",
+     "prefer": [
+      "rettskriving-g2315",
+      "rettskriving-lett-g2315-7",
+      "rettskriving-vanskelig-g2315-12",
+      "rettskriving-g2315-3-dobbelkonsonant",
+      "rettskriving-g2326",
+      "rettskriving-lett-g2326-5",
+      "rettskriving-vanskelig-g2326-9"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#kort-vokal-foran-to-ulike-konsonanter",
+     "types": [
+      "G2-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2705",
+      "rettskriving-lett-g2705-6",
+      "rettskriving-vanskelig-g2705-11",
+      "rettskriving-g2705-2",
+      "rettskriving-g2705-3"
+     ]
+    },
+    {
+     "point": "2:vowel-length-word-pairs",
+     "types": [
+      "G2-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2706",
+      "rettskriving-lett-g2706-6",
+      "rettskriving-vanskelig-g2706-11",
+      "rettskriving-g2706-2",
+      "rettskriving-g2706-3"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#k-eller-kk",
+     "types": [
+      "G2-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2707",
+      "rettskriving-lett-g2707-6",
+      "rettskriving-vanskelig-g2707-11",
+      "rettskriving-g2707-2",
+      "rettskriving-g2707-3"
+     ]
+    },
+    {
+     "point": "2:m-or-mm",
+     "types": [
+      "G2-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2708",
+      "rettskriving-lett-g2708-6",
+      "rettskriving-vanskelig-g2708-11",
+      "rettskriving-g2708-2",
+      "rettskriving-g2708-3"
+     ]
+    },
+    {
+     "point": "2:dictation-vowel-length",
+     "types": [
+      "G2-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2709",
+      "rettskriving-lett-g2709-6",
+      "rettskriving-vanskelig-g2709-11",
+      "rettskriving-g2709-2",
+      "rettskriving-g2709-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-setninger",
+   "slug": "setninger-og-tegn-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Setninger, tegn og store bokstaver",
+   "metaTitle": "Tegnsetting 2. trinn: Punktum og stor bokstav | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med stor bokstav, punktum, spørsmålstegn og utropstegn, navn, bindeord og setninger som bygges ut.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:unscramble-sentence",
+     "id": "1:unscramble-sentence#finn-ordet-som-star-forst",
+     "types": [
+      "G1-302"
+     ],
+     "tool": null,
+     "activity": "sentence-builder.build-a-sentence.l-1-1-j",
+     "prefer": [
+      "setningsbygging-frukter-g1302",
+      "setningsbygging-lett-havliv-g1302",
+      "setningsbygging-vanskelig-gardsdyr-g1302-3",
+      "setningsbygging-klasserom-g1302-5"
+     ]
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "tool": null,
+     "activity": "sentence-clinic.fix-it.l-2-1",
+     "exitType": "G2-274",
+     "noHard": [
+      "G2-307"
+     ],
+     "prefer": [
+      "stor-bokstav-og-punktum-kjoretoy-g2274",
+      "stor-bokstav-og-punktum-lett-dyrehagedyr-sh-g2274-2",
+      "stor-bokstav-og-punktum-vanskelig-vaer-g2274",
+      "stor-bokstav-og-punktum-ting-som-flyr-g2274-5",
+      "stor-bokstav-og-punktum-dyr-g2307",
+      "stor-bokstav-og-punktum-lett-havliv-g2307"
+     ]
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g2725",
+      "stor-bokstav-og-punktum-lett-g2725-6",
+      "stor-bokstav-og-punktum-vanskelig-g2725-11",
+      "stor-bokstav-og-punktum-g2725-2",
+      "stor-bokstav-og-punktum-g2725-3"
+     ]
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "2:sentence-boundaries#hvilket-tegn-passer-til-slutt",
+     "types": [
+      "G2-281",
+      "G2-311"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-281",
+     "noEasy": [
+      "G2-281"
+     ],
+     "prefer": [
+      "stor-bokstav-og-punktum-dyr-g2281",
+      "stor-bokstav-og-punktum-vanskelig-blomster-g2281-4",
+      "stor-bokstav-og-punktum-i-supermarkedet-g2281-2",
+      "stor-bokstav-og-punktum-frukter-g2311",
+      "stor-bokstav-og-punktum-lett-gardsdyr-g2311",
+      "stor-bokstav-og-punktum-vanskelig-vinter-g2311"
+     ]
+    },
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g2726",
+      "stor-bokstav-og-punktum-lett-g2726-6",
+      "stor-bokstav-og-punktum-vanskelig-g2726-11",
+      "stor-bokstav-og-punktum-g2726-2",
+      "stor-bokstav-og-punktum-g2726-3"
+     ]
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "tool": null,
+     "activity": "wren-question-window.question-words.l-k-1-d",
+     "exitType": "G2-356",
+     "prefer": [
+      "sporreord-g2356",
+      "sporreord-lett-g2356-7",
+      "sporreord-vanskelig-g2356-12",
+      "sporreord-g2356-2",
+      "sporreord-g2357",
+      "sporreord-lett-g2357-7",
+      "sporreord-vanskelig-g2357-12"
+     ]
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "tool": null,
+     "activity": "hazel-word-bridge.joining-words.l-1-1-g",
+     "prefer": [
+      "setningsbygging-g1594",
+      "setningsbygging-lett-g1594-6",
+      "setningsbygging-vanskelig-g1594-11",
+      "setningsbygging-g1594-2",
+      "setningsbygging-g1594-3"
+     ]
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sporreord-g2892",
+      "sporreord-lett-g2892-6",
+      "sporreord-vanskelig-g2892-11",
+      "sporreord-g2892-2",
+      "sporreord-g2892-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-lesestrategier",
+   "slug": "lesestrategier-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lesestrategier: før, under og etter lesingen",
+   "metaTitle": "Lesestrategier 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med enkle lesestrategier: lesebuer, gjette, finne ut av vanskelige ord, se bilder i hodet og fortelle det viktigste.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2654",
+      "leseforstaelse-lett-g2654-6",
+      "leseforstaelse-vanskelig-g2654-11",
+      "leseforstaelse-g2654-2",
+      "leseforstaelse-g2654-3"
+     ]
+    },
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-710"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2710",
+      "leseforstaelse-lett-g2710-6",
+      "leseforstaelse-vanskelig-g2710-11",
+      "leseforstaelse-g2710-2",
+      "leseforstaelse-g2710-3"
+     ]
+    },
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2711",
+      "leseforstaelse-lett-g2711-6",
+      "leseforstaelse-vanskelig-g2711-11",
+      "leseforstaelse-g2711-2",
+      "leseforstaelse-g2711-3"
+     ]
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2712",
+      "leseforstaelse-lett-g2712-6",
+      "leseforstaelse-vanskelig-g2712-11",
+      "leseforstaelse-g2712-2",
+      "leseforstaelse-g2712-3"
+     ]
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2713",
+      "leseforstaelse-lett-g2713-6",
+      "leseforstaelse-vanskelig-g2713-11",
+      "leseforstaelse-g2713-2",
+      "leseforstaelse-g2713-3"
+     ]
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2714",
+      "leseforstaelse-lett-g2714-6",
+      "leseforstaelse-vanskelig-g2714-11",
+      "leseforstaelse-g2714-2",
+      "leseforstaelse-g2714-3"
+     ]
+    },
+    {
+     "point": "2:tell-the-most-important",
+     "types": [
+      "G2-715"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2715",
+      "leseforstaelse-lett-g2715-6",
+      "leseforstaelse-vanskelig-g2715-11",
+      "leseforstaelse-g2715-2",
+      "leseforstaelse-g2715-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-sj-kj",
+   "slug": "sj-lyden-og-kj-lyden-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lydene sj og kj",
+   "metaTitle": "Kj-lyden og sj-lyden 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med sj, skj og sk, kj, k og tj, og hva k, g og sk sier foran i og y. Ord med bilder, sortering og en småbok.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:hard-and-soft-vowels",
+     "types": [
+      "G2-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2719",
+      "rettskriving-lett-g2719-6",
+      "rettskriving-vanskelig-g2719-11",
+      "rettskriving-g2719-2",
+      "rettskriving-g2719-3"
+     ]
+    },
+    {
+     "point": "2:sj-sound",
+     "types": [
+      "G2-720"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkombinasjoner-g2720",
+      "bokstavkombinasjoner-lett-g2720-6",
+      "bokstavkombinasjoner-vanskelig-g2720-11",
+      "bokstavkombinasjoner-g2720-2",
+      "bokstavkombinasjoner-g2720-3"
+     ]
+    },
+    {
+     "point": "2:tj-sound",
+     "types": [
+      "G2-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkombinasjoner-g2721",
+      "bokstavkombinasjoner-lett-g2721-6",
+      "bokstavkombinasjoner-vanskelig-g2721-11",
+      "bokstavkombinasjoner-g2721-2",
+      "bokstavkombinasjoner-g2721-3"
+     ]
+    },
+    {
+     "point": "2:sj-or-tj",
+     "types": [
+      "G2-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkombinasjoner-g2723",
+      "bokstavkombinasjoner-lett-g2723-6",
+      "bokstavkombinasjoner-vanskelig-g2723-11",
+      "bokstavkombinasjoner-g2723-2",
+      "bokstavkombinasjoner-g2723-3"
+     ]
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#regeldetektiven",
+     "types": [
+      "G2-325",
+      "G2-324"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-324": "Hvilken skrivemåte er riktig? t eller tt"
+     },
+     "exitType": "G2-325",
+     "prefer": [
+      "rettskriving-g2325",
+      "rettskriving-lett-g2325-7",
+      "rettskriving-vanskelig-g2325-15-sjlyden",
+      "rettskriving-g2325-2",
+      "rettskriving-g2324",
+      "rettskriving-lett-g2324-5",
+      "rettskriving-vanskelig-g2324-8"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#smabok-med-sj-og-kj",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-628": "Småbok: Sjørøver Skjegg"
+     },
+     "prefer": [
+      "smaboker-k628-sjoroverskjegg",
+      "smaboker-k628-tjuekjeks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-leseforstaelse",
+   "slug": "leseforstaelse-2-trinn-les-og-svar",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lese og svare: små fortellinger",
+   "metaTitle": "Leseforståelse 2. trinn: Les og svar | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene leser små fortellinger, finner svarene i teksten og fyller inn ord som mangler.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269"
+     ],
+     "tool": null,
+     "activity": "marlo-magnifier.trait-evidence.rl-1-3",
+     "titles": {
+      "G2-254": "Les og svar: Oliver lærer å sykle",
+      "G2-269": "Les og svar: Mia mater fuglene"
+     },
+     "exitType": "G2-254",
+     "prefer": [
+      "leseforstaelse-g2254",
+      "leseforstaelse-lett-g2254-7",
+      "leseforstaelse-vanskelig-g2254-12",
+      "leseforstaelse-g2254-2",
+      "leseforstaelse-g2269",
+      "leseforstaelse-lett-g2269-7",
+      "leseforstaelse-vanskelig-g2269-12"
+     ]
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#les-og-svar-akebakken-og-bollene",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-270": "Les og svar: Akedag i bakken",
+      "G2-271": "Les og svar: Jakob baker boller"
+     },
+     "exitType": "G2-270",
+     "prefer": [
+      "leseforstaelse-g2270",
+      "leseforstaelse-lett-g2270-7",
+      "leseforstaelse-vanskelig-g2270-12",
+      "leseforstaelse-g2270-2",
+      "leseforstaelse-g2271",
+      "leseforstaelse-lett-g2271-7",
+      "leseforstaelse-vanskelig-g2271-12"
+     ]
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "2:read-and-answer#les-og-svar-biblioteket-og-fisketuren",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-272": "Les og svar: På biblioteket",
+      "G2-273": "Les og svar: Fisketur ved fjellvannet"
+     },
+     "exitType": "G2-272",
+     "prefer": [
+      "leseforstaelse-g2272",
+      "leseforstaelse-lett-g2272-7",
+      "leseforstaelse-vanskelig-g2272-12",
+      "leseforstaelse-g2272-2",
+      "leseforstaelse-g2273",
+      "leseforstaelse-lett-g2273-7",
+      "leseforstaelse-vanskelig-g2273-12"
+     ]
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "tool": null,
+     "activity": "mending-basket.mend-page.rf-1-4-a",
+     "prefer": [
+      "sett-inn-riktig-ord-g2350",
+      "sett-inn-riktig-ord-lett-g2350-4",
+      "sett-inn-riktig-ord-vanskelig-g2350-7",
+      "sett-inn-riktig-ord-g2350-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-eventyr-bibliotek",
+   "slug": "eventyr-og-bibliotek-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Eventyr, teater og bøker fra biblioteket",
+   "metaTitle": "Eventyr og bibliotek 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene sammenligner to utgaver av et eventyr, spiller en figur, låner bøker og skriver leselogg.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2889",
+      "leseforstaelse-lett-g2889-6",
+      "leseforstaelse-vanskelig-g2889-11",
+      "leseforstaelse-g2889-2",
+      "leseforstaelse-g2889-3"
+     ]
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g2982",
+      "folelsene-mine-lett-g2982-6",
+      "folelsene-mine-vanskelig-g2982-11",
+      "folelsene-mine-g2982-2",
+      "folelsene-mine-g2982-3"
+     ]
+    },
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2663",
+      "leseforstaelse-lett-g2663-6",
+      "leseforstaelse-vanskelig-g2663-11",
+      "leseforstaelse-g2663-2",
+      "leseforstaelse-g2663-3"
+     ]
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2716",
+      "leseforstaelse-lett-g2716-6",
+      "leseforstaelse-vanskelig-g2716-11",
+      "leseforstaelse-g2716-2",
+      "leseforstaelse-g2716-3"
+     ]
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2665",
+      "leseforstaelse-lett-g2665-6",
+      "leseforstaelse-vanskelig-g2665-11",
+      "leseforstaelse-g2665-2",
+      "leseforstaelse-g2665-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-ordklasser",
+   "slug": "substantiv-verb-adjektiv-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Substantiv og adjektiv: navn på ting og hvordan de er",
+   "metaTitle": "Substantiv og adjektiv 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med substantiv, verb og adjektiv, en og et, bestemt form, flertall og gradbøying: stor, større, størst.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G1-293",
+     "prefer": [
+      "ordklasser-leker-g1293",
+      "ordklasser-lett-gardsdyr-g1293",
+      "ordklasser-vanskelig-bakeri-g1293-3",
+      "ordklasser-tilbehor-g1293-5",
+      "ordklasser-dyr-g1300",
+      "ordklasser-lett-fugler-g1300",
+      "ordklasser-vanskelig-skogsdyr-g1300-4"
+     ]
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "tool": null,
+     "activity": null,
+     "noHard": [
+      "G1-292"
+     ],
+     "prefer": [
+      "en-eller-et-kroppsdeler-g1292-3",
+      "en-eller-et-lett-leker-g1292-3",
+      "en-eller-et-frukter-g1292"
+     ]
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-717"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "prefer": [
+      "ordklasser-g2717",
+      "ordklasser-lett-g2717-6",
+      "ordklasser-vanskelig-g2717-11",
+      "ordklasser-g2717-2",
+      "ordklasser-g2717-3"
+     ]
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "tool": null,
+     "activity": "daisy-plate-stack.plurals.l-k-1-c",
+     "prefer": [
+      "sett-inn-riktig-ord-g2349",
+      "sett-inn-riktig-ord-lett-g2349-5",
+      "sett-inn-riktig-ord-vanskelig-g2349-10",
+      "sett-inn-riktig-ord-g2349-2"
+     ]
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordklasser-g2718",
+      "ordklasser-lett-g2718-6",
+      "ordklasser-vanskelig-g2718-11",
+      "ordklasser-g2718-2",
+      "ordklasser-g2718-3"
+     ]
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-285"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordklasser-dyr-g2285",
+      "ordklasser-lett-strand-g2285",
+      "ordklasser-vanskelig-postkontor-g2285",
+      "ordklasser-diverse-g2285-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-skrive",
+   "slug": "skrive-fortelling-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Skrive en fortelling",
+   "metaTitle": "Skrive fortelling 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker fra setninger til et bilde til en hel fortelling med begynnelse, hendelse og slutt, med fortellingskart og makkerlesing.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-299",
+      "G2-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-299",
+     "prefer": [
+      "skriv-til-bildet-dyr-g2299",
+      "skriv-til-bildet-lett-strand-g2299",
+      "skriv-til-bildet-vanskelig-leker-g2299-3",
+      "skriv-til-bildet-diverse-g2299-3",
+      "skriv-til-bildet-sykehus-g2300-5",
+      "skriv-til-bildet-lett-kjoretoy-g2300",
+      "skriv-til-bildet-vanskelig-gardsdyr-g2300"
+     ]
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "tool": "story-line",
+     "activity": "wake-up-pip.retell-story.rl-k-2",
+     "prefer": [
+      "bildeserier-g2378",
+      "bildeserier-lett-g2378-7",
+      "bildeserier-vanskelig-g2378-12",
+      "bildeserier-g2378-3"
+     ]
+    },
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-g2733",
+      "bildeserier-lett-g2733-6",
+      "bildeserier-vanskelig-g2733-11",
+      "bildeserier-g2733-2",
+      "bildeserier-g2733-3"
+     ]
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2734",
+      "leseforstaelse-lett-g2734-6",
+      "leseforstaelse-vanskelig-g2734-11",
+      "leseforstaelse-g2734-2",
+      "leseforstaelse-g2734-3"
+     ]
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-g2735",
+      "bildeserier-lett-g2735-6",
+      "bildeserier-vanskelig-g2735-11",
+      "bildeserier-g2735-2",
+      "bildeserier-g2735-3"
+     ]
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-g2736",
+      "bildeserier-lett-g2736-6",
+      "bildeserier-vanskelig-g2736-11",
+      "bildeserier-g2736-2",
+      "bildeserier-g2736-3"
+     ]
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2737",
+      "leseforstaelse-lett-g2737-6",
+      "leseforstaelse-vanskelig-g2737-11",
+      "leseforstaelse-g2737-2",
+      "leseforstaelse-g2737-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-stumme",
+   "slug": "stumme-bokstaver-2-trinn-jeg-land-hvit",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Bokstaver vi ikke hører, og lyder med flere skrivemåter",
+   "metaTitle": "Stumme bokstaver 2. trinn: hv, stum d og t | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med hv, stum d, t og g, j-lyden, ei-lyden i jeg og regn, sokk med o, huskeord, setningsdiktat og en småbok.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:j-sound",
+     "types": [
+      "G2-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2722",
+      "rettskriving-lett-g2722-6",
+      "rettskriving-vanskelig-g2722-11",
+      "rettskriving-g2722-2",
+      "rettskriving-g2722-3"
+     ]
+    },
+    {
+     "point": "2:hv-words",
+     "types": [
+      "G2-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2176",
+      "rettskriving-lett-g2176-6",
+      "rettskriving-vanskelig-g2176-11",
+      "rettskriving-g2176-2",
+      "rettskriving-g2176-3"
+     ]
+    },
+    {
+     "point": "2:silent-letters",
+     "types": [
+      "G2-872"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2872",
+      "rettskriving-lett-g2872-6",
+      "rettskriving-vanskelig-g2872-11",
+      "rettskriving-g2872-2",
+      "rettskriving-g2872-3"
+     ]
+    },
+    {
+     "point": "2:silent-t-and-g",
+     "types": [
+      "G2-177"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2177",
+      "rettskriving-lett-g2177-6",
+      "rettskriving-vanskelig-g2177-11",
+      "rettskriving-g2177-2",
+      "rettskriving-g2177-3"
+     ]
+    },
+    {
+     "point": "2:ei-sound-eg-egn",
+     "types": [
+      "G2-178"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkombinasjoner-g2178",
+      "bokstavkombinasjoner-lett-g2178-6",
+      "bokstavkombinasjoner-vanskelig-g2178-11",
+      "bokstavkombinasjoner-g2178-2",
+      "bokstavkombinasjoner-g2178-3"
+     ]
+    },
+    {
+     "point": "2:short-o-for-aa",
+     "types": [
+      "G2-179"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2179",
+      "rettskriving-lett-g2179-6",
+      "rettskriving-vanskelig-g2179-11",
+      "rettskriving-g2179-2",
+      "rettskriving-g2179-3"
+     ]
+    },
+    {
+     "point": "2:spell-frequent-words",
+     "types": [
+      "G2-921"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "hoyfrekvente-ord-g2921",
+      "hoyfrekvente-ord-lett-g2921-6",
+      "hoyfrekvente-ord-vanskelig-g2921-11",
+      "hoyfrekvente-ord-g2921-2",
+      "hoyfrekvente-ord-g2921-3"
+     ]
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-ordet-g2180",
+      "skriv-ordet-lett-g2180-6",
+      "skriv-ordet-vanskelig-g2180-11",
+      "skriv-ordet-g2180-2",
+      "skriv-ordet-g2180-3"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#smabok-med-stumme-bokstaver",
+     "types": [
+      "K-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-628": "Småbok: Hvalen og den hvite båten"
+     },
+     "prefer": [
+      "smaboker-k628-hvalenogdenhvitebaten",
+      "smaboker-k628-regnpagarden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-verb-pronomen",
+   "slug": "verb-og-pronomen-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Verb og pronomen i setninger",
+   "metaTitle": "Verb og pronomen 2. trinn: han, hun, de | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene bytter navn med han, hun og de, finner verbet i setningen og hører forskjell på nå og i går.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352",
+      "G1-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G1-352": "Han, hun eller de? Ring rundt ordet"
+     },
+     "exitType": "G1-352",
+     "prefer": [
+      "personlige-pronomen-g1352",
+      "personlige-pronomen-lett-g1352-7",
+      "personlige-pronomen-vanskelig-g1352-12",
+      "personlige-pronomen-g1352-2",
+      "personlige-pronomen-g1371",
+      "personlige-pronomen-lett-g1371-7",
+      "personlige-pronomen-vanskelig-g1371-12"
+     ]
+    },
+    {
+     "point": "2:pronouns",
+     "id": "2:pronouns#hans-hennes-eller-deres",
+     "types": [
+      "G2-354"
+     ],
+     "tool": null,
+     "activity": "pronoun.case.l-1-1-d",
+     "prefer": [
+      "personlige-pronomen-g2354",
+      "personlige-pronomen-lett-g2354-7",
+      "personlige-pronomen-vanskelig-g2354-12",
+      "personlige-pronomen-g2354-2"
+     ]
+    },
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "verb-presens-og-preteritum-g2338",
+      "verb-presens-og-preteritum-lett-g2338-6",
+      "verb-presens-og-preteritum-vanskelig-g2338-11",
+      "verb-presens-og-preteritum-g2338-3"
+     ]
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#na-eller-i-gar",
+     "types": [
+      "G2-337"
+     ],
+     "tool": null,
+     "activity": "tense.past-present-future.l-1-1-e",
+     "prefer": [
+      "verb-presens-og-preteritum-g2337",
+      "verb-presens-og-preteritum-lett-g2337-7",
+      "verb-presens-og-preteritum-vanskelig-g2337-12",
+      "verb-presens-og-preteritum-g2337-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-dyr",
+   "slug": "faktatekst-om-dyr-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Dyr og fakta: lese, lete og sammenligne",
+   "metaTitle": "Faktatekst 2. trinn: Lese om dyr | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med dyregåter, faktaark, faktabøker og nettsider: elevene finner fakta og skriver sine første egne faktasetninger.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "faktaark-om-dyr-skogsdyr-g2343"
+     ]
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "tool": null,
+     "activity": "atlas-fact-files.key-detail.ri-k-1",
+     "titles": {
+      "G2-339": "Faktaark om pinnsvin: ring rundt det som stemmer",
+      "G2-340": "Faktaark om pinnsvin med ordbank"
+     },
+     "prefer": [
+      "faktaark-om-dyr-skogsdyr-g2339",
+      "faktaark-om-dyr-skogsdyr-g2340"
+     ]
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "2:animal-fact-file#fra-faktaark-til-egne-setninger",
+     "types": [
+      "G2-341",
+      "G2-318"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-341": "Faktaark om pinnsvin: skriv tre setninger",
+      "G2-318": "Tomt faktaark om pinnsvin"
+     },
+     "prefer": [
+      "faktaark-om-dyr-skogsdyr-g2341",
+      "faktaark-om-dyr-skogsdyr-g2318"
+     ]
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "faktaark-om-dyr-skogsdyr-g2342"
+     ]
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2738",
+      "leseforstaelse-lett-g2738-6",
+      "leseforstaelse-vanskelig-g2738-11",
+      "leseforstaelse-g2738-2",
+      "leseforstaelse-g2738-3"
+     ]
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g1890",
+      "leseforstaelse-lett-g1890-6",
+      "leseforstaelse-vanskelig-g1890-11",
+      "leseforstaelse-g1890-2",
+      "leseforstaelse-g1890-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-dyr-framforing",
+   "slug": "skrive-faktatekst-og-framforing-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Mitt dyr: faktatekst, plakat og framføring",
+   "metaTitle": "Skrive faktatekst 2. trinn: plakat og framføring | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene skriver en faktatekst med overskrifter, lager plakat, har sin første framføring og gir kommentarer.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "faktaark-om-dyr-g2739",
+      "faktaark-om-dyr-lett-g2739-6",
+      "faktaark-om-dyr-vanskelig-g2739-11",
+      "faktaark-om-dyr-g2739-2",
+      "faktaark-om-dyr-g2739-3"
+     ]
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "faktaark-om-dyr-g2661",
+      "faktaark-om-dyr-lett-g2661-6",
+      "faktaark-om-dyr-vanskelig-g2661-11",
+      "faktaark-om-dyr-g2661-2",
+      "faktaark-om-dyr-g2661-3"
+     ]
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "faktaark-om-dyr-g2730",
+      "faktaark-om-dyr-lett-g2730-6",
+      "faktaark-om-dyr-vanskelig-g2730-11",
+      "faktaark-om-dyr-g2730-2",
+      "faktaark-om-dyr-g2730-3"
+     ]
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g2731",
+      "folelsene-mine-lett-g2731-6",
+      "folelsene-mine-vanskelig-g2731-11",
+      "folelsene-mine-g2731-2",
+      "folelsene-mine-g2731-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-ordkunnskap",
+   "slug": "sammensatte-ord-og-synonymer-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Ord og ordbygging",
+   "metaTitle": "Sammensatte ord og synonymer 2. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med ordlister, synonymer, sammensatte ord, orddeling, ord i slekt og andre ord for «sa».",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:alphabetical-order",
+     "id": "1:alphabetical-order#samme-forste-bokstav",
+     "types": [
+      "G1-264"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alfabetisk-rekkefolge-leker-g1264",
+      "alfabetisk-rekkefolge-lett-diverse-g1264",
+      "alfabetisk-rekkefolge-vanskelig-klaer-g1264-3",
+      "alfabetisk-rekkefolge-i-supermarkedet-g1264-3"
+     ]
+    },
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-358",
+     "prefer": [
+      "synonymer-g2358",
+      "synonymer-lett-g2358-7",
+      "synonymer-vanskelig-g2358-10",
+      "synonymer-g2358-2",
+      "synonymer-g2373",
+      "synonymer-lett-g2373-7",
+      "synonymer-vanskelig-g2373-12"
+     ]
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "synonymer-g2374",
+      "synonymer-lett-g2374-7",
+      "synonymer-vanskelig-g2374-12",
+      "synonymer-g2374-2"
+     ]
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-331",
+      "G2-330"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-330",
+     "noHard": [
+      "G2-331"
+     ],
+     "prefer": [
+      "sammensatte-ord-g2331",
+      "sammensatte-ord-lett-g2331-2",
+      "sammensatte-ord-g2330",
+      "sammensatte-ord-lett-g2330-7",
+      "sammensatte-ord-vanskelig-g2330-8",
+      "sammensatte-ord-g2330-2"
+     ]
+    },
+    {
+     "point": "2:compound-words",
+     "id": "2:compound-words#orddetektiven",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-332",
+     "noEasy": [
+      "G2-332"
+     ],
+     "noHard": [
+      "G2-333"
+     ],
+     "prefer": [
+      "sammensatte-ord-g2332",
+      "sammensatte-ord-vanskelig-g2332-3",
+      "sammensatte-ord-g2332-2",
+      "sammensatte-ord-g2333",
+      "sammensatte-ord-lett-g2333-3"
+     ]
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "types": [
+      "G2-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g2001",
+      "rettskriving-lett-g2001-6",
+      "rettskriving-vanskelig-g2001-11",
+      "rettskriving-g2001-2",
+      "rettskriving-g2001-3"
+     ]
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "tool": null,
+     "activity": "syllable-builder.build-endings.rf-1-3-f",
+     "prefer": [
+      "forstavelser-endelser-og-rotord-g1397-2",
+      "forstavelser-endelser-og-rotord-lett-g1397-7",
+      "forstavelser-endelser-og-rotord-vanskelig-g1397-12",
+      "forstavelser-endelser-og-rotord-g1397-3"
+     ]
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeordforraad-g2724",
+      "bildeordforraad-lett-g2724-6",
+      "bildeordforraad-vanskelig-g2724-11",
+      "bildeordforraad-g2724-2",
+      "bildeordforraad-g2724-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-dikt-dialekt",
+   "slug": "dikt-dialekter-og-nynorsk-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Dikt, dialekter og nynorsk",
+   "metaTitle": "Dialekter og nynorsk 2. trinn: Dikt | Undervisningsopplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker med rim og rytme i dikt, dialektene våre, forskjellen på tale og skrift og en liten tekst på nynorsk.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2768",
+      "leseforstaelse-lett-g2768-6",
+      "leseforstaelse-vanskelig-g2768-11",
+      "leseforstaelse-g2768-2",
+      "leseforstaelse-g2768-3"
+     ]
+    },
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-g2674",
+      "rimord-lett-g2674-6",
+      "rimord-vanskelig-g2674-11",
+      "rimord-g2674-2",
+      "rimord-g2674-3"
+     ]
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G2-675"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-g2675",
+      "rimord-lett-g2675-6",
+      "rimord-vanskelig-g2675-11",
+      "rimord-g2675-2",
+      "rimord-g2675-3"
+     ]
+    },
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g2729",
+      "setningsbygging-lett-g2729-6",
+      "setningsbygging-vanskelig-g2729-11",
+      "setningsbygging-g2729-2",
+      "setningsbygging-g2729-3"
+     ]
+    },
+    {
+     "point": "2:dialects-ikke",
+     "types": [
+      "G2-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2182",
+      "leseforstaelse-lett-g2182-6",
+      "leseforstaelse-vanskelig-g2182-11",
+      "leseforstaelse-g2182-2",
+      "leseforstaelse-g2182-3"
+     ]
+    },
+    {
+     "point": "2:read-nynorsk-text",
+     "types": [
+      "G2-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2183",
+      "leseforstaelse-lett-g2183-6",
+      "leseforstaelse-vanskelig-g2183-11",
+      "leseforstaelse-g2183-2",
+      "leseforstaelse-g2183-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-nor-brev",
+   "slug": "invitasjon-brev-og-oppskrift-2-trinn",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Oppskrift, invitasjon og brev",
+   "metaTitle": "Skrive oppskrift, invitasjon og brev 2. trinn | Opplegg",
+   "metaDescription": "Norsk 2. trinn: {L} økter over {W} uker der elevene følger og skriver oppskrifter, inviterer til fest, skriver brev og øver på å skrive av uten feil.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordbygging-g2642",
+      "ordbygging-lett-g2642-6",
+      "ordbygging-vanskelig-g2642-11",
+      "ordbygging-g2642-2",
+      "ordbygging-g2642-3"
+     ]
+    },
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g2740",
+      "leseforstaelse-lett-g2740-6",
+      "leseforstaelse-vanskelig-g2740-11",
+      "leseforstaelse-g2740-2",
+      "leseforstaelse-g2740-3"
+     ]
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g2741",
+      "setningsbygging-lett-g2741-6",
+      "setningsbygging-vanskelig-g2741-11",
+      "setningsbygging-g2741-2",
+      "setningsbygging-g2741-3"
+     ]
+    },
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-ordet-g2672",
+      "skriv-ordet-lett-g2672-6",
+      "skriv-ordet-vanskelig-g2672-11",
+      "skriv-ordet-g2672-2",
+      "skriv-ordet-g2672-3"
+     ]
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-ordet-g2673",
+      "skriv-ordet-lett-g2673-6",
+      "skriv-ordet-vanskelig-g2673-11",
+      "skriv-ordet-g2673-2",
+      "skriv-ordet-g2673-3"
+     ]
+    }
+   ]
+  },
+  {
    "id": "no2-regnestrategier-til-20",
    "slug": "regnestrategier-til-20-2-trinn",
    "status": "live",
@@ -3701,7 +5571,8 @@
      "types": [
       "G3-357",
       "G3-363"
-     ]
+     ],
+     "planDays": 2
     }
    ]
   },
@@ -3786,7 +5657,8 @@
      "types": [
       "G2-211",
       "G2-212"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "2:arrays",
@@ -3831,8 +5703,8 @@
    "subject": "math",
    "title": "Den lille gangetabellen",
    "metaTitle": "Matematikk 3. trinn: Den lille gangetabellen | Opplegg",
-   "metaDescription": "Matematikk 3. trinn: 7 økter over 5 uker der elevene lærer 2-, 5-, 10-, 3- og 4-gangen, dobler og halverer og deler opp vanskelige gangestykker.",
-   "weeks": 5,
+   "metaDescription": "Matematikk 3. trinn: 7 økter over 4 uker der elevene lærer 2-, 5-, 10-, 3- og 4-gangen, dobler og halverer og deler opp vanskelige gangestykker.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:times-tables",
@@ -3846,7 +5718,8 @@
      "id": "3:times-tables#gangetabellen",
      "types": [
       "G3-366"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:times-tables",
@@ -3861,14 +5734,16 @@
      "id": "1:doubles-halves#gangetabellen",
      "types": [
       "G1-451"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:commutative",
      "id": "3:commutative#gangetabellen",
      "types": [
       "G3-410"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:times-tables",
@@ -3903,7 +5778,8 @@
      "types": [
       "G2-216",
       "G2-217"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:division-sharing",
@@ -3934,8 +5810,8 @@
    "subject": "math",
    "title": "Regnefortellinger med alle fire regneartene",
    "metaTitle": "Matematikk 3. trinn: Regnefortellinger | Opplegg",
-   "metaDescription": "Matematikk 3. trinn: 4 økter over 2 uker der elevene løser regnefortellinger i ett og to steg med alle fire regneartene og sjekker svaret med overslag.",
-   "weeks": 2,
+   "metaDescription": "Matematikk 3. trinn: 4 økter over 3 uker der elevene løser regnefortellinger i ett og to steg med alle fire regneartene og sjekker svaret med overslag.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:muldiv-word-problems",
@@ -3985,7 +5861,8 @@
      "types": [
       "G1-237",
       "G1-212"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:time-to-minute",
@@ -4005,7 +5882,8 @@
      "types": [
       "G2-312",
       "G2-298"
-     ]
+     ],
+     "planDays": 2
     }
    ]
   },
@@ -4142,7 +6020,8 @@
      "point": "3:right-angles",
      "types": [
       "G3-341"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "3:classify-quadrilaterals",
@@ -4397,6 +6276,34 @@
     "no1-telle-til-100",
     "no1-maling-og-penger",
     "no1-figurer-sortering-diagram"
+   ]
+  },
+  {
+   "id": "plan-2-literacy",
+   "slug": "arsplan-norsk-2-trinn",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Norsk 2. trinn: årsplan for {weeks} uker",
+   "metaTitle": "Norsk 2. trinn: årsplan med {units} emner",
+   "metaDescription": "Årsplan i norsk for 2. trinn: {units} emner over {weeks} uker med dobbel konsonant, lesestrategier, fortelling, faktatekst, dialekter og nynorsk.",
+   "units": [
+    "no2-nor-repetisjon",
+    "no2-nor-muntlig",
+    "no2-nor-vokallengde",
+    "no2-nor-setninger",
+    "no2-nor-lesestrategier",
+    "no2-nor-sj-kj",
+    "no2-nor-leseforstaelse",
+    "no2-nor-eventyr-bibliotek",
+    "no2-nor-ordklasser",
+    "no2-nor-skrive",
+    "no2-nor-stumme",
+    "no2-nor-verb-pronomen",
+    "no2-nor-dyr",
+    "no2-nor-dyr-framforing",
+    "no2-nor-ordkunnskap",
+    "no2-nor-dikt-dialekt",
+    "no2-nor-brev"
    ]
   },
   {

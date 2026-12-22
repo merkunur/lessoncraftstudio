@@ -1,0 +1,4841 @@
+{
+ "$comment": "French theme year for petite and moyenne section (3 to 5): 36 themes of one week for the 36 weeks of the French school year. A point names its exact pages (`pages`) or a type and its copies (`copies`: [copy, age]); `lines` are the objectives of the maternelle programmes the activity works on. Read by scripts/units/year/place-ready-fr-units-p.js.",
+ "units": [
+  {
+   "id": "frp-rentree",
+   "slug": "bienvenue-a-l-ecole-maternelle",
+   "title": "Bienvenue à l’école",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Rentrée en petite section de maternelle : le thème",
+   "metaDescription": "{L} activités pour la rentrée en PS et MS : trouver son portemanteau, compter les présents, découvrir la classe, ses mots et ses outils, jouer au ballon.",
+   "weeks": 1,
+   "why": "L'accueil d'abord : des lieux, des visages, une image à soi. Rien ne suppose que l'enfant sache déjà faire.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-rentree",
+     "title": "La rentrée",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-larentree",
+      "petits-livres-k631-larentree"
+     ],
+     "titles": {
+      "petits-livres-k629-larentree": "Petit livre : La rentrée",
+      "petits-livres-k631-larentree": "Lire et en parler : La rentrée"
+     },
+     "lines": [
+      "ML.M3.7",
+      "ML.M3.20",
+      "C1.5.2.M3.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-rentree",
+     "title": "Dans la classe : j’apprends les mots",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-salle-de-classe-k324-30"
+     ],
+     "titles": {
+      "imagier-facile-salle-de-classe-k324-30": "Imagier : la salle de classe"
+     },
+     "lines": [
+      "ML.M3.1",
+      "C1.0.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:class-tools",
+     "id": "mat-rentree",
+     "title": "Les outils de la classe",
+     "types": [
+      "K-123"
+     ],
+     "pages": [
+      "appariement-facile-k123-6"
+     ],
+     "titles": {
+      "appariement-facile-k123-6": "Les outils de la classe"
+     },
+     "lines": [
+      "ML.M4.37",
+      "ML.M3.17",
+      "C1.5.1.M4.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "mat-rentree",
+     "title": "Combien sommes-nous ce matin ?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.3",
+      "MM.M4.4",
+      "C1.5.1.M3.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "mat-rentree",
+     "title": "Mon portemanteau, mon image",
+     "types": [
+      "K-149"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "ML.M4.24",
+      "C1.0.1",
+      "ML.M3.17"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "mat-rentree",
+     "title": "Le chien et son ballon : on trouve le chemin",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "jeux-de-labyrinthe-k406"
+     ],
+     "titles": {
+      "jeux-de-labyrinthe-k406": "Labyrinthe : le chien et son ballon"
+     },
+     "lines": [
+      "C1.5.2.M3.5",
+      "C1.2.1.M3.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-rentree",
+     "title": "En classe : je repasse, je colorie",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "dessins-a-repasser-k425-9"
+     ],
+     "titles": {
+      "dessins-a-repasser-k425-9": "Je repasse et je colorie : en classe"
+     },
+     "lines": [
+      "ML.M3.21",
+      "C1.3.1.M3.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-moi",
+   "slug": "c-est-moi-maternelle",
+   "title": "Bonjour, c’est moi !",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "C'est moi : thème pour la petite et la moyenne section",
+   "metaDescription": "{L} activités sur soi en PS et MS : mon prénom, mon âge sur les doigts, bonjour et merci, ce que je sais faire, glisser et bondir en motricité.",
+   "weeks": 1,
+   "why": "Après la séparation, le prénom et ce dont chacun est déjà capable.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-moi",
+     "title": "Mon anniversaire",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-monanniversaire",
+      "petits-livres-k631-monanniversaire"
+     ],
+     "titles": {
+      "petits-livres-k629-monanniversaire": "Petit livre : Mon anniversaire",
+      "petits-livres-k631-monanniversaire": "Lire et en parler : Mon anniversaire"
+     },
+     "lines": [
+      "ML.M3.3",
+      "ML.M3.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-my-name",
+     "id": "mat-moi",
+     "title": "Mon prénom : les lettres qui sont à moi",
+     "types": [
+      "K-921"
+     ],
+     "pages": [
+      "connaissance-des-lettres-facile-k921-6"
+     ],
+     "lines": [
+      "ML.M3.15",
+      "ML.M4.17"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "mat-moi",
+     "title": "Bonjour, merci, au revoir",
+     "types": [
+      "K-922"
+     ],
+     "pages": [
+      "c-est-moi-facile-k922-6"
+     ],
+     "lines": [
+      "ML.M3.7",
+      "C1.0.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "mat-moi",
+     "title": "J’ai trois ans, j’ai quatre ans",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       8,
+       "3 ans"
+      ],
+      [
+       3,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.1",
+      "MM.M3.3",
+      "MM.M3.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "mat-moi",
+     "title": "Je sais faire !",
+     "types": [
+      "K-705"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "EV.M3.1.3",
+      "EV.M4.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "mat-moi",
+     "title": "Glisser, galoper, bondir, sauter",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synonymes-facile-k935-6"
+     ],
+     "lines": [
+      "C1.2.1.M3.2",
+      "C1.2.2.M3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-emotions",
+   "slug": "mes-emotions-maternelle",
+   "title": "Triste ou content : mes émotions",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Les émotions en petite section et moyenne section",
+   "metaDescription": "{L} activités sur les émotions en maternelle : nommer ce que l'on ressent, lire un visage, trouver un adulte de confiance, dessiner un ours en peluche.",
+   "weeks": 1,
+   "why": "Trois semaines de classe apportent leurs colères et leurs chagrins : on leur donne des mots.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-emotions",
+     "title": "Triste ou content ?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-tristeoucontent",
+      "petits-livres-k631-tristeoucontent"
+     ],
+     "titles": {
+      "petits-livres-k629-tristeoucontent": "Petit livre : Triste ou content ?",
+      "petits-livres-k631-tristeoucontent": "Lire et en parler : Triste ou content ?"
+     },
+     "lines": [
+      "ML.M3.5",
+      "ML.M4.5",
+      "C1.5.1.M3.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:character-feelings",
+     "id": "mat-emotions",
+     "title": "Que ressent-il ? Que veut-il ?",
+     "types": [
+      "K-113"
+     ],
+     "pages": [
+      "les-emotions-facile-k113-6"
+     ],
+     "lines": [
+      "ML.M4.26",
+      "C1.3.3.M3.1",
+      "C1.3.3.M4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "mat-emotions",
+     "title": "Pareil ou pas pareil ?",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "discrimination-visuelle-facile-choses-qui-volent-k039"
+     ],
+     "lines": [
+      "C1.3.1.M3.10",
+      "C1.3.1.M4.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "mat-emotions",
+     "title": "Comment te sens-tu ?",
+     "types": [
+      "K-331"
+     ],
+     "pages": [
+      "les-emotions-k331-2"
+     ],
+     "lines": [
+      "EV.M4.1.3",
+      "C1.0.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:trusted-adults",
+     "id": "mat-emotions",
+     "title": "Mes adultes de confiance",
+     "types": [
+      "K-707"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "EV.M4.2.1",
+      "EV.M4.2.2",
+      "EV.M4.2.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "mat-emotions",
+     "title": "L’ours en peluche, trait après trait",
+     "types": [
+      "K-402"
+     ],
+     "pages": [
+      "apprendre-a-dessiner-facile-k402-2"
+     ],
+     "titles": {
+      "apprendre-a-dessiner-facile-k402-2": "Dessiner un ours en peluche, étape par étape"
+     },
+     "lines": [
+      "C1.3.1.M3.1",
+      "C1.3.1.M3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-jouer",
+   "slug": "jouer-ensemble-maternelle",
+   "title": "Jouer ensemble",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Jouer ensemble en maternelle : attendre son tour, inviter",
+   "metaDescription": "{L} activités pour jouer ensemble en PS et MS : chacun son tour, jouer à deux, retrouver le jouet disparu, comparer les tailles et lancer un jeu de cour.",
+   "weeks": 1,
+   "why": "Les premières amitiés naissent du jeu ; les règles se posent maintenant, en jouant.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-jouer",
+     "title": "Mes jouets",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-mesjouets",
+      "petits-livres-k631-mesjouets"
+     ],
+     "titles": {
+      "petits-livres-k629-mesjouets": "Petit livre : Mes jouets",
+      "petits-livres-k631-mesjouets": "Lire et en parler : Mes jouets"
+     },
+     "lines": [
+      "ML.M3.8",
+      "ML.M3.12",
+      "C1.5.1.M3.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "mat-jouer",
+     "title": "Grand jouet, petit jouet",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "comparer-les-tailles-jouets-k032"
+     ],
+     "lines": [
+      "MM.M3.15",
+      "ML.M3.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "mat-jouer",
+     "title": "Qu’est-ce qui a disparu ?",
+     "types": [
+      "K-768"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.10",
+      "MM.M3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "mat-jouer",
+     "title": "Jouer à deux",
+     "types": [
+      "K-750"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.0.9",
+      "EV.M4.3.3",
+      "C1.0.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "mat-jouer",
+     "title": "Chacun son tour",
+     "types": [
+      "K-713"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.5.1.M3.10",
+      "C1.0.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "mat-jouer",
+     "title": "On joue tous ensemble dans la cour",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.2.4.M3.1",
+      "C1.2.4.M3.2",
+      "C1.2.4.M3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-verger",
+   "slug": "les-pommes-du-verger-maternelle",
+   "title": "Les pommes du verger",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Les pommes en maternelle : activités de PS et MS",
+   "metaDescription": "{L} activités autour des pommes et du verger en maternelle : goûter, compter la récolte, cuire une compote, tracer des ponts et dessiner avec des ronds.",
+   "weeks": 1,
+   "why": "Octobre est le mois des pommes : on touche, on goûte, on cuit, puis on dessine.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-verger",
+     "title": "Mes fruits",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-mesfruits",
+      "petits-livres-k631-mesfruits"
+     ],
+     "titles": {
+      "petits-livres-k629-mesfruits": "Petit livre : Mes fruits",
+      "petits-livres-k631-mesfruits": "Lire et en parler : Mes fruits"
+     },
+     "lines": [
+      "ML.M3.1",
+      "ML.M3.5",
+      "ML.M4.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-verger",
+     "title": "Figue, fraise, mûre, citron",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-fruits-k324-50"
+     ],
+     "titles": {
+      "imagier-facile-fruits-k324-50": "Imagier : les fruits"
+     },
+     "lines": [
+      "ML.M3.2",
+      "ML.M4.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "mat-verger",
+     "title": "La table de récolte",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.3",
+      "MM.M3.4",
+      "MM.M4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "mat-verger",
+     "title": "La compote de pommes",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.2",
+      "C1.5.1.M4.7",
+      "ML.M4.9"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-verger",
+     "title": "Jusqu’à la pomme : ponts et vagues",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "graphisme-facile-fruits-k236-50"
+     ],
+     "titles": {
+      "graphisme-facile-fruits-k236-50": "Graphisme : les fruits"
+     },
+     "lines": [
+      "C1.3.1.M3.3",
+      "ML.M3.22"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "mat-verger",
+     "title": "Un dessin avec des ronds",
+     "types": [
+      "K-401"
+     ],
+     "pages": [
+      "apprendre-a-dessiner-k401-9"
+     ],
+     "titles": {
+      "apprendre-a-dessiner-k401-9": "Dessiner avec des ronds"
+     },
+     "lines": [
+      "C1.3.1.M3.1",
+      "C1.3.1.M3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-foret",
+   "slug": "la-foret-en-automne-maternelle",
+   "title": "La forêt en automne",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "L'automne en forêt : thème de petite et moyenne section",
+   "metaDescription": "{L} activités d'automne en maternelle : trier feuilles et graines, continuer un tapis de trésors, reconnaître les animaux, montrer un champignon à un adulte.",
+   "weeks": 1,
+   "why": "Les feuilles tombent : la sortie en forêt ou au parc nourrit toutes les activités.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-foret",
+     "title": "Dans la forêt",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-danslaforet",
+      "petits-livres-k631-danslaforet"
+     ],
+     "titles": {
+      "petits-livres-k629-danslaforet": "Petit livre : Dans la forêt",
+      "petits-livres-k631-danslaforet": "Lire et en parler : Dans la forêt"
+     },
+     "lines": [
+      "ML.M3.12",
+      "ML.M3.24"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-foret",
+     "title": "Les animaux de la forêt",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-creatures-de-la-foret-k324-49"
+     ],
+     "titles": {
+      "imagier-facile-creatures-de-la-foret-k324-49": "Imagier : les animaux de la forêt"
+     },
+     "lines": [
+      "ML.M4.1",
+      "ML.M3.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "mat-foret",
+     "title": "Le tapis de la forêt : le motif continue",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.16",
+      "MM.M3.17",
+      "MM.M4.25"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:autumn-finds-sort",
+     "id": "mat-foret",
+     "title": "Feuille, graine ou fruit ?",
+     "types": [
+      "K-745"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M3.1",
+      "C1.5.1.M4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "mat-foret",
+     "title": "Un champignon : je montre à un adulte",
+     "types": [
+      "K-145"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M4.4",
+      "C1.2.2.M4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-foret",
+     "title": "Les feuilles d’automne : des pointes",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k423-2"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k423-2": "Suivre les pointillés : les feuilles d’automne"
+     },
+     "lines": [
+      "C1.3.1.M3.4",
+      "ML.M3.23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-gout",
+   "slug": "la-semaine-du-gout-maternelle",
+   "title": "La semaine du goût",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "La semaine du goût en maternelle : les légumes",
+   "metaDescription": "{L} activités pour goûter les légumes d'automne en PS et MS : les compter, mettre la table, tracer des chemins et suivre les épluchures jusqu'au compost.",
+   "weeks": 1,
+   "why": "La Semaine du goût a lieu en octobre : une vraie soupe, et ce que deviennent les épluchures.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-gout",
+     "title": "Pour la soupe",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-pourlasoupe",
+      "petits-livres-k631-pourlasoupe"
+     ],
+     "titles": {
+      "petits-livres-k629-pourlasoupe": "Petit livre : Pour la soupe",
+      "petits-livres-k631-pourlasoupe": "Lire et en parler : Pour la soupe"
+     },
+     "lines": [
+      "ML.M3.18",
+      "ML.M4.9",
+      "ML.M3.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-gout",
+     "title": "Courge, panais, tomate, concombre",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-legumes-k324-89"
+     ],
+     "titles": {
+      "imagier-facile-legumes-k324-89": "Imagier : les légumes"
+     },
+     "lines": [
+      "ML.M3.2",
+      "ML.M4.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "mat-gout",
+     "title": "Le panier de légumes",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.5",
+      "MM.M4.6",
+      "MM.M4.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shared-meal",
+     "id": "mat-gout",
+     "title": "Je mets la table",
+     "types": [
+      "K-969"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.0.4",
+      "MM.M3.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "mat-gout",
+     "title": "Où vont les épluchures ?",
+     "types": [
+      "K-151"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M4.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-gout",
+     "title": "Un chemin pour chaque légume",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "graphisme-facile-legumes-k236-89"
+     ],
+     "titles": {
+      "graphisme-facile-legumes-k236-89": "Graphisme : les légumes"
+     },
+     "lines": [
+      "ML.M3.22",
+      "ML.M4.27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-loup",
+   "slug": "le-grand-mechant-loup-maternelle",
+   "title": "Le grand méchant loup",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Le loup en maternelle : contes et jeux pour PS et MS",
+   "metaDescription": "{L} activités sur le loup en maternelle : personnages des contes, grosse voix et petite voix, se cacher sur ou sous, animaux sauvages et « Loup, y es-tu ? ».",
+   "weeks": 1,
+   "why": "Le loup fait peur pour de rire : la classe est assez sûre d'elle, en novembre, pour jouer avec lui.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-loup",
+     "title": "Le loup est revenu",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-leloupestrevenu",
+      "petits-livres-k631-leloupestrevenu"
+     ],
+     "titles": {
+      "petits-livres-k629-leloupestrevenu": "Petit livre : Le loup est revenu",
+      "petits-livres-k631-leloupestrevenu": "Lire et en parler : Le loup est revenu"
+     },
+     "lines": [
+      "ML.M4.11",
+      "ML.M4.22"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:tale-characters",
+     "id": "mat-loup",
+     "title": "Qui est-ce ? Les personnages des contes",
+     "types": [
+      "K-121"
+     ],
+     "pages": [
+      "vocabulaire-en-images-facile-k121-6"
+     ],
+     "lines": [
+      "ML.M3.19",
+      "ML.M4.25"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "mat-loup",
+     "title": "Grosse voix, petite voix",
+     "types": [
+      "K-930"
+     ],
+     "pages": [
+      "les-contraires-facile-k930-6"
+     ],
+     "lines": [
+      "ML.M4.12",
+      "C1.3.2.M3.1",
+      "C1.3.2.M4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "mat-loup",
+     "title": "Sur, sous, à côté : où est-il caché ?",
+     "types": [
+      "K-064"
+     ],
+     "pages": [
+      "se-reperer-dans-l-espace-animaux-k064"
+     ],
+     "lines": [
+      "C1.5.2.M3.7",
+      "C1.5.2.M4.6",
+      "C1.5.2.M4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "mat-loup",
+     "title": "À la ferme ou dans la nature ?",
+     "types": [
+      "K-209"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k209-6"
+     ],
+     "lines": [
+      "C1.6.1.M4.3",
+      "ML.M4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "mat-loup",
+     "title": "Loup, y es-tu ?",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.2.4.M4.1",
+      "C1.2.4.M4.2",
+      "C1.2.4.M4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-maison",
+   "slug": "les-trois-petits-cochons-maternelle",
+   "title": "Les trois petits cochons et leur maison",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Les trois petits cochons : thème de maternelle PS et MS",
+   "metaDescription": "{L} activités avec Les trois petits cochons en maternelle : raconter, bâtir une maison solide, construire d'après une image, repérer les dangers de la maison.",
+   "weeks": 1,
+   "why": "Le conte donne envie de bâtir : paille, bois, briques, et la maison de chacun.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-maison",
+     "title": "Ma chambre",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-machambre",
+      "petits-livres-k631-machambre"
+     ],
+     "titles": {
+      "petits-livres-k629-machambre": "Petit livre : Ma chambre",
+      "petits-livres-k631-machambre": "Lire et en parler : Ma chambre"
+     },
+     "lines": [
+      "ML.M3.1",
+      "ML.M3.20",
+      "C1.5.2.M4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:retell-beginning-middle-end",
+     "id": "mat-maison",
+     "title": "Les Trois Petits Cochons : je raconte",
+     "types": [
+      "K-941"
+     ],
+     "pages": [
+      "images-sequentielles-facile-k941-6"
+     ],
+     "lines": [
+      "C1.3.3.M4.3",
+      "ML.M4.26",
+      "C1.5.1.M4.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "mat-maison",
+     "title": "Construire comme sur l’image",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.13",
+      "C1.5.2.M4.1",
+      "C1.5.2.M3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "mat-maison",
+     "title": "Une maison qui tient debout",
+     "types": [
+      "K-749"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.4",
+      "C1.5.2.M3.1",
+      "C1.5.2.M3.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-away-from-harmful-things",
+     "id": "mat-maison",
+     "title": "À la maison, je n’y touche pas",
+     "types": [
+      "K-806"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.3",
+      "EV.M4.2.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-maison",
+     "title": "La maison en formes",
+     "types": [
+      "K-430"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k430-3"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k430-3": "Formes à repasser : la maison"
+     },
+     "lines": [
+      "C1.3.1.M3.10",
+      "ML.M4.29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-familles",
+   "slug": "mes-droits-ma-famille-maternelle",
+   "title": "Mes droits, ma famille",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Les droits de l'enfant et la famille en maternelle",
+   "metaDescription": "{L} activités autour du 20 novembre en maternelle : les droits de chaque enfant, toutes les familles, demander avant de toucher, parler d'un secret qui pèse.",
+   "weeks": 1,
+   "why": "La Journée des droits de l'enfant est le 20 novembre : la famille, l'intimité et les adultes à qui parler.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-familles",
+     "title": "Une lettre pour mamie",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-unelettrepourmamie",
+      "petits-livres-k631-unelettrepourmamie"
+     ],
+     "titles": {
+      "petits-livres-k629-unelettrepourmamie": "Petit livre : Une lettre pour mamie",
+      "petits-livres-k631-unelettrepourmamie": "Lire et en parler : Une lettre pour mamie"
+     },
+     "lines": [
+      "ML.M4.23",
+      "ML.M3.24"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "mat-familles",
+     "title": "Les gens de ma famille",
+     "types": [
+      "K-343"
+     ],
+     "pages": [
+      "c-est-moi-k343"
+     ],
+     "lines": [
+      "MM.M3.8",
+      "MM.M4.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "mat-familles",
+     "title": "J’ai des droits, comme tous les enfants",
+     "types": [
+      "K-751"
+     ],
+     "pages": [
+      "associations-en-sciences-facile-k751-6"
+     ],
+     "lines": [
+      "C1.0.9",
+      "C1.0.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "mat-familles",
+     "title": "Toutes sortes de familles",
+     "types": [
+      "K-714"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "EV.M4.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:trusted-adults",
+     "id": "mat-familles",
+     "title": "Un secret qui pèse, je le dis",
+     "types": [
+      "K-707"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "EV.M4.2.5",
+      "EV.M4.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:space-bubble",
+     "id": "mat-familles",
+     "title": "Je demande avant : ma bulle, ta bulle",
+     "types": [
+      "K-710"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "EV.M3.2.1",
+      "EV.M3.2.2",
+      "EV.M3.1.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-familles",
+     "title": "La ronde et les rubans",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k424-5"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k424-5": "Boucles à repasser : la ronde et les rubans"
+     },
+     "lines": [
+      "C1.2.3.M3.2",
+      "C1.3.1.M3.3",
+      "C1.5.2.M4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-nuit",
+   "slug": "le-jour-et-la-nuit-maternelle",
+   "title": "Le jour et la nuit",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Le jour et la nuit : activités de petite et moyenne section",
+   "metaDescription": "{L} activités sur le jour et la nuit en maternelle : ombres, guirlande de lanternes à rythme, métiers de la nuit et être vu dans le noir sur la route.",
+   "weeks": 1,
+   "why": "Fin novembre, il fait nuit tôt : les ombres et les lampes sont là, sans rien préparer.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-nuit",
+     "title": "Ils travaillent la nuit",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-ilstravaillentlanuit",
+      "petits-livres-k631-ilstravaillentlanuit"
+     ],
+     "titles": {
+      "petits-livres-k629-ilstravaillentlanuit": "Petit livre : Ils travaillent la nuit",
+      "petits-livres-k631-ilstravaillentlanuit": "Lire et en parler : Ils travaillent la nuit"
+     },
+     "lines": [
+      "ML.M4.5",
+      "ML.M3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "mat-nuit",
+     "title": "À chacun son ombre",
+     "types": [
+      "K-057"
+     ],
+     "pages": [
+      "associations-visuelles-facile-meteo-k057-5"
+     ],
+     "lines": [
+      "C1.3.1.M3.10",
+      "MM.M3.12",
+      "C1.3.1.M4.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "mat-nuit",
+     "title": "La guirlande de lanternes",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.26",
+      "MM.M4.28",
+      "MM.M3.17"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "mat-nuit",
+     "title": "Le jour ou la nuit ?",
+     "types": [
+      "K-208"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k208-6"
+     ],
+     "lines": [
+      "C1.5.1.M3.3",
+      "C1.5.1.M4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "mat-nuit",
+     "title": "On me voit dans le noir",
+     "types": [
+      "K-997"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.2.2.M4.2",
+      "C1.6.2.M4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-nuit",
+     "title": "Le hibou et le hérisson",
+     "types": [
+      "K-420"
+     ],
+     "pages": [
+      "dessins-a-repasser-k420-11"
+     ],
+     "titles": {
+      "dessins-a-repasser-k420-11": "Repasse le dessin : le hibou et le hérisson"
+     },
+     "lines": [
+      "ML.M3.22",
+      "ML.M4.28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-boulangerie",
+   "slug": "a-la-boulangerie-maternelle",
+   "title": "À la boulangerie",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "La boulangerie en maternelle : le pain et les sablés",
+   "metaDescription": "{L} activités sur la boulangerie en maternelle : la vitrine et ses mots, la balance du boulanger, un sablé pour chacun et la recette remise dans l'ordre.",
+   "weeks": 1,
+   "why": "On pétrit, on pèse, on partage : le métier que tous les enfants connaissent.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-boulangerie",
+     "title": "La baguette",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-labaguette",
+      "petits-livres-k631-labaguette"
+     ],
+     "titles": {
+      "petits-livres-k629-labaguette": "Petit livre : La baguette",
+      "petits-livres-k631-labaguette": "Lire et en parler : La baguette"
+     },
+     "lines": [
+      "ML.M3.9",
+      "ML.M4.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-boulangerie",
+     "title": "Gaufre, bagel, gâteau : la vitrine",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-boulangerie-k324-18"
+     ],
+     "titles": {
+      "imagier-facile-boulangerie-k324-18": "Imagier : la boulangerie"
+     },
+     "lines": [
+      "ML.M4.1",
+      "ML.M4.14"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "mat-boulangerie",
+     "title": "Un pour chacun",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "compter-les-images-animaux-k012"
+     ],
+     "lines": [
+      "MM.M4.3",
+      "MM.M3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "mat-boulangerie",
+     "title": "La balance du boulanger",
+     "types": [
+      "K-165"
+     ],
+     "pages": [
+      "mesures-facile-k165-6"
+     ],
+     "lines": [
+      "MM.M4.24"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "mat-boulangerie",
+     "title": "Les sablés : la recette dans l’ordre",
+     "types": [
+      "K-987"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.7",
+      "ML.M3.18",
+      "ML.M4.22"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-boulangerie",
+     "title": "Le bon pain : je repasse, je colorie",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "dessins-a-repasser-k425-7"
+     ],
+     "titles": {
+      "dessins-a-repasser-k425-7": "Je repasse et je colorie : le bon pain"
+     },
+     "lines": [
+      "C1.3.1.M3.8",
+      "C1.3.1.M4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-livres",
+   "slug": "des-livres-et-des-histoires-maternelle",
+   "title": "Des livres et des histoires",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Les livres et les histoires en petite et moyenne section",
+   "metaDescription": "{L} activités sur les livres en maternelle : la couverture et les pages, dicter une histoire à l'adulte, aller de gauche à droite, ranger la bibliothèque.",
+   "weeks": 1,
+   "why": "Avant les vacances, chacun emporte une histoire : le livre comme objet, et la dictée à l'adulte.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-livres",
+     "title": "À la bibliothèque",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-alabibliotheque",
+      "petits-livres-k631-alabibliotheque"
+     ],
+     "titles": {
+      "petits-livres-k629-alabibliotheque": "Petit livre : À la bibliothèque",
+      "petits-livres-k631-alabibliotheque": "Lire et en parler : À la bibliothèque"
+     },
+     "lines": [
+      "ML.M4.32",
+      "ML.M4.35",
+      "C1.5.2.M3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:book-parts",
+     "id": "mat-livres",
+     "title": "Le livre : devant, derrière, dedans",
+     "types": [
+      "K-925"
+     ],
+     "pages": [
+      "vocabulaire-en-images-facile-k925-6"
+     ],
+     "lines": [
+      "C1.5.2.M3.4",
+      "ML.M4.36",
+      "ML.M3.25"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:dictate-a-story",
+     "id": "mat-livres",
+     "title": "Je dicte, tu écris",
+     "types": [
+      "K-907"
+     ],
+     "pages": [
+      "production-d-ecrit-facile-k907-6"
+     ],
+     "lines": [
+      "ML.M4.34",
+      "ML.M3.26",
+      "ML.M4.33"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-out-n",
+     "id": "mat-livres",
+     "title": "Je colorie juste ce qu’il faut",
+     "types": [
+      "K-011"
+     ],
+     "pages": [
+      "compter-les-images-animaux-k011"
+     ],
+     "lines": [
+      "MM.M3.4",
+      "MM.M4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:put-materials-back",
+     "id": "mat-livres",
+     "title": "Chaque livre retrouve sa place",
+     "types": [
+      "K-871"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.0.4",
+      "C1.0.1",
+      "ML.M4.24"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:left-to-right",
+     "id": "mat-livres",
+     "title": "De gauche à droite",
+     "types": [
+      "K-917"
+     ],
+     "pages": [
+      "connaissance-des-lettres-facile-k917-6"
+     ],
+     "lines": [
+      "ML.M4.36",
+      "C1.5.2.M4.4",
+      "ML.M4.29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-noel",
+   "slug": "noel-et-les-lumieres-maternelle",
+   "title": "Le temps de Noël et des lumières",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Noël en petite et moyenne section : le sapin, les lumières",
+   "metaDescription": "{L} activités de décembre en maternelle : le sapin et ses mots, décorations de la nature ou fabriquées, boules à compter puis à ranger, un renne à finir.",
+   "weeks": 1,
+   "why": "La fête telle que l'école la vit : le sapin, les lumières et les décorations, sans récit religieux.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-noel",
+     "title": "Le sapin de Noël",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lesapindenoel",
+      "petits-livres-k631-lesapindenoel"
+     ],
+     "titles": {
+      "petits-livres-k629-lesapindenoel": "Petit livre : Le sapin de Noël",
+      "petits-livres-k631-lesapindenoel": "Lire et en parler : Le sapin de Noël"
+     },
+     "lines": [
+      "ML.M4.8",
+      "C1.0.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-noel",
+     "title": "Couronne, lutin, étoile, cheminée",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-noel-k324-29"
+     ],
+     "titles": {
+      "imagier-facile-noel-k324-29": "Imagier : Noël"
+     },
+     "lines": [
+      "ML.M3.6",
+      "ML.M3.1",
+      "ML.M4.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "mat-noel",
+     "title": "On range le sapin : dans la boîte ou encore dans l’arbre ?",
+     "types": [
+      "K-144"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.15",
+      "MM.M4.7",
+      "MM.M3.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "mat-noel",
+     "title": "Des décorations de la nature, des décorations fabriquées",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k214-6"
+     ],
+     "lines": [
+      "C1.6.2.M3.1",
+      "C1.6.2.M4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-noel",
+     "title": "Des boules et une couronne",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "dessins-a-repasser-k421-11"
+     ],
+     "titles": {
+      "dessins-a-repasser-k421-11": "Des ronds à repasser : les boules et la couronne"
+     },
+     "lines": [
+      "C1.3.1.M3.3",
+      "ML.M4.28"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "mat-noel",
+     "title": "Le renne : je termine le dessin",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "apprendre-a-dessiner-k403-12"
+     ],
+     "titles": {
+      "apprendre-a-dessiner-k403-12": "Termine le dessin : le renne"
+     },
+     "lines": [
+      "C1.3.1.M4.3",
+      "C1.5.2.M4.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-galette",
+   "slug": "la-galette-des-rois-maternelle",
+   "title": "La galette des rois",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "La galette des rois en maternelle : jeux de PS et MS",
+   "metaDescription": "{L} activités sur la galette des rois en maternelle : une fève de plus, une part pour chacun, des comptines qui riment, un vote et une couronne à tracer.",
+   "weeks": 1,
+   "why": "La galette revient en janvier dans chaque classe : on partage, on compte, on vote.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-galette",
+     "title": "La galette des rois",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lagalettedesrois",
+      "petits-livres-k631-lagalettedesrois"
+     ],
+     "titles": {
+      "petits-livres-k629-lagalettedesrois": "Petit livre : La galette des rois",
+      "petits-livres-k631-lagalettedesrois": "Lire et en parler : La galette des rois"
+     },
+     "lines": [
+      "ML.M3.12",
+      "ML.M4.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "mat-galette",
+     "title": "Comptines de janvier : ça rime !",
+     "types": [
+      "K-910"
+     ],
+     "pages": [
+      "mots-qui-riment-facile-k910-6"
+     ],
+     "lines": [
+      "ML.M3.14",
+      "ML.M4.16",
+      "C1.3.2.M3.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-more-one-less",
+     "id": "mat-galette",
+     "title": "Une fève de plus",
+     "types": [
+      "K-443"
+     ],
+     "pages": [
+      "compter-les-images-facile-oiseaux-k443-3"
+     ],
+     "lines": [
+      "MM.M3.2",
+      "MM.M4.2",
+      "MM.M3.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "2:share-and-group",
+     "id": "mat-galette",
+     "title": "Une part pour toi, une part pour moi",
+     "types": [
+      "K-639"
+     ],
+     "pages": [
+      "multiplication-en-reseaux-facile-desserts-et-sucreries-k639"
+     ],
+     "lines": [
+      "MM.M4.18"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:children-conference",
+     "id": "mat-galette",
+     "title": "On vote : quelle galette ?",
+     "types": [
+      "K-966"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.0.2",
+      "C1.0.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-galette",
+     "title": "La couronne du roi",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k423-3"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k423-3": "Suivre les pointillés : la couronne du roi"
+     },
+     "lines": [
+      "C1.3.1.M4.4",
+      "C1.6.2.M3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-hiver",
+   "slug": "hiver-neige-et-glace-maternelle",
+   "title": "L’hiver, la neige, la glace",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "L'hiver en maternelle : la neige et la glace, PS et MS",
+   "metaDescription": "{L} activités sur l'hiver en maternelle : faire fondre un bloc de glace, ranger du plus petit au plus grand, suivre l'arbre des saisons, tracer jusqu'au sapin.",
+   "weeks": 1,
+   "why": "Le froid de janvier s'observe dehors ; sans neige, un gros bloc de glace du congélateur suffit.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-hiver",
+     "title": "Le bonhomme de neige",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lebonhommedeneige",
+      "petits-livres-k631-lebonhommedeneige"
+     ],
+     "titles": {
+      "petits-livres-k629-lebonhommedeneige": "Petit livre : Le bonhomme de neige",
+      "petits-livres-k631-lebonhommedeneige": "Lire et en parler : Le bonhomme de neige"
+     },
+     "lines": [
+      "C1.5.1.M3.7",
+      "ML.M4.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-hiver",
+     "title": "Cheminée, luge, glace, morse",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-hiver-k324-97"
+     ],
+     "titles": {
+      "imagier-facile-hiver-k324-97": "Imagier : l’hiver"
+     },
+     "lines": [
+      "ML.M3.1",
+      "ML.M4.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "mat-hiver",
+     "title": "Petit, moyen, grand",
+     "types": [
+      "K-033"
+     ],
+     "pages": [
+      "comparer-les-tailles-animaux-k033"
+     ],
+     "lines": [
+      "MM.M4.23",
+      "MM.M3.15"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "mat-hiver",
+     "title": "Où la glace fond-elle le plus vite ?",
+     "types": [
+      "K-747"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.8",
+      "C1.6.2.M4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "mat-hiver",
+     "title": "L’arbre des quatre saisons",
+     "types": [
+      "K-341"
+     ],
+     "pages": [
+      "les-saisons-k341"
+     ],
+     "lines": [
+      "C1.5.1.M3.4",
+      "C1.5.1.M4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-hiver",
+     "title": "Le traîneau, la patineuse et le sapin",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "graphisme-facile-hiver-k236-97"
+     ],
+     "titles": {
+      "graphisme-facile-hiver-k236-97": "Graphisme : l’hiver"
+     },
+     "lines": [
+      "ML.M3.23",
+      "C1.2.2.M4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-habits",
+   "slug": "je-m-habille-maternelle",
+   "title": "Je m’habille tout seul",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "S'habiller tout seul en maternelle : thème de PS et MS",
+   "metaDescription": "{L} activités pour apprendre à s'habiller en maternelle : les mots des vêtements, l'ordre des habits, les moufles deux par deux, habits d'été ou d'hiver.",
+   "weeks": 1,
+   "why": "Manteaux, moufles et bottes prennent une demi-heure par jour : autant en faire le thème.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-habits",
+     "title": "Je m’habille",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-jemhabille",
+      "petits-livres-k631-jemhabille"
+     ],
+     "titles": {
+      "petits-livres-k629-jemhabille": "Petit livre : Je m’habille",
+      "petits-livres-k631-jemhabille": "Lire et en parler : Je m’habille"
+     },
+     "lines": [
+      "ML.M3.8",
+      "ML.M3.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-habits",
+     "title": "Bonnet, chaussure, chemise, jupe",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-vetements-k324-33"
+     ],
+     "titles": {
+      "imagier-facile-vetements-k324-33": "Imagier : les vêtements"
+     },
+     "lines": [
+      "ML.M3.1",
+      "EV.M3.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "mat-habits",
+     "title": "Deux par deux : les moufles",
+     "types": [
+      "K-989"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.17",
+      "C1.3.1.M3.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "mat-habits",
+     "title": "D’abord les chaussettes, ensuite les bottes",
+     "types": [
+      "K-991"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.5.1.M3.6",
+      "C1.5.1.M3.9",
+      "ML.M4.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "mat-habits",
+     "title": "Habits d’été, habits d’hiver",
+     "types": [
+      "K-207"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k207-6"
+     ],
+     "lines": [
+      "C1.5.1.M3.4",
+      "ML.M3.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-habits",
+     "title": "La boutique de vêtements",
+     "types": [
+      "K-428"
+     ],
+     "pages": [
+      "dessins-a-repasser-k428-8"
+     ],
+     "titles": {
+      "dessins-a-repasser-k428-8": "Image à repasser : la boutique de vêtements"
+     },
+     "lines": [
+      "C1.3.1.M4.4",
+      "C1.3.1.M4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-animaux-hiver",
+   "slug": "les-animaux-en-hiver-maternelle",
+   "title": "Les animaux en hiver",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Les animaux en hiver : activités de maternelle PS et MS",
+   "metaDescription": "{L} activités sur les animaux en hiver en maternelle : compter les oiseaux à la mangeoire, lire les traces dans la neige, deviner qui dort et qui part.",
+   "weeks": 1,
+   "why": "La mangeoire de la classe donne chaque matin de quoi regarder et compter.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-animaux-hiver",
+     "title": "La mésange a faim",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lamesangeafaim",
+      "petits-livres-k631-lamesangeafaim"
+     ],
+     "titles": {
+      "petits-livres-k629-lamesangeafaim": "Petit livre : La mésange a faim",
+      "petits-livres-k631-lamesangeafaim": "Lire et en parler : La mésange a faim"
+     },
+     "lines": [
+      "ML.M3.4",
+      "ML.M4.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "mat-animaux-hiver",
+     "title": "Devine à qui je pense",
+     "types": [
+      "K-928"
+     ],
+     "pages": [
+      "devine-le-mot-facile-k928-6"
+     ],
+     "lines": [
+      "ML.M4.11",
+      "ML.M4.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "mat-animaux-hiver",
+     "title": "À la mangeoire : combien d’oiseaux ?",
+     "types": [
+      "K-150"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.4",
+      "MM.M3.1",
+      "MM.M3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "mat-animaux-hiver",
+     "title": "Qui est passé par là ?",
+     "types": [
+      "K-990"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M3.1",
+      "C1.6.1.M4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "mat-animaux-hiver",
+     "title": "Que font les animaux en hiver ?",
+     "types": [
+      "K-963"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M4.2",
+      "C1.5.1.M4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "mat-animaux-hiver",
+     "title": "L’écureuil retrouve sa réserve",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "jeux-de-labyrinthe-facile-k405-4"
+     ],
+     "titles": {
+      "jeux-de-labyrinthe-facile-k405-4": "Labyrinthe : l’écureuil et la pomme de pin"
+     },
+     "lines": [
+      "C1.2.1.M3.4",
+      "C1.5.2.M3.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-crepes",
+   "slug": "la-chandeleur-maternelle",
+   "title": "La Chandeleur : des crêpes !",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "La Chandeleur en maternelle : crêpes et activités",
+   "metaDescription": "{L} activités pour la Chandeleur en maternelle : la recette de la pâte à crêpes, dans quoi on met le plus, des ronds à tracer et le parcours de la crêpe.",
+   "weeks": 1,
+   "why": "Le 2 février, on fait sauter les crêpes : une recette, des récipients, un parcours.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-crepes",
+     "title": "La Chandeleur",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lachandeleur",
+      "petits-livres-k631-lachandeleur"
+     ],
+     "titles": {
+      "petits-livres-k629-lachandeleur": "Petit livre : La Chandeleur",
+      "petits-livres-k631-lachandeleur": "Lire et en parler : La Chandeleur"
+     },
+     "lines": [
+      "ML.M4.9",
+      "ML.M3.18"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:say-what-i-did",
+     "id": "mat-crepes",
+     "title": "Je vais faire, je fais, j’ai fait",
+     "types": [
+      "K-118"
+     ],
+     "pages": [
+      "conjugaison-au-present-facile-k118-6"
+     ],
+     "lines": [
+      "ML.M3.9",
+      "ML.M4.8",
+      "C1.5.1.M3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "mat-crepes",
+     "title": "La louche, le bol, la marmite",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.5",
+      "C1.6.2.M4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "mat-crepes",
+     "title": "La pâte à crêpes",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.7",
+      "C1.6.2.M4.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-crepes",
+     "title": "Rond comme une crêpe",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k421-3"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k421-3": "Des ronds à repasser : la crêpe"
+     },
+     "lines": [
+      "C1.3.1.M3.3",
+      "ML.M4.29"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "mat-crepes",
+     "title": "Le parcours de la crêpe",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.2.2.M3.1",
+      "C1.2.2.M3.2",
+      "C1.2.1.M3.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-carnaval",
+   "slug": "carnaval-maternelle",
+   "title": "Carnaval !",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Carnaval en maternelle : masques et défilé, PS et MS",
+   "metaDescription": "{L} activités pour le carnaval en maternelle : un masque pareil des deux côtés, les formes, le vent dans les serpentins et un conte joué en marionnettes.",
+   "weeks": 1,
+   "why": "Mardi gras tombe en février ou en mars : on se déguise et on défile. Le thème se déplace avec la date.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-carnaval",
+     "title": "Mardi gras",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-mardigras",
+      "petits-livres-k631-mardigras"
+     ],
+     "titles": {
+      "petits-livres-k629-mardigras": "Petit livre : Mardi gras",
+      "petits-livres-k631-mardigras": "Lire et en parler : Mardi gras"
+     },
+     "lines": [
+      "ML.M4.3",
+      "C1.3.3.M3.4",
+      "C1.3.3.M4.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "mat-carnaval",
+     "title": "Je joue le conte en marionnettes",
+     "types": [
+      "K-944"
+     ],
+     "pages": [
+      "appariement-facile-k944-6"
+     ],
+     "lines": [
+      "C1.3.3.M3.2",
+      "C1.3.3.M4.2",
+      "C1.3.3.M3.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shape-naming",
+     "id": "mat-carnaval",
+     "title": "Des masques ronds, carrés, triangulaires",
+     "types": [
+      "K-368"
+     ],
+     "pages": [
+      "figures-planes-k368-2"
+     ],
+     "lines": [
+      "MM.M3.11",
+      "MM.M4.19"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "mat-carnaval",
+     "title": "Le vent dans les serpentins",
+     "types": [
+      "K-688"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.6",
+      "C1.6.2.M4.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:carnival-mask-mirror",
+     "id": "mat-carnaval",
+     "title": "Un masque pareil des deux côtés",
+     "types": [
+      "K-992"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.3.1.M4.5",
+      "C1.3.1.M4.10"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-carnaval",
+     "title": "Les chapeaux de fête",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "dessins-a-repasser-k423-8"
+     ],
+     "titles": {
+      "dessins-a-repasser-k423-8": "Suivre les pointillés : les chapeaux de fête"
+     },
+     "lines": [
+      "C1.3.1.M3.4",
+      "C1.3.1.M4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-sens",
+   "slug": "mes-cinq-sens-maternelle",
+   "title": "Mon corps et mes cinq sens",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Les cinq sens en petite section et moyenne section",
+   "metaDescription": "{L} activités sur le corps et les cinq sens en maternelle : reconnaître un bruit, nommer les parties du visage, goûter, toucher et jouer au miroir.",
+   "weeks": 1,
+   "why": "Le corps est ce que l'enfant a toujours sous la main : on écoute, on sent, on touche.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-sens",
+     "title": "Quel drôle de bruit !",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-queldroledebruit",
+      "petits-livres-k631-queldroledebruit"
+     ],
+     "titles": {
+      "petits-livres-k629-queldroledebruit": "Petit livre : Quel drôle de bruit !",
+      "petits-livres-k631-queldroledebruit": "Lire et en parler : Quel drôle de bruit !"
+     },
+     "lines": [
+      "ML.M4.26",
+      "ML.M4.12"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "mat-sens",
+     "title": "Quel est ce bruit ?",
+     "types": [
+      "K-903"
+     ],
+     "pages": [
+      "les-5-sens-facile-k903-6"
+     ],
+     "lines": [
+      "C1.3.2.M3.8",
+      "ML.M3.11",
+      "C1.5.2.M3.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:subitize",
+     "id": "mat-sens",
+     "title": "Combien ? Vite !",
+     "types": [
+      "K-018"
+     ],
+     "pages": [
+      "boites-de-dix-animaux-k018"
+     ],
+     "lines": [
+      "MM.M3.3",
+      "MM.M3.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "mat-sens",
+     "title": "Les parties du visage",
+     "types": [
+      "K-344"
+     ],
+     "pages": [
+      "c-est-moi-k344"
+     ],
+     "lines": [
+      "C1.6.1.M3.4",
+      "EV.M3.1.1",
+      "EV.M4.1.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "mat-sens",
+     "title": "Je vois, j’entends, je sens, je goûte, je touche",
+     "types": [
+      "K-355"
+     ],
+     "pages": [
+      "les-5-sens-k355-2"
+     ],
+     "lines": [
+      "C1.6.1.M3.5",
+      "C1.6.1.M4.6",
+      "EV.M4.2.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "mat-sens",
+     "title": "Le jeu du miroir",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synonymes-facile-k935-7"
+     ],
+     "lines": [
+      "C1.2.3.M3.3",
+      "C1.2.3.M3.1",
+      "C1.6.1.M4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-forme",
+   "slug": "en-pleine-forme-maternelle",
+   "title": "En pleine forme",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "En pleine forme : hygiène, sommeil et motricité en PS et MS",
+   "metaDescription": "{L} activités sur la santé en maternelle : se laver les mains, dormir et jouer, raconter sa journée, bouger autant de fois que le dé, faire un parcours.",
+   "weeks": 1,
+   "why": "À la fin de l'hiver, les nez coulent : les mains propres, le sommeil et beaucoup de mouvement.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-forme",
+     "title": "Deux minutes",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-deuxminutes",
+      "petits-livres-k631-deuxminutes"
+     ],
+     "titles": {
+      "petits-livres-k629-deuxminutes": "Petit livre : Deux minutes",
+      "petits-livres-k631-deuxminutes": "Lire et en parler : Deux minutes"
+     },
+     "lines": [
+      "C1.5.1.M3.12",
+      "C1.5.1.M4.8",
+      "C1.5.1.M4.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "mat-forme",
+     "title": "Je lance le dé, je bouge",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.11",
+      "C1.2.1.M3.1",
+      "C1.2.1.M4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "mat-forme",
+     "title": "Je me lave les mains",
+     "types": [
+      "K-382"
+     ],
+     "pages": [
+      "hygiene-corporelle-k382"
+     ],
+     "lines": [
+      "C1.6.1.M3.6",
+      "C1.6.1.M4.8",
+      "EV.M3.1.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sleep-play",
+     "id": "mat-forme",
+     "title": "Dormir, jouer, se reposer",
+     "types": [
+      "K-706"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.5.1.M3.6",
+      "C1.5.1.M3.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:my-day",
+     "id": "mat-forme",
+     "title": "Ma journée, du matin au soir",
+     "types": [
+      "K-886"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.5.1.M3.2",
+      "C1.5.1.M4.1",
+      "C1.5.1.M3.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "mat-forme",
+     "title": "Le grand parcours de la salle de motricité",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.2.1.M4.3",
+      "C1.5.2.M3.8",
+      "C1.2.2.M3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-formes",
+   "slug": "formes-et-constructions-maternelle",
+   "title": "Des formes et des constructions",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Formes et constructions en maternelle : thème de PS et MS",
+   "metaDescription": "{L} activités sur les formes en maternelle : bâtir d'après un modèle, rouler ou non, continuer un collier, jouer à l'oie et transformer un rond en dessin.",
+   "weeks": 1,
+   "why": "Une semaine de cubes, de briques et de perles : les mathématiques se font avec les mains.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-formes",
+     "title": "Des formes partout",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-desformespartout",
+      "petits-livres-k631-desformespartout"
+     ],
+     "titles": {
+      "petits-livres-k629-desformespartout": "Petit livre : Des formes partout",
+      "petits-livres-k631-desformespartout": "Lire et en parler : Des formes partout"
+     },
+     "lines": [
+      "ML.M4.5",
+      "MM.M3.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "mat-formes",
+     "title": "Des colliers à continuer",
+     "types": [
+      "K-166"
+     ],
+     "pages": [
+      "suites-logiques-facile-k166-6"
+     ],
+     "lines": [
+      "MM.M4.28",
+      "MM.M4.27",
+      "MM.M4.26"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "mat-formes",
+     "title": "Le chantier des petits architectes",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.20",
+      "C1.6.2.M4.3",
+      "MM.M3.12"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "mat-formes",
+     "title": "Le jeu de l’oie",
+     "types": [
+      "K-160"
+     ],
+     "pages": [
+      "droite-numerique-facile-k160-6"
+     ],
+     "lines": [
+      "MM.M4.16",
+      "MM.M4.13",
+      "MM.M4.14"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:faces-of-solids",
+     "id": "mat-formes",
+     "title": "Il roule ou il ne roule pas ?",
+     "types": [
+      "K-822"
+     ],
+     "pages": [
+      "geometrie-facile-k822-6"
+     ],
+     "lines": [
+      "MM.M4.19",
+      "C1.6.2.M3.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "mat-formes",
+     "title": "Que devient le rond ?",
+     "types": [
+      "K-770"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.3.1.M4.2",
+      "C1.3.1.M3.5",
+      "C1.3.1.M4.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-printemps",
+   "slug": "le-printemps-arrive-maternelle",
+   "title": "Le printemps arrive",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Le printemps en petite section et moyenne section",
+   "metaDescription": "{L} activités sur le printemps en maternelle : les hirondelles qui reviennent, ce dont la plante a besoin, la tige la plus haute et un tracé jusqu'à la fleur.",
+   "weeks": 1,
+   "why": "Fin mars, les bourgeons s'ouvrent et les premiers oiseaux reviennent : on sort voir.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-printemps",
+     "title": "Le perce-neige",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-leperceneige",
+      "petits-livres-k631-leperceneige"
+     ],
+     "titles": {
+      "petits-livres-k629-leperceneige": "Petit livre : Le perce-neige",
+      "petits-livres-k631-leperceneige": "Lire et en parler : Le perce-neige"
+     },
+     "lines": [
+      "ML.M4.4",
+      "ML.M4.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-printemps",
+     "title": "Lapin, pelle, arc-en-ciel, vélo",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-printemps-k324-78"
+     ],
+     "titles": {
+      "imagier-facile-printemps-k324-78": "Imagier : le printemps"
+     },
+     "lines": [
+      "ML.M4.1",
+      "ML.M4.15"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-with-a-strip",
+     "id": "mat-printemps",
+     "title": "Quelle tige est la plus haute ?",
+     "types": [
+      "K-164"
+     ],
+     "pages": [
+      "mesures-facile-k164-6"
+     ],
+     "lines": [
+      "MM.M4.21",
+      "MM.M3.14"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plant-needs",
+     "id": "mat-printemps",
+     "title": "De quoi la plante a-t-elle besoin ?",
+     "types": [
+      "K-376"
+     ],
+     "pages": [
+      "parties-de-la-plante-k376"
+     ],
+     "lines": [
+      "C1.6.1.M4.2",
+      "C1.6.1.M3.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "mat-printemps",
+     "title": "Les hirondelles reviennent",
+     "types": [
+      "K-158"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M4.3",
+      "C1.5.1.M4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-printemps",
+     "title": "Jusqu’à la fleur",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "graphisme-facile-fleurs-k236-45"
+     ],
+     "titles": {
+      "graphisme-facile-fleurs-k236-45": "Graphisme : les fleurs"
+     },
+     "lines": [
+      "ML.M3.22",
+      "ML.M4.31"
+     ],
+     "prepares": [
+      "ML.M4.31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-ferme",
+   "slug": "a-la-ferme-maternelle",
+   "title": "À la ferme : les petits et leurs mamans",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "La ferme en maternelle : les animaux et leurs petits",
+   "metaDescription": "{L} activités sur la ferme en maternelle : relier petits et mamans, dire il ou elle, comparer les groupes d'animaux et prendre soin d'un élevage en classe.",
+   "weeks": 1,
+   "why": "Les agneaux et les poussins naissent au printemps : c'est le moment de la visite à la ferme.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-ferme",
+     "title": "Les petits de la ferme",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lespetitsdelaferme",
+      "petits-livres-k631-lespetitsdelaferme"
+     ],
+     "titles": {
+      "petits-livres-k629-lespetitsdelaferme": "Petit livre : Les petits de la ferme",
+      "petits-livres-k631-lespetitsdelaferme": "Lire et en parler : Les petits de la ferme"
+     },
+     "lines": [
+      "C1.6.1.M3.2",
+      "ML.M4.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:say-who",
+     "id": "mat-ferme",
+     "title": "Il, elle : qui fait quoi ?",
+     "types": [
+      "K-120"
+     ],
+     "pages": [
+      "pronoms-personnels-sujets-facile-k120-6"
+     ],
+     "lines": [
+      "ML.M3.3",
+      "ML.M4.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "mat-ferme",
+     "title": "Plus ou moins d’animaux ?",
+     "types": [
+      "K-008"
+     ],
+     "pages": [
+      "comparer-les-quantites-animaux-k008"
+     ],
+     "lines": [
+      "MM.M3.5",
+      "MM.M4.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "mat-ferme",
+     "title": "Les bébés animaux",
+     "types": [
+      "K-205"
+     ],
+     "pages": [
+      "associations-en-sciences-k205-2"
+     ],
+     "lines": [
+      "C1.6.1.M3.2",
+      "EV.M4.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:caring-for-animals",
+     "id": "mat-ferme",
+     "title": "Je prends soin de l’élevage de la classe",
+     "types": [
+      "K-971"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M3.3",
+      "C1.6.1.M4.2",
+      "C1.6.1.M4.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "mat-ferme",
+     "title": "Chaque petit retrouve sa maman",
+     "types": [
+      "K-408"
+     ],
+     "pages": [
+      "jeux-de-labyrinthe-facile-k408-2"
+     ],
+     "titles": {
+      "jeux-de-labyrinthe-facile-k408-2": "Labyrinthe : les bébés retrouvent leur maman"
+     },
+     "lines": [
+      "C1.5.2.M4.9",
+      "C1.5.2.M4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-paques",
+   "slug": "oeufs-de-paques-maternelle",
+   "title": "Des œufs et des lapins",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Les œufs en maternelle : activités de printemps, PS et MS",
+   "metaDescription": "{L} activités sur les œufs en maternelle : une chasse aux œufs, dedans ou dehors, des rayures à rythme, vivant ou non et un lapin caché dans les nombres.",
+   "weeks": 1,
+   "why": "La chasse aux œufs est une fête de printemps à l'école. Pâques change de date : on déplace le thème.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-paques",
+     "title": "La chasse aux œufs",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lachasseauxoeufs",
+      "petits-livres-k631-lachasseauxoeufs"
+     ],
+     "titles": {
+      "petits-livres-k629-lachasseauxoeufs": "Petit livre : La chasse aux œufs",
+      "petits-livres-k631-lachasseauxoeufs": "Lire et en parler : La chasse aux œufs"
+     },
+     "lines": [
+      "ML.M4.11",
+      "ML.M3.12"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "mat-paques",
+     "title": "Dedans ou dehors ?",
+     "types": [
+      "K-067"
+     ],
+     "pages": [
+      "se-reperer-dans-l-espace-jouets-k067"
+     ],
+     "lines": [
+      "C1.5.2.M3.7",
+      "C1.5.2.M4.6",
+      "C1.5.2.M4.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "mat-paques",
+     "title": "Des rayures sur l’œuf",
+     "types": [
+      "K-995"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.16",
+      "MM.M4.28",
+      "C1.3.1.M4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:living-nonliving",
+     "id": "mat-paques",
+     "title": "Vivant ou pas vivant ?",
+     "types": [
+      "K-201"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k201-6"
+     ],
+     "lines": [
+      "C1.6.1.M4.4",
+      "C1.6.1.M4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-paques",
+     "title": "Vers l’agneau, la carotte et le papillon",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "graphisme-facile-paques-k236-38"
+     ],
+     "titles": {
+      "graphisme-facile-paques-k236-38": "Graphisme : Pâques"
+     },
+     "lines": [
+      "ML.M3.23",
+      "ML.M4.28"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:colour-by-number",
+     "id": "mat-paques",
+     "title": "Le lapin caché dans les nombres",
+     "types": [
+      "K-394"
+     ],
+     "pages": [
+      "coloriage-magique-k394-20-rabbit"
+     ],
+     "titles": {
+      "coloriage-magique-k394-20-rabbit": "Coloriage magique : le lapin"
+     },
+     "lines": [
+      "MM.M3.8",
+      "MM.M4.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-jardin",
+   "slug": "au-jardin-maternelle",
+   "title": "Au jardin",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Le jardin en petite et moyenne section : semer, arroser",
+   "metaDescription": "{L} activités sur le jardin en maternelle : semer des radis, nommer les fleurs, comparer long et court, continuer une couronne et repasser un pot de fleurs.",
+   "weeks": 1,
+   "why": "En avril, la terre se réchauffe : on sème dehors ou dans un bac, et l'on attend.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-jardin",
+     "title": "Les couleurs du jardin",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lescouleursdujardin",
+      "petits-livres-k631-lescouleursdujardin"
+     ],
+     "titles": {
+      "petits-livres-k629-lescouleursdujardin": "Petit livre : Les couleurs du jardin",
+      "petits-livres-k631-lescouleursdujardin": "Lire et en parler : Les couleurs du jardin"
+     },
+     "lines": [
+      "ML.M3.1",
+      "ML.M3.24"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-jardin",
+     "title": "Crocus, pivoine, dahlia",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-fleurs-k324-45"
+     ],
+     "titles": {
+      "imagier-facile-fleurs-k324-45": "Imagier : les fleurs"
+     },
+     "lines": [
+      "ML.M4.2",
+      "ML.M3.13",
+      "ML.M3.24"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "mat-jardin",
+     "title": "Long ou court ?",
+     "types": [
+      "K-037"
+     ],
+     "pages": [
+      "comparer-les-tailles-formes-k037"
+     ],
+     "lines": [
+      "MM.M3.15",
+      "MM.M4.22"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "mat-jardin",
+     "title": "La couronne de fleurs",
+     "types": [
+      "K-147"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M3.17",
+      "MM.M4.25",
+      "MM.M4.27"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "mat-jardin",
+     "title": "Semer, arroser, récolter",
+     "types": [
+      "K-972"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M3.3",
+      "C1.0.4",
+      "C1.6.1.M4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-jardin",
+     "title": "Le pot de fleurs",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k425-4"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k425-4": "Je repasse et je colorie : le pot de fleurs"
+     },
+     "lines": [
+      "C1.3.1.M3.7",
+      "C1.3.1.M4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-bestioles",
+   "slug": "les-petites-betes-maternelle",
+   "title": "Les petites bêtes",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Les petites bêtes en maternelle : activités de PS et MS",
+   "metaDescription": "{L} activités sur les petites bêtes en maternelle : compter les pattes, suivre la chenille jusqu'au papillon, chanter Une souris verte, tracer des spirales.",
+   "weeks": 1,
+   "why": "En mai, tout grouille sous les pierres : on observe à la loupe et l'on remet chacun chez soi.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-bestioles",
+     "title": "La chenille",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lachenille",
+      "petits-livres-k631-lachenille"
+     ],
+     "titles": {
+      "petits-livres-k629-lachenille": "Petit livre : La chenille",
+      "petits-livres-k631-lachenille": "Lire et en parler : La chenille"
+     },
+     "lines": [
+      "C1.5.1.M4.6",
+      "ML.M3.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "mat-bestioles",
+     "title": "Une souris verte",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "ML.M3.10",
+      "C1.3.2.M3.2",
+      "C1.3.2.M3.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "mat-bestioles",
+     "title": "Forme des paires : plus, moins ou autant",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "comparer-les-quantites-facile-fleurs-k641-5"
+     ],
+     "lines": [
+      "MM.M3.5",
+      "MM.M3.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "mat-bestioles",
+     "title": "Combien de pattes ?",
+     "types": [
+      "K-973"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M3.1",
+      "MM.M4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "mat-bestioles",
+     "title": "De l’œuf au papillon",
+     "types": [
+      "K-996"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-bestioles",
+     "title": "Des spirales comme l’escargot",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "dessins-a-repasser-k424"
+     ],
+     "titles": {
+      "dessins-a-repasser-k424": "Spirales à repasser : l’escargot"
+     },
+     "lines": [
+      "C1.3.1.M3.4",
+      "ML.M4.31",
+      "C1.3.1.M3.9"
+     ],
+     "prepares": [
+      "ML.M4.31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-rue",
+   "slug": "dans-la-rue-maternelle",
+   "title": "Dans la rue : roues et panneaux",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "La rue et les véhicules en maternelle, PS et MS",
+   "metaDescription": "{L} activités sur la rue en maternelle : le feu rouge et le feu vert, les écrits et panneaux, premier et deuxième, rouler, flotter ou voler, un labyrinthe.",
+   "weeks": 1,
+   "why": "Les sorties se multiplient : traverser à la main d'un adulte s'apprend dehors, sur le vrai trottoir.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-rue",
+     "title": "Traverser la rue",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-traverserlarue",
+      "petits-livres-k631-traverserlarue"
+     ],
+     "titles": {
+      "petits-livres-k629-traverserlarue": "Petit livre : Traverser la rue",
+      "petits-livres-k631-traverserlarue": "Lire et en parler : Traverser la rue"
+     },
+     "lines": [
+      "ML.M3.25",
+      "ML.M4.11"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "mat-rue",
+     "title": "Les écrits de la rue",
+     "types": [
+      "K-905"
+     ],
+     "pages": [
+      "connaissance-des-lettres-facile-k905-6"
+     ],
+     "lines": [
+      "ML.M4.22",
+      "ML.M3.24",
+      "C1.5.2.M4.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "mat-rue",
+     "title": "Premier, deuxième, troisième",
+     "types": [
+      "K-320"
+     ],
+     "pages": [
+      "nombres-ordinaux-facile-vehicules-k320-47"
+     ],
+     "lines": [
+      "MM.M4.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "mat-rue",
+     "title": "Le feu rouge, le feu vert",
+     "types": [
+      "K-369"
+     ],
+     "pages": [
+      "securite-routiere-k369-2"
+     ],
+     "lines": [
+      "C1.2.2.M4.2",
+      "C1.0.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "mat-rue",
+     "title": "Sur la route, sur l’eau, dans l’air",
+     "types": [
+      "K-210"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k210-6"
+     ],
+     "lines": [
+      "C1.6.2.M3.3",
+      "ML.M4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "mat-rue",
+     "title": "L’ambulance traverse la ville",
+     "types": [
+      "K-413"
+     ],
+     "pages": [
+      "jeux-de-labyrinthe-k413-11"
+     ],
+     "titles": {
+      "jeux-de-labyrinthe-k413-11": "Labyrinthe : l’ambulance dans la ville"
+     },
+     "lines": [
+      "C1.5.2.M4.8",
+      "C1.5.2.M4.12",
+      "C1.2.1.M4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-secours",
+   "slug": "les-pompiers-et-les-metiers-maternelle",
+   "title": "Les pompiers et les métiers",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Les pompiers et les métiers : thème de maternelle PS et MS",
+   "metaDescription": "{L} activités sur les pompiers et les métiers en maternelle : appeler les secours, choisir le matériel, partager cinq en deux et guider le pompier.",
+   "weeks": 1,
+   "why": "Une visite à la caserne, et ce qu'un enfant de trois à cinq ans peut faire : prévenir un adulte, appeler.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-secours",
+     "title": "Chez les pompiers",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-chezlespompiers",
+      "petits-livres-k631-chezlespompiers"
+     ],
+     "titles": {
+      "petits-livres-k629-chezlespompiers": "Petit livre : Chez les pompiers",
+      "petits-livres-k631-chezlespompiers": "Lire et en parler : Chez les pompiers"
+     },
+     "lines": [
+      "ML.M4.5",
+      "ML.M4.22"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-secours",
+     "title": "Professeur, musicien, jardinier, caissier",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-metiers-k324-66"
+     ],
+     "titles": {
+      "imagier-facile-metiers-k324-66": "Imagier : les métiers"
+     },
+     "lines": [
+      "EV.M3.3.1",
+      "EV.M4.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:number-bonds-k",
+     "id": "mat-secours",
+     "title": "Trois et deux, deux et trois",
+     "types": [
+      "K-167"
+     ],
+     "pages": [
+      "complements-a-10-facile-k167-6"
+     ],
+     "lines": [
+      "MM.M4.8",
+      "MM.M4.7",
+      "MM.M3.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "mat-secours",
+     "title": "Le matériel des pompiers",
+     "types": [
+      "K-994"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.3",
+      "C1.6.2.M4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:emergency-112",
+     "id": "mat-secours",
+     "title": "J’appelle les secours",
+     "types": [
+      "K-970"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "EV.M4.2.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "mat-secours",
+     "title": "Le pompier court vers son camion",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "jeux-de-labyrinthe-facile-k405-8"
+     ],
+     "titles": {
+      "jeux-de-labyrinthe-facile-k405-8": "Labyrinthe : le pompier et son camion"
+     },
+     "lines": [
+      "C1.2.1.M4.2",
+      "C1.5.2.M4.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-boucledor",
+   "slug": "boucle-d-or-maternelle",
+   "title": "Boucle d’or et les histoires d’ours",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Boucle d'or et les trois ours : thème de maternelle",
+   "metaDescription": "{L} activités avec Boucle d'or en maternelle : ranger petit, moyen, grand, raconter un conte qui se répète, garder le même nombre, trop chaud ou trop froid.",
+   "weeks": 1,
+   "why": "Trois ours, trois bols, trois lits : le conte porte à lui seul les tailles et les nombres.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-boucledor",
+     "title": "Un ours dans le bus",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-unoursdanslebus",
+      "petits-livres-k631-unoursdanslebus"
+     ],
+     "titles": {
+      "petits-livres-k629-unoursdanslebus": "Petit livre : Un ours dans le bus",
+      "petits-livres-k631-unoursdanslebus": "Lire et en parler : Un ours dans le bus"
+     },
+     "lines": [
+      "ML.M4.26",
+      "ML.M3.19",
+      "C1.3.1.M3.11"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-that-repeats",
+     "id": "mat-boucledor",
+     "title": "Le conte qui grandit",
+     "types": [
+      "K-112"
+     ],
+     "pages": [
+      "images-sequentielles-facile-k112-6"
+     ],
+     "lines": [
+      "ML.M4.26",
+      "ML.M3.10",
+      "C1.3.3.M3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "mat-boucledor",
+     "title": "Du plus petit au plus grand",
+     "types": [
+      "K-034"
+     ],
+     "pages": [
+      "comparer-les-tailles-animaux-k034"
+     ],
+     "lines": [
+      "MM.M4.23",
+      "MM.M4.22"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:conservation",
+     "id": "mat-boucledor",
+     "title": "Y en a-t-il autant ?",
+     "types": [
+      "K-445"
+     ],
+     "pages": [
+      "compter-les-images-facile-accessoires-k445-5"
+     ],
+     "lines": [
+      "MM.M3.1",
+      "MM.M4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "mat-boucledor",
+     "title": "Trop chaud, trop froid",
+     "types": [
+      "K-211"
+     ],
+     "pages": [
+      "tri-en-sciences-facile-k211-6"
+     ],
+     "lines": [
+      "C1.6.1.M3.5",
+      "C1.6.2.M3.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-boucledor",
+     "title": "Une grande, une moyenne, une petite",
+     "types": [
+      "K-432"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k432-3"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k432-3": "Grand, moyen, petit : dessins à repasser"
+     },
+     "lines": [
+      "ML.M4.30",
+      "C1.5.2.M4.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-mare",
+   "slug": "l-eau-et-la-mare-maternelle",
+   "title": "L’eau et la mare",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "L'eau et la mare en maternelle : activités de PS et MS",
+   "metaDescription": "{L} activités sur l'eau en maternelle : flotte ou coule, quel récipient en contient le plus, les bottes deux par deux et la maison de la grenouille.",
+   "weeks": 1,
+   "why": "Il fait assez doux pour jouer dehors avec l'eau, toujours sous les yeux d'un adulte.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-mare",
+     "title": "Après la pluie",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-apreslapluie",
+      "petits-livres-k631-apreslapluie"
+     ],
+     "titles": {
+      "petits-livres-k629-apreslapluie": "Petit livre : Après la pluie",
+      "petits-livres-k631-apreslapluie": "Lire et en parler : Après la pluie"
+     },
+     "lines": [
+      "ML.M3.13",
+      "ML.M3.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "mat-mare",
+     "title": "Quel récipient contient le plus d’eau ?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.2.M3.5",
+      "MM.M4.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "mat-mare",
+     "title": "Deux par deux : les bottes",
+     "types": [
+      "K-989"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.17",
+      "C1.3.1.M3.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "mat-mare",
+     "title": "Flotte ou coule ?",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "flotte-ou-coule-experience-k384"
+     ],
+     "lines": [
+      "C1.6.2.M3.5",
+      "C1.6.2.M4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-home",
+     "id": "mat-mare",
+     "title": "La maison de la grenouille",
+     "types": [
+      "K-692"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M4.2",
+      "C1.6.1.M4.3",
+      "C1.6.1.M4.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-mare",
+     "title": "À la mare : je repasse, je colorie",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k425-5"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k425-5": "Je repasse et je colorie : à la mare"
+     },
+     "lines": [
+      "C1.3.1.M3.7",
+      "ML.M4.29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-monde",
+   "slug": "des-langues-et-des-amis-maternelle",
+   "title": "Des langues et des amis",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Des langues et des amis : l'éveil aux langues en maternelle",
+   "metaDescription": "{L} activités d'éveil aux langues en maternelle : chansons de nos familles, un conte en deux langues, pareils et différents, inviter un nouveau camarade.",
+   "weeks": 1,
+   "why": "Chaque classe parle plusieurs langues : les familles viennent chanter et raconter.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:songs-from-around-the-world",
+     "id": "mat-monde",
+     "title": "Chansons de nos langues",
+     "types": [
+      "K-791"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "ML.M3.16",
+      "ML.M4.20",
+      "C1.3.2.M4.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:same-tale-two-languages",
+     "id": "mat-monde",
+     "title": "La même histoire en deux langues",
+     "types": [
+      "K-122"
+     ],
+     "pages": [
+      "vocabulaire-en-images-facile-k122-6"
+     ],
+     "lines": [
+      "ML.M4.21",
+      "ML.M3.16"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns",
+     "id": "mat-monde",
+     "title": "Qu’est-ce qui vient après ?",
+     "types": [
+      "K-046"
+     ],
+     "pages": [
+      "suites-logiques-fruits-k046"
+     ],
+     "lines": [
+      "MM.M3.16",
+      "MM.M4.26"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "mat-monde",
+     "title": "Toi et moi : pareils et différents",
+     "types": [
+      "K-887"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "EV.M3.1.3",
+      "C1.0.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "mat-monde",
+     "title": "Tu veux jouer avec moi ?",
+     "types": [
+      "K-807"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "EV.M4.3.3",
+      "C1.0.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-monde",
+     "title": "Des spirales comme dans la forêt",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "dessins-a-repasser-k424-8"
+     ],
+     "titles": {
+      "dessins-a-repasser-k424-8": "Spirales à repasser : dans la forêt"
+     },
+     "lines": [
+      "C1.3.1.M3.5",
+      "C1.3.1.M4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-musique",
+   "slug": "la-fete-de-la-musique-maternelle",
+   "title": "La fête de la musique",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "La fête de la musique en maternelle, PS et MS",
+   "metaDescription": "{L} activités pour la fête de la musique en maternelle : fabriquer un instrument, chanter dans plusieurs langues, frapper un rythme et monter un spectacle.",
+   "weeks": 1,
+   "why": "Le 21 juin, on joue dehors : la classe présente ses chansons de l'année.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-musique",
+     "title": "En musique",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-enmusique",
+      "petits-livres-k631-enmusique"
+     ],
+     "titles": {
+      "petits-livres-k629-enmusique": "Petit livre : En musique",
+      "petits-livres-k631-enmusique": "Lire et en parler : En musique"
+     },
+     "lines": [
+      "ML.M3.12",
+      "C1.3.2.M3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "mat-musique",
+     "title": "Dans sa maison un grand cerf",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "ML.M4.10",
+      "C1.3.2.M4.3",
+      "C1.3.2.M4.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:songs-from-around-the-world",
+     "id": "mat-musique",
+     "title": "Le bal des chansons",
+     "types": [
+      "K-791"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.3.2.M3.7",
+      "C1.3.2.M4.7",
+      "C1.2.3.M3.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "mat-musique",
+     "title": "Notre petit spectacle",
+     "types": [
+      "K-944"
+     ],
+     "pages": [
+      "appariement-facile-k944-8"
+     ],
+     "lines": [
+      "C1.3.3.M4.4",
+      "C1.2.3.M4.2",
+      "C1.2.3.M4.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "mat-musique",
+     "title": "Un, deux, trois : le rythme dans le corps",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.3.2.M4.6",
+      "C1.3.2.M4.4",
+      "MM.M4.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "mat-musique",
+     "title": "Je fabrique un instrument",
+     "types": [
+      "K-784"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.3.2.M3.4",
+      "C1.3.2.M3.5",
+      "C1.3.2.M4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-musique",
+     "title": "Accordéon, harpe, trompette, clavier",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "graphisme-facile-musique-k236-63"
+     ],
+     "titles": {
+      "graphisme-facile-musique-k236-63": "Graphisme : les instruments de musique"
+     },
+     "lines": [
+      "C1.3.2.M4.9",
+      "C1.3.2.M4.8",
+      "C1.3.3.M4.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-mer",
+   "slug": "la-mer-maternelle",
+   "title": "La mer",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "La mer en maternelle : activités de PS et MS avant l'été",
+   "metaDescription": "{L} activités sur la mer en maternelle : les animaux marins, des points à relier dans l'ordre, une vague qui s'enroule et la règle de sécurité près de l'eau.",
+   "weeks": 1,
+   "why": "Avant les vacances d'été, la plage et la règle qui sauve : jamais près de l'eau sans un adulte.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-mer",
+     "title": "À la plage",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-alaplage",
+      "petits-livres-k631-alaplage"
+     ],
+     "titles": {
+      "petits-livres-k629-alaplage": "Petit livre : À la plage",
+      "petits-livres-k631-alaplage": "Lire et en parler : À la plage"
+     },
+     "lines": [
+      "ML.M3.8",
+      "ML.M4.14"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "mat-mer",
+     "title": "Calmar, baleine, crabe, raie",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "imagier-facile-vie-oceanique-k324-67"
+     ],
+     "titles": {
+      "imagier-facile-vie-oceanique-k324-67": "Imagier : les animaux de la mer"
+     },
+     "lines": [
+      "ML.M3.1",
+      "ML.M4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "mat-mer",
+     "title": "Relie les points dans l’ordre",
+     "types": [
+      "K-294"
+     ],
+     "pages": [
+      "points-a-relier-k294-3"
+     ],
+     "lines": [
+      "MM.M4.14",
+      "MM.M4.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "mat-mer",
+     "title": "Toujours un adulte près de l’eau",
+     "types": [
+      "K-159"
+     ],
+     "copies": [
+      [
+       6,
+       "3 ans"
+      ],
+      [
+       1,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "C1.2.2.M4.2",
+      "C1.2.2.M3.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-mer",
+     "title": "La vague qui s’enroule",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k424-4"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k424-4": "Boucles à repasser : la vague"
+     },
+     "lines": [
+      "C1.2.3.M4.1",
+      "C1.3.1.M4.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "mat-mer",
+     "title": "Le voilier et son île",
+     "types": [
+      "K-407"
+     ],
+     "pages": [
+      "jeux-de-labyrinthe-facile-k407-3"
+     ],
+     "titles": {
+      "jeux-de-labyrinthe-facile-k407-3": "Labyrinthe : le voilier et son île"
+     },
+     "lines": [
+      "C1.5.2.M3.9",
+      "C1.5.2.M4.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frp-ete",
+   "slug": "vive-l-ete-je-grandis-maternelle",
+   "title": "Vive l’été, je grandis !",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Fin d'année en maternelle : l'été et tout ce que j'ai appris",
+   "metaDescription": "{L} activités de fin d'année en PS et MS : raconter un souvenir, voir ce que l'on sait faire, se demander ce que c'est que grandir, écrire une carte.",
+   "weeks": 1,
+   "why": "La dernière semaine regarde en arrière : photos, carnets, et le mot « grandir ».",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "mat-ete",
+     "title": "Le pique-nique",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "petits-livres-k629-lepiquenique",
+      "petits-livres-k631-lepiquenique"
+     ],
+     "titles": {
+      "petits-livres-k629-lepiquenique": "Petit livre : Le pique-nique",
+      "petits-livres-k631-lepiquenique": "Lire et en parler : Le pique-nique"
+     },
+     "lines": [
+      "ML.M3.4",
+      "ML.M3.20"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "mat-ete",
+     "title": "Je raconte ce que j’ai vécu",
+     "types": [
+      "K-927"
+     ],
+     "pages": [
+      "mots-interrogatifs-facile-k927-6"
+     ],
+     "lines": [
+      "ML.M3.9",
+      "ML.M4.4",
+      "C1.5.1.M4.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "mat-ete",
+     "title": "Qui est là pour le dernier jour ?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       7,
+       "3 ans"
+      ],
+      [
+       2,
+       "4 ans"
+      ]
+     ],
+     "lines": [
+      "MM.M4.4",
+      "MM.M4.5",
+      "C1.5.1.M4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "mat-ete",
+     "title": "Je sais faire, et avant je ne savais pas",
+     "types": [
+      "K-705"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "C1.6.1.M4.7",
+      "EV.M4.3.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:big-questions",
+     "id": "mat-ete",
+     "title": "Grandir, c’est quoi ?",
+     "types": [
+      "K-785"
+     ],
+     "copies": [
+      [
+       6
+      ]
+     ],
+     "lines": [
+      "C1.0.5",
+      "ML.M4.11"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "mat-ete",
+     "title": "Une carte postale de la mer",
+     "types": [
+      "K-431"
+     ],
+     "pages": [
+      "dessins-a-repasser-facile-k431-2"
+     ],
+     "titles": {
+      "dessins-a-repasser-facile-k431-2": "Dessin à repasser : une carte postale de la mer"
+     },
+     "lines": [
+      "ML.M4.23",
+      "ML.M3.27",
+      "C1.3.1.M4.7"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "P": [
+   "frp-rentree",
+   "frp-moi",
+   "frp-emotions",
+   "frp-jouer",
+   "frp-verger",
+   "frp-foret",
+   "frp-gout",
+   "frp-loup",
+   "frp-maison",
+   "frp-familles",
+   "frp-nuit",
+   "frp-boulangerie",
+   "frp-livres",
+   "frp-noel",
+   "frp-galette",
+   "frp-hiver",
+   "frp-habits",
+   "frp-animaux-hiver",
+   "frp-crepes",
+   "frp-carnaval",
+   "frp-sens",
+   "frp-forme",
+   "frp-formes",
+   "frp-printemps",
+   "frp-ferme",
+   "frp-paques",
+   "frp-jardin",
+   "frp-bestioles",
+   "frp-rue",
+   "frp-secours",
+   "frp-boucledor",
+   "frp-mare",
+   "frp-monde",
+   "frp-musique",
+   "frp-mer",
+   "frp-ete"
+  ]
+ }
+}

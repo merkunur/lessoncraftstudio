@@ -991,6 +991,94 @@
     }
    ],
    "why": "The child says how a sentence makes the listener feel, finds the kinder way to say the same thing and rewrites hard sentences."
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches every right at school with the duty that goes with it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:la-marseillaise": {
+   "rows": [
+    {
+     "id": "EMC.CP.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognizes the French national anthem, says what it is, when it is sung and how one behaves. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what is private (body, thoughts, diary), knocks and waits, and tells an adult about a bad secret. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child takes the point of view of someone in a scene and chooses a helping act."
+  },
+  "2:liberty-equality-fraternity": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts scenes of school life under liberty, equality and fraternity, the three words of the French motto."
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges whether scenes respect that everyone is free to believe or not and explains sentences of the French school charter."
+  },
+  "2:french-language-of-the-republic": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what a common language is for, reads the sentence of the French constitution and respects other languages."
+  },
+  "3:the-three-words-together": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child explains liberty, equality and fraternity, finds the missing one in a scene and mends the situation."
   }
  }
 }

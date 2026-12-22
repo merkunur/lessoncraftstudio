@@ -113,6 +113,10 @@ let rules = baseRules;
 // a language without that file builds as before
 const AUTHORED = fs.existsSync(path.join(__dirname, 'authored', loc + '.js')) ? { kit: require('./authored/kit.js'), P: require('./authored/' + loc + '.js').P } : null;
 const LEVEL = AUTHORED ? require('./authored/level.js') : null;
+// (REVIEW-3, fr 2026-12-22) a box never asks the calculation the lesson works out or its sheet shows as the example (lib/worked-example.js),
+// in a language that has the list of its sheets' examples (lists/examples.<loc>.json), in maths; gates.js T21 proves it on the committed forms
+const EXAMPLES = (() => { const f = path.join(__dirname, 'lists', 'examples.' + loc + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; })();
+const WE = EXAMPLES ? require('./lib/worked-example.js') : null;
 const matching = (pool, res, why) => { const out = []; for (const re of res) { const c = pool.find((x) => !out.includes(x) && new RegExp(re).test(textOf(x) + ' → ' + x.ans)); if (!c) { why.push('no card like ' + re); return []; } out.push(c); } return out; };
 // (Wave 4, 2026-11-19) the WRITING PART of a writing unit (scripts/assessments/rubrics/<loc>.json, one entry per unit):
 // ONE part after the cut parts. Its direction is the entry's instruction; each form prints the task the entry names
@@ -126,7 +130,7 @@ const { frSpaces } = require('../daily/fr-spaces.js');
 const tie = (s) => frSpaces(loc, s.replace(/(\d)\u2013(\d)/g, '$1\u2013\u2060$2'));
 /** the title on the paper; a check of the year has its own form of words where the language gives one; «åk 1» stays on one line (Swedish) */
 let CHECK_K = false;   // (no, 2026-12-22) the year before school: its own words on the sheet too (<key>_K), where a language gives them
-const formTitleOf = (unit, form) => fill((PLACEMENT && ui.placeFormTitle) || (YEAR && ui.yearFormTitle) || (CHECK_K && ui.formTitle_K) || ui.formTitle, { unit, form }).replace(/(^|\s)åk (\d)/g, '$1åk\u00a0$2');
+const formTitleOf = (unit, form) => fill((PLACEMENT && ui.placeFormTitle) || (YEAR && ui.yearFormTitle) || (CHECK_K && ui.formTitle_K) || ui.formTitle, { unit: (baseRules.sheetTitle || {})[unit] || unit /* (nl-units-2) a long unit title may stand shorter on the paper: list sheetTitle, title → title */, form }).replace(/(^|\s)åk (\d)/g, '$1åk\u00a0$2').replace(/\b([Gg]roep) (\d)/g, '$1\u00a0$2').replace(/\b(d|ei|au) of (t|ij|ou)\b/g, '$1\u00a0of\u00a0$2');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // the worksheet types by id, and their printed strings in the language
@@ -255,10 +259,13 @@ function writingOf(u, R) {
 }
 // (fr-math-checks) a language that names its own attribution line (ui.madeWith) prints that; the shell's stands otherwise
 const madeBy = (html) => (ui.madeWith ? html.split(require(path.join(WG, 'page', 'shell.js')).ATTRIBUTION).join(esc(ui.madeWith)) : html);
-const pageHtml = (title, sections, first, opts) => madeBy(buildPage({
+// (fr, REVIEW-3 2026-12-22) the words inside a card come from the worksheets and the authored parts with a straight apostrophe:
+// the printed page and the screen show the typographic one, as the directions do (French only; attributes, drawings, styles stay)
+const cardType = (html) => (loc === 'fr' ? html.replace(/<style[^]*?<\/style>|<svg[^]*?<\/svg>|data-tc-says="[^"]*"|>[^<]+/g, (m) => (m[1] === 's' ? m : m.replace(/(\p{L})'/gu, '$1\u2019'))) : html);
+const pageHtml = (title, sections, first, opts) => madeBy(cardType(buildPage({
   title, instruction: PAGE_INSTR || ui.pageInstruction, locale: loc, pageSize: loc === 'en' ? 'letter' : 'a4', ...(opts || {}),
   bodyHtml: STYLE + BESIDE_CSS + `<div class="tc-wrap${opts && opts.keyLabel ? ' tc-key' : ''}">` + sections.map((s, i) => sectionHtml(s, first + i, !!(opts && opts.keyLabel))).join('') + '</div>',
-}));
+})));
 // the key: every answer the cards carry, written where the child writes it
 const showAnswers = () => {
   const SVG = 'http://www.w3.org/2000/svg';
@@ -565,7 +572,7 @@ function chooseA(plan, usedA, soloA) {
   if (new Set(cands.map(inside)).size > 1) cands = cands.filter(inside);       // a page that hides a number is about that
   const mags = [...new Set(cands.map((c) => c.mag))].sort((x, y) => x - y);
   const out = [];
-  for (const [i, t] of (SPREAD[plan.take] || SPREAD[3]).entries()) {
+  for (const [i, t] of ((rules.fourCards || []).includes(plan.type) && plan.take === 4 ? [0.5, 0.9, 0.15, 0.7] /* (nl-units-2) four kinds, one card of each */ : SPREAD[plan.take] || SPREAD[3]).entries()) {
     // a part blended of several worksheet types (lists: blend) takes its boxes from them in turn, and only cards
     // that form B can answer with a card of the same type and size
     const from = plan.sources > 1 ? cands.filter((c) => c.src === i % plan.sources && partner(plan, c))
@@ -573,7 +580,7 @@ function chooseA(plan, usedA, soloA) {
       : pairs && i < 2 ? cands.filter((c) => wide(c) === (i ? 'far' : 'sameH') && partner(plan, c)) : cands;
     const sizes = from !== cands ? [...new Set(from.map((c) => c.mag))].sort((x, y) => x - y) : mags;
     const want = sizes[Math.round(t * (sizes.length - 1))];
-    const ok = from.filter((c) => !(plan.distinctAnswers && clash(c, out)) && !(plan.mixKinds && out.some((x) => x.kind === c.kind)) && !(plan.sameGiven && out.some((x) => (x.given || []).join() === (c.given || []).join())) && !(printed(c) && out.some((x) => printed(x) === printed(c))) && !shown(c, new Set(), out) && !(plan.disjoint && out.some((x) => wordsOf(x).some((w) => wordsOf(c).includes(w)))) && !out.some((x) => x.key === c.key || (x.ans === c.ans && !(/^[tp]:/.test(c.key) && /^\d+$/.test(String(c.ans)) && c.mag === 0)) || (x.ask && x.ask === c.ask) || (x.pos != null && x.pos === c.pos) || (c.mag > 0 && x.mag === c.mag)) && !(!plan.sharesOk && shares(plan, c, out)));
+    const ok = from.filter((c) => !(plan.distinctAnswers && clash(c, out)) && !(plan.mixKinds && out.some((x) => x.kind === c.kind)) && !(plan.sameGiven && out.some((x) => (x.given || []).join() === (c.given || []).join())) && !(printed(c) && out.some((x) => printed(x) === printed(c))) && !shown(c, new Set(), out) && !(plan.disjoint && out.some((x) => wordsOf(x).some((w) => wordsOf(c).includes(w)))) && !out.some((x) => x.key === c.key || (x.ans === c.ans && !(/^[tp]:/.test(c.key) && /^\d+$/.test(String(c.ans)) && c.mag === 0)) || (x.ask && x.ask === c.ask) || (x.pos != null && x.pos === c.pos && i < 3) || (c.mag > 0 && x.mag === c.mag)) && !(!plan.sharesOk && shares(plan, c, out)));
     const seenA = (x) => (plan.small && picsOf(x).some((p) => PICS_A.has(p)) ? 1 : 0);
     const readA = (x) => (textId(x) && TEXTS_A.has(textId(x)) ? 1 : 0);
     ok.sort((x, y) => (readA(x) - readA(y)) || (seenA(x) - seenA(y)) || (plain(y) - plain(x)) || (Math.abs(x.mag - want) - Math.abs(y.mag - want)));
@@ -675,8 +682,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     return { id: c.id, slug: c.slug, title, grade: c.grade, subject: c.subject, status: 'live', year: c, lessons };
   };
   const units = YEAR ? blueprint.checks.filter((c) => (!only || c.id === only) && (!subject || c.subject === subject) && (!grades || grades.includes(String(c.grade)))).map(yearUnit)
+    // (nl-math-checks, 2026-12-22: --pilot builds the check of a unit that waits for its review too)
     // (a preschool theme, Stage D-4, has no unit check by design: its measure is the observation checklist of its guide)
-    : unitsFile.units.filter((u) => u.status === 'live' && u.subject !== 'theme' && (!only || u.id === only) && (!subject || u.subject === subject) && (!grades || grades.includes(String(u.grade))))
+    : unitsFile.units.filter((u) => (u.status === 'live' || (has('pilot') && u.status === 'pilot')) && u.subject !== 'theme' && (!only || u.id === only) && (!subject || u.subject === subject) && (!grades || grades.includes(String(u.grade))))
       // (list checkTitle, no 2026-12-22) a check that asks less, or more, than its unit's title says has a title of its own
       .map((u) => ((baseRules.checkTitle || {})[u.id] ? Object.assign({}, u, { title: baseRules.checkTitle[u.id] }) : u));
   const outRoot = YEAR ? path.join(REPO, 'out', 'assessments', loc, PLACEMENT ? 'placement' : 'year') : path.join(REPO, 'out', 'assessments', loc);
@@ -860,6 +868,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           // (Stage C-2) a check of the year never prints a box that a unit check or an earlier check of the year prints
           if (YEAR_EXCLUDE && !SCREEN) { const n0 = pool.cards.length;   // (--screen: the committed cards are taken by fingerprint, as printed)
            pool.cards = pool.cards.filter((c) => !YEAR_EXCLUDE.has(printOf(c, p.type)) && !YEAR_EXCLUDE.has('ts:' + p.type + '|' + sigOf(c, p.type)) && !moreOf(c, p.type).some((k) => YEAR_EXCLUDE.has(k))); if (has('debug') && pool.cards.length < n0) console.log('      [lesson ' + l.n + ', ' + p.type + '] ' + (n0 - pool.cards.length) + ' of ' + n0 + ' boxes of form ' + (pool === a ? 'A' : 'B') + '\'s pool are boxes of another check'); }
+          if (WE && !SCREEN && (u.subject === 'math' || PLACEMENT)) { const facts = WE.workedOf(l, EXAMPLES[p.type]);
+            pool.cards = pool.cards.filter((c) => { const hit = WE.clashOf(facts, boxText(c.html.replace(/<span[^>]*ws-card-badge[^>]*>[^<]*<\/span>/g, ' ')) + ' | ' + c.ans); if (hit && own) throw new Error(u.id + ' lesson ' + l.n + ' ' + p.type + ': an authored box asks the worked example ' + hit.say + ' (' + c.ans + ')'); return !hit; }); }
           if (listed('lowestTerms')) pool.cards = pool.cards.filter((c) => { const f = String(c.ans).split('|').map(Number); return !(f.length === 2 && f.every(Number.isInteger) && gcd(f[0], f[1]) > 1); });
           if ((rules.avoidAns || {})[p.type]) { const re = new RegExp(rules.avoidAns[p.type]); pool.cards = pool.cards.filter((c) => !re.test(String(c.ans))); }
           // (second review 2026-11-15) avoidHtml: a card whose markup matches is not taken (a figure that is its own mirror
@@ -965,7 +975,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         // the words every card of the type prints are no words of a task (list otherWords)
         { const all = a.cards.concat(b.cards); if (all.length) for (const w of new Set(wordsOf(all[0]))) if (all.every((c) => wordsOf(c).includes(w))) plan.common.add(w); }
         // (Stage C-2) a part of a check of the year names its source unit and lesson; its key note is its source unit's
-        if (YEAR) Object.assign(plan, { unitId: l.unitId, unitTitle: l.unitTitle, unitSlug: l.unitSlug, srcN: l.srcN, lessonKey: l.id || l.point, startAt: l.startAt || null, keyNote: (rules.keyNote || {})[p.type] || null });
+        if (YEAR) Object.assign(plan, { unitId: l.unitId, unitTitle: l.unitTitle, unitSlug: l.unitSlug, srcN: l.srcN, lessonKey: l.id || l.point, startAt: l.startAt || null, keyNote: (rules.keyNoteYear || {})[p.type] || (rules.keyNote || {})[p.type] || null });
         const forcedA = own ? plan.a.cards.slice() : forced(plan, 'A', plans.length, plan.a.cards);
         plan.forcedB = own ? plan.b.cards.slice() : forcedA ? forced(plan, 'B', plans.length, plan.b.cards) : null;
         const cardsA = forcedA || chooseA(plan, usedA, soloA);
@@ -1009,7 +1019,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         if (by.B) cardsB = laid(cardsB, by.B);
         else {
           const orders = (l) => (l.length < 2 ? [l] : l.flatMap((x, i) => orders(l.filter((_, j) => j !== i)).map((r) => [x].concat(r))));
-          const cost = (cs) => (kinds(cs) === kinds(plan.cardsA) && new Set(cs.map(kindOf)).size > 1 ? 100 : 0) + (answers(cs) === answers(plan.cardsA) ? 50 : 0) + (cs.every((c, i) => c.pos != null && c.pos === plan.cardsA[i].pos) ? 5 : 0);
+          const first = (cs) => String(cs[0].ans);
+          const cost = (cs) => (kinds(cs) === kinds(plan.cardsA) && new Set(cs.map(kindOf)).size > 1 ? 100 : 0) + (answers(cs) === answers(plan.cardsA) ? 50 : 0) + (first(cs) === first(plan.cardsA) ? 40 : 0) /* a child who does B after A has the first answer for nothing */ + (cs.every((c, i) => c.pos != null && c.pos === plan.cardsA[i].pos) ? 5 : 0);
           cardsB = orders(cardsB).reduce((best, cs) => (cost(cs) < cost(best) ? cs : best));
         }
         if (new Set(cardsB.map(kindOf)).size > 1 && kinds(cardsB) === kinds(plan.cardsA)) throw new Error(u.id + ' ' + plan.type + ': form B asks the kinds in the order of form A: ' + kinds(cardsB));

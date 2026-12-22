@@ -3398,6 +3398,375 @@
     }
    ],
    "why": "The child reads a day plan and a simple week table: what comes first, what comes next and on which day. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child bends the own body, shows and names the joints on itself and on a drawing and says bent or straight."
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a jointed paper puppet, gives it the poses of the own body and draws poses."
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a picture sheet, prepares the material, follows the steps, makes a paper windmill and finds two swapped steps."
+  },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts water around it into liquid and solid and predicts what ice becomes in the warm and water in the cold."
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child mixes sugar, salt, sand and rice with water, watches what is no longer seen and what stays at the bottom, and sorts the results."
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child does small experiments with a bag, a straw and a balloon and says what the air has done."
+  },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child holds things in front of a picture, sorts what is transparent and what is opaque and chooses a material for a hut."
+  },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child drops water on materials, sees whether it stays on top or passes, and chooses the right material for a need."
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tests solid things of wood, metal and cork in water, sees that one material gives one result and predicts for a new thing."
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds a shelter of natural material for the small animals of the yard and keeps a log for four weeks of who moves in. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a partner who cannot see it how to build a figure, with place words; the two buildings are compared."
+  },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the week of the class in pictures and says what was done yesterday, is done today and will be done tomorrow."
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears the date, finds the day, the number and the month, and says the date of tomorrow and of yesterday. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears small moments of tenderness, tells friendship, love and tenderness apart and says what a friend does."
+  },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child traces both hands, knows left and right on itself, puts things left or right of a child and finds its way on a page. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child does a gym course, reads its plan from left to right, puts the pictures in order and tells it with place words."
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sings the twelve months in order, fills the train of the year and reads how many children have a birthday in a month."
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.6.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells the year of the class, puts its big moments in order and finds a picture that is out of place."
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees the end of a story, finds what was already done before, puts the pictures in order and tells it with before and already."
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells town from country, matches a home with its landscape, names shutters, balconies and roofs and draws a home. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "SBP.2.4.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees that what is far is drawn smaller and higher, says in front, in the middle, far away, and draws a landscape."
+  },
+  "K:listen-to-an-explanation": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears the explanation of a task, circles the things needed and says or numbers what to do first and next. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:make-the-sounds": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child copies a mouth in front of a mirror, says the sound clearly and finds it in a word; at the last level it tells two near sounds apart."
+  },
+  "K:use-new-words-in-talk": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child talks about a big picture of the autumn wood and uses new words such as acorn and rustle in own sentences. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:make-a-list": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child makes a list with drawings, marks and first letters to remember things and reads it out to someone."
+  },
+  "K:my-own-message": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child makes a message with drawings, signs, arrows and letters and tells what each sign means."
+  },
+  "K:decorate-a-word": {
+   "rows": [
+    {
+     "id": "SBP.2.4.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child colours and decorates the open letters of a word so that one sees what it means, and at last the own name."
+  },
+  "K:real-or-made-up": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells what can really happen from what is made up, such as a flying house, and says what gives it away."
+  },
+  "K:feel-with-a-character": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows a small duck through a story, says how it feels at each moment and why, and tells when it felt like that."
+  },
+  "K:stay-on-topic": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells about one thing with pictures to hold on to and notices what does not belong to it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:watch-your-listeners": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads on the faces of listeners whether they follow and chooses what to do: speak louder, show it or explain."
+  },
+  "K:why-we-talk": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says why someone speaks: to make laugh, to explain, to ask or to make up, and picks the sentence that ends a quarrel. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:opinions-i-hear": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what it thinks of a story, asks other children, sees who thinks the same and gives a reason."
+  },
+  "K:look-back-on-a-talk": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "After a circle talk the child says: I listened, I waited, I told something, and chooses what to try next time. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:finish-the-rhyme": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child ends a two-line rhyme with a word that rhymes and makes up an own rhyme."
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears an old rhyme in two forms of the language, says whether a word sounds the same or different and shares out the fish of the rhyme. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears how people say \"I\" in different ways, says who is speaking and finds out how it is said at home. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

@@ -76,7 +76,7 @@
     {
      "unit": "fr1-nombres-jusqu-a-100",
      "lesson": "1:hundreds-chart#nombres-jusqu-a-100",
-     "n": 4,
+     "n": 5,
      "title": "Le tableau des nombres jusqu’à 99",
      "type": "G1-129",
      "grade": "1"
@@ -84,7 +84,7 @@
     {
      "unit": "fr1-nombres-jusqu-a-100",
      "lesson": "1:skip-counting",
-     "n": 5,
+     "n": 6,
      "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
      "type": "G1-123",
      "grade": "1"
@@ -92,7 +92,7 @@
     {
      "unit": "fr1-nombres-jusqu-a-100",
      "lesson": "1:compare-order-two-digit",
-     "n": 7,
+     "n": 8,
      "title": "Comparer et ranger les nombres à deux chiffres",
      "type": "G1-137",
      "grade": "1"
@@ -100,7 +100,7 @@
     {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lesson": "2:compare-order-3-digit",
-     "n": 7,
+     "n": 8,
      "title": "Comparer et ranger les nombres à trois chiffres",
      "type": "G2-219",
      "grade": "2"
@@ -120,9 +120,17 @@
    "grade": "K",
    "parts": [
     {
+     "unit": "frk-problemes",
+     "lesson": "K:combine-groups",
+     "n": 1,
+     "title": "Combien en tout ?",
+     "type": "K-028",
+     "grade": "K"
+    },
+    {
      "unit": "frk-composer-decomposer",
      "lesson": "K:number-bonds-k#composer-decomposer-6",
-     "n": 8,
+     "n": 9,
      "title": "Les compléments à 10",
      "type": "K-274",
      "grade": "K",
@@ -135,25 +143,17 @@
       },
       {
        "lesson": "K:number-bonds-k#composer-decomposer-5",
-       "n": 6,
+       "n": 7,
        "title": "Combien sont cachés sous le gobelet ?",
        "type": "K-635"
       },
       {
        "lesson": "K:number-bonds-k#composer-decomposer-8",
-       "n": 10,
+       "n": 11,
        "title": "Colorier les parties, trouver le tout",
        "type": "K-276"
       }
      ]
-    },
-    {
-     "unit": "frk-problemes",
-     "lesson": "K:combine-groups",
-     "n": 1,
-     "title": "Combien en tout ?",
-     "type": "K-028",
-     "grade": "K"
     },
     {
      "unit": "fr1-nombres-jusqu-a-10",
@@ -228,7 +228,7 @@
     {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
-     "n": 5,
+     "n": 6,
      "title": "Décomposer et recomposer les nombres",
      "type": "G2-401",
      "grade": "2"
@@ -236,7 +236,7 @@
     {
      "unit": "fr2-nombres-jusqu-a-1000",
      "lesson": "2:round-to-ten",
-     "n": 9,
+     "n": 11,
      "title": "Encadrer entre deux dizaines, arrondir",
      "type": "G2-346",
      "grade": "2"
@@ -252,7 +252,7 @@
     {
      "unit": "fr3-nombres-jusqu-a-10000",
      "lesson": "3:compare-4-digit",
-     "n": 2,
+     "n": 5,
      "title": "Comparer les nombres à quatre chiffres",
      "type": "G3-325",
      "grade": "3"
@@ -304,13 +304,19 @@
        "lesson": "3:times-tables#tables-multiplication-3",
        "n": 4,
        "title": "Les tables de 8 et de 9",
-       "type": "G3-405"
+       "type": "G3-404"
       },
       {
        "lesson": "3:times-tables#tables-multiplication-6",
        "n": 8,
        "title": "Décomposer une multiplication difficile",
        "type": "G3-483"
+      },
+      {
+       "lesson": "3:times-tables#produits-a-savoir-par-coeur",
+       "n": 9,
+       "title": "Faire 60, faire 100 : des produits à connaître",
+       "type": "G3-184"
       }
      ]
     },

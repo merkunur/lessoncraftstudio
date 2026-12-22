@@ -1573,7 +1573,8 @@
    "subject": "literacy",
    "slug": "nivakartlegging-lese-ord",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "status": "live",
    "steps": [
@@ -1611,7 +1612,7 @@
      "title": "Lydrette ord: les på leseteppet",
      "type": "G1-330",
      "grade": "1",
-     "tasks": 2
+     "tasks": 1
     },
     {
      "step": 4,
@@ -1660,11 +1661,35 @@
      "type": "G1-739",
      "grade": "1",
      "tasks": 2
+    },
+    {
+     "step": 8,
+     "slot": 8,
+     "unit": "no2-nor-lesestrategier",
+     "unitSlug": "lesestrategier-2-trinn",
+     "lesson": 6,
+     "key": "2:questions-on-and-between-lines",
+     "title": "Svaret på linja og mellom linjene",
+     "type": "G2-714",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 9,
+     "slot": 9,
+     "unit": "no2-nor-leseforstaelse",
+     "unitSlug": "leseforstaelse-2-trinn-les-og-svar",
+     "lesson": 2,
+     "key": "2:read-and-answer#les-og-svar-akebakken-og-bollene",
+     "title": "Les og svar: akebakken og bollene",
+     "type": "G2-270",
+     "grade": "2",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "368cb77f05810e48",
@@ -1675,8 +1700,7 @@
        "861939e2437d27a1"
       ],
       [
-       "b2fe7deaaa5a46b6",
-       "d7fbeadf50173afb"
+       "b2fe7deaaa5a46b6"
       ],
       [
        "5d81d77ff23bbbf8"
@@ -1686,12 +1710,20 @@
        "182bbda37c281076"
       ],
       [
-       "56fb58a78e77a994",
-       "525475eebffd7f5a"
+       "829c985282c5b2ae",
+       "865c52ddc166072a"
       ],
       [
-       "7a9d03cd49975165",
-       "4d0efc8a5d01a635"
+       "6164ba78ab583dc1",
+       "d23e5879f0a23f7e"
+      ],
+      [
+       "26b2a327c7d7062f",
+       "ee90ba1b465539a8"
+      ],
+      [
+       "c50122e5906b3f20",
+       "95b014056abe2586"
       ]
      ],
      "tasks": [
@@ -1704,8 +1736,7 @@
        "68700816335936e2"
       ],
       [
-       "a149688f6257e53f",
-       "5e857785de477c00"
+       "a149688f6257e53f"
       ],
       [
        "a052265334089b46"
@@ -1715,12 +1746,20 @@
        "ee23a50627582d98"
       ],
       [
-       "aac53ba8a29a7ddd",
-       "f633bc632188931d"
+       "a4a6148ca508e5e5",
+       "ed83288f5a3d7027"
       ],
       [
-       "e8934d1694e19c16",
-       "d89547a4f9ee29e1"
+       "322fab5959d88402",
+       "b5f12bc5c8a3a439"
+      ],
+      [
+       "d925233e20cbf068",
+       "7b13f65e37e826e7"
+      ],
+      [
+       "9c1d2443aac8cdf0",
+       "fcae0476c26a1332"
       ]
      ],
      "more": [
@@ -1755,11 +1794,6 @@
         "wa:c1bc3aaa4b009c5a",
         "tk:1234321e2f59ccd4",
         "pa:5f682ebc78554485"
-       ],
-       [
-        "wa:1e0af7e72d892335",
-        "tk:784a674fe68888aa",
-        "pa:89d9f8da6b07edea"
        ]
       ],
       [
@@ -1784,22 +1818,44 @@
       ],
       [
        [
-        "wa:c279a9b4058e0aeb",
-        "tk:314f971ab4e6d80b"
+        "wa:f936277a8cbc49d2",
+        "tk:5c7eb02e2fbb8ff0"
        ],
        [
-        "wa:e8727deb26b63ea8",
-        "tk:319780df0f0005a6"
+        "wa:dd61db3678836328",
+        "tk:cbd45307dc8dd88c"
        ]
       ],
       [
        [
-        "wa:85fa9ce3ccaa1627",
-        "tk:a3960b76db9e526e"
+        "wa:7499e3ec87f735f4",
+        "tk:ab6aab8fc5bcb196"
        ],
        [
-        "wa:a3c83cecdfbb6a1b",
-        "tk:9e720fcdefa827f7"
+        "wa:c957895994c18d90",
+        "tk:98adff079a8c7fbd"
+       ]
+      ],
+      [
+       [
+        "wa:b2091087d99fa3be",
+        "tk:46499273d50e9b25"
+       ],
+       [
+        "wa:54aebc9c89fd3fa0",
+        "tk:2929db969780379d",
+        "sa:967026a17bbe43be"
+       ]
+      ],
+      [
+       [
+        "wa:ba45bb7b873d8ae3",
+        "tk:f3cd11eb2064d538"
+       ],
+       [
+        "wa:687974929f2ba59f",
+        "tk:18734f8d5a5af38f",
+        "sa:fc37004bbcfbfba7"
        ]
       ]
      ],
@@ -1813,8 +1869,7 @@
        0
       ],
       [
-       1,
-       2
+       1
       ],
       [
        0
@@ -1822,14 +1877,22 @@
       [
        1,
        2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
       ],
       [
        2,
-       0
-      ],
-      [
-       1,
-       0
+       1
       ]
      ],
      "kinds": [
@@ -1842,8 +1905,7 @@
        "·trekk"
       ],
       [
-       "·en",
-       "·to"
+       "·en"
       ],
       [
        "one"
@@ -1859,6 +1921,14 @@
       [
        "·hvor eller hvem",
        "·hva"
+      ],
+      [
+       "·linja",
+       "·mellom"
+      ],
+      [
+       "·hvorfor",
+       "·nar"
       ]
      ],
      "sizes": [
@@ -1871,10 +1941,17 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0,
        0
       ],
       [
+       0,
        0
       ],
       [
@@ -1892,7 +1969,7 @@
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 4,
      "cards": [
       [
        "f51234e58b252b9f",
@@ -1903,23 +1980,30 @@
        "c2863886c8451717"
       ],
       [
-       "4c4985aaf3f5203c",
        "97b70fd9e92651d0"
       ],
       [
-       "2d39f108a1a06bcc"
+       "e22a1e1e8064db58"
       ],
       [
        "78d174493aad7c28",
        "3efc467b39dd4d87"
       ],
       [
-       "b30f2bd3231d8145",
-       "4341201827f88c81"
+       "5b6d6fd1f324e7f7",
+       "56fb58a78e77a994"
       ],
       [
-       "b93c318e8bcd26c1",
-       "9c9775785c638f05"
+       "d67cf05c69b28765",
+       "d1fa2b17e27b3254"
+      ],
+      [
+       "1af508ad01b56cfd",
+       "fac5f370974299ea"
+      ],
+      [
+       "acf4cabc560e9989",
+       "edcec494819671f3"
       ]
      ],
      "tasks": [
@@ -1932,23 +2016,30 @@
        "38b09bbbceb5506a"
       ],
       [
-       "28f003d50ac3a712",
        "035a503d9df2e534"
       ],
       [
-       "69b4ea5cca3481e8"
+       "e7bdb1dba47e5924"
       ],
       [
        "0e5ee077cd5d17f4",
        "7cd9e19fe1e37017"
       ],
       [
-       "94c831153cad326b",
-       "ff8eeb7bbef07b12"
+       "a4a20bd1d76c1184",
+       "aac53ba8a29a7ddd"
       ],
       [
-       "b8c70c3a85e7c71a",
-       "ad7b260f63ee949d"
+       "91b9062908d24ad4",
+       "6287c680d0cc8bda"
+      ],
+      [
+       "52b4c674c3eeef22",
+       "c95489d4282e5222"
+      ],
+      [
+       "ff5f7ec207cf18b5",
+       "dfea8243809c082e"
       ]
      ],
      "more": [
@@ -1980,11 +2071,6 @@
       ],
       [
        [
-        "wa:f28ad2521b87cda2",
-        "tk:0e4792bccc8ff002",
-        "pa:afedc015dc9128a9"
-       ],
-       [
         "wa:75005c0f0082f3cf",
         "tk:881424e5084949bf",
         "pa:6cde9cf63d5e46c0"
@@ -1992,8 +2078,8 @@
       ],
       [
        [
-        "tk:88f31f6c95aaabbe",
-        "pa:9f56d57a9899dc6c"
+        "tk:6391483b08279a48",
+        "pa:60cc4b7f18141691"
        ]
       ],
       [
@@ -2012,22 +2098,43 @@
       ],
       [
        [
-        "wa:792d46582904a31f",
-        "tk:50b4c36b65651b01"
+        "wa:f95c96d9e02c91a2",
+        "tk:2c2a67d374619d5e"
        ],
        [
-        "wa:0d6302cb086d007f",
-        "tk:e6ab6598e8a0fe87"
+        "wa:c279a9b4058e0aeb",
+        "tk:314f971ab4e6d80b"
        ]
       ],
       [
        [
-        "wa:a6128fc691edc936",
-        "tk:16f9c2bf3b1124e8"
+        "wa:c92ff4cd099d64ea",
+        "tk:57f606df53b5702e"
        ],
        [
-        "wa:abd6dee4d34ee6fb",
-        "tk:094f98c4470b92c0"
+        "wa:85fa9ce3ccaa1627",
+        "tk:a3960b76db9e526e"
+       ]
+      ],
+      [
+       [
+        "wa:9662564ae5487789",
+        "tk:177e93de72ec5c9e"
+       ],
+       [
+        "wa:4409711f1e4ba8fb",
+        "tk:9caf863ad217f93f"
+       ]
+      ],
+      [
+       [
+        "wa:09733e9d2008cb20",
+        "tk:b2b9627a973c0f70"
+       ],
+       [
+        "wa:52dcabb2f15e5087",
+        "tk:a749558401b5feae",
+        "sa:a4756e3282a26e56"
        ]
       ]
      ],
@@ -2041,7 +2148,6 @@
        1
       ],
       [
-       2,
        0
       ],
       [
@@ -2052,11 +2158,19 @@
        0
       ],
       [
-       0,
+       2,
        2
       ],
       [
-       2,
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
        1
       ]
      ],
@@ -2070,7 +2184,6 @@
        "·ord"
       ],
       [
-       "·to",
        "·en"
       ],
       [
@@ -2087,6 +2200,1270 @@
       [
        "·hva",
        "·hvor eller hvem"
+      ],
+      [
+       "·mellom",
+       "·linja"
+      ],
+      [
+       "·nar",
+       "·hvorfor"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "nivakartlegging-bokstaver-og-lyder",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "no1-nor-bokstaver-1",
+     "unitSlug": "bokstavene-s-o-l-i-e-r-m-1-trinn",
+     "lesson": 1,
+     "key": "1:letter-sound-intro",
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "no1-nor-bokstaver-2",
+     "unitSlug": "bokstavene-a-t-n-aa-v-b-u-f-k-1-trinn",
+     "lesson": 1,
+     "key": "1:letter-sound-intro#a-t-og-n",
+     "title": "A, T og N",
+     "type": "G1-714",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "no1-nor-bokstaver-3",
+     "unitSlug": "alfabetet-1-trinn-d-g-o-h-j-p-y-ae",
+     "lesson": 2,
+     "key": "1:letter-sound-intro#h-j-og-p",
+     "title": "H, J og P",
+     "type": "G1-724",
+     "grade": "1",
+     "tasks": 1
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "no1-nor-bokstaver-3",
+     "unitSlug": "alfabetet-1-trinn-d-g-o-h-j-p-y-ae",
+     "lesson": 4,
+     "key": "K:letter-identification#b-d-og-p-lette-a",
+     "title": "B, d og p: lette å blande",
+     "type": "G1-726",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "no1-nor-vokal-diftong",
+     "unitSlug": "kort-vokal-dobbel-konsonant-diftonger-1-trinn",
+     "lesson": 4,
+     "key": "1:letter-sound-intro#ei-oy-og-au-to-vokaler",
+     "title": "Ei, øy og au: to vokaler sammen",
+     "type": "G1-702",
+     "grade": "1",
+     "tasks": 3
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "no2-nor-repetisjon",
+     "unitSlug": "lyder-og-ord-2-trinn-repetisjon",
+     "lesson": 4,
+     "key": "1:digraphs",
+     "title": "Ukens lyd: ng og ll",
+     "type": "G1-311",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 7,
+     "slot": 7,
+     "unit": "no2-nor-sj-kj",
+     "unitSlug": "sj-lyden-og-kj-lyden-2-trinn",
+     "lesson": 4,
+     "key": "2:sj-or-tj",
+     "title": "Sj eller kj? Sorter ordene",
+     "type": "G2-723",
+     "grade": "2",
+     "tasks": 3
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "456d389434a4f8e1",
+       "eeb85cf6f711a219"
+      ],
+      [
+       "e5b40014158eb22e",
+       "405617f3699d0be4",
+       "4aa017869848d694"
+      ],
+      [
+       "6ab39b3369795034"
+      ],
+      [
+       "a8a7bf3f1270702f",
+       "5c38693d6872f9cc",
+       "be3189417c6a9eef"
+      ],
+      [
+       "c1084cea268c2412",
+       "6968c9f564af9bba",
+       "b5c8b3b741451e49"
+      ],
+      [
+       "994b0e7d78eee4f1",
+       "975ddac61fe9a126",
+       "c7598fca51aff1cc"
+      ],
+      [
+       "d1180803f75d3440",
+       "545ae8ecab5b896e",
+       "1bf7d1f26cd0dbb1"
+      ]
+     ],
+     "tasks": [
+      [
+       "b0e5efbb0c561b9f",
+       "178ef6ce06b606dd"
+      ],
+      [
+       "6189ac226413148c",
+       "b2f834468ec6b101",
+       "d587b6e5ad04aa80"
+      ],
+      [
+       "d2b01fd35fce488a"
+      ],
+      [
+       "a4e94bff0217d5dc",
+       "7c60759f367e25a1",
+       "c1237af8cca63bb8"
+      ],
+      [
+       "1c49641c129bca7b",
+       "ef426837b0bd17d7",
+       "cda82d427b4bab1d"
+      ],
+      [
+       "a7c4fc6410812f6a",
+       "6aeee6bd0aa32400",
+       "6914b52dd374d60b"
+      ],
+      [
+       "455e91609e33f5ba",
+       "a1de21ed074d1387",
+       "9c6cdbbdd7d29a72"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:3e20951879182ba6",
+        "tk:d439417489e66482",
+        "pa:c22ffc814e195b45",
+        "pf:7ce9dadb7df2e854"
+       ],
+       [
+        "wa:6a45b18f261fd0da",
+        "tk:1b17ecf20e84d539",
+        "pa:c88f791be5dd7e18",
+        "pf:d2b81a0b3c2161f3"
+       ]
+      ],
+      [
+       [
+        "tk:3093c4e12af58dc5"
+       ],
+       [
+        "tk:b6177b8ad8ceec08"
+       ],
+       [
+        "tk:b8cc2fb946c0beea"
+       ]
+      ],
+      [
+       [
+        "wa:c1cb49bae5178c04",
+        "tk:a2517662cafdd54e",
+        "pa:269fa271132a5a11",
+        "pf:a06006226293170f"
+       ]
+      ],
+      [
+       [
+        "tk:3382c8799e64e1cf"
+       ],
+       [
+        "tk:d424b57dc69140e1"
+       ],
+       [
+        "tk:29edf65510a75086"
+       ]
+      ],
+      [
+       [
+        "tk:ee35750f80cce4ee",
+        "pa:4b9bf452ed60390c"
+       ],
+       [
+        "tk:e65cc8f128e17274",
+        "pa:d27b8f0e97e95166"
+       ],
+       [
+        "tk:2b4b54a17ca428f4",
+        "pa:b7c9fe0f192c9e27"
+       ]
+      ],
+      [
+       [
+        "tk:850dbd87973ae97b",
+        "pa:efd2930ddae2187d"
+       ],
+       [
+        "tk:840ee2626accf9a0"
+       ],
+       [
+        "tk:b8365143bfd34cbc",
+        "pa:b8aff23210cea4b9"
+       ]
+      ],
+      [
+       [
+        "wa:fbfaeda8d28dc0b4",
+        "tk:887e7f90fc8aea26"
+       ],
+       [
+        "wa:81856186d059dba5",
+        "tk:8ee1374ad0c20812"
+       ],
+       [
+        "wa:8ce339d7672a4082",
+        "tk:bcb0b121c9293461"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·l"
+      ],
+      [
+       "·a",
+       "·n",
+       "·t"
+      ],
+      [
+       "·z"
+      ],
+      [
+       "·p",
+       "·b",
+       "·d"
+      ],
+      [
+       "·ei",
+       "·au",
+       "·øy"
+      ],
+      [
+       "·k-ng",
+       "·k-n",
+       "·k-ll"
+      ],
+      [
+       "·kj-1",
+       "·sj-1",
+       "·sj-2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c56d602a4b6690a0",
+       "ebfc20af1434f38f"
+      ],
+      [
+       "b9ad96a6a14a9da9",
+       "ebdc57b6170a863e",
+       "d44118697a092002"
+      ],
+      [
+       "387b47fbbae26d43"
+      ],
+      [
+       "a6a4f866f94b1ea5",
+       "26a93a559611819c",
+       "d6079c1894630828"
+      ],
+      [
+       "05eb5ae0e30accc3",
+       "d27cb8f43de4b5d5",
+       "93fb3328120f154d"
+      ],
+      [
+       "bad18e21c9005f85",
+       "db62beb522edd866",
+       "b8bebfa2d350c834"
+      ],
+      [
+       "d47b357c3e9bc455",
+       "94fa4c4e81488e91",
+       "aef2fc70e09960fe"
+      ]
+     ],
+     "tasks": [
+      [
+       "3236634bfa181629",
+       "d23f918aa22810cc"
+      ],
+      [
+       "a76ecec45a691a07",
+       "9fc7ec471e9a7928",
+       "dea65390539245d8"
+      ],
+      [
+       "2da5f12aa5df9182"
+      ],
+      [
+       "aac1e27e0e434a35",
+       "1b2976cbc97af6e5",
+       "a8b8379864853871"
+      ],
+      [
+       "380cc223c9b7edd8",
+       "d17c3fda0f876d14",
+       "1f46afb1ec6a2b65"
+      ],
+      [
+       "23155e11eaef26d4",
+       "041bc79e2eb094bb",
+       "1d8a2f2e553f2799"
+      ],
+      [
+       "d49bf69e379f5aa6",
+       "0b1a75e8d446703a",
+       "cb630bdda9eda9db"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:a5174b3d0b0ea383",
+        "tk:1d5b2b78eb0ed6b2",
+        "pa:c50361326b3bfb44",
+        "pf:b229409d42656a72"
+       ],
+       [
+        "wa:61d67abfd75b8245",
+        "tk:fab33bb43be4c02a",
+        "pa:351b381089b7df9a",
+        "pf:302b00c30de998b5"
+       ]
+      ],
+      [
+       [
+        "tk:2e1df8e887422c07"
+       ],
+       [
+        "tk:863dbde10df43955"
+       ],
+       [
+        "tk:6d110a84c37f6ece"
+       ]
+      ],
+      [
+       [
+        "wa:0c766ad735bbe334",
+        "tk:eae016c92c7d5fc4",
+        "pa:4bc0f145ce6f3ecb",
+        "pf:8079f91fb417c847"
+       ]
+      ],
+      [
+       [
+        "tk:c880838d5823484e"
+       ],
+       [
+        "tk:5c0d16e2af620eab"
+       ],
+       [
+        "tk:09910960aca8d89d"
+       ]
+      ],
+      [
+       [
+        "tk:fe28f52e70afdf07",
+        "pa:7b497e0499291205"
+       ],
+       [
+        "tk:3fa5a47a23a4d138",
+        "pa:3c8f032409677eea"
+       ],
+       [
+        "tk:acf65d8c56f136e7",
+        "pa:e6ce976db6af905d"
+       ]
+      ],
+      [
+       [
+        "tk:62a4f77c7f5f13b1"
+       ],
+       [
+        "tk:2f90c07595b9e1b6",
+        "pa:02a4e663328a9d92"
+       ],
+       [
+        "tk:d0820892edecd700",
+        "pa:6e5c429e5900eeed"
+       ]
+      ],
+      [
+       [
+        "wa:43fe6c1e2e253cab",
+        "tk:a7dc6bcc7b655283"
+       ],
+       [
+        "wa:26f06d7d36d75281",
+        "tk:69aacd116a49a3be"
+       ],
+       [
+        "wa:5afa5342f3d4be0d",
+        "tk:54eecbeff9a61594"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·l",
+       "·s"
+      ],
+      [
+       "·n",
+       "·t",
+       "·a"
+      ],
+      [
+       "·z"
+      ],
+      [
+       "·b",
+       "·p",
+       "·d"
+      ],
+      [
+       "·au",
+       "·ei",
+       "·øy"
+      ],
+      [
+       "·k-n",
+       "·k-ng",
+       "·k-ll"
+      ],
+      [
+       "·kj-1",
+       "·sj-2",
+       "·sj-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "nivakartlegging-hoyfrekvente-ord",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "no1-nor-bokstaver-2",
+     "unitSlug": "bokstavene-a-t-n-aa-v-b-u-f-k-1-trinn",
+     "lesson": 6,
+     "key": "1:tricky-words-said-was-of-could#hjerteordene-det-pa-her-ikke-har",
+     "title": "Hjerteordene det, på, her, ikke, har, med og til",
+     "type": "G1-717",
+     "grade": "1",
+     "tasks": 1
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "no1-nor-bokstaver-3",
+     "unitSlug": "alfabetet-1-trinn-d-g-o-h-j-p-y-ae",
+     "lesson": 5,
+     "key": "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil",
+     "title": "Hjerteordene han, hun, hva, hvor, vil, kan og de",
+     "type": "G1-721",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "no1-nor-vokal-diftong",
+     "unitSlug": "kort-vokal-dobbel-konsonant-diftonger-1-trinn",
+     "lesson": 6,
+     "key": "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god",
+     "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
+     "type": "G1-728",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "no1-nor-ord",
+     "unitSlug": "lese-og-stave-ord-1-trinn",
+     "lesson": 4,
+     "key": "K:sight-words-reading",
+     "title": "Høyfrekvente ord: du og var",
+     "type": "K-389",
+     "grade": "1",
+     "tasks": 1
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "no2-nor-stumme",
+     "unitSlug": "stumme-bokstaver-2-trinn-jeg-land-hvit",
+     "lesson": 7,
+     "key": "2:spell-frequent-words",
+     "title": "Huskeord: små ord jeg skriver ofte",
+     "type": "G2-921",
+     "grade": "2",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8559ebc84d761607"
+      ],
+      [
+       "eecc7968221fbc45",
+       "d1dddecf7cc4f509"
+      ],
+      [
+       "d0cebb99798c123a",
+       "8d59a46c9f4c7161"
+      ],
+      [
+       "b11ceb76b265aa35"
+      ],
+      [
+       "6bf11a019ea26e2f",
+       "8d82b5af1ae552c1"
+      ]
+     ],
+     "tasks": [
+      [
+       "2b5dd39712128a8f"
+      ],
+      [
+       "e6200f2cd15e50bf",
+       "258cdd91f3ac0bbe"
+      ],
+      [
+       "ab20f29cecc3050c",
+       "30674fda88f53a0e"
+      ],
+      [
+       "26d2dc4565faad73"
+      ],
+      [
+       "83b00c4a1408543f",
+       "6053bf1b2ae863bb"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:a698c5ee97929298"
+       ]
+      ],
+      [
+       [
+        "tk:9a59c589843ad3d9"
+       ],
+       [
+        "tk:feab3c4338ba1c14"
+       ]
+      ],
+      [
+       [
+        "tk:6718a29cccc39c80"
+       ],
+       [
+        "tk:cde226c19bbad90a"
+       ]
+      ],
+      [
+       [
+        "tk:2049a4f161ae716a"
+       ]
+      ],
+      [
+       [
+        "wa:b7bc90b076f540ed",
+        "tk:ad536ba8a49a1975"
+       ],
+       [
+        "wa:8ee0e3ed0ec54aa4",
+        "tk:036f3e28f6b07900"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·uten-h"
+      ],
+      [
+       "·kort",
+       "·hv"
+      ],
+      [
+       "·eg",
+       "·andre"
+      ],
+      [
+       "one"
+      ],
+      [
+       "·kon",
+       "·lyd"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e5defc22adf1dad6"
+      ],
+      [
+       "b017cec383517521",
+       "fa97d0d9a970b58c"
+      ],
+      [
+       "60b0acc62a70a701",
+       "38e50386347fac6a"
+      ],
+      [
+       "ba22749accfad50e"
+      ],
+      [
+       "e9292c13ed1e4500",
+       "d5e4b84bb7cc65f6"
+      ]
+     ],
+     "tasks": [
+      [
+       "789d9c3c4cba6df6"
+      ],
+      [
+       "e9397428573f279a",
+       "e11007d3cbc3e200"
+      ],
+      [
+       "ded1fc54d4539805",
+       "658c4ba67f6a606e"
+      ],
+      [
+       "6200e2b631e8dc6e"
+      ],
+      [
+       "5f21d4e7204b3ded",
+       "e3070047ed7d9dc3"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:65c19011706fafd2"
+       ]
+      ],
+      [
+       [
+        "tk:0d0a8822ccf416eb"
+       ],
+       [
+        "tk:c1e2c653a83f1a1c"
+       ]
+      ],
+      [
+       [
+        "tk:1969fa20732959a4"
+       ],
+       [
+        "tk:f62eba7dcba47baa"
+       ]
+      ],
+      [
+       [
+        "tk:30f1d2846d58c419"
+       ]
+      ],
+      [
+       [
+        "wa:ed016641fdeed753",
+        "tk:7ff04a7e2579dbb6"
+       ],
+       [
+        "wa:45e06182c2b63f49",
+        "tk:310f86170579ffae"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·uten-h"
+      ],
+      [
+       "·hv",
+       "·kort"
+      ],
+      [
+       "·andre",
+       "·eg"
+      ],
+      [
+       "one"
+      ],
+      [
+       "·lyd",
+       "·kon"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "nivakartlegging-rettskriving",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "no1-nor-vokal-diftong",
+     "unitSlug": "kort-vokal-dobbel-konsonant-diftonger-1-trinn",
+     "lesson": 2,
+     "key": "1:first-double-consonants",
+     "title": "Katt, ball og hytte: to like bokstaver",
+     "type": "G1-806",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "no1-nor-ord",
+     "unitSlug": "lese-og-stave-ord-1-trinn",
+     "lesson": 2,
+     "key": "1:spell-picture-words",
+     "title": "Skriv ordet: ordbank og bokstavruter",
+     "type": "G1-301",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "no2-nor-vokallengde",
+     "unitSlug": "dobbel-konsonant-2-trinn",
+     "lesson": 2,
+     "key": "2:spelling-rules",
+     "title": "Kort vokal, dobbel konsonant",
+     "type": "G2-704",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 4,
+     "slot": 5,
+     "unit": "no2-nor-stumme",
+     "unitSlug": "stumme-bokstaver-2-trinn-jeg-land-hvit",
+     "lesson": 1,
+     "key": "2:j-sound",
+     "title": "J-lyden: j, gj, hj og g",
+     "type": "G2-722",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 5,
+     "slot": 6,
+     "unit": "no2-nor-stumme",
+     "unitSlug": "stumme-bokstaver-2-trinn-jeg-land-hvit",
+     "lesson": 5,
+     "key": "2:ei-sound-eg-egn",
+     "title": "Hei, jeg og regn: ei-lyden på flere måter",
+     "type": "G2-178",
+     "grade": "2",
+     "tasks": 3
+    }
+   ],
+   "notBuilt": [
+    {
+     "slot": 4,
+     "unit": "no2-nor-sj-kj",
+     "lesson": 2,
+     "key": "2:sj-sound",
+     "title": "Sj-lyden: sj, skj og sk"
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "092f044c1d242cd2",
+       "9dd1178283fce638"
+      ],
+      [
+       "ddf34d42451393ac",
+       "7ff40a3386c1b4a5"
+      ],
+      [
+       "9b66ad4183d76124",
+       "c0056429e9d8f6f5"
+      ],
+      [
+       "fb02c2baa7f89b47",
+       "08bb25b34bd09152",
+       "c59d83902f8692be"
+      ],
+      [
+       "7742a87de38c50bc",
+       "41a9abfb216aa08d",
+       "2a300433e7d42060"
+      ]
+     ],
+     "tasks": [
+      [
+       "5954920e4c4c5eb7",
+       "92f68d8ae409dd6d"
+      ],
+      [
+       "0e0374dc131e8c33",
+       "4c849f13d65d0fcc"
+      ],
+      [
+       "0496494683b0d8e0",
+       "744f54ad462930bf"
+      ],
+      [
+       "b62bec2cf3b120e6",
+       "bbde9421f4e9cffd",
+       "b75a364bf90d8eb8"
+      ],
+      [
+       "cf61c23c3297099b",
+       "fa958659d71c1ffc",
+       "55e5f0454d69f06f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:645ec6bd9fdc431d",
+        "pa:67703fe3a198434d"
+       ],
+       [
+        "tk:8420d67696746602"
+       ]
+      ],
+      [
+       [
+        "tk:7131d24d02c6d53b",
+        "pa:5a3a46424c264324"
+       ],
+       [
+        "tk:0e60e17607d492db",
+        "pa:4278216a04cb4d75"
+       ]
+      ],
+      [
+       [
+        "wa:60f4b09826b2f037",
+        "tk:3f1e1133a45df330",
+        "pa:7229945007a0ba9a"
+       ],
+       [
+        "wa:0bcd715a835d056c",
+        "tk:78d8a1fec4f5ee2d",
+        "pa:d47dd79c715a5c76"
+       ]
+      ],
+      [
+       [
+        "wa:573cec79953ef9d5",
+        "tk:c02e8b02ab710273"
+       ],
+       [
+        "wa:8f7785a809cfdac0",
+        "tk:ccfbf00add916742"
+       ],
+       [
+        "wa:e633f890f99705c2",
+        "tk:badd234c16486786"
+       ]
+      ],
+      [
+       [
+        "wa:2c173a7185e4ce16",
+        "tk:330aca82238620be"
+       ],
+       [
+        "wa:95d85822cf5de93b",
+        "tk:11a28ff7fdbf44df"
+       ],
+       [
+        "wa:997d1e1f294fe2f0",
+        "tk:fe9350f94ea424d4"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·to like",
+       "·en"
+      ],
+      [
+       "·fire",
+       "·tre"
+      ],
+      [
+       "·to-2",
+       "·to-1"
+      ],
+      [
+       "·gj",
+       "·j",
+       "·hj"
+      ],
+      [
+       "·egn",
+       "·ei",
+       "·eg"
       ]
      ],
      "sizes": [
@@ -2103,8 +3480,177 @@
        0
       ],
       [
+       0,
+       0,
        0
       ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ee445144702ce8ed",
+       "f4db6612ec81f4b4"
+      ],
+      [
+       "037f3ab794a389d6",
+       "87002a760ba17c8e"
+      ],
+      [
+       "87fba3197610cf50",
+       "4b582786a87ed4e7"
+      ],
+      [
+       "79f1ce0ada35cb26",
+       "8c142fd7874d2a46",
+       "5cca555f5cc5ca57"
+      ],
+      [
+       "2af639150cd69ce4",
+       "bb1b1f95b21e67e6",
+       "fab83549d71de9da"
+      ]
+     ],
+     "tasks": [
+      [
+       "62cc0ad4742a8378",
+       "f4a2481f5d65c12a"
+      ],
+      [
+       "7e7153a86665dd72",
+       "bb44a2fa6acc8b13"
+      ],
+      [
+       "fca140cea55468ba",
+       "a98a798cc38e03ab"
+      ],
+      [
+       "fc1d03463889a98d",
+       "c949b6718db23c8e",
+       "575363348332817f"
+      ],
+      [
+       "7592bc567f6073c2",
+       "b4a33707ee9f3c24",
+       "0ea0b16812bf06aa"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:c68695ebfd0cb0df"
+       ],
+       [
+        "tk:0d90a809ef13c57d",
+        "pa:56fa8080d98e668b"
+       ]
+      ],
+      [
+       [
+        "tk:ade7c339d3c274a6",
+        "pa:defb30aac9c09ac7"
+       ],
+       [
+        "tk:8dd52102317de5ce",
+        "pa:51a59f300475190e"
+       ]
+      ],
+      [
+       [
+        "wa:e401971d9cb4ccde",
+        "tk:9fbb34f7eeeb1c65",
+        "pa:9ad391be3dc896f1"
+       ],
+       [
+        "wa:1a6c6c80479db5c2",
+        "tk:ae56e0c3c5c3786d",
+        "pa:7c44db7635b91e46"
+       ]
+      ],
+      [
+       [
+        "wa:3ae60d8261054a7e",
+        "tk:d75b6163b9a259c6"
+       ],
+       [
+        "wa:df669065ba0fae41",
+        "tk:e26922326f5885d0"
+       ],
+       [
+        "wa:366c9ccd412571a1",
+        "tk:7c5fd55a461c3b83"
+       ]
+      ],
+      [
+       [
+        "wa:29b3b34f8f6d25d0",
+        "tk:e5506f5b38934677"
+       ],
+       [
+        "wa:e5758119fdf1f18b",
+        "tk:396c08e82ae679af"
+       ],
+       [
+        "wa:41b5d90385da5e2a",
+        "tk:374c99e3bbcb483b"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·en",
+       "·to like"
+      ],
+      [
+       "·tre",
+       "·fire"
+      ],
+      [
+       "·to-1",
+       "·to-2"
+      ],
+      [
+       "·gj",
+       "·hj",
+       "·j"
+      ],
+      [
+       "·egn",
+       "·eg",
+       "·ei"
+      ]
+     ],
+     "sizes": [
       [
        0,
        0
@@ -2114,6 +3660,465 @@
        0
       ],
       [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "nivakartlegging-skrive-setninger",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "no1-nor-setninger",
+     "unitSlug": "lese-setninger-1-trinn",
+     "lesson": 1,
+     "key": "K:capital-letter",
+     "title": "Setninger med stor bokstav og punktum",
+     "type": "G1-718",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "no1-nor-skrive",
+     "unitSlug": "skrive-egne-tekster-1-trinn",
+     "lesson": 1,
+     "key": "K:spaces-between-words",
+     "title": "Mellomrom mellom ordene",
+     "type": "G1-730",
+     "grade": "1",
+     "tasks": 1
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "no2-nor-setninger",
+     "unitSlug": "setninger-og-tegn-2-trinn",
+     "lesson": 2,
+     "key": "2:sentence-boundaries",
+     "title": "Hvor slutter setningen? Stor bokstav og punktum",
+     "type": "G2-274",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "no2-nor-setninger",
+     "unitSlug": "setninger-og-tegn-2-trinn",
+     "lesson": 7,
+     "key": "1:joining-words",
+     "title": "Og, men, for og så: bind setningene sammen",
+     "type": "G1-594",
+     "grade": "2",
+     "tasks": 3
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "no2-nor-skrive",
+     "unitSlug": "skrive-fortelling-2-trinn",
+     "lesson": 7,
+     "key": "2:revise-edit-story",
+     "title": "Les for en venn og gjør teksten bedre",
+     "type": "G2-737",
+     "grade": "2",
+     "tasks": 3
+    }
+   ],
+   "writing": {
+    "part": 6,
+    "type": "G2-737",
+    "level": 2,
+    "taskA": "ut:vinter",
+    "taskB": "ut:sommer",
+    "points": [
+     {
+      "id": "om-oppgaven",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hele-setninger",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "stor-bokstav-tegn",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   },
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "2cfb59794beefece",
+       "5af460e982ccf0d8"
+      ],
+      [
+       "951714b604ba5355"
+      ],
+      [
+       "270201c35f238d9a",
+       "14dc0843111f1bc9"
+      ],
+      [
+       "69e8bdcd39124a9a",
+       "98279171ecb2ffdf",
+       "f048a98b3148d7be"
+      ],
+      [
+       "10c5d74428f87dab",
+       "2c0e49da69bed777",
+       "e3f6dea1703c9863"
+      ]
+     ],
+     "tasks": [
+      [
+       "68da66b22818556e",
+       "983a8186d407e864"
+      ],
+      [
+       "afe3878151d75607"
+      ],
+      [
+       "c48843978c283c00",
+       "fb12efc82bdaa8b9"
+      ],
+      [
+       "67f590c34f60b92d",
+       "c35e18c977186159",
+       "ddfeeed7895cf25b"
+      ],
+      [
+       "9b6f11129cdba57f",
+       "2f586d3740f37f36",
+       "cec39a033f7ba7ba"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:9f63b888e4daab3a",
+        "sa:f32a690df41df7c4"
+       ],
+       [
+        "tk:dfee5a1b21bdd00a",
+        "sa:195e60aca3bb5eeb"
+       ]
+      ],
+      [
+       [
+        "tk:52aa89928bf2c554",
+        "sa:c8546ef8c0d2bdea"
+       ]
+      ],
+      [
+       [
+        "tk:dd1e32e439a593eb",
+        "sa:9901e71ecf9a2ed9"
+       ],
+       [
+        "tk:eb183f32f12afb79",
+        "sa:2d8f1ba08017b761"
+       ]
+      ],
+      [
+       [
+        "wa:9327e5c02ec96311",
+        "tk:d4ad0de4a24312dd"
+       ],
+       [
+        "wa:bd9d53d44d192c3f",
+        "tk:3f698931a15b49b6"
+       ],
+       [
+        "tk:2343025e9111bd56"
+       ]
+      ],
+      [
+       [
+        "wa:6530f34d1050784f",
+        "tk:272fec9328a92494",
+        "sa:72bcff010f1d9d37"
+       ],
+       [
+        "wa:585cab5a5c2627d2",
+        "tk:93cf65d681676d6f",
+        "sa:420665938fad6465"
+       ],
+       [
+        "wa:3d54321deef9c810",
+        "tk:5c1902b1f321fa04",
+        "sa:3111459979fa9a1c"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·m"
+      ],
+      [
+       "·lang",
+       "·kort"
+      ],
+      [
+       "·k-for",
+       "·k-men",
+       "·k-saa"
+      ],
+      [
+       "·stor",
+       "·dobbel",
+       "·tegn"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "caad782559c17fa2",
+       "be10ded9299791f9"
+      ],
+      [
+       "3691ee2368248938"
+      ],
+      [
+       "c7bcd74cc9b6e66b",
+       "da24557614f5cea2"
+      ],
+      [
+       "97716c97b304e4e6",
+       "a8c05d891e011107",
+       "10759eafdbbbc7e7"
+      ],
+      [
+       "932838b39307b7ec",
+       "15abd557ab1fff82",
+       "a1d65ee4753b148e"
+      ]
+     ],
+     "tasks": [
+      [
+       "fd016ba25b734ad2",
+       "51c65b16ce76bcd7"
+      ],
+      [
+       "92b9163f33c89069"
+      ],
+      [
+       "00d8cbf873d073f8",
+       "0c2b28e40bed42c0"
+      ],
+      [
+       "ed2d9194bd5df95c",
+       "d37079534c44673d",
+       "de41af2beb406bb4"
+      ],
+      [
+       "41b3aa5698051149",
+       "6f3e133f3c01cef7",
+       "c721f452a731819c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:8c97b5c93af49f53"
+       ],
+       [
+        "tk:22d56db7511a9d94",
+        "sa:167a0b8f6b4430c3"
+       ]
+      ],
+      [
+       [
+        "tk:36ba64e577419519",
+        "sa:f78a379df27b3592"
+       ]
+      ],
+      [
+       [
+        "tk:61e24cc4b525040b",
+        "sa:6b295cf7ac979efa"
+       ],
+       [
+        "tk:33b41e82ad5922c1",
+        "sa:436b86b83efc442f"
+       ]
+      ],
+      [
+       [
+        "wa:ad0090f9ad671e4e",
+        "tk:04c0b535c9de6570"
+       ],
+       [
+        "wa:bbc8c68e7323f800",
+        "tk:fb6be610a2422a2a"
+       ],
+       [
+        "tk:81e5248470ce8938"
+       ]
+      ],
+      [
+       [
+        "wa:22caec5695978613",
+        "tk:5717222d1c4efac2",
+        "sa:cc7a4e40bcfdf782"
+       ],
+       [
+        "wa:52c78e709e45ad66",
+        "tk:cc69b341771d82ab"
+       ],
+       [
+        "wa:52911887643b7f6b",
+        "tk:469a859e11189bfe",
+        "sa:b6fdcbd8ff1c4cef"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·m"
+      ],
+      [
+       "·kort",
+       "·lang"
+      ],
+      [
+       "·k-men",
+       "·k-for",
+       "·k-saa"
+      ],
+      [
+       "·stor",
+       "·tegn",
+       "·dobbel"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
        0,
        0
       ]

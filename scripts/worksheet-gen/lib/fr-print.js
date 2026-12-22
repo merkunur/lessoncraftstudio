@@ -18,7 +18,8 @@ const isFr = (locale) => String(locale || '').slice(0, 2) === 'fr';
 function curl(s) {
   return String(s)
     .replace(/(\p{L})'/gu, '$1\u2019')
-    .replace(/(\p{L})-(je|tu|il|elle|on|nous|vous|ils|elles|moi|toi|le|la|les|lui|leur|en|y|ce)(?![\p{L}\u2060-])/gu, '$1-\u2060$2');
+    .replace(/(\p{L})-(je|tu|il|elle|on|nous|vous|ils|elles|moi|toi|le|la|les|lui|leur|en|y|ce)(?![\p{L}\u2060-])/gu, '$1-\u2060$2')
+    .replace(/(\p{L} \d+) ([×x]) (?=\d)/gu, '$1\u00A0$2\u00A0');   // « Logigrammes 4 × 4 » in a heading stays together
 }
 
 // in the page: change the text nodes and remember each one's own text on the window; put it back

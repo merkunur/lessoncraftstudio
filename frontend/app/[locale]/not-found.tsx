@@ -77,10 +77,10 @@ const notFoundMessages: Record<string, {
   },
   sv: {
     title: '404 - Sidan hittades inte',
-    description: 'Tyvarr kunde vi inte hitta sidan du letar efter. Sidan kan ha flyttats eller existerar inte langre.',
-    homepage: 'Ga till startsidan',
-    apps: 'Blaeddra bland alla appar',
-    help: 'Behover du hjalp?',
+    description: 'Tyvärr kunde vi inte hitta sidan du letar efter. Den kan ha flyttats eller tagits bort.',
+    homepage: 'Gå till startsidan',
+    apps: 'Bläddra bland arbetsbladen',
+    help: 'Behöver du hjälp?',
     contact: 'Kontakta oss',
   },
   da: {

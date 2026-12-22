@@ -76,7 +76,7 @@ function assemble(loc, opt = {}) {
   const weeks = planWeeks(unitsFile);
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
-  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(unitsFile.units) : null;
+  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(loc === 'fr' ? unitsFile.units.filter((u) => u.grade !== 'P') : unitsFile.units) : null;   // (fr-units-p) a sheet of the theme year of petite and moyenne section is another class's sheet
   // --units=<file> --out=<file>: a trial run, the Swedish NO and SO lessons judged by the units of a year being placed
   const trial = loc === 'sv' && opt.units ? readJson(opt.units) : unitsFile, weeksTrial = trial === unitsFile ? weeks : planWeeks(trial);
   const SV = loc === 'sv' ? require('./sv-taught.js') : null, svTaught = SV && SV.taught(trial);
@@ -177,11 +177,12 @@ function assemble(loc, opt = {}) {
       // script is shared with older lessons, a block that hands out fewer levels), over everything else
       const forPack = base && base.byPack && base.byPack[d.id];
       if (forPack) { Object.assign(sc, forPack); pagesScripted.add(b.point + ' #' + d.id); }
-      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || (PRINTED[loc] && PAGE_TITLES[core]) || s.printTitle || s.title, instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
+      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || (PRINTED[loc] && (loc !== 'fr' || PRINTED.fr[core]) && PAGE_TITLES[core]) || s.printTitle || s.title, instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
       if (up) block.level = 'hard';
       const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
       if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');
       if (b.spare) { block.spare = true; block.together = b.together; }
+      if (b.workshop) { for (const k of ['kit', 'say', 'first', 'stuck']) if (!b.workshop[k]) bad(bw + ': a workshop without its ' + k); block.workshop = b.workshop; }   // a main block without a sheet (French grande section, REVIEW-3)
       if (b.group) block.group = true;                                     // an extra page the adult reads aloud to the children who are ready
       if (b.pause) block.pause = b.pause;                                  // the movement break after the page (förskoleklass sv)
       if (hard) block.hard = hard;

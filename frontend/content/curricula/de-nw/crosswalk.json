@@ -4581,7 +4581,29 @@
    "by": "authored"
   },
   "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "BG.6.6.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "D.4.3.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.6.6.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:same-or-different-words": {
@@ -4775,8 +4797,15 @@
    "by": "authored"
   },
   "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "BG.5.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
@@ -4822,8 +4851,15 @@
    "by": "authored"
   },
   "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "BG.6.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:story-who-where": {
    "rows": [
@@ -4978,12 +5014,26 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "BG.4.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "BG.4.5.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5013,8 +5063,20 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "BG.1.6.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.4.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5065,8 +5127,15 @@
    "by": "authored"
   },
   "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "BG.4.5.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5268,6 +5337,21 @@
     },
     {
      "id": "BG.1.1.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "D.4.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "BG.4.4.1",
      "rel": "teaches",
      "grade": "P"
     }
@@ -9665,6 +9749,26 @@
    ],
    "by": "authored"
   },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "SU.3.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.8.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.10.1.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:safe-scientists": {
    "rows": [
     {
@@ -9701,6 +9805,36 @@
     },
     {
      "id": "BG.3.5.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "SU.2.2.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.3.5.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.5.3.2",
      "rel": "teaches",
      "grade": "P"
     }
@@ -9873,6 +10007,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "BG.8.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:rain-gauge": {
    "rows": [
@@ -10145,6 +10290,26 @@
     {
      "id": "BG.8.1.1",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "SU.3.1.s3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.9.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.9.5.2",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -10461,6 +10626,21 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "SU.3.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.8.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:good-science-listeners": {
    "rows": [
     {
@@ -10525,6 +10705,42 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "BG.8.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.8.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.8.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.8.3.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:build-towers-bridges": {
    "rows": [
     {
@@ -10535,6 +10751,36 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.8.4.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "D.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.7.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:sink-float": {
    "rows": [
@@ -10555,6 +10801,22 @@
     }
    ],
    "by": "authored"
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "BG.8.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.8.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:boat-plan": {
    "rows": [
@@ -10803,6 +11065,36 @@
    ],
    "by": "authored"
   },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "SU.2.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.2.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bend-or-turn": {
+   "rows": [
+    {
+     "id": "SU.2.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.2.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:weather": {
    "rows": [
     {
@@ -10822,10 +11114,24 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:temperature-log": {
+   "none": "the North Rhine-Westphalian plan for class 1 to 4 names no temperature measurement and no weather observation",
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
      "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:feel-nature": {
+   "rows": [
+    {
+     "id": "SU.2.2.s3",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -10931,6 +11237,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:like-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10950,8 +11266,33 @@
    ],
    "by": "authored"
   },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "SU.4.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.1.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:terrarium-living-nonliving": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "rows": [
+    {
+     "id": "SU.3.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "1:food-chains": {
@@ -11057,6 +11398,10 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "1:where-food-comes-from": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the animal, plant or mineral origin of food",
+   "by": "authored"
+  },
   "1:animal-tracks": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11104,6 +11449,16 @@
      "id": "SU.3.1.k3",
      "rel": "prepares",
      "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:raw-material-to-object": {
+   "rows": [
+    {
+     "id": "SU.3.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -11244,11 +11599,61 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.2.2.s3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:organs-in-my-body": {
    "rows": [
     {
      "id": "SU.2.2.s2",
      "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.2.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "M.3.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares",
      "grade": "1-2"
     },
     {
@@ -11287,6 +11692,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "SU.3.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:take-apart-build": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11305,6 +11720,16 @@
   },
   "2:melt-freeze-back": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:changes-cannot-undo": {
@@ -11337,6 +11762,31 @@
    ],
    "by": "authored"
   },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.2.s3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-is-liquid": {
    "rows": [
     {
@@ -11363,6 +11813,56 @@
      "id": "SU.3.3.s1",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:with-or-without-electricity": {
+   "rows": [
+    {
+     "id": "SU.3.3.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "SU.3.3.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -11420,6 +11920,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "SU.3.1.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11455,6 +11970,16 @@
    "by": "authored"
   },
   "2:food-chains": {
+   "rows": [
+    {
+     "id": "SU.3.1.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:relations-between-living-things": {
    "rows": [
     {
      "id": "SU.3.1.s3",
@@ -11647,6 +12172,46 @@
    ],
    "by": "authored"
   },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:pond-dipping-field-sheet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11669,6 +12234,16 @@
   },
   "3:skeleton-muscles": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:model-of-an-arm": {
+   "rows": [
+    {
+     "id": "SU.2.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:measure-pulse": {
@@ -11807,6 +12382,31 @@
    ],
    "by": "authored"
   },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "M.4.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "M.3.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:linnaeus": {
    "none": "the Swedish botanist Linnaeus and his way of naming plants: no goal of this curriculum for these grades asks for it",
    "by": "authored"
@@ -11841,6 +12441,16 @@
   },
   "3:mealworm-life-cycle": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "SU.3.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:traits-from-parents": {
@@ -11967,6 +12577,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "M.3.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.5.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ramps-speed-energy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12071,6 +12696,16 @@
    ],
    "by": "authored"
   },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "D.2.1.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:computer-in-out-store": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12110,6 +12745,36 @@
   },
   "3:states-of-matter-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "SU.3.2.k5",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "M.3.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "M.3.1.k5",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.3.2.k5",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:combine-materials": {
@@ -12249,6 +12914,17 @@
    ],
    "by": "authored"
   },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "BG.7.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:treasure-map-for-a-friend": {
    "rows": [
     {
@@ -12275,6 +12951,26 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "SU.4.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.7.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.7.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:land-and-water": {
    "rows": [
@@ -12308,6 +13004,21 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "SU.4.1.s3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.9.4.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:town-and-country": {
    "rows": [
@@ -12441,6 +13152,77 @@
    ],
    "by": "authored"
   },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.7.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.7.1.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "BG.7.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.7.4.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "SU.6.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.7.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "D.3.3.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:long-ago-today": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12455,6 +13237,16 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "SU.6.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
   },
   "K:class-rules": {
    "rows": [
@@ -12655,6 +13447,22 @@
    ],
    "by": "authored"
   },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "BG.5.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "BG.7.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:wants-needs": {
    "rows": [
     {
@@ -12847,6 +13655,40 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "SU.4.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "SU.4.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:find-france-on-the-map": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the place of France on the map; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:texas-us-map-globe": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12995,6 +13837,36 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:before-after-same-time": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:media-in-my-day": {
    "rows": [
     {
@@ -13010,6 +13882,21 @@
     {
      "id": "SU.6.1.s2",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:time-comes-back-time-goes-on": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.6.1.s2",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -13047,6 +13934,14 @@
    "none": "the symbols of the Swedish state: no goal of this curriculum names them",
    "by": "authored"
   },
+  "1:la-marseillaise": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the French national anthem; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "1:remembrance-days": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13063,6 +13958,21 @@
   },
   "1:rules-in-places": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "SU.1.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.1.1.k4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "1:everyone-can": {
@@ -13207,6 +14117,49 @@
    ],
    "by": "authored"
   },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "SU.4.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-or-climate": {
+   "none": "the North Rhine-Westphalian plan for class 1 to 4 names no weather observation and no climate",
+   "by": "authored"
+  },
+  "2:france-in-three-zones": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for French territories in the climate zones; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:places-change": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13291,6 +14244,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:liberty-equality-fraternity": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "2:french-language-of-the-republic": {
+   "rows": [
+    {
+     "id": "D.4.3.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13305,6 +14272,31 @@
   },
   "2:make-a-timeline": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "SU.6.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:my-school-memory-book": {
@@ -13389,6 +14381,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "SU.6.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:school-hundred-years-ago": {
    "rows": [
     {
@@ -13401,6 +14408,16 @@
   },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "SU.1.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:five-national-minorities": {
@@ -13709,6 +14726,46 @@
    ],
    "by": "authored"
   },
+  "3:five-biggest-cities-of-france": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:overseas-france": {
+   "rows": [
+    {
+     "id": "SU.4.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:where-people-live-landscapes": {
+   "rows": [
+    {
+     "id": "SU.4.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "SU.4.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13744,6 +14801,16 @@
    "by": "authored"
   },
   "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "SU.6.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:site-visit-sheet": {
    "rows": [
     {
      "id": "SU.6.3.k1",
@@ -13910,6 +14977,10 @@
    ],
    "by": "authored"
   },
+  "3:the-three-words-together": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:community-role-play": {
    "rows": [
     {
@@ -13970,6 +15041,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "SU.6.1.k4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "SU.6.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ice-melts-first-people-north": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14016,6 +15112,121 @@
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:map-of-the-roman-empire": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:daily-life-in-rome": {
+   "rows": [
+    {
+     "id": "SU.6.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:monuments-of-rome": {
+   "rows": [
+    {
+     "id": "SU.6.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:roman-society": {
+   "rows": [
+    {
+     "id": "SU.6.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alesia-caesar-augustus": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:towns-of-roman-gaul": {
+   "rows": [
+    {
+     "id": "SU.6.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:gaulish-roman-or-both": {
+   "rows": [
+    {
+     "id": "SU.6.1.k4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:hugues-capet-987": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coronation-at-reims": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:royal-lands-on-three-maps": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:figures-of-the-kingdom": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -14782,6 +15993,21 @@
    ],
    "by": "authored"
   },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:movement-course": {
    "none": "physical education is not among the subjects registered for this curriculum",
    "by": "authored"
@@ -14858,6 +16084,31 @@
      "rel": "teaches",
      "grade": "1-2"
     },
+    {
+     "id": "SU.2.2.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "SU.2.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.1.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-privacy": {
+   "rows": [
     {
      "id": "SU.2.2.s1",
      "rel": "teaches",
@@ -15066,6 +16317,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15106,6 +16367,16 @@
     {
      "id": "SU.1.1.s1",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "SU.1.3.s1",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -15194,12 +16465,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.2.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:respectful-words-kindness": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:learning-strategies": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-attention": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for attention and what helps to keep it",
    "by": "authored"
   },
   "2:my-two-trusted-adults": {
@@ -15943,6 +17233,21 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.6.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:words-affect-others": {
    "rows": [
     {
@@ -16059,6 +17364,26 @@
      "id": "BG.6.4.3",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"

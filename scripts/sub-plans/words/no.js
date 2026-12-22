@@ -28,6 +28,13 @@ module.exports = {
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
   homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever', 'regn', 'telt', 'ender', 'høy']),
   examples: {
+    // norsk of 2. trinn (no-units-2)
+    '1:alphabetical-order': {'and': 'on the board: ku, and, sau', 'sau': 'on the board: ku, and, sau; sol, sau', 'sol': 'on the board', 'bil': 'on the board', 'hest': 'on the board', 'måne': 'on the board'},
+    '2:question-words': {'banan': 'the example sentence on the board', 'katt': 'drawn on the board'},
+    '1:word-families-syllable-reading': {'gris': 'on the board: gris + unge'},
+    '1:word-classes': {'hest': 'on the board: hest, hoppe'},
+    '2:j-sound': {'hjelm': 'on the board'},
+    '2:compound-words': {'fotball': 'on the board'},
     // norsk of 1. trinn (no-units-1)
     'K:rhyme': { sko: 'said before the page: sko, klo and sko, bord' },
     'K:category-sort': { pære: 'the example of a whole sentence' },

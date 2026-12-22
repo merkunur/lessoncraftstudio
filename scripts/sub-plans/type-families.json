@@ -1384,6 +1384,18 @@
   "G2-162": {
    "family": "money"
   },
+  "G2-176": {
+   "family": "spelling-rules"
+  },
+  "G2-177": {
+   "family": "spelling-rules"
+  },
+  "G2-178": {
+   "family": "digraphs"
+  },
+  "G2-179": {
+   "family": "spelling-rules"
+  },
   "G2-207": {
    "family": "number-charts"
   },
@@ -2334,6 +2346,9 @@
   },
   "G2-919": {
    "family": "write-the-word"
+  },
+  "G2-921": {
+   "family": "sight-words"
   },
   "G2-971": {
    "family": "graphing-data"

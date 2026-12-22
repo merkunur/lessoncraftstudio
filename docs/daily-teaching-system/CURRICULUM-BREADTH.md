@@ -15,16 +15,16 @@ row or a new teaching point before a lesson can teach it).
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | en / elof-preschool | preschool | yes | yes | 59 | 55 (93 %) | 0 | 4 | 0 | 56 |
 | en / ccss-math | math | yes | yes | 107 | 107 (100 %) | 0 | 0 | 0 | 107 |
-| en / ccss-ela | ela | yes | yes | 278 | 263 (95 %) | 0 | 15 | 0 | 263 |
+| en / ccss-ela | ela | yes | yes | 278 | 263 (95 %) | 0 | 15 | 0 | 266 |
 | en / ngss | science | yes | yes | 51 | 51 (100 %) | 0 | 0 | 0 | 51 |
-| en / c3 | social | yes | yes | 103 | 89 (86 %) | 0 | 14 | 0 | 89 |
+| en / c3 | social | yes | yes | 103 | 89 (86 %) | 0 | 14 | 0 | 91 |
 | en / nhes | health | yes | yes | 72 | 70 (97 %) | 0 | 2 | 0 | 70 |
 | en-tx / teks-math | math | yes | yes | 189 | 189 (100 %) | 0 | 0 | 0 | 189 |
-| en-tx / teks-elar | ela | yes | yes | 352 | 346 (98 %) | 0 | 6 | 0 | 346 |
+| en-tx / teks-elar | ela | yes | yes | 352 | 346 (98 %) | 0 | 6 | 0 | 347 |
 | en-tx / teks-science | science | yes | yes | 173 | 173 (100 %) | 0 | 0 | 0 | 173 |
 | en-tx / teks-social-studies | social | yes | yes | 181 | 181 (100 %) | 0 | 0 | 0 | 181 |
 | en-tx / teks-health | health | yes | yes | 174 | 174 (100 %) | 0 | 0 | 0 | 174 |
-| en-tx / tx-prek | preschool | yes | yes | 128 | 116 (91 %) | 0 | 12 | 0 | 119 |
+| en-tx / tx-prek | preschool | yes | yes | 128 | 116 (91 %) | 0 | 12 | 0 | 121 |
 
 ## de — 202 units, 1458 lessons
 
@@ -38,15 +38,15 @@ row or a new teaching point before a lesson can teach it).
 | de-by / lpplus-deutsch | ela | yes | yes | 228 | 222 (97 %) | 0 | 6 | 0 | 222 |
 | de-by / lpplus-mathematik | math | yes | yes | 109 | 107 (98 %) | 0 | 2 | 0 | 108 |
 | de-by / lpplus-hsu | science-social | yes | yes | 225 | 221 (98 %) | 0 | 4 | 0 | 221 |
-| de-nw / lp-nrw-deutsch | ela | yes | yes | 117 | 114 (97 %) | 0 | 3 | 0 | 114 |
+| de-nw / lp-nrw-deutsch | ela | yes | yes | 117 | 114 (97 %) | 0 | 3 | 0 | 115 |
 | de-nw / lp-nrw-mathematik | math | yes | yes | 91 | 88 (97 %) | 0 | 3 | 0 | 88 |
 | de-nw / lp-nrw-sachunterricht | science-social | yes | yes | 98 | 93 (95 %) | 0 | 5 | 0 | 94 |
 | de-nw / bildungsgrundsaetze-nrw | preschool | yes | yes | 109 | 100 (92 %) | 0 | 9 | 0 | 101 |
-| de-nw / bildungsgrundsaetze-nrw-arts | arts | no | **NO** | 19 | 2 (11 %) | 0 | 0 | 17 | 5 |
+| de-nw / bildungsgrundsaetze-nrw-arts | arts | no | **NO** | 19 | 2 (11 %) | 0 | 0 | 17 | 6 |
 | de-nw / bildungsgrundsaetze-nrw-pe | pe | no | **NO** | 6 | 1 (17 %) | 0 | 0 | 5 | 3 |
-| de-sn / lp-sn-deutsch | ela | yes | yes | 191 | 181 (95 %) | 0 | 10 | 0 | 181 |
+| de-sn / lp-sn-deutsch | ela | yes | yes | 191 | 181 (95 %) | 0 | 10 | 0 | 182 |
 | de-sn / lp-sn-mathematik | math | yes | yes | 164 | 164 (100 %) | 0 | 0 | 0 | 164 |
-| de-sn / lp-sn-sachunterricht | science-social | yes | yes | 92 | 90 (98 %) | 0 | 2 | 0 | 90 |
+| de-sn / lp-sn-sachunterricht | science-social | yes | yes | 92 | 90 (98 %) | 0 | 2 | 0 | 91 |
 | de-sn / saechsischer-bildungsplan | preschool | yes | yes | 19 | 19 (100 %) | 0 | 0 | 0 | 19 |
 | de-sn / saechsischer-bildungsplan-arts | arts | no | **NO** | 3 | 2 (67 %) | 0 | 0 | 1 | 2 |
 | de-sn / saechsischer-bildungsplan-pe | pe | no | **NO** | 1 | 1 (100 %) | 0 | 0 | 0 | 1 |
@@ -71,32 +71,32 @@ Breadth against English: every band and subject group ≥ 80 %.
 
 Breadth against English: every band and subject group ≥ 80 %.
 
-## fr — 105 units, 765 lessons
+## fr — 141 units, 985 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
-| fr / programme-2024-maternelle-langage | ela | yes | yes | 103 | 81 (79 %) | 15 | 0 | 7 | 100 |
-| fr / programme-2024-maternelle-mathematiques | math | yes | yes | 80 | 48 (60 %) | 4 | 0 | 28 | 60 |
+| fr / programme-2024-maternelle-langage | ela | yes | yes | 103 | 97 (94 %) | 6 | 0 | 0 | 103 |
+| fr / programme-2024-maternelle-mathematiques | math | yes | yes | 80 | 78 (98 %) | 2 | 0 | 0 | 80 |
 | fr / programme-2024-francais-cycle2 | ela | yes | yes | 182 | 173 (95 %) | 9 | 0 | 0 | 182 |
 | fr / programme-2024-mathematiques-cycle2 | math | yes | yes | 226 | 226 (100 %) | 0 | 0 | 0 | 226 |
-| fr / programme-2026-histoire-geographie-cycle2 | social | yes | **NO** | 86 | 1 (1 %) | 1 | 0 | 84 | 44 |
-| fr / programme-2020-questionner-le-monde | science | yes | **NO** | 45 | 2 (4 %) | 0 | 0 | 43 | 39 |
-| fr / programme-2026-maternelle | preschool | yes | yes | 129 | 13 (10 %) | 13 | 0 | 103 | 108 |
-| fr / programme-2026-maternelle-arts | arts | no | **NO** | 76 | 5 (7 %) | 1 | 0 | 70 | 16 |
-| fr / programme-2026-maternelle-pe | pe | no | **NO** | 39 | 0 (0 %) | 0 | 0 | 39 | 6 |
-| fr / programme-2024-emc-cycle2 | social | yes | **NO** | 35 | 1 (3 %) | 0 | 0 | 34 | 28 |
-| fr / programme-2025-evar | social | yes | **NO** | 68 | 4 (6 %) | 1 | 0 | 63 | 58 |
-| fr / programme-2026-sciences-technologie-cycle2 | science | yes | **NO** | 77 | 2 (3 %) | 0 | 0 | 75 | 49 |
+| fr / programme-2026-histoire-geographie-cycle2 | social | yes | **NO** | 86 | 2 (2 %) | 5 | 0 | 79 | 82 |
+| fr / programme-2020-questionner-le-monde | science | yes | **NO** | 45 | 2 (4 %) | 18 | 0 | 25 | 44 |
+| fr / programme-2026-maternelle | preschool | yes | yes | 129 | 87 (67 %) | 18 | 0 | 24 | 129 |
+| fr / programme-2026-maternelle-arts | arts | no | **NO** | 76 | 51 (67 %) | 0 | 0 | 25 | 56 |
+| fr / programme-2026-maternelle-pe | pe | no | **NO** | 39 | 24 (62 %) | 1 | 0 | 14 | 27 |
+| fr / programme-2024-emc-cycle2 | social | yes | **NO** | 35 | 9 (26 %) | 4 | 0 | 22 | 34 |
+| fr / programme-2025-evar | social | yes | **NO** | 68 | 25 (37 %) | 11 | 0 | 32 | 64 |
+| fr / programme-2026-sciences-technologie-cycle2 | science | yes | **NO** | 77 | 5 (6 %) | 0 | 0 | 72 | 71 |
 
-Breadth against English, short (lessons in band and subject group): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K world 0/100, 1-3 world 0/375, K thinking 4/6
 
-## no — 56 units, 376 lessons
+## no — 73 units, 480 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | no / lk20-matematikk | math | yes | yes | 27 | 21 (78 %) | 6 | 0 | 0 | 27 |
-| no / lk20-norsk | ela | yes | yes | 30 | 12 (40 %) | 6 | 0 | 12 | 30 |
-| no / lk20-naturfag | science | yes | **NO** | 27 | 0 (0 %) | 2 | 0 | 25 | 26 |
+| no / lk20-norsk | ela | yes | yes | 30 | 14 (47 %) | 8 | 0 | 8 | 30 |
+| no / lk20-naturfag | science | yes | **NO** | 27 | 0 (0 %) | 4 | 0 | 23 | 26 |
 | no / lk20-samfunnsfag | social | yes | **NO** | 26 | 0 (0 %) | 2 | 0 | 24 | 26 |
 | no / lk20-mat-og-helse | health | yes | **NO** | 9 | 0 (0 %) | 1 | 0 | 8 | 8 |
 | no / lk20-kunst-og-handverk | arts | no | **NO** | 19 | 0 (0 %) | 0 | 0 | 19 | 10 |
@@ -105,18 +105,18 @@ Breadth against English, short (lessons in band and subject group): K world 0/10
 | no / rammeplan-barnehagen-arts | arts | no | **NO** | 7 | 0 (0 %) | 0 | 0 | 7 | 5 |
 | no / rammeplan-barnehagen-pe | pe | no | **NO** | 3 | 0 (0 %) | 1 | 0 | 2 | 3 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 0/96, 1-3 literacy 101/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K literacy 0/96, 1-3 literacy 205/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
 
-## nl — 47 units, 296 lessons
+## nl — 47 units, 314 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | nl / kerndoelen-2026-nederlands | ela | yes | **NO** | 19 | 1 (5 %) | 1 | 0 | 17 | 17 |
-| nl / kerndoelen-2026-rekenen-wiskunde | math | yes | yes | 15 | 11 (73 %) | 0 | 0 | 4 | 14 |
+| nl / kerndoelen-2026-rekenen-wiskunde | math | yes | yes | 15 | 11 (73 %) | 0 | 3 | 1 | 14 |
 | nl / kerndoelen-2006-orientatie | science-social | yes | **NO** | 20 | 1 (5 %) | 0 | 0 | 19 | 19 |
 | nl / kerndoelen-2006-kunstzinnige-orientatie | arts | no | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 3 |
-| nl / slo-jonge-kind | preschool | yes | yes | 566 | 56 (10 %) | 12 | 0 | 498 | 426 |
-| nl / slo-jonge-kind-arts | arts | no | **NO** | 114 | 0 (0 %) | 0 | 0 | 114 | 7 |
+| nl / slo-jonge-kind | preschool | yes | yes | 566 | 82 (14 %) | 8 | 0 | 476 | 446 |
+| nl / slo-jonge-kind-arts | arts | no | **NO** | 114 | 0 (0 %) | 0 | 0 | 114 | 8 |
 | nl / slo-jonge-kind-pe | pe | no | **NO** | 56 | 0 (0 %) | 0 | 0 | 56 | 0 |
 
 Breadth against English, short (lessons in band and subject group): K literacy 0/96, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
@@ -126,9 +126,9 @@ Breadth against English, short (lessons in band and subject group): K literacy 0
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | fi / ops2014-matematiikka | math | yes | **NO** | 35 | 0 (0 %) | 0 | 0 | 35 | 30 |
-| fi / ops2014-aidinkieli | ela | yes | **NO** | 37 | 0 (0 %) | 0 | 0 | 37 | 22 |
-| fi / ops2014-ymparistooppi | science-social | yes | **NO** | 46 | 0 (0 %) | 0 | 0 | 46 | 28 |
-| fi / ops2014-kuvataide | arts | no | **NO** | 28 | 0 (0 %) | 0 | 0 | 28 | 3 |
+| fi / ops2014-aidinkieli | ela | yes | **NO** | 37 | 0 (0 %) | 0 | 0 | 37 | 26 |
+| fi / ops2014-ymparistooppi | science-social | yes | **NO** | 46 | 0 (0 %) | 0 | 0 | 46 | 34 |
+| fi / ops2014-kuvataide | arts | no | **NO** | 28 | 0 (0 %) | 0 | 0 | 28 | 9 |
 
 Breadth against English, short (lessons in band and subject group): 1-3 math 0/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14
 
@@ -140,8 +140,8 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 | da / faelles-maal-dansk | ela | yes | **NO** | 13 | 0 (0 %) | 0 | 0 | 13 | 12 |
 | da / faelles-maal-matematik | math | yes | **NO** | 7 | 0 (0 %) | 0 | 0 | 7 | 7 |
 | da / faelles-maal-natur-teknologi | science | yes | **NO** | 8 | 0 (0 %) | 0 | 0 | 8 | 8 |
-| da / faelles-maal-historie | social | yes | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 2 |
-| da / faelles-maal-billedkunst | arts | no | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 2 |
+| da / faelles-maal-historie | social | yes | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 3 |
+| da / faelles-maal-billedkunst | arts | no | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 3 |
 | da / faelles-maal-faerdselslaere | health | yes | **NO** | 2 | 0 (0 %) | 0 | 0 | 2 | 2 |
 | da / faelles-maal-sundhed | health | yes | **NO** | 2 | 0 (0 %) | 0 | 0 | 2 | 2 |
 
@@ -151,11 +151,11 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
-| it / indicazioni-2012-italiano | ela | yes | **NO** | 23 | 0 (0 %) | 0 | 0 | 23 | 19 |
-| it / indicazioni-2012-storia | social | yes | **NO** | 10 | 0 (0 %) | 0 | 0 | 10 | 7 |
-| it / indicazioni-2012-geografia | social | yes | **NO** | 7 | 0 (0 %) | 0 | 0 | 7 | 5 |
+| it / indicazioni-2012-italiano | ela | yes | **NO** | 23 | 0 (0 %) | 0 | 0 | 23 | 20 |
+| it / indicazioni-2012-storia | social | yes | **NO** | 10 | 0 (0 %) | 0 | 0 | 10 | 8 |
+| it / indicazioni-2012-geografia | social | yes | **NO** | 7 | 0 (0 %) | 0 | 0 | 7 | 7 |
 | it / indicazioni-2012-matematica | math | yes | **NO** | 14 | 0 (0 %) | 0 | 0 | 14 | 12 |
-| it / indicazioni-2012-scienze | science | yes | **NO** | 11 | 0 (0 %) | 0 | 0 | 11 | 10 |
+| it / indicazioni-2012-scienze | science | yes | **NO** | 11 | 0 (0 %) | 0 | 0 | 11 | 11 |
 | it / indicazioni-2012-arte-e-immagine | arts | no | **NO** | 0 | 0 (—) | 0 | 0 | 0 | 0 |
 | it / indicazioni-2012-tecnologia | science | yes | **NO** | 0 | 0 (—) | 0 | 0 | 0 | 0 |
 
@@ -165,10 +165,10 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
-| es / nem-lenguajes | ela | yes | **NO** | 338 | 0 (0 %) | 0 | 0 | 338 | 77 |
-| es / nem-saberes-y-pensamiento-cientifico | math-science | yes | **NO** | 254 | 0 (0 %) | 0 | 0 | 254 | 114 |
-| es / nem-etica-naturaleza-y-sociedades | social | yes | **NO** | 178 | 0 (0 %) | 0 | 0 | 178 | 24 |
-| es / nem-de-lo-humano-y-lo-comunitario | health | yes | **NO** | 176 | 0 (0 %) | 0 | 0 | 176 | 27 |
+| es / nem-lenguajes | ela | yes | **NO** | 338 | 0 (0 %) | 0 | 0 | 338 | 89 |
+| es / nem-saberes-y-pensamiento-cientifico | math-science | yes | **NO** | 254 | 0 (0 %) | 0 | 0 | 254 | 133 |
+| es / nem-etica-naturaleza-y-sociedades | social | yes | **NO** | 178 | 0 (0 %) | 0 | 0 | 178 | 43 |
+| es / nem-de-lo-humano-y-lo-comunitario | health | yes | **NO** | 176 | 0 (0 %) | 0 | 0 | 176 | 36 |
 
 Breadth against English, short (lessons in band and subject group): 1-3 math 0/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14
 
@@ -176,13 +176,13 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
-| pt / bncc-educacao-infantil | preschool | yes | **NO** | 32 | 0 (0 %) | 0 | 0 | 32 | 24 |
-| pt / bncc-lingua-portuguesa | ela | yes | **NO** | 151 | 0 (0 %) | 0 | 0 | 151 | 65 |
-| pt / bncc-matematica | math | yes | **NO** | 73 | 0 (0 %) | 0 | 0 | 73 | 68 |
-| pt / bncc-ciencias | science | yes | **NO** | 24 | 0 (0 %) | 0 | 0 | 24 | 14 |
-| pt / bncc-geografia | social | yes | **NO** | 33 | 0 (0 %) | 0 | 0 | 33 | 15 |
-| pt / bncc-historia | social | yes | **NO** | 31 | 0 (0 %) | 0 | 0 | 31 | 4 |
-| pt / bncc-arte | arts | no | **NO** | 26 | 0 (0 %) | 0 | 0 | 26 | 5 |
+| pt / bncc-educacao-infantil | preschool | yes | **NO** | 32 | 0 (0 %) | 0 | 0 | 32 | 27 |
+| pt / bncc-lingua-portuguesa | ela | yes | **NO** | 151 | 0 (0 %) | 0 | 0 | 151 | 69 |
+| pt / bncc-matematica | math | yes | **NO** | 73 | 0 (0 %) | 0 | 0 | 73 | 72 |
+| pt / bncc-ciencias | science | yes | **NO** | 24 | 0 (0 %) | 0 | 0 | 24 | 19 |
+| pt / bncc-geografia | social | yes | **NO** | 33 | 0 (0 %) | 0 | 0 | 33 | 18 |
+| pt / bncc-historia | social | yes | **NO** | 31 | 0 (0 %) | 0 | 0 | 31 | 12 |
+| pt / bncc-arte | arts | no | **NO** | 26 | 0 (0 %) | 0 | 0 | 26 | 7 |
 
 Breadth against English, short (lessons in band and subject group): 1-3 math 0/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14
 

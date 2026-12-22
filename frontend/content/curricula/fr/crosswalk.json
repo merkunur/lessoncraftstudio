@@ -118,6 +118,18 @@
      "id": "MM.M3.15",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.22",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -133,6 +145,18 @@
      "id": "MM.M3.15",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.23",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.22",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -164,6 +188,18 @@
      "id": "MM.M5.30",
      "rel": "teaches",
      "grade": "M5"
+    },
+    {
+     "id": "MM.M4.21",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.14",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -194,6 +230,18 @@
      "id": "C1.6.2.M3.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.6",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -230,12 +278,34 @@
      "id": "MM.M3.17",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M3.16",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.26",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
   },
   "K:patterns-around-us": {
    "rows": [
+    {
+     "id": "MM.M5.33",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.35",
+     "rel": "teaches",
+     "grade": "M5"
+    },
     {
      "id": "C1.3.1.M3.4",
      "rel": "teaches",
@@ -255,10 +325,27 @@
      "id": "MM.M3.16",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.28",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.27",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.26",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:count-to-30": {
    "rows": [
@@ -282,6 +369,18 @@
      "id": "MM.M5.3",
      "rel": "prepares",
      "grade": "M5"
+    },
+    {
+     "id": "MM.M4.3",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -302,6 +401,18 @@
      "id": "MM.M3.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.6",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -340,6 +451,12 @@
      "id": "MM.M3.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.10",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -350,6 +467,36 @@
      "id": "MM.M5.4",
      "rel": "teaches",
      "grade": "M5"
+    },
+    {
+     "id": "MM.M4.11",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -370,6 +517,24 @@
      "id": "MM.M5.19",
      "rel": "teaches",
      "grade": "M5"
+    },
+    {
+     "id": "MM.M4.16",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.13",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.14",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -389,6 +554,18 @@
      "id": "MM.M5.7",
      "rel": "prepares",
      "grade": "M5"
+    },
+    {
+     "id": "MM.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -414,6 +591,12 @@
      "id": "MM.M3.1",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.1",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -449,6 +632,18 @@
      "id": "M.CP.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.5",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -489,6 +684,12 @@
      "id": "MM.M3.11",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.19",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -518,6 +719,18 @@
      "id": "MM.M5.10",
      "rel": "prepares",
      "grade": "M5"
+    },
+    {
+     "id": "MM.M3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.9",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -590,7 +803,25 @@
    "by": "authored"
   },
   "K:faces-of-solids": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "MM.M5.23",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M4.19",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.6.2.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
    "by": "authored"
   },
   "K:count-forward-missing": {
@@ -624,6 +855,18 @@
      "id": "M.CP.3",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "MM.M4.14",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.11",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -644,6 +887,18 @@
      "id": "MM.M3.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.2",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -734,6 +989,12 @@
      "id": "C1.5.2.M5.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "MM.M4.12",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -923,6 +1184,16 @@
      "id": "M.CP.39",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "MM.M5.31",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.32",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -1114,6 +1385,11 @@
      "grade": "1"
     },
     {
+     "id": "MM.M5.8",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "MM.M3.6",
      "rel": "prepares",
      "grade": "P"
@@ -1122,6 +1398,18 @@
      "id": "MM.M3.7",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.8",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.7",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1262,6 +1550,24 @@
      "id": "MM.M3.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.1.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.5",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1277,6 +1583,36 @@
      "id": "MM.M3.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.3",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.6",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.5",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1293,6 +1629,30 @@
      "id": "C1.6.2.M3.7",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.2.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.9",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.6.2.M4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1309,6 +1669,18 @@
      "id": "MM.M3.17",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M3.16",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.25",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1339,6 +1711,18 @@
      "id": "MM.M3.13",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.2.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.12",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1359,6 +1743,18 @@
      "id": "MM.M3.17",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.26",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.28",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1426,6 +1822,12 @@
      "id": "MM.M3.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "MM.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1451,17 +1853,51 @@
      "id": "MM.M3.10",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.7",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
   },
   "P:boot-pairs": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "MM.M4.17",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "P:carnival-mask-mirror": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "C1.3.1.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "P:easter-egg-patterns": {
    "rows": [
@@ -1474,6 +1910,18 @@
      "id": "C1.3.1.M5.6",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "MM.M3.16",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.28",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1490,6 +1938,18 @@
      "id": "MM.M3.17",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "MM.M4.25",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "MM.M4.27",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1648,7 +2108,12 @@
     },
     {
      "id": "M.CP.65",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.64",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -1678,6 +2143,16 @@
     },
     {
      "id": "M.CP.11",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.12",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.13",
      "rel": "teaches",
      "grade": "1"
     }
@@ -1989,6 +2464,11 @@
      "id": "M.CP.35",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "M.CP.34",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2051,6 +2531,11 @@
     },
     {
      "id": "HG.CP.H2.7",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.48",
      "rel": "teaches",
      "grade": "1"
     }
@@ -2125,6 +2610,11 @@
     },
     {
      "id": "M.CP.4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.2",
      "rel": "teaches",
      "grade": "1"
     }
@@ -2281,12 +2771,43 @@
      "id": "M.CE1.55",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "M.CP.41",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.44",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
   },
   "1:change-money": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CP.41",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.44",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.45",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:spend-save-give": {
@@ -2332,7 +2853,12 @@
     },
     {
      "id": "M.CP.28",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.25",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -2414,6 +2940,11 @@
      "id": "M.CE1.26",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "M.CE2.20",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2569,6 +3100,11 @@
      "id": "M.CE1.38",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "M.CE1.40",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2635,7 +3171,18 @@
    "by": "authored"
   },
   "2:estimate-lengths": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE1.46",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.47",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:read-build-3-digit": {
@@ -2652,6 +3199,16 @@
     },
     {
      "id": "M.CE1.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.2",
      "rel": "teaches",
      "grade": "2"
     }
@@ -2707,6 +3264,11 @@
     },
     {
      "id": "M.CE1.8",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.9",
      "rel": "teaches",
      "grade": "2"
     }
@@ -2803,6 +3365,16 @@
      "id": "M.CE1.67",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "M.CE1.65",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.68",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2816,7 +3388,13 @@
    "by": "authored"
   },
   "2:cube-buildings-plans": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE1.79",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:add-with-blocks": {
@@ -2887,6 +3465,26 @@
      "id": "M.CE2.55",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "M.CE1.53",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.54",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.55",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.56",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2960,6 +3558,26 @@
      "grade": "2"
     },
     {
+     "id": "M.CE1.48",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.50",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.51",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.52",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
      "id": "ST.CE1.M1",
      "rel": "teaches",
      "grade": "2"
@@ -2993,6 +3611,16 @@
      "id": "M.CE2.46",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "M.CE1.41",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.43",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3042,7 +3670,13 @@
    "by": "authored"
   },
   "2:times-table-strategies": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE1.28",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:split-to-multiply": {
@@ -3115,6 +3749,17 @@
      "id": "M.CE2.18",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "MM.M5.22",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M4.18",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -3199,7 +3844,23 @@
    "by": "authored"
   },
   "2:routes-on-a-plan": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE1.76",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.77",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.78",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:program-a-path": {
@@ -3253,7 +3914,28 @@
    "by": "authored"
   },
   "3:thousand-bundled": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:represent-numbers-to-1000": {
@@ -3279,7 +3961,18 @@
    "by": "authored"
   },
   "3:mental-math-hundreds-tens": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.24",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.25",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:add-sub-by-place-value": {
@@ -3287,7 +3980,13 @@
    "by": "authored"
   },
   "3:clever-calculating": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.26",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:column-regrouping": {
@@ -3402,7 +4101,13 @@
    "by": "authored"
   },
   "3:times-as-many": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.33",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:times-tables": {
@@ -3416,24 +4121,58 @@
      "id": "M.CE1.27",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "M.CE2.22",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
   },
   "3:operation-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.15",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:multiply-multiples-of-10": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.23",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.27",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:multiply-in-steps": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.28",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:written-multiplication": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.19",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:scaled-graphs": {
@@ -3492,13 +4231,22 @@
   "3:weights-benchmarks-weighing": {
    "rows": [
     {
+     "id": "M.CE2.49",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.50",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
      "id": "ST.CE2.M1",
      "rel": "teaches",
      "grade": "3"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "3:gram-kilogram-tonne": {
    "rows": [
@@ -3537,7 +4285,18 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "3:kilometres-and-metres": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.35",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.36",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:choose-length-unit": {
@@ -3589,7 +4348,28 @@
    "by": "authored"
   },
   "3:convert-and-order-quantities": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.35",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.36",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.38",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.39",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:old-body-measures": {
@@ -3694,7 +4474,13 @@
    "by": "authored"
   },
   "3:word-problems-with-sketch": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.29",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:choose-a-strategy": {
@@ -3758,6 +4544,16 @@
      "id": "M.CE2.59",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "M.CE1.62",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.63",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3821,7 +4617,12 @@
     },
     {
      "id": "M.CE2.44",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.43",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -3886,7 +4687,28 @@
    "by": "authored"
   },
   "3:faces-edges-vertices": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.61",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.62",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.63",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.64",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:sort-solids-and-models": {
@@ -3898,7 +4720,18 @@
    "by": "authored"
   },
   "3:cube-nets-and-tipping": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.65",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.66",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:cube-and-cuboid-nets": {
@@ -3976,7 +4809,13 @@
    "by": "authored"
   },
   "3:fractions-sums-of-unit-fractions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.14",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:whole-from-unit": {
@@ -4065,7 +4904,13 @@
    "by": "authored"
   },
   "3:count-all-possibilities": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "M.CE2.34",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:pairings-and-codes": {
@@ -4121,6 +4966,168 @@
      "id": "ML.M3.23",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.3.1.M3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.27",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.29",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.28",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.2.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.2.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.30",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.23",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.27",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4171,6 +5178,18 @@
      "id": "C1.5.2.M3.4",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "ML.M4.36",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.25",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4214,6 +5233,18 @@
      "id": "ML.M3.27",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.11",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4229,6 +5260,18 @@
      "id": "ML.M4.37",
      "rel": "prepares",
      "grade": "M4"
+    },
+    {
+     "id": "ML.M3.17",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4259,6 +5302,12 @@
      "id": "ML.M3.23",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "ML.M4.29",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4301,7 +5350,18 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:make-a-list": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.22",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.35",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:spoken-written-words": {
@@ -4370,6 +5430,12 @@
      "id": "ML.M3.11",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.2.M3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4390,7 +5456,23 @@
    "by": "authored"
   },
   "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.15",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "ML.M5.21",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:same-or-different-words": {
@@ -4454,7 +5536,23 @@
    "by": "authored"
   },
   "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.6",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.16",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.21",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:how-many-words": {
@@ -4800,8 +5898,15 @@
    "by": "authored"
   },
   "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "C1.3.1.M5.7",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -4819,6 +5924,36 @@
      "id": "ML.M5.8",
      "rel": "teaches",
      "grade": "M5"
+    },
+    {
+     "id": "C1.2.1.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.2.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.1.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4893,12 +6028,35 @@
      "id": "ML.M4.26",
      "rel": "teaches",
      "grade": "M4"
+    },
+    {
+     "id": "C1.3.3.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
   },
   "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.26",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.27",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:story-who-where": {
@@ -4942,6 +6100,18 @@
      "id": "F.CP.14",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4972,6 +6142,42 @@
      "id": "ML.M3.19",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.3.3.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4992,6 +6198,18 @@
      "id": "C1.5.1.M4.6",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.3.3.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.26",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5038,7 +6256,7 @@
    "by": "authored"
   },
   "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
+   "none": "no goal of the French programmes registered here asks for telling real from made up",
    "by": "authored"
   },
   "K:tale-characters": {
@@ -5052,6 +6270,18 @@
      "id": "F.CP.21",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M3.19",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.25",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5123,7 +6353,18 @@
    "by": "authored"
   },
   "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.13",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -5162,11 +6403,23 @@
    "by": "authored"
   },
   "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.10",
+     "rel": "prepares",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:voice-that-fits": {
@@ -5195,6 +6448,18 @@
      "id": "EMC.CE1.2.1",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "C1.3.2.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5221,7 +6486,13 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:greet-ask-and-tell": {
@@ -5276,6 +6547,42 @@
      "id": "ML.M5.9",
      "rel": "teaches",
      "grade": "M5"
+    },
+    {
+     "id": "C1.2.4.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.4.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.4.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.4.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.4.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.4.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5332,12 +6639,29 @@
      "id": "ML.M3.9",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M4.4",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
   },
   "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.9",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:say-what-i-did": {
@@ -5366,6 +6690,18 @@
      "id": "C1.5.1.M4.4",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5406,6 +6742,12 @@
      "id": "ML.M4.3",
      "rel": "teaches",
      "grade": "M4"
+    },
+    {
+     "id": "ML.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5436,6 +6778,18 @@
      "id": "ML.M3.24",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M3.26",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.33",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5461,6 +6815,18 @@
      "id": "ML.M3.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "ML.M4.11",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.5",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5477,7 +6843,13 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.1",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:speak-clearly": {
@@ -5507,7 +6879,18 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.9",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -5542,6 +6925,12 @@
      "id": "ML.M4.21",
      "rel": "teaches",
      "grade": "M4"
+    },
+    {
+     "id": "ML.M3.16",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5621,6 +7010,12 @@
      "id": "ML.M3.14",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.3.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5754,6 +7149,10 @@
    ],
    "by": "authored"
   },
+  "K:ways-of-speaking": {
+   "none": "no goal of the French programmes registered here asks for the ways people speak one language",
+   "by": "authored"
+  },
   "K:segment-phonemes": {
    "rows": [
     {
@@ -5815,6 +7214,90 @@
      "id": "ML.M4.1",
      "rel": "teaches",
      "grade": "M4"
+    },
+    {
+     "id": "ML.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.0.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.13",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.6",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.14",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.13",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.7",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "EV.M3.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.15",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "EV.M4.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5934,8 +7417,280 @@
    "by": "authored"
   },
   "K:read-picture-book": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "ML.M3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.20",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.5",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.12",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.1",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.24",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.18",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.9",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.11",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.22",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.23",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.10",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.32",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.35",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.8",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.0.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.4",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.3",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.3.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.26",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.12",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M3.12",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.11",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.1.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.25",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.19",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.11",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M3.13",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.14",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:read-decodable-text": {
    "rows": [
@@ -6117,7 +7872,18 @@
    "by": "authored"
   },
   "K:my-own-message": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ML.M5.22",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "prepares",
+     "grade": "M5"
+    }
+   ],
    "by": "authored"
   },
   "K:what-to-share-online": {
@@ -6234,6 +8000,42 @@
      "id": "C1.5.1.M4.6",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.10",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -8825,12 +10627,12 @@
     },
     {
      "id": "F.CE2.34",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
      "id": "F.CE2.39",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -9261,6 +11063,11 @@
     {
      "id": "F.CE2.41",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F.CE2.32",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -9703,7 +11510,7 @@
    "rows": [
     {
      "id": "F.CE2.15",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     },
     {
@@ -9821,7 +11628,7 @@
     },
     {
      "id": "F.CE2.24",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -10126,6 +11933,11 @@
      "id": "F.CE2.51",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F.CE2.52",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -10415,7 +12227,7 @@
     },
     {
      "id": "F.CE2.28",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -10431,6 +12243,11 @@
     {
      "id": "F.CE2.21",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F.CE2.28",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -10474,7 +12291,7 @@
    "rows": [
     {
      "id": "F.CE2.21",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -10489,7 +12306,7 @@
     },
     {
      "id": "F.CE2.21",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -10667,6 +12484,11 @@
      "id": "F.CE2.5",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F.CE2.2",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -10724,6 +12546,11 @@
      "id": "F.CE1.39",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F.CE2.27",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -10796,6 +12623,17 @@
    "none": "no goal of the cycle 2 programmes registered here names light or shadow; the preschool goal on opacity stands in a file of its own",
    "by": "authored"
   },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:safe-scientists": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10850,6 +12688,37 @@
     }
    ],
    "by": "authored"
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "ST.CP.S2",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.6.1.M5.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:body-in-motion": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M5.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:fruit-vegetable": {
    "rows": [
@@ -10909,6 +12778,12 @@
      "grade": "K"
     },
     {
+     "id": "ML.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
      "id": "ST.CE1.V5",
      "rel": "teaches",
      "grade": "2"
@@ -10962,6 +12837,18 @@
      "id": "C1.5.1.M4.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.1.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11002,6 +12889,17 @@
    ],
    "by": "authored"
   },
+  "K:air-is-there": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.8",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:rain-gauge": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11022,6 +12920,12 @@
      "id": "C1.6.1.M5.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11082,6 +12986,12 @@
      "id": "C1.6.1.M5.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.0.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11117,6 +13027,12 @@
      "id": "C1.6.1.M4.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11152,6 +13068,18 @@
      "id": "C1.6.1.M5.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11173,6 +13101,18 @@
      "id": "C1.5.1.M5.6",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11188,6 +13128,18 @@
      "id": "C1.6.1.M5.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11242,9 +13194,31 @@
      "id": "C1.6.1.M5.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "MM.M4.4",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
+  },
+  "K:home-for-minibeasts": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M5.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:what-a-model-shows": {
    "none": "not yet read against this curriculum",
@@ -11265,6 +13239,18 @@
      "id": "QM.2.A1",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.1.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     },
     {
      "id": "ST.CP.V1",
@@ -11295,6 +13281,18 @@
      "id": "C1.5.1.M3.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.1.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11335,6 +13333,12 @@
      "id": "C1.6.2.M4.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.2.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     },
     {
      "id": "ST.CP.O1",
@@ -11381,6 +13385,18 @@
      "id": "C1.3.2.M3.4",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.3.2.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11493,6 +13509,22 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "K:keeps-water-out": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "C1.6.2.M5.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:good-science-listeners": {
    "rows": [
     {
@@ -11520,6 +13552,18 @@
      "id": "C1.5.2.M3.10",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.1.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.1.M4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11551,6 +13595,12 @@
      "id": "C1.6.1.M4.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "EV.M4.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11610,6 +13660,32 @@
    ],
    "by": "authored"
   },
+  "K:water-liquid-or-solid": {
+   "rows": [
+    {
+     "id": "ST.CP.M4",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.6.2.M5.7",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-dissolves": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.9",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:build-towers-bridges": {
    "rows": [
     {
@@ -11631,10 +13707,42 @@
      "id": "C1.6.2.M5.2",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:follow-a-build-sheet": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:give-the-steps": {
+   "rows": [
+    {
+     "id": "ML.M5.9",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "C1.6.2.M5.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
   },
   "K:sink-float": {
    "rows": [
@@ -11652,9 +13760,26 @@
      "id": "C1.6.2.M4.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.2.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
+  },
+  "K:one-material-sinks-or-floats": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:boat-plan": {
    "rows": [
@@ -11719,6 +13844,12 @@
      "id": "C1.6.2.M5.10",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.2.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11776,6 +13907,18 @@
      "id": "C1.6.2.M5.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "ML.M3.18",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.22",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11787,6 +13930,18 @@
      "id": "C1.6.1.M5.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11798,6 +13953,18 @@
      "id": "C1.5.1.M3.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.1.M3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.9",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11814,6 +13981,12 @@
      "id": "C1.6.2.M5.6",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11845,6 +14018,18 @@
      "id": "C1.6.2.M5.11",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.2.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11900,6 +14085,46 @@
    ],
    "by": "authored"
   },
+  "1:joints-and-bones": {
+   "rows": [
+    {
+     "id": "ST.CP.S2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.S2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:bend-or-turn": {
+   "rows": [
+    {
+     "id": "ST.CP.S3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.S3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:weather": {
    "rows": [
     {
@@ -11940,6 +14165,36 @@
    ],
    "by": "authored"
   },
+  "1:temperature-log": {
+   "rows": [
+    {
+     "id": "ST.CP.M3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.1.C1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "M.CP.67",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.H1.1",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "ST.CP.M3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -11951,6 +14206,31 @@
      "id": "HG.CP.H1.3",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:feel-nature": {
+   "rows": [
+    {
+     "id": "ST.CP.V6",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ST.CP.V6",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ST.CE1.V9",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ST.CE2.V12",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -12138,6 +14418,31 @@
    ],
    "by": "authored"
   },
+  "1:draw-what-you-observe": {
+   "rows": [
+    {
+     "id": "ST.CP.V2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C7",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.V2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ST.CE1.V2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:like-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12177,6 +14482,31 @@
    ],
    "by": "authored"
   },
+  "1:living-things-on-a-plan": {
+   "rows": [
+    {
+     "id": "ST.CP.V2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ST.CP.V3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.V3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:terrarium-living-nonliving": {
    "rows": [
     {
@@ -12186,6 +14516,26 @@
     },
     {
      "id": "QM.2.C6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.V1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:living-nonliving-or-made-by-living": {
+   "rows": [
+    {
+     "id": "ST.CP.V1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C1",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -12358,6 +14708,26 @@
    ],
    "by": "authored"
   },
+  "1:where-food-comes-from": {
+   "rows": [
+    {
+     "id": "ST.CP.S1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.S1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:animal-tracks": {
    "rows": [
     {
@@ -12429,6 +14799,26 @@
     },
     {
      "id": "ST.CP.V5",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:raw-material-to-object": {
+   "rows": [
+    {
+     "id": "ST.CP.O1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.3.A1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.O1",
      "rel": "teaches",
      "grade": "1"
     }
@@ -12703,12 +15093,102 @@
    ],
    "by": "authored"
   },
+  "2:animal-senses": {
+   "rows": [
+    {
+     "id": "ST.CE1.V4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ST.CE1.V4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:organs-in-my-body": {
    "rows": [
     {
      "id": "ST.CE2.S5",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:measure-my-growth": {
+   "rows": [
+    {
+     "id": "ST.CE1.S3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.C12",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "EV.CE1.1.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ST.CE1.S3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:milk-teeth-and-adult-teeth": {
+   "rows": [
+    {
+     "id": "ST.CE1.S5",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.C14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.S5",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:inside-a-tooth": {
+   "rows": [
+    {
+     "id": "ST.CE1.S6",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.C15",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C14",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.S5",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -12766,6 +15246,26 @@
   },
   "2:materials-solve-problems": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:parts-of-an-object": {
+   "rows": [
+    {
+     "id": "ST.CE1.O1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.3.A1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.O1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:take-apart-build": {
@@ -12836,6 +15336,31 @@
    ],
    "by": "authored"
   },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "ST.CE1.M4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.1.C1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.M4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ST.CE1.M5",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:changes-cannot-undo": {
    "rows": [
     {
@@ -12887,6 +15412,51 @@
    ],
    "by": "authored"
   },
+  "2:pour-and-squeeze-air": {
+   "rows": [
+    {
+     "id": "ST.CE1.M6",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.1.C7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.M6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:wind-is-moving-air": {
+   "rows": [
+    {
+     "id": "QM.1.C7",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.1.C3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.M6",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "ST.CE1.M6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:water-is-liquid": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12927,6 +15497,91 @@
      "id": "ST.CP.V5",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:with-or-without-electricity": {
+   "rows": [
+    {
+     "id": "ST.CE1.O2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.3.C1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.O2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:battery-or-socket": {
+   "rows": [
+    {
+     "id": "QM.3.C5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.3.C9",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.O2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:conductor-or-insulator": {
+   "rows": [
+    {
+     "id": "ST.CE1.M8",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.3.C4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.M8",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:light-up-a-model": {
+   "rows": [
+    {
+     "id": "ST.CE1.O3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.3.A2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.3.C6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.O3",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -12994,6 +15649,26 @@
    ],
    "by": "authored"
   },
+  "2:woodlouse-choice": {
+   "rows": [
+    {
+     "id": "ST.CE1.V6",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.C6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.V6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13043,6 +15718,31 @@
      "id": "ST.CE2.V8",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:relations-between-living-things": {
+   "rows": [
+    {
+     "id": "ST.CE1.V7",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.C6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C8",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.V7",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -13247,6 +15947,101 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:living-thing-id-card": {
+   "rows": [
+    {
+     "id": "ST.CE2.V1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.A1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C7",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sort-by-what-they-have": {
+   "rows": [
+    {
+     "id": "ST.CE2.V1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.C7",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:life-in-the-soil": {
+   "rows": [
+    {
+     "id": "ST.CE2.V9",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.C7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C8",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V9",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:organs-that-move-animals": {
+   "rows": [
+    {
+     "id": "ST.CE2.V5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ST.CE2.V6",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.A1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:pond-dipping-field-sheet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13296,6 +16091,26 @@
   },
   "3:skeleton-muscles": {
    "rows": [
+    {
+     "id": "QM.2.C11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.S1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:model-of-an-arm": {
+   "rows": [
+    {
+     "id": "ST.CE2.S1",
+     "rel": "teaches",
+     "grade": "3"
+    },
     {
      "id": "QM.2.C11",
      "rel": "teaches",
@@ -13457,6 +16272,56 @@
    ],
    "by": "authored"
   },
+  "3:from-seed-to-fruit": {
+   "rows": [
+    {
+     "id": "ST.CE2.V2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.C3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:graph-a-growing-plant": {
+   "rows": [
+    {
+     "id": "ST.CE2.V3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.C2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "M.CE2.75",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "ST.CE2.V3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:linnaeus": {
    "rows": [
     {
@@ -13517,6 +16382,31 @@
   },
   "3:mealworm-life-cycle": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:moult-or-steady-growth": {
+   "rows": [
+    {
+     "id": "ST.CE2.V4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.C2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:traits-from-parents": {
@@ -13673,6 +16563,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:build-an-hourglass": {
+   "rows": [
+    {
+     "id": "ST.CE2.M4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.3.C3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.M4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ramps-speed-energy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13775,6 +16685,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:type-correct-save": {
+   "rows": [
+    {
+     "id": "ST.CE2.O2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.3.C11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.3.A3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.O2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:computer-in-out-store": {
    "rows": [
     {
@@ -13850,6 +16785,81 @@
   },
   "3:states-of-matter-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:level-water": {
+   "rows": [
+    {
+     "id": "ST.CE2.M5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.1.C4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.1.C3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.M5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:same-volume-new-shape": {
+   "rows": [
+    {
+     "id": "ST.CE2.M3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ST.CE2.M2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.51",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.52",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.1.C4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.1.C1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.M2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ST.CE2.M3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ST.CE2.M5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:combine-materials": {
@@ -13994,6 +17004,22 @@
    ],
    "by": "authored"
   },
+  "K:my-left-my-right": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.5",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:treasure-map-for-a-friend": {
    "rows": [
     {
@@ -14048,6 +17074,27 @@
     }
    ],
    "by": "authored"
+  },
+  "K:gym-course-on-paper": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.10",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.8",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:land-and-water": {
    "rows": [
@@ -14129,6 +17176,27 @@
    ],
    "by": "authored"
   },
+  "K:homes-near-school": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.16",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.14",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.7",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:town-and-country": {
    "rows": [
     {
@@ -14166,6 +17234,24 @@
      "id": "EV.CP.3.3",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "C1.0.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "EV.M4.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.0.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -14235,6 +17321,36 @@
      "id": "C1.3.2.M4.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "ML.M3.16",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.20",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.2.M4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.3.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -14243,6 +17359,84 @@
   "K:food-from-around-the-world": {
    "none": "not yet read against this curriculum",
    "by": "authored"
+  },
+  "K:yesterday-today-tomorrow": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.1.M5.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:say-the-date": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.5.1.M5.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:months-and-birthdays": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.1.M5.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:school-year-frieze": {
+   "rows": [
+    {
+     "id": "HG.CP.H3.5",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "C1.5.1.M5.9",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:already-done-when": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.8",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:long-ago-today": {
    "rows": [
@@ -14263,6 +17457,21 @@
    "rows": [
     {
      "id": "HG.CE1.H3.1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "C1.5.1.M5.13",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:very-long-ago": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.1",
      "rel": "prepares",
      "grade": "2"
     },
@@ -14399,6 +17608,12 @@
      "id": "C1.0.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.0.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -14409,6 +17624,12 @@
      "id": "C1.0.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ML.M4.11",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -14440,9 +17661,37 @@
      "id": "ML.M5.2",
      "rel": "teaches",
      "grade": "M5"
+    },
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored"
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.12",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.3.1.M5.11",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:wants-needs": {
    "none": "No objective of PART 2 is about wants and needs; the registry holds no enseignement moral et civique.",
@@ -14632,6 +17881,18 @@
      "id": "EV.CE1.2.5",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "C1.0.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.0.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -14676,6 +17937,71 @@
     {
      "id": "HG.CP.G1.1",
      "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:compare-two-classroom-plans": {
+   "rows": [
+    {
+     "id": "HG.CP.G1.6",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.65",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "HG.CP.G2.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.G2.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.G2.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:find-france-on-the-map": {
+   "rows": [
+    {
+     "id": "HG.CP.G2.7",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:seasons-where-i-live": {
+   "rows": [
+    {
+     "id": "HG.CP.H1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.H1.1",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -14881,6 +18207,46 @@
    ],
    "by": "authored"
   },
+  "1:many-kinds-of-calendars": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.6",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.H2.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:before-after-same-time": {
+   "rows": [
+    {
+     "id": "HG.CP.H3.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:tools-that-measure-time": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.7",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.H2.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:media-in-my-day": {
    "rows": [
     {
@@ -14926,6 +18292,21 @@
    ],
    "by": "authored"
   },
+  "1:time-comes-back-time-goes-on": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HG.CP.H3.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:festivals-of-the-year": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14946,6 +18327,32 @@
    "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
    "by": "authored"
   },
+  "1:la-marseillaise": {
+   "rows": [
+    {
+     "id": "EMC.CP.4.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EMC.CE1.3.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "1:remembrance-days": {
+   "rows": [
+    {
+     "id": "HG.CP.H3.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14964,6 +18371,27 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:rights-and-duties-at-school": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EMC.CP.2.7",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CE1.2.5",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "1:everyone-can": {
    "rows": [
@@ -15113,6 +18541,76 @@
    ],
    "by": "authored"
   },
+  "2:big-cities-of-the-world": {
+   "rows": [
+    {
+     "id": "HG.CE1.G1.5",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.G1.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-or-climate": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:france-in-three-zones": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.G2.7",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:forest-savanna-meadow-desert": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.8",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.G2.9",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:river-or-tributary": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:places-change": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15196,6 +18694,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:liberty-equality-fraternity": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "2:french-language-of-the-republic": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.5",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15212,6 +18732,36 @@
    "rows": [
     {
      "id": "HG.CE1.H1.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:five-periods-of-history": {
+   "rows": [
+    {
+     "id": "HG.CE1.H2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.H2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:figures-of-history": {
+   "rows": [
+    {
+     "id": "HG.CE1.H2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.H2.3",
      "rel": "teaches",
      "grade": "2"
     }
@@ -15326,6 +18876,26 @@
    ],
    "by": "authored"
   },
+  "2:dig-layer-by-layer": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.H3.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:school-hundred-years-ago": {
    "rows": [
     {
@@ -15366,6 +18936,17 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "2:five-national-minorities": {
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
@@ -15646,6 +19227,61 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:five-biggest-cities-of-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:overseas-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.G1.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:where-people-live-landscapes": {
+   "rows": [
+    {
+     "id": "HG.CE2.G2.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.G2.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "HG.CE2.G2.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.G2.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15676,6 +19312,21 @@
   },
   "3:museum-and-archive": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.4",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:history-in-media": {
@@ -15826,6 +19477,17 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "3:the-three-words-together": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "3:community-role-play": {
    "rows": [
     {
@@ -15895,6 +19557,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:first-farmers": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H1.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:otzi-and-first-metals": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:ice-melts-first-people-north": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15938,6 +19625,156 @@
     },
     {
      "id": "HG.CE2.H3.6",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:map-of-the-roman-empire": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H2.6",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H2.7",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:daily-life-in-rome": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:monuments-of-rome": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:roman-society": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alesia-caesar-augustus": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.7",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H2.8",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:towns-of-roman-gaul": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:gaulish-roman-or-both": {
+   "rows": [
+    {
+     "id": "HG.CE2.H2.8",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:hugues-capet-987": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H3.6",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coronation-at-reims": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:royal-lands-on-three-maps": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:figures-of-the-kingdom": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.6",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H3.5",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.H3.1",
      "rel": "prepares",
      "grade": "3"
     }
@@ -16252,6 +20089,18 @@
      "id": "EMC.CP.2.5",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16320,6 +20169,12 @@
      "id": "C1.6.2.M5.11",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.2.2.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16351,6 +20206,12 @@
      "id": "EMC.CP.3.2",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "EV.M3.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16417,6 +20278,12 @@
      "id": "C1.5.1.M3.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.1.M3.11",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16443,6 +20310,30 @@
      "id": "C1.2.2.M5.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.2.2.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16464,6 +20355,24 @@
      "id": "EV.CE2.2.4",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "EV.M4.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16562,6 +20471,12 @@
      "id": "C1.6.2.M5.11",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16583,6 +20498,18 @@
      "id": "C1.6.2.M5.11",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.2.M3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16593,6 +20520,18 @@
      "id": "C1.6.2.M5.11",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.6.1.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.2.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16660,6 +20599,18 @@
      "id": "EV.CE1.1.5",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "EV.M4.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.6.1.M4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16801,6 +20752,12 @@
      "id": "EV.M5.2.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "C1.0.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16832,6 +20789,12 @@
      "id": "EV.CE2.2.1",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "EV.M3.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16928,6 +20891,18 @@
      "id": "C1.6.2.M5.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "C1.0.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16996,6 +20971,31 @@
      "id": "ST.CE1.S6",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:daily-rhythm": {
+   "rows": [
+    {
+     "id": "ST.CP.S4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C20",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "HG.CP.H3.5",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ST.CP.S4",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -17150,6 +21150,53 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:bodies-of-girls-and-boys": {
+   "rows": [
+    {
+     "id": "EV.CP.1.2",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CP.1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CE1.3.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "1:my-privacy": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CP.1.3",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CP.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CE1.1.4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "1:online-feels-wrong-get-help": {
    "rows": [
@@ -17527,6 +21574,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:balanced-menu": {
+   "rows": [
+    {
+     "id": "ST.CE1.S2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.C18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.S2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17575,6 +21642,26 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "ST.CE1.S4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EV.CE1.1.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EV.CE1.1.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
   },
   "2:who-helps-me-choose": {
    "none": "not yet read against this curriculum",
@@ -17730,6 +21817,22 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "EV.CE1.2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EV.CE1.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "2:respectful-words-kindness": {
    "rows": [
     {
@@ -17748,6 +21851,26 @@
   },
   "2:learning-strategies": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-attention": {
+   "rows": [
+    {
+     "id": "ST.CE1.S7",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.2.A2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE1.S7",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:my-two-trusted-adults": {
@@ -18534,8 +22657,34 @@
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:how-to-draw": {
-   "none": "Drawing: the registry holds no arts programme.",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "C1.3.1.M3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "Drawing: the registry holds no arts programme."
   },
   "K:art-materials-and-tools": {
    "rows": [
@@ -18570,6 +22719,18 @@
      "id": "C1.3.1.M4.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.3.1.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -18629,8 +22790,22 @@
    "by": "authored"
   },
   "K:same-different-visual": {
-   "none": "Visual discrimination of pictures is not an objective of the mathematics programmes listed.",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.11",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "Visual discrimination of pictures is not an objective of the mathematics programmes listed."
   },
   "P:my-coat-hook": {
    "rows": [
@@ -18643,6 +22818,12 @@
      "id": "ML.M3.17",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "C1.0.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -18653,22 +22834,104 @@
      "id": "C1.5.2.M3.8",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.2.M3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.5.2.M4.12",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.2.1.M4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
    "noneSchool": "Mazes are not named by any objective in PART 2."
   },
   "K:shadow-closure": {
-   "none": "Shadow matching and visual closure are not named by any objective in PART 2.",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "C1.3.1.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.12",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "C1.3.1.M4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "Shadow matching and visual closure are not named by any objective in PART 2."
   },
   "K:spot-the-difference": {
    "none": "Comparing two pictures for differences is not named by any objective in PART 2.",
    "by": "authored"
   },
   "K:what-is-missing": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "MM.M3.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "MM.M3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:matrix-logic": {
    "none": "A one-kind-per-row picture grid is neither a pattern in the programme's sense nor a double-entry table.",
@@ -18845,10 +23108,43 @@
      "id": "EMC.CP.2.3",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "C1.0.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "ML.M4.24",
+     "rel": "teaches",
+     "grade": "M4",
+     "theme": true
     }
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "EV.M5.2.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "EV.M5.2.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "EV.CE1.2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:words-affect-others": {
    "rows": [
@@ -19049,6 +23345,38 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "2:my-coat-of-arms": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.5",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EMC.CE1.1.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EMC.CE1.1.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   }
  }
 }

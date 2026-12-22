@@ -3486,6 +3486,1046 @@
     "watch": "Det finnes ingen regel barna kan bruke; det er øret som må læres opp. Ei er også riktig på bokmål: ei bok, ei jente, ei hytte. Sier eleven ei, er det rett, og på arket setter den ring rundt en. I noen dialekter er enkelte ord et annet kjønn enn i ordboka. For elever med norsk som andrespråk er dette noe av det seigeste, og det tar år; ros at de prøver. Dette er den siste økta i norskåret: la hver elev velge ett ark fra august og ett fra juni og fortelle deg hva som er forskjellen."
    },
    "routine": "Dag 1: to kasser, en for hver. Elevene går rundt og henter ting: «en kopp», «et ark», «en saks», «et viskelær», og legger dem i riktig kasse mens de sier det høyt. Hvilken kasse ble fullest? Dag 2: si frukten på første ark i kor med ordet foran, og sett ringene. Det andre arket er kort og passer til par. Avslutt med å lage en regle: «en banan, et eple», med klapp på en og hopp på et."
+  },
+  "1:read-and-follow#to-setninger-i-hver-rute": {
+   "title": "Les to setninger, og gjør det som står",
+   "objective": "Elevene leser korte setninger selv og finner fram til hvor mange, hva og hvilken farge.",
+   "note": {
+    "mistake": "Eleven tar fram fargen etter det første ordet den kjenner igjen, og kjelen, som ingen setning nevner, blir også fargelagt. Andre leser bare den første setningen i ruta og er ferdige lenge før alle andre.",
+    "words": "Si: «Pek på tallet. Pek på tingen. Pek på fargen. Nå kan du begynne.» Og til den som er for rask: «Det er to setninger her. Hva sier den andre?»",
+    "watch": "Dette er ingen leseprøve, men du får vite mye på disse to dagene: Hvem lyderer hvert ord, hvem gjetter etter første bokstav, og hvem leser lett? Noter det. Ord som blender, visper og stekespade tar dere muntlig før arket deles ut. «Mal», «finn» og «let etter» betyr at bildene skal fargelegges, så si det med en gang. Det lettere arket har dyr og planter som er lette å kjenne igjen; det vanskeligere har verktøy og opptil fire av hvert slag."
+   },
+   "routine": "Dag 1: vi henter lesingen tilbake etter sommeren. Heng opp seks lapper i klasserommet: «Hent to blå blyanter.» «Bank tre ganger på døra.» «Sett deg på gulvet.» To og to trekker en lapp, leser den stille og gjør det som står; resten gjetter hva det sto. Dag 2: arket med kjøkkentingene. Les den første setningen sammen, og spør: Hvor mange? Hva? Hvilken farge? Etterpå arbeider elevene alene mens du setter deg ved siden av noen og hører dem lese to setninger høyt. Til slutt sammenligner de med naboen: Ble alle gaflene blå?"
+  },
+  "1:rhyming#finn-pa-egne-rimord": {
+   "title": "Finn på rimord selv",
+   "objective": "Elevene leser et ord, finner på egne ord som rimer på det, og skriver dem.",
+   "note": {
+    "mistake": "Ordet begynner likt i stedet for å slutte likt: hatt og hund. Eller det blir nesten rim, vest og fisk, fordi begge har s nær slutten.",
+    "words": "Si: «Si ordet uten den første lyden. -att. Hva kan vi sette foran?» Ved tvil: «Si dem rett etter hverandre. Høres slutten helt lik ut?»",
+    "watch": "Rimordene kan skrives ulikt og likevel rime: lokk og nok rimer. Kajakk og tak ser nesten like ut på slutten, men rimer ikke, for vokalen er kort i det ene og lang i det andre. Det er øret som bestemmer. På arket holder det at ordet rimer og kan leses; skrivemåten med én eller to konsonanter kommer om et par uker. Det lettere arket ber om ett rimord til hvert bilde, det vanskeligere om tre. Elever som lærer norsk, kan gjerne få en venn å finne på sammen med."
+   },
+   "routine": "Dag 1: rimstafett i ring. Du sier hatt, nestemann sier katt, så natt, skatt, matt … Når ingen kommer på flere, bytter dere ord. Tulleord er lov i ringen, men da må den som sier det, rope «tull!». Skriv rekka på tavla og se på slutten: Hva er likt hver gang? Dag 2: arket. Vis på hus: bytt den første lyden og prøv deg gjennom alfabetet, b-us, d-us, gr-us, l-us, m-us. Hvilke er ekte ord? Elevene skriver to rimord til hvert bilde. Den som vil, lager et rim på to linjer av et av parene og leser det for klassen."
+  },
+  "1:syllables-split#to-eller-tre-stavelser": {
+   "title": "To eller tre stavelser?",
+   "objective": "Elevene klapper stavelsene i et ord, deler ordet med strek og sorterer det etter hvor mange det har.",
+   "note": {
+    "mistake": "Ordet deles etter lyder i stedet for stavelser, p-o-tet, eller lange ord havner i tre fordi de har mange bokstaver: fersken og gresskar har bare to.",
+    "words": "Si: «Legg hånda under haka og si ordet. Hvor mange ganger går haka ned?» Etterpå: «Finn vokalen i hver bit. Er det en bit uten vokal?»",
+    "watch": "Hvor streken skal stå, kan diskuteres: godt-e-ri og god-te-ri klappes likt. Godta det som har én vokal i hver del; antallet er det viktige. Stavelser hjelper dem som stopper opp i lange ord: dekk til resten av ordet med fingeren og les én bit om gangen. Det lettere arket har seks yrker, det vanskeligere ti dyr. Skriv opp hvem som ennå klapper én gang for mye, og ta to minutter med navneklapping hver morgen denne uka."
+   },
+   "routine": "Dag 1: vi klapper navnene våre og stiller oss i grupper etter antall stavelser. Er det noen med fire? Vis så ba-nan og ap-pel-sin med Klapp stavelsene på storskjermen, og la elevene sette strekene. Hver stavelse har én vokallyd, det er det faste holdepunktet. (Øy, ei og au teller som én.) Dag 2: åtte varer fra supermarkedet på arket. Først klapper dere hele ordbanken sammen, så skriver elevene hvert ord med strek mellom stavelsene i riktig kolonne. Avslutt med å si et ord i stavelser, brok-ko-li, som om du var en robot, og la klassen rope hva det er."
+  },
+  "1:digraphs": {
+   "title": "Ukens lyd: ng og ll",
+   "objective": "Elevene hører at to bokstaver kan stå for én lyd, finner bilder med lyden og skriver bokstavene på linjene.",
+   "note": {
+    "mistake": "«Rin» eller «rig» for ring: bare den ene bokstaven kommer med. Eller n-en og g-en leses hver for seg, «fin-ger» med tydelig g.",
+    "words": "Si: «Kjenn etter hvor tunga er når du sier sang. Bak! Det er ng, to bokstaver som er venner om én lyd.» Ved ll: «Én lyd, to l-er. Vi finner snart ut hvorfor.»",
+    "watch": "I noen dialekter høres det en tydelig g i finger; da er det helt riktig å si det slik, og skrivemåten blir den samme. Gå gjennom navnene på bildene først: gardin foran vindu, genser og gartner skal ikke ha ring. Løkka på g går under linja, og det er verdt et blikk når raden skrives. Hvorfor vi skriver to like bokstaver, kommer i emnet om lang og kort vokal; her holder det å se og skrive dem."
+   },
+   "routine": "Dag 1: hold for nesa og prøv å si «ring». Det går ikke! Ng-lyden kommer ut gjennom nesa, og vi skriver den med to bokstaver. Samle ord på tavla: sang, seng, finger, konge. Og bank, da? Der hører vi ng, men skriver n foran k. Elevene lytter seg gjennom bildene på arket: smultring, finger, ballong, pingvin. Dag 2: ll. Si bil og bille etter hverandre. Hvor mange l-er hører vi? Én, men vi skriver to. Diktatpulten på storskjermen gir fem ord med ng og ll til skrivebøkene eller små tavler. De som er klare, tar arket om ll til slutt."
+  },
+  "1:spell-picture-words#skriv-ordet-forste-bokstav": {
+   "title": "Skriv ordet til bildet",
+   "objective": "Elevene sier et ord sakte, skriver en bokstav for hver lyd og sjekker ordet ved å lese det igjen.",
+   "note": {
+    "mistake": "Vokalen i trykksvak stavelse faller ut, «gravmaskin» for gravemaskin, eller ordet blir til det barnet hører i sin dialekt. Med ordbank skrives ofte ordet over, bokstav for bokstav, uten at det blir lest.",
+    "words": "Si: «Si det sakte mens du skriver. Hvilken lyd er du på nå?» Når ordet er ferdig: «Les det du har skrevet, ikke det du ville skrive.»",
+    "watch": "På arket uten ordbank er sjiraff, sebra og skilpadde med. Skriver eleven «shiraf» eller «sjiraf», har den hørt alle lydene, og det er det du leter etter nå. Vis riktig skrivemåte ved siden av uten rødt. Det lettere arket har fire dyr, det vanskeligere åtte ting som flyr. Ta vare på dette arket fra alle: det er fint å legge det ved siden av et nytt til jul."
+   },
+   "routine": "Dag 1: hvordan gjør vi når vi skal skrive et ord? Tenk høyt med magnetbokstavene på storskjermen: si «delfin», klapp det, legg lydene i den første stavelsen, så i den neste, og les alt til slutt. Gjør en feil med vilje og finn den. Dag 2: første ark, åtte kjøretøy. Elevene velger ord fra ordbanken og skriver det av uten å se på hver bokstav: se, dekk til, skriv, sjekk. Dag 3: det andre arket har ingen ordbank. Bare den første bokstaven står der, og nå er det lydene som må hjelpe. Etterpå finner hver elev ett ord den er stolt av, og viser det til en venn."
+  },
+  "1:alphabetical-order": {
+   "title": "Alfabetet: hvilket ord kommer først?",
+   "objective": "Elevene kan alfabetet i rekkefølge og ordner fire ord etter den første bokstaven.",
+   "note": {
+    "mistake": "Bokstaven letes opp fra begynnelsen hver gang, og midt i alfabetet, rundt l, m, n og o, går det i surr. Mange setter æ, ø og å inne i alfabetet, ved a og o.",
+    "words": "Si: «Begynn sangen litt før: h, i, j …» Eller: «Hvilken bokstav kommer først av disse to? Da er det ordet nummer én.»",
+    "watch": "Noen elever blir hjulpet av å skrive de fire ordene på lapper og flytte dem på pulten før de setter tallene. Barn som har lært et annet alfabet hjemme, kan gjerne vise det på tavla, for rekkefølgen er ikke den samme overalt. Det lettere arket har bokstaver som ligger langt fra hverandre, det vanskeligere har to ord med samme første bokstav, og da må man se på den neste. Det kommer vi tilbake til i emnet om ord og ordbygging."
+   },
+   "routine": "Dag 1: alfabetlinja på gulvet. Hver elev får en bokstav, og uten å snakke stiller de seg i rekkefølge fra a til å. Hvem står ved siden av m? Hvem er sist? Syng sangen etterpå og stopp på ulike steder. Dag 2: hent navnelista til klassen. Hvorfor står Amina før Jonas? På arket er det fire kort med frukt: eple, aprikos, kiwi, sitron. Elevene setter ring rundt den første bokstaven i hvert ord, finner den i alfabetet øverst på arket og skriver tallene 1 til 4. Den som er ferdig, lager en ny oppgave med fire ting fra pennalet."
+  },
+  "2:build-on-others-talk": {
+   "title": "Bygg videre på det andre sier",
+   "objective": "Elevene lytter til det andre mener, stiller spørsmål og sier sin egen mening med «fordi».",
+   "note": {
+    "mistake": "Eleven svarer med noe helt annet, «jeg har en ny sykkel», fordi den har ventet på tur med sin egen historie. Andre sier «enig» til alt og stopper der.",
+    "words": "Spør: «Hva sa Omar nå nettopp? Hva vil du spørre ham om?» Når noen er uenige: «Vi snakker om forslaget. Hva er bra med det, og hva er dumt?»",
+    "watch": "Vær uenig med det som blir sagt, aldri med den som sier det, og ikke spør hvem som vant. Det er lov å bytte mening underveis; si det høyt når du gjør det selv. Den som ikke vil snakke i en gruppe på fire, kan si meningen sin til én venn som tar den med. På det lettere arket finner elevene svaret som bygger videre; på det vanskeligere skriver de to grunner og hva en uenig person kunne sagt. Gå rundt og hør etter hvem som spør, ikke bare etter hvem som snakker mest."
+   },
+   "routine": "Dag 1: ta opp noe klassen faktisk skal bestemme, for eksempel hvilken lek dere skal ha i friminuttene denne uka. Skriv tre åpninger på tavla: «Jeg er enig fordi …», «Jeg ser det annerledes fordi …», «Hva mener du med …?» Den som skal snakke, må først bruke en av dem. Dag 2: arket. Selma og Omar er uenige om om klassen skal ha lekefri fredag, en fredag uten leker. Elevene skriver hvem de er mest enige med og hvorfor, og finner på et spørsmål til Omar. Så grupper på fire om et nytt forslag, å spise ute hver dag: hver har to brikker og legger en på bordet når den har sagt noe. Når alle brikkene ligger der, sier gruppa én ting de ble klokere av."
+  },
+  "2:tell-an-event-orally": {
+   "title": "Fortell om noe som har hendt",
+   "objective": "Elevene forteller om en hendelse så andre forstår hvem, hvor, når, hva som skjedde og hvordan det gikk.",
+   "note": {
+    "mistake": "Alt henger sammen med «og så … og så …», og tilhørerne vet ikke hvem «han» er. Noen begynner midt i: «Og da falt den!»",
+    "words": "Spør som en som ikke var der: «Hvem er han?» «Hvor var dere da?» «Og hvordan gikk det med geitene?» Si også hva som virket: «Jeg så det for meg da du sa at de spiste salaten.»",
+    "watch": "Ingen skal måtte fortelle om noe privat. En oppdiktet nyhet er like god trening, og det sier du før de begynner. Nyhetene på arkene er også funnet på. Fortellingen skal ikke skrives ned og leses opp; stikkordene ligger i hånda. På det vanskeligere arket lager elevene overskrift og første setning. Spill bare inn lyd eller film når foresatte har sagt ja, og slett opptaket når dere er ferdige."
+   },
+   "routine": "Dag 1: les nyheten om de tre geitene som gikk inn i butikken i Vik. Snu arket. Hva husker dere? Tell på fingrene: hvem, hvor, når, hva skjedde, hvordan gikk det. Så skriver elevene korte svar på arket; et par ord er nok. Dag 2: hver elev tenker på noe som har hendt, stort eller lite, og skriver stikkord nederst på arket, ett for hver finger. De forteller til en venn, som stiller ett spørsmål. Med Fortellingssnora på storskjermen kan dere henge opp det viktigste i rekkefølge. Fire forteller for klassen i dag; resten får sin tur på fortellerbenken de neste ukene."
+  },
+  "2:give-oral-instructions": {
+   "title": "Tegn det jeg sier: tydelige beskjeder",
+   "objective": "Elevene gir en beskjed som en annen kan tegne etter, og oppdager hvilke ord som manglet.",
+   "note": {
+    "mistake": "«Tegn den der ved siden av den andre.» Den som forklarer, ser bildet sitt og glemmer at den andre ikke gjør det. Venstre og høyre bytter plass når to sitter mot hverandre.",
+    "words": "Spør den som tegner: «Hva mangler du å vite?» Og den som forklarer: «Si hva du vil ha, hvor stort det er, og hvor på arket.»",
+    "watch": "Ulike tegninger er ikke feil, de forteller at beskjeden hadde flere mulige løsninger. La derfor ingen rette på den andres tegning; det er setningen dere arbeider med. Sitt side om side første gang, så er venstre det samme for begge. En elev som strever med å finne ord på norsk, kan ha tingene liggende på pulten og flytte dem mens den snakker. På det lettere arket er det du som leser; på det vanskeligere tegner og beskriver elevene fem ting på stranda helt selv."
+   },
+   "routine": "Dag 1: du beskriver og klassen tegner. «Tegn et hus midt på arket. Til høyre for huset står et tre. Over treet er sola.» Si hver setning rolig og bare to ganger. Heng opp fem tegninger. Hvor står treet? Hvorfor er de ikke like? Finn sammen ut hvilken setning som kunne vært tydeligere, og skriv plassordene på en plakat: over, under, foran, bak, til venstre, til høyre. Dag 2: to og to med en bok på høykant mellom seg. Den ene leser «På fjellet» fra arket, den andre tegner på et blankt ark. Så bytter de, med en tekst du har skrevet på en lapp. Til slutt skriver begge en bedre setning i stedet for den som var vanskelig å forstå."
+  },
+  "2:polite-requests": {
+   "title": "Hvordan spør jeg? Vennlig og tydelig",
+   "objective": "Elevene ber om noe på en måte som er både vennlig og lett å forstå, og kan svare når noen sier nei.",
+   "note": {
+    "mistake": "Eleven tror at «vennlig» er å snakke lavt og utydelig, og da får den ikke hjelp. Andre legger til «vær så snill» på noe som fremdeles er en ordre.",
+    "words": "Si: «Fortell hva du trenger, og spør.» Når svaret blir nei: «Greit. Kan jeg få den når du er ferdig?»",
+    "watch": "En kort beskjed er ikke alltid uhøflig: «Stopp!» er riktig når noe er farlig, og «Nei, det vil jeg ikke» er en setning alle barn trenger. Folk viser respekt på ulike måter, så ingen må se den andre i øynene, og stemmen trenger ikke være blid. Spill med oppdiktede situasjoner, ikke med noe som skjedde i friminuttet. Det vanskeligere arket har en samtale på bussen der eleven også får nei."
+   },
+   "routine": "Dag 1: si «Lukk døra» med tre stemmer: sur, vennlig og så lavt at ingen hører det. Hva skjer inni dere hver gang? Lag en liste med åpninger som virker: Kan du …, Er du snill og …, Unnskyld, kan jeg … På arket velger elevene den beste setningen i tre situasjoner og sier «Ta med boka!» og «Flytt sekken!» på en vennligere måte. Dag 2: teater på gulvet. To og to trekker en situasjon: du vil låne en saks, noen står i veien, det er for høy lyd ved bordet. De spiller den først slik at det går galt, så slik at det går bra. Klassen sier hva som var annerledes: ordene, stemmen eller kroppen."
+  },
+  "2:words-do-something": {
+   "title": "Ord gjør noe med andre",
+   "objective": "Elevene snakker om hvordan ord kan gjøre andre glade eller lei seg, og sier det samme på en måte som er bedre å høre.",
+   "note": {
+    "mistake": "«Jeg bare tulla» eller «jeg sa det jo ikke stygt»: Eleven ser på hva den selv mente, ikke på hva den andre hørte. Noen tror også at man aldri får si fra når noe er galt.",
+    "words": "Spør: «Hva ville du at den andre skulle gjøre? Hvordan kan du si det så den har lyst?» Eller: «Du kan si fra. Begynn med jeg: Jeg ble lei meg da …»",
+    "watch": "Bruk bare setningene på arket og dukkene. Ting som har skjedd i klassen, tar du med dem det gjelder, ikke i denne timen. Elevene vil være uenige om hva som sårer, og det er noe av det viktigste dere finner ut: Den samme setningen kan være en spøk for én og vond for en annen. Sitter en elev stille og blir trist, tar du en prat etterpå. På det lettere arket avgjør elevene om den som hører setningen, blir glad eller lei seg. På det vanskeligere sies «Så fin du er i dag!» på to måter; da er det bare stemmen som skiller."
+   },
+   "routine": "Dag 1: et rent ark er en person, la oss kalle ham Nils (velg et navn ingen i klassen har). For hver sår setning du leser, krøller en elev et hjørne. Så kommer de fine setningene, og arket glattes ut. Hva ser dere? Rynkene er der ennå. Hvilke setninger var tyngst å høre, og hvorfor? Dag 2: samme beskjed, andre ord. «Flytt deg, du er i veien!» Hva vil den som sier det? Jo, forbi. Prøv tre måter med to dukker. På arket finner elevene setningen som sier det samme på en bedre måte, og skriver noe de gjerne vil at andre skal si til dem."
+  },
+  "2:short-or-long-vowel": {
+   "title": "Lang eller kort vokal? Lytt og merk",
+   "objective": "Elevene hører om vokalen i et ord er lang eller kort, og viser det med strek eller prikk.",
+   "note": {
+    "mistake": "Hele ordet blir strukket, og da er alt langt: «sooopp». Eller eleven merker konsonanten i stedet for vokalen.",
+    "words": "Si: «Finn vokalen med fingeren. Kan du synge på den, eller må du videre med en gang?» Prøv: «Sooool eller soll? Hva sier vi når vi er ute og ser opp?»",
+    "watch": "Alt det dere gjør de neste fire ukene, hviler på at øret kjenner forskjellen, så bruk tid her. Ikke alle dialekter har samme lengde i alle ord; hør på hvordan eleven selv sier det, og velg et annet ord hvis dere er uenige. For barn som snakker et språk uten denne forskjellen, må du vise den med armene, flere ganger om dagen, lenge før de kan bruke den i skriving. På det lettere arket holder det å ringe rundt strek eller prikk; på det vanskeligere står ordene uten bilder, og elevene skal finne det ordet som ikke hører med."
+   },
+   "routine": "Dag 1: hver elev får et gummistrikk eller later som. Du sier sol, og strikket dras langt ut; du sier sopp, og det smekker tilbake. Prøv hat og hatt, tak og takk. Hva skjer med a-en? Deretter motsatt: elevene sier et ord, og du viser. Gjør en feil eller to. Dag 2: ti bilder på arket. Elevene sier ordet to ganger, en gang med lang og en gang med kort vokal, og hører hva som er et ord. Så skriver de det i spalten med strek eller i spalten med prikk. Siste spørsmål tar dere sammen: Hva kommer etter den korte vokalen i takk, fest, hopp og post? Lag en veggplakat med to spalter og bilder av mus, bok og måne på den ene siden, sokk, kopp og katt på den andre."
+  },
+  "2:spelling-rules": {
+   "title": "Kort vokal, dobbel konsonant",
+   "objective": "Elevene vet at vi oftest skriver to like konsonanter etter en kort vokal, og bruker regelen i ord de kjenner.",
+   "note": {
+    "mistake": "Så snart regelen er lært, dukker den opp overalt: «soll», «kakke», «appe». Det er et godt tegn, eleven tenker regel, men vokalen er ikke lyttet på.",
+    "words": "Spør, ikke rett: «Les det du har skrevet. Soll. Er det det som skinner?» Når det blir riktig: «Hvordan visste du at det skulle være to?»",
+    "watch": "Småordene følger ikke regelen: en, men, til, han, hun, nok. De sto på ordveggen i fjor og må bare huskes. M sist i ordet er også et unntak, og det får sin egen økt. Den som skriver «kat» fremdeles, trenger strek og prikk fra forrige økt, ikke mer skriving. På det lettere arket velger elevene mellom to skrivemåter, på det vanskeligere skriver de hele ordet og retter tre setninger."
+   },
+   "routine": "Dag 1: legg tak med magnetbokstaver. Hva må vi gjøre for å få takk? Elevene prøver, og regelen vokser fram: Når vokalen er kort, skriver vi ofte konsonanten to ganger. Hils på flere par: mat og matt, bil og bille, pen og penn. Skriv regelen på en plakat med elevenes egne ord og la den henge til sommeren. Dag 2: arket. Si alltid i samme rekkefølge: Hvilken vokal? Lang eller kort? Én eller to? Elevene fyller inn konsonanten som mangler i ni ord til bilder, velger mellom lete og lette i setninger og skriver tann og glass uten å se. Avslutt med fingerstaving: én finger i lufta for enkel, to for dobbel, når du sier nye ord."
+  },
+  "2:spelling-rules#ukas-rettskrivingsregel": {
+   "title": "Ukas rettskrivingsregel: dobbel konsonant og t eller tt",
+   "objective": "Elevene skriver de doble konsonantene som mangler i ord, og sorterer ord med t og tt.",
+   "note": {
+    "mistake": "Eleven husker at det skal være to, men dobler feil bokstav: «hhammer», «trrapp». På sorteringen havner geit under tt fordi ordet er kort å si.",
+    "words": "Si: «Hvilken bokstav kommer rett etter den korte vokalen? Den skal ha følge.» Ved geit: «Ei er to vokaler sammen. Da er det én t.»",
+    "watch": "Navnet på noen bilder må avklares først: bjelle, frakk, planet og sandslott, og grytevott på det lettere arket. Fot og tomat har lang vokal. Robot er et lånord: Mange sier det med kort vokal til slutt, men det skrives likevel med én t. Ta det sammen som et huskeord. Det vanskeligere første arket står uten eksempelbilder øverst. Ta heller bare ett ark per dag og bruk tida på å snakke om ordene."
+   },
+   "routine": "Dag 1: regnbuehopp. Tegn fire felt med kritt ute eller tape inne: kk, ll, mm, tt. Du sier jakke, bjelle, hammer, hatt, og alle hopper til riktig felt. Så det første arket, der de doble bokstavene mangler: hammer, jakke, trapp, bjelle. Dag 2: t eller tt? Skriv båt og katt på hver sin side av tavla. Elevene får hver sin lapp med et ord og henger den opp. Det andre arket er bilder uten ord; elevene sier ordet og skriver det i riktig boks. Etterpå finner dere fire ord med tt i en bok dere leser i klassen."
+  },
+  "2:spelling-rules#kort-vokal-foran-to-ulike-konsonanter": {
+   "title": "Kort vokal foran to ulike konsonanter: fisk, lampe, fest",
+   "objective": "Elevene hører to ulike konsonanter etter en kort vokal og skriver hver av dem bare én gang.",
+   "note": {
+    "mistake": "Regelen fra forrige økt brukes for flittig: «lammpe», «sakks». Noen mister også den ene konsonanten helt, «lape», fordi m-en nesten forsvinner foran p.",
+    "words": "Si: «Hva hører du rett etter den korte vokalen? Og etter det?» Får eleven to svar: «Da er det nok. Én av hver.»",
+    "watch": "Hold dere til ord der begge konsonantene høres. I kart, barn og slange hører mange bare én lyd selv om vi skriver to bokstaver; de ordene er ikke med på arket, og kommer de opp, kan de stå i en egen boks på tavla. Det lettere arket ber elevene velge mellom to skrivemåter, det vanskeligere å rette feil og finne egne ord. Den som er usikker, får beholde brikkene på pulten."
+   },
+   "routine": "Dag 1: gåte på tavla: «Vokalen i fisk er kort. Hvorfor står det ikke fissk?» La elevene legge én brikke for hver lyd, f-i-s-k, fire brikker, og sammenligne med katt, k-a-t, tre brikker. Der det bare er én konsonantlyd etter vokalen, må den ha følge; der det er to ulike, har de hverandre. Dag 2: arket. Elevene skriver ti ord til bilder i riktig spalte, to like som i hopp eller to ulike som i fest, og setter strek under de to konsonantene i ord som rulle og vaske. Så leter dere i klasserommet: benk, pult, kost, gulv, vegg, klokke. Hvilke hører til hos fisk, og hvilke hos katt?"
+  },
+  "2:vowel-length-word-pairs": {
+   "title": "Ordpar: tak og takk, bake og bakke",
+   "objective": "Elevene leser og skriver ord som bare er ulike i vokallengden, og velger det som gir mening i setningen.",
+   "note": {
+    "mistake": "Eleven tar det første ordet i paret fordi det ser kjent ut, uten å lese setningen ferdig. Ved lytting blir de to ordene til ett og det samme.",
+    "words": "Si: «Les hele setningen med det ordet. Kan du bake ned en bakke?» Under lyttingen: «Se på munnen min. Ble jeg på vokalen, eller gikk jeg videre?»",
+    "watch": "Forklar ordene før dere skriver: lette kan bety å ta av fra bakken og å gjøre noe mindre tungt, og et minne er noe vi husker. I lytteoppgaven på arket står «våt» og «vott»: De høres ut som et par, men den lange lyden skrives med å og den korte med o. Si det før dere begynner. På det lettere arket ringer elevene rundt ordet, og på det vanskeligere skriver de egne setninger. Ha kortene liggende i en eske: de er en fin aktivitet i fem ledige minutter."
+   },
+   "routine": "Dag 1: ordkort på gulvet: hat, hatt, lete, lette, mine, minne, pute, putte. Du sier et av dem, og to elever leter fram kortet. Så blir det omvendt: en elev holder opp kortet, klassen sier ordet. Tegn begge ordene i et par på tavla, for tegningen viser hvor stor forskjell én bokstav gjør. Dag 2: setninger på arket. «Vi aker ned en bratt …» Bake eller bakke? Nå må eleven både lytte og forstå. I siste del leser du ordene høyt. Rund av med den beste tullesetningen: «Vi baker en bakke.»"
+  },
+  "2:spelling-rules#k-eller-kk": {
+   "title": "K eller kk? Lek, bok, sokk og takk",
+   "objective": "Elevene avgjør om et ord skal ha k eller kk ved å høre på vokalen foran.",
+   "note": {
+    "mistake": "«Bukken» blir til «buken», og da står det noe helt annet. Etter en annen konsonant kommer det gjerne en k for mye: «melkk».",
+    "words": "Si: «Glem k-en et øyeblikk. Hva gjør vokalen?» Og: «Er det en annen konsonant foran, som i melk og fisk? Da er det alltid bare én k.»",
+    "watch": "Ekorn og måke er med på arkene fordi mange skriver dem med kk; lytt sammen. La plakaten med de tre spørsmålene fra forrige uke henge framme. Den som klarer ti ord uten feil, trenger ikke flere øvelser, men kan skrive en liten tekst med så mange kk-ord som mulig. Den som ennå bommer på halvparten, setter strek og prikk under vokalen først og skriver etterpå, også på arket."
+   },
+   "routine": "Dag 1: heng en sokk og ei bok på en snor. K høres helt lik ut i begge, så hvordan vet vi hva vi skal skrive? Elevene leter etter ting i rommet og i huset hjemme: lokk, bakke, kake, tak, sekk, jakke, krok. Hver ting skrives på en lapp og klypes fast ved sokken eller boka. Dag 2: arket. Skriv k eller kk der det mangler, si ordet høyt og kjenn på vokalen. Så setningene: Pappa er kokk på en restaurant. Suppa vil koke over! Til slutt dikterer to og to tre ord hver fra snora for hverandre."
+  },
+  "2:m-or-mm": {
+   "title": "Én m til slutt: rom og rommet",
+   "objective": "Elevene vet at vi aldri skriver to m-er sist i et ord, og at mm kommer når det følger en vokal etter.",
+   "note": {
+    "mistake": "«Hjemm» og «romm» når regelen om kort vokal nettopp er lært, og «hjeme» når m-regelen er lært og brukes også der det kommer en vokal etter.",
+    "words": "Si: «Står m-en sist? Da er den alene. Kommer det en vokal etter? Da får den følge.» La eleven snu skiltet og se.",
+    "watch": "Dette er et av de unntakene vi bare må vite, og det er greit å si det slik til elevene. Lam, rom og hjem er de vanligste; sett dem på ordveggen med det lange ordet ved siden av. På det lettere arket fargelegger elevene m og mm i ferdige ord. Det vanskeligere går begge veier, fra program til programmet og fra strømmen til strøm, og har plass til å skrive om en drøm."
+   },
+   "routine": "Dag 1: hvem har skrevet feil? På tavla står «Jeg har et romm hjemme.» Etter regelen vår skulle det jo være to! Fortell at m er litt spesiell på norsk: sist i ordet står den alltid alene. Så lager dere dørskilt med rom på forsiden og rommet på baksiden, og snur dem fram og tilbake. Gjør det samme med lam, drøm, svøm, hjem. Dag 2: arket. Elevene velger mellom kom og komme, lam og lammet, og retter fire ord som er skrevet feil. Den som får til å forklare regelen for en venn med egne ord, krysser av nederst."
+  },
+  "2:dictation-vowel-length": {
+   "title": "Diktat: lang og kort vokal",
+   "objective": "Elevene lytter til et ord, hører om vokalen er lang eller kort, skriver det og retter selv.",
+   "note": {
+    "mistake": "Eleven skriver med en gang ordet er sagt, uten å lytte ferdig, og «hest» blir «hesst» fordi alt nå skal ha to. I setningen forsvinner den store bokstaven når tankene er på konsonantene.",
+    "words": "Si: «Blyanten ligger til jeg har sagt ordet andre gang.» Ved rettingen: «Se hvor mye som er riktig. Hvor er det ene stedet du vil huske?»",
+    "watch": "Ingen skal levere inn antall feil eller sammenligne med naboen. Del heller ut det lettere arket, der bare konsonanten mangler, til dem som blir utrygge av hele ord, og la dem velge om de vil ta fem eller ti. Det vanskeligere arket har to spalter og to setninger. Se gjennom arkene etterpå: Gjør halve klassen den samme feilen, tar du en ny kort økt på den. Resten av emnet blir da repetisjon for dem som trenger det."
+   },
+   "routine": "Dag 1: vi øver på hvordan man gjør når det er diktat. Du sier ordet, sier en setning med det, og sier ordet igjen. Elevene hvisker det til seg selv, viser strek eller prikk i lufta og skriver. Prøv med fire ord på små tavler, som vises fram samtidig. Dag 2: arket. Ti ord og én setning: Katten sover på en stol. Etterpå får alle fasiten på tavla og retter selv med en annen farge: Var det vokalen, konsonanten eller punktumet? Hver elev skriver ned ett ord den vil øve mer på, og legger lappen i en boks. Neste morgen henter du lapper fra boksen."
+  },
+  "1:unscramble-sentence#finn-ordet-som-star-forst": {
+   "title": "Sett ordene i rekkefølge: hvilket ord står først?",
+   "objective": "Elevene bygger en setning av ordkort og finner ut hvilket ord som står først, og hvilket som står sist.",
+   "note": {
+    "mistake": "Ordene skrives i den rekkefølgen de ligger på arket. I spørsmålene havner «hvor» midt i, fordi eleven begynner med personen uansett.",
+    "words": "Si: «Les kortene høyt. Hvilket høres ut som en begynnelse?» Når setningen står der: «Les den som om du forteller det til bestemor. Ville du sagt det slik?»",
+    "watch": "Kortene viser ikke stor bokstav på det første ordet i spørsmålene; den må eleven huske selv. Navnene er lette å begynne med, og derfor er spørsmålene en god test på om eleven leser hele setningen. Elever som har lært et annet språk først, trenger å høre setningen flere ganger før de bygger den; la dem si den til deg. Det lettere arket har korte setninger, det vanskeligere har seks kort i hver oppgave."
+   },
+   "routine": "Dag 1: levende setning. Fem elever får hvert sitt kort: Theodor, finner, to, små, kaker. De stiller seg opp feil, og klassen flytter dem til det høres riktig ut. Så legger du et punktum på gulvet: Hvem må stå ved siden av det? Og hvem får den store bokstaven? Prøv spørsmålet også: hvor er mine kaker? Dag 2: arket. Ett kort i hver oppgave har punktum eller spørsmålstegn, og det er en fin ledetråd om slutten. Elevene leter etter ordet som må stå først, skriver setningen og leser den høyt for en venn. Kan den sies på en annen måte også?"
+  },
+  "2:sentence-boundaries": {
+   "title": "Hvor slutter setningen? Stor bokstav og punktum",
+   "objective": "Elevene hører hvor en setning slutter, og skriver den med stor bokstav først og punktum til slutt.",
+   "note": {
+    "mistake": "Punktum havner på slutten av hver linje i stedet for der setningen er slutt. Eller hele teksten blir én lang setning med «og» mellom alt.",
+    "words": "Si: «Les det høyt og stopp der stemmen din går ned. Sett punktumet akkurat der.» Etterpå: «Hvilken bokstav får stå først i den neste?»",
+    "watch": "T-baner, seilbåter, ambulanser og gaffeltrucker på det første arket kan være harde å skrive av; her er det bokstaven og punktumet som teller. På det vanskeligere første arket passer det også et spørsmålstegn noen steder, så si det på forhånd. Fra nå av har dere én fast rutine: Når en tekst er ferdig, leser eleven den høyt med blyanten i hånda og setter punktum der stemmen stopper. Gjør det hver gang, og du slipper å rette så mye."
+   },
+   "routine": "Dag 1: les en tekst høyt uten å puste eller stoppe. Hva var galt? Les den om igjen, og la elevene klappe der setningen er slutt. Så skriver dere to av setningene på tavla og setter inn store bokstaver og punktum med rødt. Dag 2: setningene på første ark har mistet alt sammen. Elevene skriver dem riktig, også navnene. Dag 3: det andre arket har to setninger som henger sammen uten tegn: «oliver finner to pingviner jakob liker pingviner». Hvem gjør noe i den første? Hvem gjør noe i den andre? Der går grensen. Den som vil, øver mer i Doktor Fjærs setningsklinikk."
+  },
+  "2:sentence-types": {
+   "title": "Punktum, spørsmålstegn eller utropstegn?",
+   "objective": "Elevene velger tegnet som passer til slutt i setningen, og leser setningen slik tegnet sier.",
+   "note": {
+    "mistake": "Utropstegn overalt, gjerne tre på rad, fordi det er gøy å skrive. Spørsmål uten spørreord, «Får jeg være med», får ofte punktum.",
+    "words": "Si: «Får du et svar hvis du sier dette? Da er det et spørsmål.» Og om utropstegnet: «Roper du dette, eller sier du det bare?»",
+    "watch": "Noen setninger tåler mer enn ett tegn. «Kom, så løper vi» kan sies rolig også; godta punktum når eleven leser setningen slik. Det som skal sitte, er at spørsmål får spørsmålstegn. På det vanskeligere arket mangler også de store bokstavene. Legg merke til utropstegn i tegneserier og på skilt de neste dagene; elevene ser dem over alt når de først har begynt å lete."
+   },
+   "routine": "Dag 1: skriv «Du kommer» på tavla. Sett punktum og les. Bytt til spørsmålstegn: Hva skjer med stemmen? Og med utropstegn? Klassen leser i kor etter tegnet du holder opp. Så går hver gruppe rundt med de tre tegnene på pinner og finner en setning til hvert. Dag 2: arket. Først seks setninger, så en samtale mellom to venner der hvert tegn mangler. Les samtalen med to stemmer når den er ferdig, for da hører man om noe ikke stemmer. Til slutt skriver hver elev et ordentlig spørsmål til en i klassen og får svar på den samme lappen."
+  },
+  "2:sentence-boundaries#hvilket-tegn-passer-til-slutt": {
+   "title": "Forteller eller spør setningen? Velg tegn til slutt",
+   "objective": "Elevene skriver setninger med stor bokstav og velger selv mellom punktum og spørsmålstegn.",
+   "note": {
+    "mistake": "Eleven ser etter spørreordet og blir lurt av «har du sett noen pingviner», som spør uten å begynne på hv. Navn midt i setningen mister den store bokstaven.",
+    "words": "Si: «Les den for meg. Ventet du på svar?» Ved navn: «Hvem er dette? Da får hun stor bokstav, uansett hvor hun står.»",
+    "watch": "Skrivemåten på dyrenavn retter du ikke nå; de står på arket og kan skrives av. Det første arket er kort med vilje, så elevene kan skrive pent på linjene: La g, j og p få halen sin under linja. Det finnes ikke noe lettere av det første arket; ta heller den første setningen sammen. På det vanskeligere andre arket er utropstegnet med i boksen. Det trengs ikke, men passer til «Jakob vil ha fem hatter!» hvis eleven mener det sånn."
+   },
+   "routine": "Dag 1: spørsmål og svar i to rekker. Den ene rekka har spørsmål på lapper, den andre har svar, og alle leter etter den de hører sammen med. Når parene er funnet, leser de høyt og viser tegnet i lufta: en prikk eller en krok med prikk under. Dag 2: første ark, tre setninger om dyr. «hvem har flest elefanter» spør, «vi ser mange pandaer» forteller. Dag 3: det andre arket er vanskeligere, for der står to setninger i ett, og i to av oppgavene er den ene et spørsmål. Hvor begynner det noe nytt? Hvem eller hvor kan være et spor, men i den siste oppgaven må dere høre det."
+  },
+  "2:capitals-special-names": {
+   "title": "Stor bokstav i navn på folk og steder",
+   "objective": "Elevene skriver navn på folk, dyr og steder med stor bokstav og vet at dager, måneder og språk har liten.",
+   "note": {
+    "mistake": "«Mormor» og «hunden» får stor bokstav fordi de er viktige, mens tromsø skrives med liten. Dager og måneder får stor, særlig hos dem som har sett engelsk.",
+    "words": "Spør: «Er dette navnet på én bestemt, eller finnes det mange?» «By» og «Voss», hva er forskjellen? Så: «Hva heter hunden?»",
+    "watch": "Et ord kan ha stor bokstav av to grunner, fordi det står først, eller fordi det er et navn. Skill de to når du roser. På noen andre språk, engelsk er ett av dem, skriver man dager og språk med stor bokstav; si gjerne at regelen er annerledes, ikke at eleven tar feil. Det vanskeligere arket lar elevene skrive hele setninger og svare på tre spørsmål om seg selv. Ingen trenger å skrive full adresse."
+   },
+   "routine": "Dag 1: et kart over Norge på storskjermen. Hvor har vi vært? Skriv stedene på tavla: Voss, Tromsø, Molde. Hva har de felles? Legg til folk og dyr: Leila, Omar, hunden Bella. Så kommer det som er vanskelig: fredag, juli, norsk, jul. Tegn to øyer, STOR og liten, og la elevene legge kort på riktig øy. Dag 2: arket. Først finner de ordene som skal ha stor bokstav i fem setninger, og der er det første ordet i setningen også med. Avslutt med noe som skal brukes: Hver elev skriver navnet på seg selv, gata eller bygda og ett sted den vil reise til."
+  },
+  "2:question-words": {
+   "title": "Spørreord: hvem, hva, hvor, når, hvorfor og hvordan",
+   "objective": "Elevene lager spørsmål som passer til et svar, og bruker spørreordene riktig.",
+   "note": {
+    "mistake": "Eleven spør om det som ikke er uthevet: «Hvem finner husken?» «Hvor» og «hvem» byttes om fordi de ser like ut, og «hvordan» blir til «hvorfor».",
+    "words": "Si: «Sett fingeren på det uthevede ordet. Er det en person, en ting, et sted eller en tid?» Så: «Hvilket ord spør etter det?»",
+    "watch": "H-en i hv-ordene høres ikke, og mange skriver «vem» og «va». La en plakat med de seks ordene henge framme, og godta at de skrives av; hv kommer tilbake på nyåret. Den aller første oppgaven spør etter et antall, «Hvor mange sklier ser Noah?»; ta den sammen. Ordstillingen er like viktig: «Hva Emma finner?» retter du ved å si spørsmålet selv. På det vanskeligere første arket er to deler uthevet, og da trengs det to spørsmål. Den som er ferdig, kan lage en gåte med bare svar."
+   },
+   "routine": "Dag 1: jeg har svaret, hva er spørsmålet? «Klokka seks.» «I sofaen.» «Tuva.» Elevene roper ut spørsmål, og dere henger hvert svar under et spørreord. Hvilket ord spør etter en grunn? Hvilket etter måten noe skjer på? Dag 2: det første arket. Les svaret, se på ordene som er uthevet, og skriv spørsmålet som passer: «Emma finner husken.» Hva finner Emma? Dag 3: et bilde og seks spørreord på det andre arket. Nå kan elevene spørre om hva de vil, og etterpå bytter de ark og svarer på hverandres spørsmål. Fine spørsmål får stå på tavla resten av dagen."
+  },
+  "1:joining-words": {
+   "title": "Og, men, for og så: bind setningene sammen",
+   "objective": "Elevene velger bindeordet som passer mellom to setninger, og skriver komma foran det.",
+   "note": {
+    "mistake": "«Og» brukes til alt. «For» og «så» byttes om, slik at grunnen og følgen havner på feil side: «Jonas glemte sekken, for han må låne en blyant.»",
+    "words": "Spør: «Hva kom først? Hva førte det til?» Eller: «Ble du overrasket over den andre delen? Da passer men.»",
+    "watch": "I dagligtalen sier de fleste «fordi» der arket har «for», og det er like riktig; da skal det ikke være komma. I de seks setningene står kommaet der; i oppgave 2 skriver elevene det selv. Minn om det, men tell det ikke som feil. På det lettere arket velger de bare ordet, på det vanskeligere velger og skriver de alt selv. Bruk ordene i skriveøkta senere i uka: Hver elev setter ring rundt ett «og så» i en gammel tekst og bytter det ut."
+   },
+   "routine": "Dag 1: to elever holder hver sin setning, og en tredje er bindeordet i midten. «Sola skinner» og «det er kaldt». Prøv alle fire: og, men, for, så. Hva skjer med meningen? Hvilke går ikke? Hazels ordbru gir flere å prøve sammen på storskjermen. Dag 2: arket. Seks setninger mangler bindeord. Elevene sier hva den andre setningen gjør: Legger den til noe, snur den, forklarer den eller viser den hva det førte til? Nederst binder de to setninger sammen med for. Da må de også huske komma."
+  },
+  "2:expansion-test": {
+   "title": "Bygg ut setningen: hvor, når og hvordan?",
+   "objective": "Elevene gjør en kort setning lengre med ord som svarer på hvor, når og hvordan.",
+   "note": {
+    "mistake": "«I går Elsa badet.» Tidsordet flyttes, men verbet blir stående. Andre legger på så mye at setningen ikke lenger henger sammen.",
+    "words": "Si: «Hvor løp reven? Bra, sett det inn. Når?» Når ordene er flyttet: «Hvilket ord kommer rett etter i går? Hør: I går … badet … Elsa.»",
+    "watch": "Hopp over navnet på regelen; elevene trenger å høre mønsteret mange ganger, og særlig de som har norsk som andrespråk. La dem flytte på ordkort. «Hvordan» trengs ikke på grunnarket, men hører med i samtalen: forsiktig, uten en lyd, sammen. På det lettere arket ringer elevene rundt spørsmålet som passer til hver bit, på det vanskeligere retter de en setning med feil rekkefølge. Ta fram strimlene når dere skal skrive fortelling etter jul."
+   },
+   "routine": "Dag 1: «Reven løp.» Ferdig? Send en lang papirstrimmel rundt i klassen. Den første gruppa legger til hvor, den neste når, den tredje hvordan. Les hele den lange setningen høyt til slutt. Er den blitt bedre, eller bare lengre? Dag 2: arket. Elevene bygger ut to setninger til bilder og flytter så på ordene: «Elsa badet i elva i går.» Hva skjer hvis vi begynner med i går? «I går badet Elsa i elva.» Verbet hopper fram på plass nummer to! Hver elev velger sin beste setning og skriver den på en strimmel til veggen."
+  },
+  "2:partner-reading": {
+   "title": "Lesemakkere: vi leser sammen",
+   "objective": "Elevene leser annenhver linje med en venn, venter før de hjelper og sier noe som var bra.",
+   "note": {
+    "mistake": "Den som er god til å lese, sier ordet med en gang, og vennen slutter å prøve. Eller begge leser hver sin linje uten å høre på den andre.",
+    "words": "Lær dem tre setninger: «Vil du ha hjelp?» «Jeg gir deg den første lyden.» «Jeg likte at du prøvde om igjen.»",
+    "watch": "Sett sammen to som er trygge på hverandre, og bytt ikke for ofte. Hold klokka og ordtellingen utenfor; målet er at teksten henger sammen. Ordene øverst på noen av arkene, etasjer, rolig og hjelpen, leser dere sammen først. Det lettere arket begynner med reglene og lar elevene lese to linjer hver; på det vanskeligere deler de teksten selv. Fra nå av kan lesemakkerne lese småbøkene sammen, ti minutter tre ganger i uka."
+   },
+   "routine": "Dag 1: les «Heisen stopper» sammen med en elev foran klassen. Stopp på et ord, og la eleven vente. Fem sekunder er lenge! Først når vennen vil ha hjelp, kommer den første lyden. Lag regler ut fra det dere så: Vi sitter ved siden av hverandre, vi peker under linja, vi venter. Dag 2: to og to med arket. De leser annenhver linje, bytter og leser igjen, og skriver to ord de må øve på. Snakk sammen: Hvordan har Aron det når heisen står stille? Etterpå sier hver lesemakker én ting vennen gjorde bra, og det skal være noe bestemt."
+  },
+  "2:reading-in-phrases": {
+   "title": "Lesebuer: les med flyt",
+   "objective": "Elevene leser ordene som hører sammen i én bue, slik at teksten høres ut som når vi snakker.",
+   "note": {
+    "mistake": "Buene tegnes like lange, tre ord hver gang, og da havner «på» i én bue og «svømming» i den neste. Når eleven leser fort, forsvinner også punktumene.",
+    "words": "Si: «Hvilke ord vil ikke skilles?» Prøv: «Hør: går Amina på … svømming. Er det slik vi snakker? Hvor kan vi puste?»",
+    "watch": "Det er ikke bare én riktig løsning. Buer som holder sammen hvem, hva som skjer og hvor, er gode. Flyt er ikke fart: Den som skynder seg gjennom, skal høre seg selv, gjerne med hånda bak øret. Leser eleven fremdeles hvert ord lyd for lyd, er dette for tidlig; gi den en småbok på et lavere trinn og kom tilbake. Det lettere arket har buene ferdig tegnet, det vanskeligere har ingen."
+   },
+   "routine": "Dag 1: les en linje på to måter, først ett-og-ett-ord, så i buer. Hva var lettest å forstå? Lesebuer på storskjermen viser hvordan ordene henger sammen: etter skolen / går Amina / på svømming. Klassen leser i kor mens du trekker buene i lufta. Dag 2: arket med teksten om Amina som lærer å flyte. Elevene tegner buer under de siste linjene selv, leser to ganger og fargelegger en ring for hver gang. Så bytter de med naboen: Tegnet vi likt? Avslutt med å lese hele teksten én gang til for en som ikke har hørt den."
+  },
+  "2:predict-and-check": {
+   "title": "Før jeg leser: hva tror jeg skal skje?",
+   "objective": "Elevene bruker spor i begynnelsen av en tekst til å gjette hva som kommer, og leser videre for å se om det stemte.",
+   "note": {
+    "mistake": "Eleven finner på noe spennende uten å bruke teksten: «Det er en drage.» Andre tør ikke gjette, fordi de er redde for at det blir feil.",
+    "words": "Spør alltid det samme: «Hva i teksten fikk deg til å tro det?» Når det ikke stemte: «Forfatteren lurte oss. Hvor gjorde hun det?»",
+    "watch": "Å gjette riktig er ikke målet, og derfor teller vi ikke hvem som fikk rett. Pass på dekkarket: Noen kikker, og det er forståelig, så la dem heller holde det for hverandre. På det lettere arket velger elevene mellom tre forslag, på det vanskeligere mangler slutten, og de skriver den selv. Spør «hva tror du skjer nå?» også når du leser høyt etter matpakka, for det er der det blir en vane."
+   },
+   "routine": "Dag 1: legg en eske med hull i på kateteret. Rist forsiktig. Hva er inni? Hvordan vet dere det? Skriv ordene «jeg tror … fordi …» på tavla. Les så en bildebok klassen ikke kjenner, stopp på to steder og la alle gjette med en grunn. Dag 2: arket. Dekk til siste del med et ark! Elevene leser begynnelsen om pakken på trappa, finner to ord som gir dem et spor, og skriver hva de tror. Så tas dekkarket bort, og resten leses. En robotkatt! Hvor mange tenkte på et dyr? Det var et godt forslag likevel, for sporene pekte dit."
+  },
+  "2:hard-words-detective": {
+   "title": "Når et ord er vanskelig",
+   "objective": "Elevene stopper ved ord de ikke forstår, og bruker setningene rundt til å finne ut hva de betyr.",
+   "note": {
+    "mistake": "Eleven hopper over ordet og leser videre uten å merke at den ikke forstår. Eller den spør med en gang, før den har lest setningen ferdig.",
+    "words": "Si: «Fint at du stoppet! Les setningen etter også.» Og: «Hva kan det være, siden bare én kan gå der om gangen?»",
+    "watch": "Å si «det ordet vet jeg ikke» skal være noe å være stolt av; gjør det selv når dere leser. Naust og sti er lette for noen og helt nye for andre, alt etter hvor de bor, så spør først. Noen ord blir aldri forklart i teksten, og da er det riktig å spørre eller slå opp. Heng ordene på en ordvegg med tegning. På det lettere arket velger elevene mellom to forklaringer, på det vanskeligere skriver de forklaringen selv."
+   },
+   "routine": "Dag 1: skriv «Hun la nøklene på kommoden» eller en annen setning med et ord mange ikke kjenner. Hva kan man gjøre? Samle svarene på en plakat: lese om igjen, lese videre, se om ordet ligner et annet, spørre noen. Les så «Ved fjorden» sammen og stopp ved naust. Hvilken setning hjelper oss? «Det er et hus for båter.» Dag 2: på arket finner elevene ut hva sti og tåke betyr, og setter strek under det som forklarer dem. Siste del er en ordjakt i bøkene: Hver elev finner et ord den lurer på, og klassen prøver om boka selv gir svaret."
+  },
+  "2:pictures-in-the-head": {
+   "title": "Bilder i hodet: les og tegn",
+   "objective": "Elevene lager seg et bilde av det de leser, og finner ordene som ga dem bildet.",
+   "note": {
+    "mistake": "Tegningen blir en hytte fra egne ferier: fin, men med sommer, sol og flagg. Småordene mellom, foran og over blir lest forbi, og da står skiene på taket.",
+    "words": "Si: «Vis meg i teksten hvor skiene står.» Og: «Dette har du funnet på selv. Dette sto der. Begge deler er lov, men vet du hva som er hva?»",
+    "watch": "Kunsten er ikke det vi ser etter. En strek med to ski foran døra er nok, og den som ikke liker å tegne, kan legge brikker eller fortelle. Det er helt greit om noen ikke ser bilder inni seg; de kan bruke ordene med strek under. På det lettere arket er ordene allerede merket, på det vanskeligere skriver elevene en beskrivelse som en venn skal tegne etter."
+   },
+   "routine": "Dag 1: lukk øynene. Les «Hytta om kvelden» høyt én gang og langsomt. Hva så dere? Hvilken farge hadde snøen? Mange har et svar som ikke sto i teksten, og det er lov: Hodet fyller ut. Finn sammen hvilke ord som faktisk står der. Dag 2: arket. Elevene leser selv, setter strek under ordene for farge, størrelse og sted og tegner det de ser. Så går tegningene på rundtur. Ligner de på hverandre? Hva er med på alle? Les teksten en siste gang mens hver elev peker på sin egen tegning."
+  },
+  "2:questions-on-and-between-lines": {
+   "title": "Svaret på linja og mellom linjene",
+   "objective": "Elevene vet om svaret står rett ut i teksten, eller om de må tenke seg til det.",
+   "note": {
+    "mistake": "Alt skal stå i teksten: «Det står ikke noe om hvorfor.» Eller motsatt: Eleven svarer fritt ut fra egen erfaring og ser ikke på teksten i det hele tatt.",
+    "words": "Si: «Finn setningen som ga deg ideen.» Til den som sier at det ikke står der: «Nei, forfatteren sier det uten å si det. Hvordan ser man ut når noe er surt?»",
+    "watch": "Også når svaret er mellom linjene, må det henge på noe i teksten; derfor er pekefingeren viktigere enn ringen. Noen barn, særlig de som lærer norsk, forstår ordene, men ikke hintet i «Det var … friskt». Spill det for dem. På det lettere arket finner elevene svar som står på linja, og på det vanskeligere bare dem som må tenkes ut. Bruk ordene «på linja» og «mellom linjene» hver gang dere snakker om en tekst framover."
+   },
+   "routine": "Dag 1: «Ola kom inn med dryppende støvler og en våt paraply.» Hvordan var været? Hvor står det? Ingen steder, men vi vet det! Tegn to tegn på tavla, en linje og et mellomrom, og sorter noen spørsmål til en bok dere kjenner. Dag 2: les «Omar og Live selger» sammen, for den er morsom. Rektor tar en stor slurk, øynene blir smale … Hva er feil med safta? På arket ringer elevene rundt svaret og viser om det sto på linja eller mellom linjene. La dem peke på linja som hjalp. Til slutt spiller to elever rektor og Omar."
+  },
+  "2:tell-the-most-important": {
+   "title": "Fortell det viktigste med tre setninger",
+   "objective": "Elevene gjengir en kort fortelling med tre setninger: hvem og hva de vil, hva som blir vanskelig, og hvordan det går.",
+   "note": {
+    "mistake": "Eleven husker best det som var morsomt, at Vera fikk vann i støvlene, og tror at det er det viktigste. Eller alt gjenfortelles fra begynnelse til slutt.",
+    "words": "Si: «Du får bare tre setninger. Hvilke beholder du?» Og: «Hvis jeg ikke får vite dette, skjønner jeg da hvordan det gikk?»",
+    "watch": "En morsom detalj er ikke feil, den er bare ikke det viktigste; det er lov å savne den. Rekkefølgen skal være på plass før dere snakker om hva som er viktigst. På det lettere arket kobler elevene tre setninger til tre spørsmål, på det vanskeligere skriver de alt med egne ord og finner på en ny overskrift. Ta tre fingre i bruk hver gang noen forteller om en bok de har lest hjemme eller i leseøkta."
+   },
+   "routine": "Dag 1: fortell om en film på ett minutt, med altfor mange detaljer. Spør klassen: Hva handlet den om? Tegn tre fingre på tavla: hvem og hva vil de, hva blir vanskelig, hvordan går det. Så prøver dere en historie alle kan, Bukkene Bruse, på tre setninger. Dag 2: «Ved bekken» leses to ganger. På arket setter elevene setningene i rekkefølge og finner den som sier det viktigste i hele fortellingen. Er den flate steinen viktig? Prøv å ta den bort. Avslutt med at to og to forteller den for hverandre på tre fingre, uten å se på arket."
+  },
+  "2:hard-and-soft-vowels": {
+   "title": "K, g og sk foran i og y: kino, gi og ski",
+   "objective": "Elevene hører at k, g og sk får en ny lyd foran i og y, og leser og skriver ord der det skjer.",
+   "note": {
+    "mistake": "«Kjylling» og «jitar»: Eleven skriver det den hører. Ved lesing blir kino til «kk-ino», fordi k alltid har hatt én lyd.",
+    "words": "Si: «Se på bokstaven etter. Er det i eller y? Da må k-en skifte stemme.» Ved skriving: «Du hører riktig. Hvordan skriver vi den lyden når i kommer etter?»",
+    "watch": "Regelen har noen hull. I geit og skøyter kommer den nye lyden foran ei og øy, og i lånord som gitar holder g-en på den vanlige lyden. Ta dem når de dukker opp, som funn. Noen steder sier folk ordene på en annen måte; det er dialekt, ikke feil, og ordet skrives likt. Kirsebær, skinke og skuffe er ord noen må få forklart. På det vanskeligere arket forteller elevene regelen til en venn og skriver ord du leser opp."
+   },
+   "routine": "Dag 1: skriv katt, kopp, ku og kylling. Les dem. Hva skjedde med k-en i den siste? Fortsett: gås, gate, gi. Og sko, skole, ski. Hvem er det som bestemmer? Bokstaven etter! Elevene leter i klassens bøker etter ord med ki, ky, gi, gy, ski og sky og roper når de finner et. Dag 2: ti ord på arket sorteres i to grupper, vanlig lyd eller ny. Så skriver elevene k, g eller sk til bildene. Til slutt dikterer du fem ord fra tavla, og alle sjekker med regelen: Kommer det i eller y etter?"
+  },
+  "2:sj-sound": {
+   "title": "Sj-lyden: sj, skj og sk",
+   "objective": "Elevene kjenner tre måter å skrive sj-lyden på og velger riktig i ord de bruker ofte.",
+   "note": {
+    "mistake": "«Sjinke» og «sji»: Eleven bruker sj overalt fordi det var det første den lærte. Noen skriver bare s eller sh.",
+    "words": "Si: «Du har hørt lyden helt riktig. Hvilken bokstav kommer etter den? Er det i eller y?» Hvis ikke: «Da må vi huske det. Se på veggen vår.»",
+    "watch": "La oss være ærlige med elevene: Det finnes ingen regel for når det er sj og når det er skj. Derfor lager dere tre ordlister og lærer få ord av gangen; skje, skjerf, sjø og sjokolade er et godt sted å begynne. På Østlandet høres sj-lyden også i norsk og vers, og et barn som skriver «nåsjk», har godt øre. På det lettere arket velger elevene mellom de tre, på det vanskeligere leser du opp ord og de retter fire feil."
+   },
+   "routine": "Dag 1: hvilken lyd sier du når noen skal være stille? Sjjj! Samle ord med den på tavla uten å tenke på bokstavene: sjiraff, skje, ski, sjokolade, sky, skjerf. Skriv dem så opp og finn tre farger for tre skrivemåter. Foran i, y og øy er det oftest sk. Resten må vi huske. Dag 2: arket. Skriv det som mangler til åtte bilder, velg ord til setningene om den blide sjåføren, og lag en egen setning med to sj-ord. Den som får tre i samme setning, leser den høyt så fort den klarer: Sjiraffen skjenket sjokolade til sjåføren."
+  },
+  "2:tj-sound": {
+   "title": "Kj-lyden: kj, k og tj",
+   "objective": "Elevene kjenner tre måter å skrive kj-lyden på og skriver vanlige ord som kjole, kino og tjue.",
+   "note": {
+    "mistake": "«Skjole» for kjole og «sjino» for kino. Uttalen og skrivemåten henger sammen her, og et barn som sier sj, skriver også sj. Tjue blir gjerne «kjue».",
+    "words": "Si: «Kjole står på kj-veggen. Se på det, lukk øynene, skriv det.» Ikke: «Hør forskjellen», for mange barn hører den ikke.",
+    "watch": "Svært mange barn sier kj og sj likt, og det er ikke en uttalefeil du skal rette. De må bruke øynene og hukommelsen i stedet for øret, så ordveggen er ekstra viktig nå. Foran i og y skriver vi nesten alltid bare k; det kjenner de fra forrige økt. Tjern og tjære er nye ord for mange: et lite skogsvann og det svarte, seige man smører på trebåter. Det vanskeligere arket har ord du leser opp, og tar med en tullesetning."
+   },
+   "routine": "Dag 1: en katt som freser, sier nesten kj! Kjenn etter: Luften går over tunga, midt i munnen. Lek Kims lek med kjeks, en kjele, en kikkert og lappen med tallet 20; dekk til, ta bort én, og den som sier hva som mangler, må si hele ordet tydelig. Dag 2: arket. Elevene skriver kj, k eller tj til åtte bilder. Hvor mange ord med tj finner vi? Det er så få at vi kan lære de vanligste utenat: tjue, tjern, tjære, tjene. Avslutt med en setning der to kj-ord får være sammen: Kirsten kjøper kjeks."
+  },
+  "2:sj-or-tj": {
+   "title": "Sj eller kj? Sorter ordene",
+   "objective": "Elevene ser på begynnelsen av ordet, avgjør om det er et sj-ord eller et kj-ord, og velger riktig ord i en setning.",
+   "note": {
+    "mistake": "Eleven sorterer etter lyden og er usikker, i stedet for å se på bokstavene. Kikkert og kirke havner feil fordi det bare står k.",
+    "words": "Si: «Du trenger ikke høre det, du kan se det. Er det en s der?» Etterpå: «Hvilket av de to ordene kan ligge på en stol?»",
+    "watch": "Hold deg til bokstavene, også når du selv hører stor forskjell; dette skal være en oppgave alle kan løse. Skikk, kjær og skjær på arket trenger en forklaring: En skikk er noe vi pleier å gjøre, et skjær er en stein i sjøen. Skinn og skyss forklarer du når dere sorterer. Lag gjerne et par med kinn og skinn til veggen. På det lettere arket ringer elevene rundt kj eller sj, det vanskeligere har fem par å velge mellom og fire ord som er feil skrevet. En morsom avslutning er tungebryteren «Kjell kjøpte sju kjoler», sagt sakte."
+   },
+   "routine": "Dag 1: ordkort på gulvet og to rockeringer, den ene for sj, den andre for kj. Elevene trekker et kort, leser det og legger det der det hører hjemme. Hvilke bokstaver avslørte det? Gå så løs på parene som bare er litt ulike: kinn og skinn, kjær og skjær, kyss og skyss. Dag 2: arket med åtte ord å sortere og setninger der bare det ene av to ord gir mening. Etterpå skriver to og to en liten huskeregel til plakaten: «Ser du s først? Da er det sj-lyden.» Les den for klassen og sjekk om den alltid stemmer."
+  },
+  "2:spelling-rules#regeldetektiven": {
+   "title": "Regeldetektiven: finn bokstavene som følger regelen",
+   "objective": "Elevene finner de doble konsonantene i ord de leser, og velger mellom t og tt til bilder.",
+   "note": {
+    "mistake": "Eleven ringer rundt to bokstaver som står ved siden av hverandre, men ikke er like: tr i trapp, kr i krukke. På det andre arket velges tt fordi bildet er av noe kort.",
+    "words": "Si: «To helt like bokstaver, det er sporet. Hva kan du si om vokalen foran?» Og: «Si tomat med lang a. Tomatt? Nei.»",
+    "watch": "Dette er repetisjon med vilje, noen uker etter at dere lærte regelen. Se hvem som bruker den uten å bli minnet på det. Det vanskeligere første arket handler om sj-lyden, med garasje, innsjø og bandasje, og passer til dem som er trygge på dobbel konsonant. Kamskjell er et ord som må forklares. Det holder med ett av de to arkene for dem som skriver langsomt."
+   },
+   "routine": "Dag 1: vi er detektiver, og sporene er bokstaver. Skriv ti ord på tavla, fra begge rettskrivingsemnene: sekk, sjakk, hatt, ski, krukke, kjeks … Hvilke følger regelen om kort vokal? Hvilke har sj- eller kj-lyd? Bruk to farger. Så det første arket: Les ordet, sett ring rundt de doble konsonantene og skriv dem i ruta. Dag 2: det andre arket går den andre veien. Bildet viser ordet, og eleven bestemmer om det skal være t eller tt. Avslutt i skrivebøkene: Hver elev skriver tre ord den nå er sikker på, og ett den vil ha hjelp med."
+  },
+  "K:read-decodable-text#smabok-med-sj-og-kj": {
+   "title": "Småbok med sj-lyden og kj-lyden",
+   "objective": "Elevene leser en liten bok der de møter ordene de har øvd på, og snakker om hva som skjedde.",
+   "note": {
+    "mistake": "Eleven husker teksten fra første gang og forteller i stedet for å lese. «Skitten» blir «kitten» eller «s-kitten».",
+    "words": "Si: «Legg fingeren under ordet du sier.» Ved skitten: «Sk foran i. Hvilken lyd er det?» Og når det gikk bra: «Nå leste du det som en sjørøver ville sagt det!»",
+    "watch": "Bøkene ligger på steg 14 og 15 i småbokrekka. Leser eleven tungt, tar du en bok fra steg 11 eller 13 og lar den lese «Sjørøver Skjegg» sammen med deg; den som leser lett, kan få flere fra steg 15 og videre. «Til overs» i den andre boka betyr at noe er igjen når alle har fått. Ta bøkene med hjem i en konvolutt, så hører de derfra hvor mye elevene har lært siden august."
+   },
+   "routine": "Dag 1: brett boka sammen. Varm opp med ordene sjiraff, skjorte, skøyter, sjef, skygge og kanskje på tavla, og les så «Sjørøver Skjegg» med lesemakkeren, én side hver. Hvorfor vil ingen sitte sammen med ham? Hver gang noen leser et ord med sj-lyden, tar de seg på haka. Dag 2: les boka én gang til, og spill den: én er Skjegg, resten er mannskapet som roper «Æsj!», og bølgen kommer til slutt. Den andre boka, «Tjue kjeks», leser elevene alene eller hjemme. Hvor mange kjeks er spist når Ella kommer? Det kan både leses og regnes."
+  },
+  "2:read-and-answer": {
+   "title": "Les og svar: Oliver lærer å sykle og Mia mater fuglene",
+   "objective": "Elevene leser en kort fortelling to ganger og finner svarene på tre spørsmål i teksten.",
+   "note": {
+    "mistake": "Eleven svarer etter hukommelsen, for eksempel at sykkelen er rød, fordi den selv har en rød. Den som leser sakte, husker ikke begynnelsen når den kommer til spørsmålet.",
+    "words": "Si: «Du trenger ikke huske det, du kan se etter.» «Legg fingeren på linja der du fant det.» Når svaret ikke står der: «Hvordan viser Oliver at han ikke gir seg?»",
+    "watch": "Den første delen av svaret er alltid å gå tilbake til teksten, og det må dere øve på som en egen ting. På det lettere arket er setningene nummerert, og spørsmålet sier hvilken setning svaret står i; det passer for dem som ellers leter gjennom alt på nytt. Det vanskeligere har et spørsmål som skal besvares med egne ord. Tre dager holder for to tekster. Marlos lupe på skjermen øver på det samme: å finne beviset."
+   },
+   "routine": "Dag 1: spørsmål før lesing. Se bare på overskriften «Oliver lærer å sykle». Hva tror dere vi får vite? Les teksten én gang for å bli kjent med den og én gang med blyant i hånda. På arket ringer elevene rundt svaret, og de skal kunne vise linja det står i. Dag 2: «Mia mater fuglene» leser de med lesemakkeren. Hvorfor kommer kjøttmeisene til treet? Det står ikke rett ut. Dag 3: gå ut og se om det er fugler i skolegården, og heng opp en meisebolle hvis det er kaldt nok. Hva står det egentlig på pakken om hvordan den skal henges?"
+  },
+  "2:read-and-answer#les-og-svar-akebakken-og-bollene": {
+   "title": "Les og svar: akebakken og bollene",
+   "objective": "Elevene leser to fortellinger om hverdagen og svarer på hvem, hva og hvordan.",
+   "note": {
+    "mistake": "Alle tre svarene kunne vært sanne i virkeligheten, og da velger eleven det den synes er morsomst. «Han smaker på den rå» får mange til å le, og ringen havner der.",
+    "words": "Si: «Kan være. Men hva står det her?» Og når eleven finner det: «Les den setningen høyt for meg.»",
+    "watch": "Tekstene handler om ting ikke alle barn gjør. Noen har aldri akt, og noen baker andre slags brød hjemme; spør, og la dem fortelle. Rå bolledeig skal ikke smakes på i virkeligheten heller, og det kan du gjerne si her. På det vanskeligere arket må eleven tenke seg til hvordan Jakob har det når han smaker den første bollen. Den som blir fort ferdig, skriver to setninger til om hva som skjer etterpå."
+   },
+   "routine": "Dag 1: lytt først. Les «Akedag i bakken» med stor innlevelse mens elevene ligger på gulvet. Hvor var akebakken? Hvem satt foran? Så leser de selv og svarer på arket. Dag 2: «Jakob baker boller». Sett setningene i rekkefølge først, muntlig: Hva gjorde de før bollene kom i ovnen? Hvordan merket Jakob at de stekte? Svaret er lukten, og det er en fin ting å lete etter i andre tekster også: Hva ser, hører og lukter de som er med? Avslutt med at hver elev lager ett eget spørsmål til en av tekstene og stiller det til naboen."
+  },
+  "2:read-and-answer#les-og-svar-biblioteket-og-fisketuren": {
+   "title": "Les og svar: på biblioteket og på fisketur",
+   "objective": "Elevene leser litt lengre tekster i sitt eget tempo og svarer på spørsmål om hva personene gjør og føler.",
+   "note": {
+    "mistake": "Eleven mister tråden halvveis og gjetter resten. Ord som sveiver, ørret og snøre stopper lesingen, og da blir de siste spørsmålene tilfeldige.",
+    "words": "Si: «Stopp der. Hva vet du så langt?» Ved et vanskelig ord: «Hva gjør vi når vi ikke kjenner et ord? Les setningen etter.»",
+    "watch": "Nå får dere brukt lesestrategiene fra forrige emne: gjette, stoppe, spørre. Si navnet på dem når du ser at noen gjør det. Teksten skriver «boken» og «stangen», mens vi ofte sier «boka» og «stanga»; begge deler er bokmål. Det lettere arket har nummererte setninger. Etter dette emnet kan du se på arkene samlet: Klarer eleven det som står i teksten, men ikke det som må tenkes ut, trenger den mer høytlesing og samtale, ikke flere ark."
+   },
+   "routine": "Dag 1: tekstene er lengre nå, seks setninger. Del «På biblioteket» i to og stopp midtveis: Hva har skjedd til nå? Fortell det til en venn på én setning. Så resten, og så spørsmålene på arket. Hvordan vet vi at Ada liker boka? Hun sier det jo ikke. Dag 2: «Fisketur ved fjellvannet». Spill den første delen: Selma står helt stille med fiskestanga og venter. Hvor lenge klarer klassen å stå slik? Plutselig rykker det! Elevene leser selv, svarer og velger etterpå den ene setningen i teksten de likte best, og leser den høyt."
+  },
+  "2:cloze-context": {
+   "title": "Sett inn riktig ord i fortellingen",
+   "objective": "Elevene bruker setningen rundt til å finne ordet som mangler.",
+   "note": {
+    "mistake": "Ordene settes inn i den rekkefølgen de står i banken, eller første ord som passer til ett ord i setningen, tas uten at resten er lest: «En traktor galer.»",
+    "words": "Si: «Les forbi hullet. Hva gjør den?» Så: «Prøv ordet. Les hele setningen. Høres den riktig ut?»",
+    "watch": "Den som får ett ord feil, får gjerne to, fordi ordet da er brukt opp. La elevene skrive svakt med blyant og bytte. På det vanskeligere arket er det to ord til overs, og det må du si på forhånd. Tenk på elever som lærer norsk: De kan kjenne dyret, men ikke ordet; la dem se på bildene og si navnene før de leser. Mormors sykurv på skjermen har flere slike tekster til stasjonsarbeid."
+   },
+   "routine": "Dag 1: les høyt fra en bok, og host midt i en setning. «Katten klatret opp i et høyt … hrm!» Hva kan det være? Hvordan vet dere det? Kunne det vært noe annet? Tell hvor mange ord som passer, og se etter det som avgjør. Dag 2: arket har tre små fortellinger med hull og en ordbank. En regel: Les hele fortellingen før du skriver noe. «En sitter i eika og sier hu-hu.» Elevene skriver ordet, stryker det i banken og leser alt høyt til slutt. Stemmer det med de tre bildene?"
+  },
+  "2:two-versions-of-a-tale": {
+   "title": "To utgaver av et eventyr",
+   "objective": "Elevene sammenligner to måter å fortelle det samme eventyret på og finner hva som er likt og ulikt.",
+   "note": {
+    "mistake": "«Mons har glemt grøten.» Eleven tror at den ene utgaven er riktig og den andre feil. Eller den finner små ordforskjeller og ikke det som er viktig.",
+    "words": "Spør: «Hva må være med for at det skal være samme eventyr?» «Hva kan vi bytte ut?»",
+    "watch": "La gjerne dem som har hørt eventyr på et annet språk, fortelle om en utgave der. Slike fortellinger har vandret langt, og noen kjenner figurer som ligner på Askeladden. Han skjærer hull i sekken på magen i den gamle fortellingen; det kan du velge å utelate. På det lettere arket leter elevene bare etter det som er likt, på det vanskeligere velger de den beste fortelleren og sier hvorfor."
+   },
+   "routine": "Dag 1: fortell «Askeladden som kappåt med trollet» uten bok. Halvveis stopper du, og en elev forteller videre slik den kan det. Mange kjenner det litt annerledes, og hvem har rett? Alle! Eventyr ble fortalt lenge før noen skrev dem ned. Dag 2: Ruth og Mons forteller hver sin utgave på arket. Les dem med to stemmer. Hva spiser de hos Ruth, og hos Mons? Elevene fyller ut tabellen og ringer rundt det som er likt i begge. Til slutt lager dere klassens egen utgave på fem setninger, der trollet får ny størrelse, ny mat og ny slutt."
+  },
+  "2:play-a-character": {
+   "title": "Spill en figur: stemme og bevegelse",
+   "objective": "Elevene gir en figur stemme og kropp, og viser hvem den er uten å si det.",
+   "note": {
+    "mistake": "Alle figurer roper, for det er det som føles som teater. Eller eleven forteller hva figuren gjør i stedet for å gjøre det.",
+    "words": "Si: «Ikke fortell meg at reven er lur. Vis meg det med øynene.» Og: «Hvor tung er trollet? Gå slik!»",
+    "watch": "Ingen må spille foran alle; det er helt greit å gjøre det i paret, bak en hånddukke eller bare med stemmen. Fasiten på arket er et forslag. En bjørn kan godt ha lys stemme, hvis eleven kan si hvorfor. Rydd plass på gulvet, og avtal en stoppelyd før dere begynner. På det vanskeligere arket skriver elevene replikker mellom bjørnen og reven og bestemmer hvordan de skal sies."
+   },
+   "routine": "Dag 1: stå i ring. «God morgen», sier du som et trøtt troll. Nestemann sier det som en mus, så som en konge, en rev som vil lure noen, en bjørn som nettopp våknet. Hva forandret seg: stemmen, farten eller kroppen? Dag 2: arket. Tre figurer med hver sin replikk, og elevene velger høy eller lav, rask eller langsom, lys eller mørk. Så skriver de ett ord for hva kroppen gjør: tramper, lister seg, strekker hals. To og to spiller replikkene, og vennen gjetter hvem det er. Den som vil, viser fram for klassen."
+  },
+  "2:library-visit": {
+   "title": "Vi besøker biblioteket",
+   "objective": "Elevene vet forskjellen på fortellinger og faktabøker og finner bøker på biblioteket ved hjelp av hyllene.",
+   "note": {
+    "mistake": "Eleven leter etter fornavnet, siden det står først på forsiden. Mange tror også at alle bøker med dyr på forsiden er faktabøker.",
+    "words": "Si: «Se på etternavnet. Hvilken bokstav begynner det på?» Når eleven velger bok: «Les den første siden. Var det gøy? Da er det riktig bok.»",
+    "watch": "Ring biblioteket på forhånd, og spør om hvordan de ordner hyllene, for det er ikke likt overalt. Har dere ikke et bibliotek i nærheten, kan bokkassa fra kommunen eller skolebiblioteket gjøre samme nytten. La elevene låne bøker som er for vanskelige, hvis bildene er gode; noen av dem skal leses sammen med en voksen. På det lettere arket øver de på å skille de tre hyllene, det vanskeligere er en bokjakt som passer til selve besøket."
+   },
+   "routine": "Dag 1: før dere går. Legg ut ti bøker fra klassen. Hvilke er funnet på, hvilke handler om noe som finnes, og hvilke er tegneserier? På arket ordner elevene fire bøker etter etternavnet til forfatteren og finner ut hvor de må lete. Dag 2: på biblioteket. Hils på bibliotekaren, som viser hvor ting står. Hver elev får et oppdrag: en faktabok om et dyr, en fortelling av noen som begynner på M, en bok på nynorsk eller et annet språk. Så finner alle en bok de vil låne. Les den første siden sittende på gulvet før dere bestemmer dere."
+  },
+  "2:book-profile": {
+   "title": "Forfatter og illustratør: hvem har laget boka?",
+   "objective": "Elevene finner tittel, forfatter og illustratør på en bok og vet hva de to gjør.",
+   "note": {
+    "mistake": "Eleven skriver forlaget eller navnet på hovedpersonen i stedet for forfatteren. Illustratøren blir glemt, for navnet er skrevet med liten skrift.",
+    "words": "Si: «Se etter ordene av, tekst og illustrert av.» «Hvem sitt navn er størst? Hvem har tegnet, tror du?»",
+    "watch": "Av og til er forfatter og illustratør samme person, og noen bøker har også en oversetter. Vis hvor navnene står, både foran og på en av de første sidene. Lag en vane av det: Hver gang du leser en ny bok, leser en elev navnene høyt. Det lettere arket nøyer seg med å skille hvem som skriver, og hvem som tegner. Det vanskeligere er et kort elevene fyller ut om boka si; samle kortene i en perm."
+   },
+   "routine": "Dag 1: ta med en bildebok og dekk til forsiden. Les den første siden uten å vise bildene. Tegn det dere ser for dere! Sammenlign så med tegningen i boka. Noen valgte ordene, noen andre valgte fargene. Hvem? Navnene står på forsiden. Dag 2: arket begynner med «Ugla som ville sove». Etterpå skriver elevene tittel, forfatter og illustratør til boka de lånte på biblioteket, og tegner en ny forside til den. Heng forsidene opp som en liten bokhandel, og la elevene gå rundt og velge en de vil lese neste gang."
+  },
+  "2:reading-journal": {
+   "title": "Leseloggen min: hva jeg leser",
+   "objective": "Elevene skriver kort om det de har lest: hva de likte, hva de lurer på og hva som var rart.",
+   "note": {
+    "mistake": "«Boka var bra.» Hver dag. Eller eleven skriver av baksideteksten, eller gjenforteller alt fra begynnelsen.",
+    "words": "Spør: «Hvilken side vil du bla opp igjen? Hva skjedde der?» «Hva ville du spurt forfatteren om?»",
+    "watch": "Leseloggen er ikke en kontroll av hvor mye de leser. Tell ikke sider på tavla, og heng ikke opp lister. Det er lov å bytte bok, det gjør voksne også. En elev som skriver langsomt, kan tegne eller si setningen til deg. Det lettere arket viser hvordan Selma har gjort det. Skriv et lite svar i loggen av og til, så elevene ser at noen leser det: «Jeg har også lest den! Vent til du kommer til kjelleren …»"
+   },
+   "routine": "Dag 1: skriv den første siden sammen på tavla om boka du leser høyt nå. Dato, tittel, fra side til side. Så én setning: «Jeg lurer på hvorfor …» Vis at det kan stå noe negativt også. Dag 2: elevene leser i egen bok i ti minutter og fyller ut den første ruta på arket. De to neste rutene tar de i løpet av uka, med en ny begynnelse hver gang: Jeg likte, jeg lurer på, det rareste var. På fredag leser lesemakkerne for hverandre det de har skrevet. Har noen fått lyst på vennens bok? Så bytter dere."
+  },
+  "1:word-classes": {
+   "title": "Substantiv, verb og adjektiv: navn, det vi gjør, og hvordan det er",
+   "objective": "Elevene sorterer ord i navn på noe, noe man gjør, og hvordan noe er.",
+   "note": {
+    "mistake": "Eleven tenker på hva ordet handler om, ikke hva slags ord det er: Svømme havner sammen med havet. Farger blir sortert som ting.",
+    "words": "Si: «Kan jeg si å foran? Å hest? Nei. Å hoppe? Ja!» Og: «Kan en ball være grønn? Da sier grønn hvordan ballen er.»",
+    "watch": "Noen ord kan være to ting. Løp kan være noe vi gjorde og et løp vi er med på, og fly kan være noe du gjør og noe du ser på himmelen; det er slike oppdagelser som gjør dette gøy. Navnene substantiv, verb og adjektiv trenger de å høre mange ganger, men ikke kunne utenat ennå. Det vanskeligere første arket har bakervarer som eclair og croissant; si dem sammen. På tavla kan dere ha en liste for hver ordklasse og fylle på i mange uker."
+   },
+   "routine": "Dag 1: tre hjørner i rommet. Et skilt med «navn på noe», et med «noe vi gjør» og et med «hvordan noe er». Du sier et ord, og elevene går dit de mener: hund, hoppe, myk, tog, sove, grønn. Står dere i ulike hjørner, må noen forklare. Så får hjørnene navnene sine: substantiv, verb og adjektiv. Dag 2: det første arket har substantiv og verb. Hvordan kan man teste? Kan du si «å» foran, er det et verb; kan du si «en» eller «et» foran, er det et substantiv. Dag 3: substantiv og adjektiv på det andre arket. Prøv «en stor …» med ordet etter."
+  },
+  "1:articles": {
+   "title": "En eller et?",
+   "objective": "Elevene velger en eller et foran substantiv de kjenner, og hører hva som høres riktig ut.",
+   "note": {
+    "mistake": "«En hjerte» og «et hånd». Det finnes ingen regel å bruke, og barn som lærer norsk, gjetter. De fleste velger «en», for det er vanligst.",
+    "words": "Si: «Prøv begge. En øye? Et øye? Hvilken har du hørt?» Ikke: «Det hører du jo.» For noen er dette noe som må læres, ord for ord.",
+    "watch": "Mange sier «ei hånd» og «ei hake», og det er riktig norsk. På arket finnes bare en og et, så si hva dere gjør med ei-ordene: De skrives i en-boksen. For flerspråklige elever er dette noe av det siste som sitter, så rett det ved å gjenta riktig, «ja, et kne», og gå videre. Det lettere arket har seks leker. Lag gjerne ordkort med «et» i en egen farge, for det er de ordene som må huskes."
+   },
+   "routine": "Dag 1: to esker, en med «en» og en med «et» på lokket. Elevene finner små ting i klasserommet, sier navnet med en eller et foran og legger dem i riktig eske: et viskelær, en blyant, et ark. Ei bok? Den legger vi i en-esken, fordi vi kan si en bok også. Dag 2: på arket er det ingen bilder, bare ord om kroppen: skulder, hjerte, hake, ankel, hånd, øye, kne, skjelett. Elevene sier hvert ord med begge og velger det de er vant til. Til slutt lukker alle øynene, og du sier tjue ting raskt; en hånd opp for en, to for et."
+  },
+  "2:articles-definite-indefinite": {
+   "title": "En katt og katten: ubestemt og bestemt",
+   "objective": "Elevene skriver et ord både med en eller et foran og med endelsen som peker på akkurat den ene.",
+   "note": {
+    "mistake": "Begge deler på en gang: «den huset» eller «et huset». Eller endelsen fra en-ordene brukes overalt: «eggen».",
+    "words": "Si: «En hvilken som helst katt, eller akkurat den katten?» Og: «Et egg. Hva sier vi når egget ligger foran oss?»",
+    "watch": "I bokmål kan vi velge: en bok eller ei bok, boka eller boken. Arket skriver «en bok – boka»; godta det eleven er vant til, men hjelp den å bruke det samme hele veien i én tekst. I dialektene finnes flere endelser, og de hører hjemme i det vi sier. Grunnarket har en liten oversikt øverst over hankjønn, hunkjønn og intetkjønn; det er for å se, ikke for å pugge. Det vanskeligere arket ber også om flertall: katter og kattene."
+   },
+   "routine": "Dag 1: fortell en kort historie. «Det var en gang en katt. Katten bodde i et hus. Huset lå …» Hvorfor sier vi ikke «en katt» hele tida? Klassen fortsetter i ring, hver med en setning, og hører at tingen skifter form når vi kjenner den. Bildeordveggen på storskjermen gir nye ord: en hytte, hytta. Dag 2: arket. Åtte ord til bilder, først en eller et, så ordet når du peker på det. Nederst en setning med vindu, vinduet. Avslutt ute: Pek på noe i skolegården og si begge formene: et tre, treet. En huske, huska."
+  },
+  "2:plural-nouns": {
+   "title": "Én ball, tre baller: flere enn én",
+   "objective": "Elevene skriver ordet for flere enn én ut fra et bilde og en setning.",
+   "note": {
+    "mistake": "«Fem katt», fordi tallet jo sier at det er flere. Eller «huser», «barner», når regelen med -er sitter for godt.",
+    "words": "Si: «Si det høyt med tallet foran. To hest? To …?» Ved et særord: «Fint tenkt. Dette ordet er sært. Vi sier to hus.»",
+    "watch": "Mange dialekter har andre endelser, hesta og jente, så hør på meningen når eleven snakker, og på endelsen når den skriver. På grunnarket er ordet ball og ordet høne gitt; resten finner elevene fra bildet. Den første er den vanskeligste: én and, flere ender. Det lettere arket har ordbank, med kyr som eneste overraskelse. Særordene samler dere på en plakat: mann – menn, fot – føtter, gås – gjess, hus – hus."
+   },
+   "routine": "Dag 1: kast terning. Du sier et ord, og terningen bestemmer hvor mange: tre katter, én katt, fem biler. Skriv noen på tavla med endelsen i farge. Ett ord er litt merkelig: to hus! Ingenting kommer på. Finner dere flere? Barn, dyr, ark, bein. Og ku? Tre kyr (kuer er også riktig). Dag 2: på arket er det bilder og setninger med hull. «To … galopperer over jordet.» Hester! Elevene teller, skriver ordet og leser setningen. Etterpå tegner hver en egen setning med flere, og naboen gjetter ordet."
+  },
+  "2:compare-with-adjectives": {
+   "title": "Stor, større, størst",
+   "objective": "Elevene sammenligner to eller tre ting og bruker riktig form av adjektivet.",
+   "note": {
+    "mistake": "«Mer stor» og «godere», eller «størst» når det bare er to ting. Lengre og lenger går også over i hverandre.",
+    "words": "Si: «Hvor mange sammenligner vi? To? Da er det en som er større enn den andre.» «Tre eller flere? Hvem er størst av alle?»",
+    "watch": "Sammenlign ting og dyr, aldri barna i klassen, bortsett fra alder hvis alle vil. Ordet «enn» er en god hjelper: Står det der, trengs formen på -ere eller -re. Lengre er om hvor langt noe er, lenger om tid og sted: lenger borte; det er vanskelig for voksne også. På det lettere arket ser elevene på tre tårn og velger ord. Det vanskeligere har rekkene som blir helt annerledes: liten, mindre, minst."
+   },
+   "routine": "Dag 1: tre blyanter, tre bøker, tre elever som vil. «Denne er lang. Denne er …?» Bygg rekka på tavla: lang, lengre, lengst. Så bygger gruppene tre tårn av klosser og skriver lapper til dem: høy, høyere, høyest. Noen rekker er litt sære: god, bedre, best. Ta dem som en overraskelse. Dag 2: arket. Skriv ordet som mangler i hver rad, og velg form i setningene. Galdhøpiggen er det høyeste fjellet i Norge, det kan alle ha glede av å vite. Til slutt sammenligner elevene to dyr i en setning og leser den for en venn."
+  },
+  "2:word-classes": {
+   "title": "Sorter ordene: substantiv, verb eller adjektiv?",
+   "objective": "Elevene sorterer ni ord i tre ordklasser og kan si hvordan de visste det.",
+   "note": {
+    "mistake": "Verb i en annen form kjennes ikke igjen, og «kald» havner blant tingene fordi den hører til is. Noen fyller boksene likt, med tre i hver, uten å lese.",
+    "words": "Si: «Hva testet du med?» «Å kald? Nei. En kald? Nei, ikke alene. Kan suppa være kald? Ja, da er det et adjektiv.»",
+    "watch": "Dette er samme innhold som i begynnelsen av emnet, nå med alle tre på en gang; se hvem som klarer det uten å bli minnet på testene. Det lettere arket har ett eksempel i hver boks. På det vanskeligere er det ord som morsom og fnise, som ligner på hverandre i betydning, men ikke i ordklasse, og det er en fin ting å snakke om. Ordlistene på veggen skal brukes når dere skriver, så la dem henge."
+   },
+   "routine": "Dag 1: ordsamling i en eske. Hver elev skriver tre lapper, en ting, noe man gjør og noe om hvordan ting er, uten å si hvilken som er hvilken. Bland dem, trekk, og sorter på gulvet. Hvilke testspørsmål bruker vi? En eller et foran? Å foran? Kan en ting være det? Dag 2: arket med ni ord, der tingene har et bilde til hjelp. Når boksene er fulle, bygger elevene en setning med ett ord fra hver: «Den raske måken svømmer.» Den klareste eller rareste setningen fra hvert bord skrives på tavla."
+  },
+  "2:describe-a-picture": {
+   "title": "Skriv til bildet",
+   "objective": "Elevene skriver flere hele setninger til et bilde, først med hjelp til begynnelsen og så med egne ord.",
+   "note": {
+    "mistake": "En liste: «Jeg ser en kanin. Jeg ser en fisk. Jeg ser en panda.» Riktig skrevet, men ingenting skjer. Noen skriver én lang setning uten punktum.",
+    "words": "Si: «Hva gjør kaninen? Hva hører den?» «Du har skrevet hva du ser. Skriv nå hva som skjer.»",
+    "watch": "Dette er skriving, ikke rettskriving. Merk deg ett ord den enkelte kan øve på, og la resten være. Ordene på sykehusarket, røntgen, bandasje og båre, må tas muntlig først; noen har egne erfaringer derfra, og de avgjør selv om de vil fortelle. På det lettere andre arket er den første setningen påbegynt: «En dag». Ta vare på denne teksten, og legg den ved siden av en ny når skriveemnet er ferdig."
+   },
+   "routine": "Dag 1: et stort bilde på storskjermen. Alle ser i ett minutt, så er det borte. Hva var der? Hva skjedde? Hva tror dere skjer etterpå? Samle ord på tavla. Så skriver elevene til bildet av dyrene på første ark: Jeg ser … Her er … Det er … Dag 2: Hvordan blir det bedre? Ta en setning fra klassen, «Her er en kanin», og bygg den ut: Hvor? Hvordan er den? Dag 3: sykehusbildet på det andre arket har ingen begynnelser. Nå er ordbanken og fantasien til hjelp: Hvem er gutten med gipsen, og hva har skjedd? Les tekstene i grupper på tre."
+  },
+  "2:retell-with-starters": {
+   "title": "Skriv til bildeserien: først, så, etterpå, til slutt",
+   "objective": "Elevene forteller en hendelse i rekkefølge med ord som viser hva som kommer først og sist.",
+   "note": {
+    "mistake": "«Så … så … så …» på alle fire. Eller to bilder får den samme setningen, fordi forskjellen er liten: Mer av gjerdet er malt.",
+    "words": "Spør: «Hva er annerledes på dette bildet?» «Hva har han gjort ferdig?» Og: «Hvilket ord kan du bruke i stedet for så?»",
+    "watch": "Verbet kommer rett etter starteren: «Først maler han», ikke «Først han maler». Hør på det når elevene forteller, før de skriver. Det lettere arket viser hvordan man lager en sandwich, med en linje til hvert bilde. Det vanskeligere har ingen begynnelser å støtte seg til. Bruk de samme ordene når dere skriver oppskrift i juni og når elevene forteller hva de gjorde i helga."
+   },
+   "routine": "Dag 1: bland fire bilder fra en hverdagsting, å pusse tenner eller å lage brødskive, og la klassen ordne dem på Fortellingssnora. Fortell så med de fire ordene: først, så, etterpå, til slutt. Prøv å ta bort ordene. Er det fortsatt lett å følge med? Dag 2: på arket maler et barn et gjerde i fire bilder. Elevene ser på alle bildene først, forteller høyt til en venn og skriver etterpå. Ordbanken har gjerde, planke, maling, pensel og malingsspann. Les alle fire delene høyt, og sjekk: Kan en som ikke ser bildene, forstå hva som skjedde?"
+  },
+  "2:story-beginning-ending": {
+   "title": "Begynnelse, hendelse og slutt",
+   "objective": "Elevene vet hva de tre delene av en fortelling gjør, og skriver en slutt som passer til hendelsen.",
+   "note": {
+    "mistake": "Slutten er «… og så gikk de hjem» eller «så våknet jeg», uten at problemet er løst. Noen begynner på en ny hendelse i stedet for å slutte.",
+    "words": "Si: «Hva var galt? Hva gjorde de med det?» «Snømannen mangler hode. Da kan vi ikke gå ennå!»",
+    "watch": "En trist slutt er også en slutt, så lenge den svarer på hendelsen. Den som ikke kommer på noe, får prøve to muntlige slutter og velge den beste. På det lettere arket kjenner elevene igjen de tre delene, på det vanskeligere planlegger de sin egen og skriver hele fortellingen. Bruk de tre rommene når dere leser også: Hvilket rom er vi i nå?"
+   },
+   "routine": "Dag 1: fortell om Pannekaka som rullet, og stopp mens grisen åpner munnen. Ferdig! Protestene kommer med en gang. Hva mangler? Tegn et hus med tre rom på tavla: begynnelse, hendelse, slutt. Hvem bor i det første rommet? Hva skjer i det andre? Dag 2: arket. Jonas og Leila lager snømann, og så ramler hodet av! Tre slutter å velge mellom, men bare én gjør noe med problemet. Elevene skriver slutten på sin egen måte og tegner den. Heng alle sluttene på en snor, og les fem av dem høyt."
+  },
+  "2:describe-a-character": {
+   "title": "Beskriv en person: ser ut og er",
+   "objective": "Elevene beskriver en person så leseren ser den for seg og skjønner hvordan den er.",
+   "note": {
+    "mistake": "«Han er snill og han er kul.» Slike ord sier lite. Noen beskriver bare klærne, andre bare det de selv liker.",
+    "words": "Spør: «Hva gjorde hun, som fikk deg til å tenke at hun er snill?» Skriv svaret. «Der! Den setningen viser det.»",
+    "watch": "Skriv om figurer, ikke om barn i klassen, og ikke om kropper som tykke eller tynne; klær, hår, gange og stemme gir nok. Ord som ærlig, tålmodig og oppfinnsom er nye for mange, så spill dem og heng dem på veggen. Det lettere arket skiller bare mellom ser ut og er, det vanskeligere lar eleven lage sin egen figur med tegning. Den figuren kan godt få være med i fortellingen de skal skrive."
+   },
+   "routine": "Dag 1: spill «Hvem er jeg?» med tre lapper om en figur alle kjenner. De to første sier hvordan den ser ut, den siste hvordan den er. Hvilken lapp hjalp mest? Lag to lister: ser ut og er. Sett ord i begge: krøllete hår, røde støvler; modig, ærlig, sjenert, vilter. Dag 2: arket. Hvilket ord passer på Elsa, som venter og venter på tur? Så det vanskeligste: å vise at noen er snill uten å skrive ordet. Hva gjør de da? Hver elev beskriver til slutt en figur fra en bok eller en film, og klassen gjetter."
+  },
+  "2:plan-story-map": {
+   "title": "Planlegg med et fortellingskart",
+   "objective": "Elevene bestemmer hvem, hvor, problem og løsning før de skriver.",
+   "note": {
+    "mistake": "Planen blir en hel tekst, og da er det ingen lyst igjen til å skrive. Eller problemet er stort og løsningen «og så gikk det bra».",
+    "words": "Si: «Bare ett eller to ord i hver rute.» «Hva hjalp mot problemet?» «Hvem kom på ideen?»",
+    "watch": "La det være små problemer: noe er borte, noe lukter rart, ingen hører etter. De gir ofte bedre fortellinger enn kriger og eksplosjoner. En elev med mange ideer må få hjelp til å velge én, og de andre kan den skrive i ei idébok. På det lettere arket finner elevene delene i en ferdig fortelling om en lue på ferga. Det vanskeligere går videre til de første setningene."
+   },
+   "routine": "Dag 1: lag klassens kart på et stort papir. Hvem? En kaptein. Hvor? På et loft. Hva går galt? Klassen foreslår, og dere velger det problemet som er lettest å se for seg. Hvordan ordner det seg? Fortell så hele fortellingen muntlig ut fra kartet, i ring. Dag 2: på arket velger hver elev hvem og hvor og tenker ut et problem og en løsning med stikkord. Så kommer det viktigste: Fortell den til en venn før du skriver noe mer. Lurer vennen på noe, forandrer du planen. Ta vare på kartene, for de skal brukes i neste økt."
+  },
+  "2:write-story-three-parts": {
+   "title": "Skriv fortellingen: først, så og plutselig",
+   "objective": "Elevene skriver en egen fortelling fra planen og bruker ord som får leseren til å følge med.",
+   "note": {
+    "mistake": "«Plutselig» i hver setning. Verbet kommer på feil plass etter starteren: «Plutselig hun hører noe.» Noen skriver bare overskriften og sitter fast.",
+    "words": "Til den som sitter fast: «Fortell meg det. Jeg skriver den første setningen, du tar den neste.» Til den som er midt i: «Ikke stopp for å rette nå.»",
+    "watch": "Bruk begge dagene på skriving, og godta at noen blir ferdige først neste uke. Lengden er ikke målet; tre deler er nok. De som kan taste, kan gjerne skrive på maskin en av dagene. Ved bildet av ballongen står ordene vind, høyt og lande til hjelp. På det lettere arket velger elevene setningsstarteren, på det vanskeligere skriver de alt og sjekker det selv. Ikke rett i teksten ennå. Det gjør dere i neste økt, og da gjør eleven det selv."
+   },
+   "routine": "Dag 1: vis fram et ferdig fortellingskart og skriv de tre første setningene sammen med klassen på tavla. En dag … Først … Plutselig … Hva skjer med stemmen din når du leser plutselig? På arket fullfører elevene tre setninger til et bilde av en ballong, leser for en annen og får vite hva den lurer på. Dag 2 er skrivedag: Hver elev henter kartet sitt og skriver fortellingen i skriveboka. Det skal være stille de første ti minuttene, og du skriver også. Avslutt med å høre bare første setning fra dem som vil. Får vi lyst til å høre mer?"
+  },
+  "2:revise-edit-story": {
+   "title": "Les for en venn og gjør teksten bedre",
+   "objective": "Elevene leser teksten sin høyt, ser etter én ting om gangen og retter den selv.",
+   "note": {
+    "mistake": "«Den er ferdig», sagt to minutter etter at teksten ble skrevet. Eller eleven vil skrive alt på nytt for hånd fordi det ble en feil.",
+    "words": "Si: «Velg én setning som kan bli bedre.» Til vennen: «Ikke se på skrivefeilene. Hva så du for deg?»",
+    "watch": "Vennen retter aldri skrivefeil; den er leseren. La eleven eie teksten og velge hva som skal forandres, også når du ville gjort noe annet. Rett med en annen farge, og la det gamle være synlig, så ser man hva som ble bedre. På det lettere arket finner elevene ut hva som mangler i tre setninger, på det vanskeligere retter de egen tekst tre ganger. Les noen av fortellingene høyt de neste ukene, etter lunsj, med lyset av."
+   },
+   "routine": "Dag 1: rett din egen tekst på tavla, med feil og alt. Les den tre ganger. Første gang ser dere bare etter stor bokstav, andre gang etter punktum, tredje gang etter to like konsonanter. Så gjør elevene det samme med «Snømannen» på arket og med de tre setningene de skriver selv. Dag 2: ta fram fortellingen fra forrige økt. Les den for vennen din. Vennen sier: «Jeg likte …» og «Jeg lurer på …» Eleven forandrer én ting, enten den nå er liten eller stor. Skriv den ferdige fortellingen pent, og heng den opp, med tegning."
+  },
+  "2:j-sound": {
+   "title": "J-lyden: j, gj, hj og g",
+   "objective": "Elevene hører j-lyden først i ordet og vet at den kan skrives på fire måter.",
+   "note": {
+    "mistake": "«Jul» og «hjul» byttes om. Eleven velger ofte j overalt, for det er slik det høres ut: jelpe, jemme, jøre.",
+    "words": "Si: «Du hører helt riktig. Hvilket hus bor ordet i?» Se på huset sammen: «Gjemme, gjest, gjerde. De er naboer.»",
+    "watch": "Dette må huskes, og det går bare gjennom å lese og skrive ordene ofte; ta få om gangen. Foran i, y og ei sier vi som regel j selv om det bare står g: gi, gynge, geit. Noen steder sier folk ordene på en annen måte; det er dialekt, ikke feil, og ordet skrives likt. På det lettere arket velger de mellom to skrivemåter til bilder. Det vanskeligere har ord med hull og fire ord som skal rettes."
+   },
+   "routine": "Dag 1: alle lukker øynene og rekker opp hånda når de hører j først: jakke, hund, gjest, hjul, gate, geit. Skriv så ordene på tavla. Hvorfor ser de ikke like ut, når de høres like ut? Bygg fire hus på veggen: j, gj, hj og g. Dag 2: arket har elleve ord som skal inn i husene. Les dem høyt først, alle sammen. Deretter velger elevene skrivemåte i fem setninger. Til slutt får hver elev et ordkort i lommen, stikker hånda ned når du sier «hvem bor hos gj?», og setter kortet på veggen."
+  },
+  "2:hv-words": {
+   "title": "Hva, hvem og hvor: ord med hv",
+   "objective": "Elevene leser og skriver spørreordene og husker h-en de ikke hører.",
+   "note": {
+    "mistake": "«Va», «vem», «vor». Hvor og hvem blandes også, særlig hos elever som leser bare den første delen. «Hvor heter katten?» er et vanlig svar.",
+    "words": "Si: «Svaret er et sted. Hvilket spørreord spør etter et sted?» Ved skrivefeil: «Alle spørreordene våre har samme begynnelse. Se på veggen.»",
+    "watch": "Mange sier «ka», «kem» og «kor», og noen sier «hva» som «å». La dem si spørsmålet slik de gjør hjemme, og skrive det på bokmål etterpå. «Hver» og «vær» høres like ut, og der må setningen avgjøre. Det lettere arket lar elevene velge mellom hv og v til bilder. Det vanskeligere krever at de skriver ordene selv: hvete, hver, vær, vente. La lista med spørreord henge ved tavla resten av året."
+   },
+   "routine": "Dag 1: spørsmålet er borte! Du sier svaret, og klassen finner spørsmålet: «På hylla.» «Det er Selma.» «Med ferga.» Skriv spørreordene etter hvert som de dukker opp, med hv i farge: hva, hvem, hvor, hvordan, hvorfor, hvilken. Dag 2: på arket står åtte svar, og spørreordet mangler. Elevene leser svaret først og skriver ordet foran. Nederst lager de et spørsmål om is. Bytt ark og svar på hverandres spørsmål. Som en liten nøtt på slutten: Hvilke andre ord begynner på hv? Hvit, hval, hvete og hvalross, kanskje."
+  },
+  "2:silent-letters": {
+   "title": "Stum d: land, hånd og rød",
+   "objective": "Elevene skriver ord med d de ikke hører, og finner hjelp i slektninger av ordet.",
+   "note": {
+    "mistake": "«Hann», «lann», «bor». Når eleven har lært om stum d, dukker den opp for ofte: «mannd», «balld», «munnd» for munn.",
+    "words": "Si: «Du hørte det helt riktig. Nå må øyet hjelpe øret.» «Finnes det et langt ord med samme lille ordet i? Hundehus. Hva står det i hund?»",
+    "watch": "Ta ordene i små grupper: -nd, -ld, -rd og så rød, god, brød. I flere dialekter høres d-en eller en del av den, for eksempel i «lande» eller «bordet», og da er det en god hjelper. Det finnes ingen regel for når d-en skal være der, så si det til dem som leter etter den. På det lettere arket lytter elevene bare: Hører du d? Det vanskeligere har hull midt i ordene. Ild brukes sjelden i dagligtale; si at det er et annet ord for flammer."
+   },
+   "routine": "Dag 1: en tulletime. Alle sier ordene med d-en på: hun-d, lan-d, bor-d, rø-d. Nå kan ingen glemme den! Så sier dere dem som vanlig. Hvor ble d-en av? Dag 2: på arket velger elevene skrivemåte til bildene. Pass på, sier arket, ikke alle har d: ball og munn klarer seg uten. Deretter finner de ordet som gjemmer seg i sandslott, hundehus, brødskive og vindjakke. Lag flere slike sammen på tavla. Hvem finner det lengste ordet med en hund i?"
+  },
+  "2:silent-t-and-g": {
+   "title": "Huset, det og hyggelig: stum t og g",
+   "objective": "Elevene husker t i ord som huset og g i ord som farlig.",
+   "note": {
+    "mistake": "«Huse», «eple mitt» og «kjedli». På tavla ser det nesten riktig ut, fordi vi leser det slik vi sier det. «De» i stedet for «det» er kanskje den vanligste.",
+    "words": "Si: «Et tog, og nå peker du på det. Hva må skrives til slutt?» «Hyggelig, hyggelige. Hører du g-en nå?»",
+    "watch": "Det siste er et godt triks: I ord på -ig kommer ikke g-en alltid fram når vi snakker, og i noen dialekter gjør den det tydelig. Den som sier «huset» med t hjemme, har en hjelper de andre mangler. I «tog» og «sag» høres g, og de skal ikke blandes inn her. Det lettere arket fargelegger bare den stumme bokstaven. Det vanskeligere blander de to og har fire ord som må rettes. Ta med bestemt form fra emnet om substantiv."
+   },
+   "routine": "Dag 1: gå en runde i klasserommet og pek. Et bord … bordet. Et vindu … vinduet. Et teppe … teppet. Hva kommer på til slutt? Hører vi den? Skriv fem av dem med t-en i farge. Dag 2: på arket skriver elevene seks ord i bestemt form, som flagget, toget og eplet, og setter ord på -ig inn i setninger. «Isen er tynn og …» Så er det jakt i boka dere leser: Hvem finner flest ord som slutter på -ig på to sider? Skriv dem på en lapp. Hvilke av dem kan si noe om hvordan en person er?"
+  },
+  "2:ei-sound-eg-egn": {
+   "title": "Hei, jeg og regn: ei-lyden på flere måter",
+   "objective": "Elevene leser og skriver ei-lyden i ord med ei, eg og egn.",
+   "note": {
+    "mistake": "«Jei», «mei», «dei» og «rein» for regn. De er fine lydskrivinger, og nettopp derfor varer de lenge. Det omvendte, eg i stein, er sjelden.",
+    "words": "Si: «Du skrev det du hørte. Dette er et av de små ordene vi må kunne: m, e, g.» «Regn og regne er i slekt. Hvordan skrives regn?»",
+    "watch": "Småordene kommer i hver eneste tekst, så øv på dem mye og på resten litt. I dialekt heter det kanskje «æ», «mæ» eller «regn» med tydelig g; sammenlign gjerne hvordan klassen sier det, det dukker opp igjen i mai. Deg og deig er et morsomt par som det vanskeligere arket ber om setninger med. På det lettere setter elevene ring rundt bokstavene og sorterer. Heng «jeg, meg, deg, seg» på pulten hos dem som trenger det."
+   },
+   "routine": "Dag 1: skriv «Hei! Jeg liker regn» på tavla. Tre ord har den samme lyden. Hvilke? Sett ring rundt bokstavene som lager den. Samle flere i tre kolonner mens klassen foreslår: stein, bein, rein; meg, deg, seg; tegne, regne. Dag 2: arket. Setningene mangler ei, eg eller egn, og elevene setter ring rundt det som passer: m__, t__ing, st__n. Tre av ordene skriver de til slutt. Lek etterpå Fire på rad med småordene jeg, meg, deg og seg: Den som sier ordet i en setning, får legge brikken sin."
+  },
+  "2:short-o-for-aa": {
+   "title": "Sokk, klokke og også: å-lyd som skrives med o",
+   "objective": "Elevene hører kort og lang å-lyd og vet at den korte ofte skrives med o.",
+   "note": {
+    "mistake": "«Såkk», «klåkke» og «fråsk». Etter noen dager kommer det omvendte: «bot» for båt og «mone» for måne.",
+    "words": "Si: «Hopp eller skritt? Et hopp. Da er det oftest o.» Til den som er i tvil: «Skriv begge på kladden. Hvilken har du sett i en bok?»",
+    "watch": "«Oftest» er riktig ord her. Hånd og åtte har kort lyd og å; tog, sove og over har lang lyd og o. Slike unntak lærer elevene som huskeord, ikke som feil i regelen. I noen dialekter er lyden lengre eller mer lukket; la dem si ordet sakte på sin måte. Det lettere arket gir to skrivemåter å velge mellom, det vanskeligere har hele ord uten bilder. Sorterer du bildekort i to bunker, kan samme kort brukes hele året."
+   },
+   "routine": "Dag 1: en sokk og en båt. Si begge sakte. Er det samme lyd i midten? Nesten: den ene er kort, den andre lang. Husk strikken fra høsten: langt drag for lang, smekk for kort. I dag bruker vi beina: et langt skritt for lang, et hopp for kort. Gå og hopp til klokke, måne, topp, hår, rosin? Nei, der er det ingen å-lyd! Dag 2: på arket mangler o eller å i ni ord med bilde. Så kommer raden med ord dere må huske: åtte, tog, folk, på, sove, når. Les, dekk til, skriv. Avslutt med at hver elev velger et ord å passe på hele uka, og skriver det i minst én tekst."
+  },
+  "2:spell-frequent-words": {
+   "title": "Huskeord: små ord jeg skriver ofte",
+   "objective": "Elevene skriver noen av de vanligste ordene riktig uten å måtte tenke over dem.",
+   "note": {
+    "mistake": "Eleven skriver bokstavene av én og én uten å se bort. Da er det skrevet seks ganger og ikke husket en eneste gang. «Åsså» og «kansje» er vanlige.",
+    "words": "Si: «Se på hele ordet. Lukk øynene. Ser du det? Skriv nå.» «Hvilken bokstav er det du må passe på?»",
+    "watch": "Ta heller tre ord som sitter, enn ti som er borte på fredag. Lista skal være elevens egen: Den som alltid skriver «hvorfor» riktig, trenger ikke øve på det. Det lettere arket viser den vanskelige bokstaven med strek under. På det vanskeligere kommer ordene bare med første bokstav, og så gjemt i ei lang rekke. Bruk ikke ukentlige prøver med alle ordene for alle; se på hva som blir skrevet riktig i elevens egne tekster."
+   },
+   "routine": "Dag 1: seks ord skal bli venner med oss: være, fordi, også, skulle, mye, kanskje. Ta ett om gangen. Hva er rart ved det? Hvor står bokstaven ingen hører? Klapp, stav høyt, skriv det i lufta, på ryggen til naboen (spør først) og til slutt på arket: les, dekk til, skriv, sjekk. Dag 2: ordene skal inn i setninger. Hver elev finner sitt vanskeligste og lager en regle eller en tegning til det. Heng reglene opp. De neste ukene plukker hver elev to ord fra egne tekster og øver på dem på samme måte."
+  },
+  "2:sentence-dictation": {
+   "title": "Setningsdiktat: hør, skriv og rett",
+   "objective": "Elevene husker en hel setning, skriver den og retter den selv.",
+   "note": {
+    "mistake": "Slutten av setningen er glemt når begynnelsen er skrevet. Eller de siste ordene sklir sammen, og punktumet blir borte i farten.",
+    "words": "Si: «Si hele setningen for deg selv før du skriver.» «Tell ordene på fingrene. Hvor mange skal det være?» Når det rettes: «Hva var nesten riktig?»",
+    "watch": "Dette er øving, og ingen skal se tallene til hverandre. Den som skriver to setninger godt, har gjort nok. På det lettere arket mangler bare ett ord i hver setning. Det vanskeligere har seks setninger. Si «kjolen» slik du pleier; der sj og kj låter likt, er dette et huskeord. Det er en god dag å se hva emnet har gitt: Er det d-en, t-en eller de like bokstavene som må tas opp igjen? Skriv det ned for hver elev."
+   },
+   "routine": "Dag 1: vennediktat. Fire setningslapper henger ute i gangen. Den ene løper ut, leser en setning, husker den og sier den til vennen, som skriver. Bytt etter hver setning. Så retter dere sammen: Hva var det vanskeligste ordet? Dag 2: du leser fire setninger høyt, i vanlig tempo, så mange ganger det trengs. «Hvem har kjolen min?» Elevene skriver og ser på fasiten etterpå. De teller selv: stor bokstav, stum bokstav, dobbel konsonant, sj eller kj. Ett ord velger de å huske til neste gang."
+  },
+  "K:read-decodable-text#smabok-med-stumme-bokstaver": {
+   "title": "Småbok med stumme bokstaver",
+   "objective": "Elevene leser en liten bok der flere av ordene har bokstaver de ikke hører.",
+   "note": {
+    "mistake": "Eleven leser h-en i hval og hvit, eller stopper for å stave hvert ord den ikke har sett før, og mister fortellingen.",
+    "words": "Si: «Hvilken bokstav lyver litt her?» Og når siden er ferdig: «Les den en gang til, så vi hører hvor blank sjøen er.»",
+    "watch": "Har noen allerede lest denne, finnes «Regn på gården» på trinnet over, der grisen vil være ute i regnet. Den har stum d, t og g. For elever som fortsatt strever med enkle ord, er et trinn lavere et riktig valg, og det sier du som en selvfølge. En småbok er for å lese flytende i, så ta ikke diktat av den. La gjerne elever lese for noen på 1. trinn: Da leser de den fire ganger til uten å merke det."
+   },
+   "routine": "Dag 1: i den hvite båten sitter morfar og Jonas. Sjøen er blank. Så er det noe som puster og blåser … Hva kan det være? Så langt forteller du, før noen har sett boka. Brett den, les den én gang med lesemakkeren og én gang for deg selv. Hvor er det stumme bokstaver? Finn hvalen, hvite og hva. Dag 2: les med innlevelse, særlig der hvalen slår med halen, og tegn til hver side. Til slutt stiller hver elev et spørsmål til Jonas, og en annen svarer som om det var ham. Boka går i leseposen hjem."
+  },
+  "1:pronouns": {
+   "title": "Han, hun eller de?",
+   "objective": "Elevene bytter ut navn med han, hun eller de.",
+   "note": {
+    "mistake": "«Han» for Maja og Tuva, fordi eleven ser på det siste navnet, eller «hun» for begge. «De» og «det» blandes når de skriver.",
+    "words": "Si: «Hvor mange er det? Én eller flere?» Og når teksten bare sier hun: «Hvem er hun? Jeg vet det ikke ennå.»",
+    "watch": "De uttales «di» mange steder og skrives de; ta det sammen på tavla. Noen i klassen kan bruke hen om seg selv eller en de kjenner, og da svarer du rolig at det også er et slikt ord. Bytt ikke ut elevers navn i øvingen, bruk figurer. På det vanskeligere første arket står det bare navn, uten bilde. Det vanskeligere skrivearket har ingen ordbank. Ordet pronomen kan du gjerne bruke fra starten; de møter det igjen senere."
+   },
+   "routine": "Dag 1: fortell med bare navn. «Maja våkner. Maja spiser. Maja pusser tennene til Maja.» Hva er slitsomt med dette? Si det på nytt med hun. Alle prøver med en figur fra en bok. På det første arket står navn, og elevene ringer rundt han, hun eller de. Dag 2: skrivearket. Navnet i setningen byttes med Han, Hun eller De, med stor bokstav, siden det står først. Dag 3: skriv tre setninger om to venner i en fortelling, der navnet står bare i den første. Les dem høyt. Skjønner vi hele tiden hvem det handler om?"
+  },
+  "2:pronouns#hans-hennes-eller-deres": {
+   "title": "Hans, hennes eller deres?",
+   "objective": "Elevene bruker hans, hennes og deres for å si hvem noe tilhører.",
+   "note": {
+    "mistake": "«Sin» sniker seg inn: «Her er sin tromme.» Eller «hans» brukes om alt. Deres er lite brukt av barn, og de velger det sjelden.",
+    "words": "Si: «Se på navnet i setningen foran. Hvem er det?» «Er det én eller to som eier den?»",
+    "watch": "Vi sier oftest «tromma hans», med hans etterpå, og på arket står det foran tingen: «hans tromme». Begge er riktig, men den første låter mest vanlig; si setningen begge veier. Det er navnet i setningen som bestemmer, ikke tegningen ved siden av. Kjenner elevene ikke navnet, sier du om det er en gutt eller en jente i denne oppgaven. På det vanskeligere arket skriver de ordet selv."
+   },
+   "routine": "Dag 1: glemmekassa. Legg fem ting på bordet: en vott, ei lue, en matboks. Hvem sin er den? «Den er hennes.» «Det er lua hans.» La elevene spille eier og leter. Dag 2: på arket står en liten setning om hvem det handler om, og så en med hull. «Dette er Iver. Her er … tromme.» Elevene ringer rundt hans, hennes eller deres. Når det er flere navn, må det bli deres. Etterpå leter dere i en tekst dere har lest før: Hvem er «hennes» i den setningen? Pek på navnet det hører til."
+  },
+  "2:verb-forms": {
+   "title": "Finn verbet: å løpe, å hoppe",
+   "objective": "Elevene finner verbet i en setning og kan si det med å foran.",
+   "note": {
+    "mistake": "Streken kommer under den som gjør noe, eller under hele setningen. Når verbet skal skrives med å, blir det «å hopper».",
+    "words": "Si: «Hva gjør de? Bare det ene ordet.» «Prøv med å liker foran: Jeg liker å …?»",
+    "watch": "Rett setningen til «Jeg liker å …» når noen står fast, for da kommer formen av seg selv. Å foran et verb høres ofte ut som og. Hjelpen er: Kan du si «jeg liker å …»? Da skriver vi å. Mange dialekter sier «å hoppa» eller «å hopp»; det er riktig tale, og på arket skriver vi hoppe. På grunnarket skjer nesten alt nå. Bare én setning er i går: «Forrige uke dro Emma til sjøen.» Ta den sammen: dro blir å dra. Det lettere har færre setninger, og ordet «vandrer» må forklares: å gå en lang tur. Er og har er verb, selv om ingen gjør noe; de får vente. Det vanskeligere arket har løp, som er i går, og det er en fin overgang til neste økt."
+   },
+   "routine": "Dag 1: gjør det jeg sier! Hopp. Baker, dans, les! Nei, vent, ett av ordene var ikke riktig. Hvilket? Samle verbene på tavla og sett å foran: å hoppe, å danse. Klassen spiller et verb uten lyd, og de andre skriver det med å. Dag 2: arket. I hver setning setter elevene strek under verbet og skriver det med å: hopper blir å hoppe. Er det vanskelig å finne, spør de: Hva gjør hun? Skriv så på tavla «Jeg liker å synge og danse». Hvor hører dere å, og hvor hører dere og? Avslutt med å bytte ut alle verbene i en setning: «Hesten hopper over gjerdet.» Hva kan hesten ellers gjøre med gjerdet?"
+  },
+  "2:verb-forms#na-eller-i-gar": {
+   "title": "Nå eller i går? Velg riktig form av verbet",
+   "objective": "Elevene hører om noe skjer nå eller har skjedd, og velger formen av verbet som passer.",
+   "note": {
+    "mistake": "«Jeg gådde», «vi springte», «hun fløyde». Eleven har skjønt regelen og bruker den på ord som er annerledes. I fortellinger hopper teksten mellom nå og da.",
+    "words": "Gjenta riktig uten å stoppe: «Ja, du gikk til bestemor! Og så?» I tekster: «Skjer dette nå, eller har det skjedd?»",
+    "watch": "Slike feil er et godt tegn. Bokmål lar oss også velge: hoppet eller hoppa, kastet eller kasta, og begge er riktige, så godta det eleven sier hjemme. Bøyning av mange verb hører til på 3. og 4. trinn; her er det nok å høre forskjellen og velge rett. Det lettere arket har to former, det vanskeligere har setninger med «i går» i begynnelsen. Navnene presens og preteritum kan du nevne, men ingen må kunne dem."
+   },
+   "routine": "Dag 1: to streker på gulvet, i går og nå. Du sier en setning, og elevene hopper dit den hører hjemme: «Jeg sykler.» «Jeg syklet.» «Mormor kom.» Hvilken del av ordet hørte dere det på? Så lager elevene selv, om det de gjorde i går. Dag 2: på arket er det tre former å velge mellom til hver setning. «I går …» eller «nå …» avgjør. Les setningen høyt med alle tre, og velg den som låter riktig. Dag 3: skriv tre setninger om i går. Bruk et verb dere ikke har brukt før, og la vennen sjekke at alt har skjedd."
+  },
+  "2:mystery-animal": {
+   "title": "Hvem er jeg? Et mystisk dyr",
+   "objective": "Elevene leser ledetråder og finner dyret som passer med alle.",
+   "note": {
+    "mistake": "Svaret kommer etter første ledetråd: «Jeg er et pattedyr.» Pinnsvin! Resten leses ikke, og da er det for sent at det står pels.",
+    "words": "Si: «Kan det være flere ennå? Hvem har ingen brikke?» «Hvilken ledetråd avgjorde det?»",
+    "watch": "Den ene har pels og spiser andre dyr, og den må skilles fra pinnsvinet, som har pigger og spiser både dyr og planter. Beveren lever mest i vann, men sover i hytta si, der det er tørt; det er greit å ta en prat om det. Forklar pattedyr først: Ungene drikker melk av moren. For elever som leser sakte, leser du ledetrådene høyt, og de legger brikkene. Gåter elevene lager selv, samler dere i en eske som kan brukes fem minutter før lunsj."
+   },
+   "routine": "Dag 1: du tenker på et dyr. Klassen får stille ti spørsmål, og du svarer bare ja eller nei. Hvilke spørsmål hjalp mest? «Er det en fugl?» fjerner mange på en gang, «er det en maur?» bare én. Dag 2: arket har tre mystiske dyr med fem ledetråder hver og seks dyr å velge blant. Etter hver ledetråd legger elevene en brikke på dyrene som ikke kan stemme. Hvem er igjen? Så skriver de navnet, tegner dyret og tar brikkene bort før neste kort. Til slutt skriver de tre ledetråder om et annet dyr og leser dem for et annet bord."
+  },
+  "2:animal-fact-file": {
+   "title": "Faktaark om et dyr",
+   "objective": "Elevene finner og skriver enkle fakta om et dyr og vet at fakta kan sjekkes.",
+   "note": {
+    "mistake": "«Pinnsvinet er søtt.» Eleven tror at det den selv synes, er et faktum. Noen ringer rundt planter, siden dyret bor i hagen.",
+    "words": "Spør: «Hvordan kan vi finne ut om det er sant?» «Kan vi sjekke at det er søtt?» «Hva står det i boka?»",
+    "watch": "Pinnsvin spiser snegler, insekter og meitemark, men også bær og nedfallsfrukt, derfor «begge deler». Gi aldri et pinnsvin melk; det tåler den dårlig, og det er noe elevene gjerne forteller videre hjemme. Mange steder i landet finnes det ikke pinnsvin; velg gjerne et dyr dere har like ved i tillegg. La elevene se et bilde av piggene på nært hold før de skriver linja «Kroppen er dekket av». På skjermen har Atlas' faktabok flere dyr."
+   },
+   "routine": "Dag 1: Hva tror vi, og hva vet vi om pinnsvinet? Skriv alt klassen sier i to kolonner. Noen kaller det piggsvin; det er samme dyr. På det første arket er det to eller tre valg i hver rad: Hvor lever det? Hva spiser det? Hvor mange bein? Dag 2: ta fram en bok og sjekk kolonnen med det dere trodde. Stemte det? Det andre arket har en ordbank, og elevene skriver faktaene selv. Husk at noen ord ikke hører hjemme hos pinnsvinet. Dag 3: elevene lager et like stort ark om et dyr de velger, med de samme overskriftene, og dere henger dem ved siden av hverandre."
+  },
+  "2:animal-fact-file#fra-faktaark-til-egne-setninger": {
+   "title": "Fra faktaark til egne setninger",
+   "objective": "Elevene gjør korte fakta om til hele setninger om et dyr.",
+   "note": {
+    "mistake": "«Pinnsvinet er pigger» og «Pinnsvinet har nei fly». Ordet fra arket er satt rett inn uten at resten av setningen følger med.",
+    "words": "Si: «Si det høyt som om du forteller det til bestemor.» «Pinnsvinet kan ikke … Bra! Skriv akkurat det du sa.»",
+    "watch": "Dette er steget før faktateksten i neste emne, så ta vare på setningene. Noen vil begynne hver setning med «Det»; det er lov, men vis hvordan navnet på dyret kan bytte plass med «det». Det tomme arket er åpent og har ingen fasit. For elever som trenger mer støtte, legges det første arket ved siden av. De som vil videre, skriver en setning med fordi: «Det sover om vinteren fordi det er lite mat.»"
+   },
+   "routine": "Dag 1: skriv på tavla: bein: 4. Er det en setning? Hvordan sier vi det? «Pinnsvinet har fire bein.» Gjør det samme med to til, og hør hvor ulike de kan bli. På det første arket er setningene påbegynt: Pinnsvinet er, Pinnsvinet har, Pinnsvinet spiser. Den siste setningen velger eleven helt selv. Dag 2: arket er tomt. Elevene husker det de kan, slår opp resten og tegner stedet der dyret lever. Avslutt med en runde der hver leser én setning, men uten å gjenta noe som er sagt før. Hvor mange får klassen til?"
+  },
+  "2:compare-two-animals": {
+   "title": "To dyr: hva er likt, og hva er ulikt?",
+   "objective": "Elevene leser to faktaark og skriver hva dyrene har felles, og hva som skiller dem.",
+   "note": {
+    "mistake": "«Marihøna er liten.» Det er sant, men sammenlignet med hva? Eleven beskriver ett dyr om gangen og glemmer å stille dem mot hverandre.",
+    "words": "Si: «Begynn med begge.» Og: «Marihøna har skall, men ørnen …?» La eleven fullføre før den skriver.",
+    "watch": "Marihøner spiser bladlus, og det er derfor det står «dyr» på begge arkene; for mange er det dagens overraskelse. At to så ulike dyr begge kan fly, er noe de gjerne finner selv. Ordene likt og ulikt er de samme som i emnet om eventyr. Noen vil trenge et skjema med tre felt: bare den ene, begge, bare den andre. Lag gjerne et slikt på gulvet med to rockeringer og lapper, så kan alle være med på å flytte."
+   },
+   "routine": "Dag 1: to elever holder hver sin gjenstand, en kopp og et glass. Hva er likt? Hva er ulikt? Bruk ordene begge og men: «Begge kan vi drikke av, men glasset er gjennomsiktig.» Så over til dyr dere kjenner: hund og katt, måke og kråke. Dag 2: på arket står marihøna og ørnen. De virker svært ulike. Likevel er to av radene like. Hvilke? Elevene setter ring rundt likt eller ulikt og skriver to setninger om det som er likt, og to om det som er ulikt. Hvem finner noe som ikke står på arket?"
+  },
+  "2:text-features": {
+   "title": "Finn fakta i en faktabok",
+   "objective": "Elevene bruker innhold, overskrift og bildetekst til å finne det de lurer på.",
+   "note": {
+    "mistake": "Eleven blar fra side én og blir sittende med det første fine bildet. Sidetallet i innholdet tas for å være hvor mange sider som handler om krabber.",
+    "words": "Si: «Hvilket ord vil du lete etter?» «Fugler ved sjøen står ikke der. Hva i lista kan være en fugl?»",
+    "watch": "Boka på arket er oppdiktet, men faktaene stemmer. En faktabok leses ikke som en fortelling: Man kan begynne midt i, og det må sies høyt. Registeret bakerst står i alfabetisk rekkefølge, og det vanskeligere arket bruker det; vis det i en ekte bok først. På det lettere arket ringer de rundt svarene. Finnes det ikke faktabøker om det klassen lurer på, er det en god grunn til å spørre bibliotekaren en gang til."
+   },
+   "routine": "Dag 1: ta med en faktabok på femti sider. «Jeg vil vite hva oteren spiser. Må jeg lese alt?» La klassen finne utveien: innholdet foran i boka. Slå opp på siden sammen, og pek på overskriften og bildeteksten. Hva fikk vi vite uten å lese hele siden? Dag 2: på arket bruker elevene innholdet i boka «I fjæra», leser siden om krabber og skriver svarene. Hvordan går strandkrabba? Så skriver de en ny bildetekst. Dag 3: hvert par får en faktabok fra biblioteket og tre spørsmål, og de skal si hvor i boka svaret sto."
+  },
+  "1:parts-of-digital-texts": {
+   "title": "Les en nettside: lenker, bilder og film",
+   "objective": "Elevene kjenner delene på en nettside og finner svar uten å gå seg bort.",
+   "note": {
+    "mistake": "Alt som er farget, blir trykket på, og etter tre trykk husker ingen hva de lette etter. Søkeordet blir en hel setning med «jeg vil vite».",
+    "words": "Si: «Hva leter vi etter? Si det før du trykker.» «Hvilket ene ord skriver du i søkefeltet?» «Hvordan kommer vi tilbake?»",
+    "watch": "Snakk om hvem som har laget siden, og hvorfor. Ikke alt på nettet er sant, og noe er der for å selge. Regelen i klassen kan være enkel: Spør en voksen før du trykker på noe du ikke kjenner. Du trenger ingen skjerm per elev; én stor er bedre, for da snakker alle sammen. Lettere ark: Sett tall på delene. Vanskeligere: Tegn din egen nettside med overskrift, to lenker og en bildetekst, og det er moro å henge opp."
+   },
+   "routine": "Dag 1: legg faktaboka fra sist og en nettside for barn ved siden av hverandre på storskjermen. Hva er likt? Hva kan nettsiden som boka ikke kan? Elevene går fram og peker på overskrift, lenke, film og søkefelt. Hva tror dere skjer når jeg trykker her? Dag 2: på arket er det en side om dyr i skogen. Elevene skriver navnet på fem deler og finner to svar i teksten: Når blir elgkalvene født? Hvem har gevir? Til slutt forklarer de med egne ord hva som skjer når du trykker på en lenke. Vis det på skjermen igjen."
+  },
+  "2:draft-facts-closing": {
+   "title": "Skriv en faktatekst med overskrifter",
+   "objective": "Elevene skriver korte avsnitt om et dyr, hvert med sin egen overskrift.",
+   "note": {
+    "mistake": "Alt i én lang remse: «Haren er brun og den spiser gress og den har unger og …» Eller hele setninger skrevet av fra boka, med ord eleven ikke forstår.",
+    "words": "Si: «Hva handler dette avsnittet om? Hører denne setningen hjemme her?» «Lukk boka. Hva husker du? Skriv det.»",
+    "watch": "Å lukke boka er den viktigste vanen her; da blir det elevens egne ord. Haren er brun om sommeren og hvit om vinteren i det meste av landet, men ikke overalt; i sør og vest kan den bli mer grå. La avsnittene få en tom linje mellom seg. På det lettere arket velger elevene overskrift til ferdige avsnitt. Det vanskeligere er for et dyr de velger selv. Dyrene bør være slike det finnes gode, lette bøker om."
+   },
+   "routine": "Dag 1: klipp en faktatekst om haren i ni setninger og legg dem i en haug. Klassen sorterer i tre bunker: Slik ser den ut, Dette spiser den, Ungene. Nå har dere tre avsnitt! Dag 2: på arket står stikkordene, og elevene skriver to eller tre setninger under hver overskrift, helst etter å ha sagt dem høyt. De tegner og lager en bildetekst. Dag 3: hver elev velger sitt eget dyr, det som skal være med til plakaten og framføringen, og samler stikkord fra en bok. Hvor fant du dem? Skriv ned navnet på boka. Har klassen datamaskiner eller nettbrett med tastatur, skriver elevene ett av avsnittene rent der: stor bokstav med skift, ett mellomrom mellom ordene og punktum til slutt."
+  },
+  "2:animal-poster": {
+   "title": "Lag en plakat med tekst og bilde",
+   "objective": "Elevene lager en plakat der bilde, overskrift og få ord forteller det viktigste.",
+   "note": {
+    "mistake": "Overskriften er «Plakat om gaupe», og hele faktateksten skrives inn i feltene. Bokstavene blir mindre og mindre mot høyre kant.",
+    "words": "Si: «Hva er det mest spennende med dyret ditt? La det bli overskriften.» «To ord er nok. Resten sier du selv når du forteller.»",
+    "watch": "Plakaten og teksten har hver sin jobb: teksten forklarer, plakaten lokker. Bruker dere bilder fra nettet, velger du siden og viser at man skriver hvem som har tatt bildet; egne tegninger er helst det beste. Tegn svake linjer med linjal til bokstavene for dem som trenger det. Det lettere arket går gjennom delene på en ferdig plakat. Det vanskeligere er en plan for et dyr de velger selv, og kan brukes av alle som plan på dag 2."
+   },
+   "routine": "Dag 1: heng to plakater på veggen, en med mye liten skrift og en med stor overskrift og få ord. Alle stiller seg ved den andre veggen. Hva kan dere lese herfra? På arket planlegger elevene en plakat om gaupa: De skriver stikkordene der de hører til, tegner dyret og setter navnelapp på. Dag 2: nå er det elevens eget dyr og et stort ark. Overskriften først, med blyant, så bildet, så ett eller to stikkord i hvert felt. Før tusjen tas fram, går alle to meter unna og ser. Må noe bli større? Ta bort noe?"
+  },
+  "2:present-with-cue-cards": {
+   "title": "Min første framføring: yndlingsdyret mitt",
+   "objective": "Elevene forteller om et dyr med stikkord på kort og ser opp på dem som hører på.",
+   "note": {
+    "mistake": "Hele teksten står på kortet, og da leses den. Noen snakker til plakaten eller så fort at det er over før det har begynt.",
+    "words": "Si: «Ett ord på kortet, resten har du i hodet.» Før start: «Pust. Se på en du liker. Begynn med navnet på dyret.»",
+    "watch": "Ingen må stå foran hele klassen. En gruppe, en venn eller et opptak som bare du og eleven ser, er like bra; ta opp bare når foreldrene har sagt ja, og slett det etterpå. La alle snakke på dialekten sin, det gjør framføringer bedre. Avtal hva de som lytter skal gjøre, og ta det med i neste økt. Den som ikke rekker, får sin tur en annen dag uten at det blir en sak. Det lettere arket sorterer ferdige setninger til kortene."
+   },
+   "routine": "Dag 1: vis klassen to måter. Først leser du en tekst om oteren rett opp av arket med nesa ned. Så forteller du det samme med fire små kort. Hva husker dere best? På arket finner elevene ett eller to stikkord til hvert kort: ser ut, bor, spiser, kan. De øver på oteren med en venn. Dag 2: kortene til eget dyr, og øving to ganger: først alene, så for en annen med plakaten ved siden av. Dag 3: framføring i små grupper, der tre eller fire forteller for hverandre samtidig rundt i rommet. Ett minutt er langt nok."
+  },
+  "2:listen-and-comment": {
+   "title": "Lytt og gi en kommentar",
+   "objective": "Elevene lytter til en annen og gir en kommentar som viser at de har hørt etter.",
+   "note": {
+    "mistake": "«Du var flink.» «Du snakket lavt.» Det første hjelper ikke, og det andre gjør vondt. Noen begynner å fortelle om sin egen fiskestang.",
+    "words": "Si: «Hva var det du likte? Si det ordet Emil brukte.» «Lag et spørsmål som bare Emil kan svare på.»",
+    "watch": "Dere kommenterer det som ble sagt, og måten det ble fortalt på, aldri stemmen, språket, dialekten eller klærne. Fordel kommentarene på forhånd, så ingen står igjen uten. Lytting ser ulikt ut: Noen hører best når de tegner eller ser i gulvet. På det lettere arket velger elevene mellom to kommentarer. Det vanskeligere brukes når en i klassen faktisk forteller. Dette er noe av det dere kan bruke videre hver gang noen viser fram noe."
+   },
+   "routine": "Dag 1: du forteller i ett minutt om en ting du er glad i. Så gir klassen kommentarer. Skriv dem på tavla og se på dem: Hvilke kunne vært sagt til hvem som helst? «Bra!» Hvilke viser at noen hørte etter? «Jeg lærte at den er fra 1960.» Heng opp tre begynnelser: Jeg likte at, jeg lærte at, jeg lurer på. Dag 2: en leser det Emil forteller om fiskestanga si, og elevene skriver tre kommentarer til ham på arket. Bruk så det samme på gruppene som framfører. Alle får minst én kommentar, og den som får den, svarer bare takk."
+  },
+  "1:alphabetical-order#samme-forste-bokstav": {
+   "title": "Alfabetisk rekkefølge: når første bokstav er lik",
+   "objective": "Elevene ordner ord i alfabetisk rekkefølge og ser på neste bokstav når den første er lik.",
+   "note": {
+    "mistake": "«Båt» blir stående foran «ballong», slik de lå. Å leses som en a, begge ser ut til å begynne på ba, og eleven stopper der.",
+    "words": "Si: «De er like på første plass. Gå ett hakk til høyre. Hvilken kommer først nå?» Syng alfabetet fra k hvis det trengs, ikke alltid fra a.",
+    "watch": "De siste tre, æ, ø og å, er de som glipper, så la dem henge synlig. Ordboka blir nyttig først når det går fort å finne fram, og derfor er små jakter på ett minutt bedre enn lange øvinger. Barn med navn som begynner på C, W eller Z, vet ofte mer om alfabetet enn andre; spør dem. På det lettere arket er det bare fire ord, og to av dem begynner på k, to på e. Det vanskeligere har klær, med to ord på b og to på s."
+   },
+   "routine": "Dag 1: klassen stiller seg opp etter fornavn. Hva gjør vi med Emma, Elias og Eva? Alle begynner på E. Se på bokstav nummer to! Prøv også med to som er helt like i starten. Dag 2: på arket ligger seks ord fra leketøyshylla: båt, klosser, ballong, fargestifter, dukke, kort. Hva kommer først av ballong og båt? Husk hvor å står. Elevene skriver ordene i rekkefølge. Så slår to og to opp tre ord i en barneordbok eller ordliste. Åpne boka omtrent der bokstaven bor: a er foran, m er i midten, å er bakerst."
+  },
+  "2:synonyms": {
+   "title": "Synonymer: to ord som betyr nesten det samme",
+   "objective": "Elevene finner ord som betyr det samme eller nesten det samme.",
+   "note": {
+    "mistake": "Eleven velger et ord som hører sammen med det første, men ikke betyr det samme: redd og mørkt, løpe og bane. Motsatte ord blir også valgt.",
+    "words": "Si: «Bytt ut ordet i en setning. Sier setningen det samme nå?» «Hva er forskjellen på å hoppe og å bykse? Vis meg!»",
+    "watch": "Nesten samme betydning er ikke helt den samme, og det er det morsomme. Bykse gjør en rev, ikke et barn på hoppetau. Hører du et ord klassen ikke bruker, som bykse eller møkkete, forklar det med hele kroppen. La elever som snakker flere språk, si hvor mange ord de har for det samme. Underlig og uredd på det andre arket må forklares først. Det vanskeligere har ord som sanke, diger og vrien. Heng ordviftene der dere skriver, så blir de brukt."
+   },
+   "routine": "Dag 1: skriv «Hesten er rask» på tavla. Hvem kan si det samme med et annet ord? Kjapp, snar, kvikk … Prøv dem i setningen. Passer alle like godt om en datamaskin? Dag 2: på det første arket er det ett ord og flere å velge mellom, og elevene ringer rundt det som betyr det samme. Dag 3: finn paret på det andre arket: hoppe og bykse, klok og smart, reparere og fikse. Hvert bord velger ett par og spiller en liten scene der begge ordene blir brukt. Lag en ordvifte: ett vanlig ord nederst og alle vennene over."
+  },
+  "2:synonyms~doing-stage": {
+   "title": "Andre ord for «sa»",
+   "objective": "Elevene bruker ord som viser hvordan noen sier noe.",
+   "note": {
+    "mistake": "Ordet passer i setningen, men ikke til det som blir sagt: «Hvor er du?» svarte Emil. Eller alle «sa» byttes ut, og teksten blir slitsom.",
+    "words": "Spør: «Hvordan høres stemmen ut her? Er det et spørsmål?» «Les det høyt slik du har skrevet det.»",
+    "watch": "Sa er et godt ord som ingen legger merke til, og det skal brukes mest. De andre er krydder. Tryglet og hulket er nye for mange; spill dem, og finn ut når man gjør det. På det lettere arket er det færre og tydeligere ord. Det vanskeligere har to ord til overs, så si det først. Se etter slike ord når du leser høyt, og la elevene rekke opp en tommel når de hører et. Det holder dem våkne, og forfatteren får litt ros."
+   },
+   "routine": "Dag 1: si «Kom hit» på fem måter: rop det, hvisk det, be om det, klag, le. Klassen gjetter og setter ord på det: ropte, hvisket, tryglet, klaget, lo. Skriv dem på snakkebobler. Dag 2: på arket mangler verbet etter replikken, og elevene velger fra ordbanken: ropte, hvisket, spurte, lovet, forklarte, svarte. Les hver setning med riktig stemme. Så går dere tilbake til fortellingen dere skrev i vinter. Finn ett sted der det står «sa», og prøv et nytt ord. Ble det bedre? Hvis ikke, kan det få stå."
+  },
+  "2:compound-words": {
+   "title": "Sammensatte ord",
+   "objective": "Elevene setter sammen to ord til ett og finner de to delene i et langt ord.",
+   "note": {
+    "mistake": "Delene kommer i feil rekkefølge: «hyllebok». Streken settes etter første stavelse, «gre|sshoppe», fordi eleven klapper i stedet for å tenke på ord.",
+    "words": "Si: «Er hver del et ord for seg selv?» «En bokhylle, er det en slags bok eller en slags hylle?» Det siste ordet sier hva det er.",
+    "watch": "Pass på ett bilde på det første arket: Den rosa kula er første del av kulefisk; si det før de begynner. Noen ord får en e eller s imellom: hestehale, landsby. Det trengs ingen regel, men det er en god ting å oppdage. Det første arket har ikke noe vanskeligere ark; de raskeste lager to egne bildegåter til en venn. Bruk de lange ordene i leseøvingen også: Den som ser to små ord i et langt, leser det mye lettere."
+   },
+   "routine": "Dag 1: ordmøtet. Halve klassen får et bilde hver, den andre halvparten et annet. Sol møter hatt: solhatt! Fisk møter sokk: fiskesokk? Finnes det? Det gjør det nå! På det første arket er det to bilder som skal bli ett ord, som bok og hylle. Dag 2: den andre veien. På det neste arket trekker elevene en strek mellom delene: gress|hoppe, bok|hylle. Hva er en ringblomst? Og en keiserfisk? Si det før de leser. Dag 3: mål hvem i klassen som finner det lengste sammensatte ordet i en bok, og skriv det på en papirstrimmel langs veggen."
+  },
+  "2:compound-words#orddetektiven": {
+   "title": "Orddetektiven: er ordet satt sammen?",
+   "objective": "Elevene avgjør om et ord er satt sammen av to, og bygger ord som begynner eller slutter likt.",
+   "note": {
+    "mistake": "Alle lange ord blir kalt sammensatte, også sjokolade og elefant. I ordstjerna kommer ord som ikke finnes, uten at eleven sier fra.",
+    "words": "Si: «Hvor er bevisene? Skriv de to ordene.» Om et påfunn: «Så fint ord! Hva betyr det? Finnes det i ordboka, eller er det ditt?»",
+    "watch": "Solsikke er en god luring, for sikke er ikke noe ord vi bruker alene; den kan dere diskutere. Oppfunnede ord er lov når eleven kan forklare dem, for slik lages nye ord på norsk hele tiden. Det lettere stjernearket har delene trykket, og elevene bygger. Det vanskeligere detektivarket har maurtue, hestesko og tordensky. Ordet barneseng har fått en e i midten, og det kan noen få forklare. Nå er dere klare for særskriving i neste økt."
+   },
+   "routine": "Dag 1: ta på detektivhatten. På det første arket er det tolv ord, men bare noen av dem er satt sammen. Vaskebjørn: vaske og bjørn, ja! Hva med ord der bare den ene delen er et ord? Da er saken henlagt. Elevene samler bevis ved å skrive de to delene. Dag 2: ordstjerna. Skriv SOL midt på tavla, og la klassen finne alt som kan stå etter: solskinn, soloppgang. Så fisk, som står sist: haifisk, sverdfisk. Elevene gjør arket og lager til slutt sin egen stjerne med is, snø eller ball. Hvilket bord finner et ord ingen andre har?"
+  },
+  "2:compound-or-two-words": {
+   "title": "Ett ord eller to? Pass på orddelingen",
+   "objective": "Elevene hører forskjell på ett sammensatt ord og to ord ved siden av hverandre, og skriver det riktig.",
+   "note": {
+    "mistake": "Eleven deler ordet fordi det blir langt: «sommer fugl». Skilt og mobiler med feil hjelper heller ikke.",
+    "words": "Si: «Si det høyt. Hører du ett tungt trykk eller to?» «Hva slags kake er det? En eplekake. Da er det ett ord.»",
+    "watch": "Trykket er hjelpen, og alle kan høre det når de spiller det litt overdrevent. Hos elever som er nye i norsk, er trykket ikke alltid tydelig ennå, og da er spørsmålet «hva slags?» bedre. Ikke pek ut butikker eller personer når dere leter etter feil; det gjelder å le av ordet. På det lettere arket velger elevene betydning. Det vanskeligere har lapper med loppe marked og is bjørn, og der tegner de forskjellen på lekebil og leke bil."
+   },
+   "routine": "Dag 1: skriv to lapper: «lekebil» og «leke bil». Spill begge! Den ene kjører over bordet, den andre kryper på gulvet og brummer. Hører dere forskjellen? HVITløk er noe i maten, hvit LØK er en løk som er hvit. Dag 2: på arket skal dere sette sammen, velge riktig og rette lapper noen har skrevet feil: «Varm eple kake», «Røyk varsler på veggen». Elevene er språkdetektiver for en dag. Lekse for den som vil: Se etter skilt på vei hjem. Finner noen en feil, kan de skrive den ned og ta den med."
+  },
+  "1:root-words": {
+   "title": "Ord i samme familie",
+   "objective": "Elevene ser at ord som ligner, kan være i slekt, og bruker det til å lese og forstå nye ord.",
+   "note": {
+    "mistake": "Ord som bare ligner i begynnelsen, blir tatt for å være i familie: gris og gripe, vis og visp. Eleven leser starten og gjetter resten.",
+    "words": "Si: «Har de noe med hverandre å gjøre?» «Grisete. Finner du grisen inni? Hvordan er det når noe er grisete?»",
+    "watch": "Hjertelig og skyfri er voksne ord; spill dem eller bruk dem i en setning selv først. Slektskapet hjelper også i rettskrivingen, og det kan du minne om fra emnet om stumme bokstaver: Regne, regnet og regnbue har alle g. Øvingen handler om hele ord, ikke om å kunne navn på delene; det hører til på de neste trinnene. Det lettere arket har blant annet hårete, tannløs og fiolinist. På det vanskeligere står ord som blomstre og bilist."
+   },
+   "routine": "Dag 1: tegn et tre på tavla og skriv «hår» i rota. Hva vokser på greinene? Hårete, hårbørste, langhåret. Hør hva som er likt i alle. Så gjør gruppene det samme med fisk, gris eller sky. På skjermen kan klassen bygge endelser på et ord. Dag 2: på arket er det et bilde, for eksempel en gitar, og elevene ringer rundt ordet som er laget av det: gitarist. Hva gjør en gitarist, tror dere? Hva betyr skyfri? Etterpå velger hver elev et av ordene og bruker det i en setning, så vi hører hva det betyr."
+  },
+  "2:two-meanings-in-sentences": {
+   "title": "Ett ord, to betydninger",
+   "objective": "Elevene bruker setningen til å finne ut hva et ord betyr når det kan bety to ting.",
+   "note": {
+    "mistake": "Ordet passer i den første setningen, og den andre blir ikke lest. Eleven kjenner bare den ene betydningen, for eksempel får som «jeg får».",
+    "words": "Si: «Prøv ordet i begge. Går det?» «Hvilke ord i setningen fortalte deg at det handler om tid og ikke om klassen?»",
+    "watch": "Noen av ordene uttales litt ulikt, som løper (en som løper) og løper (hun løper), eller vår og vår; hør på melodien der dere bor. For elever med norsk som andrespråk er dette en strevsom, men viktig øving; gi dem en av betydningene i tegning. Alle språk har slike ord, og noen i klassen har sikkert gode eksempler hjemmefra. Den vanskeligere utgaven ber om to setninger til hvert ord og en vits. Vitsene kan bli dagens åpning resten av uka."
+   },
+   "routine": "Dag 1: vis et bilde av et tre, og hold opp tre fingre. Hva har de til felles? Hvor mange slike par finner dere? Bein, mål, krone, får, ris. Skriv dem på en liste med to små tegninger til hvert. Dag 2: på arket mangler samme ord i to setninger. «Snøen smelter når det blir …» og «Dette er klassen …» Vår! Ett av ordene blir til overs, og det skriver de en setning med selv. Så lager elevene en gåte til en venn: Hva er det som har fire bein, men ikke kan gå? La alle få prøve gåten sin på minst to andre."
+  },
+  "2:rhyme-repeat-and-beat": {
+   "title": "Diktet klinger: rim, rytme og gjentakelse",
+   "objective": "Elevene hører rim, takt og linjer som kommer igjen, og leser et dikt så det klinger.",
+   "note": {
+    "mistake": "Diktet leses som en liste, med like lang stopp etter hver linje. Noen leter etter rim blant ord som begynner likt i stedet for å høre på slutten.",
+    "words": "Si: «Hør på slutten av ordet. Hva klinger likt?» «Hvordan høres regn ut når det er i ferd med å slutte?»",
+    "watch": "Et rim er noe vi hører, ikke noe vi ser: trill og vil rimer selv om de skrives ulikt. I noen dialekter rimer andre ord enn på arket, og det kan bli en fin samtale. Alle dikt rimer ikke. Ha et ved siden av som ikke gjør det, så ingen får det for seg at rim er kravet. På det lettere arket velger elevene rimordet; på det vanskeligere lager de et nytt vers der to linjer skal rime. Elever som er trette av å skrive, kan være trommeslagere."
+   },
+   "routine": "Dag 1: si «Plaske, plaske, plask!» mens klassen tramper takten. Så leser du «Regnet» høyt, og hver gang linja kommer, sier alle den. Hvor mange ganger kom den? Les en gang til og gå rundt i rommet i takt. Dag 2: på arket er det et vers til, og elevene skriver ordene som rimer: skyen og byen, stille og lille. De lager en ny linje som kunne kommet igjen, og leser for en venn: sterkt eller svakt? Fort eller sakte? Prøv diktet på fire måter, og bli enige om hva som passer best når det slutter å regne."
+  },
+  "2:poem-parts": {
+   "title": "Vers, linje og rim i et dikt",
+   "objective": "Elevene vet hva et vers og en linje er, og finner rimordene i et dikt.",
+   "note": {
+    "mistake": "Linje og setning blandes. Elevene leter etter punktum for å finne ut hvor linja er slutt, men en setning kan gå over to linjer.",
+    "words": "Si: «Et vers er som et lite rom i diktet, og mellom rommene er det en tom linje.» «Tell linjene med fingeren, ikke punktumene.»",
+    "watch": "Les diktet minst tre ganger med ulike stemmer før noen svarer på spørsmål; dikt tåler det. «Vid» og «uten et fall» er litt gammeldagse ord, så si hva de betyr: hagen er stor, og bladet falt ikke. På det lettere arket nummererer elevene linjene. Det vanskeligere ber dem dikte fire linjer til. Den som vil skrive et dikt uten rim, skal få lov. Finn også et dikt i en bok fra biblioteket, og sammenlign: Hvor mange vers har det?"
+   },
+   "routine": "Dag 1: skriv diktet om mauren og sneglen på store strimler, én linje på hver, og del dem ut. Klassen bygger diktet på gulvet. Hvor skal det være et mellomrom? Hvorfor der? Nå har vi to vers. Dag 2: på arket leser elevene diktet og skriver ordene som rimer to og to. Hva bar mauren, og hvordan kom den seg forbi? Hvor er pausen? Spill det: en maur med et altfor stort blad, en snegl med god tid og en trang sti mellom to stoler. Til slutt diskuterer dere: Var mauren uhøflig, eller hadde den dårlig tid?"
+  },
+  "1:recite-poem": {
+   "title": "Lær et dikt utenat",
+   "objective": "Elevene lærer noen linjer utenat og sier dem med stemme og bevegelser.",
+   "note": {
+    "mistake": "Alle øver på de første linjene, så slutten blir svak. Eller diktet leses opp i full fart for å bli ferdig.",
+    "words": "Si: «Hva gjør kroppen på neste linje?» når noen har glemt teksten. Og: «Vent litt etter flott, så vi rekker å se flagget.»",
+    "watch": "Øv litt hver dag i en uke, da sitter det lenge. Diktet sies gjerne på elevens egen dialekt. Ligger 17. mai et stykke unna, er diktet på det andre arket om hvitveisen like godt. Noen barn har nettopp kommet til Norge, og det er fint om de får vise eller fortelle om en dag de feirer. På det lettere arket er det fire linjer, det vanskeligere har alt og en plan for hvordan det skal framføres. Ingen skal ta opp film uten lov hjemmefra."
+   },
+   "routine": "Dag 1: 17. mai-diktet. Lær to linjer om gangen med bevegelser: Flagget vaier, hendene i været; korpset spiller, alle er trompet. Så visker du ut ett ord på tavla, og klassen sier diktet likevel. Ett til! Dag 2: på arket skriver elevene de siste ordene i linjene uten å se, og øver to og to med bare begynnelsen av linjene til hjelp. Dag 3: si diktet for noen: en annen klasse, kjøkkenet på SFO eller dem hjemme. I koret er det plass til alle, og ingen trenger å stå alene. Hvem vil ta en linje for seg selv?"
+  },
+  "2:spoken-and-written-language": {
+   "title": "Slik sier vi det, slik skriver vi det",
+   "objective": "Elevene oppdager hva som er ulikt når de snakker og når de skriver, og skriver en muntlig setning på bokmål.",
+   "note": {
+    "mistake": "«Ada snakker feil.» Mange tror at det finnes en riktig måte å snakke på, og at det er slik det står i boka.",
+    "words": "Si: «Ingen snakker som en bok. Ada snakker riktig, og du snakker riktig. Skriften er noe vi har blitt enige om, så alle kan lese den.»",
+    "watch": "Talen på arket er vanlig på Østlandet. Bor dere et annet sted, bytter du boblene ut med det klassen selv sier, det blir bedre også. Hold det til norsk tale, men la elever med andre språk fortelle om det er stor forskjell på tale og skrift hos dem. Skriv aldri ned hva et barn sier for å le av det; la helst den voksne være eksemplet. På det lettere arket velger elevene mellom tre skrivemåter. Det vanskeligere er å skrive ned det en venn sier, og så skrive det om."
+   },
+   "routine": "Dag 1: vær lydskriver. En elev sier: «Jeg skal hjem og spise.» Du skriver på tavla akkurat det du hørte, uansett hvordan det ser ut. Så skriver klassen setningen under, slik den ville stått i en bok. Hva er likt? Hva forsvant? Dag 2: på arket sier Ada «Bore er runt», og elevene skriver det på vanlig måte. Er det slik dere sier det her? Lag klassens egne bobler, og skriv dem om. Til slutt finner hver elev ett ord den sier annerledes enn det skrives, og klassen lager en vegg av dem."
+  },
+  "2:dialects-ikke": {
+   "title": "Ikke, ikkje eller itj? Dialektene våre",
+   "objective": "Elevene hører at det samme kan sies på mange måter i Norge, og kan si noe om hvordan de selv snakker.",
+   "note": {
+    "mistake": "«Vi snakker ikke dialekt, vi snakker vanlig.» Det tror nesten alle om seg selv. Noen gjør seg til med stemmen når de skal prøve en annen dialekt.",
+    "words": "Si: «Alle har en dialekt, du også.» «Vi hermer ikke, vi lytter. Hvilket ord var annerledes?»",
+    "watch": "Dette er noe av det elevene skal kunne før 3. trinn: å snakke om talespråket sitt og se det sammen med skriften. Folk fra samme sted kan snakke ulikt, og noen bytter når de kommer hjem; det er helt vanlig, og ingen skal svare for hvorfor. Ordene på arket er ett eksempel fra hvert sted, ikke en regel. Barn som har norsk som andrespråk, har også et talespråk med farge av der de bor. Det vanskeligere arket er et lite intervju med tre personer."
+   },
+   "routine": "Dag 1: spill av tre korte klipp av folk fra ulike steder i landet. Hvor tror dere de kommer fra? Hva la dere merke til? Finn stedene på kartet. Så sier alle i klassen «Jeg vet ikke» på sin måte, og dere hører etter: Finnes det flere enn én måte i dette rommet? Dag 2: på arket er det fire barn fra fire steder. Elevene ringer rundt ordet for ikke hos hver av dem, og skriver sin egen setning slik den høres ut. Dag 3: spør en voksen på skolen eller hjemme. Hvor kommer den fra, og hvordan sier den det?"
+  },
+  "2:read-nynorsk-text": {
+   "title": "Les og lytt på nynorsk: Ein tur i fjøra",
+   "objective": "Elevene lytter til og leser en kort tekst på nynorsk og viser at de har forstått den.",
+   "note": {
+    "mistake": "Eleven retter på teksten mens den leser: «jeg» for «eg». Eller den sier «Dette kan jeg ikke» før første linje er lest.",
+    "words": "Si: «Les det som står. Hør hvordan det klinger.» «Hvilke ord kjente du igjen? Så mange!»",
+    "watch": "Bokmål og nynorsk er to norske skriftspråk, og de er like mye verdt. Er dere en nynorskklasse, snur du det: svar på nynorsk, og bruk ordene andre veien. En som snakker en dialekt nær nynorsk, kan være den beste høytleseren du har. Det lettere arket har svarene som bilder, så det går fint for elever som ikke leser så mye ennå. I teksten får dyra bli igjen i fjæra; ta det med som regel når dere går dit selv. Fortsett med nynorsk én gang i måneden."
+   },
+   "routine": "Dag 1: les «Ein tur i fjøra» høyt to ganger mens elevene ser på bildene. Hva handlet den om? De fleste skjønner nesten alt! Finn så ordene som er annerledes, og heng dem parvis på veggen: eg – jeg, ikkje – ikke, seier – sier, heim – hjem. Hvem i klassen sier det som ligner? Dag 2: elevene leser teksten med lesemakkeren, svarer kort på fire spørsmål og skriver fire ord på bokmål. Avslutt med en bildebok på nynorsk. La dem velge mellom to, og les den ferdig før helga."
+  },
+  "2:copy-correctly": {
+   "title": "Skriv av uten feil i fem steg",
+   "objective": "Elevene skriver av en hel linje etter å ha lest, husket og dekket den til.",
+   "note": {
+    "mistake": "Blikket går fram og tilbake for hver bokstav, og da lærer ikke hånda ordet. Sammenligningen hoppes over, for eleven er sikker på at den er riktig.",
+    "words": "Si: «Les linja én gang. Lukk øynene, og si den for deg selv. Skriv den så.» «Pek på begge linjene samtidig, bokstav for bokstav. Stemmer det?»",
+    "watch": "Linjene er plukket ut fordi de har like bokstaver og stumme bokstaver i seg, så her ser du hva som sitter etter året. Tallet er bare for eleven. Å skrive pent for hånd er mål for 2. trinn, men det er hodet som skal jobbe mest. Den som gjør mange feil, dekker til to ord om gangen i stedet for hele linja; det lettere arket er laget slik. Det vanskeligere har hele setninger. Bruk de samme stegene når elevene skriver av adresser og oppskrifter de neste ukene."
+   },
+   "routine": "Dag 1: vis de fem stegene på tavla med en setning: les, husk, dekk til, skriv, sammenlign. Gjør en liten feil med vilje, og la klassen finne den i siste steg. Alle prøver så med en linje fra en bok de liker. Dag 2: fem linjer på arket, som «tretti blanke steiner» og «kaldt vann rett fra bekken». Hele linja huskes på én gang. Elevene sammenligner bokstav for bokstav og skriver hvor mange linjer som ble uten feil. Bruk det til noe: Skriv av et lite dikt eller en vits til en i klassen, så pent at den kan henges opp."
+  },
+  "2:steps-in-order": {
+   "title": "Les og følg en oppskrift",
+   "objective": "Elevene leser en oppskrift steg for steg og gjør det som står.",
+   "note": {
+    "mistake": "Elevene ser på bildet og gjør noe som ligner. Ord som midten, hjørne og ned glir forbi, og flyet blir en hatt.",
+    "words": "Si: «Les steget en gang til med fingeren under. Hvor skal det brettes?» «Ikke begynn på 3 før du har sjekket 2 mot bildet.»",
+    "watch": "Å følge en tekst er å lese for å gjøre, og noen som er lite glade i å lese, våkner her. Kast flyene fra en strek og i samme retning, aldri mot ansikter. På det lettere arket ordner elevene bildene, på det vanskeligere finner de steget som mangler. Lager dere mat etterpå, spør du om allergier på forhånd og lar en voksen ta kniv, komfyr og varmt vann. Ta vare på oppskriften, for i neste økt skal elevene skrive en selv."
+   },
+   "routine": "Dag 1: en oppskrift på et papirfly, og ikke ett ord fra deg! Elevene får bare teksten på storskjermen og et ark hver. Les steg 1, gjør det, les steg 2. Hva skjedde med dem som hoppet over noe? Dag 2: på arket ordner elevene setningene etter bildene og svarer på hva man trenger, og hva man bretter til slutt. Så skal flyene ut og fly: Hvem må justere vingene? Hva sier oppskriften om det? Ingenting. Da kan dere skrive et steg til. På kontrollarket står oppskriften på karse; den kan dere følge i vinduskarmen resten av uka."
+  },
+  "2:write-an-instruction": {
+   "title": "Skriv en oppskrift: slik gjør du",
+   "objective": "Elevene skriver en oppskrift med det man trenger, og steg i riktig rekkefølge.",
+   "note": {
+    "mistake": "«Så tar du … så tar du … så tar du.» Viktige ting mangler, fordi eleven kan det så godt selv at den ikke tenker på det.",
+    "words": "Si: «Hva gjør roboten nå?» «Ordet uten e til slutt: å røre, rør!»",
+    "watch": "Formen rør, klipp og brett heter imperativ eller bydeform. Bruk gjerne navnet, men la elevene lære det gjennom roboten. Etter «Først:» med kolon kommer verbet rett på. Uten kolon blir det «Hell først saft i glasset». Begge er riktig. Det lettere arket velger mellom rull og ruller. Det vanskeligere er en egen oppskrift på fem steg. Skal noen skrive om mat, hold dere til kald mat, og spør om allergier før noen smaker."
+   },
+   "routine": "Dag 1: du er en robot som skal lage saft. «Ta glasset», sier klassen. Du tar det opp ned. «Hell!» Hva da? De må være nøyaktige. Skriv ordrene på tavla: hell, fyll, rør, smak. Dag 2: på arket er det fire bilder uten tekst. Elevene finner tittel, skriver hva man trenger, og så stegene med først og til slutt. En venn leser og sier om alt er med. Dag 3: skriv en oppskrift på noe dere kan, som å knyte sko, hoppe strikk eller tegne en katt. Prøv den på en som ikke kan det fra før."
+  },
+  "2:write-an-invitation": {
+   "title": "Skriv en invitasjon",
+   "objective": "Elevene skriver en invitasjon som sier hva, hvem, når, hvor og når man må svare.",
+   "note": {
+    "mistake": "Klokkeslettet eller stedet er glemt. Den som skriver, vet jo at det er på skolen. «Kjære alle» skrives også ofte uten noe mer, og da vet ingen hvem det gjelder.",
+    "words": "Si: «Nå er jeg gjesten. Når skal jeg komme? Hvor går jeg inn?» La eleven finne svaret i sin egen tekst.",
+    "watch": "Hold dere til noe alle er invitert til. Bursdager gir vonde stunder når ikke alle får, så de øver dere ikke på her. Vi skriver juni og lørdag med liten bokstav, og det er komma etter hei når vi sier navnet: «Hei, alle i 2A!» Datoene på arket passer med 2027; sett inn riktige. På det lettere arket finner elevene svarene i en ferdig invitasjon. Det vanskeligere spør hva som mangler. Send også en invitasjon på nynorsk hvis noen vil prøve."
+   },
+   "routine": "Dag 1: les opp en invitasjon som mangler noe. «Hei! Velkommen til fest! Hilsen Tuva.» Hva vil dere spørre Tuva om? Skriv spørsmålene på tavla: hva, hvem, når, hvor, svar innen. Så leser dere 2B sin invitasjon på arket og finner svarene. Dag 2: planlegg med stikkord og skriv. Det bør være noe ekte: sommeravslutning for foreldrene, en formiddag for barnehagen eller en liten utstilling av plakatene fra i vår. Klassen velger den eller de som skal sendes. Hvem tar imot svarene?"
+  },
+  "2:friendly-letter": {
+   "title": "Skriv et brev",
+   "objective": "Elevene skriver et kort brev med hilsen, noe å fortelle, et spørsmål og navn, og adresserer konvolutten.",
+   "note": {
+    "mistake": "Bare spørsmål eller bare «Hei, jeg har det bra. Hade.» Adressen skrives i feil rekkefølge, med sted før navn.",
+    "words": "Si: «Hva har skjedd siden sist? Fortell én ting ordentlig.» «Navn, gate, postnummer og sted. Fra liten til stor.»",
+    "watch": "Dette er årets siste tekst, og den kan legges ved siden av den første de skrev i høst. Vis hver elev noe som har blitt bedre. Ikke rett brevene med rødt; la eleven sjekke dem med lista si. Ikke alle vet adressen hjemme, eller har noen de kan skrive til, så ha et mottakernavn klart, for eksempel rektor eller vaktmesteren. Send aldri brev til fremmede. Det lettere arket begynner med et ferdig brev og en konvolutt som skal nummereres. Svarer noen, leser dere det høyt."
+   },
+   "routine": "Dag 1: et brev til klassen har kommet! Du har skrevet det selv: «Kjære 2A …» Åpne konvolutten foran alle. Hvordan vet postbudet hvor den skal? Hva står først, og hva står sist? Les så brevet fra Jonas til mormor. Dag 2: på arket skriver elevene et svar til Jonas og adressen på konvolutten. Dag 3: nå det ekte brevet, til noen hjemme, en besteforelder eller den nye førsteklassen som begynner i august: Hva må de vite om skolen? Legg brevene i konvolutter, lim på frimerker, og gå til postkassen sammen."
   }
  }
 }

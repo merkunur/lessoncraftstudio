@@ -31,13 +31,13 @@ const PAGES = [
       ['no3-gangetabellen', 5, 'KM13254', 'teaches', 'finds the table of 8 by doubling three times'],
     ],
   },
-  // (2026-12-22, no-units-1) the emner of 1. trinn; the label, the slug's lessons and the titles change when 2. trinn norsk stands
+  // (2026-12-22, no-units-1 and no-units-2) the emner of 1. and 2. trinn
   {
-    id: 'lk20-norsk', registry: 'no', framework: 'lk20-norsk', partsTitle: 'Norsk', subject: 'ela', grades: ['1-2'], gradeLabel: '1. trinn',
+    id: 'lk20-norsk', registry: 'no', framework: 'lk20-norsk', partsTitle: 'Norsk', subject: 'ela', grades: ['1-2'], gradeLabel: '1. og 2. trinn',
     slug: 'kompetansemal-norsk-1-2-trinn',
-    title: 'Kompetansemål i norsk etter 2. trinn, med øktene våre til 1. trinn',
-    metaTitle: 'Kompetansemål norsk etter 2. trinn (LK20), med økter',
-    metaDescription: 'Kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. trinn: bokstaver, lesing, skriving og samtale.',
+    title: 'Kompetansemål i norsk etter 2. trinn, med økter til 1. og 2. trinn',
+    metaTitle: 'Kompetansemål norsk 1.–2. trinn (LK20), med økter',
+    metaDescription: 'Alle kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: lesing, skriving, rettskriving og muntlig.',
   },
   {
     id: 'rammeplan-antall-rom-form', registry: 'no', framework: 'rammeplan-barnehagen', areas: ['RP.9.5'], partsTitle: 'Fagområdet', subject: 'math', grades: ['P'], gradeLabel: 'barnehagens siste år',

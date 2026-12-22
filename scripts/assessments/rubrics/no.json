@@ -1,3 +1,571 @@
 {
- "$comment": "Norwegian writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Norwegian writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check.",
+ "no1-nor-snakke-lytte": {
+  "type": "G1-737",
+  "level": 2,
+  "taskA": "vis:yndling",
+  "taskB": "vis:funn",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Vis fram tingen din, og fortell. Læreren lytter.",
+  "childNote": "Hold tingen slik at alle kan se den. Når du er ferdig, kan de andre spørre.",
+  "teacherNote": "Hør to–tre barn om dagen i samlingsstunden, og si fra i god tid når det er barnets tur. Les spørsmålene høyt. Stopper det opp, stiller du ett av dem på nytt: Det er vanlig hjelp og trekker ikke ned. Et barn som ikke vil stå foran alle, kan fortelle til deg og en venn. Har barnet ikke med seg noe, velger det en ting i klasserommet eller en tegning.",
+  "points": [
+   {
+    "id": "fortelle",
+    "name": "Fortelle om tingen",
+    "kind": "content",
+    "label": "Innhold",
+    "notYet": {
+     "shows": "Barnet sier bare hva tingen heter, også når du spør.",
+     "example": "«En bil.»"
+    },
+    "nearly": {
+     "shows": "Barnet forteller én ting til, eller svarer med noen få ord når du spør.",
+     "example": "«Det er en bil. Den er rød.»"
+    },
+    "secure": {
+     "shows": "Barnet forteller hva det er, hvor det er fra, og hvorfor det valgte akkurat det.",
+     "example": "«Dette er en stein fra stranda. Jeg valgte den fordi den glitrer.»"
+    },
+    "next": {
+     "notYet": "Økt 2, «Vis og fortell»: Barnet forteller til én venn først, med bildene på arket som støtte.",
+     "nearly": "Økt 2: Spør «Hvorfor?» og la barnet begynne svaret med «fordi».",
+     "secure": "Økt 4, «Språkene mine: språkportrettet»: Barnet forteller om noe som ikke kan holdes fram."
+    }
+   },
+   {
+    "id": "setninger",
+    "name": "Snakke i hele setninger",
+    "kind": "conventions",
+    "label": "Språk",
+    "notYet": {
+     "shows": "Barnet svarer med ett ord eller peker.",
+     "example": "Det peker på hjulene og sier «der»."
+    },
+    "nearly": {
+     "shows": "Barnet bruker noen setninger, men de er korte eller stopper på midten.",
+     "example": "«Den kan … den kan kjøre.»"
+    },
+    "secure": {
+     "shows": "De fleste setningene er hele og lette å forstå, også for dem som ikke kjenner tingen.",
+     "example": "«Når jeg drar den bakover, kjører den av seg selv.»"
+    },
+    "next": {
+     "notYet": "Økt 2: Si en begynnelse, for eksempel «Jeg fant den …», og la barnet fullføre.",
+     "nearly": "Økt 6, «Hva syntes du om boka? Jeg synes … fordi …»: Barnet øver på en setning med to deler.",
+     "secure": "Økt 6: Barnet hjelper en venn i gang ved å stille spørsmål."
+    }
+   },
+   {
+    "id": "kontakt",
+    "name": "Snakke til dem som lytter",
+    "kind": "conventions",
+    "label": "Stemme",
+    "notYet": {
+     "shows": "Stemmen er så lav at de andre ikke hører hva barnet sier.",
+     "example": "Barnet hvisker til tingen i hånda."
+    },
+    "nearly": {
+     "shows": "Stemmen er tydelig en stund, men ikke hele tida.",
+     "example": "Det begynner tydelig og blir lavere mot slutten."
+    },
+    "secure": {
+     "shows": "Alle i ringen hører. Barnet henvender seg til de andre og svarer når noen spør.",
+     "example": "Det venter til det er stille, og viser tingen rundt."
+    },
+    "next": {
+     "notYet": "Økt 2: Barnet forteller i en gruppe på tre før hele klassen lytter.",
+     "nearly": "Økt 2: Avtal et sted bakerst som barnet skal snakke til.",
+     "secure": "Økt 1, «Lytte, vente på tur og bygge videre»: Barnet leder samtalen og gir ordet videre."
+    }
+   }
+  ]
+ },
+ "no2-nor-muntlig": {
+  "type": "G2-728",
+  "level": 2,
+  "taskA": "fortell:gjort",
+  "taskB": "fortell:overraskelse",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Tenk deg om først. Fortell så læreren kan se det for seg.",
+  "childNote": "Du trenger ikke skrive. Du kan telle på fingrene: hvem, hvor, først, så, til slutt.",
+  "teacherNote": "Hør to–tre elever om dagen mens de andre leser. Les oppgaven høyt, og gi eleven et halvt minutt til å tenke. Stopper det helt opp, spør du «Hva skjedde så?» én gang. Eleven velger selv hva den vil fortelle om; be aldri om noe privat. Dialekt og andre språk innimellom trekker ikke ned.",
+  "points": [
+   {
+    "id": "forlop",
+    "name": "Fortelle fra begynnelse til slutt",
+    "kind": "content",
+    "label": "Innhold",
+    "notYet": {
+     "shows": "Eleven nevner en hendelse, men vi får ikke vite hva som skjedde.",
+     "example": "«Vi var på hytta. Det var gøy.»"
+    },
+    "nearly": {
+     "shows": "Vi får vite noe av det som skjedde, men begynnelsen eller slutten mangler.",
+     "example": "«Så falt fetteren min i vannet, og så …»"
+    },
+    "secure": {
+     "shows": "Vi får vite hvem som var med, hva som skjedde, og hvordan det gikk til slutt.",
+     "example": "«Fetteren min falt i vannet. Pappa dro ham opp, og så fikk vi kakao.»"
+    },
+    "next": {
+     "notYet": "Økt 2, «Fortell om noe som har hendt»: Eleven tegner tre små bilder og forteller ut fra dem.",
+     "nearly": "Økt 2: Eleven forteller til en venn, som spør «Hva skjedde til slutt?»",
+     "secure": "Økt 2: Eleven legger til hva noen sa eller tenkte."
+    }
+   },
+   {
+    "id": "sammenheng",
+    "name": "Binde sammen det som skjer",
+    "kind": "conventions",
+    "label": "Språk",
+    "notYet": {
+     "shows": "Setningene henger ikke sammen, så lytteren må gjette rekkefølgen.",
+     "example": "«Vi spiste. Bilen. Mormor kom.»"
+    },
+    "nearly": {
+     "shows": "Nesten alt bindes sammen med «og så».",
+     "example": "«Og så gikk vi, og så regnet det, og så gikk vi hjem.»"
+    },
+    "secure": {
+     "shows": "Eleven bruker flere ord for tid og grunn, slik at det er lett å følge med.",
+     "example": "«Først gikk vi langs elva. Da det begynte å regne, løp vi hjem.»"
+    },
+    "next": {
+     "notYet": "Økt 2: Legg fram ordkortene først, så og til slutt, og la eleven peke på dem mens den forteller.",
+     "nearly": "Økt 2: Eleven velger ett nytt ord, for eksempel «plutselig» eller «etterpå», og bruker det to ganger.",
+     "secure": "Økt 1, «Bygg videre på det andre sier»: Eleven knytter sin historie til en annens."
+    }
+   },
+   {
+    "id": "lytter",
+    "name": "Få lytteren med seg",
+    "kind": "conventions",
+    "label": "Stemme",
+    "notYet": {
+     "shows": "Stemmen er så lav at lytteren ikke hører hva som blir sagt.",
+     "example": "Læreren må be om å få høre det igjen flere ganger."
+    },
+    "nearly": {
+     "shows": "Det meste høres, men eleven snakker i samme tone hele tida.",
+     "example": "Det skumle og det morsomme låter likt."
+    },
+    "secure": {
+     "shows": "Eleven vender seg mot den som lytter, og bruker stemmen så det blir spennende.",
+     "example": "Eleven stopper et øyeblikk før det morsomste."
+    },
+    "next": {
+     "notYet": "Økt 3, «Tegn det jeg sier: tydelige beskjeder»: Eleven merker selv når den andre ikke hører.",
+     "nearly": "Økt 2: Eleven forteller til to venner og prøver én stemme for det rolige og én for det spennende.",
+     "secure": "Økt 2: Eleven forteller historien sin for hele klassen."
+    }
+   }
+  ]
+ },
+ "no2-nor-skrive": {
+  "type": "G2-736",
+  "level": 2,
+  "taskA": "fortelling:sekk",
+  "taskB": "fortelling:seng",
+  "lines": 9,
+  "instruction": "Les oppgaven. Skriv fem–seks setninger med begynnelse, hendelse og slutt.",
+  "teacherNote": "Les oppgaven høyt. Eleven kan fortelle historien lavt til seg selv først. Eleven skriver alene; du staver ikke ord, men eleven kan se på plakatene i klasserommet. Skriver eleven på tastatur til vanlig, kan den gjøre det nå også, uten stavekontroll. Trenger eleven en pause, kan den skrive ferdig senere samme dag.",
+  "points": [
+   {
+    "id": "tre-deler",
+    "name": "Begynnelse, hendelse og slutt",
+    "kind": "content",
+    "label": "Innhold",
+    "notYet": {
+     "shows": "Teksten forteller ikke videre; den gjentar oppgaven eller stopper etter begynnelsen.",
+     "example": "«Tuva finner en sekk. Den er stor.»"
+    },
+    "nearly": {
+     "shows": "Det skjer noe, men vi får ikke vite hvordan det går.",
+     "example": "«Tuva åpner sekken. Der er det en katt!»"
+    },
+    "secure": {
+     "shows": "Vi får vite hva som skjer, og hvordan det går til slutt.",
+     "example": "«Det var en liten katt i sekken. Tuva tok den med hjem og ga den mat. Eieren kom og ble glad.»"
+    },
+    "next": {
+     "notYet": "Økt 3, «Begynnelse, hendelse og slutt»: Eleven forteller de tre delene høyt før den skriver én setning til hver.",
+     "nearly": "Økt 3: Spør «Hvordan gikk det?» og la eleven skrive to setninger til.",
+     "secure": "Økt 4, «Beskriv en person: ser ut og er»: Eleven legger til hvordan personen ser ut eller er."
+    }
+   },
+   {
+    "id": "henger-sammen",
+    "name": "Setninger som henger sammen",
+    "kind": "content",
+    "label": "Sammenheng",
+    "notYet": {
+     "shows": "Det er en eller to setninger, eller setninger som ikke handler om det samme.",
+     "example": "«Tuva er i skogen. Jeg liker is.»"
+    },
+    "nearly": {
+     "shows": "Det er tre eller fire setninger, eller nesten alle begynner likt.",
+     "example": "«Hun ser. Hun løper. Hun er redd.»"
+    },
+    "secure": {
+     "shows": "Det er fem setninger eller flere, og ord som først, så, plutselig og til slutt viser rekkefølgen.",
+     "example": "«Plutselig hoppet det ut en katt. Først ble Tuva redd.»"
+    },
+    "next": {
+     "notYet": "Økt 2, «Skriv til bildeserien: først, så, etterpå, til slutt»: én setning til hvert bilde.",
+     "nearly": "Økt 6, «Skriv fortellingen: først, så og plutselig»: Eleven bytter ut begynnelsen på to setninger.",
+     "secure": "Økt 7, «Les for en venn og gjør teksten bedre»: Vennen sier hva den vil vite mer om."
+    }
+   },
+   {
+    "id": "rettskriving",
+    "name": "Stor bokstav, tegn og ord som kan leses",
+    "kind": "conventions",
+    "label": "Rettskriving og tegn",
+    "notYet": {
+     "shows": "Det er vanskelig å se hvor setningene slutter, eller mange ord kan ikke leses.",
+     "example": "«tuva så seken den var skumel»"
+    },
+    "nearly": {
+     "shows": "Noen setninger har stor bokstav og punktum. De fleste ordene kan leses.",
+     "example": "«Tuva så en sek. den var tung.»"
+    },
+    "secure": {
+     "shows": "Nesten alle setningene har stor bokstav og tegn til slutt. Små, vanlige ord er riktige; vanskelige ord er skrevet slik de høres ut.",
+     "example": "«Den var så skummel! Tuva jemte seg bak et tre.»"
+    },
+    "next": {
+     "notYet": "Økt 7: Eleven leser høyt og setter punktum der stemmen stopper.",
+     "nearly": "Økt 7: Eleven leter etter én ting om gangen, først store bokstaver, så doble konsonanter.",
+     "secure": "Økt 7: Eleven finner selv to ord den er usikker på, og slår dem opp eller spør."
+    }
+   }
+  ]
+ },
+ "no2-nor-dyr-framforing": {
+  "type": "G2-739",
+  "level": 2,
+  "taskA": "fakta:kanin",
+  "taskB": "fakta:katt",
+  "lines": 8,
+  "instruction": "Les stikkordene. Skriv en faktatekst med hele setninger. Lag en overskrift.",
+  "teacherNote": "Les stikkordene høyt sammen med eleven, og forsikre deg om at alle ordene er forstått. Eleven skriver alene. Eleven kan bruke andre fakta den vet, når de er riktige. Du staver ikke ord som ikke står i ruta.",
+  "points": [
+   {
+    "id": "fakta",
+    "name": "Skrive fakta om dyret",
+    "kind": "content",
+    "label": "Innhold",
+    "notYet": {
+     "shows": "Teksten har ett faktum, eller handler om hva eleven synes.",
+     "example": "«Kaniner er søte.»"
+    },
+    "nearly": {
+     "shows": "Teksten har to fakta fra stikkordene.",
+     "example": "«Kaninen har lange ører. Den spiser gress.»"
+    },
+    "secure": {
+     "shows": "Teksten har minst tre fakta, og de er riktige.",
+     "example": "«Kaninen har lange ører. Den spiser gress og gulrot. Ungene er nakne når de blir født.»"
+    },
+    "next": {
+     "notYet": "Økt 1, «Skriv en faktatekst med overskrifter»: Eleven velger ett stikkord og sier setningen høyt før den skriver.",
+     "nearly": "Økt 1: Eleven streker over hvert stikkord som er brukt, og ser hva som er igjen.",
+     "secure": "Økt 2, «Lag en plakat med tekst og bilde»: Eleven bruker teksten på en plakat."
+    }
+   },
+   {
+    "id": "fagtekst",
+    "name": "Skrive slik en faktatekst er",
+    "kind": "content",
+    "label": "Oppbygning",
+    "notYet": {
+     "shows": "Stikkordene er skrevet av uten å bli setninger.",
+     "example": "«lange ører gress hule»"
+    },
+    "nearly": {
+     "shows": "Det er setninger, men overskriften mangler, eller noe er fortalt som et eventyr.",
+     "example": "«Det var en gang en kanin som spiste gress.»"
+    },
+    "secure": {
+     "shows": "Teksten har en overskrift som passer, og forteller om alle dyr av samme slag.",
+     "example": "«Kaninen. Kaninen bor i en hule under bakken.»"
+    },
+    "next": {
+     "notYet": "Økt 1: Vis hvordan ett stikkord blir en setning med «har», «spiser» eller «bor».",
+     "nearly": "Økt 1: Eleven leser teksten sin og finner et navn som sier hva den handler om.",
+     "secure": "Økt 1: Eleven deler teksten i to deler med hver sin overskrift."
+    }
+   },
+   {
+    "id": "setninger-tegn",
+    "name": "Skrive hele setninger som kan leses",
+    "kind": "conventions",
+    "label": "Rettskriving og tegn",
+    "notYet": {
+     "shows": "Leseren må gjette hvor setningene slutter, eller hvilke ord som er ment.",
+     "example": "«kanin har lang ører spis gres»"
+    },
+    "nearly": {
+     "shows": "Noen setninger er riktige, men stor bokstav, punktum eller små ord mangler flere steder.",
+     "example": "«Kaninen har lange ører. den spiser gress»"
+    },
+    "secure": {
+     "shows": "Setningene er hele og har stor bokstav og punktum. Ordene fra ruta er skrevet av uten feil.",
+     "example": "«Den bor i en hule eller et bur.»"
+    },
+    "next": {
+     "notYet": "Økt 1: Eleven skriver én setning om gangen og leser den høyt før den neste.",
+     "nearly": "Økt 1: Eleven sjekker ordene mot ruta, ett og ett.",
+     "secure": "Økt 3, «Min første framføring: yndlingsdyret mitt»: Eleven gjør setningene om til stikkord på kort."
+    }
+   }
+  ]
+ },
+ "no2-nor-lesestrategier": {
+  "type": "G2-654",
+  "level": 2,
+  "taskA": "les:stein",
+  "taskB": "les:drage",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Les teksten høyt for læreren.",
+  "childNote": "Les den for deg selv først. Du kan lese en setning om igjen.",
+  "teacherNote": "Hør tre–fire elever om dagen, en om gangen og litt for seg selv. Eleven leser teksten stille først. Stopper det opp ved et ord, venter du noen sekunder og sier det så. Du tar ikke tida. Uttale på dialekt er ikke en feil. Spør til slutt hva teksten handlet om.",
+  "points": [
+   {
+    "id": "ordene",
+    "name": "Lese ordene riktig",
+    "kind": "content",
+    "label": "Sikkerhet",
+    "notYet": {
+     "shows": "Eleven lyderer nesten hvert ord eller gjetter etter den første bokstaven.",
+     "example": "«Stige» blir til «stor», og eleven leser videre."
+    },
+    "nearly": {
+     "shows": "De fleste ordene er riktige. Lange ord må eleven prøve på flere ganger.",
+     "example": "Eleven stopper ved «friminuttet» eller «stige» og trenger hjelp to–tre ganger."
+    },
+    "secure": {
+     "shows": "Nesten alle ordene er riktige, og eleven retter seg selv når noe ikke stemmer.",
+     "example": "Eleven leser «stien», stopper og sier: «Nei, stigen.»"
+    },
+    "next": {
+     "notYet": "Økt 1, «Lesemakkere: vi leser sammen»: Les samme korte tekst tre dager på rad, du først og eleven etter.",
+     "nearly": "Økt 1: Finn de lange ordene i teksten før eleven leser, og del dem i stavelser.",
+     "secure": "Økt 4, «Når et ord er vanskelig»: Eleven finner ut hva et nytt ord betyr."
+    }
+   },
+   {
+    "id": "flyt",
+    "name": "Lese i ordgrupper og stoppe ved punktum",
+    "kind": "conventions",
+    "label": "Flyt",
+    "notYet": {
+     "shows": "Eleven stopper etter hvert ord.",
+     "example": "«Hver / dag / fant / Sara …»"
+    },
+    "nearly": {
+     "shows": "Eleven leser to–tre ord i sammenheng, men leser over noen punktum.",
+     "example": "To setninger blir til én lang."
+    },
+    "secure": {
+     "shows": "Eleven leser ord som hører sammen, i ett og stopper ved punktum.",
+     "example": "«Så røk snora! / Dragen seilte bort …»"
+    },
+    "next": {
+     "notYet": "Økt 2, «Lesebuer: les med flyt»: Tegn buene sammen, og la eleven lese hver bue etter deg.",
+     "nearly": "Økt 2: Eleven tegner buene selv før den leser.",
+     "secure": "Økt 2: Eleven leser samme tekst uten buer."
+    }
+   },
+   {
+    "id": "forsta",
+    "name": "Lese så det gir mening",
+    "kind": "content",
+    "label": "Forståelse",
+    "notYet": {
+     "shows": "Eleven kan ikke si hva teksten handlet om.",
+     "example": "«Jeg vet ikke. Noe med en lomme.»"
+    },
+    "nearly": {
+     "shows": "Eleven forteller én ting som skjedde.",
+     "example": "«Hun fant steiner.»"
+    },
+    "secure": {
+     "shows": "Eleven forteller hva som skjedde, og bruker stemmen når noen snakker i teksten.",
+     "example": "«Dragen satte seg fast, og naboen hentet den med stige.»"
+    },
+    "next": {
+     "notYet": "Økt 5, «Bilder i hodet: les og tegn»: Les én setning, og la eleven si hva den ser.",
+     "nearly": "Økt 7, «Fortell det viktigste med tre setninger»: Eleven sier først hvem og hvor.",
+     "secure": "Økt 6, «Svaret på linja og mellom linjene»: Eleven finner på et spørsmål til teksten."
+    }
+   }
+  ]
+ },
+ "no2-nor-brev": {
+  "type": "G2-673",
+  "level": 2,
+  "taskA": "brev:skolen",
+  "taskB": "brev:helga",
+  "lines": 8,
+  "instruction": "Skriv et brev. Husk hilsen først og navnet ditt til slutt.",
+  "teacherNote": "Les oppgaven høyt. Eleven skriver alene og bestemmer selv hvem brevet er til; det kan også være en figur fra en bok. Vil eleven sende brevet på ordentlig, retter dere det sammen etterpå, på en kopi. Poengene gjelder det eleven skrev alene.",
+  "points": [
+   {
+    "id": "innhold",
+    "name": "Fortelle og spørre",
+    "kind": "content",
+    "label": "Innhold",
+    "notYet": {
+     "shows": "Brevet sier bare hei, eller det er vanskelig å se hva det handler om.",
+     "example": "«Hei mormor. Hilsen Liv»"
+    },
+    "nearly": {
+     "shows": "Brevet forteller én ting, men spør ikke om noe.",
+     "example": "«Hei, mormor! Vi har vært på tur. Hilsen Liv»"
+    },
+    "secure": {
+     "shows": "Brevet forteller om det som skjedde, med minst to ting, og spør mottakeren om noe.",
+     "example": "«Vi var i skogen og grillet pølser. Emil falt i bekken! Når kommer du på besøk?»"
+    },
+    "next": {
+     "notYet": "Økt 5, «Skriv et brev»: Eleven forteller det først høyt til deg og skriver så én setning.",
+     "nearly": "Økt 5: Eleven leser brevet for en venn. Hva vil vennen vite mer om?",
+     "secure": "Økt 5: Eleven skriver et brev til og svarer på noe mottakeren har spurt om."
+    }
+   },
+   {
+    "id": "brevform",
+    "name": "Skrive slik et brev er",
+    "kind": "content",
+    "label": "Brevet",
+    "notYet": {
+     "shows": "Det er ingen hilsen, og det står ikke hvem som har skrevet.",
+     "example": "Teksten begynner rett på: «Vi var i skogen.»"
+    },
+    "nearly": {
+     "shows": "Enten hilsenen først eller navnet til slutt mangler.",
+     "example": "«Hei, mormor! Vi var i skogen.» Så er brevet slutt."
+    },
+    "secure": {
+     "shows": "Brevet har hilsen først, en avslutning og navnet til eleven.",
+     "example": "«Hei, mormor! … Klem fra Liv»"
+    },
+    "next": {
+     "notYet": "Økt 5: Klipp et brev i fire deler, og la eleven legge dem i rekkefølge.",
+     "nearly": "Økt 5: Eleven setter en ring rundt hvem brevet er til, og hvem det er fra.",
+     "secure": "Økt 4, «Skriv en invitasjon»: Eleven bruker hilsen og navn i en annen tekst."
+    }
+   },
+   {
+    "id": "rettskriving",
+    "name": "Stor bokstav, tegn og ord som kan leses",
+    "kind": "conventions",
+    "label": "Rettskriving og tegn",
+    "notYet": {
+     "shows": "Mange ord kan ikke leses, eller setningene går i ett.",
+     "example": "«hei mormor vi var isjåen»"
+    },
+    "nearly": {
+     "shows": "De fleste ordene kan leses. Stor bokstav eller tegn mangler flere steder.",
+     "example": "«Hei mormor! vi var i skogen når kommer du»"
+    },
+    "secure": {
+     "shows": "Navn og setninger har stor bokstav, spørsmålet har spørsmålstegn, og små, vanlige ord er riktige.",
+     "example": "«Når kommer du på besøk?»"
+    },
+    "next": {
+     "notYet": "Økt 1, «Skriv av uten feil i fem steg»: Eleven skriver av en kort hilsen og sammenligner.",
+     "nearly": "Økt 1: Eleven leter etter én ting om gangen, først store bokstaver, så tegnene.",
+     "secure": "Økt 5: Eleven skriver brevet rent og sender det."
+    }
+   }
+  ]
+ },
+ "placement-sentence-writing": {
+  "type": "G2-737",
+  "level": 2,
+  "taskA": "ut:vinter",
+  "taskB": "ut:sommer",
+  "lines": 5,
+  "grade": "2",
+  "instruction": "Skriv to eller tre setninger. Skriv alene, så godt du kan.",
+  "teacherNote": "Dette er skrivedelen av nivåkartleggingen. Gi den til alle, også til elever som stoppet tidlig: Den er ikke et trinn på stigen. Les oppgaven høyt; eleven skriver alene. Poengene plasserer eleven bare i skriveemnene. En elev med 2 poeng på alle kriteriene begynner med fortellingene på 2. trinn.",
+  "points": [
+   {
+    "id": "om-oppgaven",
+    "name": "Skrive om det oppgaven spør om",
+    "kind": "content",
+    "label": "Innhold",
+    "notYet": {
+     "shows": "Eleven skriver enkelte ord, eller noe som ikke har med oppgaven å gjøre.",
+     "example": "«ski mor»"
+    },
+    "nearly": {
+     "shows": "Én setning svarer på oppgaven.",
+     "example": "«Jeg liker å stå på ski.»"
+    },
+    "secure": {
+     "shows": "To eller tre setninger forteller hver sin ting om det eleven gjør.",
+     "example": "«Jeg liker å ake. Jeg aker med søsteren min. Det går så fort!»"
+    },
+    "next": {
+     "notYet": "Emnet «Skrive egne tekster» (1. trinn), økt 2, «Skriv en setning til bildet».",
+     "nearly": "Emnet «Skrive egne tekster» (1. trinn), økt 3, «Skriv om deg selv».",
+     "secure": "Begynn med emnet «Skrive en fortelling» (2. trinn), økt 1, «Skriv til bildet»."
+    }
+   },
+   {
+    "id": "hele-setninger",
+    "name": "Skrive hele setninger",
+    "kind": "conventions",
+    "label": "Setninger",
+    "notYet": {
+     "shows": "Ordene er ikke satt sammen til en setning, eller det er ikke mellomrom mellom dem.",
+     "example": "«jegliker ake»"
+    },
+    "nearly": {
+     "shows": "Minst én setning er hel, men andre mangler et ord.",
+     "example": "«Jeg liker å ake. Fort ned bakken.»"
+    },
+    "secure": {
+     "shows": "Alle setningene er hele, og leseren skjønner dem med en gang.",
+     "example": "«Vi lager en stor snømann. Den får gulrotnese.»"
+    },
+    "next": {
+     "notYet": "Emnet «Skrive egne tekster» (1. trinn), økt 1, «Mellomrom mellom ordene».",
+     "nearly": "Emnet «Lese setninger og gjøre det som står» (1. trinn), økt 6, «Sett ordene i rekkefølge».",
+     "secure": "Eleven trenger ikke mer øving på dette nå."
+    }
+   },
+   {
+    "id": "stor-bokstav-tegn",
+    "name": "Bruke stor bokstav og punktum",
+    "kind": "conventions",
+    "label": "Rettskriving og tegn",
+    "notYet": {
+     "shows": "Det er verken stor bokstav først eller punktum til slutt.",
+     "example": "«vi bader»"
+    },
+    "nearly": {
+     "shows": "Noen setninger begynner med stor bokstav eller slutter med tegn, andre ikke.",
+     "example": "«Vi bader i sjøen. vannet er kaldt»"
+    },
+    "secure": {
+     "shows": "Hver setning begynner med stor bokstav og slutter med tegn.",
+     "example": "«Vi bader i sjøen. Vannet er kaldt!»"
+    },
+    "next": {
+     "notYet": "Emnet «Lese setninger og gjøre det som står» (1. trinn), økt 1, «Setninger med stor bokstav og punktum».",
+     "nearly": "Emnet «Setninger, tegn og store bokstaver» (2. trinn), økt 2, «Hvor slutter setningen? Stor bokstav og punktum».",
+     "secure": "Eleven trenger ikke mer øving på dette nå."
+    }
+   }
+  ]
+ }
 }

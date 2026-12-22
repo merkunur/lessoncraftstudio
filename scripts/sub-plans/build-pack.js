@@ -66,10 +66,12 @@ function html(pack, ver) {
   // an extra one for children who finish early, listed after the closing and given a card of its own
   // (the French grande section, 2026-12-22, has two such moments: it opens in the circle and ends calmly, `verSpare_pdfMorningDo`)
   const spares = blocks.filter((b) => b.spare), spare = spares[0];
-  const lead = (k) => (spare && (ui['verSpare_' + k + '_' + pack.grade + '_' + pack.subject] || ui['verSpare_' + k + '_' + pack.grade] || ui['verSpare_' + k])) || t(k);   // (+ '_1': the CP, fr-units-1)
-  for (const b of blocks) rows.push([blockName(b), b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title, b.minutes]);
+  // `workshop` (French grande section, REVIEW-3): a main block played with things of the classroom; its texts come before those of `spare`
+  const shop = blocks.find((b) => b.workshop);
+  const lead = (k) => (shop && ui['verShop_' + k + '_' + pack.grade]) || (spare && (ui['verSpare_' + k + '_' + pack.grade + '_' + pack.subject] || ui['verSpare_' + k + '_' + pack.grade] || ui['verSpare_' + k])) || t(k);   // (+ '_1': the CP, fr-units-1)
+  for (const b of blocks) rows.push([blockName(b), b.workshop ? fill(ui.verShopPage, { title: b.together }) : b.spare ? (b.key === 'morning' && ui.verRingPage) || ui.verTogetherPage : b.title, b.minutes]);
   if (kind === 'lesson') rows.push([ui.verBlockClose, ui.verClosePage, ver.close]);
-  const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('') + spares.map((s) => '<tr><td class="n"></td><td><b>' + esc(ui.verSpareName) + '</b></td><td>' + esc(s.title) + '</td><td class="m"></td><td class="box"></td></tr>').join('');
+  const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('') + (shop ? [{ title: spares.map((s) => s.title).join(' ; ') }] : spares).map((s) => '<tr><td class="n"></td><td><b>' + esc((shop && ui.verSpareNames) || ui.verSpareName) + '</b></td><td>' + esc(s.title) + '</td><td class="m"></td><td class="box"></td></tr>').join('');
   // grades 2 and 3 have their own wording where the text for the youngest does not fit (key + '_23')
   const older = String(pack.grade) === '2' || String(pack.grade) === '3';
   // a text of one grade (key + '_' + grade, e.g. the grade 1 warm-up) comes before the text of grades 2 and 3
@@ -102,6 +104,11 @@ function html(pack, ver) {
   const articles = [];
   if (kind === 'lesson') articles.push(['open', ui.verBlockOpen, ver.open, '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(t('verOpenSay_' + ver.id)) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(fill(t('verOpenDo_' + ver.id), { n: blocks.length })) + '</dd>']);
   for (const b of blocks) {
+    if (b.workshop) {
+      const w = b.workshop;
+      articles.push([b.key, fill(ui.verShopPage, { title: b.together }), b.minutes, [[ui.verShopKit, w.kit], [ui.pdfSay, w.say, 'say'], [ui.pdfFirst, w.first], [ui.pdfStuck, w.stuck]].map(([h, x, c]) => '<dt>' + esc(h) + '</dt><dd' + (c ? ' class="' + c + '"' : '') + '>' + esc(x) + '</dd>').join('')]);
+      continue;
+    }
     if (b.spare) {
       const opens = morningGreet(b) ? '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(ui.pdfMorningSay) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(lead('pdfMorningDo')) + '</dd>' : '';
       articles.push([b.key, blockName(b), b.minutes, opens + '<dt>' + esc((b.key === 'morning' && ui.verRingTitle) || ui.verTogetherTitle) + '</dt><dd>' + esc(b.together) + '</dd>' + (b.key === 'morning' ? '' : '<dt>' + esc(ui.pdfBellTitle) + '</dt><dd class="bell">' + esc(lead('pdfBell')) + '</dd>')]);

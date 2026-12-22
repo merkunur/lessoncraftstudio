@@ -60,7 +60,7 @@ function withLevelInstruction(strings, typeId, difficulty, locale) {
   if (s && typeof s === 'object') {
     if (!s.instruction) throw new Error('strings: ' + typeId + ' level ' + difficulty + ' ' + locale + ' entry has no instruction');
     // a level's own title is printed as it is (it replaces any face printTitle)
-    if (s.title) { const { printTitle, ...rest } = strings; return { ...rest, instruction: s.instruction, title: s.title }; }
+    if (s.title) { const { printTitle, ...rest } = strings; return { ...rest, instruction: s.instruction, title: s.title, ...(s.printTitle ? { printTitle: s.printTitle } : {}) }; } // a level may bring its own shorter printed heading (2026-12-22)
     return { ...strings, instruction: s.instruction };
   }
   return { ...strings, instruction: s };

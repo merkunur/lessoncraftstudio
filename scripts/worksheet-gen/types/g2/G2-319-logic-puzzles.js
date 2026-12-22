@@ -777,7 +777,7 @@ function verifyFaceInPage(SETS) {
       const r = im.getBoundingClientRect();
       if (r.width < cfg.picPx - 0.6 || r.height < cfg.picPx - 0.6) fails.push(`${P}: header picture ${j} ${r.width.toFixed(0)} < ${cfg.picPx}`);
       if (r.left < gb.left - 0.6 || r.right > gb.right + 0.6 || r.top < gb.top - 0.6 || r.bottom > gb.bottom + 0.6) fails.push(`${P}: header picture ${j} outside the grid box`);
-      if (j < n && nouns[j]) { const base = decodeURIComponent(im.src.split('/').pop()); if (!base.startsWith(nouns[j] + '@') && base !== nouns[j] + '.webp') fails.push(`${P}: header picture ${j} file "${base}" ≠ stamped noun "${nouns[j]}"`); }
+      if (j < n && nouns[j]) { const base = decodeURIComponent(im.src.split('/').pop()); const own = ((SETS.localStems || {})[(document.documentElement.lang || '').slice(0, 2)] || {})[nouns[j]] || []; if (!base.startsWith(nouns[j] + '@') && base !== nouns[j] + '.webp' && !own.includes(base.replace(/@.*$/, ''))) fails.push(`${P}: header picture ${j} file "${base}" ≠ stamped noun "${nouns[j]}"`); }
     });
     if (gb.bottom > footTop + 0.6) fails.push(`${P}: grid below the footer`);
     const sb = sec.getBoundingClientRect();
@@ -919,7 +919,7 @@ function verifyFaceInPage(SETS) {
         if (!im.complete || im.naturalWidth === 0) fails.push(`${P}: pc row picture ${k} broken`);
         const r = im.getBoundingClientRect(); if (r.width < cfg.picPx - 0.6) fails.push(`${P}: pc row picture ${k} ${r.width.toFixed(0)} < ${cfg.picPx}`);
       });
-      for (let j = 0; j < n; j++) { const base = headSrc[n + j] ? decodeURIComponent(headSrc[n + j].split('/').pop()) : ''; if (nouns2[j] && !base.startsWith(nouns2[j] + '@') && base !== nouns2[j] + '.webp') fails.push(`${P}: attr-2 header ${j} file "${base}" ≠ stamped noun "${nouns2[j]}"`); }
+      for (let j = 0; j < n; j++) { const base = headSrc[n + j] ? decodeURIComponent(headSrc[n + j].split('/').pop()) : ''; const own2 = ((SETS.localStems || {})[(document.documentElement.lang || '').slice(0, 2)] || {})[nouns2[j]] || []; if (nouns2[j] && !base.startsWith(nouns2[j] + '@') && base !== nouns2[j] + '.webp' && !own2.includes(base.replace(/@.*$/, ''))) fails.push(`${P}: attr-2 header ${j} file "${base}" ≠ stamped noun "${nouns2[j]}"`); }
       // the logic
       if (!clues.length) fails.push(`${P}: no clues`);
       if (clues.length < cfg.clues[0] || clues.length > cfg.clues[1]) fails.push(`${P}: ${clues.length} clues outside ${cfg.clues[0]}..${cfg.clues[1]}`);
@@ -1291,7 +1291,8 @@ module.exports = {
   },
 
   async verify(page) {
-    const { SETS } = require('../../data/b3/logic-puzzles.js');
+    // (2026-12-22) localStems: the file names of a language's own pictures (lib/colour-art.js LOC_PICTURES), so the French jaguar or chameau is no fault
+    const SETS = { ...require('../../data/b3/logic-puzzles.js').SETS, localStems: require('../../lib/colour-art.js').localFileStems() };
     const mode = await page.evaluate(() => { const r = document.querySelector('[data-lcs-type="G2-319"]'); return r ? (r.dataset.lcsMode || null) : null; });
     if (mode) return page.evaluate(verifyFaceInPage, SETS);   // Phase-2 faces (the stamp is written only by a face)
     return page.evaluate((SETS) => {
@@ -1408,7 +1409,8 @@ module.exports = {
           headSrc[j] = im.src;
           if (!im.complete || im.naturalWidth === 0) fails.push(`${P}: header picture ${j} broken`);
           const base = decodeURIComponent(im.src.split('/').pop());
-          if (nouns[j] && !base.startsWith(nouns[j] + '@') && base !== nouns[j] + '.webp') fails.push(`${P}: header picture ${j} file "${base}" ≠ stamped noun "${nouns[j]}"`);
+          const own = ((SETS.localStems || {})[(document.documentElement.lang || '').slice(0, 2)] || {})[nouns[j]] || [];
+          if (nouns[j] && !base.startsWith(nouns[j] + '@') && base !== nouns[j] + '.webp' && !own.includes(base.replace(/@.*$/, ''))) fails.push(`${P}: header picture ${j} file "${base}" ≠ stamped noun "${nouns[j]}"`);
           const r = im.getBoundingClientRect();
           if (r.width < cfg.picPx - 0.6 || r.height < cfg.picPx - 0.6) fails.push(`${P}: header picture ${j} ${r.width.toFixed(0)} < ${cfg.picPx}`);
           const g = grid.getBoundingClientRect();

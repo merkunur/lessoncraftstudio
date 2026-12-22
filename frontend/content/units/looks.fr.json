@@ -13,21 +13,21 @@
    "pack": {
     "slug": "seance-de-remplacement-mathematiques-cp-debut-d-annee",
     "title": "Séance de remplacement en mathématiques, CP : début d'année",
-    "src": "/teaching-looks/fr/g1-pack.4411a556.webp",
+    "src": "/teaching-looks/fr/g1-pack.e678a653.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-cp",
-    "title": "Maths CP : progression sur 42 semaines",
-    "src": "/teaching-looks/fr/g1-plan.810cfb39.webp",
+    "title": "Maths CP : progression sur 36 semaines",
+    "src": "/teaching-looks/fr/g1-plan.cbaac942.webp",
     "width": 640,
     "height": 906
    },
    "check": {
     "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
     "title": "Les nombres jusqu’à 10 : ajouter et retirer",
-    "src": "/teaching-looks/fr/g1-check.6b5315a1.webp",
+    "src": "/teaching-looks/fr/g1-check.6e367caa.webp",
     "width": 640,
     "height": 906
    },
@@ -43,28 +43,28 @@
    "unit": {
     "slug": "calcul-mental-tables-d-addition-ce1",
     "title": "Calcul mental : les tables d’addition",
-    "src": "/teaching-looks/fr/g2-unit.61bb0bad.webp",
+    "src": "/teaching-looks/fr/g2-unit.d8b929fa.webp",
     "width": 640,
     "height": 906
    },
    "pack": {
     "slug": "seance-de-remplacement-mathematiques-ce1-debut-d-annee",
     "title": "Séance de remplacement en mathématiques, CE1 : début d'année",
-    "src": "/teaching-looks/fr/g2-pack.5e9d8977.webp",
+    "src": "/teaching-looks/fr/g2-pack.d8efdb75.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-ce1",
-    "title": "Maths CE1 : progression sur 43 semaines",
-    "src": "/teaching-looks/fr/g2-plan.005bd016.webp",
+    "title": "Maths CE1 : progression sur 36 semaines",
+    "src": "/teaching-looks/fr/g2-plan.032c0c47.webp",
     "width": 640,
     "height": 906
    },
    "check": {
     "slug": "calcul-mental-tables-d-addition-ce1",
     "title": "Calcul mental : les tables d’addition",
-    "src": "/teaching-looks/fr/g2-check.c17ddec3.webp",
+    "src": "/teaching-looks/fr/g2-check.4087c8f8.webp",
     "width": 640,
     "height": 906
    },
@@ -78,30 +78,30 @@
   },
   "3": {
    "unit": {
-    "slug": "nombres-jusqu-a-10000-ce2",
-    "title": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
-    "src": "/teaching-looks/fr/g3-unit.d278ad41.webp",
+    "slug": "solides-et-patrons-ce2",
+    "title": "Les solides et leurs patrons",
+    "src": "/teaching-looks/fr/g3-unit.8716783e.webp",
     "width": 640,
     "height": 906
    },
    "pack": {
     "slug": "seance-de-remplacement-mathematiques-ce2-debut-d-annee",
     "title": "Séance de remplacement en mathématiques, CE2 : début d'année",
-    "src": "/teaching-looks/fr/g3-pack.58e8650e.webp",
+    "src": "/teaching-looks/fr/g3-pack.650eb719.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-ce2",
-    "title": "Maths CE2 : progression sur 35 semaines",
-    "src": "/teaching-looks/fr/g3-plan.1352a290.webp",
+    "title": "Maths CE2 : progression sur 36 semaines",
+    "src": "/teaching-looks/fr/g3-plan.096fda54.webp",
     "width": 640,
     "height": 906
    },
    "check": {
-    "slug": "nombres-jusqu-a-10000-ce2",
-    "title": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
-    "src": "/teaching-looks/fr/g3-check.e7179e3a.webp",
+    "slug": "solides-et-patrons-ce2",
+    "title": "Les solides et leurs patrons",
+    "src": "/teaching-looks/fr/g3-check.01b3dd49.webp",
     "width": 640,
     "height": 906
    },
@@ -111,6 +111,22 @@
     "src": "/teaching-looks/fr/standards-attendus-maths-ce2.d6edbb75.webp",
     "width": 640,
     "height": 828
+   }
+  },
+  "P": {
+   "unit": {
+    "slug": "bienvenue-a-l-ecole-maternelle",
+    "title": "Bienvenue à l’école",
+    "src": "/teaching-looks/fr/gp-unit.2705ec76.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "progression-par-themes-petite-moyenne-section",
+    "title": "L’année par thèmes en petite et moyenne section",
+    "src": "/teaching-looks/fr/gp-plan.dac3d8c9.webp",
+    "width": 640,
+    "height": 906
    }
   },
   "K": {
@@ -124,21 +140,21 @@
    "pack": {
     "slug": "seance-de-remplacement-mathematiques-grande-section-debut-d-annee",
     "title": "Séance de remplacement en mathématiques, grande section : début d'année",
-    "src": "/teaching-looks/fr/gk-pack.b8ae7739.webp",
+    "src": "/teaching-looks/fr/gk-pack.8e37108a.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-grande-section",
-    "title": "Maths grande section : progression sur 35 semaines",
-    "src": "/teaching-looks/fr/gk-plan.229cc331.webp",
+    "title": "Maths grande section : progression sur 36 semaines",
+    "src": "/teaching-looks/fr/gk-plan.1593da76.webp",
     "width": 640,
     "height": 906
    },
    "check": {
     "slug": "denombrer-jusqu-a-10-grande-section",
     "title": "Dénombrer jusqu’à 10",
-    "src": "/teaching-looks/fr/gk-check.6045b6d0.webp",
+    "src": "/teaching-looks/fr/gk-check.f110d525.webp",
     "width": 640,
     "height": 906
    },

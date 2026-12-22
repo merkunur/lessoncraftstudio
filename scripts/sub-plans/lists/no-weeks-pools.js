@@ -90,6 +90,33 @@ module.exports = {
     },
   },
   2: {
+    /* norsk (no-units-2, 2026-12-22). literacy of scripts/sub-plans/lists/no-weeks-pools.js, and LESSONS[2].literacy of
+     * no-lessons.js. from<n> = the week after the type's own lesson (calendar of no-units-2); the first weeks review 1. trinn. morning
+     * and closing are the spare sheets of the two moments without a sheet (lists/no-rings-2.js). Left out, with the reason: dictations
+     * and listening pages the class teacher reads (G2-709, G2-180, G2-732), talk and performance (G2-727, G2-728, G2-730, G2-731,
+     * G2-982), two readers (G2-654), the child's own books (G2-663, G2-665, G2-716), long writing (G2-735 to G2-737, G2-739, G2-741),
+     * a recipe that is carried out (G2-740), the pages of one animal (one page each, handed out in the lesson: G2-318, G2-339 to
+     * G2-343), the dialect and nynorsk pages (G2-182, G2-183), and pages with a placeholder in the title that have no page of their own
+     * sound left (G2-315, G2-324, G2-325). */
+    literacy: {
+      morning: '1:opposites G1-336 to18; 1:opposites G1-337 to24; 1:synonyms G1-395 to30; 1:alphabetical-order G1-262 from3 to14; 1:alphabetical-order G1-245 to20; 1:words-by-category G2-651 to24; 1:word-families-syllable-reading G1-334 to12;'
+        + '1:word-families-syllable-reading G1-331 to18; 1:flash-words G1-967 to10; 2:question-words G2-357 from10; 1:word-classes G1-293 from20; 1:word-classes G1-300 from20; 1:articles G1-292 from20;'
+        + '2:plural-nouns G2-349 from21; 1:pronouns G1-352 from27; 1:pronouns G1-371 from27; 1:alphabetical-order G1-264 from32; 2:synonyms G2-358 from32; 1:root-words G1-397 from34; 2:compound-words G2-332 from33',
+      phonics: '1:syllables-split G1-328 to9; 1:word-families-syllable-reading G1-332 to4;'
+        + '2:short-or-long-vowel G2-703 from5 to13; 2:spelling-rules G2-704 from5 to14; 2:spelling-rules G2-705 from6; 2:spelling-rules G2-707 from6; 2:vowel-length-word-pairs G2-706 from7 to15; 2:m-or-mm G2-708 from8;'
+        + '2:hard-and-soft-vowels G2-719 from13; 2:sj-sound G2-720 from13; 2:tj-sound G2-721 from14; 2:sj-or-tj G2-723 from14;'
+        + '2:j-sound G2-722 from23; 2:hv-words G2-176 from24; 2:silent-letters G2-872 from24; 2:silent-t-and-g G2-177 from25; 2:ei-sound-eg-egn G2-178 from25; 2:short-o-for-aa G2-179 from26; 2:spell-frequent-words G2-921 from26',
+      reading: '1:read-and-follow G1-338 to6; 1:read-and-follow G1-341 to8; 1:cloze G1-350 to8; 1:cloze G1-367 to10; 1:question-words G1-353 to7; 1:question-words G1-373 to9; 1:story-key-details G1-739 to11; 1:info-text-key-details G1-745 to12; 1:text-features G1-746 to12;'
+        + '2:predict-and-check G2-711 from12; 2:hard-words-detective G2-712 from12; 2:pictures-in-the-head G2-713 from13; 2:questions-on-and-between-lines G2-714 from13;'
+        + '2:read-and-answer G2-254 from15; 2:read-and-answer G2-269 from15 to28; 2:read-and-answer G2-270 from15; 2:read-and-answer G2-271 from15; 2:read-and-answer G2-272 from15; 2:read-and-answer G2-273 from15; 2:cloze-context G2-350 from17 to20;'
+        + '2:word-classes G2-285 from21; 2:describe-a-character G2-734 from23; 2:text-features G2-738 from30; 2:synonyms G2-373 from32; 2:synonyms~doing-stage G2-374 from32; 2:rhyme-repeat-and-beat G2-768 from35; 2:poem-parts G2-674 from35',
+      writing: '1:spell-picture-words G1-259 to4; 1:spell-picture-words G1-291 to6; K:spaces-between-words G1-730 to5; 1:write-a-sentence G1-708 to8; 1:unscramble-sentence G1-249 to9; 1:unscramble-sentence G1-282 to8; 1:unscramble-sentence G1-302 to12;'
+        + '2:sentence-boundaries G2-274 from8; 2:sentence-types G2-725 from9; 2:sentence-boundaries G2-307 from9; 2:sentence-boundaries G2-281 from9; 2:sentence-boundaries G2-311 from9; 2:capitals-special-names G2-726 from10; 2:question-words G2-356 from10;'
+        + '1:joining-words G1-594 from11; 2:expansion-test G2-892 from11; 2:articles-definite-indefinite G2-717 from20; 2:compare-with-adjectives G2-718 from21; 2:describe-a-picture G2-299 from21; 2:describe-a-picture G2-300 from21; 2:retell-with-starters G2-378 from22;'
+        + '2:verb-forms G2-338 from27 to30; 2:pronouns G2-354 from27; 2:compound-or-two-words G2-001 from34; 2:two-meanings-in-sentences G2-724 from34; 2:spoken-and-written-language G2-729 from36; 2:copy-correctly G2-642 from37',
+      closing: '1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-415; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425;'
+        + '1:read-and-follow G1-409; 1:read-and-follow G1-252; 1:read-and-follow G1-410; 1:read-and-follow G1-411; 1:read-and-follow G1-242; 1:read-and-follow G1-342; 1:alphabetical-order G1-426; 1:picture-sudoku G1-158; K:pre-writing-strokes G1-429; K:pre-writing-strokes G1-431; 2:find-differences G2-388 from12; 2:find-differences G2-389 from12; 1:opposites G1-307 from25; 2:describe-a-picture G2-299 from22; 2:describe-a-picture G2-300 from22; 1:synonyms G1-395 from31',
+    },
     math: {
       morning: '1:compare-order-two-digit G1-137 from20; 1:number-line-placement G1-276 from20; 2:hundreds-chart-moves G2-322 from20; 1:number-line-placement G1-277 from20; 1:hundreds-chart G1-310 from20; 1:fluency-within-20 G1-216 from3 to19; 1:fluency-within-20 G1-217 from3 to19; 1:doubles-halves G1-298 from2 to19; 1:doubles-halves G1-299 from2 to19; 1:fluency-within-20 G1-214 to12;'
         + '1:one-ten-more-less G1-132 from9; 1:open-number-line G2-501 from15; 1:mental-math-to-100 G1-446 from16; 1:mental-math-to-100 G1-558 from13; 1:skip-counting G1-123 to12;'

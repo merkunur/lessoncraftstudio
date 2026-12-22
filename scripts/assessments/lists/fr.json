@@ -1,5 +1,7 @@
 {
  "$comment": "What the readers of the checks ruled, for French. The kinds of ruling are explained in lists/en.json, lists/de.json and lists/sv.json; rulings about numbers and pictures (the types draw the same ones in every language) may be carried over from there, rulings about words are the French reader's own. sayWords: the key names the word of a picture that prints none.",
+ "saysBelow": true,
+ "sayAs": { "Chapeau de fête": "chapeau pointu" },
  "sayWords": true,
  "drop": {
   "frk-denombrer-jusqu-a-10": {
@@ -21,7 +23,9 @@
   },
   "frk-longueurs-et-masses": {
    "K:compare-size-extremes#longueurs-et-masses-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "K:order-by-size#longueurs-et-masses": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "K:order-by-size#longueurs-et-masses": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:compare-with-a-strip": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "K:heavy-light#plus-lourd-meme-masse": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "frk-composer-decomposer": {
    "K:number-bonds-k": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
@@ -29,10 +33,12 @@
    "K:number-bonds-k#composer-decomposer-3": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "K:number-bonds-k#composer-decomposer-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "1:make-10": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "K:number-bonds-k#composer-decomposer-7": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "K:number-bonds-k#composer-decomposer-7": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:number-bonds-k#on-retourne-la-barre": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "frk-motifs": {
-   "K:patterns#motifs-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "K:patterns#motifs-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:patterns-around-us#colliers-a-inventer": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "frk-suite-des-nombres": {
    "K:before-after-back#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
@@ -41,16 +47,20 @@
    "K:dot-to-dot-sequence": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "K:dot-to-dot-sequence#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "K:ordinal-position#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "K:numeral-formation#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "K:numeral-formation#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:moves-on-a-track": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "frk-problemes": {
-   "1:word-problems#problemes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "1:word-problems#problemes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:find-the-change": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "K:two-more-two-fewer": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "frk-trier-representer": {
    "K:colour-by-number": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "frk-solides-assemblages": {
-   "K:compose-shapes#solides-assemblages": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
+   "K:compose-shapes#solides-assemblages": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most.",
+   "K:draw-with-a-ruler": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-nombres-jusqu-a-10": {
    "1:fluency-within-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
@@ -63,7 +73,8 @@
    "K:count-how-many#nombres-jusqu-a-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "K:numeral-formation#nombres-jusqu-a-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "1:number-of-the-day": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "1:number-words": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "1:number-words": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:ordinal-numbers#combien-devant-moi": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-calculer-jusqu-a-20": {
    "1:near-doubles": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
@@ -74,62 +85,89 @@
    "1:number-walls": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "fr1-longueurs-et-heures": {
-   "2:measure-with-ruler": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "2:measure-with-ruler": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:measure-length-units#comparer-des-segments": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:compare-weights": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:time-read#moments-de-la-journee": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-nombres-jusqu-a-100": {
    "1:tens-and-ones#nombres-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "1:hundreds-chart": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "1:number-words#nombres-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "1:one-ten-more-less": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "1:one-ten-more-less": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:tens-and-ones#preparer-une-collection": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-calculer-jusqu-a-100": {
    "1:mental-math-to-100#calculer-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "1:open-number-line": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "2:add-with-blocks": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "2:add-with-blocks#calculer-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "2:add-with-blocks#calculer-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:mental-math-to-100#enlever-a-des-dizaines": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:column-addition-with-a-carry": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-problemes": {
    "1:word-problems#problemes-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "1:add-three-addends#problemes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "1:add-three-addends#problemes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:two-step-word-problems": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-solides-suites-donnees": {
    "1:tangram-compose": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "1:sort-three-groups": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "1:sort-three-groups": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:solids-and-their-faces": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:build-cube-and-cuboid": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:build-from-a-model": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr2-nombres-jusqu-a-1000": {
    "2:bundle-ten-ones": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
    "2:bundle-ten-ones#nombres-jusqu-a-1000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
    "2:expanded-form-digit-value": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "2:skip-count-5-10-100": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "2:skip-count-5-10-100": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:read-build-3-digit#grandes-collections": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:compare-order-3-digit#compris-entre": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:ordinal-numbers-to-100": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr2-additionner-soustraire-100": {
    "2:column-method#additionner-soustraire-100-2": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "2:add-sub-within-100-practice": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "2:add-sub-within-100-practice": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:add-9-19-29": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr2-problemes-100": {
    "2:two-step-word-problems#problemes-100-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "fr2-figures-solides": {
-   "2:tangram-orientation": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "2:tangram-orientation": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:draw-with-instruments": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:3d-faces-edges-vertices#le-tableau-des-solides": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:cube-buildings-plans#modele-et-plan": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr2-multiplication": {
    "2:arrays#multiplication": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
    "3:mult-equal-groups": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "3:commutative": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "3:commutative": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:multiply-by-10": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:times-table-strategies#doubles-et-multiples-de-25": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:split-to-multiply": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:two-step-word-problems#multiplier-puis-ajouter": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr2-pair-impair-fractions": {
    "K:odd-even-pairing": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
    "1:odd-even-pairs": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
    "2:equal-shares-shapes": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
    "3:partition-equal-areas": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "3:whole-from-unit": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "3:whole-from-unit": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:fractions-same-denominator": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr2-heure-monnaie": {
    "1:time-read#heure-monnaie": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
-   "3:time-12-24": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "3:time-12-24": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:elapsed-duration#combien-de-temps-dure": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:shopping-money#euros-et-centimes": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:price-with-a-comma": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr3-nombres-jusqu-a-10000": {
-   "3:times-tables#nombres-jusqu-a-10000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+   "2:addition-tables-both-ways#nombres-jusqu-a-10000": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is a look back at the CE1 tables, seen in class.",
+   "3:times-tables#nombres-jusqu-a-10000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:thousand-bundled#grandes-collections": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr3-tables-multiplication": {
    "3:times-tables#tables-multiplication": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
@@ -140,7 +178,10 @@
    "3:muldiv-word-problems#problemes-donnees": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "3:muldiv-word-problems#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
    "3:scaled-graphs#problemes-donnees": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
-   "3:scaled-graphs#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "3:scaled-graphs#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:word-problems-with-sketch#grands-nombres-et-schemas": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:count-all-possibilities#tableau-et-arbre": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:two-way-table": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr3-heure-durees": {
    "3:time-to-minute": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
@@ -159,7 +200,9 @@
    "2:symmetry-complete#symetrie": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
   },
   "fr3-calcul-pose": {
-   "3:column-regrouping#calcul-pose-3": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "3:column-regrouping#calcul-pose-3": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:operation-words": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:magic-squares": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "fr1-lit-bienvenue-au-cp": {
    "1:talk-rules#regles-de-parole": "[fr-units-1] Listening and waiting for one's turn are seen in the circle, not on a sheet."
@@ -249,7 +292,11 @@
    "1:show-and-tell#quoi-de-neuf": "[fr-units-1] Speaking to the class: the teacher listens."
   },
   "fr3-grandeurs-monnaie": {
-   "2:shopping-money#grandeurs-monnaie-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+   "2:shopping-money#grandeurs-monnaie-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "3:weights-benchmarks-weighing": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:weight-word-problems": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:litre-decilitre-centilitre": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:add-subtract-prices": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
   },
   "frk-lit-rentree-ecouter-parler": {
    "K:all-about-me-personal#c-est-moi": "[fr-units-k] A child talks about himself: every answer is right. The adult listens and writes it down.",
@@ -384,7 +431,36 @@
    "2:discussion-roles#les-roles-dans-l-echange": "[fr-units-2] Seen in the talk of the class, not on a sheet.",
    "2:present-with-cue-cards#mon-expose": "[fr-units-2] Speaking to the class: the teacher listens.",
    "3:feedback-on-a-talk#je-m-evalue": "[fr-units-2] The child speaks about its own talk: every honest answer is right."
-  }
+  },
+  "fr1-espace-figures-planes": {
+   "1:ruler-and-alignment": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "K:draw-shapes#reproduire-sur-des-points": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:shapes-on-dot-paper#carre-rectangle-triangle": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:plan-of-the-classroom": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
+  },
+  "fr1-monnaie": {
+   "1:coins": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "1:coins#composer-une-somme": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
+  },
+  "fr2-tables-addition": {},
+  "fr2-longueurs-masses": {
+   "2:estimate-lengths#reperes-et-estimations": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "2:choose-units": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
+  },
+  "fr2-donnees-quadrillages": {
+   "2:routes-on-a-plan#plan-de-l-ecole": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
+  },
+  "fr3-multiplier-de-grands-nombres": {
+   "3:written-multiplication#par-deux-chiffres": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
+  },
+  "fr3-perimetre-figures": {
+   "3:choose-length-unit": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:kilometres-and-metres#mille-metres": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:perimeter#mesurer-et-reporter": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class.",
+   "3:construction-program": "[fr-math-gaps] Length: GS and CP have at most four short parts, CE1 and CE2 at most five; the check keeps the parts that show most, this lesson is seen in class."
+  },
+  "fr3-solides-patrons": {},
+  "fr3-fractions": {}
  },
  "instruction": {
   "K-002": "Compte les images. Entoure le nombre qui dit combien il y en a.",

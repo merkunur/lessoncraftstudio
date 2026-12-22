@@ -887,6 +887,12 @@
        "type": "G1-724"
       },
       {
+       "lesson": "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil",
+       "n": 5,
+       "title": "Hjerteordene han, hun, hva, hvor, vil, kan og de",
+       "type": "G1-721"
+      },
+      {
        "lesson": "1:word-families-syllable-reading",
        "n": 6,
        "title": "Lydrette ord: les på leseteppet",
@@ -925,6 +931,12 @@
        "n": 2,
        "title": "Katt, ball og hytte: to like bokstaver",
        "type": "G1-806"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god",
+       "n": 6,
+       "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
+       "type": "G1-728"
       }
      ]
     },
@@ -1002,16 +1014,6 @@
      ]
     }
    ],
-   "left": [
-    {
-     "unit": "no1-nor-snakke-lytte",
-     "reason": "the unit has no unit check with a part"
-    },
-    {
-     "unit": "no1-nor-handskrift",
-     "reason": "the unit has no unit check with a part"
-    }
-   ],
    "ruledOut": [
     {
      "unit": "no1-nor-bokstaver-1",
@@ -1027,6 +1029,16 @@
      "unit": "no1-nor-hoytlesing",
      "lesson": "1:book-talk",
      "reason": "Listening is asked in the check of the middle of the year; at the end the child reads the stories itself."
+    },
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "lesson": "1:talk-rules",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no1-nor-handskrift",
+     "lesson": "K:letter-formation#sma-bokstaver-begynn-riktig-og-stopp",
+     "reason": "Handwriting is seen while the hand writes: the unit has its own check, and every written answer of the year shows it."
     }
    ]
   },
@@ -1044,27 +1056,8 @@
      "n": 5,
      "title": "Hvilken lyd begynner ordet med?",
      "type": "K-328",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "1:letter-sound-intro",
-       "n": 1,
-       "title": "S, O, L og I",
-       "type": "G1-710"
-      },
-      {
-       "lesson": "K:segment-phonemes#trekk-lydene-sammen-sol-ris-og",
-       "n": 6,
-       "title": "Trekk lydene sammen: sol, ris og mel",
-       "type": "K-732"
-      },
-      {
-       "lesson": "K:word-picture-match#les-de-forste-ordene",
-       "n": 7,
-       "title": "Les de første ordene",
-       "type": "G1-713"
-      }
-     ]
+     "rank": null,
+     "ruled": "The check of January stays as it is: the first sound of a word, asked with pictures."
     },
     {
      "unit": "no1-nor-bokstaver-2",
@@ -1185,6 +1178,11 @@
      "unit": "no1-nor-bokstaver-1",
      "lesson": "1:letter-sound-intro",
      "reason": "The first sound s or l was asked in August; in January the child hears later letters."
+    },
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "lesson": "1:talk-rules",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
     }
    ]
   },
@@ -1919,6 +1917,590 @@
    "from": "end-of-1"
   },
   {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartlegging-norsk-2-trinn",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "no2-nor-vokallengde",
+     "lesson": "2:spelling-rules",
+     "n": 2,
+     "title": "Kort vokal, dobbel konsonant",
+     "type": "G2-704",
+     "rank": null,
+     "placed": "The rule itself, in words the child writes every day.",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#kort-vokal-foran-to-ulike-konsonanter",
+       "n": 4,
+       "title": "Kort vokal foran to ulike konsonanter: fisk, lampe, fest",
+       "type": "G2-705"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lesson": "2:sentence-boundaries",
+     "n": 2,
+     "title": "Hvor slutter setningen? Stor bokstav og punktum",
+     "type": "G2-274",
+     "rank": null,
+     "placed": "Where a sentence begins and ends is the core of the unit.",
+     "alts": [
+      {
+       "lesson": "1:joining-words",
+       "n": 7,
+       "title": "Og, men, for og så: bind setningene sammen",
+       "type": "G1-594"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-lesestrategier",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 6,
+     "title": "Svaret på linja og mellom linjene",
+     "type": "G2-714",
+     "rank": null,
+     "placed": "What the text says and what it lets us understand: the aim of the year.",
+     "alts": [
+      {
+       "lesson": "2:hard-words-detective",
+       "n": 4,
+       "title": "Når et ord er vanskelig",
+       "type": "G2-712"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-sj-kj",
+     "lesson": "2:sj-sound",
+     "n": 2,
+     "title": "Sj-lyden: sj, skj og sk",
+     "type": "G2-720",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:sj-or-tj",
+       "n": 4,
+       "title": "Sj eller kj? Sorter ordene",
+       "type": "G2-723"
+      },
+      {
+       "lesson": "2:hard-and-soft-vowels",
+       "n": 1,
+       "title": "K, g og sk foran i og y: kino, gi og ski",
+       "type": "G2-719"
+      },
+      {
+       "lesson": "2:tj-sound",
+       "n": 3,
+       "title": "Kj-lyden: kj, k og tj",
+       "type": "G2-721"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lesson": "2:read-and-answer#les-og-svar-biblioteket-og-fisketuren",
+     "n": 3,
+     "title": "Les og svar: på biblioteket og på fisketur",
+     "type": "G2-272",
+     "rank": null,
+     "placed": "The longest texts of the unit.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#les-og-svar-akebakken-og-bollene",
+       "n": 2,
+       "title": "Les og svar: akebakken og bollene",
+       "type": "G2-270"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-ordklasser",
+     "lesson": "2:word-classes",
+     "n": 6,
+     "title": "Sorter ordene: substantiv, verb eller adjektiv?",
+     "type": "G2-285",
+     "rank": null,
+     "placed": "All three word classes in one task.",
+     "alts": [
+      {
+       "lesson": "2:compare-with-adjectives",
+       "n": 5,
+       "title": "Stor, større, størst",
+       "type": "G2-718"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:sentence-dictation",
+     "n": 8,
+     "title": "Setningsdiktat: hør, skriv og rett",
+     "type": "G2-180",
+     "rank": null,
+     "placed": "A dictated sentence shows silent letters, frequent words, the capital letter and the sign together.",
+     "alts": [
+      {
+       "lesson": "2:spell-frequent-words",
+       "n": 7,
+       "title": "Huskeord: små ord jeg skriver ofte",
+       "type": "G2-921"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-verb-pronomen",
+     "lesson": "2:verb-forms#na-eller-i-gar",
+     "n": 4,
+     "title": "Nå eller i går? Velg riktig form av verbet",
+     "type": "G2-337",
+     "rank": null,
+     "placed": "Now or yesterday: the last step of the unit.",
+     "alts": [
+      {
+       "lesson": "2:verb-forms",
+       "n": 3,
+       "title": "Finn verbet: å løpe, å hoppe",
+       "type": "G2-338"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-dyr",
+     "lesson": "2:animal-fact-file",
+     "n": 2,
+     "title": "Faktaark om et dyr",
+     "type": "G2-339",
+     "rank": null,
+     "placed": "Finding a fact in a text is the aim of the unit.",
+     "alts": [
+      {
+       "lesson": "2:text-features",
+       "n": 5,
+       "title": "Finn fakta i en faktabok",
+       "type": "G2-738"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-ordkunnskap",
+     "lesson": "2:compound-or-two-words",
+     "n": 6,
+     "title": "Ett ord eller to? Pass på orddelingen",
+     "type": "G2-001",
+     "rank": null,
+     "placed": "One word or two is the spelling of the unit.",
+     "alts": [
+      {
+       "lesson": "2:synonyms",
+       "n": 2,
+       "title": "Synonymer: to ord som betyr nesten det samme",
+       "type": "G2-358"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    },
+    {
+     "unit": "no2-nor-muntlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-eventyr-bibliotek",
+     "lesson": "2:two-versions-of-a-tale",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    },
+    {
+     "unit": "no2-nor-skrive",
+     "lesson": "2:revise-edit-story",
+     "reason": "The writing of a whole text is scored in the unit with its form; here the child corrects and writes single sentences."
+    },
+    {
+     "unit": "no2-nor-dyr-framforing",
+     "lesson": "2:animal-poster",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-dikt-dialekt",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    },
+    {
+     "unit": "no2-nor-brev",
+     "lesson": "2:steps-in-order",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartlegging-norsk-2-trinn",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "no2-nor-vokallengde",
+     "lesson": "2:short-or-long-vowel",
+     "n": 1,
+     "title": "Lang eller kort vokal? Lytt og merk",
+     "type": "G2-703",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spelling-rules",
+       "n": 2,
+       "title": "Kort vokal, dobbel konsonant",
+       "type": "G2-704"
+      },
+      {
+       "lesson": "2:spelling-rules#kort-vokal-foran-to-ulike-konsonanter",
+       "n": 4,
+       "title": "Kort vokal foran to ulike konsonanter: fisk, lampe, fest",
+       "type": "G2-705"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-vokallengde",
+     "lesson": "2:dictation-vowel-length",
+     "n": 8,
+     "title": "Diktat: lang og kort vokal",
+     "type": "G2-709",
+     "rank": null,
+     "ruled": "The child writes the words itself; hearing the vowel alone does not show that."
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lesson": "2:sentence-types",
+     "n": 3,
+     "title": "Punktum, spørsmålstegn eller utropstegn?",
+     "type": "G2-725",
+     "rank": null,
+     "placed": "The end of the year asks where a sentence stops; January asks its sign.",
+     "alts": [
+      {
+       "lesson": "2:question-words",
+       "n": 6,
+       "title": "Spørreord: hvem, hva, hvor, når, hvorfor og hvordan",
+       "type": "G2-356"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-lesestrategier",
+     "lesson": "2:hard-words-detective",
+     "n": 4,
+     "title": "Når et ord er vanskelig",
+     "type": "G2-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:pictures-in-the-head",
+       "n": 5,
+       "title": "Bilder i hodet: les og tegn",
+       "type": "G2-713"
+      },
+      {
+       "lesson": "2:questions-on-and-between-lines",
+       "n": 6,
+       "title": "Svaret på linja og mellom linjene",
+       "type": "G2-714"
+      },
+      {
+       "lesson": "2:tell-the-most-important",
+       "n": 7,
+       "title": "Fortell det viktigste med tre setninger",
+       "type": "G2-715"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-sj-kj",
+     "lesson": "2:sj-sound",
+     "n": 2,
+     "title": "Sj-lyden: sj, skj og sk",
+     "type": "G2-720",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:sj-or-tj",
+       "n": 4,
+       "title": "Sj eller kj? Sorter ordene",
+       "type": "G2-723"
+      },
+      {
+       "lesson": "2:hard-and-soft-vowels",
+       "n": 1,
+       "title": "K, g og sk foran i og y: kino, gi og ski",
+       "type": "G2-719"
+      },
+      {
+       "lesson": "2:tj-sound",
+       "n": 3,
+       "title": "Kj-lyden: kj, k og tj",
+       "type": "G2-721"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lesson": "2:cloze-context",
+     "n": 4,
+     "title": "Sett inn riktig ord i fortellingen",
+     "type": "G2-350",
+     "rank": null,
+     "placed": "The whole text with questions is asked at the end of the year.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 1,
+       "title": "Les og svar: Oliver lærer å sykle og Mia mater fuglene",
+       "type": "G2-254"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 131,
+    "of": 262,
+    "units": [
+     {
+      "unit": "no2-nor-repetisjon",
+      "lastDay": 17
+     },
+     {
+      "unit": "no2-nor-muntlig",
+      "lastDay": 30
+     },
+     {
+      "unit": "no2-nor-vokallengde",
+      "lastDay": 49
+     },
+     {
+      "unit": "no2-nor-setninger",
+      "lastDay": 68
+     },
+     {
+      "unit": "no2-nor-lesestrategier",
+      "lastDay": 85
+     },
+     {
+      "unit": "no2-nor-sj-kj",
+      "lastDay": 100
+     },
+     {
+      "unit": "no2-nor-leseforstaelse",
+      "lastDay": 111
+     },
+     {
+      "unit": "no2-nor-eventyr-bibliotek",
+      "lastDay": 124
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "reason": "The first two weeks repeat 1. trinn; they are asked at the beginning of the year."
+    },
+    {
+     "unit": "no2-nor-muntlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-eventyr-bibliotek",
+     "lesson": "2:two-versions-of-a-tale",
+     "reason": "Tales and the library are talked about, not measured in January."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartlegging-norsk-2-trinn",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "no1-nor-bokstaver-3",
+     "lesson": "K:letter-identification#b-d-og-p-lette-a",
+     "n": 4,
+     "title": "B, d og p: lette å blande",
+     "type": "G1-726",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#h-j-og-p",
+       "n": 2,
+       "title": "H, J og P",
+       "type": "G1-724"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil",
+       "n": 5,
+       "title": "Hjerteordene han, hun, hva, hvor, vil, kan og de",
+       "type": "G1-721"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading",
+       "n": 6,
+       "title": "Lydrette ord: les på leseteppet",
+       "type": "G1-330"
+      },
+      {
+       "lesson": "K:alphabet-order",
+       "n": 8,
+       "title": "Alfabetet i rekkefølge",
+       "type": "K-223"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-vokal-diftong",
+     "lesson": "1:letter-sound-intro#ei-oy-og-au-to-vokaler",
+     "n": 4,
+     "title": "Ei, øy og au: to vokaler sammen",
+     "type": "G1-702",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#ng-og-nk-seng-og-benk",
+       "n": 5,
+       "title": "Ng og nk: seng og benk",
+       "type": "G1-706"
+      },
+      {
+       "lesson": "1:long-or-short-vowel",
+       "n": 1,
+       "title": "Er vokalen lang eller kort?",
+       "type": "G1-729"
+      },
+      {
+       "lesson": "1:first-double-consonants",
+       "n": 2,
+       "title": "Katt, ball og hytte: to like bokstaver",
+       "type": "G1-806"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god",
+       "n": 6,
+       "title": "Hjerteordene meg, deg, seg, hvem, god og gjør",
+       "type": "G1-728"
+      }
+     ]
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "1:spell-picture-words#diktat-skriv-ordene-du-horer",
+     "n": 8,
+     "title": "Diktat: skriv ordene du hører",
+     "type": "G1-723",
+     "rank": null,
+     "ruled": "The child writes words itself: what it can spell in August decides where spelling begins."
+    },
+    {
+     "unit": "no1-nor-setninger",
+     "lesson": "1:cloze",
+     "n": 5,
+     "title": "Hvilket ord mangler?",
+     "type": "G1-350",
+     "rank": null,
+     "ruled": "The last units of 1. trinn: what the child reads and writes itself."
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Les en kort fortelling, og finn svaret",
+     "type": "G1-739",
+     "rank": null,
+     "ruled": "The last units of 1. trinn: what the child reads and writes itself."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "no1-nor-handskrift",
+     "lesson": "K:letter-formation#sma-bokstaver-begynn-riktig-og-stopp",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "no1-nor-setninger",
+     "lesson": "1:question-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lesson": "1:story-sequencing#hva-skjer-etterpa",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "no1-nor-skrive",
+     "lesson": "K:spaces-between-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "no1-nor-fakta",
+     "lesson": "1:story-or-fact-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "no1-nor-ordene",
+     "lesson": "K:singular-plural",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "lesson": "1:talk-rules",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "The beginning of 2. trinn asks what was learnt in the second half of 1. trinn; this is in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "K:word-picture-match#koble-ord-og-bilde",
+     "reason": "The word of the picture is written, not matched (added below)."
+    },
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "reason": "Clapping syllables is no longer what decides where reading begins in August of 2. trinn; the word the child writes is."
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "The beginning of 2. trinn asks what was learnt in the second half of 1. trinn; this is in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-hoytlesing",
+     "lesson": "1:book-talk",
+     "reason": "Listening is heard in the talk about the book; here the child reads a story itself."
+    }
+   ]
+  },
+  {
    "id": "year-3-math-end",
    "grade": "3",
    "subject": "math",
@@ -2399,8 +2981,8 @@
     }
    ],
    "taughtBy": {
-    "half": 98.5,
-    "of": 197,
+    "half": 94,
+    "of": 188,
     "units": [
      {
       "unit": "no3-tallene-til-1000",
@@ -2408,15 +2990,15 @@
      },
      {
       "unit": "no3-addisjon-og-subtraksjon-til-1000",
-      "lastDay": 40
+      "lastDay": 39
      },
      {
       "unit": "no3-avrunding-og-likevekt",
-      "lastDay": 60
+      "lastDay": 59
      },
      {
       "unit": "no3-multiplikasjon",
-      "lastDay": 81
+      "lastDay": 79
      }
     ]
    }
@@ -2891,6 +3473,16 @@
      "unit": "no1-nor-hoytlesing",
      "lesson": "1:book-talk",
      "reason": "Listening is asked in the check of the middle of the year; at the end the child reads the stories itself."
+    },
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "lesson": "1:talk-rules",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no1-nor-handskrift",
+     "lesson": "K:letter-formation#sma-bokstaver-begynn-riktig-og-stopp",
+     "reason": "Handwriting is seen while the hand writes: the unit has its own check, and every written answer of the year shows it."
     }
    ],
    "place": [
@@ -2937,6 +3529,11 @@
      "unit": "no1-nor-bokstaver-1",
      "lesson": "1:letter-sound-intro",
      "reason": "The first sound s or l was asked in August; in January the child hears later letters."
+    },
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "lesson": "1:talk-rules",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
     }
    ],
    "add": [
@@ -2944,6 +3541,11 @@
      "unit": "no1-nor-bokstaver-2",
      "lesson": "1:letter-sound-intro#a-t-og-n",
      "reason": "The first sounds a and t in place of s and l."
+    },
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "K:beginning-sounds#hvilken-lyd-begynner-ordet-med",
+     "reason": "The check of January stays as it is: the first sound of a word, asked with pictures."
     }
    ],
    "place": [
@@ -2960,6 +3562,214 @@
       "1:word-families-syllable-reading"
      ],
      "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
+  },
+  "year-2-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "no1-nor-snakke-lytte",
+     "lesson": "1:talk-rules",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no1-nor-bokstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "The beginning of 2. trinn asks what was learnt in the second half of 1. trinn; this is in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "K:word-picture-match#koble-ord-og-bilde",
+     "reason": "The word of the picture is written, not matched (added below)."
+    },
+    {
+     "unit": "no1-nor-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "reason": "Clapping syllables is no longer what decides where reading begins in August of 2. trinn; the word the child writes is."
+    },
+    {
+     "unit": "no1-nor-bokstaver-2",
+     "lesson": "1:letter-sound-intro#a-t-og-n",
+     "reason": "The beginning of 2. trinn asks what was learnt in the second half of 1. trinn; this is in every word the child reads here."
+    },
+    {
+     "unit": "no1-nor-hoytlesing",
+     "lesson": "1:book-talk",
+     "reason": "Listening is heard in the talk about the book; here the child reads a story itself."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-nor-setninger",
+     "lesson": "1:cloze",
+     "reason": "The last units of 1. trinn: what the child reads and writes itself."
+    },
+    {
+     "unit": "no1-nor-fortellinger",
+     "lesson": "1:story-key-details",
+     "reason": "The last units of 1. trinn: what the child reads and writes itself."
+    },
+    {
+     "unit": "no1-nor-ord",
+     "lesson": "1:spell-picture-words#diktat-skriv-ordene-du-horer",
+     "reason": "The child writes words itself: what it can spell in August decides where spelling begins."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "drop": [
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "reason": "The first two weeks repeat 1. trinn; they are asked at the beginning of the year."
+    },
+    {
+     "unit": "no2-nor-muntlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-eventyr-bibliotek",
+     "lesson": "2:two-versions-of-a-tale",
+     "reason": "Tales and the library are talked about, not measured in January."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no2-nor-vokallengde",
+     "lesson": "2:dictation-vowel-length",
+     "reason": "The child writes the words itself; hearing the vowel alone does not show that."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no2-nor-setninger",
+     "lessons": [
+      "2:sentence-types",
+      "2:question-words"
+     ],
+     "reason": "The end of the year asks where a sentence stops; January asks its sign."
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lessons": [
+      "2:cloze-context",
+      "2:read-and-answer"
+     ],
+     "reason": "The whole text with questions is asked at the end of the year."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "drop": [
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    },
+    {
+     "unit": "no2-nor-muntlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-eventyr-bibliotek",
+     "lesson": "2:two-versions-of-a-tale",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    },
+    {
+     "unit": "no2-nor-skrive",
+     "lesson": "2:revise-edit-story",
+     "reason": "The writing of a whole text is scored in the unit with its form; here the child corrects and writes single sentences."
+    },
+    {
+     "unit": "no2-nor-dyr-framforing",
+     "lesson": "2:animal-poster",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-dikt-dialekt",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    },
+    {
+     "unit": "no2-nor-brev",
+     "lesson": "2:steps-in-order",
+     "reason": "A check of 2. trinn stays at about ten short parts; this unit is asked in its own check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no2-nor-vokallengde",
+     "lessons": [
+      "2:spelling-rules",
+      "2:spelling-rules#kort-vokal-foran-to-ulike-konsonanter"
+     ],
+     "reason": "The rule itself, in words the child writes every day."
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lessons": [
+      "2:sentence-boundaries",
+      "1:joining-words"
+     ],
+     "reason": "Where a sentence begins and ends is the core of the unit."
+    },
+    {
+     "unit": "no2-nor-lesestrategier",
+     "lessons": [
+      "2:questions-on-and-between-lines",
+      "2:hard-words-detective"
+     ],
+     "reason": "What the text says and what it lets us understand: the aim of the year."
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lessons": [
+      "2:read-and-answer#les-og-svar-biblioteket-og-fisketuren",
+      "2:read-and-answer#les-og-svar-akebakken-og-bollene"
+     ],
+     "reason": "The longest texts of the unit."
+    },
+    {
+     "unit": "no2-nor-ordklasser",
+     "lessons": [
+      "2:word-classes",
+      "2:compare-with-adjectives"
+     ],
+     "reason": "All three word classes in one task."
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lessons": [
+      "2:sentence-dictation",
+      "2:spell-frequent-words"
+     ],
+     "reason": "A dictated sentence shows silent letters, frequent words, the capital letter and the sign together."
+    },
+    {
+     "unit": "no2-nor-verb-pronomen",
+     "lessons": [
+      "2:verb-forms#na-eller-i-gar",
+      "2:verb-forms"
+     ],
+     "reason": "Now or yesterday: the last step of the unit."
+    },
+    {
+     "unit": "no2-nor-dyr",
+     "lessons": [
+      "2:animal-fact-file",
+      "2:text-features"
+     ],
+     "reason": "Finding a fact in a text is the aim of the unit."
+    },
+    {
+     "unit": "no2-nor-ordkunnskap",
+     "lessons": [
+      "2:compound-or-two-words",
+      "2:synonyms"
+     ],
+     "reason": "One word or two is the spelling of the unit."
     }
    ]
   }

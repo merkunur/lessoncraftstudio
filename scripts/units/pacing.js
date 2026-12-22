@@ -97,7 +97,13 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // French CP français (2026-12-22, the whole year placed: 112 lessons in 14 units): the timetable gives ten hours of français
 // a week, two séances a day on most days (the sound or the text of the day, then language, writing or speaking): 7.7 a
 // week, so the year runs the 36 school weeks of the year design (YEAR-ADAPT.fr.literacy.md).
-const GRADE_SESSIONS = { 'sv:literacy:1': 6.3, 'sv:literacy:2': 6.2, 'sv:literacy:3': 6.2, 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 3.4, 'sv:science:2': 3.4, 'sv:science:3': 3.7, 'sv:social:K': 2.4,'sv:social:1': 3.1, 'sv:social:2': 3.2, 'sv:social:3': 3.2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+// Swedish svenska, åk 1 to 3 (2026-12-22, the whole year placed: 79, 82 and 81 lessons with two units of Bild): the timplan gives
+// svenska far more than five lessons a week in lågstadiet, so on one day a week there are two: 6.3, 6.2 and 6.2 sessions, 32 or 33 weeks.
+// French mathématiques (2026-12-22): cycle 2 has five hours of maths a week, that is 300 minutes or 6.7 sessions of 45 minutes, so
+// CP, CE1 and CE2 run at 6.7 (before: 5, and CP and CE1 ran 42 and 43 weeks). Grande section: one short session a day in the workshop
+// time and a second one now and then, 5.2. Two units run side by side (numbers beside geometry, measures or data, CALENDAR below),
+// so every plan ends in week 36.
+const GRADE_SESSIONS = { 'fr:math:K': 5.2, 'fr:math:1': 6.7, 'fr:math:2': 6.7, 'fr:math:3': 6.7, 'sv:literacy:1': 6.3, 'sv:literacy:2': 6.2, 'sv:literacy:3': 6.2, 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 3.4, 'sv:science:2': 3.4, 'sv:science:3': 3.7, 'sv:social:K': 2.4,'sv:social:1': 3.1, 'sv:social:2': 3.2, 'sv:social:3': 3.2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
@@ -109,6 +115,12 @@ const sessionsAWeek = (grade, ctx) => {
 // letter-sounds, 15 of them before the autumn holidays (week 7). School weeks are counted, never dates: the holidays of
 // the three zones differ. 275 sessions in 36 weeks, at most eleven a week. A plan with a calendar shows overlapping weeks.
 const CALENDAR = {
+  'no2-nor-repetisjon': [1, 2], 'no2-nor-muntlig': [3, 4], 'no2-nor-vokallengde': [3, 6], 'no2-nor-setninger': [6, 9], 'no2-nor-lesestrategier': [8, 11], 'no2-nor-sj-kj': [11, 13], 'no2-nor-leseforstaelse': [13, 14], 'no2-nor-eventyr-bibliotek': [15, 17], 'no2-nor-ordklasser': [18, 20], 'no2-nor-skrive': [19, 22], 'no2-nor-stumme': [21, 25], 'no2-nor-verb-pronomen': [25, 26], 'no2-nor-dyr': [26, 28], 'no2-nor-dyr-framforing': [29, 30], 'no2-nor-ordkunnskap': [30, 33], 'no2-nor-dikt-dialekt': [33, 35], 'no2-nor-brev': [36, 38],
+  // French mathématiques, GS to CE2 (2026-12-22): numbers and calculation in one column, geometry, measures or data in the other
+  'frk-denombrer-jusqu-a-10': [1, 6], 'frk-formes-planes': [2, 8], 'frk-comparer-des-quantites': [7, 11], 'frk-longueurs-et-masses': [28, 36], 'frk-composer-decomposer': [12, 19], 'frk-motifs': [20, 28], 'frk-suite-des-nombres': [20, 27], 'frk-problemes': [9, 19], 'frk-solides-assemblages': [28, 36], 'frk-trier-representer': [29, 36],
+  'fr1-nombres-jusqu-a-10': [1, 4], 'fr1-espace-figures-planes': [1, 12], 'fr1-nombres-jusqu-a-20': [5, 10], 'fr1-solides-suites-donnees': [32, 36], 'fr1-calculer-jusqu-a-20': [11, 16], 'fr1-tables-addition': [17, 23], 'fr1-longueurs-et-heures': [27, 36], 'fr1-nombres-jusqu-a-100': [11, 19], 'fr1-calculer-jusqu-a-100': [24, 31], 'fr1-monnaie': [20, 26], 'fr1-problemes': [13, 28],
+  'fr2-tables-addition': [1, 4], 'fr2-figures-solides': [24, 36], 'fr2-nombres-jusqu-a-1000': [1, 9], 'fr2-additionner-soustraire-100': [5, 13], 'fr2-longueurs-masses': [29, 36], 'fr2-problemes-100': [12, 26], 'fr2-multiplication': [14, 27], 'fr2-heure-monnaie': [5, 23], 'fr2-calcul-pose-1000': [27, 30], 'fr2-pair-impair-fractions': [10, 24], 'fr2-donnees-quadrillages': [31, 36],
+  'fr3-nombres-jusqu-a-10000': [1, 9], 'fr3-heure-durees': [30, 36], 'fr3-calcul-pose': [4, 17], 'fr3-perimetre-figures': [29, 36], 'fr3-tables-multiplication': [4, 12], 'fr3-symetrie': [24, 28], 'fr3-multiplier-de-grands-nombres': [24, 29], 'fr3-division': [13, 18], 'fr3-grandeurs-monnaie': [10, 23], 'fr3-problemes-donnees': [11, 36], 'fr3-fractions': [19, 23], 'fr3-solides-patrons': [1, 3],
   'fr3-lit-lire-vite-et-avec-expression': [1, 6], 'fr3-lit-phrase-sujet-verbe-complements': [1, 4], 'fr3-lit-comprendre-un-recit': [5, 9], 'fr3-lit-present-verbes-irreguliers': [7, 11], 'fr3-lit-copier-et-presenter': [10, 14], 'fr3-lit-classes-de-mots-et-accords': [12, 14], 'fr3-lit-imparfait-et-futur': [15, 18], 'fr3-lit-construire-des-mots': [15, 20], 'fr3-lit-ecrire-un-recit': [19, 22], 'fr3-lit-accord-sujet-verbe-homophones': [21, 25], 'fr3-lit-lire-et-exposer': [23, 27], 'fr3-lit-jouer-avec-les-mots': [26, 30], 'fr3-lit-passe-compose': [28, 30], 'fr3-lit-poesie-theatre-legendes': [31, 36], 'fr3-lit-ecrire-pour-etre-lu-debattre': [31, 36],
   'fr1-lit-bienvenue-au-cp': [1, 2], 'fr1-lit-premiers-sons': [3, 7], 'fr1-lit-sons-n-p-t-d-b-on-an': [8, 12], 'fr1-lit-cursive-et-copie': [10, 13],
   'fr1-lit-sons-c-g-e-oi-eu-z': [13, 17], 'fr1-lit-sons-in-au-en-ai-c-g-doux': [18, 22], 'fr1-lit-nom-determinant-accords': [18, 22], 'fr1-lit-sons-er-gn-ill-ail-ien': [23, 27],
@@ -132,7 +144,12 @@ const CALENDAR = {
   'no1-nor-snakke-lytte': [1, 3], 'no1-nor-bokstaver-1': [3, 5], 'no1-nor-bokstaver-2': [6, 8], 'no1-nor-rim-stavelser': [9, 11], 'no1-nor-bokstaver-3': [12, 14],
   'no1-nor-hoytlesing': [15, 17], 'no1-nor-vokal-diftong': [18, 20], 'no1-nor-ord': [21, 23], 'no1-nor-handskrift': [24, 25], 'no1-nor-setninger': [26, 28],
   'no1-nor-fortellinger': [29, 31], 'no1-nor-skrive': [32, 34], 'no1-nor-fakta': [34, 36], 'no1-nor-ordene': [36, 38],
-  // Dutch groep 3, taal (2026-12-22, batch nl-units-1, weeks set again after the review): 40 school weeks. The holidays (their dates differ by
+  // Norwegian 3. trinn, matematikk (2026-12-22): counted unit by unit the year ran 40 weeks, two more than a Norwegian school year has. Every
+  // lesson stays; nine that take up again what 2. trinn or the lesson before taught have two days instead of three (planDays), and the short
+  // units of division, word problems and the clock share their weeks.
+  'no3-tallene-til-1000': [1, 4], 'no3-addisjon-og-subtraksjon-til-1000': [5, 8], 'no3-avrunding-og-likevekt': [9, 12], 'no3-multiplikasjon': [13, 16],
+  'no3-gangetabellen': [17, 20], 'no3-divisjon': [21, 23], 'no3-regnefortellinger-fire-regnearter': [23, 25], 'no3-klokka-og-tid': [25, 27],
+  'no3-areal-og-omkrets': [28, 31], 'no3-maling-og-diagram': [32, 35], 'no3-vinkler-symmetri-koordinater': [36, 38],
 };
 const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,

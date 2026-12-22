@@ -34,7 +34,7 @@ module.exports = {
       note: {
         mistake: "Les élèves regardent une seule paire de nombres, décident d'une règle et ne la vérifient pas sur le reste de la rangée. Dans les suites qui descendent, ils continuent d'ajouter. Deux nombres manquants à la suite les arrêtent.",
         words: "Demandez : « Comment passe-t-on d'un nombre au suivant ? Est-ce le même saut à chaque fois ? Vérifie sur trois paires. » Faites écrire la règle au-dessus de la rangée : « + 25 » ou « − 4 ». Pour deux cases vides : « Deux sauts mènent de 40 à 60. Combien vaut un saut ? »",
-        watch: "Regardez qui écrit la règle et la vérifie. Sur la fiche « Ça descend ! », l'élève qui ajoute ne regarde plus les nombres. L'élève sûr invente une suite pour son voisin, montante ou descendante.",
+        watch: "Regardez qui écrit la règle et la vérifie. Sur la fiche « Suites de nombres qui descendent », l'élève qui ajoute ne regarde plus les nombres. L'élève sûr invente une suite pour son voisin, montante ou descendante.",
       },
     },
     '3:arithmetic-patterns#nombres-jusqu-a-10000': {

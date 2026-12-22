@@ -9,7 +9,6 @@
   },
   "no1-nor-bokstaver-2": {
    "1:letter-sound-intro#a-v-og-b": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
-   "1:tricky-words-said-was-of-could#hjerteordene-det-pa-her-ikke-har": "[no-units-1] Reading a word at a glance is heard, not circled.",
    "K:segment-phonemes#en-lyd-i-hver-rute": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
   },
   "no1-nor-rim-stavelser": {
@@ -20,7 +19,6 @@
   "no1-nor-bokstaver-3": {
    "1:letter-sound-intro#d-g-og-o": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
    "1:letter-sound-intro#y-og-ae": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
-   "1:tricky-words-said-was-of-could#hjerteordene-han-hun-hva-hvor-vil": "[no-units-1] Reading a word at a glance is heard, not circled.",
    "1:letter-sound-intro#c-q-w-x-og-z": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
    "K:vowels-consonants": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
   },
@@ -31,12 +29,10 @@
    "1:connections-and-comments": "[no-units-1] The child tells about itself: no key."
   },
   "no1-nor-vokal-diftong": {
-   "1:word-families-syllable-reading#leseteppet-konsonanter-som-horer-sammen": "[no-units-1] Reading aloud is heard, not circled.",
-   "1:tricky-words-said-was-of-could#hjerteordene-meg-deg-seg-hvem-god": "[no-units-1] Reading a word at a glance is heard, not circled."
+   "1:word-families-syllable-reading#leseteppet-konsonanter-som-horer-sammen": "[no-units-1] Reading aloud is heard, not circled."
   },
   "no1-nor-ord": {
    "1:spell-picture-words#skriv-ordet-til-bildet": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most.",
-   "K:sight-words-reading": "[no-units-1] Reading a word at a glance is heard, not circled.",
    "K:word-sentence-tracing#dagens-ord-les-spor-og-skriv": "[no-units-1] Reading a word at a glance is heard, not circled.",
    "1:flash-words": "[no-units-1] Reading a word at a glance is heard, not circled."
   },
@@ -68,10 +64,7 @@
    "1:shades-of-meaning": "[no-units-1] Length: a check of 1. trinn has four short parts; this lesson practises the same kind of task or is not among the four that show most."
   }
  },
- "noCheck": {
-  "no1-nor-snakke-lytte": "[no-units-1] These are the first weeks of school, and what the unit teaches (taking turns, showing and telling, following and asking for a spoken message, giving a reason) is seen and heard while the children do it; a paper card would ask something else. The unit text says what to watch.",
-  "no1-nor-handskrift": "[no-units-1] What this unit teaches is a gesture: where a letter starts, which way the pencil goes, how it sits on the line. It is seen while the hand writes, not on a finished word; the unit text says what to watch, letter group by letter group."
- },
+ "noCheck": {},
  "onlyHtmlLesson": {
   "G1-710@1:letter-sound-intro": "data-nu=\"s-l\"",
   "K-328@K:beginning-sounds#hvilken-lyd-begynner-ordet-med": "data-nu=\"lyd\"",
@@ -400,7 +393,7 @@
   "K-288"
  ],
  "listenMark": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
- "otherKinds": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
+ "otherKinds": "^(no1-nor-|year-1-literacy|placement-blending-decoding)|^(no2-nor-|no1-nor-(snakke-lytte|handskrift)$|year-2-literacy|placement-(letters-sounds|sight-words|spelling-patterns|sentence-writing))",
  "otherOrder": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
  "balancePages": "^(no1-nor-|year-1-literacy|placement-blending-decoding)",
  "kindOrder": {

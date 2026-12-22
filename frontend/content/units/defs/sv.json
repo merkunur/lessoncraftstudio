@@ -9,9 +9,16 @@
    "subject": "math",
    "title": "Läge, storlek och mönster",
    "metaTitle": "Läge, storlek och mönster – lektionsplanering förskoleklass",
-   "metaDescription": "Lektionsplanering i matematik för förskoleklass, arbetsområdet ”Läge, storlek och mönster”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
+   "metaDescription": "Matematik i förskoleklass: almanackan, lägesord, större och mindre, längd, vikt, volym och mönster. 9 lektioner med lärarkommentar och arbetsblad till varje lektion.",
    "weeks": 6,
    "lessons": [
+    {
+     "point": "K:days-of-week",
+     "id": "K:days-of-week#mala-dagarna",
+     "types": [
+      "K-613"
+     ]
+    },
     {
      "point": "K:position-words",
      "types": [
@@ -359,7 +366,7 @@
    "subject": "literacy",
    "title": "Samtala, lyssna och berätta",
    "metaTitle": "Samtala, lyssna, berätta – lektionsplanering förskoleklass",
-   "metaDescription": "Svenska i förskoleklass: samtalsregler, att skriva sitt namn, berättarhanden, ord i meningen, känsloord och ord på två språk. 6 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska i förskoleklass: samtalsregler, att skriva sitt namn, berättarhanden, ord i meningen, känsloord och ord på två språk. 6 lektioner, cirka två veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -641,7 +648,7 @@
    "subject": "literacy",
    "title": "De första bokstavsljuden",
    "metaTitle": "De första bokstavsljuden – lektionsplanering förskoleklass",
-   "metaDescription": "Svenska i förskoleklass: bokstäverna s, o, l, a, r, i och m, de första orden att ljuda ihop samt vokaler och konsonanter. 6 lektioner, cirka tre veckor.",
+   "metaDescription": "Svenska i förskoleklass: bokstäverna s, o, l, a, r, i och m, de första orden att ljuda ihop samt vokaler och konsonanter. 6 lektioner, cirka två veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -4141,9 +4148,34 @@
    "subject": "science",
    "title": "Naturen runt oss",
    "metaTitle": "Naturen runt oss – lektionsplanering förskoleklass",
-   "metaDescription": "Förskoleklass: lektionsplanering om höstpromenaden, frukt och grönsaker, djur i skogen och på gården och levande och inte levande. 4 lektioner med arbetsblad.",
+   "metaDescription": "NO i förskoleklass: skolgårdens gräns, om jag går vilse, höstpromenad, vårt träd, djurens mat och hem och vintern. 10 lektioner, cirka sju veckor.",
    "weeks": 10,
    "lessons": [
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.3",
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:lost-in-the-forest",
+     "types": [
+      "K-102"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.3"
+      ]
+     }
+    },
     {
      "point": "K:autumn-finds-sort",
      "types": [
@@ -4153,6 +4185,18 @@
      "cites": {
       "lgr22": [
        "F.4.7",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
        "F.4.1"
       ]
      }
@@ -4174,6 +4218,43 @@
      "types": [
       "K-204",
       "K-209"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#var-bor-djuren",
+     "types": [
+      "K-383"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7"
+      ]
+     }
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
      ],
      "tool": null,
      "cites": {
@@ -4205,7 +4286,7 @@
    "subject": "science",
    "title": "Kroppen och vintern",
    "metaTitle": "Kroppen och vintern – lektionsplanering förskoleklass",
-   "metaDescription": "Förskoleklass: lektionsplanering om dag och natt, kroppen och sinnena, mat, sömn och rörelse och var snön smälter. 4 lektioner med arbetsblad.",
+   "metaDescription": "NO i förskoleklass: dag och natt, kroppen och sinnena, väderdagbok, kläder efter väder, snö och is och en termometer. 8 lektioner, cirka sex veckor.",
    "weeks": 10,
    "lessons": [
     {
@@ -4234,14 +4315,57 @@
      }
     },
     {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1"
+      ]
+     }
+    },
+    {
      "point": "K:healthy-food",
      "types": [
-      "K-203"
+      "K-969"
      ],
      "tool": null,
      "cites": {
       "lgr22": [
        "F.5.4"
+      ]
+     },
+     "core": {
+      "K-969": 1
+     },
+     "noHard": [
+      "K-969"
+     ]
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1"
       ]
      }
     },
@@ -4257,6 +4381,21 @@
        "F.4.1"
       ]
      }
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#kallt-varmt-eller-hett",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1",
+       "F.4.8"
+      ]
+     }
     }
    ]
   },
@@ -4268,7 +4407,7 @@
    "subject": "science",
    "title": "Teknik och vår i naturen",
    "metaTitle": "Teknik och vår i naturen – planering förskoleklass",
-   "metaDescription": "Förskoleklass: lektionsplanering om vad saker är till för, torn och broar, hur vi är rädda om naturen och frön som gror. 4 lektioner med arbetsblad.",
+   "metaDescription": "Teknik och vår i förskoleklass: vad saker är till för, el, torn och broar, att laga, frön som gror och småkryp på skolgården. 8 lektioner, cirka sex veckor.",
    "weeks": 10,
    "lessons": [
     {
@@ -4287,6 +4426,18 @@
      }
     },
     {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.9"
+      ]
+     }
+    },
+    {
      "point": "K:build-towers-bridges",
      "types": [
       "K-749"
@@ -4295,6 +4446,18 @@
      "cites": {
       "lgr22": [
        "F.4.10"
+      ]
+     }
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.11"
       ]
      }
     },
@@ -4318,6 +4481,31 @@
      "point": "K:plant-needs",
      "types": [
       "K-376"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
      ],
      "tool": null,
      "cites": {
@@ -5416,7 +5604,7 @@
    "subject": "social",
    "title": "Jag, du och vi",
    "metaTitle": "Jag, du och vi – lektionsplanering förskoleklass",
-   "metaDescription": "Förskoleklass: lektionsplanering om vem jag är, känslor och kompisar, att turas om och dela och regler i leken. 4 lektioner med lärarkommentar och arbetsblad.",
+   "metaDescription": "SO i förskoleklass: vem jag är, att få en ny kompis, stora känslor, snälla ord, regler i leken och att lösa ett bråk. 8 lektioner, cirka sex veckor.",
    "weeks": 10,
    "lessons": [
     {
@@ -5426,6 +5614,18 @@
      ],
      "noHard": [
       "K-750"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
      ],
      "tool": null,
      "cites": {
@@ -5449,6 +5649,18 @@
      }
     },
     {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.1.8"
+      ]
+     }
+    },
+    {
      "point": "K:take-turns-share",
      "types": [
       "K-713"
@@ -5458,6 +5670,19 @@
       "lgr22": [
        "F.4.5",
        "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5",
+       "F.1.8"
       ]
      }
     },
@@ -5491,6 +5716,18 @@
       "kanslor-svar-k712-14",
       "kanslor-svar-k712-15"
      ]
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.3"
+      ]
+     }
     }
    ]
   },
@@ -5502,7 +5739,7 @@
    "subject": "social",
    "title": "Barns rättigheter och min familj",
    "metaTitle": "Barns rättigheter och min familj – förskoleklass",
-   "metaDescription": "Förskoleklass: lektionsplanering om alla barns rättigheter, att rösta tillsammans, min familj och när mormor var liten. 4 lektioner med arbetsblad.",
+   "metaDescription": "SO i förskoleklass: barns rättigheter, min kropp är min, att rösta, alla slags familjer, vad vi brukar göra hemma och förr och nu. 7 lektioner, cirka sex veckor.",
    "weeks": 10,
    "lessons": [
     {
@@ -5517,6 +5754,18 @@
      "cites": {
       "lgr22": [
        "F.4.4"
+      ]
+     }
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
       ]
      }
     },
@@ -5554,8 +5803,31 @@
     {
      "point": "K:family",
      "types": [
-      "K-370",
-      "K-375"
+      "K-370"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
      ],
      "tool": null,
      "cites": {
@@ -5587,7 +5859,7 @@
    "subject": "social",
    "title": "Vår hemort",
    "metaTitle": "Vår hemort – lektionsplanering förskoleklass",
-   "metaDescription": "Förskoleklass: lektionsplanering om yrken på hemorten, buss, båt och flyg, saker sedda uppifrån och behov och önskningar. 4 lektioner med arbetsblad.",
+   "metaDescription": "SO i förskoleklass: yrken på hemorten, bageriet, stad och landsbygd, en karta över skolan och kvarteret och vad vi behöver. 8 lektioner, cirka sex veckor.",
    "weeks": 10,
    "lessons": [
     {
@@ -5599,6 +5871,19 @@
      "cites": {
       "lgr22": [
        "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.1",
+       "F.3.2"
       ]
      }
     },
@@ -5617,6 +5902,18 @@
      }
     },
     {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
      "point": "K:birds-eye-view",
      "types": [
       "K-377"
@@ -5626,6 +5923,31 @@
       "lgr22": [
        "F.4.6",
        "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6",
+       "F.3.3"
       ]
      }
     },
@@ -6874,6 +7196,1348 @@
      }
     }
    ]
+  },
+  {
+   "id": "sv-f-sv-lyssnalekar",
+   "slug": "lyssnalekar-ramsor-och-rim-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lyssnalekar, ramsor och rim",
+   "metaTitle": "Lyssnalekar och ramsor: lektionsplanering förskoleklass",
+   "metaDescription": "Språklekar i förskoleklass: barnen lyssnar efter ljud, följer muntliga instruktioner, klappar takten till ramsor och spelar rim-memory. 4 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ]
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ]
+    },
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#rim-memory",
+     "types": [
+      "K-537"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-pennan-pa-vag",
+   "slug": "pennan-pa-vag-streck-rundor-och-oglor-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Pennan på väg: streck, rundor och öglor",
+   "metaTitle": "Finmotorik och pennövningar: planering förskoleklass",
+   "metaDescription": "Finmotorik i förskoleklass: barnen spårar raka streck, sicksack, vågor, cirklar, öglor och spiraler inför bokstäverna. 6 lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#var-borjar-jag",
+     "types": [
+      "K-426",
+      "K-387"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#raka-streck",
+     "types": [
+      "K-385",
+      "K-422"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#sicksack-och-vagor-i-bilder",
+     "types": [
+      "K-423",
+      "K-431"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#runt-runt",
+     "types": [
+      "K-421",
+      "K-386"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#oglor-och-spiraler",
+     "types": [
+      "K-246",
+      "K-424"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#gor-bilden-hel",
+     "types": [
+      "K-428",
+      "K-247"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-sagor-dockteater",
+   "slug": "sagor-gator-och-dockteater-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Sagor, gåtor och dockteater",
+   "metaTitle": "Sagor och dockteater: lektionsplanering förskoleklass",
+   "metaDescription": "Sagor i förskoleklass: barnen gissar vad som ska hända, återberättar, jämför två sagor, löser gåtor och spelar dockteater. 5 lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ]
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ]
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ]
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-langa-ord",
+   "slug": "langa-ord-sammansatta-ord-och-ljuden-i-orden-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Långa ord, sammansatta ord och ljuden i orden",
+   "metaTitle": "Språklekar med ord och ljud: planering förskoleklass",
+   "metaDescription": "Fler språklekar i förskoleklass: långa och korta ord, två ord som blir ett, ord som tappar en del och en kloss för varje ljud. 6 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ]
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ]
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#samma-forsta-ljud",
+     "types": [
+      "K-535"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#forst-i-mitten-eller-sist",
+     "types": [
+      "K-326"
+     ],
+     "titles": {
+      "K-326": "Först, i mitten eller sist: var hör du ljudet?"
+     }
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-skrift-symboler",
+   "slug": "skrift-och-symboler-omkring-oss-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Skrift och symboler omkring oss",
+   "metaTitle": "Skrift och symboler: lektionsplanering förskoleklass",
+   "metaDescription": "Barnen upptäcker skyltar och symboler, löser ett hemligt meddelande, skriver egna lappar på sitt sätt och samlar ord på många språk. 4 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ]
+    },
+    {
+     "point": "1:secret-code",
+     "id": "1:secret-code#hemligt-meddelande",
+     "types": [
+      "G1-539"
+     ]
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ]
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#en-sak-manga-sprak",
+     "types": [
+      "K-906"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-samtal-om-viktigt",
+   "slug": "samtal-om-det-som-ar-viktigt-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Samtal om det som är viktigt",
+   "metaTitle": "Samtal och kloka ord: lektionsplanering förskoleklass",
+   "metaDescription": "Samtal i förskoleklass: vad är rättvist, vilka ord gör någon glad, hur frågar man vidare och hur ber man om hjälp? 4 lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ]
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ]
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ]
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-fakta-medier",
+   "slug": "faktabocker-instruktioner-och-medier-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Faktaböcker, instruktioner och medier",
+   "metaTitle": "Faktaböcker och medier: planering förskoleklass",
+   "metaDescription": "Barnen tar reda på fakta ur en högläst faktabok, följer en bildinstruktion, jämför bok, film och ljudbok och tolkar en affisch. 4 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ]
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ]
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ]
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-bokstavslekar",
+   "slug": "bokstavslekar-hela-alfabetet-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Bokstavslekar: hela alfabetet",
+   "metaTitle": "Bokstavslekar: lektionsplanering förskoleklass",
+   "metaDescription": "Bokstäver i förskoleklass: veckans bokstav, bokstavsjakt, Å, Ä och Ö, rätt första bokstav och de första orden i stora bokstäver. 6 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#veckans-bokstav",
+     "types": [
+      "K-317"
+     ],
+     "titles": {
+      "K-317": "Veckans bokstav: spåra, ringa in och skriv"
+     },
+     "activity": null
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#bokstavsjakt",
+     "types": [
+      "K-327"
+     ],
+     "titles": {
+      "K-327": "Ringa in bokstaven i orden och räkna"
+     }
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#a-a-och-o",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "activity": null
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#vilken-bokstav-borjar-ordet-pa",
+     "types": [
+      "K-328"
+     ],
+     "titles": {
+      "K-328": "Vilken av två bokstäver börjar ordet på?"
+     },
+     "activity": null
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#hor-du-ljudet-i-ordet",
+     "types": [
+      "K-325"
+     ],
+     "titles": {
+      "K-325": "Ringa in bilderna där ljudet hörs i ordet"
+     },
+     "activity": null
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#ord-med-stora-bokstaver",
+     "types": [
+      "K-310",
+      "G1-430"
+     ],
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-skapa-leka",
+   "slug": "skapa-spela-och-leka-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Skapa, spela och leka",
+   "metaTitle": "Skapa, spela och leka: lektionsplanering förskoleklass",
+   "metaDescription": "Bild, drama, ljud, film och lek i förskoleklass: rita steg för steg, välja material, samtala om en bild, spela en ljudsaga och lära ut en lek. 7 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:how-to-draw",
+     "id": "K:how-to-draw#steg-for-steg",
+     "types": [
+      "K-396",
+      "K-403"
+     ],
+     "titles": {
+      "K-396": "Rita en figur steg för steg",
+      "K-403": "Rita färdigt bilden"
+     }
+    },
+    {
+     "point": "K:art-materials-and-tools",
+     "types": [
+      "K-082"
+     ]
+    },
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ]
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ]
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ]
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ]
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-var-bok",
+   "slug": "var-bok-om-forskoleklassen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Vår bok om förskoleklassen",
+   "metaTitle": "Avslutning: vår bok – planering förskoleklass",
+   "metaDescription": "Läsåret i förskoleklass avslutas med böcker: barnen väljer bok i biblioteket, tipsar om en favorit, berättar till bilder och visar vad de kan. 4 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ]
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ]
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ]
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#jag-kan",
+     "types": [
+      "K-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-fler-farre-lika",
+   "slug": "fler-farre-och-lika-manga-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Fler, färre och lika många",
+   "metaTitle": "Fler, färre, lika många: planering förskoleklass",
+   "metaDescription": "Antal i förskoleklass: barnen parar ihop och jämför grupper, ser att antalet är lika när sakerna flyttas och hittar en till och en färre. 4 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#para-ihop-och-jamfor",
+     "types": [
+      "K-641",
+      "K-010"
+     ]
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ]
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#vilket-tal-ar-storst",
+     "types": [
+      "K-606"
+     ],
+     "tool": "number-line",
+     "activity": "friendship-bridge.compare-balance.k-cc-c-6"
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-monster-former",
+   "slug": "fler-monster-och-former-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Fler mönster och former",
+   "metaTitle": "Mönster och former: lektionsplanering förskoleklass",
+   "metaDescription": "Mönster och geometri i förskoleklass: mönster med bilder och figurer, växande mönster, cirklar och rektanglar omkring oss och tangram. 4 lektioner med arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#monster-med-bilder-och-figurer",
+     "types": [
+      "K-048",
+      "K-077"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#vaxande-monster",
+     "types": [
+      "K-053",
+      "K-049"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "id": "K:scene-search#former-omkring-oss",
+     "types": [
+      "K-371"
+     ]
+    },
+    {
+     "point": "K:compose-shapes",
+     "id": "K:compose-shapes#tangram",
+     "types": [
+      "K-353"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-talen-11-20",
+   "slug": "talen-11-20-och-att-rakna-vidare-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Talen 11–20 och att räkna vidare",
+   "metaTitle": "Talen 11–20: lektionsplanering förskoleklass",
+   "metaDescription": "Talen 11–20 i förskoleklass: barnen räknar och skriver talen, ser dem som tio och några till, ritar i tiorutor och räknar vidare. 5 lektioner.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#rakna-11-till-20",
+     "types": [
+      "K-640"
+     ],
+     "activity": "ten-frame.write-numeral.0-20.fruits"
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#skriva-11-till-20",
+     "types": [
+      "K-253"
+     ],
+     "activity": null
+    },
+    {
+     "point": "K:teen-numbers",
+     "id": "K:teen-numbers#tio-och-nagra-till",
+     "types": [
+      "K-627",
+      "K-634"
+     ],
+     "tool": "counting-cups"
+    },
+    {
+     "point": "K:teen-numbers",
+     "id": "K:teen-numbers#tva-tiorutor",
+     "types": [
+      "K-448",
+      "K-637"
+     ]
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-dela-upp-tal",
+   "slug": "dela-upp-tal-gomlekar-och-tiokompisar-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Dela upp tal: gömlekar och tiokompisar",
+   "metaTitle": "Dela upp tal och tiokompisar: planering förskoleklass",
+   "metaDescription": "Taluppfattning i förskoleklass: barnen tar reda på hur många som gömmer sig, delar upp 6, 7 och 8, hittar tiokompisar och tar bort i tiorutan. 4 lektioner.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#hur-manga-gommer-sig",
+     "types": [
+      "K-635"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#dela-upp-6-7-och-8",
+     "types": [
+      "K-636",
+      "K-416"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#tiokompisar",
+     "types": [
+      "K-277",
+      "K-243"
+     ],
+     "tool": "rekenrek",
+     "activity": "numberbond.make-ten.k-oa-a-4"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-ma-vardagsmatematik",
+   "slug": "vardagsmatematik-kroppar-delar-och-rorelse-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Vardagsmatematik: kroppar, delar och rörelse",
+   "metaTitle": "Vardagsmatematik: lektionsplanering förskoleklass",
+   "metaDescription": "Matematik i vardagen för förskoleklass: klot, kub, cylinder och kon, hel och halv, räkna med rörelse och visa hur man löste ett problem. 4 lektioner med arbetsblad.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:solids-in-real-life",
+     "id": "2:solids-in-real-life#kroppar-omkring-oss",
+     "types": [
+      "K-644"
+     ]
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ]
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ]
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-tk-titta-och-klura",
+   "slug": "titta-noga-och-klura-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Titta noga och klura",
+   "metaTitle": "Titta noga och klura: lektionsplanering förskoleklass",
+   "metaDescription": "Problemlösning i förskoleklass: lika och olika, finn felen, skuggor, labyrinter, rita av i rutnät och vad som passar i luckan. 6 lektioner med arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "id": "K:grid-copy#forsta-rutnaten",
+     "types": [
+      "K-286",
+      "K-298"
+     ]
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-mat-och-halsa",
+   "slug": "mat-och-halsa-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Mat, sömn och rena händer",
+   "metaTitle": "Mat, sömn och hygien: lektionsplanering förskoleklass",
+   "metaDescription": "Tema mat och hälsa i förskoleklass: barnen tar reda på var maten växer, dukar bordet, tvättar händerna och samtalar om sömn. 7 lektioner, cirka fyra veckor.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.7"
+      ]
+     }
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "noEasy": [
+      "K-969"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.4"
+      ]
+     }
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.4"
+      ]
+     }
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-rymden-och-ljuset",
+   "slug": "rymden-och-ljuset-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Rymden, ljus och skugga",
+   "metaTitle": "Tema rymden: lektionsplanering förskoleklass",
+   "metaDescription": "Tema rymden i förskoleklass: ljus och mörker, skuggteater med ficklampa, solen, jorden och månen, och en dagbok om månen. 4 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8"
+      ]
+     }
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8"
+      ]
+     }
+    },
+    {
+     "point": "K:moon-watch",
+     "types": [
+      "K-098"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8",
+       "F.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-sma-forskare",
+   "slug": "sma-forskare-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Små forskare: putta, dra och flyta",
+   "metaTitle": "Små forskare, enkla experiment: planering förskoleklass",
+   "metaDescription": "Enkla experiment i förskoleklass: barnen puttar och drar, känner friktion, prövar magneter och ser vad som flyter eller sjunker. 6 lektioner, cirka fyra veckor.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8"
+      ]
+     }
+    },
+    {
+     "point": "K:slippery-or-rough",
+     "types": [
+      "K-099"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.8",
+       "F.4.1"
+      ]
+     }
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.10",
+       "F.4.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-no-leka-och-rora-sig-ute",
+   "slug": "leka-och-rora-sig-ute-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Leka och röra sig ute",
+   "metaTitle": "Lek och rörelse ute: lektionsplanering förskoleklass",
+   "metaDescription": "Uteaktiviteter i förskoleklass: barnen hittar på en lek, rör sig i alla väder, möter djur varsamt och sorterar skräp. 5 lektioner, cirka fyra veckor.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:invent-a-game",
+     "types": [
+      "K-100"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.1",
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.5.2"
+      ]
+     }
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": []
+     }
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.11"
+      ]
+     }
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-hogtider-och-livsfragor",
+   "slug": "hogtider-och-livsfragor-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Högtider och stora frågor",
+   "metaTitle": "Högtider och stora frågor: planering förskoleklass",
+   "metaDescription": "Högtider och livsfrågor i förskoleklass: familjernas fester, samtal om stora frågor, leksaker och kläder för alla och att hjälpa. 5 lektioner, cirka tre veckor.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5",
+       "F.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    },
+    {
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-trygg-ute-och-hemma",
+   "slug": "trygg-ute-och-hemma-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Trygg ute, hemma och på nätet",
+   "metaTitle": "Trafik, 112 och trygghet: planering förskoleklass",
+   "metaDescription": "Trygghet i förskoleklass: trafikljus och övergångsställe, bilbälte och hjälm, larmnumret 112, min adress och vuxna jag litar på. 8 lektioner, cirka fem veckor.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#trafikljuset-rod-gul-gron",
+     "types": [
+      "K-373"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.1.7"
+      ]
+     }
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": []
+     }
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.5"
+      ]
+     }
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.1.7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-f-so-nara-och-langt-borta",
+   "slug": "nara-och-langt-borta-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Nära och långt borta",
+   "metaTitle": "Samernas dag, jordgloben och hemorten: förskoleklass",
+   "metaDescription": "Tema nära och långt borta i förskoleklass: samernas nationaldag, land och hav på jordgloben, varma och kalla platser och hemorten förr. 5 lektioner, cirka tre veckor.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:sami-national-day",
+     "types": [
+      "K-104"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "LPFO.1.2.1"
+      ]
+     }
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:hot-cold-places",
+     "types": [
+      "K-724"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6"
+      ]
+     }
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "types": [
+      "K-105"
+     ],
+     "tool": null,
+     "cites": {
+      "lgr22": [
+       "F.4.6",
+       "F.4.1"
+      ]
+     }
+    }
+   ]
   }
  ],
  "plans": [
@@ -6888,10 +8552,15 @@
    "units": [
     "sv-f-ma-lage-storlek-monster",
     "sv-f-ma-antal-0-10",
+    "sv-f-ma-fler-farre-lika",
     "sv-f-ma-former",
     "sv-f-ma-talraden-20",
+    "sv-f-ma-monster-former",
     "sv-f-ma-sortera-dela-upp",
-    "sv-f-ma-lagga-till-ta-bort"
+    "sv-f-ma-talen-11-20",
+    "sv-f-ma-dela-upp-tal",
+    "sv-f-ma-lagga-till-ta-bort",
+    "sv-f-ma-vardagsmatematik"
    ]
   },
   {
@@ -6904,11 +8573,21 @@
    "metaDescription": "{units} arbetsområden i svenska för förskoleklass i den ordning de undervisas, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
    "units": [
     "sv-f-sv-samtala-beratta",
+    "sv-f-sv-lyssnalekar",
+    "sv-f-sv-pennan-pa-vag",
     "sv-f-sv-spraklekar",
     "sv-f-sv-ord-berattande",
+    "sv-f-sv-sagor-dockteater",
+    "sv-f-sv-langa-ord",
     "sv-f-sv-bokstaver",
+    "sv-f-sv-skrift-symboler",
     "sv-f-sv-hoglasning-boksamtal",
-    "sv-f-sv-forsta-bokstavsljuden"
+    "sv-f-sv-samtal-om-viktigt",
+    "sv-f-sv-forsta-bokstavsljuden",
+    "sv-f-sv-fakta-medier",
+    "sv-f-sv-bokstavslekar",
+    "sv-f-sv-skapa-leka",
+    "sv-f-sv-var-bok"
    ]
   },
   {
@@ -7040,8 +8719,12 @@
    "metaDescription": "{units} arbetsområden i NO och teknik för förskoleklass i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
    "units": [
     "sv-f-no-naturen-runt-oss",
+    "sv-f-no-mat-och-halsa",
     "sv-f-no-kroppen-och-vintern",
-    "sv-f-no-teknik-och-var"
+    "sv-f-no-rymden-och-ljuset",
+    "sv-f-no-sma-forskare",
+    "sv-f-no-teknik-och-var",
+    "sv-f-no-leka-och-rora-sig-ute"
    ]
   },
   {
@@ -7103,6 +8786,9 @@
    "units": [
     "sv-f-so-jag-du-och-vi",
     "sv-f-so-rattigheter-och-familj",
+    "sv-f-so-hogtider-och-livsfragor",
+    "sv-f-so-trygg-ute-och-hemma",
+    "sv-f-so-nara-och-langt-borta",
     "sv-f-so-var-hemort"
    ]
   },

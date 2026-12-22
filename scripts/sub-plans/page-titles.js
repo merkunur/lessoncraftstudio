@@ -26,7 +26,7 @@ const mine = new Set(plan.map((b) => b.core));
 const titles = Object.fromEntries(Object.entries(have).filter(([k]) => !mine.has(k)));
 let n = 0;
 for (const b of plan) {
-  const f = path.join(T, b.core + '.txt');
+  const f = path.join(T, require('./text-file.js')(LOC, b.core) + '.txt');
   if (!fs.existsSync(f)) continue;
   const s = strings[b.type];
   const own = s.printTitle || s.title;

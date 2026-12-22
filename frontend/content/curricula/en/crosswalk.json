@@ -211,6 +211,33 @@
    ],
    "by": "review"
   },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "K.CC.B.4.a",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.CC.B.5",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-PMP 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:numbers-around-us": {
    "none": "the point names no standard of these documents (\"DE BG 7.1.3\")",
    "by": "code"
@@ -642,6 +669,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "1.G.A.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "K:mirror-image": {
    "rows": [
@@ -1490,6 +1527,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:guess-and-check": {
+   "rows": [
+    {
+     "id": "2.OA.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:ask-and-write-story-problems": {
    "none": "the point names no standard of these documents (\"DE MA.1-2.2.8.1\")",
@@ -2513,6 +2560,41 @@
    "none": "the point names no standard of these documents (\"DE M3/4.3.3.2\")",
    "by": "code"
   },
+  "3:choose-a-strategy": {
+   "rows": [
+    {
+     "id": "3.OA.D.8",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:always-sometimes-never": {
+   "rows": [
+    {
+     "id": "3.OA.D.9",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:four-representations": {
+   "rows": [
+    {
+     "id": "3.OA.A.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.OA.A.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:invent-word-problems": {
    "none": "the point names no standard of these documents (\"DE NW M.3.2.k4\")",
    "by": "code"
@@ -3515,6 +3597,33 @@
    "none": "The Common Core names no Kindergarten standard for following spoken directions; the Head Start ELOF goal P-LC 2 ends at age five.",
    "by": "review"
   },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "SL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.4",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:ask-for-help": {
    "rows": [
     {
@@ -4317,6 +4426,10 @@
    ],
    "by": "code"
   },
+  "1:letters-that-change-sound": {
+   "none": "a point of French spelling: c, g and s, which change their sound with the letters around them",
+   "by": "review"
+  },
   "1:blends-start": {
    "rows": [
     {
@@ -4410,6 +4523,20 @@
    "none": "the point names no standard of these documents (\"DE DE.1-2.2.7\")",
    "by": "code"
   },
+  "1:copy-words-and-sentences": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "by": "review"
+  },
+  "1:dictation": {
+   "rows": [
+    {
+     "id": "L.1.2.d",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:word-families-syllable-reading": {
    "rows": [
     {
@@ -4430,6 +4557,16 @@
    "by": "code"
   },
   "1:repeated-reading": {
+   "rows": [
+    {
+     "id": "RF.1.4.b",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:read-with-punctuation": {
    "rows": [
     {
      "id": "RF.1.4.b",
@@ -4760,6 +4897,16 @@
    ],
    "by": "review"
   },
+  "1:tu-or-vous": {
+   "rows": [
+    {
+     "id": "L.2.3.a",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "1:describe-with-a-drawing": {
    "rows": [
     {
@@ -4796,6 +4943,10 @@
   "1:recite-poem": {
    "none": "the point names no standard of these documents (\"READINESS:recite\")",
    "by": "code"
+  },
+  "1:write-in-the-style-of": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "by": "review"
   },
   "1:silent-e": {
    "rows": [
@@ -4846,6 +4997,10 @@
     }
    ],
    "by": "code"
+  },
+  "1:accents": {
+   "none": "a point of French spelling: the accents and the cedilla",
+   "by": "review"
   },
   "1:word-classes": {
    "rows": [
@@ -4946,6 +5101,26 @@
    ],
    "by": "code"
   },
+  "1:who-does-the-action": {
+   "rows": [
+    {
+     "id": "L.1.1.c",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:to-be-and-to-have": {
+   "rows": [
+    {
+     "id": "L.1.1.c",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:time-words": {
    "rows": [
     {
@@ -4964,6 +5139,14 @@
      "grade": "1"
     }
    ],
+   "by": "review"
+  },
+  "1:agreement-chain": {
+   "none": "a point of French grammar: article, noun and adjective that agree in number",
+   "by": "review"
+  },
+  "1:negative-sentences": {
+   "none": "a point of French grammar: the negative sentence with ne … pas",
    "by": "review"
   },
   "1:prepositions": {
@@ -5110,6 +5293,10 @@
     }
    ],
    "by": "code"
+  },
+  "1:silent-final-letters": {
+   "none": "a point of French spelling: final letters that are written and not heard",
+   "by": "review"
   },
   "1:endings-s-ed-ing": {
    "rows": [
@@ -5884,6 +6071,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:compound-or-two-words": {
+   "rows": [
+    {
+     "id": "L.2.4.d",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:root-words": {
    "rows": [
@@ -6961,6 +7158,21 @@
    ],
    "by": "review"
   },
+  "3:group-discussion": {
+   "rows": [
+    {
+     "id": "SL.3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SL.3.1.c",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:class-council": {
    "none": "the point names no standard of these documents (\"READINESS:class-council\")",
    "by": "code"
@@ -7138,6 +7350,21 @@
     }
    ],
    "by": "code"
+  },
+  "3:mind-map": {
+   "rows": [
+    {
+     "id": "W.3.8",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "RI.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:events-cause-effect": {
    "rows": [
@@ -7495,6 +7722,14 @@
    ],
    "by": "review"
   },
+  "3:sin-or-hans": {
+   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
+   "by": "review"
+  },
+  "3:de-or-dem": {
+   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
+   "by": "review"
+  },
   "3:homophones": {
    "rows": [
     {
@@ -7560,6 +7795,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:paragraphs": {
+   "rows": [
+    {
+     "id": "W.3.2.a",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:collect-ideas-before-writing": {
    "none": "the point names no standard of these documents (\"DE D3/4.3.2.2 / DE.3.5.7.2 / D.2.2.g5\")",
@@ -8237,6 +8482,44 @@
    ],
    "by": "code"
   },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "1-ESS1-1",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "1-ESS1-1",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:natural-made": {
    "rows": [
     {
@@ -8311,6 +8594,28 @@
     }
    ],
    "by": "code"
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "3-PS2-1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "K:change-direction": {
    "rows": [
@@ -8550,6 +8855,16 @@
   "1:weather-through-the-seasons": {
    "none": "the point names no standard of these documents (\"DE SU.1-2.4.3.1\")",
    "by": "code"
+  },
+  "1:same-spot-four-seasons": {
+   "rows": [
+    {
+     "id": "1-ESS1-2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:life-cycles": {
    "rows": [
@@ -8822,6 +9137,16 @@
    ],
    "by": "code"
   },
+  "1:farm-animal-families": {
+   "rows": [
+    {
+     "id": "1-LS3-1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:animal-products": {
    "none": "the point names no standard of these documents (\"READINESS:animal-products\")",
    "by": "code"
@@ -8833,6 +9158,16 @@
   "1:winter-birds": {
    "none": "the point names no standard of these documents (\"DE:winter-birds\")",
    "by": "code"
+  },
+  "1:hinge-lock-zipper": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "1:design-a-raft": {
    "rows": [
@@ -8878,6 +9213,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:deposit-return": {
+   "rows": [
+    {
+     "id": "K-ESS3-3",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "1:sort-by-property": {
    "rows": [
@@ -9088,6 +9433,10 @@
    "none": "NGSS ties external parts to survival in 1-LS1-1 as a design task and in 4-LS1-1 (grade 4); none fits this page.",
    "by": "review"
   },
+  "2:organs-in-my-body": {
+   "none": "the point names no standard of these documents (\"READINESS:organs-in-my-body\")",
+   "by": "code"
+  },
   "2:schoolyard-survey": {
    "rows": [
     {
@@ -9262,6 +9611,14 @@
    "none": "the point names no standard of these documents (\"READINESS:forest-species-hunt\")",
    "by": "code"
   },
+  "2:forest-berries": {
+   "none": "the point names no standard of these documents (\"READINESS:forest-berries\")",
+   "by": "code"
+  },
+  "2:animal-signs-in-the-forest": {
+   "none": "the point names no standard of these documents (\"READINESS:animal-signs-in-the-forest\")",
+   "by": "code"
+  },
   "2:small-animals-in-the-grass": {
    "none": "the point names no standard of these documents (\"READINESS:small-animals-in-the-grass\")",
    "by": "code"
@@ -9270,16 +9627,32 @@
    "none": "the point names no standard of these documents (\"READINESS:simple-machines\")",
    "by": "code"
   },
+  "2:moving-picture-card": {
+   "none": "the point names no standard of these documents (\"READINESS:moving-picture-card\")",
+   "by": "code"
+  },
   "2:stable-tower": {
    "none": "the point names no standard of these documents (\"READINESS:stable-tower\")",
+   "by": "code"
+  },
+  "2:joining-materials": {
+   "none": "the point names no standard of these documents (\"READINESS:joining-materials\")",
    "by": "code"
   },
   "2:food-chains": {
    "none": "the point names no standard of these documents (\"READINESS:food-chains\")",
    "by": "code"
   },
+  "2:what-rots": {
+   "none": "the point names no standard of these documents (\"READINESS:what-rots\")",
+   "by": "code"
+  },
   "2:build-to-plan": {
    "none": "the point names no standard of these documents (\"READINESS:build-to-plan\")",
+   "by": "code"
+  },
+  "2:dance-program": {
+   "none": "the point names no standard of these documents (\"READINESS:dance-program\")",
    "by": "code"
   },
   "2:evaporation-diary": {
@@ -9371,6 +9744,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:polar-night-midnight-sun": {
+   "none": "the point names no standard of these documents (\"READINESS:polar-night-midnight-sun\")",
+   "by": "code"
   },
   "2:water-on-earth": {
    "rows": [
@@ -9470,6 +9847,10 @@
   },
   "3:measure-pulse": {
    "none": "the point names no standard of these documents (\"READINESS:measure-pulse\")",
+   "by": "code"
+  },
+  "3:lungs-and-breathing": {
+   "none": "the point names no standard of these documents (\"READINESS:lungs-and-breathing\")",
    "by": "code"
   },
   "3:way-of-the-food": {
@@ -9589,6 +9970,10 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:linnaeus": {
+   "none": "the point names no standard of these documents (\"READINESS:linnaeus\")",
    "by": "code"
   },
   "3:identify-meadow-plants": {
@@ -9718,6 +10103,14 @@
   },
   "3:forest-food-web": {
    "none": "the point names no standard of these documents (\"READINESS:forest-food-web\")",
+   "by": "code"
+  },
+  "3:five-large-predators": {
+   "none": "the point names no standard of these documents (\"READINESS:five-large-predators\")",
+   "by": "code"
+  },
+  "3:species-that-came-back": {
+   "none": "the point names no standard of these documents (\"READINESS:species-that-came-back\")",
    "by": "code"
   },
   "3:balanced-forces": {
@@ -9856,6 +10249,10 @@
    "none": "the point names no standard of these documents (\"DE:how-a-device-works\")",
    "by": "code"
   },
+  "3:improve-the-school-bag": {
+   "none": "the point names no standard of these documents (\"READINESS:improve-the-school-bag\")",
+   "by": "code"
+  },
   "3:input-processing-output": {
    "none": "the point names no standard of these documents (\"DE SU.5.1.k3\")",
    "by": "code"
@@ -9904,6 +10301,14 @@
     }
    ],
    "by": "review"
+  },
+  "3:mixing-substances": {
+   "none": "the point names no standard of these documents (\"READINESS:mixing-substances\")",
+   "by": "code"
+  },
+  "3:separate-a-mixture": {
+   "none": "the point names no standard of these documents (\"READINESS:separate-a-mixture\")",
+   "by": "code"
   },
   "3:energy-all-around": {
    "rows": [
@@ -10161,6 +10566,16 @@
    ],
    "by": "review"
   },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "D2.His.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:class-rules": {
    "rows": [
     {
@@ -10232,6 +10647,16 @@
    "by": "review"
   },
   "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "D2.Civ.8.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:things-for-everyone": {
    "rows": [
     {
      "id": "D2.Civ.8.K-2",
@@ -10391,6 +10816,10 @@
    "none": "the point names no standard of these documents (\"READINESS:right-of-public-access\")",
    "by": "code"
   },
+  "K:sami-national-day": {
+   "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "review"
+  },
   "K:goods-and-services": {
    "rows": [
     {
@@ -10505,6 +10934,16 @@
    ],
    "by": "review"
   },
+  "1:sweden-first-map": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:where-in-the-classroom": {
    "rows": [
     {
@@ -10577,6 +11016,21 @@
    "none": "the point names no standard of these documents (\"READINESS:explore-the-neighbourhood\")",
    "by": "code"
   },
+  "1:places-that-matter": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:our-town-places": {
    "none": "the point names no standard of these documents (\"DE:our-town-places\")",
    "by": "code"
@@ -10629,6 +11083,16 @@
    "rows": [
     {
      "id": "D2.His.11.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:home-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "D2.His.2.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -10692,6 +11156,22 @@
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-year\")",
    "by": "code"
   },
+  "1:easter-story-and-customs": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "by": "review"
+  },
+  "1:ramadan-and-eid": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "by": "review"
+  },
+  "1:valborg-to-midsummer": {
+   "none": "Swedish customs of the calendar: no goal of this curriculum names them",
+   "by": "review"
+  },
+  "1:flag-and-national-symbols": {
+   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
+   "by": "review"
+  },
   "1:advent-lucia-christmas": {
    "none": "the point names no standard of these documents (\"READINESS:advent-lucia-christmas\")",
    "by": "code"
@@ -10705,6 +11185,21 @@
     {
      "id": "D2.Civ.3.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "D2.Civ.8.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Civ.10.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -10744,6 +11239,21 @@
    "rows": [
     {
      "id": "D2.Civ.9.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "SL.1.1.b",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "D2.Civ.10.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -10878,6 +11388,10 @@
    ],
    "by": "review"
   },
+  "2:my-mental-map": {
+   "none": "the point names no standard of these documents (\"READINESS:my-mental-map\")",
+   "by": "code"
+  },
   "2:map-key-route": {
    "rows": [
     {
@@ -10962,9 +11476,25 @@
    "none": "the point names no standard of these documents (\"READINESS:sweden-nordic-map\")",
    "by": "code"
   },
+  "2:nordic-neighbours": {
+   "none": "the point names no standard of these documents (\"READINESS:nordic-neighbours\")",
+   "by": "code"
+  },
+  "2:landscapes-and-animals": {
+   "none": "the point names no standard of these documents (\"READINESS:landscapes-and-animals\")",
+   "by": "code"
+  },
   "2:bible-stories-order": {
    "none": "the point names no standard of these documents (\"READINESS:bible-stories-order\")",
    "by": "code"
+  },
+  "2:abraham-three-religions": {
+   "none": "the point names no standard of these documents (\"READINESS:abraham-three-religions\")",
+   "by": "code"
+  },
+  "2:moses-and-pesach": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "by": "review"
   },
   "2:places-and-ways-of-life": {
    "rows": [
@@ -11175,8 +11705,16 @@
    ],
    "by": "review"
   },
+  "2:school-hundred-years-ago": {
+   "none": "the point names no standard of these documents (\"READINESS:school-hundred-years-ago\")",
+   "by": "code"
+  },
   "2:equal-worth": {
    "none": "the point names no standard of these documents (\"READINESS:equal-worth\")",
+   "by": "code"
+  },
+  "2:five-national-minorities": {
+   "none": "the point names no standard of these documents (\"READINESS:five-national-minorities\")",
    "by": "code"
   },
   "2:cost-to-make": {
@@ -11312,6 +11850,14 @@
    "none": "the point names no standard of these documents (\"READINESS:religions-symbols-places\")",
    "by": "code"
   },
+  "2:golden-rule": {
+   "none": "the point names no standard of these documents (\"READINESS:golden-rule\")",
+   "by": "code"
+  },
+  "2:when-someone-has-died": {
+   "none": "the point names no standard of these documents (\"READINESS:when-someone-has-died\")",
+   "by": "code"
+  },
   "2:local-church-long-ago": {
    "none": "the point names no standard of these documents (\"READINESS:local-church-long-ago\")",
    "by": "code"
@@ -11342,6 +11888,10 @@
   },
   "2:ice-age-traces": {
    "none": "the point names no standard of these documents (\"READINESS:ice-age-traces\")",
+   "by": "code"
+  },
+  "2:land-that-rises": {
+   "none": "the point names no standard of these documents (\"READINESS:land-that-rises\")",
    "by": "code"
   },
   "3:continents-oceans": {
@@ -11411,6 +11961,10 @@
   },
   "3:where-people-live-sweden": {
    "none": "the point names no standard of these documents (\"READINESS:where-people-live-sweden\")",
+   "by": "code"
+  },
+  "3:landscape-types-of-sweden": {
+   "none": "the point names no standard of these documents (\"READINESS:landscape-types-of-sweden\")",
    "by": "code"
   },
   "3:why-people-move": {
@@ -11803,6 +12357,10 @@
    ],
    "by": "review"
   },
+  "3:riksdag-government-king": {
+   "none": "the point names no standard of these documents (\"READINESS:riksdag-government-king\")",
+   "by": "code"
+  },
   "3:taxes-services": {
    "rows": [
     {
@@ -11812,6 +12370,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:taxes-pay-together": {
+   "none": "the point names no standard of these documents (\"READINESS:taxes-pay-together\")",
+   "by": "code"
   },
   "3:primary-secondary": {
    "rows": [
@@ -11845,6 +12407,10 @@
    "none": "the point names no standard of these documents (\"READINESS:stone-age\")",
    "by": "code"
   },
+  "3:megalith-graves": {
+   "none": "the point names no standard of these documents (\"READINESS:megalith-graves\")",
+   "by": "code"
+  },
   "3:timeline-thousands-of-years": {
    "none": "the point names no standard of these documents (\"READINESS:timeline-thousands-of-years\")",
    "by": "code"
@@ -11863,6 +12429,18 @@
   },
   "3:norse-and-greek-gods": {
    "none": "the point names no standard of these documents (\"READINESS:norse-and-greek-gods\")",
+   "by": "code"
+  },
+  "3:creation-myths-norse-greek": {
+   "none": "the point names no standard of these documents (\"READINESS:creation-myths-norse-greek\")",
+   "by": "code"
+  },
+  "3:thor-gets-his-hammer-back": {
+   "none": "the point names no standard of these documents (\"READINESS:thor-gets-his-hammer-back\")",
+   "by": "code"
+  },
+  "3:greek-myth-icarus": {
+   "none": "the point names no standard of these documents (\"READINESS:greek-myth-icarus\")",
    "by": "code"
   },
   "3:sami-stories-and-beliefs": {
@@ -11933,8 +12511,24 @@
    "none": "the point names no standard of these documents (\"READINESS:childrens-rights\")",
    "by": "code"
   },
+  "3:human-rights-why": {
+   "none": "the point names no standard of these documents (\"READINESS:human-rights-why\")",
+   "by": "code"
+  },
+  "3:freedom-of-opinion": {
+   "none": "the point names no standard of these documents (\"READINESS:freedom-of-opinion\")",
+   "by": "code"
+  },
   "3:festivals-religions": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-religions\")",
+   "by": "code"
+  },
+  "3:good-samaritan": {
+   "none": "the point names no standard of these documents (\"READINESS:good-samaritan\")",
+   "by": "code"
+  },
+  "3:muhammad-and-the-quran": {
+   "none": "the point names no standard of these documents (\"READINESS:muhammad-and-the-quran\")",
    "by": "code"
   },
   "3:cultural-celebrations": {
@@ -11969,6 +12563,10 @@
    ],
    "by": "review"
   },
+  "3:dilemma-cards": {
+   "none": "the point names no standard of these documents (\"READINESS:dilemma-cards\")",
+   "by": "code"
+  },
   "3:grain-to-bread": {
    "none": "the point names no standard of these documents (\"READINESS:grain-to-bread\")",
    "by": "code"
@@ -11989,6 +12587,10 @@
   },
   "3:washboard-to-machine": {
    "none": "the point names no standard of these documents (\"DE:washboard-to-machine\")",
+   "by": "code"
+  },
+  "3:emigration-to-america": {
+   "none": "the point names no standard of these documents (\"READINESS:emigration-to-america\")",
    "by": "code"
   },
   "K:road-safety": {
@@ -12085,6 +12687,22 @@
    ],
    "by": "review"
   },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-PMP 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:trusted-adults": {
    "rows": [
     {
@@ -12136,6 +12754,22 @@
      "id": "NHES.3.2.2",
      "rel": "teaches",
      "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-PMP 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -12218,6 +12852,24 @@
     }
    ],
    "by": "review"
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "P-SE 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-ATL 13",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:making-a-new-friend": {
    "rows": [
@@ -12351,6 +13003,16 @@
    "none": "the point names no standard of these documents (\"READINESS:be-seen-in-the-dark\")",
    "by": "code"
   },
+  "1:ice-on-the-lake": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:healthy-habits": {
    "rows": [
     {
@@ -12367,6 +13029,34 @@
      "id": "NHES.6.2.5",
      "rel": "teaches",
      "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:movement-course": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "by": "review"
+  },
+  "1:safe-in-the-gym": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:rhythm-cards": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "by": "review"
+  },
+  "1:pack-for-a-trip": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
     }
    ],
    "by": "review"
@@ -12686,6 +13376,10 @@
    "none": "the point names no standard of these documents (\"READINESS:tool-safety\")",
    "by": "code"
   },
+  "2:water-skills": {
+   "none": "the point names no standard of these documents (\"READINESS:water-skills\")",
+   "by": "code"
+  },
   "2:remove-accident-sources": {
    "none": "the point names no standard of these documents (\"DE SU.1-2.2.5.2\")",
    "by": "code"
@@ -12704,6 +13398,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:why-we-sleep": {
+   "none": "the point names no standard of these documents (\"READINESS:why-we-sleep\")",
+   "by": "code"
   },
   "2:germs-and-vaccines": {
    "rows": [
@@ -12787,6 +13485,14 @@
   },
   "2:my-free-time-week": {
    "none": "the point names no standard of these documents (\"DE HSU1/2.2.2.4\")",
+   "by": "code"
+  },
+  "2:playground-games": {
+   "none": "the point names no standard of these documents (\"READINESS:playground-games\")",
+   "by": "code"
+  },
+  "2:how-did-it-feel": {
+   "none": "the point names no standard of these documents (\"READINESS:how-did-it-feel\")",
    "by": "code"
   },
   "2:who-helps-me-choose": {
@@ -13124,6 +13830,14 @@
    "none": "the point names no standard of these documents (\"DE HSU3/4.2.2.4\")",
    "by": "code"
   },
+  "3:orienteering-schoolyard": {
+   "none": "the point names no standard of these documents (\"READINESS:orienteering-schoolyard\")",
+   "by": "code"
+  },
+  "3:plan-an-outing": {
+   "none": "the point names no standard of these documents (\"READINESS:plan-an-outing\")",
+   "by": "code"
+  },
   "3:what-sways-my-choices": {
    "rows": [
     {
@@ -13201,6 +13915,10 @@
     }
    ],
    "by": "review"
+  },
+  "3:emergency-at-the-water": {
+   "none": "the point names no standard of these documents (\"READINESS:emergency-at-the-water\")",
+   "by": "code"
   },
   "3:say-no-walk-away": {
    "rows": [
@@ -13635,9 +14353,65 @@
    ],
    "by": "review"
   },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "P-ATL 12",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "W.K.3",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:how-to-draw": {
    "none": "the point names no standard of these documents (\"readiness: art / fine motor\")",
    "by": "code"
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "P-ATL 12",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "SL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "K:turn-a-shape-into-a-picture": {
    "rows": [
@@ -13809,6 +14583,28 @@
    ],
    "by": "review",
    "noneSchool": "Caring for classroom materials is a goal of the Head Start ELOF (P-ATL 3); no Kindergarten standard of the Common Core or the national health standards names it."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-SE 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "K:feelings": {
    "rows": [

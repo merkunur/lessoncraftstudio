@@ -18,6 +18,7 @@ const TEXT = process.argv.includes('--text');
 const MANIFEST = process.argv.includes('--manifest');
 const LOC = ((process.argv.find((a) => a.startsWith('--loc=')) || '--loc=en').split('=')[1]);
 const plan = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', LOC === 'en' ? 'weeks-plan.json' : 'weeks-plan-' + LOC + '.json'), 'utf8'));
+const textName = require('./text-file.js');
 const slugs = [...new Set(plan.map((b) => b.core))];
 for (const d of ['pages', 'text']) fs.mkdirSync(path.join(T, d), { recursive: true });
 const ORIGIN = 'https://www.lessoncraftstudio.com/' + LOC + '/decks/';
@@ -47,7 +48,7 @@ const run = (cmd, args) => new Promise((res) => execFile(cmd, args, { maxBuffer:
       // the page's manifest names its pictures in order (vocabulary): the words a sound task's script names
       const man = path.join(T, 'text', slug + '.json');
       if (MANIFEST && !fs.existsSync(man)) { const c = await curl(ORIGIN + slug + '/manifest.json', man); if (c !== '200') { bad++; console.log('FAIL  ' + slug + ' manifest ' + c); fs.rmSync(man, { force: true }); } else { const j = JSON.parse(fs.readFileSync(man, 'utf8')); fs.writeFileSync(man, JSON.stringify({ vocabulary: j.vocabulary, images: j.images_used, settings: j.settings })); } }
-      const txt = path.join(T, 'text', slug + '.txt');
+      const txt = path.join(T, 'text', textName(LOC, slug) + '.txt');
       if (TEXT && !fs.existsSync(txt)) {
         const pdf = path.join(T, 'text', slug + '.pdf');
         const c = await curl(ORIGIN + slug + '/' + slug + '-printable.pdf', pdf);

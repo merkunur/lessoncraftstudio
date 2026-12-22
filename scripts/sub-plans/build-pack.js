@@ -41,7 +41,8 @@ const binderId = (grade) => 'binder-' + GRADE_ID[grade];
 const messages = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'messages', loc + '.json'), 'utf8'));
 const LEVEL_KEY = { P: 'preschool', K: 'kindergarten', 1: 'grade_1', 2: 'grade_2', 3: 'grade_3', 4: 'grade_4', 5: 'grade_5' };
 const PAPER = loc === 'en' || loc === 'es' ? 'Letter' : 'A4';
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const { frSpaces } = require('../daily/fr-spaces.js');
+const esc = (s) => String(frSpaces(loc, s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 const lines = (n) => '<div class="lines">' + '<i></i>'.repeat(n) + '</div>';
 
@@ -61,17 +62,21 @@ function html(pack, ver) {
   const row = (n, name, title, minutes) => '<tr><td class="n">' + n + '</td><td><b>' + esc(name) + '</b></td><td>' + esc(title) + '</td><td class="m">' + esc(fill(ui.minutes, { n: minutes })) + '</td><td class="box"></td></tr>';
   const rows = [];
   if (kind === 'lesson') rows.push([ui.verBlockOpen, ui.verOpenPage, ver.open]);
-  for (const b of blocks) rows.push([blockName(b), b.title, b.minutes]);
+  // a lesson whose last minutes are the class together (`spare`: the Swedish NO and SO lessons, 2026-12-22): its page is
+  // an extra one for children who finish early, listed after the closing and given a card of its own
+  const spare = blocks.find((b) => b.spare);
+  const lead = (k) => (spare && ui['verSpare_' + k]) || t(k);
+  for (const b of blocks) rows.push([blockName(b), b.spare ? ui.verTogetherPage : b.title, b.minutes]);
   if (kind === 'lesson') rows.push([ui.verBlockClose, ui.verClosePage, ver.close]);
-  const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('');
+  const day = rows.map((r, i) => row(i + 1, r[0], r[1], r[2])).join('') + (spare ? '<tr><td class="n"></td><td><b>' + esc(ui.verSpareName) + '</b></td><td>' + esc(spare.title) + '</td><td class="m"></td><td class="box"></td></tr>' : '');
   // grades 2 and 3 have their own wording where the text for the youngest does not fit (key + '_23')
   const older = String(pack.grade) === '2' || String(pack.grade) === '3';
   // a text of one grade (key + '_' + grade, e.g. the grade 1 warm-up) comes before the text of grades 2 and 3
   const t = (k) => ui[k + '_' + pack.grade] || (older && ui[k + '_23']) || ui[k];
-  const li = (keys) => '<ul>' + keys.map((k) => '<li>' + esc(t(k)) + '</li>').join('') + '</ul>';
+  const li = (keys) => '<ul>' + keys.map((k) => '<li>' + esc(lead(k)) + '</li>').join('') + '</ul>';
   const listOf = (names) => new Intl.ListFormat('en', { type: 'conjunction' }).format(names);
   // a lesson of an hour or more has the children stand and stretch between pages
-  const intro = ver ? fill(t('verNote_' + ver.id), { n: blocks.length, minutes: ver.minutes, open: ver.open || 0, close: ver.close || 0, list: listOf(blocks.map((b) => blockName(b).toLowerCase())) }) + (kind === 'lesson' && ver.minutes >= 60 ? ' ' + ui.verStretch : '') : pre ? ui.pkPdfIntro : ui.pdfIntro;
+  const intro = ver ? fill(t('verNote_' + ver.id), { n: blocks.length, minutes: ver.minutes, open: ver.open || 0, close: ver.close || 0, list: listOf(blocks.map((b) => blockName(b).toLowerCase())) }) + (kind === 'lesson' && ver.minutes >= 60 ? ' ' + ui.verStretch : '') : pre ? ui.pkPdfIntro : spare ? lead('pdfIntro') : ui.pdfIntro;
   const before = pre ? ['pkBefore1', 'pkBefore2', 'pkBefore3', 'pkBefore4', 'pkBefore5'] : ['pdfBefore1', 'pdfBefore2', 'pdfBefore3', 'pdfBefore4', 'pdfBefore5'];
   const any = pre ? ['pkAny1', 'pkAny2', 'pkAny3', 'pkAny4'] : ['pdfAny1', 'pdfAny2', 'pdfAny3', 'pdfAny4'];
   const anyTitle = kind === 'half' ? ui.verAnyTitleHalf : kind === 'lesson' ? ui.verAnyTitleLesson : ui.pdfAnyTitle;
@@ -96,6 +101,10 @@ function html(pack, ver) {
   const articles = [];
   if (kind === 'lesson') articles.push(['open', ui.verBlockOpen, ver.open, '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(t('verOpenSay_' + ver.id)) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(fill(t('verOpenDo_' + ver.id), { n: blocks.length })) + '</dd>']);
   for (const b of blocks) {
+    if (b.spare) {
+      articles.push([b.key, blockName(b), b.minutes, '<dt>' + esc(ui.verTogetherTitle) + '</dt><dd>' + esc(b.together) + '</dd><dt>' + esc(ui.pdfBellTitle) + '</dt><dd class="bell">' + esc(lead('pdfBell')) + '</dd>']);
+      continue;
+    }
     const g = greet(b), mg = morningGreet(b), end = ending(b);
     articles.push([b.key, blockName(b), b.minutes, '<dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(handOut(b)) + '</dd>'
       + '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + (mg ? esc(ui.pdfMorningSay) + ' ' : g ? esc(g[0]) + ' ' : '') + esc(b.script.say) + '</dd>'
@@ -103,8 +112,9 @@ function html(pack, ver) {
       + '<dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(b.script.stuck) + '</dd>' + (end ? '<dt>' + esc(end[0]) + '</dt><dd class="bell">' + esc(end[1]) + '</dd>' : '')]);
   }
   if (kind === 'lesson') articles.push(['close', ui.verBlockClose, ver.close, '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(ui.verCloseSay) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(ui.verCloseDo) + '</dd>']);
+  const extra = spare ? '<article class="block"><header><h3>' + esc(ui.verSpareName) + '</h3></header><dl><dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(fill(ui.verSpareHandOut, { title: spare.title })) + '</dd><dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(spare.script.say) + '</dd><dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(spare.script.stuck) + '</dd></dl></article>' : '';
   // first what to do with the class between the blocks (nothing on this list needs a copy or a screen), then the blocks
-  const flow = '<section class="flow"><article class="block fill"><header><h3>' + esc(ui.pdfFillTitle) + '</h3></header>' + li(['pdfFill1', 'pdfFill2', 'pdfFill3', 'pdfFill4', 'pdfFill5']) + '</article><h2 class="top">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + '</section>';
+  const flow = '<section class="flow"><article class="block fill"><header><h3>' + esc(ui.pdfFillTitle) + '</h3></header>' + li(['pdfFill1', 'pdfFill2', 'pdfFill3', 'pdfFill4', 'pdfFill5']) + '</article><h2 class="top">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + extra + '</section>';
   const field = (k, n) => '<div class="field"><h3>' + esc(ui[k]) + '</h3>' + lines(n) + '</div>';
   const report = '<section class="sheet"><h1 class="small">' + esc(ui.pdfReportTitle) + '</h1><p class="intro">' + esc(ui.pdfReportLead) + '</p>' + field('pdfReportDone', 3) + field('pdfReportNot', 2) + field('pdfReportHelp', 4) + field('pdfReportGood', 2) + field('pdfReportAbsent', 2) + field('pdfReportNotes', 4) + field('pdfReportSign', 1) + '</section>';
   const sheet = (fields, lead) => '<section class="sheet"><h1 class="small">' + esc(ui.pdfClassTitle) + '</h1>' + (lead ? '<p class="intro">' + esc(ui.pdfClassLead) + '</p>' : '') + fields.map(([k, n]) => field(k, n)).join('') + '</section>';

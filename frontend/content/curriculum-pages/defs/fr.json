@@ -1,4 +1,73 @@
 {
- "$comment": "The curriculum pages of this language. WRITTEN by scripts/curriculum-pages/lists/build-fr-defs.js (edit the list there).",
- "pages": []
+ "$comment": "The curriculum pages of this language. WRITTEN by scripts/curriculum-pages/lists/build-fr-defs.js (edit the list there). Everything on a page is filled by scripts/curriculum-pages/assemble.js from the curriculum registry, the units and the content graph.",
+ "pages": [
+  {
+   "id": "maths-gs",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-maternelle-mathematiques",
+   "partBy": "domain",
+   "partsTitle": "Problèmes, formes et motifs",
+   "subject": "math",
+   "grades": [
+    "M5"
+   ],
+   "gradeLabel": "grande section",
+   "slug": "attendus-maths-grande-section",
+   "title": "Attendus de grande section en maths : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus grande section en maths : programme 2024 et leçons",
+   "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+  },
+  {
+   "id": "maths-cp",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-mathematiques-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Données",
+   "subject": "math",
+   "grades": [
+    "1"
+   ],
+   "gradeLabel": "CP",
+   "slug": "attendus-maths-cp",
+   "title": "Attendus de CP en maths : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CP en maths : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+  },
+  {
+   "id": "maths-ce1",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-mathematiques-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Données",
+   "subject": "math",
+   "grades": [
+    "2"
+   ],
+   "gradeLabel": "CE1",
+   "slug": "attendus-maths-ce1",
+   "title": "Attendus de CE1 en maths : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE1 en maths : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+  },
+  {
+   "id": "maths-ce2",
+   "status": "pilot",
+   "registry": "fr",
+   "framework": "programme-2024-mathematiques-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Données",
+   "subject": "math",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "CE2",
+   "slug": "attendus-maths-ce2",
+   "title": "Attendus de CE2 en maths : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE2 en maths : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine."
+  }
+ ]
 }

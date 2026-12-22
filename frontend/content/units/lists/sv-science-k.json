@@ -1,5 +1,5 @@
 {
- "$comment": "Förskoleklass, NO och teknik: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.science.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions.",
+ "$comment": "Förskoleklass, NO och teknik: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.science.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions. \"liveLessons\": a lesson that is live already and changes its pages: \"out\" leaves, \"types\" is what the lesson has from now on.",
  "add": [
   {
    "unit": "sv-f-no-naturen-runt-oss",
@@ -223,7 +223,7 @@
      "types": [
       "K-898"
      ],
-     "title": "Ljust, skymning, mörkt: ljuset hjälper oss att se",
+     "title": "Ljus, skymning och mörker: när ser vi bäst?",
      "line": "F.4.8"
     },
     {
@@ -251,11 +251,11 @@
   {
    "id": "sv-f-no-sma-forskare",
    "slug": "sma-forskare-forskoleklass",
-   "title": "Små forskare: knuffa, dra och flyta",
+   "title": "Små forskare: putta, dra och flyta",
    "grade": "K",
    "subject": "science",
    "metaTitle": "Små forskare, enkla experiment: planering förskoleklass",
-   "metaDescription": "Enkla experiment i förskoleklass: barnen knuffar och drar, känner friktion, prövar magneter och ser vad som flyter eller sjunker. 6 lektioner, 4 veckor.",
+   "metaDescription": "Enkla experiment i förskoleklass: barnen puttar och drar, känner friktion, prövar magneter och ser vad som flyter eller sjunker. 6 lektioner, 4 veckor.",
    "weeks": 4,
    "points": [
     {
@@ -271,7 +271,7 @@
      "types": [
       "K-694"
      ],
-     "title": "Knuffa eller dra?",
+     "title": "Putta eller dra?",
      "line": "F.4.8 F.4.9"
     },
     {
@@ -285,7 +285,7 @@
      "types": [
       "K-897"
      ],
-     "title": "Vad drar magneten till sig?",
+     "title": "Vad fastnar på magneten?",
      "line": "F.4.8 F.4.1"
     },
     {
@@ -349,7 +349,7 @@
      "types": [
       "K-971"
      ],
-     "title": "Försiktig med djuren",
+     "title": "Vi är försiktiga med djuren",
      "line": "F.5.3 F.4.7"
     },
     {
@@ -366,7 +366,7 @@
      "types": [
       "K-778"
      ],
-     "title": "Bra för jorden i morgon",
+     "title": "Vi är rädda om naturen",
      "line": "F.4.11"
     }
    ]
@@ -390,6 +390,19 @@
    "weeks": 5,
    "weeksToday": 10,
    "metaDescription": "Förskoleklass: lektionsplanering om vad saker är till för, torn och broar, hur vi är rädda om naturen och frön som gror. 8 lektioner med arbetsblad."
+  }
+ ],
+ "liveLessons": [
+  {
+   "unit": "sv-f-no-kroppen-och-vintern",
+   "point": "K:healthy-food",
+   "out": [
+    "K-203"
+   ],
+   "types": [
+    "K-969"
+   ],
+   "why": "K-203 (Nyttig och onyttig mat) dömer maten som barnet har med sig; granskningen 2026-12-22: används inte i förskoleklass. K-969 (Vi dukar: tallrik, glas, kniv och gaffel) bär lektionen om maten vi äter tillsammans, K-964 kommer i enheten Mat, sömn och rena händer."
   }
  ],
  "plans": {
@@ -528,7 +541,7 @@
    "line": "F.4.8",
    "rel": "teaches",
    "main": true,
-   "why": "«Ljust, skymning, mörkt: ljuset hjälper oss att se»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+   "why": "«Ljus, skymning och mörker: när ser vi bäst?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
   },
   {
    "point": "K:flashlight-shadows",
@@ -584,14 +597,14 @@
    "line": "F.4.8",
    "rel": "teaches",
    "main": true,
-   "why": "«Knuffa eller dra?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+   "why": "«Putta eller dra?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
   },
   {
    "point": "K:push-pull",
    "line": "F.4.9",
    "rel": "teaches",
    "main": false,
-   "why": "«Knuffa eller dra?»: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna …"
+   "why": "«Putta eller dra?»: Några vanliga tekniska lösningar i elevernas vardag, hur de är uppbyggda, fungerar och skulle kunna …"
   },
   {
    "point": "K:slippery-or-rough",
@@ -612,14 +625,14 @@
    "line": "F.4.8",
    "rel": "teaches",
    "main": true,
-   "why": "«Vad drar magneten till sig?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
+   "why": "«Vad fastnar på magneten?»: Kemiska och fysikaliska fenomen som är bekanta för eleverna, till exempel övergång från is till vatten, …"
   },
   {
    "point": "K:magnets-push-and-pull",
    "line": "F.4.1",
    "rel": "teaches",
    "main": false,
-   "why": "«Vad drar magneten till sig?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
+   "why": "«Vad fastnar på magneten?»: Olika sätt att utforska företeelser och samband i natur, teknik och samhälle, till exempel genom …"
   },
   {
    "point": "K:sink-float",
@@ -745,21 +758,21 @@
    "line": "F.5.3",
    "rel": "teaches",
    "main": true,
-   "why": "«Försiktig med djuren»: Säkerhet och hänsyn till miljö och andra människor vid vistelse i olika …"
+   "why": "«Vi är försiktiga med djuren»: Säkerhet och hänsyn till miljö och andra människor vid vistelse i olika …"
   },
   {
    "point": "K:caring-for-animals",
    "line": "F.4.7",
    "rel": "teaches",
    "main": false,
-   "why": "«Försiktig med djuren»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
+   "why": "«Vi är försiktiga med djuren»: Sortering och gruppering av växter och djur samt namn på några vanligt förekommande …"
   },
   {
    "point": "K:good-for-tomorrow",
    "line": "F.4.11",
    "rel": "teaches",
    "main": true,
-   "why": "«Bra för jorden i morgon»: Hur människors olika val i vardagen kan bidra till en hållbar …"
+   "why": "«Vi är rädda om naturen»: Hur människors olika val i vardagen kan bidra till en hållbar …"
   }
  ],
  "rulings": []

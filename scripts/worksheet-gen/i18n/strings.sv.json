@@ -819,7 +819,7 @@
     "instruction": "Börja vid tiden som visas. Räkna framåt eller bakåt och skriv den nya tiden."
   },
   "G3-348": {
-    "title": "Stor bildsudoku",
+    "title": "Stort bildsudoku",
     "instruction": "I varje rad, varje kolumn och varje ruta ska alla sex bilderna finnas. Fyll i de tomma rutorna."
   },
   "G3-349": {
@@ -1370,23 +1370,23 @@
     "instruction": "Bilderna ligger på sidan. Varje bild är bara till hälften klar: färglägg rutorna under linjen så att bilden blir symmetrisk."
   },
   "G2-269": {
-    "title": "Läsförståelse: Alma på simskolan",
+    "title": "Läsförståelse: korta berättelser 2",
     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga."
   },
   "G2-270": {
-    "title": "Läsförståelse: Bullar hos mormor",
+    "title": "Läsförståelse: korta berättelser 3",
     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga."
   },
   "G2-271": {
-    "title": "Läsförståelse: På biblioteket",
+    "title": "Läsförståelse: korta berättelser 4",
     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga."
   },
   "G2-272": {
-    "title": "Läsförståelse: Snölyktan",
+    "title": "Läsförståelse: korta berättelser 5",
     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga."
   },
   "G2-273": {
-    "title": "Läsförståelse: Färjan till ön",
+    "title": "Läsförståelse: korta berättelser 6",
     "instruction": "Läs berättelsen noga. Ringa in det bästa svaret på varje fråga."
   },
   "G3-359": {
@@ -2431,7 +2431,7 @@
   },
   "K-357": {
     "title": "Källsortering",
-    "instruction": "Allt är tomt eller slut. Dra ett streck från varje sak till tunnan där den hör hemma."
+    "instruction": "Allt är tomt eller slut. Dra ett streck till rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor."
   },
   "G1-350": {
     "title": "Fyll i rätt ord",
@@ -2474,8 +2474,8 @@
     "instruction": "Räkna trianglarna i varje figur och skriv talet i första rutan. Räkna sedan kvadraterna till den andra rutan."
   },
   "K-360": {
-    "title": "Kroppens delar: hur många har du?",
-    "instruction": "Hur många har du av varje? Räkna på din egen kropp och skriv talet i rutan."
+    "title": "Kroppens delar: hur många?",
+    "instruction": "Hur många ser du på bilden? Räkna och skriv talet i rutan."
   },
   "K-361": {
     "title": "Kroppens delar: färglägg efter färgrutorna",
@@ -2490,8 +2490,8 @@
     "instruction": "På varje kropp saknas en del. Ringa in bilden på den del som saknas och rita sedan dit den."
   },
   "K-363": {
-    "title": "Kroppens delar: vilka har du två av?",
-    "instruction": "Ringa in varje del av kroppen som du har två av."
+    "title": "Kroppens delar: vad finns det två av?",
+    "instruction": "Ringa in det som barnet på bilden har två av."
   },
   "G1-357": {
     "title": "Våra sinnen: sortera efter sinne",
@@ -2535,7 +2535,7 @@
   },
   "K-366": {
     "title": "Källsortering: vilken tunna?",
-    "instruction": "Titta på varje sak och ringa in tunnan där den hör hemma när den är tom eller slut."
+    "instruction": "Allt är tomt eller slut. Ringa in rätt tunna. Så här kan det se ut. Titta på tunnorna där ni bor."
   },
   "G1-364": {
     "title": "Källsortering: vad är det gjort av?",
@@ -6075,5 +6075,1383 @@
   "G3-731": {
     "title": "Cykla säkert: cykelns delar, hjälm och trafikregler",
     "instruction": "Skriv vad cykelns delar heter och kryssa vad som stämmer."
+  },
+  "K-903": {
+    "title": "Vad är det som låter?",
+    "instruction": "Blunda och lyssna. Vilken av bilderna låter så? Ringa in den.",
+    "printTitle": "Vad är det som låter?"
+  },
+  "K-934": {
+    "title": "Lyssna och gör: först, sedan och sist",
+    "instruction": "Lyssna på hela raden. Gör sedan de tre sakerna i rätt ordning.",
+    "printTitle": "Lyssna och gör: först, sedan och sist"
+  },
+  "K-910": {
+    "title": "Ramsor: klappa takten och hitta rimmet",
+    "instruction": "Klappa ramsan. Lyssna på versen och ringa in bilden som rimmar.",
+    "printTitle": "Ramsor: klappa takten och hitta rimmet"
+  },
+  "K-940": {
+    "title": "Vad händer sedan? Gissa och leta ledtrådar",
+    "instruction": "Lyssna på början. Vilka ledtrådar hör du? Ringa in det som händer sedan.",
+    "printTitle": "Vad händer sedan? Gissa och leta ledtrådar"
+  },
+  "K-941": {
+    "title": "Återberätta sagan: början, mitten och slutet",
+    "instruction": "Lyssna på sagan. Vad hände först? Skriv 1 till 4 under bilderna och berätta.",
+    "printTitle": "Återberätta sagan: början, mitten och slutet"
+  },
+  "K-943": {
+    "title": "Två sagor: vad är lika och vad är olika?",
+    "instruction": "Hör bilden till Pannkakan, till Den stora rovan eller till båda? Färglägg ringen.",
+    "printTitle": "Två sagor: vad är lika och vad är olika?"
+  },
+  "K-928": {
+    "title": "Gåtor: vem eller vad är jag?",
+    "instruction": "Lyssna på alla ledtrådarna. Vad är svaret? Ringa in bilden.",
+    "printTitle": "Gåtor: vem eller vad är jag?"
+  },
+  "K-944": {
+    "title": "Dockteater: vem säger vad?",
+    "instruction": "Lyssna på repliken. Vem säger så? Färglägg ringen under rätt figur.",
+    "printTitle": "Dockteater: vem säger vad?"
+  },
+  "K-904": {
+    "title": "Långa ord och korta ord",
+    "instruction": "Klappa orden. Vilket ord är längst? Ringa in bilden.",
+    "printTitle": "Långa ord och korta ord"
+  },
+  "K-915": {
+    "title": "Två ord blir ett nytt ord",
+    "instruction": "Säg de två orden ihop. Vilket nytt ord blir det? Ringa in rätt bild.",
+    "printTitle": "Två ord blir ett nytt ord"
+  },
+  "K-912": {
+    "title": "Ordlekar: vad blir kvar?",
+    "instruction": "Säg ordet utan den ena delen. Vad blir kvar? Ringa in bilden.",
+    "printTitle": "Ordlekar: vad blir kvar?"
+  },
+  "K-916": {
+    "title": "En kloss för varje ljud",
+    "instruction": "Säg ordet långsamt. Var hör du ljudet? Färglägg den rutan.",
+    "printTitle": "En kloss för varje ljud"
+  },
+  "K-905": {
+    "title": "Skyltar och symboler omkring oss",
+    "instruction": "Lyssna på vad som händer. Vilken skylt behöver du? Ringa in den.",
+    "printTitle": "Skyltar och symboler omkring oss"
+  },
+  "K-879": {
+    "title": "Jag skriver på mitt sätt: ett kort och en lista",
+    "instruction": "Vad behövs? Skriv eller rita en lista, en sak på varje rad.",
+    "printTitle": "Jag skriver på mitt sätt: ett kort och en lista"
+  },
+  "K-906": {
+    "title": "En sak, många språk",
+    "instruction": "Säg det svenska ordet. Vad heter saken på ditt språk? Skriv eller be om hjälp.",
+    "printTitle": "En sak, många språk"
+  },
+  "K-721": {
+    "title": "Vad är rättvist? Vi tänker och pratar",
+    "instruction": "Titta noga på de två bilderna. Vilken är rättvis? Ringa in den och säg varför.",
+    "printTitle": "Vad är rättvist? Vi tänker och pratar"
+  },
+  "K-929": {
+    "title": "Fråga vidare: vilken fråga passar?",
+    "instruction": "Lyssna på kompisen och de tre frågorna. Vilken passar? Ringa in siffran.",
+    "printTitle": "Fråga vidare: vilken fråga passar?"
+  },
+  "K-932": {
+    "title": "Vem kan hjälpa mig? Säg vad du behöver",
+    "instruction": "Lyssna. Vem har det här som sitt arbete? Färglägg ringen.",
+    "printTitle": "Vem kan hjälpa mig? Säg vad du behöver"
+  },
+  "K-945": {
+    "title": "Vad får vi veta av faktaboken?",
+    "instruction": "Lyssna på texten. Vad fick vi veta? Ringa in rätt svar.",
+    "printTitle": "Vad får vi veta av faktaboken?"
+  },
+  "K-947": {
+    "title": "Steg för steg: en instruktion med bilder",
+    "instruction": "Lyssna på instruktionen. Skriv 1 till 4 under bilderna i rätt ordning.",
+    "printTitle": "Steg för steg: en instruktion med bilder"
+  },
+  "K-948": {
+    "title": "Bok, film eller ljudbok?",
+    "instruction": "Är det en bok, en film eller en ljudbok? Lyssna och färglägg ringen."
+  },
+  "K-949": {
+    "title": "Vad vill affischen att vi ska göra?",
+    "instruction": "Lyssna på vad affischen säger. Vad vill den att vi ska göra? Ringa in bilden.",
+    "printTitle": "Vad vill affischen att vi ska göra?"
+  },
+  "K-935": {
+    "title": "Smyga, skutta, kliva: visa med kroppen",
+    "instruction": "Visa ordet med kroppen. Lyssna på frågan och ringa in djuret.",
+    "printTitle": "Smyga, skutta, kliva: visa med kroppen"
+  },
+  "K-951": {
+    "title": "Jag väljer en bok i biblioteket",
+    "instruction": "Lyssna på vad barnet vill. Titta på de tre omslagen. Ringa in boken som passar.",
+    "printTitle": "Jag väljer en bok i biblioteket"
+  },
+  "K-919": {
+    "title": "Min favoritbok och varför jag gillar den",
+    "instruction": "Rita omslaget och någon i boken. Varför gillar du den? Ringa in.",
+    "printTitle": "Min favoritbok och varför jag gillar den"
+  },
+  "K-907": {
+    "title": "Jag berättar, du skriver: vår bok",
+    "instruction": "Rita vad som hände först och det bästa. Berätta, så skriver en vuxen.",
+    "printTitle": "Jag berättar, du skriver: vår bok"
+  },
+  "K-821": {
+    "title": "Visa och berätta hur du löste det",
+    "instruction": "Lyssna och lägg klossar i tiorutan. Skriv svaret. Ringa in hur du gjorde.",
+    "printTitle": "Visa och berätta hur du löste det"
+  },
+  "K-081": {
+    "title": "Ord som värmer och ord som sårar",
+    "instruction": "Lyssna. Hur känns det för den som hör orden? Färglägg ringen.",
+    "printTitle": "Ord som värmer och ord som sårar"
+  },
+  "K-082": {
+    "title": "Vad behöver vi? Material och redskap",
+    "instruction": "Dra ett streck från varje konstverk till det material och de redskap som behövs.",
+    "printTitle": "Vad behöver vi? Material och redskap"
+  },
+  "K-083": {
+    "title": "Bildsamtal: vad berättar bilden?",
+    "instruction": "Vilken årstid är det? Hur känner sig barnet i röd tröja? Ringa in.",
+    "printTitle": "Bildsamtal: vad berättar bilden?"
+  },
+  "K-084": {
+    "title": "Vi spelar en ljudsaga",
+    "instruction": "Lyssna på sagan. Starkt eller svagt? Färglägg ringen och spela ljudet.",
+    "printTitle": "Vi spelar en ljudsaga"
+  },
+  "K-085": {
+    "title": "Vår egen film: planera bild för bild",
+    "instruction": "Filmens bilder ligger i fel ordning. Skriv 1 till 4. Rita bild 5.",
+    "printTitle": "Vår egen film: planera bild för bild"
+  },
+  "K-086": {
+    "title": "Lär ut en lek",
+    "instruction": "Kurragömma: skriv 1 till 4. Vad behövs i de andra lekarna? Färglägg ringen.",
+    "printTitle": "Lär ut en lek"
+  },
+  "K-087": {
+    "title": "Hel och halv: dela i två lika delar",
+    "instruction": "Vilka figurer är delade på mitten? Ringa in dem och färglägg ena halvan.",
+    "printTitle": "Hel och halv: dela i två lika delar"
+  },
+  "K-088": {
+    "title": "Rör dig och räkna: inne och ute",
+    "instruction": "Slå tärningen. Gör rörelsen ute. Färglägg rutorna och skriv talet.",
+    "printTitle": "Rör dig och räkna: inne och ute"
+  },
+  "G1-786": {
+    "title": "Läs tre gånger: med flyt och inlevelse",
+    "instruction": "Läs texten tre gånger. Fyll i en ring efter varje läsning. Vem säger det? Skriv en replik till.",
+    "printTitle": "Läs tre gånger: med flyt och inlevelse"
+  },
+  "G1-581": {
+    "title": "Återberätta en fabel: vad lär den oss?",
+    "instruction": "Läs fabeln. Återberätta den med hjälp av orden. Vad lär fabeln oss?"
+  },
+  "G1-582": {
+    "title": "Känsloord i berättelsen: glad, ledsen eller stolt?",
+    "instruction": "Läs berättelsen. Vad känner barnet? Ringa in rätt känsloord och skriv hur du vet det."
+  },
+  "G1-886": {
+    "title": "Det påminner mig om något jag varit med om",
+    "instruction": "Läs texten. Påminner det om texten, står det i texten eller är det något annat? Kryssa i.",
+    "printTitle": "Det påminner mig om något jag varit med om"
+  },
+  "G1-888": {
+    "title": "Läsa en liten pjäs med roller",
+    "instruction": "Läs pjäsen i roller. Leta sedan i pjäsen och skriv svaren.",
+    "printTitle": "Läsa en liten pjäs med roller"
+  },
+  "G2-768": {
+    "title": "Dikten låter: rim, rytm och upprepning",
+    "instruction": "Läs dikten högt och klappa takten. Skriv rimorden och hitta på egna rim.",
+    "printTitle": "Dikten låter: rim, rytm och upprepning"
+  },
+  "G2-521": {
+    "title": "Text och förklarande bild hör ihop: skriv etiketterna",
+    "instruction": "Läs texten. Leta upp delarnas namn och skriv dem vid strecken. Svara på frågorna."
+  },
+  "G2-524": {
+    "title": "Texten eller bilden: var finns svaret?",
+    "instruction": "Läs texten och titta på bilden. Var hittar du svaret på varje fråga? Kryssa i."
+  },
+  "G1-890": {
+    "title": "Läsa en webbsida: länkar, bilder och filmer",
+    "instruction": "Titta på webbsidan. Vart går du för att få veta mer? Skriv rätt bokstav."
+  },
+  "G1-594": {
+    "title": "Bindeord: och, men, för och så",
+    "instruction": "Läs meningarna. Skriv men, för eller så på raden.",
+    "printTitle": "Bindeord: och, men, för och så"
+  },
+  "G2-892": {
+    "title": "Bygg ut meningen: var, när och hur?",
+    "instruction": "Svarar orden på var, när eller hur? Kryssa i och bygg sedan längre meningar."
+  },
+  "G3-984": {
+    "title": "Från sol till solig: adjektiv på -ig och -lig",
+    "instruction": "Säg samma sak kortare: skriv ett adjektiv på -ig eller -lig."
+  },
+  "G3-973": {
+    "title": "Svåra ord: texten ger ledtrådar",
+    "instruction": "Läs texten. Vad betyder de understrukna orden? Skriv rätt bokstav och din ledtråd.",
+    "printTitle": "Svåra ord: texten ger ledtrådar"
+  },
+  "G3-970": {
+    "title": "Talesätt: vad menar man egentligen?",
+    "instruction": "Para ihop talesättet med det som det betyder. Skriv rätt bokstav.",
+    "printTitle": "Talesätt: vad menar man egentligen?"
+  },
+  "G3-672": {
+    "title": "Vad handlar stycket om? Huvudtanken",
+    "instruction": "Läs texten. Välj en rubrik till varje stycke och skriv en detalj ur det.",
+    "printTitle": "Vad handlar stycket om? Huvudtanken"
+  },
+  "G3-501": {
+    "title": "Orsak och verkan i en faktatext",
+    "instruction": "Läs texten. Skriv orsaken eller verkan som saknas i tabellen."
+  },
+  "G3-979": {
+    "title": "Folksaga, fabel eller sägen?",
+    "instruction": "Kryssa i vad som är typiskt. Läs sedan texterna och skriv hur du vet."
+  },
+  "G3-981": {
+    "title": "Två böcker av samma författare",
+    "instruction": "Läs om två böcker av samma författare. Vad är lika och vad är olika?",
+    "printTitle": "Två böcker av samma författare"
+  },
+  "G3-678": {
+    "title": "Boksamtal: det jag gillar och det jag undrar",
+    "instruction": "Läs berättelsen. Kryssa i vad barnen berättar. Skriv sedan dina egna tankar.",
+    "printTitle": "Boksamtal: det jag gillar och det jag undrar"
+  },
+  "G3-971": {
+    "title": "Eftersom, men, därför: bind ihop meningarna",
+    "instruction": "Skriv eftersom, men eller därför så att meningen stämmer."
+  },
+  "G3-837": {
+    "title": "Ett slut som knyter ihop berättelsen",
+    "instruction": "Läs berättelsen och de fyra sluten. Vad gör varje slut? Kryssa i.",
+    "printTitle": "Slutet knyter ihop berättelsen"
+  },
+  "G3-976": {
+    "title": "Lyssna och hör det viktigaste",
+    "instruction": "Lyssna på texten. Skriv svaren och tre nyckelord. Vad vill texten säga?"
+  },
+  "G3-689": {
+    "title": "Vi läser och spelar en kort pjäs",
+    "instruction": "Läs pjäsen i en grupp på sex. Svara på frågorna och välj din roll."
+  },
+  "G3-816": {
+    "title": "Meddelanden på nätet: hur uppfattas det du skriver?",
+    "instruction": "Läs meddelandet. Hur kan det uppfattas fel? Skriv det sedan tydligare.",
+    "printTitle": "Meddelanden på nätet: hur uppfattas de?"
+  },
+  "G2-943": {
+    "title": "Tröjor, byxor och glass: hitta alla sätt",
+    "instruction": "Hitta alla sätt att klä sig och alla glassar. Hur många blir det?",
+    "printTitle": "Tröjor, byxor och glass: hitta alla sätt"
+  },
+  "G2-961": {
+    "title": "Vilka frågor kan du räkna ut? Hitta på en egen",
+    "instruction": "Läs texten. Vilka frågor går att räkna ut? Räkna och skriv en egen fråga.",
+    "printTitle": "Vilka frågor kan du räkna ut?"
+  },
+  "G3-290": {
+    "title": "Skriv egna problem till en uträkning",
+    "instruction": "Skriv frågan som passar till uträkningen. Räkna och svara med en mening.",
+    "printTitle": "Skriv egna problem till en uträkning"
+  },
+  "G2-001": {
+    "title": "Ihop eller isär? Se upp för särskrivning",
+    "instruction": "Läs meningen högt. Ringa in ordet som är rätt skrivet.",
+    "printTitle": "Ihop eller isär? Se upp för särskrivning"
+  },
+  "G3-001": {
+    "title": "Sin, hans eller hennes?",
+    "instruction": "Läs meningarna. Vem äger saken? Skriv sin, hans eller hennes."
+  },
+  "G3-002": {
+    "title": "De eller dem?",
+    "instruction": "Pröva med vi eller oss och skriv provordet. Skriv sedan de eller dem."
+  },
+  "G3-003": {
+    "title": "Tankekarta: samla, sortera och minnas",
+    "instruction": "Läs texten. Hitta själv stödord till tankekartans grenar.",
+    "printTitle": "Tankekarta: samla, sortera och minnas"
+  },
+  "G3-004": {
+    "title": "Dela in texten i stycken",
+    "instruction": "Läs texten. Skriv var de nya styckena börjar och para ihop dem med rubrikerna."
+  },
+  "G3-005": {
+    "title": "Samtala i grupp: fråga, kommentera och tycka",
+    "instruction": "Sortera fraserna. Förbered sedan vad du vill säga i samtalet.",
+    "printTitle": "Samtala i grupp: fråga, kommentera och tycka"
+  },
+  "G2-002": {
+    "title": "Gissa, pröva och ändra",
+    "instruction": "Läs problemet. Gissa, räkna efter och ändra tills det stämmer."
+  },
+  "G3-006": {
+    "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån",
+    "instruction": "Välj strategi och lös problemen. Förklara sedan varför Tims svar inte är rimligt.",
+    "printTitle": "Välj strategi och lös problemet"
+  },
+  "G3-007": {
+    "title": "Alltid, ibland eller aldrig?",
+    "instruction": "Pröva påståendet med egna exempel. Ringa in rätt ord och förklara."
+  },
+  "G3-008": {
+    "title": "Visa på fyra sätt: material, bild, ord och symboler",
+    "instruction": "Para ihop uträkning, bild och mening som visar samma sak. Räkna.",
+    "printTitle": "Visa på fyra sätt: material, bild, ord och symboler"
+  },
+  "K-962": {
+    "title": "Vårt träd genom året",
+    "instruction": "Lyssna på årstiden. Vilket träd passar? Ringa in det. Rita ert träd i dag."
+  },
+  "K-691": {
+    "title": "Vad äter djuren?",
+    "instruction": "Vad äter djuret? Titta på alla tre bilderna och ringa in maten."
+  },
+  "K-963": {
+    "title": "Djuren gör sig redo för vintern",
+    "instruction": "Sover djuret, flyger det bort eller är det ute? Färglägg ringen.",
+    "printTitle": "Djuren gör sig redo för vintern"
+  },
+  "K-964": {
+    "title": "Vi skördar: var växte maten?",
+    "instruction": "Växte det nere i jorden, på ett träd eller som säd på åkern? Färglägg ringen.",
+    "printTitle": "Vi skördar: var växte maten?"
+  },
+  "K-973": {
+    "title": "Småkryp på skolgården",
+    "instruction": "Räkna benen: 0, 6 eller 8? Färglägg ringen under rätt tal. Rita ett kryp."
+  },
+  "K-971": {
+    "title": "Vi är försiktiga med djuren",
+    "instruction": "Lyssna på de tre svaren. Vad är snällt mot djuret? Ringa in siffran."
+  },
+  "K-778": {
+    "title": "Vi är rädda om naturen",
+    "instruction": "Är det bra för naturen? Titta, lyssna och ringa in tummen."
+  },
+  "K-975": {
+    "title": "Eldetektiverna: vad behöver el?",
+    "instruction": "El ur väggen, batteri eller ingen el? Färglägg ringen.",
+    "printTitle": "Eldetektiverna: vad behöver el?"
+  },
+  "K-976": {
+    "title": "Laga i stället för att slänga",
+    "instruction": "Saken är trasig. Vilken av de tre sakerna behövs? Ringa in den.",
+    "printTitle": "Laga i stället för att slänga"
+  },
+  "K-702": {
+    "title": "Min frödagbok",
+    "instruction": "Hur sår man? Skriv 1 till 4. Rita din kartong i dag och om en vecka."
+  },
+  "K-896": {
+    "title": "Forskarens verktyg: lupp, våg, linjal och mått",
+    "instruction": "Lyssna på frågan. Vilket av de fyra verktygen hjälper? Färglägg ringen.",
+    "printTitle": "Forskarens verktyg: lupp, våg, linjal och mått"
+  },
+  "K-694": {
+    "title": "Putta eller dra?",
+    "instruction": "Puttar de eller drar de? Ringa in rätt ord och pil. Rita en sak du kan putta på."
+  },
+  "K-897": {
+    "title": "Vad fastnar på magneten?",
+    "instruction": "Gissa först. Pröva sedan med magneten. Färglägg ringarna."
+  },
+  "K-974": {
+    "title": "Vilken båt bär mest?",
+    "instruction": "Räkna stenarna. Ringa in båten som bär flest. Pröva era tre båtar och rita."
+  },
+  "K-898": {
+    "title": "Ljus, skymning och mörker: när ser vi bäst?",
+    "instruction": "Skriv 1, 2 och 3, ljusast först. Ringa in fyra saker som lyser. Rita en till.",
+    "printTitle": "Ljus, skymning och mörker: när ser vi bäst?"
+  },
+  "K-967": {
+    "title": "Skuggteater med ficklampa",
+    "instruction": "Titta noga på de tre skuggorna. Vilken hör till bilden? Ringa in den."
+  },
+  "K-690": {
+    "title": "Klä dig efter vädret",
+    "instruction": "Hur är vädret? Ringa in två saker du behöver. Rita hur du är klädd."
+  },
+  "K-969": {
+    "title": "Vi dukar: tallrik, glas, kniv och gaffel",
+    "instruction": "Skriv 1 till 4. Vilken plats är rätt dukad? Ringa in den.",
+    "printTitle": "Vi dukar: tallrik, glas, kniv och gaffel"
+  },
+  "K-802": {
+    "title": "Matallergi: vi är rädda om varandra",
+    "instruction": "Vad får barnet inte äta? Ringa in två saker. Lyssna sedan på meningarna.",
+    "printTitle": "Matallergi: vi är rädda om varandra"
+  },
+  "K-901": {
+    "title": "Förkylning: hur smittar den?",
+    "instruction": "Skyddar det kompisarna? Titta, lyssna och ringa in tummen.",
+    "printTitle": "Förkylning: hur smittar den?"
+  },
+  "K-968": {
+    "title": "Borsta tänderna morgon och kväll",
+    "instruction": "Skriv 1 till 4. Färglägg en ring när du har borstat tänderna. Rita din mun."
+  },
+  "K-706": {
+    "title": "Sova och leka så att kroppen orkar",
+    "instruction": "Hela kroppen rör sig: ringa in fyra bilder. Skriv 1 till 4 för din kväll. Rita.",
+    "printTitle": "Sova och leka så att kroppen orkar"
+  },
+  "K-804": {
+    "title": "Här kan vi leka tryggt",
+    "instruction": "Är det tryggt? Titta, lyssna och ringa in tummen."
+  },
+  "K-977": {
+    "title": "Vi övar på skolvägen",
+    "instruction": "Skriv 1 till 4. Vilket barn syns bäst i mörkret? Ringa in det. Rita din väg."
+  },
+  "K-803": {
+    "title": "Bälte, bälteskudde och hjälm",
+    "instruction": "Vad skyddar dig? Titta på alla tre bilderna och ringa in det som passar."
+  },
+  "K-970": {
+    "title": "Vi ringer 112 när det är bråttom",
+    "instruction": "Är någon i fara? Ringa in 112 eller den vuxna vid varje bild. Skriv numret.",
+    "printTitle": "Vi ringer 112 när det är bråttom"
+  },
+  "K-983": {
+    "title": "Jag kan min adress",
+    "instruction": "Skriv din adress. Får man säga den då? Ringa in tummen. Rita ditt hem."
+  },
+  "K-807": {
+    "title": "Vill du vara med? Att få en ny kompis",
+    "instruction": "Skriv 1 till 4. Lyssna: vad är vänligt att säga? Ringa in siffran. Rita er lek.",
+    "printTitle": "Vill du vara med? Att få en ny kompis"
+  },
+  "K-708": {
+    "title": "När känslan blir stor",
+    "instruction": "Hur känner sig barnet? Ringa in ansiktet. Ringa in det som hjälper dig och rita."
+  },
+  "K-709": {
+    "title": "Snälla ord och snälla händer",
+    "instruction": "Är det snällt? Ringa in tummen. Vad säger du? Ringa in siffran.",
+    "printTitle": "Snälla ord och snälla händer"
+  },
+  "K-900": {
+    "title": "Vi löser ett bråk steg för steg",
+    "instruction": "Skriv 1 till 4. Är idén rättvis mot båda? Ringa in tummen. Rita hur de blev sams.",
+    "printTitle": "Vi löser ett bråk steg för steg"
+  },
+  "K-710": {
+    "title": "Min kropp är min: fråga först",
+    "instruction": "Vill båda? Titta på kroppen och ansiktet. Ringa in tummen.",
+    "printTitle": "Min kropp är min: fråga först"
+  },
+  "K-714": {
+    "title": "Alla slags familjer",
+    "instruction": "Lyssna på barnen. Vilken familj är det? Skriv 1 till 4."
+  },
+  "K-978": {
+    "title": "Så gör vi hemma hos oss",
+    "instruction": "Lyssna. Vilken bild passar? Skriv 1 till 4. Rita två saker ni gör hemma."
+  },
+  "K-786": {
+    "title": "Vem behöver vad? Vi hjälper varandra",
+    "instruction": "Vad behövs? Titta på alla tre bilderna och ringa in det som hjälper.",
+    "printTitle": "Vem behöver vad? Vi hjälper varandra"
+  },
+  "K-707": {
+    "title": "Vuxna jag litar på",
+    "instruction": "Sätt en vuxen på varje finger. Lyssna: är det rätt? Ringa in tummen."
+  },
+  "K-808": {
+    "title": "Säg stopp, hjälp till, berätta",
+    "instruction": "Någon blir retad. Hjälper det här? Titta, lyssna och ringa in tummen."
+  },
+  "K-854": {
+    "title": "Något otäckt på skärmen? Visa en vuxen",
+    "instruction": "Skriv 1 till 4. Är det ett bra sätt? Ringa in. Rita vad du gillar på skärmen.",
+    "printTitle": "Något otäckt på skärmen? Visa en vuxen"
+  },
+  "K-888": {
+    "title": "Vi leker affär: bageriet",
+    "instruction": "Vad kostar det? Ringa in kronorna som räcker precis. Rita din affär."
+  },
+  "K-777": {
+    "title": "Stad eller landsbygd?",
+    "instruction": "I staden, på landsbygden eller på båda ställena? Färglägg ringen."
+  },
+  "K-981": {
+    "title": "En skola uppifrån",
+    "instruction": "Lyssna. Vilket av de sex rummen är det? Skriv 1, 2 och 3. Rita ert klassrum."
+  },
+  "K-723": {
+    "title": "En karta över kvarteret",
+    "instruction": "Lyssna. Vilket av de sex ställena är det? Skriv 1, 2 och 3. Rita något nära er."
+  },
+  "K-965": {
+    "title": "Högtider i våra familjer",
+    "instruction": "Lyssna. Vilken av de tre högtiderna är det? Ringa in bilden. Rita vad ni firar."
+  },
+  "K-785": {
+    "title": "Stora frågor: vad tänker du?",
+    "instruction": "Välj en fråga och ringa in bilden. Rita din och en kompis tanke.",
+    "printTitle": "Stora frågor: vad tänker du?"
+  },
+  "K-790": {
+    "title": "En fråga, många svar",
+    "instruction": "Fyra barn svarar. Vem sa det? Ringa in barnet. Rita vad du tänker."
+  },
+  "K-980": {
+    "title": "Land och hav på jordgloben",
+    "instruction": "Finns det på land eller i havet? Färglägg ringen och jordgloben."
+  },
+  "K-724": {
+    "title": "Varma platser, kalla platser",
+    "instruction": "Lyssna på barnet. Vad passar att ha på sig där? Ringa in det. Rita ert väder.",
+    "printTitle": "Varma platser, kalla platser"
+  },
+  "K-779": {
+    "title": "Vad äter vi med? Mat i våra familjer",
+    "instruction": "Lyssna. Sked, fingrar eller gaffel? Färglägg ringen. Rita hur ni äter hemma.",
+    "printTitle": "Vad äter vi med? Mat i våra familjer"
+  },
+  "K-097": {
+    "title": "Rymden: solen, jorden, månen och stjärnorna",
+    "instruction": "Lyssna. Vad är det? Skriv 1 till 4. Rita himlen på dagen och på natten."
+  },
+  "K-098": {
+    "title": "Dagbok om månen: hur ser den ut i kväll?",
+    "instruction": "Vilken måne är rund? Ringa in den. Titta på månen fyra kvällar och färglägg.",
+    "printTitle": "Dagbok om månen: hur ser den ut i kväll?"
+  },
+  "K-099": {
+    "title": "Halt eller strävt? Vi undersöker friktion",
+    "instruction": "Glider den långt eller stannar den? Gissa, pröva, färglägg. Ringa in skon. Rita.",
+    "printTitle": "Halt eller strävt? Vi undersöker friktion"
+  },
+  "K-100": {
+    "title": "Vi hittar på en lek",
+    "instruction": "Välj en bild i varje rad. Rita er lek och hitta på en regel."
+  },
+  "K-101": {
+    "title": "Rörelsekort: ute i sol, regn, blåst och snö",
+    "instruction": "Gå ut och gör rörelsen. Färglägg ringen. Rita det som var roligast.",
+    "printTitle": "Rörelsekort: ute i sol, regn, blåst och snö"
+  },
+  "K-102": {
+    "title": "Om jag går vilse: stanna vid ett träd",
+    "instruction": "Lyssna. Skriv 1 till 4. Ringa in tre saker till skogen. Rita ditt träd.",
+    "printTitle": "Om jag går vilse: stanna vid ett träd"
+  },
+  "K-103": {
+    "title": "Leksaker, färger och kläder är för alla",
+    "instruction": "Lyssna på vad de säger. Är det rättvist att säga så? Ringa in tummen.",
+    "printTitle": "Leksaker, färger och kläder är för alla"
+  },
+  "K-104": {
+    "title": "6 februari: samernas nationaldag",
+    "instruction": "Färglägg flaggan. Lyssna och skriv 1, 2 och 3. Rita vad du vill fråga om.",
+    "printTitle": "6 februari: samernas nationaldag"
+  },
+  "K-105": {
+    "title": "Vår ort när mormor var liten",
+    "instruction": "Ringa in fyra nya saker. Sätt ett kryss på något som finns kvar. Rita er ort.",
+    "printTitle": "Vår ort när mormor var liten"
+  },
+  "G1-951": {
+    "title": "Gran, tall och en",
+    "instruction": "Dra streck till rätt kvist och till det som sitter på trädet. Kryssa sedan."
+  },
+  "G1-952": {
+    "title": "Flyttfåglar och stannfåglar",
+    "instruction": "Flyttar fågeln söderut eller stannar den? Kryssa. Stämmer meningarna? Kryssa."
+  },
+  "G1-629": {
+    "title": "Titthålet: kan man se i mörker?",
+    "instruction": "Titta genom hålet två gånger och rita. Kryssa och skriv färdigt.",
+    "printTitle": "Titthålet: kan man se i mörker?"
+  },
+  "G1-636": {
+    "title": "Himlen på dagen och på natten",
+    "instruction": "Rita himlen på dagen och på natten. Stämmer meningarna? Kryssa.",
+    "printTitle": "Himlen på dagen och på natten"
+  },
+  "G1-637": {
+    "title": "Hur lång är dagen?",
+    "instruction": "Titta i tabellen och färglägg rutorna. Kryssa vad staplarna visar."
+  },
+  "G1-635": {
+    "title": "Min dagbok om månen",
+    "instruction": "Dra streck till rätt ord. Titta på månen och rita den. Skriv datum."
+  },
+  "G1-957": {
+    "title": "Fåglar vid fågelbordet",
+    "instruction": "Läs och dra streck. Vad kan ni lägga på fågelbordet? Räkna fåglar i tio minuter."
+  },
+  "G1-642": {
+    "title": "Vi bygger en flotte",
+    "instruction": "Gissa och pröva. Rita er flotte och räkna mynten."
+  },
+  "G1-898": {
+    "title": "Samma form, samma färg: vi sorterar efter egenskap",
+    "instruction": "Vad är lika på alla tre? Kryssa. Sortera saker i klassrummet. Skriv färdigt.",
+    "printTitle": "Samma form, samma färg: vi sorterar efter egenskap"
+  },
+  "G1-768": {
+    "title": "Vad visar hunden och katten?",
+    "instruction": "Hur känner sig djuret? Kryssa. Är det ett bra sätt mot djuret? Kryssa."
+  },
+  "G1-761": {
+    "title": "Så sköter vi ett husdjur",
+    "instruction": "Vad behöver djuret och hur ofta? Kryssa. Stämmer meningarna? Kryssa."
+  },
+  "G1-751": {
+    "title": "Vad får vi från djuren?",
+    "instruction": "Vad får vi från djuret? Dra streck. Kryssa rätt svar."
+  },
+  "G1-638": {
+    "title": "Hur tar djuren hand om sina ungar?",
+    "instruction": "Vad gör mamman? Dra streck. Vem är det? Kryssa.",
+    "printTitle": "Hur tar djuren hand om sina ungar?"
+  },
+  "G1-955": {
+    "title": "Så och plantera: rädisor och ringblommor",
+    "instruction": "Hur gör man? Skriv 1 till 5. Vad gör redskapet? Dra streck.",
+    "printTitle": "Så och plantera: rädisor och ringblommor"
+  },
+  "G3-872": {
+    "title": "Fästingkoll efter skogsturen",
+    "instruction": "Vad gör ni? Skriv 1 till 4. Skriv rätt bokstav. Kryssa vad som är rätt.",
+    "printTitle": "Fästingkoll efter skogsturen"
+  },
+  "G1-653": {
+    "title": "Regler hemma, i skolan och i badhuset",
+    "instruction": "Dra streck från regeln till platsen. Varför finns regeln? Kryssa.",
+    "printTitle": "Regler hemma, i skolan och i badhuset"
+  },
+  "G1-838": {
+    "title": "Lek, retas eller mobbning?",
+    "instruction": "Läs rutan och kryssa. Vad är bäst att göra? Kryssa."
+  },
+  "G1-767": {
+    "title": "Här är det säkert att gå över",
+    "instruction": "Är det en bra plats att gå över på? Vad gör du? Kryssa."
+  },
+  "G1-950": {
+    "title": "Mitt nödkort: 112 och en vuxens nummer",
+    "instruction": "När ringer du 112? Vem får veta numret? Kryssa. Fyll i kortet hemma.",
+    "printTitle": "Mitt nödkort: 112 och en vuxens nummer"
+  },
+  "G1-766": {
+    "title": "Årets högtider i rätt ordning",
+    "instruction": "Vilken högtid kommer först under läsåret? Skriv 1 till 5. Rita en dag som du tycker om."
+  },
+  "G2-910": {
+    "title": "Så firar två familjer nyår",
+    "instruction": "Lyssna på texten. Vem gör det? Kryssa och svara på frågan."
+  },
+  "G1-835": {
+    "title": "Pirr i magen: bra stress och jobbig stress",
+    "instruction": "Lyssna på texten. Kul pirr eller jobbig stress? Kryssa. Vad är bäst? Kryssa.",
+    "printTitle": "Pirr i magen: bra stress och jobbig stress"
+  },
+  "G1-837": {
+    "title": "Vi lär oss på olika sätt",
+    "instruction": "Hjälper det eller gör det någon ledsen? Kryssa. Vad är bäst? Kryssa."
+  },
+  "G1-953": {
+    "title": "Min kropp: orden för kroppens delar",
+    "instruction": "Skriv rätt bokstav. Vad är under badkläderna? Kryssa. Stämmer det? Kryssa.",
+    "printTitle": "Min kropp: orden för kroppens delar"
+  },
+  "G1-958": {
+    "title": "Bok, ljudbok och skärm: min dag med medier",
+    "instruction": "Läser, lyssnar eller tittar man? Kryssa. Hur länge i går? Kryssa.",
+    "printTitle": "Bok, ljudbok och skärm: min dag med medier"
+  },
+  "G1-896": {
+    "title": "Något konstigt på nätet: så får jag hjälp",
+    "instruction": "Någon är elak i ett spel. Skriv 1 till 4. Vad är bäst? Kryssa.",
+    "printTitle": "Något konstigt på nätet: så får jag hjälp"
+  },
+  "G1-757": {
+    "title": "Sant eller påhittat? En berättelse om förr",
+    "instruction": "Lyssna på berättelsen. Var det så förr, eller är det en sägen? Kryssa och skriv.",
+    "printTitle": "Sant eller påhittat? En berättelse om förr"
+  },
+  "G1-852": {
+    "title": "Till vänster och till höger: en karta över klassrummet",
+    "instruction": "Titta på kartan. Till höger, till vänster, mellan, nedanför? Kryssa.",
+    "printTitle": "Till vänster och till höger: en karta över klassrummet"
+  },
+  "G1-959": {
+    "title": "Platser på vår ort och vad man gör där",
+    "instruction": "Läs skyltarna. Vad gör man där? Dra streck.",
+    "printTitle": "Platser på vår ort och vad man gör där"
+  },
+  "G1-666": {
+    "title": "En vara eller en tjänst?",
+    "instruction": "Lyssna på regeln. Är det en vara eller en tjänst? Kryssa i båda delarna."
+  },
+  "G1-899": {
+    "title": "Från vattenpöl till hav",
+    "instruction": "Skriv 1, 2 och 3. Rinner vattnet eller ligger det stilla? Kryssa."
+  },
+  "G1-854": {
+    "title": "Fjäll, sjö, skog och storm: ord för landskap och väder",
+    "instruction": "Är det land, vatten eller väder? Kryssa. Svara på frågorna.",
+    "printTitle": "Fjäll, sjö, skog och storm: ord för landskap och väder"
+  },
+  "G1-011": {
+    "title": "Vår ruta i naturen: samma plats fyra gånger",
+    "instruction": "Fyll i och rita marken. Kryssa vad ni hittar. Skriv färdigt.",
+    "printTitle": "Vår ruta i naturen: samma plats fyra gånger"
+  },
+  "G1-012": {
+    "title": "Panta! Burkens och flaskans resa",
+    "instruction": "Skriv 1 till 5. Vad har pant? Kryssa. Räkna hur mycket pant du får.",
+    "printTitle": "Panta! Burkens och flaskans resa"
+  },
+  "G1-013": {
+    "title": "Hur öppnas den? Gångjärn, lås och dragkedja",
+    "instruction": "Vilken del gör att den går att öppna? Dra streck. Läs och kryssa.",
+    "printTitle": "Hur öppnas den? Gångjärn, lås och dragkedja"
+  },
+  "G1-014": {
+    "title": "Tupp, höna och kyckling: djurfamiljer på gården",
+    "instruction": "Vad heter ungen? Skriv ordet. Läs gåtan och kryssa.",
+    "printTitle": "Tupp, höna och kyckling: djurfamiljer på gården"
+  },
+  "G1-015": {
+    "title": "Hinderbanan: springa, hoppa, balansera",
+    "instruction": "Vad gör barnet? Kryssa. Vilka saker använder ni? Rita banan uppifrån.",
+    "printTitle": "Hinderbanan: springa, hoppa, balansera"
+  },
+  "G1-016": {
+    "title": "Klappa, stampa, snurra: takt och rytm",
+    "instruction": "Gör raden. Vad kommer sedan? Skriv bokstäverna. Gör två egna rader.",
+    "printTitle": "Klappa, stampa, snurra: takt och rytm"
+  },
+  "G1-017": {
+    "title": "Trygg i idrottssalen: jag tänker på mig och andra",
+    "instruction": "Vad är fel i salen? Skriv rätt bokstav. Läs och kryssa.",
+    "printTitle": "Trygg i idrottssalen: jag tänker på mig och andra"
+  },
+  "G1-018": {
+    "title": "Packa för utflykten: kläder efter väder",
+    "instruction": "Vad passar i vilket väder? Kryssa. Vad packar du? Kryssa fyra saker.",
+    "printTitle": "Packa för utflykten: kläder efter väder"
+  },
+  "G1-019": {
+    "title": "Isen på sjön: aldrig utan en vuxen",
+    "instruction": "Var är isen ofta svag? Skriv rätt bokstav. Rätt eller fel? Kryssa.",
+    "printTitle": "Isen på sjön: aldrig utan en vuxen"
+  },
+  "G1-020": {
+    "title": "Kompissamtal: vad är en riktig kompis?",
+    "instruction": "Färglägg ett ansikte vid varje tanke. Rita en tanke som du hörde. Kryssa.",
+    "printTitle": "Kompissamtal: vad är en riktig kompis?"
+  },
+  "G1-021": {
+    "title": "Vem får? Alla får! Flickor och pojkar",
+    "instruction": "Vem får göra det? Kryssa. Läs vad en bra kompis säger och kryssa.",
+    "printTitle": "Vem får? Alla får! Flickor och pojkar"
+  },
+  "G1-022": {
+    "title": "Hemma för hundra år sedan",
+    "instruction": "Titta på köket. Vad använder vi i dag? Dra streck."
+  },
+  "G1-023": {
+    "title": "Ramadan och id al-fitr",
+    "instruction": "Lyssna på texten. Skriv 1 till 4. Hör det till fastan eller festen? Kryssa."
+  },
+  "G1-024": {
+    "title": "Påsk: berättelsen om Jesus och seder i Sverige",
+    "instruction": "Lyssna på texten. Skriv 1 till 4. Berättelsen eller en sed? Kryssa.",
+    "printTitle": "Påsk: berättelsen om Jesus och seder i Sverige"
+  },
+  "G1-025": {
+    "title": "Mose och pesach",
+    "instruction": "Lyssna. Skriv 1 till 4. Vad betyder maten? Kryssa. Rita."
+  },
+  "G1-026": {
+    "title": "Valborg, första maj, nationaldagen och midsommar",
+    "instruction": "När är det och vad gör man? Dra streck. Rita en dag.",
+    "printTitle": "Valborg, första maj, nationaldagen och midsommar"
+  },
+  "G1-027": {
+    "title": "Sverige på kartan: långt och smalt",
+    "instruction": "Färglägg kartan. Kryssa var ni bor. Skriv bokstäverna. Stämmer det? Kryssa.",
+    "printTitle": "Sverige på kartan: långt och smalt"
+  },
+  "G1-028": {
+    "title": "Flaggan, kungen och tre kronor",
+    "instruction": "Färglägg flaggan. Vilken är Sveriges? Kryssa. Vad heter det? Dra streck.",
+    "printTitle": "Flaggan, kungen och tre kronor"
+  },
+  "G1-029": {
+    "title": "Platser som betyder något för oss",
+    "instruction": "Välj en plats. Skriv vad den heter, rita den och skriv färdigt."
+  },
+  "G2-800": {
+    "title": "Bakterier, virus och vaccin",
+    "instruction": "Sprider eller stoppar det smitta? Kryssa. Svara på frågorna."
+  },
+  "G2-884": {
+    "title": "Var rädd om dina sinnen",
+    "instruction": "Vad skyddar dig? Dra streck. Är det bra för sinnena? Kryssa."
+  },
+  "G2-605": {
+    "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+    "instruction": "Vad är det mest bra för? Kryssa. Välj en sak och skriv färdigt.",
+    "printTitle": "Må bra på tre sätt"
+  },
+  "G2-803": {
+    "title": "Vad ger maten oss?",
+    "instruction": "Läs rutan. Vad har maten mycket av? Kryssa. Svara på frågan."
+  },
+  "G2-596": {
+    "title": "Smälta och stelna igen",
+    "instruction": "Rita före, varmt och kallt igen. Kryssa vad som händer."
+  },
+  "G2-902": {
+    "title": "Läs av termometern: plusgrader och minusgrader",
+    "instruction": "Läs av och skriv graderna. Vad är kallast och varmast? Kryssa.",
+    "printTitle": "Läs av termometern: plus och minus"
+  },
+  "G1-631": {
+    "title": "Spegeln studsar ljuset",
+    "instruction": "Vilken spegel skickar ljuset till stjärnan? Kryssa. Stämmer det? Kryssa."
+  },
+  "G1-628": {
+    "title": "Burktelefonen: hör du mig?",
+    "instruction": "Skriv 1, 2 och 3 och gör telefonen. Stämmer det? Kryssa.",
+    "printTitle": "Burktelefonen: hör du mig?"
+  },
+  "G2-859": {
+    "title": "Tysta och starka ljud",
+    "instruction": "Skriv 1, 2 och 3 från tystast till starkast. Svara på frågan."
+  },
+  "G1-161": {
+    "title": "Ljud av luft: blåsa, vissla, tuta",
+    "instruction": "Hur får man ljud? Kryssa. Vilken flaska ger ljus ton? Kryssa.",
+    "printTitle": "Ljud av luft: blåsa, vissla, tuta"
+  },
+  "G2-584": {
+    "title": "Vi beskriver material",
+    "instruction": "Vad är det gjort av? Dra streck. Undersök fyra saker och kryssa."
+  },
+  "G2-585": {
+    "title": "Vilket tyg håller dig torr?",
+    "instruction": "Gissa och pröva fyra material. Kryssa. Svara på frågorna."
+  },
+  "G2-699": {
+    "title": "Hammare, såg och kniv: så använder vi verktyg",
+    "instruction": "Vad gör man med verktyget? Dra streck. Är det säkert? Kryssa.",
+    "printTitle": "Hammare, såg och kniv: så använder vi verktyg"
+  },
+  "G2-586": {
+    "title": "Ta isär och bygg nytt",
+    "instruction": "Bygg två saker av samma klossar och rita dem. Stämmer det? Kryssa."
+  },
+  "G2-903": {
+    "title": "Krasseförsöket: behöver växter ljus och vatten?",
+    "instruction": "Mät krassen tre gånger och skriv i tabellen. Svara på frågorna.",
+    "printTitle": "Krasseförsöket: vad behöver växter?"
+  },
+  "G2-696": {
+    "title": "Ängens blommor",
+    "instruction": "Läs. Vilken blomma är det? Dra streck. Svara på frågan."
+  },
+  "G2-681": {
+    "title": "Banan med kickbike: hjälm, bromsa, sväng",
+    "instruction": "Titta på banan. Skriv rätt bokstav. Åker du säkert? Kryssa.",
+    "printTitle": "Banan med kickbike: hjälm, bromsa, sväng"
+  },
+  "G2-833": {
+    "title": "Orientering: hitta vägen med karta",
+    "instruction": "Hitta kontrollerna på kartan. Skriv numren. Stämmer det? Kryssa.",
+    "printTitle": "Orientering: hitta vägen med karta"
+  },
+  "G2-016": {
+    "title": "Skogens bär: blåbär, lingon, hjortron – och de vi låter vara",
+    "instruction": "Var växer bäret? Dra streck. Vilka två är giftiga? Kryssa.",
+    "printTitle": "Skogens bär och de vi låter vara"
+  },
+  "G2-017": {
+    "title": "Vem har varit här? Gnagda kottar och andra spår",
+    "instruction": "Läs. Vem har lämnat spåret? Dra streck. Leta efter spår ute.",
+    "printTitle": "Vem har varit här? Kottar och andra spår"
+  },
+  "G2-018": {
+    "title": "Hjärna, hjärta, lungor och mage: var sitter de?",
+    "instruction": "Läs vad organet gör. Hitta det på bilden och skriv bokstaven.",
+    "printTitle": "Hjärna, hjärta, lungor och mage: var sitter de?"
+  },
+  "G2-019": {
+    "title": "Därför sover vi: min sömn i en vecka",
+    "instruction": "Färglägg timmarna då du sov i en vecka. Stämmer det? Kryssa.",
+    "printTitle": "Därför sover vi: min sömn i en vecka"
+  },
+  "G2-020": {
+    "title": "En bild som rör sig: hävarm och påsnit",
+    "instruction": "Skriv 1 till 4 och bygg kortet. Rita och märk ut vridpunkten.",
+    "printTitle": "En bild som rör sig: hävarm och påsnit"
+  },
+  "G2-021": {
+    "title": "Dansprogrammet: upprepa och felsök",
+    "instruction": "Vilket kort program gör samma sak? Kryssa. Rita ett eget program.",
+    "printTitle": "Dansprogrammet: upprepa och felsök"
+  },
+  "G2-022": {
+    "title": "Limma, sy, spika, knyta: så sätter vi ihop material",
+    "instruction": "Hur sätter man ihop det? Dra streck. Pröva tre sätt och kryssa.",
+    "printTitle": "Limma, sy, spika, knyta: så sätter vi ihop det"
+  },
+  "G2-023": {
+    "title": "Vad förmultnar? Vi gräver ner och gräver upp",
+    "instruction": "Vad tror du händer? Kryssa. Vad gör hjälparna i jorden? Dra streck.",
+    "printTitle": "Vad förmultnar? Gräv ner och gräv upp"
+  },
+  "G2-024": {
+    "title": "Lekbanken: beskriv en rastlek så att andra kan leka den",
+    "instruction": "Läs kortet och kryssa. Fyll i ett kort om en lek som du kan.",
+    "printTitle": "Lekbanken: beskriv en rastlek"
+  },
+  "G2-025": {
+    "title": "Vattenvana: doppa, flyta, glida, simma",
+    "instruction": "Läs och skriv 1 till 4. Är det säkert vid vattnet? Kryssa.",
+    "printTitle": "Vattenvana: doppa, flyta, glida"
+  },
+  "G2-026": {
+    "title": "Så kändes det: samtal om fem aktiviteter",
+    "instruction": "Hur kändes det? Färglägg orden. Skriv färdigt och berätta.",
+    "printTitle": "Så kändes det: samtal om fem aktiviteter"
+  },
+  "G3-713": {
+    "title": "Näringsväven i skogen",
+    "instruction": "Växt, växtätare eller rovdjur? Kryssa. Svara sedan på frågan."
+  },
+  "G3-598": {
+    "title": "Kamouflage: gömma sig och överleva",
+    "instruction": "Kryssa. Gör försöket med röda och gröna fjärilar och skriv.",
+    "printTitle": "Kamouflage: gömma sig och överleva"
+  },
+  "G3-924": {
+    "title": "Flytta, sova, vara vaken: tre sätt att klara vintern",
+    "instruction": "Dvala eller vintervila? Läs och kryssa. Vad gör djuren?",
+    "printTitle": "Flytta, sova, vara vaken: tre sätt att klara vintern"
+  },
+  "G3-928": {
+    "title": "Varg och hund: släkt men olika",
+    "instruction": "Varg, hund eller båda? Kryssa. Svara sedan på frågorna.",
+    "printTitle": "Varg och hund: släkt men olika"
+  },
+  "G3-604": {
+    "title": "Sömn, skärm och rörelse: ett dygn i färg",
+    "instruction": "Läs om dygnet och färglägg rutorna. Räkna timmarna.",
+    "printTitle": "Sömn, skärm och rörelse: ett dygn i färg"
+  },
+  "G3-887": {
+    "title": "Första hjälpen vid små skador",
+    "instruction": "Vad gör du först? Dra streck. Kryssa rätt svar."
+  },
+  "G3-919": {
+    "title": "Fast, flytande eller gas?",
+    "instruction": "Fast, flytande eller gas? Kryssa. Skriv rätt ord i meningarna."
+  },
+  "G3-886": {
+    "title": "Vad får inte hamna i avloppet?",
+    "instruction": "Avloppet, soporna eller återvinningscentralen? Kryssa."
+  },
+  "G3-581": {
+    "title": "Dragkamp: när krafterna är lika stora",
+    "instruction": "Rita pilar för krafterna. Räkna och kryssa.",
+    "printTitle": "Dragkamp: när krafterna är lika stora"
+  },
+  "G3-582": {
+    "title": "Gungan: hur ofta svänger den?",
+    "instruction": "Läs tabellen, färglägg staplarna och räkna. Pröva sedan själva.",
+    "printTitle": "Gungan: hur ofta svänger den?"
+  },
+  "G3-916": {
+    "title": "Vad går runt vad? Modell av solen, jorden och månen",
+    "instruction": "Skriv rätt ord i meningarna. Jämför modellen med verkligheten.",
+    "printTitle": "Vad går runt vad? Modell av solen, jorden och månen"
+  },
+  "G3-209": {
+    "title": "In, bearbeta, ut: pantautomaten",
+    "instruction": "In, bearbeta eller ut? Kryssa. Räkna som pantautomaten.",
+    "printTitle": "In, bearbeta, ut: pantautomaten"
+  },
+  "G3-723": {
+    "title": "En sluten krets: när lyser lampan?",
+    "instruction": "Lyser lampan? Kryssa. Leder det ström? Gissa, pröva och kryssa.",
+    "printTitle": "En sluten krets: när lyser lampan?"
+  },
+  "G3-420": {
+    "title": "Balkbro, bågbro, fackverksbro, hängbro",
+    "instruction": "Vad heter bron? Skriv rätt bokstav. Dra streck.",
+    "printTitle": "Balkbro, bågbro, fackverksbro, hängbro"
+  },
+  "G3-421": {
+    "title": "Papper blir starkt: vik, rulla, vecka",
+    "instruction": "Läs tabellen, färglägg staplarna och räkna.",
+    "printTitle": "Papper blir starkt: vik, rulla, vecka"
+  },
+  "G3-428": {
+    "title": "Ringklocka och ficklampa: så fungerar de",
+    "instruction": "Vad gör delarna? Dra streck. Skriv 1 till 5.",
+    "printTitle": "Ringklocka och ficklampa: så fungerar de"
+  },
+  "G3-426": {
+    "title": "Från tvättbräda till tvättmaskin",
+    "instruction": "Skriv 1 till 4 från äldst till nyast. Kryssa rätt svar."
+  },
+  "G3-412": {
+    "title": "Gädda, groda, trollslända: andas under vattnet",
+    "instruction": "Hur andas djuret? Kryssa. Skriv trollsländans liv i ordning.",
+    "printTitle": "Gädda, groda, trollslända: andas under vattnet"
+  },
+  "G3-432": {
+    "title": "Kompassen och solen: var är norr?",
+    "instruction": "Skriv bokstaven och rätt väderstreck. Svara på frågan.",
+    "printTitle": "Kompassen och solen: var är norr?"
+  },
+  "G3-888": {
+    "title": "Vilken karta hjälper mig?",
+    "instruction": "Vilken karta svarar på frågan? Dra streck. Svara på frågorna."
+  },
+  "G3-200": {
+    "title": "Röra på sig nära hemma: vad finns här?",
+    "instruction": "Läs tabellen och kryssa. Skriv två platser nära er skola.",
+    "printTitle": "Röra på sig nära hemma: vad finns här?"
+  },
+  "G3-735": {
+    "title": "Källor: spår, ting och berättelser från förr",
+    "instruction": "Är källan från den tiden eller gjord senare? Kryssa.",
+    "printTitle": "Källor: spår, ting och berättelser från förr"
+  },
+  "G3-733": {
+    "title": "År, årtionde, århundrade",
+    "instruction": "Leta på tidslinjen. Skriv rätt ord och räkna år."
+  },
+  "G3-708": {
+    "title": "Barnkonventionen är svensk lag",
+    "instruction": "Vilken rättighet är det? Dra streck. Svara på frågorna."
+  },
+  "G3-415": {
+    "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+    "instruction": "Från förslag till beslut: skriv 1 till 5. Kryssa.",
+    "printTitle": "Kommunen bestämmer"
+  },
+  "G3-898": {
+    "title": "Föreningar: vi gör det tillsammans",
+    "instruction": "Skriv rätt ord i meningarna. Svara på frågorna.",
+    "printTitle": "Föreningar: vi gör det tillsammans"
+  },
+  "G3-214": {
+    "title": "Cykla: skyltar och regler",
+    "instruction": "Vad betyder skylten? Dra streck. Vad gör du? Kryssa.",
+    "printTitle": "Cykla: skyltar och regler"
+  },
+  "G3-732": {
+    "title": "Döda vinkeln: tänk före i trafiken",
+    "instruction": "Är du i döda vinkeln? Kryssa. Vad gör du?",
+    "printTitle": "Döda vinkeln: tänk före i trafiken"
+  },
+  "G3-969": {
+    "title": "Mobbning och nätmobbning: vad gör vi?",
+    "instruction": "Bråk eller mobbning? Kryssa. Vad gör du?",
+    "printTitle": "Mobbning och nätmobbning: vad gör vi?"
+  },
+  "G3-729": {
+    "title": "Skala: från modell till karta",
+    "instruction": "En ruta är två kilometer. Räkna ut avstånden på kartan.",
+    "printTitle": "Skala: från modell till karta"
+  },
+  "G3-865": {
+    "title": "Varmt, kallt, torrt, blött: klimat i världen",
+    "instruction": "Läs tabellen. Var är det kallast och var regnar det mest? Kryssa.",
+    "printTitle": "Varmt, kallt, torrt, blött: klimat i världen"
+  },
+  "G3-430": {
+    "title": "Cykel, buss, tåg eller bil: jämför resan",
+    "instruction": "Läs tabellen. Räkna tid och kronor. Kryssa.",
+    "printTitle": "Cykel, buss, tåg eller bil: jämför resan"
+  },
+  "G3-202": {
+    "title": "T-shirtens resa: vad kostar den jorden?",
+    "instruction": "Vad gör att tröjan räcker längre? Kryssa och räkna.",
+    "printTitle": "T-shirtens resa: vad kostar den jorden?"
+  },
+  "G3-431": {
+    "title": "Närodlat eller långväga?",
+    "instruction": "Läs tabellen om skörden i Sverige. Kryssa rätt svar."
+  },
+  "G3-902": {
+    "title": "Snygg som i reklamen?",
+    "instruction": "Fakta eller ord som ska locka? Kryssa."
+  },
+  "G3-609": {
+    "title": "Starka känslor: sätt ord och lugna ner",
+    "instruction": "Skriv känslan i ordning. Säger man vad man känner? Kryssa.",
+    "printTitle": "Starka känslor: sätt ord och lugna ner"
+  },
+  "G3-207": {
+    "title": "Vi undersöker en högtid och berättar",
+    "instruction": "Är det en bra källa? Kryssa. Leta svar och skriv källan.",
+    "printTitle": "Vi undersöker en högtid och berättar"
+  },
+  "G3-021": {
+    "title": "De fem stora: björn, varg, lodjur, järv och kungsörn",
+    "instruction": "Läs tabellen om de fem rovdjuren. Leta upp svaren och kryssa.",
+    "printTitle": "De fem stora: björn, varg, lodjur, järv och kungsörn"
+  },
+  "G3-022": {
+    "title": "Havsörnen och uttern kom tillbaka",
+    "instruction": "Läs texten. Skriv 1 till 5. Leta upp svaren och kryssa."
+  },
+  "G3-023": {
+    "title": "Lungorna: vad händer när vi andas?",
+    "instruction": "Skriv rätt bokstav vid varje del. Räkna dina andetag två gånger.",
+    "printTitle": "Lungorna: vad händer när vi andas?"
+  },
+  "G3-024": {
+    "title": "Bubblor eller lager? Vi blandar fyra ämnen",
+    "instruction": "Gissa, blanda och skriv vad som händer med fyra blandningar. Kryssa.",
+    "printTitle": "Bubblor eller lager? Vi blandar fyra ämnen"
+  },
+  "G3-025": {
+    "title": "Dela upp blandningen: gem, sand och salt",
+    "instruction": "Skriv 1 till 4. Skriv varför det fungerar. Rita filtret och skålen.",
+    "printTitle": "Dela upp blandningen: gem, sand och salt"
+  },
+  "G3-026": {
+    "title": "Midnattssol i Kiruna, korta dagar i Malmö",
+    "instruction": "Läs tabellen. Färglägg staplarna för Kiruna och Malmö och jämför.",
+    "printTitle": "Midnattssol i Kiruna, korta dagar i Malmö"
+  },
+  "G3-027": {
+    "title": "En bättre skolväska",
+    "instruction": "Dra streck. Fråga två personer, välj ett problem och rita er lösning."
+  },
+  "G3-028": {
+    "title": "Carl von Linné gav växter och djur namn",
+    "instruction": "Läs om Linné. Skriv 1 till 4. Räkna ståndarna i blommorna.",
+    "printTitle": "Carl von Linné gav växter och djur namn"
+  },
+  "G3-029": {
+    "title": "Orientering på skolgården: passa kartan",
+    "instruction": "Läs kartan och kryssa. Gå ut och hitta fem kontroller.",
+    "printTitle": "Orientering på skolgården: passa kartan"
+  },
+  "G3-030": {
+    "title": "Vi planerar friluftsdagen",
+    "instruction": "Läs tabellen. Välj en plats, skriv planen och kryssa reglerna."
+  },
+  "G3-031": {
+    "title": "Hjälp vid vattnet: förläng armen",
+    "instruction": "Skriv 1 till 4. Vad kan du räcka ut eller kasta? Kryssa.",
+    "printTitle": "Hjälp vid vattnet: förläng armen"
+  },
+  "G3-032": {
+    "title": "Dösar och gånggrifter: stora stenar som minns",
+    "instruction": "Läs. Skriv rätt bokstav vid gravens delar. Kryssa.",
+    "printTitle": "Dösar och gånggrifter: stora stenar som minns"
+  },
+  "G3-033": {
+    "title": "Så skapades världen: nordisk och grekisk myt",
+    "instruction": "Läs båda berättelserna. Nordisk eller grekisk? Kryssa.",
+    "printTitle": "Så skapades världen: nordisk och grekisk myt"
+  },
+  "G3-034": {
+    "title": "När Tor blev av med sin hammare",
+    "instruction": "Läs. Vem har gett dagen sitt namn? Dra streck. Kryssa."
+  },
+  "G3-035": {
+    "title": "Ikaros flyger för nära solen",
+    "instruction": "Läs. Skriv rätt ord. Leta upp svaren och kryssa."
+  },
+  "G3-036": {
+    "title": "Varför har vi mänskliga rättigheter?",
+    "instruction": "Läs och kryssa. Vilken rättighet är det? Dra streck.",
+    "printTitle": "Varför har vi mänskliga rättigheter?"
+  },
+  "G3-037": {
+    "title": "Riksdagen, regeringen och kungen",
+    "instruction": "Vem gör det: riksdagen, regeringen eller kungen? Kryssa."
+  },
+  "G3-038": {
+    "title": "Skatt: vi delar på det vi behöver",
+    "instruction": "Läs. Färglägg staplarna och räkna.",
+    "printTitle": "Skatt: vi delar på det vi behöver"
+  },
+  "G3-039": {
+    "title": "Tycka och tala fritt, men inte vad som helst",
+    "instruction": "En åsikt, eller sårar eller hotar det? Kryssa. Vad säger du?",
+    "printTitle": "Tycka och tala fritt, men inte vad som helst"
+  },
+  "G3-040": {
+    "title": "Sveriges fem nationella minoriteter",
+    "instruction": "Läs tabellen om de fem minoriteterna. Leta upp svaren och kryssa.",
+    "printTitle": "Sveriges fem nationella minoriteter"
+  },
+  "G3-041": {
+    "title": "När svenskarna flyttade till Amerika",
+    "instruction": "Läs. Varför flyttade de? Kryssa.",
+    "printTitle": "När svenskarna flyttade till Amerika"
+  },
+  "G3-042": {
+    "title": "Fjäll, skog, slätt och kust: Sveriges natur",
+    "instruction": "Titta på kartan. Skriv rätt bokstav. Hur ser det ut där? Dra streck.",
+    "printTitle": "Fjäll, skog, slätt och kust: Sveriges natur"
+  },
+  "G3-043": {
+    "title": "Den barmhärtige samariern",
+    "instruction": "Läs. Leta upp svaren och kryssa."
+  },
+  "G3-044": {
+    "title": "Dilemma: vad skulle du göra?",
+    "instruction": "Läs. Skriv ett skäl för och ett skäl emot varje val.",
+    "printTitle": "Dilemma: vad skulle du göra?"
+  },
+  "G2-614": {
+    "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+    "instruction": "Passar det? Kryssa. Skriv två förslag till er överenskommelse.",
+    "printTitle": "Vi skriver en klassöverenskommelse"
+  },
+  "G2-615": {
+    "title": "Lagar som gäller alla",
+    "instruction": "Lag eller skolregel? Kryssa. Svara på frågorna."
+  },
+  "G2-810": {
+    "title": "En bra vän, och hur man lagar en vänskap",
+    "instruction": "Skriv 1 till 4: så lagar man en vänskap. Kryssa vad en vän gör.",
+    "printTitle": "En bra vän, och hur man lagar en vänskap"
+  },
+  "G2-808": {
+    "title": "Jag-budskap: säg vad du behöver",
+    "instruction": "Är det ett jag-budskap? Kryssa. Skriv ett eget.",
+    "printTitle": "Jag-budskap: säg vad du behöver"
+  },
+  "G2-817": {
+    "title": "Skvallra eller berätta?",
+    "instruction": "Vad gör du? Kryssa. Svara på frågan."
+  },
+  "G2-816": {
+    "title": "Nätvett: vad svarar jag?",
+    "instruction": "Någon skriver till dig. Vad gör du? Kryssa. Stämmer det? Kryssa."
+  },
+  "G2-588": {
+    "title": "Landskapet som modell i sandlådan",
+    "instruction": "Läs och dra streck. Skriv 1 till 4 och bygg. Rita er modell.",
+    "printTitle": "Landskapet som modell i sandlådan"
+  },
+  "G2-911": {
+    "title": "Dåtid, nutid och framtid",
+    "instruction": "När händer det? Kryssa. Skriv färdigt meningen om i går."
+  },
+  "G2-830": {
+    "title": "Teknik förr och nu: prata, resa, leka",
+    "instruction": "Dra streck från förr till nu. Vad använder man det till? Kryssa.",
+    "printTitle": "Teknik förr och nu: prata, resa, leka"
+  },
+  "G2-912": {
+    "title": "Vi gör en tidslinje: ett liv, år för år",
+    "instruction": "Vad hände när? Skriv rätt bokstav. Gör en egen tidslinje.",
+    "printTitle": "Vi gör en tidslinje: ett liv, år för år"
+  },
+  "G2-676": {
+    "title": "Veckopengen: räcker pengarna?",
+    "instruction": "Räcker pengarna? Kryssa. Skriv hur mycket du får tillbaka.",
+    "printTitle": "Veckopengen: räcker pengarna?"
+  },
+  "G2-835": {
+    "title": "Göra, sälja och köpa",
+    "instruction": "Skriv 1, 2 och 3. Gör, säljer eller köper? Kryssa."
+  },
+  "G2-677": {
+    "title": "Reklamdetektiven",
+    "instruction": "Är det reklam? Kryssa. Svara på frågan."
+  },
+  "G2-906": {
+    "title": "Loppis i klassen",
+    "instruction": "Skriv 1 till 5: så gör ni en loppis. Räkna ihop priserna."
+  },
+  "G2-680": {
+    "title": "Säker på skolbussen",
+    "instruction": "Skriv 1 till 5: från hållplatsen till skolan. Är det säkert? Kryssa."
+  },
+  "G2-684": {
+    "title": "Eld: till nytta och till fara",
+    "instruction": "Nytta eller fara? Kryssa. Det brinner: skriv 1 till 4.",
+    "printTitle": "Eld: till nytta och till fara"
+  },
+  "G2-685": {
+    "title": "Utrymning: när larmet går i skolan",
+    "instruction": "Larmet går. Skriv 1 till 4. Gör vi så? Kryssa.",
+    "printTitle": "Utrymning: när larmet går i skolan"
+  },
+  "G2-904": {
+    "title": "Vårdcentral, tandläkare eller skolsköterska?",
+    "instruction": "Vart går man? Läs och kryssa. Svara på frågan.",
+    "printTitle": "Vårdcentral, tandläkare eller skolsköterska?"
+  },
+  "G2-027": {
+    "title": "När någon har dött: sorg och minnen",
+    "instruction": "Läs och kryssa. Hur kan man minnas någon? Dra streck.",
+    "printTitle": "När någon har dött: sorg och minnen"
+  },
+  "G2-028": {
+    "title": "Nordens länder: huvudstad, språk och flagga",
+    "instruction": "Vilken bokstav har landet på kartan? Skriv. Skriv huvudstäderna.",
+    "printTitle": "Nordens länder: stad, språk och flagga"
+  },
+  "G2-029": {
+    "title": "Landskapen och landskapsdjuren",
+    "instruction": "Leta på en Sverigekarta. Skriv numret. Dra streck till djuret.",
+    "printTitle": "Landskapen och landskapsdjuren"
+  },
+  "G2-030": {
+    "title": "Abraham: en berättelse, tre religioner",
+    "instruction": "Läs. Skriv 1, 2 och 3. Vad kallas han? Dra streck.",
+    "printTitle": "Abraham: en berättelse, tre religioner"
+  },
+  "G2-031": {
+    "title": "Muhammad och Koranen",
+    "instruction": "Läs. Skriv 1 till 4. Svara på frågan."
+  },
+  "G2-032": {
+    "title": "Den gyllene regeln",
+    "instruction": "Läs regeln på fyra sätt. Vad gör du? Kryssa."
+  },
+  "G2-033": {
+    "title": "Skolan för hundra år sedan",
+    "instruction": "Bara förr, bara i dag eller båda? Kryssa. Svara på frågan."
+  },
+  "G2-034": {
+    "title": "Min karta i huvudet",
+    "instruction": "Kryssa. Rita din karta ur minnet. Skriv vad du glömde."
+  },
+  "G2-035": {
+    "title": "Landet som reser sig: båtringar mitt i skogen",
+    "instruction": "Vad händer? Skriv 1 till 4. Stämmer det? Kryssa.",
+    "printTitle": "Landet som reser sig: båtringar i skogen"
   }
 }

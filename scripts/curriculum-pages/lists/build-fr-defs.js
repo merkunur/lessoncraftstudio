@@ -13,11 +13,11 @@
  */
 'use strict';
 const maths = (id, grade, label, slug, framework, year) => ({
-  id: 'maths-' + id, registry: 'fr', framework, partBy: 'domain', partsTitle: 'Autres domaines', subject: 'math', grades: [grade], gradeLabel: label,
+  id: 'maths-' + id, registry: 'fr', framework, partBy: 'domain', partsTitle: grade === 'M5' ? 'Problèmes, formes et motifs' : 'Données', subject: 'math', grades: [grade], gradeLabel: label,
   slug: 'attendus-maths-' + slug,
   title: 'Attendus de ' + label + ' en maths : le programme ' + year + ' avec nos leçons',
   metaTitle: 'Attendus ' + label + ' en maths : programme ' + year + ' et leçons',
-  metaDescription: 'Les attendus de ' + label + ' en mathématiques, domaine par domaine selon le programme de ' + year + ' : nos leçons, nos fiches et les objectifs encore à couvrir.',
+  metaDescription: 'Les attendus de ' + label + ' en mathématiques (programme ' + year + ', en vigueur depuis la rentrée ' + (year + 1) + ') : nos leçons et nos fiches, domaine par domaine.',
 });
 const C2 = 'programme-2024-mathematiques-cycle2';
 const PAGES = [

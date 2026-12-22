@@ -5,7 +5,7 @@
 const { makeCryptogram } = require('../_shared/cryptogram.js');
 
 module.exports = makeCryptogram({
-  id: 'G1-539', slug: 'picture-code', gradeBand: 'G1', code: 'pictures',
+  id: 'G1-539', slug: 'picture-code', gradeBand: 'G1', ageRangeByLocale: { sv: '5-7' }, code: 'pictures',
   D: { 1: { min: 4, max: 10, maxDistinct: 8, given: 1, perLine: 10 }, 2: { min: 8, max: 16, maxDistinct: 12, given: 1, perLine: 10 }, 3: { min: 12, max: 24, maxDistinct: 14, given: 0, perLine: 10 } },
   i18n: { en: { title: "Picture Code", instruction: "Each picture stands for a letter. Use the key to write the secret message." } },
 });

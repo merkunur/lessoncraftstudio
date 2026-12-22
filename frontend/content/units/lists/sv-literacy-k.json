@@ -162,7 +162,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Språklekar med ord och ljud: planering förskoleklass",
-   "metaDescription": "Fler språklekar i förskoleklass: långa och korta ord, två ord som blir ett, stavelser som försvinner och en kloss för varje ljud. 6 lektioner.",
+   "metaDescription": "Fler språklekar i förskoleklass: långa och korta ord, två ord som blir ett, ord som tappar en del och en kloss för varje ljud. 6 lektioner.",
    "weeks": 2,
    "points": [
     {
@@ -184,7 +184,7 @@
      "types": [
       "K-912"
      ],
-     "title": "Stavelselekar: vad blir kvar?"
+     "title": "Ordlekar: vad blir kvar?"
     },
     {
      "point": "K:beginning-sounds",
@@ -241,7 +241,7 @@
      "types": [
       "K-879"
      ],
-     "title": "Jag skriver på mitt sätt: en lapp och en lista"
+     "title": "Jag skriver på mitt sätt: ett kort och en lista"
     },
     {
      "point": "K:bilingual-cards",
@@ -287,7 +287,7 @@
      "types": [
       "K-932"
      ],
-     "title": "Vem kan hjälpa mig? Att säga vad man behöver"
+     "title": "Vem kan hjälpa mig? Säg vad du behöver"
     }
    ]
   },
@@ -597,7 +597,7 @@
    "point": "K:write-for-a-reason",
    "line": "F.1.4",
    "rel": "teaches",
-   "why": "Barnen skriver en lapp och en lista på sitt eget sätt för att förmedla något till någon."
+   "why": "Barnen skriver ett kort och en lista på sitt eget sätt för att förmedla något till någon."
   },
   {
    "point": "K:fair-for-everyone",

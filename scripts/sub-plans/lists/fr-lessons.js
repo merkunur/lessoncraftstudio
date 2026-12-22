@@ -9,7 +9,7 @@ const SUBJECTS = {
   math: { id: 'ma', word: 'mathématiques', short: 'maths', slug: 'mathematiques' },
   literacy: { id: 'fr', word: 'français', short: 'français', slug: 'francais' },
   science: { id: 'sc', word: 'sciences', short: 'sciences', slug: 'sciences' },
-  social: { id: 'qm', word: 'questionner le monde', short: 'QLM', slug: 'questionner-le-monde' },
+  social: { id: 'hg', word: 'histoire, géographie et EMC', short: 'histoire-géo', slug: 'histoire-geographie-emc' },
 };
 // word: in the title; short: in the search title (GS = grande section); forIt: "pour la grande section", "pour le CP"
 const GRADES = {
@@ -50,5 +50,26 @@ module.exports = {
   // LESSONS[school year][subject][early|middle|late] = [[kind, minutes, teaching point, worksheet type] × 4]; the first block
   // opens the lesson, the last one closes it, 35 to 45 minutes. Every block is review (scripts/sub-plans/position.js). Model:
   // LESSONS in lists/build-sv-defs.js
-  LESSONS: {},
+  LESSONS: {
+    K: { math: {
+      early: [['morning', 10, 'K:same-different-visual', 'K-039'], ['math', 15, 'K:count-how-many', 'K-006'], ['numbers', 10, 'K:shape-naming', 'K-265'], ['closing', 10, 'K:mazes', 'K-405']],
+      middle: [['morning', 10, 'K:numeral-formation', 'K-237'], ['math', 15, 'K:number-bonds-k', 'K-274'], ['numbers', 10, 'K:compare-groups', 'K-606'], ['closing', 10, 'K:mazes', 'K-413']],
+      late: [['morning', 10, 'K:dot-to-dot-sequence', 'K-294'], ['math', 15, 'K:combine-groups', 'K-028'], ['numbers', 10, 'K:count-sides', 'K-075'], ['closing', 10, 'K:patterns', 'K-049']],
+    } },
+    1: { math: {
+      early: [['morning', 10, '1:fluency-within-20', 'G1-214'], ['math', 15, 'K:teen-numbers', 'K-448'], ['numbers', 10, 'K:position-words', 'K-065'], ['closing', 10, 'K:mazes', 'K-411']],
+      middle: [['morning', 10, '1:number-line-placement', 'G1-275'], ['math', 15, '1:fact-families', 'G1-219'], ['numbers', 10, '1:shape-attributes', 'G1-382'], ['closing', 10, '1:make-10', 'G1-427']],
+      late: [['morning', 10, '1:mental-math-to-100', 'G1-558'], ['math', 15, '1:coins', 'G1-211'], ['problems', 10, '1:word-problems', 'G1-240'], ['closing', 10, '1:mazes', 'G1-424']],
+    } },
+    2: { math: {
+      early: [['morning', 10, '1:fluency-within-20', 'G1-217'], ['math', 15, '2:expanded-form-digit-value', 'G2-401'], ['numbers', 10, '2:number-line-not-from-zero', 'G2-305'], ['closing', 10, '1:mazes', 'G1-420']],
+      middle: [['morning', 10, '1:mental-math-to-100', 'G1-446'], ['math', 15, '2:equal-groups-times', 'G2-210'], ['problems', 10, '2:two-step-word-problems', 'G2-506'], ['closing', 10, '1:find-the-differences', 'G1-413']],
+      late: [['morning', 10, '3:times-tables', 'G3-365'], ['math', 15, '2:shopping-money', 'G2-293'], ['numbers', 10, '2:equal-shares-shapes', 'G2-230'], ['closing', 10, '2:grid-coordinates', 'G2-279']],
+    } },
+    3: { math: {
+      early: [['morning', 10, '3:times-tables', 'G3-358'], ['math', 15, '3:column-regrouping', 'G3-357'], ['numbers', 10, '3:rounding', 'G3-388'], ['closing', 10, '1:mazes', 'G1-422']],
+      middle: [['morning', 10, '3:arithmetic-patterns', 'G3-326'], ['math', 15, '3:division-remainder', 'G3-377'], ['problems', 10, '3:two-step-word-problems', 'G3-485'], ['closing', 10, '2:find-differences', 'G2-389']],
+      late: [['morning', 10, '3:times-tables', 'G3-407'], ['math', 15, '3:perimeter', 'G3-337'], ['numbers', 10, '3:thermometer', 'G3-345'], ['closing', 10, '2:symmetry-complete', 'G1-432']],
+    } },
+  },
 };

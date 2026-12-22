@@ -10389,6 +10389,368 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:move-and-count": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:whole-and-half": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:guess-and-check": {
+   "rows": [
+    {
+     "id": "M.P.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A word problem is solved by trying a number, writing in a table whether it gives too much or too little, and trying again.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:choose-a-strategy": {
+   "rows": [
+    {
+     "id": "M.P.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.1.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses a way to solve a word problem, solves it, writes the answer as a sentence, judges whether it is reasonable and compares two ways.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:always-sometimes-never": {
+   "rows": [
+    {
+     "id": "M.P.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.P.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A statement about numbers is tested with several examples, judged always, sometimes or never true, and the judgement is explained.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:four-representations": {
+   "rows": [
+    {
+     "id": "M.P.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One calculation is shown with blocks, as a drawing, in words and with symbols, and the child goes from one form to another.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:letters-that-change-sound": {
+   "none": "a point of French spelling: c, g and s, which change their sound with the letters around them",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:copy-words-and-sentences": {
+   "rows": [
+    {
+     "id": "D.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child copies words and short sentences in joined handwriting without a mistake and compares them with the model.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:dictation": {
+   "rows": [
+    {
+     "id": "D.2.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes dictated syllables, words and a short sentence and checks them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:read-with-punctuation": {
+   "rows": [
+    {
+     "id": "D.3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a short text aloud and lets the voice follow the full stop, the question mark and the exclamation mark.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:tu-or-vous": {
+   "rows": [
+    {
+     "id": "D.5.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child decides whom one addresses with tu and whom with vous and chooses the fitting sentence.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:write-in-the-style-of": {
+   "rows": [
+    {
+     "id": "D.2.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child takes the pattern of a short text and writes new lines of its own on it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:accents": {
+   "none": "a point of French spelling: the accents and the cedilla",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:who-does-the-action": {
+   "rows": [
+    {
+     "id": "D.5.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the verb in a short sentence and who does the action.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:to-be-and-to-have": {
+   "none": "a point of French grammar: the present forms of être and avoir",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:agreement-chain": {
+   "none": "a point of French grammar: article, noun and adjective that agree in number",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:negative-sentences": {
+   "none": "a point of French grammar: the negative sentence with ne … pas",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:silent-final-letters": {
+   "none": "a point of French spelling: final letters that are written and not heard",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:compound-or-two-words": {
+   "rows": [
+    {
+     "id": "D.5.4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child decides whether two words are written together or apart by their meaning and corrects wrongly divided compounds.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:group-discussion": {
+   "rows": [
+    {
+     "id": "D.1.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a small group the child gives an opinion with reasons, listens, asks a question and comments on what others say.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:mind-map": {
+   "rows": [
+    {
+     "id": "D.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts the key words of a factual text into the branches of a mind map, makes a map of its own and retells the text from it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:sin-or-hans": {
+   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:de-or-dem": {
+   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:paragraphs": {
+   "rows": [
+    {
+     "id": "D.2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds where a new paragraph begins in a factual text, gives the paragraphs headings and writes two paragraphs of its own.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sky-objects": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:moon-watch": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:slippery-or-rough": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:same-spot-four-seasons": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:farm-animal-families": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:hinge-lock-zipper": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:deposit-return": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:our-place-long-ago": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:things-for-everyone": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sami-national-day": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:sweden-first-map": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:places-that-matter": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:home-hundred-years-ago": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:easter-story-and-customs": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ramadan-and-eid": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:valborg-to-midsummer": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:flag-and-national-symbols": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:everyone-can": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "D.1.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a circle the child agrees or disagrees with statements about friendship, gives reasons and answers the thoughts of others.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:moses-and-pesach": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:move-in-all-weathers": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:lost-in-the-forest": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:invent-a-game": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ice-on-the-lake": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:movement-course": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:safe-in-the-gym": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:rhythm-cards": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:pack-for-a-trip": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sound-story": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:film-storyboard": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:art-materials-and-tools": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:picture-talk": {
+   "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "D.5.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to.",
+   "review": "new-1, read against the goal texts 2026-12-22"
   }
  }
 }

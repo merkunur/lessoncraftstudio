@@ -1716,6 +1716,117 @@
     }
    ],
    "why": "A short puppet play is listened to and its characters are told: a work of the stage made for this age."
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.2.1.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns to stay by a tree, to be seen and heard when lost in the forest, chooses what to take along and practises it outdoors."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "C1.2.4.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "C1.3.2.M5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "C1.5.1.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "C1.2.1.M5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
   }
  }
 }

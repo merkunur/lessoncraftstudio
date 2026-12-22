@@ -1028,6 +1028,33 @@
     }
    ],
    "why": "What each healthy habit protects shows why one takes care of the body; appreciating one's own body is not part of it."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "EV.M3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
   }
  }
 }

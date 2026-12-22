@@ -1,5 +1,14 @@
 {
  "$comment": "The lessons the French entry checks ask (what a child brings from the year before): points.<subject> = lesson keys \"K:position-words\" or \"K:position-words#lesson-id\"; byGrade.<grade>.<subject> overrides them for one grade. The drafter stops at a subject without a list.",
- "points": {},
+ "points": {
+  "math": [
+   "K:count-how-many",
+   "K:subitize#denombrer-jusqu-a-10",
+   "K:count-out-n",
+   "K:shape-naming",
+   "K:scene-search",
+   "K:compare-groups"
+  ]
+ },
  "byGrade": {}
 }

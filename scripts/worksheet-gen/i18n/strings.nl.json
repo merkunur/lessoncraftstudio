@@ -5076,5 +5076,225 @@
   "K-631": {
     "title": "{U}: Lees en praat",
     "instruction": "Lees het boekje nog een keer. Praat er daarna over met een volwassene."
+  },
+  "G1-681": {
+    "title": "De letters i en k",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-682": {
+    "title": "De klanken m en aa",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-684": {
+    "title": "De letters s en v",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-686": {
+    "title": "De letters e en r",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-688": {
+    "title": "De klanken oo en n",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-690": {
+    "title": "De letters p en t",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-691": {
+    "title": "De klanken ee en b",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-693": {
+    "title": "De klanken oe en a",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-694": {
+    "title": "De letters d en z",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-695": {
+    "title": "De klanken ie en h",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-697": {
+    "title": "De letters o en l",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-698": {
+    "title": "De klanken w en ij",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-701": {
+    "title": "De letters u en j",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-702": {
+    "title": "De klanken g en ui",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-703": {
+    "title": "De klanken uu, f en ou",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-705": {
+    "title": "De klanken eu, ei en au",
+    "instruction": "Luister, lees en schrijf de letters."
+  },
+  "G1-679": {
+    "title": "Praten in de klas: onze afspraken",
+    "instruction": "Luister naar de afspraken en kijk goed naar de plaatjes."
+  },
+  "G1-964": {
+    "title": "Zo zit ik, zo houd ik mijn potlood",
+    "instruction": "Kijk hoe het moet en volg de lijnen."
+  },
+  "G1-624": {
+    "title": "Eerste, middelste en laatste klank",
+    "instruction": "Zeg de woorden en luister naar de eerste en de laatste klank."
+  },
+  "G1-685": {
+    "title": "Letter, woord en zin",
+    "instruction": "Is het een letter, een woord of een zin? Omcirkel en tel."
+  },
+  "G1-731": {
+    "title": "Romp, stok en staart: letters op de lijn",
+    "instruction": "Kijk waar de letter past en schrijf hem op de lijn."
+  },
+  "G1-903": {
+    "title": "Ruimte tussen de woorden",
+    "instruction": "Kies de goede zin, tel de woorden en schrijf over."
+  },
+  "K-664": {
+    "title": "Eén letter anders: zak of zaak?",
+    "instruction": "Lees precies. Eén letter is anders."
+  },
+  "G1-692": {
+    "title": "Een versje uit je hoofd",
+    "instruction": "Luister naar het versje, zeg het na en doe mee."
+  },
+  "G1-738": {
+    "title": "Luister goed en doe het",
+    "instruction": "Luister naar twee stappen en doe ze."
+  },
+  "G1-737": {
+    "title": "Laat zien en vertel: mijn spreekkaart",
+    "instruction": "Luister en teken wat jij wilt vertellen."
+  },
+  "G1-795": {
+    "title": "Vragen als je iets niet snapt",
+    "instruction": "Luister en kies de vraag die helpt."
+  },
+  "G1-680": {
+    "title": "Mijn talen: het taalportret",
+    "instruction": "Luister naar de groeten en kleur jouw talen."
+  },
+  "G1-699": {
+    "title": "Lijkt op elkaar: ui, eu of oe? b of p?",
+    "instruction": "Zeg het woord. Welke klank hoor je?"
+  },
+  "G1-882": {
+    "title": "Verander één klank: van kat naar kar",
+    "instruction": "Waar verandert de klank? Lees en luister."
+  },
+  "G1-718": {
+    "title": "Een zin begint met een hoofdletter en eindigt met een punt",
+    "instruction": "Kies de goede zin en schrijf hem over."
+  },
+  "G1-591": {
+    "title": "Twee medeklinkers achteraan: kast, tent, lamp",
+    "instruction": "Zeg het woord. Welke twee letters hoor je achteraan?"
+  },
+  "G1-967": {
+    "title": "Flitswoorden: vlot lezen en terugvinden",
+    "instruction": "Zoek de woorden en lees ze drie keer."
+  },
+  "G1-579": {
+    "title": "Zoek het antwoord in het verhaal",
+    "instruction": "Lees het verhaal en omcirkel het antwoord."
+  },
+  "G1-580": {
+    "title": "Wie, waar en wat gebeurt er?",
+    "instruction": "Lees het verhaal. Wie, waar en wat?"
+  },
+  "G1-786": {
+    "title": "Drie keer lezen: steeds vlotter",
+    "instruction": "Lees de tekst drie keer en omcirkel het antwoord."
+  },
+  "G1-602": {
+    "title": "Lange woorden in twee stukken: voet-bal",
+    "instruction": "Knip het lange woord in twee stukken."
+  },
+  "G1-608": {
+    "title": "Een merel is een vogel die zingt",
+    "instruction": "Zeg bij welke groep het hoort."
+  },
+  "G1-792": {
+    "title": "Verhaal of weetjes?",
+    "instruction": "Lees de twee teksten. Welke is een verhaal?"
+  },
+  "G1-575": {
+    "title": "Zoek het antwoord in de weetjestekst",
+    "instruction": "Lees de tekst en omcirkel het antwoord."
+  },
+  "G1-749": {
+    "title": "Lees het stappenplan",
+    "instruction": "Lees de stappen en kies wat je nodig hebt."
+  },
+  "G1-801": {
+    "title": "Vraagkaart: ik zoek het op",
+    "instruction": "Lees de vraag en zoek het antwoord op de kaart."
+  },
+  "G1-708": {
+    "title": "Een zin bij een plaatje",
+    "instruction": "Kies de zin die past en schrijf een zin."
+  },
+  "G1-741": {
+    "title": "Een lijstje en een briefje",
+    "instruction": "Lees het lijstje en schrijf er zelf een."
+  },
+  "G1-616": {
+    "title": "Dit is echt gebeurd: eerst, toen, tot slot",
+    "instruction": "Zet de zinnen op volgorde en teken wat jij meemaakte."
+  },
+  "G1-618": {
+    "title": "Ik vind …, omdat …",
+    "instruction": "Kies de reden die past en teken wat jij vindt."
+  },
+  "G1-742": {
+    "title": "Lees je tekst na en maak hem beter",
+    "instruction": "Kijk wat er vergeten is en schrijf de zin goed."
+  },
+  "G1-163": {
+    "title": "Klankdictee: luister, hak en schrijf",
+    "instruction": "Luister, hak het woord en schrijf elke klank in een hokje."
+  },
+  "G1-164": {
+    "title": "Melk, arm en wolk: je hoort meer dan je schrijft",
+    "instruction": "Streep de klank weg die je niet schrijft en maak het woord af."
+  },
+  "G1-165": {
+    "title": "School, schaap en schrift: woorden met sch",
+    "instruction": "Zoek sch, maak het woord af en lees het."
+  },
+  "G1-166": {
+    "title": "Ring of bank? Woorden met ng en nk",
+    "instruction": "Hoor je ng of nk? Omcirkel en schrijf over."
+  },
+  "G1-167": {
+    "title": "Haai, kooi en boei: woorden met aai, ooi en oei",
+    "instruction": "Hoor je aai, ooi of oei? Omcirkel en maak het woord af."
+  },
+  "G1-168": {
+    "title": "Beer, oor en deur: woorden met eer, oor en eur",
+    "instruction": "Hoor je eer, oor of eur? Omcirkel en maak het woord af."
+  },
+  "G1-169": {
+    "title": "Leeuw, nieuw en duw: woorden met eeuw, ieuw en uw",
+    "instruction": "Hoor je eeuw, ieuw of uw? Omcirkel en maak het woord af."
+  },
+  "G1-170": {
+    "title": "Bakker, moeder en water: zo lees je lange woorden",
+    "instruction": "Zet boogjes onder de lettergrepen en lees het woord."
   }
 }

@@ -8779,6 +8779,776 @@
    "strand": "Social Studies",
    "code": "READINESS:news-five-questions",
    "skill": "Read a short news item, answer what, where, when, who and why, and write a piece of news"
+  },
+  {
+   "tp": "K:words-affect-others",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:words-affect-others",
+   "skill": "Tell which words make someone glad or sad, and say an unkind sentence in a kind way"
+  },
+  {
+   "tp": "K:art-materials-and-tools",
+   "grade": "K",
+   "strand": "Art",
+   "code": "READINESS:art-materials-and-tools",
+   "skill": "Choose the materials and tools that a picture, a figure or a building needs"
+  },
+  {
+   "tp": "K:picture-talk",
+   "grade": "K",
+   "strand": "Art",
+   "code": "READINESS:picture-talk",
+   "skill": "Look at a picture for a while and tell who, where and when, and point to what shows it"
+  },
+  {
+   "tp": "K:sound-story",
+   "grade": "K",
+   "strand": "Art",
+   "code": "READINESS:sound-story",
+   "skill": "Play a story with sounds that are loud or soft, fast or slow"
+  },
+  {
+   "tp": "K:film-storyboard",
+   "grade": "K",
+   "strand": "Art",
+   "code": "READINESS:film-storyboard",
+   "skill": "Put the pictures of a small film in order and plan an own film picture by picture"
+  },
+  {
+   "tp": "K:teach-a-game",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:teach-a-game",
+   "skill": "Explain a playground game step by step so that others can play it"
+  },
+  {
+   "tp": "K:whole-and-half",
+   "grade": "K",
+   "strand": "Fractions",
+   "code": "READINESS:whole-and-half",
+   "skill": "Tell a half from an unequal part, and share a small number of things in two equal groups"
+  },
+  {
+   "tp": "K:move-and-count",
+   "grade": "K",
+   "strand": "Counting & Cardinality",
+   "code": "READINESS:move-and-count",
+   "skill": "Count movements out loud, one number for each movement, with one or two dice"
+  },
+  {
+   "tp": "2:compound-or-two-words",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:compound-or-two-words",
+   "skill": "Tell a compound (one word) from two words and spell it as one word"
+  },
+  {
+   "tp": "2:guess-and-check",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "READINESS:guess-and-check",
+   "skill": "Solve a problem with two unknowns by guessing, checking and changing the guess"
+  },
+  {
+   "tp": "3:sin-or-hans",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:sin-or-hans",
+   "skill": "Choose the Swedish reflexive possessive (sin, sitt, sina) or hans, hennes, deras by who owns it"
+  },
+  {
+   "tp": "3:de-or-dem",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:de-or-dem",
+   "skill": "Choose the Swedish pronoun form de or dem with the vi/oss test"
+  },
+  {
+   "tp": "3:mind-map",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:mind-map",
+   "skill": "Take key words from a text and arrange them in a mind map, then retell from it"
+  },
+  {
+   "tp": "3:paragraphs",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:paragraphs",
+   "skill": "Divide a text into paragraphs, one idea in each"
+  },
+  {
+   "tp": "3:group-discussion",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:group-discussion",
+   "skill": "Use phrases to build on, question and sum up what others say in a group talk"
+  },
+  {
+   "tp": "3:choose-a-strategy",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "READINESS:choose-a-strategy",
+   "skill": "Choose a strategy that fits a problem and judge whether the answer is reasonable"
+  },
+  {
+   "tp": "3:always-sometimes-never",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "READINESS:always-sometimes-never",
+   "skill": "Decide whether a mathematical statement is always, sometimes or never true and explain"
+  },
+  {
+   "tp": "3:four-representations",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "READINESS:four-representations",
+   "skill": "Show one calculation with material, picture, words and symbols"
+  },
+  {
+   "tp": "1:dictation",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:dictation",
+   "skill": "Write dictated syllables, words and short sentences, then check them against the model"
+  },
+  {
+   "tp": "1:copy-words-and-sentences",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:copy-words-and-sentences",
+   "skill": "Copy words and sentences without a mistake in joined handwriting: read, cover, write, compare"
+  },
+  {
+   "tp": "1:read-with-punctuation",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.1.4.b (punctuation)",
+   "skill": "Read aloud with the voice that the end mark asks for: full stop, question mark, exclamation mark, dialogue"
+  },
+  {
+   "tp": "1:letters-that-change-sound",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.1.3 (letters that change sound)",
+   "skill": "Read a letter by the letter next to it: c, g and s with two sounds, n that becomes m before m, b, p"
+  },
+  {
+   "tp": "1:agreement-chain",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.c (agreement chain)",
+   "skill": "Make determiner, adjective and noun agree in gender and number and write the marks of the whole group"
+  },
+  {
+   "tp": "1:silent-final-letters",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.2.d (silent final letters)",
+   "skill": "Find and write a silent last letter with the help of a word of the same family"
+  },
+  {
+   "tp": "1:accents",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.2 (accents)",
+   "skill": "Name and place the accents, and choose between words that only an accent tells apart"
+  },
+  {
+   "tp": "1:tu-or-vous",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.6 (tu or vous)",
+   "skill": "Choose the right words for the person spoken to: familiar or polite greeting, tu or vous, a polite request"
+  },
+  {
+   "tp": "1:who-does-the-action",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.c (subject and verb)",
+   "skill": "Find who does the action and when, and see what changes in the verb"
+  },
+  {
+   "tp": "1:to-be-and-to-have",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.e (to be and to have)",
+   "skill": "Say and write the verbs to be and to have in the present with every person"
+  },
+  {
+   "tp": "1:negative-sentences",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.j (negative and exclamative sentences)",
+   "skill": "Change a sentence into its negative form and make an exclamative sentence"
+  },
+  {
+   "tp": "1:write-in-the-style-of",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:write-in-the-style-of",
+   "skill": "Find what comes back in a short rhyme and write a line, then a verse of one's own on the same pattern"
+  },
+  {
+   "tp": "K:sky-objects",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:sky-objects",
+   "skill": "Name the Sun, the Earth, the Moon and the stars and tell one true thing about each"
+  },
+  {
+   "tp": "K:moon-watch",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:moon-watch",
+   "skill": "Look at the Moon on several evenings and record its shape"
+  },
+  {
+   "tp": "K:slippery-or-rough",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:slippery-or-rough",
+   "skill": "Guess and test how far a block slides on smooth and rough surfaces"
+  },
+  {
+   "tp": "K:invent-a-game",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:invent-a-game",
+   "skill": "Make up an own game with others: a place, a thing, a way to move and one rule"
+  },
+  {
+   "tp": "K:move-in-all-weathers",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:move-in-all-weathers",
+   "skill": "Move outdoors in different weather and tell what makes the body warm"
+  },
+  {
+   "tp": "K:lost-in-the-forest",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:lost-in-the-forest",
+   "skill": "Know what to do when lost in the forest: stop at a tree, keep warm and call"
+  },
+  {
+   "tp": "K:things-for-everyone",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:things-for-everyone",
+   "skill": "Tell whether an opinion about toys, colours and clothes is fair to everyone"
+  },
+  {
+   "tp": "K:sami-national-day",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:sami-national-day",
+   "skill": "Colour the Sámi flag, tell what its ring stands for and when the Sámi National Day is"
+  },
+  {
+   "tp": "K:our-place-long-ago",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:our-place-long-ago",
+   "skill": "Compare a square of long ago with the same square today and find what is new"
+  },
+  {
+   "tp": "1:same-spot-four-seasons",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:same-spot-four-seasons",
+   "skill": "Visit the same small spot outdoors in every season, draw and count what is there and compare"
+  },
+  {
+   "tp": "1:deposit-return",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:deposit-return",
+   "skill": "Follow a can or a bottle through the deposit system and work out the deposit"
+  },
+  {
+   "tp": "1:hinge-lock-zipper",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:hinge-lock-zipper",
+   "skill": "Explain how everyday things open and close: hinge, lock, zipper, buckle and screw cap"
+  },
+  {
+   "tp": "1:farm-animal-families",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:farm-animal-families",
+   "skill": "Name mother, father and young of farm animals and recognise them from a riddle"
+  },
+  {
+   "tp": "1:movement-course",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:movement-course",
+   "skill": "Name basic movements and plan, build and try an obstacle course"
+  },
+  {
+   "tp": "1:rhythm-cards",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:rhythm-cards",
+   "skill": "Read, continue and make up a row of claps, stamps and turns and move to it"
+  },
+  {
+   "tp": "1:safe-in-the-gym",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:safe-in-the-gym",
+   "skill": "Find what is unsafe in a gym and tell what to do about it"
+  },
+  {
+   "tp": "1:pack-for-a-trip",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:pack-for-a-trip",
+   "skill": "Choose clothes for the weather and pack a rucksack for a day outdoors"
+  },
+  {
+   "tp": "1:ice-on-the-lake",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:ice-on-the-lake",
+   "skill": "Know where ice is weak, never go on ice without a grown-up and how to get help"
+  },
+  {
+   "tp": "1:philosophical-circle",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:philosophical-circle",
+   "skill": "Think about a question without one right answer, give a reason and listen to others"
+  },
+  {
+   "tp": "1:everyone-can",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:everyone-can",
+   "skill": "Question ideas about what girls and boys can do and answer in a fair way"
+  },
+  {
+   "tp": "1:home-hundred-years-ago",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:home-hundred-years-ago",
+   "skill": "Compare a home of a hundred years ago with a home of today"
+  },
+  {
+   "tp": "1:ramadan-and-eid",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:ramadan-and-eid",
+   "skill": "Tell how a Muslim family keeps Ramadan and celebrates Eid al-Fitr"
+  },
+  {
+   "tp": "1:easter-story-and-customs",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:easter-story-and-customs",
+   "skill": "Tell the Christian Easter story in order and tell it apart from Easter customs in Sweden"
+  },
+  {
+   "tp": "2:moses-and-pesach",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:moses-and-pesach",
+   "skill": "Tell the story of Moses in order and how it is remembered at the Passover table"
+  },
+  {
+   "tp": "1:valborg-to-midsummer",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:valborg-to-midsummer",
+   "skill": "Match the Swedish spring and summer feasts with their dates and what people do"
+  },
+  {
+   "tp": "1:sweden-first-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:sweden-first-map",
+   "skill": "Colour the map of Sweden, find four cities and the four directions"
+  },
+  {
+   "tp": "1:flag-and-national-symbols",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:flag-and-national-symbols",
+   "skill": "Colour the Swedish flag, find it among the Nordic flags and name the crown and the three crowns"
+  },
+  {
+   "tp": "1:places-that-matter",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:places-that-matter",
+   "skill": "Tell about a place that means something, draw it and find it on a map"
+  },
+  {
+   "tp": "2:forest-berries",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:forest-berries",
+   "skill": "Know five wild berries by their leaves and the place where they grow, and the two that are left alone"
+  },
+  {
+   "tp": "2:animal-signs-in-the-forest",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:animal-signs-in-the-forest",
+   "skill": "Read gnawed cones, holes and droppings and tell which animal has been there"
+  },
+  {
+   "tp": "2:organs-in-my-body",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:organs-in-my-body",
+   "skill": "Find the brain, heart, lungs, stomach and intestines in the body and say what each one does"
+  },
+  {
+   "tp": "2:why-we-sleep",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:why-we-sleep",
+   "skill": "Record the hours of sleep for a week and know what the body does while we sleep"
+  },
+  {
+   "tp": "2:moving-picture-card",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:moving-picture-card",
+   "skill": "Follow a drawing to build a card with a lever and a paper fastener and change how it moves"
+  },
+  {
+   "tp": "2:dance-program",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:dance-program",
+   "skill": "Read and write a program of movements with a repeat and find the bug"
+  },
+  {
+   "tp": "2:joining-materials",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:joining-materials",
+   "skill": "Choose glue, thread, nails, string or a fastener for joining two pieces and test the joint"
+  },
+  {
+   "tp": "2:what-rots",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:what-rots",
+   "skill": "Predict what will rot in the soil, dig it up after six weeks and know the helpers"
+  },
+  {
+   "tp": "2:playground-games",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:playground-games",
+   "skill": "Describe a playground game so clearly that another group can play it"
+  },
+  {
+   "tp": "2:water-skills",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:water-skills",
+   "skill": "Know the steps of getting used to water, front and back position and the rules of the pool"
+  },
+  {
+   "tp": "2:how-did-it-feel",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:how-did-it-feel",
+   "skill": "Find words for how different activities feel and listen to a friend who felt something else"
+  },
+  {
+   "tp": "3:five-large-predators",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:five-large-predators",
+   "skill": "Name the five large predators of Sweden and read a table about where they live and what they eat"
+  },
+  {
+   "tp": "3:species-that-came-back",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:species-that-came-back",
+   "skill": "Order how poisons harmed the sea eagle and the otter and how the ban and people helped them back"
+  },
+  {
+   "tp": "3:lungs-and-breathing",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:lungs-and-breathing",
+   "skill": "Name the way of the air to the lungs, count breaths at rest and after running and explain the difference"
+  },
+  {
+   "tp": "3:mixing-substances",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:mixing-substances",
+   "skill": "Predict, mix and record what happens with salt, oil, baking soda and sand"
+  },
+  {
+   "tp": "3:separate-a-mixture",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:separate-a-mixture",
+   "skill": "Separate paper clips, sand and salt with a magnet, water, a filter and evaporation"
+  },
+  {
+   "tp": "2:polar-night-midnight-sun",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:polar-night-midnight-sun",
+   "skill": "Read and draw how many hours of light there are in the north and the south of the country"
+  },
+  {
+   "tp": "3:improve-the-school-bag",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:improve-the-school-bag",
+   "skill": "Match the parts of a school bag to the need they meet, choose a problem and draw a better solution"
+  },
+  {
+   "tp": "3:linnaeus",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:linnaeus",
+   "skill": "Tell who Carl Linnaeus was, count stamens as he did and explain why a plant needs one name everywhere"
+  },
+  {
+   "tp": "3:orienteering-schoolyard",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:orienteering-schoolyard",
+   "skill": "Read the signs of an orienteering map, turn the map to fit the ground and find controls"
+  },
+  {
+   "tp": "3:plan-an-outing",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:plan-an-outing",
+   "skill": "Choose a place from a table and plan time, clothes, food and safety for a day outdoors"
+  },
+  {
+   "tp": "3:emergency-at-the-water",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:emergency-at-the-water",
+   "skill": "Know how to help somebody in the water without going in: call, lie down, reach out, hold on"
+  },
+  {
+   "tp": "3:megalith-graves",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:megalith-graves",
+   "skill": "Name the parts of a megalithic grave and tell what we know from finds and what we only guess"
+  },
+  {
+   "tp": "3:creation-myths-norse-greek",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:creation-myths-norse-greek",
+   "skill": "Retell a Norse and a Greek story of how the world began and compare them"
+  },
+  {
+   "tp": "3:thor-gets-his-hammer-back",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:thor-gets-his-hammer-back",
+   "skill": "Retell the myth of the stolen hammer in order and match weekdays to the Norse gods"
+  },
+  {
+   "tp": "3:greek-myth-icarus",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:greek-myth-icarus",
+   "skill": "Retell the myth of Icarus in order and explain what it wants to teach"
+  },
+  {
+   "tp": "3:human-rights-why",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:human-rights-why",
+   "skill": "Tell why the countries of the world wrote down human rights and match rights to everyday examples"
+  },
+  {
+   "tp": "3:riksdag-government-king",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:riksdag-government-king",
+   "skill": "Tell what the Swedish parliament, the government and the king do and how a law is made"
+  },
+  {
+   "tp": "3:taxes-pay-together",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:taxes-pay-together",
+   "skill": "Tell what we pay for together with taxes and share a sum between common needs"
+  },
+  {
+   "tp": "3:freedom-of-opinion",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:freedom-of-opinion",
+   "skill": "Tell an opinion from an insult or a threat and disagree with respect and a reason"
+  },
+  {
+   "tp": "2:five-national-minorities",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:five-national-minorities",
+   "skill": "Name the five national minorities of Sweden and their languages and what the law protects"
+  },
+  {
+   "tp": "3:emigration-to-america",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:emigration-to-america",
+   "skill": "Order the journey of emigrants to America, sort reasons for leaving and answer a letter"
+  },
+  {
+   "tp": "3:landscape-types-of-sweden",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:landscape-types-of-sweden",
+   "skill": "Find mountains, forest, plain, archipelago, lake and river on a map of Sweden and tell how people use them"
+  },
+  {
+   "tp": "3:good-samaritan",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:good-samaritan",
+   "skill": "Retell the parable of the good Samaritan and move it to a school yard of today"
+  },
+  {
+   "tp": "3:dilemma-cards",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:dilemma-cards",
+   "skill": "Weigh the choices in a dilemma, give reasons for and against and listen to other reasons"
+  },
+  {
+   "tp": "2:when-someone-has-died",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:when-someone-has-died",
+   "skill": "Know that grief can feel in many ways, that nobody dies because a child was angry, and ways to remember someone"
+  },
+  {
+   "tp": "2:nordic-neighbours",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:nordic-neighbours",
+   "skill": "Name the five Nordic countries with flag and capital and find them on a map"
+  },
+  {
+   "tp": "2:landscapes-and-animals",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:landscapes-and-animals",
+   "skill": "Find Swedish landscapes on a map and connect them with their animals, and know the difference between a landscape and a county"
+  },
+  {
+   "tp": "2:abraham-three-religions",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:abraham-three-religions",
+   "skill": "Retell the story of Abraham and know that Judaism, Christianity and Islam all tell it"
+  },
+  {
+   "tp": "3:muhammad-and-the-quran",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:muhammad-and-the-quran",
+   "skill": "Retell what Muslims tell about Muhammad and the Quran and name people that both the Bible and the Quran tell of"
+  },
+  {
+   "tp": "2:golden-rule",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:golden-rule",
+   "skill": "Recognise the golden rule in several religions and use it in everyday situations"
+  },
+  {
+   "tp": "2:school-hundred-years-ago",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:school-hundred-years-ago",
+   "skill": "Compare a Swedish school a hundred years ago with school today"
+  },
+  {
+   "tp": "2:my-mental-map",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:my-mental-map",
+   "skill": "Draw a map from memory and compare it with a real map"
+  },
+  {
+   "tp": "2:land-that-rises",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:land-that-rises",
+   "skill": "Explain why the land rises after the ice age and why a mooring ring can sit in a meadow"
+  },
+  {
+   "tp": "1:sound-dictation",
+   "grade": "1",
+   "strand": "Language",
+   "code": "READINESS:sound-dictation",
+   "skill": "Listen to a word, chop it into sounds and write it: a dictation with words that are spelled as they sound"
+  },
+  {
+   "tp": "1:melk-arm-words",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:melk-arm-words",
+   "skill": "Write melk, arm, wolk: one hears an extra uh that is not written"
+  },
+  {
+   "tp": "1:sch-words",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:sch-words",
+   "skill": "Read and write words that start with sch"
+  },
+  {
+   "tp": "1:ng-and-nk",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:ng-and-nk",
+   "skill": "Hear and write ng (ring) and nk (bank)"
+  },
+  {
+   "tp": "1:aai-ooi-oei",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:aai-ooi-oei",
+   "skill": "Read and write words with aai, ooi and oei: one hears a j and writes an i"
+  },
+  {
+   "tp": "1:eer-oor-eur",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:eer-oor-eur",
+   "skill": "Read and write words with eer, oor and eur: the r changes the sound"
+  },
+  {
+   "tp": "1:eeuw-ieuw-uw",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:eeuw-ieuw-uw",
+   "skill": "Read and write words with eeuw, ieuw and uw"
+  },
+  {
+   "tp": "1:two-syllable-words-soft-e",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:two-syllable-words-soft-e",
+   "skill": "Read two-syllable words with the soft e: bakker, moeder, water, geluk"
   }
  ]
 }

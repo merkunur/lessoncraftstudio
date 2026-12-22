@@ -2833,6 +2833,144 @@
     }
    ],
    "why": "SBP.A.1: town and country told apart and one's own home placed in them is world orientation, 'Orientierungskompetenz'."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice."
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and colours one of two equal halves of a shape or a thing and shares a small number of things equally between two."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them."
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night."
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "SBP.2.4.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "SBP.2.4.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
   }
  }
 }

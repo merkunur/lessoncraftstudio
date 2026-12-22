@@ -31,6 +31,24 @@ const PAGES = [
     title: 'Centralt innehåll i svenska åk 1–3: översikt med lektioner',
     status: 'live', metaTitle: 'Centralt innehåll svenska åk 1–3 (Lgr22) med lektioner',
     metaDescription: 'Det centrala innehållet i svenska för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.' },
+  // (2026-12-22) NO, SO and teknik: the 37 NO and SO units of förskoleklass to åk 3 are live; Lgr22 gives the four
+  // NO and SO subjects ONE common centralt innehåll each for årskurs 1–3, so one page each. Searched: "centralt innehåll no
+  // åk 1-3", "centralt innehåll so åk 1-3", "centralt innehåll teknik åk 1 3", "lgr22 so åk 1 3" (report.sv.md)
+  { id: 'lgr22-no-13', registry: 'sv', framework: 'lgr22-no', subject: 'science', grades: ['1-3'], gradeLabel: 'årskurs 1–3', partsTitle: 'Kunskapsområden',
+    slug: 'centralt-innehall-no-ak-1-3',
+    title: 'Centralt innehåll i NO åk 1–3: översikt med lektioner',
+    metaTitle: 'Centralt innehåll NO åk 1–3 (Lgr22) med lektioner',
+    metaDescription: 'Det centrala innehållet i biologi, fysik och kemi för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra NO-lektioner och arbetsblad.' },
+  { id: 'lgr22-so-13', registry: 'sv', framework: 'lgr22-so', subject: 'social', grades: ['1-3'], gradeLabel: 'årskurs 1–3', partsTitle: 'Kunskapsområden',
+    slug: 'centralt-innehall-so-ak-1-3',
+    title: 'Centralt innehåll i SO åk 1–3: översikt med lektioner',
+    metaTitle: 'Centralt innehåll SO åk 1–3 (Lgr22) med lektioner',
+    metaDescription: 'Det centrala innehållet i geografi, historia, religionskunskap och samhällskunskap för åk 1–3 enligt Lgr22, område för område, med våra SO-lektioner.' },
+  { id: 'lgr22-teknik-13', registry: 'sv', framework: 'lgr22-teknik', subject: 'science', grades: ['1-3'], gradeLabel: 'årskurs 1–3', partsTitle: 'Kunskapsområden',
+    slug: 'centralt-innehall-teknik-ak-1-3',
+    title: 'Centralt innehåll i teknik åk 1–3: översikt med lektioner',
+    metaTitle: 'Centralt innehåll teknik åk 1–3 (Lgr22) med lektioner',
+    metaDescription: 'Det centrala innehållet i teknik för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.' },
 ];
 const before = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).pages : [];
 const REVIEW = path.join(__dirname, '..', 'reviews', 'sv.review.json');

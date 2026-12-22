@@ -11785,5 +11785,453 @@
   "G3-241": {
     "title": "News for Children: Read and Write a News Story (Swedish)",
     "instruction": "Answer who, what, where, when and why in a few words."
+  },
+  "K-081": {
+    "title": "Words That Warm and Words That Hurt (Swedish)",
+    "instruction": "Listen to the words. How does it feel for the one who hears them? Colour the ring."
+  },
+  "K-082": {
+    "title": "What Do We Need? Materials and Tools (Swedish)",
+    "instruction": "Look at the artworks. Draw a line from each one to the materials and tools it needs."
+  },
+  "K-083": {
+    "title": "Picture Talk: What Does the Picture Tell? (Swedish)",
+    "instruction": "What season is it? How does the child in red feel? Circle."
+  },
+  "K-084": {
+    "title": "We Play a Sound Story (Swedish)",
+    "instruction": "Listen to the story. Loud or soft? Colour the ring and play the sound."
+  },
+  "K-085": {
+    "title": "Our Own Film: Picture by Picture (Swedish)",
+    "instruction": "The pictures of the film are mixed up. Write 1 to 4. Draw the fifth picture."
+  },
+  "K-086": {
+    "title": "Teach a Game (Swedish)",
+    "instruction": "How do you play hide and seek? Write 1 to 4. What do the other games need? Colour the ring."
+  },
+  "K-087": {
+    "title": "Whole and Half: Two Equal Parts (Swedish)",
+    "instruction": "Which shapes are cut in two equal parts? Circle them and colour one half."
+  },
+  "K-088": {
+    "title": "Move and Count: Inside and Outside (Swedish)",
+    "instruction": "Roll the die and go outside. Do the move that many times. Colour and write the number."
+  },
+  "G2-001": {
+    "title": "One word or two? (Swedish)",
+    "instruction": "Decide whether it is one word or two. Write it correctly."
+  },
+  "G3-001": {
+    "title": "His, her or his own: sin, hans, hennes (Swedish)",
+    "instruction": "Choose the right word for each sentence."
+  },
+  "G3-002": {
+    "title": "De or dem (Swedish)",
+    "instruction": "Choose de or dem for each sentence."
+  },
+  "G3-003": {
+    "title": "Mind map: from text to key words (Swedish)",
+    "instruction": "Read the text and fill in the mind map."
+  },
+  "G3-004": {
+    "title": "Paragraphs: where does a new one start? (Swedish)",
+    "instruction": "Find where a new paragraph starts."
+  },
+  "G3-005": {
+    "title": "Talking in a group: phrases and a plan (Swedish)",
+    "instruction": "Use the phrases when you talk in a group."
+  },
+  "G2-002": {
+    "title": "Guess, check and change (Swedish)",
+    "instruction": "Solve each problem: guess, check and change the guess."
+  },
+  "G3-006": {
+    "title": "Choose a strategy (Swedish)",
+    "instruction": "Choose a strategy and solve the problems."
+  },
+  "G3-007": {
+    "title": "Always, sometimes or never? (Swedish)",
+    "instruction": "Decide whether each statement is always, sometimes or never true."
+  },
+  "G3-008": {
+    "title": "Show it in four ways (Swedish)",
+    "instruction": "Match and make different ways of showing the same calculation."
+  },
+  "G1-051": {
+    "title": "Sound Sheet: {UNIT} (French)",
+    "instruction": "Listen for the sound, find its letters, then write them."
+  },
+  "G1-052": {
+    "title": "I Read with {UNIT} (French)",
+    "instruction": "Read syllables, words and a short text with the letters learned so far."
+  },
+  "G1-053": {
+    "title": "French Dictation: {UNIT}",
+    "instruction": "Listen, write in cursive, then check your work."
+  },
+  "G1-054": {
+    "title": "Copying Without Mistakes: {UNIT} (French)",
+    "instruction": "Read, cover, write in cursive, then compare."
+  },
+  "G1-055": {
+    "title": "My Voice Follows the Punctuation (French)",
+    "instruction": "Look at the end mark, then read with the right voice."
+  },
+  "G1-056": {
+    "title": "French s, c, g: Look at the Letters Next Door",
+    "instruction": "Look at the letter next door, then read."
+  },
+  "G1-057": {
+    "title": "French Agreement: un petit chat, les petits chats",
+    "instruction": "Make the words of the group agree."
+  },
+  "G1-058": {
+    "title": "chat, chaton: The Silent Last Letter in French",
+    "instruction": "Find the silent letter with a word of the same family."
+  },
+  "G1-059": {
+    "title": "French Accents: Acute, Grave, Circumflex",
+    "instruction": "Name the accents, then choose the right one."
+  },
+  "G1-060": {
+    "title": "Salut or bonjour? Tu or vous? Speaking Politely in French",
+    "instruction": "Choose the right words for each person."
+  },
+  "G1-061": {
+    "title": "The French Verb Changes: {UNIT}",
+    "instruction": "Read the sentence, then look at the verb."
+  },
+  "G1-062": {
+    "title": "The French Verb {UNIT} in the Present Tense",
+    "instruction": "Choose the right form, then write it."
+  },
+  "G1-063": {
+    "title": "French Negative and Exclamative Sentences",
+    "instruction": "Read, then change the sentence."
+  },
+  "G1-064": {
+    "title": "Writing in the Style of a Little French Poem",
+    "instruction": "Read the rhyme, then add your own line."
+  },
+  "K-097": {
+    "title": "Space: The Sun, the Earth, the Moon and the Stars (Swedish)",
+    "instruction": "Listen. Which one is it? Write 1 to 4. Draw the sky by day and by night."
+  },
+  "K-098": {
+    "title": "A Moon Diary: What Does It Look Like Tonight? (Swedish)",
+    "instruction": "Which moon is round? Circle it. Look at the moon on four evenings and colour."
+  },
+  "K-099": {
+    "title": "Slippery or Rough? We Test Friction (Swedish)",
+    "instruction": "Does the block slide far or stop soon? Guess, test and colour the boxes."
+  },
+  "K-100": {
+    "title": "We Make Up a Game (Swedish)",
+    "instruction": "Choose one picture in every row. Draw your game and agree on a rule."
+  },
+  "K-101": {
+    "title": "Movement Cards: Outside in Sun, Rain, Wind and Snow (Swedish)",
+    "instruction": "Go outside and do the move. Colour the ring. Draw the one you liked best."
+  },
+  "K-102": {
+    "title": "If I Get Lost: Stop at a Tree (Swedish)",
+    "instruction": "Listen to the story. Write 1 to 4. What do we bring to the forest? Circle three."
+  },
+  "K-103": {
+    "title": "Toys, Colours and Clothes Are for Everyone (Swedish)",
+    "instruction": "Listen. Is it fair to everyone? Look, listen and circle the thumb."
+  },
+  "K-104": {
+    "title": "6 February: The Sámi National Day (Swedish)",
+    "instruction": "Colour the flag. Listen. Which picture fits? Write 1, 2 and 3."
+  },
+  "K-105": {
+    "title": "Our Place When Grandma Was Little (Swedish)",
+    "instruction": "Compare the two pictures. Circle four new things. Put a cross on one thing that is still there."
+  },
+  "G1-011": {
+    "title": "Our Spot in Nature: One Place, Four Visits (Swedish)",
+    "instruction": "Fill in the record, draw your spot and tick what you find. Finish the sentence."
+  },
+  "G1-012": {
+    "title": "Return It! The Journey of a Can and a Bottle (Swedish)",
+    "instruction": "Write 1 to 5. What has a deposit? Tick. Work out the deposit."
+  },
+  "G1-013": {
+    "title": "How Does It Open? Hinge, Lock and Zipper (Swedish)",
+    "instruction": "Which part makes it open? Draw lines. Read and tick."
+  },
+  "G1-014": {
+    "title": "Rooster, Hen and Chick: Animal Families on the Farm (Swedish)",
+    "instruction": "What is the young one called? Write the word. Read the riddle and tick."
+  },
+  "G1-015": {
+    "title": "Obstacle Course: Run, Jump, Balance (Swedish)",
+    "instruction": "What is the child doing? Tick. Tick your equipment and draw the course from above."
+  },
+  "G1-016": {
+    "title": "Clap, Stamp, Turn: Beat and Rhythm (Swedish)",
+    "instruction": "Do the row. What comes next? Write the letters. Make two rows of your own."
+  },
+  "G1-017": {
+    "title": "Safe in the Gym: I Look Out for Myself and Others (Swedish)",
+    "instruction": "What is wrong in the gym? Write the letter. Read and tick what is right."
+  },
+  "G1-018": {
+    "title": "Packing for a Trip: Clothes for the Weather (Swedish)",
+    "instruction": "Which clothes for which weather? Tick. What goes in the rucksack? Tick four."
+  },
+  "G1-019": {
+    "title": "Ice on the Lake: Never Without a Grown-Up (Swedish)",
+    "instruction": "Where is the ice often weak? Write the letter. Right or wrong? Tick."
+  },
+  "G1-020": {
+    "title": "Friend Talk: What Is a Real Friend? (Swedish)",
+    "instruction": "Colour a face beside every thought. Talk. Draw a thought that you heard."
+  },
+  "G1-021": {
+    "title": "Who Can? Everyone Can! Girls and Boys (Swedish)",
+    "instruction": "Who can do it? Tick. What does a good friend say? Read and tick."
+  },
+  "G1-022": {
+    "title": "At Home a Hundred Years Ago (Swedish)",
+    "instruction": "What do we use today? Draw lines from the old things."
+  },
+  "G1-023": {
+    "title": "Ramadan and Eid al-Fitr (Swedish)",
+    "instruction": "Listen. Write 1 to 4. Does it belong to the fast or the feast? Tick."
+  },
+  "G1-024": {
+    "title": "Easter: The Story of Jesus and Customs in Sweden (Swedish)",
+    "instruction": "Listen. Write 1 to 4. The story or a custom in Sweden? Tick."
+  },
+  "G1-025": {
+    "title": "Moses and Passover (Swedish)",
+    "instruction": "Listen. Write 1 to 4. What does the food mean? Tick. Draw."
+  },
+  "G1-026": {
+    "title": "Walpurgis Night, 1 May, National Day and Midsummer (Swedish)",
+    "instruction": "When is it and what do people do? Draw lines. Draw a day."
+  },
+  "G1-027": {
+    "title": "Sweden on the Map: Long and Narrow (Swedish)",
+    "instruction": "Colour and put a cross. Write the letter of each city. Is it true? Tick."
+  },
+  "G1-028": {
+    "title": "The Flag, the King and the Three Crowns (Swedish)",
+    "instruction": "Colour the flag. Find it among the Nordic flags. What is it called? Draw lines."
+  },
+  "G1-029": {
+    "title": "Places That Mean Something to Us (Swedish)",
+    "instruction": "Choose a place. Write its name, draw it and finish the sentence."
+  },
+  "G2-016": {
+    "title": "Berries of the Forest: Bilberry, Lingonberry and Cloudberry (Swedish)",
+    "instruction": "Where does the berry grow? Draw lines. Which two are poisonous? Tick."
+  },
+  "G2-017": {
+    "title": "Who Was Here? Gnawed Cones and Other Signs (Swedish)",
+    "instruction": "Read. Who left the sign? Draw lines. Look for signs outdoors."
+  },
+  "G2-018": {
+    "title": "Brain, Heart, Lungs and Stomach: Where Are They? (Swedish)",
+    "instruction": "Read what each organ does. Write the right letter."
+  },
+  "G2-019": {
+    "title": "Why We Sleep: My Sleep in One Week (Swedish)",
+    "instruction": "Colour the hours you slept for a week. Is it true? Tick."
+  },
+  "G2-020": {
+    "title": "A Picture That Moves: Lever and Paper Fastener (Swedish)",
+    "instruction": "Write 1 to 4. Draw your card and mark the pivot. Is it true? Tick."
+  },
+  "G2-021": {
+    "title": "The Dance Program: Repeat and Debug (Swedish)",
+    "instruction": "Which short program does the same? Tick. Draw your own program."
+  },
+  "G2-022": {
+    "title": "Glue, Sew, Nail, Tie: How We Join Materials (Swedish)",
+    "instruction": "How do you join them? Draw lines. Test three joints and tick."
+  },
+  "G2-023": {
+    "title": "What Rots? We Bury Things and Dig Them Up (Swedish)",
+    "instruction": "What will happen? Guess and tick. What do the helpers do? Draw lines."
+  },
+  "G2-024": {
+    "title": "The Game Bank: Describe a Playground Game (Swedish)",
+    "instruction": "Read the card and tick. Fill in a card about a game that you know."
+  },
+  "G2-025": {
+    "title": "Getting Used to Water: Dip, Float, Glide, Swim (Swedish)",
+    "instruction": "Read. Write 1 to 4. Is it safe by the water? Tick."
+  },
+  "G2-026": {
+    "title": "How It Felt: Talking About Five Activities (Swedish)",
+    "instruction": "How did it feel? Colour the words. Finish the sentences and tell a friend."
+  },
+  "G3-021": {
+    "title": "The Big Five: Bear, Wolf, Lynx, Wolverine and Golden Eagle (Swedish)",
+    "instruction": "Read the table about the five predators. Find the answers and tick."
+  },
+  "G3-022": {
+    "title": "The Sea Eagle and the Otter Came Back (Swedish)",
+    "instruction": "Read the text. Write 1 to 5. Find the answers and tick."
+  },
+  "G3-023": {
+    "title": "The Lungs: What Happens When We Breathe? (Swedish)",
+    "instruction": "Write the letter of each part. Count your breaths twice."
+  },
+  "G3-024": {
+    "title": "Bubbles or Layers? We Mix Four Things (Swedish)",
+    "instruction": "Guess, mix and write what happens to four mixtures. Tick."
+  },
+  "G3-025": {
+    "title": "Take the Mixture Apart: Paper Clips, Sand and Salt (Swedish)",
+    "instruction": "Write 1 to 4. Write why it works. Draw the filter and the bowl."
+  },
+  "G3-026": {
+    "title": "Midnight Sun in Kiruna, Short Days in Malmö (Swedish)",
+    "instruction": "Read the table. Colour the bars for Kiruna and Malmö and compare."
+  },
+  "G3-027": {
+    "title": "A Better School Bag (Swedish)",
+    "instruction": "Draw lines. Ask two people, choose a problem and draw your solution."
+  },
+  "G3-028": {
+    "title": "Carl Linnaeus Gave Plants and Animals Names (Swedish)",
+    "instruction": "Read about Linnaeus. Write 1 to 4. Count the stamens."
+  },
+  "G3-029": {
+    "title": "Orienteering in the Schoolyard: Turn the Map (Swedish)",
+    "instruction": "Read the map and tick. Go out and find five controls."
+  },
+  "G3-030": {
+    "title": "We Plan Our Day Outdoors (Swedish)",
+    "instruction": "Read the table. Choose a place, write the plan and tick the rules."
+  },
+  "G3-031": {
+    "title": "Help at the Water: Reach With Something Long (Swedish)",
+    "instruction": "Write 1 to 4. What can you reach out or throw? Tick."
+  },
+  "G3-032": {
+    "title": "Dolmens and Passage Graves: Large Stones That Remember (Swedish)",
+    "instruction": "Read. Write the letter of each part of the grave. Tick."
+  },
+  "G3-033": {
+    "title": "How the World Was Made: Ask and Embla, Gaia and Uranus (Swedish)",
+    "instruction": "Read both stories. Norse or Greek? Tick."
+  },
+  "G3-034": {
+    "title": "When Thor Lost His Hammer (Swedish)",
+    "instruction": "Read. Who gave the day its name? Draw lines. Tick."
+  },
+  "G3-035": {
+    "title": "Icarus Flies Too Close to the Sun (Swedish)",
+    "instruction": "Read. Write the missing words. Find the answers and tick."
+  },
+  "G3-036": {
+    "title": "Why Do We Have Human Rights? (Swedish)",
+    "instruction": "Read and tick. Which right is it? Draw lines."
+  },
+  "G3-037": {
+    "title": "The Riksdag, the Government and the King (Swedish)",
+    "instruction": "Who does it: the Riksdag, the government or the king? Tick."
+  },
+  "G3-038": {
+    "title": "Taxes: We Share the Cost of What We Need (Swedish)",
+    "instruction": "Read. Colour the bars and work out the sums."
+  },
+  "G3-039": {
+    "title": "Free to Think and Speak, but Not Anything Goes (Swedish)",
+    "instruction": "An opinion, or does it hurt or threaten? Tick. What do you say?"
+  },
+  "G3-040": {
+    "title": "The Five National Minorities of Sweden (Swedish)",
+    "instruction": "Read the table about the five minorities. Tick."
+  },
+  "G3-041": {
+    "title": "When the Swedes Moved to America (Swedish)",
+    "instruction": "Read. Why did they move? Tick."
+  },
+  "G3-042": {
+    "title": "Mountains, Forest, Plain and Coast: The Nature of Sweden (Swedish)",
+    "instruction": "Look at the map. Write the right letter. What does it look like? Draw lines."
+  },
+  "G3-043": {
+    "title": "The Good Samaritan (Swedish)",
+    "instruction": "Read. Find the answers and tick."
+  },
+  "G3-044": {
+    "title": "Dilemma: What Would You Do? (Swedish)",
+    "instruction": "Read. Write a reason for and against each choice."
+  },
+  "G2-027": {
+    "title": "When Someone Has Died: Grief and Memories (Swedish)",
+    "instruction": "Read and tick. How can you remember someone? Draw lines."
+  },
+  "G2-028": {
+    "title": "The Nordic Countries: Capital, Language and Flag (Swedish)",
+    "instruction": "Which letter has the country on the map? Write. Write the capitals."
+  },
+  "G2-029": {
+    "title": "The Swedish Landscapes and Their Animals (Swedish)",
+    "instruction": "Find the landscapes on a map. Write the numbers. Draw lines."
+  },
+  "G2-030": {
+    "title": "Abraham: One Story, Three Religions (Swedish)",
+    "instruction": "Read. Write 1, 2 and 3. What is he called? Draw lines."
+  },
+  "G2-031": {
+    "title": "Muhammad and the Quran (Swedish)",
+    "instruction": "Read. Write 1 to 4. Answer the question."
+  },
+  "G2-032": {
+    "title": "The Golden Rule (Swedish)",
+    "instruction": "Read the rule in four ways. What do you do? Tick."
+  },
+  "G2-033": {
+    "title": "School a Hundred Years Ago (Swedish)",
+    "instruction": "Only then, only now or both? Tick. Answer the question."
+  },
+  "G2-034": {
+    "title": "The Map in My Head (Swedish)",
+    "instruction": "Tick. Draw your map from memory. What did you forget? Write."
+  },
+  "G2-035": {
+    "title": "The Land That Rises: Mooring Rings in the Forest (Swedish)",
+    "instruction": "What happens? Write 1 to 4. Is it true? Tick."
+  },
+  "G1-163": {
+    "title": "Sound Dictation: Listen, Chop and Write (Dutch)",
+    "instruction": "Listen, chop the word into sounds and write it."
+  },
+  "G1-164": {
+    "title": "Melk, Arm, Wolk: Words with an Extra Sound (Dutch)",
+    "instruction": "Write the word without the extra sound you hear."
+  },
+  "G1-165": {
+    "title": "Words That Start with Sch (Dutch)",
+    "instruction": "Read and write the words with sch."
+  },
+  "G1-166": {
+    "title": "Words with Ng and Nk (Dutch)",
+    "instruction": "Listen: ng or nk? Write the word."
+  },
+  "G1-167": {
+    "title": "Words with Aai, Ooi and Oei (Dutch)",
+    "instruction": "Read and write the words with aai, ooi and oei."
+  },
+  "G1-168": {
+    "title": "Words with Eer, Oor and Eur (Dutch)",
+    "instruction": "Read and write the words with eer, oor and eur."
+  },
+  "G1-169": {
+    "title": "Words with Eeuw, Ieuw and Uw (Dutch)",
+    "instruction": "Read and write the words with eeuw, ieuw and uw."
+  },
+  "G1-170": {
+    "title": "Two-Syllable Words with a Soft E (Dutch)",
+    "instruction": "Mark the syllables and read the word."
   }
 }

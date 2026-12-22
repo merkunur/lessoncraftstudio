@@ -550,30 +550,6 @@
     },
     {
       "a": {
-        "vocabKey": "blue",
-        "word": "blå",
-        "pic": {
-          "theme": "colors",
-          "noun": "blue"
-        }
-      },
-      "aStem": null,
-      "link": "",
-      "b": {
-        "vocabKey": null,
-        "word": "bär"
-      },
-      "whole": {
-        "word": "blåbär",
-        "vocabKey": "blueberry",
-        "scale": 1
-      },
-      "hubSide": "b",
-      "opaque": false,
-      "picOpened": true
-    },
-    {
-      "a": {
         "vocabKey": "sun",
         "word": "sol",
         "pic": {

@@ -10426,6 +10426,478 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "MM.M5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "MM.M5.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and colours one of two equal halves of a shape or a thing and shares a small number of things equally between two.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:guess-and-check": {
+   "rows": [
+    {
+     "id": "M.CE1.37",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word problem is solved by trying a number, writing in a table whether it gives too much or too little, and trying again.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:choose-a-strategy": {
+   "rows": [
+    {
+     "id": "M.CE2.30",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.32",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses a way to solve a word problem, solves it, writes the answer as a sentence, judges whether it is reasonable and compares two ways.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:always-sometimes-never": {
+   "none": "no goal of this curriculum for these grades asks for a general statement to be tested and justified",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:four-representations": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "ML.M5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:letters-that-change-sound": {
+   "rows": [
+    {
+     "id": "F.CP.58",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and sorts French words in which c, g and s change their sound with the letters around them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:copy-words-and-sentences": {
+   "rows": [
+    {
+     "id": "F.CP.30",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.31",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.33",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child copies words and short sentences in joined handwriting without a mistake and compares them with the model.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:dictation": {
+   "rows": [
+    {
+     "id": "F.CP.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.28",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.29",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.56",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes dictated syllables, words and a short sentence and checks them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:read-with-punctuation": {
+   "rows": [
+    {
+     "id": "F.CP.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a short text aloud and lets the voice follow the full stop, the question mark and the exclamation mark.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:tu-or-vous": {
+   "rows": [
+    {
+     "id": "F.CP.46",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.55",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child decides whom one addresses with tu and whom with vous and chooses the fitting sentence.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:write-in-the-style-of": {
+   "rows": [
+    {
+     "id": "F.CP.37",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.36",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child takes the pattern of a short text and writes new lines of its own on it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:accents": {
+   "rows": [
+    {
+     "id": "F.CP.57",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and writes French words with é, è, ê and ç and sorts them by the sound the accent marks.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:who-does-the-action": {
+   "rows": [
+    {
+     "id": "F.CP.68",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.61",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.69",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the verb in a short sentence and who does the action.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:to-be-and-to-have": {
+   "rows": [
+    {
+     "id": "F.CP.70",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.69",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child completes sentences with the present forms of être and avoir.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:agreement-chain": {
+   "rows": [
+    {
+     "id": "F.CP.67",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.61",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child changes a noun to the plural and makes the article and the adjective follow it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:negative-sentences": {
+   "rows": [
+    {
+     "id": "F.CP.63",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child turns a sentence into the negative with ne … pas and back again.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:silent-final-letters": {
+   "rows": [
+    {
+     "id": "F.CP.59",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.28",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the last letter of a French word that is written and not heard, with the help of a word of the same family.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:compound-or-two-words": {
+   "none": "no goal of this curriculum for these grades names how compound words are built or written",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:group-discussion": {
+   "rows": [
+    {
+     "id": "F.CE2.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.25",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a small group the child gives an opinion with reasons, listens, asks a question and comments on what others say.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:mind-map": {
+   "rows": [
+    {
+     "id": "F.CE2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts the key words of a factual text into the branches of a mind map, makes a map of its own and retells the text from it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:sin-or-hans": {
+   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:de-or-dem": {
+   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:paragraphs": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "HG.CP.H1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "HG.CP.H1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:slippery-or-rough": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:same-spot-four-seasons": {
+   "rows": [
+    {
+     "id": "HG.CP.H1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CP.H1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at one spot outdoors in each season, counts and draws what is there and compares the four pictures.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:farm-animal-families": {
+   "rows": [
+    {
+     "id": "C1.6.1.M3.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child gives the farm animals their names for mother, father and young and guesses them from riddles.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:hinge-lock-zipper": {
+   "rows": [
+    {
+     "id": "QM.3.C1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds out how a hinge, a lock and a zipper work and matches everyday things to the mechanism that opens them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:deposit-return": {
+   "rows": [
+    {
+     "id": "ST.CP.V5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a can from the shop to the new can, sorts what carries a deposit and works out the deposit in kronor.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:things-for-everyone": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sami-national-day": {
+   "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:sweden-first-map": {
+   "none": "a first map of Sweden: no goal of this curriculum for these grades asks for a map of another country",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:places-that-matter": {
+   "rows": [
+    {
+     "id": "HG.CP.G1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells about and draws a place that matters to it, says why, and finds it on a map.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:home-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the things of a home a hundred years ago with those that do the same work now and compares what children did.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:easter-story-and-customs": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ramadan-and-eid": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:valborg-to-midsummer": {
+   "none": "Swedish customs of the calendar: no goal of this curriculum names them",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:flag-and-national-symbols": {
+   "none": "the goal of this curriculum on national symbols names those of its own country, not the Swedish ones",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:everyone-can": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:philosophical-circle": {
+   "none": "no goal of this curriculum for these grades names a conversation about questions of life",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:moses-and-pesach": {
+   "none": "no goal of the documents registered here names religions or festivals",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:move-in-all-weathers": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:lost-in-the-forest": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:invent-a-game": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ice-on-the-lake": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:movement-course": {
+   "none": "physical education is not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:safe-in-the-gym": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:rhythm-cards": {
+   "none": "art, music and film are not among the subjects registered for this curriculum",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:pack-for-a-trip": {
+   "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sound-story": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:film-storyboard": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:art-materials-and-tools": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:picture-talk": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:words-affect-others": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
   }
  }
 }

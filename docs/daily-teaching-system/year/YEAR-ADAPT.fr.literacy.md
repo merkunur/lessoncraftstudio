@@ -7,10 +7,10 @@
 | Grade | Units | Weeks | Lessons | Existing | Sibling | NEEDS | Number asked |
 |---|---|---|---|---|---|---|---|
 | GS (grande section, band K) | 13 | 36 | 88 | 29 | 38 | 21 | 77 |
-| CP (grade 1) | 14 | 36 | 107 | 35 | 25 | 47 | 78 |
+| CP (grade 1) | 14 | 36 | 109 | 31 | 25 | 53 | 78 |
 | CE1 (grade 2) | 15 | 36 | 101 | 37 | 41 | 23 | 74 |
 | CE2 (grade 3) | 15 | 36 | 98 | 3 | 68 | 27 | 74 |
-| CP + CE1 + CE2 | | | 306 | | | | 226 |
+| CP + CE1 + CE2 | | | 308 | | | | 226 |
 
 Every one of the 258 lines (76 maternelle, 182 cycle 2) stands on at least one lesson. **Rulings proposed: none.** Lines of a social or practical kind (choosing a book, taking part in a debate, learning a text by heart) have a lesson whose page prepares or records the act.
 
@@ -25,12 +25,18 @@ Taken stage for stage from `scripts/readers/scope.fr.js` (read on 2026-12-21), s
 | Period | Reader stages | Lessons |
 |---|---|---|
 | P1 | 1-3 | a, i, o · u, é · l, r · s, m · f, e · ch, ou · v, j |
-| P2 | 4-6 | n, p · t · d, b · on, om · an, am |
-| P3 | 7-10 | c, k, qu · g, gu · è, ê, e de elle et mer · oi · eu, œu · z, s, y |
-| P4 | 11-14 | in, im, un · ain, ein · au, eau · en, em · ai, ei, h · c, ç · g, ge |
-| P5 | 15-18 | er, ez, et · gn · ill · ail, eil, euil, ouil · ien, oin, ph · y, x, w, tion |
+| P2 | 4-6 | n, p · t · d · on, om · b · an, am |
+| P3 | 7-14 | c, k, qu · g, gu · è, ê, e de elle et mer · oi · eu, œu · b ou d (révision) · z, s, y · in, im, un · ain, ein · au, eau · en, em · ai, ei, h · c, ç · g, ge |
+| P4 | 15-18 | er, ez, et · gn · ill · ail, eil, euil, ouil · ien, oin, ph · y, x, w, tion |
+| P5 | all books | no new sound: the published pages with free vocabulary (read and do, true or false, cloze, word order, question words), grammar, first texts |
+
+b and d are never taught in one lesson (native review of the readers, 2026-12-21): d comes with stage 5, b after "on, om" in stage 6; the page "b ou d ?" follows in P3, when both are firm.
 
 Silent letters are printed grey as in the readers from the first card on; the lesson on them stands in P3. The programme asks 12 to 15 correspondences by the end of P1: the seven lessons give 15.
+
+Places of the published pages (native review of fr-lit-1, 2026-12-21): a page whose words need the sounds of lesson N stands after lesson N. So the unit "Lire et construire des phrases" is in P5 and the last two sound units come one period earlier (P3, P4); every period keeps its number of lessons (17, 14, 28, 25, 25). In P3 the sentences are read on the new pages (Je lis avec…, Copier sans erreur, Ma voix suit la ponctuation) and G2-638. Read by the teacher, not alone: the consigne of G2-377, the words of G1-293, G1-300, G1-292, K-306, K-348 (P3), the first names of G1-352, G1-371, G1-372.
+
+Spelling: the traditional spelling everywhere (boîte, maîtresse, goûter, s'il vous plaît), never mixed with the rectified one (boite, maitresse), which the 2024 programme prints; both are accepted in a pupil's work.
 
 Other fixed choices: cursive lower case by movement families in GS, on Seyès lines from CP (order of G2-377), capitals in CE1; traditional spelling as on the rest of the French site; grammar terms of the 2024 programme (types: déclarative, interrogative, impérative; forms: négative, exclamative).
 
@@ -193,112 +199,114 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 
 ### CP (grade 1)
 
-#### 1. fr1-lit-bienvenue-au-cp · Bienvenue au CP : écouter, parler, entrer dans l'écrit · 6 lessons, 2 weeks (P1, sept.-oct.)
+#### 1. fr1-lit-bienvenue-au-cp · Bienvenue au CP : écouter, parler, entrer dans l'écrit · 5 lessons, 2 weeks (P1, sept.-oct.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
 | 1 | 1:talk-rules#regles-de-parole | G1-679 | sibling | Écouter, attendre son tour, donner son avis | F.CP.45 |
-| 2 | K:all-about-me-personal#je-sais-faire | K-345, K-342 | existing | Ce que je sais faire, ce que je veux apprendre | F.CP.42 |
-| 3 | K:spoken-written-words#lettre-mot-phrase | G1-685 | sibling | Une lettre, un mot, une phrase | F.CP.60 |
-| 4 | K:vowels-consonants#voyelles-et-consonnes | K-230 | existing | Voyelles et consonnes | F.CP.25 |
-| 5 | 1:syllables-split#les-syllabes-du-mot | G1-305, G1-326 | existing | J'entends et je découpe les syllabes | F.CP.8 |
-| 6 | K:story-questions#j-ecoute-une-histoire | G1-687 | sibling | J'écoute une histoire et je retiens l'essentiel | F.CP.41 · F.CP.14 |
+| 2 | K:spoken-written-words#lettre-mot-phrase | G1-685 | sibling | Une lettre, un mot, une phrase | F.CP.60 |
+| 3 | K:vowels-consonants#voyelles-et-consonnes | K-230 | existing | Voyelles et consonnes | F.CP.25 |
+| 4 | 1:syllables-split#les-syllabes-du-mot | G1-305, G1-326 | existing | J'entends et je découpe les syllabes | F.CP.8 |
+| 5 | K:story-questions#j-ecoute-une-histoire | G1-687 | sibling | J'écoute une histoire et je retiens l'essentiel | F.CP.41 · F.CP.14 |
 
-#### 2. fr1-lit-premiers-sons · Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j · 11 lessons, 5 weeks (P1, sept.-oct.)
+#### 2. fr1-lit-premiers-sons · Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j · 12 lessons, 5 weeks (P1, sept.-oct.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
-| 1 | 1:letter-sound-intro#son-a-i-o | fr-literacy-16 + fr-literacy-17 (a, i, o) | NEEDS | Les sons [a], [i], [o] | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 2 | 1:letter-sound-intro#son-u-e-accent | fr-literacy-16 + fr-literacy-17 (u, é) | NEEDS | Les sons [u] et [é] | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 3 | 1:letter-sound-intro#son-l-r | fr-literacy-16 + fr-literacy-17 (l, r) | NEEDS | Les sons [l] et [r] : la, li, ra, ri | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 4 | 1:letter-sound-intro#son-s-m | fr-literacy-16 + fr-literacy-17 (s, m) | NEEDS | Les sons [s] et [m] : si, ami | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 5 | 1:letter-sound-intro#son-f-e | fr-literacy-16 + fr-literacy-17 (f, e) | NEEDS | Le son [f] et la lettre e : le, fil, lune | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 6 | 1:letter-sound-intro#son-ch-ou | fr-literacy-16 + fr-literacy-17 (ch, ou) | NEEDS | Les sons [ch] et [ou] : chou, roue | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 7 | 1:letter-sound-intro#son-v-j | fr-literacy-16 + fr-literacy-17 (v, j) | NEEDS | Les sons [v] et [j] : vélo, joue | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 1 | 1:letter-sound-intro#son-a-i-o | fr-literacy-16 + fr-literacy-17 (a, i, o) | NEEDS | Les sons « a », « i », « o » | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 2 | 1:letter-sound-intro#son-u-e-accent | fr-literacy-16 + fr-literacy-17 (u, é) | NEEDS | Les sons « u » et « é » | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 3 | 1:letter-sound-intro#son-l-r | fr-literacy-16 + fr-literacy-17 (l, r) | NEEDS | Les sons « l » et « r » : la, li, ra, ri | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 4 | 1:letter-sound-intro#son-s-m | fr-literacy-16 + fr-literacy-17 (s, m) | NEEDS | Les sons « s » et « m » : si, ami | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 5 | 1:letter-sound-intro#son-f-e | fr-literacy-16 + fr-literacy-17 (f, e) | NEEDS | Le son « f » et la lettre e : le, fil, lune | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 6 | 1:letter-sound-intro#son-ch-ou | fr-literacy-16 + fr-literacy-17 (ch, ou) | NEEDS | Les sons « ch » et « ou » : chou, roue | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 7 | 1:letter-sound-intro#son-v-j | fr-literacy-16 + fr-literacy-17 (v, j) | NEEDS | Les sons « v » et « j » : vélo, joue | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
 | 8 | K:segment-phonemes#une-case-par-son | K-318, K-329 | existing | Une case pour chaque son | F.CP.27 |
-| 9 | K:sight-words-reading#premiers-mots-outils | K-389, K-392 | existing | Mes premiers mots-outils : et, est, un, une, les | F.CP.5 |
-| 10 | 1:dictation#dictee-de-syllabes | fr-literacy-18 (dictée de syllabes) | NEEDS | Dictée de syllabes et de petits mots | F.CP.29 · F.CP.27 |
-| 11 | K:read-decodable-text#mon-premier-livre | K-628 | sibling | Je lis tout seul mon premier petit livre | F.CP.10 · F.CP.9 |
+| 9 | K:cvc-build#construire-le-mot | K-231, K-224 | existing | Je construis le mot, je complète le mot | F.CP.27 |
+| 10 | K:sight-words-reading#premiers-mots-outils | fr-literacy-17 (v, j) | NEEDS | Mes premiers mots-outils dans des phrases | F.CP.5 |
+| 11 | 1:dictation#dictee-de-syllabes | fr-literacy-18 (dictée de syllabes) | NEEDS | Dictée de syllabes et de petits mots | F.CP.29 · F.CP.27 |
+| 12 | K:read-decodable-text#mon-premier-livre | K-628 | sibling | Je lis tout seul mon premier petit livre | F.CP.10 · F.CP.9 |
 
-#### 3. fr1-lit-sons-n-p-t-d-b-on-an · De nouveaux sons : n, p, t, d, b, on, an · 7 lessons, 5 weeks (P2, nov.-déc.)
+#### 3. fr1-lit-sons-n-p-t-d-b-on-an · De nouveaux sons : n, p, t, d, b, on, an · 9 lessons, 5 weeks (P2, nov.-déc.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
-| 1 | 1:letter-sound-intro#son-n-p | fr-literacy-16 + fr-literacy-17 (n, p) | NEEDS | Les sons [n] et [p] | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 2 | 1:letter-sound-intro#son-t | fr-literacy-16 + fr-literacy-17 (t) | NEEDS | Le son [t] | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 3 | 1:letter-sound-intro#son-d-b | fr-literacy-16 + fr-literacy-17 (d, b) | NEEDS | Les sons [d] et [b], sans les confondre | F.CP.1 · F.CP.4 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 4 | 1:letter-sound-intro#son-on | fr-literacy-16 + fr-literacy-17 (on, om) | NEEDS | Le son [on] : on, om | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 5 | 1:letter-sound-intro#son-an | fr-literacy-16 + fr-literacy-17 (an, am) | NEEDS | Le son [an] : an, am | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 6 | K:word-sentence-tracing#le-mot-du-jour | K-388, K-391 | existing | Le mot du jour : des, mes, dans, sur, pour | F.CP.5 · F.CP.56 |
-| 7 | K:read-decodable-text#un-livre-dechiffrable | K-628 | sibling | Je lis un petit livre et je le raconte | F.CP.10 · F.CP.9 |
+| 1 | 1:letter-sound-intro#son-n-p | fr-literacy-16 + fr-literacy-17 (n, p) | NEEDS | Les sons « n » et « p » | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 2 | 1:letter-sound-intro#son-t | fr-literacy-16 + fr-literacy-17 (t) | NEEDS | Le son « t » | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 3 | 1:letter-sound-intro#son-d | fr-literacy-16 + fr-literacy-17 (d) | NEEDS | Le son « d » | F.CP.1 · F.CP.4 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 4 | 1:letter-sound-intro#son-on | fr-literacy-16 + fr-literacy-17 (on, om) | NEEDS | Le son « on » : on, om | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 5 | 1:letter-sound-intro#son-b | fr-literacy-16 + fr-literacy-17 (b) | NEEDS | Le son « b » | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 6 | 1:letter-sound-intro#son-an | fr-literacy-16 + fr-literacy-17 (an, am) | NEEDS | Le son « an » : an, am | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 7 | K:sight-words-reading#des-mots-outils-dans-un-texte | fr-literacy-17 (an, am) | NEEDS | Le mot du jour : des mots-outils dans un petit texte | F.CP.5 |
+| 8 | K:read-decodable-text#je-lis-une-petite-histoire | fr-literacy-17 (b) | NEEDS | Je lis tout seul une petite histoire | F.CP.10 · F.CP.9 |
+| 9 | K:read-decodable-text#un-livre-dechiffrable | K-628 | sibling | Je lis un petit livre et je le raconte | F.CP.10 · F.CP.9 |
 
-#### 4. fr1-lit-cursive-et-copie · Écrire en cursive et copier · 6 lessons, 2 weeks (P2, nov.-déc.)
+#### 4. fr1-lit-cursive-et-copie · Écrire en cursive et copier · 5 lessons, 2 weeks (P2, nov.-déc.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
 | 1 | 2:cursive-writing#minuscules-cursives | G2-377 | existing | Les minuscules cursives sur les lignes Seyès | F.CP.25 |
-| 2 | 2:cursive-writing#attacher-les-lettres | G2-385, G2-386 | existing | J'attache les lettres : ou, on, ch, br | F.CP.26 |
-| 3 | 2:read-cursive#lire-la-cursive | G2-387 | existing | Je lis un mot écrit en cursive | F.CP.25 |
-| 4 | 1:copy-words-and-sentences#copier-des-mots | fr-literacy-19 (des mots) | NEEDS | Copier un mot : je lis, je retiens, je cache, j'écris | F.CP.30 · F.CP.32 · F.CP.33 |
-| 5 | 1:copy-words-and-sentences#copier-une-phrase | fr-literacy-19 (une phrase) | NEEDS | Copier une phrase par groupes de mots | F.CP.31 · F.CP.32 · F.CP.33 |
-| 6 | K:spaces-between-words#l-espace-entre-les-mots | G1-730 | sibling | Un espace entre les mots | F.CP.60 |
+| 2 | 2:cursive-writing#lettres-attachees-on-ou-ch | fr-literacy-16 (on, om) | NEEDS | J'écris les lettres attachées : on, ou, ch | F.CP.26 · F.CP.25 |
+| 3 | 1:copy-words-and-sentences#copier-des-mots | fr-literacy-19 (des mots) | NEEDS | Copier un mot : je lis, je retiens, je cache, j'écris | F.CP.30 · F.CP.32 · F.CP.33 |
+| 4 | 1:copy-words-and-sentences#copier-une-phrase | fr-literacy-19 (une phrase) | NEEDS | Copier une phrase par groupes de mots | F.CP.31 · F.CP.32 · F.CP.33 |
+| 5 | K:spaces-between-words#l-espace-entre-les-mots | G1-730 | sibling | Un espace entre les mots | F.CP.60 |
 
-#### 5. fr1-lit-sons-c-g-e-oi-eu-z · Encore des sons : c, qu, g, è, oi, eu, z · 12 lessons, 3 weeks (P3, janv.-févr.)
+#### 5. fr1-lit-sons-c-g-e-oi-eu-z · Encore des sons : c, qu, g, è, oi, eu, z · 10 lessons, 3 weeks (P3, janv.-févr.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
-| 1 | 1:letter-sound-intro#son-k | fr-literacy-16 + fr-literacy-17 (c, k, qu) | NEEDS | Le son [k] : c, k, qu | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 2 | 1:letter-sound-intro#son-g | fr-literacy-16 + fr-literacy-17 (g, gu) | NEEDS | Le son [g] : g, gu | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 3 | 1:letter-sound-intro#son-e-ouvert | fr-literacy-16 + fr-literacy-17 (è, ê, e de elle et mer) | NEEDS | Le son [è] : è, ê et le e de elle et de mer | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 4 | 1:letter-sound-intro#son-oi | fr-literacy-16 + fr-literacy-17 (oi) | NEEDS | Le son [oi] | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 5 | 1:letter-sound-intro#son-eu | fr-literacy-16 + fr-literacy-17 (eu, œu) | NEEDS | Le son [eu] : eu, œu | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 6 | 1:letter-sound-intro#son-z | fr-literacy-16 + fr-literacy-17 (z, s, y) | NEEDS | z et s entre deux voyelles : zoo, rose ; y : stylo | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 1 | 1:letter-sound-intro#son-k | fr-literacy-16 + fr-literacy-17 (c, k, qu) | NEEDS | Le son « k » : c, k, qu | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 2 | 1:letter-sound-intro#son-g | fr-literacy-16 + fr-literacy-17 (g, gu) | NEEDS | Le son « g » : g, gu | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 3 | 1:letter-sound-intro#son-e-ouvert | fr-literacy-16 + fr-literacy-17 (è, ê, e de elle et mer) | NEEDS | Le son « è » : è, ê et le e de elle et de mer | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 4 | 1:letter-sound-intro#son-oi | fr-literacy-16 + fr-literacy-17 (oi) | NEEDS | Le son « oi » | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 5 | 1:letter-sound-intro#son-eu | fr-literacy-16 + fr-literacy-17 (eu, œu) | NEEDS | Le son « eu » : eu, œu | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 6 | 1:letter-sound-intro#son-b-ou-d | fr-literacy-16 + fr-literacy-17 (b ou d) | NEEDS | b ou d ? Je ne les confonds plus | F.CP.1 · F.CP.3 · F.CP.25 · F.CP.27 |
+| 7 | 1:letter-sound-intro#son-z | fr-literacy-16 + fr-literacy-17 (z, s, y) | NEEDS | z et s entre deux voyelles : zoo, rose ; y : stylo | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 8 | 1:silent-final-letters#lettres-finales-muettes | fr-literacy-23 | NEEDS | chat, chaton : la lettre que je n'entends pas | F.CP.4 · F.CP.59 · F.CP.28 |
+| 9 | 2:sentence-types#point-question-exclamation | G2-638 | sibling | Point, point d'interrogation, point d'exclamation | F.CP.62 · F.CP.12 |
+| 10 | 1:read-with-punctuation#lire-la-ponctuation | fr-literacy-20 | NEEDS | Ma voix suit la ponctuation | F.CP.12 · F.CP.13 |
+
+#### 6. fr1-lit-sons-in-au-en-ai-c-g-doux · Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge · 11 lessons, 3 weeks (P3, janv.-févr.)
+
+| # | point | pages | kind | title | line |
+|---|---|---|---|---|---|
+| 1 | 1:letter-sound-intro#son-in | fr-literacy-16 + fr-literacy-17 (in, im, un) | NEEDS | Le son « in » : in, im ; un | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 2 | 1:letter-sound-intro#son-ain-ein | fr-literacy-16 + fr-literacy-17 (ain, ein) | NEEDS | Encore « in » : ain, ein | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 3 | 1:letter-sound-intro#son-o-au-eau | fr-literacy-16 + fr-literacy-17 (au, eau) | NEEDS | Le son « o » : au, eau | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 4 | 1:letter-sound-intro#son-en-em | fr-literacy-16 + fr-literacy-17 (en, em) | NEEDS | Encore « an » : en, em | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 5 | 1:letter-sound-intro#son-ai-ei | fr-literacy-16 + fr-literacy-17 (ai, ei, h) | NEEDS | Le son « è » : ai, ei ; la lettre h | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 6 | 1:word-families-syllable-reading#lire-le-tableau-de-syllabes | G1-330, G1-306, G1-332 | existing | Je lis le tableau de syllabes | F.CP.2 · F.CP.8 |
+| 7 | 1:letter-sound-intro#c-doux | fr-literacy-16 + fr-literacy-17 (c, ç) | NEEDS | c qui fait « s » et ç | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 8 | 1:letter-sound-intro#g-doux | fr-literacy-16 + fr-literacy-17 (g, ge) | NEEDS | g qui fait « j » et ge | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 9 | 1:letters-that-change-sound#s-c-g-selon-la-lettre | fr-literacy-21 | NEEDS | s, c, g : je regarde les lettres d'à côté | F.CP.58 |
+| 10 | 1:accents#les-accents | fr-literacy-24 | NEEDS | Accent aigu, accent grave, accent circonflexe | F.CP.57 |
+| 11 | 2:cursive-writing#attacher-les-lettres | G2-385, G2-386 | existing | J'attache les lettres : ou, on, ch, br | F.CP.26 |
+
+#### 7. fr1-lit-nom-determinant-accords · Le nom et ses compagnons : masculin, féminin, singulier, pluriel · 7 lessons, 2 weeks (P3, janv.-févr.)
+
+| # | point | pages | kind | title | line |
+|---|---|---|---|---|---|
+| 1 | 1:word-classes#nom-ou-verbe | G1-293, G1-300 | existing | Nom, verbe ou adjectif ? | F.CP.64 · F.CP.50 |
+| 2 | 1:articles#un-ou-une | G1-292 | existing | Masculin ou féminin : un ou une ? | F.CP.65 |
+| 3 | K:articles#le-la-les-determinants | K-306, K-348 | existing | Le, la, un, une : les petits mots devant le nom | F.CP.64 · F.CP.61 |
+| 4 | K:singular-plural#singulier-pluriel | K-287, K-314 | existing | Un chat, des chats : le s du pluriel | F.CP.66 |
+| 5 | K:singular-plural#du-pluriel-au-singulier | K-313, K-316 | existing | Des fleurs, une fleur : retour au singulier | F.CP.66 |
+| 6 | 1:agreement-chain#la-chaine-d-accords | fr-literacy-22 | NEEDS | Un petit chat, une petite souris, les petits chats | F.CP.67 · F.CP.61 |
+| 7 | 1:pronouns#je-tu-il-elle | G1-352 | existing | Il, elle, ils, elles : les pronoms personnels | F.CP.64 |
+
+#### 8. fr1-lit-sons-er-gn-ill-ail-ien · Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion · 10 lessons, 3 weeks (P4, mars-avril)
+
+| # | point | pages | kind | title | line |
+|---|---|---|---|---|---|
+| 1 | 1:letter-sound-intro#son-er-ez-et | fr-literacy-16 + fr-literacy-17 (er, ez, et) | NEEDS | À la fin du mot : er, ez, et | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 2 | 1:letter-sound-intro#son-gn | fr-literacy-16 + fr-literacy-17 (gn) | NEEDS | Le son « gn » | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 3 | 1:letter-sound-intro#son-ill | fr-literacy-16 + fr-literacy-17 (ill) | NEEDS | ill : fille, bille, papillon | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 4 | 1:letter-sound-intro#son-ail-eil-euil | fr-literacy-16 + fr-literacy-17 (ail, eil, euil, ouil) | NEEDS | ail, eil, euil, ouil : portail, soleil, écureuil, grenouille | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 5 | 1:letter-sound-intro#son-ien-oin-ph | fr-literacy-16 + fr-literacy-17 (ien, oin, ph) | NEEDS | ien, oin, ph : chien, foin, phare | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
+| 6 | 1:letter-sound-intro#y-x-w-tion | fr-literacy-16 + fr-literacy-17 (y, x, w, tion) | NEEDS | y, x, w, tion : crayon, taxi, kiwi, addition | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
 | 7 | 1:digraphs#ou-on-oi | G1-380, G1-392 | existing | ou, on ou oi ? | F.CP.3 |
-| 8 | 1:word-families-syllable-reading#lire-le-tableau-de-syllabes | G1-330, G1-306 | existing | Je lis le tableau de syllabes | F.CP.2 · F.CP.8 |
-| 9 | 1:word-families-syllable-reading#assembler-deux-syllabes | G1-331, G1-332 | existing | J'assemble deux syllabes, je lis le mot | F.CP.2 · F.CP.27 |
-| 10 | 1:word-families-syllable-reading#syllabes-a-deux-consonnes | G1-333 | existing | bra, blé, cri, tro : deux consonnes au début | F.CP.2 · F.CP.8 |
-| 11 | K:cvc-build#construire-le-mot | K-231, K-224 | existing | Je construis le mot, je complète le mot | F.CP.27 |
-| 12 | 1:silent-final-letters#lettres-finales-muettes | fr-literacy-23 | NEEDS | chat, chaton : la lettre que je n'entends pas | F.CP.4 · F.CP.59 · F.CP.28 |
-
-#### 6. fr1-lit-lire-des-phrases · Lire et construire des phrases · 7 lessons, 2 weeks (P3, janv.-févr.)
-
-| # | point | pages | kind | title | line |
-|---|---|---|---|---|---|
-| 1 | 1:read-and-follow#lis-et-colorie | G1-251, G1-338 | existing | Je lis la phrase et je fais ce qu'elle dit | F.CP.2 · F.CP.19 |
-| 2 | 1:read-and-follow#vrai-ou-faux | G1-341, G1-308 | existing | Vrai ou faux ? Je relis pour vérifier | F.CP.18 · F.CP.2 |
-| 3 | 1:cloze#phrases-a-trous | G1-350, G1-368 | existing | Le mot qui manque | F.CP.2 |
-| 4 | 1:unscramble-sentence#phrases-melangees | G1-282, G1-249 | existing | Je remets la phrase dans l'ordre | F.CP.60 · F.CP.35 |
-| 5 | 1:question-words#qui-que-ou | G1-353, G1-373 | existing | Qui ? Que ? Où ? Je comprends la question | F.CP.62 |
-| 6 | 2:sentence-types#point-question-exclamation | G2-638 | sibling | Point, point d'interrogation, point d'exclamation | F.CP.62 · F.CP.12 |
-| 7 | 1:read-with-punctuation#lire-la-ponctuation | fr-literacy-20 | NEEDS | Ma voix suit la ponctuation | F.CP.12 · F.CP.13 |
-
-#### 7. fr1-lit-nom-determinant-accords · Le nom et ses compagnons : masculin, féminin, singulier, pluriel · 8 lessons, 2 weeks (P3, janv.-févr.)
-
-| # | point | pages | kind | title | line |
-|---|---|---|---|---|---|
-| 1 | 1:word-classes#nom-ou-verbe | G1-293 | existing | Nom ou verbe ? | F.CP.64 · F.CP.50 |
-| 2 | 1:word-classes#nom-ou-adjectif | G1-300 | existing | Nom ou adjectif ? | F.CP.64 |
-| 3 | 1:articles#un-ou-une | G1-292 | existing | Masculin ou féminin : un ou une ? | F.CP.65 |
-| 4 | K:articles#le-la-les-determinants | K-306, K-348 | existing | Le, la, un, une : les petits mots devant le nom | F.CP.64 · F.CP.61 |
-| 5 | K:singular-plural#singulier-pluriel | K-287, K-314 | existing | Un chat, des chats : le s du pluriel | F.CP.66 |
-| 6 | K:singular-plural#du-pluriel-au-singulier | K-313, K-316 | existing | Des fleurs, une fleur : retour au singulier | F.CP.66 |
-| 7 | 1:agreement-chain#la-chaine-d-accords | fr-literacy-22 | NEEDS | Un petit chat, une petite chatte, des petits chats | F.CP.67 · F.CP.61 |
-| 8 | 1:pronouns#je-tu-il-elle | G1-352 | existing | Il, elle, ils, elles : les pronoms personnels | F.CP.64 |
-
-#### 8. fr1-lit-sons-in-au-en-ai-c-g-doux · Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge · 10 lessons, 3 weeks (P4, mars-avril)
-
-| # | point | pages | kind | title | line |
-|---|---|---|---|---|---|
-| 1 | 1:letter-sound-intro#son-in | fr-literacy-16 + fr-literacy-17 (in, im, un) | NEEDS | Le son [in] : in, im ; un | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 2 | 1:letter-sound-intro#son-ain-ein | fr-literacy-16 + fr-literacy-17 (ain, ein) | NEEDS | Encore [in] : ain, ein | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 3 | 1:letter-sound-intro#son-o-au-eau | fr-literacy-16 + fr-literacy-17 (au, eau) | NEEDS | Le son [o] : au, eau | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 4 | 1:letter-sound-intro#son-en-em | fr-literacy-16 + fr-literacy-17 (en, em) | NEEDS | Encore [an] : en, em | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 5 | 1:letter-sound-intro#son-ai-ei | fr-literacy-16 + fr-literacy-17 (ai, ei, h) | NEEDS | Le son [è] : ai, ei ; la lettre h | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 6 | 1:letter-sound-intro#c-doux | fr-literacy-16 + fr-literacy-17 (c, ç) | NEEDS | c qui fait [s] et ç | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 7 | 1:letter-sound-intro#g-doux | fr-literacy-16 + fr-literacy-17 (g, ge) | NEEDS | g qui fait [j] et ge | F.CP.3 · F.CP.58 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 8 | 1:letters-that-change-sound#s-c-g-selon-la-lettre | fr-literacy-21 | NEEDS | s, c, g : je regarde les lettres d'à côté | F.CP.58 |
-| 9 | 1:accents#les-accents | fr-literacy-24 | NEEDS | Accent aigu, accent grave, accent circonflexe | F.CP.57 |
-| 10 | 1:spell-picture-words#dictee-muette | G1-258, G1-301 | existing | Dictée muette : j'écris le nom de l'image | F.CP.27 · F.CP.56 |
+| 8 | 1:syllables-split#mots-longs | G1-327, G1-324, G1-331, G1-333 | existing | Je lis les mots longs, syllabe par syllabe | F.CP.2 · F.CP.8 · F.CP.27 |
+| 9 | 1:repeated-reading#lire-de-plus-en-plus-vite | G1-786 | sibling | Trois lectures : je lis mieux, je lis plus vite | F.CP.6 · F.CP.7 · F.CP.11 |
+| 10 | 1:dictation#dictee-de-mots | fr-literacy-18 (dictée de mots avec une lettre muette, puis une phrase) | NEEDS | Dictée de mots et d'une phrase | F.CP.28 · F.CP.29 · F.CP.56 |
 
 #### 9. fr1-lit-comprendre-des-histoires · Comprendre une histoire lue ou entendue · 7 lessons, 2 weeks (P4, mars-avril)
 
@@ -325,19 +333,18 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 7 | K:two-meanings#mots-a-deux-sens | G2-652 | sibling | La souris, la glace : un mot, deux sens | F.CP.48 |
 | 8 | 1:tu-or-vous#tu-ou-vous | fr-literacy-25 | NEEDS | Salut ou bonjour ? Tu ou vous ? | F.CP.46 · F.CP.55 |
 
-#### 11. fr1-lit-sons-er-gn-ill-ail-ien · Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion · 9 lessons, 3 weeks (P5, mai-juil.)
+#### 11. fr1-lit-lire-des-phrases · Lire et construire des phrases · 8 lessons, 2 weeks (P5, mai-juil.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
-| 1 | 1:letter-sound-intro#son-er-ez-et | fr-literacy-16 + fr-literacy-17 (er, ez, et) | NEEDS | À la fin du mot : er, ez, et | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 2 | 1:letter-sound-intro#son-gn | fr-literacy-16 + fr-literacy-17 (gn) | NEEDS | Le son [gn] | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 3 | 1:letter-sound-intro#son-ill | fr-literacy-16 + fr-literacy-17 (ill) | NEEDS | ill : fille, bille, papillon | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 4 | 1:letter-sound-intro#son-ail-eil-euil | fr-literacy-16 + fr-literacy-17 (ail, eil, euil, ouil) | NEEDS | ail, eil, euil, ouil : portail, soleil, écureuil, grenouille | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 5 | 1:letter-sound-intro#son-ien-oin-ph | fr-literacy-16 + fr-literacy-17 (ien, oin, ph) | NEEDS | ien, oin, ph : chien, foin, phare | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 6 | 1:letter-sound-intro#y-x-w-tion | fr-literacy-16 + fr-literacy-17 (y, x, w, tion) | NEEDS | y, x, w, tion : crayon, taxi, kiwi, addition | F.CP.3 · F.CP.25 · F.CP.8 · F.CP.27 |
-| 7 | 1:syllables-split#mots-longs | G1-327, G1-324 | existing | Je lis les mots longs, syllabe par syllabe | F.CP.2 · F.CP.8 |
-| 8 | 1:repeated-reading#lire-de-plus-en-plus-vite | G1-786 | sibling | Trois lectures : je lis mieux, je lis plus vite | F.CP.6 · F.CP.7 · F.CP.11 |
-| 9 | 1:dictation#dictee-de-mots | fr-literacy-18 (dictée de mots avec une lettre muette, puis une phrase) | NEEDS | Dictée de mots et d'une phrase | F.CP.28 · F.CP.29 · F.CP.56 |
+| 1 | K:word-sentence-tracing#le-mot-du-jour | K-389, K-392, K-388, K-391 | existing | Les mots-outils de l'année : je les lis, je les écris | F.CP.5 · F.CP.56 |
+| 2 | 1:read-and-follow#lis-et-colorie | G1-251, G1-338 | existing | Je lis la phrase et je fais ce qu'elle dit | F.CP.2 · F.CP.19 |
+| 3 | 1:read-and-follow#vrai-ou-faux | G1-341, G1-308 | existing | Vrai ou faux ? Je relis pour vérifier | F.CP.18 · F.CP.2 |
+| 4 | 1:cloze#phrases-a-trous | G1-350, G1-368 | existing | Le mot qui manque | F.CP.2 |
+| 5 | 1:unscramble-sentence#phrases-melangees | G1-282, G1-249 | existing | Je remets la phrase dans l'ordre | F.CP.60 · F.CP.35 |
+| 6 | 1:question-words#qui-que-ou | G1-353, G1-373 | existing | Qui ? Que ? Où ? Je comprends la question | F.CP.62 |
+| 7 | 2:read-cursive#lire-la-cursive | G2-387 | existing | Je lis un mot écrit en cursive | F.CP.25 |
+| 8 | 1:spell-picture-words#dictee-muette | G1-258, G1-301 | existing | Dictée muette : j'écris le nom de l'image | F.CP.27 · F.CP.56 |
 
 #### 12. fr1-lit-verbe-et-phrase · Le verbe et la phrase : être, avoir, ne… pas · 5 lessons, 2 weeks (P5, mai-juil.)
 
@@ -349,16 +356,17 @@ Other fixed choices: cursive lower case by movement families in GS, on Seyès li
 | 4 | 1:to-be-and-to-have#avoir-au-present | fr-literacy-27 (avoir) | NEEDS | Le verbe avoir au présent | F.CP.70 · F.CP.69 |
 | 5 | 1:negative-sentences#ne-pas-et-exclamation | fr-literacy-28 | NEEDS | Il pleut. Il ne pleut pas. Quelle pluie ! | F.CP.63 |
 
-#### 13. fr1-lit-ecrire-ses-textes · Écrire ses premiers textes · 6 lessons, 2 weeks (P5, mai-juil.)
+#### 13. fr1-lit-ecrire-ses-textes · Écrire ses premiers textes · 7 lessons, 2 weeks (P5, mai-juil.)
 
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
 | 1 | 1:write-a-sentence#une-phrase-pour-une-image | G1-708 | sibling | J'écris une phrase pour l'image | F.CP.35 · F.CP.36 |
 | 2 | 1:write-about-myself#j-ecris-sur-moi | G1-740 | sibling | J'écris sur moi : je m'appelle, j'aime, je sais | F.CP.36 · F.CP.38 |
-| 3 | 1:list-and-note#une-liste-un-mot | G1-741 | sibling | Une liste, un petit mot pour la maison | F.CP.36 · F.CP.34 |
-| 4 | 1:write-in-the-style-of#a-la-facon-de | fr-literacy-29 | NEEDS | J'écris à la façon de… : une ritournelle de plus | F.CP.37 |
-| 5 | 1:story-writing#mon-histoire-en-trois-images | G1-750 | sibling | Mon histoire en trois images | F.CP.38 · F.CP.39 |
-| 6 | 1:revise-and-edit-checklist#je-relis-j-ameliore | G1-742 | sibling | Je relis, je corrige, j'améliore | F.CP.40 · F.CP.39 |
+| 3 | K:all-about-me-personal#je-sais-faire | K-345, K-342 | existing | Ce que je sais faire, ce que je veux apprendre | F.CP.42 |
+| 4 | 1:list-and-note#une-liste-un-mot | G1-741 | sibling | Une liste, un petit mot pour la maison | F.CP.36 · F.CP.34 |
+| 5 | 1:write-in-the-style-of#a-la-facon-de | fr-literacy-29 | NEEDS | J'écris à la façon de… : une ritournelle de plus | F.CP.37 |
+| 6 | 1:story-writing#mon-histoire-en-trois-images | G1-750 | sibling | Mon histoire en trois images | F.CP.38 · F.CP.39 |
+| 7 | 1:revise-and-edit-checklist#je-relis-j-ameliore | G1-742 | sibling | Je relis, je corrige, j'améliore | F.CP.40 · F.CP.39 |
 
 #### 14. fr1-lit-livres-poesie-parole · Livres, poésies et prise de parole · 5 lessons, 1 weeks (P5, mai-juil.)
 
@@ -732,7 +740,7 @@ The English year has 378 lessons in K-3. 147 have their teaching move in the Fre
 | Grade | English points → French unit#lesson |
 |---|---|
 | K | K:rhyme → comptines-rimes#ca-rime-ou-pas; K:how-many-words → syllabes#les-mots-de-la-phrase; K:count-syllables → syllabes#scander-et-compter; K:syllable-blend-take-away-swap → syllabes#enlever-ajouter-inverser; K:beginning-sounds → alphabet-trois-ecritures#nom-et-son-de-la-lettre; K:sound-position → entendre-les-sons#je-l-entends-dans-le-mot; K:segment-phonemes → entendre-les-sons#un-point-par-son; K:cvc-build → premiers-ecrits#j-ecris-moto-velo; K:pre-writing-strokes → geste-graphisme#lignes-droites-et-obliques; K:letter-identification → alphabet-trois-ecritures#retrouver-une-lettre; K:letter-case → alphabet-trois-ecritures#capitales-et-minuscules; K:letter-formation → alphabet-trois-ecritures#ecrire-en-capitales; K:alphabet-order → alphabet-trois-ecritures#la-frise-alphabetique; K:word-sentence-tracing → premiers-ecrits#copier-en-capitales; K:all-about-me-personal → rentree-ecouter-parler#c-est-moi; K:book-parts → ecouter-des-histoires#je-decouvre-un-album; K:left-to-right → ecouter-des-histoires#de-gauche-a-droite; K:spoken-written-words → premiers-ecrits#un-mot-dit-un-mot-ecrit; K:spaces-between-words → premiers-ecrits#la-phrase-ecrite; K:word-picture-match → mots-categories#l-imagier-de-la-semaine; K:sight-words-reading → premiers-sons#premiers-mots-outils; K:spell-first-words → premiers-ecrits#je-memorise-un-mot; K:singular-plural → nom-determinant-accords#singulier-pluriel; K:articles → dire-raconter#le-ou-la; K:digraphs-k → entendre-les-sons#ou-ou-on; K:vowels-consonants → bienvenue-au-cp#voyelles-et-consonnes; K:read-decodable-text → premiers-sons#mon-premier-livre; K:category-sort → mots-categories#ranger-par-categorie; K:category-odd-one-out → mots-categories#chercher-l-intrus; K:opposites → mots-categories#les-contraires; K:two-meanings → vocabulaire#mots-a-deux-sens; K:story-sequencing → ecouter-des-histoires#dans-l-ordre; K:act-out-verbs → mots-categories#mimer-les-verbes; K:describe-and-say-more → dire-raconter#devinettes; K:story-who-where → ecouter-des-histoires#qui-ou-quoi; K:characters-in-a-play → contes-et-personnages#theatre-de-marottes; K:retell-beginning-middle-end → contes-et-personnages#je-raconte-le-conte; K:story-questions → ecouter-des-histoires#j-ecoute-et-je-reponds; K:predict-and-find-clues → contes-et-personnages#que-va-t-il-se-passer; K:compare-two-stories → contes-et-personnages#comparer-deux-contes; K:talk-rules → rentree-ecouter-parler#regles-de-parole; K:greet-ask-and-tell → rentree-ecouter-parler#bonjour-je-m-appelle; K:choose-a-book-and-read → premiers-ecrits#mon-livre-prefere; K:types-of-texts → a-quoi-servent-les-ecrits#album-poesie-documentaire; K:rhyme-and-beat-in-poems → comptines-rimes#dire-des-comptines; K:story-reminds-me-of → contes-et-personnages#cette-histoire-me-rappelle; K:make-the-sentence-longer → dire-raconter#j-allonge-ma-phrase; K:numbered-steps-how-to → a-quoi-servent-les-ecrits#suivre-une-recette; K:small-moment-draw-write → premiers-ecrits#mon-dessin-et-ma-phrase |
-| 1 | 1:word-families-syllable-reading → sons-c-g-e-oi-eu-z#lire-le-tableau-de-syllabes; 1:spell-picture-words → sons-in-au-en-ai-c-g-doux#dictee-muette; 1:digraphs → sons-c-g-e-oi-eu-z#ou-on-oi; 1:read-and-follow → lire-des-phrases#lis-et-colorie; 1:cloze → lire-des-phrases#phrases-a-trous; 1:unscramble-sentence → lire-des-phrases#phrases-melangees; 1:question-words → lire-des-phrases#qui-que-ou; 1:story-sequencing → comprendre-des-histoires#que-se-passe-t-il-ensuite; 1:repeated-reading → sons-er-gn-ill-ail-ien#lire-de-plus-en-plus-vite; 1:story-key-details → comprendre-des-histoires#je-retourne-au-texte; 1:clues-and-smart-guesses → comprendre-des-histoires#lire-entre-les-lignes; 1:characters-setting-events → comprendre-des-histoires#les-personnages; 1:connections-and-comments → comprendre-des-histoires#je-pense-a-un-autre-livre; 1:story-or-information → lire-un-documentaire#histoire-ou-documentaire; 1:alphabetical-order → vocabulaire#ordre-alphabetique; 1:word-classes → nom-determinant-accords#nom-ou-verbe; 1:pronouns → nom-determinant-accords#je-tu-il-elle; 1:articles → nom-determinant-accords#un-ou-une; 1:joining-words → ecrire-a-partir-d-images#et-mais-parce-que; 1:revise-and-edit-checklist → ecrire-ses-textes#je-relis-j-ameliore; 2:friendly-letter → ecrire-et-parler-pour-quelqu-un#ecrire-une-lettre; 1:opposites → vocabulaire#les-contraires; 1:synonyms → vocabulaire#les-synonymes; 1:shades-of-meaning → vocabulaire#du-plus-faible-au-plus-fort; 1:words-by-category → vocabulaire#ranger-et-justifier; 1:root-words → vocabulaire#familles-de-mots; 2:compare-two-animals → lire-un-documentaire#comparer-deux-animaux; 1:syllables-split → bienvenue-au-cp#les-syllabes-du-mot |
+| 1 | 1:word-families-syllable-reading → sons-in-au-en-ai-c-g-doux#lire-le-tableau-de-syllabes; 1:spell-picture-words → lire-des-phrases#dictee-muette; 1:digraphs → sons-er-gn-ill-ail-ien#ou-on-oi; 1:read-and-follow → lire-des-phrases#lis-et-colorie; 1:cloze → lire-des-phrases#phrases-a-trous; 1:unscramble-sentence → lire-des-phrases#phrases-melangees; 1:question-words → lire-des-phrases#qui-que-ou; 1:story-sequencing → comprendre-des-histoires#que-se-passe-t-il-ensuite; 1:repeated-reading → sons-er-gn-ill-ail-ien#lire-de-plus-en-plus-vite; 1:story-key-details → comprendre-des-histoires#je-retourne-au-texte; 1:clues-and-smart-guesses → comprendre-des-histoires#lire-entre-les-lignes; 1:characters-setting-events → comprendre-des-histoires#les-personnages; 1:connections-and-comments → comprendre-des-histoires#je-pense-a-un-autre-livre; 1:story-or-information → lire-un-documentaire#histoire-ou-documentaire; 1:alphabetical-order → vocabulaire#ordre-alphabetique; 1:word-classes → nom-determinant-accords#nom-ou-verbe; 1:pronouns → nom-determinant-accords#je-tu-il-elle; 1:articles → nom-determinant-accords#un-ou-une; 1:joining-words → ecrire-a-partir-d-images#et-mais-parce-que; 1:revise-and-edit-checklist → ecrire-ses-textes#je-relis-j-ameliore; 2:friendly-letter → ecrire-et-parler-pour-quelqu-un#ecrire-une-lettre; 1:opposites → vocabulaire#les-contraires; 1:synonyms → vocabulaire#les-synonymes; 1:shades-of-meaning → vocabulaire#du-plus-faible-au-plus-fort; 1:words-by-category → vocabulaire#ranger-et-justifier; 1:root-words → vocabulaire#familles-de-mots; 2:compare-two-animals → lire-un-documentaire#comparer-deux-animaux; 1:syllables-split → bienvenue-au-cp#les-syllabes-du-mot |
 | 2 | 2:digraphs → reviser-les-sons#le-son-ou-dans-les-phrases; 2:sentence-boundaries → phrase-et-ponctuation#majuscule-et-point; 2:word-classes → classes-de-mots#nom-verbe-adjectif; 2:plural-nouns → accords-groupe-nominal#le-pluriel-dans-la-phrase; 2:verb-forms → verbe-au-present#trouver-le-verbe-et-l-infinitif; 2:pronouns → lire-et-comprendre-des-recits#de-qui-parle-t-on; 2:question-words → phrase-et-ponctuation#ecrire-une-question; 2:silent-letters → lire-vite-et-avec-expression#lettres-muettes; 2:spell-by-syllables → lire-vite-et-avec-expression#mots-longs; 2:spelling-rules → reviser-les-sons#m-devant-m-b-p; 2:compound-words → familles-prefixes-suffixes#mot-simple-ou-mot-construit; 2:root-words → familles-prefixes-suffixes#le-radical-commun; 2:synonyms → le-sens-des-mots#les-synonymes; 2:synonyms~doing-stage → le-sens-des-mots#le-verbe-dire; 2:read-and-answer → lire-et-comprendre-des-recits#lecture-et-questions; 2:self-text-world-connections → contes-fables-poesie#un-livre-et-moi; 2:reading-journal → livres-poesie-parole#mon-carnet-de-lecteur; 2:cloze-context → lire-et-comprendre-des-recits#texte-a-trous; 2:cursive-writing → cursive-et-copie#minuscules-cursives; 2:describe-a-picture → ecrire-a-partir-d-images#trois-phrases-pour-une-image; 2:retell-with-starters → ecrire-a-partir-d-images#d-abord-ensuite-enfin; 2:revise-edit-story → ecrire-et-parler-pour-quelqu-un#je-revise-mon-texte; 2:mystery-animal → lire-un-documentaire#qui-suis-je; 2:text-features → lire-un-documentaire#titres-et-images; 2:steps-in-order → lire-un-documentaire#suivre-un-mode-d-emploi; 2:compare-two-animals → lire-un-documentaire#comparer-deux-animaux; 2:animal-fact-file → lire-un-documentaire#la-fiche-d-identite; 2:listen-and-comment → livres-poesie-parole#je-m-ecoute-je-progresse; 2:two-versions-of-a-tale → contes-fables-poesie#deux-versions-d-un-conte; 2:tell-an-event-orally → futur-et-imparfait#raconter-hier-et-demain; 2:discussion-roles → ecrire-et-parler-pour-quelqu-un#les-roles-dans-l-echange; 2:friendly-letter → ecrire-et-parler-pour-quelqu-un#ecrire-une-lettre; 2:capitals-special-names → classes-de-mots#nom-commun-nom-propre; 3:opinion-and-reasons → ecrire-pour-etre-lu-debattre#un-avis-des-arguments |
 | 3 | 3:suffixes-able-ment-ness-ful-less → construire-des-mots#lavable-mangeable; 3:reread-to-self-correct → comprendre-un-recit#je-relis-je-corrige; 2:prefixes → familles-prefixes-suffixes#le-prefixe-du-contraire; 3:person-words → construire-des-mots#boulanger-dessinatrice; 3:root-words-in-context → construire-des-mots#le-mot-de-la-famille; 3:context-clues → comprendre-un-recit#comprendre-par-le-contexte; 3:word-fields → le-sens-des-mots#les-mots-d-un-meme-theme; 3:dictionary-glossary → le-sens-des-mots#chercher-dans-le-dictionnaire; 3:story-evidence → comprendre-un-recit#dans-le-texte-ou-entre-les-lignes; 3:central-message → comprendre-un-recit#la-morale-de-la-fable; 3:kinds-of-traditional-tales → poesie-theatre-legendes#conte-fable-legende; 3:characters-actions → comprendre-un-recit#dans-la-peau-du-personnage; 3:chapter-book-log → poesie-theatre-legendes#je-lis-un-roman; 3:prepare-reading-aloud → lire-vite-et-avec-expression#preparer-une-lecture-expressive; 3:discussion-stay-on-topic → ecrire-pour-etre-lu-debattre#le-debat; 3:main-idea-key-details → lire-et-exposer#trouver-l-essentiel; 3:maps-diagrams-photos → lire-et-exposer#texte-carte-schema; 3:listen-for-main-idea → lire-et-exposer#ecouter-cinq-minutes; 3:opinion-and-reasons → ecrire-pour-etre-lu-debattre#un-avis-des-arguments; 3:parts-of-speech → classes-de-mots-et-accords#la-chasse-aux-mots; 3:plural-nouns → classes-de-mots-et-accords#des-journaux-des-bijoux; 3:past-tense-verbs → futur-et-imparfait#passe-present-futur; 3:subject-verb-agreement → verbe-au-present#l-accord-du-verbe; 3:take-notes-and-sort → lire-et-exposer#prendre-des-notes; 3:interview → ecrire-pour-etre-lu-debattre#mener-une-interview; 3:short-talk → lire-et-exposer#je-prepare-mon-expose; 3:write-for-a-reader → ecrire-pour-etre-lu-debattre#a-qui-j-ecris; 3:homophones → accord-sujet-verbe-homophones#a-a-et-est; 3:cursive-sentences → copier-et-presenter#phrases-en-cursive; 3:plan-a-story → ecrire-un-recit#je-planifie; 3:dialogue-and-description → phrase-sujet-verbe-complements#les-guillemets; 3:time-words-in-stories → ecrire-un-recit#soudain-puis-enfin; 3:chapters-scenes-stanzas → poesie-theatre-legendes#recit-poeme-theatre; 3:literal-nonliteral → le-sens-des-mots#sens-propre-sens-figure |
 
@@ -813,7 +821,7 @@ Points that exist neither in the English year nor in the graph (new point ids, g
 
 One row = one worksheet type with easy, core and hard. A row used by several lessons is ONE type with units (sheets): give each lesson its unit with `prefer`. `like` names the nearest engine to start from.
 
-Builders can work side by side: **batch A** GS (`fr-literacy-k`), **batch B** CP (`fr-literacy-1`; the two sound pages first, they carry 31 lessons), **batch C** CE1, **batch D** CE2. Batches C and D share the subject-verb point, the tense page and the language-level point: C builds them first.
+Builders can work side by side: **batch A** GS (`fr-literacy-k`), **batch B** CP (`fr-literacy-1`; the two sound pages first, they carry 36 lessons), **batch C** CE1, **batch D** CE2. Batches C and D share the subject-verb point, the tense page and the language-level point: C builds them first.
 
 ### GS
 
@@ -839,8 +847,8 @@ Builders can work side by side: **batch A** GS (`fr-literacy-k`), **batch B** CP
 
 | id | grade | point | title | what the child does | easy | core | hard | words and facts | like | lessons | line |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| fr-literacy-16 | 1 | 1:letter-sound-intro | Fiche de son : {GRAPHÈME} | Écoute le son dans quatre mots illustrés, dit où il est, repère le graphème dans des mots en trois écritures et l'écrit en cursive sur les lignes Seyès. | J'entends, je vois : images et repérage | J'entends, je repère, j'écris le graphème et deux syllabes | Distinguer d'un son voisin, écrire trois mots dictés | 31 fiches : tableau « Ordre des sons du CP ». Un seul type, une fiche par leçon (champ prefer) | G1-311, G1-681 et suivants | 31 | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 · F.CP.4 · F.CP.3 · F.CP.58 |
-| fr-literacy-17 | 1 | 1:letter-sound-intro | Je lis avec {GRAPHÈME} : syllabes, mots, phrases | Lit à voix haute le tableau de syllabes, puis les mots, puis une phrase entièrement déchiffrable ; encode deux mots sous une image. | Tableau de syllabes et trois mots | Syllabes, six mots, une phrase ; un mot à encoder | Un petit texte de trois à cinq phrases, une question dont la réponse est dans le texte | 31 fiches, mêmes unités que la fiche de son ; seulement des graphèmes déjà vus, lettres muettes en gris, mots-outils de la liste annoncés en haut | G1-306, G1-332 | 31 | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 · F.CP.4 · F.CP.3 · F.CP.58 |
+| fr-literacy-16 | 1 | 1:letter-sound-intro | Fiche de son : {GRAPHÈME} | Écoute le son dans quatre mots illustrés, dit où il est, repère le graphème dans des mots en trois écritures et l'écrit en cursive sur les lignes Seyès. | J'entends, je vois : images et repérage | J'entends, je repère, j'écris le graphème et deux syllabes | Distinguer d'un son voisin, écrire trois mots dictés | 33 fiches : tableau « Ordre des sons du CP ». Un seul type, une fiche par leçon (champ prefer) | G1-311, G1-681 et suivants | 34 | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 · F.CP.4 · F.CP.3 · F.CP.58 |
+| fr-literacy-17 | 1 | 1:letter-sound-intro | Je lis avec {GRAPHÈME} : syllabes, mots, phrases | Lit à voix haute le tableau de syllabes, puis les mots, puis une phrase entièrement déchiffrable ; encode deux mots sous une image. | Tableau de syllabes et trois mots | Syllabes, six mots, une phrase ; un mot à encoder | Un petit texte de trois à cinq phrases, une question dont la réponse est dans le texte | 33 fiches, mêmes unités que la fiche de son ; seulement des graphèmes déjà vus, lettres muettes en gris, mots-outils de la liste annoncés en haut | G1-306, G1-332 | 36 | F.CP.1 · F.CP.25 · F.CP.8 · F.CP.27 · F.CP.4 · F.CP.3 · F.CP.58 |
 | fr-literacy-18 | 1 | 1:dictation | Dictée : {UNITÉ} | Écoute, répète, écrit en cursive, puis se relit et corrige au crayon vert avec le modèle replié en bas de page. | Syllabes dictées, premières lettres données | Mots dictés, une ligne par mot | Une phrase dictée avec majuscule et point | Unités : syllabes de la période 1 (li, ra, fou, ché) · mots avec lettre muette (chat, petit, grand, souris) · phrase de fin d'année. Texte du maître au verso | G1-723 | 2 | F.CP.29 · F.CP.27 · F.CP.28 · F.CP.56 |
 | fr-literacy-19 | 1 | 1:copy-words-and-sentences | Copier sans erreur : {UNITÉ} | Lit le modèle, le découpe d'un trait, le cache, l'écrit en cursive, compare et coche. | Des syllabes et des mots | Des mots avec lettres muettes, une phrase courte | Trois phrases, copiées par groupes de mots | Mots : lune, vélo, petit, souris, maman. Phrase : « Le mouton dort dans le pré. » Modèle en scripte, copie en cursive | G2-642 | 2 | F.CP.30 · F.CP.32 · F.CP.33 · F.CP.31 |
 | fr-literacy-20 | 1 | 1:read-with-punctuation | Ma voix suit la ponctuation | Colorie les points, les ? et les !, lit chaque phrase trois fois : elle descend, elle monte, elle s'exclame. | Trois phrases, point ou ? | Six phrases, . ? ! | Un petit dialogue à deux voix | « Tu viens ? » « Tu viens. » « Tu viens ! » ; phrases déchiffrables de la période 3 | G2-930 | 1 | F.CP.12 · F.CP.13 |
@@ -896,8 +904,8 @@ Builders can work side by side: **batch A** GS (`fr-literacy-k`), **batch B** CP
 | fr-literacy-4 | f/v, s/z, p/b, t/d, k/g · ch/s, ch/j, ch/z ; br, cr, bl, pl · a/an, o/on, é/in |
 | fr-literacy-6 | e, l · i, u, t · c, a, o, d · m, n, p |
 | fr-literacy-7 | el, le, il, lu, ou, mi, ma · mon prénom, ami, lune, moto, lilas |
-| fr-literacy-16 | a, i, o · u, é · l, r · s, m · f, e · ch, ou · v, j · n, p · t · d, b · on, om · an, am · c, k, qu · g, gu · è, ê, e de elle et mer · oi · eu, œu · z, s, y · in, im, un · ain, ein · au, eau · en, em · ai, ei, h · c, ç · g, ge · er, ez, et · gn · ill · ail, eil, euil, ouil · ien, oin, ph · y, x, w, tion |
-| fr-literacy-17 | a, i, o · u, é · l, r · s, m · f, e · ch, ou · v, j · n, p · t · d, b · on, om · an, am · c, k, qu · g, gu · è, ê, e de elle et mer · oi · eu, œu · z, s, y · in, im, un · ain, ein · au, eau · en, em · ai, ei, h · c, ç · g, ge · er, ez, et · gn · ill · ail, eil, euil, ouil · ien, oin, ph · y, x, w, tion |
+| fr-literacy-16 | a, i, o · u, é · l, r · s, m · f, e · ch, ou · v, j · n, p · t · d · on, om · b · an, am · c, k, qu · g, gu · è, ê, e de elle et mer · oi · eu, œu · b ou d · z, s, y · in, im, un · ain, ein · au, eau · en, em · ai, ei, h · c, ç · g, ge · er, ez, et · gn · ill · ail, eil, euil, ouil · ien, oin, ph · y, x, w, tion |
+| fr-literacy-17 | a, i, o · u, é · l, r · s, m · f, e · ch, ou · v, j · n, p · t · d · on, om · b · an, am · c, k, qu · g, gu · è, ê, e de elle et mer · oi · eu, œu · b ou d · z, s, y · in, im, un · ain, ein · au, eau · en, em · ai, ei, h · c, ç · g, ge · er, ez, et · gn · ill · ail, eil, euil, ouil · ien, oin, ph · y, x, w, tion |
 | fr-literacy-18 | dictée de syllabes · dictée de mots avec une lettre muette, puis une phrase |
 | fr-literacy-19 | des mots · une phrase |
 | fr-literacy-26 | le sujet et le verbe · hier, aujourd'hui, demain |
@@ -963,7 +971,7 @@ For all of them: texts are written new in French, never translated; children of 
 | G1-679 | fr1 bienvenue-au-cp#regles-de-parole | Règles: je lève la main, j'écoute, je donne mon avis |
 | G1-685 | fr1 bienvenue-au-cp#lettre-mot-phrase | lettre, mot, phrase with French examples incl. a one-letter word (à, y) in hard |
 | K-628 | fr1 premiers-sons#mon-premier-livre | Texts of the French reading series only (books.fr.js), one stage per unit, silent letters grey |
-| G2-638 | fr1 lire-des-phrases#point-question-exclamation | French punctuation spacing before ? and !, est-ce que and intonation questions, statement, question and order |
+| G2-638 | fr1 sons-c-g-e-oi-eu-z#point-question-exclamation | French punctuation spacing before ? and !, est-ce que and intonation questions, statement, question and order |
 | G1-734 | fr1 comprendre-des-histoires#les-personnages | Characters le rusé, le peureux, le courageux in an original tale |
 | G1-887 | fr1 comprendre-des-histoires#lire-entre-les-lignes | Original texts of 40 to 60 words, one safe inference each |
 | G1-739 | fr1 comprendre-des-histoires#je-retourne-au-texte | Original text of ten lines, decodable up to stage 14, questions in French order |
@@ -1096,6 +1104,6 @@ Each line with the number of lessons that serve it.
 
 - Maternelle 4 ans: 1 (1), 2 (2), 3 (1), 4 (1), 5 (2), 6 (2), 7 (2), 8 (1), 9 (1), 10 (2), 11 (1), 12 (2), 13 (1), 14 (2), 15 (1), 16 (1), 17 (2), 18 (2), 19 (1), 20 (1), 21 (1), 22 (2), 23 (1), 24 (1), 25 (1), 26 (2), 27 (1), 28 (4), 29 (2), 30 (2), 31 (3), 32 (1), 33 (2), 34 (1), 35 (1), 36 (1), 37 (1)
 - Maternelle 5 ans: 1 (2), 2 (4), 3 (1), 4 (3), 5 (3), 6 (1), 7 (2), 8 (1), 9 (3), 10 (2), 11 (1), 12 (2), 13 (2), 14 (2), 15 (3), 16 (6), 17 (1), 18 (2), 19 (1), 20 (1), 21 (3), 22 (3), 23 (2), 24 (1), 25 (6), 26 (2), 27 (2), 28 (4), 29 (1), 30 (5), 31 (6), 32 (2), 33 (2), 34 (1), 35 (1), 36 (1), 37 (3), 38 (1), 39 (1)
-- CP: 1 (10), 2 (7), 3 (22), 4 (2), 5 (2), 6 (1), 7 (1), 8 (35), 9 (2), 10 (2), 11 (1), 12 (2), 13 (2), 14 (2), 15 (1), 16 (1), 17 (1), 18 (2), 19 (2), 20 (1), 21 (1), 22 (2), 23 (1), 24 (1), 25 (34), 26 (1), 27 (36), 28 (2), 29 (2), 30 (1), 31 (1), 32 (2), 33 (2), 34 (1), 35 (2), 36 (3), 37 (1), 38 (2), 39 (2), 40 (1), 41 (1), 42 (2), 43 (1), 44 (2), 45 (1), 46 (1), 47 (1), 48 (1), 49 (1), 50 (2), 51 (1), 52 (2), 53 (1), 54 (1), 55 (1), 56 (3), 57 (1), 58 (7), 59 (2), 60 (3), 61 (3), 62 (2), 63 (1), 64 (5), 65 (1), 66 (2), 67 (1), 68 (2), 69 (3), 70 (2)
+- CP: 1 (12), 2 (5), 3 (23), 4 (2), 5 (3), 6 (1), 7 (1), 8 (35), 9 (3), 10 (3), 11 (1), 12 (2), 13 (2), 14 (2), 15 (1), 16 (1), 17 (1), 18 (2), 19 (2), 20 (1), 21 (1), 22 (2), 23 (1), 24 (1), 25 (37), 26 (2), 27 (38), 28 (2), 29 (2), 30 (1), 31 (1), 32 (2), 33 (2), 34 (1), 35 (2), 36 (3), 37 (1), 38 (2), 39 (2), 40 (1), 41 (1), 42 (2), 43 (1), 44 (2), 45 (1), 46 (1), 47 (1), 48 (1), 49 (1), 50 (2), 51 (1), 52 (2), 53 (1), 54 (1), 55 (1), 56 (3), 57 (1), 58 (7), 59 (2), 60 (3), 61 (3), 62 (2), 63 (1), 64 (4), 65 (1), 66 (2), 67 (1), 68 (2), 69 (3), 70 (2)
 - CE1: 1 (1), 2 (4), 3 (3), 4 (1), 5 (1), 6 (2), 7 (1), 8 (3), 9 (1), 10 (2), 11 (2), 12 (3), 13 (4), 14 (2), 15 (4), 16 (1), 17 (2), 18 (1), 19 (2), 20 (1), 21 (3), 22 (8), 23 (1), 24 (1), 25 (1), 26 (1), 27 (1), 28 (2), 29 (3), 30 (3), 31 (1), 32 (2), 33 (3), 34 (1), 35 (3), 36 (2), 37 (1), 38 (2), 39 (2), 40 (2), 41 (4), 42 (1), 43 (1), 44 (1), 45 (1), 46 (4), 47 (2), 48 (5), 49 (4), 50 (1), 51 (2), 52 (1), 53 (3), 54 (4), 55 (1), 56 (6), 57 (5), 58 (6), 59 (2), 60 (11)
 - CE2: 1 (1), 2 (3), 3 (1), 4 (2), 5 (2), 6 (2), 7 (2), 8 (6), 9 (2), 10 (1), 11 (1), 12 (3), 13 (4), 14 (2), 15 (2), 16 (3), 17 (1), 18 (2), 19 (6), 20 (2), 21 (17), 22 (2), 23 (3), 24 (3), 25 (1), 26 (3), 27 (2), 28 (2), 29 (2), 30 (3), 31 (2), 32 (1), 33 (1), 34 (2), 35 (1), 36 (4), 37 (3), 38 (1), 39 (2), 40 (1), 41 (6), 42 (1), 43 (2), 44 (3), 45 (1), 46 (1), 47 (2), 48 (2), 49 (4), 50 (3), 51 (15), 52 (3)

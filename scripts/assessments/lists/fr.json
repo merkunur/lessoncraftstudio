@@ -1,4 +1,797 @@
 {
  "$comment": "What the readers of the checks ruled, for French. The kinds of ruling are explained in lists/en.json, lists/de.json and lists/sv.json; rulings about numbers and pictures (the types draw the same ones in every language) may be carried over from there, rulings about words are the French reader's own. sayWords: the key names the word of a picture that prints none.",
- "sayWords": true
+ "sayWords": true,
+ "drop": {
+  "frk-denombrer-jusqu-a-10": {
+   "K:one-to-one": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:subitize": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:numeral-formation": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:count-how-many#denombrer-jusqu-a-10-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:conservation": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-formes-planes": {
+   "K:shape-naming#formes-planes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-comparer-des-quantites": {
+   "K:compare-groups#comparer-des-quantites-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:compare-groups#comparer-des-quantites-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:count-how-many#comparer-des-quantites": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:numeral-formation#comparer-des-quantites": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-longueurs-et-masses": {
+   "K:compare-size-extremes#longueurs-et-masses-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:order-by-size#longueurs-et-masses": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-composer-decomposer": {
+   "K:number-bonds-k": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:number-bonds-k#composer-decomposer-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:number-bonds-k#composer-decomposer-3": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:number-bonds-k#composer-decomposer-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:make-10": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:number-bonds-k#composer-decomposer-7": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-motifs": {
+   "K:patterns#motifs-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-suite-des-nombres": {
+   "K:before-after-back#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:before-after-back#suite-des-nombres-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:count-forward-missing#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:dot-to-dot-sequence": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:dot-to-dot-sequence#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:ordinal-position#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:numeral-formation#suite-des-nombres": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-problemes": {
+   "1:word-problems#problemes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-trier-representer": {
+   "K:colour-by-number": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "frk-solides-assemblages": {
+   "K:compose-shapes#solides-assemblages": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
+  },
+  "fr1-nombres-jusqu-a-10": {
+   "1:fluency-within-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:number-line-placement": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:write-the-equation": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-nombres-jusqu-a-20": {
+   "K:teen-numbers": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:teen-numbers#nombres-jusqu-a-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:count-how-many#nombres-jusqu-a-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:numeral-formation#nombres-jusqu-a-20": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:number-of-the-day": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:number-words": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-calculer-jusqu-a-20": {
+   "1:near-doubles": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-tables-addition": {
+   "1:fact-families#tables-addition": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "K:fact-fluency-colour-code": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:number-walls": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-longueurs-et-heures": {
+   "2:measure-with-ruler": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-nombres-jusqu-a-100": {
+   "1:tens-and-ones#nombres-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:hundreds-chart": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:number-words#nombres-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:one-ten-more-less": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-calculer-jusqu-a-100": {
+   "1:mental-math-to-100#calculer-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:open-number-line": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "2:add-with-blocks": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "2:add-with-blocks#calculer-jusqu-a-100": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-problemes": {
+   "1:word-problems#problemes-4": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:add-three-addends#problemes": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr1-solides-suites-donnees": {
+   "1:tangram-compose": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most.",
+   "1:sort-three-groups": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr2-nombres-jusqu-a-1000": {
+   "2:bundle-ten-ones": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:bundle-ten-ones#nombres-jusqu-a-1000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:expanded-form-digit-value": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:skip-count-5-10-100": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr2-additionner-soustraire-100": {
+   "2:column-method#additionner-soustraire-100-2": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:add-sub-within-100-practice": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr2-problemes-100": {
+   "2:two-step-word-problems#problemes-100-2": "[fr-math-checks] Length: a check of this level has 4 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 4 that show most."
+  },
+  "fr2-figures-solides": {
+   "2:tangram-orientation": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr2-multiplication": {
+   "2:arrays#multiplication": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:mult-equal-groups": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:commutative": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr2-pair-impair-fractions": {
+   "K:odd-even-pairing": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "1:odd-even-pairs": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "2:equal-shares-shapes": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:partition-equal-areas": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:whole-from-unit": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr2-heure-monnaie": {
+   "1:time-read#heure-monnaie": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "1:coins#heure-monnaie": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr3-nombres-jusqu-a-10000": {
+   "3:times-tables#nombres-jusqu-a-10000": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr3-tables-multiplication": {
+   "3:times-tables#tables-multiplication": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:commutative#tables-multiplication": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:times-tables#tables-multiplication-4": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr3-problemes-donnees": {
+   "3:muldiv-word-problems#problemes-donnees": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:muldiv-word-problems#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most.",
+   "3:scaled-graphs#problemes-donnees-2": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr3-heure-durees": {
+   "3:time-to-minute": "[fr-math-checks] Length: a check of this level has 5 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 5 that show most."
+  },
+  "fr1-enquetes-logiques": {
+   "1:mazes": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most.",
+   "1:logic-picture-clues": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
+  },
+  "fr2-indices-et-raisons": {
+   "1:logic-picture-clues#indices-et-raisons": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
+  },
+  "fr3-atelier-logique": {
+   "2:logic-grid#atelier-logique": "[fr-math-checks] Length: a check of this level has 3 short parts (GS and CP at most four, CE1 and CE2 at most five); this lesson is practice of the same kind or not among the 3 that show most."
+  }
+ },
+ "instruction": {
+  "K-002": "Compte les images. Entoure le nombre qui dit combien il y en a.",
+  "K-006": "Compte les images. Écris combien il y en a.",
+  "K-017": "Regarde vite les points. Entoure le nombre qui dit combien il y en a.",
+  "K-018": "Regarde vite. Entoure le nombre qui dit combien il y en a.",
+  "K-011": "Colorie autant d'images que le nombre le dit.",
+  "K-368": "Regarde la figure. Écoute les noms. Entoure le nom de la figure.",
+  "K-059": "Trouve toutes les images pareilles à celle de la case. Entoure-les.",
+  "K-075": "Compte les côtés de la forme. Écris le nombre.",
+  "K-008": "Entoure le groupe où il y en a le PLUS.",
+  "K-606": "Regarde les deux nombres. Colorie le plus grand.",
+  "K-443": "Écoute l'étiquette. Dessine ce qui change, puis écris combien il y en a maintenant.",
+  "K-032": "Entoure le PLUS GRAND.",
+  "K-035": "Entoure le PLUS HAUT.",
+  "K-037": "Entoure le PLUS LONG.",
+  "K-033": "Écris 1 sous le plus petit, 2 sous le moyen et 3 sous le plus grand.",
+  "K-038": "Pense à la vraie vie. Entoure le PLUS LOURD.",
+  "K-273": "En haut, il y a 5 en tout. Une partie manque : écris-la dans le rond en pointillés.",
+  "K-414": "En haut, il y a 6 en tout. Une partie manque : écris-la dans le rond en pointillés.",
+  "K-274": "En haut, il y a le tout. Une partie manque : écris-la dans le rond en pointillés.",
+  "K-635": "Le rond dit combien il y en a en tout. Écris combien sont cachés sous le gobelet.",
+  "K-046": "Dis la suite. Entoure ce qui vient ensuite.",
+  "K-048": "Dis la suite. Entoure ce qui vient ensuite.",
+  "K-049": "Dis la suite. Entoure ce qui va dans la case vide.",
+  "K-050": "Dis la suite : grand, petit… Entoure ce qui vient ensuite.",
+  "K-019": "Des nombres manquent. Écris-les dans les cases vides.",
+  "K-021": "Écris le nombre juste avant et le nombre juste après.",
+  "K-444": "Le nombre sur la boîte dit combien il y en a dedans. Continue à compter. Écris combien il y en a en tout.",
+  "K-028": "Compte les deux groupes. Écris combien il y en a en tout.",
+  "K-451": "Les points barrés s'en vont. Écris combien il en reste.",
+  "K-639": "Partage les images : autant dans chaque bac. Écris combien il y en a dans un bac.",
+  "K-013": "Compte chaque sorte d'image. Écris combien il y en a.",
+  "K-014": "Compte les images. Trace un bâton pour chacune.",
+  "K-029": "Ne compte pas. Regarde et entoure le nombre qui te semble le bon.",
+  "G2-244": "La forme est-elle plate ou en volume ? Trace un trait vers le bon bac.",
+  "K-644": "Relie le solide à l'objet qui a la même forme.",
+  "K-358": "Regarde les pièces. Trace dans la forme où elles se touchent.",
+  "K-039": "Écoute la question. Entoure la bonne image.",
+  "K-397": "Écoute la question. Entoure la bonne image.",
+  "K-057": "Relie chaque image à son ombre.",
+  "K-069": "Seul un morceau de l'image se voit. Entoure l'image entière.",
+  "G2-222": "Compte les centaines, les dizaines et les unités. Écris le nombre.",
+  "K-276": "Les deux parties sont en bas. Écris dans le rond en pointillés combien cela fait en tout.",
+  "G1-110": "Compte les points des deux côtés du domino. Écris combien il y en a en tout.",
+  "G1-106": "Combien de points faut-il encore pour faire 10 ? Écris le nombre qui manque.",
+  "G1-238": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
+  "G1-239": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
+  "G1-240": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
+  "G1-213": "Écoute l'histoire. Aide-toi des images. Écris la réponse.",
+  "G1-567": "Écoute l'histoire. Complète le schéma et le calcul, puis écris la réponse.",
+  "K-064": "Écoute le mot sous la boîte. Entoure l'image qui est à cet endroit.",
+  "G1-381": "Écoute le nom. Entoure toutes les figures qui portent ce nom.",
+  "G1-564": "Compte les unités et écris leur nombre. Écris ensuite le nombre entier.",
+  "K-020": "Des nombres manquent. Écris-les dans les cases vides.",
+  "G1-275": "Seuls 0, 10 et 20 sont écrits. Écris le nombre que montre chaque flèche.",
+  "G1-274": "Écris le nombre que montre chaque flèche.",
+  "G1-315": "Compte depuis le drapeau. Écris les places qui manquent.",
+  "G1-287": "C'est un double : deux fois le même nombre. Écris combien cela fait.",
+  "G1-116": "Pars du point et suis les sauts. Écris le nombre où tu arrives.",
+  "K-275": "En haut, il y a 20 en tout. Une partie manque : écris-la dans le rond en pointillés.",
+  "G1-112": "Compte les trois groupes. Écris combien il y en a en tout.",
+  "G1-219": "Ces trois nombres vont ensemble. Complète les quatre opérations.",
+  "G1-218": "Écris le nombre qui manque.",
+  "G1-443": "Est-ce vrai ? Entoure la coche si c'est vrai, la croix si c'est faux.",
+  "G1-139": "Compte les carreaux sous l'objet, d'un bout à l'autre. Écris sa longueur.",
+  "G2-235": "L'objet part de 0. Lis sur la règle où il finit. Écris sa longueur.",
+  "G1-148": "Lis l'horloge. Entoure la bonne heure.",
+  "G1-233": "Lis l'heure. Dessine la petite et la grande aiguille.",
+  "G1-137": "Compare les deux nombres. Entoure le bon signe.",
+  "G1-123": "Compte de 10 en 10. Écris les nombres qui manquent.",
+  "G1-228": "Compte les pièces. Écris combien cela fait en centimes.",
+  "G1-211": "Compte les pièces. Écris combien cela fait en centimes.",
+  "G1-229": "Compte les pièces. Écris combien cela fait en centimes.",
+  "G2-472": "Entoure des pièces pour payer exactement le prix.",
+  "G1-448": "La grande barre est le tout. Écris le nombre qui manque.",
+  "G2-213": "Compte les groupes égaux. Écris combien il y en a en tout.",
+  "G2-242": "Compte les faces planes du solide, même celles de derrière. Écris le nombre.",
+  "G1-155": "Deux images manquent. Trace un trait de chaque image vers sa case vide.",
+  "G1-143": "Lis chaque barre. Écris son nombre.",
+  "G2-255": "Additionne colonne par colonne. Commence par les unités.",
+  "G1-413": "Écoute la question. Entoure la bonne réponse.",
+  "G1-415": "Écoute la question. Entoure la bonne image.",
+  "G1-423": "Écoute la question. Suis le fil avec le doigt. Entoure la bonne lettre.",
+  "G1-383": "Écoute la devinette. Entoure le nom de la figure.",
+  "G1-511": "Écoute l'histoire. Compare les deux rangées d'images. Écris combien il y en a de plus ou de moins.",
+  "K-643": "Écoute l'histoire. Colorie les images de l'histoire et laisse les autres en blanc. Écris les nombres.",
+  "K-641": "Relie les images deux par deux. Entoure la rangée qui en a le plus. S'il y en a autant, colorie l'étoile.",
+  "G1-216": "Calcule dans ta tête. Écris le résultat.",
+  "G1-298": "Calcule le double dans ta tête. Écris-le.",
+  "G2-509": "Lis le problème. Dans les barres, écris les deux nombres que tu connais et « ? » pour celui que tu cherches. Écris le calcul, puis la réponse.",
+  "G2-510": "Lis le problème. Dans les barres, écris les deux nombres que tu connais et « ? » pour celui que tu cherches. Écris le calcul, puis la réponse.",
+  "G2-511": "Lis le problème. Fais la première étape, puis la deuxième. Écris les nombres dans les cases.",
+  "G2-518": "Lis le problème. Dans les barres, écris les deux longueurs que tu connais et « ? » pour celle que tu cherches. Écris le calcul, puis la réponse.",
+  "G2-501": "Dessine tes sauts sur la droite vide. Écris le résultat.",
+  "G2-513": "Le premier nombre est dessiné. Y a-t-il assez d'unités pour soustraire ? Coche oui ou non. S'il n'y en a pas assez, échange une barre contre dix points. Raye ce que tu enlèves et écris ce qui reste.",
+  "G2-305": "Cette droite ne commence pas à 0. Écris le nombre que montre chaque flèche.",
+  "G2-346": "Écris la dizaine la plus proche du nombre.",
+  "G2-210": "Regarde les groupes égaux. Termine la multiplication.",
+  "G2-209": "Regarde les groupes égaux. Termine les calculs.",
+  "G2-211": "Compte les lignes, puis les images de chaque ligne. Termine la multiplication.",
+  "G2-216": "Partage les images : autant dans chaque bac. Écris combien il y en a dans un bac.",
+  "G2-233": "Lis la fraction. Entoure cette part des images. Écris combien tu en as entouré.",
+  "G3-315": "Écris la fraction coloriée.",
+  "G3-319": "Compare les deux barres. Entoure la plus grande fraction.",
+  "G2-241": "Compte les côtés de la forme. Relie-la au bon nombre.",
+  "G3-346": "Compte tous les cubes, même ceux que l'on ne voit pas. Écris le total.",
+  "G2-226": "Écris le nombre qui a 100 de moins et celui qui a 100 de plus.",
+  "G2-250": "Lis l'horloge. Entoure la bonne heure.",
+  "G2-291": "Cherche le prix des deux objets. Écris combien ils coûtent en tout.",
+  "G2-238": "Chaque image compte pour 2. Écris combien il y en a en vrai.",
+  "G2-388": "Lis la question. Entoure la bonne réponse.",
+  "G1-422": "Lis la question. Entoure la bonne réponse.",
+  "G2-319": "Lis les indices et la question. Entoure la bonne réponse.",
+  "G3-485": "Lis le problème. Fais la première étape, puis la deuxième. Écris les nombres dans les cases.",
+  "G3-486": "Lis le problème. Fais la première étape, puis la deuxième. Écris les nombres dans les cases.",
+  "G3-377": "Entoure des groupes de la taille du nombre entre parenthèses. Écris combien de groupes tu as faits et combien d'images il reste.",
+  "G3-382": "La division tombe-t-elle juste ? Entoure ta réponse. Écris le reste : 0 s'il n'y en a pas.",
+  "G3-332": "Attention, l'échelle compte de 5 en 5. Écris la valeur de la barre.",
+  "G3-483": "Partage le rectangle en deux parties que tu sais calculer. Écris les deux produits, puis additionne-les.",
+  "G3-355": "Lis l'heure. Entoure la même heure écrite autrement.",
+  "G3-340": "Est-ce un rectangle ? N'oublie pas : un carré est aussi un rectangle. Relie la forme à la bonne boîte.",
+  "G3-326": "De combien en combien vont les nombres ? Trouve la règle. Écris ceux qui manquent.",
+  "G3-327": "De combien en combien vont les nombres ? Trouve la règle. Écris ceux qui manquent.",
+  "G3-323": "Regarde le point. Entoure la centaine la plus proche.",
+  "G3-386": "N'additionne pas. Regarde les chiffres soulignés et coche : la somme est-elle paire ou impaire ?",
+  "G3-344": "Lis les deux horloges. Écris combien d'heures ont passé.",
+  "G3-337": "Compte les unités tout autour du rectangle. Écris son périmètre.",
+  "G3-339": "Regarde le rectangle de gauche. Entoure à droite celui qui a le MÊME périmètre.",
+  "G3-320": "Lis la fraction. Entoure cette part des images. Écris combien tu en as entouré.",
+  "G3-333": "Chaque image compte pour 5. Écris combien il y en a en vrai.",
+  "G3-309": "Partage les images : autant dans chaque bac. Écris combien il y en a dans un bac.",
+  "G3-345": "Lis le thermomètre. Écris la température en degrés.",
+  "G3-353": "Regarde les deux cercles. Entoure la lettre de la bonne zone.",
+  "G2-344": "Lis les indices et la question. Entoure la bonne réponse.",
+  "G3-378": "Lis les indices et la question. Entoure la bonne réponse.",
+  "G3-379": "Lis les indices et la question. Entoure la bonne réponse."
+ },
+ "noCheck": {},
+ "dropType": {
+  "G1-140": "[fr-math-checks] The cutter makes one card of one object; the child can only number three objects that stand together.",
+  "K-050": "[fr-math-checks] With eight pictures in the row (level 3) the big and the small picture are drawn at the same size (pattern-next.js iconFit): the pattern cannot be seen.",
+  "G2-247": "[from the English and German reviews] Library pictures keyed as symmetrical are not exact mirror images.",
+  "G3-354": "[from the English and German reviews] The clocks offer a choice one minute from the key while the minute hand stops short of the minute marks.",
+  "G2-206": "[from the English and German reviews] The answer frame \"□ ■·10 + □\" is no notation a second grader knows.",
+  "G1-354": "[from the English and German reviews] Built with the seven pieces of a real tangram: no task of a paper check.",
+  "G1-355": "[from the English and German reviews] Built with the seven pieces of a real tangram: no task of a paper check.",
+  "G2-351": "[from the Swedish review] The boxes stop at 20 and the child never says odd or even; the lesson goes to 100: its second worksheet is taken.",
+  "G1-101": "[from the Swedish review] Its sums stop at 5, below the same task in GS; the unit goes to 10: the lesson's domino worksheet is taken.",
+  "G1-103": "[from the Swedish review] Its boxes stop at 5 pictures; the unit goes to 10: the lesson's second worksheet is taken."
+ },
+ "avoid": {
+  "K-016": [
+   10
+  ],
+  "G2-351": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "G2-242": [
+   0
+  ],
+  "G1-104": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "blend": {
+  "G3-364": [
+   "G3-365"
+  ],
+  "G1-131": [
+   "G1-132"
+  ],
+  "G3-367": [
+   "G3-368"
+  ],
+  "G2-255": [
+   "G2-256"
+  ],
+  "G3-326": [
+   "G3-327"
+  ]
+ },
+ "sameGiven": [
+  "G2-233",
+  "G3-320"
+ ],
+ "lowestTerms": [
+  "G3-315"
+ ],
+ "avoidAns": {
+  "G3-317": "^[01]\\d$",
+  "G2-223": "^[6789]00",
+  "K-275": "^(10|[125]|1[589])$",
+  "G3-482": "^(10\\|12|25\\|30|50\\|60)$",
+  "K-639": "^2$",
+  "G1-444": "\\|1$",
+  "G1-106": "^[15]$",
+  "G3-357": "^\\d(\\|\\d)?$",
+  "G3-362": "^\\d(\\|\\d)?$",
+  "G2-242": "^0$",
+  "G3-354": "^\\d+:\\d[05]$",
+  "G2-249": "^\\d+(:(00|30|05|10|25|50)|.h(.(30|05|10|25|50))?)$",
+  "G2-236": "^1$",
+  "K-011": "^[12]:",
+  "K-075": "^[78]$",
+  "K-606": "^(1\\d|20)$"
+ },
+ "pairKind": [
+  "G3-319"
+ ],
+ "sameLook": [
+  "G3-343",
+  "K-358"
+ ],
+ "sameGap": [
+  "K-008"
+ ],
+ "kindText": {
+  "G3-315": "→ 1\\|",
+  "G1-131": "−1 \\d*[09] \\+1",
+  "G1-444": "→[^→]*[\\u2212\\u2013-]",
+  "G2-249": "(:|h.)(3[5-9]|[45]\\d)$",
+  "G3-356": "−",
+  "K-637": "^(1[6-9]|20) ",
+  "K-632": "→ (\\d+\\|)*\\d*0(\\||$)",
+  "G2-502": "\\d \\d (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)"
+ },
+ "mixKinds": [
+  "K-368",
+  "G3-315",
+  "K-639",
+  "G1-444",
+  "G2-249",
+  "G3-344",
+  "G3-361",
+  "G2-502",
+  "G2-242",
+  "G2-291"
+ ],
+ "avoidPicturesOf": {
+  "G3-342": [
+   "diamond"
+  ],
+  "K-018": [
+   "vulture"
+  ]
+ },
+ "avoidNums": {
+  "G1-137": [
+   56
+  ],
+  "G3-367": [
+   1,
+   2,
+   5,
+   10
+  ],
+  "G3-405": [
+   1,
+   2,
+   5,
+   10
+  ],
+  "G1-123": [
+   0
+  ],
+  "G1-124": [
+   0
+  ],
+  "G1-125": [
+   0
+  ],
+  "K-632": [
+   0
+  ],
+  "G3-326": [
+   0
+  ],
+  "K-606": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "nearWrong": {
+  "G3-339": "perimeter"
+ },
+ "otherRest": [
+  "G3-377"
+ ],
+ "otherLead": [
+  "G1-120",
+  "G1-129",
+  "K-633"
+ ],
+ "avoidEcho": [
+  "G3-312",
+  "G3-350",
+  "G2-261"
+ ],
+ "parity": [
+  "G2-351"
+ ],
+ "slotWide": {
+  "G1-137": [
+   "close",
+   "far"
+  ]
+ },
+ "take": {
+  "G2-233": 2,
+  "G1-444": 2,
+  "K-066": 2,
+  "K-067": 2,
+  "K-065": 2,
+  "K-308": 2,
+  "G1-349": 2,
+  "G1-422": 2,
+  "G2-319": 2,
+  "G3-353": 2,
+  "G3-378": 2,
+  "G2-344": 2,
+  "G3-379": 2,
+  "G2-261": 2,
+  "G2-242": 2,
+  "G2-346": 1,
+  "G3-388": 1,
+  "G3-344": 2,
+  "G3-361": 2,
+  "G2-502": 2,
+  "G3-362": 1,
+  "G3-386": 1,
+  "K-020": 1,
+  "G2-388": 1,
+  "G1-148": 1,
+  "G1-413": 1,
+  "K-371": 1,
+  "K-075": 1,
+  "G1-415": 1,
+  "G2-211": 1,
+  "G2-216": 1,
+  "G2-217": 1,
+  "G2-291": 1,
+  "G2-250": 1,
+  "G2-209": 1
+ },
+ "onlyText": {
+  "G2-223": "([1-9]00 \\+.*){2}",
+  "G1-104": "− [2-9] =",
+  "G3-377": "\\d+\\D+[3-9]\\s*=",
+  "G3-357": "^(?!\\d 0 \\d −)",
+  "G3-326": "^(?!(0|42|49|56|63|70|77|84|91|98|105|112|119|126) )",
+  "K-451": "[−-] [2-9]",
+  "G2-255": "\\+"
+ },
+ "otherDrawings": [
+  "G3-343",
+  "G3-318"
+ ],
+ "posA": {
+  "G3-339": 1
+ },
+ "notLongest": [
+  "G3-321"
+ ],
+ "otherFirst": [
+  "G1-104"
+ ],
+ "kindAttr": {
+  "K-639": "bins",
+  "K-451": "crossed",
+  "K-444": "loose",
+  "G3-344": "dunit",
+  "G2-518": "regroup",
+  "G2-291": "regroup",
+  "G1-229": "denoms"
+ },
+ "kindOps": [
+  "K-268"
+ ],
+ "otherTask": [
+  "K-639",
+  "G2-291"
+ ],
+ "turnB": [
+  "K-033"
+ ],
+ "askAgain": [
+  "K-064"
+ ],
+ "avoidHtml": {
+  "G2-347": "data-lcs-figure=\"boat\"",
+  "G3-342": "data-lcs-shape=\"(pentagon|square|diamond|triangle)\"",
+  "G2-518": "data-lcs-regroup=\"(join|join-new|apart|compare)\""
+ },
+ "otherNums": [
+  "G1-444",
+  "G1-147",
+  "G2-249",
+  "G3-326"
+ ],
+ "kindOnly": {
+  "K-066": "*",
+  "K-067": "*",
+  "K-065": "*",
+  "K-308": "*",
+  "K-039": "*",
+  "K-397": "*",
+  "G1-413": "*",
+  "G1-349": "*",
+  "G2-388": "*",
+  "G1-422": "*",
+  "G2-319": "*",
+  "G3-353": "*",
+  "G3-378": "*",
+  "G2-344": "*",
+  "G3-379": "*",
+  "G1-415": "*",
+  "G1-423": "*",
+  "G1-148": "*",
+  "G2-250": "*"
+ },
+ "shapesOk": [
+  "K-066",
+  "K-067",
+  "K-065",
+  "K-308"
+ ],
+ "kindRegroup": [
+  "G3-357",
+  "G3-362",
+  "G3-361"
+ ],
+ "sharesOk": [
+  "G2-221",
+  "G3-323",
+  "G2-261",
+  "G1-123",
+  "G1-124",
+  "G1-125",
+  "K-632",
+  "G1-129",
+  "K-633",
+  "G2-346",
+  "G3-388",
+  "G3-345",
+  "G3-326",
+  "K-020",
+  "G2-207",
+  "G2-208"
+ ],
+ "otherWords": [
+  "G2-518"
+ ],
+ "keyAttr": {
+  "G2-517": "two",
+  "G3-362": "a",
+  "G1-229": "purse",
+  "G1-148": "h",
+  "G2-250": "h"
+ },
+ "distinctAnswers": [
+  "G1-422"
+ ],
+ "reasons": {
+  "carried over": "[from the English, German and Swedish reviews] Rulings about numbers and pictures only; the reason of each is in lists/en.json, lists/de.json, lists/sv.json (reasons)."
+ },
+ "units": {
+  "fr1-nombres-jusqu-a-10": {
+   "avoidNums": {
+    "G1-238": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "G1-239": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "G1-240": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  "fr2-problemes-100": {
+   "instruction": {
+    "G1-511": "Lis l'histoire. Compare les deux rangées d'images. Écris combien il y en a de plus ou de moins."
+   }
+  }
+ },
+ "onlyPictures": {
+  "G1-413": [
+   "airplane",
+   "apple",
+   "ball",
+   "banana",
+   "bee",
+   "bicycle",
+   "blocks",
+   "boat",
+   "bus",
+   "car",
+   "carrot",
+   "cat",
+   "cherry",
+   "corn",
+   "cow",
+   "dog",
+   "doll",
+   "duck",
+   "elephant",
+   "fish",
+   "goat",
+   "helicopter",
+   "horse",
+   "kite",
+   "ladybug",
+   "lemon",
+   "orange",
+   "pear",
+   "pig",
+   "pineapple",
+   "robot",
+   "rose",
+   "sheep",
+   "strawberry",
+   "sunflower",
+   "teddy_bear",
+   "train",
+   "truck",
+   "tulip",
+   "van"
+  ],
+  "G2-388": [
+   "airplane",
+   "apple",
+   "ball",
+   "banana",
+   "bee",
+   "bicycle",
+   "blocks",
+   "boat",
+   "bus",
+   "car",
+   "carrot",
+   "cat",
+   "cherry",
+   "corn",
+   "cow",
+   "dog",
+   "doll",
+   "duck",
+   "elephant",
+   "fish",
+   "goat",
+   "helicopter",
+   "horse",
+   "kite",
+   "ladybug",
+   "lemon",
+   "orange",
+   "pear",
+   "pig",
+   "pineapple",
+   "robot",
+   "rose",
+   "sheep",
+   "strawberry",
+   "sunflower",
+   "teddy_bear",
+   "train",
+   "truck",
+   "tulip",
+   "van"
+  ],
+  "K-037": [
+   "whale",
+   "dolphin",
+   "iguana",
+   "lizard",
+   "crocodile",
+   "alligator",
+   "snake",
+   "wolf",
+   "fox",
+   "horse",
+   "tiger",
+   "moose",
+   "shark",
+   "cheetah",
+   "leopard"
+  ]
+ },
+ "theme": {
+  "K-037": "animals"
+ }
 }

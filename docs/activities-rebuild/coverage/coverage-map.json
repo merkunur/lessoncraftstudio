@@ -1449,6 +1449,7 @@
       "grade": "K",
       "skill": "Everyday foods and sometimes foods",
       "code": "HEALTH",
+      "sharedTypes": ["K-969"],
       "strand": "Health — Nutrition",
       "worksheets": [
         "K-203"

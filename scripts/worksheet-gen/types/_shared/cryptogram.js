@@ -44,7 +44,7 @@ function alphabetFor(L, msg) {
 function makeCryptogram(spec) {
   const { D } = spec;
   return {
-    id: spec.id, slug: spec.slug, gradeBand: spec.gradeBand, assetClass: spec.code === 'pictures' ? 'icon-placement' : 'none', exerciseType: 'secret-code',
+    id: spec.id, slug: spec.slug, gradeBand: spec.gradeBand, ageRangeByLocale: spec.ageRangeByLocale, assetClass: spec.code === 'pictures' ? 'icon-placement' : 'none', exerciseType: 'secret-code',
     themeAxis: spec.code === 'pictures' ? { applicable: true, minNouns: 12, excludeBw: true } : { applicable: false },
     difficulty: D, i18n: spec.i18n,
 

@@ -32,6 +32,54 @@
    "title": "Centralt innehåll i svenska åk 1–3: översikt med lektioner",
    "metaTitle": "Centralt innehåll svenska åk 1–3 (Lgr22) med lektioner",
    "metaDescription": "Det centrala innehållet i svenska för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker."
+  },
+  {
+   "id": "lgr22-no-13",
+   "status": "pilot",
+   "registry": "sv",
+   "framework": "lgr22-no",
+   "subject": "science",
+   "grades": [
+    "1-3"
+   ],
+   "gradeLabel": "årskurs 1–3",
+   "partsTitle": "Kunskapsområden",
+   "slug": "centralt-innehall-no-ak-1-3",
+   "title": "Centralt innehåll i NO åk 1–3: översikt med lektioner",
+   "metaTitle": "Centralt innehåll NO åk 1–3 (Lgr22) med lektioner",
+   "metaDescription": "Det centrala innehållet i biologi, fysik och kemi för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra NO-lektioner och arbetsblad."
+  },
+  {
+   "id": "lgr22-so-13",
+   "status": "pilot",
+   "registry": "sv",
+   "framework": "lgr22-so",
+   "subject": "social",
+   "grades": [
+    "1-3"
+   ],
+   "gradeLabel": "årskurs 1–3",
+   "partsTitle": "Kunskapsområden",
+   "slug": "centralt-innehall-so-ak-1-3",
+   "title": "Centralt innehåll i SO åk 1–3: översikt med lektioner",
+   "metaTitle": "Centralt innehåll SO åk 1–3 (Lgr22) med lektioner",
+   "metaDescription": "Det centrala innehållet i geografi, historia, religionskunskap och samhällskunskap för åk 1–3 enligt Lgr22, område för område, med våra SO-lektioner."
+  },
+  {
+   "id": "lgr22-teknik-13",
+   "status": "pilot",
+   "registry": "sv",
+   "framework": "lgr22-teknik",
+   "subject": "science",
+   "grades": [
+    "1-3"
+   ],
+   "gradeLabel": "årskurs 1–3",
+   "partsTitle": "Kunskapsområden",
+   "slug": "centralt-innehall-teknik-ak-1-3",
+   "title": "Centralt innehåll i teknik åk 1–3: översikt med lektioner",
+   "metaTitle": "Centralt innehåll teknik åk 1–3 (Lgr22) med lektioner",
+   "metaDescription": "Det centrala innehållet i teknik för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker."
   }
  ]
 }

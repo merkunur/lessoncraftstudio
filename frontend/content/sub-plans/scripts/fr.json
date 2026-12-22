@@ -1,4 +1,1027 @@
 {
  "$comment": "Guest teacher scripts of the sub packs, language fr: one per teaching point (say, first, stuck; byType for one worksheet type). Written by scripts/sub-plans/apply-texts.js from scripts/sub-plans/texts/fr-<grade>-weeks.js.",
- "points": {}
+ "points": {
+  "1:add-within-10-models": {
+   "say": "« Il y a deux groupes d'images et le signe plus entre les deux. Comptez les deux groupes et écrivez combien il y en a en tout. »",
+   "first": "Montrez trois doigts d'une main et deux de l'autre. « Trois … quatre, cinq. Trois plus deux égale cinq. » Écrivez 3 + 2 = 5 au tableau. Faites la première ligne ensemble.",
+   "stuck": "L'élève part du plus grand groupe et continue à compter avec l'autre. Donnez-lui des jetons ou laissez-le utiliser ses doigts."
+  },
+  "1:bar-model": {
+   "say": "« La grande barre, c'est le tout. Elle est partagée en deux parties. Si le tout manque, on ajoute les parties. Si une partie manque, on l'enlève du tout. »",
+   "first": "Dessinez une barre au tableau, 50 au-dessus, 20 dans une partie, rien dans l'autre. Demandez : « Que cherche-t-on, le tout ou une partie ? » Calculez ensemble 50 − 20 = 30.",
+   "stuck": "L'élève montre du doigt le tout, puis les parties, et dit ce qu'il cherche avant de calculer. Rappelez-lui : 50 − 20, c'est 5 dizaines moins 2 dizaines."
+  },
+  "1:coins": {
+   "say": "« Comptez l'argent de chaque porte-monnaie. Commencez par les pièces qui valent le plus, puis ajoutez les autres. Écrivez le total en centimes. »",
+   "first": "Dessinez au tableau trois pièces : 10, 5 et 2. Comptez ensemble : « Dix, quinze, dix-sept. » Écrivez 17 c. Faites le premier porte-monnaie de la même façon.",
+   "stuck": "L'élève barre chaque pièce comptée et note le total au fur et à mesure. Rappelez-lui que l'on ajoute la valeur écrite sur la pièce, et non une pièce de plus."
+  },
+  "1:count-on-back-hops": {
+   "say": "« Mettez le doigt sur le point de la droite. Suivez les sauts : à chaque petit saut, on avance de 1. Écrivez le nombre où vous arrivez. »",
+   "first": "Tracez au tableau une droite de 0 à 10. Partez de 4 et faites trois sauts en comptant : « Cinq, six, sept. » Dites : « On ne compte pas le point de départ, on compte les sauts. » Faites la première droite ensemble.",
+   "stuck": "Tous les nombres ne sont pas écrits : l'élève les écrit au crayon sous les petits traits. Il dit ensuite un nombre par saut.",
+   "byType": {
+    "G1-294": {
+     "say": "« On compte à l'envers. Partez du point orange, au nombre 20, et reliez-le à 19, puis à 18 … jusqu'à 1. Un dessin apparaît. »",
+     "first": "Comptez ensemble de 20 à 1. Montrez le point orange, cherchez le nombre suivant et tracez en l'air avec le doigt. Tracez ensuite le premier trait tous ensemble.",
+     "stuck": "Les nombres sont écrits dans l'ordre en bas de la page. L'élève barre chacun d'eux quand il l'a relié. Il peut travailler avec un camarade qui lit les nombres."
+    }
+   }
+  },
+  "1:doubles-halves": {
+   "say": "« Un double, c'est deux fois le même nombre. Regardez les images de chaque côté des pointillés : il y en a autant. Écrivez combien cela fait en tout. »",
+   "first": "Montrez trois doigts à chaque main : « Trois et encore trois, six. Le double de 3, c'est 6. » Écrivez 3 + 3 = 6. Faites la première carte ensemble.",
+   "stuck": "L'élève compte un côté, garde ce nombre dans la tête et continue de l'autre côté. Pour les doubles après 5, il pense à 5 + 5 = 10 et ajoute le reste.",
+   "byType": {
+    "G1-298": {
+     "say": "« Un double, c'est deux fois le même nombre. Cette fois, il n'y a pas d'images : cherchez dans votre tête et écrivez le résultat. »",
+     "first": "Récitez ensemble les doubles de 1 à 5, puis ceux de 6 à 10 : « Six et six, douze … » Faites le premier calcul ensemble et demandez : « Comment le savez-vous ? »",
+     "stuck": "L'élève peut dessiner des points dans le cadre, deux fois le même nombre. Pour 7 + 7, il pense à 5 + 5, puis à 2 + 2."
+    }
+   }
+  },
+  "1:fact-families": {
+   "say": "« Dans le toit, il y a trois nombres de la même famille. Avec eux, on fait deux additions et deux soustractions. Complétez les quatre opérations. »",
+   "first": "Dessinez un toit au tableau avec 6, 4 et 2. Dites : « Quatre et deux font six ; deux et quatre font six. Six moins quatre … six moins deux … » Écrivez les quatre opérations, puis faites la première famille ensemble.",
+   "stuck": "L'élève pose autant de jetons que le grand nombre et les sépare en deux tas. Il lit alors les opérations sur ses jetons. La soustraction commence toujours par le grand nombre.",
+   "byType": {
+    "G1-566": {
+     "say": "« Pour trouver une soustraction, on peut penser à l'addition. Demandez-vous : combien faut-il ajouter au petit nombre pour arriver au grand ? Écrivez ce nombre partout où il manque. »",
+     "first": "Écrivez 11 − 8 au tableau. Demandez : « Huit et combien font onze ? » Comptez de 8 à 11 : « Neuf, dix, onze : trois. » Donc 11 − 8 = 3. Faites le premier exercice ensemble.",
+     "stuck": "L'élève va d'abord jusqu'à 10, puis plus loin : de 8 à 10, il y a 2 ; de 10 à 11, il y a 1. Il note les deux nombres et les ajoute."
+    }
+   }
+  },
+  "1:find-the-differences": {
+   "say": "« Comparez les deux images. On ne vous dit pas combien de choses ont changé. Entourez chaque différence dans l'image du bas, puis comptez-les et écrivez le nombre dans la case. »",
+   "first": "Choisissez un coin de l'image du haut et regardez le même coin en bas. Avancez ensemble, petit morceau par petit morceau, jusqu'à la première différence.",
+   "stuck": "L'élève cache la moitié des deux images avec une feuille et cherche dans une moitié à la fois. S'il manque quelque chose en bas, il entoure l'endroit vide.",
+   "byType": {
+    "G1-412": {
+     "say": "« Il y a deux paires d'images, une à gauche et une à droite. Comparez l'image du haut et celle du bas. Entourez chaque différence et cochez une case. »",
+     "first": "Comptez ensemble les cases sous chaque paire : elles disent combien de différences il faut trouver. Commencez par la paire de gauche et cherchez la première différence avec la classe.",
+     "stuck": "L'élève finit une paire avant de passer à l'autre. Il cache la moitié des images avec une feuille et regarde un petit morceau à la fois."
+    },
+    "G1-415": {
+     "say": "« L'image 2 est l'image 1 vue dans un miroir : ce qui est à gauche passe à droite. Mais il y a des erreurs. Entourez-les dans l'image 2 et cochez une case pour chacune. »",
+     "first": "Montrez la ligne du milieu : c'est le miroir. Choisissez une chose près de cette ligne et cherchez-la de l'autre côté, à la même distance. Cherchez ensemble la première erreur.",
+     "stuck": "L'élève part toujours de la ligne du milieu et s'éloigne pas à pas. Quand il a fini, il plie la feuille sur la ligne et la regarde à la lumière, devant la fenêtre."
+    }
+   }
+  },
+  "1:fluency-within-20": {
+   "say": "« Calculez dans votre tête et écrivez le résultat. Regardez bien le signe : plus ou moins. Si un calcul ne vient pas, passez au suivant et revenez-y à la fin. »",
+   "first": "Écrivez deux calculs au tableau, par exemple 4 + 3 et 8 − 2. Des élèves disent comment ils ont trouvé : avec un double, avec 10, avec les doigts. Faites les deux premiers calculs ensemble.",
+   "stuck": "Pour plus, l'élève part du plus grand nombre et avance. Pour moins, il recule, ou il demande : « Combien faut-il pour aller du petit au grand ? » Les doigts sont permis.",
+   "byType": {
+    "G1-217": {
+     "say": "« Aujourd'hui, uniquement des soustractions. Calculez dans votre tête et écrivez le résultat. Si l'une d'elles ne vient pas, passez à la suivante et revenez-y à la fin. »",
+     "first": "Écrivez 14 − 6 au tableau. Montrez le chemin par 10 : « Quatorze moins quatre, dix. Encore deux à enlever : huit. » Faites les deux premiers calculs ensemble.",
+     "stuck": "L'élève demande : « Combien faut-il ajouter au petit nombre pour arriver au grand ? » Il peut tracer une droite avec 10 au milieu et y faire ses sauts."
+    }
+   }
+  },
+  "1:hundreds-chart": {
+   "say": "« Voici une grille de nombres. Certains se cachent. Regardez ce qu'il y a avant et après, au-dessus et au-dessous, puis écrivez les nombres qui manquent. »",
+   "first": "Lisez ensemble la première ligne, puis la première colonne. Demandez : « Quand je descends d'une case, qu'est-ce qui change ? » (une dizaine de plus). Trouvez ensemble le premier nombre caché.",
+   "stuck": "L'élève lit la ligne tout haut depuis le début. Il vérifie avec la case du dessus : le chiffre des unités doit être le même."
+  },
+  "1:make-10": {
+   "say": "« Dans cette grille, il y a dix cases. Combien de points voyez-vous ? Combien en faut-il encore pour faire 10 ? Écrivez ce nombre. »",
+   "first": "Levez sept doigts : « Combien sont baissés ? Trois. Sept et trois font dix. » Dites ensemble les compléments à 10. Faites la première grille ensemble.",
+   "stuck": "L'élève compte les cases vides : c'est le nombre qui manque. Il vérifie avec ses doigts : ceux qui sont levés et ceux qui sont baissés font dix.",
+   "byType": {
+    "G1-427": {
+     "say": "« Pour avancer, il faut des additions qui font 10. Calculez l'addition de chaque pierre : si elle fait 10, vous pouvez marcher dessus. Sinon, cherchez une autre pierre. »",
+     "first": "Dites ensemble les compléments à 10 : 9 et 1, 8 et 2, 7 et 3 … et écrivez-les au tableau. Lisez la consigne, montrez le départ et choisissez ensemble la première pierre.",
+     "stuck": "L'élève barre d'abord les pierres qui ne font pas 10. Le chemin apparaît presque tout seul. Les compléments restent au tableau."
+    },
+    "K-457": {
+     "say": "« Il y en a toujours dix en tout. Vous en voyez quelques-uns ; les autres sont cachés sous le gobelet. Combien sont cachés ? Écrivez-le dans la case. »",
+     "first": "Montrez dix doigts, puis cachez-en trois derrière le dos. « J'en montre sept. Combien sont cachés ? » Écrivez 7 + 3 = 10. Faites la première ligne ensemble.",
+     "stuck": "L'élève lève un doigt pour chaque image qu'il voit. Les doigts baissés disent combien sont cachés."
+    }
+   }
+  },
+  "1:mazes": {
+   "say": "« Regardez d'abord tout le labyrinthe. Cherchez le chemin avec le doigt, du départ jusqu'à l'arrivée. Quand vous êtes sûrs, tracez-le au crayon. »",
+   "first": "Lisez la consigne. Montrez le départ, avec la flèche, et l'arrivée, avec le petit drapeau. Dites : « Si le chemin est fermé, on revient au dernier croisement. » Faites le début ensemble avec le doigt.",
+   "stuck": "L'élève repart avec le doigt, sans crayon, ou part de l'arrivée et remonte. Il peut mettre une petite croix dans les chemins fermés.",
+   "byType": {
+    "G1-421": {
+     "say": "« Suivez les passages avec le doigt, du départ jusqu'à l'arrivée. Certains sont fermés au bout. Quand vous avez trouvé, tracez la ligne au milieu du chemin. »",
+     "first": "Lisez la consigne. Montrez le départ, avec la flèche, et l'arrivée, avec le petit drapeau. Suivez le premier passage ensemble avec le doigt : que se passe-t-il au bout ?",
+     "stuck": "L'élève met une petite croix dans les passages fermés. Il peut aussi partir de l'arrivée et remonter vers le départ."
+    },
+    "G1-422": {
+     "say": "« Plusieurs chemins mènent à l'arrivée, mais on cherche le plus court. Un morceau de chemin va d'un croisement au suivant. Comptez les morceaux et écrivez leur nombre en bas. »",
+     "first": "Montrez en bas de la page ce qu'est un morceau. Suivez ensemble un premier chemin et comptez ses morceaux. Demandez : « Peut-on faire plus court ? »",
+     "stuck": "L'élève essaie deux chemins au crayon, de deux couleurs, compte les morceaux de chacun et garde le plus court. Un chemin barré ne passe pas."
+    },
+    "G1-424": {
+     "say": "« Il faut tout ramasser avant l'arrivée, sans passer deux fois par le même chemin. Cherchez avec le doigt, puis tracez. Cochez un rond pour chaque chose ramassée. »",
+     "first": "Lisez la consigne. Comptez ensemble ce qu'il faut ramasser et montrez les ronds à cocher en bas. Cherchez : « Par où commencer pour ne rien oublier ? »",
+     "stuck": "L'élève numérote au crayon l'ordre dans lequel il veut ramasser. Si un chemin l'oblige à revenir, il gomme et change l'ordre."
+    },
+    "G1-423": {
+     "say": "« Les fils sont tout emmêlés. Mettez le doigt sur le numéro 1 et suivez son fil jusqu'en haut, sans changer de fil. Écrivez 1 dans la case où vous arrivez. »",
+     "first": "Suivez ensemble le premier fil avec le doigt, lentement. À un croisement, dites : « Je continue tout droit, je ne tourne pas. » Écrivez le numéro dans la case.",
+     "stuck": "L'élève repasse chaque fil d'une couleur différente avant d'écrire les numéros. Chaque numéro ne sert qu'une fois."
+    },
+    "G1-425": {
+     "say": "« Certains chemins sont interdits. En bas de la page, vous voyez ce qu'il faut éviter. Cherchez avec le doigt un chemin libre jusqu'à l'arrivée, puis tracez-le. »",
+     "first": "Lisez la consigne et regardez en bas de la page ce qui est interdit. Cherchez-le ensemble dans le labyrinthe et barrez au crayon les chemins fermés.",
+     "stuck": "Une fois les chemins interdits barrés, il reste peu de choix. L'élève part de l'arrivée et remonte vers le départ avec le doigt."
+    }
+   }
+  },
+  "1:measure-length-units": {
+   "say": "« Chaque objet est posé sur une rangée de carreaux. Les carreaux colorés vont d'un bout de l'objet à l'autre. Comptez-les et écrivez la longueur. »",
+   "first": "Posez une règle le long d'une rangée de cubes ou de gommes et comptez-les : « La règle mesure … gommes. » Montrez qu'il n'y a ni trou ni superposition. Mesurez ensemble le premier objet.",
+   "stuck": "L'élève met un point dans chaque carreau compté, en partant du bord de l'objet. Les carreaux blancs dépassent : on ne les compte pas."
+  },
+  "1:mental-math-to-100": {
+   "say": "« On ajoute ou on enlève des dizaines entières. Les unités ne bougent pas ; seules les dizaines changent. Regardez bien le signe, calculez dans votre tête et écrivez le résultat. »",
+   "first": "Écrivez 47 − 20 et 47 + 20 au tableau. Dites : « 4 dizaines moins 2 dizaines, 2 dizaines. Il reste 27. » Puis avec plus : 67. Faites le premier calcul ensemble.",
+   "stuck": "L'élève souligne le chiffre des dizaines, calcule avec lui et recopie les unités. Il peut dessiner des barres de dix.",
+   "byType": {
+    "G1-446": {
+     "say": "« Calculez dans votre tête et écrivez le résultat. Demandez-vous d'abord : est-ce que je change les unités ou les dizaines ? »",
+     "first": "Écrivez 38 + 5 et 64 − 20 au tableau. Pour le premier, passez par la dizaine : 38 + 2, puis + 3. Pour le second, enlevez 2 dizaines. Faites les deux premiers calculs ensemble.",
+     "stuck": "L'élève écrit une petite étape à côté du calcul, par exemple la dizaine où il passe. S'il bloque, il continue plus loin et revient à la fin."
+    }
+   }
+  },
+  "1:missing-number-equations": {
+   "say": "« Dans certains calculs, le résultat manque ; dans d'autres, c'est un nombre du calcul. Lisez tout le calcul et cherchez le nombre qui le rend juste. »",
+   "first": "Écrivez au tableau : une case vide + 3 = 8. Lisez : « Quelque chose plus trois égale huit. » Cherchez avec les doigts et vérifiez : 5 + 3 = 8. Faites les deux premiers calculs ensemble.",
+   "stuck": "L'élève relit le calcul avec son nombre pour vérifier. Pour « quelque chose moins trois », il part de la fin et ajoute."
+  },
+  "1:near-doubles": {
+   "say": "« Cherchez le double qui se cache dans le calcul : dans 6 + 7, il y a 6 + 6, et encore 1. Écrivez le double, puis ajoutez 1. »",
+   "first": "Dites ensemble les doubles jusqu'à 9 + 9. Écrivez 6 + 7 = 6 + 6 + 1 = 13 au tableau. Demandez : « Quel nombre ai-je pris deux fois ? » Faites la première ligne ensemble.",
+   "stuck": "L'élève entoure le plus petit des deux nombres : c'est lui que l'on prend deux fois. Laissez les doubles écrits au tableau."
+  },
+  "1:number-line-placement": {
+   "say": "« Sur la droite, seuls quelques nombres sont écrits. Partez du nombre écrit le plus proche et comptez les petits traits jusqu'à la flèche. Écrivez le nombre. »",
+   "first": "Tracez au tableau une droite avec 0, 10 et 20 et les petits traits. Montrez un trait un peu après 10 et comptez : « Dix, onze, douze. » Faites la première flèche ensemble.",
+   "stuck": "L'élève part de 10 plutôt que de 0. Quand la flèche est juste avant un nombre écrit, il compte à l'envers. Il pose le crayon sur chaque trait."
+  },
+  "1:number-of-the-day": {
+   "say": "« Le nombre du jour est écrit en grand. On va le montrer de plusieurs façons : en lettres, avec des dizaines et des unités, avec des bâtons, sur la droite. Remplissez toutes les cases. »",
+   "first": "Lisez ensemble le nombre et écrivez-le en lettres au tableau. Demandez : « Combien de dizaines ? Combien d'unités ? » Remplissez ensemble les deux premiers cadres.",
+   "stuck": "L'élève avance cadre par cadre et commence par celui qu'il connaît. Pour les grilles de dix, il remplit d'abord une grille entière."
+  },
+  "1:number-walls": {
+   "say": "« Chaque brique est la somme des deux briques qui sont dessous. Commencez en bas, ajoutez deux voisines et écrivez le résultat dans la brique posée sur elles. »",
+   "first": "Dessinez au tableau une petite pyramide avec 2, 1 et 3 en bas. Calculez ensemble 2 + 1, puis 1 + 3, puis 3 + 4. Faites le premier étage de la première pyramide avec la classe.",
+   "stuck": "L'élève pose un doigt sur chacune des deux briques du dessous et dit l'addition tout haut. On finit toujours un étage avant de monter."
+  },
+  "1:odd-even-pairs": {
+   "say": "« Entourez les images deux par deux. S'il n'en reste aucune toute seule, le nombre est pair. S'il en reste une, il est impair. Écrivez combien de paires vous avez faites. »",
+   "first": "Demandez à sept élèves de se mettre deux par deux. « Il en reste un tout seul : sept est impair. » Un élève de plus arrive : « Huit est pair. » Faites la première rangée ensemble.",
+   "stuck": "L'élève entoure une image du haut avec celle qui est juste dessous. Il compte les paires à la fin, puis regarde s'il en reste une seule."
+  },
+  "1:open-number-line": {
+   "say": "« La droite est vide : c'est vous qui la remplissez. Écrivez le premier nombre, faites de grands sauts pour les dizaines et de petits sauts pour les unités. Écrivez où vous arrivez. »",
+   "first": "Au tableau, calculez ensemble 45 + 23 : écrivez 45, deux sauts de 10 (55, 65), un saut de 3 (68). Montrez aussi qu'avec moins, on part de la droite et on recule. Faites le premier calcul ensemble.",
+   "stuck": "L'élève décompose d'abord le deuxième nombre en dizaines et unités. Il fait un saut à la fois et écrit chaque nombre où il se pose.",
+   "byType": {
+    "G2-501": {
+     "say": "« Pour soustraire, on recule sur la droite. Écrivez le premier nombre à droite, reculez des dizaines, puis des unités, et écrivez où vous arrivez. »",
+     "first": "Au tableau, calculez ensemble 52 − 24 : écrivez 52 à droite, deux sauts de 10 en arrière (42, 32), puis 2 et encore 2 (30, 28). Faites le premier calcul ensemble.",
+     "stuck": "L'élève décompose le nombre à enlever. Pour les unités, il s'arrête d'abord à la dizaine, puis il enlève le reste."
+    }
+   }
+  },
+  "1:ordinal-numbers": {
+   "say": "« Le drapeau montre le début de la file. Certaines places sont écrites : 1er, 2e, 3e … D'autres manquent. Comptez à partir du drapeau et écrivez-les. »",
+   "first": "Faites venir quatre élèves en file et dites leur place : « premier, deuxième, troisième, quatrième ». Écrivez 1er, 2e, 3e, 4e au tableau. Complétez ensemble la première file.",
+   "stuck": "L'élève met le doigt sur le drapeau et avance en disant les places. Rappelez-lui l'écriture : le chiffre, puis un petit e ; seul 1er est différent."
+  },
+  "1:shape-attributes": {
+   "say": "« Regardez chaque figure et écrivez son nom sur la ligne. Les noms sont dans l'encadré. Un même nom peut servir plusieurs fois. Attention, certaines figures sont tournées. »",
+   "first": "Lisez ensemble les noms de l'encadré et dites ce qui fait reconnaître chaque figure : le nombre de côtés, leur longueur, les coins bien droits. Nommez ensemble la première figure et écrivez son nom.",
+   "stuck": "L'élève tourne sa feuille pour regarder la figure autrement. Il compte les côtés : trois, c'est un triangle ; quatre, il vérifie s'ils sont tous égaux. Il recopie le nom lettre par lettre."
+  },
+  "1:skip-counting": {
+   "say": "« Ici, on compte de 10 en 10. Lisez la ligne tout haut et écrivez les nombres qui manquent. »",
+   "first": "Comptez ensemble de 10 en 10 jusqu'à 100, en montrant dix doigts à chaque fois. Demandez : « Quel chiffre ne change jamais ? » Faites la première ligne ensemble.",
+   "stuck": "L'élève lit la ligne depuis le début. Si le premier nombre manque, il part du suivant et enlève 10.",
+   "byType": {
+    "G1-285": {
+     "say": "« Reliez les points en comptant de 2 en 2. Partez du point orange, puis cherchez 4, 6, 8 … Le dessin se termine sous votre crayon. »",
+     "first": "Comptez ensemble de 2 en 2 jusqu'à 20. Montrez le point orange, cherchez le nombre suivant et tracez en l'air avec le doigt, puis au crayon.",
+     "stuck": "Les nombres sont écrits dans l'ordre en bas de la page : l'élève les barre un à un. Pour trouver le suivant, il ajoute 2."
+    }
+   }
+  },
+  "1:subtract-cross-out": {
+   "say": "« Les images barrées s'en vont. Regardez le calcul : le premier nombre dit combien il y en avait, le deuxième combien on en barre. Écrivez combien il en reste. »",
+   "first": "Dessinez six points au tableau et barrez-en deux. Écrivez 6 − 2 = 4 et lisez : « Six moins deux égale quatre. » Faites la première ligne ensemble.",
+   "stuck": "L'élève cache les images barrées avec le doigt et compte celles qui restent. Il vérifie que le calcul raconte bien l'image."
+  },
+  "1:tens-and-ones": {
+   "say": "« La barre verte, c'est une dizaine : dix cubes collés. À côté, il y a des unités. Comptez les unités, écrivez leur nombre, puis écrivez le nombre entier. »",
+   "first": "Montrez dix doigts, puis encore quatre : « Une dizaine et quatre unités : quatorze. » Écrivez 14 au tableau et montrez que le 1 veut dire une dizaine. Faites la première ligne ensemble.",
+   "stuck": "L'élève part de dix et continue : « Dix … onze, douze … » Il vérifie : le 1, c'est la barre ; l'autre chiffre, les petits carrés.",
+   "byType": {
+    "G1-563": {
+     "say": "« Chaque barre est une dizaine. Comptez les barres et écrivez leur nombre. Écrivez ensuite le nombre entier : il n'y a pas d'unités, alors il se termine par 0. »",
+     "first": "Comptez ensemble les barres de la première ligne, puis recomptez de 10 en 10. Écrivez au tableau : 3 dizaines = 30. Lisez les noms des dizaines, surtout soixante-dix, quatre-vingts et quatre-vingt-dix.",
+     "stuck": "L'élève touche les barres en comptant de 10 en 10. Pour lire 70, 80 et 90, il s'aide de la liste écrite au tableau."
+    }
+   }
+  },
+  "1:time-read": {
+   "say": "« Regardez les deux aiguilles. La petite montre l'heure, la grande montre les minutes. Quand la grande est sur le 12, il est l'heure pile. Entourez l'heure qui correspond. »",
+   "first": "Dessinez une horloge au tableau : la petite aiguille sur 3, la grande sur 12. « Il est trois heures. » Écrivez 3:00 : à gauche des deux points, les heures ; à droite, les minutes. Lisez ensemble la première horloge.",
+   "stuck": "L'élève dit d'abord : « Où est la petite aiguille ? » et retient ce nombre. Il regarde ensuite la grande aiguille et barre les réponses qui ne vont pas."
+  },
+  "1:time-set-hands": {
+   "say": "« L'heure est écrite sous chaque horloge. C'est à vous de dessiner les aiguilles : la petite, courte, montre l'heure ; la grande va sur le 12, car ce sont des heures piles. »",
+   "first": "Dessinez une horloge au tableau. Pour 5:00, tracez d'abord la grande aiguille vers le 12, puis la petite vers le 5, en partant du centre. Faites la première horloge ensemble.",
+   "stuck": "L'élève place une règle entre le centre et le nombre. Vérifiez la longueur : la petite aiguille ne touche pas les nombres."
+  },
+  "1:true-false-equations": {
+   "say": "« Le signe égal veut dire : il y a autant des deux côtés. Calculez chaque côté. Si c'est pareil, entourez la coche. Sinon, entourez la croix. »",
+   "first": "Écrivez au tableau 4 + 2 = 6, puis 7 = 5 + 1. Calculez chaque côté : « Six et six, c'est vrai. Sept et six, c'est faux. » Faites les deux premières égalités ensemble.",
+   "stuck": "L'élève écrit le résultat au crayon au-dessus du calcul, puis compare avec l'autre côté. Le calcul peut se trouver à gauche ou à droite du signe égal."
+  },
+  "1:word-problems": {
+   "say": "« Écoutez bien l'histoire, je la lis deux fois. Est-ce qu'on ajoute ou est-ce qu'on enlève ? Aidez-vous des images et écrivez la réponse dans la case. »",
+   "first": "Lisez la première histoire à haute voix. Demandez à un élève de la raconter avec ses mots. « Que cherche-t-on ? » Trouvez ensemble le calcul, écrivez-le au tableau, puis la réponse dans la case.",
+   "stuck": "Relisez-lui l'histoire, une phrase à la fois. L'élève montre les images qui vont avec. Les images barrées sont parties ; le signe plus dit que l'on ajoute.",
+   "byType": {
+    "G1-238": {
+     "say": "« Écoutez bien l'histoire, je la lis deux fois. Il y en a, puis il y en a encore : on ajoute. Aidez-vous des images et écrivez la réponse dans la case. »",
+     "first": "Lisez la première histoire à haute voix. Demandez : « Combien au début ? Combien en plus ? Que cherche-t-on ? » Écrivez l'addition au tableau et trouvez la réponse ensemble.",
+     "stuck": "Relisez-lui l'histoire, une phrase à la fois. L'élève garde le premier nombre dans la tête et continue à compter avec les autres images."
+    }
+   }
+  },
+  "2:2d-attributes": {
+   "say": "« Regardez chaque forme et comptez ses côtés. Tracez un trait de la forme jusqu'au cadre qui porte ce nombre. Plusieurs formes peuvent aller dans le même cadre. »",
+   "first": "Dessinez un losange au tableau et comptez ses côtés en les marquant. Demandez : « Dans quel cadre va-t-il ? Quelles autres formes vont avec lui ? » Reliez ensemble la première forme.",
+   "stuck": "L'élève marque le côté où il commence et suit le tour avec le crayon. Il écrit le nombre dans la forme, puis trace le trait."
+  },
+  "2:3d-faces-edges-vertices": {
+   "say": "« On voit à travers ces solides : les pointillés montrent ce qui est derrière. Comptez les faces planes, même celles que l'on ne voit pas de devant. »",
+   "first": "Prenez une boîte dans la classe. Comptez ses faces ensemble : dessus, dessous, devant, derrière, à gauche, à droite. Dites : « Une face plane, c'est une face sur laquelle on peut poser le solide à plat. »",
+   "stuck": "L'élève met un point de couleur sur chaque face comptée. Pour un solide rond, il se demande : « Quelles faces sont plates ? » La face courbe ne compte pas."
+  },
+  "2:add-sub-within-100-practice": {
+   "say": "« Chaque brique est la somme des deux briques qui sont dessous. Commencez en bas et montez étage par étage. Si le calcul est trop long pour la tête, posez-le à côté. »",
+   "first": "Dessinez au tableau trois briques : 7, 5 et 8, puis les deux étages au-dessus. Calculez ensemble 12 et 13, puis 25. Faites le premier étage de la première pyramide avec la classe.",
+   "stuck": "Une erreur en bas fausse tout le reste : l'élève vérifie chaque étage avant de monter. Il cherche les compléments à 10 : 12 + 13, c'est 10 + 10, puis 2 + 3.",
+   "byType": {
+    "G2-393": {
+     "say": "« Au départ, vous avez un nombre. À chaque panneau, il change : on ajoute ou on enlève. Écrivez le nouveau nombre à chaque fois. Un seul chemin donne le nombre de l'arrivée. »",
+     "first": "Lisez la consigne, montrez le nombre du départ et celui de l'arrivée. Prenez un premier chemin ensemble, calculez les deux premiers panneaux et écrivez les nombres dans les cases.",
+     "stuck": "L'élève travaille au crayon et essaie un chemin jusqu'au bout. Si le nombre d'arrivée n'est pas bon, il revient au dernier croisement et gomme seulement cette partie."
+    }
+   }
+  },
+  "2:add-with-blocks": {
+   "say": "« Dessinez les deux nombres dans le tableau : une barre pour une dizaine, un point pour une unité. S'il y a dix points, entourez-les : ils deviennent une nouvelle barre. Écrivez le résultat. »",
+   "first": "Au tableau, calculez ensemble 27 + 15 : dessinez 2 barres et 7 points, puis 1 barre et 5 points. Entourez dix points, dessinez une barre à la place : 4 barres et 2 points, 42.",
+   "stuck": "L'élève dessine les points par cinq, bien rangés : on voit tout de suite dix. Rappelez-lui de rayer les dix points échangés contre une barre."
+  },
+  "2:arrays": {
+   "say": "« Les images sont bien rangées. Combien y a-t-il de lignes ? Combien d'images dans chaque ligne ? Le premier nombre dit les lignes, le deuxième dit combien il y en a dans chacune. Écrivez le total. »",
+   "first": "Dessinez au tableau trois lignes de cinq points. Dites : « Trois lignes de cinq : cinq, dix, quinze. » Écrivez 3 × 5 = 15 et lisez « trois fois cinq ». Faites le premier exercice ensemble.",
+   "stuck": "L'élève glisse une feuille et découvre une ligne à la fois en ajoutant. Il peut écrire le total au bout de chaque ligne."
+  },
+  "2:bar-graphs": {
+   "say": "« Le tableau en haut a été rempli avec des bâtons. Comptez les bâtons de chaque image. Coloriez ensuite sa barre, en partant de 0, jusqu'à la ligne de ce nombre. »",
+   "first": "Rappelez au tableau qu'un paquet barré fait cinq. Comptez ensemble la première image. Montrez où se trouve sa barre, suivez la ligne du bon nombre avec la règle et coloriez en partant du bas.",
+   "stuck": "L'élève écrit d'abord le nombre à côté des bâtons. Il pose la règle sur la ligne de ce nombre et trace le haut de la barre avant de colorier."
+  },
+  "2:bundle-ten-ones": {
+   "say": "« Il y a beaucoup de petits carrés. Entourez-les par paquets de dix. Écrivez combien il y a de dizaines, puis combien d'unités restent toutes seules. »",
+   "first": "Dessinez vingt-trois points au tableau. Entourez dix points, puis encore dix. « Deux dizaines et trois unités : vingt-trois. » Demandez : « Comment entourer pour ne pas se tromper ? » Commencez ensemble.",
+   "stuck": "L'élève compte les carrés tout haut en les marquant et trace le tour du paquet dès qu'il dit « dix ». S'il en reste dix ou plus, il manque un paquet."
+  },
+  "2:compare-lengths": {
+   "say": "« Il y a deux objets, chacun posé sur des carreaux. Mesurez l'un, puis l'autre. De combien le plus long dépasse-t-il l'autre ? Écrivez seulement cette différence. »",
+   "first": "Posez deux bandes de papier l'une au-dessus de l'autre au tableau, bien alignées à gauche. Montrez le morceau qui dépasse : « C'est lui que l'on cherche. » Faites le premier exercice ensemble.",
+   "stuck": "L'élève écrit la longueur de chaque objet à côté, puis part du plus petit nombre et avance jusqu'au plus grand. Rappelez-lui : on n'écrit pas la longueur, mais l'écart."
+  },
+  "2:compare-order-3-digit": {
+   "say": "« Deux nombres se font face. Lequel est le plus grand ? Regardez d'abord les centaines, puis les dizaines, puis les unités. Entourez le bon signe. »",
+   "first": "Écrivez 342 et 324 au tableau. « Les centaines sont pareilles. Regardons les dizaines : 4 est plus grand que 2. » Le signe s'ouvre du côté du plus grand : 342 > 324. Faites le premier ensemble.",
+   "stuck": "L'élève souligne les centaines dans les deux nombres, puis, si elles sont égales, les dizaines. Il lit le résultat : « est plus grand que », « est plus petit que », « est égal à »."
+  },
+  "2:equal-groups-times": {
+   "say": "« Dans chaque groupe, il y a autant d'images. Combien y a-t-il de groupes ? Combien d'images dans chacun ? La multiplication le dit déjà : trouvez le total. »",
+   "first": "Dessinez au tableau trois ronds avec deux points dans chacun. Écrivez 2 + 2 + 2 = 6, puis 3 × 2 = 6. Lisez : « Trois fois deux. » Faites le premier exercice ensemble.",
+   "stuck": "L'élève compte un groupe, puis ajoute groupe après groupe en les touchant. Il peut écrire l'addition sous les images avant de finir la multiplication.",
+   "byType": {
+    "G2-213": {
+     "say": "« Tous les groupes ont le même nombre d'images. Comptez de 2 en 2, de 5 en 5 ou de 10 en 10, groupe par groupe, et écrivez le total. »",
+     "first": "Trois élèves montrent chacun une main ouverte : « Cinq, dix, quinze. Trois fois cinq égale quinze. » Écrivez 3 × 5 = 15. Faites le premier exercice ensemble.",
+     "stuck": "L'élève pose le doigt sur un groupe et dit le total jusque-là, puis passe au suivant. Il peut écrire ce total à côté de chaque groupe."
+    }
+   }
+  },
+  "2:equal-shares-shapes": {
+   "say": "« À gauche, il y a une fraction. Le nombre du bas dit en combien de parts égales la forme est coupée. Le nombre du haut dit combien de parts sont coloriées. Entourez la bonne forme. »",
+   "first": "Dessinez au tableau un rectangle en quatre parts égales et coloriez-en une. « Quatre parts, une coloriée : un quart. » Écrivez 1/4. Lisez ensemble la première fraction et vérifiez chaque forme.",
+   "stuck": "L'élève compte d'abord toutes les parts et barre les formes qui n'en ont pas le bon nombre. Ensuite seulement, il compte les parts coloriées.",
+   "byType": {
+    "G2-232": {
+     "say": "« Certaines formes sont coupées en parts égales, d'autres non. Regardez si toutes les parts d'une forme sont pareilles. Si oui, entourez-la. Il peut y en avoir plusieurs par ligne. »",
+     "first": "Pliez une feuille en deux parts égales, puis une autre n'importe comment. « Qui aurait le plus gros morceau ? Ce n'est pas égal. » Regardez ensemble chaque forme de la première ligne.",
+     "stuck": "Demandez : « Si c'était un gâteau, chacun aurait-il autant ? » L'élève compare deux parts voisines avec les doigts ou un bout de papier."
+    }
+   }
+  },
+  "2:expanded-form-digit-value": {
+   "say": "« Un nombre peut se couper en centaines, dizaines et unités. Parfois, vous avez les morceaux et vous écrivez le nombre. Parfois, vous avez le nombre et vous écrivez les morceaux. »",
+   "first": "Écrivez 364 au tableau et décomposez : 300 + 60 + 4. Puis dans l'autre sens : 200 + 50 + 8 = 258. Demandez : « Que vaut le 6 dans 364 ? » Faites ensemble un exercice de chaque sorte.",
+   "stuck": "L'élève écrit c, d, u au-dessus des chiffres. Il dit tout haut ce que chaque chiffre vaut : 4 centaines, c'est 400 ; 7 dizaines, c'est 70.",
+   "byType": {
+    "G2-223": {
+     "say": "« Une plaque vaut 100, une barre vaut 10, un petit carré vaut 1. Comptez les plaques, les barres et les petits carrés, puis entourez la décomposition qui correspond. »",
+     "first": "Dessinez au tableau deux plaques, trois barres et un petit carré : 200 + 30 + 1. Demandez : « Pourquoi pas 20 + 30 + 1 ? » Faites le premier exercice ensemble.",
+     "stuck": "L'élève écrit sous le dessin combien il y a de plaques, de barres et de petits carrés, puis ce que chacun vaut. Il barre les réponses qui ne vont pas."
+    }
+   }
+  },
+  "2:find-differences": {
+   "say": "« Trouvez les trois différences et entourez-les. Ensuite, écrivez une phrase pour chacune : Sur l'image 2, … Les mots des deux bandes vous aident. »",
+   "first": "Cherchez ensemble la première différence. Lisez les mots des deux bandes et construisez la phrase à l'oral, puis au tableau, avec le bon petit mot devant le nom : le, la ou l'.",
+   "stuck": "L'élève dit d'abord sa phrase à un camarade. Il choisit un mot dans chaque bande, l'écrit, et vérifie la majuscule du début et le point.",
+   "byType": {
+    "G2-388": {
+     "say": "« Il y a deux paires d'images. Comparez l'image du haut et celle du bas, petit morceau par petit morceau. Entourez chaque différence et cochez une case. »",
+     "first": "Comptez ensemble les cases à cocher sous chaque paire. Partagez l'image en quatre avec le doigt et cherchez dans le premier quart, tous ensemble.",
+     "stuck": "L'élève cache la moitié des images avec une feuille. Conseillez-lui de compter les choses pareilles, par exemple en haut puis en bas : le nombre peut changer."
+    }
+   }
+  },
+  "2:grid-coordinates": {
+   "say": "« Chaque case a un code : la lettre dit la colonne, le nombre dit la ligne. Cherchez la case et coloriez-la avec la couleur de son groupe. À la fin, un dessin apparaît. »",
+   "first": "Montrez l'exemple B2 en haut à droite. Un doigt descend de la lettre, l'autre avance depuis le nombre : ils se rencontrent dans la case. Coloriez ensemble la première case.",
+   "stuck": "L'élève barre chaque code dès que sa case est coloriée. Une règle posée sous la ligne l'aide à ne pas glisser.",
+   "byType": {
+    "G2-302": {
+     "say": "« Chaque case a un code : la lettre dit la colonne, le nombre dit la ligne. Cherchez la case et coloriez-la avec la bonne couleur. Un dessin apparaît. »",
+     "first": "Montrez l'exemple B2 à droite. Un doigt descend de la lettre, l'autre avance depuis le nombre : ils se rencontrent dans la case. Coloriez ensemble la première case.",
+     "stuck": "L'élève met d'abord un petit point dans la case et vérifie son code avant de colorier. Il barre les codes déjà faits."
+    },
+    "G2-303": {
+     "say": "« La grille est plus grande : dix colonnes et dix lignes. La lettre dit la colonne, le nombre dit la ligne. Coloriez chaque case avec la couleur de son groupe. »",
+     "first": "Montrez l'exemple B2 à droite, puis cherchez ensemble la première case de la liste. Rappelez que la ligne 10 est tout en bas et que son code a deux chiffres.",
+     "stuck": "L'élève pose une règle sous la ligne et barre chaque code terminé. S'il s'est trompé de case, il y met une petite croix et continue."
+    },
+    "G2-308": {
+     "say": "« Cette fois, le dessin est déjà colorié. Pour chaque couleur, écrivez le code de toutes ses cases : d'abord la lettre, puis le nombre. »",
+     "first": "Montrez l'exemple B2 à droite. Prenez ensemble la première case colorée, en haut, et lisez son code : on remonte à la lettre, on va à gauche jusqu'au nombre. Écrivez-le.",
+     "stuck": "L'élève avance ligne par ligne, de gauche à droite, et marque chaque case déjà écrite. Il y a autant de cases vides que de codes à trouver."
+    }
+   }
+  },
+  "2:hundred-more-less": {
+   "say": "« Au milieu, il y a un nombre. À gauche, enlevez-lui 100 ; à droite, ajoutez-lui 100. Un seul chiffre change : lequel ? »",
+   "first": "Écrivez 456 au tableau et trouvez ensemble 356 et 556. Demandez : « Quel chiffre change ? Lesquels restent ? » Faites la première ligne ensemble.",
+   "stuck": "L'élève entoure le chiffre des centaines, compte une centaine de plus ou de moins, puis recopie les deux autres chiffres. S'il ne reste aucune centaine, le nombre n'a plus que deux chiffres."
+  },
+  "2:hundreds-chart-moves": {
+   "say": "« Imaginez le tableau des nombres jusqu'à 100. Partez du nombre et suivez les flèches : en bas, 10 de plus ; en haut, 10 de moins ; à droite, 1 de plus ; à gauche, 1 de moins. »",
+   "first": "Écrivez au tableau 34 et trois flèches : bas, droite, haut. Avancez ensemble : 44, 45, 35. Rappelez les quatre règles écrites en haut de la page. Faites le premier exercice ensemble.",
+   "stuck": "L'élève écrit le nouveau nombre sous chaque flèche. S'il y a dans la classe un tableau des nombres, il suit les flèches avec le doigt."
+  },
+  "2:logic-grid": {
+   "say": "« Chaque enfant a une seule image, et chaque image n'est qu'à un enfant. Un indice « oui » donne une coche, un indice « non » une croix. Avec « ou », la troisième image est impossible. »",
+   "first": "Lisez ensemble le premier indice et cherchez la bonne ligne et la bonne colonne. Mettez la croix ou la coche au tableau. Rappelez : après une coche, on barre le reste de la ligne et de la colonne.",
+   "stuck": "L'élève relit un seul indice à la fois et montre la ligne de l'enfant. Quand il ne reste qu'une case libre dans une ligne, c'est elle.",
+   "byType": {
+    "G2-319": {
+     "say": "« Chaque enfant a une seule image, et chaque image n'est qu'à un enfant. Les indices disent ce qui est impossible. Barrez sur la grille, et vous trouverez ce qui est sûr. »",
+     "first": "Lisez ensemble le premier indice. Cherchez la ligne de l'enfant et la colonne de l'image, puis mettez une croix. Rappelez : après une coche, on barre le reste de la ligne et de la colonne.",
+     "stuck": "L'élève relit un seul indice à la fois et montre la ligne de l'enfant. Quand deux cases d'une ligne sont barrées, la troisième est la bonne."
+    }
+   }
+  },
+  "2:mass-grams": {
+   "say": "« Quand la balance est droite, l'objet pèse autant que les poids de l'autre côté. Lisez les poids, ajoutez-les s'il y en a plusieurs et écrivez combien de grammes pèse l'objet. »",
+   "first": "Dessinez une balance au tableau, avec un paquet d'un côté et deux poids, 100 g et 50 g, de l'autre. Calculez ensemble : 150 g. Faites la première balance de la même façon.",
+   "stuck": "L'élève recopie les nombres écrits sur les poids et pose l'addition. L'image de l'objet ne sert pas à deviner : seuls les poids comptent."
+  },
+  "2:measure-with-ruler": {
+   "say": "« L'objet est posé au-dessus de la règle et commence à 0. Cherchez où il finit et lisez le nombre juste en dessous. C'est sa longueur, en unités. »",
+   "first": "Montrez une règle : on part du 0, pas du bout de la règle. Posez une gomme à partir de 0 et lisez où elle finit. Lisez ensemble la longueur du premier objet.",
+   "stuck": "L'élève descend tout droit avec son crayon, du bout de l'objet jusqu'à la règle. Il peut aussi compter les grands espaces, et non les traits."
+  },
+  "2:number-line-not-from-zero": {
+   "say": "« Cette droite ne commence pas à 0 ! Lisez d'abord les nombres qui sont écrits. Partez du plus proche et comptez les traits jusqu'à la flèche. »",
+   "first": "Tracez au tableau une droite de 40 à 60, avec 40, 45, 50, 55 et 60. Montrez un trait après 50 : « 50, 51, 52. » Faites la première flèche ensemble.",
+   "stuck": "L'élève écrit au crayon les nombres voisins sous les petits traits. Si la flèche est juste avant un nombre écrit, il compte à l'envers."
+  },
+  "2:read-jugs": {
+   "say": "« Voici des verres doseurs. Regardez jusqu'où monte l'eau et lisez le nombre sur le côté. S'il n'y a qu'un petit trait sans nombre, trouvez ce qu'il vaut. »",
+   "first": "Dessinez au tableau un verre avec 0, 200 et 400 ml et un petit trait entre deux nombres. Demandez : « Combien vaut ce trait ? 100 de plus. » Lisez ensemble le premier verre.",
+   "stuck": "L'élève pose une règle bien à plat au niveau de l'eau et suit jusqu'aux nombres. Il lit d'abord le nombre du dessous, puis avance de trait en trait."
+  },
+  "2:round-to-ten": {
+   "say": "« Arrondir, c'est aller à la dizaine la plus proche. Regardez le chiffre des unités : de 0 à 4, on descend ; de 5 à 9, on monte. Écrivez la dizaine. »",
+   "first": "Lisez ensemble l'exemple du haut. Puis placez 63 au tableau entre 60 et 70 : « Il est plus près de 60. » Pour 65, on monte à 70. Faites les deux premiers ensemble.",
+   "stuck": "L'élève souligne le chiffre des unités et écrit les deux dizaines voisines. Avec un nombre à trois chiffres, les centaines ne le gênent pas : il garde le début et regarde la fin."
+  },
+  "2:share-and-group": {
+   "say": "« Il faut partager pour que chacun ait autant. Mettez un dans chaque bac, puis encore un dans chaque bac, jusqu'à ce qu'il ne reste rien. Combien y en a-t-il dans un bac ? »",
+   "first": "Partagez six jetons entre deux élèves : « Un pour toi, un pour toi … » Demandez : « Chacun en a combien ? » Faites le premier partage ensemble, en barrant chaque image donnée.",
+   "stuck": "L'élève barre une image et dessine un rond dans un bac, puis passe au bac suivant. À la fin, il compte un seul bac et vérifie que les autres en ont autant."
+  },
+  "2:shopping-money": {
+   "say": "« Un prix est écrit à gauche. Choisissez des pièces pour payer exactement ce prix, ni plus ni moins. Entourez-les. Il y a parfois plusieurs façons de payer. »",
+   "first": "Écrivez 27 c au tableau et dessinez des pièces : 20, 10, 5, 2, 1. Cherchez ensemble : 20, puis 5, puis 2. « On commence par la plus grosse pièce possible. » Faites le premier prix ensemble.",
+   "stuck": "L'élève commence par la plus grosse pièce qui ne dépasse pas le prix et écrit ce qu'il reste à payer. Il vérifie en recomptant ses pièces entourées.",
+   "byType": {
+    "G2-293": {
+     "say": "« En haut, on lit les prix. Lisez chaque problème : quel est le prix ? Combien l'enfant donne-t-il ? La monnaie à rendre, c'est ce qu'il a donné en trop. »",
+     "first": "Jouez l'achat avec un élève : un article coûte 30 c, l'élève paie avec 50 c. Comptez de 30 à 50 : on rend 20 c. Lisez ensemble le premier problème et cherchez le prix en haut.",
+     "stuck": "L'élève écrit le prix, puis avance jusqu'à la somme donnée : c'est la monnaie. Relisez-lui le problème et montrez où est l'étiquette du prix."
+    }
+   }
+  },
+  "2:skip-count-3-4": {
+   "say": "« Ici, on compte de 3 en 3. Pour passer d'une case à la suivante, on ajoute 3. Pour revenir en arrière, on enlève 3. Écrivez les nombres qui manquent. »",
+   "first": "Comptez ensemble de 3 en 3 : trois, six, neuf … La classe tape doucement sur la table les nombres que l'on saute. Lisez la première ligne tout haut et complétez-la ensemble.",
+   "stuck": "L'élève écrit + 3 entre les cases. Si les premiers nombres manquent, il part d'un nombre écrit et recule en enlevant 3.",
+   "byType": {
+    "G2-208": {
+     "say": "« Ici, on compte de 4 en 4. Pour passer d'une case à la suivante, on ajoute 4. Pour revenir en arrière, on enlève 4. Écrivez les nombres qui manquent. »",
+     "first": "Comptez ensemble de 4 en 4 : quatre, huit, douze … Dites l'astuce : ajouter 4, c'est ajouter 2 et encore 2. Lisez la première ligne tout haut et complétez-la ensemble.",
+     "stuck": "L'élève écrit + 4 entre les cases. Si les premiers nombres manquent, il part d'un nombre écrit et recule en enlevant 4."
+    }
+   }
+  },
+  "2:skip-count-5-10-100": {
+   "say": "« Reliez les points en comptant de 5 en 5. Partez du point orange, au nombre 5, puis cherchez 10, 15 … jusqu'à 50. Le dessin se termine sous votre crayon. »",
+   "first": "Comptez ensemble de 5 en 5 jusqu'à 50, une main ouverte à chaque nombre. Demandez : « Par quels chiffres ces nombres se terminent-ils ? » Tracez le premier trait ensemble.",
+   "stuck": "Les nombres sont écrits dans l'ordre en bas de la page : l'élève les barre un à un. Après un nombre en 5 vient un nombre en 0, puis de nouveau un nombre en 5."
+  },
+  "2:subtract-with-blocks": {
+   "say": "« Le premier nombre est déjà dessiné. Regardez les unités : y en a-t-il assez pour enlever ce qu'on demande ? Sinon, cassez une barre : elle devient dix points. Puis enlevez et comptez ce qui reste. »",
+   "first": "Au tableau, calculez ensemble 42 − 17 : 4 barres et 2 points. « Deux unités, ce n'est pas assez pour en enlever sept. » Rayez une barre, dessinez dix points, enlevez : il reste 25.",
+   "stuck": "L'élève coche d'abord oui ou non, sans calculer. Il raye la barre cassée avant de dessiner les dix points. Il enlève les unités, puis les dizaines."
+  },
+  "2:symmetry-complete": {
+   "say": "« Le dessin s'arrête à l'axe, la ligne pointillée. L'autre moitié est la même, comme dans un miroir. Coloriez les cases qui manquent de l'autre côté. »",
+   "first": "Pliez une feuille pour montrer l'axe. Sur la grille, prenez une case tout près de l'axe : « Une case à gauche, donc une case à droite, sur la même ligne. » Coloriez ensemble la première ligne.",
+   "stuck": "L'élève avance ligne par ligne et compte les cases à partir de l'axe. Il met un petit point dans la case avant de la colorier.",
+   "byType": {
+    "G1-432": {
+     "say": "« La moitié de chaque dessin est en pointillés. Repassez-la avec soin pour que les deux côtés soient pareils, comme dans un miroir. »",
+     "first": "Pliez une feuille en deux et ouvrez-la : le pli est l'axe, les deux côtés sont pareils. Montrez l'axe du premier dessin et repassez ensemble le début des pointillés.",
+     "stuck": "L'élève suit d'abord les pointillés avec le doigt. Il commence en haut, près de l'axe, et tourne la feuille si cela aide sa main."
+    }
+   }
+  },
+  "2:time-5-min-quarter": {
+   "say": "« La petite aiguille dit l'heure, la grande dit les minutes. Sur le 3, il est et quart ; sur le 6, et demie ; sur le 9, moins le quart. Entourez la bonne heure. »",
+   "first": "Dessinez une horloge au tableau et comptez les minutes de 5 en 5 autour du cadran. Placez la grande aiguille sur 3, puis sur 9 : 15 minutes, 45 minutes. Lisez ensemble la première horloge.",
+   "stuck": "L'élève regarde d'abord la petite aiguille : entre deux nombres, l'heure est celle qu'elle a déjà passée. Il compte ensuite de 5 en 5 jusqu'à la grande aiguille."
+  },
+  "2:two-step-word-problems": {
+   "say": "« Lisez chaque problème en entier. Quand la question manque, c'est à vous de l'écrire. Écrivez ensuite le calcul, puis une réponse avec des mots. »",
+   "first": "Lisez ensemble le premier problème. Demandez : « Que sait-on ? Que cherche-t-on ? » Un élève dit le calcul, un autre fait la phrase de réponse. Écrivez les deux au tableau.",
+   "stuck": "L'élève souligne les nombres et raconte l'histoire avec ses mots. Pour trouver une question, il commence par « Combien … ». Il fait un petit dessin s'il ne sait pas quel calcul choisir."
+  },
+  "3:arithmetic-patterns": {
+   "say": "« Chaque rangée suit une règle : on ajoute toujours le même nombre. Cherchez deux nombres qui se suivent, trouvez la règle, puis complétez les cases vides. »",
+   "first": "Écrivez au tableau 12, 18, une case vide, 30. Demandez : « De combien avance-t-on ? De 6. Alors 18 + 6 = 24. Et 24 + 6 = 30 : c'est bon. » Cherchez ensemble la règle de la première rangée.",
+   "stuck": "L'élève écrit la règle au-dessus de la rangée. S'il n'y a pas deux nombres côte à côte, il partage l'écart en deux. À la fin, il relit toute la rangée.",
+   "byType": {
+    "G3-327": {
+     "say": "« Ici, les nombres descendent, toujours de la même quantité. Cherchez deux nombres qui se suivent, trouvez de combien on descend, puis complétez les cases vides. »",
+     "first": "Écrivez au tableau 50, 44, une case vide, 32. Demandez : « De combien descend-on ? De 6. » Complétez avec 38 et vérifiez avec 32. Cherchez ensemble la règle de la première rangée.",
+     "stuck": "L'élève écrit la règle au-dessus de la rangée, par exemple − 6. Pour trouver un nombre placé avant, il fait le contraire : il ajoute."
+    }
+   }
+  },
+  "3:balance-equations": {
+   "say": "« Cette balance est en équilibre : il y a la même valeur des deux côtés. Calculez le côté que vous connaissez, puis trouvez le nombre qui manque de l'autre. »",
+   "first": "Écrivez au tableau 8 + 5 d'un côté et 6 + une case vide de l'autre. « À gauche, 13. Six et combien font treize ? Sept. » Vérifiez ensemble, puis faites la première balance.",
+   "stuck": "L'élève écrit le total au-dessus du côté connu et le recopie au-dessus de l'autre. Attention à l'erreur fréquente : écrire le total dans la case."
+  },
+  "3:classify-quadrilaterals": {
+   "say": "« Ces formes ont toutes quatre côtés. Un rectangle a quatre angles droits. Un carré aussi : c'est donc un rectangle un peu spécial. Reliez chaque forme au bon cadre. »",
+   "first": "Montrez l'angle droit avec le coin d'une feuille. Dessinez au tableau un losange penché et vérifiez : « Pas d'angle droit, donc pas un rectangle. » Vérifiez ensemble la première forme de la page.",
+   "stuck": "L'élève pose le coin d'une feuille dans chaque angle. Si les quatre angles sont droits, c'est un rectangle, même si la forme est tournée."
+  },
+  "3:column-regrouping": {
+   "say": "« L'opération est posée. Regardez d'abord le signe. Commencez par les unités, à droite. Quand il y a dix ou plus, ou quand il n'y en a pas assez, on échange une dizaine. »",
+   "first": "Au tableau, calculez ensemble 46 + 38 : 14 unités, on écrit 4 et on retient 1 dizaine. Puis 52 − 27 : on échange une dizaine contre dix unités. Demandez si la classe pose la soustraction autrement et gardez sa méthode.",
+   "stuck": "L'élève dit chaque étape tout bas et écrit la retenue dans la petite case. Pour vérifier une soustraction, il ajoute le résultat au nombre du dessous.",
+   "byType": {
+    "G3-361": {
+     "say": "« Additionnez colonne par colonne, en commençant par les unités. Quand une colonne fait dix ou plus, écrivez les unités et retenez 1 pour la colonne suivante. »",
+     "first": "Au tableau, calculez ensemble 367 + 258 : 15 unités, on écrit 5 et on retient 1 ; 12 dizaines, on écrit 2 et on retient 1 ; 6 centaines. Résultat : 625.",
+     "stuck": "L'élève cache les autres colonnes avec une feuille. Il écrit la retenue tout de suite dans la petite case et la compte en premier."
+    }
+   }
+  },
+  "3:compare-4-digit": {
+   "say": "« Comparez les deux nombres et entourez le signe qui convient. Commencez par les milliers. S'ils sont égaux, regardez les centaines, puis les dizaines, puis les unités. »",
+   "first": "Écrivez 3 482 et 3 428 au tableau. « Les milliers et les centaines sont pareils. 8 dizaines, c'est plus que 2 dizaines. » Écrivez 3 482 > 3 428. Faites le premier ensemble.",
+   "stuck": "L'élève souligne chaque chiffre en partant de la gauche et s'arrête au premier qui est différent. Le signe s'ouvre du côté du plus grand nombre."
+  },
+  "3:compare-fractions": {
+   "say": "« Deux barres de même longueur sont coupées en parts égales. Regardez combien est colorié dans chacune et entourez la fraction qui en montre le plus. »",
+   "first": "Dessinez au tableau deux barres de même longueur, l'une partagée en deux, l'autre en trois. Coloriez une part de chaque : « Une moitié, c'est plus qu'un tiers. » Faites la première paire ensemble.",
+   "stuck": "L'élève compare la partie coloriée, et non le nombre de parts. Avec une bande de papier, il mesure la partie coloriée d'une barre et la pose sur l'autre."
+  },
+  "3:division-remainder": {
+   "say": "« Regardez le nombre entre parenthèses : c'est la taille d'un groupe. Entourez des groupes de cette taille. Écrivez combien de groupes vous avez faits et combien d'images restent. »",
+   "first": "Dessinez 11 points au tableau et faites des groupes de 4 : deux groupes, il reste 3. Écrivez 11 = (4 × 2) + 3. Demandez : « Peut-on faire un groupe de plus ? » Faites le premier exercice ensemble.",
+   "stuck": "L'élève compte tout haut jusqu'à la taille du groupe, entoure, et recommence. Le reste doit être plus petit qu'un groupe ; sinon, il en manque un."
+  },
+  "3:division-sharing": {
+   "say": "« On partage le tas entre les bacs : chacun doit en recevoir autant. Distribuez les images une par une, puis écrivez combien il y en a dans un bac. »",
+   "first": "Partagez douze jetons entre quatre élèves, un par un. « Chacun en a trois : 12 ÷ 4 = 3. » Dites aussi : « Quatre fois trois égale douze. » Faites le premier partage ensemble.",
+   "stuck": "L'élève barre une image et fait un point dans un bac, à tour de rôle. Il peut aussi chercher dans la table : combien de fois le nombre de bacs pour arriver au total ?"
+  },
+  "3:elapsed-duration": {
+   "say": "« Il y a deux horloges : le début à gauche, la fin à droite. Lisez les deux heures, puis comptez combien d'heures se sont passées. »",
+   "first": "Dessinez au tableau une horloge à 2 h et une autre à 5 h. Comptez les tours de la grande aiguille : « De 2 à 3, une heure ; à 4, deux heures ; à 5, trois heures. » Faites la première ligne ensemble.",
+   "stuck": "L'élève écrit l'heure sous chaque horloge et avance d'heure en heure sur ses doigts. Si l'on passe par 12, il continue : 11, 12, 1 …"
+  },
+  "3:fraction-number-line": {
+   "say": "« Entre 0 et 1, la droite est partagée en parts égales. Comptez les parts : c'est le nombre du bas. Comptez ensuite les parts de 0 jusqu'au point : c'est le nombre du haut. »",
+   "first": "Tracez au tableau une droite de 0 à 1 partagée en quatre. Montrez les traits : un quart, deux quarts, trois quarts. Demandez : « Où est un demi ? » Faites la première droite ensemble.",
+   "stuck": "L'élève compte les espaces, et non les traits. Il écrit au crayon la fraction sous chaque petit trait, puis entoure celle du point."
+  },
+  "3:fraction-unit-build": {
+   "say": "« Une forme est coupée en parts égales. En bas, écrivez combien il y a de parts en tout. En haut, écrivez combien de parts sont coloriées. »",
+   "first": "Dessinez au tableau un rectangle en cinq parts et coloriez-en trois : « Trois parts sur cinq : trois cinquièmes. » Écrivez 3/5, le 5 en bas. Faites la première fraction ensemble.",
+   "stuck": "L'élève commence toujours par le nombre du bas : il compte toutes les parts, coloriées ou non. Ensuite, il lit la fraction tout haut."
+  },
+  "3:logic-grids": {
+   "say": "« Quatre enfants, quatre images : chacun en a une seule. Lisez les indices un par un, barrez sur la grille ce qui est impossible et cochez ce qui est sûr. »",
+   "first": "Lisez ensemble les deux premiers indices et mettez les croix. Rappelez la règle : quand trois cases d'une ligne sont barrées, la quatrième est la bonne ; après une coche, on barre le reste de sa colonne.",
+   "stuck": "L'élève relit les indices et regarde aussi les colonnes : une image refusée par trois enfants est au quatrième. Il marque chaque indice utilisé."
+  },
+  "3:muldiv-word-problems": {
+   "say": "« Lisez le problème et regardez l'image : combien de groupes ? Combien dans chaque groupe ? Écrivez la multiplication, puis la réponse avec quelques mots. »",
+   "first": "Lisez ensemble le premier problème. Un élève montre les groupes sur l'image, un autre dit combien il y en a dans chacun. Écrivez la multiplication au tableau et trouvez le total.",
+   "stuck": "L'élève écrit le nombre d'images sous chaque groupe et ajoute. Il en fait ensuite une multiplication : tant de groupes fois tant d'images."
+  },
+  "3:mult-div-relationship": {
+   "say": "« Le total est donné et on voit combien il y a d'images dans une ligne. Combien y a-t-il de lignes ? Trouvez le nombre qui manque dans la multiplication. »",
+   "first": "Dessinez au tableau trois lignes de six points. Écrivez : une case vide × 6 = 18. « Combien de fois six pour faire dix-huit ? » Donc 18 ÷ 6 = 3 aussi. Faites le premier exercice ensemble.",
+   "stuck": "L'élève compte les lignes sur l'image et vérifie avec la table. Il peut réciter la table jusqu'au total : 6, 12, 18."
+  },
+  "3:mult-equal-groups": {
+   "say": "« Les images sont rangées en lignes. Il y en a trop pour les compter une par une. Trouvez combien il y a de lignes et combien d'images par ligne, puis calculez. »",
+   "first": "Dessinez au tableau quatre lignes de six points : « Quatre fois six. Deux fois six font douze, encore douze, vingt-quatre. » Faites le premier exercice ensemble.",
+   "stuck": "L'élève coupe la grande image en deux par un trait, calcule chaque partie et ajoute. Il écrit la multiplication à côté du cadre."
+  },
+  "3:mult-number-line": {
+   "say": "« On part de 0 et tous les sauts sont égaux. Suivez-les : où se pose-t-on à chaque fois ? Écrivez ces nombres dans l'ordre. »",
+   "first": "Tracez au tableau une droite et faites des sauts de 6 : 6, 12, 18. Demandez : « Trois sauts de 6, c'est quelle multiplication ? 3 × 6 = 18. » Faites la première droite ensemble.",
+   "stuck": "L'élève regarde le premier saut : c'est lui qui donne la table. Il ajoute toujours ce nombre et vérifie avec les nombres écrits sous la droite."
+  },
+  "3:parity-of-sums": {
+   "say": "« N'additionnez pas ! Le chiffre des unités suffit pour savoir si un nombre est pair ou impair. Le tableau du haut dit ce que donne la somme. Cochez pair ou impair. »",
+   "first": "Lisez ensemble le tableau du haut et vérifiez avec de petits nombres : 3 + 5 = 8, impair plus impair donne pair. Faites la première somme ensemble en ne regardant que les chiffres soulignés.",
+   "stuck": "L'élève écrit P ou I au-dessus de chaque nombre, puis cherche la ligne du tableau. Rappelez-lui : 0, 2, 4, 6 et 8 terminent les nombres pairs."
+  },
+  "3:partition-equal-areas": {
+   "say": "« Certaines formes sont coupées en parts égales, d'autres non. Il ne suffit pas de compter les parts : elles doivent toutes avoir la même taille. Entourez les bonnes formes. »",
+   "first": "Dessinez au tableau deux rectangles coupés en trois, l'un en parts égales, l'autre non. Demandez : « Lequel montre des tiers ? Pourquoi ? » Faites la première ligne ensemble.",
+   "stuck": "L'élève reporte la largeur d'une part sur un bout de papier et la compare aux autres. Une seule part plus grande ou plus petite, et la forme ne convient pas."
+  },
+  "3:perimeter": {
+   "say": "« Le périmètre, c'est la longueur du tour. Chaque côté d'un petit carreau vaut une unité. Suivez le bord de la forme et comptez les unités. »",
+   "first": "Dessinez au tableau un rectangle de 4 carreaux sur 2. Comptez le bord : 4 + 2 + 4 + 2 = 12. Dites : « On compte le bord, pas les carreaux à l'intérieur. » Faites la première forme ensemble.",
+   "stuck": "L'élève écrit la longueur de chaque côté le long du bord, puis ajoute les quatre nombres. Les côtés face à face sont égaux."
+  },
+  "3:right-angles": {
+   "say": "« Un angle droit, c'est le coin d'un carré ou d'une feuille. Certains angles sont plus ouverts, d'autres plus fermés. Entourez seulement les angles droits, même s'ils sont tournés. »",
+   "first": "Pliez une feuille deux fois pour fabriquer un angle droit, ou prenez une équerre. Vérifiez le coin du tableau, puis le premier angle de la page avec toute la classe.",
+   "stuck": "L'élève pose le coin d'une feuille dans l'angle : si les deux traits suivent les deux bords, l'angle est droit. Il tourne la feuille autant qu'il le faut."
+  },
+  "3:rounding": {
+   "say": "« Arrondir à la centaine, c'est aller à la centaine la plus proche. Regardez le chiffre des dizaines : de 0 à 4, on descend ; de 5 à 9, on monte. »",
+   "first": "Lisez ensemble l'exemple du haut. Au tableau, placez 340 entre 300 et 400 : « Il est plus près de 300. » Pour 350, on monte à 400. Faites les deux premiers ensemble.",
+   "stuck": "L'élève écrit les deux centaines voisines, souligne le chiffre des dizaines, puis choisit. Le chiffre des unités ne compte pas ici.",
+   "byType": {
+    "G3-323": {
+     "say": "« La droite va d'une centaine à la suivante. Le point est quelque part entre les deux. De quelle centaine est-il le plus près ? Entourez-la. »",
+     "first": "Tracez au tableau une droite de 200 à 300 et marquez le milieu : 250. Placez un point : « Avant ou après le milieu ? » Faites la première droite ensemble.",
+     "stuck": "L'élève cherche le milieu de la droite et le marque au crayon. Avant le milieu, il choisit la centaine de gauche ; après, celle de droite."
+    }
+   }
+  },
+  "3:same-perimeter": {
+   "say": "« Deux rectangles peuvent être différents et avoir le même tour. Calculez le tour du rectangle de gauche, puis ceux de droite. Entourez celui qui a le MÊME tour. »",
+   "first": "Dessinez au tableau un rectangle de 3 sur 3 et un autre de 5 sur 1. Calculez les deux tours : 12 et 12. « Pas la même forme, mais le même tour. » Faites le premier exercice ensemble.",
+   "stuck": "L'élève écrit le périmètre au-dessus de chaque rectangle. Il ajoute la longueur et la largeur, puis prend le double."
+  },
+  "3:scaled-graphs": {
+   "say": "« Regardez les nombres sur le côté : on avance de 5 en 5. Suivez le haut de chaque barre jusqu'à ces nombres et écrivez combien elle vaut. »",
+   "first": "Lisez ensemble les nombres de l'échelle, de bas en haut. Prenez la première barre : posez une règle sur son sommet et lisez le nombre. Demandez aussi : « Quelle barre est la plus haute ? »",
+   "stuck": "L'élève pose sa règle bien à plat sur le haut de la barre et suit la ligne jusqu'au nombre. Il compte les lignes de 5 en 5, et non de 1 en 1."
+  },
+  "3:symmetry": {
+   "say": "« Un axe de symétrie partage une forme en deux moitiés qui se superposent quand on plie. Une forme peut en avoir un, plusieurs, ou aucun. Écrivez combien vous en trouvez. »",
+   "first": "Pliez une feuille rectangulaire de toutes les façons : dans la largeur, dans la longueur, en diagonale. « En diagonale, les bords ne se superposent pas. » Cherchez ensemble les axes de la première forme.",
+   "stuck": "L'élève trace au crayon chaque axe qu'il trouve : debout, couché, puis en biais. Il peut recopier la forme sur un papier fin, la découper et la plier."
+  },
+  "3:thermometer": {
+   "say": "« Regardez jusqu'où monte la couleur dans chaque thermomètre et lisez le nombre à côté. Écrivez la température en degrés. »",
+   "first": "Dessinez un thermomètre au tableau, gradué de 5 en 5. Montez jusqu'à 20 : « Vingt degrés. Fait-il chaud ou froid, à votre avis ? » Écrivez 20 °C. Lisez ensemble le premier thermomètre.",
+   "stuck": "L'élève pose une règle bien à plat en haut de la couleur et suit jusqu'au nombre. Si elle s'arrête entre deux nombres, il compte les petits traits."
+  },
+  "3:time-12-24": {
+   "say": "« Une journée a 24 heures. Après midi, on peut dire 1 h de l'après-midi ou 13 h. Pour passer de l'un à l'autre, on ajoute 12 ou on enlève 12. Entourez la bonne réponse. »",
+   "first": "Écrivez au tableau : 3 h de l'après-midi = 15 h ; 9 h du soir = 21 h ; 9 h du matin = 9 h. Demandez : « Quand ajoute-t-on 12 ? » Faites la première heure ensemble.",
+   "stuck": "L'élève demande d'abord : « C'est le matin ou après midi ? » Le matin, le nombre reste le même. Après 12 h, il enlève 12 pour trouver l'heure que montre l'horloge."
+  },
+  "3:time-to-minute": {
+   "say": "« Lisez l'heure à la minute près. La petite aiguille donne l'heure déjà passée. Pour la grande, comptez de 5 en 5, puis ajoutez les minutes une par une. »",
+   "first": "Dessinez une horloge au tableau : la grande aiguille deux petits traits après le 4. « Vingt, vingt et un, vingt-deux. » Lisez ensemble la première horloge et entourez la bonne heure.",
+   "stuck": "L'élève écrit 5, 10, 15 … autour du cadran. Il barre d'abord les réponses où l'heure est fausse, puis compare les minutes."
+  },
+  "3:times-tables": {
+   "say": "« Écrivez les résultats que vous connaissez déjà par cœur. Pour les autres, partez d'une multiplication que vous savez et ajoutez ou enlevez un groupe. »",
+   "first": "Récitez ensemble une table que la classe connaît. Puis demandez : « Comment trouver 6 × 7 si je sais 5 × 7 ? » 35 et encore 7 : 42. Faites les deux premiers calculs ensemble.",
+   "stuck": "L'élève peut retourner la multiplication : 3 × 8, c'est comme 8 × 3. S'il ne sait plus, il passe et revient à la fin.",
+   "byType": {
+    "G3-365": {
+     "say": "« C'est la table de 5, dans l'ordre. Écrivez les résultats dans les cases, puis regardez-les bien : que remarquez-vous à la fin des nombres ? »",
+     "first": "Comptez ensemble de 5 en 5 jusqu'à 50, une main ouverte à chaque nombre. Demandez : « Par quoi se terminent-ils ? Par 0 ou par 5. » Faites les deux premiers calculs ensemble.",
+     "stuck": "L'élève lève un doigt par bond de 5 : quatre doigts, 5, 10, 15, 20. Il peut aussi partir du résultat du dessus et ajouter 5."
+    },
+    "G3-364": {
+     "say": "« C'est la table de 2 : ce sont les doubles, que vous connaissez depuis longtemps. Écrivez les résultats dans les cases. »",
+     "first": "Dites ensemble les doubles de 1 à 10. Écrivez 6 × 2 = 6 + 6 = 12 au tableau. Demandez : « Que remarquez-vous ? Tous les résultats sont pairs. » Faites les deux premiers calculs ensemble.",
+     "stuck": "L'élève ajoute le nombre à lui-même. Il peut aussi partir du résultat du dessus et ajouter 2."
+    },
+    "G3-407": {
+     "say": "« Dans cette table, on multiplie le nombre du début de la ligne par celui du haut de la colonne. Le résultat s'écrit là où ils se rencontrent. Complétez les cases vides. »",
+     "first": "Suivez avec un doigt la ligne de 3, avec l'autre la colonne de 4 : ils se rencontrent sur 12. Remplissez ensemble la première case vide.",
+     "stuck": "L'élève commence par les lignes de 1, 2, 5 et 10. Montrez-lui que 3 × 7 et 7 × 3 donnent le même résultat : la table se lit dans les deux sens."
+    }
+   }
+  },
+  "3:two-attribute-sort": {
+   "say": "« Il y a deux cercles, chacun avec sa règle. Ce qui suit les deux règles va au milieu, là où les cercles se croisent. Ce qui n'en suit aucune reste dehors. Écrivez les numéros. »",
+   "first": "Lisez ensemble la règle de chaque cercle. Prenez l'image numéro 1 et posez deux questions : « Suit-elle la règle de gauche ? Et celle de droite ? » Écrivez son numéro au bon endroit.",
+   "stuck": "L'élève pose toujours les deux mêmes questions, dans le même ordre. Il barre chaque numéro placé. Si les deux réponses sont non, le numéro va dans le cadre, hors des cercles."
+  },
+  "3:two-step-word-problems": {
+   "say": "« Ces problèmes se résolvent en deux étapes. Trouvez d'abord le premier résultat : vous en avez besoin pour la suite. Écrivez les deux calculs dans les cases. »",
+   "first": "Lisez ensemble le premier problème. Demandez : « Que se passe-t-il d'abord ? Et ensuite ? » Faites la première étape au tableau et montrez que son résultat commence la deuxième.",
+   "stuck": "L'élève relit le problème phrase par phrase et fait un petit dessin. Il pose les calculs dans le cadre prévu et vérifie que la réponse va bien avec la question."
+  },
+  "3:volume-cubes": {
+   "say": "« Ces constructions sont faites de petits cubes. Certains sont cachés derrière. Comptez un étage, puis multipliez par le nombre d'étages. Écrivez le total. »",
+   "first": "Si vous avez des cubes, montez un étage de 2 sur 3, puis un deuxième par-dessus : « Six et six, douze. » Sinon, dessinez-le au tableau. Comptez ensemble la première construction.",
+   "stuck": "L'élève compte les cubes du dessus : c'est un étage. Il compte ensuite combien il y a d'étages et ajoute autant de fois."
+  },
+  "K:before-after-back": {
+   "say": "« Quand on compte, chaque nombre a deux voisins : un juste avant et un juste après. Cherchez les deux voisins du nombre qui est au milieu et écrivez-les. »",
+   "first": "Écrivez au tableau une case vide, 5, une case vide. Comptez ensemble : « Un, deux, trois, quatre, cinq, six. » Demandez : « Qu'est-ce que j'ai dit juste avant cinq ? Et juste après ? » Écrivez 4 et 6.",
+   "stuck": "L'élève compte à voix basse depuis 1 et s'arrête au nombre écrit. Écrivez la suite des nombres au tableau : il pose le doigt sur le nombre et regarde à gauche, puis à droite.",
+   "byType": {
+    "K-022": {
+     "say": "« Un nombre s'est caché entre deux autres. Dites le premier et comptez jusqu'au dernier : quel nombre avez-vous dit entre les deux ? Écrivez-le dans la case du milieu. »",
+     "first": "Écrivez au tableau 3, une case vide, 5. Comptez ensemble à partir de 3 : « Trois, quatre, cinq. » Demandez : « Lequel est caché ? » Écrivez 4 dans la case.",
+     "stuck": "L'élève part de 1 et compte jusqu'au dernier nombre écrit. Il peut aussi poser les deux doigts sur la suite des nombres au tableau et regarder celui qui reste entre les deux."
+    },
+    "K-308": {
+     "say": "« Aujourd'hui, on compte à l'envers. Partez du point orange, trouvez le nombre qui vient juste avant et tracez un trait jusqu'à lui. Continuez jusqu'à 1. »",
+     "first": "Récitez ensemble de 10 à 1, en baissant un doigt à chaque nombre. Montrez le point orange, puis suivez du doigt le premier trait, puis le deuxième.",
+     "stuck": "Les nombres sont écrits en bas de la page, dans l'ordre : l'élève barre chacun d'eux quand il l'a relié. Un camarade peut dire les nombres pendant qu'il trace."
+    }
+   }
+  },
+  "K:classify-count-kinds": {
+   "say": "« Sur cette page, plusieurs sortes d'images sont mélangées. Choisissez une sorte, comptez-la jusqu'au bout, puis écrivez combien il y en a dans la case du bas. »",
+   "first": "Montrez du doigt la première sorte dans le cadre du bas. Cherchez ensemble les mêmes images dans le grand cadre et faites une petite marque sur chacune en la comptant. Écrivez le nombre ensemble.",
+   "stuck": "L'élève marque chaque image comptée, d'une couleur par sorte. S'il se perd, il recommence une seule sorte, en partant du haut de la page."
+  },
+  "K:combine-groups": {
+   "say": "« Il y a deux groupes. On les met ensemble. Comptez toutes les images et écrivez combien il y en a en tout. »",
+   "first": "Montrez deux doigts d'une main et trois doigts de l'autre. Rapprochez les mains et comptez tout : « Un, deux, trois, quatre, cinq. » Faites la première ligne de la même façon, le doigt sur chaque image.",
+   "stuck": "L'élève touche les images une à une, d'abord le premier groupe, puis il continue à compter dans le deuxième sans repartir de 1. Donnez-lui des jetons s'il en a besoin."
+  },
+  "K:compare-groups": {
+   "say": "« Regardez les deux nombres de chaque case. Lequel est le plus grand ? Coloriez celui-là. L'autre reste blanc. »",
+   "first": "Écrivez 3 et 5 au tableau. Dessinez trois points sous le 3 et cinq points sous le 5. Demandez : « Où y en a-t-il le plus ? » Entourez 5. Faites la première case ensemble.",
+   "stuck": "L'élève compte à partir de 1 : le nombre qu'il dit en dernier est le plus grand. Il peut aussi montrer les deux nombres avec des jetons, en deux rangées face à face.",
+   "byType": {
+    "K-008": {
+     "say": "« Regardez les deux groupes. Dans lequel y a-t-il le PLUS d'images ? Entourez ce groupe. »",
+     "first": "Dessinez au tableau deux points d'un côté et quatre points de l'autre. Reliez-les un à un : « Ici, il en reste. C'est là qu'il y en a le plus. » Entourez ce groupe, puis faites la première ligne ensemble.",
+     "stuck": "L'élève relie chaque image d'un groupe à une image de l'autre groupe. Le groupe où il en reste est celui qui en a le plus. Il peut aussi compter chaque groupe."
+    },
+    "K-009": {
+     "say": "« Attention, cette fois on cherche le groupe qui en a le MOINS. Regardez les deux groupes et entourez celui où il y en a le moins. »",
+     "first": "Dessinez au tableau cinq points et trois points. Demandez : « Où y en a-t-il le moins ? » Reliez-les un à un pour vérifier, puis entourez le petit groupe.",
+     "stuck": "Rappelez le mot : « Moins, c'est quand il en manque. » L'élève compte chaque groupe, dit les deux nombres et montre celui que l'on dit en premier quand on compte."
+    },
+    "K-641": {
+     "say": "« Il y a deux rangées. Reliez chaque image du haut à une image du bas. S'il en reste dans une rangée, c'est elle qui en a le plus : entourez-la. S'il n'en reste pas, coloriez l'étoile. »",
+     "first": "Faites venir trois élèves d'un côté et quatre de l'autre. Chacun donne la main à un élève en face. « Qui est tout seul ? Alors ici, il y en a plus. » Faites ensuite la première ligne ensemble.",
+     "stuck": "L'élève trace un seul trait par image, de gauche à droite. Demandez : « Est-ce que quelqu'un reste tout seul ? » S'il n'en reste pas, il y en a autant."
+    }
+   }
+  },
+  "K:compare-size-extremes": {
+   "say": "« Dans chaque rangée, c'est toujours la même chose, mais elle change de taille. Cherchez la PLUS GRANDE et entourez-la. »",
+   "first": "Dessinez au tableau trois ronds de tailles différentes. Demandez : « Lequel est le plus grand ? » Vérifiez en les comparant deux par deux, puis entourez-le.",
+   "stuck": "L'élève cache la rangée et ne découvre que deux images à la fois. Il garde la plus grande et la compare à la suivante.",
+   "byType": {
+    "K-079": {
+     "say": "« Dans chaque rangée, la forme est la même, mais elle change de taille. Entourez la PLUS GRANDE. »",
+     "first": "Dessinez au tableau trois carrés de tailles différentes. Demandez : « Lequel est le plus grand ? Et le plus petit ? » Entourez le plus grand. Faites la première rangée ensemble.",
+     "stuck": "L'élève ne regarde que deux formes à la fois, garde la plus grande et la compare à la suivante."
+    },
+    "K-035": {
+     "say": "« Cette fois, on regarde la hauteur. Imaginez que les images se mettent debout, comme vous. Laquelle est la PLUS HAUTE ? Entourez-la. »",
+     "first": "Faites venir trois élèves côte à côte et comparez : « Qui est le plus grand, le plus haut ? » Rappelez qu'il faut avoir les pieds sur la même ligne. Faites ensuite la première rangée ensemble.",
+     "stuck": "Posez une règle ou une bande de papier bien droite au-dessus des images : celle qui touche la première est la plus haute."
+    },
+    "K-037": {
+     "say": "« Cette fois, on regarde la longueur, d'un bout à l'autre. Laquelle est la PLUS LONGUE de la rangée ? Entourez-la. »",
+     "first": "Montrez deux bandes de papier, une longue et une courte, posées l'une au-dessus de l'autre et bien alignées. Demandez : « Laquelle dépasse ? » Faites ensuite la première rangée ensemble.",
+     "stuck": "L'élève marque sur une bande de papier la longueur de la première image et la reporte sur les autres. Il garde la plus longue."
+    }
+   }
+  },
+  "K:conservation": {
+   "say": "« Comptez les images du premier groupe et écrivez le nombre. Faites pareil pour le deuxième groupe. Y en a-t-il autant ? Entourez la coche pour oui, la croix pour non. »",
+   "first": "Posez cinq jetons serrés et cinq jetons écartés. Demandez : « Y en a-t-il plus ici, parce que c'est plus long ? » Comptez les deux rangées. « Cinq et cinq : il y en a autant. » Faites le premier exercice ensemble.",
+   "stuck": "Dites : « On ne regarde pas la place, on compte. » L'élève fait une marque sur chaque image comptée, puis compare les deux nombres écrits."
+  },
+  "K:count-how-many": {
+   "say": "« Comptez les images de chaque case en les montrant du doigt. Le dernier nombre que vous dites, c'est combien il y en a. Écrivez-le. »",
+   "first": "Comptez ensemble les images de la première case, le doigt sur chacune, sans en oublier. Demandez : « Alors, il y en a combien ? » Écrivez le nombre au tableau, puis chacun l'écrit dans la case.",
+   "stuck": "L'élève barre légèrement chaque image comptée. S'il ne sait plus écrire le chiffre, il le cherche sur la suite des nombres au tableau.",
+   "byType": {
+    "K-002": {
+     "say": "« Comptez les images de chaque case en les montrant du doigt. Puis cherchez en dessous le nombre que vous avez dit et entourez-le. »",
+     "first": "Comptez ensemble les images de la première case, le doigt sur chacune. Demandez : « Il y en a combien ? » Lisez les nombres écrits en dessous et entourez le bon.",
+     "stuck": "L'élève barre légèrement chaque image comptée. S'il ne reconnaît pas un nombre, il le retrouve en comptant sur la suite des nombres au tableau."
+    },
+    "K-007": {
+     "say": "« Comptez les images d'une case. Cherchez à droite le nombre que vous avez dit. Tracez un trait du point de la case au point du nombre. »",
+     "first": "Comptez ensemble les images de la première case. Cherchez le nombre à droite. Montrez comment tracer le trait : on part du point de gauche et on s'arrête sur le point de droite.",
+     "stuck": "L'élève écrit d'abord le nombre à côté des images, puis cherche le même à droite. Les traits peuvent se croiser : c'est normal."
+    }
+   }
+  },
+  "K:count-on": {
+   "say": "« Dans la boîte, il y en a déjà : le nombre écrit dessus dit combien. On ne les voit pas. Gardez ce nombre dans la tête et continuez à compter avec les images d'à côté. »",
+   "first": "Cachez cinq jetons dans une boîte et posez-en deux à côté. Dites : « Cinq dans la boîte … six, sept. Il y en a sept. » Recommencez avec trois jetons à côté, puis faites la première ligne ensemble.",
+   "stuck": "L'élève pose la main sur la boîte et dit son nombre tout haut, puis touche les images une à une en continuant. S'il repart de 1, il dessine d'abord des points sur la boîte."
+  },
+  "K:count-out-n": {
+   "say": "« Le nombre au début de la ligne dit combien d'images il faut colorier. Coloriez exactement ce nombre d'images, pas une de plus. »",
+   "first": "Dessinez huit ronds au tableau et écrivez 3 devant. Coloriez en comptant : « Un, deux, trois. Stop ! » Demandez : « Pourquoi est-ce que je m'arrête ? » Lisez ensemble le nombre de la première ligne.",
+   "stuck": "L'élève met d'abord un petit point dans les images en comptant, vérifie le nombre, puis colorie. S'il en colorie trop, il recompte et entoure les bonnes."
+  },
+  "K:count-sides": {
+   "say": "« Chaque forme a des côtés : ce sont les traits droits qui font le tour. Suivez le tour avec le doigt, comptez les côtés et écrivez leur nombre. »",
+   "first": "Dessinez un triangle au tableau. Mettez une petite marque sur le premier côté et comptez en suivant le tour : « Un, deux, trois. » Écrivez 3 dessous. Faites la première forme ensemble.",
+   "stuck": "L'élève marque le côté où il commence, puis fait un petit trait sur chaque côté compté. Ainsi, il ne compte pas deux fois le même."
+  },
+  "K:dot-to-dot-sequence": {
+   "say": "« Un dessin se cache. Partez du point orange, au nombre 1, et reliez les points dans l'ordre : 1, 2, 3 … Au bout, vous verrez ce que c'est. »",
+   "first": "Comptez ensemble jusqu'à 10. Montrez le point orange, puis cherchez 2 et tracez le trait en l'air avec le doigt. Tracez ensuite le premier trait tous ensemble.",
+   "stuck": "L'élève dit le nombre, le cherche du doigt, et trace seulement après. Les nombres sont écrits dans l'ordre en bas de la page : il peut les barrer un à un.",
+   "byType": {
+    "K-285": {
+     "say": "« Un dessin se cache. Partez du point orange et reliez les points dans l'ordre des nombres. Cherchez toujours le nombre suivant avant de tracer. »",
+     "first": "Montrez le point orange. Comptez ensemble les premiers nombres et suivez les traits en l'air avec le doigt. Tracez ensuite le premier trait tous ensemble.",
+     "stuck": "L'élève dit le nombre, le cherche du doigt, et trace seulement après. Les nombres sont écrits dans l'ordre en bas de la page : il peut les barrer un à un."
+    },
+    "K-295": {
+     "say": "« Cette fois, le dessin commence à 11. Partez du point orange et reliez les points de 11 à 20, dans l'ordre. »",
+     "first": "Récitez ensemble de 11 à 20 et écrivez les nombres au tableau. Montrez que 12, c'est 1 puis 2. Cherchez le point orange, puis le nombre qui vient après, et tracez le premier trait ensemble.",
+     "stuck": "Pour les nombres qui sonnent mal, comme 13 ou 16, montrez-les au tableau. L'élève barre en bas de la page chaque nombre déjà relié."
+    }
+   }
+  },
+  "K:heavy-light": {
+   "say": "« Pensez à la vraie vie, pas à la taille du dessin. Si on portait les deux, lequel serait le PLUS LOURD ? Entourez-le. »",
+   "first": "Prenez un livre dans une main et un crayon dans l'autre. Un élève les porte à son tour : « Lequel est le plus lourd ? » Regardez ensuite la première paire et demandez pourquoi.",
+   "stuck": "Demandez : « Lequel pourrais-tu porter tout seul ? Et l'autre ? » L'élève peut lever les deux mains comme une balance et baisser celle du plus lourd."
+  },
+  "K:matrix-logic": {
+   "say": "« Chaque rangée suit une règle. Dans la dernière rangée, une case est vide. Regardez bien la rangée, trouvez ce qui manque et entourez-le à droite. »",
+   "first": "Lisez ensemble la première rangée, puis la deuxième : « Qu'est-ce qui est pareil dans la rangée ? » Regardez la rangée de la case vide et cherchez à droite la pièce qui convient.",
+   "stuck": "L'élève cache les autres rangées avec une feuille et ne garde que celle de la case vide. Il pose un doigt sur chaque réponse et demande : « Est-ce que la règle marche encore ? »"
+  },
+  "K:mazes": {
+   "say": "« Il faut trouver le chemin. Suivez-le d'abord avec le doigt, du départ jusqu'à l'arrivée. Quand vous êtes sûrs, tracez-le au crayon sans toucher les bords. »",
+   "first": "Lisez la consigne et montrez le départ, avec la flèche, puis l'arrivée, avec le petit drapeau. Dites : « Si le chemin est fermé, on revient au dernier croisement. » Faites le début ensemble avec le doigt.",
+   "stuck": "L'élève lève le crayon et repart avec le doigt. Il peut aussi partir de l'arrivée et revenir vers le départ.",
+   "byType": {
+    "K-413": {
+     "say": "« Trouvez d'abord le chemin avec le doigt, du départ jusqu'à l'arrivée. Tracez-le, puis coloriez tout le chemin. Après, vous coloriez le dessin. »",
+     "first": "Lisez la consigne et montrez le départ, avec la flèche, puis l'arrivée, avec le petit drapeau. Faites le début du chemin ensemble avec le doigt. Rappelez l'ordre : trouver, tracer, colorier.",
+     "stuck": "L'élève lève le crayon et repart avec le doigt depuis le dernier croisement. Il ne colorie que lorsque le chemin est trouvé."
+    },
+    "K-411": {
+     "say": "« Ce chemin se parcourt en comptant. Partez du départ et cherchez 1, puis 2, puis 3 … À chaque croisement, prenez le chemin du nombre suivant. »",
+     "first": "Comptez ensemble. Montrez le départ, puis 1, puis 2. Au premier croisement, demandez : « Quel nombre vient maintenant ? Où est-il ? » Tracez ce début ensemble.",
+     "stuck": "L'élève dit tout haut le nombre où il est, puis le suivant, et le cherche autour de lui. Écrivez la suite des nombres au tableau pour l'aider."
+    },
+    "K-408": {
+     "say": "« Il y a trois petits et leurs mamans. Prenez un petit après l'autre et suivez son chemin avec le doigt jusqu'à sa maman. Puis tracez la ligne. »",
+     "first": "Nommez ensemble les animaux du haut et ceux du bas. Demandez : « Qui va avec qui ? » Suivez le chemin du numéro 1 avec le doigt, tous ensemble, puis tracez-le.",
+     "stuck": "L'élève prend une couleur différente pour chaque petit. Quand le chemin est fermé, il revient au dernier croisement avec le doigt."
+    }
+   }
+  },
+  "K:number-bonds-k": {
+   "say": "« En haut, il y a le tout. En bas, il y a les deux parties. Une partie manque. Quel nombre faut-il pour retrouver le tout ? Écrivez-le dans le rond en pointillés. »",
+   "first": "Montrez cinq doigts, puis cachez-en deux. Demandez : « J'en montre trois. Combien sont cachés ? » Dessinez le schéma au tableau : 5 en haut, 3 et 2 en bas. Faites le premier schéma ensemble.",
+   "stuck": "L'élève pose autant de jetons que le nombre du haut, en écarte autant que la partie connue et compte ceux qui restent. Les doigts marchent aussi très bien.",
+   "byType": {
+    "K-635": {
+     "say": "« Le rond dit combien il y en a en tout. Vous en voyez quelques-uns ; les autres sont cachés sous le gobelet. Combien sont cachés ? Écrivez-le dans la case. »",
+     "first": "Montrez six jetons, puis cachez-en deux sous un gobelet ou sous la main. Demandez : « Il y en a six en tout, j'en vois quatre. Combien sont cachés ? » Soulevez pour vérifier. Faites la première ligne ensemble.",
+     "stuck": "L'élève compte les images visibles, puis continue sur ses doigts jusqu'au nombre du rond. Le nombre de doigts levés, c'est ce qui est caché."
+    }
+   }
+  },
+  "K:numeral-formation": {
+   "say": "« Aujourd'hui, on s'entraîne à bien écrire. Posez le crayon sur le point orange, suivez la flèche et repassez les pointillés sans vous presser. »",
+   "first": "Tracez en grand au tableau le chiffre de la première ligne en disant le chemin : où l'on part, où l'on tourne. La classe le trace en l'air avec le doigt, puis sur la table, puis sur la feuille.",
+   "stuck": "L'élève repasse d'abord avec le doigt, en partant du point orange. Vérifiez comment il tient son crayon. Mieux vaut trois chiffres bien faits que toute la page trop vite.",
+   "byType": {
+    "K-251": {
+     "say": "« Repassez les chiffres en pointillés en partant du point orange. Ensuite, dans la case vide, écrivez le même chiffre tout seuls. »",
+     "first": "Tracez le premier chiffre en grand au tableau en disant le chemin. La classe le trace en l'air avec le doigt. Repassez la première ligne ensemble, puis chacun écrit le chiffre dans la case vide.",
+     "stuck": "Mettez un point de couleur dans la case vide, là où le chiffre commence. L'élève regarde le modèle, puis se lance. On garde l'essai, même s'il penche un peu."
+    },
+    "K-467": {
+     "say": "« Comptez les images de la ligne. Le grand nombre dit combien il y en a. Repassez-le en partant du point orange. »",
+     "first": "Comptez ensemble les images de la première ligne, le doigt sur chacune, et montrez le nombre écrit à côté. Tracez-le en l'air avec le doigt, puis repassez-le.",
+     "stuck": "L'élève compte, dit le nombre, puis repasse d'abord avec le doigt. Pour 10, on écrit deux chiffres : le 1, puis le 0."
+    }
+   }
+  },
+  "K:one-more-one-less": {
+   "say": "« Comptez les images de la ligne. Lisez l'étiquette avec moi : elle dit ce qui change. Faites ce qu'elle dit, puis écrivez combien il y en a maintenant. »",
+   "first": "Posez quatre jetons et comptez-les. Ajoutez-en un : « Un de plus. Maintenant, cinq. » Faites ensuite la première ligne ensemble : compter, dessiner, écrire le nouveau nombre.",
+   "stuck": "L'élève compte la rangée, puis recompte avec le dessin qu'il a ajouté. Montrez sur la suite des nombres : un de plus, c'est le nombre juste après."
+  },
+  "K:one-to-one": {
+   "say": "« En haut, il y a une rangée, en bas, une autre. Chacun en haut reçoit une seule chose en bas. Tracez un trait pour chacun. »",
+   "first": "Distribuez une feuille à trois élèves : « Une pour toi, une pour toi, une pour toi. » Chacun en a une. Sur la page, reliez ensemble la première image du haut à une image du bas.",
+   "stuck": "L'élève suit l'ordre, de gauche à droite, et vérifie après chaque trait : « Celui-ci en a une. Qui n'en a pas encore ? »"
+  },
+  "K:order-by-size": {
+   "say": "« Chaque rangée montre la même image en cinq tailles. Cherchez la plus petite : elle reçoit le 1. Puis la suivante : 2. La plus grande reçoit le 5. »",
+   "first": "Dessinez au tableau trois ronds de tailles différentes, dans le désordre. Cherchez ensemble le plus petit et écrivez 1, puis 2, puis 3. Faites la première rangée ensemble.",
+   "stuck": "L'élève écrit d'abord 1 sous la plus petite et 5 sous la plus grande. Ensuite, il compare les images qui restent, deux par deux."
+  },
+  "K:ordinal-position": {
+   "say": "« Cherchez d'abord le petit drapeau : c'est là que la file commence. Comptez à partir du drapeau : premier, deuxième, troisième … L'étiquette dit quelle place il faut marquer, et comment. »",
+   "first": "Faites venir cinq élèves en file. Demandez : « Qui est le premier ? Et le troisième ? » Changez le début de la file et recommencez. Lisez ensuite avec la classe les étiquettes de la première ligne.",
+   "stuck": "L'élève met le doigt sur le drapeau et avance en disant les places. Lisez-lui l'étiquette : 3e se dit « troisième ». Il fait la marque dessinée à côté."
+  },
+  "K:patterns": {
+   "say": "« Dites tout haut ce que vous voyez, l'un après l'autre. Vous entendrez ce qui revient toujours. Quelle image vient à la place du point d'interrogation ? Entourez-la. »",
+   "first": "Frappez dans les mains et sur les genoux : mains, genoux, mains, genoux … La classe continue. Dites ensuite la première suite ensemble et cherchez ce qui vient.",
+   "stuck": "L'élève entoure le petit morceau qui se répète, puis dit la suite depuis le début jusqu'à la case du point d'interrogation.",
+   "byType": {
+    "K-049": {
+     "say": "« Dans chaque suite, une image manque, là où il y a le point d'interrogation. Dites la suite tout haut et entourez à droite celle qui va dans la case vide. »",
+     "first": "Dessinez au tableau rond, carré, rond, une case vide, rond, carré. Dites la suite ensemble : « Que faut-il dans la case ? » Faites la première ligne de la même façon.",
+     "stuck": "L'élève cherche dans la rangée un endroit sans trou, y repère le petit morceau qui se répète, puis regarde les deux voisins de la case vide."
+    },
+    "K-050": {
+     "say": "« Dans ces suites, l'image reste la même, mais la taille change. Dites tout haut : grand, petit, … Qu'est-ce qui vient ensuite ? Entourez-le. »",
+     "first": "Faites venir des élèves : un debout, un accroupi, un debout, un accroupi. « Et ensuite ? » Dites la première suite ensemble avec les mots grand et petit.",
+     "stuck": "L'élève lève la main pour « grand » et la baisse pour « petit » en suivant la rangée du doigt. Sa main montre ce qui vient."
+    },
+    "K-077": {
+     "say": "« Dites le nom des formes, l'une après l'autre. Vous entendrez ce qui revient. Quelle forme vient à la place du point d'interrogation ? Entourez-la. »",
+     "first": "Dessinez au tableau rond, triangle, rond, triangle, rond. Dites la suite ensemble : « Qu'est-ce qui vient ? » Faites ensuite la première ligne de la page.",
+     "stuck": "Si le nom d'une forme manque, l'élève dit sa couleur. Il entoure le petit morceau qui se répète, puis relit la suite depuis le début."
+    }
+   }
+  },
+  "K:position-words": {
+   "say": "« Regardez la ligne au milieu. D'un côté, c'est la gauche ; de l'autre, c'est la droite. Écoutez bien la consigne et n'entourez que les images du bon côté. »",
+   "first": "La classe lève la main gauche ; levez la vôtre en tournant le dos aux élèves, pour que ce soit la même. Lisez la consigne deux fois, puis entourez la première image ensemble.",
+   "stuck": "L'élève fait une petite marque sur la main du bon côté, ou en haut de la page. Il cache l'autre moitié avec une feuille et vérifie chaque image.",
+   "byType": {
+    "K-064": {
+     "say": "« Autour de chaque boîte, il y a plusieurs images : une dessus, une dessous, une à côté. Je lis le mot sous la boîte et vous entourez l'image qui est à cet endroit. »",
+     "first": "Posez un crayon sur la table, puis sous la table, puis à côté : la classe dit où il est. Lisez ensuite le mot de la première carte et cherchez ensemble la bonne image.",
+     "stuck": "Relisez-lui le mot. L'élève pose un doigt sur la boîte et le déplace en le disant : « sur », « sous », « à côté »."
+    },
+    "K-067": {
+     "say": "« Il y a une grande forme. Certaines images sont dedans, d'autres sont dehors. Écoutez la consigne et n'entourez que celles qu'elle demande. »",
+     "first": "Tracez un grand rond au tableau et mettez un point dedans, un point dehors. La classe dit où est chaque point. Lisez la consigne, puis entourez la première image ensemble.",
+     "stuck": "L'élève repasse d'abord le contour de la grande forme avec le doigt. Ensuite, il demande pour chaque image : « Est-elle dedans ou dehors ? »"
+    }
+   }
+  },
+  "K:same-different-visual": {
+   "say": "« Dans chaque rangée, toutes les images sont pareilles, sauf une. Regardez-les une par une et entourez celle qui est différente. »",
+   "first": "Dessinez au tableau quatre ronds et un carré. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
+   "stuck": "L'élève suit la rangée avec le doigt et nomme chaque image. S'il hésite, il compare la première image à chacune des autres.",
+   "byType": {
+    "K-062": {
+     "say": "« Parmi toutes ces images, deux sont exactement pareilles : ce sont des jumelles. Cherchez-les et entourez-les toutes les deux. »",
+     "first": "Dites ensemble ce que montre la première image. Cherchez : « Est-ce qu'elle est encore ailleurs ? » Si oui, ce sont les jumelles. Sinon, on passe à la suivante.",
+     "stuck": "L'élève pose un doigt sur une image et cherche avec l'autre main dans toutes les cases. S'il ne trouve pas, il fait une petite marque et passe à la suivante."
+    },
+    "K-058": {
+     "say": "« Chaque image a une jumelle, quelque part sur la page. Cherchez les deux pareilles et reliez-les par un trait. »",
+     "first": "Choisissez ensemble une image, dites ce que c'est et cherchez la même. Montrez comment tracer le trait d'une case à l'autre.",
+     "stuck": "L'élève prend une couleur par paire. Il cache les paires déjà trouvées avec des jetons ou un papier : il y a moins de choix."
+    },
+    "K-078": {
+     "say": "« Chaque forme a une jumelle, quelque part sur la page. Cherchez les deux formes pareilles et reliez-les par un trait. »",
+     "first": "Choisissez ensemble une forme, décrivez-la et cherchez la même. Montrez comment tracer le trait d'une case à l'autre.",
+     "stuck": "L'élève suit le tour de la forme avec le doigt, puis compare. Il prend une couleur par paire, pour ne pas se perdre dans les traits."
+    }
+   }
+  },
+  "K:shadow-closure": {
+   "say": "« Un morceau de l'image est caché. On n'en voit qu'une partie. Qu'est-ce que c'est ? Entourez à droite l'image entière. »",
+   "first": "Cachez la moitié d'un objet de la classe derrière un livre : « Qu'est-ce que c'est ? Comment le savez-vous ? » Regardez ensuite le premier morceau et cherchez ensemble l'image entière.",
+   "stuck": "L'élève dit ce qu'il reconnaît : une couleur, une forme, un détail. Il cherche ce détail dans chaque image de droite, l'une après l'autre.",
+   "byType": {
+    "K-057": {
+     "say": "« Chaque image a perdu son ombre. Cherchez l'ombre qui a la même forme et reliez-la à l'image par un trait. »",
+     "first": "Montrez l'ombre de votre main sur le mur ou sur une feuille. Dites : « L'ombre n'a pas de couleurs, seulement le contour. » Cherchez ensemble l'ombre de la première image.",
+     "stuck": "L'élève suit le contour de l'image avec le doigt et cherche un détail qui dépasse. Il commence par l'ombre la plus facile à reconnaître."
+    }
+   }
+  },
+  "K:shape-naming": {
+   "say": "« Regardez bien chaque figure. Elle est parfois tournée ou très allongée, mais elle garde son nom. Je lis les noms avec vous et vous entourez le bon. »",
+   "first": "Dessinez au tableau un carré, puis le même carré posé sur une pointe. Demandez : « Est-ce encore un carré ? » Lisez ensemble les trois noms du premier exercice et entourez le bon.",
+   "stuck": "L'élève suit le tour avec le doigt et compte les côtés. Trois côtés : triangle. Aucun côté droit : cercle. Quatre côtés égaux et des coins bien droits : carré. Relisez-lui les noms.",
+   "byType": {
+    "K-265": {
+     "say": "« En haut, le code dit une couleur pour chaque forme. Prenez une forme, cherchez-la dans le code et coloriez toutes les pareilles avec cette couleur. »",
+     "first": "Lisez le code ensemble : le nom de la forme, puis sa couleur. Les élèves préparent les crayons du code. Cherchez toutes les formes de la première sorte et montrez-les du doigt avant de colorier.",
+     "stuck": "L'élève met d'abord un petit point de la bonne couleur dans chaque forme. Vérifiez les points ensemble, puis il colorie."
+    }
+   }
+  },
+  "K:spot-the-difference": {
+   "say": "« Les deux images se ressemblent, mais des choses ont changé dans l'image du bas. Cherchez-les, entourez-les dans l'image du bas et cochez une case pour chacune. »",
+   "first": "Choisissez un coin de l'image du haut et regardez le même coin en bas. Dites : « On regarde un petit morceau à la fois, puis le suivant. » Cherchez ensemble la première différence.",
+   "stuck": "L'élève cache la moitié des deux images avec une feuille. Comptez les cases vides : elles disent combien il en reste à trouver. Pensez aussi aux couleurs.",
+   "byType": {
+    "K-399": {
+     "say": "« Dans l'image du bas, des choses ont disparu. Cherchez ce qui est en haut et n'est plus en bas. Entourez l'endroit vide et cochez une case. »",
+     "first": "Choisissez une chose de l'image du haut, nommez-la et cherchez-la en bas. « Elle est là ? Alors on continue. » Cherchez ensemble le premier endroit vide.",
+     "stuck": "L'élève pose un doigt sur l'image du haut et l'autre au même endroit en bas, puis avance de gauche à droite. Comptez les cases qui restent à cocher."
+    },
+    "K-061": {
+     "say": "« Regardez les deux cadres. À droite, certaines images ne sont plus les mêmes. Comparez chaque image avec celle qui est à la même place et entourez à droite ce qui a changé. »",
+     "first": "Montrez la première image à gauche, puis celle qui est à la même place à droite. Demandez : « C'est la même ? » Faites la première rangée ensemble.",
+     "stuck": "L'élève avance rangée par rangée, un doigt sur chaque côté. Une feuille posée sous la rangée l'aide à ne pas se perdre."
+    },
+    "K-400": {
+     "say": "« Chaque ligne montre deux fois le même morceau d'image. À droite, une seule chose est différente. Trouvez-la, entourez-la et cochez la case. »",
+     "first": "Regardez ensemble la première ligne et dites tout ce que l'on voit à gauche. Cherchez chaque chose à droite, jusqu'à trouver celle qui a changé.",
+     "stuck": "L'élève nomme une chose à gauche, puis la cherche à droite, au même endroit. Il peut manquer quelque chose : on entoure alors l'endroit vide."
+    }
+   }
+  },
+  "K:subitize": {
+   "say": "« Ici, on ne compte pas un par un. On regarde vite, comme avec un dé. Combien y en a-t-il ? Entourez le nombre. »",
+   "first": "Dessinez au tableau cinq points comme sur un dé, montrez-les un instant, puis cachez-les. « Combien ? Comment l'avez-vous vu ? » Faites la première case ensemble.",
+   "stuck": "L'élève cherche un petit groupe qu'il connaît, 2, 3 ou 4, et ajoute le reste. Il peut compter à la fin, pour vérifier.",
+   "byType": {
+    "K-018": {
+     "say": "« Regardez vite les images de chaque case, sans les compter une par une. Combien en voyez-vous ? Entourez le nombre. »",
+     "first": "Levez quatre doigts, puis baissez la main. « Combien ? » Recommencez avec sept doigts : « Cinq et encore deux. » Faites la première case ensemble.",
+     "stuck": "L'élève regarde rangée par rangée : combien en haut, combien en bas ? Il réunit les deux et compte à la fin, pour vérifier."
+    }
+   }
+  },
+  "K:take-away": {
+   "say": "« Comptez tous les points de la grille. Les points barrés s'en vont. Combien en reste-t-il ? Écrivez-le dans la case. »",
+   "first": "Posez six jetons et comptez-les. Retirez-en deux : « Il en reste … quatre. » Montrez au tableau : 6 − 2 = 4, « six moins deux égale quatre ». Faites la première grille ensemble.",
+   "stuck": "L'élève cache les points barrés avec le doigt et compte ceux qui restent. Il peut aussi refaire la grille avec des jetons."
+  },
+  "K:tally-marks": {
+   "say": "« Comptez les images. Pour chaque image, tracez un bâton dans la case. Le cinquième bâton barre les quatre autres : cela fait un paquet de cinq. »",
+   "first": "Comptez six élèves et tracez un bâton pour chacun au tableau : quatre debout, le cinquième en travers, puis le sixième à côté. Faites la première case ensemble.",
+   "stuck": "L'élève barre une image, trace un bâton, et ainsi de suite. Aidez-le à dire : « Un, deux, trois, quatre, et cinq qui ferme le paquet. »"
+  },
+  "K:teen-numbers": {
+   "say": "« La première grille est pleine : elle contient dix. Partez de dix et continuez à compter dans la deuxième. Écrivez le nombre, puis dites-le comme dix plus quelque chose. »",
+   "first": "Montrez dix doigts, puis encore trois : « Dix … onze, douze, treize. » Écrivez 13 = 10 + 3 au tableau. Faites la première ligne ensemble.",
+   "stuck": "L'élève vérifie que la première grille est pleine, pose la main dessus et dit « dix ». Il touche ensuite les autres un à un : « onze, douze … »"
+  }
+ }
 }

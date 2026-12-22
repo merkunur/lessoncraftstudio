@@ -2344,6 +2344,191 @@
    ],
    "why": "'Echte Körper, gemalte Körper': Die Kinder unterscheiden echte Menschen in vielen Körperformen von ausgedachten Spiel- und Comicfiguren und malen, was ihr eigener Körper kann. BG.3.7.5: taught by this lesson.",
    "review": "de-g6 2026-12-21"
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "BG.7.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.7.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice."
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "BG.7.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and colours one of two equal halves of a shape or a thing and shares a small number of things equally between two."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "BG.7.1.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them."
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "BG.8.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night."
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "BG.8.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.8.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "BG.8.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.8.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction."
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "BG.9.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "BG.6.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+  },
+  "K:sami-national-day": {
+   "rows": [
+    {
+     "id": "BG.4.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child meets the Sami national day on 6 February, the Sami flag with its ring of sun and moon, and a greeting in a Sami language."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "BG.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "BG.9.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns to stay by a tree, to be seen and heard when lost in the forest, chooses what to take along and practises it outdoors."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "BG.2.5.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "BG.7.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "BG.5.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.10.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "BG.10.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "BG.5.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.5.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "BG.10.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "BG.1.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.1.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
   }
  }
 }

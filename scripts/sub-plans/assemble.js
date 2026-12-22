@@ -24,6 +24,10 @@
  * child, 'show' = one copy the guest teacher holds up) or no page (a story read aloud, a movement game), and carry
  * their own script, written for that day (scripts/sub-plans/texts/en-p-days.js through lists/build-en-preschool.js).
  *
+ * A block with `spare` (the Swedish NO and SO lessons, 2026-12-22) ends the lesson with the class together (`together`:
+ * what to do, two or three minutes); its page is for children who finish early, so it has no harder or easier page.
+ * Those lessons are held to "everything is review" by sv-taught.js: a live one that breaks it fails, a pilot is a note.
+ *
  * The full days of a language with versions (versions.js: half days and single lessons) get `versions`, the blocks of
  * each version; nothing of the day itself changes.
  */
@@ -44,7 +48,7 @@ const SKIP_IN = (() => { const f = path.join(__dirname, 'skip-pages-lessons.json
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
 
 function assemble(loc, opt = {}) {
-  const problems = [];
+  const problems = [], notes = [];
   const bad = (m) => problems.push(m);
   const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
   const defs = readJson(path.join(S, 'defs', loc + '.json')).packs;
@@ -58,6 +62,7 @@ function assemble(loc, opt = {}) {
   const weeks = planWeeks(unitsFile);
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
+  const SV = loc === 'sv' ? require('./sv-taught.js') : null, svTaught = SV && SV.taught(unitsFile);
   // a page is handed out once per grade: a worksheet type that two packs of a grade both use gives the second pack
   // its next published page (other letters, other numbers), never the same page again
   const usedByGrade = new Map();
@@ -66,6 +71,7 @@ function assemble(loc, opt = {}) {
     const where = loc + ' pack ' + d.id;
     if (seen.has(d.id) || seen.has('/' + d.slug)) bad(where + ': id or slug used twice');
     seen.add(d.id); seen.add('/' + d.slug);
+    if (SV && d.position === 'week' && ['science', 'social'].includes(d.subject)) for (const no of SV.judgeLesson(svTaught, d)) (d.status === 'live' ? problems : notes).push(where + ' ' + no);
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(d.slug || '')) bad(where + ': slug "' + d.slug + '" is not url-safe');
     for (const k of ['title', 'metaTitle', 'metaDescription', 'grade', 'position']) if (!d[k]) bad(where + ': no ' + k);
     if (!usedByGrade.has(String(d.grade))) usedByGrade.set(String(d.grade), new Set());
@@ -128,7 +134,8 @@ function assemble(loc, opt = {}) {
       if (!sc || !sc.say || !sc.first || !sc.stuck) { bad(bw + ': the point has no full script (say, first, stuck) in scripts/' + loc + '.json'); continue; }
       const pg = pages.get(b.type), s = strings[b.type];
       if (!pg || !pg.core.length || !s || !s.title || !s.instruction) { bad(bw + ': type ' + b.type + ' has no published core page, title or instruction in this language'); continue; }
-      if (/\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
+      // (a block may carry the title printed on its own page: the drawing pages name their picture, 2026-12-22)
+      if (!b.title && /\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
       const pick = (r) => { const x = pg[r].find((y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
       const core = pick(up ? 'hard' : 'core');
       if (!core) { bad(bw + ': every published page of type ' + b.type + ' is already in another pack of this grade'); continue; }
@@ -141,7 +148,9 @@ function assemble(loc, opt = {}) {
       if (forPack) { Object.assign(sc, forPack); pagesScripted.add(b.point + ' #' + d.id); }
       const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || s.printTitle || s.title, instruction: s.instruction, core };
       if (up) block.level = 'hard';
-      const hard = up ? null : pick('hard'), easy = pick(up ? 'core' : 'easy');
+      const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
+      if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');
+      if (b.spare) { block.spare = true; block.together = b.together; }
       if (hard) block.hard = hard;
       if (easy) block.easy = easy;
       block.script = { say: sc.say, first: sc.first, stuck: sc.stuck };
@@ -157,13 +166,14 @@ function assemble(loc, opt = {}) {
   // a page's own script that no block hands out is text nobody reads (the page moved to another pack or left)
   for (const [id, sc] of Object.entries(scripts)) for (const slug of Object.keys(sc.byPage || {})) if (!pagesScripted.has(id + ' ' + slug)) bad(loc + ' scripts ' + id + ': the script of the page ' + slug + ' is for a page no pack hands out');
   for (const [id, sc] of Object.entries(scripts)) for (const pack of Object.keys(sc.byPack || {})) if (!pagesScripted.has(id + ' #' + pack)) bad(loc + ' scripts ' + id + ': the script for the lesson ' + pack + ' is for a lesson that has no block of the point');
-  return { file: { $comment: 'GENERATED by scripts/sub-plans/assemble.js from defs/' + loc + '.json, scripts/' + loc + '.json, the content graph and the published catalogue. Do not edit by hand.', locale: loc, packs }, problems };
+  return { file: { $comment: 'GENERATED by scripts/sub-plans/assemble.js from defs/' + loc + '.json, scripts/' + loc + '.json, the content graph and the published catalogue. Do not edit by hand.', locale: loc, packs }, problems, notes };
 }
 const fileText = (f) => JSON.stringify(f, null, 1) + '\n';
 
 if (require.main === module) {
   const loc = arg('loc', 'en');
-  const { file, problems } = assemble(loc);
+  const { file, problems, notes } = assemble(loc);
+  for (const n of notes) console.log('note  ' + n);
   for (const p of problems) console.log('FAIL  ' + p);
   if (problems.length) { console.log(problems.length + ' problem(s); nothing written'); process.exit(1); }
   const out = path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + loc + '.json');

@@ -104,7 +104,10 @@ let rules = baseRules;
 const RUBRICS = (() => { const f = path.join(__dirname, 'rubrics', loc + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}; })();
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 // a range of numbers in a title stays on one line ("0–" at the end of a line and "10" on the next: review sv.review-1)
-const tie = (s) => s.replace(/(\d)\u2013(\d)/g, '$1\u2013\u2060$2');
+const { frSpaces } = require('../daily/fr-spaces.js');
+const tie = (s) => frSpaces(loc, s.replace(/(\d)\u2013(\d)/g, '$1\u2013\u2060$2'));
+/** the title on the paper; a check of the year has its own form of words where the language gives one; «åk 1» stays on one line (Swedish) */
+const formTitleOf = (unit, form) => fill((PLACEMENT && ui.placeFormTitle) || (YEAR && ui.yearFormTitle) || ui.formTitle, { unit, form }).replace(/(^|\s)åk (\d)/g, '$1åk\u00a0$2');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // the worksheet types by id, and their printed strings in the language
@@ -154,7 +157,7 @@ const readsOf = (c) => { const m = /data-lcs-teacher-reads="([^"]*)"/.exec(c.htm
 const readsHtml = (s) => { const r = s.cards.map(readsOf); if (!r.some(Boolean)) return ''; const sp = splitShared(r);
   if (sp.shared) return '<div class="tc-reads">' + `<p class="tc-read"><b>${esc(ui.keyReadAloud)}</b> ${esc(sp.shared)}</p>` + sp.rest.map((t, i) => `<p class="tc-read"><b>(${i + 1})</b> ${esc(t)}</p>`).join('') + '</div>';
   return '<div class="tc-reads">' + r.map((t, i) => (t ? `<p class="tc-read"><b>${esc(ui.keyReadAloud)}${r.length > 1 ? ' (' + (i + 1) + ')' : ''}</b> ${esc(t)}</p>` : '')).join('') + '</div>'; };
-const sectionHtml = (s, n, key) => s.writing ? writingHtml(s, n, key) : `<section class="tc-section" data-tc-part="${n}"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(s.instruction)}</span></p>` +
+const sectionHtml = (s, n, key) => s.writing ? writingHtml(s, n, key) : `<section class="tc-section" data-tc-part="${n}"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(frSpaces(loc, s.instruction))}</span></p>` +
   // (a check of the year: the key note of the part's SOURCE unit, kept on the section; a unit check: its unit's list)
   (key && (YEAR ? s.keyNote : (rules.keyNote || {})[s.type]) ? `<p class="tc-keynote">${esc(YEAR ? s.keyNote : rules.keyNote[s.type])}</p>` : '') + (key ? readsHtml(s) : '') +
   (s.styles || []).join('') + (key && (s.keyStyles || []).length ? '<style>' + s.keyStyles.map((r) => { const at = r.indexOf('{'); return r.slice(0, at).split(',').map((x) => '[data-tc-part="' + n + '"] ' + x.trim()).join(',') + r.slice(at); }).join('') + '</style>' : '') +                                                    // the style sheet a worksheet type carries in its page
@@ -198,7 +201,7 @@ const writingHtml = (s, n, key) => {
       + `</tbody></table><p class="tc-wnote">${esc(ui.wrFullGuide)}</p>`
     : R.observe ? `<p class="tc-wnote" style="color:#46625b;font-size:15px">${esc(R.childNote || '')}</p>`
     : (g === 'K' ? '<div class="tc-wdraw"></div>' : '') + Array.from({ length: R.lines }, rowOf).join('');
-  return `<section class="tc-section" data-tc-part="${n}" data-tc-writing="1"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(s.instruction)}</span></p>${css}${task}${body}</section>`;
+  return `<section class="tc-section" data-tc-part="${n}" data-tc-writing="1"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(frSpaces(loc, s.instruction))}</span></p>${css}${task}${body}</section>`;
 };
 /** (Wave 4) the writing part of a unit for both forms: the task each form asks (the type's checkWrite at the rubric's
  *  level); a rubric that names a type without checkWrite, a task the type does not hold, or one task for both forms stops
@@ -713,7 +716,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     usedA = new Set(); usedB = new Set();                // the facts a form has asked (a fact stands once in a form, and in one form only)
     PICS_A = new Set(); PICS_B = new Set(); WORDS_A = new Set(); WORDS_B = new Set(); TEXTS_A = new Set(); TEXTS_B = new Set();
     ITEMS_A = new Set(); ITEMS_B = new Set();          // (second fix round) the items each form asks
-    PAGE_INSTR = (/^[23]$/.test(String(u.grade)) && ui.pageInstructionReaders) || ui.pageInstruction;
+    PAGE_INSTR = (/^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || ui.pageInstruction;
     soloA = new Set(); soloB = new Set();                // the single numbers a form has asked (9 pictures: once in a form)
     const took = new Set();                              // (a check of the year: the lessons its parts are cut from)
     for (const l0 of u.lessons) {
@@ -824,6 +827,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           if ((rules.onlyPictures || {})[p.type]) pool.cards = pool.cards.filter((c) => names(c).length > 0 && names(c).every((n) => rules.onlyPictures[p.type].includes(n)));
           if ((rules.avoidText || []).length) pool.cards = pool.cards.filter((c) => !/^[tp]:/.test(c.key) || !rules.avoidText.some((w) => textOf(c).toLowerCase().includes(w)));
           if ((rules.onlyText || {})[p.type]) { const re = new RegExp(rules.onlyText[p.type], 'i'); pool.cards = pool.cards.filter((c) => re.test(textOf(c))); }
+          // (sv-noso-checks) onlyTextLesson: the cards of ONE lesson where two lessons of a unit hand out the same worksheet type
+          { const lt = (rules.onlyTextLesson || {})[p.type + '@' + (l.id || l.point)]; if (lt) { const re = new RegExp(lt, 'i'); pool.cards = pool.cards.filter((c) => re.test(textOf(c))); } }
           if (listed('avoidEcho')) pool.cards = pool.cards.filter((c) => !(/^\d+$/.test(String(c.ans)) && (c.given || []).includes(Number(c.ans))));
           // (review de.review-1) words spelled as they sound: one letter per sound, of a given length, without the letters a rule names
           if ((rules.plainChunks || {})[p.type]) { const pc = rules.plainChunks[p.type], not = pc.not ? new RegExp(pc.not, 'i') : null;
@@ -950,7 +955,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     // ---- the pages: ONE packing for both forms (a part has the same number and the same page in A and in B) ----
     // how much a page holds (with the longer of the two titles) and how tall each section is in either form
     const measure = async (form) => {
-      const title = tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form }));
+      const title = tie(formTitleOf(u.title, form));
       await load(path.join(dir, '_probe.html'), pageHtml(title, [], 1));
       const cap = await page.evaluate(() => document.querySelector('[data-lcs-body]').clientHeight);
       // 2026-11-15: a part's slots are as wide as its WIDEST card (cards cut from two pages of a type can differ by a few
@@ -1035,7 +1040,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     if (writing) {
       let wh = 0;
       for (const form of ['A', 'B']) for (const asKey of [false, true]) {
-        await load(path.join(dir, '_probe.html'), pageHtml(tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form })), [writing[form]], sections.A.length + 1, asKey ? { pageHeight: 9000, keyLabel: ui.keyLabel } : { pageHeight: 9000 }));
+        await load(path.join(dir, '_probe.html'), pageHtml(tie(formTitleOf(u.title, form)), [writing[form]], sections.A.length + 1, asKey ? { pageHeight: 9000, keyLabel: ui.keyLabel } : { pageHeight: 9000 }));
         wh = Math.max(wh, ...(await page.evaluate(() => [...document.querySelectorAll('.tc-section')].map((sec) => Math.ceil(sec.getBoundingClientRect().height)))));
       }
       if (wh > cap) throw new Error(u.id + ': the writing part (' + wh + ' px) is taller than a page (' + cap + ' px)');
@@ -1068,7 +1073,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       if (stale.A.length || stale.B.length) { screenStats.stale = (screenStats.stale || 0) + stale.A.length + stale.B.length; console.log('      ' + u.id + ': on paper because a card changed since print: ' + ['A', 'B'].map((k) => k + ' ' + (stale[k].map((i) => i + 1).join(',') || '-')).join(' · ')); }
       const read = {};
       for (const form of ['A', 'B']) {
-        const title = tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form }));
+        const title = tie(formTitleOf(u.title, form));
         await load(path.join(dir, '_screen.html'), pageHtml(title, writing ? sections[form].concat([writing[form]]) : sections[form], 1, { pageHeight: 9000 }));
         await page.addScriptTag({ content: SCREEN_READ });
         read[form] = await page.evaluate((p, k) => window.__scRead(p, k), stale[form], sections[form].map((x) => x.cards.map((c) => c.keyHtml || null)));
@@ -1113,7 +1118,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     }
     const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}) })), notCovered: left, forms: {} };
     for (const form of ['A', 'B']) {
-      const title = tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form }));
+      const title = tie(formTitleOf(u.title, form));
       for (const kind of ['check', 'key']) {
         const doc = await PDFDocument.create();
         for (let pi = 0; pi < pages.length; pi++) {

@@ -880,6 +880,147 @@
     }
    ],
    "why": "Naming a sphere, a cube, a cylinder and a cone and matching each to a ball, a number cube, a can and a party hat is the P-MATH 9 indicator of identifying and describing shapes."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-PMP 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them."
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night."
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest."
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction."
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "P-PMP 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm."
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "P-PMP 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns to stay by a tree, to be seen and heard when lost in the forest, chooses what to take along and practises it outdoors."
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "P-SE 4",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "P-ATL 12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow."
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "P-LIT 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "P-ATL 12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "P-SE 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to."
   }
  }
 }

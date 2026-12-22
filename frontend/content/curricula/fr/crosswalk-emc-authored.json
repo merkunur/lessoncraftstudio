@@ -754,6 +754,33 @@
     }
    ],
    "why": "A town council meeting is acted out: elected people decide for the town."
+  },
+  "1:ice-on-the-lake": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns when and where ice is dangerous, that one never goes out alone, and what to do when somebody falls in."
+  },
+  "1:safe-in-the-gym": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds what is dangerous in a drawn gym and says what one does to keep oneself and others safe."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
   }
  }
 }

@@ -72,7 +72,7 @@ module.exports = {
       note: {
         mistake: 'Barnen kan inte läsa orden och gissar efter första bokstaven, så att farmor och farfar byter plats. Några tror att deras egen familj är fel för att den inte liknar trädet på bladet.',
         words: 'Säg: ”Det här är Leos familj, en av många sorters familjer.” Fråga: ”Vem är pappans mamma? Vad kallar vi henne?” ”Vem brukar ta hand om någon i en familj?”',
-        watch: 'I Vem är vem? skriver barnet personens siffra vid rätt ord. Lättare blad har tre ord, grundblad lägger till farmor och farfar, svårare blad har också farbror. Bladen Familjeord låter barnet spåra och skriva ordet. Fråga aldrig ut ett barn om vilka som saknas hemma.',
+        watch: 'I Vem är vem? skriver barnet personens siffra vid rätt ord. Lättare blad har tre ord, grundblad lägger till farmor och farfar, svårare blad har också farbror. Den som inte läser än får namnen upplästa och pekar på personen. Fråga aldrig ut ett barn om vilka som saknas hemma.',
       },
     },
     'K:long-ago-today': {

@@ -27,7 +27,11 @@ module.exports = {
     // library entries that are French verbs or colours of the directions
     'lire', 'écrire', 'dessiner', 'peindre', 'marcher', 'sauter', 'courir', 'manger', 'jouer', 'chanter', 'compter', 'dormir', 'rouge', 'bleu', 'vert', 'jaune', 'noir', 'blanc', 'rose', 'violet', 'marron', 'gris']),
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
-  homographs: new Set(['vers', 'lit', 'prise', 'prises', 'debout', 'danse', 'course', 'chaud', 'froid']),
-  examples: {},
-  drawn: {},
+  homographs: new Set(['jumelle', 'jumelles', 'vers', 'lit', 'prise', 'prises', 'debout', 'danse', 'course', 'chaud', 'froid']),
+  examples: {
+    '2:equal-shares-shapes': { 'gâteau': 'said to compare shares: would everybody get the same?' },
+  },
+  drawn: {
+    'G2-260': ['verre', 'verres'], // the measuring glass (verre doseur) the type draws
+  },
 };

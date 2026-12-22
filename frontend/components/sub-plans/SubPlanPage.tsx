@@ -52,10 +52,11 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
   // the versions of the day (half days, single lessons), named in a sentence: "a morning half day, … and a math lesson"
   const versions = pack.versions ?? [];
   const older = pack.grade === '2' || pack.grade === '3';
+  const spare = pack.blocks.some((b) => b.spare);
   const listOf = (names: string[]) => new Intl.ListFormat(locale, { type: 'conjunction' }).format(names);
   const inside = pre
     ? [ui.insideNote, fill(ui.pkInsideScript, { n: pack.blocks.length }), fill(ui.pkInsidePages, { n: sheets }), ui.insideForms, ui.insideClass]
-    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
+    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(spare ? ui.verSpareInside : ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
       ...(versions.length && ui.verInside ? [fill(ui.verInside, { list: listOf(versions.map((v) => ui[`verName_${v.id}`])) })] : [])];
   // two sample pages: the reading block and the math block (every pack has both); a preschool day: table time and art
   const samples = (pre ? ['table', 'art'] : ['reading', 'math']).map((k) => pack.blocks.find((b) => b.key === k && b.core)).filter(Boolean) as SubBlock[];
@@ -164,10 +165,10 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
                   <tr key={b.key}>
                     <th scope="row"><span className="sp-day-no">{i + 1}</span>{ui[`block_${b.key}`]}</th>
                     <td>
-                      <p className="sp-day-title">{b.title}</p>
+                      <p className="sp-day-title">{b.spare ? ui.verTogetherPage : b.title}</p>
                       {b.core ? (
                         <p className="sp-day-levels">
-                          <a href={pageHref(locale, b.core)}>{b.use === 'show' ? ui.pkShow : ui.levelCore}</a>
+                          <a href={pageHref(locale, b.core)}>{b.spare ? fill(ui.verSpareLink, { title: b.title }) : b.use === 'show' ? ui.pkShow : ui.levelCore}</a>
                           {b.easy ? <a href={pageHref(locale, b.easy)}>{ui.levelEasy}</a> : null}
                           {b.hard ? <a href={pageHref(locale, b.hard)}>{ui.levelHard}</a> : null}
                         </p>

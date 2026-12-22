@@ -1232,6 +1232,10 @@
     {
      "id": "MA.4-6.3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F.3.3",
+     "rel": "teaches"
     }
    ],
    "why": "Årskurs 1–3 names exactly «klot, kon, cylinder och rätblock» (a cube is a rätblock). The pyramid is not in that list; it belongs to «tredimensionella objekt» in 4–6.",
@@ -3216,6 +3220,10 @@
     {
      "id": "NO.1-3.4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
     }
    ],
    "why": "Floating and sinking is a familiar physical phenomenon (F.4.8); årskurs 1–3 names it: «om de flyter eller sjunker i vatten».",
@@ -3722,6 +3730,10 @@
     {
      "id": "NO.1-3.2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
     }
    ],
    "why": "F.5.4 lists «Kost, sömn och fysisk aktivitet» but not hygiene; årskurs 1–3 names «hygien» among what matters «för att må bra», which the förskoleklass sheet prepares.",
@@ -3956,6 +3968,10 @@
     {
      "id": "MA.1-3.2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F.1.4",
+     "rel": "teaches"
     }
    ],
    "why": "Following a key symbol by symbol, and making one's own, is a step toward «Entydiga stegvisa instruktioner ... Hur symboler används vid stegvisa instruktioner» (the basis for programming); a code key is not yet an instruction sequence.",
@@ -4184,9 +4200,14 @@
    "review": "year-design 2026-11-30"
   },
   "K:fact-text-key-details": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English fact texts of Kindergarten (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first fact texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children listen to a factual text and find out what it tells.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
@@ -4336,9 +4357,14 @@
    "review": "year-design 2026-11-30"
   },
   "K:retell-beginning-middle-end": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children retell a narrative text in order with pictures.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:story-questions": {
    "none": "not yet read against this curriculum",
@@ -4891,9 +4917,14 @@
    "review": "year-design 2026-11-17"
   },
   "K:opinion-favorite-why": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the drawing and writing of Kindergarten (Part 12.3: an opinion with a reason, facts and labels, a small moment in order, a detail added in the author chair); the sentence frames and the word banks are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children give an opinion of their own about a book with one reason.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:fact-draw-label-write": {
    "none": "not yet read against this curriculum",
@@ -4930,9 +4961,14 @@
    "review": "year-design 2026-11-17"
   },
   "K:compare-two-stories": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English reading of Kindergarten (Part 12.3: comparing the adventures of the characters in two read-aloud stories); the skill is not bound to English, but the stories are. Read it against the wording when the story units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children talk about the content of two stories and say what is alike and what is different.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:first-middle-last-sound": {
    "none": "not yet read against this curriculum",
@@ -4955,14 +4991,28 @@
    "review": "batch-k 2026-11-23"
   },
   "K:weather-ready": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children observe the weather and choose what fits it; it prepares being active outdoors in every weather.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:animal-food": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name Swedish animals and group them by what they eat: plants, animals or both.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:animal-home": {
    "none": "not yet read against this curriculum",
@@ -4975,9 +5025,14 @@
    "review": "batch-k 2026-11-23"
   },
   "K:push-pull": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children push and pull things and tell how they move when the force is bigger or smaller.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:push-strength": {
    "none": "not yet read against this curriculum",
@@ -5010,14 +5065,32 @@
    "review": "batch-k 2026-11-23"
   },
   "K:boat-compare": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children build boats of three materials, load them stone by stone, note the numbers and build again.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:seed-journal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children sow, observe and draw what changes from day to day.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:sun-warms": {
    "none": "not yet read against this curriculum",
@@ -5035,29 +5108,74 @@
    "review": "batch-k 2026-11-23"
   },
   "K:sleep-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children feel the difference between moving and resting and talk about sleep, play and how the body feels.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:trusted-adults": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name adults they can turn to and practise saying that they need to talk, also to the next adult (F.1.8, as K:ask-for-help). Knowing where to go leads up to talks about questions of life and to the right to protection.",
+   "review": "sv-units-k, native review 2026-12-22"
   },
   "K:calm-down": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children name feelings and find what helps when a feeling grows big; it prepares solving conflicts.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:kind-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see how words and actions affect others and practise kind ones.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:space-bubble": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children ask before they touch, see whether a friend wants to, and say stop; the right to one's own body stands behind it.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:germ-busters": {
    "none": "not yet read against this curriculum",
@@ -5599,14 +5717,28 @@
    "review": "sv year design NO/SO, 2026-12-09; placed 2026-12-21"
   },
   "K:many-kinds-of-families": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear how children live in families of many kinds.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:family-traditions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell what their family usually does and hear how others do.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:long-ago-today": {
    "rows": [
@@ -5643,24 +5775,52 @@
    "review": "batch-sk 2026-11-24"
   },
   "K:fair-for-everyone": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children say what is fair and why: an ethical question from their day, and fairness is one of the examples of F.4.5.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:land-and-water": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find land, sea and Sweden on the globe and say what is found on land and in the sea.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:neighborhood-map": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children walk round their own quarter, find its places on a map and draw a map of it.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:hot-cold-places": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children compare the weather, the clothes and the day of children in warm and cold places with their own.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:school-helpers": {
    "none": "not yet read against this curriculum",
@@ -6017,9 +6177,14 @@
    "review": "batch-s3 2026-11-25"
   },
   "K:act-out-verbs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for an English lesson that waited for its page (acting out action words with close meanings; the rules of a book talk); read it against the wording when this language's units are designed.",
-   "review": "year-design 2026-11-25"
+   "rows": [
+    {
+     "id": "F.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children show actions with the whole body and guess those of others: drama and movement.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:book-talk": {
    "rows": [
@@ -8133,16 +8298,34 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "K:keep-a-conversation-going": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children listen and ask a question that belongs to what the friend has just told.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:ask-for-help": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn words that say what they need and whom they can turn to.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:describe-and-say-more": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children solve riddles by listening to the clues and make their own: a riddle is a word game.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:speak-clearly": {
    "none": "not yet read against this curriculum",
@@ -8417,32 +8600,88 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "K:food-allergies-keep-friends-safe": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn that a food can make one body ill and what the class does about it: food and health.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:safety-gear": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn when belt, helmet and life jacket are to be worn and why.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:safe-places-to-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children say why ice, water and the road are dangerous without an adult and follow the rule of telling before they go.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:my-home-address": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn their address and decide who may be told it, also in a game on the net.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:keep-away-from-harmful-things": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "K:making-a-new-friend": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children practise to ask whether they may join in and what to say after a no: companionship.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:bullying-say-stop-help-tell": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children practise three things to do when somebody is teased: companionship and fairness.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:where-biting-bugs-are": {
    "none": "not yet read against this curriculum",
@@ -8637,8 +8876,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "K:places-on-the-school-map": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children read a plan of a school with words of position and draw their own room from above.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:how-needs-and-wants-are-met": {
    "none": "not yet read against this curriculum",
@@ -8805,8 +9054,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
   },
   "K:explain-how-i-solved": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children show and tell how they solved a problem and see that there is more than one way.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:faces-of-solids": {
    "none": "not yet read against this curriculum",
@@ -9077,8 +9332,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:follow-steps-in-order": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children listen to the end and do three things in order: listening is one part of a conversation.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:why-read-why-write": {
    "none": "not yet read against this curriculum",
@@ -9089,8 +9350,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:rhyme-and-beat-in-poems": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children say rhymes together, clap the beat and find the words that rhyme.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:story-reminds-me-of": {
    "none": "not yet read against this curriculum",
@@ -9101,8 +9368,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:syllable-blend-take-away-swap": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play with the parts of words: put together, take one away, say what is left.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:spell-first-words": {
    "none": "not yet read against this curriculum",
@@ -9113,32 +9386,62 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:characters-in-a-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children act a story with puppets and choose the voice and the line of each figure: drama.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:predict-and-find-clues": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children talk about what will happen in a story and point to the clue in the picture or the text.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:fix-up-tools": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:numbered-steps-how-to": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children follow an instruction in which numbers, words and pictures work together.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:posters-persuade": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children talk about the message of a poster and what it wants us to do.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:class-research-plan": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
   },
   "K:books-screens-sounds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children compare texts of words, pictures and sound: a book, a film, an audio book.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:fix-the-spelling": {
    "none": "not yet read against this curriculum",
@@ -9357,8 +9660,14 @@
    "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
   },
   "K:screen-feels-bad-get-help": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children practise what to do when something frightening comes up on a screen: safe use of digital media.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:health-messages-in-media": {
    "none": "not yet read against this curriculum",
@@ -9433,16 +9742,38 @@
    "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
   },
   "K:two-words-make-one": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children put two words together into a new one and take compounds apart: a word game.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:push-the-sounds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children hear every sound of a short word and push a counter for each; the link to letters comes in årskurs 1.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:write-for-a-reason": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children write a card or a list in their own way to tell somebody something.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:class-thank-you-note": {
    "none": "not yet read against this curriculum",
@@ -9469,8 +9800,18 @@
    "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
   },
   "K:pretend-bakery": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play shop, take turns as buyer and seller and pay the number on the price tag.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:digital-tools-safely": {
    "none": "not yet read against this curriculum",
@@ -9493,36 +9834,80 @@
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "K:choose-a-book-and-read": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children talk about what books are about in order to choose one that suits them.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:my-new-words": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "K:scientist-tools": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children look with a lens, weigh and measure to answer a question; how the tools are built is only met.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:magnets-push-and-pull": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children guess, test and note which things a magnet attracts.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:light-helps-us-see": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children try how well they see in light, dusk and dark and sort what shines by itself: light as a familiar physical phenomenon.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
   },
   "K:solve-it-in-six-steps": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children go through the steps of solving a quarrel and find an idea both say yes to.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:germs-spread-vaccines-help": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn how a cold travels and the rules that protect others (sneeze into the elbow, stay at home with a fever) and why we have them.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:sharp-and-dangerous-things": {
    "none": "not yet read against this curriculum",
@@ -9791,24 +10176,44 @@
    "review": "g5-de 2026-12-17"
   },
   "K:print-around-us": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children read signs and symbols of their surroundings and say what they tell us to do.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:listening-to-noises": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children listen to sounds they cannot see and say what makes them: listening of this kind leads to the word games, it is not one yet.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:long-and-short-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children compare how long words are in the mouth, not how big the things are.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:dictate-a-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children make a narrative text: the picture is theirs, an adult writes down their words.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "P:saint-martin-story": {
    "none": "not yet read against this curriculum",
@@ -9974,19 +10379,46 @@
    "review": "g5-de 2026-12-17"
   },
   "K:flashlight-shadows": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children make shadows, find out when they grow and tell what they saw.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:harvest-festival": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children sort food plants by where they grew and name them; what people on the farm and in the town live by is only touched.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:our-tree-through-the-year": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children visit one tree in every season, observe, draw and compare; naming the species is only begun.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:kita-garden": {
    "none": "not yet read against this curriculum",
@@ -9994,24 +10426,52 @@
    "review": "g5-de 2026-12-17"
   },
   "K:animals-prepare-for-winter": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name Swedish animals and group them by how they spend the winter: asleep, away or outdoors.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:caring-for-animals": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children choose the right way to meet a dog, a cat and a wild animal and say why: rules of everyday life and the reason for them (F.4.2). Care for nature on outings is only led up to: the page is mostly about pets.",
+   "review": "sv-units-k, native review 2026-12-22"
   },
   "K:garden-minibeasts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find small animals outdoors, name them, count their legs and group them.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:good-for-tomorrow": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children judge everyday choices (returning bottles, mending, saving water) and choose one the class does.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:build-instruments": {
    "none": "not yet read against this curriculum",
@@ -10019,9 +10479,18 @@
    "review": "g5-de 2026-12-17"
   },
   "K:electricity-detectives": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find out which everyday things need electricity from the wall, a battery or none; switching off is touched.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "P:baking-steps": {
    "none": "not yet read against this curriculum",
@@ -10158,9 +10627,14 @@
    "review": "g5-de 2026-12-17"
   },
   "K:town-and-country": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children compare how it looks and what there is in the town and in the country, and where they live.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:special-places-of-faith": {
    "none": "not yet read against this curriculum",
@@ -10168,14 +10642,24 @@
    "review": "g5-de 2026-12-17"
   },
   "K:festivals-of-the-world": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children tell and hear how families here and elsewhere celebrate, starting from their own experience.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:food-from-around-the-world": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children hear how people in different families eat and tell how it is at home.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:children-conference": {
    "none": "not yet read against this curriculum",
@@ -10183,19 +10667,42 @@
    "review": "g5-de 2026-12-17"
   },
   "K:big-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children think about a big question, tell their own thought and listen to others.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:helping-others": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children see what somebody needs, ask, and help: companionship.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:repair-not-throw-away": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children mend a broken thing instead of throwing it away and choose the tool for it.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:our-town-places": {
    "none": "not yet read against this curriculum",
@@ -10298,24 +10805,56 @@
    "review": "g5-de 2026-12-17"
   },
   "K:school-way-practice": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children practise the rules at the kerb and say why they are there; the way to school leads to the home place.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:tooth-brushing": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children put the steps of brushing in order and talk about what food and drink do to the teeth.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:emergency-112": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.1.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn when one calls 112 and when an adult is enough, and practise what to say.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "K:shared-meal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children learn the order and the rules of the school dining room and why they are there; how much food is enough leads to F.5.4.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "1:my-body-belongs-to-me": {
    "none": "not yet read against this curriculum",
@@ -10703,9 +11242,14 @@
    "review": "de-c4 2026-12-17"
   },
   "K:many-answers-to-big-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children hear four answers to one question of life and ask curious questions.",
+   "review": "sv-units-k, read against the page and the goal text 2026-12-22"
   },
   "P:pictures-of-the-great": {
    "none": "not yet read against this curriculum",
@@ -11175,6 +11719,686 @@
    ],
    "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-3-076 on SO.1-3.3.11 and SO.1-3.4.1.",
    "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "F.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child throws a die, does that many jumps or claps while counting aloud, and adds the dots of two dice.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:whole-and-half": {
+   "rows": [
+    {
+     "id": "F.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds and colours one of two equal halves of a shape or a thing and shares a small number of things equally between two.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:guess-and-check": {
+   "rows": [
+    {
+     "id": "MA.1-3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.K3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A word problem is solved by trying a number, writing in a table whether it gives too much or too little, and trying again.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:choose-a-strategy": {
+   "rows": [
+    {
+     "id": "MA.K3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-3.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses a way to solve a word problem, solves it, writes the answer as a sentence, judges whether it is reasonable and compares two ways.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:always-sometimes-never": {
+   "rows": [
+    {
+     "id": "MA.K3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A statement about numbers is tested with several examples, judged always, sometimes or never true, and the judgement is explained.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:four-representations": {
+   "rows": [
+    {
+     "id": "MA.K3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "One calculation is shown with blocks, as a drawing, in words and with symbols, and the child goes from one form to another.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "F.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:letters-that-change-sound": {
+   "none": "a point of French spelling: c, g and s, which change their sound with the letters around them",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:copy-words-and-sentences": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child copies words and short sentences in joined handwriting without a mistake and compares them with the model.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:dictation": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes dictated syllables, words and a short sentence and checks them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:read-with-punctuation": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a short text aloud and lets the voice follow the full stop, the question mark and the exclamation mark.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:tu-or-vous": {
+   "none": "a point of French usage: tu or vous, by the person addressed",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:write-in-the-style-of": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child takes the pattern of a short text and writes new lines of its own on it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:accents": {
+   "none": "a point of French spelling: the accents and the cedilla",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:who-does-the-action": {
+   "none": "a point of French grammar for the first grade: no goal of this curriculum for these grades asks for the verb and its subject",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:to-be-and-to-have": {
+   "none": "a point of French grammar: the present forms of être and avoir",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:agreement-chain": {
+   "none": "a point of French grammar: article, noun and adjective that agree in number",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:negative-sentences": {
+   "none": "a point of French grammar: the negative sentence with ne … pas",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:silent-final-letters": {
+   "none": "a point of French spelling: final letters that are written and not heard",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:compound-or-two-words": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child decides whether two words are written together or apart by their meaning and corrects wrongly divided compounds.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:group-discussion": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.K3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a small group the child gives an opinion with reasons, listens, asks a question and comments on what others say.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:mind-map": {
+   "rows": [
+    {
+     "id": "SV.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts the key words of a factual text into the branches of a mind map, makes a map of its own and retells the text from it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:sin-or-hans": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses between the Swedish words sin, sitt, sina and hans, hennes, deras.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:de-or-dem": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses between the Swedish words de and dem with the vi/oss test and writes spoken \"dom\" in the written form.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "3:paragraphs": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds where a new paragraph begins in a factual text, gives the paragraphs headings and writes two paragraphs of its own.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sky-objects": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:moon-watch": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child looks at the moon on several evenings, draws its lit part with the date and finds when it was roundest.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:slippery-or-rough": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child guesses, tests and compares how a block slides on smooth and on rough surfaces and meets the word friction.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:same-spot-four-seasons": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child looks at one spot outdoors in each season, counts and draws what is there and compares the four pictures.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:farm-animal-families": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child gives the farm animals their names for mother, father and young and guesses them from riddles.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:hinge-lock-zipper": {
+   "rows": [
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds out how a hinge, a lock and a zipper work and matches everyday things to the mechanism that opens them.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:deposit-return": {
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a can from the shop to the new can, sorts what carries a deposit and works out the deposit in kronor.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:our-place-long-ago": {
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares a picture of the same square long ago and now, finds what is new and what remains, and looks for something old in its own place.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sami-national-day": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:sweden-first-map": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds four cities on a map of Sweden and uses the four directions of the compass on it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:places-that-matter": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells about and draws a place that matters to it, says why, and finds it on a map.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:home-hundred-years-ago": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the things of a home a hundred years ago with those that do the same work now and compares what children did.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the Easter story of the Bible and matches the symbols and customs of the festival.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns what Muslims do during Ramadan and at Eid al-Fitr and matches words and symbols of the festival.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:valborg-to-midsummer": {
+   "none": "Swedish customs of the calendar: no goal of this curriculum names them",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:flag-and-national-symbols": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the Swedish flag, finds it among the Nordic flags, meets the crown and the three crowns and learns who chooses the parliament.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a circle the child agrees or disagrees with statements about friendship, gives reasons and answers the thoughts of others.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the story of Moses and the exodus and matches the food and symbols of Pesach with their meaning.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:move-in-all-weathers": {
+   "rows": [
+    {
+     "id": "F.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child runs, jumps and balances outdoors in different weather, feels its heart beat and says what made it warm.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:lost-in-the-forest": {
+   "rows": [
+    {
+     "id": "F.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns to stay by a tree, to be seen and heard when lost in the forest, chooses what to take along and practises it outdoors.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:invent-a-game": {
+   "rows": [
+    {
+     "id": "F.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children invent a game from a place, a thing, a movement and one rule, try it and teach it to another group.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:ice-on-the-lake": {
+   "rows": [
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child learns when and where ice is dangerous, that one never goes out alone, and what to do when somebody falls in.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:movement-course": {
+   "rows": [
+    {
+     "id": "IDH.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child plans and does a course of running, jumping, rolling, climbing and balancing.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:safe-in-the-gym": {
+   "rows": [
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds what is dangerous in a drawn gym and says what one does to keep oneself and others safe.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:rhythm-cards": {
+   "rows": [
+    {
+     "id": "IDH.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads cards with long and short beats and claps, stamps and moves to them in time.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "1:pack-for-a-trip": {
+   "rows": [
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "IDH.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses clothes and things for a day outdoors by the weather and the activity and says why.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "F.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children play a story with body sounds, voice and instruments, loud and soft, fast and slow.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:film-storyboard": {
+   "rows": [
+    {
+     "id": "F.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child orders the frames of a story, plans a film of four frames and films it with a tablet in the group.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "F.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "BL.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tries chalk, brush, clay, scissors and glue, chooses a tool for a purpose and makes a picture with it.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "F.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "BL.1-3.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who is in a picture, where and when it is, points to what shows it and compares two pictures.",
+   "review": "new-1, read against the goal texts 2026-12-22"
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "F.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how somebody feels on hearing certain words, chooses the kind way to say something and names an adult to talk to.",
+   "review": "new-1, read against the goal texts 2026-12-22"
   }
  }
 }

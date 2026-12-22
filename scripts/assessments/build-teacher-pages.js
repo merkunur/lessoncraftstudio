@@ -36,7 +36,8 @@ const checks = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'assessments', 
 const { yearHtml } = require('./lib/year-pages');
 const { placementHtml } = require('./lib/placement-pages');
 const units = new Map(JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json'), 'utf8')).units.map((u) => [u.id, u]));
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const { frSpaces } = require('../daily/fr-spaces.js');
+const esc = (s) => String(frSpaces(loc, s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 
 /** (2026-11-19) the texts the teacher reads aloud before a part: a card of a reading part may carry

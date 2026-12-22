@@ -346,8 +346,8 @@ Slug `lasa-mera-berattelser-dikter-och-webbsidor-ak-2` · existing 2, sibling 3,
 
 | # | point | page | Lektionens titel | line | state |
 |---|---|---|---|---|---|
-| 1 | 2:read-and-answer#bullar-och-biblioteket | G2-270, G2-271 | Läs och svara: hos mormor och på biblioteket | SV.1-3.1.2 | existing |
-| 2 | 2:read-and-answer#snolyktan-och-farjan | G2-272, G2-273 | Läs och svara: snölyktan och färjan | SV.1-3.1.2 | existing |
+| 1 | 2:read-and-answer#bullar-och-biblioteket | G2-270, G2-271 | Läs och svara: korta berättelser 1 | SV.1-3.1.2 | existing |
+| 2 | 2:read-and-answer#snolyktan-och-farjan | G2-272, G2-273 | Läs och svara: korta berättelser 2 | SV.1-3.1.2 | existing |
 | 3 | 2:rhyme-repeat-and-beat | G2-768 | Dikten låter: rim, rytm och upprepning | SV.1-3.3.1 | sibling |
 | 4 | 2:diagram-and-text | G2-521, G2-524 | Text och förklarande bild hör ihop | SV.1-3.3.5 | sibling |
 | 5 | 1:parts-of-digital-texts | G1-890 | Läsa en webbsida: länkar, bilder och filmer | SV.1-3.3.5 | sibling |
@@ -615,7 +615,7 @@ Slug `samtal-pjas-och-meddelanden-ak-3` · existing 0, sibling 3, NEEDS 1
 | 2 | More exact words for "said" | 2:synonyms~doing-stage | kept, live | live: sv-3-sv-stavning-ordbildning: «Mer exakta ord än ”sa”» |
 | 2 | Spicy, juicy, crunchy: words in real life | 2:words-in-real-life | dropped | Ordförrådet övas i synonymer och ordens styrka. |
 | 2 | Adjective or adverb? | 2:adjective-or-adverb | dropped | Adverb hör till årskurs 4–6. |
-| 2 | Read a story and answer questions | 2:read-and-answer | kept, new | sv-2-sv-lasa-mera: «Läs och svara: hos mormor och på biblioteket» |
+| 2 | Read a story and answer questions | 2:read-and-answer | kept, new | sv-2-sv-lasa-mera: «Läs och svara: korta berättelser 1» |
 | 2 | Before, During, and After I Read | 2:before-during-after-reading | dropped | Täcks av läsfixarna. |
 | 2 | A Movie in My Mind | 2:movie-in-my-mind | dropped | Täcks av Konstnären. |
 | 2 | Self, Text, and World Connections | 2:self-text-world-connections | dropped | Ny lektion i åk 1 («Det påminner mig om …»). |

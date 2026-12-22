@@ -561,6 +561,76 @@
     }
    ],
    "why": "Children's rights rest on the human dignity the aim asks pupils to talk about."
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the Easter story of the Bible and matches the symbols and customs of the festival."
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child learns what Muslims do during Ramadan and at Eid al-Fitr and matches words and symbols of the festival."
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child orders the story of Moses and the exodus and matches the food and symbols of Pesach with their meaning."
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a circle the child agrees or disagrees with statements about friendship, gives reasons and answers the thoughts of others."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
   }
  }
 }

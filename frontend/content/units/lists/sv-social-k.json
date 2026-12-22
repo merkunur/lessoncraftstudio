@@ -1,5 +1,5 @@
 {
- "$comment": "Förskoleklass, SO: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.social.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions.",
+ "$comment": "Förskoleklass, SO: lessons added to live units, new units, the plan order per grade and the new week counts of the live units (2026-12-21). See docs/daily-teaching-system/year/YEAR-ADAPT.sv.social.md. \"after\" names the lesson the new one follows (a null means first in the unit; an after that is itself new is added first). A lesson with \"needs\" waits for the page in the NEEDS table; one whose types have no Swedish page yet waits for the sibling. \"sessions\": 2 = two class sessions. \"liveLessons\": a lesson that is live already and changes its pages: \"out\" leaves, \"types\" is what the lesson has from now on.",
  "add": [
   {
    "unit": "sv-f-so-jag-du-och-vi",
@@ -107,7 +107,7 @@
    "types": [
     "K-981"
    ],
-   "title": "Vår skola uppifrån",
+   "title": "En skola uppifrån",
    "line": "F.4.6 F.3.3",
    "why": "F.4.6: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas erfarenheter och intressen. Sidan: matsal, gymnastiksal, bibliotek, fritids, kapprum, skolgård; ingen Kita, ingen nurse's office."
   },
@@ -169,7 +169,7 @@
      "types": [
       "K-786"
      ],
-     "title": "Att hjälpa: vem behöver vad?",
+     "title": "Vem behöver vad? Vi hjälper varandra",
      "line": "F.4.5 F.4.3"
     }
    ]
@@ -206,7 +206,7 @@
      "types": [
       "K-803"
      ],
-     "title": "Bälte, bilkudde och hjälm",
+     "title": "Bälte, bälteskudde och hjälm",
      "line": "F.4.2"
     },
     {
@@ -222,7 +222,7 @@
      "types": [
       "K-983"
      ],
-     "title": "Min adress kan jag",
+     "title": "Jag kan min adress",
      "line": "F.4.6"
     },
     {
@@ -288,7 +288,7 @@
      "types": [
       "K-779"
      ],
-     "title": "Sked, pinnar eller fingrar? Mat i våra familjer",
+     "title": "Vad äter vi med? Mat i våra familjer",
      "line": "F.4.6 F.4.5"
     },
     {
@@ -318,6 +318,19 @@
    "weeks": 6,
    "weeksToday": 10,
    "metaDescription": "Förskoleklass: lektionsplanering om yrken på hemorten, buss, båt och flyg, saker sedda uppifrån och behov och önskningar. 8 lektioner med arbetsblad."
+  }
+ ],
+ "liveLessons": [
+  {
+   "unit": "sv-f-so-rattigheter-och-familj",
+   "point": "K:family",
+   "out": [
+    "K-375"
+   ],
+   "types": [
+    "K-370"
+   ],
+   "why": "K-375 (Familjeord: spåra och skriv) har för långa ord för sexåringar; granskningen 2026-12-22: flyttas till årskurs 1. K-370 bär lektionen i förskoleklass, och K-714 kommer strax efter i samma enhet."
   }
  ],
  "plans": {
@@ -462,14 +475,14 @@
    "line": "F.4.5",
    "rel": "teaches",
    "main": true,
-   "why": "«Att hjälpa: vem behöver vad?»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+   "why": "«Vem behöver vad? Vi hjälper varandra»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
   },
   {
    "point": "K:helping-others",
    "line": "F.4.3",
    "rel": "teaches",
    "main": false,
-   "why": "«Att hjälpa: vem behöver vad?»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
+   "why": "«Vem behöver vad? Vi hjälper varandra»: Demokratiska värderingar och principer, i sammanhang som är bekanta för eleverna. Hur gemensamma beslut kan …"
   },
   {
    "point": "K:school-way-practice",
@@ -490,7 +503,7 @@
    "line": "F.4.2",
    "rel": "teaches",
    "main": true,
-   "why": "«Bälte, bilkudde och hjälm»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
+   "why": "«Bälte, bälteskudde och hjälm»: Normer och regler i elevernas vardag, till exempel i lekar och spel, och varför regler kan …"
   },
   {
    "point": "K:emergency-112",
@@ -511,7 +524,7 @@
    "line": "F.4.6",
    "rel": "teaches",
    "main": true,
-   "why": "«Min adress kan jag»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+   "why": "«Jag kan min adress»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
   },
   {
    "point": "K:trusted-adults",
@@ -595,14 +608,14 @@
    "line": "F.4.6",
    "rel": "teaches",
    "main": true,
-   "why": "«Sked, pinnar eller fingrar? Mat i våra familjer»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+   "why": "«Vad äter vi med? Mat i våra familjer»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
   },
   {
    "point": "K:food-from-around-the-world",
    "line": "F.4.5",
    "rel": "teaches",
    "main": false,
-   "why": "«Sked, pinnar eller fingrar? Mat i våra familjer»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
+   "why": "«Vad äter vi med? Mat i våra familjer»: Livsfrågor med betydelse för eleven, till exempel kamratskap, rättvisa och …"
   },
   {
    "point": "K:our-place-long-ago",
@@ -644,14 +657,14 @@
    "line": "F.4.6",
    "rel": "teaches",
    "main": true,
-   "why": "«Vår skola uppifrån»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
+   "why": "«En skola uppifrån»: Naturen och människors levnadsvillkor på hemorten och andra platser under olika tider, utifrån elevernas …"
   },
   {
    "point": "K:places-on-the-school-map",
    "line": "F.3.3",
    "rel": "teaches",
    "main": false,
-   "why": "«Vår skola uppifrån»: Matematiska begrepp och olika uttrycksformer för att utforska och beskriva rum, läge, form, riktning, …"
+   "why": "«En skola uppifrån»: Matematiska begrepp och olika uttrycksformer för att utforska och beskriva rum, läge, form, riktning, …"
   },
   {
    "point": "K:neighborhood-map",

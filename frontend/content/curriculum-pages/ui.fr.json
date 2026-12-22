@@ -1,6 +1,6 @@
 {
  "hubCrumb": "Programmes",
- "hubMetaTitle": "Attendus de fin d'année en maths : GS, CP, CE1, CE2",
+ "hubMetaTitle": "Attendus de fin d'année, de la GS au CE2 : maths et français",
  "hubMetaDescription": "Les objectifs des programmes, année par année, de la grande section au CE2 : pour chaque domaine, nos leçons, nos fiches et le nombre d'objectifs travaillés.",
  "hubEyebrow": "Programmes de l'école",
  "hubTitle": "Les programmes et nos leçons",
@@ -20,8 +20,8 @@
  "factTaught": "{n} objectifs avec des leçons ou des fiches",
  "factParts": "{n} domaines sur {m} avec des leçons",
  "factObjectives": "Des leçons pour {n} objectifs sur {m}",
- "factNear": "{n} autres que nos leçons préparent ou dépassent",
- "factOpen": "{n} encore sans leçon",
+ "factNear": "Domaines préparés ou dépassés par nos leçons : {n}",
+ "factOpen": "Domaines encore sans leçon : {n}",
  "factLessons": "{n} leçons",
  "printButton": "Imprimer la page",
  "printNote": "La version imprimée donne une vue d'ensemble pour votre équipe ou pour la direction : chaque domaine, nos leçons et le nombre d'objectifs travaillés.",
@@ -46,5 +46,12 @@
  "moreTitle": "D'autres pages",
  "allPages": "Toutes les pages",
  "unitsLink": "Toutes les séquences",
- "pilotBanner": "Aperçu du format. Aucune page ne mène ici, et les moteurs de recherche sont priés de ne pas l'afficher."
+ "pilotBanner": "Aperçu du format. Aucune page ne mène ici, et les moteurs de recherche sont priés de ne pas l'afficher.",
+ "factTaught_one": "1 objectif avec des leçons ou des fiches",
+ "factParts_one": "1 domaine sur {m} avec des leçons",
+ "factObjectives_one": "Des leçons pour 1 objectif sur {m}",
+ "factNear_one": "Domaine préparé ou dépassé par nos leçons : 1",
+ "factOpen_one": "Domaine encore sans leçon : 1",
+ "factLessons_one": "1 leçon",
+ "partCount_one": "Des leçons pour 1 objectif sur {objectives} dans ce domaine"
 }

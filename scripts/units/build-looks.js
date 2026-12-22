@@ -76,6 +76,7 @@ function renderPage(pdf, pageIndex) {
     await p.setViewport({ width: WIDTH, height: 900, deviceScaleFactor: 1 });
     const url = 'https://www.lessoncraftstudio.com/' + loc + '/curriculum/' + page.slug;
     const res = await p.goto(url, { waitUntil: 'networkidle2', timeout: 120000 });
+    if (res.status() === 404) { console.log('  not live yet, no picture (run this again after the deploy): ' + url); return null; }
     if (res.status() !== 200) throw new Error(url + ' answered ' + res.status());
     await p.evaluate(() => document.fonts.ready);
     const top = await p.evaluate(() => { const h = document.querySelector('main h1'); return h ? Math.max(0, Math.round(h.getBoundingClientRect().top + scrollY) - 28) : null; });
@@ -120,7 +121,7 @@ function renderPage(pdf, pageIndex) {
     const list = grade === 'P' ? null : checklistOf(grade);
     if (list) {
       if (check) { if (committed[grade] && committed[grade].standards) entry.standards = committed[grade].standards; }
-      else { entry.standards = await photograph(list); made.push(path.basename(entry.standards.src)); }
+      else { const shot = await photograph(list); if (shot) { entry.standards = shot; made.push(path.basename(shot.src)); } }
     }
     looks[grade] = entry;
   }

@@ -80,7 +80,7 @@ if (has('unit-tasks')) {
     id: c.unit, path: c.year.path, subject: c.year.subject, slug: c.year.page, grades: c.year.grades,
     status: (before.find((x) => x.id === c.unit) || {}).status || 'pilot',
     // (fix round 2026-11-23) a step whose "start at" is another lesson carries it (unit, its page, lesson, title, grade, reason)
-    steps: c.sections.map((s) => Object.assign({ step: s.part, slot: s.lesson, unit: s.unit, unitSlug: s.unitSlug, lesson: s.unitLesson, key: s.lessonKey, title: s.lessonTitle, type: s.type, grade: gradeOf(s.unit), tasks: s.cards }, s.startAt ? { startAt: { unit: s.startAt.unit, unitSlug: s.startAt.unitSlug, lesson: s.startAt.n, key: s.startAt.lesson, title: s.startAt.title, grade: s.startAt.grade } } : {})),
+    steps: c.sections.map((s) => Object.assign({ step: s.part, slot: s.lesson, unit: s.unit, unitSlug: s.unitSlug, lesson: s.unitLesson, key: s.lessonKey, title: s.lessonTitle, type: s.type, grade: gradeOf(s.unit), tasks: s.cards }, s.also ? { also: s.also } : {}, s.startAt ? { startAt: { unit: s.startAt.unit, unitSlug: s.startAt.unitSlug, lesson: s.startAt.n, key: s.startAt.lesson, title: s.startAt.title, grade: s.startAt.grade } } : {})),
     ...(c.notBuilt && c.notBuilt.length ? { notBuilt: c.notBuilt } : {}),
     ...(c.writing ? { writing: { part: c.writing.part, type: c.writing.type, level: c.writing.level, taskA: c.writing.taskA, taskB: c.writing.taskB, points: c.writing.points.map((p) => ({ id: p.id, kind: p.kind, max: p.max })), ...(c.writing.observe ? { observe: true } : {}), ...(c.writing.ui && c.writing.ui.observeLine ? { ui: { observeLine: c.writing.ui.observeLine } } : {}) } } : {}),
     forms: Object.fromEntries(['A', 'B'].map((k) => [k, { pages: c.forms[k].pages, cards: c.forms[k].sigs, tasks: c.forms[k].tasks, more: c.forms[k].more || [], pos: c.forms[k].pos, kinds: c.forms[k].kinds, sizes: c.forms[k].mags }])),
@@ -95,7 +95,7 @@ if (has('unit-tasks')) {
   const checks = built.map((c) => ({
     id: c.unit, grade: c.grade, subject: c.subject, time: c.year.time, slug: c.year.page, plan: c.year.plan,
     status: (before.find((x) => x.id === c.unit) || {}).status || 'pilot',
-    parts: c.sections.map((s) => ({ part: s.part, slot: s.lesson, unit: s.unit, unitSlug: s.unitSlug, lesson: s.unitLesson, key: s.lessonKey, title: s.lessonTitle, type: s.type, tasks: s.cards })),
+    parts: c.sections.map((s) => ({ part: s.part, slot: s.lesson, unit: s.unit, unitSlug: s.unitSlug, lesson: s.unitLesson, key: s.lessonKey, title: s.lessonTitle, type: s.type, tasks: s.cards, ...(s.also ? { also: s.also } : {}) })),
     ...(c.notBuilt && c.notBuilt.length ? { notBuilt: c.notBuilt } : {}),
     forms: Object.fromEntries(['A', 'B'].map((k) => [k, { pages: c.forms[k].pages, cards: c.forms[k].sigs, tasks: c.forms[k].tasks, more: c.forms[k].more || [], pos: c.forms[k].pos, kinds: c.forms[k].kinds, sizes: c.forms[k].mags }])),
   }));
@@ -108,7 +108,7 @@ if (has('unit-tasks')) {
   const before = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')).checks : [];
   const checks = built.map((c) => ({
     unit: c.unit, slug: c.slug, status: (before.find((x) => x.unit === c.unit) || {}).status || 'pilot',
-    parts: c.sections.map((s) => ({ part: s.part, lesson: s.lesson, title: s.lessonTitle, type: s.type, tasks: s.cards })),
+    parts: c.sections.map((s) => ({ part: s.part, lesson: s.lesson, title: s.lessonTitle, type: s.type, tasks: s.cards, ...(s.also ? { also: s.also } : {}) })),
     notCovered: c.notCovered,
     forms: Object.fromEntries(['A', 'B'].map((k) => [k, { pages: c.forms[k].pages, cards: c.forms[k].sigs, pos: c.forms[k].pos, kinds: c.forms[k].kinds, sizes: c.forms[k].mags }])),
     // (Wave 4) the writing part of a writing unit: its place, its tasks and the ids and kinds of its points (2 each). The

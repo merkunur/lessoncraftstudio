@@ -1,5 +1,33 @@
 {
  "$comment": "The lessons the French entry checks ask (what a child brings from the year before): points.<subject> = lesson keys \"K:position-words\" or \"K:position-words#lesson-id\"; byGrade.<grade>.<subject> overrides them for one grade. The drafter stops at a subject without a list.",
- "points": {},
- "byGrade": {}
+ "points": {
+  "math": [
+   "K:count-how-many",
+   "K:subitize#denombrer-jusqu-a-10",
+   "K:count-out-n",
+   "K:shape-naming",
+   "K:scene-search",
+   "K:compare-groups"
+  ]
+ },
+ "byGrade": {
+  "1": {
+   "literacy": [
+    "K:vowels-consonants#voyelles-et-consonnes",
+    "1:syllables-split#les-syllabes-du-mot",
+    "K:story-questions#j-ecoute-une-histoire",
+    "K:spoken-written-words#lettre-mot-phrase"
+   ]
+  },
+  "K": {
+   "literacy": [
+    "K:listening-to-noises#loto-sonore",
+    "K:count-syllables#scander-et-compter",
+    "K:long-and-short-words#mot-long-mot-court",
+    "K:category-sort#ranger-par-categorie",
+    "K:opposites#les-contraires",
+    "K:act-out-verbs#mimer-les-verbes"
+   ]
+  }
+ }
 }

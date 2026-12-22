@@ -13,7 +13,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, fill, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
+import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
 import { curriculumCodeLinks } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
 import UnitCheckSection from '@/components/units/UnitCheckSection';
@@ -65,15 +65,20 @@ function Standards({ lesson, ui, codeLinks }: { lesson: UnitLesson; ui: UnitUi; 
  * easier and the harder page, the screen task, the check-up page), day 3 acts on the check where the lesson has the
  * material for it.
  */
-function LessonDays({ lesson, ui }: { lesson: UnitLesson; ui: UnitUi }) {
+function LessonDays({ lesson, ui, pair }: { lesson: UnitLesson; ui: UnitUi; pair?: number }) {
+  // a planned school year (scripts/units/pacing.js): a lesson without days of its own says where it belongs
+  const place = lesson.extra ? ui.lessonExtra : lesson.start ? lesson.start : lesson.withLesson ? fill(ui.lessonWith, { n: lesson.withLesson }) : null;
+  if (place) return <div className="un-days un-days-one" data-lesson-days={0}><p className="un-days-line">{place}</p></div>;
   if (!lesson.days || !ui.dayWord || !ui.lessonDays) return null;
   const levels = lesson.paper.some((p) => p.easy || p.hard);
   const day1 = [lesson.tool ? lesson.tool.name : null, lesson.led ? (ui.dayRoutine || ui.slotRoutine) : `${ui.slotPaper} (${ui.levelCore})`].filter(Boolean);
   const day2 = [levels ? `${ui.slotPaper} (${[lesson.paper.some((p) => p.easy) ? ui.levelEasy : null, lesson.paper.some((p) => p.hard) ? ui.levelHard : null].filter(Boolean).join(', ')})` : null, !levels && lesson.maker && ui.dayMore ? ui.dayMore : null, lesson.screen ? ui.slotScreen : null, lesson.exit ? ui.slotExit : null].filter(Boolean);
   // a writing lesson's third day is the rest of the piece of writing, not a reteach day
   // an investigation lesson of a content area: its third session is the rest of the investigation (pacing.js)
-  const day3 = lesson.days >= 3 ? [lesson.writeDays ? (ui.dayWrite || ui.slotPaper) : lesson.investigateDays ? (ui.dayInvestigate || ui.slotRoutine) : (ui.dayRespond || ui.slotMaker)] : [];
-  const rows = [day1, day2.length ? day2 : [lesson.led ? (ui.dayRoutine || ui.slotRoutine) : ui.slotPaper], day3].filter((d) => d.length);
+  // two lessons taught as one: the sheet of the other lesson is on the second day; of four days one more is for practice
+  if (pair) day2.unshift(fill(ui.dayPair, { n: pair }));
+  const day3 = lesson.days >= 3 ? [lesson.planDays && !(lesson.exit && lesson.maker) ? (lesson.maker && ui.dayMore ? ui.dayMore : ui.slotPaper) : lesson.writeDays ? (ui.dayWrite || ui.slotPaper) : lesson.investigateDays ? (ui.dayInvestigate || ui.slotRoutine) : (ui.dayRespond || ui.slotMaker)] : [];
+  const rows = [day1, day2.length ? day2 : [lesson.led ? (ui.dayRoutine || ui.slotRoutine) : ui.slotPaper], ...(lesson.days === 4 ? [[lesson.maker && ui.dayMore ? ui.dayMore : ui.slotPaper]] : []), day3].filter((d) => d.length);
   // one class period (health, and NO/SO in the Swedish förskoleklass, 2026-12-22): one line, no day names
   if (lesson.days === 1) {
     const all = [...new Set([...day1, ...day2])];
@@ -85,10 +90,11 @@ function LessonDays({ lesson, ui }: { lesson: UnitLesson; ui: UnitUi }) {
     );
   }
   // what each day is for; the second day is named for its check only where the lesson has a check-up page
-  const role = (i: number) => (i === 2 && lesson.writeDays ? ui.dayRole3Write : i === 2 && lesson.investigateDays ? ui.dayRole3Investigate : i === 1 && !lesson.exit ? ui.dayRole2NoCheck : ui[`dayRole${i + 1}`]);
+  const last = rows.length - 1;
+  const role = (i: number) => (lesson.planDays && i >= 2 && (i < last || !(lesson.exit && lesson.maker)) ? ui.dayRole2NoCheck : lesson.planDays && i === 3 ? ui.dayRole3 : i === 2 && lesson.writeDays ? ui.dayRole3Write : i === 2 && lesson.investigateDays ? ui.dayRole3Investigate : i === 1 && !lesson.exit ? ui.dayRole2NoCheck : ui[`dayRole${i + 1}`]);
   return (
     <div className="un-days" data-lesson-days={lesson.days}>
-      <p className="un-days-count">{fill(ui.lessonDays, { n: lesson.days })}</p>
+      <p className="un-days-count">{pair ? fill(ui.lessonHasWith, { n: lesson.days, with: pair }) : fill(ui.lessonDays, { n: lesson.days })}</p>
       <ol className="un-days-list">
         {rows.map((d, i) => (
           <li key={i}>
@@ -125,7 +131,7 @@ function ThemeWeek({ lesson, ui }: { lesson: UnitLesson; ui: UnitUi }) {
   );
 }
 
-function Lesson({ lesson, locale, ui, codeLinks, readers }: { lesson: UnitLesson; locale: string; ui: UnitUi; codeLinks: Record<string, string>; readers?: ReaderLink }) {
+function Lesson({ lesson, locale, ui, codeLinks, readers, pair }: { pair?: number; lesson: UnitLesson; locale: string; ui: UnitUi; codeLinks: Record<string, string>; readers?: ReaderLink }) {
   // a block of a preschool theme week is named for its strand ("Literacy and language"), not numbered
   const block = lesson.strand ? ui[`strand_${lesson.strand}`] : null;
   return (
@@ -136,7 +142,7 @@ function Lesson({ lesson, locale, ui, codeLinks, readers }: { lesson: UnitLesson
         <h3 id={`lesson-${lesson.n}-title`} className="un-lesson-title">{lesson.title}</h3>
         <p className="un-lesson-objective">{lesson.objective}</p>
         <Standards lesson={lesson} ui={ui} codeLinks={codeLinks} />
-        {lesson.week ? <ThemeWeek lesson={lesson} ui={ui} /> : <LessonDays lesson={lesson} ui={ui} />}
+        {lesson.week ? <ThemeWeek lesson={lesson} ui={ui} /> : <LessonDays lesson={lesson} ui={ui} pair={pair} />}
       </header>
 
       <div className="un-slots">
@@ -282,7 +288,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
   const guideHref = teacherFileHref(locale, unitGuideFile(unit));
   const pdfs = unitPdfList(locale, unit);
   const checklistHref = theme ? teacherFileHref(locale, unitChecklistFile(unit)) : null;
-  const unitEnd = theme ? ui.themeUnitEnd : check ? ui.unitEnd : ui.unitEndOwn;
+  const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui[`unitEnd_${unit.endDays}`] ? ui[`unitEnd_${unit.endDays}`] : check ? ui.unitEnd : ui.unitEndOwn;
 
   const teaches = [...new Set(unit.lessons.flatMap((l) => l.standards.filter((s) => s.rel === 'teaches' && s.code).map((s) => `${s.framework} ${s.code}`)))];
   const jsonLd = {
@@ -326,10 +332,12 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
           <p className="un-eyebrow">{[gradeLabel, ...(unit.subject === 'theme' ? [] : [subjectLabel]), ui.unitWord].join(' · ')}</p>
           <h1 className="un-title">{unit.title}</h1>
           <p className="un-facts">
-            <span>{fill(ui.factLessons, { n: count.lessons })}</span>
+            <span>{fill(ui.factLessons, { n: countedLessons(unit) })}</span>
+            {ui.factExtra && countedLessons(unit) < count.lessons ? <span>{fill(ui.factExtra, { n: count.lessons - countedLessons(unit) })}</span> : null}
             <span>{unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })}</span>
           </p>
           {unitEnd ? <p className="un-unit-end">{unitEnd}</p> : null}
+          {unit.remark ? <p className="un-unit-end"><b>{unit.remark}</b></p> : null}
           {plan && at >= 0 ? (
             <p className="un-in-plan">
               {ui.unitInPlan.split('{plan}').map((raw) => fill(raw, { n: at + 1, total: plan.units.length })).map((part, i) => (
@@ -369,9 +377,9 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
         </div>
 
         <h2 className="un-lessons-title">{ui.lessonsTitle}</h2>
-        {unit.lessons.map((l) => <Lesson key={l.n} lesson={l} locale={locale} ui={ui} codeLinks={codeLinks} readers={readerLinks[l.n]} />)}
+        {unit.lessons.map((l) => <Lesson key={l.n} lesson={l} locale={locale} ui={ui} codeLinks={codeLinks} readers={readerLinks[l.n]} pair={unit.lessons.find((x) => x.withLesson === l.n)?.n} />)}
 
-        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={uiForGrade(checkUi, unit.grade)} planName={planName} /> : null}
+        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={uiForGrade(checkUi, unit.grade, unit.subject)} planName={planName} /> : null}
 
         {prev || next ? (
           <nav className="un-around" aria-label={plan ? plan.title : undefined}>

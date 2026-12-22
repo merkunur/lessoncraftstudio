@@ -2381,6 +2381,10 @@
     {
      "id": "F.CP.42",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.9",
+     "rel": "prepares"
     }
    ],
    "why": "Draws and tells the class what she or he can do and likes.",
@@ -2419,6 +2423,10 @@
     {
      "id": "F.CP.51",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches"
     }
    ],
    "why": "'Organiser les mots en catégorie et en réseau' is exactly sorting named pictures into categories; it comes before 'Savoir proposer et justifier une catégorisation du corpus de mots étudié' in CP.",
@@ -2535,6 +2543,10 @@
     {
      "id": "F.CP.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.19",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting pictures by their first sound is « Entendre, discriminer [...] des phonèmes », and doing it under a letter (letter of the week, m or n) uses the « valeur sonore » of letters named in ML.M5.20. These grande section objectives are the home; the CP objective stays as the step after.",
@@ -2583,6 +2595,10 @@
     {
      "id": "F.CP.49",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.17",
+     "rel": "teaches"
     }
    ],
    "why": "« Se repérer dans l’alphabet pour retrouver l’écriture d’une lettre » needs the order of the alphabet that the sheets practise, but the objective is about using it while writing, so 'prepares'. Added beside the CP dictionary objective because it is the same year as the sheets.",
@@ -2729,6 +2745,14 @@
     {
      "id": "F.CP.27",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.33",
+     "rel": "teaches"
     }
    ],
    "why": "Building a regular three-letter word from letters is a first use of the alphabetic principle to write: « Réinvestir ses premières connaissances relatives au principe alphabétique pour produire un écrit ». This grande section objective is now the home; CP encoding stays as the step after.",
@@ -2749,6 +2773,14 @@
     {
      "id": "F.CP.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.1",
+     "rel": "teaches"
     }
    ],
    "why": "Matching a written word to its picture is a first reading of words before 'Déchiffrer des syllabes, des mots puis des phrases', which the programme places in CP.",
@@ -2858,6 +2890,10 @@
     },
     {
      "id": "F.CP.61",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.5",
      "rel": "prepares"
     }
    ],
@@ -3041,10 +3077,24 @@
     {
      "id": "F.CP.52",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.48",
+     "rel": "teaches"
     }
    ],
-   "why": "'Savoir trouver des synonymes et des antonymes': the antonym half, in CP.",
-   "review": "author-rest"
+   "why": "F.CE1.48 teaches : G1-336, G1-337: tells the opposite from the synonym and uses it. 'Savoir trouver des synonymes et des antonymes': the antonym half, in CP.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CP.52",
+      "rel": "teaches"
+     }
+    ],
+    "why": "'Savoir trouver des synonymes et des antonymes': the antonym half, in CP.",
+    "review": "author-rest"
+   }
   },
   "1:articles": {
    "rows": [
@@ -3133,12 +3183,20 @@
     {
      "id": "F.CE1.53",
      "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.28",
+     "rel": "teaches"
     }
    ],
-   "why": "A sentence that makes sense, with a capital and an end mark, is word for word « la notion de phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens ». This CP objective was missing in the first reading; its rows are kept.",
-   "review": "second-reading",
+   "why": "F.CE1.28 teaches : G1-283, G1-302 and the routine: rewrites a sentence, changing one word, then two. A sentence that makes sense, with a capital and an end mark, is word for word « la notion de phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens ». This CP objective was missing in the first reading; its rows are kept.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
    "was": {
     "rows": [
+     {
+      "id": "F.CP.60",
+      "rel": "teaches"
+     },
      {
       "id": "F.CP.35",
       "rel": "teaches"
@@ -3148,8 +3206,8 @@
       "rel": "prepares"
      }
     ],
-    "why": "Putting known words into a sentence and writing it is 'Écrire ... des mots puis quelques phrases ... à partir des mots connus et déchiffrés'; the capital and the end mark are the idea of the sentence before 'Identifier la phrase simple' (CE1).",
-    "review": "author-rest"
+    "why": "A sentence that makes sense, with a capital and an end mark, is word for word « la notion de phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens ». This CP objective was missing in the first reading; its rows are kept.",
+    "review": "second-reading"
    }
   },
   "1:question-words": {
@@ -3252,11 +3310,15 @@
     },
     {
      "id": "F.CE1.56",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.10",
      "rel": "prepares"
     }
    ],
-   "why": "The CP grammar objective now in the list names « pronoms personnels » among the classes of words to collect; replacing a name by a pronoun is a step before collecting the class, so 'prepares'. Added as the CP form of the CE1 row; the reading row stays.",
-   "review": "second-reading",
+   "why": "F.CE1.56 teaches : G1-371, G1-352: replaces the subject by the personal pronoun and names it. F.CE1.10 prepares : G1-371: the pronoun stands for the person named in the sentence before. The CP grammar objective now in the list names « pronoms personnels » among the classes of words to collect; replacing a name by a pronoun is a step before collecting the class, so 'prepares'. Added as the CP form of the CE1 row; the reading row stays.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
    "was": {
     "rows": [
      {
@@ -3264,12 +3326,16 @@
       "rel": "teaches"
      },
      {
+      "id": "F.CP.64",
+      "rel": "prepares"
+     },
+     {
       "id": "F.CE1.56",
       "rel": "prepares"
      }
     ],
-    "why": "Replacing a name by il / elle / ils / elles is the link the CP objective describes, 'qui relie un nom à sa ou ses reprise(s) pronominale(s)'; naming 'le pronom personnel sujet' is CE1.",
-    "review": "author-rest"
+    "why": "The CP grammar objective now in the list names « pronoms personnels » among the classes of words to collect; replacing a name by a pronoun is a step before collecting the class, so 'prepares'. Added as the CP form of the CE1 row; the reading row stays.",
+    "review": "second-reading"
    }
   },
   "1:shades-of-meaning": {
@@ -3344,19 +3410,19 @@
     },
     {
      "id": "F.CE1.53",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE2.48",
      "rel": "prepares"
     }
    ],
-   "why": "Capital letter, end mark and cutting two run-together sentences is exactly the CP objective « phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens », which was missing; it is a closer home than the CE1 objective about the constituents of the sentence. The old rows are kept.",
-   "review": "second-reading",
+   "why": "F.CE1.53 prepares : G2-274, G2-307: finds where one sentence ends and the next begins; the parts of the sentence come with 3:subject. Capital letter, end mark and cutting two run-together sentences is exactly the CP objective « phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens », which was missing; it is a closer home than the CE1 objective about the constituents of the sentence. The old rows are kept.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
    "was": {
     "rows": [
      {
-      "id": "F.CE1.53",
+      "id": "F.CP.60",
       "rel": "teaches"
      },
      {
@@ -3364,12 +3430,16 @@
       "rel": "teaches"
      },
      {
+      "id": "F.CE1.53",
+      "rel": "teaches"
+     },
+     {
       "id": "F.CE2.48",
       "rel": "prepares"
      }
     ],
-    "why": "Splitting run-together sentences is 'Identifier la phrase simple'; choosing . or ? is 'les trois types de phrases, en lien avec la ponctuation'. 'Utiliser la ponctuation de fin de phrase (. ! ?)' is worded for CE2, so here it is prepared with two of the three marks.",
-    "review": "author-rest"
+    "why": "Capital letter, end mark and cutting two run-together sentences is exactly the CP objective « phrase simple et ses trois marqueurs essentiels : majuscule initiale, ponctuation finale forte et sens », which was missing; it is a closer home than the CE1 objective about the constituents of the sentence. The old rows are kept.",
+    "review": "second-reading"
    }
   },
   "2:cursive-writing": {
@@ -3389,10 +3459,36 @@
     {
      "id": "F.CP.25",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.19",
+     "rel": "teaches"
     }
    ],
-   "why": "'Mémoriser le tracé normé ... en lettres minuscules cursives' and 'le tracé normé des lettres majuscules cursives' are CE1; the joins and whole words are 'Apprendre à les enchainer ... dans des syllabes, mots, phrases', which the programme already asks in CP. Traces and writes the cursive letters on Seyès lines, family by family, then joined.",
-   "review": "author-rest"
+   "why": "F.CE1.19 teaches : G2-384, G2-386: matches and writes the same letter in script and in cursive, small and capital. 'Mémoriser le tracé normé ... en lettres minuscules cursives' and 'le tracé normé des lettres majuscules cursives' are CE1; the joins and whole words are 'Apprendre à les enchainer ... dans des syllabes, mots, phrases', which the programme already asks in CP. Traces and writes the cursive letters on Seyès lines, family by family, then joined.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.18",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.20",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CP.26",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CP.25",
+      "rel": "teaches"
+     }
+    ],
+    "why": "'Mémoriser le tracé normé ... en lettres minuscules cursives' and 'le tracé normé des lettres majuscules cursives' are CE1; the joins and whole words are 'Apprendre à les enchainer ... dans des syllabes, mots, phrases', which the programme already asks in CP. Traces and writes the cursive letters on Seyès lines, family by family, then joined.",
+    "review": "author-rest"
+   }
   },
   "2:cloze-context": {
    "rows": [
@@ -3403,10 +3499,32 @@
     {
      "id": "F.CE1.13",
      "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.47",
+     "rel": "teaches"
     }
    ],
-   "why": "Choosing the missing word from the story context is a simple inference ('Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples'); the skill line gives no text length, so the 'quinzaine de lignes' of F.CE1.13 is only prepared.",
-   "review": "author-rest"
+   "why": "F.CE1.8 prepares : G2-350: puts the word that fits the sense of the sentence. F.CE1.47 teaches : G2-350: uses the words of the list in the right sentence. Choosing the missing word from the story context is a simple inference ('Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples'); the skill line gives no text length, so the 'quinzaine de lignes' of F.CE1.13 is only prepared.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.11",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.13",
+      "rel": "prepares"
+     }
+    ],
+    "why": "Choosing the missing word from the story context is a simple inference ('Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples'); the skill line gives no text length, so the 'quinzaine de lignes' of F.CE1.13 is only prepared.",
+    "review": "author-rest"
+   }
   },
   "2:question-words": {
    "rows": [
@@ -3422,7 +3540,7 @@
    "rows": [
     {
      "id": "F.CE1.13",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.12",
@@ -3431,10 +3549,32 @@
     {
      "id": "F.CE1.11",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.8",
+     "rel": "teaches"
     }
    ],
-   "why": "'Lire et comprendre en autonomie un texte narratif' (length judged by the year: about fifteen lines), answers 'with details from the text' = 'Justifier ses réponses par un retour au texte', and the why-questions ask for simple inferences.",
-   "review": "author-rest"
+   "why": "F.CE1.8 teaches : G2-254, G2-270: reads a text alone and answers questions on the whole of it. F.CE1.13 prepares : G2-254, G2-270: reads alone texts of eight to ten lines; the fifteen lines of the programme are not reached. 'Lire et comprendre en autonomie un texte narratif' (length judged by the year: about fifteen lines), answers 'with details from the text' = 'Justifier ses réponses par un retour au texte', and the why-questions ask for simple inferences.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.13",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.12",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.11",
+      "rel": "teaches"
+     }
+    ],
+    "why": "'Lire et comprendre en autonomie un texte narratif' (length judged by the year: about fifteen lines), answers 'with details from the text' = 'Justifier ses réponses par un retour au texte', and the why-questions ask for simple inferences.",
+    "review": "author-rest"
+   }
   },
   "2:describe-a-picture": {
    "rows": [
@@ -3444,11 +3584,29 @@
     },
     {
      "id": "F.CE1.28",
-     "rel": "teaches"
+     "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.47",
+     "rel": "prepares"
     }
    ],
-   "why": "Sentences about a picture are 'Écrire un texte court de une à trois phrases'; the sentence starters work like 'Rédiger une phrase simple à partir d'une phrase prototypique, en changeant un puis plusieurs mots'.",
-   "review": "author-rest"
+   "why": "F.CE1.28 prepares : G2-278, G2-299: writes a sentence of his own from a given beginning. F.CE1.47 prepares : G2-300: uses the words of the box in his own sentences. Sentences about a picture are 'Écrire un texte court de une à trois phrases'; the sentence starters work like 'Rédiger une phrase simple à partir d'une phrase prototypique, en changeant un puis plusieurs mots'.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.29",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.28",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Sentences about a picture are 'Écrire un texte court de une à trois phrases'; the sentence starters work like 'Rédiger une phrase simple à partir d'une phrase prototypique, en changeant un puis plusieurs mots'.",
+    "review": "author-rest"
+   }
   },
   "2:word-classes": {
    "rows": [
@@ -3483,10 +3641,32 @@
     {
      "id": "F.CP.58",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.49",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.22",
+     "rel": "teaches"
     }
    ],
-   "why": "The English patterns (ck / k, tch / ch) do not exist in French; the French position rules are those of 'graphèmes à prononciation variable : s prononcé –ss ou –z, c prononcé –ss ou –k, g prononcé –j ou –g' (CE1) and 'la composition de certains graphèmes selon la lettre qui suit (an/am, en/em, on/om, in/im)' (CP). The rows hold only if the French sheets use these rules.",
-   "review": "author-rest"
+   "why": "F.CE1.49 prepares : G2-315, G2-327, G2-328: writes about thirty regular words with the rule beside them; learning by heart is done with 2:practise-learning-words. F.CE1.22 teaches : G2-328: writes the plural of nouns in -eau, -al, -ou. The English patterns (ck / k, tch / ch) do not exist in French; the French position rules are those of 'graphèmes à prononciation variable : s prononcé –ss ou –z, c prononcé –ss ou –k, g prononcé –j ou –g' (CE1) and 'la composition de certains graphèmes selon la lettre qui suit (an/am, en/em, on/om, in/im)' (CP). The rows hold only if the French sheets use these rules.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.51",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CP.58",
+      "rel": "teaches"
+     }
+    ],
+    "why": "The English patterns (ck / k, tch / ch) do not exist in French; the French position rules are those of 'graphèmes à prononciation variable : s prononcé –ss ou –z, c prononcé –ss ou –k, g prononcé –j ou –g' (CE1) and 'la composition de certains graphèmes selon la lettre qui suit (an/am, en/em, on/om, in/im)' (CP). The rows hold only if the French sheets use these rules.",
+    "review": "author-rest"
+   }
   },
   "2:synonyms": {
    "rows": [
@@ -3511,10 +3691,28 @@
     {
      "id": "F.CE1.48",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.40",
+     "rel": "prepares"
     }
    ],
-   "why": "Same skill as 2:synonyms: 'Savoir trouver des synonymes' (CP wording) and, for the verbs that replace 'dire', 'varier et adapter son expression' (CE1).",
-   "review": "author-rest"
+   "why": "F.CE1.40 prepares : G2-374: uses the verbs of saying in sentences. Same skill as 2:synonyms: 'Savoir trouver des synonymes' (CP wording) and, for the verbs that replace 'dire', 'varier et adapter son expression' (CE1).",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CP.52",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.48",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Same skill as 2:synonyms: 'Savoir trouver des synonymes' (CP wording) and, for the verbs that replace 'dire', 'varier et adapter son expression' (CE1).",
+    "review": "author-rest"
+   }
   },
   "2:verb-forms": {
    "rows": [
@@ -3524,7 +3722,7 @@
     },
     {
      "id": "F.CE1.58",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.56",
@@ -3533,12 +3731,24 @@
     {
      "id": "F.CE2.51",
      "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.59",
+     "rel": "teaches"
     }
    ],
-   "why": "CE1 conjugation was missing: « conjuguer au présent, à l’imparfait, au futur puis au passé composé [...] être et avoir et les verbes du premier groupe » is the home of present and past forms, and choosing the form that fits a sentence is « Identifier la relation sujet-verbe [...] changement de temps et de personne ». The irregular do / go (faire, aller) are CE2, so that row stays 'prepares'.",
-   "review": "second-reading",
+   "why": "F.CE1.59 teaches : G2-338: finds the verb and writes its infinitive. F.CE1.58 prepares : G2-337, G2-335: takes the ending that the subject asks for. CE1 conjugation was missing: « conjuguer au présent, à l’imparfait, au futur puis au passé composé [...] être et avoir et les verbes du premier groupe » is the home of present and past forms, and choosing the form that fits a sentence is « Identifier la relation sujet-verbe [...] changement de temps et de personne ». The irregular do / go (faire, aller) are CE2, so that row stays 'prepares'.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
    "was": {
     "rows": [
+     {
+      "id": "F.CE1.60",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.58",
+      "rel": "teaches"
+     },
      {
       "id": "F.CE1.56",
       "rel": "teaches"
@@ -3548,8 +3758,8 @@
       "rel": "prepares"
      }
     ],
-    "why": "Finding the verb is 'Différencier et nommer ... le verbe'. PART 2 lists no conjugation objective for CE1; the only one, 'conjuguer au présent, à l'imparfait, au futur et au passé composé ... être et avoir ... faire, aller', is CE2, so the present and past forms prepare it.",
-    "review": "author-rest"
+    "why": "CE1 conjugation was missing: « conjuguer au présent, à l’imparfait, au futur puis au passé composé [...] être et avoir et les verbes du premier groupe » is the home of present and past forms, and choosing the form that fits a sentence is « Identifier la relation sujet-verbe [...] changement de temps et de personne ». The irregular do / go (faire, aller) are CE2, so that row stays 'prepares'.",
+    "review": "second-reading"
    }
   },
   "2:pronouns": {
@@ -3560,11 +3770,25 @@
     },
     {
      "id": "F.CE1.56",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Linking a pronoun to its name is 'Se repérer dans la chaine anaphorique (qui relie un nom à sa ou ses reprise(s) pronominale(s))'; replacing a name is using 'le pronom personnel sujet'. The possessives (mon, ton, son) are determiners in French grammar and have no objective here.",
-   "review": "author-rest"
+   "why": "F.CE1.56 prepares : G2-354: chooses son, sa, leur by the owner and the noun. Linking a pronoun to its name is 'Se repérer dans la chaine anaphorique (qui relie un nom à sa ou ses reprise(s) pronominale(s))'; replacing a name is using 'le pronom personnel sujet'. The possessives (mon, ton, son) are determiners in French grammar and have no objective here.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.10",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.56",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Linking a pronoun to its name is 'Se repérer dans la chaine anaphorique (qui relie un nom à sa ou ses reprise(s) pronominale(s))'; replacing a name is using 'le pronom personnel sujet'. The possessives (mon, ton, son) are determiners in French grammar and have no objective here.",
+    "review": "author-rest"
+   }
   },
   "2:read-cursive": {
    "rows": [
@@ -3589,24 +3813,52 @@
     {
      "id": "F.CE1.41",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.46",
+     "rel": "teaches"
     }
    ],
-   "why": "Splitting a compound to find its meaning is 'S'appuyer sur la morphologie des mots pour en trouver le sens'. PART 2 never names mots composés (its morphology is prefixes and suffixes), and French has no joining letter: the compounds are few and mostly hyphenated.",
-   "review": "author-rest"
+   "why": "F.CE1.46 teaches : G2-332, G2-316, G2-330: finds the suffix, pairs the word with the one it comes from. Splitting a compound to find its meaning is 'S'appuyer sur la morphologie des mots pour en trouver le sens'. PART 2 never names mots composés (its morphology is prefixes and suffixes), and French has no joining letter: the compounds are few and mostly hyphenated.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.41",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Splitting a compound to find its meaning is 'S'appuyer sur la morphologie des mots pour en trouver le sens'. PART 2 never names mots composés (its morphology is prefixes and suffixes), and French has no joining letter: the compounds are few and mostly hyphenated.",
+    "review": "author-rest"
+   }
   },
   "2:root-words": {
    "rows": [
     {
      "id": "F.CE1.46",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.41",
      "rel": "teaches"
     }
    ],
-   "why": "Sorting words by their shared root is 'Trier et apparier les mots et leurs dérivés en fonction des préfixes et suffixes identifiés', and serves 'S'appuyer sur la morphologie des mots pour en trouver le sens'.",
-   "review": "author-rest"
+   "why": "F.CE1.46 prepares : G2-359: sorts words by stem. Sorting words by their shared root is 'Trier et apparier les mots et leurs dérivés en fonction des préfixes et suffixes identifiés', and serves 'S'appuyer sur la morphologie des mots pour en trouver le sens'.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.46",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.41",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Sorting words by their shared root is 'Trier et apparier les mots et leurs dérivés en fonction des préfixes et suffixes identifiés', and serves 'S'appuyer sur la morphologie des mots pour en trouver le sens'.",
+    "review": "author-rest"
+   }
   },
   "2:prefixes": {
    "rows": [
@@ -3640,11 +3892,25 @@
    "rows": [
     {
      "id": "F.CE1.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.12",
      "rel": "teaches"
     }
    ],
-   "why": "Putting clues together one at a time to name the animal is 'Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples'.",
-   "review": "author-rest"
+   "why": "F.CE1.12 teaches : G2-343: names the animal and shows the clues in the text. F.CE1.11 prepares : G2-343: puts several clues together. Putting clues together one at a time to name the animal is 'Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples'.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.11",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Putting clues together one at a time to name the animal is 'Comprendre ce qui est implicite dans le texte (inférences) dans des cas simples'.",
+    "review": "author-rest"
+   }
   },
   "2:animal-fact-file": {
    "rows": [
@@ -3669,10 +3935,24 @@
     {
      "id": "QM.2.A1",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.12",
+     "rel": "teaches"
     }
    ],
-   "why": "Same and different facts about two animals: 'Connaître des caractéristiques du monde vivant, ses interactions, sa diversité'.",
-   "review": "author-rest"
+   "why": "F.CE1.12 teaches : G2-342: says what is alike and different and shows the line. Same and different facts about two animals: 'Connaître des caractéristiques du monde vivant, ses interactions, sa diversité'.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "QM.2.A1",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Same and different facts about two animals: 'Connaître des caractéristiques du monde vivant, ses interactions, sa diversité'.",
+    "review": "author-rest"
+   }
   },
   "3:cursive-sentences": {
    "rows": [
@@ -3697,10 +3977,32 @@
     {
      "id": "F.CE2.37",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.39",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.40",
+     "rel": "teaches"
     }
    ],
-   "why": "Grouping verbs under a general verb (marcher: flâner, foncer) is 'hiérarchiser les termes génériques de base et spécifiques'; telling close words apart is 'Employer à bon escient et rigoureusement les mots étudiés, en référence à leur contexte d'emploi'.",
-   "review": "author-rest"
+   "why": "F.CE1.39 prepares : G3-397: gathers words to go and to look; expressions are added in the routine. F.CE1.40 teaches : G3-397: says the same scene with several words of one field. Grouping verbs under a general verb (marcher: flâner, foncer) is 'hiérarchiser les termes génériques de base et spécifiques'; telling close words apart is 'Employer à bon escient et rigoureusement les mots étudiés, en référence à leur contexte d'emploi'.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE2.33",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.37",
+      "rel": "teaches"
+     }
+    ],
+    "why": "Grouping verbs under a general verb (marcher: flâner, foncer) is 'hiérarchiser les termes génériques de base et spécifiques'; telling close words apart is 'Employer à bon escient et rigoureusement les mots étudiés, en référence à leur contexte d'emploi'.",
+    "review": "author-rest"
+   }
   },
   "3:person-words": {
    "rows": [
@@ -4851,15 +5153,29 @@
    "rows": [
     {
      "id": "F.CE1.13",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.15",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "finds facts in an informational text by its headings, captions and pictures",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.15 teaches : G2-660: names title, subtitle, caption and says what they are for. F.CE1.13 prepares : G2-660: finds the part of the text that answers. finds facts in an informational text by its headings, captions and pictures",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.13",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.15",
+      "rel": "prepares"
+     }
+    ],
+    "why": "finds facts in an informational text by its headings, captions and pictures",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:diagram-and-text": {
    "none": "not yet read against this curriculum",
@@ -4870,15 +5186,29 @@
    "rows": [
     {
      "id": "F.CE1.13",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.6",
      "rel": "prepares"
     }
    ],
-   "why": "reads how something is made and tells the steps in order",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.13 prepares : G2-740: reads a set of instructions and does it; shorter than fifteen lines. reads how something is made and tells the steps in order",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.13",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.6",
+      "rel": "prepares"
+     }
+    ],
+    "why": "reads how something is made and tells the steps in order",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "K:two-texts-one-topic": {
    "none": "not yet read against this curriculum",
@@ -5059,6 +5389,14 @@
     {
      "id": "F.CP.14",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M5.13",
+     "rel": "teaches"
     }
    ],
    "why": "Listens to a story read twice, says what is true and what is not, puts three moments in order and draws the end.",
@@ -5123,6 +5461,10 @@
    "rows": [
     {
      "id": "ML.M5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.5",
      "rel": "teaches"
     }
    ],
@@ -5457,6 +5799,14 @@
     {
      "id": "F.CP.60",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.33",
+     "rel": "teaches"
     }
    ],
    "why": "Tells a letter, a word and a sentence apart and counts the words of a sentence that is read to the class: the first step to the notion of sentence.",
@@ -5471,6 +5821,10 @@
     {
      "id": "F.CP.33",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.38",
+     "rel": "teaches"
     }
    ],
    "why": "Separates the words of a sentence with strokes, counts them, chooses the sentence with the right spaces and writes it.",
@@ -5583,15 +5937,29 @@
    "rows": [
     {
      "id": "F.CE1.33",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.38",
      "rel": "prepares"
     }
    ],
-   "why": "writes a letter with its greeting, its message and its closing",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.33 prepares : G2-673: writes a letter with its five parts, three to five sentences. writes a letter with its greeting, its message and its closing",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.33",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.38",
+      "rel": "prepares"
+     }
+    ],
+    "why": "writes a letter with its greeting, its message and its closing",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:capitals-special-names": {
    "rows": [
@@ -5631,10 +5999,32 @@
     {
      "id": "F.CE2.29",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.39",
+     "rel": "teaches"
     }
    ],
-   "why": "tells what a saying says word for word and what it means",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.39 teaches : G3-970: learns expressions and uses them in a sentence. tells what a saying says word for word and what it means",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.45",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.38",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE2.29",
+      "rel": "teaches"
+     }
+    ],
+    "why": "tells what a saying says word for word and what it means",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:two-books-one-author": {
    "none": "not yet read against this curriculum",
@@ -6923,6 +7313,10 @@
     {
      "id": "F.CP.47",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.8",
+     "rel": "teaches"
     }
    ],
    "why": "acts out verbs of close meaning and tells how they differ",
@@ -7133,6 +7527,10 @@
     {
      "id": "F.CP.42",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M5.10",
+     "rel": "teaches"
     }
    ],
    "why": "tells the class something lived so that one who was not there understands it",
@@ -7301,11 +7699,25 @@
     },
     {
      "id": "F.CE1.25",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "copies by groups of words, checks and corrects the own mistakes",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.25 prepares : G2-642, hard level: copies three short sentences and writes one of his own. copies by groups of words, checks and corrects the own mistakes",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.24",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.25",
+      "rel": "teaches"
+     }
+    ],
+    "why": "copies by groups of words, checks and corrects the own mistakes",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:lengthen-to-spell": {
    "rows": [
@@ -7391,15 +7803,29 @@
    "rows": [
     {
      "id": "F.CE1.36",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.35",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "presents an animal from keyword cards while a partner ticks a checklist",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.35 teaches : G2-662: presents an animal with cards of key words: describes, compares, explains. F.CE1.36 prepares : G2-662: prepares with the list of what makes a talk clear. presents an animal from keyword cards while a partner ticks a checklist",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.36",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.35",
+      "rel": "prepares"
+     }
+    ],
+    "why": "presents an animal from keyword cards while a partner ticks a checklist",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:library-visit": {
    "rows": [
@@ -7433,10 +7859,36 @@
     {
      "id": "F.CP.23",
      "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.14",
+     "rel": "prepares"
+    },
+    {
+     "id": "F.CE1.16",
+     "rel": "teaches"
     }
    ],
-   "why": "Keeps a sheet for a book read: title, author, who is in it, opinion with a reason. It keeps the trace of the whole works read in the year; the reading itself is done with the class library.",
-   "review": "fr-units-1, read against the goal texts and the pages 2026-12-22"
+   "why": "F.CE1.14 prepares : G2-665: keeps the trace of each work read; the five to ten works are the reading of the class. F.CE1.16 teaches : G2-665 and the routine: borrows a book he likes and writes why he chose it. Keeps a sheet for a book read: title, author, who is in it, opinion with a reason. It keeps the trace of the whole works read in the year; the reading itself is done with the class library.",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CP.22",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CP.20",
+      "rel": "prepares"
+     },
+     {
+      "id": "F.CP.23",
+      "rel": "prepares"
+     }
+    ],
+    "why": "Keeps a sheet for a book read: title, author, who is in it, opinion with a reason. It keeps the trace of the whole works read in the year; the reading itself is done with the class library.",
+    "review": "fr-units-1, read against the goal texts and the pages 2026-12-22"
+   }
   },
   "2:fairy-tale-features": {
    "rows": [
@@ -8242,15 +8694,29 @@
    "rows": [
     {
      "id": "F.CE1.8",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F.CE1.11",
      "rel": "prepares"
     }
    ],
-   "why": "guesses what will happen from title and picture, reads on and checks",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.8 teaches : G2-711: says what he expects, reads alone, checks and says what the text is about. guesses what will happen from title and picture, reads on and checks",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.8",
+      "rel": "prepares"
+     },
+     {
+      "id": "F.CE1.11",
+      "rel": "prepares"
+     }
+    ],
+    "why": "guesses what will happen from title and picture, reads on and checks",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:hard-words-detective": {
    "rows": [
@@ -8406,15 +8872,29 @@
    "rows": [
     {
      "id": "F.CE1.33",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.30",
      "rel": "prepares"
     }
    ],
-   "why": "writes a recipe with its list and its steps and lets a friend try it",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.33 prepares : G2-741: writes the ingredients and the steps in order. writes a recipe with its list and its steps and lets a friend try it",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.33",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.30",
+      "rel": "prepares"
+     }
+    ],
+    "why": "writes a recipe with its list and its steps and lets a friend try it",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "3:chapter-book-log": {
    "rows": [
@@ -10660,6 +11140,10 @@
     {
      "id": "F.CP.46",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.12",
+     "rel": "teaches"
     }
    ],
    "why": "uses a whisper, an inside voice and an outside voice where each fits",
@@ -10678,6 +11162,10 @@
     {
      "id": "ML.M4.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.13",
+     "rel": "teaches"
     }
    ],
    "why": "hears whether two spoken words that sound close are the same or different",
@@ -11147,6 +11635,10 @@
     {
      "id": "F.CP.35",
      "rel": "prepares"
+    },
+    {
+     "id": "ML.M4.32",
+     "rel": "teaches"
     }
    ],
    "why": "dictates a story to the teacher and follows with the eyes when it is read back",
@@ -11180,6 +11672,10 @@
     {
      "id": "ML.M4.28",
      "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.29",
+     "rel": "teaches"
     }
    ],
    "why": "sits upright, holds the pencil with three fingers and draws even swings",
@@ -11199,15 +11695,29 @@
    "rows": [
     {
      "id": "F.CE1.57",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F.CE1.48",
      "rel": "prepares"
     }
    ],
-   "why": "reads and writes riddles and chooses the adjective that makes the noun exact",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.57 teaches : G2-983: finds determiner, noun and adjectives in the group and makes the adjective agree. reads and writes riddles and chooses the adjective that makes the noun exact",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.57",
+      "rel": "prepares"
+     },
+     {
+      "id": "F.CE1.48",
+      "rel": "prepares"
+     }
+    ],
+    "why": "reads and writes riddles and chooses the adjective that makes the noun exact",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:expansion-test": {
    "rows": [
@@ -12188,10 +12698,32 @@
     {
      "id": "F.CE1.27",
      "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.23",
+     "rel": "prepares"
     }
    ],
-   "why": "copies a revised text of ten lines without mistakes and well laid out",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "F.CE1.25 teaches : G2-919: copies five short sentences, seven at the hard level. F.CE1.23 prepares : G2-919 and the routine of two lines a day; no clock is set in the lesson, the child compares with his own earlier copy. copies a revised text of ten lines without mistakes and well laid out",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.26",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.27",
+      "rel": "teaches"
+     }
+    ],
+    "why": "copies a revised text of ten lines without mistakes and well laid out",
+    "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   }
   },
   "2:what-i-knew-what-i-learned": {
    "none": "not yet read against this curriculum",
@@ -13625,15 +14157,33 @@
     },
     {
      "id": "F.CE1.3",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "F.CE1.50",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child chooses the right spelling of a French sound that is written in several ways (é/er/ez, o/au/eau, in/ain/ein).",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "why": "F.CE1.3 prepares : G2-051: chooses the right spelling of one sound; the four kinds of handwriting are not asked there. F.CE1.50 teaches : G2-051, first lesson: chooses é, è, ê or no accent and reads the word again. The child chooses the right spelling of a French sound that is written in several ways (é/er/ez, o/au/eau, in/ain/ein).",
+   "review": "fr-units-2, read against the goal texts and the pages 2026-12-22",
+   "was": {
+    "rows": [
+     {
+      "id": "F.CE1.2",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "F.CE1.50",
+      "rel": "prepares"
+     }
+    ],
+    "why": "The child chooses the right spelling of a French sound that is written in several ways (é/er/ez, o/au/eau, in/ain/ein).",
+    "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   }
   },
   "2:negative-exclamative": {
    "rows": [
@@ -14358,6 +14908,604 @@
   "2:plural-en-or-s": {
    "none": "a point of Dutch spelling: the Dutch plural with -en or -s",
    "review": "nl-2, 2026-12-22"
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "MM.M5.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "MM.M5.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a set before and after and finds how many were added or taken away.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "MM.M5.20",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a set that has one, two or three more or fewer than another and finds the whole of small equal groups.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:draw-with-a-ruler": {
+   "rows": [
+    {
+     "id": "MM.M5.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.58",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child lays the ruler, holds it and draws straight lines from point to point. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "MM.M5.28",
+     "rel": "teaches"
+    },
+    {
+     "id": "MM.M5.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "M.CP.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a story in which two things happen, writes two calculations with numbers to 30 and answers.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "M.CP.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.37",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses metres or centimetres for real things, picks the possible length and knows that 1 m is 100 cm.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "M.CP.39",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.40",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a balance, says heavier, lighter or the same mass and puts three things in order.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "M.CP.49",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.50",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.51",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names cube, cuboid, sphere, cylinder and cone, finds them in real things and counts and names the faces of cube and cuboid.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "M.CP.52",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses the faces for a cube and a cuboid, folds a first net and builds a cube from straws and clay balls.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "M.CP.63",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds with cubes what the picture shows, counts the hidden cubes too and names the solids of a tower from top to bottom.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:ruler-and-alignment": {
+   "rows": [
+    {
+     "id": "M.CP.56",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.57",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.58",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child checks with the ruler whether three points lie on one line, draws the line through two points and places a third.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "M.CP.61",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.62",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.65",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:code-a-path": {
+   "rows": [
+    {
+     "id": "M.CP.66",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows a program of steps and quarter turns on a grid, finds the right program for a path and writes one.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "M.CP.31",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws or adds equal groups to 30 and finds the whole or the number of groups, without the times sign.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "M.CP.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds two-digit numbers in columns, makes a ten from the ones and writes it above the tens.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:ordinal-numbers-to-100": {
+   "rows": [
+    {
+     "id": "M.CE1.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and writes ordinal numbers to 100th, says how many are in front of the 48th and finds a sign further on in a sequence.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "M.CE1.18",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names numerator and denominator, writes the coloured fraction of a bar and adds and subtracts fractions with the same denominator.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "M.CE1.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child multiplies one-digit and two-digit numbers by 10 in a place value table and by heart and solves stories with packs of ten.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:add-9-19-29": {
+   "rows": [
+    {
+     "id": "M.CE1.31",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.32",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds 9, 19 or 29 to numbers to 1000 by adding 10, 20 or 30 and taking 1 away, and subtracts 9 the same way.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "M.CE1.35",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child cuts a number from 11 to 19 into 10 and the rest, multiplies both parts and adds the two products.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "M.CE1.58",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and writes prices with a decimal comma, matches them with coins and notes and puts them in order.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "M.CE1.69",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.71",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.75",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child uses point, segment, midpoint, vertex, side and right angle, reads the marks on a figure and says the properties of square and rectangle.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "M.CE1.72",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.74",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a square, a rectangle, a right triangle and a circle of given size with ruler, set square and compass.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:program-a-path": {
+   "rows": [
+    {
+     "id": "M.CE1.80",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows, chooses and writes a program with several quarter turns on a grid.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "M.CE1.26",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows the addition facts to 20 by heart in both directions: 8 + 6 = 14, and 14 is 8 + 6.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:compare-order-to-10000": {
+   "rows": [
+    {
+     "id": "M.CE2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares numbers to 10 000 with < and >, puts them in order and finds the thousands or the numbers on both sides.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "M.CE2.37",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.40",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.41",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses between mm, cm, dm, m and km, picks the possible length and corrects impossible measures.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "M.CE2.45",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.46",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.47",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.48",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses g, kg or t, writes a mass with one or two units (5350 kg = 5 t 350 kg) and compares and orders masses.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "M.CE2.51",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.52",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.53",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a scale in dl and cl, chooses the possible capacity, writes it with one or two units and compares capacities.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "M.CE2.54",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.55",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.56",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds and subtracts prices with a decimal comma in columns, totals a shopping list and gives change.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:construction-program": {
+   "rows": [
+    {
+     "id": "M.CE2.67",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.70",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE2.71",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads the steps of a construction with radius, diameter, diagonal and midpoint, draws it with ruler, set square and compass and writes the steps for a figure.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:two-way-table": {
+   "rows": [
+    {
+     "id": "M.CE2.76",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a two-way table, finds missing numbers and totals and fills a table from a text.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:sentence-dictation": {
+   "rows": [
+    {
+     "id": "F.CE2.19",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.41",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child listens to a sentence, repeats it, writes it whole and checks its own spelling, capital and full stop.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:sentence-dictation": {
+   "rows": [
+    {
+     "id": "F.CE1.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.49",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE2.19",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears a sentence, writes it whole, corrects it with the key and picks words to practise. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:words-do-something": {
+   "none": "its goal stands in the moral and civic education programme of this registry, which is mapped in a file of its own; the French programme for CE1 does not ask how words work on another person",
+   "review": "crosswalk-new-4, 2026-12-22"
   }
  }
 }

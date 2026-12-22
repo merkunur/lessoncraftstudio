@@ -1,0 +1,111 @@
+'use strict';
+// Teacher texts of the French grande section, français, units 8 and 9 (2026-12-22, batch fr-units-k)
+module.exports = { loc: 'fr', points: {
+// 8. Écrire en cursive : des boucles aux premiers mots
+'K:pre-writing-strokes#boucles-et-spirales': {
+  title: `Boucles et spirales`,
+  objective: `Les élèves tracent des boucles qui avancent et des spirales qui tournent, sans lever le crayon.`,
+  routine: `Séance 1 : l'escargot se dessine d'abord dehors, à la craie, assez grand pour qu'un enfant marche dedans du bord jusqu'au centre, puis ressorte. Avec une ficelle, on enroule des coquilles ; avec la main levée, on fait tourner un ruban toujours dans le même sens. Séance 2 : au tableau, vous tracez des boucles en parlant : « Je monte, je tourne, je redescends, je repars. » Les enfants suivent dans l'air, puis sur la première fiche, une ligne à la fois. L'escargot et la sucette de l'autre page se colorient après avoir été tracés ; ils peuvent attendre l'après-midi.`,
+  note: { mistake: `Il tourne dans l'autre sens et ses boucles se couchent en arrière. La spirale devient une cible : des ronds fermés, posés les uns dans les autres.`,
+    words: `« Ton escargot n'a pas de porte : on ne peut pas entrer. Fais-le plutôt en une seule ligne, sans fermer. »`,
+    watch: `Pour la cursive, 15 minutes par groupe de six, toujours sous vos yeux, après 5 à 10 minutes de grands gestes ; mieux vaut quatre fois par semaine que longtemps. Le sens contraire des aiguilles d'une montre prépare c, a, o et d : c'est lui qu'il faut installer, chez le gaucher comme chez le droitier. Regardez faire, un tracé terminé ne dit pas par où il a commencé. Une grande feuille au sol aide celui dont le poignet reste raide.` } },
+'K:cursive-letters#les-boucles-e-l': {
+  title: `Les lettres à boucles : e, l`,
+  objective: `Les élèves tracent e et l en cursive d'un seul geste et respectent la différence de hauteur.`,
+  routine: `Séance 1 : on compare deux boucles de ruban collées au tableau, une petite, une grande : c'est le même voyage, l'une monte trois fois plus haut. Chacun les suit du doigt en disant le geste à voix haute, puis les refait dans la peinture épaisse, sur un plateau. Séance 2 : six enfants, un adulte, pas plus. Vous écrivez devant eux, ils regardent d'où part le crayon. Sur la fiche, on retrouve la lettre parmi les autres, on repasse, puis on écrit seul à partir de chaque point orange. Quand la ligne est finie, chacun entoure sa lettre la mieux réussie et explique pourquoi.`,
+  note: { mistake: `Le e part du haut et devient un c barré. Le l ne monte pas assez et l'on ne sait plus si c'est l'un ou l'autre.`,
+    words: `« Ton crayon part de la ligne, il monte en tournant et il redescend. Jusqu'où va celui-là ? Un e qui reste en bas ou un l qui monte ? »`,
+    watch: `Trois lettres bien commencées valent mieux que deux lignes. Pour un gaucher, tournez la feuille vers la droite et recopiez le modèle au bout de la ligne : sa main couvre celui de gauche. La lettre finit par un petit trait qui remonte, c'est lui qui attrapera la suivante.` } },
+'K:cursive-letters#les-pointes-i-u-t': {
+  title: `Les lettres à pointes : i, u, t`,
+  objective: `Les élèves tracent i, u et t en cursive : descendre droit, tourner en bas, remonter ; le point et la barre à la fin.`,
+  routine: `Séance 1 : debout, les bras deviennent un toboggan : je descends tout droit, je tourne en bas, je remonte un peu. Dans un bac de sable fin, le doigt fait un i, puis deux de suite sans quitter le sable : tiens, c'est un u ! Séance 2 : « Quel chapeau manque ? » Au tableau, un i sans point et un t sans barre attendent que quelqu'un les termine. Les élèves font ensuite les premières lignes de la fiche avec vous, la dernière seuls. On regarde les pointes : piquent-elles la ligne du milieu ? Un crayon bien taillé change tout, l'atelier commence donc par la taille.`,
+  note: { mistake: `Il met le point ou la barre avant d'avoir fini la lettre, et l'élan se perd. Le u se referme en haut et ressemble à un a.`,
+    words: `« D'abord toute la lettre, son point après, comme la cerise sur le gâteau. » « Ton t dépasse la ligne du milieu, ton i s'y arrête. »`,
+    watch: `Le t français monte moins haut que le l : montrez les deux côte à côte. Un enfant gaucher trace la barre du t de droite à gauche ; ne corrigez pas, le résultat est le même. Si la main se crispe, on pose le crayon, on secoue, on reprend trois lettres.` } },
+'K:cursive-letters#les-rondes-c-a-o-d': {
+  title: `Les lettres rondes : c, a, o, d`,
+  objective: `Les élèves tracent c, a, o et d en cursive en commençant en haut et en tournant vers la gauche.`,
+  routine: `Séance 1 : une horloge de carton sans aiguilles ; le crayon part d'une heure et s'en va à l'envers, vers midi, puis neuf heures. C'est ainsi que naissent quatre lettres. En motricité, le ruban tourne dans ce sens-là et la classe dit : « Je pars, je tourne vers la fenêtre… » avec le repère de votre salle. Séance 2 : c d'abord, sans rien fermer. On ajoute de quoi en faire un a, puis un d plus grand ; o reste rond. La fiche en atelier dirigé se fait en deux fois, deux lettres par jour. Les enfants cherchent ensuite dans leur prénom écrit en cursive combien de rondes s'y cachent.`,
+  note: { mistake: `Le rond est fermé d'abord, comme une bulle, puis la canne du a est collée à côté : deux gestes au lieu d'un. D'autres tournent dans le sens des aiguilles.`,
+    words: `« Ton crayon ne quitte pas la feuille : il fait le rond, il remonte, il redescend contre lui. »`,
+    watch: `Écrivez cette famille avec le même mot chaque jour, « je tourne vers la gauche » n'aide que ceux qui connaissent leur gauche ; un point vert suffit aux autres. Le d de cette page est droit et haut, sans boucle. Reprenez c avant tout le reste s'il n'est pas sûr.` } },
+'K:cursive-letters#les-ponts-m-n-p': {
+  title: `Les lettres à ponts : m, n, p`,
+  objective: `Les élèves tracent n, m et p en cursive en remontant par le même chemin avant chaque pont.`,
+  routine: `Séance 1 : la main saute comme une balle sur la table : un rebond, deux rebonds, trois. Sur une bande de papier, on trace en grand des ponts qui se tiennent, comme en début d'année ; deux ponts, c'est n, trois ponts, c'est m. Combien en ont Emma et Naïm ? Séance 2 : vous écrivez m en comptant tout haut, un enfant vérifie avec les doigts. La fiche fait passer de n à m, puis à p, qui descend dans la cave. Pour finir, un jeu : l'un écrit du doigt une lettre à ponts dans le dos de l'autre, qui la devine.`,
+  note: { mistake: `Trop de ponts : quatre pour m, trois pour n, la main prend de la vitesse. Ou bien le crayon se lève entre deux et les ponts se détachent.`,
+    words: `« Compte en écrivant : un, deux, stop. C'est un n. » « Remonte sur ton trait, comme sur une échelle. »`,
+    watch: `n et u s'inversent : même geste, l'un a la porte en bas, l'autre en haut. Le jambage du p doit passer sous la ligne, sinon tout le mot grimpe. Quand un enfant réussit m, écrivez « maman » avec lui le jour même : sa lettre sert à quelque chose.` } },
+'K:cursive-joins#attacher-deux-lettres': {
+  title: `J'attache deux lettres : ma, il, ou, lu`,
+  objective: `Les élèves écrivent deux lettres attachées en cursive, sans lever le crayon entre les deux.`,
+  routine: `Séance 1 : deux enfants se donnent la main : l'un est l, l'autre e, et le bras de l'un touche déjà l'autre. En cursive, les lettres font pareil. Au tableau, vous écrivez « le » sans vous arrêter et la classe retient son souffle jusqu'au bout. On essaie au doigt, sur la table, les yeux fermés. Séance 2 : la fiche demande d'abord de retrouver « ma » puis « il » en cursive, ensuite d'écrire les paires. Vous circulez avec une seule question : où ton crayon s'est-il levé ? Une syllabe réussie se découpe et rejoint celle d'un voisin pour former un mot, vrai ou inventé.`,
+  note: { mistake: `Il écrit une lettre, lève, regarde, écrit la suivante : elles se frôlent sans se tenir. Après o, il redescend jusqu'à la ligne et le u se transforme.`,
+    words: `« Le o donne la main en haut, pas en bas. » « Regarde le modèle avant, pas pendant : ta main sait déjà. »`,
+    watch: `Dites l'enchaînement comme une seule phrase : « grande boucle, petite boucle ». L'enfant qui n'a pas encore les lettres sûres continue avec elles, l'attache viendra au CP, où l'on reprend tout. Dix minutes suffisent ; la main d'un enfant de cinq ans se fatigue vraiment.` } },
+'K:cursive-joins#mon-prenom-en-cursive': {
+  title: `Mon prénom et mes premiers mots en cursive`,
+  objective: `Les élèves écrivent leur prénom en cursive en regardant le modèle, puis un mot court.`,
+  routine: `Séance 1 : écrivez le prénom de chacun devant lui, lentement, en disant ce que fait votre main ; c'est un moment à deux, pendant que les autres sont en ateliers avec l'ATSEM. L'enfant repasse avec le doigt et raconte le chemin à son tour. Séance 2 : le modèle est en haut de la fiche, il écrit dessous. Viennent après « lune », « moto », « ami » : on s'arrête au deuxième mot si la main est lasse. Ce prénom-là signera désormais les dessins, les cartes et le cahier. En juin, collez côte à côte le prénom de septembre et celui d'aujourd'hui, et laissez l'enfant commenter.`,
+  note: { mistake: `Il connaît son prénom en capitales et les mélange aux lettres attachées. Le point du i et la barre du t arrivent au milieu du mot, qui se casse en deux.`,
+    words: `« D'où part ton crayon ? Montre-moi. » « Va jusqu'au bout du mot, tu mettras le point après. »`,
+    watch: `La majuscule cursive est pour plus tard : un J ou un A d'imprimerie convient très bien. Maximilienne a quatre fois plus à écrire que Léo ; laissez-la s'arrêter à « Maxi » et finir demain. La vitesse n'entre jamais en compte. Au carnet : il écrit son prénom sans modèle.` } },
+// 9. Entendre les sons dans les mots
+'K:beginning-sounds#le-meme-premier-son': {
+  title: `Ça commence pareil : le même premier son`,
+  objective: `Les élèves disent si deux mots commencent par le même son.`,
+  routine: `Séance 1 : vous parlez comme un disque qui ralentit : « mmmmoto ». On allonge le début de plusieurs mots, fff, sss, lll, et la bouche sent ce qu'elle fait. Une valise s'ouvre pour partir en « mmm » : la main y va, la moto aussi, la jupe reste sur le quai. Séance 2 : huit paires attendent sur la fiche. L'enfant dit les deux noms à son voisin, écoute le début, entoure la coche ou la croix. Quand une paire fait débat, on ferme les yeux et l'on redit. Le mot de passe de midi : un mot qui commence comme le prénom du chef de rang.`,
+  note: { mistake: `Pour « cœur » et « clé », il répond non, puis regarde l'image et pense aux lettres. D'autres attendent la même syllabe entière et refusent lit et lion.`,
+    words: `« Juste le tout premier bruit : mmm. Est-ce que main le fait aussi ? » « On écoute avec les oreilles, les lettres se reposent. »`,
+    watch: `L'oreille se fatigue vite : 10 minutes au regroupement, 15 minutes avec six enfants, et la fiche seulement quand le jeu est compris. Dites les sons sans ajouter de « e » : « p », pas « peu ». Les prénoms sont le meilleur matériel : Chloé commence comme Karim, et Charlie comme Chahinez. Un enfant qui échoue ici reprend les syllabes pendant une semaine, rien n'est perdu.` } },
+'K:beginning-sounds#l-ou-r': {
+  title: `l ou r ? Écoute la différence`,
+  objective: `Les élèves entendent si un mot commence par l ou par r et entourent la lettre correspondante.`,
+  routine: `Séance 1 : la langue touche derrière les dents pour « lll », elle se couche pour « rrr » et la gorge gratte comme un petit moteur. Deux coins de la salle, le lac et la route : vous dites « lune », tout le monde va au lac, « renard », tout le monde roule. Séance 2 : les images se rangent d'abord sous les deux lettres du tableau. Sur la fiche, l'enfant dit chaque nom, sent où se place sa langue, puis entoure l ou r. Avec les mêmes images, on invente une phrase remplie de l : « La lune luit sur le lit de Lila. »`,
+  note: { mistake: `Le râteau devient un balai, la luge un traîneau, et la réponse change avec le nom. D'autres écoutent le milieu du mot : dans « radis », ils entendent le d et oublient le début.`,
+    words: `« Comment l'as-tu appelé ? Ici, on dit râteau. Garde le début : rrr… Et ta langue, où est-elle ? »`,
+    watch: `En japonais ou en coréen, l et r ne séparent pas les mots : un élève qui parle ces langues a besoin de sentir le geste avant d'entendre. Le r de votre région, roulé ou non, est un bon r. Repassez le L en haut de page sans insister, l'écoute est le vrai travail.` } },
+'K:digraphs-k#ou-ou-on': {
+  title: `ou ou on ? Deux lettres pour un son`,
+  objective: `Les élèves distinguent « ou » et « on » dans des mots et remarquent que ces sons s'écrivent avec deux lettres.`,
+  routine: `Séance 1 : le loup appelle « ouuu », les lèvres toutes rondes ; la cloche répond « dong », et l'on garde « on » en se pinçant le nez : le son se bouche. La classe se partage en loups et en cloches et chacun répond à son mot : poussin, avion, mouche, melon. Séance 2 : montrez « ou » et « on » écrits en grand : deux lettres se tiennent la main et ne font qu'un bruit. On relie ensuite les images de la fiche à l'un des deux. Dans la comptine de la semaine, un enfant lève une main au loup, l'autre à la cloche, dès qu'il les entend.`,
+  note: { mistake: `Il voit o et u, et veut entendre « o… u ». Dans « mouton », les deux sons sont là, et c'est lui qui a raison de protester.`,
+    words: `« Tout seul, le o fait o. Avec le u, ils se mettent d'accord : ou. » « Pince ton nez. Est-ce que ça coince ? »`,
+    watch: `C'est une première rencontre ; lire « ou » dans les mots sera l'affaire du CP. Gardez pour un autre jour les mots comme mouton ou bouton, qui contiennent les deux. « On » manque dans plusieurs langues, l'espagnol ou l'arabe par exemple : laissez du temps à l'oreille.` } },
+'K:say-close-sounds#a-ou-an-o-ou-on': {
+  title: `a ou an, o ou on : le nez s'en mêle`,
+  objective: `Les élèves distinguent et prononcent a et an, o et on, dans des mots proches.`,
+  routine: `Séance 1 : un petit miroir froid juste sous les narines, on dit « a », puis « an » : cette fois, la buée arrive. Le nez a travaillé ! « Chat, chant », « beau, bon » : la classe dit les paires en se touchant l'aile du nez. Séance 2 : par six, deux boîtes, l'une avec un chat, l'autre avec un gant. Vous dites « serpent », l'enfant le répète, cherche si le nez parle et choisit. La fiche s'appuie sur ces deux images. Une autre fois, le vélo et le ballon remplacent le chat et le gant. Dans le rang, chacun souffle à son voisin un mot qui rime avec « blanc ».`,
+  note: { mistake: `« Canard » part avec « gant » : il a entendu a suivi de n et les a collés. « Lampe » devient « lape » dans sa bouche.`,
+    words: `« Ca-nard. Je coupe : ca, et nard. Le nez parle dans ca ? » « Pince-toi le nez et dis lampe : ça bloque ! »`,
+    watch: `Dans le Midi, on entend un petit « n » après « an » : l'opposition reste la même, gardez votre accent. Pour l'enfant qui nasalise tout parce qu'il est enrhumé, remettez à la semaine suivante. À noter : la paire qu'il distingue, celle qui attend encore.` } },
+'K:sound-position#je-l-entends-dans-le-mot': {
+  title: `Je l'entends, je ne l'entends pas`,
+  objective: `Les élèves cherchent un son dans un mot entier et ne s'arrêtent pas au début.`,
+  routine: `Séance 1 : le son « lll » joue à cache-cache. Il n'est pas toujours à la porte : dans « vélo », il s'est glissé au milieu, dans « bol », tout au fond. Chacun a un carton vert et un rouge ; vous dites « robe », les cartons se lèvent ensemble. Séance 2 : annoncez la règle du jour : sur la fiche, quatre images cachent un l, et aucune au début. On répète le mot très lentement, comme un escargot, en se demandant à chaque syllabe s'il est là. Les plus rapides cherchent dans la classe d'autres mots où il se cache, et les dictent à l'adulte.`,
+  note: { mistake: `Il répond d'après la première syllabe : « clé ? non, ça commence par k ». Pour « brocoli », il trouve enfin le l en ajoutant une syllabe : « broco-lili ».`,
+    words: `« Le début ne suffit pas. Promène-toi dans le mot : bro… co… li. Il était où ? »`,
+    watch: `Un l muet ne compte pas : « fusil » n'a rien à faire dans ce jeu, l'oreille décide. Évitez « feuille » et « fille ». Un enfant qui dit toujours « oui » se protège : donnez-lui le rôle de celui qui pose la question, vous verrez ce qu'il entend.` } },
+'K:push-the-sounds#fusionner-avec-des-jetons': {
+  title: `Je colle les sons : ch… a, chat !`,
+  objective: `Les élèves entendent des sons dits l'un après l'autre et reconnaissent le mot ; ils situent un son au début ou à la fin.`,
+  routine: `Séance 1 : un robot parle, un son à la fois : « lll… ou ». Que veut-il ? Un loup ! Il demande « f… eu », puis « m… ain ». Deux jetons glissent sur la table et se touchent quand le mot est trouvé. Un enfant devient robot et choisit sa demande dans une boîte d'images. Séance 2 : une petite locomotive et un petit wagon devant chacun : où se cache le son, à l'avant ou à l'arrière ? On le dit, on pose le doigt, puis on colorie le rond de la bonne colonne. Au moment des manteaux, le robot appelle par le premier son : tous les « mmm » vont s'habiller.`,
+  note: { mistake: `« lll, ou… lune ! » Il devine à partir du premier son. Dans « seau », il cherche la lettre e et ne comprend plus rien.`,
+    words: `« Je rapproche : lll… ou, ll-ou, lou… Dis-le plus vite. » « On écoute les sons, on ne pense pas aux lettres. »`,
+    watch: `Commencez par des sons que l'on peut tenir ; « t… é », thé, viendra après « f… ée ». Deux sons d'abord, trois quand c'est solide. Le robot plaît aux enfants qui parlent peu : la voix bizarre n'est pas la leur, ils osent. Trois minutes par jour, jusqu'aux grandes vacances.` } },
+'K:sound-position#debut-milieu-fin': {
+  title: `Au début, au milieu ou à la fin du mot ?`,
+  objective: `Les élèves disent si un son est au début, au milieu ou à la fin d'un mot, puis retrouvent la lettre à cette place.`,
+  routine: `Séance 1 : trois cerceaux, trois places : la tête, le ventre, la queue du mot. Vous dites « loup » en étirant tout, un enfant saute dans le cerceau où il entend « lll ». Pour « bocal », il court à l'autre bout. L'activité « Boîtes à sons » rejoue la scène sur la tablette. Séance 2 : les mots de la fiche sont écrits ; on les dit d'abord, on décide à l'oreille, et la lettre confirme : dans « téléphone », le l est bien au milieu. On colorie la case. Celui qui hésite glisse un doigt le long d'un ruban pendant qu'il dit le mot, début à gauche, fin à droite.`,
+  note: { mistake: `Tout ce qui n'est pas au début est « à la fin ». Dans « éléphant », il montre le début, puisque le mot commence par « él ».`,
+    words: `« Est-ce la toute première chose que tu dis ? Avant lll, il y a é. Alors il est où ? »`,
+    watch: `Début, milieu, fin sont des mots difficiles en eux-mêmes : dites-les aussi pour la file, pour l'histoire, pour la journée. Ne choisissez que des mots où le son paraît une seule fois. Si la case du milieu résiste, restez à deux places et rouvrez la troisième en juin.` } },
+'K:segment-phonemes#un-point-par-son': {
+  title: `Un point par son : je découpe le mot`,
+  objective: `Les élèves découpent un mot court en sons et marquent un point pour chacun.`,
+  routine: `Séance 1 : l'outil « Boîtes à sons » est projeté : pour « lit », deux cases ; un jeton monte quand on dit « lll », un autre quand on dit « i ». Avec les doigts maintenant : pouce, index, et l'on referme la main pour redire le mot entier. Séance 2 : l'enfant étire chaque mot de la fiche, pose ses jetons, les échange contre des points dans la longue case, compte, écrit le nombre. Vous restez près de lui pour les deux premiers. « Train » étonne la table : cinq lettres quand vous l'écrivez, trois sons à l'oreille. Le mot le plus court du jour gagne une place au tableau.`,
+  note: { mistake: `Il revient aux syllabes : « ba-teau, deux ! » Dans « train », t et r ne font qu'un jeton, et c'est l'erreur la plus répandue.`,
+    words: `« Ça, ce sont les syllabes. Ouvre la première : b… et encore ? » « Dis-le au ralenti, ta bouche change combien de fois ? »`,
+    watch: `C'est le plus difficile de l'année et tous n'y arriveront pas en juin : la réussite, c'est deux ou trois sons, dits avec vous. Les mots de deux sons, seau, lit, riz, d'abord. Selon l'accent, « table » ou « robe » a un son de plus : validez ce que vous entendez.` } },
+} };

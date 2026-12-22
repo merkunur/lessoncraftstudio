@@ -19,13 +19,13 @@ export default function UnitCheckSection({ locale, check, ui, planName }: { loca
       <ul className="un-check-parts">
         {check.parts.map((p) => (
           <li key={p.part}>
-            <a href={`#lesson-${p.lesson}`}>{fill(ui.partLine, { part: p.part, lesson: p.lesson, title: p.title })}</a>{' '}
+            <a href={`#lesson-${p.lesson}`}>{fill(ui.partLine, { part: p.part, lesson: p.lesson, title: p.title })}</a>{(p.also ?? []).map((x) => <span key={x.lesson}>, <a href={`#lesson-${x.lesson}`}>{fill(ui.lessonRef, { n: x.lesson })}: {x.title}</a></span>)}{' '}
             <span>({tasks(p.tasks)})</span>
           </li>
         ))}
         {check.writing && ui.writingLine ? <li><span>{fill((check.writing.observe && ((check.writing.ui && check.writing.ui.observeLine) || ui.observeLine)) || ui.writingLine, { part: check.writing.part, n: check.writing.points.length })}</span></li> : null}
       </ul>
-      {check.notCovered.length ? <p className="un-check-left">{fill(ui.notCovered, { lessons: check.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })}</p> : null}
+      {check.notCovered.length ? <p className="un-check-left">{fill(ui[`notCovered_${check.unit}`] ?? ui.notCovered, { lessons: check.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })}</p> : null}
       <div className="un-check-files">
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA} · {pages(check.forms.A.pages)}</a>
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB} · {pages(check.forms.B.pages)}</a>

@@ -56,7 +56,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
   const listOf = (names: string[]) => new Intl.ListFormat(locale, { type: 'conjunction' }).format(names);
   const inside = pre
     ? [ui.insideNote, fill(ui.pkInsideScript, { n: pack.blocks.length }), fill(ui.pkInsidePages, { n: sheets }), ui.insideForms, ui.insideClass]
-    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(spare ? ui.verSpareInside : ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
+    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(spare ? ui[`verSpareInside_${pack.grade}`] ?? ui.verSpareInside : ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
       ...(versions.length && ui.verInside ? [fill(ui.verInside, { list: listOf(versions.map((v) => ui[`verName_${v.id}`])) })] : [])];
   // two sample pages: the reading block and the math block (every pack has both); a preschool day: table time and art
   const samples = (pre ? ['table', 'art'] : ['reading', 'math']).map((k) => pack.blocks.find((b) => b.key === k && b.core)).filter(Boolean) as SubBlock[];

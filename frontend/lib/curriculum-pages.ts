@@ -35,6 +35,8 @@ export interface CurriculumPageData {
   /** 'parts': a framework without public codes; a line is a part of the document (scripts/curriculum-pages/assemble.js) */
   mode?: 'parts';
   gradeLabel?: string;
+  /** a page of several school years: each part has a heading per year, and the lessons of a unit open under its line */
+  byGrade?: boolean;
   registry: string;
   framework: string;
   frameworkShort: string;

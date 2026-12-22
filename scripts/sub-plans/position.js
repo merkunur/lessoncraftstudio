@@ -36,6 +36,20 @@ function planWeeks(unitsFile) {
       const unit = unitById.get(row.id);
       if (!unit) continue;
       let inUnit = 0;
+      // a planned school year (scripts/units/pacing.js, Dutch rekenen 2026-12-22): the week a lesson is done is counted from its
+      // own days inside its unit's weeks; a lesson taught together with another is done on that lesson's day; an EXTRA lesson
+      // has no place in the year (below: `extra`, no review takes it)
+      if (plan.free) {
+        const doneOn = new Map();
+        for (const l of unit.lessons) { inUnit += l.days; doneOn.set(l.n, inUnit); }
+        for (const l of unit.lessons) {
+          if (l.extra) continue;
+          const on = Math.max(1, doneOn.get(l.withLesson || l.n)), at = { plan: plan.id, to: row.from - 1 + Math.ceil(on / 5), of: plan.weeks, grade: String(unit.grade) };
+          if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && !out.has(l.point)) out.set(l.point, at);
+          if (l.id && String(unit.grade) === nominal(l.point) && !inNominal.has(l.point)) inNominal.set(l.point, at);
+        }
+        continue;
+      }
       for (const l of unit.lessons) {
         day += l.days || 2;
         // a point may carry several lessons (Part 12.2). Its place in the year is the place of its OWN lesson (the one
@@ -58,6 +72,7 @@ function planWeeks(unitsFile) {
   // dubbelteckning in åk 2). The language teaches it first in its named year, so that is its place.
   for (const [p, at] of inNominal) { const o = out.get(p); if (own.has(p) && o && ORDER_OF(o.grade) > ORDER_OF(at.grade)) out.set(p, at); }
   for (const [p, grade] of choiceOnly) if (!out.has(p)) out.set(p, { grade, choice: true });
+  for (const unit of unitsFile.units || []) for (const l of unit.lessons) if (l.extra && !out.has(l.point)) out.set(l.point, { grade: String(unit.grade), extra: true });
   // a unit outside every plan still says in which school year of this country its points are taught
   for (const unit of unitsFile.units || []) for (const l of unit.lessons) if (!out.has(l.point)) out.set(l.point, { grade: String(unit.grade) });
   return out;
@@ -79,6 +94,7 @@ function refusedWeek(point, packGrade, week, weeks) {
   const pg = ORDER.indexOf(taughtIn), g = ORDER.indexOf(String(packGrade));
   if (pg < 0 || g < 0) return null;
   if (pg > g) return 'the teaching point is of grade ' + taughtIn + ', later than the pack\'s grade';
+  if (w && w.extra) return 'only an extra lesson teaches it, which a class may not do';
   if (w && w.choice) return 'its lessons stand only in a plan of further units to choose from, which a class may not do';
   if (pg < g || !w || w.to == null) return null;
   if (w.day != null && w.ofDays) {
@@ -109,6 +125,7 @@ function refused(point, packGrade, position, weeks, week, unit) {
   const pg = ORDER.indexOf(taughtIn), g = ORDER.indexOf(String(packGrade));
   if (pg < 0 || g < 0) return null;
   if (pg > g) return 'the teaching point is of grade ' + taughtIn + ', later than the pack\'s grade';
+  if (w && w.extra) return 'only an extra lesson teaches it, which a class may not do';
   if (pg < g) return null;
   if (!w || w.to == null || !(position in SHARE)) return null;
   if (w.day != null && w.ofDays) {

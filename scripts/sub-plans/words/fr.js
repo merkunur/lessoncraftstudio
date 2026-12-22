@@ -27,7 +27,44 @@ module.exports = {
     // library entries that are French verbs or colours of the directions
     'lire', 'écrire', 'dessiner', 'peindre', 'marcher', 'sauter', 'courir', 'manger', 'jouer', 'chanter', 'compter', 'dormir', 'rouge', 'bleu', 'vert', 'jaune', 'noir', 'blanc', 'rose', 'violet', 'marron', 'gris']),
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
-  homographs: new Set(['vers', 'lit', 'prise', 'prises', 'debout', 'danse', 'course', 'chaud', 'froid']),
-  examples: {},
-  drawn: {},
+  homographs: new Set(['jumelle', 'jumelles', 'vers', 'lit', 'prise', 'prises', 'debout', 'danse', 'course', 'chaud', 'froid']),
+  examples: {
+    '2:equal-shares-shapes': { 'gâteau': 'said to compare shares: would everybody get the same?' },
+    // français, CP (fr-units-1, 2026-12-22): words said or written on the board as examples of the point's rule
+    '1:clues-and-smart-guesses': { parapluie: 'the example clue, said to the class' },
+    '1:question-words': { pomme: 'the example sentence, said to the class' },
+    '1:syllables-split': { lapin: 'the example word with a missing syllable, on the board' },
+    '1:unscramble-sentence': { chat: 'the example sentence on the board' },
+    '1:word-classes': { chat: 'the example noun on the board' },
+    '1:words-by-category': { poire: 'the example row on the board' },
+    'K:animal-babies': { agneau: 'names of young animals the class may know', veau: 'names of young animals the class may know' },
+    'K:beginning-sounds': { lune: 'the example words, said aloud' },
+    'K:rhyme': { jardin: 'the example words, said aloud', cheval: 'the example words, said aloud' },
+    'K:segment-phonemes': { chou: 'the example word on the board', vache: 'the example word on the board' },
+    'K:singular-plural': { chat: 'the example on the board', chats: 'the example on the board', 'vélo': 'the example on the board', 'vélos': 'the example on the board' },
+    'K:sound-position': { chat: 'an example of a silent last letter' },
+    'K:two-meanings': { ordinateur: 'the second meaning of « souris », said to the class' },
+    // français, grande section (fr-units-k, 2026-12-22): everything there is said aloud, so the examples are heard, not shown
+    'K:animal-groups-homes': { fermier: 'the question asked aloud' },
+    'K:articles': { ballon: 'the example word, said aloud' },
+    'K:count-syllables': { ballon: 'the example words, clapped aloud', pantalon: 'the example words, clapped aloud' },
+    'K:day-night': { ciel: 'the question asked aloud' },
+    'K:fruit-vegetable': { soupe: 'when it is eaten, said aloud', cuisine: 'the rule of sorting, said aloud' },
+    'K:transport-flying': { pigeon: 'the game « pigeon vole »' },
+    'K:how-many-words': { 'éléphant': 'an example said aloud: one word, two syllables' },
+    'K:long-and-short-words': { coccinelle: 'the example words, said aloud' },
+    'K:make-the-sentence-longer': { manteau: 'the example sentence, said to the class' },
+    'K:numbered-steps-how-to': { chaussure: 'the example acted out: putting on a shoe' },
+    'K:same-or-different-words': { verre: 'the example pair, said aloud' },
+    'K:say-what-i-did': { boire: 'the child acts it out' },
+    'K:say-when': { pomme: 'the example sentences, said to the class', poire: 'the example sentences, said to the class' },
+    'K:say-who': { langues: 'the languages children speak, no picture' },
+    'K:story-reminds-me-of': { ours: 'the example sentence, said to the class' },
+    'K:syllable-blend-take-away-swap': { rideau: 'the example word, said aloud', riz: 'what is left of it, said aloud' },
+    'K:types-of-texts': { girafe: 'the two example sentences, said to the class', cou: 'the two example sentences, said to the class' },
+    'K:voice-that-fits': { 'scène': '« joue la scène »: acting it out, no picture' },
+  },
+  drawn: {
+    'G2-260': ['verre', 'verres'], // the measuring glass (verre doseur) the type draws
+  },
 };

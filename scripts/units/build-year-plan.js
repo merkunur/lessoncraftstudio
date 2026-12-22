@@ -50,14 +50,19 @@ function html(plan, dense) {
   // (a preschool theme plan: its blocks practise the readiness of Kindergarten objectives, so the column would stand almost
   // empty; the four blocks of a theme are printed on one line, so 33 weeks fit the three sheets of a plan)
   const withStandards = !theme && plan.units.some((r) => r.standards.length);
-  const rows = plan.units.map((r, i) => '<tr><td class="w">' + esc(weeksOf(r)) + '</td>'
-    + '<td class="u"><b>' + (i + 1) + '. ' + esc(r.title) + '</b>' + (theme ? '<p class="blocks">' + r.lessons.map(esc).join(' · ') + '</p>' : '<ol>' + r.lessons.map((t) => '<li>' + esc(t) + '</li>').join('') + '</ol>') + '</td>'
-    + (withStandards ? '<td class="s">' + esc(r.standards.join(', ')) + '</td>' : '') + '<td class="d"></td><td class="t"><i></i></td></tr>').join('');
+  // a planned school year (pacing.js): its free weeks stand between the units; an extra lesson, a short start or a pair says so (as lib/units.ts)
+  const lessonTitle = (r, t, i) => { const n = i + 1, pair = (r.pairs || []).find((p) => p[1] === n); return t + ((r.outside || []).includes(n) ? ' ' + ui.planExtra : (r.starts || []).includes(n) ? ' ' + ui.planStart : pair ? ' ' + fill(ui.planPair, { n: pair[0] }) : ''); };
+  const freeRows = [];
+  for (const f of plan.free || []) { const t = ui[{ start: 'freeStart', middle: 'freeMiddle', end: 'freeEnd', spare: 'freeSpare' }[f.what]], last = freeRows[freeRows.length - 1]; if (last && last.t === t && last.to === f.week - 1) last.to = f.week; else freeRows.push({ t, from: f.week, to: f.week }); }
+  const freeBefore = (week) => { let s = ''; while (freeRows.length && freeRows[0].from < week) { const f = freeRows.shift(); s += '<tr><td class="w">' + esc(weekText(f)) + '</td><td class="u free"' + (withStandards ? ' colspan="2"' : '') + '>' + esc(f.t) + '</td><td class="d"></td><td class="t"><i></i></td></tr>'; } return s; };
+  const rows = plan.units.map((r, i) => freeBefore(r.from) + '<tr><td class="w">' + esc(weeksOf(r)) + '</td>'
+    + '<td class="u"><b>' + (i + 1) + '. ' + esc(r.title) + '</b>' + (theme ? '<p class="blocks">' + r.lessons.map(esc).join(' · ') + '</p>' : '<ol>' + r.lessons.map((t, j) => '<li>' + esc(lessonTitle(r, t, j)) + '</li>').join('') + '</ol>') + '</td>'
+    + (withStandards ? '<td class="s">' + esc(r.standards.join(', ')) + '</td>' : '') + '<td class="d"></td><td class="t"><i></i></td></tr>').join('') + freeBefore(99);
   return '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(plan.title) + '</title>'
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, subject, ui.planEyebrow].join(' · ')) + '</p><h1>' + esc(plan.title) + '</h1>'
-    + '<p class="lead">' + esc(fill(theme && ui.themePlanLead ? ui.themePlanLead : ui.planLead, { units: plan.units.length, lessons, weeks: plan.weeks })) + ' ' + esc(theme && ui.themePlanHonest ? ui.themePlanHonest : ui.planHonest) + '</p></header>'
+    + '<p class="lead">' + esc(fill(theme && ui.themePlanLead ? ui.themePlanLead : plan.free ? ui.planLeadYear : ui.planLead, { units: plan.units.length, lessons, weeks: plan.free ? plan.weeks - plan.free.length : plan.weeks, free: (plan.free || []).length })) + ' ' + esc(theme && ui.themePlanHonest ? ui.themePlanHonest : plan.free ? ui.planHonestYear : ui.planHonest) + '</p></header>'
     + '<table class="' + [theme ? 'theme' : dense ? 'dense' : '', dense > 1 ? 'denser' : ''].filter(Boolean).join(' ') + '"><thead><tr><th>' + esc(ui.planColWeeks) + '</th><th>' + esc(ui.planColUnit) + ' · ' + esc(ui.planColLessons) + '</th>' + (withStandards ? '<th>' + esc([ui.planColStandards, plan.framework].filter(Boolean).join(', ')) + '</th>' : '') + '<th>' + esc(ui.planPdfColDates) + '</th><th>' + esc(ui.planPdfColDone) + '</th></tr></thead><tbody>' + rows + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + plan.slug) + '</p></body></html>';
 }
@@ -81,6 +86,7 @@ tr { break-inside: avoid; }
 td.w { width: 24mm; font-family: 'Baloo 2', sans-serif; font-weight: 700; color: #146b5e; white-space: nowrap; }
 td.u b { font-family: 'Baloo 2', sans-serif; font-size: 12.5pt; }
 td.u ol { margin-top: 1mm; padding-left: 5mm; font-size: 9.5pt; }
+td.free { color: #46625b; font-weight: 600; }
 td.s { width: 40mm; font-size: 8.5pt; color: #46625b; }
 td.d { width: 30mm; border-left: 0.5pt solid #8fa39e; }
 td.t { width: 14mm; border-left: 0.5pt solid #8fa39e; padding-left: 4mm; }

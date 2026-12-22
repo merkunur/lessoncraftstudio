@@ -155,6 +155,26 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.8.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.8.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:estimate-with-hands-and-feet": {
    "rows": [
     {
@@ -388,6 +408,26 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.5.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.1.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:numbers-around-us": {
    "rows": [
     {
@@ -419,6 +459,26 @@
     {
      "id": "JK.K.REK.2.7",
      "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.5.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.5.4",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -697,6 +757,26 @@
    ],
    "by": "authored"
   },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.3.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.5.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:before-after-back": {
    "rows": [
     {
@@ -909,6 +989,21 @@
      "id": "JK.K.REK.17.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.16.5",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:draw-with-a-ruler": {
+   "rows": [
+    {
+     "id": "K16.B",
+     "rel": "prepares",
+     "grade": "1-8"
     },
     {
      "id": "JK.K.REK.16.5",
@@ -1470,8 +1565,43 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:ruler-and-alignment": {
+   "rows": [
+    {
+     "id": "K16.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:code-a-path": {
+   "rows": [
+    {
+     "id": "K15.C",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "1:ordinal-numbers": {
@@ -1525,6 +1655,21 @@
      "id": "JK.K.REK.5.4",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K15.A",
+     "rel": "teaches",
+     "grade": "1-8"
     }
    ],
    "by": "authored"
@@ -1653,6 +1798,36 @@
    ],
    "by": "authored"
   },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:days-months-seasons": {
    "rows": [
     {
@@ -1664,6 +1839,11 @@
      "id": "K11.A",
      "rel": "prepares",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.13.1",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1707,12 +1887,42 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:time-read": {
    "rows": [
     {
      "id": "K11.A",
      "rel": "teaches",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.13.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.13.5",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1870,6 +2080,21 @@
    ],
    "by": "authored"
   },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K15.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:time-set-hands": {
    "rows": [
     {
@@ -1886,6 +2111,11 @@
      "id": "K11.A",
      "rel": "teaches",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.14.1",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1914,6 +2144,16 @@
    "by": "authored"
   },
   "1:mental-math-to-100": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:column-addition-with-a-carry": {
    "rows": [
     {
      "id": "K10.A",
@@ -1963,7 +2203,27 @@
    ],
    "by": "authored"
   },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:number-line-not-from-zero": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:ordinal-numbers-to-100": {
    "rows": [
     {
      "id": "K10.A",
@@ -1987,6 +2247,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K16.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K16.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:draw-shapes-on-grid": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2000,6 +2290,16 @@
    "by": "authored"
   },
   "2:add-sub-within-100-practice": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:add-9-19-29": {
    "rows": [
     {
      "id": "K10.A",
@@ -2188,6 +2488,11 @@
      "id": "KD51",
      "rel": "teaches",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.K.REK.13.7",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -2300,6 +2605,21 @@
     },
     {
      "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K11.A",
      "rel": "teaches",
      "grade": "1-8"
     }
@@ -2435,6 +2755,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:scaled-pictograph": {
    "rows": [
     {
@@ -2503,6 +2843,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "K10.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:fraction-of-a-set": {
    "rows": [
     {
@@ -2547,6 +2897,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:program-a-path": {
+   "rows": [
+    {
+     "id": "K15.C",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:tangram-orientation": {
    "rows": [
     {
@@ -2558,6 +2923,16 @@
    "by": "authored"
   },
   "3:compare-4-digit": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-order-to-10000": {
    "rows": [
     {
      "id": "K10.A",
@@ -2780,8 +3155,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weights-benchmarks-weighing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:weight-word-problems": {
@@ -2792,8 +3187,33 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:quantity-and-price": {
@@ -3010,6 +3430,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:two-way-table": {
+   "rows": [
+    {
+     "id": "K12.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:unit-squares": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3144,6 +3574,26 @@
   },
   "3:circles-with-compass": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:construction-program": {
+   "rows": [
+    {
+     "id": "K14.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K16.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K15.C",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:partition-equal-areas": {
@@ -7700,6 +8150,21 @@
    ],
    "by": "authored"
   },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "K4.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K7.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:when-and-where-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7768,6 +8233,22 @@
    ],
    "by": "authored"
   },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "by": "authored"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "by": "authored"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "by": "authored"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "by": "authored"
+  },
   "2:hear-r-after-vowel": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7824,6 +8305,16 @@
    "by": "authored"
   },
   "2:dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:sentence-dictation": {
    "rows": [
     {
      "id": "K6.B",
@@ -8298,6 +8789,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
   "2:everyday-and-school-language": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8585,6 +9084,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:sound-groups-in-longer-words": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:elen-enen-eren": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:accents-in-closed-syllables": {
    "none": "a point of French spelling: the accent on e and the end of the syllable",
    "by": "authored"
@@ -8641,6 +9160,46 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:f-to-v-s-to-z": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:i-that-sounds-like-ie": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:c-as-s-or-k": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:words-on-tie": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adding-endings-spelling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8665,6 +9224,16 @@
    "by": "authored"
   },
   "3:dictation": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sentence-dictation": {
    "rows": [
     {
      "id": "K6.B",
@@ -9483,6 +10052,86 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:diminutives-etje-pje-kje": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:apostrophe-s": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:verb-stem": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:stem-plus-t": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:no-t-before-jij": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:stem-on-d": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:past-tense-verbs": {
    "rows": [
     {
@@ -9493,6 +10142,21 @@
     {
      "id": "K6.A",
      "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:past-tense-te-de": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -9521,6 +10185,16 @@
    "by": "authored"
   },
   "3:sentence-parts": {
+   "rows": [
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:finite-verb": {
    "rows": [
     {
      "id": "K6.A",
@@ -9665,6 +10339,21 @@
     {
      "id": "K6.A",
      "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:adjective-with-or-without-e": {
+   "rows": [
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.B",
+     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -9992,6 +10681,16 @@
    "by": "authored"
   },
   "3:dialect-colloquial-standard": {
+   "rows": [
+    {
+     "id": "K7.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:old-and-new-words": {
    "rows": [
     {
      "id": "K7.B",

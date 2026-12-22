@@ -16,7 +16,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
-import { AssessmentUi, YearCheck, YearPage, checkFormHref, uiForGrade } from '@/lib/assessments';
+import { AssessmentUi, YearCheck, YearPage, checkFormHref, partTitle, uiForGrade } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { GRADE_ORDER, Unit, fill } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
@@ -25,7 +25,7 @@ import TeacherGate from '@/components/teacher-gate/TeacherGate';
 import { getTeacherGate } from '@/lib/teacher-gate';
 
 export default async function YearChecksPage({ locale, ui: uiAll, page, units }: { locale: string; ui: AssessmentUi; page: YearPage; units: Unit[] }) {
-  const ui = uiForGrade(uiAll, page.grade);
+  const ui = uiForGrade(uiAll, page.grade, page.subject);
   const [tLevel, tTier, tBreadcrumb, gate] = await Promise.all([
     getTranslations({ locale, namespace: 'seo.educational_level' }),
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
@@ -33,7 +33,7 @@ export default async function YearChecksPage({ locale, ui: uiAll, page, units }:
     getTeacherGate(locale),
   ]);
   const planName = tTier('name');
-  const gradeLabel = (g: string) => (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
+  const gradeLabel = (g: string) => ui[`gradeName_${g}`] ?? (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const words = { grade: ui[`yearGrade_${page.grade}`], subject: ui[`yearSubject_${page.subject}`] };
   const title = fill(ui.yearPageTitle, words);
   const crumb = fill(ui.yearCrumb, words);
@@ -45,7 +45,7 @@ export default async function YearChecksPage({ locale, ui: uiAll, page, units }:
   // the entry check of a language's first grade (English: Kindergarten; German: Klasse 1): its parts are lessons of its own grade
   const isEntry = (c: YearCheck) => page.grade === 'K' || c.parts.every((p) => unitOf(p.unit)?.grade === page.grade);
   const lead = (c: YearCheck) => (c.time === 'beginning'
-    ? (isEntry(c) ? (ui[`yearLeadEntry_${page.grade}_${page.subject}`] ?? ui[`yearLeadEntry_${page.subject}`]) : fill(ui.yearLead_beginning, { prev: gradeLabel(prevGrade) }))
+    ? (isEntry(c) ? (ui[`yearLeadEntry_${page.grade}_${page.subject}`] ?? ui[`yearLeadEntry_${page.subject}`]) : fill(ui[`yearLead_beginning_${page.grade}`] ?? ui.yearLead_beginning, { prev: gradeLabel(prevGrade) }))
     : (ui[`yearLead_${c.time}_${page.grade}`] ?? ui[`yearLead_${c.time}`]));
   const unitOf = (id: string) => units.find((u) => u.id === id) ?? null;
   const file = (c: YearCheck, name: string) => teacherFileHref(locale, `checks/${c.id}/${name}`);
@@ -100,7 +100,7 @@ export default async function YearChecksPage({ locale, ui: uiAll, page, units }:
               {c.parts.map((p) => {
                 const u = unitOf(p.unit);
                 const unitName = (u?.title ?? p.unit) + (u && u.grade !== page.grade ? ` ${fill(ui.yearPartGrade, { grade: gradeLabel(u.grade) })}` : '');
-                const line = fill(ui.yearPartLine, { part: p.part, unit: unitName, lesson: p.lesson, title: p.title });
+                const line = fill(ui.yearPartLine, { part: p.part, unit: unitName, lesson: p.lesson, title: partTitle(p) });
                 return (
                   <li key={p.part}>
                     {u ? <a href={`/${locale}/units/${u.slug}#lesson-${p.lesson}`}>{line}</a> : <b>{line}</b>}{' '}

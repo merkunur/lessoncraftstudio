@@ -4,7 +4,7 @@
  * of what is not covered, and takes away the site's navigation. No file is made on the server. */
 export default function PrintButton({ label }: { label: string }) {
   return (
-    <button type="button" className="cu-print-button" onClick={() => window.print()}>
+    <button type="button" className="cu-print-button" onClick={() => { document.querySelectorAll('main.cu details').forEach((d) => { (d as HTMLDetailsElement).open = true; }); window.print(); }}>
       {label}
     </button>
   );

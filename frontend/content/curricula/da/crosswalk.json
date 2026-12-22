@@ -69,6 +69,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:estimate-with-hands-and-feet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -167,6 +182,21 @@
    ],
    "by": "authored"
   },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:numbers-around-us": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -182,6 +212,21 @@
      "id": "BH.0.O2",
      "rel": "prepares",
      "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -351,6 +396,21 @@
    ],
    "by": "authored"
   },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "BH.0.K2",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:before-after-back": {
    "rows": [
     {
@@ -460,6 +520,16 @@
      "rel": "teaches",
      "grade": "0"
     },
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:draw-with-a-ruler": {
+   "rows": [
     {
      "id": "MAT.3.K3",
      "rel": "prepares",
@@ -830,8 +900,32 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:ruler-and-alignment": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:code-a-path": {
+   "none": "no goal of these classes names a route or an instruction in steps",
    "by": "authored"
   },
   "1:ordinal-numbers": {
@@ -870,6 +964,21 @@
    "by": "authored"
   },
   "1:word-problems": {
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:two-step-word-problems": {
    "rows": [
     {
      "id": "MAT.3.K1",
@@ -998,6 +1107,36 @@
    ],
    "by": "authored"
   },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:days-months-seasons": {
    "rows": [
     {
@@ -1045,6 +1184,36 @@
   },
   "1:units-give-different-numbers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:time-read": {
@@ -1205,6 +1374,21 @@
    ],
    "by": "authored"
   },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:time-set-hands": {
    "rows": [
     {
@@ -1273,6 +1457,21 @@
    ],
    "by": "authored"
   },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:bonds-to-100": {
    "rows": [
     {
@@ -1328,7 +1527,32 @@
    ],
    "by": "authored"
   },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:number-line-not-from-zero": {
+   "rows": [
+    {
+     "id": "MAT.3.O1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:ordinal-numbers-to-100": {
    "rows": [
     {
      "id": "MAT.3.O1",
@@ -1352,6 +1576,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:draw-shapes-on-grid": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -1365,6 +1609,21 @@
    "by": "authored"
   },
   "2:add-sub-within-100-practice": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:add-9-19-29": {
    "rows": [
     {
      "id": "MAT.3.K2",
@@ -1666,6 +1925,10 @@
    ],
    "by": "authored"
   },
+  "2:price-with-a-comma": {
+   "none": "the Danish goals to class 3 calculate with natural numbers; no goal names money or the decimal comma",
+   "by": "authored"
+  },
   "2:convert-money-time-units": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -1790,6 +2053,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:scaled-pictograph": {
    "rows": [
     {
@@ -1859,6 +2142,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fractions-same-denominator": {
+   "none": "the Danish goals to class 3 work with natural numbers only; fractions come later",
+   "by": "authored"
+  },
   "2:fraction-of-a-set": {
    "rows": [
     {
@@ -1903,6 +2190,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:program-a-path": {
+   "none": "no goal of these classes names a route or an instruction in steps",
+   "by": "authored"
+  },
   "2:tangram-orientation": {
    "rows": [
     {
@@ -1914,6 +2205,16 @@
    "by": "authored"
   },
   "3:compare-4-digit": {
+   "rows": [
+    {
+     "id": "MAT.3.O1",
+     "rel": "extends",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-order-to-10000": {
    "rows": [
     {
      "id": "MAT.3.O1",
@@ -2131,8 +2432,33 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weights-benchmarks-weighing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:weight-word-problems": {
@@ -2143,8 +2469,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.O3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:add-subtract-prices": {
+   "none": "the Danish goals to class 3 calculate with natural numbers; no goal names money or the decimal comma",
    "by": "authored"
   },
   "3:quantity-and-price": {
@@ -2361,6 +2706,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:two-way-table": {
+   "rows": [
+    {
+     "id": "MAT.3.K4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:unit-squares": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2500,6 +2855,16 @@
   },
   "3:circles-with-compass": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:construction-program": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:partition-equal-areas": {
@@ -4489,6 +4854,16 @@
    ],
    "by": "authored"
   },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:when-and-where-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4534,6 +4909,22 @@
    ],
    "by": "authored"
   },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "by": "authored"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "by": "authored"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "by": "authored"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "by": "authored"
+  },
   "2:hear-r-after-vowel": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4567,6 +4958,16 @@
    "by": "authored"
   },
   "2:dictation": {
+   "rows": [
+    {
+     "id": "DAN.2.O3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:sentence-dictation": {
    "rows": [
     {
      "id": "DAN.2.O3",
@@ -4973,6 +5374,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
   "2:everyday-and-school-language": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5129,6 +5538,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "by": "authored"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
+   "by": "authored"
+  },
   "3:accents-in-closed-syllables": {
    "none": "a point of French spelling: the accent on e and the end of the syllable",
    "by": "authored"
@@ -5185,6 +5602,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "by": "authored"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "by": "authored"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "by": "authored"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "by": "authored"
+  },
   "3:adding-endings-spelling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5198,6 +5631,16 @@
    "by": "authored"
   },
   "3:dictation": {
+   "rows": [
+    {
+     "id": "DAN.2.O3",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sentence-dictation": {
    "rows": [
     {
      "id": "DAN.2.O3",
@@ -5642,8 +6085,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "by": "authored"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "by": "authored"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "by": "authored"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "by": "authored"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "by": "authored"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "by": "authored"
+  },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
    "by": "authored"
   },
   "3:perfect-tense": {
@@ -5664,6 +6135,10 @@
   },
   "3:sentence-parts": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
    "by": "authored"
   },
   "3:predicate": {
@@ -5736,6 +6211,10 @@
   },
   "3:comparing-adjectives-adverbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
    "by": "authored"
   },
   "3:adjective-suffixes-ig-lich": {
@@ -5898,6 +6377,10 @@
   },
   "3:dialect-colloquial-standard": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
   },
   "3:chapters-scenes-stanzas": {

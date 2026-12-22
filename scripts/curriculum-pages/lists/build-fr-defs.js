@@ -8,23 +8,71 @@
  *   node scripts/curriculum-pages/lists/build-fr-defs.js [--out=<file>]
  *   then node scripts/curriculum-pages/assemble.js --loc=fr
  *
- * The four maths pages can be built today (the maths séquences are live). Français, histoire-géographie and questionner le
- * monde follow with their séquences: a page needs 15 objectives with lessons.
+ * The four maths pages and français for CP can be built today (2026-12-22). Français for the other years, histoire-géographie
+ * and questionner le monde follow with their séquences: a page needs 15 objectives with lessons.
  */
 'use strict';
+// Lessons placed by hand after the review of 2026-12-22 (what `place` and `omit` mean: scripts/curriculum-pages/assemble.js,
+// partsPage). The crosswalk joins teaching points to objectives; one point can carry lessons for several domains.
+const LOGIQUE = 'a logic grid is reasoning from clues; it neither collects nor presents data';
+const DONNEES = 'part-organisation-et-gestion-de-donnees', N = 'part-nombres-calcul-et-resolution-de-problemes-';
+const BY_LESSON = {
+  gs: { place: [
+    ['frk-longueurs-et-masses', 6, 'MM.M5.31', 'prepares', 'the child compares two everyday things by their mass; ordering three comes after it'],
+    ['frk-longueurs-et-masses', 1, 'MM.M5.28', 'with', 'comparing sizes leads into comparing lengths'], ['frk-longueurs-et-masses', 2, 'MM.M5.28', 'with', 'long and short, compared directly'], ['frk-longueurs-et-masses', 3, 'MM.M5.28', 'with', 'comparing sizes leads into comparing lengths'],
+    ['frk-problemes', 3, 'MM.M5.17', 'teaches', 'a part-part-whole problem: two colours, how many in all'], ['frk-problemes', 4, 'MM.M5.18', 'teaches', 'things come or go: the child draws the problem and finds the number'], ['frk-problemes', 5, 'MM.M5.22', 'teaches', 'sharing equally: the value of one part'],
+    ['frk-solides-assemblages', 1, 'MM.M5.24', 'with', 'sorting flat shapes from solids'], ['frk-solides-assemblages', 2, 'MM.M5.23', 'teaches', 'cube, box, ball, cylinder, cone and pyramid are recognised and matched with everyday things'],
+  ] },
+  cp: { place: [
+    ['frk-solides-assemblages', 2, 'M.CP.49', 'teaches', 'recognising cube, ball, cone, cylinder and box'], ['fr1-solides-suites-donnees', 1, 'M.CP.51', 'teaches', 'counting the faces of a cube and a box'],
+  ], omit: [['fr1-enquetes-logiques', 5, DONNEES, LOGIQUE], ['fr2-indices-et-raisons', 3, DONNEES, LOGIQUE], ['fr2-indices-et-raisons', 4, DONNEES, LOGIQUE], ...[1, 2, 3, 4].map((n) => ['fr3-atelier-logique', n, DONNEES, LOGIQUE])] },
+  ce1: { place: [
+    ['fr1-calculer-jusqu-a-100', 6, 'M.CE1.22', 'with', 'adding with rods and dots, the step before the written addition'], ['fr1-calculer-jusqu-a-100', 7, 'M.CE1.22', 'with', 'adding with carrying in the place value table'], ['fr2-additionner-soustraire-100', 4, 'M.CE1.22', 'with', 'subtracting by breaking a ten'],
+  ], omit: [
+    ['fr1-calculer-jusqu-a-100', 6, N + 'les-nombres-entiers', 'an operation'], ['fr1-calculer-jusqu-a-100', 7, N + 'les-nombres-entiers', 'an operation'], ['fr2-additionner-soustraire-100', 4, N + 'les-nombres-entiers', 'an operation'],
+    ['fr2-indices-et-raisons', 4, DONNEES, LOGIQUE], ['fr3-atelier-logique', 2, DONNEES, LOGIQUE],
+  ] },
+  ce2: { place: [
+    ['fr3-grandeurs-monnaie', 2, 'M.CE2.45', 'prepares', 'reading a scale in grams and kilograms; the tonne and the choice of the unit are not taught'],
+    ['fr2-figures-solides', 4, 'M.CE2.62', 'teaches', 'describing a cube, a box and a pyramid by faces, edges and corners (taken up again from CE1)'],
+    ['fr3-tables-multiplication', 7, 'M.CE2.23', 'teaches', 'multiplying by 10'], ['fr3-tables-multiplication', 7, 'M.CE2.27', 'teaches', 'a number below 10 times a whole number of tens'],
+    ['fr3-tables-multiplication', 5, 'M.CE2.26', 'teaches', 'times 4 and times 8 as double of the double'], ['fr3-tables-multiplication', 8, 'M.CE2.28', 'teaches', 'splitting the bigger factor into two'],
+    ['fr3-fractions', 5, 'M.CE2.12', 'with', 'a fraction of a collection'],
+  ], omit: [
+    ['fr3-grandeurs-monnaie', 1, N + 'les-nombres-entiers', 'reading a temperature; the programme has no heading for it'], ['fr3-fractions', 5, N + 'les-quatre-operations', 'a lesson about fractions'],
+    ['fr3-atelier-logique', 3, DONNEES, LOGIQUE], ['fr3-atelier-logique', 4, DONNEES, LOGIQUE],
+  ] },
+};
 const maths = (id, grade, label, slug, framework, year) => ({
-  id: 'maths-' + id, registry: 'fr', framework, partBy: 'domain', partsTitle: 'Autres domaines', subject: 'math', grades: [grade], gradeLabel: label,
+  id: 'maths-' + id, registry: 'fr', framework, partBy: 'domain', partsTitle: grade === 'M5' ? 'Problèmes, formes et motifs' : 'Données', subject: 'math', grades: [grade], gradeLabel: label,
   slug: 'attendus-maths-' + slug,
-  title: 'Attendus de ' + label + ' en maths : le programme ' + year + ' avec nos leçons',
-  metaTitle: 'Attendus ' + label + ' en maths : programme ' + year + ' et leçons',
-  metaDescription: 'Les attendus de ' + label + ' en mathématiques, domaine par domaine selon le programme de ' + year + ' : nos leçons, nos fiches et les objectifs encore à couvrir.',
+  title: 'Attendus de ' + label + ' en maths : le programme en vigueur et nos leçons',
+  metaTitle: 'Attendus ' + label + ' en maths : programme en vigueur' + (id === 'gs' ? '' : ' et leçons'),
+  metaDescription: 'Les attendus de ' + label + ' en mathématiques (programme ' + year + ', en vigueur depuis la rentrée ' + (year + 1) + ') : nos leçons et nos fiches, domaine par domaine.',
+  ...(BY_LESSON[id] || {}),
 });
 const C2 = 'programme-2024-mathematiques-cycle2';
+// français (fr-units-1, 2026-12-22): one year of the cycle 2 programme of 2024, cut by the programme's own headings
+const francais = (id, grade, label, slug) => ({
+  id: 'francais-' + id, registry: 'fr', framework: 'programme-2024-francais-cycle2', partBy: 'domain', partsTitle: 'Lecture, écriture, oral et langue', subject: 'ela', grades: [grade], gradeLabel: label,
+  slug: 'attendus-francais-' + slug,
+  title: 'Attendus de ' + label + ' en français : le programme 2024 avec nos leçons',
+  metaTitle: 'Attendus ' + label + ' en français : programme 2024 et leçons',
+  metaDescription: 'Les attendus de ' + label + ' en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.',
+});
 const PAGES = [
   maths('gs', 'M5', 'grande section', 'grande-section', 'programme-2024-maternelle-mathematiques', 2024),
   maths('cp', '1', 'CP', 'cp', C2, 2024),
   maths('ce1', '2', 'CE1', 'ce1', C2, 2024),
   maths('ce2', '3', 'CE2', 'ce2', C2, 2024),
+  // français of the grande section (fr-units-k, 2026-12-22): the programme calls it « développement et structuration du langage oral et écrit »
+  { id: 'langage-gs', registry: 'fr', framework: 'programme-2024-maternelle-langage', partBy: 'domain', partsTitle: 'Langage oral, sons et lettres, premiers écrits', subject: 'ela', grades: ['M5'], gradeLabel: 'grande section',
+    slug: 'attendus-francais-grande-section',
+    title: 'Attendus de grande section en langage oral et écrit : le programme et nos séances',
+    metaTitle: 'Attendus grande section en français : programme et séances',
+    metaDescription: 'Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun.' },
+  francais('cp', '1', 'CP', 'cp'),
+  francais('ce1', '2', 'CE1', 'ce1'),
 ];
 module.exports = PAGES;
 if (require.main === module) require('./_write-defs.js')('fr', PAGES);

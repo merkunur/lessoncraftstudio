@@ -5,15 +5,29 @@
   "1": {
    "unit": {
     "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-    "title": "Les nombres jusqu'à 10 : ajouter et retirer",
-    "src": "/teaching-looks/fr/g1-unit.8ea3679a.webp",
+    "title": "Les nombres jusqu’à 10 : ajouter et retirer",
+    "src": "/teaching-looks/fr/g1-unit.ba5233b1.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "seance-de-remplacement-mathematiques-cp-debut-d-annee",
+    "title": "Séance de remplacement en mathématiques, CP : début d'année",
+    "src": "/teaching-looks/fr/g1-pack.4411a556.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-cp",
-    "title": "Maths CP : progression sur 42 semaines",
-    "src": "/teaching-looks/fr/g1-plan.705d2cc2.webp",
+    "title": "Maths CP : progression sur 42 semaines",
+    "src": "/teaching-looks/fr/g1-plan.810cfb39.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
+    "title": "Les nombres jusqu’à 10 : ajouter et retirer",
+    "src": "/teaching-looks/fr/g1-check.6b5315a1.webp",
     "width": 640,
     "height": 906
    }
@@ -21,15 +35,29 @@
   "2": {
    "unit": {
     "slug": "calcul-mental-tables-d-addition-ce1",
-    "title": "Calcul mental : les tables d'addition",
-    "src": "/teaching-looks/fr/g2-unit.9ceff175.webp",
+    "title": "Calcul mental : les tables d’addition",
+    "src": "/teaching-looks/fr/g2-unit.61bb0bad.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "seance-de-remplacement-mathematiques-ce1-debut-d-annee",
+    "title": "Séance de remplacement en mathématiques, CE1 : début d'année",
+    "src": "/teaching-looks/fr/g2-pack.5e9d8977.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-ce1",
-    "title": "Maths CE1 : progression sur 43 semaines",
-    "src": "/teaching-looks/fr/g2-plan.f28b2a51.webp",
+    "title": "Maths CE1 : progression sur 43 semaines",
+    "src": "/teaching-looks/fr/g2-plan.005bd016.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "calcul-mental-tables-d-addition-ce1",
+    "title": "Calcul mental : les tables d’addition",
+    "src": "/teaching-looks/fr/g2-check.c17ddec3.webp",
     "width": 640,
     "height": 906
    }
@@ -37,15 +65,29 @@
   "3": {
    "unit": {
     "slug": "nombres-jusqu-a-10000-ce2",
-    "title": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
-    "src": "/teaching-looks/fr/g3-unit.584482c2.webp",
+    "title": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+    "src": "/teaching-looks/fr/g3-unit.d278ad41.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "seance-de-remplacement-mathematiques-ce2-debut-d-annee",
+    "title": "Séance de remplacement en mathématiques, CE2 : début d'année",
+    "src": "/teaching-looks/fr/g3-pack.58e8650e.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-ce2",
-    "title": "Maths CE2 : progression sur 35 semaines",
-    "src": "/teaching-looks/fr/g3-plan.47234203.webp",
+    "title": "Maths CE2 : progression sur 35 semaines",
+    "src": "/teaching-looks/fr/g3-plan.1352a290.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "nombres-jusqu-a-10000-ce2",
+    "title": "Les nombres à trois et quatre chiffres : comparer, suites, arrondis",
+    "src": "/teaching-looks/fr/g3-check.e7179e3a.webp",
     "width": 640,
     "height": 906
    }
@@ -53,15 +95,29 @@
   "K": {
    "unit": {
     "slug": "denombrer-jusqu-a-10-grande-section",
-    "title": "Dénombrer jusqu'à 10",
-    "src": "/teaching-looks/fr/gk-unit.b8b8d9f2.webp",
+    "title": "Dénombrer jusqu’à 10",
+    "src": "/teaching-looks/fr/gk-unit.fd51b9f5.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "seance-de-remplacement-mathematiques-grande-section-debut-d-annee",
+    "title": "Séance de remplacement en mathématiques, grande section : début d'année",
+    "src": "/teaching-looks/fr/gk-pack.b8ae7739.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "progression-maths-grande-section",
-    "title": "Maths grande section : progression sur 35 semaines",
-    "src": "/teaching-looks/fr/gk-plan.80963191.webp",
+    "title": "Maths grande section : progression sur 35 semaines",
+    "src": "/teaching-looks/fr/gk-plan.229cc331.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "denombrer-jusqu-a-10-grande-section",
+    "title": "Dénombrer jusqu’à 10",
+    "src": "/teaching-looks/fr/gk-check.6045b6d0.webp",
     "width": 640,
     "height": 906
    }

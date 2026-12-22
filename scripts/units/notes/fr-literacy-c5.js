@@ -1,0 +1,112 @@
+'use strict';
+/** Notes pour l'enseignant, français CP, séquences 9 et 10 (batch fr-units-1, 2026-12-22) : comprendre des histoires,
+ *  puis les mots et leur sens. Même règle que dans fr-literacy-c1.js. */
+module.exports = { loc: 'fr', points: {
+// ───────── 9. Comprendre des histoires
+'1:story-sequencing#que-se-passe-t-il-ensuite': {
+  title: `Que se passe-t-il ensuite ?`,
+  objective: `Les élèves remettent les images d'une histoire dans l'ordre et disent ce qui vient après, avec d'abord, ensuite, enfin.`,
+  routine: `Séance 1 : épluchez une banane devant la classe, puis arrêtez-vous. « Que va-t-il se passer ? Comment le savez-vous ? » Remontez aussi le temps : et avant ? Accrochez trois images à une corde à linge et racontez-les dans le désordre ; les élèves protestent et réparent. Séance 2 : sur la fiche, on cherche l'image qui manque, on la justifie. Séance 3 : on numérote les phrases de la guirlande, puis on les relie. Le banc des conteurs ferme la séance : trois élèves assis côte à côte, une image chacun, un seul récit ; le premier dit « d'abord », le dernier « à la fin ».`,
+  note: { mistake: `L'enfant décrit chaque image toute seule, « il y a une pomme, il y a une pomme », et ne voit pas le temps passer. Il enchaîne tout avec « et après, et après ».`,
+    words: `« Qu'est-ce qui a changé entre ces deux images ? » Pour une suite inventée : « C'est possible. Qu'est-ce que tu vois ici qui te le dit ? » Et : « Remplace un et après par ensuite ou par enfin. »`,
+    watch: `L'élève qui apprend le français montre du doigt et reprend votre phrase, mot à mot d'abord. Beaucoup savent ranger, peu savent expliquer : insistez là. Les plus rapides ajoutent une quatrième image, celle d'avant le début.` } },
+'1:characters-setting-events#les-personnages': {
+  title: `Les personnages : le rusé, le peureux, le courageux`,
+  objective: `Les élèves disent comment est un personnage et le prouvent par ce qu'il fait ou ce qu'il dit.`,
+  routine: `Séance 1 : baissez la voix et lisez lentement « Le pont de la rivière », le conte imprimé pour vous sur la page du maître. Pas de question d'abord : chacun mime le lapin, puis le renard, puis le hérisson. Deuxième lecture, cette fois en chasseurs de preuves. Séance 2 : la fiche relie caractère et preuve. Débattez ensuite : a-t-on le droit d'avoir peur quand on est courageux ? Trois chaises, trois personnages : la classe leur pose des questions et l'élève assis répond comme répondrait le renard.`,
+  note: { mistake: `« Il est gentil », « il est méchant » : deux mots pour tout le monde. Le renard sourit et promet une pomme, alors beaucoup le croient généreux.`,
+    words: `« Que fait-il, que dit-il ? Montre-moi l'endroit. » Pour le renard : « Il est gentil, d'accord. Et pourquoi veut-il que le hérisson passe en premier ? » Écrivez au tableau : rusé, c'est celui qui obtient ce qu'il veut par la malice.`,
+    watch: `C'est vous qui lisez : on évalue la compréhension, pas le déchiffrage. Quelques-uns ont besoin des trois figurines pour suivre. Les autres cherchent un renard rusé dans les albums de la classe ; il y en a sûrement un, et parfois un renard qui se fait avoir.` } },
+'1:pronouns#qui-est-il': {
+  title: `Il, elle : de qui parle-t-on ?`,
+  objective: `Les élèves retrouvent dans un texte qui se cache derrière il, elle, ils, elles.`,
+  routine: `Séance 1 : racontez sans prévenir : « Lucas a un chien. Il court. Il aboie. » Qui court ? Peut-être l'un, peut-être l'autre. Qui aboie ? Là, plus de doute. Au tableau, tracez une flèche du petit mot vers le nom. Relisez ensemble « Le roi a froid » et cherchez à qui renvoie chaque « il ». Séance 2 : lisez les prénoms avec la classe, puis chacun complète la deuxième phrase de la fiche. Pour le tri des prénoms, un masculin dans le groupe suffit pour écrire « ils ». Portrait-devinette avant de se quitter : « Elle a un gilet vert. Elle aime le foot. » Qui est-ce ?`,
+  note: { mistake: `L'enfant choisit le nom le plus proche, même si la phrase devient absurde. Un prénom mal connu, Louis ou Alice, suffit aussi à le perdre : c'est le prénom qui gêne, pas le pronom.`,
+    words: `« Mets le nom à la place du petit mot et relis. Un roi qui aboie, est-ce possible ? » Pour le groupe : « Louis et Zoé : un garçon, une fille. En français, on écrit ils. »`,
+    watch: `Voici une clé de la compréhension : quand un élève ne suit plus un livre, vérifiez d'abord les pronoms. Aide : une couleur par personnage. Les plus avancés cherchent « lui » et « la » dans leur texte, « Il la lave » : qui, quoi ?` } },
+'1:clues-and-smart-guesses#lire-entre-les-lignes': {
+  title: `Le texte ne le dit pas, mais je peux le deviner`,
+  objective: `Les élèves trouvent une réponse que le texte n'écrit pas, à partir de deux indices au moins.`,
+  routine: `Séance 1 : entrez dans la classe avec un parapluie mouillé et des bottes, sans rien dire. Quel temps fait-il dehors ? Personne ne l'a dit, tout le monde le sait. Voilà un indice ! Écrivez une devinette au tableau, « Malo souffle sept bougies. », et soulignez ce qui aide. Séance 2 : lisez à la classe les textes les plus longs, puis laissez relire. Chaque réponse donnée s'accompagne d'un indice souligné. Fabriquez enfin les vôtres : chaque enfant dessine deux objets d'un lieu, piscine, gare, cuisine, et le voisin le trouve.`,
+  note: { mistake: `« Ce n'est pas écrit », dit l'un, et il s'arrête. L'autre invente à partir d'un seul mot, sans regarder si le reste suit. Certains répondent avec ce qui leur est arrivé à eux.`,
+    words: `« Tu as une idée. Donne-moi deux mots du texte qui sont d'accord avec toi. » Si l'idée est surprenante : « Est-elle possible avec tous les indices ? » On peut avoir tort et avoir bien cherché.`,
+    watch: `Il faut connaître le monde pour deviner : tout le monde n'a pas vu un cinéma ou une luge. Montrez une image avant, à ceux-là. L'élève sûr de lui écrit deux phrases-indices sans nommer l'endroit ; attention, il aura envie de le dire.` } },
+'1:story-key-details#je-retourne-au-texte': {
+  title: `Je retourne au texte pour trouver la réponse`,
+  objective: `Les élèves lisent une courte histoire, répondent et montrent la ligne qui prouve leur réponse.`,
+  routine: `Séance 1 : une boîte en carton, un chat en peluche : dans quel ordre vont-ils se rencontrer ? Lecture silencieuse des huit lignes numérotées, puis chacun raconte à son voisin sans regarder. Un numéro crié, une ligne lue : « Ligne quatre ! » Séance 2 : les questions. On lit la question, on cache sa réponse, on retourne voir, on écrit le numéro de la ligne. « C'est écrit là » devient la phrase de la classe, à dire avec le doigt posé. Demandez enfin une question à chaque groupe : les autres cherchent dans le texte, le plus vite n'a pas toujours raison.`,
+  note: { mistake: `Beaucoup répondent de mémoire, souvent juste, et trouvent inutile d'aller vérifier. D'autres recopient la première ligne où ils voient un mot de la question.`,
+    words: `« Je te crois, mais prouve-le-moi. Quelle ligne le dit ? » Quand la ligne ne convient pas : « Lis-la, puis relis la question. Est-ce qu'elles parlent de la même chose ? »`,
+    watch: `La lecture reste lente pour certains : prenez la version de six lignes, ou lisez-en une sur deux. Notez qui cherche en balayant le texte et qui recommence toujours au début. Pour les plus solides, une question sans réponse écrite : pourquoi Zoé ne trouve-t-elle pas Moka ?` } },
+'1:fix-up-strategies#un-mot-inconnu': {
+  title: `Un mot que je ne connais pas : que faire ?`,
+  objective: `Les élèves déchiffrent un mot inconnu jusqu'au bout, puis cherchent son sens dans la phrase.`,
+  routine: `Séance 1 : lisez à la classe une phrase avec un mot rare : « Il fait très froid, Léa grelotte. » « Qui a compris grelotte ? Grâce à quoi ? » Listez ce que l'on peut faire : découper et tout lire, chercher un mot connu dedans, relire la phrase, demander. Une affichette pour chaque idée. Séance 2 : la fiche, en disant à voix haute quelle idée a servi, minuscule, louveteau, raccommode. Choisissez pour terminer le mot préféré de la classe ; l'employer trois fois d'ici demain est la mission, et la récréation compte aussi.`,
+  note: { mistake: `Devant un mot long, l'enfant lit le début et complète avec un mot qu'il connaît : « grenouille » pour « grelotte ». Ou il saute le mot sans rien dire, et l'histoire devient floue.`,
+    words: `« Lis-le jusqu'au bout avant de chercher ce qu'il veut dire. » Et : « Dis bravo à ta tête : tu as remarqué que tu ne comprenais pas. C'est le début. » Demander n'est pas un échec, c'est une stratégie.`,
+    watch: `L'enfant qui ne signale jamais un mot inconnu vous trompe, ou se trompe : posez-lui la question. Les élèves allophones en ont beaucoup, choisissez-en deux par texte. Le lecteur expert essaie « le louveteau » : quels autres petits finissent en -eau ? Lionceau, renardeau.` } },
+'1:connections-and-comments#je-pense-a-un-autre-livre': {
+  title: `Cette histoire me fait penser à…`,
+  objective: `Les élèves relient une histoire à leur vie, à un livre ou à un film et disent ce qui est pareil.`,
+  routine: `Séance 1 : commencez par vous. « Sami tombe de vélo et repart. Cela me fait penser au jour où… » Racontez une vraie petite histoire, courte. Lisez le texte de la fiche et laissez une minute de silence pour qu'une idée arrive. Trois paniers : ma vie, un livre, un film. Séance 2 : chacun écrit ou dicte « Cela me fait penser à… parce que… ». Placez sur une ficelle les livres lus depuis janvier et tendez un fil de laine entre deux livres qui se ressemblent ; l'élève qui l'attache explique le lien.`,
+  note: { mistake: `Un seul mot déclenche tout : « Il y a un vélo, moi j'ai une trottinette bleue. » On part très loin de l'histoire. Ou l'enfant répète le lien du camarade d'avant, il a plu à la classe.`,
+    words: `« Qu'est-ce qui est pareil dans les deux ? » Si rien ne vient : « As-tu déjà réussi quelque chose après être tombé ? » Et pour une digression : « Garde-la pour la récréation, elle est bonne. Revenons à Sami. »`,
+    watch: `Certains souvenirs sont tristes ou intimes : on peut passer son tour. Un timide prépare sa phrase avec vous avant. Demandez aux grands lecteurs un lien entre deux personnages, par exemple entre Sami et le hérisson du pont.` } },
+// ───────── 10. Les mots et leur sens
+'1:words-by-category#ranger-et-justifier': {
+  title: `Je range les mots et j'explique pourquoi`,
+  objective: `Les élèves regroupent des mots, nomment le groupe et expliquent leur tri.`,
+  routine: `Séance 1 : videz un sac de courses mal rangé : pomme, chaussette, cuillère, cerise, bonnet, fourchette. Deux groupes d'enfants rangent chacun à leur façon et la classe devine la règle. Plusieurs tris sont possibles, une seule condition : pouvoir l'expliquer. Séance 2 : sur la fiche, l'intrus se cache parmi quatre mots ; on dit d'abord ce qui va ensemble, puis on nomme le groupe : les fruits, les vêtements. Terminez par un petit bac à l'oral : vous donnez le groupe, « les véhicules », chaque table trouve quatre mots, sans que le même serve deux fois.`,
+  note: { mistake: `Le groupe porte le nom d'un des mots, « les pommes » pour les fruits. Ou le tri raconte une scène, « la fille met sa jupe et prend le bus » : ce n'est pas faux, c'est autre chose.`,
+    words: `« Quel mot est assez grand pour les contenir tous ? » Devant un tri étonnant : « Explique. » S'il se tient, on le garde. Si l'explication change en route : « Alors, quelle est ta règle ? »`,
+    watch: `Les élèves qui parlent une autre langue connaissent les objets, pas toujours le mot du groupe : c'est lui qu'il faut enseigner. Laissez-les trier avec des images. Pour ceux qui vont loin, un sous-groupe : parmi les animaux, lesquels vivent dans l'eau ?` } },
+'1:root-words#familles-de-mots': {
+  title: `Les familles de mots : fourmi, fourmilière`,
+  objective: `Les élèves reconnaissent dans un mot le mot plus court dont il vient et s'en servent pour comprendre.`,
+  routine: `Séance 1 : dessinez un arbre, écrivez « chat » dans le tronc. Quel nom porte son petit ? Chaton, premier rameau. Essayez avec « ours », puis « lait » : laitier, laiterie, allaiter. On cherche à chaque fois ce qui se retrouve et ce qui a le même sens. Séance 2 : regarder l'image, nommer, entourer le mot construit : nuage donne nuageux, soleil donne ensoleillé. Des intrus ressemblent, chapeau n'a rien d'un chat ! Chacun emporte un tronc vide et le remplit avec un mot de son choix, fleur, jardin, dent ; la forêt se plante sur le mur.`,
+  note: { mistake: `Les lettres trompent : « chapeau » commence comme « chat ». Dans l'autre sens, l'enfant range « lait » avec « vache », parce que l'une donne l'autre ; c'est une famille d'idées, pas de mots.`,
+    words: `« Est-ce que je retrouve un morceau du mot, et est-ce que cela parle de la même chose ? Il faut deux oui. » Pour « fourmilière » : « Cherche la petite bête dedans. »`,
+    watch: `Reliez avec les lettres muettes vues cet hiver : la famille explique le t de « lait ». Trois familles suffisent à certains, avec images. Les autres fabriquent des mots drôles, un « girafon » existe, un « moutonnier » aussi ; vérifiez au dictionnaire.` } },
+'1:opposites#les-contraires': {
+  title: `Les contraires`,
+  objective: `Les élèves trouvent le contraire d'un mot et l'emploient dans une phrase.`,
+  routine: `Séance 1 : vous dites un geste, ils font l'inverse : debout, assis ; vite, lentement ; fort, tout doucement. Puis les mots : triste, content ; ouvert, fermé ; lourd, léger. Un même mot peut avoir deux contraires : une pomme dure est l'inverse d'une pomme molle, un exercice dur est l'inverse d'un exercice facile. Séance 2 : la première page se fait avec la banque de mots, la seconde en phrases, « Le papillon n'est pas lourd. Il est léger. » Pendant cinq minutes, un élève répond à chaque phrase par son contraire, poliment : « La soupe est froide. » « Non, elle est chaude ! »`,
+  note: { mistake: `« Pas content » n'est pas la réponse attendue, même si c'est vrai. Certains donnent un mot voisin, « court » pour « petit ». Le contraire de « vieux » hésite : jeune, neuf ? Cela dépend du nom.`,
+    words: `« Tu m'as dit pas lourd. Quel mot le dit tout seul ? » Pour « vieux » : « Un vieux monsieur, un vieux vélo : cherche pour chacun. » Faites toujours dire la phrase, le mot seul ne suffit pas.`,
+    watch: `Un élève débutant en français mime et apprend quatre couples utiles. Les mots de la banque sont tous connus sauf peut-être « agité » : expliquez-le. Qui n'a plus besoin de vous dessine une page « avant, après » avec trois contraires.` } },
+'1:synonyms#les-synonymes': {
+  title: `Les synonymes : deux mots pour le même sens`,
+  objective: `Les élèves associent des mots de sens proche et remplacent un mot trop employé par un autre.`,
+  routine: `Séance 1 : lisez un petit récit où tout est « content » : le chat content, la dame contente, le soleil content. Ennuyeux ! La classe propose joyeux, heureux, ravi. Même chose pour « grand », immense, énorme. Ouvrez une boîte à mots et glissez-y les trouvailles. Séance 2 : sur la fiche, deux étiquettes conviennent à l'image, fâché et en colère, épuisé et fatigué ; on les relie en disant une phrase avec l'une puis avec l'autre. Avant la sortie, jouez au perroquet savant : il répète ce que dit l'élève, mais avec un autre mot.`,
+  note: { mistake: `Synonyme et contraire se mélangent, à cause du mot savant. L'enfant propose aussi un mot de la même histoire, « gâteau » pour « content ».`,
+    words: `« Remplace dans la phrase : est-ce qu'elle raconte encore la même chose ? » Une nuance : « Fatigué, épuisé : lequel dort déjà debout ? Ce sont des voisins, pas des jumeaux. »`,
+    watch: `La boîte à mots vit si on l'ouvre : pendant la production d'écrit, envoyez-y les enfants. Aux plus fragiles, trois paires jouées avec le visage. Aux plus à l'aise, une chasse dans un album : comment l'auteur évite-t-il de répéter « dit » ?` } },
+'1:shades-of-meaning#du-plus-faible-au-plus-fort': {
+  title: `Du plus faible au plus fort`,
+  objective: `Les élèves rangent trois mots de sens proche du plus faible au plus fort.`,
+  routine: `Séance 1 : vos doigts tapotent la table, puis tapent, puis cognent. Trois bruits, trois mots ! Mettez-les en escalier au tableau. Avec le bouton du feu, on règle ensuite l'eau, tiède, chaude, brûlante. Les élèves montent les marches en changeant leur voix. Séance 2 : en binôme, chaque ligne de la fiche se joue avant d'être numérotée, siroter, boire, engloutir. Il y a parfois de quoi discuter, le tout est d'avoir une raison. Pour finir, l'escalier de la journée : comment t'es-tu senti, un peu, assez, très content ? Chacun choisit sa marche.`,
+  note: { mistake: `Quand un mot est inconnu, l'enfant le met au hasard, souvent au bout. « Apprécier », « adorer », « aimer » posent problème : le mot rare paraît plus fort, puisqu'il est difficile.`,
+    words: `« Joue les trois. Où fais-tu le plus de bruit ? Où es-tu le plus mouillé ? » Et : « Tu hésites entre deux marches. Dis une phrase avec chacun des mots. »`,
+    watch: `Expliquez avant, par le geste, siroter, engloutir et tremper : on ne classe pas ce que l'on ne connaît pas. Seulement trois lignes pour certains. Pour les curieux, « marcher » : quels mots avant, lesquels après ? Flâner, trotter, courir, galoper.` } },
+'1:alphabetical-order#ordre-alphabetique': {
+  title: `L'ordre alphabétique et le dictionnaire`,
+  objective: `Les élèves rangent des mots dans l'ordre alphabétique et cherchent un mot dans un dictionnaire de la classe.`,
+  routine: `Séance 1 : chantez l'alphabet, puis arrêtez : qui vient après m ? avant r ? Donnez à six enfants une étiquette, pomme, fraise, citron, kiwi, bateau, seau : ils s'alignent sans parler. Montrez à quoi cela sert, un vrai dictionnaire, trois parties, début, milieu, fin. Séance 2 : numéroter, puis le cas difficile, toboggan et train, bébé et bateau : la première lettre ne décide plus, on regarde la suivante. Le grand moment arrive : chaque binôme ouvre le dictionnaire, trouve un mot de la fiche et lit à voix haute une chose qu'il a apprise.`,
+  note: { mistake: `L'enfant redit toute la chanson depuis a pour chaque lettre. Avec la même initiale, il croit que l'ordre n'existe plus et il numérote comme les mots se présentent.`,
+    words: `« Est-ce plutôt au début, au milieu ou à la fin de l'alphabet ? Ouvre là. » Pour bateau et bébé : « Les deux b sont à égalité, barre-les. Compare ce qui vient après. »`,
+    watch: `La bande alphabet reste collée sur la table, elle ne gêne personne. À certains, donnez des mots aux initiales éloignées. Attendez du plus rapide qu'il range la liste des prénoms de la classe ; les Lina, Lola et Louis lui donneront du travail.` } },
+'K:two-meanings#mots-a-deux-sens': {
+  title: `Un mot, deux sens`,
+  objective: `Les élèves comprennent qu'un même mot peut avoir deux sens et que la phrase dit lequel.`,
+  routine: `Séance 1 : « J'ai vu une souris sur le bureau de la directrice. » Que chacun dessine sans montrer ! Affichez : un animal ici, un objet d'ordinateur là. Qui a raison ? Tout le monde, tant que la phrase n'en dit pas plus. Complétez-la, et il ne reste qu'un dessin. Séance 2 : pêche, éclair, grue, à relier à la bonne image après avoir lu la phrase entière. Bricolage pour garder la trace : une feuille pliée en deux, deux dessins, un seul mot au milieu ; les feuilles réunies forment le livre des mots à deux sens.`,
+  note: { mistake: `Le sens le plus connu gagne : la grue reste une machine, même avec de longues pattes. L'enfant regarde l'image avant de lire la fin de la phrase.`,
+    words: `« Lis jusqu'au point. Quel mot de la phrase t'a aidé ? » Et si l'enfant ne connaît qu'un sens : « Aujourd'hui, tu en gagnes un deuxième. Dis-le à quelqu'un ce soir. »`,
+    watch: `Dans chaque langue, ces mots sont différents : demandez aux élèves plurilingues un exemple dans la leur. Un petit parleur se contente de deux mots, avec objets. Les amateurs de devinettes écrivent la leur : « Elle est dans ta bouche. Le français en est une. »` } },
+'1:tu-or-vous#tu-ou-vous': {
+  title: `Tu ou vous ?`,
+  objective: `Les élèves choisissent tu ou vous selon la personne et font une demande polie.`,
+  routine: `Séance 1 : deux marionnettes entrent dans une boulangerie. La première dit « Donne-moi du pain ! » ; la boulangère fronce les sourcils. La classe souffle à la seconde ce qu'il faut dire. Rangez ensuite des personnes : un copain, la factrice, papa, deux camarades, le conducteur du bus. Séance 2 : écouter une situation, choisir, puis copier une demande avec « s'il te plaît » ou « s'il vous plaît ». Ouvrez le marché de la classe : cinq marchands, des clients polis, et chacun doit employer un mot appris ces deux dernières semaines, énorme, tiède, léger.`,
+  note: { mistake: `« Vous » pour plusieurs copains surprend : l'enfant croit que c'est seulement pour les grandes personnes. Il mêle les deux dans une phrase : « Tu pouvez répéter, s'il vous plaît ? »`,
+    words: `« À qui parles-tu ? Le connais-tu bien ? Sont-ils plusieurs ? » Pour la phrase mêlée : « Choisis tu ou vous au départ, et garde le même jusqu'au bout. » Montrez-le par votre propre façon de demander.`,
+    watch: `L'usage varie d'une famille et d'une classe à l'autre, et certaines langues n'ont pas ces deux mots : on en parle, on ne juge pas. Un élève discret joue d'abord avec la marionnette. D'autres inventent la même demande en version brusque et en version douce.` } },
+} };

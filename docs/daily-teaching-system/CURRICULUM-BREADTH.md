@@ -71,16 +71,16 @@ Breadth against English: every band and subject group ≥ 80 %.
 
 Breadth against English, short (lessons in band and subject group): 1-3 literacy 176/282, 1-3 thinking 0/14
 
-## fr — 73 units, 480 lessons
+## fr — 88 units, 581 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | fr / programme-2024-maternelle-langage | ela | yes | yes | 103 | 81 (79 %) | 15 | 0 | 7 | 100 |
 | fr / programme-2024-maternelle-mathematiques | math | yes | yes | 80 | 31 (39 %) | 6 | 0 | 43 | 47 |
-| fr / programme-2024-francais-cycle2 | ela | yes | yes | 182 | 72 (40 %) | 12 | 0 | 98 | 175 |
+| fr / programme-2024-francais-cycle2 | ela | yes | yes | 182 | 126 (69 %) | 16 | 0 | 40 | 175 |
 | fr / programme-2024-mathematiques-cycle2 | math | yes | yes | 226 | 97 (43 %) | 14 | 0 | 115 | 118 |
 | fr / programme-2026-histoire-geographie-cycle2 | social | yes | **NO** | 86 | 1 (1 %) | 1 | 0 | 84 | 43 |
-| fr / programme-2020-questionner-le-monde | science | yes | **NO** | 45 | 0 (0 %) | 0 | 0 | 45 | 39 |
+| fr / programme-2020-questionner-le-monde | science | yes | **NO** | 45 | 2 (4 %) | 0 | 0 | 43 | 39 |
 | fr / programme-2026-maternelle | preschool | yes | yes | 129 | 13 (10 %) | 13 | 0 | 103 | 107 |
 | fr / programme-2026-maternelle-arts | arts | no | **NO** | 76 | 3 (4 %) | 1 | 0 | 72 | 16 |
 | fr / programme-2026-maternelle-pe | pe | no | **NO** | 39 | 0 (0 %) | 0 | 0 | 39 | 6 |
@@ -88,7 +88,7 @@ Breadth against English, short (lessons in band and subject group): 1-3 literacy
 | fr / programme-2025-evar | social | yes | **NO** | 68 | 4 (6 %) | 1 | 0 | 63 | 58 |
 | fr / programme-2026-sciences-technologie-cycle2 | science | yes | **NO** | 77 | 1 (1 %) | 0 | 0 | 76 | 49 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 literacy 112/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): 1-3 literacy 213/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6
 
 ## no — 42 units, 275 lessons
 

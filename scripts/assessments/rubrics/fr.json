@@ -1,3 +1,567 @@
 {
- "$comment": "French writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "French writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part.",
+ "fr1-lit-cursive-et-copie": {
+  "type": "G1-054",
+  "level": 2,
+  "taskA": "copie:mouton",
+  "taskB": "copie:souris",
+  "lines": 2,
+  "instruction": "Lis la phrase. Copie-la sur les lignes, en cursive.",
+  "teacherNote": "Lisez la phrase avec les élèves avant qu’ils commencent. L’élève peut regarder le modèle aussi souvent qu’il veut et prendre son temps. Passez dans les rangs pendant la copie : on voit alors s’il copie lettre par lettre ou par groupes de mots. La majuscule peut être en script : la majuscule cursive s’apprend au CE1.",
+  "points": [
+   {
+    "id": "copie-exacte",
+    "name": "Copier tous les mots, sans erreur",
+    "kind": "content",
+    "label": "Copie",
+    "notYet": {
+     "shows": "Il manque des mots, ou plusieurs mots ne sont plus lisibles.",
+     "example": "A : « Le mouton pré. » · B : « La souris le lit. »"
+    },
+    "nearly": {
+     "shows": "Tous les mots sont là, mais il manque une ou deux lettres.",
+     "example": "A : « Le mouton dor dans le pré. » · B : « La souri est sous le lit. »"
+    },
+    "secure": {
+     "shows": "Tous les mots sont là, avec toutes leurs lettres, même celles qu’on n’entend pas.",
+     "example": "A : « Le mouton dort dans le pré. » · B : « La souris est sous le lit. »"
+    },
+    "next": {
+     "notYet": "Leçon 3, « Copier un mot : je lis, je retiens, je cache, j’écris » : reprenez avec un seul mot court à la fois.",
+     "nearly": "Leçon 4, « Copier une phrase par groupes de mots » : l’élève relit chaque groupe lettre à lettre avec le modèle.",
+     "secure": "Leçon 4 : donnez une phrase un peu plus longue, à copier par groupes de mots sans regarder le modèle entre deux."
+    }
+   },
+   {
+    "id": "cursive-seyes",
+    "name": "Écrire en cursive sur les lignes",
+    "kind": "conventions",
+    "label": "Geste d’écriture",
+    "notYet": {
+     "shows": "L’élève écrit en script, ou ses lettres ne sont pas posées sur la ligne.",
+     "example": "Les lettres flottent entre deux lignes."
+    },
+    "nearly": {
+     "shows": "L’élève écrit en cursive, mais certaines lettres sont mal attachées ou n’ont pas la bonne hauteur.",
+     "example": "A : le d et le t sont aussi petits que le o. · B : les l sont aussi petits que le i."
+    },
+    "secure": {
+     "shows": "Les lettres sont attachées et posées sur la ligne ; les lettres hautes sont plus hautes que les petites. Acceptez un d de deux ou de trois interlignes.",
+     "example": "A : dans « dort », le d et le t dépassent le o et le r. · B : dans « lit », le l dépasse le i."
+    },
+    "next": {
+     "notYet": "Leçon 1, « Les minuscules cursives sur les lignes Seyès » : reprenez les lettres une par une, d’abord en grand au tableau.",
+     "nearly": "Leçon 2, « J’écris les lettres attachées : on, ou, ch » : l’élève écrit deux ou trois lettres sans lever le crayon.",
+     "secure": "Leçon 4 : l’élève copie une phrase dans son cahier du jour."
+    }
+   },
+   {
+    "id": "espaces-point",
+    "name": "Séparer les mots, mettre la majuscule et le point",
+    "kind": "conventions",
+    "label": "Présentation de la phrase",
+    "notYet": {
+     "shows": "Plusieurs mots sont collés et il manque la majuscule ou le point.",
+     "example": "A : « lemouton dortdans le pré » · B : « lasouris estsous le lit »"
+    },
+    "nearly": {
+     "shows": "Deux mots sont collés, ou il manque la majuscule ou le point.",
+     "example": "A : « Le mouton dort dansle pré. » · B : « La souris est sousle lit. »"
+    },
+    "secure": {
+     "shows": "On voit un espace entre tous les mots ; la majuscule et le point sont là. La majuscule en script compte comme une majuscule.",
+     "example": "A : « Le mouton dort dans le pré. » · B : « La souris est sous le lit. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Un espace entre les mots » : l’élève pose un doigt après chaque mot avant d’écrire le suivant.",
+     "nearly": "Leçon 5 : l’élève compte les mots du modèle, puis ceux de sa copie.",
+     "secure": "Leçon 5 : l’élève vérifie la copie d’un camarade et entoure un espace oublié."
+    }
+   }
+  ]
+ },
+ "fr1-lit-ecrire-ses-textes": {
+  "type": "G1-708",
+  "level": 2,
+  "taskA": "phrase:cheval",
+  "taskB": "phrase:chien",
+  "lines": 3,
+  "instruction": "Écris une phrase pour dire ce que tu vois ou ce que tu imagines.",
+  "teacherNote": "Demandez d’abord à l’élève de dire sa phrase à voix haute, puis laissez-le écrire. N’épelez pas les mots, mais répétez sa phrase s’il l’oublie. Les mots de la classe peuvent rester affichés. Un mot écrit comme on l’entend (« galo » pour « galop ») n’est pas une faute ici.",
+  "points": [
+   {
+    "id": "phrase-sens",
+    "name": "Écrire une phrase qui va avec l’image",
+    "kind": "content",
+    "label": "Sens",
+    "notYet": {
+     "shows": "L’élève écrit un mot seul, ou des lettres qu’il ne peut pas relire.",
+     "example": "« cheval »"
+    },
+    "nearly": {
+     "shows": "On comprend l’idée, mais il manque un mot dans la phrase.",
+     "example": "« Le cheval dans le pré. »"
+    },
+    "secure": {
+     "shows": "La phrase est complète : on sait de qui on parle et ce qu’il fait ou comment il est.",
+     "example": "« Le cheval court dans le pré. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « J’écris une phrase pour l’image » : l’élève dit sa phrase, vous comptez les mots ensemble, puis il les écrit.",
+     "nearly": "Leçon 1 : l’élève relit sa phrase en montrant chaque mot du doigt et cherche celui qui manque.",
+     "secure": "Leçon 6, « Mon histoire en trois images » : l’élève écrit la suite, une phrase par image."
+    }
+   },
+   {
+    "id": "sons",
+    "name": "Écrire les sons des mots",
+    "kind": "conventions",
+    "label": "Écriture des mots",
+    "notYet": {
+     "shows": "Beaucoup de sons manquent : on ne peut pas relire les mots.",
+     "example": "« Le chl cr. »"
+    },
+    "nearly": {
+     "shows": "On peut relire presque tout, mais il manque un son dans un ou deux mots.",
+     "example": "« Le cheval cou dans le pré. »"
+    },
+    "secure": {
+     "shows": "Chaque son est écrit et l’on peut tout relire, même si l’orthographe n’est pas toujours juste.",
+     "example": "« Le cheval galope dan le pré. »"
+    },
+    "next": {
+     "notYet": "Leçon 1 : l’élève découpe le mot en syllabes et écrit une syllabe après l’autre.",
+     "nearly": "Leçon 7, « Je relis, je corrige, j’améliore » : l’élève relit à voix haute exactement ce qui est écrit.",
+     "secure": "Leçon 7 : l’élève vérifie deux mots dans son cahier ou sur les affiches de la classe."
+    }
+   },
+   {
+    "id": "majuscule-point",
+    "name": "Majuscule, point et espaces",
+    "kind": "conventions",
+    "label": "Présentation de la phrase",
+    "notYet": {
+     "shows": "Il n’y a ni majuscule ni point, ou les mots sont collés.",
+     "example": "« lecheval cour »"
+    },
+    "nearly": {
+     "shows": "Les mots sont séparés, mais il manque la majuscule ou le point.",
+     "example": "« le cheval court. »"
+    },
+    "secure": {
+     "shows": "La phrase commence par une majuscule, finit par un point, et les mots sont séparés.",
+     "example": "« Le cheval court. »"
+    },
+    "next": {
+     "notYet": "Leçon 7 : l’élève vérifie une seule chose à la fois, d’abord les espaces.",
+     "nearly": "Leçon 7 : l’élève pose le doigt sur le début, puis sur la fin de sa phrase, avant de rendre sa feuille.",
+     "secure": "Leçon 7 : l’élève relit une deuxième phrase écrite un autre jour."
+    }
+   }
+  ]
+ },
+ "fr1-lit-livres-poesie-parole": {
+  "type": "G1-692",
+  "level": 2,
+  "taskA": "poesie:classe",
+  "taskB": "poesie:libre",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Récite ta poésie. Ton enseignant t’écoute.",
+  "childNote": "Tu peux regarder l’illustration dans ton cahier de poésie.",
+  "teacherNote": "Écoutez deux ou trois élèves par jour, pendant une semaine. Annoncez son jour à l’élève. S’il a un trou, dites-lui le premier mot du vers : ce n’est pas une faute. Un élève très timide peut réciter devant vous seul ou avec un camarade.",
+  "points": [
+   {
+    "id": "texte",
+    "name": "Savoir son texte",
+    "kind": "content",
+    "label": "Mémoire",
+    "notYet": {
+     "shows": "L’élève dit un ou deux vers, même quand on l’aide.",
+     "example": "Il s’arrête après le titre et le premier vers."
+    },
+    "nearly": {
+     "shows": "L’élève dit la poésie en entier avec de l’aide à plusieurs endroits.",
+     "example": "Il repart quand on lui souffle le premier mot du vers."
+    },
+    "secure": {
+     "shows": "L’élève dit toute la poésie, avec une aide au plus.",
+     "example": "Il hésite une fois et retrouve seul la suite."
+    },
+    "next": {
+     "notYet": "Leçon 1, « Je récite une poésie » : reprenez une poésie de quatre vers et apprenez un vers à la fois, en classe.",
+     "nearly": "Leçon 1 : l’élève récite à deux voix avec un camarade, un vers chacun.",
+     "secure": "Leçon 1 : l’élève choisit une nouvelle poésie pour le cahier."
+    }
+   },
+   {
+    "id": "voix",
+    "name": "Parler pour être entendu",
+    "kind": "conventions",
+    "label": "Voix",
+    "notYet": {
+     "shows": "On n’entend pas les mots, même au premier rang.",
+     "example": "Il chuchote, la tête baissée."
+    },
+    "nearly": {
+     "shows": "On entend, mais il va trop vite ou mange la fin des mots.",
+     "example": "Les vers s’enchaînent sans aucune pause."
+    },
+    "secure": {
+     "shows": "On entend et on comprend chaque mot jusqu’au fond de la classe.",
+     "example": "Il fait une petite pause à la fin de chaque vers."
+    },
+    "next": {
+     "notYet": "Leçon 3, « Je m’écoute, je reformule, je progresse » : l’élève s’enregistre, s’écoute et recommence un peu plus fort.",
+     "nearly": "Leçon 3 : l’élève respire à la fin de chaque vers ; un camarade lève la main quand il n’entend plus.",
+     "secure": "Leçon 2, « Quoi de neuf ? Je présente un objet » : l’élève parle à la classe sans texte appris."
+    }
+   },
+   {
+    "id": "expression",
+    "name": "Réciter avec expression",
+    "kind": "content",
+    "label": "Expression",
+    "notYet": {
+     "shows": "L’élève récite d’un seul ton, sans regarder personne.",
+     "example": "Il fixe le sol du début à la fin."
+    },
+    "nearly": {
+     "shows": "L’élève regarde la classe ou change de voix à un moment.",
+     "example": "Il fait une grosse voix quand le loup parle."
+    },
+    "secure": {
+     "shows": "La voix et le regard font sentir ce que dit la poésie.",
+     "example": "Il ralentit et parle plus bas quand la nuit tombe."
+    },
+    "next": {
+     "notYet": "Leçon 1 : récitez ensemble le même vers de façon gaie, triste, puis fâchée.",
+     "nearly": "Leçon 1 : l’élève cherche deux endroits où changer sa voix et les marque d’un petit signe dans son cahier.",
+     "secure": "Leçon 3 : l’élève donne à un camarade un conseil qui aide."
+    }
+   }
+  ]
+ },
+ "fr2-lit-cursive-et-copie": {
+  "type": "G2-642",
+  "level": 2,
+  "taskA": "copie:mer",
+  "taskB": "copie:bois",
+  "lines": 3,
+  "instruction": "Lis les deux phrases. Copie-les sur les lignes, en cursive.",
+  "teacherNote": "Lisez les deux phrases avec les élèves avant qu’ils commencent. L’élève peut regarder le modèle aussi souvent qu’il veut et prendre son temps. Passez dans les rangs pendant la copie : on voit alors s’il copie lettre par lettre ou par groupes de mots.",
+  "points": [
+   {
+    "id": "copie-exacte",
+    "name": "Copier tous les mots, sans erreur",
+    "kind": "content",
+    "label": "Copie",
+    "notYet": {
+     "shows": "Il manque des mots, ou plusieurs mots ne sont plus lisibles.",
+     "example": "« Ce matin, la calme. »"
+    },
+    "nearly": {
+     "shows": "Tous les mots sont là, mais il manque une ou deux lettres ou un accent.",
+     "example": "« Un bateau blan quitte le port. »"
+    },
+    "secure": {
+     "shows": "Tous les mots sont là, avec toutes leurs lettres, leurs accents et la virgule.",
+     "example": "« Ce matin, la mer est calme. »"
+    },
+    "next": {
+     "notYet": "Leçon 3, « Je copie par groupes de mots » : reprenez avec une seule phrase, un groupe de mots à la fois.",
+     "nearly": "Leçon 3 : l’élève relit chaque groupe avec le modèle, en suivant du doigt les deux lignes.",
+     "secure": "Leçon 4, « Je recopie un texte et je le présente bien » : l’élève recopie un texte plus long, avec la date et le titre."
+    }
+   },
+   {
+    "id": "cursive-majuscules",
+    "name": "Écrire en cursive, avec les majuscules",
+    "kind": "conventions",
+    "label": "Geste d’écriture",
+    "notYet": {
+     "shows": "L’élève écrit en scripte, ou ses lettres ne sont pas posées sur la ligne.",
+     "example": "Les lettres flottent entre deux lignes."
+    },
+    "nearly": {
+     "shows": "Les minuscules sont attachées et posées sur la ligne, mais les majuscules sont en scripte ou trop petites.",
+     "example": "Le « C » et le « U » ont la taille d’un « e »."
+    },
+    "secure": {
+     "shows": "Toute la copie est en cursive : les majuscules montent plus haut que les minuscules, qui sont posées sur la ligne.",
+     "example": "Le « C » de « Ce » et le « U » de « Un » montent jusqu’à la troisième ligne fine."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Je lis en scripte, j’écris en cursive » : reprenez trois mots, avec un modèle en cursive sous les yeux.",
+     "nearly": "Leçon 1, « Les majuscules en cursive » : revoyez le geste du C et du U, en grand d’abord.",
+     "secure": "Leçon 4 : l’élève écrit le titre et la date en cursive dans son cahier du jour."
+    }
+   },
+   {
+    "id": "espaces-points",
+    "name": "Séparer les mots et les phrases",
+    "kind": "conventions",
+    "label": "Présentation",
+    "notYet": {
+     "shows": "Plusieurs mots sont collés, ou les deux phrases n’en font plus qu’une.",
+     "example": "« la merest calme un bateau »"
+    },
+    "nearly": {
+     "shows": "Une chose manque : un espace, une majuscule ou un point.",
+     "example": "« Ce matin, la mer est calme. un bateau… »"
+    },
+    "secure": {
+     "shows": "On voit un espace entre tous les mots ; chaque phrase a sa majuscule et son point.",
+     "example": "« …est calme. Un bateau blanc quitte le port. »"
+    },
+    "next": {
+     "notYet": "Leçon 3 : l’élève montre d’abord sur le modèle la majuscule et le point de chaque phrase.",
+     "nearly": "Leçon 3 : l’élève compte les mots du modèle, puis ceux de sa copie.",
+     "secure": "Leçon 4 : l’élève vérifie sa page avec la liste de relecture de la fiche."
+    }
+   }
+  ]
+ },
+ "fr2-lit-ecrire-a-partir-d-images": {
+  "type": "G2-278",
+  "level": 2,
+  "taskA": "image:chien",
+  "taskB": "image:lapin",
+  "lines": 5,
+  "instruction": "Écris trois phrases : ce que tu vois, ce que fait l’animal, ce qui arrive ensuite.",
+  "teacherNote": "Laissez l’élève regarder l’image et dire ses trois phrases à voix basse avant d’écrire. Vous n’épelez pas les mots, mais les affiches et le cahier de mots restent à sa disposition. L’animal peut faire tout ce que l’élève imagine : une idée surprenante n’est pas une erreur.",
+  "points": [
+   {
+    "id": "trois-phrases",
+    "name": "Écrire trois phrases qui se suivent",
+    "kind": "content",
+    "label": "Idées",
+    "notYet": {
+     "shows": "L’élève écrit une phrase ou des mots isolés.",
+     "example": "« Un chien marron. »"
+    },
+    "nearly": {
+     "shows": "Il y a trois phrases, mais elles ne disent pas la suite d’une même histoire, ou l’une d’elles est incomplète.",
+     "example": "« Le chien est assis. Il est marron. Il est gentil. »"
+    },
+    "secure": {
+     "shows": "Trois phrases complètes parlent du même animal et racontent quelque chose.",
+     "example": "« Un chien attend devant la porte. Il entend un bruit. Alors il aboie très fort ! »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Trois phrases pour une image » : l’élève dit une phrase pour « Qui ? », une pour « Que fait-il ? », puis il les écrit.",
+     "nearly": "Leçon 3, « D’abord, ensuite, puis, enfin » : posez la question « Et après ? » entre deux phrases.",
+     "secure": "Leçon 6, « Je réécris un texte avec une contrainte » : l’élève récrit son texte avec deux animaux."
+    }
+   },
+   {
+    "id": "mots-precis",
+    "name": "Choisir des mots précis",
+    "kind": "content",
+    "label": "Vocabulaire",
+    "notYet": {
+     "shows": "Le même mot revient dans toutes les phrases.",
+     "example": "« Le chien est là. Le chien est beau. Le chien est content. »"
+    },
+    "nearly": {
+     "shows": "L’élève remplace une fois le nom ou ajoute un adjectif, mais « être » et « faire » reviennent souvent.",
+     "example": "« Le chien est content. Il est petit. »"
+    },
+    "secure": {
+     "shows": "L’élève emploie « il », un adjectif ou un verbe qui fait voir la scène.",
+     "example": "« Il court après une vieille balle rouge. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Le portrait » : cherchez ensemble trois adjectifs pour l’animal.",
+     "nearly": "Leçon 5 : l’élève barre un « est » et cherche un verbe d’action.",
+     "secure": "Leçon 6 : l’élève change un mot par phrase et compare les deux textes."
+    }
+   },
+   {
+    "id": "majuscules-points-mots",
+    "name": "Majuscules, points et orthographe",
+    "kind": "conventions",
+    "label": "Langue écrite",
+    "notYet": {
+     "shows": "On ne voit pas où les phrases commencent et finissent, ou beaucoup de mots sont illisibles.",
+     "example": "« le chien cour il va dan la… »"
+    },
+    "nearly": {
+     "shows": "Les phrases ont leur majuscule et leur point, mais plusieurs mots connus ou accords sont faux.",
+     "example": "« Le chien cour dan le jardin. »"
+    },
+    "secure": {
+     "shows": "Les phrases sont bien présentées ; les petits mots connus et le verbe sont justes, même si un mot difficile a une erreur.",
+     "example": "« Le chien court dans le jardain. »"
+    },
+    "next": {
+     "notYet": "Leçon 1 : l’élève relit à voix haute et pose un point quand la phrase est finie.",
+     "nearly": "Leçon 2, « À toi d’écrire ! » : l’élève vérifie une seule chose par relecture, d’abord les verbes.",
+     "secure": "Leçon 6 : l’élève relit le texte d’un camarade avec la même liste."
+    }
+   }
+  ]
+ },
+ "fr2-lit-ecrire-et-parler-pour-quelqu-un": {
+  "type": "G2-736",
+  "level": 2,
+  "taskA": "recit:cle",
+  "taskB": "recit:ballon",
+  "lines": 9,
+  "instruction": "Écris l’histoire en six ou sept phrases : le début, le problème, la solution, la fin.",
+  "teacherNote": "Lisez le plan avec l’élève. Il raconte d’abord son histoire à voix basse, puis il écrit. S’il est fatigué, il peut finir à un autre moment de la journée. Vous n’épelez pas les mots, mais il peut chercher dans son cahier, le dictionnaire ou les affiches.",
+  "points": [
+   {
+    "id": "recit-complet",
+    "name": "Raconter du début à la fin",
+    "kind": "content",
+    "label": "Récit",
+    "notYet": {
+     "shows": "Il manque le problème ou la fin ; on ne peut pas suivre l’histoire.",
+     "example": "« Le robot est dans la forêt. Il marche. »"
+    },
+    "nearly": {
+     "shows": "Le problème est là, mais il disparaît sans que l’on sache comment.",
+     "example": "« Il a perdu sa clé. Il est content. Fin. »"
+    },
+    "secure": {
+     "shows": "On suit l’histoire : le personnage a un problème, il trouve une solution et l’histoire se termine.",
+     "example": "« Un écureuil trouve la clé sous les feuilles. Le robot le remercie et rentre chez lui. »"
+    },
+    "next": {
+     "notYet": "Leçon 3, « Je prépare mon récit : personnage, lieu, problème, solution » : l’élève complète le plan avec une seule idée par case, puis raconte.",
+     "nearly": "Leçon 3 : demandez « Qui l’aide ? Comment ? » et faites ajouter une phrase.",
+     "secure": "Leçon 5, « Je relis à voix haute et je corrige mon texte » : l’élève ajoute une parole de son personnage."
+    }
+   },
+   {
+    "id": "phrases-reliees",
+    "name": "Écrire six ou sept phrases qui s’enchaînent",
+    "kind": "content",
+    "label": "Longueur et liens",
+    "notYet": {
+     "shows": "Il y a une ou deux phrases seulement.",
+     "example": "« Le robot a perdu sa clé dans la forêt. »"
+    },
+    "nearly": {
+     "shows": "Il y a trois à cinq phrases, ou toutes commencent par le même mot.",
+     "example": "« Il cherche. Il marche. Il tombe. Il pleure. »"
+    },
+    "secure": {
+     "shows": "Il y a au moins six phrases, et des mots comme « d’abord », « alors », « mais » les relient.",
+     "example": "« D’abord, il cherche sous un arbre. Mais la clé n’est pas là. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « J’écris mon récit » : une phrase par étape du plan suffit pour commencer.",
+     "nearly": "Leçon 4 : l’élève choisit deux petits mots de liaison sur l’affiche et les ajoute.",
+     "secure": "Leçon 5 : l’élève lit son texte à un camarade, qui dit ce qu’il veut savoir de plus."
+    }
+   },
+   {
+    "id": "langue-relecture",
+    "name": "Relire : majuscules, points, accords",
+    "kind": "conventions",
+    "label": "Langue écrite",
+    "notYet": {
+     "shows": "Les phrases ne sont pas séparées, ou beaucoup de mots sont illisibles.",
+     "example": "« le robo cherche sa clé il trouve pas »"
+    },
+    "nearly": {
+     "shows": "Les phrases sont séparées, mais plusieurs verbes ou pluriels sont faux.",
+     "example": "« Les arbre son très grand. »"
+    },
+    "secure": {
+     "shows": "Majuscules, points et verbes sont justes presque partout ; il reste une ou deux erreurs dans des mots difficiles.",
+     "example": "« Les arbres sont très grands. Il a peur du silance. »"
+    },
+    "next": {
+     "notYet": "Leçon 5 : l’élève relit phrase par phrase et pose les points avec un crayon de couleur.",
+     "nearly": "Leçon 5 : l’élève cherche seulement les verbes, puis seulement les pluriels.",
+     "secure": "Leçon 1, « J’écris une lettre » : l’élève écrit à un lecteur réel et recopie sa lettre au propre."
+    }
+   }
+  ]
+ },
+ "fr2-lit-contes-fables-poesie": {
+  "type": "G2-654",
+  "level": 2,
+  "taskA": "lecture:lune",
+  "taskB": "lecture:vent",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lis ce texte à voix haute. Ton enseignant t’écoute.",
+  "childNote": "Lis-le d’abord dans ta tête. Tu peux recommencer une phrase.",
+  "teacherNote": "Écoutez les élèves un par un, à l’écart, trois ou quatre par jour. Chacun lit d’abord le texte en silence. Si un mot bloque, laissez quelques secondes, puis dites-le. Le texte compte environ 70 mots : le programme vise une lecture de 70 mots par minute en fin de CE1. Vous pouvez regarder l’heure pour vous, sans le dire à l’élève et sans montre sur la table.",
+  "points": [
+   {
+    "id": "mots-exacts",
+    "name": "Lire les mots avec exactitude",
+    "kind": "content",
+    "label": "Exactitude",
+    "notYet": {
+     "shows": "L’élève déchiffre lettre par lettre ou devine beaucoup de mots.",
+     "example": "Il lit « gâteau » au lieu de « galette » et ne revient pas en arrière."
+    },
+    "nearly": {
+     "shows": "L’élève lit la plupart des mots, mais il s’arrête sur plusieurs mots longs.",
+     "example": "Il hésite sur « morceaux » ou « continue » et a besoin d’aide deux ou trois fois."
+    },
+    "secure": {
+     "shows": "Presque tous les mots sont justes ; quand l’élève se trompe, il se corrige seul.",
+     "example": "Il lit « marche », s’arrête, puis dit « avance »."
+    },
+    "next": {
+     "notYet": "Leçon 4, « Mots éclair » : reprenez cinq petits mots fréquents par jour.",
+     "nearly": "Leçon 6, « Lire à deux » : l’élève relit le même texte trois fois dans la semaine.",
+     "secure": "Leçon 6 : l’élève choisit un texte un peu plus long."
+    }
+   },
+   {
+    "id": "groupes-souffle",
+    "name": "Respecter la ponctuation et les groupes de souffle",
+    "kind": "conventions",
+    "label": "Fluidité",
+    "notYet": {
+     "shows": "La lecture s’arrête après chaque mot.",
+     "example": "« Un / soir / un / petit / hérisson… »"
+    },
+    "nearly": {
+     "shows": "L’élève lit par groupes de deux ou trois mots, mais il ne s’arrête pas toujours aux points.",
+     "example": "Deux phrases s’enchaînent sans pause."
+    },
+    "secure": {
+     "shows": "L’élève lit par groupes de mots, s’arrête aux points et marque les virgules.",
+     "example": "« Un soir, / un petit hérisson / voit la lune / dans la mare. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Je lis par groupes de souffle » : tracez les barres ensemble, puis l’élève répète chaque groupe après vous.",
+     "nearly": "Leçon 5 : l’élève trace lui-même les barres avant de lire.",
+     "secure": "Leçon 5 : l’élève relit le texte sans les barres."
+    }
+   },
+   {
+    "id": "mettre-ton",
+    "name": "Lire avec expression",
+    "kind": "content",
+    "label": "Expression",
+    "notYet": {
+     "shows": "Tout le texte est lu sur le même ton.",
+     "example": "« Plouf » est lu comme les autres mots."
+    },
+    "nearly": {
+     "shows": "La voix change à un endroit, souvent au point d’exclamation.",
+     "example": "Le personnage a sa voix, mais le récit reste plat."
+    },
+    "secure": {
+     "shows": "On entend quand le personnage parle et ce qu’il ressent.",
+     "example": "La voix est ravie, puis déçue ; elle change quand le personnage parle."
+    },
+    "next": {
+     "notYet": "Leçon 7, « Je mets le ton » : l’élève lit une seule réplique de trois façons.",
+     "nearly": "Leçon 7 : l’élève souligne ce que dit le personnage et cherche sa voix.",
+     "secure": "Leçon 7 : l’élève prépare une scène avec un camarade et la joue."
+    }
+   }
+  ]
+ }
 }

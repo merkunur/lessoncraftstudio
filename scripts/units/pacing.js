@@ -38,7 +38,15 @@ const ONE_SESSION_LESSON = new Set(['en:health']);
 // except where its own routine is written for two ("Pass 1: … Pass 2: …"). There is no timetable by subject in this year.
 // The same from åk 1 to 3 since the whole year is placed (2026-12-22): "Pass 3:" makes three sessions.
 const BY_ROUTINE = new Set(['sv:science', 'sv:social']);
+// A PLANNED school year (2026-12-22, Dutch rekenen, asked by the native reviewer: groep 4 and 5 ran 46 and 47 weeks, and a school
+// year has 40). A plan with `free` weeks (the start, the three checks of the year, spare weeks) is a whole school year, and its
+// units say in their definitions what each lesson takes: `planDays` (1 to 4 days), `withLesson` (two lessons are one: one
+// instruction, two sheets; 0 days of its own), `extra` (stays on the unit's page, outside the weeks and the checks) or
+// `start` (no lesson but a few minutes at the start of others: its text says when). `endDays` on the unit: the days of its end.
+const noDays = (lesson) => !!(lesson.extra || lesson.withLesson || lesson.start);
 function lessonDays(grade, lesson, ctx) {
+  if (noDays(lesson)) return 0;
+  if (lesson.planDays) return lesson.planDays;
   if (ctx && ONE_SESSION_LESSON.has(ctx.loc + ':' + ctx.subject) && lesson.writeDays !== 3 && lesson.investigateDays !== 3) return 1;
   if (ctx && BY_ROUTINE.has(ctx.loc + ':' + ctx.subject)) return /\bPass 3:/.test(lesson.routine || '') ? 3 : /\bPass 2:/.test(lesson.routine || '') ? 2 : 1;
   if (String(grade) === 'K' || String(grade) === 'P') return 2;
@@ -46,7 +54,7 @@ function lessonDays(grade, lesson, ctx) {
   if (lesson.writeDays === 3 || lesson.investigateDays === 3) return 3;
   return lesson.tool && levels && lesson.exit && lesson.maker ? 3 : 2;
 }
-const unitDays = (grade, lessons, ctx) => lessons.reduce((n, l) => n + lessonDays(grade, l, ctx), 0) + UNIT_END_DAYS;
+const unitDays = (grade, lessons, ctx) => lessons.reduce((n, l) => n + lessonDays(grade, l, ctx), 0) + ((ctx && ctx.endDays) || UNIT_END_DAYS);
 // The content areas (Stage D, 2026-11-23) have fewer sessions a week than the daily blocks: science 3, social studies 2,
 // health 1, in every grade (the year designs' `pacing.daysPerWeek`, scripts/units/year/design.en.<subject>.json,
 // read by one US teacher-reviewer per subject). A lesson is still two sessions, and a unit still ends with three.
@@ -111,6 +119,11 @@ const CALENDAR = {
   'frk-lit-ecouter-des-histoires': [9, 16], 'frk-lit-comptines-rimes': [9, 17], 'frk-lit-alphabet-trois-ecritures': [12, 19], 'frk-lit-ecrire-en-cursive': [17, 27],
   'frk-lit-entendre-les-sons': [20, 34], 'frk-lit-dire-raconter': [18, 23], 'frk-lit-contes-et-personnages': [24, 29], 'frk-lit-a-quoi-servent-les-ecrits': [28, 34],
   'frk-lit-premiers-ecrits': [30, 36],
+  // French CE1, français (fr-units-2, 2026-12-22): first and last school week; units of a period run side by side; the year ends in week 36
+  'fr2-lit-reviser-les-sons': [1, 4], 'fr2-lit-phrase-et-ponctuation': [3, 6], 'fr2-lit-lire-et-comprendre-des-recits': [5, 8], 'fr2-lit-cursive-et-copie': [8, 15],
+  'fr2-lit-classes-de-mots': [8, 11], 'fr2-lit-verbe-au-present': [12, 15], 'fr2-lit-accords-groupe-nominal': [15, 19], 'fr2-lit-ecrire-a-partir-d-images': [16, 20], 'fr2-lit-contes-fables-poesie': [17, 30],
+  'fr2-lit-familles-prefixes-suffixes': [20, 23], 'fr2-lit-futur-et-imparfait': [21, 25], 'fr2-lit-lire-un-documentaire': [24, 28], 'fr2-lit-le-sens-des-mots': [28, 35], 'fr2-lit-passe-compose': [30, 33],
+  'fr2-lit-ecrire-et-parler-pour-quelqu-un': [31, 36],
 };
 const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,
@@ -118,4 +131,7 @@ const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? C
 // no end days (a preschool theme has no unit check; the teacher keeps the observation checklist during the week).
 const THEME_SUBJECT = 'theme';
 const themeDays = (weeks) => 5 * weeks;
-module.exports = { CALENDAR, UNIT_END_DAYS, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays };
+/** the week a unit of `weeks` weeks starts in a plan with free weeks: the first week after `after` that is not free (the unit
+ *  never runs over a free week: null) */
+const startWeek = (free, after, weeks) => { const is = new Set((free || []).map((f) => f.week)); let w = after + 1; while (is.has(w)) w++; for (let i = 0; i < weeks; i++) if (is.has(w + i)) return null; return w; };
+module.exports = { noDays, startWeek, CALENDAR, UNIT_END_DAYS, lessonDays, unitDays, unitWeeks, sessionsAWeek, THEME_SUBJECT, themeDays };

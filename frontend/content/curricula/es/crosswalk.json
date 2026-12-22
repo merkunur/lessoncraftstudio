@@ -69,6 +69,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.14.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:estimate-with-hands-and-feet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -167,6 +182,21 @@
    ],
    "by": "authored"
   },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.10.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:numbers-around-us": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -177,6 +207,21 @@
      "id": "F2.SPC.4.GP3.2",
      "rel": "prepares",
      "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.10.G1.1",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -351,6 +396,21 @@
    ],
    "by": "authored"
   },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.4.GP3.8",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:before-after-back": {
    "rows": [
     {
@@ -476,6 +536,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "K:draw-with-a-ruler": {
+   "none": "no content of these grades names the ruler as a drawing tool before the geometry instruments of 4th grade",
    "by": "authored"
   },
   "K:name-solid-shapes": {
@@ -848,8 +912,38 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:ruler-and-alignment": {
+   "rows": [
+    {
+     "id": "F3.SPC.12.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G1.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:code-a-path": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.2",
+     "rel": "extends",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "1:ordinal-numbers": {
@@ -911,6 +1005,16 @@
     },
     {
      "id": "F3.SPC.10.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G1.2",
      "rel": "teaches",
      "grade": "1"
     }
@@ -1061,6 +1165,51 @@
    ],
    "by": "authored"
   },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "F3.SPC.12.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.12.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "F3.SPC.12.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.14.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP3.5",
+     "rel": "extends",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.12.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:days-months-seasons": {
    "rows": [
     {
@@ -1123,6 +1272,26 @@
   },
   "1:units-give-different-numbers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "F4.SPC.7.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "F3.SPC.14.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:time-read": {
@@ -1293,6 +1462,16 @@
    ],
    "by": "authored"
   },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "F3.SPC.11.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:time-set-hands": {
    "rows": [
     {
@@ -1352,6 +1531,16 @@
      "id": "F3.SPC.10.G1.2",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.3",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1416,6 +1605,21 @@
    ],
    "by": "authored"
   },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G1.3",
+     "rel": "extends",
+     "grade": "1"
+    },
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:number-line-not-from-zero": {
    "rows": [
     {
@@ -1427,6 +1631,21 @@
      "id": "F3.SPC.10.G2.2",
      "rel": "prepares",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:ordinal-numbers-to-100": {
+   "rows": [
+    {
+     "id": "F4.SPC.11.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.11.G4.2",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -1443,6 +1662,31 @@
   },
   "2:lines-parallel-perpendicular": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "F3.SPC.13.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.15.G4.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "F4.SPC.15.G4.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "2:draw-shapes-on-grid": {
@@ -1463,6 +1707,21 @@
      "id": "F3.SPC.10.G2.4",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:add-9-19-29": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.4",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "F4.SPC.12.G3.3",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -1794,6 +2053,16 @@
    ],
    "by": "authored"
   },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "F4.SPC.11.G4.4",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:convert-money-time-units": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -1943,6 +2212,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:scaled-pictograph": {
    "rows": [
     {
@@ -2016,6 +2305,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "F4.SPC.12.G3.4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:fraction-of-a-set": {
    "rows": [
     {
@@ -2059,6 +2358,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:program-a-path": {
+   "none": "the routes of this curriculum are a content of preschool; no content of grades 1 to 3 asks for a route in steps",
+   "by": "authored"
+  },
   "2:tangram-orientation": {
    "rows": [
     {
@@ -2080,6 +2383,16 @@
      "id": "F3.SPC.9.G2.3",
      "rel": "extends",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-order-to-10000": {
+   "rows": [
+    {
+     "id": "F4.SPC.11.G3.3",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2311,8 +2624,33 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weights-benchmarks-weighing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "F4.SPC.7.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:weight-word-problems": {
@@ -2323,8 +2661,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "F4.SPC.12.G4.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:quantity-and-price": {
@@ -2570,6 +2928,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:two-way-table": {
+   "rows": [
+    {
+     "id": "F4.SPC.19.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:unit-squares": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2719,6 +3087,16 @@
   },
   "3:circles-with-compass": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:construction-program": {
+   "rows": [
+    {
+     "id": "F4.SPC.15.G4.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:partition-equal-areas": {
@@ -4767,6 +5145,10 @@
    ],
    "by": "authored"
   },
+  "2:words-do-something": {
+   "none": "no content of grades 1 and 2 is about how the choice of words makes another person feel",
+   "by": "authored"
+  },
   "2:when-and-where-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4818,6 +5200,22 @@
    ],
    "by": "authored"
   },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "by": "authored"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "by": "authored"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "by": "authored"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "by": "authored"
+  },
   "2:hear-r-after-vowel": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4851,6 +5249,16 @@
    "by": "authored"
   },
   "2:dictation": {
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:sentence-dictation": {
    "rows": [
     {
      "id": "F3.LEN.6.G2.4",
@@ -5214,6 +5622,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
   "2:everyday-and-school-language": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5370,6 +5786,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "by": "authored"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
+   "by": "authored"
+  },
   "3:accents-in-closed-syllables": {
    "none": "a point of French spelling: the accent on e and the end of the syllable",
    "by": "authored"
@@ -5426,6 +5850,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "by": "authored"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "by": "authored"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "by": "authored"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "by": "authored"
+  },
   "3:adding-endings-spelling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5440,6 +5880,10 @@
   },
   "3:dictation": {
    "none": "no goal of this curriculum for these grades names it closely enough to claim",
+   "by": "authored"
+  },
+  "3:sentence-dictation": {
+   "none": "no content of grades 3 and 4 of this curriculum asks for writing from dictation or for a spelling check of its own",
    "by": "authored"
   },
   "3:compound-contractions-abbreviations": {
@@ -5859,8 +6303,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "by": "authored"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "by": "authored"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "by": "authored"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "by": "authored"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "by": "authored"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "by": "authored"
+  },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
    "by": "authored"
   },
   "3:perfect-tense": {
@@ -5887,6 +6359,10 @@
   },
   "3:sentence-parts": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
    "by": "authored"
   },
   "3:predicate": {
@@ -5959,6 +6435,10 @@
   },
   "3:comparing-adjectives-adverbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
    "by": "authored"
   },
   "3:adjective-suffixes-ig-lich": {
@@ -6121,6 +6601,10 @@
   },
   "3:dialect-colloquial-standard": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
   },
   "3:chapters-scenes-stanzas": {

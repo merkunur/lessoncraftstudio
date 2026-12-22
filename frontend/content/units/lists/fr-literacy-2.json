@@ -52,7 +52,7 @@
      "point": "2:spelling-rules",
      "types": [
       "G2-315",
-      "G2-324"
+      "G2-327"
      ],
      "id": "m-devant-m-b-p",
      "title": "m devant m, b, p",
@@ -435,8 +435,7 @@
     {
      "point": "2:cursive-writing",
      "types": [
-      "G2-386",
-      "G2-377"
+      "G2-386"
      ],
      "id": "de-la-scripte-a-la-cursive",
      "title": "De la scripte à la cursive",
@@ -496,8 +495,7 @@
     {
      "point": "2:spelling-rules",
      "types": [
-      "G2-328",
-      "G2-327"
+      "G2-328"
      ],
      "id": "pluriel-en-x",
      "title": "Un bateau, des bateaux : le pluriel en -x",
@@ -568,7 +566,6 @@
     {
      "point": "2:compound-words",
      "types": [
-      "G2-330",
       "G2-332"
      ],
      "id": "mot-simple-ou-mot-construit",
@@ -579,7 +576,8 @@
     {
      "point": "2:compound-words",
      "types": [
-      "G2-316"
+      "G2-316",
+      "G2-330"
      ],
      "id": "les-suffixes",
      "title": "Fleur, fleuriste : le suffixe fait un nouveau mot",

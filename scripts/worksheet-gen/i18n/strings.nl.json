@@ -5546,6 +5546,74 @@
     "title": "Een brief schrijven",
     "instruction": "Lees de brief en kijk naar de envelop. Schrijf daarna zelf een korte brief."
   },
+  "G3-101": {
+    "title": "Klankgroepen in lange woorden: tomaten en kapotte",
+    "instruction": "Verdeel de lange woorden in klankgroepen. Doe daarna het dictee."
+  },
+  "G3-102": {
+    "title": "Duif en duiven, huis en huizen",
+    "instruction": "Schrijf het woord voor meer dan één. Soms verandert de letter niet."
+  },
+  "G3-103": {
+    "title": "Zinnendictee: luister, schrijf en kijk na",
+    "instruction": "Luister, zeg de hele zin na en schrijf hem op. Kijk hem daarna na."
+  },
+  "G3-104": {
+    "title": "Van lopen naar loop: de ik-vorm",
+    "instruction": "Schrijf de ik-vorm. Let op de klankgroep en op v en z."
+  },
+  "G3-105": {
+    "title": "Ik werk, jij werkt, hij werkt: ik-vorm plus t",
+    "instruction": "Vul het schema in en schrijf het werkwoord in de zin."
+  },
+  "G3-106": {
+    "title": "Loop jij of loopt hij? Als jij achter het werkwoord staat",
+    "instruction": "Kies en schrijf het werkwoord. Staat jij erachter?"
+  },
+  "G3-107": {
+    "title": "Ik word, hij wordt: werkwoorden met een d",
+    "instruction": "Schrijf het werkwoord met d of dt. Denk aan lopen."
+  },
+  "G3-108": {
+    "title": "Maakte of speelde? Verleden tijd met te of de",
+    "instruction": "Schrijf de verleden tijd voor ik en voor we."
+  },
+  "G3-109": {
+    "title": "Balletje, bloempje, kettinkje: verkleinwoorden",
+    "instruction": "Maak elk woord klein en schrijf het in het goede vak."
+  },
+  "G3-110": {
+    "title": "Wandelen, tekenen, luisteren: geen dubbele letter",
+    "instruction": "Zet de woorden in het goede vak en doe het dictee."
+  },
+  "G3-111": {
+    "title": "De persoonsvorm vinden: maak er een vraag van",
+    "instruction": "Zoek de persoonsvorm met de vraagproef en de tijdproef."
+  },
+  "G3-112": {
+    "title": "Een groot huis, een grote tuin: het bijvoeglijk naamwoord",
+    "instruction": "Schrijf het woord met of zonder e. Let op de klankgroep."
+  },
+  "G3-113": {
+    "title": "Oude en nieuwe woorden",
+    "instruction": "Zoek uit welke woorden oud zijn en welke nieuw."
+  },
+  "G3-114": {
+    "title": "Liter, kilo, benzine: je hoort ie en schrijft i",
+    "instruction": "Schrijf je i of ie? Vul in en doe daarna het dictee."
+  },
+  "G3-115": {
+    "title": "Cent of cola? De c klinkt als s of k",
+    "instruction": "Maak de zin af met een woord met c."
+  },
+  "G3-116": {
+    "title": "Politie en vakantie: woorden op tie",
+    "instruction": "Maak de zin af met een woord op tie. Doe daarna het dictee."
+  },
+  "G3-117": {
+    "title": "Foto’s, baby’s en ’s ochtends: de apostrof",
+    "instruction": "Met of zonder apostrof? Schrijf het woord voor meer dan één."
+  },
   "G3-448": {
     "title": "Langer maken: d, t of b aan het eind",
     "instruction": "Schrijf eerst het lange woord en dan het korte woord."
@@ -5909,5 +5977,312 @@
   "G3-690": {
     "title": "Mijn leerkaart: dit kan ik nu",
     "instruction": "Kleur het rondje bij elke zin en maak de zinnen over dit jaar af."
+  },
+  "K-820": {
+    "title": "Groter, kleiner of gelijk? Getallen vergelijken",
+    "instruction": "Van klein naar groot: schrijf 1, 2 en 3.",
+    "printTitle": "Groter, kleiner of gelijk? Getallen vergelijken"
+  },
+  "K-955": {
+    "title": "Getallen om ons heen: wat vertelt het getal?",
+    "instruction": "Wat betekent het getal? Klopt wat je hoort? Omcirkel de duim.",
+    "printTitle": "Getallen om ons heen: wat vertelt het getal?"
+  },
+  "K-956": {
+    "title": "Eerlijk meten met blokjes: hoe lang is het?",
+    "instruction": "Tel de blokjes. Hoe lang is het? Omcirkel.",
+    "printTitle": "Eerlijk meten met blokjes: hoe lang is het?"
+  },
+  "K-180": {
+    "title": "Meten met je handen en voeten",
+    "instruction": "Grote of kleine handen en voeten: wie heeft er meer nodig?",
+    "printTitle": "Meten met je handen en voeten"
+  },
+  "K-727": {
+    "title": "Vol of leeg? Waar kan het meeste in?",
+    "instruction": "Van weinig naar veel: schrijf 1, 2 en 3.",
+    "printTitle": "Vol of leeg? Waar kan het meeste in?"
+  },
+  "K-849": {
+    "title": "Munten en briefjes: hoeveel euro is het?",
+    "instruction": "Waar ligt het meeste geld? Omcirkel. Schrijf dan 1, 2 en 3.",
+    "printTitle": "Munten en briefjes: hoeveel euro is het?"
+  },
+  "K-958": {
+    "title": "De route van de bij: volg de pijlen",
+    "instruction": "Welke pijlen brengen de bij naar haar plek? Omcirkel.",
+    "printTitle": "De route van de bij: volg de pijlen"
+  },
+  "K-823": {
+    "title": "Staafdiagram: tellen en vergelijken",
+    "instruction": "Tel de plaatjes en kleur evenveel vakjes. Omcirkel daarna.",
+    "printTitle": "Staafdiagram: tellen en vergelijken"
+  },
+  "K-886": {
+    "title": "Dagritme, weekritme en jaarritme",
+    "instruction": "Zet de dag op volgorde. Zoek gisteren en morgen.",
+    "printTitle": "Dagritme, weekritme en jaarritme"
+  },
+  "K-921": {
+    "title": "Mijn naam: de letters van mij",
+    "instruction": "Welke naam begint met dezelfde letter? Zet een kring. Kleur de letters van jouw naam.",
+    "printTitle": "Mijn naam: de letters van mij"
+  },
+  "K-922": {
+    "title": "Hallo, ik heet …: begroeten en vragen",
+    "instruction": "Wat zeg jij dan? Zet een kring om het cijfer.",
+    "printTitle": "Hallo, ik heet …: begroeten en vragen"
+  },
+  "K-923": {
+    "title": "Praten in de kring: onze afspraken",
+    "instruction": "Gaat het goed in de kring? Kleur het rondje onder de duim.",
+    "printTitle": "Praten in de kring: onze afspraken"
+  },
+  "K-924": {
+    "title": "Luisteren doe je met je hele lijf",
+    "instruction": "Helpt dit bij het luisteren? Kleur het rondje onder de duim.",
+    "printTitle": "Luisteren doe je met je hele lijf"
+  },
+  "K-906": {
+    "title": "Eén ding, veel woorden: mijn talen thuis",
+    "instruction": "Hoe heet het bij jou thuis? En hoe heet het in de taal van een ander kind?",
+    "printTitle": "Eén ding, veel woorden: mijn talen thuis"
+  },
+  "K-903": {
+    "title": "Wat hoor je? Geluiden herkennen",
+    "instruction": "Luister goed. Wat maakt dit geluid? Zet een kring.",
+    "printTitle": "Wat hoor je? Geluiden herkennen"
+  },
+  "K-914": {
+    "title": "Hetzelfde of anders? Woorden precies horen",
+    "instruction": "Luister heel precies. Hetzelfde of anders? Kleur het rondje.",
+    "printTitle": "Hetzelfde of anders? Woorden precies horen"
+  },
+  "K-910": {
+    "title": "Versjes en aftelrijmpjes klappen",
+    "instruction": "Klap het versje en kleur de rondjes. Welk woord rijmt? Zet een kring.",
+    "printTitle": "Versjes en aftelrijmpjes klappen"
+  },
+  "K-925": {
+    "title": "Een boek van voor naar achter: kaft, titel en schrijver",
+    "instruction": "De oranje lijn wijst iets aan. Waar zie je wat ik zeg? Zet een kring.",
+    "printTitle": "Een boek van voor naar achter: kaft, titel en schrijver"
+  },
+  "K-917": {
+    "title": "Van links naar rechts, van boven naar beneden",
+    "instruction": "Waar begint het lezen en hoe gaat het verder? Zet een kring.",
+    "printTitle": "Van links naar rechts, van boven naar beneden"
+  },
+  "K-940": {
+    "title": "Waar gaat het boek over? Voorspellen",
+    "instruction": "Kijk naar de voorkant. Wat zou er gebeuren? Zet een kring om het cijfer.",
+    "printTitle": "Waar gaat het boek over? Voorspellen"
+  },
+  "G1-687": {
+    "title": "Een verhaal horen: wie, wat en waar?",
+    "instruction": "Luister naar het verhaal en onthoud het goed. Zet een kring om het antwoord.",
+    "printTitle": "Een verhaal horen: wie, wat en waar?"
+  },
+  "G1-700": {
+    "title": "Teken bij het verhaal: zo zie ik het voor me",
+    "instruction": "Luister goed. Zet een kring om wat er is. Teken hoe jij het voor je ziet.",
+    "printTitle": "Teken bij het verhaal: zo zie ik het voor me"
+  },
+  "K-926": {
+    "title": "Een nieuw woord uit het prentenboek",
+    "instruction": "Wat betekent het woord? Zoek het plaatje en zet een kring.",
+    "printTitle": "Een nieuw woord uit het prentenboek"
+  },
+  "K-909": {
+    "title": "Eén woord, twee plaatjes",
+    "instruction": "Welke twee plaatjes heten hetzelfde? Zet twee kringen.",
+    "printTitle": "Eén woord, twee plaatjes"
+  },
+  "K-913": {
+    "title": "Zoeken in het beeldwoordenboek",
+    "instruction": "Op welke bladzijde staat het? Luister naar het begin en kleur het rondje.",
+    "printTitle": "Zoeken in het beeldwoordenboek"
+  },
+  "K-895": {
+    "title": "Mijn nieuwe woorden van deze week",
+    "instruction": "Luister naar de uitleg. Welk woord is het? Zet een kring om het plaatje.",
+    "printTitle": "Mijn nieuwe woorden van deze week"
+  },
+  "K-905": {
+    "title": "Overal staat iets: letters en tekens om ons heen",
+    "instruction": "Luister. Welk bord of pak helpt je? Zet een kring.",
+    "printTitle": "Overal staat iets: letters en tekens om ons heen"
+  },
+  "K-879": {
+    "title": "Een kaart voor iemand",
+    "instruction": "Kies een wens en kleur het rondje. Teken en schrijf de kaart.",
+    "printTitle": "Een kaart voor iemand"
+  },
+  "K-907": {
+    "title": "Ik vertel, jij schrijft op",
+    "instruction": "Teken twee stukjes en vertel erbij: eerst en toen.",
+    "printTitle": "Ik vertel, jij schrijft op"
+  },
+  "K-911": {
+    "title": "Hoeveel woorden heeft de zin?",
+    "instruction": "Kleur voor elk woord een rondje. Vergeet de kleine woorden niet.",
+    "printTitle": "Hoeveel woorden heeft de zin?"
+  },
+  "K-904": {
+    "title": "Lange en korte woorden",
+    "instruction": "Klap het woord. Hoeveel stukjes hoor je? Kleur het rondje.",
+    "printTitle": "Lange en korte woorden"
+  },
+  "K-915": {
+    "title": "Twee woorden, één nieuw woord",
+    "instruction": "Welke twee woorden zitten in dit woord? Zet twee kringen.",
+    "printTitle": "Twee woorden, één nieuw woord"
+  },
+  "K-912": {
+    "title": "Klankgroepen plakken, weglaten en wisselen",
+    "instruction": "Laat een stuk van het woord weg. Wat hoor je nog? Zet een kring.",
+    "printTitle": "Klankgroepen plakken, weglaten en wisselen"
+  },
+  "K-938": {
+    "title": "Verhaal, versje of weetjesboek?",
+    "instruction": "Is het een verhaal, een versje of iets uit een weetjesboek? Kleur het rondje.",
+    "printTitle": "Verhaal, versje of weetjesboek?"
+  },
+  "K-939": {
+    "title": "Sprookje, dierenverhaal of versje?",
+    "instruction": "Is het een sprookje, een dierenverhaal of een versje? Kleur het rondje.",
+    "printTitle": "Sprookje, dierenverhaal of versje?"
+  },
+  "K-941": {
+    "title": "Navertellen: begin, midden en eind",
+    "instruction": "Zet de plaatjes op volgorde: schrijf 1 tot en met 4. Vertel het verhaal.",
+    "printTitle": "Navertellen: begin, midden en eind"
+  },
+  "K-942": {
+    "title": "Wat is het probleem en hoe loopt het af?",
+    "instruction": "Wat gaat er mis? Zet een kring om het cijfer.",
+    "printTitle": "Wat is het probleem en hoe loopt het af?"
+  },
+  "K-943": {
+    "title": "Twee verhalen vergelijken",
+    "instruction": "Bij het eerste verhaal, het tweede of allebei? Kleur het rondje."
+  },
+  "K-944": {
+    "title": "Poppenkast: De Bremer stadsmuzikanten",
+    "instruction": "Luister goed. Welk dier zegt dat? Kleur het rondje.",
+    "printTitle": "Poppenkast: De Bremer stadsmuzikanten"
+  },
+  "K-908": {
+    "title": "Robottaal: het begin en de rest",
+    "instruction": "Plak het begin en de rest aan elkaar. Zet een kring om het plaatje.",
+    "printTitle": "Robottaal: het begin en de rest"
+  },
+  "K-916": {
+    "title": "Klanken plakken met blokjes",
+    "instruction": "Hoor je de klank vooraan of achteraan? Kleur het rondje.",
+    "printTitle": "Klanken plakken met blokjes"
+  },
+  "K-918": {
+    "title": "Is het een letter of een woord?",
+    "instruction": "Zoek de twee woorden in de rij. Zet er kringen om.",
+    "printTitle": "Is het een letter of een woord?"
+  },
+  "K-883": {
+    "title": "Zet de eerste letter erbij",
+    "instruction": "Hoe begint het woord? Schrijf de letter in het vakje.",
+    "printTitle": "Zet de eerste letter erbij"
+  },
+  "K-927": {
+    "title": "De vertelhand: wie, waar en wat gebeurde er?",
+    "instruction": "Vertel iets wat je hebt meegemaakt. Kleur een rondje bij elke vinger.",
+    "printTitle": "De vertelhand: wie, waar en wat gebeurde er?"
+  },
+  "K-928": {
+    "title": "Kijk eens wat ik heb: laten zien en vertellen",
+    "instruction": "Luister naar alle zinnen. Welk plaatje past precies? Zet een kring.",
+    "printTitle": "Kijk eens wat ik heb: laten zien en vertellen"
+  },
+  "K-931": {
+    "title": "Ik voel me …, omdat …",
+    "instruction": "Blij, boos, bang of verdrietig? Kleur het rondje.",
+    "printTitle": "Ik voel me …, omdat …"
+  },
+  "K-933": {
+    "title": "Kleurdictee: luister en kleur",
+    "instruction": "Luister naar de hele zin. Kleur alles in de goede kleur.",
+    "printTitle": "Kleurdictee: luister en kleur"
+  },
+  "K-929": {
+    "title": "Vragen, antwoorden en doorvragen",
+    "instruction": "Wat kun jij nu vragen? Zet een kring om het cijfer.",
+    "printTitle": "Vragen, antwoorden en doorvragen"
+  },
+  "K-930": {
+    "title": "Zachte stem, harde stem",
+    "instruction": "Fluisteren, gewoon praten of roepen? Kleur het rondje."
+  },
+  "K-932": {
+    "title": "Wie kan mij helpen? Ik vraag het",
+    "instruction": "Hoe vraag je om hulp? Zet een kring om het cijfer.",
+    "printTitle": "Wie kan mij helpen? Ik vraag het"
+  },
+  "K-875": {
+    "title": "Zeg het goed: één ei, twee eieren",
+    "instruction": "Luister naar het woord. Welk plaatje past precies? Zet een kring.",
+    "printTitle": "Zeg het goed: één ei, twee eieren"
+  },
+  "K-935": {
+    "title": "Lopen, sluipen, huppelen: doe het voor",
+    "instruction": "Luister en doe mee. Wie ben je? Zet een kring om het dier.",
+    "printTitle": "Lopen, sluipen, huppelen: doe het voor"
+  },
+  "K-937": {
+    "title": "Maak de zin langer: waar, wanneer, waarom?",
+    "instruction": "De zin wordt langer. Weet je nu waar, wanneer of waarom? Kleur het rondje.",
+    "printTitle": "Maak de zin langer: waar, wanneer, waarom?"
+  },
+  "K-945": {
+    "title": "Wat leren we uit het weetjesboek?",
+    "instruction": "Luister naar de weetjes. Welke zin klopt? Zet een kring om het cijfer.",
+    "printTitle": "Wat leren we uit het weetjesboek?"
+  },
+  "K-946": {
+    "title": "Plaatjes die iets uitleggen: bloem en boom",
+    "instruction": "Luister naar de vraag. Welk deel is het? Zet een kring om het cijfer.",
+    "printTitle": "Plaatjes die iets uitleggen: bloem en boom"
+  },
+  "K-947": {
+    "title": "Stap voor stap: een stappenplan",
+    "instruction": "Zet de stappen op volgorde: schrijf 1, 2, 3 en 4.",
+    "printTitle": "Stap voor stap: een stappenplan"
+  },
+  "K-948": {
+    "title": "Prentenboek, scherm of luisterboek?",
+    "instruction": "Past dit bij een boek, een scherm of een luisterboek? Kleur het rondje.",
+    "printTitle": "Prentenboek, scherm of luisterboek?"
+  },
+  "K-949": {
+    "title": "Wat wil de poster van mij?",
+    "instruction": "Wat wil de poster dat jij doet? Zet een kring om het cijfer.",
+    "printTitle": "Wat wil de poster van mij?"
+  },
+  "K-950": {
+    "title": "Wij zoeken het uit: vragen, kijken, vinden",
+    "instruction": "In een boek, zelf kijken of iemand vragen? Kleur het rondje.",
+    "printTitle": "Wij zoeken het uit: vragen, kijken, vinden"
+  },
+  "K-919": {
+    "title": "Mijn lievelingsboek, omdat …",
+    "instruction": "Teken je boek en het mooiste stuk. Zeg waarom je het zo mooi vindt."
+  },
+  "K-951": {
+    "title": "Zelf een boek kiezen en alleen lezen",
+    "instruction": "Kijk, blader en zoek een plek. Kleur bij elke stap een rondje.",
+    "printTitle": "Zelf een boek kiezen en alleen lezen"
+  },
+  "K-920": {
+    "title": "Dit heb ik meegemaakt: tekenen en schrijven",
+    "instruction": "Wie waren erbij, waar was het en wat gebeurde er? Teken en schrijf.",
+    "printTitle": "Dit heb ik meegemaakt: tekenen en schrijven"
   }
 }

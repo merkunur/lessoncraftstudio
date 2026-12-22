@@ -6,7 +6,10 @@
  * The student forms are printables like any worksheet (GET /api/quota/dl?kind=form, counted as a download); the
  * answer keys and the teacher pages are Teacher-only files (kind=teacher). A check is shown on its unit's page when
  * its status is live. */
-export interface CheckPart { part: number; lesson: number; title: string; type: string; tasks: number }
+/** `also`: the other lessons a part asks of (one part for the tables of 2, 5 and 10), each with its number and title */
+export interface CheckPart { part: number; lesson: number; title: string; type: string; tasks: number; also?: { lesson: number; title: string }[] }
+/** the title of a part with the lessons it also asks of */
+export const partTitle = (p: { title: string; also?: { title: string }[] }): string => [p.title, ...(p.also ?? []).map((x) => x.title)].join(' · ');
 export interface UnitCheck {
   unit: string;
   slug: string;
@@ -20,10 +23,11 @@ export interface UnitCheck {
 export type AssessmentUi = Record<string, string>;
 /** The year before school (grade K): a language may give any string a second wording under <key>_K (a check there is play and
  *  observation, not a test on paper). A language without such keys keeps its strings. */
-export const uiForGrade = (ui: AssessmentUi, grade: string): AssessmentUi => {
-  if (grade !== 'K') return ui;
+export const uiForGrade = (ui: AssessmentUi, grade: string, subject = ''): AssessmentUi => {
   const out = { ...ui };
-  for (const k of Object.keys(ui)) if (k.endsWith('_K') && ui[k.slice(0, -2)] != null) out[k.slice(0, -2)] = ui[k];
+  // (fr-units-1, 2026-12-22) … and one for a subject (<key>_literacy: other words and sentences, no numbers), or for a grade's subject (<key>_1_literacy)
+  const tails = [subject && `_${subject}`, grade === 'K' && '_K', subject && `_${grade}_${subject}`].filter(Boolean) as string[];
+  for (const t of tails) for (const k of Object.keys(ui)) if (k.endsWith(t) && ui[k.slice(0, -t.length)] != null) out[k.slice(0, -t.length)] = ui[k];
   return out;
 };
 
@@ -65,7 +69,7 @@ export const checkFormHref = (locale: string, unitId: string, form: 'a' | 'b') =
 export const YEAR_LOCALES = ['en', 'de', 'sv', 'fr', 'nl', 'no'] as const;
 export const YEAR_TIMES = ['beginning', 'middle', 'end'] as const;
 export type YearTime = (typeof YEAR_TIMES)[number];
-export interface YearPart { part: number; unit: string; unitSlug: string; lesson: number; key: string; title: string; type: string; tasks: number }
+export interface YearPart { part: number; unit: string; unitSlug: string; lesson: number; key: string; title: string; type: string; tasks: number; also?: { lesson: number; title: string }[] }
 export interface YearCheck {
   id: string;
   grade: string;
@@ -107,7 +111,7 @@ export async function getYearPage(locale: string, slug: string): Promise<YearPag
  * the steps in order and stops where the child stops; the step names the unit and lesson to start at. Their files lie where a
  * unit check's lie (checks/<id>/…). English and German (Stage F-5b); a page shows a live check, and there is no page while it is not. */
 export const PLACEMENT_LOCALES = ['en', 'de', 'sv', 'fr', 'nl', 'no'] as const;
-export interface PlacementStep { step: number; unit: string; unitSlug: string; lesson: number; key: string; title: string; type: string; grade: string; tasks: number }
+export interface PlacementStep { step: number; unit: string; unitSlug: string; lesson: number; key: string; title: string; type: string; grade: string; tasks: number; also?: { lesson: number; title: string }[] }
 export interface PlacementCheck {
   id: string;
   path: string;

@@ -14,7 +14,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
-import { AssessmentUi, UnitCheck, checkFormHref, listedPlacement, listedYearPages } from '@/lib/assessments';
+import { AssessmentUi, UnitCheck, checkFormHref, listedPlacement, listedYearPages, partTitle } from '@/lib/assessments';
 import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, fill, getUnitUi } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
 
@@ -29,7 +29,8 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
   const yearPages = await listedYearPages(locale);
   // (Stage C-3) the live placement checks
   const placement = await listedPlacement(locale);
-  const gradeLabel = (g: string) => (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
+  const gradeLabel = (g: string) => ui[`gradeName_${g}`] ?? (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
+  const checkName = (u: Unit) => fill(ui[`hubCheckName_${u.grade}`] ?? ui.hubCheckName, { unit: u.title });
   const subjectLabel = (s: string) => unitUi?.[`subject_${s}`] || s;
   const url = canonicalUrl(localePath(locale, 'assessments'));
   const tasksOf = (c: UnitCheck) => c.parts.reduce((n, p) => n + p.tasks, 0);
@@ -63,7 +64,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
         '@type': 'ListItem',
         position: i + 1,
         url: `${canonicalUrl(localePath(locale, 'units', r.unit.slug))}#unit-check`,
-        name: fill(ui.hubCheckName, { unit: r.unit.title }),
+        name: checkName(r.unit),
       })),
     },
   };
@@ -99,7 +100,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
             <p className="un-hub-lead">{ui.yearHubLead}</p>
             <ul className="un-hub-year">
               {yearPages.map((p) => (
-                <li key={p.slug}><a href={`/${locale}/assessments/${p.slug}`}>{fill(ui.yearHubLink, { grade: ui[`yearGrade_${p.grade}`], subject: ui[`yearSubject_${p.subject}`] })}</a></li>
+                <li key={p.slug}><a href={`/${locale}/assessments/${p.slug}`}>{fill(ui[`yearHubLink_${p.grade}`] ?? ui.yearHubLink, { grade: ui[`yearGrade_${p.grade}`], subject: ui[`yearSubject_${p.subject}`] })}</a></li>
               ))}
             </ul>
           </section>
@@ -124,11 +125,11 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
                 <ol className="un-hub-units">
                   {s.rows.map(({ check, unit }) => (
                     <li key={unit.id} className="un-hub-unit">
-                      <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${unit.slug}#unit-check`}>{fill(ui.hubCheckName, { unit: unit.title })}</a></h4>
+                      <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${unit.slug}#unit-check`}>{checkName(unit)}</a></h4>
                       <p className="un-hub-unit-facts">
                         {[fill(ui.hubFactParts, { n: check.parts.length }), tasks(tasksOf(check)), fill(ui.hubFactPages, { pages: pages(check.forms.A.pages) })].join(' · ')}
                       </p>
-                      <p className="un-hub-unit-lessons">{fill(ui.hubCheckParts, { list: check.parts.map((p) => p.title).join(' · ') })}</p>
+                      <p className="un-hub-unit-lessons">{fill(ui.hubCheckParts, { list: check.parts.map(partTitle).join(' · ') })}</p>
                       <p className="un-check-files">
                         <a className="un-check-btn un-check-btn-line" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA}</a>
                         <a className="un-check-btn un-check-btn-line" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB}</a>

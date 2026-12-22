@@ -130,6 +130,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "MM.M5.28",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.30",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
+   "by": "authored"
+  },
   "K:estimate-with-hands-and-feet": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -306,6 +321,26 @@
    ],
    "by": "authored"
   },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "MM.M5.14",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.15",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.19",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
+   "by": "authored"
+  },
   "K:numbers-around-us": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -320,6 +355,16 @@
     {
      "id": "MM.M5.7",
      "rel": "prepares",
+     "grade": "M5"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "MM.M5.18",
+     "rel": "teaches",
      "grade": "M5"
     }
    ],
@@ -525,6 +570,21 @@
    ],
    "by": "authored"
   },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "MM.M5.20",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "MM.M5.21",
+     "rel": "teaches",
+     "grade": "M5"
+    }
+   ],
+   "by": "authored"
+  },
   "K:before-after-back": {
    "rows": [
     {
@@ -707,6 +767,21 @@
     },
     {
      "id": "M.CP.55",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:draw-with-a-ruler": {
+   "rows": [
+    {
+     "id": "MM.M5.27",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "M.CP.58",
      "rel": "prepares",
      "grade": "1"
     }
@@ -1282,8 +1357,58 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:ruler-and-alignment": {
+   "rows": [
+    {
+     "id": "M.CP.56",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.57",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.58",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "M.CP.61",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.62",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.65",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:code-a-path": {
+   "rows": [
+    {
+     "id": "M.CP.66",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:ordinal-numbers": {
@@ -1340,6 +1465,16 @@
    "rows": [
     {
      "id": "M.CP.29",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "M.CP.30",
      "rel": "teaches",
      "grade": "1"
     }
@@ -1495,6 +1630,46 @@
    ],
    "by": "authored"
   },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "M.CP.49",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.50",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.51",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "M.CP.52",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "M.CP.63",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:days-months-seasons": {
    "rows": [
     {
@@ -1567,6 +1742,46 @@
   },
   "1:units-give-different-numbers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "M.CP.32",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.36",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.37",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.38",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "M.CP.39",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "M.CP.40",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:time-read": {
@@ -1767,6 +1982,16 @@
    ],
    "by": "authored"
   },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "M.CP.31",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:time-set-hands": {
    "rows": [
     {
@@ -1860,6 +2085,16 @@
    ],
    "by": "authored"
   },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "M.CP.16",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:bonds-to-100": {
    "rows": [
     {
@@ -1920,10 +2155,50 @@
    ],
    "by": "authored"
   },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "M.CE1.26",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:number-line-not-from-zero": {
    "rows": [
     {
      "id": "M.CE1.10",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:ordinal-numbers-to-100": {
+   "rows": [
+    {
+     "id": "M.CE1.11",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.12",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.13",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.14",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.15",
      "rel": "teaches",
      "grade": "2"
     }
@@ -1949,6 +2224,41 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "M.CE1.69",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.71",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.75",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "M.CE1.72",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.74",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:draw-shapes-on-grid": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -1971,6 +2281,21 @@
     {
      "id": "M.CE1.22",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:add-9-19-29": {
+   "rows": [
+    {
+     "id": "M.CE1.31",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.32",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2313,6 +2638,16 @@
    ],
    "by": "authored"
   },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "M.CE1.58",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:convert-money-time-units": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2457,6 +2792,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "M.CE1.35",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "M.CE1.30",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:scaled-pictograph": {
    "rows": [
     {
@@ -2525,6 +2880,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "M.CE1.18",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "M.CE1.21",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:fraction-of-a-set": {
    "rows": [
     {
@@ -2579,6 +2949,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:program-a-path": {
+   "rows": [
+    {
+     "id": "M.CE1.80",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:tangram-orientation": {
    "rows": [
     {
@@ -2598,6 +2978,21 @@
     },
     {
      "id": "M.CE2.6",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:compare-order-to-10000": {
+   "rows": [
+    {
+     "id": "M.CE2.8",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.9",
      "rel": "teaches",
      "grade": "3"
     }
@@ -2821,6 +3216,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "M.CE2.51",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.52",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.53",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weights-benchmarks-weighing": {
    "rows": [
     {
@@ -2831,6 +3246,31 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "M.CE2.45",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.46",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.47",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.48",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
   },
   "3:weight-word-problems": {
    "rows": [
@@ -2847,8 +3287,48 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "M.CE2.37",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.40",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.41",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "M.CE2.54",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.55",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.56",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:quantity-and-price": {
@@ -3047,6 +3527,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:two-way-table": {
+   "rows": [
+    {
+     "id": "M.CE2.76",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:unit-squares": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3190,6 +3680,26 @@
   },
   "3:circles-with-compass": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:construction-program": {
+   "rows": [
+    {
+     "id": "M.CE2.67",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.70",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "M.CE2.71",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:partition-equal-areas": {
@@ -3370,6 +3880,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.9",
+     "rel": "prepares",
+     "grade": "M5"
+    },
+    {
      "id": "C1.0.7",
      "rel": "prepares",
      "grade": "P"
@@ -3540,6 +4055,16 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.32",
+     "rel": "prepares",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.33",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "ML.M3.24",
      "rel": "teaches",
      "grade": "P"
@@ -3558,6 +4083,11 @@
      "id": "F.CP.33",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.38",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -3612,6 +4142,11 @@
     {
      "id": "ML.M4.7",
      "rel": "prepares",
+     "grade": "M4"
+    },
+    {
+     "id": "ML.M4.13",
+     "rel": "teaches",
      "grade": "M4"
     },
     {
@@ -3703,6 +4238,11 @@
      "id": "F.CP.51",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M4.2",
+     "rel": "teaches",
+     "grade": "M4"
     },
     {
      "id": "ML.M3.2",
@@ -3938,6 +4478,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M4.19",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
      "id": "ML.M3.11",
      "rel": "prepares",
      "grade": "P"
@@ -4000,6 +4545,11 @@
      "id": "F.CP.47",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.8",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -4019,6 +4569,11 @@
      "id": "F.CP.49",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.17",
+     "rel": "teaches",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -4192,6 +4747,16 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.25",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M5.13",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "ML.M3.20",
      "rel": "prepares",
      "grade": "P"
@@ -4328,6 +4893,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M4.12",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
      "id": "C1.0.6",
      "rel": "teaches",
      "grade": "P"
@@ -4446,6 +5016,11 @@
      "grade": "1"
     },
     {
+     "id": "ML.M5.10",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
      "id": "C1.5.1.M4.4",
      "rel": "prepares",
      "grade": "P"
@@ -4554,6 +5129,11 @@
      "id": "F.CP.35",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M4.32",
+     "rel": "teaches",
+     "grade": "M4"
     },
     {
      "id": "ML.M3.24",
@@ -4812,6 +5392,11 @@
      "grade": "M5"
     },
     {
+     "id": "ML.M4.5",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
      "id": "ML.M3.5",
      "rel": "teaches",
      "grade": "P"
@@ -4895,6 +5480,16 @@
      "id": "F.CP.27",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.32",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M4.33",
+     "rel": "teaches",
+     "grade": "M4"
     }
    ],
    "by": "authored"
@@ -4905,6 +5500,16 @@
      "id": "F.CP.2",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.1",
+     "rel": "teaches",
+     "grade": "M5"
+    },
+    {
+     "id": "ML.M4.1",
+     "rel": "teaches",
+     "grade": "M4"
     }
    ],
    "by": "authored"
@@ -5289,6 +5894,11 @@
      "id": "F.CP.61",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "ML.M5.5",
+     "rel": "prepares",
+     "grade": "M5"
     }
    ],
    "by": "authored"
@@ -5424,6 +6034,11 @@
     },
     {
      "id": "ML.M4.28",
+     "rel": "teaches",
+     "grade": "M4"
+    },
+    {
+     "id": "ML.M4.29",
      "rel": "teaches",
      "grade": "M4"
     }
@@ -5797,6 +6412,11 @@
      "id": "F.CP.52",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F.CE1.48",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -5881,6 +6501,11 @@
     {
      "id": "F.CE1.53",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.28",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -6227,6 +6852,11 @@
     },
     {
      "id": "F.CE1.56",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.10",
      "rel": "prepares",
      "grade": "2"
     }
@@ -6628,12 +7258,12 @@
     },
     {
      "id": "F.CE1.3",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
      "id": "F.CE1.50",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -6749,7 +7379,7 @@
     },
     {
      "id": "F.CE1.53",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -6834,6 +7464,11 @@
      "id": "F.CP.25",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F.CE1.19",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -6851,7 +7486,7 @@
     },
     {
      "id": "F.CE1.25",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -6868,6 +7503,16 @@
      "id": "F.CE1.27",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F.CE1.25",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.23",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -6882,6 +7527,16 @@
     {
      "id": "F.CE1.13",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.8",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.47",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -6909,7 +7564,7 @@
    "rows": [
     {
      "id": "F.CE1.13",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -6919,6 +7574,11 @@
     },
     {
      "id": "F.CE1.11",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.8",
      "rel": "teaches",
      "grade": "2"
     }
@@ -6947,7 +7607,7 @@
    "rows": [
     {
      "id": "F.CE1.8",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -7029,6 +7689,17 @@
    ],
    "by": "authored"
   },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goal stands in the moral and civic education programme of this registry, which is mapped in a file of its own; the French programme for CE1 does not ask how words work on another person"
+  },
   "2:when-and-where-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7102,8 +7773,34 @@
      "id": "F.CP.58",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "F.CE1.49",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.22",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "by": "authored"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "by": "authored"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "by": "authored"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
    "by": "authored"
   },
   "2:hear-r-after-vowel": {
@@ -7180,6 +7877,26 @@
    ],
    "by": "authored"
   },
+  "2:sentence-dictation": {
+   "rows": [
+    {
+     "id": "F.CE1.21",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.49",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE2.19",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:synonyms": {
    "rows": [
     {
@@ -7216,6 +7933,11 @@
      "id": "F.CE1.48",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F.CE1.40",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -7236,7 +7958,7 @@
    "rows": [
     {
      "id": "F.CE1.57",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     },
     {
@@ -7260,7 +7982,7 @@
     },
     {
      "id": "F.CE1.58",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -7272,6 +7994,11 @@
      "id": "F.CE2.51",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "F.CE1.59",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -7340,7 +8067,7 @@
     },
     {
      "id": "F.CE1.56",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -7442,6 +8169,11 @@
      "id": "F.CE1.41",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "F.CE1.46",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -7454,7 +8186,7 @@
    "rows": [
     {
      "id": "F.CE1.46",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -7513,7 +8245,12 @@
     },
     {
      "id": "F.CE1.28",
-     "rel": "teaches",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.47",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -7575,6 +8312,11 @@
    "rows": [
     {
      "id": "F.CE1.11",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.12",
      "rel": "teaches",
      "grade": "2"
     }
@@ -7601,12 +8343,12 @@
    "rows": [
     {
      "id": "F.CE1.13",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
      "id": "F.CE1.15",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -7632,7 +8374,7 @@
    "rows": [
     {
      "id": "F.CE1.13",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -7651,7 +8393,7 @@
    "rows": [
     {
      "id": "F.CE1.33",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -7668,6 +8410,11 @@
      "id": "QM.2.A1",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "F.CE1.12",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -7704,12 +8451,12 @@
    "rows": [
     {
      "id": "F.CE1.36",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
      "id": "F.CE1.35",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -7741,6 +8488,14 @@
   },
   "2:spoken-and-written-language": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -7889,6 +8644,16 @@
      "id": "F.CP.23",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "F.CE1.14",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.16",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -8004,7 +8769,7 @@
    "rows": [
     {
      "id": "F.CE1.33",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "2"
     },
     {
@@ -8031,6 +8796,14 @@
   },
   "3:closed-open-syllables": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "by": "authored"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
    "by": "authored"
   },
   "3:accents-in-closed-syllables": {
@@ -8145,6 +8918,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "by": "authored"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "by": "authored"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "by": "authored"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "by": "authored"
+  },
   "3:adding-endings-spelling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8169,6 +8958,21 @@
    "by": "authored"
   },
   "3:dictation": {
+   "rows": [
+    {
+     "id": "F.CE2.19",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F.CE2.41",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sentence-dictation": {
    "rows": [
     {
      "id": "F.CE2.19",
@@ -8252,6 +9056,16 @@
      "id": "F.CE2.37",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F.CE1.39",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F.CE1.40",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -8935,6 +9749,30 @@
    ],
    "by": "authored"
   },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "by": "authored"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "by": "authored"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "by": "authored"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "by": "authored"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "by": "authored"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "by": "authored"
+  },
   "3:past-tense-verbs": {
    "rows": [
     {
@@ -8953,6 +9791,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
    "by": "authored"
   },
   "3:perfect-tense": {
@@ -9002,6 +9844,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
    "by": "authored"
   },
   "3:predicate": {
@@ -9145,6 +9991,10 @@
   },
   "3:comparing-adjectives-adverbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
    "by": "authored"
   },
   "3:adjective-suffixes-ig-lich": {
@@ -9426,6 +10276,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
+   "by": "authored"
+  },
   "3:chapters-scenes-stanzas": {
    "rows": [
     {
@@ -9556,6 +10410,11 @@
      "id": "F.CE2.29",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "F.CE1.39",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"

@@ -982,6 +982,15 @@
     }
    ],
    "why": "reads a piece of news, answers who, what, where, when and why and writes one"
+  },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how a sentence makes the listener feel, finds the kinder way to say the same thing and rewrites hard sentences."
   }
  }
 }

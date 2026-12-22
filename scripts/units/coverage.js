@@ -63,6 +63,7 @@ function measure(F) {
     const g = String(plan.grade);
     const weeks = new Set();
     for (const r of plan.units) for (let w = r.from; w <= r.to; w++) weeks.add(w);
+    for (const f of plan.free || []) weeks.add(f.week);   // a planned school year names its free weeks (pacing.js)
     const holes = []; for (let w = 1; w <= plan.weeks; w++) if (!weeks.has(w)) holes.push(w);
     // A PRESCHOOL THEME plan (Stage D-4, plan decision 5): a theme has no unit check and no checks of the year; its
     // measure is the OBSERVATION CHECKLIST, which every block of the theme must carry a line for. Preschool has no sub

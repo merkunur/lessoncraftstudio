@@ -139,6 +139,9 @@ function partOf(unitId, p, rank, extra) {
 function days(plan) {
   let day = 0;
   const rows = [];
+  // a planned school year (units/pacing.js, Dutch rekenen 2026-12-22) names the week of its middle check: taught = the units
+  // that end before that week, counted in weeks
+  if (plan.free) return { rows: plan.units.map((r) => ({ unit: r.id, from: r.from, to: r.to, last: r.to })), of: 2 * (plan.free.find((f) => f.what === 'middle').week - 1) };
   for (const r of plan.units) {
     const u = units.get(r.id); if (!u) continue;
     for (const l of u.lessons) day += l.days || 2;

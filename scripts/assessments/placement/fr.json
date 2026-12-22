@@ -1,0 +1,329 @@
+{
+ "$comment": "The blueprint of the placement checks (fr). DRAFTED by scripts/assessments/placement/draft.js from its STEPS, the units (units.fr.json) and the live unit checks (checks.fr.json); read by build-checks.js --placement. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop, with a reason).",
+ "locale": "fr",
+ "rules": {
+  "order": "steps in teaching order: grade, the unit's place in its plan, the lesson",
+  "alternates": "the other lessons of the step's unit that teach the same skill (the same point before \"#\")",
+  "stop": "stop after the first step in which the child misses two tasks, or the only task of a one-task step"
+ },
+ "checks": [
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "evaluation-de-positionnement-nombres",
+   "grades": [
+    "K",
+    "1",
+    "2"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "frk-denombrer-jusqu-a-10",
+     "lesson": "K:count-how-many#denombrer-jusqu-a-10",
+     "n": 5,
+     "title": "Compter et écrire combien",
+     "type": "K-006",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:count-how-many",
+       "n": 2,
+       "title": "Compter et entourer le bon nombre",
+       "type": "K-002"
+      }
+     ]
+    },
+    {
+     "unit": "frk-comparer-des-quantites",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Faire des paires : plus, moins ou autant",
+     "type": "K-641",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites",
+       "n": 2,
+       "title": "Plus ou moins ?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:compare-groups#comparer-des-quantites-3",
+       "n": 5,
+       "title": "Colorier le plus grand nombre",
+       "type": "K-606"
+      }
+     ]
+    },
+    {
+     "unit": "frk-suite-des-nombres",
+     "lesson": "K:count-forward-missing",
+     "n": 1,
+     "title": "Les nombres manquants sur la bande numérique",
+     "type": "K-019",
+     "grade": "K"
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-20",
+     "lesson": "K:count-forward-missing#nombres-jusqu-a-20",
+     "n": 7,
+     "title": "Les nombres manquants jusqu’à 20",
+     "type": "K-020",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:hundreds-chart#nombres-jusqu-a-100",
+     "n": 4,
+     "title": "Le tableau des nombres jusqu’à 99",
+     "type": "G1-129",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:skip-counting",
+     "n": 5,
+     "title": "Compter de 10 en 10, de 5 en 5, de 2 en 2",
+     "type": "G1-123",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:compare-order-two-digit",
+     "n": 7,
+     "title": "Comparer et ranger les nombres à deux chiffres",
+     "type": "G1-137",
+     "grade": "1"
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 7,
+     "title": "Comparer et ranger les nombres à trois chiffres",
+     "type": "G2-219",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "evaluation-de-positionnement-additions-soustractions",
+   "grades": [
+    "K",
+    "1",
+    "2"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "frk-composer-decomposer",
+     "lesson": "K:number-bonds-k#composer-decomposer-6",
+     "n": 8,
+     "title": "Les compléments à 10",
+     "type": "K-274",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer",
+       "n": 2,
+       "title": "Les compléments à 6 et à 7",
+       "type": "K-414"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-5",
+       "n": 6,
+       "title": "Combien sont cachés sous le gobelet ?",
+       "type": "K-635"
+      },
+      {
+       "lesson": "K:number-bonds-k#composer-decomposer-8",
+       "n": 10,
+       "title": "Colorier les parties, trouver le tout",
+       "type": "K-276"
+      }
+     ]
+    },
+    {
+     "unit": "frk-problemes",
+     "lesson": "K:combine-groups",
+     "n": 1,
+     "title": "Combien en tout ?",
+     "type": "K-028",
+     "grade": "K"
+    },
+    {
+     "unit": "fr1-nombres-jusqu-a-10",
+     "lesson": "1:subtract-cross-out",
+     "n": 4,
+     "title": "Retirer : barrer et soustraire",
+     "type": "G1-104",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition",
+     "n": 1,
+     "title": "D’abord jusqu’à la dizaine",
+     "type": "G1-439",
+     "grade": "1"
+    },
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition-2",
+     "n": 1,
+     "title": "Calcul mental : additions et soustractions jusqu’à 20",
+     "type": "G1-216",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:fluency-within-20#tables-addition-3",
+     "n": 2,
+     "title": "Soustraire en passant par la dizaine",
+     "type": "G1-556",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-tables-addition",
+     "lesson": "1:fact-families#tables-addition-2",
+     "n": 4,
+     "title": "Familles d’opérations jusqu’à 20",
+     "type": "G1-220",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "evaluation-de-positionnement-numeration",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fr1-nombres-jusqu-a-100",
+     "lesson": "1:tens-and-ones#nombres-jusqu-a-100-2",
+     "n": 2,
+     "title": "Dizaines et unités",
+     "type": "G1-120",
+     "grade": "1"
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 3,
+     "title": "Centaines, dizaines, unités",
+     "type": "G2-222",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:expanded-form-digit-value#nombres-jusqu-a-1000",
+     "n": 5,
+     "title": "Décomposer et recomposer les nombres",
+     "type": "G2-401",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-nombres-jusqu-a-1000",
+     "lesson": "2:round-to-ten",
+     "n": 9,
+     "title": "Encadrer entre deux dizaines, arrondir",
+     "type": "G2-346",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-calcul-pose-1000",
+     "lesson": "2:hundred-more-less",
+     "n": 1,
+     "title": "100 de plus, 100 de moins",
+     "type": "G2-226",
+     "grade": "2"
+    },
+    {
+     "unit": "fr3-nombres-jusqu-a-10000",
+     "lesson": "3:compare-4-digit",
+     "n": 2,
+     "title": "Comparer les nombres à quatre chiffres",
+     "type": "G3-325",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "evaluation-de-positionnement-tables-de-multiplication",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "fr2-multiplication",
+     "lesson": "2:arrays",
+     "n": 2,
+     "title": "Lignes et colonnes",
+     "type": "G2-212",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-multiplication",
+     "lesson": "3:times-tables",
+     "n": 7,
+     "title": "Les tables de 2, de 5 et de 10",
+     "type": "G3-364",
+     "grade": "2"
+    },
+    {
+     "unit": "fr3-tables-multiplication",
+     "lesson": "3:times-tables#tables-multiplication-5",
+     "n": 7,
+     "title": "Multiplier par 10 et par des dizaines entières",
+     "type": "G3-491",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#tables-multiplication-2",
+       "n": 3,
+       "title": "Les tables de 6 et de 7, avec des astuces",
+       "type": "G3-402"
+      },
+      {
+       "lesson": "3:times-tables#tables-multiplication-3",
+       "n": 4,
+       "title": "Les tables de 8 et de 9",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#tables-multiplication-6",
+       "n": 8,
+       "title": "Décomposer une multiplication difficile",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-division",
+     "lesson": "3:mult-div-relationship",
+     "n": 3,
+     "title": "Le facteur manquant et les familles",
+     "type": "G3-312",
+     "grade": "3"
+    }
+   ]
+  }
+ ],
+ "rulings": {}
+}

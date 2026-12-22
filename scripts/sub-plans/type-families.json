@@ -1180,6 +1180,39 @@
   "G1-964": {
    "family": "pre-writing"
   },
+  "G1-967": {
+   "family": "sight-words"
+  },
+  "G2-051": {
+   "family": "spelling-rules"
+  },
+  "G2-052": {
+   "family": "spelling-rules"
+  },
+  "G2-054": {
+   "family": "sentence-building"
+  },
+  "G2-055": {
+   "family": "verb-forms"
+  },
+  "G2-056": {
+   "family": "verb-forms"
+  },
+  "G2-058": {
+   "family": "picture-writing"
+  },
+  "G2-059": {
+   "family": "verb-forms"
+  },
+  "G2-060": {
+   "family": "verb-forms"
+  },
+  "G2-061": {
+   "family": "synonyms"
+  },
+  "G2-062": {
+   "family": "capitals-punctuation"
+  },
   "G2-207": {
    "family": "number-charts"
   },
@@ -1650,6 +1683,9 @@
   "G2-383": {
    "family": "sink-or-float"
   },
+  "G2-384": {
+   "family": "cursive-writing"
+  },
   "G2-385": {
    "family": "cursive-writing"
   },
@@ -1889,6 +1925,10 @@
   "G2-652": {
    "family": "picture-vocabulary"
   },
+  "G2-653": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-655": {
    "family": "feelings"
   },
@@ -1900,6 +1940,14 @@
   },
   "G2-659": {
    "family": "feelings"
+  },
+  "G2-660": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G2-666": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G2-673": {
    "family": "write-the-word"
@@ -2001,6 +2049,10 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-711": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-712": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -2088,8 +2140,15 @@
   "G2-755": {
    "family": "science-sequence"
   },
+  "G2-887": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G2-900": {
    "family": "science-sort"
+  },
+  "G2-919": {
+   "family": "write-the-word"
   },
   "G2-971": {
    "family": "graphing-data"
@@ -2099,6 +2158,9 @@
   },
   "G2-982": {
    "family": "feelings"
+  },
+  "G2-983": {
+   "family": "word-classes"
   },
   "G3-033": {
    "family": "reading-comprehension",
@@ -2167,6 +2229,9 @@
   "G3-241": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-261": {
+   "family": "verb-forms"
   },
   "G3-301": {
    "family": "arrays-multiplication"
@@ -2455,6 +2520,13 @@
   },
   "G3-422": {
    "family": "science-match"
+  },
+  "G3-442": {
+   "family": "odd-one-out"
+  },
+  "G3-465": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-481": {
    "family": "number-lines"

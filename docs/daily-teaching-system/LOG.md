@@ -3007,3 +3007,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - fr, nl, no titles and descriptions of new pages: `lib/locale-head.js` (sentences, class always named). Old pages keep theirs.
 - New points get their place with `stage-p/publish/order-put.js`. On-screen checks: compare the pictures they load with the server (de, en, sv: 0 missing).
 - In review or fix round: nl groep 4 taal (855), fr maths CP-CE2 (1,110), fr grande section year (88 lessons).
+
+## 2026-12-22 (8) — PARALLEL ROUND 10 (the Swedish year online)
+- Readers: 300 live in each of sv, fr, no, nl (unchanged). Release 040ee3eee live: Swedish 178 units and 1,124 lessons (were 102 and 565), 142 of 142 unit checks, förskoleklass, NO/SO/idrott, 36 preschool theme weeks; no old address lost; identity 287 of 287.
+- Pages live: Dutch groep 4 (yjc, 855), French CE2 (yid, 1,365), Norwegian 2. trinn (ykc, 990). 96 Swedish pages renewed in place; 9 had lost teaching text or meter script: restored (audit 0 and 0).
+- OWED: teacher files and screen forms of the new Swedish units are not on the server yet (`stage-p/progress/publish-todo.md`): 77 units and 15 sub plans answer 404 on their downloads until then.
+- A picture read when a card table is BUILT stops the server's load test: give such entries a getter (`get html() { … }`, fr.lit-k-checks.js).
+- Curricula builds in the clean copy need `out/curricula` (sources cache), else they fetch from the web and change dates; gates-10: 4 failures, all PC-only.
+- In fix round: nl maths checks (years 46-47 weeks → 40), nl groep 3 taal year. In review: nl groep 2 maths pages, fr CE2 year. Building: fr GS + CP world, nl groep 2 taal, sv last lessons.

@@ -12,7 +12,7 @@ import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, UnitPlan, UnitUi, fill, planFile, preschoolTexts } from '@/lib/units';
+import { THEME_SUBJECT, UnitPlan, UnitUi, fill, planFile, planLessonTitle, planRows, preschoolTexts } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
 import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
@@ -75,20 +75,25 @@ export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale
         <header className="un-head">
           <p className="un-eyebrow">{[gradeLabel, subjectLabel, say('planEyebrow')].join(' · ')}</p>
           <h1 className="un-title un-title-wide">{plan.title}</h1>
-          <p className="un-hub-lead">{fill(theme && ui.themePlanLead ? ui.themePlanLead : say('planLead'), { units: plan.units.length, lessons, weeks: plan.weeks })}</p>
-          <p className="un-plan-honest">{theme && ui.themePlanHonest ? ui.themePlanHonest : over ? over : say('planHonest')}</p>
+          <p className="un-hub-lead">{fill(theme && ui.themePlanLead ? ui.themePlanLead : plan.free ? ui.planLeadYear : say('planLead'), { units: plan.units.length, lessons, weeks: plan.free ? plan.weeks - plan.free.length : plan.weeks, free: (plan.free || []).length })}</p>
+          <p className="un-plan-honest">{theme && ui.themePlanHonest ? ui.themePlanHonest : plan.free ? ui.planHonestYear : over ? over : say('planHonest')}</p>
         </header>
 
         <section aria-labelledby="un-plan-table-title">
           <h2 id="un-plan-table-title" className="un-lessons-title">{say('planTableTitle')}</h2>
           <ol className={theme ? "un-plan un-plan-months" : "un-plan"}>
-            {plan.units.map((r) => (
+            {planRows(plan, ui).map((x) => ('free' in x ? (
+              <li key={`w${x.from}`} className="un-plan-row un-plan-free">
+                <p className="un-plan-weeks">{weekText(x)}</p>
+                <p className="un-plan-free-text">{x.free}</p>
+              </li>
+            ) : [x.unit].map((r) => (
               <li key={r.id} className="un-plan-row">
                 <p className="un-plan-weeks">{choice ? fill(r.weeks === 1 ? ui.factWeek : ui.factWeeks, { n: r.weeks }) : weeksOf(r)}</p>
                 <div className="un-plan-body">
                   <h3 className="un-plan-unit"><a href={`/${locale}/units/${r.slug}`}>{r.title}</a></h3>
                   <ol className="un-plan-lessons" aria-label={ui.planColLessons}>
-                    {r.lessons.map((t, i) => <li key={i}>{t}</li>)}
+                    {r.lessons.map((t, i) => <li key={i}>{planLessonTitle(r, i + 1, ui)}</li>)}
                   </ol>
                   {r.standards.length ? (
                     <p className="un-plan-standards">
@@ -98,7 +103,7 @@ export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale
                   ) : null}
                 </div>
               </li>
-            ))}
+            ))))}
           </ol>
         </section>
 

@@ -8,7 +8,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Langage oral GS : se présenter, écouter, parler | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour se présenter, reconnaître son prénom, écouter les bruits, jouer avec sa voix, fixer les règles de parole.",
+   "metaDescription": "Français GS : 12 séances en {W} semaines pour se présenter, reconnaître son prénom, écouter les bruits, jouer avec sa voix, fixer les règles de parole.",
    "weeks": 2,
    "points": [
     {
@@ -81,7 +81,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Graphisme GS : tenue du crayon, lignes et ponts | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour s'installer, tenir son crayon, puis tracer lignes droites, lignes brisées, vagues et ponts.",
+   "metaDescription": "Français GS : 8 séances en {W} semaines pour s'installer, tenir son crayon, puis tracer lignes droites, lignes brisées, vagues et ponts.",
    "weeks": 2,
    "points": [
     {
@@ -136,7 +136,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Phonologie GS : les syllabes | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour compter les mots, scander et classer les syllabes, puis en enlever, en ajouter, en inverser une.",
+   "metaDescription": "Français GS : 12 séances en {W} semaines pour compter les mots, scander et classer les syllabes, puis en enlever, en ajouter, en inverser une.",
    "weeks": 3,
    "points": [
     {
@@ -206,7 +206,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Vocabulaire GS : catégories et contraires | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour dire les mots du corpus, les ranger par catégorie, trouver l'intrus et les contraires, mimer des verbes.",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour dire les mots du corpus, les ranger par catégorie, trouver l'intrus et les contraires, mimer des verbes.",
    "weeks": 2,
    "points": [
     {
@@ -291,7 +291,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Compréhension GS : écouter une histoire | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour ouvrir un album, dire qui fait quoi, ordonner les images, nommer les émotions des personnages.",
+   "metaDescription": "Français GS : 16 séances en {W} semaines pour ouvrir un album, dire qui fait quoi, ordonner les images, nommer les émotions des personnages.",
    "weeks": 3,
    "points": [
     {
@@ -366,6 +366,7 @@
       "G1-687"
      ],
      "id": "j-ecoute-et-je-reponds",
+     "hint": "niveau 1 seulement : les niveaux 2 et 3 font cocher des phrases à lire",
      "title": "J'écoute une histoire et je réponds",
      "kind": "sibling",
      "line": "ML.M5.25 ML.M5.13"
@@ -379,7 +380,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Phonologie GS : comptines et rimes | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour dire des comptines, trouver des rimes, distinguer poule et boule et bien prononcer s, ch, br, bl.",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour dire des comptines, trouver des rimes, distinguer poule et boule et bien prononcer s, ch, br, bl.",
    "weeks": 2,
    "points": [
     {
@@ -459,7 +460,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "GS : l'alphabet et les trois écritures | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour nommer les lettres, relier capitale, scripte et cursive, ne plus confondre b et d.",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour nommer les lettres, relier capitale, scripte et cursive, ne plus confondre b et d.",
    "weeks": 3,
    "points": [
     {
@@ -542,7 +543,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Écriture cursive GS : lettres et premiers mots | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour tracer des boucles, puis e, l, i, u, t, c, a, o, m, n, attacher deux lettres, écrire son prénom.",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour tracer des boucles, puis e, l, i, u, t, c, a, o, m, n, attacher deux lettres, écrire son prénom.",
    "weeks": 4,
    "points": [
     {
@@ -619,7 +620,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Phonologie GS : les sons dans les mots | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour entendre le premier son, distinguer ou et on, situer un son dans le mot, compter les sons.",
+   "metaDescription": "Français GS : 16 séances en {W} semaines pour entendre le premier son, distinguer ou et on, situer un son dans le mot, compter les sons.",
    "weeks": 4,
    "points": [
     {
@@ -677,6 +678,7 @@
       "K-326"
      ],
      "id": "debut-milieu-fin",
+     "hint": "l'adulte dit le mot ; après K-912 et K-916 niveau 2 ; niveau 1 (début ou fin) à partir de janvier, niveaux 2 et 3 (milieu) à partir d'avril",
      "title": "Au début, au milieu ou à la fin du mot ?",
      "kind": "existing",
      "line": "ML.M5.31"
@@ -698,6 +700,7 @@
       "K-330"
      ],
      "id": "un-point-par-son",
+     "hint": "K-329 à partir de mars ; K-330 seulement en mai et juin, niveau 1, mots sans ou, on, ch",
      "title": "Un point pour chaque son",
      "kind": "existing",
      "line": "ML.M5.31"
@@ -711,7 +714,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Langage oral GS : dire, décrire, raconter | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour raconter, dire avant, pendant et après, décrire, employer il, elle, ils, elles, allonger ses phrases.",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour raconter, dire avant, pendant et après, décrire, employer il, elle, ils, elles, allonger ses phrases.",
    "weeks": 3,
    "points": [
     {
@@ -788,7 +791,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Contes GS : personnages et histoires | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour faire le portrait du loup et de l'ogre, imaginer la suite, raconter, comparer deux contes.",
+   "metaDescription": "Français GS : 14 séances en {W} semaines pour faire le portrait du loup et de l'ogre, imaginer la suite, raconter, comparer deux contes.",
    "weeks": 3,
    "points": [
     {
@@ -866,7 +869,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "GS : à quoi servent les écrits ? | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour reconnaître lettre, recette, conte et documentaire, et savoir à qui et pourquoi on écrit.",
+   "metaDescription": "Français GS : 12 séances en {W} semaines pour reconnaître lettre, recette, conte et documentaire, et savoir à qui et pourquoi on écrit.",
    "weeks": 2,
    "points": [
     {
@@ -934,7 +937,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "GS : dictée à l'adulte, premiers écrits | Séquence",
-   "metaDescription": "Français GS : {L} leçons en {W} semaines pour dicter un texte à l'adulte, encoder moto ou vélo, mémoriser un mot, finir sa phrase.",
+   "metaDescription": "Français GS : 16 séances en {W} semaines pour dicter un texte à l'adulte, encoder moto ou vélo, mémoriser un mot, finir sa phrase.",
    "weeks": 3,
    "points": [
     {
@@ -961,7 +964,7 @@
      "point": "K:cvc-build",
      "needs": "fr-literacy-15",
      "id": "j-ecris-moto-velo",
-     "title": "J'écris moto, vélo, lavabo avec les lettres mobiles",
+     "title": "J'écris moto, vélo, tulipe avec les lettres mobiles",
      "kind": "needs",
      "line": "ML.M5.35 ML.M5.37 ML.M5.32"
     },
@@ -989,9 +992,11 @@
     {
      "point": "K:spaces-between-words",
      "types": [
-      "G1-730"
+      "K-918",
+      "K-907"
      ],
      "id": "la-phrase-ecrite",
+     "hint": "K-918 pour les espaces ; K-907 pour la majuscule et le point, écrits par l'adulte sous la dictée ; pas G1-730 (feuille de CP, l'enfant y lit)",
      "title": "La phrase écrite : majuscule, espaces, point",
      "kind": "sibling",
      "line": "ML.M5.38"

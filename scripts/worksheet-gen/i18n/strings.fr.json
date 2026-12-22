@@ -6152,10 +6152,220 @@
     "instruction": "Observe un camarade et donne un conseil.",
     "printTitle": "Garder l’attention de son public"
   },
+  "K-160": {
+    "title": "Le jeu de l’oie : avancer, reculer",
+    "instruction": "L’oie avance ou recule. Où arrive-t-elle ?",
+    "printTitle": "Le jeu de l’oie"
+  },
+  "K-161": {
+    "title": "Avant, après : combien de plus, combien de moins ?",
+    "instruction": "Combien d’objets ont été ajoutés ou enlevés ?",
+    "printTitle": "Avant, après"
+  },
+  "K-162": {
+    "title": "De plus, de moins, en tout : billes et biscuits",
+    "instruction": "Dessine les billes, puis compte les biscuits.",
+    "printTitle": "De plus, de moins, en tout"
+  },
+  "K-163": {
+    "title": "Ma première règle : je trace des traits droits",
+    "instruction": "Relie les croix avec la règle.",
+    "printTitle": "Ma première règle"
+  },
+  "K-164": {
+    "title": "La bande témoin : comparer sans déplacer les objets",
+    "instruction": "Trouve le ruban le plus long avec une bande de papier.",
+    "printTitle": "La bande témoin"
+  },
+  "K-165": {
+    "title": "Plus lourd, plus léger, même masse",
+    "instruction": "Range trois paquets du plus léger au plus lourd.",
+    "printTitle": "Lourd, léger, même masse"
+  },
+  "K-166": {
+    "title": "Des colliers à continuer et à inventer",
+    "instruction": "Trouve la règle et la perle qui ne va pas.",
+    "printTitle": "Des colliers à continuer"
+  },
+  "K-167": {
+    "title": "Trois et deux, deux et trois : c’est pareil",
+    "instruction": "Écris les deux parties, puis retourne la barre.",
+    "printTitle": "Trois et deux, deux et trois"
+  },
   "K-822": {
     "title": "Il roule, il a une pointe, il a des faces plates",
     "instruction": "Trouve l’empreinte de chaque solide.",
     "printTitle": "Les solides"
+  },
+  "G1-904": {
+    "title": "Préparer une collection : paquets de dix et unités",
+    "instruction": "Dis combien de paquets et combien de jetons.",
+    "printTitle": "Préparer une collection"
+  },
+  "G1-905": {
+    "title": "Le rang : si je suis 5e, combien sont devant moi ?",
+    "instruction": "Trouve le rang ou le nombre d’élèves devant.",
+    "printTitle": "Le rang"
+  },
+  "G1-906": {
+    "title": "Ajouter 9 : j’ajoute 10 et j’enlève 1",
+    "instruction": "Ajoute 9 de tête.",
+    "printTitle": "Ajouter 9"
+  },
+  "G1-907": {
+    "title": "Enlever un petit nombre à des dizaines : 50 − 6",
+    "instruction": "Calcule de tête : 60 − 4, 80 − 7.",
+    "printTitle": "Des dizaines moins un petit nombre"
+  },
+  "G1-908": {
+    "title": "Problèmes en deux étapes jusqu’à 30",
+    "instruction": "Fais deux calculs, puis réponds.",
+    "printTitle": "Deux étapes, deux calculs"
+  },
+  "G1-909": {
+    "title": "Le mètre et le centimètre : m et cm",
+    "instruction": "Trouve la longueur possible et complète 1 m.",
+    "printTitle": "Le mètre et le centimètre"
+  },
+  "G1-910": {
+    "title": "Comparer et mesurer des segments",
+    "instruction": "Mesure les segments avec ta règle.",
+    "printTitle": "Comparer des segments"
+  },
+  "G1-911": {
+    "title": "Lourd, léger, même masse : je compare",
+    "instruction": "Compare les masses, puis écris le mot.",
+    "printTitle": "Lourd, léger, même masse"
+  },
+  "G1-912": {
+    "title": "La monnaie : compter, payer et rendre des euros",
+    "instruction": "Dessine ce qu’il faut pour payer.",
+    "printTitle": "Payer en euros"
+  },
+  "G1-913": {
+    "title": "Quelle heure est-il quand… ? Les moments de la journée",
+    "instruction": "Choisis l’heure qui va avec chaque action.",
+    "printTitle": "Quelle heure est-il quand… ?"
+  },
+  "G1-914": {
+    "title": "Cube, pavé, boule, cylindre, cône",
+    "instruction": "Compte les faces et dis leur forme.",
+    "printTitle": "Les solides"
+  },
+  "G1-915": {
+    "title": "Fabriquer un cube et un pavé avec des faces",
+    "instruction": "Compte les faces et trouve celle qui est en face.",
+    "printTitle": "Fabriquer un cube, un pavé"
+  },
+  "G1-916": {
+    "title": "Construire comme sur le modèle : cubes et solides",
+    "instruction": "Construis, puis compte les cubes.",
+    "printTitle": "Comme sur le modèle"
+  },
+  "G1-917": {
+    "title": "Des points alignés : je vérifie avec la règle",
+    "instruction": "Entoure les points alignés avec A et B.",
+    "printTitle": "Des points alignés"
+  },
+  "G1-918": {
+    "title": "Tracer un carré, un rectangle et un triangle sur quadrillage",
+    "instruction": "Complète un carré, un rectangle, un triangle.",
+    "printTitle": "Tracer sur quadrillage"
+  },
+  "G1-919": {
+    "title": "Le plan de la classe : où est assis chacun ?",
+    "instruction": "Place un élève, puis réponds aux questions.",
+    "printTitle": "Le plan de la classe"
+  },
+  "G1-920": {
+    "title": "Le robot : avancer, pivoter à droite, pivoter à gauche",
+    "instruction": "Trouve le bon programme et la case d’arrivée.",
+    "printTitle": "Le robot"
+  },
+  "G2-151": {
+    "title": "Des plaques de 100, des carnets de 10 : grandes collections",
+    "instruction": "Écris le nombre et prépare des collections.",
+    "printTitle": "Centaines, dizaines, unités"
+  },
+  "G2-152": {
+    "title": "Supérieur à, inférieur à, compris entre",
+    "instruction": "Trouve les nombres compris entre deux nombres.",
+    "printTitle": "Supérieur, inférieur, compris entre"
+  },
+  "G2-153": {
+    "title": "Le rang : les nombres ordinaux jusqu’à cent",
+    "instruction": "Trouve un signe ou une lettre plus loin dans la suite.",
+    "printTitle": "Les nombres ordinaux"
+  },
+  "G2-154": {
+    "title": "Fractions : numérateur, dénominateur, sommes, différences",
+    "instruction": "Additionne et soustrais des fractions.",
+    "printTitle": "Numérateur, dénominateur"
+  },
+  "G2-155": {
+    "title": "Doubles, moitiés et multiples de 25 à savoir par cœur",
+    "instruction": "Compte avec 25, 50, 75, 100.",
+    "printTitle": "Doubles, moitiés, 25"
+  },
+  "G2-156": {
+    "title": "Multiplier par 10 : les chiffres glissent",
+    "instruction": "Multiplie par 10 de tête.",
+    "printTitle": "Multiplier par 10"
+  },
+  "G2-157": {
+    "title": "Ajouter 9, 19 ou 29, soustraire 9",
+    "instruction": "Calcule de tête en deux étapes.",
+    "printTitle": "Ajouter 19, soustraire 9"
+  },
+  "G2-158": {
+    "title": "Calculer 13 × 7 en coupant 13 en 10 et 3",
+    "instruction": "Coupe le nombre et ajoute les deux produits.",
+    "printTitle": "Couper pour multiplier"
+  },
+  "G2-159": {
+    "title": "Problèmes en deux étapes : multiplier, puis ajouter",
+    "instruction": "Écris les deux calculs, puis réponds.",
+    "printTitle": "Deux étapes : ×, puis + ou −"
+  },
+  "G2-160": {
+    "title": "Mètre, centimètre, kilomètre : m, cm, km",
+    "instruction": "Écris une longueur avec une ou deux unités.",
+    "printTitle": "Mètre, centimètre, kilomètre"
+  },
+  "G2-161": {
+    "title": "Gramme et kilogramme : peser et comparer",
+    "instruction": "Lis les poids sur la balance.",
+    "printTitle": "Gramme et kilogramme"
+  },
+  "G2-162": {
+    "title": "Le porte-monnaie : des euros et des centimes",
+    "instruction": "Compare les deux porte-monnaie.",
+    "printTitle": "Le porte-monnaie"
+  },
+  "G2-163": {
+    "title": "Un prix avec une virgule : 2,05 €",
+    "instruction": "Écris le prix avec une virgule.",
+    "printTitle": "Un prix avec une virgule"
+  },
+  "G2-164": {
+    "title": "Solides : compter les faces, les sommets, les arêtes",
+    "instruction": "Complète le tableau des solides.",
+    "printTitle": "Faces, sommets, arêtes"
+  },
+  "G2-165": {
+    "title": "Les mots de la géométrie : segment, milieu, angle droit",
+    "instruction": "Lis les codes et nomme les figures.",
+    "printTitle": "Les mots de la géométrie"
+  },
+  "G2-166": {
+    "title": "Tracer avec la règle, l’équerre et le compas",
+    "instruction": "Trace les figures demandées.",
+    "printTitle": "Règle, équerre, compas"
+  },
+  "G2-167": {
+    "title": "Programmer le robot : suivre, choisir, écrire",
+    "instruction": "Choisis le programme qui convient.",
+    "printTitle": "Programmer le robot"
   },
   "G2-636": {
     "title": "Des longueurs à connaître, des longueurs à estimer",
@@ -6176,6 +6386,81 @@
     "title": "Combien de temps dure… ? Heures et minutes",
     "instruction": "Calcule la durée entre deux heures.",
     "printTitle": "Combien de temps dure… ?"
+  },
+  "G3-170": {
+    "title": "De grandes collections : milliers, centaines, dizaines",
+    "instruction": "Écris le nombre : les groupes sont dans le désordre.",
+    "printTitle": "De grandes collections"
+  },
+  "G3-171": {
+    "title": "Un nombre, plusieurs écritures : jusqu’à 10 000",
+    "instruction": "Relie les écritures du même nombre.",
+    "printTitle": "Un nombre, plusieurs écritures"
+  },
+  "G3-172": {
+    "title": "Comparer et ranger jusqu’à 10 000",
+    "instruction": "Encadre, trie et range les nombres.",
+    "printTitle": "Comparer et ranger"
+  },
+  "G3-173": {
+    "title": "Ajouter 18, 19, 28, 29… et soustraire 19, 29, 39",
+    "instruction": "Soustrais, puis choisis : + ou − ?",
+    "printTitle": "Passer par la dizaine"
+  },
+  "G3-174": {
+    "title": "Multiplier par 4 et par 8 avec des doubles",
+    "instruction": "Calcule de tête et résous.",
+    "printTitle": "Par 4, par 8 : je double"
+  },
+  "G3-175": {
+    "title": "Problèmes : ajouter ou soustraire de grands nombres",
+    "instruction": "Fais un schéma, puis réponds.",
+    "printTitle": "Ajouter ou soustraire ?"
+  },
+  "G3-176": {
+    "title": "Mètre, décimètre, centimètre, millimètre",
+    "instruction": "Écris avec plusieurs unités et trace.",
+    "printTitle": "Du mètre au millimètre"
+  },
+  "G3-177": {
+    "title": "Quelle unité de longueur ? Quel ordre de grandeur ?",
+    "instruction": "Trouve l’ordre de grandeur.",
+    "printTitle": "Quelle unité ?"
+  },
+  "G3-178": {
+    "title": "Gramme, kilogramme, tonne : choisir et comparer",
+    "instruction": "Écris une masse avec une ou deux unités.",
+    "printTitle": "Gramme, kilogramme, tonne"
+  },
+  "G3-179": {
+    "title": "Le périmètre : mesurer et comparer le tour des figures",
+    "instruction": "Mesure, puis compare avec le compas.",
+    "printTitle": "Le périmètre"
+  },
+  "G3-180": {
+    "title": "Les contenances : litre, décilitre, centilitre",
+    "instruction": "Écris en L, dL ou cL.",
+    "printTitle": "Litre, décilitre, centilitre"
+  },
+  "G3-181": {
+    "title": "Additionner et soustraire des prix à virgule",
+    "instruction": "Soustrais et rends la monnaie.",
+    "printTitle": "Poser des prix"
+  },
+  "G3-182": {
+    "title": "Suivre et écrire un programme de construction",
+    "instruction": "Suis les étapes et trace.",
+    "printTitle": "Un programme de construction"
+  },
+  "G3-183": {
+    "title": "Lire et compléter un tableau à double entrée",
+    "instruction": "Trouve les nombres manquants et les totaux.",
+    "printTitle": "Le tableau à double entrée"
+  },
+  "G3-184": {
+    "title": "Produits à savoir par cœur : doubles, moitiés, 60 et 100",
+    "instruction": "Fais 60 et 100 de plusieurs façons.",
+    "printTitle": "À savoir par cœur"
   },
   "G3-912": {
     "title": "Additionner et soustraire des fractions",
@@ -6236,5 +6521,575 @@
     "title": "Terme, somme, différence : les mots du calcul",
     "instruction": "Choisis le calcul qui va avec la phrase.",
     "printTitle": "Terme, somme, différence"
+  },
+  "G1-921": {
+    "title": "La monnaie : comparer et composer des sommes en euros",
+    "instruction": "Compare les deux porte-monnaie.",
+    "printTitle": "Composer une somme"
+  },
+  "G1-922": {
+    "title": "Des groupes égaux : problèmes jusqu’à 30",
+    "instruction": "Dessine ou additionne, puis réponds.",
+    "printTitle": "Des groupes égaux"
+  },
+  "G1-923": {
+    "title": "Poser une addition avec une retenue",
+    "instruction": "Regarde s’il y a une retenue, puis calcule.",
+    "printTitle": "L’addition avec une retenue"
+  },
+  "G2-168": {
+    "title": "Les tables d’addition dans les deux sens",
+    "instruction": "Écris le nombre qui manque.",
+    "printTitle": "Les tables d’addition"
+  },
+  "G1-028": {
+    "title": "Bleu, blanc, rouge : le drapeau français",
+    "instruction": "Quel est le drapeau français ? Coche. Colorie-le. Où le voit-on ? Coche.",
+    "printTitle": "Bleu, blanc, rouge : le drapeau français"
+  },
+  "G1-162": {
+    "title": "Le temps au fil de l’année",
+    "instruction": "Compte les jours du mois. Écris les nombres. Compare et coche.",
+    "printTitle": "Le temps au fil de l’année"
+  },
+  "G1-634": {
+    "title": "Mon ombre au fil de la journée",
+    "instruction": "Range les images : écris 1, 2, 3. Mesure ton ombre. Vrai ou faux ? Coche.",
+    "printTitle": "Mon ombre au fil de la journée"
+  },
+  "G1-638": {
+    "title": "Les parents et leurs petits",
+    "instruction": "Qui est le petit ? Relie. Que fait le parent ? Vrai ou faux ? Coche.",
+    "printTitle": "Les parents et leurs petits"
+  },
+  "G1-641": {
+    "title": "De la graine à la plante adulte",
+    "instruction": "Écris 1 à 4. Jeune plante ou plante adulte ? Coche. Vrai ou faux ? Coche.",
+    "printTitle": "De la graine à la plante adulte"
+  },
+  "G1-651": {
+    "title": "Dire non, partir, en parler",
+    "instruction": "Range les trois gestes. Que peux-tu faire ? Coche.",
+    "printTitle": "Dire non, partir, en parler"
+  },
+  "G1-653": {
+    "title": "Une règle pour chaque lieu",
+    "instruction": "Relie chaque règle à son lieu. À quoi sert la règle ? Coche.",
+    "printTitle": "Une règle pour chaque lieu"
+  },
+  "G1-654": {
+    "title": "Je rends service à la classe",
+    "instruction": "Est-ce que cela aide ? Coche. Que fais-tu ? Coche.",
+    "printTitle": "Je rends service à la classe"
+  },
+  "G1-657": {
+    "title": "« Quand tu étais petite… » : j’interroge une personne âgée",
+    "instruction": "Choisis tes questions. Écris la réponse. Autrefois ou aujourd’hui ? Coche.",
+    "printTitle": "« Quand tu étais petite… » : j’interroge une personne âgée"
+  },
+  "G1-658": {
+    "title": "L’école et les jeux d’autrefois",
+    "instruction": "Autrefois ou aujourd’hui ? Coche. À quoi cela servait-il ? Relie.",
+    "printTitle": "L’école et les jeux d’autrefois"
+  },
+  "G1-751": {
+    "title": "Lait, œuf, laine, miel : de quel animal ?",
+    "instruction": "Que donne chaque animal ? Relie. De quel animal vient-il ? Coche.",
+    "printTitle": "Lait, œuf, laine, miel : de quel animal ?"
+  },
+  "G1-754": {
+    "title": "L’arbre et ses parties : feuillu ou conifère ?",
+    "instruction": "Écris la lettre de chaque partie de l’arbre. Feuillu ou conifère ? Coche.",
+    "printTitle": "L’arbre et ses parties : feuillu ou conifère ?"
+  },
+  "G1-755": {
+    "title": "La frise de ma journée",
+    "instruction": "Matin, midi, après-midi ou soir ? Coche. Lis et coche.",
+    "printTitle": "La frise de ma journée"
+  },
+  "G1-758": {
+    "title": "Être vu quand il fait sombre",
+    "instruction": "Que choisis-tu pour être vu ? Coche. Lis et coche.",
+    "printTitle": "Être vu quand il fait sombre"
+  },
+  "G1-761": {
+    "title": "Prendre soin d’un animal",
+    "instruction": "Chaque jour ou chaque semaine ? Coche. Vrai ou faux ? Coche."
+  },
+  "G1-763": {
+    "title": "Le calendrier des récoltes",
+    "instruction": "En quelle saison le récolte-t-on surtout ? Coche. Lis et coche.",
+    "printTitle": "Le calendrier des récoltes"
+  },
+  "G1-764": {
+    "title": "À chaque arbre sa feuille et son fruit",
+    "instruction": "Relie chaque feuille à son fruit. Quel arbre est-ce ? Coche.",
+    "printTitle": "À chaque arbre sa feuille et son fruit"
+  },
+  "G1-765": {
+    "title": "Les premières fleurs du printemps",
+    "instruction": "Lis et relie. Que fais-tu devant une fleur ? Coche.",
+    "printTitle": "Les premières fleurs du printemps"
+  },
+  "G1-767": {
+    "title": "Où traverser ? Endroits sûrs, endroits dangereux",
+    "instruction": "Range les étapes : écris 1, 2, 3, 4. Lis et coche.",
+    "printTitle": "Où traverser ? Endroits sûrs, endroits dangereux"
+  },
+  "G1-768": {
+    "title": "Comprendre le chien et le chat",
+    "instruction": "Comment va l’animal ? Coche. Que fais-tu ? Coche.",
+    "printTitle": "Comprendre le chien et le chat"
+  },
+  "G1-769": {
+    "title": "Les champignons : je regarde, je ne goûte pas",
+    "instruction": "Écris la bonne lettre. Vrai ou faux ? Coche. Que fais-tu ? Coche.",
+    "printTitle": "Les champignons : je regarde, je ne goûte pas"
+  },
+  "G1-777": {
+    "title": "Mon trajet de la maison à l’école",
+    "instruction": "Suis le chemin. Devant quoi passes-tu ? Quelle rue prends-tu ? Coche.",
+    "printTitle": "Mon trajet de la maison à l’école"
+  },
+  "G1-778": {
+    "title": "La promenade dans le quartier : je relève ce que je vois",
+    "instruction": "Observe la rue. Compte et écris les nombres. Lis et coche.",
+    "printTitle": "La promenade dans le quartier : je relève ce que je vois"
+  },
+  "G1-802": {
+    "title": "La frise de ma vie, de ma naissance au CP",
+    "instruction": "Lis la frise de l’enfant. Avant ou après ? Coche.",
+    "printTitle": "La frise de ma vie, de ma naissance au CP"
+  },
+  "G1-834": {
+    "title": "Allergique, et alors ?",
+    "instruction": "Lis l’histoire et coche. Que fais-tu ? Coche.",
+    "printTitle": "Allergique, et alors ?"
+  },
+  "G1-835": {
+    "title": "Quand l’émotion est trop forte",
+    "instruction": "Est-ce que cela aide ? Coche. Range les étapes : écris 1, 2, 3.",
+    "printTitle": "Quand l’émotion est trop forte"
+  },
+  "G1-836": {
+    "title": "Se disputer, se réconcilier",
+    "instruction": "Range l’histoire. Que peut faire l’enfant ? Coche.",
+    "printTitle": "Se disputer, se réconcilier"
+  },
+  "G1-852": {
+    "title": "Où est-ce dans la classe ? À gauche, à droite, au fond",
+    "instruction": "Regarde la classe vue de dessus. Où est-ce ? Coche.",
+    "printTitle": "Où est-ce dans la classe ? À gauche, à droite, au fond"
+  },
+  "G1-876": {
+    "title": "Dans le terrarium des escargots",
+    "instruction": "Vivant ou non vivant ? Coche. Numérote les étapes pour préparer le terrarium.",
+    "printTitle": "Dans le terrarium des escargots"
+  },
+  "G1-953": {
+    "title": "Les mots justes pour mon corps",
+    "instruction": "Écris la lettre. Partie intime ou non ? Coche.",
+    "printTitle": "Les mots justes pour mon corps"
+  },
+  "G1-954": {
+    "title": "Mon goûter varié",
+    "instruction": "Dans quelle famille est l’aliment ? Coche. Choisis un goûter varié.",
+    "printTitle": "Mon goûter varié"
+  },
+  "G1-955": {
+    "title": "Semer au jardin de l’école",
+    "instruction": "Écris 1 à 5. Relie chaque outil à son travail.",
+    "printTitle": "Semer au jardin de l’école"
+  },
+  "G1-958": {
+    "title": "Les écrans dans ma journée",
+    "instruction": "Je lis, j’écoute ou je regarde ? Coche. Quel est le bon choix ? Coche.",
+    "printTitle": "Les écrans dans ma journée"
+  },
+  "G1-959": {
+    "title": "Mairie, poste, stade : les lieux de la commune",
+    "instruction": "Que fait-on dans ce lieu ? Relie. Où vas-tu ? Coche.",
+    "printTitle": "Mairie, poste, stade : les lieux de la commune"
+  },
+  "G2-584": {
+    "title": "Lisse, rugueux, mou ou dur ? Les matières",
+    "instruction": "Lisse ou rugueux ? Coche. En quelle matière est l’objet ? Relie.",
+    "printTitle": "Lisse, rugueux, mou ou dur ? Les matières"
+  },
+  "G2-590": {
+    "title": "Le ballon globe : plus de mer ou plus de terre ?",
+    "instruction": "Lis le relevé de la classe. Compte et écris. Coche.",
+    "printTitle": "Le ballon globe : plus de mer ou plus de terre ?"
+  },
+  "G2-678": {
+    "title": "Le plan de la classe",
+    "instruction": "Lis la légende. Écris la bonne lettre. Compte les tables. Coche.",
+    "printTitle": "Le plan de la classe"
+  },
+  "G2-694": {
+    "title": "Eau, lumière, piles : je ne gaspille pas",
+    "instruction": "Bonne idée ou gaspillage ? Coche. Que fais-tu ? Coche.",
+    "printTitle": "Eau, lumière, piles : je ne gaspille pas"
+  },
+  "G2-695": {
+    "title": "Notre cour, notre affaire",
+    "instruction": "Écris la bonne lettre. Où cela va-t-il ? Relie."
+  },
+  "G2-902": {
+    "title": "Je lis le thermomètre",
+    "instruction": "Écris la température. Colorie la colonne jusqu’au nombre.",
+    "printTitle": "Je lis le thermomètre"
+  },
+  "K-705": {
+    "title": "Mes réussites : je sais, j’apprends",
+    "instruction": "Coche ce que tu sais faire. Quelle phrase aide ? Coche. Dessine une réussite.",
+    "printTitle": "Mes réussites : je sais, j’apprends"
+  },
+  "K-751": {
+    "title": "J’ai des droits, comme tous les enfants",
+    "instruction": "Quel droit vois-tu ? Relie. Un droit ou une envie ? Coche.",
+    "printTitle": "J’ai des droits, comme tous les enfants"
+  },
+  "K-783": {
+    "title": "De face, de côté, de dessus",
+    "instruction": "De face, de côté ou de dessus ? Coche. Relie l’objet à sa vue de dessus.",
+    "printTitle": "De face, de côté, de dessus"
+  },
+  "K-870": {
+    "title": "Je me trompe, j’essaie encore",
+    "instruction": "Range l’histoire. Que peut-on se dire ? Coche.",
+    "printTitle": "Je me trompe, j’essaie encore"
+  },
+  "K-745": {
+    "title": "Promenade d’automne : feuille, graine ou fruit ?",
+    "instruction": "Une feuille, une graine ou un fruit, ou autre chose ? Colorie le rond.",
+    "printTitle": "Promenade d’automne : feuille, graine ou fruit ?"
+  },
+  "K-962": {
+    "title": "L’arbre de la cour, une saison après l’autre",
+    "instruction": "Remets les saisons de l’arbre dans l’ordre : écris 1, 2, 3, 4.",
+    "printTitle": "L’arbre de la cour, une saison après l’autre"
+  },
+  "K-964": {
+    "title": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre",
+    "instruction": "Sous la terre, sur une plante du potager ou sur un arbre ? Colorie le rond.",
+    "printTitle": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre"
+  },
+  "K-973": {
+    "title": "Les petites bêtes : combien de pattes ?",
+    "instruction": "Pas de pattes, six pattes ou huit et plus ? Colorie le rond.",
+    "printTitle": "Les petites bêtes : combien de pattes ?"
+  },
+  "K-963": {
+    "title": "Les animaux se préparent pour l’hiver",
+    "instruction": "En hiver, il dort, il s’en va ou il reste dehors ? Colorie le rond.",
+    "printTitle": "Les animaux se préparent pour l’hiver"
+  },
+  "G1-756": {
+    "title": "De bébé à six ans : comme j’ai grandi !",
+    "instruction": "Du plus petit au plus grand : écris 1, 2, 3, 4, 5.",
+    "printTitle": "De bébé à six ans : comme j’ai grandi !"
+  },
+  "K-748": {
+    "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?",
+    "instruction": "Cet objet a-t-il une partie qui bouge ? Colorie le rond.",
+    "printTitle": "À quoi sert cet objet ? Qu’est-ce qui bouge ?"
+  },
+  "K-749": {
+    "title": "Tours et ponts : que ça tienne debout !",
+    "instruction": "Quelle boîte contient exactement les blocs de la construction ? Entoure-la.",
+    "printTitle": "Tours et ponts : que ça tienne debout !"
+  },
+  "K-987": {
+    "title": "Les sablés : la recette dans l’ordre",
+    "instruction": "Remets la recette dans l’ordre : écris de 1 à 6.",
+    "printTitle": "Les sablés : la recette dans l’ordre"
+  },
+  "K-784": {
+    "title": "Fabriquer un instrument de musique",
+    "instruction": "Écoute. Que faut-il prendre pour l’instrument ? Entoure. Dessine le tien.",
+    "printTitle": "Fabriquer un instrument de musique"
+  },
+  "K-975": {
+    "title": "Les détectives de l’électricité",
+    "instruction": "Une prise, une pile ou pas d’électricité ? Colorie le rond.",
+    "printTitle": "Les détectives de l’électricité"
+  },
+  "K-711": {
+    "title": "Stop aux microbes : tousser dans son coude",
+    "instruction": "Quand faut-il vraiment se laver les mains ? Entoure les trois moments.",
+    "printTitle": "Stop aux microbes : tousser dans son coude"
+  },
+  "K-968": {
+    "title": "Je me brosse les dents, matin et soir",
+    "instruction": "Remets les gestes dans l’ordre. Puis colorie un rond à chaque brossage de la semaine.",
+    "printTitle": "Je me brosse les dents, matin et soir"
+  },
+  "K-853": {
+    "title": "Goûter de tout pour bien grandir",
+    "instruction": "À quelle famille appartient cet aliment ? Colorie le rond.",
+    "printTitle": "Goûter de tout pour bien grandir"
+  },
+  "K-969": {
+    "title": "Je mets la table pour le goûter",
+    "instruction": "Y en a-t-il un pour chaque enfant ? Entoure le bon plateau.",
+    "printTitle": "Je mets la table pour le goûter"
+  },
+  "K-706": {
+    "title": "Dormir, jouer, se reposer",
+    "instruction": "Le corps bouge ou il se repose ? Colorie le rond.",
+    "printTitle": "Dormir, jouer, se reposer"
+  },
+  "K-747": {
+    "title": "Où la glace fond-elle le plus vite ?",
+    "instruction": "La glace fond. Remets les images dans l’ordre. Puis essaie toi-même.",
+    "printTitle": "Où la glace fond-elle le plus vite ?"
+  },
+  "K-704": {
+    "title": "Protéger un glaçon du soleil",
+    "instruction": "Essaie quatre abris. Colorie ce que tu penses, puis ce que tu vois.",
+    "printTitle": "Protéger un glaçon du soleil"
+  },
+  "K-688": {
+    "title": "Le vent, c’est de l’air qui bouge",
+    "instruction": "Pas de vent, un peu ou beaucoup de vent ? Colorie le rond.",
+    "printTitle": "Le vent, c’est de l’air qui bouge"
+  },
+  "K-967": {
+    "title": "Jeux d’ombres avec une lampe de poche",
+    "instruction": "La lampe éclaire. L’ombre est-elle du bon côté ? Entoure le pouce.",
+    "printTitle": "Jeux d’ombres avec une lampe de poche"
+  },
+  "K-897": {
+    "title": "Attiré par l’aimant ou non ?",
+    "instruction": "Qu’en penses-tu ? Colorie. Essaie avec l’aimant et colorie encore.",
+    "printTitle": "Attiré par l’aimant ou non ?"
+  },
+  "K-699": {
+    "title": "Je dessine mon bateau avant de le construire",
+    "instruction": "Dessine ton plan. Écoute la question et entoure. Puis construis.",
+    "printTitle": "Je dessine mon bateau avant de le construire"
+  },
+  "K-974": {
+    "title": "Quel bateau porte le plus de billes ?",
+    "instruction": "Compte les billes. Écoute bien : le plus ou le moins ? Entoure le bateau.",
+    "printTitle": "Quel bateau porte le plus de billes ?"
+  },
+  "K-697": {
+    "title": "La balle et la pente : atteindre la cible",
+    "instruction": "Essaie trois pentes. Colorie jusqu’où tu penses que la balle va, puis jusqu’où elle va.",
+    "printTitle": "La balle et la pente : atteindre la cible"
+  },
+  "K-702": {
+    "title": "Mon carnet de la graine de haricot",
+    "instruction": "Dessine ton haricot quatre fois. Est-il plus grand ou pareil ? Colorie le rond.",
+    "printTitle": "Mon carnet de la graine de haricot"
+  },
+  "K-972": {
+    "title": "Semer, arroser, récolter : à qui le tour ?",
+    "instruction": "Regarde le tableau. Qui arrose ce jour-là ? Entoure l’enfant.",
+    "printTitle": "Semer, arroser, récolter : à qui le tour ?"
+  },
+  "K-902": {
+    "title": "Ça pique, ça coupe, ça brûle : j’appelle un adulte",
+    "instruction": "Ça pique, ça coupe ou ça brûle ? Colorie le rond.",
+    "printTitle": "Ça pique, ça coupe, ça brûle : j’appelle un adulte"
+  },
+  "K-806": {
+    "title": "Produits ménagers, médicaments : je n’y touche pas",
+    "instruction": "Entoure tout ce que l’on ne touche pas.",
+    "printTitle": "Produits ménagers, médicaments : je n’y touche pas"
+  },
+  "K-804": {
+    "title": "Un endroit sûr pour jouer",
+    "instruction": "Regarde, puis écoute. Entoure le pouce.",
+    "printTitle": "Un endroit sûr pour jouer"
+  },
+  "K-970": {
+    "title": "J’appelle les secours : le 15, le 18, le 112",
+    "instruction": "Colorie les touches du 112. Puis écoute et entoure le bon numéro.",
+    "printTitle": "J’appelle les secours : le 15, le 18, le 112"
+  },
+  "K-996": {
+    "title": "De l’œuf au papillon",
+    "instruction": "Remets les images dans l’ordre. Puis écoute et entoure le bon numéro.",
+    "printTitle": "De l’œuf au papillon"
+  },
+  "K-691": {
+    "title": "Plantes, animaux ou les deux : que mangent-ils ?",
+    "instruction": "Il mange des plantes, des animaux ou les deux ? Colorie le rond.",
+    "printTitle": "Plantes, animaux ou les deux : que mangent-ils ?"
+  },
+  "K-971": {
+    "title": "Je prends soin de l’élevage de la classe",
+    "instruction": "De quoi cet animal a-t-il besoin ? Entoure l’image.",
+    "printTitle": "Je prends soin de l’élevage de la classe"
+  },
+  "K-998": {
+    "title": "Le bingo de la nature",
+    "instruction": "Cherche dehors. Trois dans une ligne ? Dis « bingo ! »",
+    "printTitle": "Le bingo de la nature"
+  },
+  "K-778": {
+    "title": "Les bons gestes : l’eau, la lumière, les déchets",
+    "instruction": "Que peut-on faire ? Relie le problème à la solution.",
+    "printTitle": "Les bons gestes : l’eau, la lumière, les déchets"
+  },
+  "K-976": {
+    "title": "Réparer au lieu de jeter",
+    "instruction": "On répare ou on donne ? Colorie le rond.",
+    "printTitle": "Réparer au lieu de jeter"
+  },
+  "K-712": {
+    "title": "Nos règles de vie",
+    "instruction": "Quelle règle aide dans cette situation ? Relie.",
+    "printTitle": "Nos règles de vie"
+  },
+  "K-961": {
+    "title": "Qui travaille à l’école ?",
+    "instruction": "De quoi cette personne a-t-elle besoin ? Relie.",
+    "printTitle": "Qui travaille à l’école ?"
+  },
+  "K-981": {
+    "title": "Les lieux de l’école : qu’y fait-on ?",
+    "instruction": "Où fait-on cela dans l’école ? Relie.",
+    "printTitle": "Les lieux de l’école : qu’y fait-on ?"
+  },
+  "K-713": {
+    "title": "Chacun son tour, on partage",
+    "instruction": "Regarde la file. Qui passera à son tour ? Entoure.",
+    "printTitle": "Chacun son tour, on partage"
+  },
+  "K-871": {
+    "title": "Je range et je prends soin du matériel",
+    "instruction": "Où range-t-on ? Relie chaque chose à sa place.",
+    "printTitle": "Je range et je prends soin du matériel"
+  },
+  "K-966": {
+    "title": "On choisit ensemble : le vote de la classe",
+    "instruction": "Colorie un rond pour chaque voix. Quel choix gagne ? Entoure-le.",
+    "printTitle": "On choisit ensemble : le vote de la classe"
+  },
+  "K-886": {
+    "title": "Ma journée, du matin au soir",
+    "instruction": "Remets la journée dans l’ordre : écris de 1 à 6.",
+    "printTitle": "Ma journée, du matin au soir"
+  },
+  "K-872": {
+    "title": "Nous ne ressentons pas tous la même chose",
+    "instruction": "La même chose arrive à deux enfants. Que ressent chacun ? Entoure.",
+    "printTitle": "Nous ne ressentons pas tous la même chose"
+  },
+  "K-708": {
+    "title": "Retrouver mon calme et demander de l’aide",
+    "instruction": "Pour se calmer : remets les images dans l’ordre. Respire avec la main.",
+    "printTitle": "Retrouver mon calme et demander de l’aide"
+  },
+  "K-807": {
+    "title": "Aller vers l’autre : « Tu veux jouer ? »",
+    "instruction": "Est-ce une bonne façon de jouer avec les autres ? Entoure le pouce.",
+    "printTitle": "Aller vers l’autre : « Tu veux jouer ? »"
+  },
+  "K-709": {
+    "title": "Les mots qui font du bien, les mots qui blessent",
+    "instruction": "Que peux-tu dire ? Entoure le numéro des mots qui font du bien.",
+    "printTitle": "Les mots qui font du bien, les mots qui blessent"
+  },
+  "K-794": {
+    "title": "De la maquette au plan : la chambre vue de dessus",
+    "instruction": "Où est le doudou ? Entoure le plan où la croix est au bon endroit.",
+    "printTitle": "De la maquette au plan : la chambre vue de dessus"
+  },
+  "K-183": {
+    "title": "Une carte au trésor pour un camarade",
+    "instruction": "Suis les pas sur la carte. Où arrives-tu ? Entoure.",
+    "printTitle": "Une carte au trésor pour un camarade"
+  },
+  "K-958": {
+    "title": "Le parcours fléché : l’abeille et la fleur",
+    "instruction": "Dessine les flèches pour aller de l’abeille à la fleur.",
+    "printTitle": "Le parcours fléché : l’abeille et la fleur"
+  },
+  "K-716": {
+    "title": "Autrefois et aujourd’hui",
+    "instruction": "Autrefois ou aujourd’hui ? Colorie le rond.",
+    "printTitle": "Autrefois et aujourd’hui"
+  },
+  "K-714": {
+    "title": "Toutes sortes de familles",
+    "instruction": "Écoute bien. Entoure la famille. Il y a trois images !",
+    "printTitle": "Toutes sortes de familles"
+  },
+  "K-887": {
+    "title": "Toi et moi : pareils et différents",
+    "instruction": "Écoute bien ce qu’il faut regarder. Pareil ou différent ? Entoure.",
+    "printTitle": "Toi et moi : pareils et différents"
+  },
+  "K-852": {
+    "title": "Chacun sa façon d’apprendre",
+    "instruction": "Est-ce vrai ? Entoure le pouce.",
+    "printTitle": "Chacun sa façon d’apprendre"
+  },
+  "K-103": {
+    "title": "Filles et garçons : pareils et différents",
+    "instruction": "Tous les enfants font-ils cela ? Écoute et entoure le pouce.",
+    "printTitle": "Filles et garçons : pareils et différents"
+  },
+  "K-723": {
+    "title": "Le plan du quartier",
+    "instruction": "En face, entre, au bout : cherche sur le plan et entoure.",
+    "printTitle": "Le plan du quartier"
+  },
+  "K-977": {
+    "title": "Sur le chemin de l’école : où traverser ?",
+    "instruction": "Pour traverser : remets les images dans l’ordre. Puis écoute et entoure.",
+    "printTitle": "Sur le chemin de l’école : où traverser ?"
+  },
+  "K-803": {
+    "title": "Casque, ceinture, rehausseur",
+    "instruction": "Est-il bien protégé ? Entoure le pouce."
+  },
+  "K-980": {
+    "title": "La terre et la mer sur le globe et le planisphère",
+    "instruction": "Regarde le planisphère. L’épingle est sur la terre ou dans la mer ? Colorie.",
+    "printTitle": "La terre et la mer sur le globe et le planisphère"
+  },
+  "K-982": {
+    "title": "Mer, montagne, campagne, ville",
+    "instruction": "Où le voit-on ? Colorie le rond sous le bon paysage."
+  },
+  "K-724": {
+    "title": "Régions chaudes, régions froides",
+    "instruction": "Banquise, désert ou forêt tropicale ? Colorie le rond."
+  },
+  "K-710": {
+    "title": "Ma bulle : je demande avant",
+    "instruction": "Comment dire bonjour ? Relie. Puis choisis ta façon à toi.",
+    "printTitle": "Ma bulle : je demande avant"
+  },
+  "K-808": {
+    "title": "Je dis stop, j’aide, j’en parle",
+    "instruction": "Je dis stop, j’aide, j’en parle : remets les images dans l’ordre. Puis écoute.",
+    "printTitle": "Je dis stop, j’aide, j’en parle"
+  },
+  "K-707": {
+    "title": "Mes adultes de confiance",
+    "instruction": "Dessine cinq adultes de confiance. Puis écoute et entoure le pouce.",
+    "printTitle": "Mes adultes de confiance"
+  },
+  "K-873": {
+    "title": "Un jouet pour deux : trouver une solution",
+    "instruction": "Comment ont-ils fait ? Remets les images dans l’ordre. Puis entoure.",
+    "printTitle": "Un jouet pour deux : trouver une solution"
+  },
+  "K-786": {
+    "title": "Aider les autres : qui a besoin de quoi ?",
+    "instruction": "Qui a besoin de quoi ? Relie.",
+    "printTitle": "Aider les autres : qui a besoin de quoi ?"
+  },
+  "K-785": {
+    "title": "L’atelier philo : grandir, c’est quoi ?",
+    "instruction": "Écoute et réfléchis. Entoure ton idée. As-tu changé d’avis ?",
+    "printTitle": "L’atelier philo : grandir, c’est quoi ?"
   }
 }

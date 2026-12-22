@@ -9372,6 +9372,484 @@
   "2:plural-en-or-s": {
    "none": "a point of Dutch spelling: the Dutch plural with -en or -s",
    "review": "nl-2, 2026-12-22"
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "K.OA.A.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.OA.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares a set before and after and finds how many were added or taken away. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.OA.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws a set that has one, two or three more or fewer than another and finds the whole of small equal groups. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:draw-with-a-ruler": {
+   "none": "the Common Core asks a kindergarten child to draw shapes, not to use a ruler; later the ruler is there for measuring only",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "1.MD.A.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "K.MD.A.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "2.OA.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a story in which two things happen, writes two calculations with numbers to 30 and answers. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "2.MD.A.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses metres or centimetres for real things, picks the possible length and knows that 1 m is 100 cm. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "K.MD.A.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child reads a balance, says heavier, lighter or the same mass and puts three things in order. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "K.G.A.2",
+     "rel": "extends"
+    },
+    {
+     "id": "K.G.B.4",
+     "rel": "extends"
+    },
+    {
+     "id": "2.G.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names cube, cuboid, sphere, cylinder and cone, finds them in real things and counts and names the faces of cube and cuboid. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "1.G.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "K.G.B.5",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child chooses the faces for a cube and a cuboid, folds a first net and builds a cube from straws and clay balls. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "1.G.A.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child builds with cubes what the picture shows, counts the hidden cubes too and names the solids of a tower from top to bottom.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:ruler-and-alignment": {
+   "none": "the Common Core draws points and lines in grade 4 only (4.G.A.1) and has no standard about points on one line",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.K-2",
+     "rel": "teaches"
+    },
+    {
+     "id": "K.G.A.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:code-a-path": {
+   "none": "the Common Core has no standard about routes, turns or programs",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "2.OA.C.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "3.OA.A.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "3.OA.A.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws or adds equal groups to 30 and finds the whole or the number of groups, without the times sign. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "1.NBT.C.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child adds two-digit numbers in columns, makes a ten from the ones and writes it above the tens.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:ordinal-numbers-to-100": {
+   "none": "ordinal numbers stand in no standard of the Common Core",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "3.NF.A.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "4.NF.B.3.a",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names numerator and denominator, writes the coloured fraction of a bar and adds and subtracts fractions with the same denominator. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "3.NBT.A.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child multiplies one-digit and two-digit numbers by 10 in a place value table and by heart and solves stories with packs of ten. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:add-9-19-29": {
+   "rows": [
+    {
+     "id": "2.NBT.B.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.NBT.B.5",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child adds 9, 19 or 29 to numbers to 1000 by adding 10, 20 or 30 and taking 1 away, and subtracts 9 the same way. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "3.OA.B.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "4.NBT.B.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child cuts a number from 11 to 19 into 10 and the rest, multiplies both parts and adds the two products. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "2.MD.C.8",
+     "rel": "extends"
+    },
+    {
+     "id": "4.NF.C.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "4.NF.C.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and writes prices with a decimal comma, matches them with coins and notes and puts them in order. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "2.G.A.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child uses point, segment, midpoint, vertex, side and right angle, reads the marks on a figure and says the properties of square and rectangle.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "2.G.A.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a square, a rectangle, a right triangle and a circle of given size with ruler, set square and compass.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:program-a-path": {
+   "none": "the Common Core has no standard about routes, turns or programs",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "2.OA.B.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child knows the addition facts to 20 by heart in both directions: 8 + 6 = 14, and 14 is 8 + 6.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:compare-order-to-10000": {
+   "rows": [
+    {
+     "id": "2.NBT.A.4",
+     "rel": "extends"
+    },
+    {
+     "id": "4.NBT.A.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares numbers to 10 000 with < and >, puts them in order and finds the thousands or the numbers on both sides. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "2.MD.A.3",
+     "rel": "extends"
+    },
+    {
+     "id": "4.MD.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses between mm, cm, dm, m and km, picks the possible length and corrects impossible measures. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "4.MD.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses g, kg or t, writes a mass with one or two units (5350 kg = 5 t 350 kg) and compares and orders masses. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "4.MD.A.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a scale in dl and cl, chooses the possible capacity, writes it with one or two units and compares capacities. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "4.MD.A.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child adds and subtracts prices with a decimal comma in columns, totals a shopping list and gives change. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:construction-program": {
+   "none": "no Common Core standard to grade 5 asks for a figure drawn from written steps with set square and compass",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:two-way-table": {
+   "none": "the data standards of grades 1 to 3 are about picture graphs, bar graphs and line plots; a two-way table comes in grade 8",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:sentence-dictation": {
+   "rows": [
+    {
+     "id": "L.3.2.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child listens to a sentence, repeats it, writes it whole and checks its own spelling, capital and full stop.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:sentence-dictation": {
+   "rows": [
+    {
+     "id": "L.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears a sentence, writes it whole, corrects it with the key and picks words to practise.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how a sentence makes the listener feel, finds the kinder way to say the same thing and rewrites hard sentences.",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
+  },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "review": "crosswalk-new-4, 2026-12-22"
   }
  }
 }

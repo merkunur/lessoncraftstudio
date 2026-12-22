@@ -52,6 +52,11 @@ const SKIP_IN = (() => { const f = path.join(__dirname, 'skip-pages-lessons.json
 // been read against the new copies; the others keep their packs byte for byte.
 const FRESH = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).locales);
 const FRESH_YEARS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).years || []);   // one year of a language: "fr 2 literacy"
+// (nl-math-checks review, 2026-12-22) languages where a school year takes a copy no other school year of the language hands out, while
+// the type has one (fresh-copies.json acrossYears): the same children come back to the type a few weeks or a year later
+const ACROSS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).acrossYears || []);
+// what a page itself prints as its direction, where it is not the type's first page's (page-instructions.js): "help the pig to the mud"
+const PRINTED = (() => { const f = path.join(__dirname, 'page-instructions.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
 const lessonPages = (units) => { const out = new Set(); const add = (v) => { const x = v && (v.slug || v); if (typeof x === 'string') out.add(x); }; for (const u of units || []) for (const l of u.lessons || []) { for (const p of l.paper || []) for (const r of ['core', 'easy', 'hard']) add(p[r]); add(l.exit); } return out; };
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
 
@@ -77,6 +82,7 @@ function assemble(loc, opt = {}) {
   // a page is handed out once per grade: a worksheet type that two packs of a grade both use gives the second pack
   // its next published page (other letters, other numbers), never the same page again
   const usedByGrade = new Map();
+  const across = ACROSS.has(loc) ? new Map() : null;   // page → the school year that has it
   const pagesScripted = new Set();
   for (const d of defs) {
     const where = loc + ' pack ' + d.id;
@@ -149,6 +155,8 @@ function assemble(loc, opt = {}) {
       const typeKey = b.type + (up ? '+' : '');
       const sc = base ? Object.assign({}, base, (base.byType || {})[typeKey] || {}, (d.position === 'week' && (base.byType || {})[typeKey + '@w']) || {}) : null;
       if (!sc || !sc.say || !sc.first || !sc.stuck) { bad(bw + ': the point has no full script (say, first, stuck) in scripts/' + loc + '.json'); continue; }
+      // (nl-math-checks review, 2026-12-22) `for`: the worksheet types the point's own script was written beside. A type outside the list with no script of its own (byType) got the words of another task: refused where the list is there
+      if (Array.isArray(base.for) && !base.for.includes(b.type) && !(base.byType && (base.byType[typeKey] || base.byType[typeKey + '@w']))) { bad(bw + ': the script of ' + b.point + ' was not written for ' + b.type + ' (scripts/' + loc + '.json: a byType script, or the type in `for` after reading its page)'); continue; }
       const pg = pages.get(b.type), s = strings[b.type];
       if (!pg || !pg.core.length || !s || !s.title || !s.instruction) { bad(bw + ': type ' + b.type + ' has no published core page, title or instruction in this language'); continue; }
       // (a block may carry the title printed on its own page: the drawing pages name their picture, 2026-12-22)
@@ -157,7 +165,8 @@ function assemble(loc, opt = {}) {
       const pin = b.pin ? new RegExp(b.pin) : null;
       const free = (y) => (!pin || pin.test(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
       const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? lessonCopies : null;
-      const pick = (r) => { const x = (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || pg[r].find(free); if (x) used.add(x.slug); return x ? x.slug : null; };
+      const elsewhere = (y) => across && across.has(y.slug) && across.get(y.slug) !== String(d.grade);
+      const pick = (r) => { const x = (inLessons && across && pg[r].find((y) => free(y) && !inLessons.has(y.slug) && !elsewhere(y))) || (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || (across && pg[r].find((y) => free(y) && !elsewhere(y))) || pg[r].find(free); if (x) { used.add(x.slug); if (across && !across.has(x.slug)) across.set(x.slug, String(d.grade)); } return x ? x.slug : null; };
       const core = pick(up ? 'hard' : 'core');
       if (!core) { bad(bw + ': every published page of type ' + b.type + ' is already in another pack of this grade'); continue; }
       // byPage: what is true of ONE page of the type (the picture words of a sound task, Part 5.4), over the type's script
@@ -167,7 +176,7 @@ function assemble(loc, opt = {}) {
       // script is shared with older lessons, a block that hands out fewer levels), over everything else
       const forPack = base && base.byPack && base.byPack[d.id];
       if (forPack) { Object.assign(sc, forPack); pagesScripted.add(b.point + ' #' + d.id); }
-      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || s.printTitle || s.title, instruction: s.instruction, core };
+      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || s.printTitle || s.title, instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
       if (up) block.level = 'hard';
       const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
       if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');

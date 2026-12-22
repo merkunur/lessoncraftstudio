@@ -4829,6 +4829,42 @@
     }
    ],
    "why": "The child looks for places where the body can run and climb and says why a place is not for play: movement and well-being. In the preschool theme year (\"undefined\") the goal is: förmåga att uttrycka tankar och åsikter så att de kan påverka sin situation."
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares a set before and after and finds how many were added or taken away. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws a set that has one, two or three more or fewer than another and finds the whole of small equal groups. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares lengths that cannot be laid side by side with a paper strip and makes a strip as long as a given thing. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

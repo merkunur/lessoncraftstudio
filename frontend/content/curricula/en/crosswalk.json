@@ -77,6 +77,21 @@
    "none": "the point names no standard of these documents (\"DE BG 7.2.4 / 7.2.8\")",
    "by": "code"
   },
+  "K:compare-with-a-strip": {
+   "rows": [
+    {
+     "id": "1.MD.A.1",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "K.MD.A.2",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:estimate-with-hands-and-feet": {
    "none": "the point names no standard of these documents (\"DE NW BG.7.2.8\")",
    "by": "code"
@@ -238,6 +253,16 @@
    ],
    "by": "review"
   },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "K.OA.A.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:numbers-around-us": {
    "none": "the point names no standard of these documents (\"DE BG 7.1.3\")",
    "by": "code"
@@ -257,6 +282,21 @@
     }
    ],
    "by": "code"
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "1.OA.A.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "K:conservation": {
    "rows": [
@@ -460,6 +500,21 @@
    ],
    "by": "code"
   },
+  "K:two-more-two-fewer": {
+   "rows": [
+    {
+     "id": "K.OA.A.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "1.OA.A.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:before-after-back": {
    "rows": [
     {
@@ -571,6 +626,10 @@
     }
    ],
    "by": "code"
+  },
+  "K:draw-with-a-ruler": {
+   "none": "the Common Core asks a kindergarten child to draw shapes, not to use a ruler; later the ruler is there for measuring only",
+   "by": "review"
   },
   "K:name-solid-shapes": {
    "rows": [
@@ -1006,9 +1065,32 @@
    ],
    "by": "review"
   },
+  "1:ruler-and-alignment": {
+   "none": "the Common Core draws points and lines in grade 4 only (4.G.A.1) and has no standard about points on one line",
+   "by": "review"
+  },
   "1:position-words-in-pictures": {
    "none": "the point names no standard of these documents (\"DE BY M1/2.2.1.1 / SN MA.1-2.1.1.1 / MA.1-2.1.1.3\")",
    "by": "code"
+  },
+  "1:plan-of-the-classroom": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "K.G.A.1",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:code-a-path": {
+   "none": "the Common Core has no standard about routes, turns or programs",
+   "by": "review"
   },
   "1:ordinal-numbers": {
    "none": "Ordinal numbers and ordinal words are not in the Common Core State Standards for Mathematics at any grade.",
@@ -1050,6 +1132,16 @@
      "id": "K.OA.A.2",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:two-step-word-problems": {
+   "rows": [
+    {
+     "id": "2.OA.A.1",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -1194,6 +1286,51 @@
    ],
    "by": "code"
   },
+  "1:solids-and-their-faces": {
+   "rows": [
+    {
+     "id": "K.G.A.2",
+     "rel": "extends",
+     "grade": "K"
+    },
+    {
+     "id": "K.G.B.4",
+     "rel": "extends",
+     "grade": "K"
+    },
+    {
+     "id": "2.G.A.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:build-cube-and-cuboid": {
+   "rows": [
+    {
+     "id": "1.G.A.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "K.G.B.5",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "1:build-from-a-model": {
+   "rows": [
+    {
+     "id": "1.G.A.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:days-months-seasons": {
    "none": "the point names no standard of these documents (\"READINESS:calendar\")",
    "by": "code"
@@ -1231,6 +1368,26 @@
     }
    ],
    "by": "code"
+  },
+  "1:metre-and-centimetre": {
+   "rows": [
+    {
+     "id": "2.MD.A.3",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:compare-weights": {
+   "rows": [
+    {
+     "id": "K.MD.A.2",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "1:time-read": {
    "rows": [
@@ -1422,6 +1579,26 @@
    ],
    "by": "review"
   },
+  "1:equal-group-stories": {
+   "rows": [
+    {
+     "id": "2.OA.C.4",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "3.OA.A.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "3.OA.A.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "1:time-set-hands": {
    "rows": [
     {
@@ -1506,6 +1683,16 @@
    ],
    "by": "code"
   },
+  "1:column-addition-with-a-carry": {
+   "rows": [
+    {
+     "id": "1.NBT.C.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:bonds-to-100": {
    "rows": [
     {
@@ -1566,6 +1753,16 @@
    ],
    "by": "code"
   },
+  "2:addition-tables-both-ways": {
+   "rows": [
+    {
+     "id": "2.OA.B.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:number-line-not-from-zero": {
    "rows": [
     {
@@ -1575,6 +1772,10 @@
     }
    ],
    "by": "code"
+  },
+  "2:ordinal-numbers-to-100": {
+   "none": "ordinal numbers stand in no standard of the Common Core",
+   "by": "review"
   },
   "2:2d-attributes": {
    "rows": [
@@ -1589,6 +1790,26 @@
   "2:lines-parallel-perpendicular": {
    "none": "the point names no standard of these documents (\"DE MA.1-2.1.3.1\")",
    "by": "code"
+  },
+  "2:geometry-words": {
+   "rows": [
+    {
+     "id": "2.G.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:draw-with-instruments": {
+   "rows": [
+    {
+     "id": "2.G.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:draw-shapes-on-grid": {
    "none": "the point names no standard of these documents (\"DE MA.1-2.1.4.2\")",
@@ -1623,6 +1844,21 @@
     }
    ],
    "by": "code"
+  },
+  "2:add-9-19-29": {
+   "rows": [
+    {
+     "id": "2.NBT.B.7",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.NBT.B.5",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:operative-packets": {
    "none": "the point names no standard of these documents (\"DE KMK M.P.2.2\")",
@@ -1951,6 +2187,26 @@
    ],
    "by": "code"
   },
+  "2:price-with-a-comma": {
+   "rows": [
+    {
+     "id": "2.MD.C.8",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "4.NF.C.6",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "4.NF.C.7",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "2:convert-money-time-units": {
    "none": "the point names no standard of these documents (\"DE MA.1-2.3.1.4\")",
    "by": "code"
@@ -2112,6 +2368,31 @@
    "none": "the point names no standard of these documents (\"DE MA.1-2.2.6.3\")",
    "by": "code"
   },
+  "2:split-to-multiply": {
+   "rows": [
+    {
+     "id": "3.OA.B.5",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "4.NBT.B.5",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "2:multiply-by-10": {
+   "rows": [
+    {
+     "id": "3.NBT.A.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "2:scaled-pictograph": {
    "rows": [
     {
@@ -2192,6 +2473,21 @@
    ],
    "by": "review"
   },
+  "2:fractions-same-denominator": {
+   "rows": [
+    {
+     "id": "3.NF.A.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "4.NF.B.3.a",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "2:fraction-of-a-set": {
    "rows": [
     {
@@ -2241,6 +2537,10 @@
    "none": "the point names no standard of these documents (\"DE M1/2.2.1.2\")",
    "by": "code"
   },
+  "2:program-a-path": {
+   "none": "the Common Core has no standard about routes, turns or programs",
+   "by": "review"
+  },
   "2:tangram-orientation": {
    "none": "The page compares the orientation of finished tangram figures with a shadow; nothing is composed, so 1.G.A.2 (compose shapes) does not describe it, and Common Core names no standard for orientation in these grades.",
    "by": "review"
@@ -2254,6 +2554,21 @@
     }
    ],
    "by": "code"
+  },
+  "3:compare-order-to-10000": {
+   "rows": [
+    {
+     "id": "2.NBT.A.4",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "4.NBT.A.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:thousand-bundled": {
    "none": "the point names no standard of these documents (\"DE BY M3/4.1.1.2\")",
@@ -2510,9 +2825,39 @@
    ],
    "by": "review"
   },
+  "3:litre-decilitre-centilitre": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "4.MD.A.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:weights-benchmarks-weighing": {
    "none": "the point names no standard of these documents (\"DE SN MA.3.3.4.2 / MA.3.3.4.3 / MA.3.3.4.4\")",
    "by": "code"
+  },
+  "3:gram-kilogram-tonne": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "4.MD.A.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:weight-word-problems": {
    "none": "the point names no standard of these documents (\"DE SN MA.3.3.4.6\")",
@@ -2528,6 +2873,21 @@
    ],
    "by": "code"
   },
+  "3:choose-length-unit": {
+   "rows": [
+    {
+     "id": "2.MD.A.3",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "4.MD.A.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "3:comma-notation-money-length": {
    "rows": [
     {
@@ -2537,6 +2897,16 @@
     }
    ],
    "by": "code"
+  },
+  "3:add-subtract-prices": {
+   "rows": [
+    {
+     "id": "4.MD.A.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "3:quantity-and-price": {
    "none": "the point names no standard of these documents (\"DE M.3.2.1 / M.3.2.3 / SN MA.3.3.1.2\")",
@@ -2781,6 +3151,10 @@
    "none": "the point names no standard of these documents (\"DE BY M3/4.4.1.3 / SN MA.3.4.2.1\")",
    "by": "code"
   },
+  "3:two-way-table": {
+   "none": "the data standards of grades 1 to 3 are about picture graphs, bar graphs and line plots; a two-way table comes in grade 8",
+   "by": "review"
+  },
   "3:unit-squares": {
    "rows": [
     {
@@ -2949,6 +3323,10 @@
   "3:circles-with-compass": {
    "none": "the point names no standard of these documents (\"READINESS:circles\")",
    "by": "code"
+  },
+  "3:construction-program": {
+   "none": "no Common Core standard to grade 5 asks for a figure drawn from written steps with set square and compass",
+   "by": "review"
   },
   "3:partition-equal-areas": {
    "rows": [
@@ -6177,6 +6555,16 @@
    ],
    "by": "review"
   },
+  "2:words-do-something": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:when-and-where-words": {
    "rows": [
     {
@@ -6250,6 +6638,22 @@
    ],
    "by": "review"
   },
+  "2:ei-sound-eg-egn": {
+   "none": "a point of Norwegian spelling: the ei sound written ei, eg or egn",
+   "by": "review"
+  },
+  "2:hv-words": {
+   "none": "a point of Norwegian spelling: the silent h before v (hva, hvem, hval)",
+   "by": "review"
+  },
+  "2:silent-t-and-g": {
+   "none": "a point of Norwegian spelling: the silent t in huset and det and the silent g in words on ig",
+   "by": "review"
+  },
+  "2:short-o-for-aa": {
+   "none": "a point of Norwegian spelling: the short å sound written with o",
+   "by": "review"
+  },
   "2:hear-r-after-vowel": {
    "none": "the point names no standard of these documents (\"DE D1/2.4.4.a.6\")",
    "by": "code"
@@ -6289,6 +6693,16 @@
    "by": "code"
   },
   "2:dictation": {
+   "rows": [
+    {
+     "id": "L.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:sentence-dictation": {
    "rows": [
     {
      "id": "L.2.2",
@@ -6893,6 +7307,14 @@
    "none": "the point names no standard of these documents (\"READINESS:spoken-and-written-language\")",
    "by": "code"
   },
+  "2:read-nynorsk-text": {
+   "none": "a text in nynorsk, the second written form of Norwegian; no other language is met",
+   "by": "review"
+  },
+  "2:dialects-ikke": {
+   "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "review"
+  },
   "2:everyday-and-school-language": {
    "none": "the point names no standard of these documents (\"DE D1/2.4.2.1 / DE.1-2.1.1.4 / DE.1-2.5.2.1\")",
    "by": "code"
@@ -7190,6 +7612,14 @@
    ],
    "by": "code"
   },
+  "3:sound-groups-in-longer-words": {
+   "none": "a point of Dutch spelling: one or two letters at the end of a sound group (tomaten, kapotte)",
+   "by": "review"
+  },
+  "3:elen-enen-eren": {
+   "none": "a point of Dutch spelling: words on elen, enen and eren with one consonant after the weak e",
+   "by": "review"
+  },
   "3:accents-in-closed-syllables": {
    "none": "a point of French spelling: the accent on e and the end of the syllable",
    "by": "review"
@@ -7286,6 +7716,22 @@
    "none": "the point names no standard of these documents (\"DE D3/4.4.4.2 / D3/4.4.4.d.2\")",
    "by": "code"
   },
+  "3:f-to-v-s-to-z": {
+   "none": "a point of Dutch spelling: f becomes v and s becomes z in the longer form (brief, brieven)",
+   "by": "review"
+  },
+  "3:i-that-sounds-like-ie": {
+   "none": "a point of Dutch spelling: an i that sounds like ie at the end of a sound group (liter)",
+   "by": "review"
+  },
+  "3:c-as-s-or-k": {
+   "none": "a point of Dutch spelling: a c that sounds like s or k (cent, cola)",
+   "by": "review"
+  },
+  "3:words-on-tie": {
+   "none": "a point of Dutch spelling: words on tie that sound like sie or tsie (vakantie, politie)",
+   "by": "review"
+  },
   "3:adding-endings-spelling": {
    "rows": [
     {
@@ -7325,6 +7771,16 @@
     {
      "id": "L.3.2.f",
      "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:sentence-dictation": {
+   "rows": [
+    {
+     "id": "L.3.2.e",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -8035,6 +8491,30 @@
    ],
    "by": "code"
   },
+  "3:diminutives-etje-pje-kje": {
+   "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
+   "by": "review"
+  },
+  "3:apostrophe-s": {
+   "none": "a point of Dutch spelling: the plural with 's after a long vowel (foto's)",
+   "by": "review"
+  },
+  "3:verb-stem": {
+   "none": "a point of Dutch spelling: the stem of the verb and how it is written (lopen, ik loop)",
+   "by": "review"
+  },
+  "3:stem-plus-t": {
+   "none": "a point of Dutch spelling: the verb in the present tense is written as stem plus t (hij loopt)",
+   "by": "review"
+  },
+  "3:no-t-before-jij": {
+   "none": "a point of Dutch spelling: the verb loses its t when jij follows (loop jij)",
+   "by": "review"
+  },
+  "3:stem-on-d": {
+   "none": "a point of Dutch spelling: a stem on d plus t is written dt (hij wordt)",
+   "by": "review"
+  },
   "3:past-tense-verbs": {
    "rows": [
     {
@@ -8044,6 +8524,10 @@
     }
    ],
    "by": "code"
+  },
+  "3:past-tense-te-de": {
+   "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
+   "by": "review"
   },
   "3:perfect-tense": {
    "none": "the point names no standard of these documents (\"READINESS:perfect-tense\")",
@@ -8075,6 +8559,10 @@
   "3:sentence-parts": {
    "none": "the point names no standard of these documents (\"READINESS:sentence-parts\")",
    "by": "code"
+  },
+  "3:finite-verb": {
+   "none": "a point of Dutch grammar: the finite verb is found by making a Dutch question of the sentence",
+   "by": "review"
   },
   "3:predicate": {
    "none": "the point names no standard of these documents (\"READINESS:predicate\")",
@@ -8228,6 +8716,10 @@
     }
    ],
    "by": "code"
+  },
+  "3:adjective-with-or-without-e": {
+   "none": "a point of Dutch grammar: the adjective takes an e or not, by de and het (een groot huis, een grote tuin)",
+   "by": "review"
   },
   "3:adjective-suffixes-ig-lich": {
    "rows": [
@@ -8502,6 +8994,10 @@
   "3:dialect-colloquial-standard": {
    "none": "the point names no standard of these documents (\"DE DE.3.1.2.3\")",
    "by": "code"
+  },
+  "3:old-and-new-words": {
+   "none": "about words of the Dutch language that went out of use or are new; no other language is met",
+   "by": "review"
   },
   "3:chapters-scenes-stanzas": {
    "rows": [

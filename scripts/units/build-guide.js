@@ -97,10 +97,13 @@ function html(unit) {
   const glance = theme
     ? unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b><br><span class="strand">' + esc(ui['strand_' + l.strand] || '') + '</span></td><td>' + esc(l.paper.map((p) => p.title).join(', ')) + '</td><td class="s">' + esc(l.check || '') + '</td></tr>').join('')
     : unit.lessons.map((l) => '<tr><td class="n">' + l.n + '</td><td><b>' + esc(l.title) + '</b></td><td>' + esc(l.led ? ui.guideNoPage : l.paper.map((p) => p.title).join(', ')) + '</td><td class="s' + (l.standards.some((x) => x.rel === 'teaches' && x.code) ? '' : ' w') + '">' + esc(std(l).join(', ')) + '</td></tr>').join('');
-  const unitEnd = theme ? ui.themeUnitEnd : hasCheck(unit.id) ? ui.unitEnd : ui.unitEndOwn;
+  // a planned school year (pacing.js): the lessons that count, the place of the others, the days at the end (as UnitPage.tsx)
+  const counted = unit.lessons.filter((l) => !l.extra && !l.start).length, extra = unit.lessons.length - counted;
+  const place = (l) => { const pair = unit.lessons.find((x) => x.withLesson === l.n); return l.extra ? ui.lessonExtra : l.start ? l.start : l.withLesson ? fill(ui.lessonWith, { n: l.withLesson }) : pair ? fill(ui.lessonHasWith, { n: l.days, with: pair.n }) : ''; };
+  const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui['unitEnd_' + unit.endDays] ? ui['unitEnd_' + unit.endDays] : hasCheck(unit.id) ? ui.unitEnd : ui.unitEndOwn;
   const cover = '<section class="page cover"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ...(unit.subject === 'theme' ? [ui.unitWord] : [subject, ui.unitWord])].join(' · ')) + '</p><h1>' + esc(unit.title) + '</h1><p class="kind">' + esc(ui.guideTitle) + '</p>'
-    + '<p class="facts">' + esc(fill(ui.factLessons, { n: unit.lessons.length })) + ' · ' + esc(unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })) + '</p>'
-    + (unitEnd ? '<p class="facts">' + esc(unitEnd) + '</p>' : '')
+    + '<p class="facts">' + esc(fill(ui.factLessons, { n: counted })) + (extra && ui.factExtra ? ' · ' + esc(fill(ui.factExtra, { n: extra })) : '') + ' · ' + esc(unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })) + '</p>'
+    + (unitEnd ? '<p class="facts">' + esc(unitEnd) + '</p>' : '') + (unit.remark ? '<p class="facts"><b>' + esc(unit.remark) + '</b></p>' : '')
     + '<h2>' + esc(ui.guideGlance) + '</h2><table class="glance"><thead><tr><th></th><th>' + esc(ui.guideColLesson) + '</th><th>' + esc(ui.guideColPages) + '</th><th>' + esc(theme ? ui.noteCheck : ui.standardTeaches) + '</th></tr></thead><tbody>' + glance + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + unit.slug) + '</p></section>';
   const lessons = unit.lessons.map((l) => {
@@ -116,7 +119,7 @@ function html(unit) {
     const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc([s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) + (s.goal ? ': ' + esc(s.goal) : '') : '') + '</span>').join('');
     const days = (ui.weekdays || '').split('|');
     // (a preschool theme block's five day lines stand on the week-at-a-glance grid, weekGrids below, not on its sheet)
-    const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (l.days && ui.lessonDays ? ' · ' + (l.days === 1 && ui.lessonDay1 ? ui.lessonDay1 : fill(ui.lessonDays, { n: l.days })) : '');
+    const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (place(l) ? ' · ' + place(l) : l.days && ui.lessonDays ? ' · ' + (l.days === 1 && ui.lessonDay1 ? ui.lessonDay1 : fill(ui.lessonDays, { n: l.days })) : '');
     return '<section class="page lesson' + (l.week ? ' theme' : '') + '"><header><p class="no">' + esc(no) + '</p><h2>' + esc(l.title) + '</h2><p class="obj">' + esc(l.objective) + '</p><p class="stds">' + stds + '</p></header>'
       + '<div class="cols' + (pics ? '' : ' one') + '"><div><h3>' + esc(ui.guideNeed) + '</h3><ul class="need">' + need.join('') + '</ul></div><div class="pics">' + pics + '</div></div>'
       + '<div class="note"><h3>' + esc(ui.noteTitle) + '</h3><dl><dt>' + esc(ui.noteMistake) + '</dt><dd>' + esc(l.note.mistake) + '</dd><dt>' + esc(ui.noteWords) + '</dt><dd>' + esc(l.note.words) + '</dd><dt>' + esc(ui.noteWatch) + '</dt><dd>' + esc(l.note.watch) + '</dd></dl></div>'

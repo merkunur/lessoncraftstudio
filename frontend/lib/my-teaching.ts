@@ -9,7 +9,7 @@
  * Everything listed is the live content of the language, read here on the server. The grade a teacher picks is
  * kept on her device (components/my-teaching/MyTeaching.tsx); nothing about it is sent anywhere. */
 import { DOWNLOADS_PER_MONTH } from '@/lib/quota';
-import { listedUnits, GRADE_ORDER, SUBJECT_ORDER } from '@/lib/units';
+import { listedUnits, countedLessons, GRADE_ORDER, SUBJECT_ORDER } from '@/lib/units';
 import { listedSubPacks } from '@/lib/sub-plans';
 import { listedChecks } from '@/lib/assessments';
 import { listedCurriculumPages } from '@/lib/curriculum-pages';
@@ -44,7 +44,7 @@ export async function getMyTeaching(locale: string): Promise<MyTeachingData | nu
       // the order of the plan where one exists (the teaching order of the year), else the order of the units file
       const inPlan = plan ? plan.units.map((r) => mine.find((x) => x.id === r.id)).filter((x): x is typeof mine[number] => !!x) : [];
       const rest = mine.filter((x) => x.subject === subject && !inPlan.includes(x));
-      const units = inPlan.concat(rest).map((x) => ({ title: x.title, slug: x.slug, lessons: x.lessons.length, weeks: x.weeks }));
+      const units = inPlan.concat(rest).map((x) => ({ title: x.title, slug: x.slug, lessons: countedLessons(x), weeks: x.weeks }));
       return { subject, plan: plan ? { slug: plan.slug, weeks: plan.weeks } : null, units };
     });
     return { grade, subjects, subPlans: packs.filter((p) => p.grade === grade).length, checks: mine.filter((x) => checked.has(x.id)).length };

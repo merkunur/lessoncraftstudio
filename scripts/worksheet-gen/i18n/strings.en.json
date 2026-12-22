@@ -12569,5 +12569,349 @@
   "G2-114": {
     "title": "Boeken and Sleutels: Plurals with en or s (Dutch)",
     "instruction": "Write the word for more than one, with en or with s."
+  },
+  "K-160": {
+    "title": "Goose Game: Moving Forward and Back (French)",
+    "instruction": "The goose moves forward or back. Where does it land?"
+  },
+  "K-161": {
+    "title": "Before and After: What Changed? (French)",
+    "instruction": "How many objects were added or taken away?"
+  },
+  "K-162": {
+    "title": "More, Fewer, How Many in All? (French)",
+    "instruction": "Draw the marbles, then count the biscuits."
+  },
+  "K-163": {
+    "title": "My First Ruler: Drawing Straight Lines (French)",
+    "instruction": "Join the crosses with the ruler."
+  },
+  "K-164": {
+    "title": "The Paper Strip: Comparing Lengths (French)",
+    "instruction": "Find the longest ribbon with a paper strip."
+  },
+  "K-165": {
+    "title": "Heavier, Lighter, Same Weight (French)",
+    "instruction": "Order three parcels from lightest to heaviest."
+  },
+  "K-166": {
+    "title": "Necklace Patterns: Repeat, Grow, Invent (French)",
+    "instruction": "Find the rule and the bead that does not fit."
+  },
+  "K-167": {
+    "title": "Three and Two, Two and Three (French)",
+    "instruction": "Write the two parts, then turn the bar round."
+  },
+  "G1-904": {
+    "title": "Making a Collection: Tens and Ones (French)",
+    "instruction": "Say how many packs and how many counters."
+  },
+  "G1-905": {
+    "title": "Ordinal Numbers: How Many Come Before? (French)",
+    "instruction": "Find the rank or the number of pupils in front."
+  },
+  "G1-906": {
+    "title": "Adding 9: Add 10, Take Away 1 (French)",
+    "instruction": "Add 9 in your head."
+  },
+  "G1-907": {
+    "title": "Tens Minus a Small Number: 50 − 6 (French)",
+    "instruction": "Calculate in your head: 60 − 4, 80 − 7."
+  },
+  "G1-908": {
+    "title": "Two-Step Word Problems to 30 (French)",
+    "instruction": "Make two calculations, then answer."
+  },
+  "G1-909": {
+    "title": "Metre and Centimetre (French)",
+    "instruction": "Find the possible length and complete 1 m."
+  },
+  "G1-910": {
+    "title": "Comparing and Measuring Line Segments (French)",
+    "instruction": "Measure the segments with your ruler."
+  },
+  "G1-911": {
+    "title": "Heavy, Light, Same Weight (French)",
+    "instruction": "Compare the weights, then write the word."
+  },
+  "G1-912": {
+    "title": "Money: Counting, Paying and Giving Change in Euros (French)",
+    "instruction": "Draw what you need to pay."
+  },
+  "G1-913": {
+    "title": "What Time Is It When…? Times of Day (French)",
+    "instruction": "Choose the time that fits each activity."
+  },
+  "G1-914": {
+    "title": "Cube, Cuboid, Sphere, Cylinder, Cone (French)",
+    "instruction": "Count the faces and name their shape."
+  },
+  "G1-915": {
+    "title": "Building a Cube and a Cuboid from Faces (French)",
+    "instruction": "Count the faces and find the opposite one."
+  },
+  "G1-916": {
+    "title": "Building from a Model: Cubes and Solids (French)",
+    "instruction": "Build, then count the cubes."
+  },
+  "G1-917": {
+    "title": "Points in a Line: Check with a Ruler (French)",
+    "instruction": "Circle the points in line with A and B."
+  },
+  "G1-918": {
+    "title": "Drawing Squares, Rectangles and Triangles on a Grid (French)",
+    "instruction": "Complete a square, a rectangle, a triangle."
+  },
+  "G1-919": {
+    "title": "The Classroom Plan: Who Sits Where? (French)",
+    "instruction": "Place a pupil, then answer the questions."
+  },
+  "G1-920": {
+    "title": "The Robot: Forward, Turn Right, Turn Left (French)",
+    "instruction": "Find the right program and the landing square."
+  },
+  "G2-151": {
+    "title": "Hundreds, Tens and Ones: Big Collections (French)",
+    "instruction": "Write the number and prepare collections."
+  },
+  "G2-152": {
+    "title": "Greater Than, Less Than, Between (French)",
+    "instruction": "Find the numbers between two numbers."
+  },
+  "G2-153": {
+    "title": "Ordinal Numbers up to 100th (French)",
+    "instruction": "Find a sign or a letter further on in the pattern."
+  },
+  "G2-154": {
+    "title": "Fractions with the Same Denominator (French)",
+    "instruction": "Add and subtract fractions."
+  },
+  "G2-155": {
+    "title": "Doubles, Halves and Multiples of 25 (French)",
+    "instruction": "Count with 25, 50, 75, 100."
+  },
+  "G2-156": {
+    "title": "Multiplying by 10: The Digits Slide (French)",
+    "instruction": "Multiply by 10 in your head."
+  },
+  "G2-157": {
+    "title": "Adding 9, 19, 29 and Subtracting 9 (French)",
+    "instruction": "Calculate in your head in two steps."
+  },
+  "G2-158": {
+    "title": "Splitting to Multiply: 13 × 7 (French)",
+    "instruction": "Split the number and add the two products."
+  },
+  "G2-159": {
+    "title": "Two-Step Problems: Multiply, Then Add or Subtract (French)",
+    "instruction": "Write both calculations, then answer."
+  },
+  "G2-160": {
+    "title": "Metre, Centimetre, Kilometre (French)",
+    "instruction": "Write a length with one or two units."
+  },
+  "G2-161": {
+    "title": "Gram and Kilogram: Weighing and Comparing (French)",
+    "instruction": "Read the weights on the scales."
+  },
+  "G2-162": {
+    "title": "The Purse: Euros and Cents (French)",
+    "instruction": "Compare the two purses."
+  },
+  "G2-163": {
+    "title": "A Price with a Comma: 2,05 € (French)",
+    "instruction": "Write the price with a comma."
+  },
+  "G2-164": {
+    "title": "Solids: Faces, Vertices and Edges (French)",
+    "instruction": "Complete the table of solids."
+  },
+  "G2-165": {
+    "title": "Geometry Words: Segment, Midpoint, Right Angle (French)",
+    "instruction": "Read the codes and name the shapes."
+  },
+  "G2-166": {
+    "title": "Drawing with Ruler, Set Square and Compass (French)",
+    "instruction": "Draw the shapes asked for."
+  },
+  "G2-167": {
+    "title": "Programming the Robot: Follow, Choose, Write (French)",
+    "instruction": "Choose the program that fits."
+  },
+  "G3-170": {
+    "title": "Big Collections: Thousands, Hundreds, Tens (French)",
+    "instruction": "Write the number: the groups are in a mixed order."
+  },
+  "G3-171": {
+    "title": "One Number, Many Forms: up to 10,000 (French)",
+    "instruction": "Match the forms of the same number."
+  },
+  "G3-172": {
+    "title": "Comparing and Ordering Numbers to 10,000 (French)",
+    "instruction": "Bracket, sort and order the numbers."
+  },
+  "G3-173": {
+    "title": "Adding 18, 19, 28, 29 and Subtracting 19, 29, 39 (French)",
+    "instruction": "Subtract, then choose: + or −?"
+  },
+  "G3-174": {
+    "title": "Multiplying by 4 and 8 by Doubling (French)",
+    "instruction": "Calculate in your head and solve."
+  },
+  "G3-175": {
+    "title": "Word Problems: Add or Subtract Big Numbers (French)",
+    "instruction": "Draw a model, then answer."
+  },
+  "G3-176": {
+    "title": "Metre, Decimetre, Centimetre, Millimetre (French)",
+    "instruction": "Write with several units and draw."
+  },
+  "G3-177": {
+    "title": "Which Unit of Length? What Order of Size? (French)",
+    "instruction": "Find the likely size."
+  },
+  "G3-178": {
+    "title": "Gram, Kilogram, Tonne (French)",
+    "instruction": "Write a weight with one or two units."
+  },
+  "G3-179": {
+    "title": "Perimeter with Compass and Ruler (French)",
+    "instruction": "Measure, then compare with a compass."
+  },
+  "G3-180": {
+    "title": "Capacity: Litre, Decilitre, Centilitre (French)",
+    "instruction": "Write in L, dL or cL."
+  },
+  "G3-181": {
+    "title": "Adding and Subtracting Prices (French)",
+    "instruction": "Subtract and give change."
+  },
+  "G3-182": {
+    "title": "Following and Writing a Construction Program (French)",
+    "instruction": "Follow the steps and draw."
+  },
+  "G3-183": {
+    "title": "Reading and Completing a Two-Way Table (French)",
+    "instruction": "Find the missing numbers and the totals."
+  },
+  "G3-184": {
+    "title": "Products to Know by Heart: Doubles, Halves, 60, 100 (French)",
+    "instruction": "Make 60 and 100 in several ways."
+  },
+  "G3-101": {
+    "title": "Sound Groups in Longer Words: Tomaten, Kapotte (Dutch)",
+    "instruction": "Split the long word into sound groups and write one or two letters."
+  },
+  "G3-102": {
+    "title": "Duif and Duiven, Huis and Huizen (Dutch)",
+    "instruction": "Say the longer word aloud. Write v or z, or leave the letter as it is."
+  },
+  "G3-103": {
+    "title": "Sentence Dictation: Listen, Write and Check",
+    "instruction": "Listen to the sentence, say it, write it and check it."
+  },
+  "G3-104": {
+    "title": "From Lopen to Loop: the Ik Form (Dutch)",
+    "instruction": "Put ik in front of the verb and write the ik form."
+  },
+  "G3-105": {
+    "title": "Ik Werk, Jij Werkt, Hij Werkt: Present Tense (Dutch)",
+    "instruction": "Fill in the verb scheme and write the verb in the sentence."
+  },
+  "G3-106": {
+    "title": "Loop Jij or Loopt Hij? Verbs before Jij (Dutch)",
+    "instruction": "Turn the sentence into a question. When does the t disappear?"
+  },
+  "G3-107": {
+    "title": "Ik Word, Hij Wordt: Verbs with a d (Dutch)",
+    "instruction": "Say the sentence with lopen first, then choose d or dt."
+  },
+  "G3-108": {
+    "title": "Maakte or Speelde? Past Tense with te or de (Dutch)",
+    "instruction": "Say the sentence aloud and write the past tense with te or de."
+  },
+  "G3-109": {
+    "title": "Balletje, Bloempje, Kettinkje: Diminutives (Dutch)",
+    "instruction": "Say the small word aloud and write it with etje, pje or kje."
+  },
+  "G3-110": {
+    "title": "Wandelen, Tekenen, Luisteren: One Letter (Dutch)",
+    "instruction": "Finish the word and write it with one l, n or r."
+  },
+  "G3-111": {
+    "title": "Finding the Finite Verb: Turn It into a Question (Dutch)",
+    "instruction": "Turn the sentence into a question and circle the finite verb."
+  },
+  "G3-112": {
+    "title": "Een Groot Huis, een Grote Tuin: Adjectives (Dutch)",
+    "instruction": "Think of de or het and write the adjective with or without e."
+  },
+  "G3-113": {
+    "title": "Old Words and New Words (Dutch)",
+    "instruction": "Match the old word with the word of today."
+  },
+  "G3-114": {
+    "title": "Liter, Kilo, Benzine: i That Sounds Like ie (Dutch)",
+    "instruction": "Say the word, look closely and write it with an i."
+  },
+  "G3-115": {
+    "title": "Cent or Cola? The c Sounds Like s or k (Dutch)",
+    "instruction": "Look at the letter after the c. Do you hear s or k?"
+  },
+  "G3-116": {
+    "title": "Politie and Vakantie: Words Ending in -tie (Dutch)",
+    "instruction": "You hear tsie or sie and you write tie. Finish the word."
+  },
+  "G3-117": {
+    "title": "Foto’s, Baby’s and ’s Ochtends: the Apostrophe (Dutch)",
+    "instruction": "Look at the last letter. Do you write an apostrophe?"
+  },
+  "G2-176": {
+    "title": "Silent h: Words with hv (Norwegian)",
+    "instruction": "Say the word and choose the spelling with hv or v."
+  },
+  "G2-177": {
+    "title": "Silent t and g: huset, det, hyggelig (Norwegian)",
+    "instruction": "Find the silent letter at the end and write the word."
+  },
+  "G2-178": {
+    "title": "One Sound, Three Spellings: ei, eg, egn (Norwegian)",
+    "instruction": "Find ei, eg or egn in each word and sort the words."
+  },
+  "G2-179": {
+    "title": "Short å Sound Spelled with o (Norwegian)",
+    "instruction": "Listen for the å sound and choose the spelling with o or å."
+  },
+  "G2-180": {
+    "title": "Sentence Dictation: Listen, Write, Correct (Norwegian)",
+    "instruction": "Listen to the sentence, write it and correct it yourself."
+  },
+  "G2-181": {
+    "title": "Same Message, Other Words (Norwegian)",
+    "instruction": "Read what is said and choose how the listener feels."
+  },
+  "G2-182": {
+    "title": "Ways to Say Not: Norwegian Dialects (Norwegian)",
+    "instruction": "Read the speech bubbles aloud and circle the word for not."
+  },
+  "G2-183": {
+    "title": "Reading a Short Text in Nynorsk (Norwegian)",
+    "instruction": "Listen to a short text in nynorsk and answer the questions."
+  },
+  "G1-921": {
+    "title": "Money: Comparing and Making Amounts in Euros (French)",
+    "instruction": "Compare the two purses."
+  },
+  "G1-922": {
+    "title": "Equal Groups: Word Problems to 30 (French)",
+    "instruction": "Draw or add, then answer."
+  },
+  "G1-923": {
+    "title": "Column Addition with a Carry (French)",
+    "instruction": "See whether there is a carry, then calculate."
+  },
+  "G2-168": {
+    "title": "Addition Tables Both Ways (French)",
+    "instruction": "Write the missing number."
   }
 }

@@ -5606,5 +5606,44 @@
     "title": "Skriv av uten feil i fem steg",
     "instruction": "Les ordene, dekk til, skriv og sammenlign.",
     "printTitle": "Skriv av uten feil i fem steg"
+  },
+  "G2-176": {
+    "title": "Hva, hvem og hvor: ord med hv",
+    "instruction": "Velg riktig ord: hv eller v?",
+    "printTitle": "Hva, hvem og hvor: ord med hv"
+  },
+  "G2-177": {
+    "title": "Huset, det og hyggelig: stum t og g",
+    "instruction": "Finn den stumme bokstaven, og velg riktig ord.",
+    "printTitle": "Huset, det og hyggelig: stum t og g"
+  },
+  "G2-178": {
+    "title": "Hei, jeg og regn: ei-lyden på flere måter",
+    "instruction": "Finn ei, eg og egn i ordene, og sorter dem.",
+    "printTitle": "Hei, jeg og regn: ei-⁠lyden på flere måter"
+  },
+  "G2-179": {
+    "title": "Sokk, klokke og også: å-lyd som skrives med o",
+    "instruction": "Hvilket ord er riktig skrevet: o eller å?",
+    "printTitle": "Sokk, klokke og også: å-⁠lyd som skrives med o"
+  },
+  "G2-180": {
+    "title": "Setningsdiktat: hør, skriv og rett",
+    "instruction": "Hør på setningen, og skriv ordet som mangler.",
+    "printTitle": "Setningsdiktat: hør, skriv og rett"
+  },
+  "G2-181": {
+    "title": "Samme beskjed, andre ord",
+    "instruction": "Blir den som hører det, glad eller lei seg?"
+  },
+  "G2-182": {
+    "title": "Ikke, ikkje eller itj? Dialektene våre",
+    "instruction": "Finn ordet for ikke i boblene, og skriv det av.",
+    "printTitle": "Ikke, ikkje eller itj? Dialektene våre"
+  },
+  "G2-183": {
+    "title": "Les og lytt på nynorsk: Ein tur i fjøra",
+    "instruction": "Lytt til teksten, og finn svaret på bildene.",
+    "printTitle": "Les og lytt på nynorsk: Ein tur i fjøra"
   }
 }

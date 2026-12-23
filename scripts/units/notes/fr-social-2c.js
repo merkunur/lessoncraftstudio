@@ -1,0 +1,148 @@
+'use strict';
+// Teacher texts of the French CE1, histoire-géographie-EMC, units 8 to 11: danger, ville et campagne, climats, reliefs (batch fr-units-world-2).
+module.exports = { loc: 'fr', points: {
+// 8. Repérer le danger, dire non, alerter (semaines 24 à 26)
+'2:remove-accident-sources#les-pieges-de-la-maison': {
+  title: `Les pièges de la maison et de l'école`,
+  objective: `Les élèves repèrent un piège et savent s'ils peuvent agir ou s'il faut un adulte.`,
+  routine: `Avant la récréation, vous avez préparé la classe : un cartable dans l'allée, une petite flaque près de votre bureau, un fil en travers, un tiroir ouvert. « Quatre pièges. Trouvez-les des yeux, on ne bouge pas. » Pour chacun, deux questions : que pourrait-il arriver ? et qui agit ? Le cartable, c'est moi. La flaque, avec un torchon, moi aussi. Le fil ? On appelle. La règle se dessine toute seule : ce qui coupe, brûle ou électrise, je n'y touche pas et je préviens. La fiche trie d'autres pièges. L'après-midi, on répare pour de vrai deux dangers trouvés dans l'école.`,
+  note: { mistake: `L'enfant courageux ramasse le verre cassé « pour aider ». D'autres voient du danger partout, même dans le livre sur l'étagère.`,
+    words: `« Est-ce que ça coupe, ça brûle, ça électrise ? » « Bravo de m'avoir prévenu sans toucher. »`,
+    watch: `Rien de branché ni de vraiment cassé dans la mise en scène. On ne demande pas ce qui traîne chez les uns et les autres, une maison encombrée n'est pas une faute. Un produit avalé : l'adulte appelle le 15 ou le centre antipoison, sans faire boire ni vomir. Un signalement à la mairie écrit par la classe peut vraiment faire réparer une grille.` } },
+'2:emergency-call#donner-l-alerte': {
+  title: `15, 17, 18, 112, 114 : donner l'alerte`,
+  objective: `Les élèves choisissent le bon numéro d'urgence et disent qui, où et quoi.`,
+  routine: `Séance 1 : une table, deux téléphones sans pile, un élève qui appelle et vous au standard. « Au secours, venez vite ! » Où ? Chez moi. C'est où, chez toi ? Il raccroche. Personne n'est venu. Que manquait-il ? Écrivez avec eux les trois questions, qui, où, quoi, et la dernière règle : je ne raccroche que si l'on me le dit. Séance 2 : une situation, un numéro. Le feu, le malaise, le vol, l'ami qui n'entend pas et écrit au 114. Et si l'on hésite ? 112, partout en Europe, et tous se transmettent l'appel. On rejoue l'alerte à deux, avec l'adresse de l'école. La fiche se fait à la fin, quand la voix a servi.`,
+  note: { mistake: `L'enfant dit son prénom et oublie le lieu. Beaucoup croient qu'on se fait gronder si l'on appelle « pour rien ».`,
+    words: `« Où es-tu ? Dis-moi la rue, la ville, l'étage. » « Tu as bien fait d'appeler, même si ce n'était pas grave. »`,
+    watch: `N'appelez jamais un vrai numéro pour s'entraîner, et vérifiez que les appareils sont bien coupés : même sans forfait, un vieux portable qui a gardé sa carte SIM peut joindre les secours. Retirez la carte, ou prenez de faux téléphones. Me protéger vient avant tout. Chaque élève repart avec son adresse à apprendre, sauf si elle doit rester confidentielle. Celui qui a vécu un accident peut choisir d'écouter.` } },
+'2:road-signs#quel-panneau-convient': {
+  title: `Quel panneau convient ? Danger, interdiction, obligation`,
+  objective: `Les élèves classent les panneaux par forme et par couleur et choisissent celui qui convient à une situation.`,
+  routine: `Séance 1 : des panneaux découpés, tous blancs, rien que des formes : triangle, rond, rond encore, et un octogone. Lequel prévient ? Lequel ordonne ? Ajoutez la couleur, et le code apparaît : triangle bordé de rouge, attention ; rond bordé de rouge, interdit ; rond bleu, obligatoire. La fiche de classement se fait dans la foulée. Séance 2 : devant l'école, on cherche et on lit les panneaux du quartier. Au retour, le quiz donne une phrase, à vous de trouver le seul panneau qui convient. En dernier, un défi : quel panneau manque-t-il dans la cour ? Chacun dessine le sien, avec la bonne forme et la bonne couleur.`,
+  note: { mistake: `Tout ce qui est rouge serait interdit, même le triangle. L'enfant lit le dessin et oublie la forme : vélo bordé de rouge ou vélo sur fond bleu, ce n'est pas pareil.`,
+    words: `« La forme d'abord, le dessin après. » « Ce panneau parle-t-il aux piétons, ou aux autres ? »`,
+    watch: `Les panneaux carrés bleus donnent une information, dites-le s'ils en rapportent un. Pour la sortie, gilets et adultes à chaque traversée ; pas de panneau près de l'école, une planche de photos convient. Cette leçon entre dans l'attestation de première éducation à la route, l'APER : cochez ce qui a été vu dans la rue.` } },
+'2:safe-by-bus#en-car-en-securite': {
+  title: `En car et en bus, en sécurité`,
+  objective: `Les élèves connaissent les gestes sûrs à l'arrêt, dans le car et après la descente.`,
+  routine: `Des chaises deux par deux, une allée, un volant en carton : le car est là. Un ruban au sol pour le bord du trottoir. Le premier voyage est une catastrophe, et c'est voulu : que s'est-il passé ? On recommence en trois temps. À l'arrêt, je recule d'un pas et je laisse descendre. Dans le car, sac sous le siège, ceinture bouclée, assis jusqu'à l'arrêt. Et après la descente ? Là se cache le plus grand danger : devant le car, personne ne me voit. J'attends qu'il parte. Demandez à un élève de s'accroupir devant votre bureau, asseyez-vous au volant : le voyez-vous ? La fiche range les gestes dans les trois moments.`,
+  note: { mistake: `« Le chauffeur m'a vu, donc je peux passer. » On détache la ceinture dès que l'école apparaît au bout de la rue.`,
+    words: `« Le car s'en va, puis je regarde, puis je traverse. » « Où est ta place tant qu'il roule ? »`,
+    watch: `La ceinture est obligatoire dans tous les cars équipés ; le bus de ville n'en a pas, on se tient à la barre. Placez la séance avant la prochaine sortie et faites l'exercice d'évacuation avec le conducteur : on sort sans son sac. Ceux qui prennent le car tous les matins sont vos experts, donnez-leur la parole.` } },
+'2:strangers-and-unsafe-situations#une-situation-bizarre': {
+  title: `Une situation me met mal à l'aise : que faire ?`,
+  objective: `Les élèves écoutent leur malaise, savent dire non et en parlent à un adulte de confiance.`,
+  routine: `Tout le monde debout. Dites non en chuchotant. Dites non les yeux au sol. Maintenant, les pieds bien plantés, la tête droite, la voix claire : NON. Quelle différence ? Ce non-là, on a le droit de le dire à un adulte aussi. Vous lisez ensuite des histoires courtes, et les pouces répondent : tout va bien, ou quelque chose me gêne. La tante prévenue, le voisin et son secret, la voisine en voiture que l'on n'attendait pas, la photo demandée dans un jeu. À chaque fois, trois gestes : je dis non, je m'en vais, j'en parle. Chacun écrit deux adultes de confiance au dos de sa fiche, dont un en dehors de la maison, et le 119 au-dessous.`,
+  note: { mistake: `Le danger serait un inconnu au visage méchant. Bien souvent, l'enfant connaît la personne, et elle est gentille avec lui.`,
+    words: `« Ce n'est jamais ta faute. » « Et si le premier adulte ne t'écoute pas ? Tu vas voir le suivant. »`,
+    watch: `Familles prévenues, porte ouverte vers un second adulte de l'école. Un élève se confie : quittez la mise en scène, écoutez, croyez, n'interrogez pas, ne promettez pas le secret. La directrice ou le directeur le sait tout de suite, et l'information préoccupante part le jour même ; en cas de danger immédiat, l'école saisit le procureur. Ne terminez pas sur la peur : une chanson, la cour.` } },
+'2:ad-detective#le-detective-de-la-publicite': {
+  title: `Le détective de la publicité`,
+  objective: `Les élèves distinguent information et publicité et vérifient les promesses d'une annonce.`,
+  routine: `Vendez-leur une gomme ordinaire. « Voici SuperGom, la gomme des champions, tous les enfants la veulent ! » Qui l'achète ? Beaucoup de mains. Puis posez la gomme : que sait-on d'elle, pour de bon ? Sa couleur, sa taille, son prix. Le reste, c\'est exagéré. Les détectives ont trois questions : qui parle, que veut-il que je fasse, puis-je le vérifier ? On les essaie sur la fiche et ses marques inventées. Au dernier quart d'heure, chacun écrit l'annonce honnête de sa gomme : « Elle efface le crayon. Elle coûte cinquante centimes. » C'est moins drôle ? On vote.`,
+  note: { mistake: `La publicité dirait toujours des mensonges, ou toujours la vérité puisqu'elle passe à la télévision. Les mots « en cadeau » arrêtent la réflexion.`,
+    words: `« Est-ce que je pourrais le mesurer ? » « Qui a payé pour que tu voies cette image ? »`,
+    watch: `Les vraies marques restent dehors, l'école n'en fait pas la réclame et ne montre pas du doigt celui qui les porte. Regardez aussi qui joue et qui regarde sur l'image : filles et garçons ont-ils le même rôle ? Cachée dans un jeu ou une vidéo, la publicité ne prévient pas : on demande à un adulte avant de cliquer.` } },
+// 9. Habiter la ville et la campagne (semaines 27 à 30)
+'1:city-suburb-town#ville-ou-village': {
+  title: `Ville ou village ? Comparer deux lieux de vie`,
+  objective: `Les élèves comparent la ville et le village et disent ce qui diffère et ce qui se ressemble.`,
+  routine: `Séance 1 : où peut-on aller à pied en sortant de l'école ? Sur le plan de la commune, on pose un jeton par lieu, boulangerie, stade, médecin, arrêt de car. Et le cinéma, l'hôpital ? À quelle distance ? Voilà déjà un portrait : sommes-nous une ville, un village, entre les deux ? Séance 2 : une classe d'un autre lieu nous écrit, ou vous jouez son courrier. « Chez nous, on entend les vaches. » On trie sur deux cerceaux, ville, village, et dans la partie commune, la mairie, l'école, des gens qui travaillent. Ensuite la fiche, puis un avantage et un inconvénient pour chacun. Celui qui ne trouve pas d'inconvénient à chez lui n'a pas assez cherché !`,
+  note: { mistake: `À la campagne, il n'y aurait que des paysans et des vieux tracteurs. Ville et pays, ville et capitale se mélangent.`,
+    words: `« Est-ce la même chose dans tous les villages ? » « Que trouverais-tu des deux côtés ? »`,
+    watch: `Aucun des deux n'est le bon modèle. Banlieue, bourg, lotissement : beaucoup d'élèves habitent entre les deux, ajoutez un troisième mot plutôt que de les forcer. On parle de la commune, jamais du logement de chacun. L'échange de lettres avec une autre école, commencé ici, peut durer jusqu'en juillet.` } },
+'2:natural-cultural-landscape#premier-plan-arriere-plan': {
+  title: `Lire un paysage : du premier plan à l'arrière-plan`,
+  objective: `Les élèves repèrent les plans d'un paysage, de ville ou de campagne, et nomment ses éléments naturels et aménagés.`,
+  routine: `Séance 1 : découpez un rectangle dans un carton, un cadre pour chacun, et allez à la fenêtre ou dehors. Ferme un œil. Que touches-tu presque ? Qu'y a-t-il au milieu ? Tout au fond ? On ne dessine que trois bandes, une couleur par plan : c'est un croquis, il suffit de quelques traits. Séance 2 : deux photos, une ville et une campagne. Plan par plan, on les compare : au premier plan, un quai et un pré ; au second, des immeubles et un village ; au fond, une tour et une colline. Naturel, ou construit par quelqu'un ? Et ce champ, si vert ? Les élèves répondent sur la fiche, puis inventent le titre de chaque photo.`,
+  note: { mistake: `Ce qui est grand serait devant. Tout ce qui est vert est rangé dans le naturel, alors que le champ et le parc ont été dessinés par des gens.`,
+    words: `« Du bas de l'image vers le haut : que rencontres-tu ? » « Existait-il sans nous ? »`,
+    watch: `Un arrière-plan bouché par l'immeuble d'en face reste un arrière-plan. Dehors, le groupe garde les pieds derrière la ligne que vous avez tracée. Photographiez la même vue en avril et en juin, du même endroit : la classe verra ce que les saisons, et les grues, changent.` } },
+'2:cardinal-directions#avec-la-rose-des-vents': {
+  title: `Se repérer avec la rose des vents : nord, sud, est, ouest`,
+  objective: `Les élèves utilisent les quatre points cardinaux pour se déplacer du regard sur une carte.`,
+  routine: `Dans la cour, une boussole et quatre cônes : le nord d'abord, et tout le reste suit. « Trois pas vers l'est ! » Une vague part du mauvais côté, on rit, on regarde le cône. Refaites-le avec un élève retourné, dos aux autres : sa droite a changé, l'est n'a pas bougé. Voilà pourquoi les marins préfèrent les points cardinaux. En classe, chacun oriente sa carte avec le N en haut, pose le doigt sur la première image et avance dans la direction écrite. La fiche difficile n\'écrit que le N : à chacun de retrouver les trois autres lettres. La maison de l'école, elle, est-elle au nord ou au sud de la mairie ? Le plan de la commune répond.`,
+  note: { mistake: `Est et ouest s'échangent. Le nord devient « en haut », jusqu'au plafond de la classe.`,
+    words: `« Où est le nord sur cette carte ? » « Le soleil se lève du côté de l'est. »`,
+    watch: `La boussole s'affole près d'une grille, d'un radiateur ou d'un aimant : essayez-la avant. Le soleil se lève à l'est et se couche à l'ouest, à peu près, dans les deux hémisphères ; à midi, il est au nord presque toute l\'année à La Réunion et la plus grande partie de l\'année à Papeete. On ne le regarde jamais directement.` } },
+'3:where-people-live#les-grands-foyers-de-peuplement': {
+  title: `Les grands foyers de peuplement sur le planisphère`,
+  objective: `Les élèves situent les régions du monde où vivent le plus de gens et cherchent pourquoi.`,
+  routine: `Séance 1 : six feuilles sur le sol, six continents habités, et la classe devient toute la population du monde. Placez-vous. « Le même nombre partout ! » Est-ce bien ainsi ? Pour vingt-cinq élèves, à peu près quinze vont en Asie, cinq en Afrique, deux en Europe, deux dans toute l'Amérique du Nord et l'Amérique centrale, un en Amérique du Sud. L'Océanie est vide, ou presque. On est serré, en Asie ! Séance 2 : et à l'intérieur d'un continent ? Sur la carte, les taches montrent où l'on se serre : l'Asie de l'Est, l'Asie du Sud, l'Europe. Que trouve-t-on dans les endroits vides ? Du sable, de la glace, de très hautes montagnes. Les élèves placent les lettres, puis cherchent l'eau près des taches.`,
+  note: { mistake: `Le plus grand pays serait le plus peuplé. Peuplé et riche, ou peuplé et pauvre, se confondent.`,
+    words: `« Beaucoup de place, peu de monde : où est-ce ? » « Un foyer, comme un feu autour duquel on se réunit. »`,
+    watch: `Les nombres sont arrondis et changent un peu chaque année : adaptez-les à votre effectif, l'ordre de grandeur suffit. Vivre dans un endroit très peuplé n'est ni une chance ni un malheur. Un élève qui a de la famille là-bas racontera peut-être ; ne le lui demandez pas devant tous.` } },
+'2:big-cities-of-the-world#une-grande-ville-par-continent': {
+  title: `Une grande ville par continent`,
+  objective: `Les élèves situent six grandes villes et les relient à leur continent, à leur pays et à l'eau la plus proche.`,
+  routine: `Séance 1 : quelle heure est-il à Tokyo, pendant que nous sortons nos cahiers ? L'école est presque finie. Et à New York ? Tout le monde dort. Six villes, six groupes, un globe : chaque groupe reçoit une photo, trouve sa ville sur le planisphère et prépare trois phrases, son continent, son pays, son eau. Séance 2 : le tour du monde. On passe d'un groupe à l'autre avec un passeport en papier, tamponné à chaque étape. Qu'est-ce qui se ressemble, de Lagos à Paris ? Des tours, des bus, des enfants qui vont à l'école. La fiche vérifie les lettres et les continents, sans regarder le passeport.`,
+  note: { mistake: `La plus grande ville serait toujours la capitale : New York, Sydney et São Paulo n'en sont pas. L'Afrique est prise pour un pays.`,
+    words: `« Dans quel continent ? Dans quel pays ? Au bord de quoi ? » « Lagos, au Nigéria, compte plus d'habitants que Paris. »`,
+    watch: `Choisissez pour Lagos une photo d'aujourd'hui, avec ses ponts et ses immeubles, comme pour les autres. L'Antarctique n'a pas de ville, personne n'a donc été oublié. Depuis les outre-mer, les heures changent : recalculez votre première question. Le trajet se montre sur le globe, le planisphère coupe le Pacifique en deux.` } },
+// 10. Climats et végétation du monde (semaines 31 à 33)
+'2:weather-or-climate#meteo-ou-climat': {
+  title: `Météo ou climat : quelle différence ?`,
+  objective: `Les élèves distinguent le temps qu'il fait aujourd'hui du temps habituel d'une région.`,
+  routine: `Que mets-tu ce matin ? Regarde par la fenêtre. Et si tu pars vivre à Cayenne pour un an, que mets-tu dans la valise ? La fenêtre ne sert plus à rien, il faut savoir quel temps il fait là-bas d'habitude. Deux questions, deux mots : météo, climat. Reprenez votre relevé du temps, celui de l'année : un jour froid en avril, des dizaines de jours doux. Puis lisez des phrases, et les élèves lèvent un manteau en papier ou une valise en papier. Quel petit mot vous a aidés ? Ce soir. Toute l'année. On les entoure sur la fiche avant de cocher, et l'on complète les deux définitions.`,
+  note: { mistake: `« Il fait froid aujourd'hui, donc le climat se refroidit. » Un jour ne change pas une habitude de trente ans.`,
+    words: `« Un jour, ou d'habitude ? » « Quel mot de la phrase te le dit ? »`,
+    watch: `Si le changement climatique arrive dans la discussion, répondez avec calme : la Terre se réchauffe, à cause surtout de ce que nous brûlons, et beaucoup de gens travaillent à le limiter. Pas de tâche écrasante pour des enfants de sept ans. Les moyennes viennent de Météo-France, celles de votre ville s'y trouvent aussi.` } },
+'3:climates-of-the-world#les-trois-zones': {
+  title: `Zone tropicale, tempérée ou froide : les climats du monde`,
+  objective: `Les élèves situent les zones chaude, tempérées et froides et expliquent pourquoi il fait plus chaud à l'équateur.`,
+  routine: `Séance 1 : une lampe de poche bien droite au-dessus d'une feuille noire : un petit rond, très clair. Penche la feuille : le rond s'étale, il pâlit. Même lampe, même distance. Que devient la chaleur ? Voilà ce que fait le Soleil, droit sur l'équateur, penché vers les pôles. On recommence sur le globe. Séance 2 : trois couleurs sur la carte, rouge, vert, bleu. Suis l'équateur du doigt, puis monte, puis descends : quelles couleurs se répondent ? La France métropolitaine, dans quelle bande ? Chacun complète la fiche, puis trouve pour chaque zone un lieu et un vêtement. Fait-il toujours chaud au milieu du rouge ? Non, on trouve de la neige au Kilimandjaro.`,
+  note: { mistake: `L'équateur serait plus près du Soleil. Le sud serait toujours chaud et le nord toujours froid, alors que tout au sud, c'est l'Antarctique.`,
+    words: `« Droit, ça chauffe beaucoup ; penché, ça s'étale. » « Cinq bandes, trois noms. »`,
+    watch: `Une lampe à piles, jamais dans les yeux. Les limites de la carte sont simplifiées, une montagne ou un océan change tout. « Tempéré » ne veut pas dire parfait : il y gèle, il y fait des canicules. Pour vos élèves des outre-mer, partez de chez eux, la zone tropicale est la leur.` } },
+'2:france-in-three-zones#la-france-sous-trois-climats': {
+  title: `La France sous trois climats`,
+  objective: `Les élèves situent Lille, la Guadeloupe et la terre Adélie et disent dans quelle zone climatique chacune se trouve.`,
+  routine: `Trois cartes postales datées du même jour de janvier. « Il pleut et il fait presque nuit à cinq heures. » « On s'est baignés après l'école. » « Moins trois aujourd'hui, et c'est l'été ! » Toutes les trois viennent de France. Impossible ? Lille, la Guadeloupe, la terre Adélie, dans les Terres australes et antarctiques françaises. On cherche les trois points sur le planisphère, Lille est au point de la France métropolitaine, on suit la couleur, on nomme la zone. D'autres territoires attendent sur la fiche : la Nouvelle-Calédonie, Mayotte, Saint-Pierre-et-Miquelon. Combien d'heures d'avion ? Et la terre Adélie ? Des jours de bateau. Une réponse à l'une des cartes termine la séance.`,
+  note: { mistake: `La carte de France se réduit à l'Hexagone, l'outre-mer est « à l'étranger ». Janvier serait l'hiver partout.`,
+    words: `« C'est aussi la France, et c'est loin de Paris. » « Entre quelles lignes se trouve le point ? »`,
+    watch: `Un encadré dans le coin de la carte ne montre pas où est la Guadeloupe : prenez toujours le planisphère. À la terre Adélie, une base, des scientifiques et des manchots, mais pas d'école. Les vacances rêvées ne font pas un pays : à Pointe-à-Pitre, on se lève tôt et l'on a aussi des devoirs. Surnoms et clichés se corrigent aussitôt.` } },
+'2:forest-savanna-meadow-desert#foret-prairie-savane-desert': {
+  title: `Forêt, prairie, savane, désert : la végétation du monde`,
+  objective: `Les élèves reconnaissent quatre paysages et expliquent la végétation par l'eau et la chaleur.`,
+  routine: `Séance 1 : quatre photos sans légende. Raconte ce que tu entends, ce que tu sens, ce qui manque. Des arbres si serrés qu'il fait sombre à midi ; de l'herbe haute et trois arbres ; de l'herbe et des fleurs ; presque rien. On donne les noms. Puis on verse, dans quatre verres, l\'eau qui tombe en un an : un fond pour le désert, plein à ras bord pour la forêt dense, la même hauteur pour la savane et la prairie. Dans la savane, versez d\'un seul coup, puis plus rien ; dans la prairie, un peu à chaque saison. Séance 2 : place les quatre paysages sur la carte des climats de la semaine dernière. La forêt dense tombe dans le rouge, tout près de l'équateur. Un désert dans le bleu ? Mais oui, l'Antarctique. La fiche rassemble plantes, eau et nom.`,
+  note: { mistake: `Désert voudrait dire sable et chaleur ; il veut dire presque pas d'eau. Jungle, forêt et savane se mélangent à cause des dessins animés.`,
+    words: `« Que manque-t-il aux plantes, ici ? » « Une saison sèche, une saison des pluies : c'est la savane. »`,
+    watch: `Les verres donnent une idée, pas une mesure exacte. Des gens vivent dans chacun de ces paysages, la prochaine leçon le montrera. La France a aussi sa forêt dense : elle couvre presque toute la Guyane. Trouvez des photos sans animal : le lion fait deviner la savane sans regarder les plantes.` } },
+'2:places-and-ways-of-life#vivre-dans-des-milieux-differents': {
+  title: `Vivre dans des milieux différents`,
+  objective: `Les élèves expliquent comment des enfants vivent au Groenland, au Sahara, en Amazonie ou dans l'Himalaya et comparent avec leur vie.`,
+  routine: `Devinez la maison : murs très épais, petites fenêtres. Contre quoi ? Une autre, sur des poteaux de bois. Une autre encore, tout en couleurs, dans la neige. Chaque fois, un problème et une bonne idée. Quatre enfants se présentent sur les fiches, deux par feuille : imprimez la fiche de base et la fiche plus facile pour avoir Pipaluk, Tenzin, Youssef et Tainá, prénoms inventés et vies d'aujourd'hui. Un groupe par enfant : quelle difficulté, quelle solution, comment va-t-on à l'école ? Puis la question qui change tout : qu'avons-nous en commun ? Beaucoup, l'école, le foot, un petit frère. Chacun compare avec sa propre maison et prépare une question polie à poser.`,
+  note: { mistake: `Tous les habitants du Groenland vivraient dans un igloo, et tous ceux du désert sous une tente, avec un chameau.`,
+    words: `« C'est la vie de Youssef, pas celle de tout un pays. » « Contre quoi ces murs protègent-ils ? »`,
+    watch: `Au Groenland, on a des maisons chauffées et des téléphones. Interdisez-vous « les pauvres », « encore » et « déjà ». Un élève qui vient de l'un de ces pays n'en est pas l'ambassadeur : il parle s'il lève la main. Le mot « Esquimau » blesse, on dit Inuit.` } },
+// 11. Montagnes, fleuves, continents (semaines 34 à 36)
+'1:landforms-water-weather#montagne-plaine-plateau-vallee': {
+  title: `Montagne, plaine, plateau, vallée : les reliefs`,
+  objective: `Les élèves nomment quatre formes de relief et les reconnaissent sur un dessin et sur un profil.`,
+  routine: `Un drap jeté sur des livres et des coussins. Une petite voiture avance : elle grimpe, elle roule tout droit en haut, elle plonge, elle file au ras de la table. Les élèves racontent la route, vous donnez les noms à mesure, montagne, plateau, vallée, plaine. Plaine et plateau sont plats tous les deux, alors ? L'un est en bas, l'autre en hauteur. On ferme les yeux et la main dessine le chemin dans l'air. Où sommes-nous, ici, à l'école ? Sur la fiche, on place les lettres et l'on relie les définitions ; les plus rapides lisent un profil, la tranche du paysage vue de côté.`,
+  note: { mistake: `Le plateau est pris pour une plaine. La vallée serait la rivière elle-même, et la montagne commencerait à la première côte du quartier.`,
+    words: `« C'est plat : en bas ou en haut ? » « La rivière coule dans la vallée. »`,
+    watch: `La réponse à « où sommes-nous ? » se vérifie sur une carte en couleurs, avec le vert en bas et le brun en haut. Un marais, une île volcanique, un cirque : gardez votre mot local, il compte autant que les quatre autres. Le drap reste en place jusqu'à la maquette, il donnera des idées.` } },
+'2:landform-model#la-maquette-du-paysage': {
+  title: `La maquette du paysage : je construis montagne, plaine et vallée`,
+  objective: `Les élèves construisent une maquette du relief et la dessinent vue de dessus avec une légende.`,
+  routine: `Séance 1 : à quatre autour d'une planche, avec de la pâte à modeler ou de la pâte à sel. D'abord un dessin, et l'on se met d'accord : où sera la montagne, où passera l'eau ? On étale la plaine, on monte, on creuse. Une cuillerée d'eau au sommet : où va-t-elle ? Si elle s'arrête en route, la vallée est à refaire. Séance 2 : lève-toi et regarde ta maquette de tout en haut. La montagne n'a plus de hauteur, c'est une tache. On dessine ce que voit l'oiseau, on ajoute une couleur pour chaque relief, puis la légende à côté. L'autre groupe reçoit le dessin sans les noms : retrouve-t-il la plaine ? La fiche relie chaque relief à la façon de le construire ; la fiche plus facile garde l\'ordre des étapes.`,
+  note: { mistake: `Le dessin vu de dessus montre encore une montagne pointue, comme de côté. La rivière monte sur le sommet.`,
+    words: `« Que voit l'oiseau, juste au-dessus ? » « L'eau te dit si ta vallée est bien creusée. »`,
+    watch: `La pâte à sel ne se mange pas, elle contient beaucoup trop de sel ; si un enfant en a avalé, appelez un centre antipoison. La farine peut gêner un élève allergique ou cœliaque : prévoyez de l'argile. Une bassine et une éponge pour l'essai de l'eau, une cuillère suffit. Photographiez les maquettes avant de tout remettre en boule, elles seront utiles pour le bilan de juin.` } },
+'2:river-or-tributary#fleuve-ou-riviere': {
+  title: `Fleuve ou rivière ? De la source à la mer`,
+  objective: `Les élèves suivent l'eau de la source à la mer, nomment les étapes et distinguent fleuve et rivière.`,
+  routine: `Séance 1 : une goutte tombe sur le toit de l'école. Où va-t-elle ? Le caniveau, le ruisseau, la rivière, et après ? On la suit sur la carte, un fil bleu dans la main, jusqu'à la mer. Un affluent arrive par le côté, on noue un second fil. Source, affluent, confluent, embouchure : quatre étiquettes, quatre endroits. Séance 2 : et le nôtre, alors, fleuve ou rivière ? Une seule question compte : où finit-il ? Dans la mer, fleuve ; dans un autre cours d'eau, rivière. La Seine, la Garonne, l\'Allier, la Saône, la Loire passent l\'épreuve sur la fiche. Un petit cours d'eau de vingt kilomètres peut-il être un fleuve ? S'il va jusqu'à la mer, oui !`,
+  note: { mistake: `Le fleuve serait simplement une grosse rivière. L'eau coulerait vers le bas de la carte, donc toujours vers le sud.`,
+    words: `« Suis-la jusqu'au bout : où se jette-t-elle ? » « Au confluent, ils se rejoignent. »`,
+    watch: `Au bord de l'eau, un adulte pour très peu d'enfants, loin de la berge, et jamais en aval d'un barrage ; depuis un pont à parapet, on voit aussi bien. À La Réunion ou en Martinique, un cours d'eau s'appelle rivière même quand il se jette dans l'océan : c'est un nom, la leçon ne perd rien.` } },
+'3:continents-oceans#les-alpes-le-nil-le-sahara': {
+  title: `Alpes, Nil, Sahara : montagnes, fleuves et déserts du monde`,
+  objective: `Les élèves placent sur le planisphère de grandes montagnes, des fleuves et des déserts et disent leur continent.`,
+  routine: `Séance 1 : une légende avant toute chose. Triangle, ligne bleue, surface jaune : que cherche-t-on ? Chaque équipe devient l'agence de voyages d'un continent et découvre ce qu'il y a chez elle, une montagne, un fleuve, un désert. L'Europe n'a pas de grand désert de sable, l'Afrique a presque tout. Séance 2 : devinettes. « Je suis un fleuve, je traverse l'Égypte. » On répond, on montre, on dit le continent. La fiche demande les lettres. Puis le jeu se retourne : à toi d'écrire une devinette avec trois indices, le symbole, le continent, un voisin. Elles rejoignent une boîte que l'on ouvrira dans la dernière semaine, et peut-être l'été, au bord d'une route.`,
+  note: { mistake: `Le Nil passe pour un pays, le Sahara pour un continent. On oublie le nom du continent, la lettre seule suffit à tout le monde.`,
+    words: `« C'est quoi, et c'est où ? » « Lis la légende avant de lire la carte. »`,
+    watch: `Le planisphère reste affiché, on apprend à chercher, pas à réciter. Il agrandit les terres près des pôles, le globe rétablit la vérité. Deux ou trois lieux bien retenus par élève suffisent au cycle 2, un par famille. Le dernier jour, chacun colle son étiquette sur le lieu où il voudrait aller, même en rêve.` } },
+} };

@@ -1,0 +1,127 @@
+'use strict';
+// Teacher texts of the French CP, histoire-géographie-EMC, units 8 to 10 of the calendar (2026-12-22, batch fr-units-world-1): title,
+// objective, what the class does (« Séance 1 … Séance 2 … » where the lesson has two) and the note.
+module.exports = { loc: 'fr', points: {
+// 8. Les saisons et les outils pour mesurer le temps (semaines 24 à 26)
+'1:days-months-seasons~season-wheel#la-roue-des-saisons': {
+  title: `La roue des saisons`,
+  objective: `Les élèves associent chaque mois à sa saison et voient que les saisons reviennent.`,
+  routine: `Douze élèves s'assoient en rond, un mois sur les genoux. Un ballon passe de l'un à l'autre, et l'on dit ce qui arrive : janvier, il gèle parfois ; avril, les arbres fleurissent. Quand le ballon revient à janvier, continuez : l'année suivante commence. Quatre foulards se posent alors sur les épaules, bleu pour l'hiver, vert, jaune, orange. Qui porte lequel ? Les élèves de mars, juin, septembre et décembre hésitent, et ils ont de quoi. Sur la fiche, chacun colorie d'abord les quatre ronds du code, puis un rond par mois, trois de chaque couleur ; on compte à la fin pour vérifier.`,
+  note: { mistake: `Décembre part avec l'automne et septembre avec l'été, à cause des vacances. On colorie aussi les mois dans l'ordre où ils sont écrits, sans lire.`,
+    words: `« Trois mois pour chaque saison : combien en as-tu mis en bleu ? » « Après décembre, le rond continue. »`,
+    watch: `La saison change en réalité entre le 19 et le 23 du mois, selon la saison et l'année : la fiche donne à chaque mois la saison où il passe le plus de jours. Un élève très précis le dira, félicitez-le et gardez la règle simple. Ici, ce sont les saisons de l'Hexagone ; la leçon suivante emmène la classe à La Réunion, où tout se passe autrement.` } },
+'1:seasons-where-i-live#les-saisons-la-ou-je-vis': {
+  title: `Les saisons là où je vis : à Lille, à La Réunion`,
+  objective: `Les élèves comparent le même mois à Lille et à La Réunion, puis là où ils vivent.`,
+  routine: `Séance 1 : deux valises, une même date, le quinze janvier. L'une part pour Lille, l'autre pour La Réunion. Que met-on dedans ? La classe remplit les deux de bonnets, puis vous montrez une photo du lagon ce jour-là : on rouvre la seconde, on rit, on recommence. Cherchez l'île sur le planisphère, à droite de l\'Afrique, tout près de Madagascar. Séance 2 : lisez deux cartes postales, l'une de Jeanne, l'autre de Noé, écrites le même jour. Qui grelotte ? Avec la fiche, l'élève décide pour chaque phrase, Lille ou La Réunion. Enfin, et ici, chez nous ? Un dessin par la fenêtre termine la séance.`,
+  note: { mistake: `Janvier et hiver sont un seul mot : s'il fait chaud, on ne peut pas être en janvier. Ou La Réunion serait en été toute l'année.`,
+    words: `« Même jour, même pays, un autre temps. » « Là-bas, il y a deux saisons : une chaude et pluvieuse, une plus fraîche et plus sèche. »`,
+    watch: `La Réunion, c'est la France ; dites-le, et retrouvez-la quand la classe étudiera la carte. Si votre école est outre-mer, partez de vos saisons à vous, et Lille devient le lieu lointain. Un élève qui a de la famille là-bas ou au Maroc, au Sénégal, au Brésil a une vraie connaissance : invitez-le à la dire, sans en faire un spécialiste.` } },
+'1:shadow-through-day#mon-ombre-dans-la-journee': {
+  title: `Mon ombre au fil de la journée`,
+  objective: `Les élèves constatent que leur ombre change de côté et de longueur au cours de la journée.`,
+  routine: `Un matin de soleil, dès neuf heures : Inès pose les pieds dans deux traces de craie, son voisin fait le tour de son ombre. Écrivez l'heure. Où sera-t-elle après la cantine ? Chacun place un caillou, c'est son pari. Vers treize heures trente, on revient, mêmes pieds, même place. L'ombre s'est tournée et elle a raccourci ! Un dernier tour avant la sortie, et trois silhouettes racontent la journée. La fiche reprend les trois moments à ranger ; la partie des mesures se remplit avec des pieds ou un mètre, comme la classe a choisi.`,
+  note: { mistake: `L'ombre aurait des yeux, un sourire, la couleur du pull. Beaucoup la dessinent aussi du côté du Soleil, ou pensent qu'elle est la plus longue à midi.`,
+    words: `« Où est la lumière ? Et ton ombre, de quel côté ? » « Le Soleil est haut, l'ombre est courte. »`,
+    watch: `On ne regarde jamais le Soleil, même avec des lunettes : on se tourne vers l'ombre. Le Soleil est au plus haut vers treize heures en hiver, vers quatorze heures en été, pas à midi. Cette séance se découpe en trois petits moments, à placer un jour sûr. S'il se couvre, gardez les traces du matin et finissez un autre jour, l'heure est écrite.` } },
+'1:time-comes-back-time-goes-on#la-roue-et-la-frise': {
+  title: `La roue et la frise : le temps qui revient, le temps qui passe`,
+  objective: `Les élèves distinguent ce qui revient chaque année de ce qui n'arrive qu'une fois.`,
+  routine: `D'un côté un cerceau, de l'autre une longue bande de papier. Un élève marche autour du cerceau : il repasse par le printemps, encore et encore. L'autre avance sur la bande : il ne revient jamais. Distribuez dix étiquettes, l'été, lundi, ma première dent tombée, ma naissance, le 14 juillet, et chacun va déposer la sienne en donnant sa raison. L'anniversaire bloque tout le monde : il revient chaque année, mais on n'a six ans qu'une fois. Laissez discuter. La fiche demande le même choix, une ligne à la fois ; vous lisez.`,
+  note: { mistake: `La naissance et l'anniversaire sont une seule et même chose. Et tout ce qui est passé va sur la frise, même l'hiver dernier.`,
+    words: `« Est-ce que cela arrivera encore ? » « Tu peux retourner à la même date, tu ne peux pas retourner à ce jour-là. »`,
+    watch: `« Ça n'arrivera plus jamais » peut serrer un cœur, une grand-mère, un déménagement : dites que l'on garde un souvenir, et passez. Accrochez les deux objets côte à côte, avec les étiquettes, à la hauteur des élèves. Le tableau de service tourne, la frise de la classe s'allonge : ils ont les deux sous les yeux tous les jours.` } },
+'1:tools-that-measure-time#sablier-pendule-montre-reveil': {
+  title: `Sablier, pendule, montre, réveil`,
+  objective: `Les élèves distinguent les outils qui donnent l'heure et ceux qui mesurent une durée.`,
+  routine: `Séance 1 : une exposition d'un matin : un sablier, un réveil, une montre à aiguilles, une autre à chiffres, un minuteur de cuisine, un chronomètre. On touche avec précaution, on écoute. Puis une question à chacun : « Quelle heure est-il ? » Le sablier ne sait pas répondre ! À quoi sert-il, alors ? Séance 2 : combien de temps faut-il pour ranger la classe ? Les uns comptent les sabliers, les autres regardent la montre. On compare, on recommence demain pour aller plus vite. La fiche demande de choisir, l'heure ou une durée, et vous lisez la situation finale.`,
+  note: { mistake: `Tous ces objets « donnent l'heure ». Un sablier plus gros paraît aller plus vite, et une minute semble plus longue quand on attend debout.`,
+    words: `« L'heure, c'est maintenant. La durée, c'est combien de temps ça prend. » « Quand le sable est tombé, que sais-tu ? »`,
+    watch: `Un téléphone fait tout à la fois : dites qu'il contient une montre, un réveil et un chronomètre. La lecture de l'heure se travaille en mathématiques, ici on choisit l'outil. Les sabliers de jeux de société durent une ou deux minutes, chronométrez les vôtres d'abord. Le rangement au sablier n'est pas une course entre équipes.` } },
+'1:before-after-same-time#avant-apres-en-meme-temps': {
+  title: `Avant, après, en même temps`,
+  objective: `Les élèves lisent deux bandes du temps et disent ce qui arrive avant, après ou en même temps.`,
+  routine: `Deux acteurs, un métronome. L'un met son manteau en quatre gestes, l'autre range sa trousse en quatre gestes, au même battement. La classe raconte avec un petit mot précieux : « pendant que ». Pendant qu'Hugo ferme son bouton, Sara prend les ciseaux. Recommencez au ralenti, arrêtez-vous sur un battement et demandez : et juste après ? Les deux bandes de la fiche, la matinée d'Awa et celle de Noé, se lisent de la même façon : une règle posée à la verticale montre les deux images de la même heure. Vous lisez les questions, on répond par l'action.`,
+  note: { mistake: `« En même temps » devient « ensemble, au même endroit ». Sur les deux bandes, l'élève lit toute la vie d'Awa, puis toute celle de Noé.`,
+    words: `« Pose la règle sur neuf heures : que fait-elle, elle ? Et lui ? » « Juste après, c'est la case d'à côté. »`,
+    watch: `Les deux enfants de la fiche ne se voient pas : ils sont chacun chez soi, et c'est ce qui rend la question intéressante. Rejouez l'exercice avec la vie de l'école, pendant que nous lisons, le cuisinier prépare. Un élève qui dit seulement « et puis, et puis » a besoin d'entendre « pendant que » dix fois avant de l'employer.` } },
+// 9. Mon corps est à moi : l'intimité et le respect (semaines 27 à 30)
+'1:my-body-belongs-to-me#les-mots-justes-pour-mon-corps': {
+  title: `Les mots justes pour mon corps`,
+  objective: `Les élèves nomment les parties du corps, parties intimes comprises, et savent que leur corps est à eux.`,
+  routine: `Séance 1 : « Mon corps est à moi » : la phrase est au tableau, on la lit, on la dit fort, puis tout bas. On nomme du haut vers le bas, sur deux enfants dessinés en maillot de bain, comme on l'a fait en septembre. Et sous le maillot ? Il y a des mots, les mêmes que chez le médecin : la vulve, le pénis, les testicules, l'anus, les fesses. Vous les dites d'une voix ordinaire, la classe les répète une fois. Séance 2 : une boîte, des questions pliées, sans prénom. Vous y répondez brièvement. La fiche ensuite, lue par vous : elle demande quelles parties sont intimes.`,
+  note: { mistake: `Les petits noms de la maison sont les seuls connus, et l'élève croit que le vrai mot est un gros mot. La poitrine est oubliée : elle est une partie intime aussi.`,
+    words: `« C'est le mot du docteur, tu peux le dire à un adulte qui t'aide. » « On a le droit de sourire, et on continue. »`,
+    watch: `Séance d'éducation à la vie affective et relationnelle, au programme : informez les familles avant, avec la direction, et relisez le livret officiel. Aucun corps n'est montré, comparé ou dessiné. Si un enfant raconte une violence, dites-lui que vous le croyez et que ce n'est pas sa faute, sans l'interroger ; notez ses mots exacts et suivez aussitôt la procédure de l'école. Le 119 répond jour et nuit.` } },
+'1:bodies-of-girls-and-boys#filles-et-garcons': {
+  title: `Filles et garçons : points communs et différences`,
+  objective: `Les élèves trouvent ce que tous les corps ont en commun, ce qui diffère, et rejettent les idées toutes faites.`,
+  routine: `Séance 1 : deux silhouettes identiques et une minute pour dire ce qu'elles ont : un cœur, des genoux, un nez, une langue… La liste commune s'allonge tellement qu'il faut une deuxième feuille. Et les différences ? Peu de mots suffisent, ceux de la dernière leçon : la vulve chez les filles, le pénis et les testicules chez les garçons. Séance 2 : une corde sépare « vrai » et « faux ». « Une fille peut être pompière. » « Les garçons ne pleurent pas. » On se place, on donne une raison, on peut changer de côté. Vous lisez la fiche ; un exemple connu de la classe aide à trancher.`,
+  note: { mistake: `Les cheveux longs, le rose ou les boucles d'oreilles sont donnés comme des différences de corps. Ce sont des goûts, et ils changent.`,
+    words: `« Est-ce ton corps, ou est-ce ce que tu aimes ? » « Connais-tu quelqu'un qui montre le contraire ? »`,
+    watch: `La réponse peut froisser une habitude de la maison : parlez de ce que chacun a le droit de faire, sans juger les familles. Pas de concours filles contre garçons cette semaine-là, ni pour les rangs, ni pour le sport. Les questions sur la naissance des bébés reçoivent une réponse courte et vraie, adaptée à l'âge ; le programme y revient les années suivantes.` } },
+'1:my-privacy#mon-intimite': {
+  title: `Mon intimité : mon corps, mes pensées, mes écrits`,
+  objective: `Les élèves reconnaissent ce qui est intime et savent frapper, attendre et demander.`,
+  routine: `Séance 1 : une boîte fermée par un ruban, « le trésor de Lila ». Vous tendez la main pour l'ouvrir. La classe crie ! Pourquoi ? Elle n'a rien dit, et c'est à elle. On cherche ce qui est ainsi « à moi » sans être un objet : ce que je pense, ce que j'écris, mon corps, le moment des toilettes. Séance 2 : la porte. On frappe, on attend, on écoute la réponse, qui peut être non. Chaque élève fait les deux rôles. Décidez ensemble d'un signal pour les toilettes de l'école et vérifiez que les portes ferment. Vous lisez la fiche : pour tous, ou seulement pour moi ?`,
+  note: { mistake: `L'intimité serait avoir honte, ou ne rien dire du tout. L'élève pense alors qu'il doit se taire même quand quelque chose lui fait mal.`,
+    words: `« Tu choisis à qui tu en parles. » « Une surprise d'anniversaire rend joyeux. Un secret qui fait peur se dit à un adulte. »`,
+    watch: `La différence entre surprise et mauvais secret protège : répétez-la avec trois exemples. Ne lisez jamais à voix haute le carnet ou le petit mot d'un élève, il apprendrait le contraire. Certains partagent leur chambre avec trois frères : l'intimité, c'est aussi une boîte ou un moment. En cas de confidence, écoutez, ne questionnez pas, notez et suivez la procédure de l'école.` } },
+'1:say-no-go-tell#dire-non-partir-en-parler': {
+  title: `Dire non, partir, en parler`,
+  objective: `Les élèves s'entraînent à dire non, à s'éloigner et à parler à un adulte de confiance.`,
+  routine: `Séance 1 : « Veux-tu danser avec moi ? » Oui, non, plus tard : on essaie toutes les réponses, et la seule règle est d'écouter celle de l'autre. Après un « non », on dit « d'accord ». Même jeu pour la bise, qu'on peut remplacer par un signe. Séance 2 : debout, les pieds plantés, la main devant : « Non ! » Une voix, puis toutes. On enchaîne trois gestes : je dis non, je pars, j'en parle. À qui ? Chacun pense à trois adultes, sans les dire tout haut. Et si le premier n'écoute pas ? J'en parle à un autre. Vous lisez la fiche, on remet les trois étapes en ordre.`,
+  note: { mistake: `« Il fallait dire non » : l'enfant qui n'a pas réussi à parler se croit coupable. D'autres pensent qu'un adulte a toujours le droit.`,
+    words: `« Ce n'est jamais la faute de l'enfant, même s'il n'a rien pu dire. » « Personne ne touche tes parties intimes, sauf pour te soigner ou t'aider à te laver, et on t'explique. »`,
+    watch: `Écrivez le 119 en grand et laissez-le au mur : l'appel ne coûte rien, à toute heure, et ne se voit pas sur la facture. Ne mettez pas en scène une agression, les gestes suffisent. Si un enfant se confie, pendant la séance ou trois jours plus tard : je te crois, tu as bien fait, ce n'est pas ta faute. Puis notez, prévenez la direction et transmettez le jour même. Personne n'est obligé d'écrire ses trois noms.` } },
+// 10. Du globe au planisphère : continents et océans (semaines 31 à 36)
+'2:globe-toss#plus-de-mer-ou-plus-de-terre': {
+  title: `Plus de mer ou plus de terre ? Le ballon globe`,
+  objective: `Les élèves lancent un ballon globe, comptent mer et terre et comparent les résultats.`,
+  routine: `En cercle, un ballon globe vole de mains en mains. Celui qui l'attrape regarde sous son pouce droit et annonce : mer, ou terre. Deux secrétaires font des bâtonnets, le cinquième barre le paquet. Avant de commencer, chacun a parié. Après dix lancers, on compte ; après dix autres aussi. Est-ce la même chose que la classe d'à côté ? Pas tout à fait, et pourtant la mer revient presque toujours en tête. Qu'est-ce que cela nous dit de la Terre ? La fiche donne les bâtonnets de deux classes à compter et à comparer.`,
+  note: { mistake: `Le bleu du globe, c'est le ciel. Et si l'on tombe trois fois de suite sur la terre, « c'est qu'il y a plus de terre ».`,
+    words: `« Ce bleu-là, c'est de l'eau salée. Peut-on y marcher ? » « Trois lancers, c'est peu. Continuons. »`,
+    watch: `Le résultat de votre classe ne sera pas celui du voisin, il n'y a rien à corriger. Environ sept fois sur dix, le pouce tombe sur la mer ; avec beaucoup de lancers, on s'en approche. Un ballon globe se trouve pour quelques euros ; sinon, on fait tourner un vrai globe et l'on pose le doigt les yeux fermés. Les lancers se font doucement, en salle.` } },
+'1:from-globe-to-planisphere#du-globe-au-planisphere': {
+  title: `Du globe au planisphère`,
+  objective: `Les élèves comparent le globe et le planisphère et retrouvent la même terre sur les deux.`,
+  routine: `Séance 1 : épluchez une clémentine d'un seul morceau et tentez d'aplatir la peau. Elle craque. Voilà le problème de ceux qui dessinent la Terre sur une feuille ! Posez le globe près du planisphère. Que montre l'un que l'autre ne montre pas ? On tourne autour du premier, on voit tout d'un coup sur le second. Séance 2 : une gommette rouge sur une terre du globe, la chasse est ouverte : où est-elle sur le planisphère ? On se fie à la forme, aux voisins, à la mer d'à côté. La fiche pose la même devinette, un point rouge sur un petit globe, une lettre à cocher.`,
+  note: { mistake: `Il y aurait deux Terres, une ronde et une plate. Les bords gauche et droit du planisphère sont vus comme la fin du monde.`,
+    words: `« Mets ton doigt au bord : où continue-t-il ? De l'autre côté. » « Même forme, même voisin : c'est la même terre. »`,
+    watch: `Le planisphère agrandit les terres du nord, le Groenland surtout ; une phrase suffit au CP. Le nord en haut est une habitude, pas une vérité : certaines cartes australiennes font l'inverse, et les élèves adorent. Laissez le globe à disposition, celui de l'école dort souvent dans un placard. Une vieille mappemonde peut montrer des pays qui n'existent plus.` } },
+'2:continents#les-continents': {
+  title: `Les continents : six grandes terres`,
+  objective: `Les élèves situent six continents sur une carte et écrivent leur nom en s'aidant d'une liste.`,
+  routine: `Séance 1 : six grandes formes découpées, sans nom, posées au sol sur un drap bleu. Laquelle est la plus grande ? Laquelle est toute blanche ? On les compare au planisphère, on les met en place, et chaque forme reçoit son nom : Europe, Asie, Afrique, Amérique, Océanie, Antarctique. Puis on voyage : « Je saute en Afrique. » Séance 2 : une carte du monde muette au tableau, un élève souffle le début du nom, la classe le finit. On regarde la première lettre, quatre noms commencent par A, et ils en ont déjà fait trébucher plus d'un. Vient la fiche : un numéro sur la carte, un nom à recopier sur la même ligne.`,
+  note: { mistake: `La France ou Paris est citée comme un continent. Asie, Afrique, Amérique et Antarctique se mélangent à cause du A, et l'on recopie sans regarder le numéro.`,
+    words: `« Quatre noms commencent par A : regarde la deuxième lettre. » « Dans l'Europe, il y a la France. Dans la France, il y a notre commune. »`,
+    watch: `En France, on enseigne six continents, l'Amérique en une seule pièce ; un élève venu d'ailleurs en a peut-être appris sept ou cinq, et ce n'est pas une erreur. Le numéro et la ligne vont ensemble, montrez-le deux fois. Affichez les noms avec leur majuscule et une image d'un animal du continent : la mémoire a besoin d'un crochet.` } },
+'3:continents-oceans#continents-et-oceans': {
+  title: `Continents et océans sur la carte`,
+  objective: `Les élèves distinguent continent et océan et retrouvent leur numéro sur le planisphère.`,
+  routine: `Séance 1 : « Mon bateau part d'Afrique et va en Amérique. » Quelle eau traverse-t-il ? On déplace un petit voilier sur la carte et l'océan reçoit son nom : Atlantique. Trois autres voyages, trois autres océans, puis l'océan Austral tout autour de l'Antarctique. On chante leurs noms sur un air connu. Séance 2 : un élève dit un nom, les autres se lèvent si c'est de la terre, ondulent des bras si c'est de l'eau. Sur la fiche, le nom est écrit, il faut trouver son numéro sur la carte. Commencez par ceux dont on est sûr et barrez-les : il en restera peu.`,
+  note: { mistake: `« L'Amérique est un océan, il y a de l'eau autour. » Entre Arctique et Antarctique, une syllabe fait toute la différence, et tout le monde s'y trompe.`,
+    words: `« Terre ou eau ? Dis-le d'abord. » « L'Arctique est en haut, l'Antarctique est en bas : ils ne se rencontrent jamais. »`,
+    watch: `Onze noms, c'est beaucoup au CP : la fiche se fait à deux, ou la moitié un jour et le reste le lendemain. La version avec aide a déjà deux numéros. Demandez à tous l'Europe, l'Afrique et l'Atlantique, le reste viendra jusqu'au CE2. L'océan Pacifique n'a rien de calme, et cela amuse. Les mers, la Méditerranée ou la Manche, attendent.` } },
+'2:cardinal-directions#nord-sud-est-ouest': {
+  title: `Nord, sud, est, ouest`,
+  objective: `Les élèves placent les quatre points cardinaux autour du nord, même quand la rose des vents est tournée.`,
+  routine: `Séance 1 : dans la cour, vous sortez une boussole. L'aiguille hésite, puis s'arrête : voilà le nord. Une grande flèche à la craie, et l'on complète : le sud dans le dos, l'est où le Soleil apparaît le matin, l'ouest où il se couche. « Tous à l'ouest ! », on court, on se retrouve. Séance 2 : la même croix, tracée sur un disque de carton que l'on fait tourner. Le nord n'est plus en haut ? Il est toujours là où est la pointe orange. Vous relisez les quatre lettres, N, E, S, O, dans le sens des aiguilles d'une montre, puis chacun écrit les trois qui manquent sur sa fiche.`,
+  note: { mistake: `Le nord est « en haut » de la feuille, quoi que dise la flèche. Est et ouest s'échangent, surtout quand la rose est penchée.`,
+    words: `« Cherche la pointe orange avant d'écrire. » « Tourne ta feuille pour la mettre en haut, écris, puis remets-la droite. »`,
+    watch: `Cette leçon va un peu plus loin que le programme du CP ; elle rend service pour lire la carte et se souvient mieux dehors qu'assis. Éloignez la boussole des téléphones et des tables en métal. Gardez les quatre directions à la craie toute la semaine, elles donnent un nouveau jeu à la récréation. « O » veut dire ouest, pas zéro.` } },
+'1:find-france-on-the-map#ou-est-la-france': {
+  title: `Où est la France ? En Europe et outre-mer`,
+  objective: `Les élèves situent la France en Europe et découvrent qu'elle a des terres sur d'autres continents.`,
+  routine: `Séance 1 : on zoome. Le globe, toute petite France ; le planisphère, à peine plus grande ; la carte d'Europe, enfin, la voilà avec ses voisins. On fait le tour du doigt : l'océan, la mer, puis Belgique, Allemagne, Suisse, Italie, Espagne. Où part-on si l'on marche vers le sud ? Séance 2 : une lettre arrive de Cayenne, une autre de Saint-Denis de La Réunion, avec un timbre français. C'est donc la France ? Oui, et loin d'ici ! On pique une épingle rouge pour chacun des cinq départements et régions d'outre-mer : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte. Sur la fiche, les élèves colorient la France d'Europe et écrivent la lettre de chaque voisin.`,
+  note: { mistake: `La France est « à côté de l'Afrique » parce que la vieille carte met La Réunion dans un cadre au coin. Ou bien elle remplit tout le planisphère.`,
+    words: `« Sur la carte, elle est près de Madagascar, regarde. » « La France touche l'Espagne. Touche-t-elle la Chine ? »`,
+    watch: `La Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte sont des départements ; il existe d'autres terres françaises, la Polynésie, la Nouvelle-Calédonie. Un élève a de la famille là-bas ou dans un pays voisin ? Une épingle de plus, s'il le veut. La fiche facile s'arrête à la France d'Europe, la difficile demande de reconnaître les cinq terres.` } },
+'3:where-people-live#la-ou-vivent-beaucoup-d-humains': {
+  title: `Là où vivent beaucoup d'êtres humains`,
+  objective: `Les élèves lisent une carte à points et repèrent des lieux très peuplés et d'autres presque vides.`,
+  routine: `Un tapis représente l'île, vingt jetons représentent ses habitants. Où s'installent-ils ? Près de l'eau, là où l'on peut cultiver ; personne sur la montagne glacée. Les élèves placent, déplacent, expliquent. Montrez ensuite la carte du monde de la fiche : un point rouge veut dire beaucoup d'habitants. Où les points se touchent-ils ? Où n'y en a-t-il presque pas ? Pour chaque lettre, vous lisez le nom du lieu, l'élève regarde les points et coche. Une dernière question reste ouverte : pourquoi vit-on si nombreux au bord de la mer et des fleuves ?`,
+  note: { mistake: `Un point compte pour une personne, ou pour une ville. Un grand pays serait forcément très peuplé, le Canada par exemple.`,
+    words: `« Un point, c'est énormément de monde. » « Presque vide ne veut pas dire sans personne : des familles vivent au Sahara. »`,
+    watch: `Ne laissez pas s'installer l'idée que ces lieux seraient tristes ou en retard ; une photo d'un campement et une photo d'un village du Groenland la corrigent. L'été arrive : la leçon se termine volontiers sur la carte, chacun montrant un endroit qu'il aimerait voir un jour. Rêver d'un lieu ne demande aucun billet.` } },
+} };

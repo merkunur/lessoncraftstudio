@@ -4628,14 +4628,14 @@
    "rows": [
     {
      "id": "HG.CP.G1.10",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HG.CP.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The row on the whole theme HG.CP.G1 is replaced by the two objectives that name the skill: « Reconnaitre des lieux familiers représentés sous différents angles de vue » (the sheets do it with single objects, a step before places) and « Comprendre que l’espace se représente » (the view from above is the idea behind every plan).",
+   "why": "The row on the whole theme HG.CP.G1 is replaced by the two objectives that name the skill: « Reconnaitre des lieux familiers représentés sous différents angles de vue » (the sheets do it with single objects, a step before places) and « Comprendre que l’espace se représente » (the view from above is the idea behind every plan). HG.CP.G1.10 teaches: The routine: the class recognises its yard and its entrance on photos taken from the gate, from the window upstairs and from above. HG.CP.G1.2 teaches: The routine: the model of the classroom is traced round, the blocks are taken away and the plan stays.",
    "review": "second-reading-hg",
    "was": {
     "rows": [
@@ -4936,9 +4936,13 @@
     {
      "id": "QM.2.C15",
      "rel": "teaches"
+    },
+    {
+     "id": "QM.2.C19",
+     "rel": "teaches"
     }
    ],
-   "why": "Saying what each habit protects is 'Reconnaître des comportements favorables à sa santé' and the 'apprécier' of 'Mettre en œuvre et apprécier quelques règles d'hygiène de vie'.",
+   "why": "Saying what each habit protects is 'Reconnaître des comportements favorables à sa santé' and the 'apprécier' of 'Mettre en œuvre et apprécier quelques règles d'hygiène de vie'. QM.2.C19 teaches: G2-379 and the routine: links moving every day with what it does to the body (nimble, quick, strong) and says it in own words.",
    "review": "author-rest"
   },
   "2:road-signs": {
@@ -6712,10 +6716,10 @@
     },
     {
      "id": "HG.CE1.G2.9",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "models mountain, plain and valley and draws the landscape as a map",
+   "why": "models mountain, plain and valley and draws the landscape as a map HG.CE1.G2.9 teaches: The routine: draws a sketch of the model and adds a key.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:water-on-earth": {
@@ -8678,9 +8682,14 @@
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:water-is-liquid": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "QM.1.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-690 and the routine: a solid keeps its shape in the hand, a liquid takes the shape of the glass; sand is discussed. G2-690: sorts solids and liquids by what they do when they are poured.",
+   "review": "fr-units-world-3, 2026-12-23"
   },
   "2:dissolving": {
    "rows": [
@@ -8690,10 +8699,10 @@
     },
     {
      "id": "QM.1.C4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "tests what dissolves in water and what does not",
+   "why": "tests what dissolves in water and what does not QM.1.C4 teaches: The routine: compares sugar, salt, sand and flour in water and says which solid can no longer be seen.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:avoid-waste": {
@@ -8823,10 +8832,10 @@
    "rows": [
     {
      "id": "HG.CE2.G3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "puts the steps from grain to bread in order and compares bakery and factory",
+   "why": "puts the steps from grain to bread in order and compares bakery and factory HG.CE2.G3.1 teaches: G3-716: follows the wheat from the field to the mill and the bakery.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:changes-of-state": {
@@ -8857,9 +8866,14 @@
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   },
   "3:electric-circuit": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "QM.3.C8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-723 and the routine: closes and opens the loop with a switch and says what the switch does. G3-723 and the routine: closes one loop with a flat battery, a switch and a bulb and says where it is open.",
+   "review": "fr-units-world-2, 2026-12-22"
   },
   "3:electricity-safety": {
    "rows": [
@@ -9494,10 +9508,10 @@
     },
     {
      "id": "QM.1.C5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "measures a dish of water day by day and tells where the water went",
+   "why": "measures a dish of water day by day and tells where the water went QM.1.C5 teaches: G2-744 and the routine: marks the edge of a puddle or the level in a saucer day after day.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:filter-water": {
@@ -10234,8 +10248,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
   },
   "2:nutrients-and-healthier-choices": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "rows": [
+    {
+     "id": "QM.2.C17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-803: says what each family of foods gives most of all: energy to move, water and vitamins, calcium, matter to grow. G2-803 and the routine: sorts foods by what they mainly bring: energy, water, minerals, matter to build the body.",
+   "review": "fr-units-world-2, 2026-12-22"
   },
   "2:portions-of-each-food-group": {
    "none": "not yet read against this curriculum",
@@ -10359,10 +10379,10 @@
     },
     {
      "id": "QM.2.C18",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "finds the sugars and the allergens on a food label",
+   "why": "finds the sugars and the allergens on a food label QM.2.C18 teaches: G3-419: reads the label and compares two products for the same snack.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:body-systems-and-saying-no": {
@@ -10385,14 +10405,14 @@
    "rows": [
     {
      "id": "HG.CP.G1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HG.CP.G1.8",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "finds places on a plan of a school and tells what one does there",
+   "why": "finds places on a plan of a school and tells what one does there HG.CP.G1.3 teaches: The routine: walks through the school from the gate to the class and names every place passed. HG.CP.G1.8 teaches: The routine: at each place the group says what one does there.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:how-needs-and-wants-are-met": {
@@ -10439,10 +10459,10 @@
     },
     {
      "id": "HG.CP.G1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "reads a plan of the classroom and tells where things are, one from another",
+   "why": "reads a plan of the classroom and tells where things are, one from another HG.CP.G1.1 teaches: The routine and the sheet: names board, desk, cupboard and says where each stands in the room.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "1:texas-us-map-globe": {
@@ -12470,10 +12490,10 @@
     },
     {
      "id": "QM.2.C10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "names the birds at the feeder, chooses the right food and counts them",
+   "why": "names the birds at the feeder, chooses the right food and counts them QM.2.C10 teaches: The routine: watches the feeder of the school, says who eats what the pupils put there and who chases whom, and counts them.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:thermometer-celsius": {
@@ -12572,10 +12592,10 @@
     },
     {
      "id": "QM.3.C6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "matches the parts of a bicycle bell and a torch to their job",
+   "why": "matches the parts of a bicycle bell and a torch to their job QM.3.C6 teaches: G3-428: follows the current from the battery through the switch to the bulb or the bell.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:fire-triangle": {
@@ -12689,10 +12709,10 @@
    "rows": [
     {
      "id": "HG.CE2.G2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "reads a plan of the district with its legend and says where things are",
+   "why": "reads a plan of the district with its legend and says where things are HG.CE2.G2.2 teaches: G3-413 and the routine: draws the buildings, streets and green places of the district on a plan.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:regional-traffic-routes": {
@@ -13463,9 +13483,14 @@
    "review": "de-g6 2026-12-21"
   },
   "3:write-building-instructions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "rows": [
+    {
+     "id": "QM.3.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-204 and the routine: takes a pen or a clothes peg apart and names each part. G3-204 and the routine: puts it together again from the written steps. G3-204: follows and writes the steps of an assembly.",
+   "review": "fr-units-world-3, 2026-12-23"
   },
   "3:landmarks-nature-and-technique": {
    "none": "not yet read against this curriculum",
@@ -13495,14 +13520,14 @@
    "rows": [
     {
      "id": "QM.3.A3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "M.CE1.80",
      "rel": "extends"
     }
    ],
-   "why": "writes arrow programs for a robot on a grid and finds the wrong command",
+   "why": "writes arrow programs for a robot on a grid and finds the wrong command QM.3.A3 teaches: G3-210 and the routine: has a classmate carry out the programme step by step and corrects it.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:community-role-play": {
@@ -13543,14 +13568,14 @@
    "rows": [
     {
      "id": "QM.2.C19",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "M.CE2.74",
      "rel": "prepares"
     }
    ],
-   "why": "counts the pulse at rest and after effort and explains the difference; what regular exercise does is not measured",
+   "why": "counts the pulse at rest and after effort and explains the difference; what regular exercise does is not measured QM.2.C19 teaches: G3-216 and the routine: measures the pulse at rest, after running and after a rest.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:way-of-the-food": {
@@ -14266,10 +14291,14 @@
    "rows": [
     {
      "id": "ST.CE2.V9",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.C8",
+     "rel": "teaches"
     }
    ],
-   "why": "The child predicts what will rot, buries leaves, an apple core, paper and plastic, digs them up after six weeks, records it and draws how a leaf becomes soil and a new plant.",
+   "why": "The child predicts what will rot, buries leaves, an apple core, paper and plastic, digs them up after six weeks, records it and draws how a leaf becomes soil and a new plant. QM.2.C8 teaches: G2-023: puts the dead leaf, those who eat it and the new soil in order. ST.CE2.V9 teaches: G2-023 and the routine: buries a leaf in a net, digs it up week after week and says who has eaten it.",
    "review": "new-2, read against the goal texts and the pages 2026-12-22"
   },
   "2:dance-program": {
@@ -17025,9 +17054,13 @@
     {
      "id": "QM.3.C4",
      "rel": "teaches"
+    },
+    {
+     "id": "QM.3.C7",
+     "rel": "teaches"
     }
    ],
-   "why": "The child predicts and tests objects in a circuit and says which materials let the current pass.",
+   "why": "The child predicts and tests objects in a circuit and says which materials let the current pass. QM.3.C7 teaches: The routine: tests the objects of the class one by one in the circuit and writes the list of conductors and the list of insulators.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "2:light-up-a-model": {
@@ -17248,10 +17281,10 @@
     },
     {
      "id": "QM.1.C3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child draws the level surface of still water in upright and tilted bottles and finds the wrong drawings. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child draws the level surface of still water in upright and tilted bottles and finds the wrong drawings. A goal marked as prepared comes later or asks for more than this page. QM.1.C3 teaches: G3-118 and the routine: tilts a bottle, draws the surface of the water and checks it with a plumb line.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:living-thing-id-card": {
@@ -17336,6 +17369,20 @@
    "why": "The child orders the steps to build a cardboard arm, names its parts and explains why two muscles are needed.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "ST.CE2.S5",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.A2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:same-volume-new-shape": {
    "rows": [
     {
@@ -17392,10 +17439,10 @@
     },
     {
      "id": "QM.2.C2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child orders and names the stages of a flowering plant from the seed to the new seed. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child orders and names the stages of a flowering plant from the seed to the new seed. A goal marked as prepared comes later or asks for more than this page. QM.2.C2 teaches: G3-126 and the routine: puts the seven stages in order, from the seed to the fruit with its seeds.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:graph-a-growing-plant": {
@@ -17434,6 +17481,24 @@
    "why": "The child reads growth curves and sorts animals that grow steadily or by moulting. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "ST.CE2.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.3.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.3.A1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:type-correct-save": {
    "rows": [
     {
@@ -17450,6 +17515,30 @@
     }
    ],
    "why": "The child finds the keys and what they do, corrects a text, types it, saves it and lays out a poster.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.H1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:first-farmers": {
@@ -17476,6 +17565,26 @@
    "why": "The child draws clues from the things found with the ice man and separates proof from imagination.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the great mountain ranges of France on a map and puts the summits in order.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows the great rivers of France on a map to their sea and names a city on each.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -17498,6 +17607,20 @@
     }
    ],
    "why": "The child finds the French overseas territories on a map of the world, names their ocean and reads a fact card. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a population map with its legend and looks for reasons why many or few people live somewhere.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:daily-life-in-rome": {
@@ -17552,14 +17675,14 @@
    "rows": [
     {
      "id": "HG.CE2.H2.7",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HG.CE2.H2.8",
      "rel": "prepares"
     }
    ],
-   "why": "The child orders the pictures and completes the story of the siege of Alesia and the conquest of Gaul. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child orders the pictures and completes the story of the siege of Alesia and the conquest of Gaul. A goal marked as prepared comes later or asks for more than this page. HG.CE2.H2.7 teaches: G3-140 and the routine: finds Gaul on the map and says when it became Roman.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:towns-of-roman-gaul": {
@@ -17586,14 +17709,14 @@
    "rows": [
     {
      "id": "HG.CE2.H2.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HG.CE2.H1.4",
      "rel": "prepares"
     }
    ],
-   "why": "The child draws a detail of an old place or a museum object, fills in its card and writes a panel for visitors. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child draws a detail of an old place or a museum object, fills in its card and writes a panel for visitors. A goal marked as prepared comes later or asks for more than this page. HG.CE2.H2.4 teaches: G3-143 and the routine: observes a Gallo-Roman remain, a real one or in a museum, and says what it was for.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:where-people-live-landscapes": {
@@ -17618,10 +17741,10 @@
     },
     {
      "id": "HG.CE2.G2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child compares two lived-in places with the same four criteria and describes its own neighbourhood. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child compares two lived-in places with the same four criteria and describes its own neighbourhood. A goal marked as prepared comes later or asks for more than this page. HG.CE2.G2.2 teaches: G3-145: compares two districts, height, roofs, streets, gardens.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:hugues-capet-987": {
@@ -17632,10 +17755,10 @@
     },
     {
      "id": "HG.CE2.H3.6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child orders and completes the story of how Hugh Capet was elected king in 987 and compares with an election of today. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child orders and completes the story of how Hugh Capet was elected king in 987 and compares with an election of today. A goal marked as prepared comes later or asks for more than this page. HG.CE2.H3.6 teaches: G3-146: places Hugues Capet and the Capetians on the frieze.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:coronation-at-reims": {
@@ -17646,10 +17769,10 @@
     },
     {
      "id": "HG.CE2.H3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child matches the royal objects to their meaning, orders the coronation and explains what it gives the king. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child matches the royal objects to their meaning, orders the coronation and explains what it gives the king. A goal marked as prepared comes later or asks for more than this page. HG.CE2.H3.2 teaches: G3-147: says why the coronation gives the king his authority.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:royal-lands-on-three-maps": {
@@ -17674,14 +17797,14 @@
     },
     {
      "id": "HG.CE2.H3.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HG.CE2.H3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child reads the portrait of a person of the kingdom, fills in the card, compares and asks a question. A goal marked as prepared comes later or asks for more than this page.",
+   "why": "The child reads the portrait of a person of the kingdom, fills in the card, compares and asks a question. A goal marked as prepared comes later or asks for more than this page. HG.CE2.H3.1 teaches: G3-149: links Philippe Auguste, Blanche de Castille and Charles VII with a stage of the kingdom. HG.CE2.H3.5 teaches: G3-149: names what each of them did to strengthen the king.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:work-landscapes": {
@@ -17698,7 +17821,49 @@
    "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.H3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child places the dates of the Hundred Years War, completes its story and works out how long it lasted. A goal marked as prepared comes later or asks for more than this page. HG.CE2.H3.1 teaches: G2-832: puts the stages of the war in order and says what the kingdom was at the end.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child places kings on a time line from 987 to the end of the Middle Ages and reads a family tree.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:the-three-words-together": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "crosswalk-new-5, 2026-12-22"
   },
@@ -17955,138 +18120,6 @@
   "1:siddhartha-and-the-swan": {
    "none": "no goal of the French programmes registered here asks for a story of the Buddha",
    "review": "crosswalk-new-6, 2026-12-23"
-  },
-  "3:ways-to-learn-well": {
-   "rows": [
-    {
-     "id": "ST.CE2.S5",
-     "rel": "teaches"
-    },
-    {
-     "id": "QM.2.A2",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:one-need-many-objects": {
-   "rows": [
-    {
-     "id": "ST.CE2.O6",
-     "rel": "teaches"
-    },
-    {
-     "id": "QM.3.C1",
-     "rel": "teaches"
-    },
-    {
-     "id": "QM.3.A1",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:paleolithic-hunter-gatherers": {
-   "rows": [
-    {
-     "id": "HG.CE2.H1.1",
-     "rel": "teaches"
-    },
-    {
-     "id": "HG.CE2.H1.3",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:read-a-cave-painting": {
-   "rows": [
-    {
-     "id": "HG.CE2.H1.4",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:mountains-of-france": {
-   "rows": [
-    {
-     "id": "HG.CE2.G1.4",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child finds the great mountain ranges of France on a map and puts the summits in order.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:rivers-of-france": {
-   "rows": [
-    {
-     "id": "HG.CE2.G1.4",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child follows the great rivers of France on a map to their sea and names a city on each.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:many-or-few-people-in-france": {
-   "rows": [
-    {
-     "id": "HG.CE2.G1.1",
-     "rel": "teaches"
-    },
-    {
-     "id": "HG.CE2.G1.2",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child reads a population map with its legend and looks for reasons why many or few people live somewhere.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:how-the-king-ruled": {
-   "rows": [
-    {
-     "id": "HG.CE2.H3.5",
-     "rel": "teaches"
-    },
-    {
-     "id": "HG.CE2.H3.2",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:hundred-years-war": {
-   "rows": [
-    {
-     "id": "HG.CE2.H3.1",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child places the dates of the Hundred Years War, completes its story and works out how long it lasted. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:capetians-and-valois-frieze": {
-   "rows": [
-    {
-     "id": "HG.CE2.H3.6",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child places kings on a time line from 987 to the end of the Middle Ages and reads a family tree.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:president-of-the-republic": {
-   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:school-for-every-child": {
-   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
-   "review": "crosswalk-new-5, 2026-12-22"
   },
   "2:common-illnesses": {
    "rows": [

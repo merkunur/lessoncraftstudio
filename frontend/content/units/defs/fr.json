@@ -14951,6 +14951,1827 @@
    ]
   },
   {
+   "id": "fr1-sci-corps-sante",
+   "slug": "corps-articulations-hygiene-de-vie-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Mon corps : articulations, mouvement, bonnes habitudes",
+   "metaTitle": "Corps humain CP : articulations, hygiène | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour nommer les articulations et quelques os, comprendre un mouvement et relier hygiène, sommeil et santé.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:body-parts",
+     "id": "1:body-parts#les-parties-du-corps",
+     "types": [
+      "G1-356"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-356": "Le corps humain : j’écris le nom de chaque partie"
+     },
+     "standards": [
+      "ST.CP.S2"
+     ]
+    },
+    {
+     "point": "1:joints-and-bones",
+     "id": "1:joints-and-bones#articulations-et-os",
+     "types": [
+      "G1-065"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.S2"
+     ]
+    },
+    {
+     "point": "1:bend-or-turn",
+     "id": "1:bend-or-turn#plier-ou-tourner",
+     "types": [
+      "G1-066"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.S3"
+     ]
+    },
+    {
+     "point": "1:daily-rhythm",
+     "id": "1:daily-rhythm#le-rythme-de-ma-journee",
+     "types": [
+      "G1-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S4"
+     ]
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "1:healthy-habits#des-mains-et-des-dents-propres",
+     "types": [
+      "G1-404",
+      "G1-403"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G1-404": "Stop aux microbes : le bon geste",
+      "G1-403": "Se brosser les dents : avant, pendant, après"
+     },
+     "standards": [
+      "ST.CP.S5",
+      "EMC.CP.3.2"
+     ]
+    },
+    {
+     "point": "1:media-in-my-day",
+     "id": "1:media-in-my-day#les-ecrans-dans-ma-journee",
+     "types": [
+      "G1-958"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S5"
+     ]
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "1:healthy-habits#ma-semaine-de-bonnes-habitudes",
+     "types": [
+      "G1-405"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S5",
+      "EMC.CP.3.2"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr1-sci-nature-autour-de-l-ecole",
+   "slug": "nature-arbres-champignons-plan-cour-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Dehors ! Les êtres vivants autour de l'école",
+   "metaTitle": "Le vivant CP : autour de l'école | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour observer et dessiner les animaux, les arbres et les champignons de la cour, puis les placer sur un plan.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:draw-what-you-observe",
+     "id": "1:draw-what-you-observe#mon-dessin-d-observation",
+     "types": [
+      "G1-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:terrarium-living-nonliving",
+     "id": "1:terrarium-living-nonliving#dans-le-terrarium",
+     "types": [
+      "G1-876"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "id": "1:tree-leaves-fruits#a-chaque-arbre-sa-feuille",
+     "types": [
+      "G1-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:tree-parts",
+     "id": "1:tree-parts#feuillu-ou-conifere",
+     "types": [
+      "G1-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "id": "1:mushrooms-look-never-taste#les-champignons",
+     "types": [
+      "G1-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.V2",
+      "EMC.CP.2.5"
+     ]
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#qui-vit-ou",
+     "types": [
+      "G1-202",
+      "G1-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-202": "Terre ou eau : où vivent les animaux ?",
+      "G1-398": "Savane, forêt, océan : qui vit où ?"
+     },
+     "standards": [
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:living-things-on-a-plan",
+     "id": "1:living-things-on-a-plan#la-cour-et-ses-habitants",
+     "types": [
+      "G1-069"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V3",
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:feel-nature",
+     "id": "1:feel-nature#assis-dans-la-nature",
+     "types": [
+      "G1-070"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.V6"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr1-sci-vivant-ou-non",
+   "slug": "vivant-non-vivant-elabore-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Vivant, non vivant ou fabriqué par un être vivant ?",
+   "metaTitle": "Vivant ou non vivant CP : trier, justifier | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour trier des collections, donner les signes de la vie et reconnaître ce qu'un être vivant a fabriqué.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:living-nonliving",
+     "id": "K:living-nonliving#vivant-ou-non-vivant",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "K:living-nonliving",
+     "id": "K:living-nonliving#les-signes-de-la-vie",
+     "types": [
+      "G1-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:living-nonliving-or-made-by-living",
+     "id": "1:living-nonliving-or-made-by-living#trois-boites-pour-trier",
+     "types": [
+      "G1-072"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:animal-products",
+     "id": "1:animal-products#ce-que-donnent-les-animaux",
+     "types": [
+      "G1-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S1",
+      "ST.CP.V1"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-sci-temperature",
+   "slug": "thermometre-temperature-meteo-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Chaud ou froid ? Lire la température",
+   "metaTitle": "Thermomètre CP : lire la température | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour lire un thermomètre en degrés Celsius, relever la température de la classe et parler du temps qu'il fait.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:thermometer-celsius",
+     "id": "2:thermometer-celsius#je-lis-le-thermometre",
+     "types": [
+      "G2-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.M3"
+     ]
+    },
+    {
+     "point": "1:temperature-log",
+     "id": "1:temperature-log#notre-releve-de-temperature",
+     "types": [
+      "G1-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.M3"
+     ]
+    },
+    {
+     "point": "1:weather",
+     "id": "1:weather#le-temps-qu-il-fait",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-362": "Les mots du temps qu’il fait",
+      "G1-363": "Les prévisions de la semaine"
+     },
+     "standards": [
+      "ST.CP.M3"
+     ]
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "id": "1:weather-through-the-seasons#le-temps-au-fil-de-l-annee",
+     "types": [
+      "G1-162"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H1.3"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-sci-eau-et-masses",
+   "slug": "eau-liquide-solide-lourd-leger-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "L'eau dans la nature, le lourd et le léger",
+   "metaTitle": "Eau liquide, eau solide au CP ; masses | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour reconnaître l'eau liquide et l'eau solide dehors, puis soupeser et peser des objets pour les comparer.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:water-on-earth",
+     "id": "2:water-on-earth#pluie-neige-glace-riviere",
+     "types": [
+      "G1-074"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.M4"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#gros-et-leger-petit-et-lourd",
+     "types": [
+      "G1-075"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.M1",
+      "ST.CP.M2"
+     ]
+    },
+    {
+     "point": "1:compare-weights",
+     "id": "1:compare-weights#la-balance-penche",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "mesures-g1911",
+      "mesures-g1911-2",
+      "mesures-facile-g1911-6",
+      "mesures-difficile-g1911-11"
+     ],
+     "standards": [
+      "ST.CP.M1",
+      "ST.CP.M2"
+     ]
+    },
+    {
+     "point": "1:sink-float",
+     "id": "1:sink-float#flotte-ou-coule",
+     "types": [
+      "G1-399",
+      "G1-408"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G1-399": "Je prévois, je vérifie",
+      "G1-408": "Le plus lourd n’est pas toujours celui qui coule"
+     },
+     "standards": [
+      "ST.CP.M1"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-sci-objets-techniques",
+   "slug": "objets-techniques-besoins-materiaux-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Les objets techniques : une réponse à un besoin",
+   "metaTitle": "Objets techniques CP : besoins, matériaux | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour reconnaître un objet technique, trouver le besoin auquel il répond et suivre un matériau jusqu'à l'objet.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:natural-made",
+     "id": "K:natural-made#naturel-ou-fabrique",
+     "types": [
+      "K-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.O1"
+     ]
+    },
+    {
+     "point": "K:natural-made",
+     "id": "K:natural-made#objet-technique-ou-non",
+     "types": [
+      "G1-076"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.O1"
+     ]
+    },
+    {
+     "point": "1:materials-recycling",
+     "id": "1:materials-recycling#de-quelle-matiere",
+     "types": [
+      "G1-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.O1"
+     ]
+    },
+    {
+     "point": "2:describe-materials",
+     "id": "2:describe-materials#lisse-rugueux-mou-dur",
+     "types": [
+      "G2-584"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.O1"
+     ]
+    },
+    {
+     "point": "1:raw-material-to-object",
+     "id": "1:raw-material-to-object#de-la-laine-au-pull",
+     "types": [
+      "G1-077"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.O1"
+     ]
+    },
+    {
+     "point": "K:what-things-are-for",
+     "id": "K:what-things-are-for#un-besoin-un-objet",
+     "types": [
+      "G1-078"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.O2"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-sci-nos-aliments",
+   "slug": "aliments-familles-origine-gouter-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Nos aliments : familles et origine",
+   "metaTitle": "Les aliments au CP : familles, origine | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour ranger les aliments en familles, trouver leur origine, choisir un goûter et tenir compte des allergies.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:food-groups",
+     "id": "1:food-groups#les-familles-d-aliments",
+     "types": [
+      "G1-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S1"
+     ]
+    },
+    {
+     "point": "1:where-food-comes-from",
+     "id": "1:where-food-comes-from#animal-vegetal-mineral",
+     "types": [
+      "G1-079"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.S1"
+     ]
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#le-calendrier-des-recoltes",
+     "types": [
+      "G1-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S1"
+     ]
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "id": "1:healthy-lunchbox#mon-gouter-varie",
+     "types": [
+      "G1-954"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.S5"
+     ]
+    },
+    {
+     "point": "1:common-food-allergies",
+     "id": "1:common-food-allergies#allergique-et-alors",
+     "types": [
+      "G1-834"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.2.5"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-sci-printemps-semer",
+   "slug": "printemps-fleurs-semer-plante-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Le printemps : fleurs, graines et semis",
+   "metaTitle": "Les plantes au CP : semer au printemps | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour nommer les fleurs du printemps, semer avec les bons outils et suivre la plante de la graine à la fleur.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:spring-flowers",
+     "id": "1:spring-flowers#les-premieres-fleurs",
+     "types": [
+      "G1-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:sow-and-plant",
+     "id": "1:sow-and-plant#semer-au-jardin-de-l-ecole",
+     "types": [
+      "G1-955"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.O2",
+      "ST.CP.V6"
+     ]
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#de-la-graine-a-la-plante",
+     "types": [
+      "G1-388"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:seedlings-and-parent",
+     "id": "1:seedlings-and-parent#jeune-plante-plante-adulte",
+     "types": [
+      "G1-641"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-sci-animaux",
+   "slug": "animaux-corps-petits-soins-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Les animaux : les ranger, les nourrir, les respecter",
+   "metaTitle": "Les animaux au CP : classer et observer | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour ranger les animaux d'après leur corps, suivre leur vie et apprendre à respecter un animal de compagnie.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:animal-classes-coverings",
+     "id": "1:animal-classes-coverings#je-range-les-animaux",
+     "types": [
+      "G1-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V2"
+     ]
+    },
+    {
+     "point": "1:animal-parents",
+     "id": "1:animal-parents#les-parents-et-leurs-petits",
+     "types": [
+      "G1-638"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#que-se-passe-t-il-ensuite",
+     "types": [
+      "G1-203",
+      "G1-390"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G1-203": "L’œuf, le poussin, la poule",
+      "G1-390": "Papillon, grenouille, coccinelle : qu’est-ce qui vient après ?"
+     },
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#ce-dont-un-animal-a-besoin",
+     "types": [
+      "G1-407"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1"
+     ]
+    },
+    {
+     "point": "1:pet-care",
+     "id": "1:pet-care#prendre-soin-d-un-animal",
+     "types": [
+      "G1-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V1",
+      "EMC.CP.2.3"
+     ]
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "id": "1:dog-cat-body-language#comprendre-le-chien-et-le-chat",
+     "types": [
+      "G1-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.2.5"
+     ]
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fr1-sci-proteger-l-environnement",
+   "slug": "proteger-environnement-tri-eau-energie-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Des gestes pour l'environnement de l'école",
+   "metaTitle": "Protéger l'environnement au CP : les gestes | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour voir ce que les humains changent autour de l'école, trier, économiser l'eau et agir avec la classe.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:places-change",
+     "id": "2:places-change#ce-que-les-humains-changent",
+     "types": [
+      "G1-080"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V4"
+     ]
+    },
+    {
+     "point": "1:materials-recycling",
+     "id": "1:materials-recycling#je-trie-a-la-maison",
+     "types": [
+      "G1-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CP.V5"
+     ]
+    },
+    {
+     "point": "2:save-water-energy",
+     "id": "2:save-water-energy#eau-lumiere-piles",
+     "types": [
+      "G2-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V5"
+     ]
+    },
+    {
+     "point": "1:caring-for-places",
+     "id": "1:caring-for-places#notre-cour-notre-affaire",
+     "types": [
+      "G2-695"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CP.V7",
+      "EMC.CP.2.6"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr1-soc-devenir-eleve",
+   "slug": "devenir-eleve-regles-droits-devoirs-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Devenir élève : règles, droits et devoirs",
+   "metaTitle": "EMC CP : règles, droits et devoirs | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour comprendre les règles, connaître les adultes de l'école et prendre des responsabilités.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:rules-in-places",
+     "id": "1:rules-in-places#une-regle-pour-chaque-lieu",
+     "types": [
+      "G1-653"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.2.1",
+      "HG.CP.G1.8"
+     ]
+    },
+    {
+     "point": "K:school-helpers",
+     "id": "K:school-helpers#les-adultes-de-l-ecole",
+     "types": [
+      "G1-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.2.2"
+     ]
+    },
+    {
+     "point": "1:rights-and-duties-at-school",
+     "id": "1:rights-and-duties-at-school#mes-droits-mes-devoirs",
+     "types": [
+      "G1-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.2.1",
+      "EMC.CP.2.7"
+     ]
+    },
+    {
+     "point": "1:good-citizen",
+     "id": "1:good-citizen#je-rends-service",
+     "types": [
+      "G1-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.2.3",
+      "EMC.CP.2.4",
+      "EMC.CP.2.6"
+     ]
+    },
+    {
+     "point": "K:keep-trying",
+     "id": "K:keep-trying#je-me-trompe-j-essaie-encore",
+     "types": [
+      "K-870"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.1.3",
+      "EMC.CP.2.4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-soc-ma-classe-mon-ecole",
+   "slug": "plan-classe-ecole-se-reperer-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Ma classe, mon école : se repérer et lire un plan",
+   "metaTitle": "Le plan de la classe au CP : se repérer | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour situer les objets de la classe, passer de la vue au plan, comparer deux classes et suivre un plan d'école.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:where-in-the-classroom",
+     "id": "1:where-in-the-classroom#ou-est-ce-dans-la-classe",
+     "types": [
+      "G1-852"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G1.5",
+      "HG.CP.G1.1"
+     ]
+    },
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#de-face-de-cote-de-dessus",
+     "types": [
+      "K-783"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G1.10",
+      "HG.CP.G1.2"
+     ]
+    },
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#le-plan-de-la-classe",
+     "types": [
+      "G2-678"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G1.6",
+      "HG.CP.G1.2"
+     ]
+    },
+    {
+     "point": "1:compare-two-classroom-plans",
+     "id": "1:compare-two-classroom-plans#deux-classes-deux-plans",
+     "types": [
+      "G1-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G1.6",
+      "HG.CP.G1.2"
+     ]
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "id": "K:places-on-the-school-map#les-lieux-de-l-ecole-sur-le-plan",
+     "types": [
+      "G1-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G1.3",
+      "HG.CP.G1.7",
+      "HG.CP.G1.8"
+     ]
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#je-suis-le-plan",
+     "types": [
+      "G1-528",
+      "G1-379"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G1-528"
+     ],
+     "titles": {
+      "G1-528": "Chasse au trésor : je suis les étapes",
+      "G1-379": "Je lis la légende d’un plan"
+     },
+     "standards": [
+      "HG.CP.G1.2",
+      "HG.CP.G1.7"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr1-soc-droits-et-republique",
+   "slug": "droits-enfant-drapeau-marseillaise-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Droits de l'enfant, drapeau et Marseillaise",
+   "metaTitle": "EMC CP : drapeau, Marseillaise, droits | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour découvrir ses droits, reconnaître le drapeau et La Marseillaise, comprendre le 11 novembre.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:flag-and-national-symbols",
+     "id": "1:flag-and-national-symbols#bleu-blanc-rouge",
+     "types": [
+      "G1-028"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.4.1"
+     ]
+    },
+    {
+     "point": "1:la-marseillaise",
+     "id": "1:la-marseillaise#j-ecoute-la-marseillaise",
+     "types": [
+      "G1-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.4.2"
+     ]
+    },
+    {
+     "point": "1:remembrance-days",
+     "id": "1:remembrance-days#le-11-novembre-le-14-juillet",
+     "types": [
+      "G1-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H3.3"
+     ]
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "id": "K:rights-of-every-child#j-ai-des-droits",
+     "types": [
+      "K-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.2.7"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-soc-jours-et-calendrier",
+   "slug": "jours-semaine-calendrier-date-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Les jours, la semaine, le calendrier",
+   "metaTitle": "Jours, semaine et calendrier au CP | Séquence",
+   "metaDescription": "Se repérer dans le temps CP : {L} leçons en {W} semaines pour comprendre le jour et la nuit, ranger jours et mois, lire un emploi du temps et un calendrier.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:day-and-night",
+     "id": "2:day-and-night#pourquoi-fait-il-nuit",
+     "types": [
+      "G2-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H1.2"
+     ]
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "1:days-months-seasons#hier-aujourd-hui-demain",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-322"
+     ],
+     "titles": {
+      "G1-319": "Hier, aujourd’hui, demain",
+      "G1-322": "Les jours en abrégé"
+     },
+     "standards": [
+      "HG.CP.H2.5",
+      "HG.CP.H2.4"
+     ]
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "1:days-months-seasons#les-douze-mois",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G1-320": "Les mois dans l’ordre",
+      "G1-321": "Le mois d’avant, le mois d’après"
+     },
+     "standards": [
+      "HG.CP.H2.4"
+     ]
+    },
+    {
+     "point": "2:calendar",
+     "id": "2:calendar#je-lis-le-calendrier",
+     "types": [
+      "G2-296"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H2.1",
+      "HG.CP.H2.6"
+     ]
+    },
+    {
+     "point": "1:many-kinds-of-calendars",
+     "id": "1:many-kinds-of-calendars#ephemeride-roue-emploi-du-temps",
+     "types": [
+      "G1-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H2.6",
+      "HG.CP.H2.1"
+     ]
+    },
+    {
+     "point": "2:calendar",
+     "id": "2:calendar#les-evenements-de-la-classe",
+     "types": [
+      "G1-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H3.3",
+      "HG.CP.H2.6"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr1-soc-quartier-et-chemin-de-l-ecole",
+   "slug": "quartier-trajet-securite-routiere-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Autour de l'école : le quartier et le bon chemin",
+   "metaTitle": "Autour de l'école au CP : trajet, APER | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour relever les repères du quartier, décrire un trajet et choisir où traverser, première éducation à la route.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:be-seen-in-the-dark",
+     "id": "1:be-seen-in-the-dark#etre-vu",
+     "types": [
+      "G1-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.2.5"
+     ]
+    },
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#ou-traverser",
+     "types": [
+      "G1-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.2.5"
+     ]
+    },
+    {
+     "point": "1:road-signs",
+     "id": "1:road-signs#les-panneaux-du-pieton",
+     "types": [
+      "G1-384"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.2.5"
+     ]
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "id": "1:explore-the-neighbourhood#la-promenade-dans-le-quartier",
+     "types": [
+      "G1-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G1.4"
+     ]
+    },
+    {
+     "point": "1:our-town-places",
+     "id": "1:our-town-places#les-lieux-de-la-commune",
+     "types": [
+      "G1-959"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G1.4"
+     ]
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "id": "1:my-way-to-school-map#mon-trajet",
+     "types": [
+      "G1-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G1.9",
+      "EMC.CP.2.5"
+     ]
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#je-decris-le-chemin",
+     "types": [
+      "G1-529"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-529"
+     ],
+     "avoid": [
+      "lire-une-carte-facile-action-de-grace-g1529"
+     ],
+     "standards": [
+      "HG.CP.G1.2",
+      "HG.CP.G1.7"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-soc-ma-vie-ma-famille",
+   "slug": "frise-de-vie-generations-famille-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Ma vie, ma famille, les générations",
+   "metaTitle": "Frise de vie CP : famille, générations | Séquence",
+   "metaDescription": "Histoire CP : {L} leçons en {W} semaines pour construire la frise de sa vie, lire un arbre généalogique et découvrir l'école d'autrefois.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:my-day",
+     "id": "1:my-day#la-frise-de-ma-journee",
+     "types": [
+      "G1-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H3.5",
+      "HG.CP.H3.1"
+     ]
+    },
+    {
+     "point": "1:my-timeline",
+     "id": "1:my-timeline#la-frise-de-ma-vie",
+     "types": [
+      "G1-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H3.5",
+      "HG.CP.H3.2"
+     ]
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#des-familles-differentes",
+     "types": [
+      "G1-093"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CP.3.1",
+      "EV.CP.3.2"
+     ]
+    },
+    {
+     "point": "1:family-generations",
+     "id": "1:family-generations#les-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-385": "Du plus âgé au plus jeune",
+      "G1-386": "L’arbre généalogique : je lis les indices"
+     },
+     "standards": [
+      "HG.CP.H3.4",
+      "EV.CP.3.1"
+     ]
+    },
+    {
+     "point": "1:family-generations",
+     "id": "1:family-generations#ceux-qui-comptent-pour-moi",
+     "types": [
+      "G1-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-387"
+     ],
+     "titles": {
+      "G1-387": "Les personnes qui comptent pour moi"
+     },
+     "standards": [
+      "EV.CP.3.3"
+     ]
+    },
+    {
+     "point": "1:ask-someone-older",
+     "id": "1:ask-someone-older#quand-tu-etais-petite",
+     "types": [
+      "G1-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H3.2",
+      "HG.CP.H3.4"
+     ]
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "id": "1:school-play-long-ago#l-ecole-d-autrefois",
+     "types": [
+      "G1-658"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H3.2"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-soc-emotions-et-confiance",
+   "slug": "emotions-confiance-message-clair-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Mes émotions, ma confiance, nos disputes",
+   "metaTitle": "EMC CP : émotions et confiance en soi | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour reconnaître six émotions, voir ses réussites et régler une dispute avec des mots.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#six-emotions",
+     "types": [
+      "G1-094"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.1.1",
+      "EV.CP.2.1"
+     ]
+    },
+    {
+     "point": "1:big-feelings-and-stress",
+     "id": "1:big-feelings-and-stress#quand-l-emotion-est-trop-forte",
+     "types": [
+      "G1-835"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CP.2.1",
+      "EMC.CP.1.2"
+     ]
+    },
+    {
+     "point": "K:i-can",
+     "id": "K:i-can#mes-reussites",
+     "types": [
+      "K-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CP.1.4",
+      "EMC.CP.1.3",
+      "EV.CP.1.5"
+     ]
+    },
+    {
+     "point": "3:i-messages",
+     "id": "3:i-messages#le-message-clair",
+     "types": [
+      "G1-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EV.CP.2.2",
+      "EMC.CP.1.2"
+     ]
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "id": "1:make-friends-solve-conflicts#se-disputer-se-reconcilier",
+     "types": [
+      "G1-836"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CP.2.3"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-soc-saisons-et-temps-qui-passe",
+   "slug": "saisons-outils-mesure-temps-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Les saisons et les outils pour mesurer le temps",
+   "metaTitle": "Saisons et mesure du temps au CP | Séquence",
+   "metaDescription": "Se repérer dans le temps CP : {L} leçons en {W} semaines pour décrire les saisons, distinguer temps qui revient et temps qui passe, essayer sablier et montre.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "id": "1:days-months-seasons~season-wheel#la-roue-des-saisons",
+     "types": [
+      "G1-323"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H1.3",
+      "HG.CP.H2.2"
+     ]
+    },
+    {
+     "point": "1:seasons-where-i-live",
+     "id": "1:seasons-where-i-live#les-saisons-la-ou-je-vis",
+     "types": [
+      "G1-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H1.3",
+      "HG.CP.H1.1"
+     ]
+    },
+    {
+     "point": "1:shadow-through-day",
+     "id": "1:shadow-through-day#mon-ombre-dans-la-journee",
+     "types": [
+      "G1-634"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H1.1"
+     ]
+    },
+    {
+     "point": "1:time-comes-back-time-goes-on",
+     "id": "1:time-comes-back-time-goes-on#la-roue-et-la-frise",
+     "types": [
+      "G1-090"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H2.2",
+      "HG.CP.H3.2"
+     ]
+    },
+    {
+     "point": "1:tools-that-measure-time",
+     "id": "1:tools-that-measure-time#sablier-pendule-montre-reveil",
+     "types": [
+      "G1-091"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.H2.7",
+      "HG.CP.H2.3"
+     ]
+    },
+    {
+     "point": "1:before-after-same-time",
+     "id": "1:before-after-same-time#avant-apres-en-meme-temps",
+     "types": [
+      "G1-092"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.H3.1"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr1-soc-mon-corps-est-a-moi",
+   "slug": "corps-intimite-dire-non-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Mon corps est à moi : l'intimité et le respect",
+   "metaTitle": "EVAR CP : le corps, l'intimité, le respect | Séquence",
+   "metaDescription": "Vie affective et relationnelle CP : {L} leçons en {W} semaines pour nommer son corps avec les mots justes, respecter l'intimité et savoir dire non et en parler.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:my-body-belongs-to-me",
+     "id": "1:my-body-belongs-to-me#les-mots-justes-pour-mon-corps",
+     "types": [
+      "G1-953"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EV.CP.1.1",
+      "EV.CP.1.4",
+      "EMC.CP.3.3"
+     ]
+    },
+    {
+     "point": "1:bodies-of-girls-and-boys",
+     "id": "1:bodies-of-girls-and-boys#filles-et-garcons",
+     "types": [
+      "G1-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EV.CP.1.2",
+      "EV.CP.1.1"
+     ]
+    },
+    {
+     "point": "1:my-privacy",
+     "id": "1:my-privacy#mon-intimite",
+     "types": [
+      "G1-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EV.CP.1.3",
+      "EV.CP.1.4",
+      "EMC.CP.3.3"
+     ]
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "id": "1:say-no-go-tell#dire-non-partir-en-parler",
+     "types": [
+      "G1-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CP.3.1",
+      "EV.CP.1.4"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr1-soc-le-monde",
+   "slug": "globe-planisphere-continents-oceans-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Du globe au planisphère : continents et océans",
+   "metaTitle": "Continents et océans au CP : planisphère | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour passer du globe au planisphère, nommer continents et océans, trouver la France et les lieux très peuplés.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:globe-toss",
+     "id": "2:globe-toss#plus-de-mer-ou-plus-de-terre",
+     "types": [
+      "G2-590"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G2.1"
+     ]
+    },
+    {
+     "point": "1:from-globe-to-planisphere",
+     "id": "1:from-globe-to-planisphere#du-globe-au-planisphere",
+     "types": [
+      "G1-098"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G2.2",
+      "HG.CP.G2.4",
+      "HG.CP.G2.6"
+     ]
+    },
+    {
+     "point": "2:continents",
+     "id": "2:continents#les-continents",
+     "types": [
+      "G2-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G2.5"
+     ]
+    },
+    {
+     "point": "3:continents-oceans",
+     "id": "3:continents-oceans#continents-et-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G2.5",
+      "HG.CP.G2.1"
+     ]
+    },
+    {
+     "point": "2:cardinal-directions",
+     "id": "2:cardinal-directions#nord-sud-est-ouest",
+     "types": [
+      "G2-369"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G1.7"
+     ]
+    },
+    {
+     "point": "1:find-france-on-the-map",
+     "id": "1:find-france-on-the-map#ou-est-la-france",
+     "types": [
+      "G1-099"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CP.G2.7"
+     ]
+    },
+    {
+     "point": "3:where-people-live",
+     "id": "3:where-people-live#la-ou-vivent-beaucoup-d-humains",
+     "types": [
+      "G1-100"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CP.G2.3",
+      "HG.CP.G2.8"
+     ]
+    }
+   ],
+   "weeks": 6
+  },
+  {
    "id": "fr2-indices-et-raisons",
    "slug": "indices-et-raisons-ce1",
    "status": "live",
@@ -14992,6 +16813,1838 @@
    ]
   },
   {
+   "id": "fr2-sci-grandir-et-dents",
+   "slug": "croissance-taille-pointure-dents-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Je grandis : taille, pointure et dents",
+   "metaTitle": "Grandir au CE1 : croissance et dents | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour mesurer son corps au fil de l'année, lire les pointures de la classe et comprendre comment changent les dents.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:measure-my-growth",
+     "id": "2:measure-my-growth#ma-taille-mon-pied-ma-main",
+     "types": [
+      "G2-063"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S3",
+      "EV.CE1.1.1"
+     ]
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "id": "2:chart-words-and-own-questions#les-pointures-de-la-classe",
+     "types": [
+      "G2-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.S4"
+     ]
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "id": "2:milk-teeth-and-adult-teeth#dents-de-lait-dents-definitives",
+     "types": [
+      "G2-064"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S5"
+     ]
+    },
+    {
+     "point": "2:inside-a-tooth",
+     "id": "2:inside-a-tooth#a-l-interieur-d-une-dent",
+     "types": [
+      "G2-065"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.S6"
+     ]
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "1:healthy-habits#bien-brosser-ses-dents",
+     "types": [
+      "G1-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.S6"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-l-air-existe",
+   "slug": "air-matiere-vent-experiences-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "L'air existe : des expériences pour le prouver",
+   "metaTitle": "L'air au CE1 : expériences faciles | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour montrer que l'air prend de la place, le transvaser sous l'eau et fabriquer un objet que le vent fait bouger.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:air-takes-space",
+     "id": "2:air-takes-space#le-verre-retourne",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.M6"
+     ]
+    },
+    {
+     "point": "2:pour-and-squeeze-air",
+     "id": "2:pour-and-squeeze-air#transvaser-l-air",
+     "types": [
+      "G2-070"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.M6"
+     ]
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "id": "2:wind-is-moving-air#la-girouette",
+     "types": [
+      "G2-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:clean-air",
+     "id": "2:clean-air#l-air-que-je-respire",
+     "types": [
+      "G2-900"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.V10"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-nature-au-fil-des-saisons",
+   "slug": "nature-saisons-milieux-petites-betes-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "La nature près de l'école, saison après saison",
+   "metaTitle": "Le vivant CE1 : la nature et les saisons | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour relever qui vit près de l'école, suivre les traces et comprendre ce que deviennent les animaux en hiver.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:same-spot-four-seasons",
+     "id": "1:same-spot-four-seasons#notre-releve-des-saisons",
+     "types": [
+      "G1-011"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V5"
+     ]
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "id": "2:small-animals-in-the-grass#les-petites-betes-de-l-herbe",
+     "types": [
+      "G2-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V6"
+     ]
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "id": "2:woodlouse-choice#sec-ou-humide",
+     "types": [
+      "G2-066"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V6"
+     ]
+    },
+    {
+     "point": "1:migrating-birds",
+     "id": "1:migrating-birds#partir-ou-rester",
+     "types": [
+      "G1-952"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.V5"
+     ]
+    },
+    {
+     "point": "1:animal-tracks",
+     "id": "1:animal-tracks#qui-est-passe-par-la",
+     "types": [
+      "G1-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V6"
+     ]
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#les-animaux-en-hiver",
+     "types": [
+      "G1-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V5"
+     ]
+    },
+    {
+     "point": "1:winter-birds",
+     "id": "1:winter-birds#a-la-mangeoire",
+     "types": [
+      "G1-957"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V5",
+      "ST.CE1.V8"
+     ]
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fr2-sci-agir-pour-la-nature",
+   "slug": "agir-nature-dechets-biodiversite-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Agir pour la nature, près de l'école",
+   "metaTitle": "Biodiversité CE1 : agir près de l'école | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour réduire les déchets du goûter, trier les matières et mener une petite action pour les animaux et les plantes.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:feel-nature",
+     "id": "1:feel-nature#mon-carnet-de-nature",
+     "types": [
+      "G2-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V9"
+     ]
+    },
+    {
+     "point": "2:service-to-community",
+     "id": "2:service-to-community#notre-action-pour-la-nature",
+     "types": [
+      "G2-823"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V8",
+      "ST.CE1.V10"
+     ]
+    },
+    {
+     "point": "2:materials",
+     "id": "2:materials#l-intrus-du-tri",
+     "types": [
+      "G2-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:avoid-waste",
+     "id": "2:avoid-waste#un-gouter-sans-dechets",
+     "types": [
+      "G2-693"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V10"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-glace-et-eau",
+   "slug": "fusion-solidification-eau-glace-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Fondre, geler : l'eau change d'état",
+   "metaTitle": "Les états de l'eau au CE1 : fondre, geler | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour faire fondre et geler l'eau, nommer fusion et solidification et vérifier que la masse ne change pas.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:ice-melt-fastest",
+     "id": "2:ice-melt-fastest#ou-le-glacon-fond-il",
+     "types": [
+      "G2-595"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.M2"
+     ]
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "id": "2:melt-freeze-back#fondre-puis-geler",
+     "types": [
+      "G2-596"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.M3",
+      "ST.CE1.M2"
+     ]
+    },
+    {
+     "point": "2:freeze-and-weigh",
+     "id": "2:freeze-and-weigh#meme-masse-plus-de-place",
+     "types": [
+      "G2-069"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.M4",
+      "ST.CE1.M5",
+      "ST.CE1.M1"
+     ]
+    },
+    {
+     "point": "2:changes-cannot-undo",
+     "id": "2:changes-cannot-undo#revenir-en-arriere",
+     "types": [
+      "G2-597"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.M2"
+     ]
+    },
+    {
+     "point": "2:dissolving",
+     "id": "2:dissolving#qui-se-dissout",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "QM.1.C3",
+      "QM.1.C4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-circuit-electrique",
+   "slug": "circuit-electrique-pile-ampoule-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Allumer une ampoule : le circuit électrique",
+   "metaTitle": "Circuit électrique CE1 : pile et ampoule | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour trier les objets électriques, fermer un circuit, tester des matériaux et éclairer une maquette sans danger.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:with-or-without-electricity",
+     "id": "2:with-or-without-electricity#avec-ou-sans-electricite",
+     "types": [
+      "G2-072"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.O2"
+     ]
+    },
+    {
+     "point": "2:battery-or-socket",
+     "id": "2:battery-or-socket#pile-ou-prise",
+     "types": [
+      "G2-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.O2"
+     ]
+    },
+    {
+     "point": "3:electric-circuit",
+     "id": "3:electric-circuit#l-ampoule-s-allume-t-elle",
+     "types": [
+      "G3-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.M7"
+     ]
+    },
+    {
+     "point": "2:conductor-or-insulator",
+     "id": "2:conductor-or-insulator#conducteur-ou-isolant",
+     "types": [
+      "G2-074"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.M8"
+     ]
+    },
+    {
+     "point": "2:light-up-a-model",
+     "id": "2:light-up-a-model#le-lampadaire-de-la-maquette",
+     "types": [
+      "G2-075"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.O3"
+     ]
+    },
+    {
+     "point": "3:electricity-safety",
+     "id": "3:electricity-safety#les-dangers-de-l-electricite",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.2",
+      "QM.3.C9"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-objets-et-robot",
+   "slug": "objets-parties-montage-robot-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Comment c'est fait ? Objets, montages et robot",
+   "metaTitle": "Objets techniques CE1 : robot et montage | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour donner le rôle de chaque partie d'un objet, suivre un schéma de montage et programmer un petit robot.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:parts-of-an-object",
+     "id": "2:parts-of-an-object#le-casque-et-le-manteau",
+     "types": [
+      "G2-077"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.O1"
+     ]
+    },
+    {
+     "point": "2:best-material",
+     "id": "2:best-material#le-bon-materiau",
+     "types": [
+      "G2-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.O1"
+     ]
+    },
+    {
+     "point": "2:tool-safety",
+     "id": "2:tool-safety#bien-utiliser-les-outils",
+     "types": [
+      "G2-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.2",
+      "QM.3.C9"
+     ]
+    },
+    {
+     "point": "2:build-to-plan",
+     "id": "2:build-to-plan#suivre-un-schema-de-montage",
+     "types": [
+      "G2-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "QM.3.C3"
+     ]
+    },
+    {
+     "point": "2:program-a-path",
+     "id": "2:program-a-path#avance-pivote",
+     "types": [
+      "G2-078"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.O4"
+     ]
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#le-programme-a-corriger",
+     "types": [
+      "G2-505"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.O4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-les-plantes",
+   "slug": "plantes-besoins-racine-tige-feuille-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Les plantes : leurs besoins, leurs organes",
+   "metaTitle": "Les plantes au CE1 : besoins et organes | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour mener une expérience avec et sans lumière, dessiner une plantule et donner le rôle de chaque partie.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:plants-light-water",
+     "id": "2:plants-light-water#avec-ou-sans-lumiere",
+     "types": [
+      "G2-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V1"
+     ]
+    },
+    {
+     "point": "1:draw-what-you-observe",
+     "id": "1:draw-what-you-observe#ma-plantule-legendee",
+     "types": [
+      "G2-076"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V2"
+     ]
+    },
+    {
+     "point": "2:plant-parts",
+     "id": "2:plant-parts#le-role-de-chaque-partie",
+     "types": [
+      "G2-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.V2"
+     ]
+    },
+    {
+     "point": "2:plant-parts",
+     "id": "2:plant-parts#les-parties-que-l-on-mange",
+     "types": [
+      "G2-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.V2"
+     ]
+    },
+    {
+     "point": "2:meadow-plants",
+     "id": "2:meadow-plants#les-plantes-du-chemin",
+     "types": [
+      "G2-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.V6"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-sci-regimes-relations-sens",
+   "slug": "regimes-alimentaires-relations-sens-animaux-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Se nourrir, sentir, s'entraider : la vie des animaux",
+   "metaTitle": "Régimes alimentaires CE1 : les animaux | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour classer les animaux selon ce qu'ils mangent, trouver leurs organes des sens et décrire leurs relations.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#herbivore-carnivore-omnivore",
+     "types": [
+      "G1-206"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V3"
+     ]
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "id": "2:body-parts-food-water-air#un-corps-pour-se-nourrir",
+     "types": [
+      "G2-857"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V3"
+     ]
+    },
+    {
+     "point": "2:animal-senses",
+     "id": "2:animal-senses#les-sens-des-animaux",
+     "types": [
+      "G2-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V4"
+     ]
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#et-moi-mes-organes-des-sens",
+     "types": [
+      "G1-360",
+      "G1-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V4"
+     ]
+    },
+    {
+     "point": "2:relations-between-living-things",
+     "id": "2:relations-between-living-things#manger-s-abriter-se-proteger-voyager",
+     "types": [
+      "G2-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V7"
+     ]
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "id": "2:be-a-pollinator#l-abeille-et-la-fleur",
+     "types": [
+      "G2-601"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.V7"
+     ]
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#adapte-a-son-milieu",
+     "types": [
+      "G2-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.V6"
+     ]
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fr2-sci-bien-manger-se-concentrer",
+   "slug": "equilibre-alimentaire-attention-hygiene-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Bien manger, bien bouger, rester attentif",
+   "metaTitle": "Équilibre alimentaire CE1 et attention | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour savoir ce que les aliments apportent, équilibrer un menu, se protéger des microbes et garder son attention.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:my-attention",
+     "id": "2:my-attention#garder-mon-attention",
+     "types": [
+      "G2-080"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S7"
+     ]
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "id": "2:nutrients-and-healthier-choices#ce-que-les-aliments-apportent",
+     "types": [
+      "G2-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S1"
+     ]
+    },
+    {
+     "point": "2:balanced-menu",
+     "id": "2:balanced-menu#le-menu-de-la-cantine",
+     "types": [
+      "G2-079"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S2"
+     ]
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "id": "2:germs-and-vaccines#microbes-et-vaccins",
+     "types": [
+      "G2-800"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S6"
+     ]
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "id": "2:sun-heat-cold#soleil-canicule-grand-froid",
+     "types": [
+      "G2-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE1.S6",
+      "EMC.CE1.2.2"
+     ]
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "id": "2:healthy-habits-why#pourquoi-ces-habitudes",
+     "types": [
+      "G2-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE1.S6"
+     ]
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fr2-soc-respecter-les-autres",
+   "slug": "respecter-autres-politesse-empathie-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Respecter les autres : politesse, écoute, entraide",
+   "metaTitle": "EMC CE1 : respect, politesse, entraide | Séquence",
+   "metaDescription": "Enseignement moral et civique CE1 : {L} leçons en {W} semaines pour choisir des mots polis, comprendre ce que l'autre ressent et justifier un choix.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:polite-requests",
+     "id": "2:polite-requests#les-mots-de-la-civilite",
+     "types": [
+      "G2-659"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.1"
+     ]
+    },
+    {
+     "point": "2:class-agreement",
+     "id": "2:class-agreement#la-charte-de-la-classe",
+     "types": [
+      "G2-614"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.2.1",
+      "EV.CE1.2.5"
+     ]
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "id": "2:reading-feelings-clues#lire-les-emotions-des-autres",
+     "types": [
+      "G2-809"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.1.1",
+      "EMC.CE1.1.2"
+     ]
+    },
+    {
+     "point": "2:in-your-shoes",
+     "id": "2:in-your-shoes#a-ta-place",
+     "types": [
+      "G2-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.1.2",
+      "EMC.CE1.1.3"
+     ]
+    },
+    {
+     "point": "3:benefits-and-costs",
+     "id": "3:benefits-and-costs#je-choisis-et-je-dis-pourquoi",
+     "types": [
+      "G3-790"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.3"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-passe-proche-passe-lointain",
+   "slug": "passe-proche-lointain-siecle-frise-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Du passé proche au passé lointain",
+   "metaTitle": "Histoire CE1 : passé proche et lointain | Séquence",
+   "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour parler du passé avec les bons mots, compter en années, siècles et millénaires et lire une frise.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:past-present-future",
+     "id": "2:past-present-future#hier-autrefois-il-y-a-longtemps",
+     "types": [
+      "G2-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H1.1",
+      "HG.CE1.H1.2"
+     ]
+    },
+    {
+     "point": "2:technology-then-now",
+     "id": "2:technology-then-now#telephone-transports-jeux",
+     "types": [
+      "G2-830"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H1.1"
+     ]
+    },
+    {
+     "point": "3:timeline-decades",
+     "id": "3:timeline-decades#annee-decennie-siecle-millenaire",
+     "types": [
+      "G3-893"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H1.2",
+      "HG.CE1.H2.1"
+     ]
+    },
+    {
+     "point": "2:make-a-timeline",
+     "id": "2:make-a-timeline#lire-une-frise",
+     "types": [
+      "G2-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H1.3"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr2-soc-egaux-et-amis",
+   "slug": "egalite-amitie-stereotypes-harcelement-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Différents, égaux, amis",
+   "metaTitle": "EMC CE1 : amitié, égalité, stéréotypes | Séquence",
+   "metaDescription": "Vie affective et relationnelle CE1 : {L} leçons en {W} semaines pour connaître ses qualités, protéger son intimité, vivre l'amitié et repérer un stéréotype.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "id": "2:good-friends-fix-a-friendship#une-belle-amitie",
+     "types": [
+      "G2-810"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.2.2",
+      "EV.CE1.2.3"
+     ]
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "id": "2:reporting-or-tattling#moquerie-ou-harcelement",
+     "types": [
+      "G2-817"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.1.4",
+      "EV.CE1.3.4"
+     ]
+    },
+    {
+     "point": "2:equal-worth",
+     "id": "2:equal-worth#tous-egaux",
+     "types": [
+      "G2-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.1.4",
+      "EMC.CE1.1.5",
+      "EV.CE1.3.3"
+     ]
+    },
+    {
+     "point": "1:everyone-can",
+     "id": "1:everyone-can#des-jouets-pour-tout-le-monde",
+     "types": [
+      "G1-021"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.3.1",
+      "EV.CE1.3.2",
+      "EV.CE1.3.3"
+     ]
+    },
+    {
+     "point": "2:every-body-is-unique",
+     "id": "2:every-body-is-unique#chaque-corps-est-unique",
+     "types": [
+      "G2-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.1.1",
+      "EV.CE1.1.2",
+      "EV.CE1.1.3"
+     ]
+    },
+    {
+     "point": "1:my-privacy",
+     "id": "1:my-privacy#mon-espace-a-moi",
+     "types": [
+      "G2-098"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.1.4"
+     ]
+    },
+    {
+     "point": "2:friendship-love-affection",
+     "id": "2:friendship-love-affection#amitie-amour-affection",
+     "types": [
+      "G2-100"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.2.1",
+      "EV.CE1.2.4"
+     ]
+    },
+    {
+     "point": "2:my-coat-of-arms",
+     "id": "2:my-coat-of-arms#mon-blason",
+     "types": [
+      "G2-099"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.1.5"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr2-soc-symboles-de-la-republique",
+   "slug": "marianne-devise-marseillaise-laicite-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Les symboles et les principes de la République",
+   "metaTitle": "Symboles de la République CE1 : Marianne | Séquence",
+   "metaDescription": "Enseignement moral et civique CE1 : {L} leçons en {W} semaines pour reconnaître Marianne, comprendre la devise, chanter La Marseillaise et découvrir la laïcité.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:flag-and-national-symbols",
+     "id": "1:flag-and-national-symbols#marianne-drapeau-devise-14-juillet",
+     "types": [
+      "G2-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.3.1"
+     ]
+    },
+    {
+     "point": "2:freedom-of-conscience",
+     "id": "2:freedom-of-conscience#croire-ou-ne-pas-croire",
+     "types": [
+      "G2-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.3.4"
+     ]
+    },
+    {
+     "point": "2:liberty-equality-fraternity",
+     "id": "2:liberty-equality-fraternity#liberte-egalite-fraternite",
+     "types": [
+      "G2-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.3.3",
+      "EMC.CE1.1.5"
+     ]
+    },
+    {
+     "point": "1:la-marseillaise",
+     "id": "1:la-marseillaise#le-premier-couplet",
+     "types": [
+      "G2-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.3.2"
+     ]
+    },
+    {
+     "point": "2:french-language-of-the-republic",
+     "id": "2:french-language-of-the-republic#le-francais-langue-de-la-republique",
+     "types": [
+      "G2-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.3.5"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-traces-du-passe",
+   "slug": "traces-passe-archeologue-fossiles-monuments-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Les traces du passé : une enquête",
+   "metaTitle": "Les traces du passé CE1 : l'archéologue | Séquence",
+   "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour trier les traces du passé, fouiller comme un archéologue et faire parler une photo, un château, un nom de rue.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:primary-secondary",
+     "id": "3:primary-secondary#objet-ecrit-image-monument",
+     "types": [
+      "G3-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.H3.1",
+      "HG.CE1.H3.4"
+     ]
+    },
+    {
+     "point": "2:old-photo-questions",
+     "id": "2:old-photo-questions#une-vieille-photo-de-classe",
+     "types": [
+      "G2-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.H3.2",
+      "HG.CE1.H3.4"
+     ]
+    },
+    {
+     "point": "2:dig-layer-by-layer",
+     "id": "2:dig-layer-by-layer#la-fouille",
+     "types": [
+      "G2-092"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H3.1",
+      "HG.CE1.H3.2"
+     ]
+    },
+    {
+     "point": "3:museum-and-archive",
+     "id": "3:museum-and-archive#archeologue-historienne-archiviste",
+     "types": [
+      "G3-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.H3.3"
+     ]
+    },
+    {
+     "point": "3:fossils",
+     "id": "3:fossils#les-fossiles",
+     "types": [
+      "G3-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.H3.4"
+     ]
+    },
+    {
+     "point": "2:famous-buildings",
+     "id": "2:famous-buildings#chateau-rempart-moulin",
+     "types": [
+      "G2-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.H3.4"
+     ]
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "id": "3:what-our-place-remembers#ce-que-ma-commune-raconte",
+     "types": [
+      "G3-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H3.4",
+      "EMC.CE1.3.1"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-grandes-periodes-1",
+   "slug": "frise-periodes-prehistoire-antiquite-moyen-age-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "La grande frise de l'histoire : de la Préhistoire au Moyen Âge",
+   "metaTitle": "Les périodes de l'histoire CE1 : la frise | Séquence",
+   "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour ranger les cinq grandes périodes et rencontrer des figures de la Préhistoire, de l'Antiquité et du Moyen Âge.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:five-periods-of-history",
+     "id": "2:five-periods-of-history#les-cinq-periodes",
+     "types": [
+      "G2-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H2.4",
+      "HG.CE1.H2.1"
+     ]
+    },
+    {
+     "point": "2:figures-of-history",
+     "id": "2:figures-of-history#la-prehistoire-les-artistes-des-grottes",
+     "types": [
+      "G2-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-089": "La Préhistoire : vivre et peindre"
+     },
+     "prefer": [
+      "lecture-comprehension-g2089-prehistoire",
+      "lecture-comprehension-facile-g2089-6-prehistoire",
+      "lecture-comprehension-difficile-g2089-11-prehistoire",
+      "lecture-comprehension-g2089-2-prehistoire"
+     ],
+     "standards": [
+      "HG.CE1.H2.2",
+      "HG.CE1.H2.3"
+     ]
+    },
+    {
+     "point": "2:figures-of-history",
+     "id": "2:figures-of-history#l-antiquite-cleopatre-vercingetorix",
+     "types": [
+      "G2-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-089": "L’Antiquité : Cléopâtre et Vercingétorix"
+     },
+     "prefer": [
+      "lecture-comprehension-g2089-antiquite",
+      "lecture-comprehension-facile-g2089-6-antiquite",
+      "lecture-comprehension-difficile-g2089-11-antiquite",
+      "lecture-comprehension-g2089-2-antiquite"
+     ],
+     "standards": [
+      "HG.CE1.H2.2",
+      "HG.CE1.H2.3"
+     ]
+    },
+    {
+     "point": "2:figures-of-history",
+     "id": "2:figures-of-history#le-moyen-age-charlemagne-jeanne-d-arc",
+     "types": [
+      "G2-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-089": "Le Moyen Âge : Charlemagne et Jeanne d’Arc"
+     },
+     "prefer": [
+      "lecture-comprehension-g2089-moyenage",
+      "lecture-comprehension-facile-g2089-6-moyenage",
+      "lecture-comprehension-difficile-g2089-11-moyenage",
+      "lecture-comprehension-g2089-2-moyenage"
+     ],
+     "standards": [
+      "HG.CE1.H2.2",
+      "HG.CE1.H2.3"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-grandes-periodes-2",
+   "slug": "frise-temps-modernes-epoque-contemporaine-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "La grande frise : des Temps modernes à nos jours",
+   "metaTitle": "Frise historique CE1 : figures à placer | Séquence",
+   "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour rencontrer des figures des Temps modernes et de l'époque contemporaine et les placer toutes sur la frise.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:figures-of-history",
+     "id": "2:figures-of-history#les-temps-modernes-leonard-louis-xiv",
+     "types": [
+      "G2-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-089": "Les Temps modernes : Léonard de Vinci et Louis XIV"
+     },
+     "prefer": [
+      "lecture-comprehension-g2089-tempsmodernes",
+      "lecture-comprehension-facile-g2089-6-tempsmodernes",
+      "lecture-comprehension-difficile-g2089-11-tempsmodernes",
+      "lecture-comprehension-g2089-2-tempsmodernes"
+     ],
+     "standards": [
+      "HG.CE1.H2.2",
+      "HG.CE1.H2.3"
+     ]
+    },
+    {
+     "point": "2:figures-of-history",
+     "id": "2:figures-of-history#l-epoque-contemporaine-marie-curie",
+     "types": [
+      "G2-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G2-089": "L’époque contemporaine : Louis Pasteur et Marie Curie"
+     },
+     "prefer": [
+      "lecture-comprehension-g2089-contemporaine",
+      "lecture-comprehension-facile-g2089-6-contemporaine",
+      "lecture-comprehension-difficile-g2089-11-contemporaine",
+      "lecture-comprehension-g2089-2-contemporaine"
+     ],
+     "standards": [
+      "HG.CE1.H2.2",
+      "HG.CE1.H2.3"
+     ]
+    },
+    {
+     "point": "3:double-timeline",
+     "id": "3:double-timeline#qui-a-vecu-quand",
+     "types": [
+      "G3-860"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.H2.3",
+      "HG.CE1.H2.1"
+     ]
+    },
+    {
+     "point": "3:inventions",
+     "id": "3:inventions#l-ecriture-l-imprimerie-le-train",
+     "types": [
+      "G3-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.H1.3",
+      "HG.CE1.H2.1"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-reperer-le-danger",
+   "slug": "dangers-secours-route-publicite-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Repérer le danger, donner l'alerte",
+   "metaTitle": "EMC CE1 : dangers, secours, route (APER) | Séquence",
+   "metaDescription": "Enseignement moral et civique CE1 : {L} leçons en {W} semaines pour repérer un danger, appeler le bon numéro, lire les panneaux et prendre le car en sécurité.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:remove-accident-sources",
+     "id": "2:remove-accident-sources#les-pieges-de-la-maison",
+     "types": [
+      "G2-416"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.2"
+     ]
+    },
+    {
+     "point": "2:emergency-call",
+     "id": "2:emergency-call#donner-l-alerte",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.2.2"
+     ]
+    },
+    {
+     "point": "2:road-signs",
+     "id": "2:road-signs#quel-panneau-convient",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE1.2.2"
+     ]
+    },
+    {
+     "point": "2:safe-by-bus",
+     "id": "2:safe-by-bus#en-car-en-securite",
+     "types": [
+      "G2-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.2"
+     ]
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "id": "2:strangers-and-unsafe-situations#une-situation-bizarre",
+     "types": [
+      "G2-813"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE1.2.2"
+     ]
+    },
+    {
+     "point": "2:ad-detective",
+     "id": "2:ad-detective#le-detective-de-la-publicite",
+     "types": [
+      "G2-677"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE1.3.5"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-ville-et-campagne",
+   "slug": "ville-campagne-paysage-planisphere-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Villes et campagnes du monde",
+   "metaTitle": "Ville et campagne CE1 : lire un paysage | Séquence",
+   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour distinguer ville et village, décrire un paysage par plans et situer les grandes villes du monde.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:city-suburb-town",
+     "id": "1:city-suburb-town#ville-ou-village",
+     "types": [
+      "G2-679"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G1.6",
+      "HG.CE1.G1.3"
+     ]
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "id": "2:natural-cultural-landscape#premier-plan-arriere-plan",
+     "types": [
+      "G2-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G2.9",
+      "HG.CE1.G1.3"
+     ]
+    },
+    {
+     "point": "2:cardinal-directions",
+     "id": "2:cardinal-directions#avec-la-rose-des-vents",
+     "types": [
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:where-people-live",
+     "id": "3:where-people-live#les-grands-foyers-de-peuplement",
+     "types": [
+      "G2-090"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G1.1",
+      "HG.CE1.G1.4"
+     ]
+    },
+    {
+     "point": "2:big-cities-of-the-world",
+     "id": "2:big-cities-of-the-world#une-grande-ville-par-continent",
+     "types": [
+      "G2-091"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G1.2",
+      "HG.CE1.G1.5"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr2-soc-climats-et-vegetation",
+   "slug": "zones-climatiques-foret-savane-desert-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Zones chaudes, tempérées et froides",
+   "metaTitle": "Zones climatiques CE1 : climat, végétation | Séquence",
+   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour distinguer météo et climat, colorier les trois zones, y placer la France et comparer les végétations.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:weather-or-climate",
+     "id": "2:weather-or-climate#meteo-ou-climat",
+     "types": [
+      "G2-093"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "id": "3:climates-of-the-world#les-trois-zones",
+     "types": [
+      "G3-865"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G2.1",
+      "HG.CE1.G2.6",
+      "HG.CE1.G2.7"
+     ]
+    },
+    {
+     "point": "2:france-in-three-zones",
+     "id": "2:france-in-three-zones#la-france-sous-trois-climats",
+     "types": [
+      "G2-094"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.G2.6",
+      "HG.CE1.G2.7"
+     ]
+    },
+    {
+     "point": "2:forest-savanna-meadow-desert",
+     "id": "2:forest-savanna-meadow-desert#foret-prairie-savane-desert",
+     "types": [
+      "G2-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G2.2",
+      "HG.CE1.G2.8"
+     ]
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "id": "2:places-and-ways-of-life#vivre-dans-des-milieux-differents",
+     "types": [
+      "G2-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.G2.5"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr2-soc-reliefs-et-fleuves",
+   "slug": "montagne-plaine-plateau-fleuve-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Montagnes, plaines, fleuves et déserts",
+   "metaTitle": "Montagne, plaine, plateau, vallée au CE1 | Séquence",
+   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour nommer les reliefs, les modeler, distinguer fleuve et rivière et placer montagnes et déserts du monde.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:landforms-water-weather",
+     "id": "1:landforms-water-weather#montagne-plaine-plateau-vallee",
+     "types": [
+      "G1-854"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE1.G2.3",
+      "HG.CE1.G2.6"
+     ]
+    },
+    {
+     "point": "2:landform-model",
+     "id": "2:landform-model#la-maquette-du-paysage",
+     "types": [
+      "G2-588"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G2.3",
+      "HG.CE1.G2.9"
+     ]
+    },
+    {
+     "point": "2:river-or-tributary",
+     "id": "2:river-or-tributary#fleuve-ou-riviere",
+     "types": [
+      "G2-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G2.4"
+     ]
+    },
+    {
+     "point": "3:continents-oceans",
+     "id": "3:continents-oceans#les-alpes-le-nil-le-sahara",
+     "types": [
+      "G3-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE1.G2.7"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
    "id": "fr3-atelier-logique",
    "slug": "atelier-logique-ce2",
    "status": "live",
@@ -15029,6 +18682,2023 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fr3-sci-agir-environnement",
+   "slug": "environnement-actions-humaines-projet-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Les humains et l'environnement : comprendre et agir",
+   "metaTitle": "Environnement CE2 : agir, gaspillage | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour juger les effets d'une activité humaine, protéger l'eau, peser le gaspillage et bâtir un projet de classe.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:surroundings-and-health",
+     "id": "3:surroundings-and-health#un-lieu-que-j-aime",
+     "types": [
+      "G3-805"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.V12"
+     ]
+    },
+    {
+     "point": "2:people-change-the-land",
+     "id": "2:people-change-the-land#effets-positifs-effets-negatifs",
+     "types": [
+      "G2-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3",
+      "ST.CE2.V10"
+     ]
+    },
+    {
+     "point": "3:water-pollution",
+     "id": "3:water-pollution#dans-l-evier-ou-a-la-dechetterie",
+     "types": [
+      "G3-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3",
+      "ST.CE2.V10"
+     ]
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "id": "3:weigh-food-waste#le-gaspillage-a-la-cantine",
+     "types": [
+      "G3-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE2.1.1",
+      "ST.CE2.V11"
+     ]
+    },
+    {
+     "point": "3:class-environment-plan",
+     "id": "3:class-environment-plan#notre-projet-pour-l-environnement",
+     "types": [
+      "G3-228"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE2.1.1",
+      "ST.CE2.V11",
+      "ST.CE2.V13"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-sci-classer-le-vivant",
+   "slug": "classification-vivant-fiche-identite-sol-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Classer les êtres vivants, explorer le sol",
+   "metaTitle": "Classification du vivant CE2 : fiches | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour rédiger des fiches d'identité, ranger les animaux selon ce qu'ils ont, déterminer une plante et observer le sol.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:living-thing-id-card",
+     "id": "3:living-thing-id-card#la-fiche-d-identite",
+     "types": [
+      "G3-119"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V1"
+     ]
+    },
+    {
+     "point": "3:sort-by-what-they-have",
+     "id": "3:sort-by-what-they-have#qui-a-quoi",
+     "types": [
+      "G3-120"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V1"
+     ]
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "id": "3:identify-meadow-plants#une-cle-pour-trouver-la-plante",
+     "types": [
+      "G3-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V7"
+     ]
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "id": "3:life-in-the-soil#le-sol-est-vivant",
+     "types": [
+      "G3-121"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V9"
+     ]
+    },
+    {
+     "point": "2:what-rots",
+     "id": "2:what-rots#que-devient-la-feuille-morte",
+     "types": [
+      "G2-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V9"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr3-sci-solides-liquides-eau",
+   "slug": "solides-liquides-cycle-de-l-eau-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Solides, liquides et voyage de l'eau",
+   "metaTitle": "États de l'eau CE2 : cycle de l'eau | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour dire ce qui distingue un solide d'un liquide, nommer les changements d'état et suivre l'eau dans la nature.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:water-is-liquid",
+     "id": "2:water-is-liquid#solide-ou-liquide",
+     "types": [
+      "G2-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M5"
+     ]
+    },
+    {
+     "point": "3:level-water",
+     "id": "3:level-water#la-surface-de-l-eau",
+     "types": [
+      "G3-118"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M5"
+     ]
+    },
+    {
+     "point": "3:changes-of-state",
+     "id": "3:changes-of-state#glace-eau-vapeur",
+     "types": [
+      "G3-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M5"
+     ]
+    },
+    {
+     "point": "2:evaporation-diary",
+     "id": "2:evaporation-diary#ou-va-l-eau-de-la-flaque",
+     "types": [
+      "G2-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M5"
+     ]
+    },
+    {
+     "point": "3:water-cycle",
+     "id": "3:water-cycle#le-cycle-de-l-eau",
+     "types": [
+      "G3-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.V10"
+     ]
+    },
+    {
+     "point": "2:filter-water",
+     "id": "2:filter-water#filtrer-une-eau-trouble",
+     "types": [
+      "G2-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.V10"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr3-sci-mesurer-et-experimenter",
+   "slug": "mesurer-volumes-durees-sablier-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Mesurer pour comprendre : volumes et durées",
+   "metaTitle": "Mesures CE2 : volumes, durées, sablier | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour transvaser et comparer des contenances, fabriquer un sablier et rédiger un compte rendu d'expérience.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:same-volume-new-shape",
+     "id": "3:same-volume-new-shape#meme-volume-autre-forme",
+     "types": [
+      "G3-124"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M2",
+      "ST.CE2.M3",
+      "ST.CE2.M5"
+     ]
+    },
+    {
+     "point": "3:save-water",
+     "id": "3:save-water#l-eau-est-precieuse",
+     "types": [
+      "G3-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3",
+      "ST.CE2.V13"
+     ]
+    },
+    {
+     "point": "3:build-an-hourglass",
+     "id": "3:build-an-hourglass#fabriquer-un-sablier",
+     "types": [
+      "G3-125"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M4"
+     ]
+    },
+    {
+     "point": "3:investigation",
+     "id": "3:investigation#mon-compte-rendu-d-experience",
+     "types": [
+      "G3-400"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.M5"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-sci-bouger",
+   "slug": "locomotion-animaux-muscles-pouls-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Bouger : les animaux et moi",
+   "metaTitle": "Locomotion CE2 : ailes, pattes, muscles | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour relier l'organe et le déplacement, fabriquer un bras articulé et mesurer son pouls avant et après l'effort.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:organs-that-move-animals",
+     "id": "3:organs-that-move-animals#aile-patte-nageoire",
+     "types": [
+      "G3-122"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V5"
+     ]
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#des-formes-qui-se-ressemblent",
+     "types": [
+      "G2-036"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.V6"
+     ]
+    },
+    {
+     "point": "3:skeleton-muscles",
+     "id": "3:skeleton-muscles#les-os-et-les-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.S1"
+     ]
+    },
+    {
+     "point": "3:model-of-an-arm",
+     "id": "3:model-of-an-arm#le-bras-articule",
+     "types": [
+      "G3-123"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.S1"
+     ]
+    },
+    {
+     "point": "3:measure-pulse",
+     "id": "3:measure-pulse#mon-pouls-apres-l-effort",
+     "types": [
+      "G3-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.S2",
+      "ST.CE2.S3"
+     ]
+    },
+    {
+     "point": "3:lungs-and-breathing",
+     "id": "3:lungs-and-breathing#inspirer-expirer",
+     "types": [
+      "G3-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.S3"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr3-sci-corps-cerveau-bien-etre",
+   "slug": "cerveau-sommeil-sport-etiquettes-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Mon cerveau, mon sommeil, mon bien-être",
+   "metaTitle": "Le cerveau au CE2 : bien apprendre | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour comprendre comment on apprend, tester des méthodes, équilibrer sommeil et écrans et lire une étiquette.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:your-growing-brain",
+     "id": "3:your-growing-brain#mon-cerveau-apprend",
+     "types": [
+      "G3-873"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.S5"
+     ]
+    },
+    {
+     "point": "3:ways-to-learn-well",
+     "id": "3:ways-to-learn-well#mes-methodes-pour-apprendre",
+     "types": [
+      "G2-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.S5"
+     ]
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "id": "3:sleep-screens-play#sommeil-ecrans-sport",
+     "types": [
+      "G3-604"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.S4"
+     ]
+    },
+    {
+     "point": "3:read-the-label",
+     "id": "3:read-the-label#lire-une-etiquette",
+     "types": [
+      "G3-419"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.S4"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fr3-sci-objets-demonter-programmer",
+   "slug": "demonter-assembler-programmer-robot-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Démonter, assembler, programmer",
+   "metaTitle": "Objets techniques CE2 : programmation | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour démonter un objet simple, comparer des solutions, construire un pont de papier et programmer un robot.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:write-building-instructions",
+     "id": "3:write-building-instructions#le-stylo-et-la-pince-a-linge",
+     "types": [
+      "G3-204"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.O4",
+      "ST.CE2.O5"
+     ]
+    },
+    {
+     "point": "3:how-a-device-works",
+     "id": "3:how-a-device-works#la-sonnette-et-la-lampe-torche",
+     "types": [
+      "G3-428"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.O5"
+     ]
+    },
+    {
+     "point": "3:levers-spin-and-gears",
+     "id": "3:levers-spin-and-gears#leviers-et-engrenages",
+     "types": [
+      "G3-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.O5"
+     ]
+    },
+    {
+     "point": "3:one-need-many-objects",
+     "id": "3:one-need-many-objects#un-besoin-plusieurs-objets",
+     "types": [
+      "G2-851"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.O6"
+     ]
+    },
+    {
+     "point": "3:paper-profiles",
+     "id": "3:paper-profiles#un-pont-de-papier",
+     "types": [
+      "G3-421"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.O6"
+     ]
+    },
+    {
+     "point": "3:program-a-sequence",
+     "id": "3:program-a-sequence#quel-programme-pour-ce-trajet",
+     "types": [
+      "G3-210"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.O7"
+     ]
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "id": "3:controlled-by-a-program#commande-par-un-programme",
+     "types": [
+      "G3-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.O7"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr3-sci-numerique",
+   "slug": "ordinateur-traitement-de-texte-recherche-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "L'ordinateur : écrire, chercher, se protéger",
+   "metaTitle": "Numérique CE2 : ordinateur et recherche | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour nommer les éléments d'un ordinateur, mettre en forme un texte, chercher une information et protéger ses données.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:computer-in-out-store",
+     "id": "3:computer-in-out-store#les-elements-de-l-ordinateur",
+     "types": [
+      "G3-221"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.O1"
+     ]
+    },
+    {
+     "point": "3:type-correct-save",
+     "id": "3:type-correct-save#saisir-corriger-enregistrer",
+     "types": [
+      "G3-129"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.O2"
+     ]
+    },
+    {
+     "point": "3:search-words",
+     "id": "3:search-words#chercher-avec-des-mots-cles",
+     "types": [
+      "G3-130"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3",
+      "ST.CE2.O3"
+     ]
+    },
+    {
+     "point": "3:media-safety",
+     "id": "3:media-safety#ce-que-je-ne-donne-pas-en-ligne",
+     "types": [
+      "G3-711"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3",
+      "ST.CE2.O3"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fr3-sci-naitre-grandir",
+   "slug": "cycle-de-vie-graine-fruit-metamorphose-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Naître, grandir, se transformer",
+   "metaTitle": "Cycle de vie CE2 : plantes, métamorphose | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour suivre une plante de la graine au fruit, mesurer sa croissance et comparer mue et métamorphose.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:flower-parts",
+     "id": "3:flower-parts#les-parties-de-la-fleur",
+     "types": [
+      "G3-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V2"
+     ]
+    },
+    {
+     "point": "3:from-seed-to-fruit",
+     "id": "3:from-seed-to-fruit#de-la-graine-au-fruit",
+     "types": [
+      "G3-126"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V2"
+     ]
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "id": "2:seeds-on-the-move#le-voyage-des-graines",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ST.CE2.V2"
+     ]
+    },
+    {
+     "point": "2:life-cycles",
+     "id": "2:life-cycles#la-metamorphose",
+     "types": [
+      "G2-366",
+      "G2-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V4"
+     ]
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "id": "3:life-cycles-compare#papillon-et-grenouille",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V4"
+     ]
+    },
+    {
+     "point": "3:moult-or-steady-growth",
+     "id": "3:moult-or-steady-growth#avec-ou-sans-mue",
+     "types": [
+      "G3-128"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V4"
+     ]
+    },
+    {
+     "point": "3:graph-a-growing-plant",
+     "id": "3:graph-a-growing-plant#mesurer-la-croissance",
+     "types": [
+      "G3-127"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V3"
+     ]
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fr3-sci-milieux-et-chaines",
+   "slug": "milieux-foret-mare-littoral-chaine-alimentaire-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Forêt, mare et bord de mer : les chaînes alimentaires",
+   "metaTitle": "Chaîne alimentaire CE2 : forêt, mare, mer | Séquence",
+   "metaDescription": "Sciences CE2 : {L} leçons en {W} semaines pour explorer trois milieux de France, nommer ceux qui y vivent et construire de courtes chaînes alimentaires.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#les-etages-de-la-foret",
+     "types": [
+      "G3-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V7"
+     ]
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "id": "3:life-in-a-lake#la-vie-dans-la-mare",
+     "types": [
+      "G3-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V7"
+     ]
+    },
+    {
+     "point": "2:food-chains",
+     "id": "2:food-chains#la-chaine-alimentaire",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V8"
+     ]
+    },
+    {
+     "point": "3:forest-food-web",
+     "id": "3:forest-food-web#le-reseau-de-la-foret",
+     "types": [
+      "G3-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V8",
+      "ST.CE2.V10"
+     ]
+    },
+    {
+     "point": "3:camouflage",
+     "id": "3:camouflage#se-cacher",
+     "types": [
+      "G3-598"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V7"
+     ]
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "id": "3:life-by-the-sea#l-estran",
+     "types": [
+      "G3-225"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ST.CE2.V7"
+     ]
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fr3-soc-president-maire-devise",
+   "slug": "president-maire-devise-vote-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Le président, le maire et la devise",
+   "metaTitle": "EMC CE2 : le maire et le président | Séquence",
+   "metaDescription": "Enseignement moral et civique CE2 : {L} leçons en {W} semaines pour savoir qui est élu et pourquoi, découvrir la mairie, voter en classe et relire la devise.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:the-three-words-together",
+     "id": "3:the-three-words-together#trois-mots-qui-vont-ensemble",
+     "types": [
+      "G3-135"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.2.3"
+     ]
+    },
+    {
+     "point": "3:ways-to-decide",
+     "id": "3:ways-to-decide#elire-un-delegue",
+     "types": [
+      "G3-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE2.1.1"
+     ]
+    },
+    {
+     "point": "3:president-of-the-republic",
+     "id": "3:president-of-the-republic#le-president-de-la-republique",
+     "types": [
+      "G3-037"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE2.2.1"
+     ]
+    },
+    {
+     "point": "3:mayor-and-council",
+     "id": "3:mayor-and-council#le-maire-et-le-conseil-municipal",
+     "types": [
+      "G3-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.2.2"
+     ]
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "id": "2:who-does-what-in-town#a-la-mairie",
+     "types": [
+      "G2-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.2.2",
+      "EMC.CE2.1.2"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-prehistoire",
+   "slug": "paleolithique-neolithique-prehistoire-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "La Préhistoire : Paléolithique et Néolithique",
+   "metaTitle": "Préhistoire CE2 : Paléolithique, Néolithique | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour suivre les chasseurs-cueilleurs, lire une peinture de grotte et comprendre ce que l'agriculture a changé.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:timeline-thousands-of-years",
+     "id": "3:timeline-thousands-of-years#avant-et-apres-jesus-christ",
+     "types": [
+      "G3-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H1.2"
+     ]
+    },
+    {
+     "point": "3:paleolithic-hunter-gatherers",
+     "id": "3:paleolithic-hunter-gatherers#chasseurs-cueilleurs-et-nomades",
+     "types": [
+      "G3-231"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H1.1",
+      "HG.CE2.H1.3"
+     ]
+    },
+    {
+     "point": "3:first-humans",
+     "id": "3:first-humans#le-feu-et-les-outils",
+     "types": [
+      "G3-230"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H1.3"
+     ]
+    },
+    {
+     "point": "3:read-a-cave-painting",
+     "id": "3:read-a-cave-painting#lire-une-peinture-de-grotte",
+     "types": [
+      "G3-233"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H1.4"
+     ]
+    },
+    {
+     "point": "3:first-farmers",
+     "id": "3:first-farmers#les-premiers-paysans",
+     "types": [
+      "G3-131"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H1.2"
+     ]
+    },
+    {
+     "point": "3:stone-age",
+     "id": "3:stone-age#paleolithique-ou-neolithique",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H1.5"
+     ]
+    },
+    {
+     "point": "3:otzi-and-first-metals",
+     "id": "3:otzi-and-first-metals#otzi",
+     "types": [
+      "G3-132"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H1.2"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr3-soc-mes-droits-mon-corps",
+   "slug": "droits-enfant-consentement-aide-119-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Mes droits, mon corps, mon accord",
+   "metaTitle": "EVAR CE2 : consentement et droits | Séquence",
+   "metaDescription": "Vie affective et relationnelle CE2 : {L} leçons en {W} semaines pour connaître ses droits, dire oui ou non, respecter un refus et savoir demander de l'aide.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:strengths-and-supports",
+     "id": "3:strengths-and-supports#mes-forces-mes-appuis",
+     "types": [
+      "G3-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE2.1.2",
+      "EV.CE2.1.1"
+     ]
+    },
+    {
+     "point": "3:parts-of-wellness",
+     "id": "3:parts-of-wellness#etre-en-bonne-sante",
+     "types": [
+      "G3-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE2.1.1",
+      "EV.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:support-and-acceptance",
+     "id": "3:support-and-acceptance#chacun-a-sa-place",
+     "types": [
+      "G3-878"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE2.3.3",
+      "EV.CE2.2.6"
+     ]
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "id": "3:respond-to-bullying#cible-auteur-temoin",
+     "types": [
+      "G3-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EV.CE2.2.5",
+      "EV.CE2.2.6"
+     ]
+    },
+    {
+     "point": "3:boundaries",
+     "id": "3:boundaries#oui-non-je-ne-sais-pas",
+     "types": [
+      "G3-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EV.CE2.2.1",
+      "EV.CE2.2.2"
+     ]
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "id": "3:good-and-bad-secrets#bon-secret-mauvais-secret",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE2.2.3",
+      "EV.CE2.2.5"
+     ]
+    },
+    {
+     "point": "3:who-can-help",
+     "id": "3:who-can-help#a-qui-demander-de-l-aide",
+     "types": [
+      "G3-608"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE2.2.4",
+      "EV.CE2.1.4",
+      "EV.CE2.2.5"
+     ]
+    },
+    {
+     "point": "3:childrens-rights",
+     "id": "3:childrens-rights#la-convention-des-droits-de-l-enfant",
+     "types": [
+      "G3-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EV.CE2.3.1",
+      "EV.CE2.3.2"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fr3-soc-vivre-a-rome",
+   "slug": "rome-antique-monuments-vie-quotidienne-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Vivre à Rome",
+   "metaTitle": "Rome antique CE2 : vie quotidienne | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour entrer dans une maison romaine, dire à quoi servait chaque monument et découvrir une société inégale.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:map-of-the-roman-empire",
+     "id": "3:map-of-the-roman-empire#la-carte-de-l-empire",
+     "types": [
+      "G3-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H2.3",
+      "HG.CE2.H2.6",
+      "HG.CE2.H2.7"
+     ]
+    },
+    {
+     "point": "3:daily-life-in-rome",
+     "id": "3:daily-life-in-rome#se-loger-se-nourrir-se-divertir",
+     "types": [
+      "G3-136"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H2.1"
+     ]
+    },
+    {
+     "point": "3:monuments-of-rome",
+     "id": "3:monuments-of-rome#forum-thermes-aqueduc",
+     "types": [
+      "G3-137"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H2.5"
+     ]
+    },
+    {
+     "point": "3:roman-society",
+     "id": "3:roman-society#citoyens-femmes-esclaves",
+     "types": [
+      "G3-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H2.2"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-gaule-romaine",
+   "slug": "gaule-romaine-alesia-gallo-romain-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "La Gaule romaine",
+   "metaTitle": "Gaule romaine CE2 : Alésia, gallo-romain | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour raconter Alésia, visiter une ville de la Gaule romaine et trouver ce qui est gaulois, romain ou les deux.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:alesia-caesar-augustus",
+     "id": "3:alesia-caesar-augustus#alesia-de-cesar-a-auguste",
+     "types": [
+      "G3-140"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H2.7",
+      "HG.CE2.H2.8"
+     ]
+    },
+    {
+     "point": "3:towns-of-roman-gaul",
+     "id": "3:towns-of-roman-gaul#une-ville-de-la-gaule-romaine",
+     "types": [
+      "G3-141"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H2.4"
+     ]
+    },
+    {
+     "point": "3:gaulish-roman-or-both",
+     "id": "3:gaulish-roman-or-both#gaulois-romain-ou-les-deux",
+     "types": [
+      "G3-142"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H2.8"
+     ]
+    },
+    {
+     "point": "3:site-visit-sheet",
+     "id": "3:site-visit-sheet#ma-fiche-de-visite",
+     "types": [
+      "G3-143"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H2.4",
+      "HG.CE2.H1.4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-ou-vit-on-en-france",
+   "slug": "population-france-villes-fleuves-montagnes-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Où l’on vit en France",
+   "metaTitle": "Carte de France CE2 : fleuves et villes | Séquence",
+   "metaDescription": "Géographie CE2 : {L} leçons en {W} semaines pour placer montagnes, fleuves et grandes villes, situer l'outre-mer et lire où vivent beaucoup ou peu d'habitants.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:mountains-of-france",
+     "id": "3:mountains-of-france#les-montagnes-de-france",
+     "types": [
+      "G3-042"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G1.4"
+     ]
+    },
+    {
+     "point": "3:rivers-of-france",
+     "id": "3:rivers-of-france#les-grands-fleuves-de-france",
+     "types": [
+      "G3-414"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.G1.4"
+     ]
+    },
+    {
+     "point": "3:five-biggest-cities-of-france",
+     "id": "3:five-biggest-cities-of-france#les-cinq-plus-grandes-agglomerations",
+     "types": [
+      "G3-133"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G1.3"
+     ]
+    },
+    {
+     "point": "3:overseas-france",
+     "id": "3:overseas-france#la-france-d-outre-mer",
+     "types": [
+      "G3-134"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G1.1",
+      "HG.CE2.G1.4"
+     ]
+    },
+    {
+     "point": "3:many-or-few-people-in-france",
+     "id": "3:many-or-few-people-in-france#beaucoup-ou-peu-d-habitants",
+     "types": [
+      "G3-240"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.G1.1",
+      "HG.CE2.G1.2"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-se-loger-en-france",
+   "slug": "se-loger-centre-ville-lotissement-village-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Se loger en France",
+   "metaTitle": "Se loger en France CE2 : paysages | Séquence",
+   "metaDescription": "Géographie CE2 : {L} leçons en {W} semaines pour lire cinq paysages où l'on habite, du centre-ville au village, puis décrire et comparer son propre quartier.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:where-people-live-landscapes",
+     "id": "3:where-people-live-landscapes#le-centre-ville-historique",
+     "types": [
+      "G3-144"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G3-144": "Le centre-ville historique"
+     },
+     "prefer": [
+      "lire-une-carte-g3144-centre",
+      "lire-une-carte-facile-g3144-6-centre",
+      "lire-une-carte-difficile-g3144-11-centre",
+      "lire-une-carte-g3144-2-centre"
+     ],
+     "standards": [
+      "HG.CE2.G2.1",
+      "HG.CE2.G2.2"
+     ]
+    },
+    {
+     "point": "3:where-people-live-landscapes",
+     "id": "3:where-people-live-landscapes#grand-ensemble-et-quartier-recent",
+     "types": [
+      "G3-144"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-144": "Le grand ensemble et le quartier récent"
+     },
+     "prefer": [
+      "lire-une-carte-g3144-ensemble",
+      "lire-une-carte-facile-g3144-6-ensemble",
+      "lire-une-carte-difficile-g3144-11-ensemble",
+      "lire-une-carte-g3144-2-ensemble"
+     ],
+     "standards": [
+      "HG.CE2.G2.1",
+      "HG.CE2.G2.2"
+     ]
+    },
+    {
+     "point": "3:where-people-live-landscapes",
+     "id": "3:where-people-live-landscapes#le-lotissement-pavillonnaire",
+     "types": [
+      "G3-144"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-144": "Le lotissement pavillonnaire"
+     },
+     "prefer": [
+      "lire-une-carte-g3144-lotissement",
+      "lire-une-carte-facile-g3144-6-lotissement",
+      "lire-une-carte-difficile-g3144-11-lotissement",
+      "lire-une-carte-g3144-2-lotissement"
+     ],
+     "standards": [
+      "HG.CE2.G2.1",
+      "HG.CE2.G2.2"
+     ]
+    },
+    {
+     "point": "3:where-people-live-landscapes",
+     "id": "3:where-people-live-landscapes#le-village",
+     "types": [
+      "G3-144"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-144": "Le village"
+     },
+     "prefer": [
+      "lire-une-carte-g3144-village",
+      "lire-une-carte-facile-g3144-6-village",
+      "lire-une-carte-difficile-g3144-11-village",
+      "lire-une-carte-g3144-2-village"
+     ],
+     "standards": [
+      "HG.CE2.G2.1",
+      "HG.CE2.G2.2"
+     ]
+    },
+    {
+     "point": "3:compare-two-neighbourhoods",
+     "id": "3:compare-two-neighbourhoods#deux-quartiers-deux-paysages",
+     "types": [
+      "G3-145"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G2.1",
+      "HG.CE2.G2.2"
+     ]
+    },
+    {
+     "point": "3:our-district",
+     "id": "3:our-district#notre-quartier-sur-le-plan",
+     "types": [
+      "G3-413"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G2.2"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-premiers-capetiens",
+   "slug": "hugues-capet-capetiens-sacre-royaume-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Le royaume de France : les Capétiens",
+   "metaTitle": "Les Capétiens CE2 : Hugues Capet, sacre | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour comprendre l'élection de 987, décrire le sacre et suivre sur les cartes un domaine royal qui grandit.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:hugues-capet-987",
+     "id": "3:hugues-capet-987#987-hugues-capet",
+     "types": [
+      "G3-146"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H3.1",
+      "HG.CE2.H3.6"
+     ]
+    },
+    {
+     "point": "3:coronation-at-reims",
+     "id": "3:coronation-at-reims#le-sacre-a-reims",
+     "types": [
+      "G3-147"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H3.4",
+      "HG.CE2.H3.2"
+     ]
+    },
+    {
+     "point": "3:royal-lands-on-three-maps",
+     "id": "3:royal-lands-on-three-maps#le-domaine-royal-grandit",
+     "types": [
+      "G3-148"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "HG.CE2.H3.3",
+      "HG.CE2.H3.1"
+     ]
+    },
+    {
+     "point": "3:figures-of-the-kingdom",
+     "id": "3:figures-of-the-kingdom#philippe-auguste",
+     "types": [
+      "G3-149"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-149": "Philippe Auguste"
+     },
+     "prefer": [
+      "lecture-comprehension-g3149-philippe",
+      "lecture-comprehension-facile-g3149-6-philippe",
+      "lecture-comprehension-difficile-g3149-11-philippe",
+      "lecture-comprehension-g3149-2-philippe"
+     ],
+     "standards": [
+      "HG.CE2.H3.6",
+      "HG.CE2.H3.5"
+     ]
+    },
+    {
+     "point": "3:figures-of-the-kingdom",
+     "id": "3:figures-of-the-kingdom#alienor-et-blanche",
+     "types": [
+      "G3-149"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-149": "Aliénor d’Aquitaine et Blanche de Castille"
+     },
+     "prefer": [
+      "lecture-comprehension-g3149-reines",
+      "lecture-comprehension-facile-g3149-6-reines",
+      "lecture-comprehension-difficile-g3149-11-reines",
+      "lecture-comprehension-g3149-2-reines"
+     ],
+     "standards": [
+      "HG.CE2.H3.6"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-travailler-en-france",
+   "slug": "travailler-usine-champs-commerces-tourisme-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Travailler en France",
+   "metaTitle": "Travailler en France CE2 : paysages | Séquence",
+   "metaDescription": "Géographie CE2 : {L} leçons en {W} semaines pour lire les paysages de l'usine, des champs, des magasins, des bureaux et des vacances, et les métiers qu'on voit.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:work-landscapes",
+     "id": "3:work-landscapes#le-paysage-agricole",
+     "types": [
+      "G3-150"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "G3-150": "Le paysage agricole"
+     },
+     "prefer": [
+      "lire-une-carte-g3150-agricole",
+      "lire-une-carte-facile-g3150-6-agricole",
+      "lire-une-carte-difficile-g3150-11-agricole",
+      "lire-une-carte-g3150-2-agricole"
+     ],
+     "standards": [
+      "HG.CE2.G3.1",
+      "HG.CE2.G3.2"
+     ]
+    },
+    {
+     "point": "3:grain-to-bread",
+     "id": "3:grain-to-bread#du-ble-au-pain",
+     "types": [
+      "G3-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G3.1"
+     ]
+    },
+    {
+     "point": "3:work-landscapes",
+     "id": "3:work-landscapes#le-paysage-industriel",
+     "types": [
+      "G3-150"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-150": "Le paysage industriel"
+     },
+     "prefer": [
+      "lire-une-carte-g3150-industriel",
+      "lire-une-carte-facile-g3150-6-industriel",
+      "lire-une-carte-difficile-g3150-11-industriel",
+      "lire-une-carte-g3150-2-industriel"
+     ],
+     "standards": [
+      "HG.CE2.G3.1",
+      "HG.CE2.G3.2"
+     ]
+    },
+    {
+     "point": "3:work-landscapes",
+     "id": "3:work-landscapes#zone-commerciale-et-quartier-d-affaires",
+     "types": [
+      "G3-150"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-150": "La zone commerciale et le quartier d’affaires"
+     },
+     "prefer": [
+      "lire-une-carte-g3150-commerces",
+      "lire-une-carte-facile-g3150-6-commerces",
+      "lire-une-carte-difficile-g3150-11-commerces",
+      "lire-une-carte-g3150-2-commerces"
+     ],
+     "standards": [
+      "HG.CE2.G3.1",
+      "HG.CE2.G3.2"
+     ]
+    },
+    {
+     "point": "3:work-landscapes",
+     "id": "3:work-landscapes#la-station-touristique",
+     "types": [
+      "G3-150"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-150": "La station touristique"
+     },
+     "prefer": [
+      "lire-une-carte-g3150-tourisme",
+      "lire-une-carte-facile-g3150-6-tourisme",
+      "lire-une-carte-difficile-g3150-11-tourisme",
+      "lire-une-carte-g3150-2-tourisme"
+     ],
+     "standards": [
+      "HG.CE2.G3.1",
+      "HG.CE2.G3.2"
+     ]
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "id": "3:jobs-for-everyone#tous-les-metiers-pour-tous",
+     "types": [
+      "G3-429"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.G3.1",
+      "EV.CE2.3.3"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fr3-soc-roi-et-guerre-de-cent-ans",
+   "slug": "pouvoir-roi-guerre-de-cent-ans-valois-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Le roi affirme son autorité : Capétiens et Valois",
+   "metaTitle": "Guerre de Cent Ans CE2 : rois, Valois | Séquence",
+   "metaDescription": "Histoire CE2 : {L} leçons en {W} semaines pour citer les moyens du pouvoir royal, raconter la guerre de Cent Ans et placer rois et reines sur la frise.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:how-the-king-ruled",
+     "id": "3:how-the-king-ruled#impots-monnaie-justice-armee",
+     "types": [
+      "G3-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H3.2",
+      "HG.CE2.H3.5"
+     ]
+    },
+    {
+     "point": "3:hundred-years-war",
+     "id": "3:hundred-years-war#la-guerre-de-cent-ans",
+     "types": [
+      "G2-832"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H3.1"
+     ]
+    },
+    {
+     "point": "3:figures-of-the-kingdom",
+     "id": "3:figures-of-the-kingdom#jeanne-d-arc-et-charles-vii",
+     "types": [
+      "G3-149"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G3-149": "Jeanne d’Arc et Charles VII"
+     },
+     "prefer": [
+      "lecture-comprehension-g3149-jeanne",
+      "lecture-comprehension-facile-g3149-6-jeanne",
+      "lecture-comprehension-difficile-g3149-11-jeanne",
+      "lecture-comprehension-g3149-2-jeanne"
+     ],
+     "standards": [
+      "HG.CE2.H3.6",
+      "HG.CE2.H3.1"
+     ]
+    },
+    {
+     "point": "3:capetians-and-valois-frieze",
+     "id": "3:capetians-and-valois-frieze#capetiens-et-valois-sur-la-frise",
+     "types": [
+      "G3-416"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H3.6"
+     ]
+    },
+    {
+     "point": "3:history-in-media",
+     "id": "3:history-in-media#les-chevaliers-au-cinema",
+     "types": [
+      "G3-418"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "HG.CE2.H3.6"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fr3-soc-en-securite",
+   "slug": "velo-route-premiers-secours-incendie-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "À vélo, à la maison : prévenir et porter secours",
+   "metaTitle": "Sécurité routière CE2 : vélo et secours | Séquence",
+   "metaDescription": "Enseignement moral et civique CE2 : {L} leçons en {W} semaines pour vérifier son vélo, prévoir les dangers de la rue et soigner une petite blessure.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:safe-bicycle",
+     "id": "3:safe-bicycle#un-velo-bien-equipe",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "id": "3:cycling-signs-and-rules#les-panneaux-du-cycliste",
+     "types": [
+      "G3-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "id": "3:anticipate-traffic-dangers#prevoir-le-danger",
+     "types": [
+      "G3-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "id": "3:first-aid-small-injuries#les-premiers-gestes",
+     "types": [
+      "G3-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "id": "3:fire-escape-plan#en-cas-d-incendie",
+     "types": [
+      "G3-607"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fr3-soc-bien-commun",
+   "slug": "bien-commun-associations-information-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Le bien commun : agir pour tout le monde",
+   "metaTitle": "EMC CE2 : le bien commun, l'information | Séquence",
+   "metaDescription": "Enseignement moral et civique CE2 : {L} leçons en {W} semaines pour distinguer son intérêt et celui de tous, connaître ceux qui aident et s'informer.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:majority-decides-vote",
+     "id": "2:majority-decides-vote#la-majorite-et-les-autres",
+     "types": [
+      "G2-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.1"
+     ]
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "id": "3:see-a-question-differently#une-question-plusieurs-avis",
+     "types": [
+      "G3-789"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.1",
+      "EMC.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "id": "3:who-helps-in-society#qui-est-au-service-de-tous",
+     "types": [
+      "G3-238"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.2",
+      "EMC.CE2.1.3"
+     ]
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "id": "3:nonprofits-civic-groups#les-associations",
+     "types": [
+      "G3-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.2"
+     ]
+    },
+    {
+     "point": "3:school-for-every-child",
+     "id": "3:school-for-every-child#l-ecole-pour-tous",
+     "types": [
+      "G2-033"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "EMC.CE2.1.3",
+      "EV.CE2.3.1"
+     ]
+    },
+    {
+     "point": "3:news-five-questions",
+     "id": "3:news-five-questions#qui-quoi-ou-quand-pourquoi",
+     "types": [
+      "G3-241"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "EMC.CE2.1.3"
+     ]
+    }
+   ],
+   "weeks": 3
   },
   {
    "id": "frp-rentree",
@@ -19060,6 +24730,48 @@
    ]
   },
   {
+   "id": "plan-1-science",
+   "subject": "science",
+   "slug": "progression-questionner-le-monde-sciences-cp",
+   "title": "Questionner le monde au CP, sciences : le vivant, la matière, les objets ; progression sur {weeks} semaines",
+   "metaTitle": "Questionner le monde CP, sciences : progression annuelle",
+   "metaDescription": "Progression annuelle de sciences au CP : {units} séquences sur {weeks} semaines ; observer, manipuler, en parler, puis garder une trace écrite courte.",
+   "grade": "1",
+   "units": [
+    "fr1-sci-corps-sante",
+    "fr1-sci-nature-autour-de-l-ecole",
+    "fr1-sci-vivant-ou-non",
+    "fr1-sci-temperature",
+    "fr1-sci-eau-et-masses",
+    "fr1-sci-objets-techniques",
+    "fr1-sci-nos-aliments",
+    "fr1-sci-printemps-semer",
+    "fr1-sci-animaux",
+    "fr1-sci-proteger-l-environnement"
+   ]
+  },
+  {
+   "id": "plan-1-social",
+   "subject": "social",
+   "slug": "progression-histoire-geographie-emc-cp",
+   "title": "Histoire, géographie et EMC au CP, le temps, l’espace, vivre ensemble : progression sur {weeks} semaines",
+   "metaTitle": "Histoire, géographie, EMC CP : progression annuelle",
+   "metaDescription": "Progression annuelle CP en histoire, géographie et EMC : {units} séquences sur {weeks} semaines ; calendrier, frise, plans, planisphère, règles et émotions.",
+   "grade": "1",
+   "units": [
+    "fr1-soc-devenir-eleve",
+    "fr1-soc-ma-classe-mon-ecole",
+    "fr1-soc-droits-et-republique",
+    "fr1-soc-jours-et-calendrier",
+    "fr1-soc-quartier-et-chemin-de-l-ecole",
+    "fr1-soc-ma-vie-ma-famille",
+    "fr1-soc-emotions-et-confiance",
+    "fr1-soc-saisons-et-temps-qui-passe",
+    "fr1-soc-mon-corps-est-a-moi",
+    "fr1-soc-le-monde"
+   ]
+  },
+  {
    "id": "plan-2-literacy",
    "slug": "progression-francais-ce1",
    "grade": "2",
@@ -19134,6 +24846,49 @@
    ]
   },
   {
+   "id": "plan-2-science",
+   "subject": "science",
+   "slug": "progression-questionner-le-monde-sciences-ce1",
+   "title": "Questionner le monde au CE1, sciences : corps, nature, matière, objets ; progression sur {weeks} semaines",
+   "metaTitle": "Questionner le monde CE1, sciences : progression annuelle",
+   "metaDescription": "Progression annuelle de sciences au CE1 : {units} séquences sur {weeks} semaines ; se demander, essayer, mesurer, puis dessiner et écrire ce qu’on a vu.",
+   "grade": "2",
+   "units": [
+    "fr2-sci-grandir-et-dents",
+    "fr2-sci-l-air-existe",
+    "fr2-sci-nature-au-fil-des-saisons",
+    "fr2-sci-agir-pour-la-nature",
+    "fr2-sci-glace-et-eau",
+    "fr2-sci-circuit-electrique",
+    "fr2-sci-objets-et-robot",
+    "fr2-sci-les-plantes",
+    "fr2-sci-regimes-relations-sens",
+    "fr2-sci-bien-manger-se-concentrer"
+   ]
+  },
+  {
+   "id": "plan-2-social",
+   "subject": "social",
+   "slug": "progression-histoire-geographie-emc-ce1",
+   "title": "Histoire, géographie et EMC au CE1, la frise, les paysages, le respect : progression sur {weeks} semaines",
+   "metaTitle": "Histoire, géographie, EMC CE1 : progression annuelle",
+   "metaDescription": "Progression annuelle CE1 en histoire, géographie et EMC : {units} séquences sur {weeks} semaines ; grandes périodes, climats, reliefs, symboles et respect.",
+   "grade": "2",
+   "units": [
+    "fr2-soc-respecter-les-autres",
+    "fr2-soc-passe-proche-passe-lointain",
+    "fr2-soc-egaux-et-amis",
+    "fr2-soc-symboles-de-la-republique",
+    "fr2-soc-traces-du-passe",
+    "fr2-soc-grandes-periodes-1",
+    "fr2-soc-grandes-periodes-2",
+    "fr2-soc-reperer-le-danger",
+    "fr2-soc-ville-et-campagne",
+    "fr2-soc-climats-et-vegetation",
+    "fr2-soc-reliefs-et-fleuves"
+   ]
+  },
+  {
    "id": "plan-3-math",
    "slug": "progression-maths-ce2",
    "grade": "3",
@@ -19154,6 +24909,50 @@
     "fr3-multiplier-de-grands-nombres",
     "fr3-perimetre-figures",
     "fr3-heure-durees"
+   ]
+  },
+  {
+   "id": "plan-3-science",
+   "subject": "science",
+   "slug": "progression-questionner-le-monde-sciences-ce2",
+   "title": "Questionner le monde au CE2, sciences : l’eau, le vivant, le corps, les objets ; progression sur {weeks} semaines",
+   "metaTitle": "Questionner le monde CE2, sciences : progression annuelle",
+   "metaDescription": "Progression annuelle de sciences au CE2 : {units} séquences sur {weeks} semaines ; se demander, essayer, mesurer, puis dessiner et écrire ce qu’on a vu.",
+   "grade": "3",
+   "units": [
+    "fr3-sci-agir-environnement",
+    "fr3-sci-classer-le-vivant",
+    "fr3-sci-solides-liquides-eau",
+    "fr3-sci-mesurer-et-experimenter",
+    "fr3-sci-bouger",
+    "fr3-sci-corps-cerveau-bien-etre",
+    "fr3-sci-objets-demonter-programmer",
+    "fr3-sci-numerique",
+    "fr3-sci-naitre-grandir",
+    "fr3-sci-milieux-et-chaines"
+   ]
+  },
+  {
+   "id": "plan-3-social",
+   "subject": "social",
+   "slug": "progression-histoire-geographie-emc-ce2",
+   "title": "Histoire, géographie et EMC au CE2, de la Préhistoire à Jeanne d’Arc : progression sur {weeks} semaines",
+   "metaTitle": "Histoire, géographie, EMC CE2 : progression annuelle",
+   "metaDescription": "Progression annuelle CE2 en histoire, géographie et EMC : {units} séquences sur {weeks} semaines ; de Lascaux à Charles VII, habiter et travailler en France, bien commun.",
+   "grade": "3",
+   "units": [
+    "fr3-soc-president-maire-devise",
+    "fr3-soc-prehistoire",
+    "fr3-soc-mes-droits-mon-corps",
+    "fr3-soc-vivre-a-rome",
+    "fr3-soc-gaule-romaine",
+    "fr3-soc-ou-vit-on-en-france",
+    "fr3-soc-se-loger-en-france",
+    "fr3-soc-premiers-capetiens",
+    "fr3-soc-travailler-en-france",
+    "fr3-soc-roi-et-guerre-de-cent-ans",
+    "fr3-soc-en-securite",
+    "fr3-soc-bien-commun"
    ]
   },
   {

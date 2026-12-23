@@ -5,10 +5,10 @@
    "rows": [
     {
      "id": "EMC.CP.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Feelings are recognised in faces and named; where they come from is not asked."
+   "why": "Feelings are recognised in faces and named; where they come from is not asked. EMC.CP.1.1 teaches: The routine: names six emotions, says what happened just before and where he feels it in the body."
   },
   "K:feelings-and-what-helps": {
    "rows": [
@@ -252,10 +252,10 @@
    "rows": [
     {
      "id": "EMC.CP.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "What helps to be seen by a driver in the dark: one danger and the answer to it."
+   "why": "What helps to be seen by a driver in the dark: one danger and the answer to it. EMC.CP.2.5 teaches: G1-758 and the routine: compares dark, light and reflecting clothes in the light of a torch and chooses what makes him seen."
   },
   "1:safe-or-unsafe-stay-away": {
    "rows": [
@@ -419,10 +419,10 @@
     },
     {
      "id": "EMC.CE1.1.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Every person has equal worth, and one acts when someone is treated badly: it leads to solidarity as a part of equality."
+   "why": "Every person has equal worth, and one acts when someone is treated badly: it leads to solidarity as a part of equality. EMC.CE1.1.5 teaches: The routine: finds the help that lets everyone take part and says why helping makes people more equal."
   },
   "K:many-kinds-of-families": {
    "rows": [
@@ -580,10 +580,10 @@
    "rows": [
     {
      "id": "EMC.CE1.2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The sign that fits a situation tells what danger to expect."
+   "why": "The sign that fits a situation tells what danger to expect. EMC.CE1.2.2 teaches: The routine: says which danger the sign speaks of and what one does."
   },
   "2:strangers-and-unsafe-situations": {
    "rows": [
@@ -647,10 +647,10 @@
    "rows": [
     {
      "id": "EMC.CE2.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "What the majority decided, and how the others can still be heard."
+   "why": "What the majority decided, and how the others can still be heard. EMC.CE2.1.1 teaches: G2-747 and the routine: votes, counts and looks at what remains for those who lost the vote."
   },
   "3:deciding-together": {
    "rows": [
@@ -741,10 +741,10 @@
    "rows": [
     {
      "id": "EMC.CE2.2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "What the mayor and the council of a town do; the example is German, and the French mayor also represents the State."
+   "why": "What the mayor and the council of a town do; the example is German, and the French mayor also represents the State. EMC.CE2.2.2 teaches: G3-415 and the routine: says who elects the council, who elects the mayor and what the town decides."
   },
   "3:community-role-play": {
    "rows": [
@@ -947,10 +947,10 @@
    "rows": [
     {
      "id": "EMC.CE2.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "weighs the food waste of a week, draws the bars and proposes how to waste less"
+   "why": "weighs the food waste of a week, draws the bars and proposes how to waste less EMC.CE2.1.1 teaches: G3-227 and the routine: weighs what is thrown away in the canteen and says what each one can change for all."
   },
   "3:class-environment-plan": {
    "rows": [
@@ -969,19 +969,19 @@
    "rows": [
     {
      "id": "EMC.CE1.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "finds the monument, the plaque and the street names of the place and tells what they recall"
+   "why": "finds the monument, the plaque and the street names of the place and tells what they recall EMC.CE1.3.1 teaches: The routine: finds the symbols of the Republic on the town hall, the school and the war memorial."
   },
   "3:news-five-questions": {
    "rows": [
     {
      "id": "EMC.CE2.1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "reads a piece of news, answers who, what, where, when and why and writes one"
+   "why": "reads a piece of news, answers who, what, where, when and why and writes one EMC.CE2.1.3 teaches: G3-241 and the routine: reads a news item with the five questions and looks for the source."
   },
   "2:words-do-something": {
    "rows": [
@@ -1013,10 +1013,10 @@
     },
     {
      "id": "EMC.CE1.3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child recognizes the French national anthem, says what it is, when it is sung and how one behaves. A goal marked as prepared comes later or asks for more than this page."
+   "why": "The child recognizes the French national anthem, says what it is, when it is sung and how one behaves. A goal marked as prepared comes later or asks for more than this page. EMC.CE1.3.2 teaches: G2-085 and the routine: explains the hard words and sings the first verse and the chorus by heart."
   },
   "1:my-privacy": {
    "rows": [
@@ -1071,6 +1071,15 @@
    ],
    "why": "The child says what a common language is for, reads the sentence of the French constitution and respects other languages."
   },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who elects the President of the French Republic and what the President does and compares with a king."
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -1079,6 +1088,15 @@
     }
    ],
    "why": "The child explains liberty, equality and fraternity, finds the missing one in a scene and mends the situation."
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child. A goal marked as prepared comes later or asks for more than this page."
   },
   "2:cycling-first-rules": {
    "rows": [
@@ -1115,24 +1133,6 @@
     }
    ],
    "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page."
-  },
-  "3:president-of-the-republic": {
-   "rows": [
-    {
-     "id": "EMC.CE2.2.1",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child says who elects the President of the French Republic and what the President does and compares with a king."
-  },
-  "3:school-for-every-child": {
-   "rows": [
-    {
-     "id": "EMC.CE2.1.3",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

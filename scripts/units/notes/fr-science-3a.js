@@ -1,0 +1,149 @@
+'use strict';
+// Teacher texts of the French CE2, sciences, units 1 to 4 (2026-12-22, batch fr-units-world-3): title, objective, what the class does
+// (« Séance 1 … Séance 2 … » where the lesson has two) and the note.
+module.exports = { loc: 'fr', points: {
+// 1. Les humains et l'environnement (semaines 1 à 3)
+'3:surroundings-and-health#un-lieu-que-j-aime': {
+  title: `Un lieu de nature que j'aime : s'asseoir, se taire, écouter`,
+  objective: `Les élèves décrivent un lieu de nature avec leurs sens et disent ce qu'ils y ressentent.`,
+  routine: `Emmenez la classe sous un arbre de la cour ou au parc le plus proche. Chacun choisit sa place, à trois pas au moins de son voisin, et s'assoit deux minutes sans parler. Au signal, on note sur le sous-main : je vois, j'entends, je sens, je touche. Deuxième silence, plus court, pour une seule question : comment est-ce que je me sens ici ? De retour en classe, les mots se posent au tableau, sans vote ni classement. Sur la fiche, on en choisit un pour son lieu et l'on dit pourquoi. Le petit détail à dessiner peut être minuscule : une fissure de l'écorce, une fourmi, l'ombre d'une branche.`,
+  note: { mistake: `La liste s'arrête à ce que l'on voit. Fermez les yeux avec eux : le vent, un merle, l'odeur de la terre après la pluie arrivent alors.`,
+    words: `« Qu'est-ce que tu n'avais pas remarqué avant de t'asseoir ? » « Quel mot irait bien à cet endroit ? »`,
+    watch: `Dehors, on ne goûte rien. Un élève peut dire qu'il s'ennuie ou que l'endroit lui fait peur, sa réponse compte autant que les autres. La fiche difficile est une lettre adressée au lieu ; elle ne se lit à voix haute que si son auteur le propose. Gardez toutes les fiches : vous reviendrez au même arbre au printemps.` } },
+'2:people-change-the-land#effets-positifs-effets-negatifs': {
+  title: `Une haie, une route, un lampadaire : effets positifs, effets négatifs`,
+  objective: `Les élèves trouvent, pour une même action humaine, un effet positif et un effet négatif et donnent leur avis.`,
+  routine: `Dessinez un champ au tableau. L'agriculteur plante une haie tout autour. Qui est content ? Le hérisson, le merle, le vent qui passe moins fort. Qui l'est moins ? L'agriculteur a perdu une bande de terre et il faudra tailler. Deux colonnes se remplissent, un signe plus, un signe moins. Partagez ensuite la classe en trois : la route neuve, la mare de l'école, l'éclairage de la nuit. Chaque groupe doit remplir ses deux colonnes, pas une seule. La fiche reprend ces quatre actions. On termine par les crapauds qui traversent la route au printemps : qui a une idée pour eux, sans supprimer la route ?`,
+  note: { mistake: `Tout ce que font les humains est rangé du côté négatif, ou bien toute la page est cochée d'un seul coup pour la même action. L'effet se juge ligne par ligne.`,
+    words: `« C'est positif pour qui ? » « Et pour les autres êtres vivants ? »`,
+    watch: `Un passage à faune, un crapauduc, une rue éteinte entre minuit et cinq heures : cherchez si votre commune en a. Au dernier exercice de la fiche difficile, on donne un avis et une raison ; deux avis contraires bien expliqués sont justes tous les deux.` } },
+'3:water-pollution#dans-l-evier-ou-a-la-dechetterie': {
+  title: `Dans l'évier ou à la déchetterie ?`,
+  objective: `Les élèves disent quels déchets ne vont jamais dans l'évier et où on les apporte.`,
+  routine: `Où part l'eau du lavabo ? Ouvrez le robinet, écoutez le tuyau, et dessinez la suite au tableau : l'égout, la station d'épuration, la rivière. Puis versez devant la classe une cuillère d'huile dans un verre d'eau et remuez longtemps. L'huile remonte. Que se passe-t-il dans les tuyaux si toutes les cuisines en font autant ? Montrez alors des emballages vides et propres, ou leurs photos : bidon d'huile, pot de peinture, boîte de sirop, pile, paquet de lingettes. Les élèves proposent un lieu pour chacun ; la fiche donne les bons trajets : la pharmacie, le bac du magasin, le bidon puis la déchetterie.`,
+  note: { mistake: `« La station nettoie tout. » Elle enlève beaucoup, pas tout : une partie des médicaments et de la peinture continue jusqu'à la rivière.`,
+    words: `« Est-ce que je voudrais nager dans une rivière qui en contient ? » « Qui, dans la maison, apporte les médicaments à la pharmacie ? Un adulte. »`,
+    watch: `Aucun vrai médicament, aucun produit marqué d'un losange rouge sur les tables. La lingette surprend toujours, car le paquet promet parfois qu'elle se jette aux toilettes ; elle bloque les pompes. On parle de la règle, pas de ce que font les parents.` } },
+'3:weigh-food-waste#le-gaspillage-a-la-cantine': {
+  title: `Le gaspillage à la cantine : peser pour savoir`,
+  objective: `Les élèves pèsent des restes, lisent et complètent un graphique et proposent une solution que l'on peut vérifier.`,
+  routine: `Séance 1 : combien pèsent les restes de la cantine aujourd'hui ? Chacun écrit un nombre en kilogrammes. Deux élèves partent avec un adulte relever la pesée ; les autres apprennent à lire le graphique de la fiche, où une ligne vaut deux kilogrammes. Le vrai nombre arrive : qui était proche ? On décide de peser quatre jours de suite. Séance 2 : tracez ensemble les barres de votre semaine, puis cherchez pourquoi un jour dépasse les autres. Le plat, le temps, le bruit, la taille de la part ? La classe retient une seule idée à essayer, par exemple « petite faim ou grande faim », et fixe la date de la pesée suivante. Une solution dont on ne pèse pas l'effet reste une idée.`,
+  note: { mistake: `La barre est dessinée jusqu'à la ligne 7 pour 7 kilogrammes. Faites compter à voix haute : deux, quatre, six, et la moitié d'un intervalle en plus.`,
+    words: `« Combien vaut une ligne ? » « Qu'est-ce que nous changeons, et comment saurons-nous que cela marche ? »`,
+    watch: `On pèse les restes de toute la cantine ensemble, jamais l'assiette d'un enfant, et l'on ne demande à personne ce qu'il a laissé. Prévenez l'équipe de cantine une semaine avant : gants, seau et balance sont son affaire. Sans cantine à l'école, travaillez sur les restes du goûter collectif ou sur les nombres de la fiche.` } },
+'3:class-environment-plan#notre-projet-pour-l-environnement': {
+  title: `Notre projet pour l'environnement : un but que l'on peut mesurer`,
+  objective: `Les élèves choisissent une action commune, la préparent étape par étape et décident comment mesurer le résultat.`,
+  routine: `Séance 1 : tour de l'école, carnet en main, avec une question : où perd-on du papier, de l'eau, de la lumière ? Au retour, on liste, on regroupe, on vote pour un seul sujet. Reste à écrire le but. « Aimer la nature » se mesure-t-il ? « Jeter deux kilogrammes de papier en moins », oui. La fiche fait trier ces buts et remettre les étapes d'un projet dans l'ordre. Séance 2 : le plan de la classe sur une affiche. Quoi, qui, quel jour, avec quel instrument de mesure. Faites la première mesure tout de suite, c'est elle qui permettra de comparer. L'affiche reste près de la porte et un élève différent la remplit chaque semaine.`,
+  note: { mistake: `La classe veut sauver la planète avant vendredi. Ramenez le projet à la taille de la cour : un lieu, une chose, un nombre.`,
+    words: `« Est-ce que je peux le compter ? » « Qu'avions-nous mesuré le premier jour ? »`,
+    watch: `Voici un projet pour l'année, pas pour l'après-midi : inscrivez dès maintenant la date du bilan, avant les vacances de la Toussaint par exemple, et prenez cinq minutes par semaine. Le résultat peut décevoir. Dites-le simplement, et cherchez ce qu'il faut changer. Si l'école a des éco-délégués, présentez-leur votre affiche.` } },
+// 2. Classer les êtres vivants, explorer le sol (semaines 4 à 7)
+'3:living-thing-id-card#la-fiche-d-identite': {
+  title: `La fiche d'identité d'un être vivant`,
+  objective: `Les élèves prélèvent des informations dans un texte court et les rangent dans une fiche toujours construite de la même façon.`,
+  routine: `Séance 1 : devinette. « Il mesure 20 à 30 centimètres, il cherche des limaces la nuit, son dos pique. » Au troisième indice, tout le monde a trouvé le hérisson. Écrivez au tableau les cinq lignes d'une fiche : taille, milieu de vie, nourriture, petits, signe particulier. Un élève lit le texte, les autres lèvent la main quand passe une réponse. On souligne, puis on recopie le mot utile, jamais la phrase entière. Séance 2 : sortie dans la cour, cinq minutes à observer un oiseau, un insecte ou un arbre sans le toucher. En classe, un croquis en entier, un détail en gros, puis un documentaire de la bibliothèque pour compléter la fiche. En bas, le titre du livre, écrit exactement.`,
+  note: { mistake: `La phrase est recopiée d'un bout à l'autre : « La mésange charbonnière mesure 14 centimètres. » Demandez de tenir en trois mots.`,
+    words: `« Où est-ce écrit ? Pose ton doigt dessus. » « Quelle ligne de la fiche manque encore ? »`,
+    watch: `Une fiche où il manque la taille parce que le livre ne la donne pas est une fiche honnête : on met un tiret. Le hérisson et l'écureuil roux sont protégés, on les regarde de loin ; et jamais de lait à un hérisson. Affichez les fiches côte à côte, elles serviront la semaine prochaine pour ranger les animaux.` } },
+'3:sort-by-what-they-have#qui-a-quoi': {
+  title: `Qui a quoi ? Des boîtes dans des boîtes`,
+  objective: `Les élèves rangent des animaux d'après ce que leur corps possède, dans des boîtes emboîtées, et justifient leur choix.`,
+  routine: `Séance 1 : posez une chauve-souris, une hirondelle et un chat en images. Lesquels vont ensemble ? « Les deux qui volent ! » Écrivez la question des scientifiques : qu'est-ce qu'il a ? La chauve-souris a des poils, le chat aussi, l'hirondelle a des plumes. Le classement bascule. Continuez avec l'escargot, la fourmi, l'araignée, en refusant tout ce qui commence par « il fait » ou « il n'a pas ». Séance 2 : trois cerceaux de tailles différentes au sol, le petit dans le moyen, le moyen dans le grand. Étiquettes : des yeux et une bouche ; un squelette à l'intérieur ; des poils. Chaque animal cherche sa plus petite boîte possible. La fiche fait la même chose avec des lettres.`,
+  note: { mistake: `Le chat est rangé dans la boîte des poils et l'on oublie qu'il se trouve aussi dans toutes les boîtes autour. Suivez les bords du doigt : dedans, dedans, dedans.`,
+    words: `« Montre-moi sur son corps. » « Dans quelles boîtes est-il en même temps ? »`,
+    watch: `Certains élèves connaissent « vertébré » ou « mammifère » et les emploient bien ; accueillez les mots, sans les exiger. L'araignée a huit pattes, la fourmi six : comptez sur l'image, deux fois s'il le faut. Pour l'abeille de la fiche difficile, la réponse est la grande boîte seulement, et cela gêne ceux qui veulent remplir toutes les cases.` } },
+'3:identify-meadow-plants#une-cle-pour-trouver-la-plante': {
+  title: `Une clé pour trouver le nom de la plante`,
+  objective: `Les élèves suivent les questions d'une clé de détermination et nomment une plante de la pelouse.`,
+  routine: `Séance 1 : jouez à « Qui est-ce ? » avec quatre objets de la trousse. Une question, on répond oui ou non, on écarte. Voilà une clé. Affichez celle de la fiche en grand et faites entrer la première plante par le haut : a-t-elle des fleurs jaunes ? Un doigt suit le chemin, la classe répond, le nom tombe au bout. Les autres plantes se cherchent à deux. Séance 2 : dehors, par trois, une ficelle en rond sur l'herbe. Que trouve-t-on dedans ? Pissenlit, trèfle, plantain, pâquerette sont là en octobre dans beaucoup de cours. Si la plante n'est pas dans la clé, on la dessine et on écrit la question qui la séparerait des autres.`,
+  note: { mistake: `L'élève saute les questions et va droit aux noms du bas. Cachez-les avec une bande de papier que l'on descend au fur et à mesure.`,
+    words: `« Que te demande la clé, maintenant ? Regarde la plante, pas la liste. » « Reviens à la question du haut. »`,
+    watch: `« Est-elle jolie ? » n'est pas une question de clé, chacun répond autre chose. Une fleur cueillie par groupe, avec votre accord, les mains lavées après. Le bouton d'or irrite la peau : on le regarde. Repérez les allergies au pollen. En cas de gelée précoce, travaillez sur les feuilles seules, leurs bords suffisent souvent.` } },
+'3:life-in-the-soil#le-sol-est-vivant': {
+  title: `Le sol est vivant : qui habite sous les feuilles mortes ?`,
+  objective: `Les élèves observent la petite faune du sol, comptent les pattes et disent ce que le ver de terre fait à la terre.`,
+  routine: `Séance 1 : une poignée de feuilles mortes et de terre humide par groupe, étalée dans un plateau blanc, une loupe, un pinceau. Pendant quelques secondes, rien. Puis tout se met à bouger. On compte les pattes : zéro, six, huit, quatorze, davantage encore. Chaque animal gagne sa place dans un tableau dessiné au sol, puis tout le monde rentre chez soi, au même endroit de la haie. Séance 2 : la clé de la fiche donne les noms des groupes, lithobie et cloporte compris. Montez ensuite un bocal de terre et de sable en couches, trois vers de terre, des feuilles dessus, un papier noir autour. Dans deux semaines, où seront passées les couches ?`,
+  note: { mistake: `Le cloporte est appelé insecte « parce qu'il est petit ». Il a quatorze pattes, sept de chaque côté ; un insecte en a six.`,
+    words: `« Combien de pattes ? Compte d'un seul côté, puis double. » « Que trouverait-on ici si personne ne mangeait les feuilles ? »`,
+    watch: `Pinceau et non doigts pour déplacer les bêtes, plateau à l'ombre, dix minutes au plus. Un élève que les araignées effraient tient le tableau de comptage. Le bocal vit au frais et reste un peu humide ; les vers retournent au jardin à la fin, c'est un rendez-vous à écrire au calendrier. Les filaments blancs entre les feuilles sont des champignons.` } },
+'2:what-rots#que-devient-la-feuille-morte': {
+  title: `Que devient la feuille morte ?`,
+  objective: `Les élèves mettent dans l'ordre les étapes de la décomposition d'une feuille et disent quels êtres vivants y travaillent.`,
+  routine: `Séance 1 : ramassez sous le même arbre des feuilles à tous les âges : entière, percée, en dentelle, en miettes. Chaque groupe les colle sur une bande, de la plus neuve à la plus abîmée. Et après les miettes ? Une pincée de terre brune passe de main en main, elle sent la forêt : c'est l'humus. Qui a fait ce travail ? Les animaux du plateau de la semaine dernière, et les champignons. Séance 2 : la fiche demande de numéroter les étapes puis de compléter le texte. Avant de ranger, préparez l'enquête longue : un filet à légumes, une feuille, une épluchure, un morceau de sac plastique, enterrés au pied d'un arbre. On notera la date, le lieu et un pronostic.`,
+  note: { mistake: `« La feuille disparaît. » Elle a changé : les miettes ont été mangées, et il en reste de la terre.`,
+    words: `« D'abord, ensuite, à la fin. » « Qui l'a mangée ? Et qui finit le travail ? »`,
+    watch: `La feuille de chêne tient bien plus longtemps que celle du tilleul : deux groupes peuvent avoir deux histoires. Déterrez le filet en avril, un bâton peint marque la place et une alarme dans votre agenda évite l'oubli. Le plastique y sera encore ; on le retire et on le jette.` } },
+// 3. Solides, liquides et voyage de l'eau (semaines 8 à 11)
+'2:water-is-liquid#solide-ou-liquide': {
+  title: `Solide ou liquide ? Deux questions suffisent`,
+  objective: `Les élèves classent des matières avec deux critères : garder sa forme, ou prendre celle du récipient.`,
+  routine: `Séance 1 : sur chaque table, un caillou, un bouchon, de l'eau colorée, de l'huile, du miel et trois récipients de formes différentes. On transvase tout ce qui veut bien se transvaser. Deux questions reviennent chaque fois : garde-t-il sa forme ? prend-il la forme du pot ? Le classement s'écrit au tableau et le miel fait débat, il coule, mais il prend son temps. Séance 2 : versez du sable. « Liquide, il coule ! » À la loupe, un grain est un petit caillou. Faites un tas de sable et une flaque d'eau côte à côte : le tas reste pointu, la flaque s'étale. La règle se dicte ensuite avec les mots des élèves, puis se complète sur la fiche.`,
+  note: { mistake: `« Solide veut dire dur. » Une éponge, une feuille de papier, un pull sont des solides mous : ils gardent leur forme quand on les change de boîte.`,
+    words: `« Change-le de récipient. Qu'est-ce qui a changé ? » « Et un seul grain, que fait-il ? »`,
+    watch: `Rien de tout cela ne se goûte. Le dentifrice et le gel embarrassent même les adultes ; laissez-les dans une troisième colonne avec un point d'interrogation. Des plateaux sous les transvasements, et une éponge par groupe.` } },
+'3:level-water#la-surface-de-l-eau': {
+  title: `La surface de l'eau au repos : toujours horizontale`,
+  objective: `Les élèves dessinent la surface de l'eau dans une bouteille droite ou penchée et la vérifient.`,
+  routine: `Séance 1 : distribuez le dessin d'une bouteille penchée, vide. Chacun y trace l'eau, au crayon, sans discuter. Accrochez cinq dessins différents : lequel est vrai ? Penchez maintenant une bouteille à moitié pleine d'eau colorée, bien fermée, et attendez que tout s'arrête. L'avant-bras posé à la hauteur de l'eau reste à plat, comme la table. Les élèves corrigent leur dessin d'une autre couleur, sans gommer. Séance 2 : la fiche demande de partir de la flèche et de tirer le trait à la règle. Puis on fabrique un niveau : une petite bouteille couchée sur l'étagère, sur le rebord de la fenêtre, sur le banc. Qu'est-ce qui est droit, dans cette école ?`,
+  note: { mistake: `L'eau est dessinée parallèle au fond de la bouteille, comme si elle y était collée. L'erreur est très courante à huit ans, et l'explication ne suffit pas : il faut voir.`,
+    words: `« Attends que l'eau se repose. » « Ta ligne est-elle comme le bord de la table ? »`,
+    watch: `Gardez les premiers dessins, ils montrent à chacun ce qu'il a compris. Sur la fiche, le trait doit être parallèle au bas de la feuille : une feuille de travers sur la table fausse tout. Avec le niveau, la bulle ou la surface qui monte d'un côté indique que l'étagère penche.` } },
+'3:changes-of-state#glace-eau-vapeur': {
+  title: `Glace, eau, vapeur : quatre mots pour changer d'état`,
+  objective: `Les élèves nomment fusion, solidification, évaporation et condensation à partir de ce qu'ils observent.`,
+  routine: `Séance 1 : en CE1, ils ont appris fusion et solidification. Reprenez-les avec un glaçon qui fond dans la main. Puis soufflez sur un miroir sorti du réfrigérateur : d'où vient cette buée ? Personne n'a versé d'eau. L'air de votre bouche en contenait, invisible. Tracez au tableau trois maisons, glace, eau, vapeur, et les flèches entre elles ; deux restent sans nom. La classe les reçoit : évaporation, condensation. Séance 2 : tour des images de la fiche, du linge qui sèche à la vitre embuée. Pour chacune, d'où part-on, où arrive-t-on ? Seulement ensuite on relie. Pour finir, vous posez une bouilloire à l'écart : où est la vapeur, et où est le petit nuage ?`,
+  note: { mistake: `« Le nuage de la casserole, c'est la vapeur. » Ce que l'on voit, ce sont déjà de minuscules gouttes d'eau ; la vapeur est juste en dessous, là où l'on ne voit rien.`,
+    words: `« D'où part-on ? Où arrive-t-on ? » « Cette eau était-elle déjà là ? »`,
+    watch: `L'eau chaude reste entre vos mains et loin des tables, la vapeur brûle. Le miroir froid marche mieux que la vitre, surtout en novembre dans une classe bien chauffée. La sublimation n'est pas au programme, laissez-la à celui qui en parlera.` } },
+'2:evaporation-diary#ou-va-l-eau-de-la-flaque': {
+  title: `Où va l'eau de la flaque ? Le journal d'une disparition`,
+  objective: `Les élèves suivent une flaque plusieurs jours, lisent le tableau des mesures et parlent d'évaporation.`,
+  routine: `Séance 1 : après la pluie, choisissez une flaque sur le goudron et suivez son bord à la craie. Où ira cette eau ? Notez toutes les idées, y compris « dans le sol » et « quelqu'un l'a bue ». Mesurez la plus grande longueur, puis repassez avant chaque récréation avec la craie et le mètre. En classe, deux assiettes reçoivent la même quantité d'eau, l'une près du radiateur, l'autre à l'ombre. Séance 2 : les traits de craie racontent la semaine, le tableau aussi. La fiche en montre un autre à lire. Que faut-il pour que l'eau s'en aille plus vite ? Comparez les deux assiettes avant de répondre, puis écrivez le mot de la semaine dans une vraie phrase.`,
+  note: { mistake: `« L'eau est rentrée dans le goudron. » Il en passe très peu. L'assiette, elle, n'a pas de trou, et elle est vide aussi.`,
+    words: `« Le trait de lundi est là. Où est le bord aujourd'hui ? » « On ne la voit plus : est-ce qu'elle n'existe plus ? »`,
+    watch: `En novembre, une flaque à l'ombre peut durer toute la semaine, ou regonfler dans la nuit. Écrivez-le tel quel : un tableau qui remonte raconte la pluie. Sans pluie du tout, versez vous-même deux litres d'eau dans un creux de la cour. Votre résultat ne sera pas celui de la fiche, et c'est normal.` } },
+'3:water-cycle#le-cycle-de-l-eau': {
+  title: `Le voyage de l'eau dans la nature`,
+  objective: `Les élèves placent sur un schéma les étapes du cycle de l'eau et racontent le voyage d'une goutte.`,
+  routine: `« Je suis une goutte de la mer. Il fait chaud. » Lancez l'histoire, un élève continue, puis un autre : je monte, je ne me vois plus, j'ai froid, je retrouve les autres dans un nuage, je tombe. Chaque étape s'accompagne d'un geste. Au tableau, dessinez la mer, la montagne, la rivière et mettez les flèches au fur et à mesure du récit. Les mots appris la semaine dernière reviennent à leur place : évaporation, condensation. Deux nouveaux arrivent, précipitations pour la pluie, la neige et la grêle, collecte pour l'eau qui se rassemble. La fiche est courte. Quatre mots, quatre numéros. Au dos, chacun écrit trois lignes du voyage de sa goutte.`,
+  note: { mistake: `Le cycle aurait un début, la mer, et une fin, la pluie. Repartez de la montagne ou d'une flaque : la boucle marche encore.`,
+    words: `« Et ensuite, où peut-elle aller ? » « Peut-elle passer par une autre route ? »`,
+    watch: `Les manuels français disent souvent ruissellement et infiltration là où le schéma dit collecte ; donnez les deux mots, l'eau coule sur le sol ou s'y enfonce, puis se rassemble. Une partie est bue par les plantes, une autre par nous, et repart. Dites que la quantité d'eau sur Terre ne change presque pas.` } },
+'2:filter-water#filtrer-une-eau-trouble': {
+  title: `Filtrer une eau trouble : limpide ne veut pas dire potable`,
+  objective: `Les élèves disent ce que retient chaque couche d'un filtre et pourquoi l'eau filtrée ne se boit pas.`,
+  routine: `Un pichet d'eau, de la terre, des brindilles, un tour de cuillère : qui en voudrait ? Montrez les matériaux, gravier, sable propre, coton, et le haut d'une bouteille que vous avez coupée et retournée en entonnoir. Dans quel ordre les ranger ? Les groupes dessinent leur filtre, puis le montent et versent lentement. On compare les verres du plus trouble au plus clair, sans gagnant : deux filtres identiques ne donnent pas toujours la même eau. Reste le sel. Une cuillère d'eau salée filtrée sèche dans une soucoupe jusqu'à demain. La fiche demande ce que chaque couche arrête ; l'expérience du sel dit ce qu'elle laisse passer.`,
+  note: { mistake: `« Elle est claire, donc on peut la boire. » Les microbes ne se voient pas et le filtre de la classe ne les arrête pas.`,
+    words: `« Qu'est-ce qui est resté coincé ici ? » « Limpide ou potable ? Ce n'est pas le même mot. »`,
+    watch: `L'eau filtrée ne se boit jamais, on le dit avant de verser et on vide les verres à la fin. Rincez le sable la veille, sinon il trouble l'eau au lieu de l'éclaircir. La coupe de la bouteille est pour vous, avec un ruban adhésif sur le bord.` } },
+// 4. Mesurer pour comprendre (semaines 12 à 14)
+'3:same-volume-new-shape#meme-volume-autre-forme': {
+  title: `Même volume, autre forme`,
+  objective: `Les élèves constatent qu'un liquide transvasé garde son volume, et comparent des contenances en litres et en centilitres.`,
+  routine: `Séance 1 : deux verres identiques, remplis pareil, tout le monde est d'accord. Versez l'un d'eux dans un vase haut et étroit. Où y a-t-il le plus d'eau ? Laissez parler ceux qui montrent le vase, puis reversez dans le premier verre. Rien n'a manqué. Chaque groupe recommence avec trois récipients et une seule quantité d'eau. Séance 2 : la carafe, la gourde, la tasse : laquelle contient le plus ? On devine d'abord, puis on remplit avec le même petit verre de dix centilitres et l'on compte. Le verre gradué arrive en dernier. L'œil descend à la hauteur de l'eau, on cherche combien vaut un petit trait, et la fiche peut commencer.`,
+  note: { mistake: `La hauteur est prise pour la quantité. Vider, reverser, comparer : le mot « autant » vient plus sûrement de la main que du discours.`,
+    words: `« A-t-on ajouté de l'eau ? En a-t-on enlevé ? » « Combien de petits verres dans la gourde ? »`,
+    watch: `Un litre, c'est cent centilitres : dix petits verres remplissent une bouteille d'un litre, faites-le voir une fois. Quelques gouttes se perdent à chaque voyage, et un élève précis le fera remarquer. Il a raison. La question du verre gradué revient en mathématiques, prévenez-vous l'un l'autre si vous êtes deux dans la classe.` } },
+'3:save-water#l-eau-est-precieuse': {
+  title: `L'eau est précieuse : compter les litres`,
+  objective: `Les élèves comparent des quantités d'eau et choisissent, pour l'école, des gestes qui évitent d'en perdre.`,
+  routine: `Placez une bouteille vide sous un robinet à peine ouvert et lancez le chronomètre. Pendant qu'elle se remplit, chacun écrit combien de bouteilles une classe utiliserait en se lavant les mains, robinet ouvert tout le temps. La bouteille est pleine : combien de secondes ? On refait le calcul ensemble, avec les vrais nombres. L'eau de la bouteille part à l'arrosage. Le tableau de la fiche compare un bain, une douche, une chasse d'eau ; il se lit ligne par ligne, en barrant les nombres déjà utilisés. Pour terminer, deux élèves vont écouter les robinets et les toilettes de l'étage : est-ce que quelque chose coule sans servir ?`,
+  note: { mistake: `« L'eau du robinet vient de la mer. » En France, elle vient surtout de nappes sous la terre et de rivières, puis on la rend potable.`,
+    words: `« Est-ce que cette eau sert à quelque chose, ou coule-t-elle pour rien ? » « Combien de litres en deux jours ? »`,
+    watch: `Parlez des robinets de l'école et laissez les salles de bains des familles tranquilles. Les litres du tableau sont arrondis, une douche peut prendre le double. Une fuite trouvée se signale vraiment, par un mot de la classe à la mairie ou au gardien : c'est la commune qui s'occupe des bâtiments de l'école.` } },
+'3:build-an-hourglass#fabriquer-un-sablier': {
+  title: `Fabriquer un sablier et mesurer une durée`,
+  objective: `Les élèves construisent un sablier, mesurent sa durée trois fois et disent ce qui la fait changer.`,
+  routine: `Séance 1 : fermez les yeux, levez la main quand vous pensez qu'une minute est passée. Les mains montent n'importe quand. Il faut un instrument. Par deux : deux petites bouteilles sèches, du sable fin tamisé, deux bouchons que vous avez percés et collés dos à dos. L'un tient, l'autre visse. On retourne, on chronomètre, on recommence trois fois et on écrit les trois nombres. Séance 2 : pourquoi les nombres du même sablier ne sont-ils pas exactement pareils ? Puis un défi, faire durer le sien une minute. On ajoute ou l'on retire du sable, une cuillère à la fois, et rien d'autre. Le tableau de la fiche raconte les essais d'une autre classe : quelle règle y lit-on ?`,
+  note: { mistake: `On change le sable et le trou en même temps, et plus personne ne sait ce qui a compté. Une seule chose à la fois.`,
+    words: `« Qu'est-ce que tu as changé ? Qu'est-ce qui est resté pareil ? » « Quarante et un, quarante-deux, quarante-deux : que notes-tu ? »`,
+    watch: `La pointe et le clou sont pour l'adulte, avant la séance. Sable humide, sablier bouché : passez-le au four doux la veille ou prenez de la semoule fine. Vos durées seront différentes de celles de la fiche, écrivez les vôtres. Un sablier réussi sert ensuite pour le calcul mental ou le brossage des dents.` } },
+'3:investigation#mon-compte-rendu-d-experience': {
+  title: `Mon compte rendu d'expérience : flotte ou coule ?`,
+  objective: `Les élèves écrivent une question, une hypothèse, une observation et une conclusion après une vraie expérience.`,
+  routine: `Séance 1 : une bassine par groupe, une orange, de la pâte à modeler. Deux questions au choix : l'orange flotte-t-elle avec sa peau, et sans ? combien de cubes un bateau de pâte à modeler porte-t-il avant de couler ? Avant l'eau, l'hypothèse, écrite au stylo : « Je pense que… parce que… » Puis on essaie, on recommence, on dessine tout de suite, les mains mouillées ou presque. Séance 2 : relire les dessins, comparer entre groupes qui avaient la même question. Les résultats se ressemblent-ils ? La fiche s'écrit alors au propre, une partie après l'autre. La dernière commence par « Maintenant, je sais que » et ne répète pas l'hypothèse.`,
+  note: { mistake: `L'hypothèse est effacée et remplacée par la bonne réponse après l'essai. Une hypothèse fausse et honnête vaut mieux ; barrez la gomme au tableau.`,
+    words: `« Qu'as-tu pensé ? Qu'as-tu vu ? Ce sont deux cases. » « Dessine ce que tu as vu, pas ce que tu attendais. »`,
+    watch: `Un bateau large porte plus de cubes qu'un bateau étroit, et tous les nombres seront différents : c'est la forme qui compte, pas le record. Des bassines à moitié pleines, une serpillière à portée de main. Cette page peut servir de modèle à toutes les expériences qui suivront dans l'année.` } },
+} };

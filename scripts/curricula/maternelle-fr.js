@@ -382,5 +382,11 @@ const addEvarRows = (rows, nodes, problems) => addRows('crosswalk-evar-authored.
 // the theme year of petite and moyenne section (batch fr-units-p): objectives before 4 and from 4 years its activities teach
 // (marked `theme`: taught in the theme year, so a lesson of the grande section on the same point does not show them)
 const addThemeYearRows = (rows, nodes, problems) => { const had = new Map(Object.entries(rows || {}).map(([p, e]) => [p, (e.rows || []).length])); const o = addRows('crosswalk-theme-year-authored.json', (n) => /^(M[LM]|EV)\.M[34]\./.test(n.id) || n.f.startsWith(MAT.key), rows, nodes, problems); for (const [p, e] of Object.entries(rows || {})) (e.rows || []).slice(had.get(p) || 0).forEach((r) => { r.theme = true; }); return o; };
+/** the rows of the French CP, sciences and histoire-géographie-EMC (batch fr-units-world-1): the programmes of CP only */
+const addWorldCpRows = (rows, nodes, problems) => addRows('crosswalk-world-cp-authored.json', (n) => /^(HG|ST|EMC|EV)\.CP\./.test(n.id), rows, nodes, problems);
+/** the rows of the French CE1, sciences and histoire-géographie-EMC (batch fr-units-world-2): the programmes of CE1, and the cycle 2 programme of 2020, still in force for sciences in CE1 */
+const addWorldCe1Rows = (rows, nodes, problems) => addRows('crosswalk-world-ce1-authored.json', (n) => /^(HG|ST|EMC|EV)\.CE1\.|^QM/.test(n.id), rows, nodes, problems);
+/** the rows of the French CE2, sciences and histoire-géographie-EMC (batch fr-units-world-3): the programmes of CE2, and the cycle 2 programme of 2020, still in force for sciences in CE2 */
+const addWorldCe2Rows = (rows, nodes, problems) => addRows('crosswalk-world-ce2-authored.json', (n) => /^(HG|ST|EMC|EV)\.CE2\.|^QM/.test(n.id), rows, nodes, problems);
 
-module.exports = { maternelle, emcCycle2, evar, addPreschoolRows, addEmcRows, addPsRows, addEvarRows, addThemeYearRows };
+module.exports = { maternelle, emcCycle2, evar, addPreschoolRows, addEmcRows, addPsRows, addEvarRows, addThemeYearRows, addWorldCpRows, addWorldCe1Rows, addWorldCe2Rows };

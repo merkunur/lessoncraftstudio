@@ -1,0 +1,394 @@
+{
+ "$comment": "French CE1, sciences and histoire-géographie-EMC (batch fr-units-world-2, 2026-12-22): the teaching points → the lines of the programmes in force in CE1 that the 21 units teach or prepare and that stood in none of the other authored files.",
+ "points": {
+  "2:chart-words-and-own-questions": {
+   "rows": [
+    {
+     "id": "ST.CE1.S4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-940 and the routine: reads the shoe sizes of a class in a table and a graph, says who is above and below and that nobody grows at the same moment."
+  },
+  "1:same-spot-four-seasons": {
+   "rows": [
+    {
+     "id": "ST.CE1.V5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G1-011 and the routine: goes back to the same place in each season and writes who is there and who has gone."
+  },
+  "1:animal-tracks": {
+   "rows": [
+    {
+     "id": "ST.CE1.V6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: finds tracks, droppings and gnawed cones and says what in this place brought the animal here."
+  },
+  "1:winter-birds": {
+   "rows": [
+    {
+     "id": "ST.CE1.V5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: counts who comes to the feeder in winter and compares with the list of the summer months."
+  },
+  "2:service-to-community": {
+   "rows": [
+    {
+     "id": "ST.CE1.V8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CE1.V10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-823 and the routine: the class chooses one small action near the school, shares the tasks and does it. The routine: separates what one does alone from what one can only do together."
+  },
+  "2:freeze-and-weigh": {
+   "rows": [
+    {
+     "id": "ST.CE1.M1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: weighs the flask before and after with the balance, writes the masses and ranks them."
+  },
+  "3:electric-circuit": {
+   "rows": [
+    {
+     "id": "ST.CE1.M7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-723 and the routine: closes and opens the loop with a switch and says what the switch does. G3-723 and the routine: closes one loop with a flat battery, a switch and a bulb and says where it is open."
+  },
+  "2:nutrients-and-healthier-choices": {
+   "rows": [
+    {
+     "id": "ST.CE1.S1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-803: says what each family of foods gives most of all: energy to move, water and vitamins, calcium, matter to grow. G2-803 and the routine: sorts foods by what they mainly bring: energy, water, minerals, matter to build the body."
+  },
+  "2:tool-safety": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: finds the part of each tool that cuts or pricks before touching it."
+  },
+  "2:program-a-path": {
+   "rows": [
+    {
+     "id": "ST.CE1.O4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-078 and the routine: writes a programme with four orders and has the robot, or a pupil, carry it out."
+  },
+  "2:polite-requests": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-659 and the routine: turns an order into a polite request and uses it all day."
+  },
+  "2:class-agreement": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine and the sheet: the class writes its own rules, each with its reason, and signs them. The routine: for each right of the charter finds the duty that goes with it."
+  },
+  "3:benefits-and-costs": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-790 and the routine: weighs the for and against of a choice, decides and gives the reason."
+  },
+  "2:past-present-future": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.H1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-911 and the routine: places what the children, their grandparents and nobody alive can remember. G2-911: uses hier, autrefois, il y a dix ans, il y a cent ans at the right place."
+  },
+  "3:timeline-decades": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.H2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-893 and the routine: says année, décennie, siècle, millénaire and what each one holds. The routine: walks two thousand years along a string, one step for a century."
+  },
+  "2:good-friends-fix-a-friendship": {
+   "rows": [
+    {
+     "id": "EV.CE1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: finds what two friends share when one uses a wheelchair, is ill or is of the other sex."
+  },
+  "2:reporting-or-tattling": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: names the difference that serves as a pretext and says it is never a reason to hurt. The routine: practises what the witness can do: stay near, invite, tell an adult."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: goes from a ready-made idea to the person who is left out because of it."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: looks at portraits and trades of other times and places where the custom was the contrary. The routine: says who did not dare to play because of the sentence."
+  },
+  "2:every-body-is-unique": {
+   "rows": [
+    {
+     "id": "EV.CE1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: compares what the body could do at three, at seven, and what will change."
+  },
+  "2:friendship-love-affection": {
+   "rows": [
+    {
+     "id": "EV.CE1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: says that everyone chooses whom he likes and that the answer of the other one counts."
+  },
+  "1:flag-and-national-symbols": {
+   "rows": [
+    {
+     "id": "EMC.CE1.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-083 and the routine: finds Marianne, the flag, the motto, the national day and the anthem."
+  },
+  "2:liberty-equality-fraternity": {
+   "rows": [
+    {
+     "id": "EMC.CE1.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: finds in the class an act of fraternity that makes two children more equal."
+  },
+  "3:primary-secondary": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.H3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-735 and the routine: sorts what people of the past have left behind. G3-735: names the kind of each trace: object, writing, picture, monument."
+  },
+  "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-417 and the routine: says what the archaeologist, the historian and the archivist each do."
+  },
+  "3:double-timeline": {
+   "rows": [
+    {
+     "id": "HG.CE1.H2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.H2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-860 and the routine: hangs the figures of the year on the big frieze. The routine: says who could have met whom and who could not."
+  },
+  "3:inventions": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.H2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-736 and the routine: places inventions on the frieze of the five periods. The routine: says in which great period writing, printing and the train belong."
+  },
+  "2:emergency-call": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: looks for the danger before going nearer, then gives the alarm."
+  },
+  "2:safe-by-bus": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: rehearses getting on, travelling and getting off, and finds the danger of each moment."
+  },
+  "2:ad-detective": {
+   "rows": [
+    {
+     "id": "EV.CE1.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: finds what the advertisement wants, what it shows and what it does not say."
+  },
+  "2:natural-cultural-landscape": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.G1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-753 and the routine: describes a photograph from the foreground to the background. The routine: compares a photograph of a town and one of the countryside, plane by plane."
+  },
+  "2:cardinal-directions": {
+   "rows": [
+    {
+     "id": "HG.CE1.G1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Uses north, south, east and west, which serve to place the crowded regions of the world in the next lessons."
+  },
+  "3:where-people-live": {
+   "rows": [
+    {
+     "id": "HG.CE1.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.G1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-090 and the routine: names the great regions where very many people live. G2-090: finds and colours them on the planisphere."
+  },
+  "3:climates-of-the-world": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.G2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.G2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-865 and the routine: names and colours the tropical, temperate and cold zones. The routine: says how warm it is and how the seasons go in each zone. G3-865: shows the three zones on the planisphere."
+  },
+  "2:france-in-three-zones": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: compares the weather of Lille, of Guadeloupe and of the Terres australes over the year."
+  },
+  "1:landforms-water-weather": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.G2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G1-854 and the routine: recognises mountain, plain, plateau and valley. The routine: says what makes each relief: its height, its slopes, its flat parts."
+  },
+  "3:continents-oceans": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-730 and the routine: places the Alps, the Himalaya, the Sahara and the Nile on the planisphere."
+  }
+ }
+}

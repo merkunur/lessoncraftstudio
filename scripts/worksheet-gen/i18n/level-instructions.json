@@ -8583,19 +8583,22 @@
       "de": "Schneide die Bilder aus und klebe sie in das Zuhause vom Frosch. Male dann den Frosch.",
       "sv": "Klipp ut bilderna. Klistra in dem vid grodans damm.",
       "fr": "Découpe les images. Colle-les à la mare.",
-      "nl": "Wat heeft een kikker nodig? Omcirkel drie dingen."
+      "nl": "Wat heeft een kikker nodig? Omcirkel drie dingen.",
+      "no": "Hva finnes ved dammen? Lim bildene der du vil."
     },
     "2": {
       "sv": "Vad hör hemma vid dammen? Ringa in tre saker.",
       "fr": "Que trouve-t-on à la mare ? Entoure trois choses.",
-      "nl": "Waar kan dit dier goed wonen? Omcirkel de plek."
+      "nl": "Waar kan dit dier goed wonen? Omcirkel de plek.",
+      "no": "Hva finnes der frosken bor? Sett ring rundt tre ting."
     },
     "3": {
       "en": "Draw a home where a frog could live, with food, water, and a hiding place. Draw a line from each word to that part.",
       "de": "Male ein Zuhause, in dem ein Frosch leben kann, mit Futter, Wasser und einem Versteck. Verbinde jedes Wort mit dem Teil im Bild.",
       "sv": "Rita en damm åt grodan.",
       "fr": "Dessine une mare pour la grenouille.",
-      "nl": "Omcirkel wat de kikker nodig heeft. Teken dan zelf een fijne vijver."
+      "nl": "Omcirkel wat de kikker nodig heeft. Teken dan zelf een fijne vijver.",
+      "no": "Tegn et sted der frosken kan bo."
     }
   },
   "K-693": {
@@ -19976,19 +19979,22 @@
       "en": "Look at the three pictures and say their names. Fold the top under. Which picture is gone? Circle it.",
       "de": "Schau die drei Bilder an und sag ihre Namen. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein.",
       "fr": "Un jouet a disparu. Entoure-le.",
-      "nl": "Er is één ding weg. Omcirkel het."
+      "nl": "Er is één ding weg. Omcirkel het.",
+      "no": "Én er borte. Sett ring rundt."
     },
     "2": {
       "en": "Look at the four pictures and remember them. Fold the top under. Which picture is gone? Circle it.",
       "de": "Schau die vier Bilder an und merk sie dir. Falte den oberen Teil nach hinten. Welches Bild ist weg? Kreise es ein.",
       "fr": "Regarde bien les jouets. Lequel a disparu ? Entoure-le.",
-      "nl": "Kijk goed naar het speelgoed. Wat is er weg? Omcirkel het."
+      "nl": "Kijk goed naar het speelgoed. Wat is er weg? Omcirkel het.",
+      "no": "Se godt etter. Hva er borte? Sett ring rundt."
     },
     "3": {
       "en": "Remember the four pictures. Fold the top under. Circle the picture that is gone. Then circle the two that changed places.",
       "de": "Merk dir die vier Bilder. Falte den oberen Teil nach hinten. Kreise das Bild ein, das weg ist. Kreise dann die zwei ein, die die Plätze getauscht haben.",
       "fr": "Deux jouets ont disparu. Entoure-les.",
-      "nl": "Er zijn twee dingen weg. Omcirkel ze allebei."
+      "nl": "Er zijn twee dingen weg. Omcirkel ze allebei.",
+      "no": "To er borte. Sett ring rundt begge."
     }
   },
   "K-769": {
@@ -20014,21 +20020,24 @@
       "de": "Was könnte jede Form sein? Male etwas daraus. Erzähl einem Erwachsenen, was es ist.",
       "sv": "Vad kan cirkeln bli? Rita.",
       "fr": "Voici un rond. Que peut-il devenir ? Dessine.",
-      "nl": "Dit is een rondje. Wat kan het worden? Teken."
+      "nl": "Dit is een rondje. Wat kan het worden? Teken.",
+      "no": "Dette er en runding. Hva kan den bli? Tegn."
     },
     "2": {
       "en": "Turn each of the four shapes into a picture of your own. Tell your teacher what each one is.",
       "de": "Mach aus jeder der vier Formen ein eigenes Bild. Erzähl einem Erwachsenen, was jedes Bild ist.",
       "sv": "Vad kan cirklarna bli? Rita.",
       "fr": "Voici deux ronds. Que peuvent-ils devenir ? Dessine.",
-      "nl": "Dit zijn twee rondjes. Wat kunnen ze worden? Teken."
+      "nl": "Dit zijn twee rondjes. Wat kunnen ze worden? Teken.",
+      "no": "Dette er to rundinger. Hva kan de bli? Tegn."
     },
     "3": {
       "en": "Turn each shape into a picture. The first two shapes are the same: make them into two different things!",
       "de": "Mach aus jeder Form ein Bild. Die ersten zwei Formen sind gleich: Mach zwei verschiedene Dinge daraus!",
       "sv": "Vad kan alla cirklarna bli? Rita.",
       "fr": "Voici quatre ronds. Fais-en une image.",
-      "nl": "Dit zijn vier rondjes. Maak er een tekening van."
+      "nl": "Dit zijn vier rondjes. Maak er een tekening van.",
+      "no": "Dette er fire rundinger. Lag en tegning av dem."
     }
   },
   "K-771": {
@@ -24002,21 +24011,24 @@
       "de": "Schau zwei Dinge an. Kreise das ein, wo mehr hineinpasst.",
       "sv": "Vilken rymmer mest i varje rad? Ringa in den.",
       "fr": "Dans lequel peut-on mettre le plus d’eau ? Entoure.",
-      "nl": "Waar kan het meeste water in? Omcirkel."
+      "nl": "Waar kan het meeste water in? Omcirkel.",
+      "no": "Hvor er det plass til mest vann? Sett ring rundt."
     },
     "2": {
       "en": "Circle the one that holds more in each of four pairs.",
       "de": "Kreise bei jedem der vier Paare das ein, wo mehr hineinpasst.",
       "sv": "Titta på en rad i taget. Vilken rymmer mest? Ringa in den.",
       "fr": "Devine, entoure, puis essaie avec de l’eau.",
-      "nl": "Wat denk je? Omcirkel. Probeer het daarna met water."
+      "nl": "Wat denk je? Omcirkel. Probeer het daarna met water.",
+      "no": "Hva tror du? Sett ring rundt. Prøv etterpå med vann."
     },
     "3": {
       "en": "Circle the one that holds more. Then put three in order, 1 to 3.",
       "de": "Kreise das ein, wo mehr hineinpasst. Ordne dann drei Dinge: 1, 2, 3.",
       "sv": "Hur många muggar ryms? Häll och färglägg ringarna.",
       "fr": "Combien de tasses dans chaque récipient ? Verse et colorie les ronds.",
-      "nl": "Hoeveel kopjes gaan erin? Schenk en kleur de rondjes."
+      "nl": "Hoeveel kopjes gaan erin? Schenk en kleur de rondjes.",
+      "no": "Hvor mange kopper er det plass til? Hell, og fargelegg ringene."
     }
   },
   "K-886": {
@@ -26380,21 +26392,24 @@
       "de": "Zähle, wie viele im Korb liegen. Kreise die Zahl ein.",
       "sv": "Hur många är det? Färglägg lika många ringar.",
       "fr": "Compte. Colorie autant de ronds.",
-      "nl": "Tel. Kleur evenveel rondjes."
+      "nl": "Tel. Kleur evenveel rondjes.",
+      "no": "Tell. Fargelegg like mange ringer."
     },
     "2": {
       "en": "Count only the kind you are asked about. Circle the number.",
       "de": "Zähle nur die Sorte, nach der gefragt wird. Kreise die Zahl ein.",
       "sv": "Räkna sakerna på bordet. Färglägg lika många ringar.",
       "fr": "Compte chaque sorte. Colorie autant de ronds.",
-      "nl": "Tel elke soort. Kleur evenveel rondjes."
+      "nl": "Tel elke soort. Kleur evenveel rondjes.",
+      "no": "Tell hvert slag. Fargelegg like mange ringer."
     },
     "3": {
       "en": "Which basket holds more? Check that basket.",
       "de": "In welchem Korb liegt mehr? Kreuze den Korb an.",
       "sv": "Räkna en sort i taget. Färglägg lika många ringar.",
       "fr": "Tout est mélangé. Compte chaque sorte et colorie autant de ronds.",
-      "nl": "Alles ligt door elkaar. Tel elke soort en kleur evenveel rondjes."
+      "nl": "Alles ligt door elkaar. Tel elke soort en kleur evenveel rondjes.",
+      "no": "Alt ligger om hverandre. Tell hvert slag, og fargelegg like mange ringer."
     }
   },
   "K-985": {
@@ -26420,21 +26435,24 @@
       "de": "Welche Laterne kommt als Nächstes? Kreuze sie an und male sie in das Fragezeichen.",
       "sv": "Vilken färg kommer sedan? Färglägg den vita lyktan.",
       "fr": "Quelle couleur vient après ? Colorie.",
-      "nl": "Welke kleur komt daarna? Kleur."
+      "nl": "Welke kleur komt daarna? Kleur.",
+      "no": "Hvilken farge kommer så? Fargelegg."
     },
     "2": {
       "en": "Which lantern comes next? These patterns use three lanterns. Check it and draw it in the question mark.",
       "de": "Welche Laterne kommt als Nächstes? Hier ist das Muster länger. Kreuze an und male sie in das Fragezeichen.",
       "sv": "Vad kommer sedan? Färglägg de vita lyktorna.",
       "fr": "Dis les couleurs. Continue chaque guirlande.",
-      "nl": "Zeg de kleuren hardop. Maak elke slinger af."
+      "nl": "Zeg de kleuren hardop. Maak elke slinger af.",
+      "no": "Si fargene høyt. Gjør hver rekke ferdig."
     },
     "3": {
       "en": "Which lantern comes next? Check it. Then make up your own lantern pattern.",
       "de": "Welche Laterne kommt als Nächstes? Kreuze sie an. Erfinde dann dein eigenes Laternen-Muster.",
       "sv": "Fortsätt mönstret. Färglägg de vita lyktorna.",
       "fr": "Trois lanternes se répètent. Continue chaque guirlande.",
-      "nl": "Drie lampionnen komen steeds terug. Maak elke slinger af."
+      "nl": "Drie lampionnen komen steeds terug. Maak elke slinger af.",
+      "no": "Tre lykter kommer igjen og igjen. Gjør hver rekke ferdig."
     }
   },
   "K-987": {
@@ -26443,38 +26461,44 @@
       "de": "Was kommt zuerst? Schneide die drei Bilder aus und klebe sie der Reihe nach auf.",
       "sv": "Vad gör vi först? Klipp och klistra i ordning.",
       "fr": "Remets la recette dans l’ordre : écris 1, 2, 3.",
-      "nl": "Wat doen we eerst? Schrijf 1, 2 en 3."
+      "nl": "Wat doen we eerst? Schrijf 1, 2 en 3.",
+      "no": "Hva gjør vi først? Lim bildene i rekkefølge."
     },
     "2": {
       "en": "What comes first? Cut out the five pictures and glue them in order.",
       "de": "Was kommt zuerst? Schneide die fünf Bilder aus und klebe sie der Reihe nach auf.",
       "sv": "Vad gör vi sedan? Klipp och klistra i ordning.",
       "fr": "Remets la recette dans l’ordre : écris de 1 à 6.",
-      "nl": "Zet het recept op volgorde. Schrijf 1, 2, 3 en 4."
+      "nl": "Zet het recept op volgorde. Schrijf 1, 2, 3 en 4.",
+      "no": "Hva gjør vi først, og hva gjør vi så? Klipp og lim."
     },
     "3": {
       "en": "Glue the five pictures in order. Then count the biscuits on the tray.",
       "de": "Klebe die fünf Bilder der Reihe nach auf. Zähle dann die Plätzchen auf dem Blech.",
       "sv": "Klipp ut bilderna. Klistra in alla steg i ordning.",
       "fr": "Dans la pâte, ou bien on s’en sert ? Colorie. Puis remets la recette dans l’ordre.",
-      "nl": "Schrijf 1 tot en met 4. Omcirkel daarna wat je nodig hebt."
+      "nl": "Schrijf 1 tot en met 4. Omcirkel daarna wat je nodig hebt.",
+      "no": "Fem steg. Klipp ut, og lim dem i rekkefølge."
     }
   },
   "K-988": {
     "1": {
       "en": "How many candles are burning? Circle the number.",
       "de": "Wie viele Kerzen brennen? Kreise die Zahl ein.",
-      "sv": "Hur många ljus brinner? Färglägg lika många ringar."
+      "sv": "Hur många ljus brinner? Färglägg lika många ringar.",
+      "no": "Hvor mange lys brenner? Fargelegg like mange ringer."
     },
     "2": {
       "en": "Count the burning candles. Then draw as many flames as the die shows.",
       "de": "Zähle die brennenden Kerzen. Male dann so viele Flammen, wie der Würfel zeigt.",
-      "sv": "Räkna prickarna. Rita lika många lågor."
+      "sv": "Räkna prickarna. Rita lika många lågor.",
+      "no": "Tell prikkene. Tegn like mange flammer."
     },
     "3": {
       "en": "Next Sunday one more candle burns. Circle how many that makes and draw the new flame.",
       "de": "Nächsten Sonntag brennt eine Kerze mehr. Kreise ein, wie viele es dann sind, und male die neue Flamme.",
-      "sv": "Nästa söndag tänder vi ett till. Rita lågorna."
+      "sv": "Nästa söndag tänder vi ett till. Rita lågorna.",
+      "no": "Neste søndag tenner vi ett til. Tegn flammene."
     }
   },
   "K-989": {
@@ -26483,21 +26507,24 @@
       "de": "Welche Stiefel gehören zusammen? Verbinde die drei Paare.",
       "sv": "Vilka två hör ihop? Dra ett streck.",
       "fr": "Retrouve les paires. Relie.",
-      "nl": "Wat gebeurt er eerst? Schrijf 1, 2 en 3. Wat hoort bij Sinterklaas?"
+      "nl": "Wat gebeurt er eerst? Schrijf 1, 2 en 3. Wat hoort bij Sinterklaas?",
+      "no": "Hvilke to er et par? Trekk en strek."
     },
     "2": {
       "en": "Join the five pairs of boots. Look at the color and the pattern.",
       "de": "Verbinde die fünf Stiefelpaare. Schau auf Farbe und Muster.",
       "sv": "Titta på färg och mönster. Vilka två hör ihop? Dra streck.",
       "fr": "Les couleurs se ressemblent : regarde aussi le dessin. Relie.",
-      "nl": "Schrijf 1, 2, 3 en 4. Omcirkel wat bij Sinterklaas hoort."
+      "nl": "Schrijf 1, 2, 3 en 4. Omcirkel wat bij Sinterklaas hoort.",
+      "no": "Se på farge og mønster. Trekk en strek mellom de to i paret."
     },
     "3": {
       "en": "Join the six pairs of boots. Count the stars, dots or hearts and look at the top edge.",
       "de": "Verbinde die sechs Stiefelpaare. Zähle die Sterne, Punkte oder Herzen und schau auf den Rand.",
       "sv": "Titta noga på mönstret. Vilka två hör ihop? Dra streck.",
       "fr": "Beaucoup de paires sont mélangées. Relie.",
-      "nl": "Schrijf 1 tot en met 4. Klopt het? Teken een cadeau voor een vriend."
+      "nl": "Schrijf 1 tot en met 4. Klopt het? Teken een cadeau voor een vriend.",
+      "no": "Fem par om hverandre. Trekk en strek mellom de to som er like."
     }
   },
   "K-990": {
@@ -26506,21 +26533,24 @@
       "de": "Wer war das? Verbinde jede Spur mit dem Tier oder dem Kind.",
       "sv": "Vem har gått här? Dra ett streck.",
       "fr": "Qui a laissé cette trace ? Relie.",
-      "nl": "Wie maakte dit spoor? Trek een lijn."
+      "nl": "Wie maakte dit spoor? Trek een lijn.",
+      "no": "Hvem har laget sporet? Trekk en strek."
     },
     "2": {
       "en": "Who was here? Join the five tracks to the animals and the child.",
       "de": "Wer war das? Verbinde die fünf Spuren mit den Tieren und dem Kind.",
       "sv": "Titta på spåren i snön. Vem har gått här? Dra streck.",
       "fr": "Regarde bien les traces. Relie chacune à celui qui l’a laissée.",
-      "nl": "Kijk goed naar elk spoor. Trek een lijn naar wie hier liep."
+      "nl": "Kijk goed naar elk spoor. Trek een lijn naar wie hier liep.",
+      "no": "Se nøye på hvert spor. Trekk en strek til den som gikk her."
     },
     "3": {
       "en": "Who was here? Join each track. Then follow three trails: where do they lead?",
       "de": "Wer war das? Verbinde jede Spur. Fahre dann drei Spuren nach: Wohin führen sie?",
       "sv": "Titta noga på alla spår. Vem har gått här? Dra streck.",
       "fr": "Cinq traces dans la neige. Qui est passé ? Relie.",
-      "nl": "Vijf sporen in de sneeuw. Wie liep hier? Trek lijnen."
+      "nl": "Vijf sporen in de sneeuw. Wie liep hier? Trek lijnen.",
+      "no": "Fem spor i snøen. Hvem har gått her? Trekk streker."
     }
   },
   "K-991": {
@@ -26529,21 +26559,24 @@
       "de": "Was ziehst du zuerst an? Male 1, 2 oder 3 Punkte in das Kästchen. Kreuze an, was du anziehst, wenn es kalt ist.",
       "sv": "Vad tar du på dig först? Ringa in en sak i varje rad.",
       "fr": "Que mets-tu en premier ? Entoure à chaque ligne.",
-      "nl": "Wat doe je het eerst aan? Omcirkel het."
+      "nl": "Wat doe je het eerst aan? Omcirkel het.",
+      "no": "Hva tar du på først? Sett ring rundt."
     },
     "2": {
       "en": "What do you put on first? Write the order for the top half and for your feet.",
       "de": "Was ziehst du zuerst an? Schreib die Reihenfolge für oben herum und für die Füße.",
       "sv": "Vad tar du på dig först? Klipp och klistra i ordning.",
       "fr": "Que mets-tu en premier ? Découpe et colle dans l’ordre.",
-      "nl": "Wat gaat er eerst aan en wat daarna? Schrijf de nummers."
+      "nl": "Wat gaat er eerst aan en wat daarna? Schrijf de nummers.",
+      "no": "Hva tar du på først, og hva så? Klipp og lim."
     },
     "3": {
       "en": "In winter: write the order for the top half (1 to 4) and for your feet (1 and 2).",
       "de": "Im Winter: Schreib die Reihenfolge für oben herum (1 bis 4) und für die Füße (1 und 2).",
       "sv": "Klipp ut kläderna. Klistra in dem i den ordning du klär på dig.",
       "fr": "Découpe les habits. Colle-les dans l’ordre où tu les mets.",
-      "nl": "Buiten ligt sneeuw. Wat is dit kind vergeten? Omcirkel het."
+      "nl": "Buiten ligt sneeuw. Wat is dit kind vergeten? Omcirkel het.",
+      "no": "Fire plagg. Lim dem i den rekkefølgen du tar dem på."
     }
   },
   "K-992": {
@@ -26551,19 +26584,22 @@
       "en": "Which half fits? Check it. Color the other half of the mask the same way.",
       "de": "Welche Hälfte passt? Kreuze sie an. Male die andere Hälfte der Maske genauso an.",
       "fr": "Colorie l’autre côté pareil.",
-      "nl": "Kleur de andere kant hetzelfde."
+      "nl": "Kleur de andere kant hetzelfde.",
+      "no": "Fargelegg den andre siden likt."
     },
     "2": {
       "en": "Which half fits? Look where the shapes are. Check it and draw the other half the same way.",
       "de": "Welche Hälfte passt? Schau, wo die Formen sitzen. Kreuze an und male die andere Hälfte genauso an.",
       "fr": "Dessine les mêmes formes de l’autre côté.",
-      "nl": "Teken dezelfde vormen aan de andere kant."
+      "nl": "Teken dezelfde vormen aan de andere kant.",
+      "no": "Tegn de samme formene på den andre siden."
     },
     "3": {
       "en": "Which half fits? Check it. Color the squares of the other half the same way.",
       "de": "Welche Hälfte passt? Kreuze sie an. Male die Kästchen der anderen Hälfte genauso an.",
       "fr": "Il manque la moitié du masque. Dessine-la.",
-      "nl": "De helft van het masker ontbreekt. Teken die erbij."
+      "nl": "De helft van het masker ontbreekt. Teken die erbij.",
+      "no": "Halve masken mangler. Tegn resten."
     }
   },
   "K-993": {
@@ -26589,21 +26625,24 @@
       "de": "Was braucht die Feuerwehr? Kreuze an.",
       "sv": "Vad använder brandkåren? Ringa in två saker.",
       "fr": "Qu’est-ce qui sert aux pompiers ? Entoure deux choses.",
-      "nl": "Wie helpt dit kind? Trek een lijn van stip naar stip."
+      "nl": "Wie helpt dit kind? Trek een lijn van stip naar stip.",
+      "no": "Hva bruker brannfolkene? Sett ring rundt to ting."
     },
     "2": {
       "en": "Who does it belong to: the firefighter or the baker? Check.",
       "de": "Zu wem gehört das: zum Feuerwehrmann oder zum Bäcker? Kreuze an.",
       "sv": "Vad använder brandkåren? Ringa in tre saker.",
       "fr": "Qu’est-ce qui sert aux pompiers ? Entoure trois choses.",
-      "nl": "Wie helpt dit kind? En wat gebruikt de huisarts? Omcirkel."
+      "nl": "Wie helpt dit kind? En wat gebruikt de huisarts? Omcirkel.",
+      "no": "Hva bruker brannfolkene når det brenner? Sett ring rundt tre ting."
     },
     "3": {
       "en": "Who does it belong to? Check. Then finish the fire engine.",
       "de": "Zu wem gehört das? Kreuze an. Male dann das Feuerwehrauto fertig.",
       "sv": "Vad behöver brandbilen? Rita.",
       "fr": "Le camion est vide. Dessine ce qu’il faut.",
-      "nl": "Wat gebruikt de huisarts? Teken daarna: toen ik bij de dokter was."
+      "nl": "Wat gebruikt de huisarts? Teken daarna: toen ik bij de dokter was.",
+      "no": "Brannbilen er tom. Tegn det brannfolkene trenger."
     }
   },
   "K-995": {
@@ -26612,21 +26651,24 @@
       "de": "Was kommt auf das nächste Ei? Kreuze an und male es auf das leere Ei.",
       "sv": "Vilken färg kommer sedan? Färglägg de vita ränderna.",
       "fr": "Quelle couleur vient après ? Colorie.",
-      "nl": "Welke kleur komt daarna? Kleur."
+      "nl": "Welke kleur komt daarna? Kleur.",
+      "no": "Hvilken farge kommer så? Fargelegg."
     },
     "2": {
       "en": "What comes on the next egg? Look closely, the patterns are longer. Check it and draw it on the empty egg.",
       "de": "Was kommt auf das nächste Ei? Schau genau, die Muster sind länger. Kreuze an und male es auf das leere Ei.",
       "sv": "Fortsätt mönstret. Gör ett eget mönster på det tomma ägget.",
       "fr": "Continue les rayures. Sur le dernier œuf, invente.",
-      "nl": "Ga verder met de strepen. Bedenk het laatste ei zelf."
+      "nl": "Ga verder met de strepen. Bedenk het laatste ei zelf.",
+      "no": "Fortsett stripene. Lag det siste egget selv."
     },
     "3": {
       "en": "Find the two eggs that are the same and check both. Then make up your own pattern.",
       "de": "Finde die zwei gleichen Eier und kreuze beide an. Erfinde dann dein eigenes Muster.",
       "sv": "Fortsätt mönstret på äggen. Gör ett eget på det tomma ägget.",
       "fr": "Trois bandes se répètent. Continue, puis invente ton œuf.",
-      "nl": "Drie strepen komen steeds terug. Ga verder en bedenk zelf een ei."
+      "nl": "Drie strepen komen steeds terug. Ga verder en bedenk zelf een ei.",
+      "no": "Tre striper kommer igjen og igjen. Fortsett, og lag et egg selv."
     }
   },
   "K-996": {
@@ -26635,21 +26677,24 @@
       "de": "Was kommt zuerst? Schneide die drei Bilder aus und klebe sie der Reihe nach auf.",
       "sv": "Vad kommer först? Klipp och klistra i ordning.",
       "fr": "L’œuf, la chenille, la chrysalide, le papillon : écris 1, 2, 3, 4.",
-      "nl": "Wat gebeurt er eerst? Schrijf 1, 2 en 3."
+      "nl": "Wat gebeurt er eerst? Schrijf 1, 2 en 3.",
+      "no": "Hva kommer først? Lim bildene i rekkefølge."
     },
     "2": {
       "en": "Cut out the four pictures and glue them in the circle: from egg to butterfly.",
       "de": "Schneide die vier Bilder aus und klebe sie im Kreis auf: vom Ei zum Schmetterling.",
       "sv": "Från ägg till fjäril. Klipp och klistra i ordning.",
       "fr": "Remets les images dans l’ordre. Puis écoute et entoure le bon numéro.",
-      "nl": "Van ei tot kuiken: schrijf 1 tot en met 5."
+      "nl": "Van ei tot kuiken: schrijf 1 tot en met 5.",
+      "no": "Hvordan blir egget til en sommerfugl? Klipp og lim."
     },
     "3": {
       "en": "Glue the four pictures in order. Check what a real caterpillar eats outdoors.",
       "de": "Klebe die vier Bilder der Reihe nach auf. Kreuze an, was eine echte Raupe draußen in der Natur frisst.",
       "sv": "Klipp ut bilderna. Klistra in dem i ringen, runt och runt.",
       "fr": "Remets les six images dans l’ordre. Dessine ce qui vient après.",
-      "nl": "Schrijf 1 tot en met 5. Komt dit dier uit een ei? Kleur het rondje."
+      "nl": "Schrijf 1 tot en met 5. Komt dit dier uit een ei? Kleur het rondje.",
+      "no": "Lim bildene i ringen. Følg pilene."
     }
   },
   "K-997": {
@@ -26658,21 +26703,24 @@
       "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an.",
       "sv": "Vem syns bäst i mörkret? Ringa in.",
       "fr": "Qui voit-on le mieux ? Entoure.",
-      "nl": "Wie zie je het best? Omcirkel."
+      "nl": "Wie zie je het best? Omcirkel.",
+      "no": "Hvem ser du best? Sett ring rundt."
     },
     "2": {
       "en": "Who does the driver see better in the dark? Check. Then check what helps you be seen.",
       "de": "Wen sieht die Autofahrerin im Dunkeln besser? Kreuze an. Kreuze dann an, was hilft, gesehen zu werden.",
       "sv": "Vad gör att du syns i mörkret? Ringa in tre saker.",
       "fr": "Qu’est-ce qui brille quand une lumière l’éclaire ? Entoure trois choses.",
-      "nl": "Wat glimt er als er licht op valt? Omcirkel drie dingen."
+      "nl": "Wat glimt er als er licht op valt? Omcirkel drie dingen.",
+      "no": "Hva skinner når lyset treffer det? Sett ring rundt tre ting."
     },
     "3": {
       "en": "Check what helps you be seen in the dark. Draw reflective stripes on the jacket.",
       "de": "Kreuze an, was hilft, im Dunkeln gesehen zu werden. Male Leuchtstreifen auf die Jacke.",
       "sv": "Hjälp barnet att synas. Rita reflexer.",
       "fr": "Dessine ce qui brille, pour qu’on voie bien l’enfant.",
-      "nl": "Teken dingen die glimmen. Dan ziet iedereen het kind."
+      "nl": "Teken dingen die glimmen. Dan ziet iedereen het kind.",
+      "no": "Tegn reflekser, så alle ser barnet."
     }
   },
   "K-998": {
@@ -26681,21 +26729,24 @@
       "de": "Nimm die Karte mit in den Wald. Kreuze an, was du findest. Alles gefunden? Ruf: Bingo!",
       "sv": "Vad hittar du ute? Färglägg ringen.",
       "fr": "Cherche dehors. Colorie le rond quand tu l’as vu.",
-      "nl": "Kleur het rondje bij wat je zag of voelde. Teken het mooiste."
+      "nl": "Kleur het rondje bij wat je zag of voelde. Teken het mooiste.",
+      "no": "Let ute. Fargelegg ringen når du har funnet det."
     },
     "2": {
       "en": "Take the card to the forest. Check what you find in the nine fields. Call out: Bingo!",
       "de": "Nimm die Karte mit in den Wald. Kreuze in den neun Feldern an, was du findest. Ruf: Bingo!",
       "sv": "Leta ute. Färglägg ringen när du har hittat saken.",
       "fr": "Cherche dehors. Trois dans une ligne ? Dis « bingo ! »",
-      "nl": "Kleur het rondje bij wat je echt zag, hoorde, voelde of rook."
+      "nl": "Kleur het rondje bij wat je echt zag, hoorde, voelde of rook.",
+      "no": "Hva finner du ute? Fargelegg ringen ved hver ting."
     },
     "3": {
       "en": "Take the card to the forest. Make a tally mark for each thing you find.",
       "de": "Nimm die Karte mit in den Wald. Mach für jedes Ding, das du findest, einen Strich.",
       "sv": "Leta ute. Kryssa över bilden när du har hittat saken.",
       "fr": "Écoute l’indice et cherche dehors. Dessine ta plus belle découverte.",
-      "nl": "Wat zag, hoorde, voelde en rook je zelf? Teken het in het lege vak."
+      "nl": "Wat zag, hoorde, voelde en rook je zelf? Teken het in het lege vak.",
+      "no": "Let etter ni ting ute. Sett kryss over det du finner."
     }
   },
   "G1-903": {
@@ -29262,19 +29313,22 @@
       "en": "Look at the picture signs on the two boxes. Tick where each thing goes.",
       "de": "Schau dir die Bildzeichen auf den zwei Kisten an. Kreuze an, wohin du jedes Ding räumst.",
       "sv": "Vilken skylt passar? Ringa in den.",
-      "nl": "Waar hoort het? Trek een lijn naar de goede bak."
+      "nl": "Waar hoort het? Trek een lijn naar de goede bak.",
+      "no": "Hvilket skilt passer? Sett ring rundt."
     },
     "2": {
       "en": "Look at the picture signs on the three boxes. Tick where each thing goes.",
       "de": "Schau dir die Bildzeichen auf den drei Kisten an. Kreuze an, wohin du jedes Ding räumst.",
       "sv": "Rita en skylt till varje plats.",
-      "nl": "Bouwen, tekenen of koken? Kleur het rondje onder de goede bak."
+      "nl": "Bouwen, tekenen of koken? Kleur het rondje onder de goede bak.",
+      "no": "Hva bor her? Tegn skiltet."
     },
     "3": {
       "en": "Look at the picture signs on the four boxes. Tick where each thing goes.",
       "de": "Schau dir die Bildzeichen auf den vier Kisten an. Kreuze an, wohin du jedes Ding räumst.",
       "sv": "Rita egna skyltar till vårt rum. Klipp ut dem.",
-      "nl": "Wat ligt in de verkeerde bak? Omcirkel het."
+      "nl": "Wat ligt in de verkeerde bak? Omcirkel het.",
+      "no": "Hvilke plasser hos oss trenger et skilt? Tegn dem."
     }
   },
   "K-783": {
@@ -30163,21 +30217,24 @@
       "de": "Zähle die Zutaten im Bildrezept. Kreuze die passende Punktekarte an.",
       "sv": "Färglägg en ring varje gång vi lägger något i grytan.",
       "fr": "Colorie un rond chaque fois qu’on ajoute quelque chose.",
-      "nl": "Kleur een rondje bij alles wat erin gaat."
+      "nl": "Kleur een rondje bij alles wat erin gaat.",
+      "no": "Fargelegg en ring for alt som skal oppi."
     },
     "2": {
       "en": "Count the ingredients, tick the dot card and tick what is heavier.",
       "de": "Zähle die Zutaten, kreuze die Punktekarte an und kreuze an, was schwerer ist.",
       "sv": "Följ receptet. Färglägg en ring varje gång vi lägger något i grytan.",
       "fr": "Suis la recette. Colorie un rond à chaque ajout.",
-      "nl": "Volg het recept. Kleur een rondje bij alles wat erin gaat."
+      "nl": "Volg het recept. Kleur een rondje bij alles wat erin gaat.",
+      "no": "Følg oppskriften. Fargelegg en ring for alt som skal oppi."
     },
     "3": {
       "en": "Count, tick what is heavier and how much we need for twice as much dough, and draw the dough.",
       "de": "Zähle, kreuze an, was schwerer ist, wie viel wir für doppelt so viel Teig brauchen, und male den Teig.",
       "sv": "Vad gör vi först? Klipp och klistra i ordning.",
       "fr": "Découpe les images. Colle la recette dans l’ordre.",
-      "nl": "Knip de plaatjes uit. Plak het recept op volgorde."
+      "nl": "Knip de plaatjes uit. Plak het recept op volgorde.",
+      "no": "Klipp ut bildene. Lim oppskriften i rekkefølge."
     }
   },
   "G1-966": {
@@ -32400,19 +32457,22 @@
       "en": "Roll the die. Do the move that many times. Colour one box for each time.",
       "sv": "Slå tärningen. Gör rörelsen så många gånger. Färglägg en ruta för varje gång.",
       "fr": "Regarde, compte et bouge.",
-      "nl": "Kijk, tel en beweeg mee."
+      "nl": "Kijk, tel en beweeg mee.",
+      "no": "Se, tell og gjør som på bildet."
     },
     "2": {
       "en": "Roll the die and go outside. Do the move that many times. Colour and write the number.",
       "sv": "Slå tärningen. Gör rörelsen ute. Färglägg rutorna och skriv talet.",
       "fr": "Compte sur les images et bouge en même temps.",
-      "nl": "Tel hardop bij de plaatjes en beweeg tegelijk."
+      "nl": "Tel hardop bij de plaatjes en beweeg tegelijk.",
+      "no": "Tell høyt til bildene, og beveg deg samtidig."
     },
     "3": {
       "en": "Roll two dice. Write the number and do the move. Circle the one you did most often.",
       "sv": "Slå två tärningar, skriv talet och gör rörelsen. Ringa in den du gjorde mest.",
       "fr": "À toi d’inventer : dessine, puis bouge.",
-      "nl": "Bedenk het nu zelf: teken en beweeg."
+      "nl": "Bedenk het nu zelf: teken en beweeg.",
+      "no": "Nå bestemmer du: Tegn, og gjør det du har tegnet."
     }
   },
   "G2-001": {
@@ -34569,29 +34629,35 @@
   "K-142": {
     "1": {
       "en": "Which picture do you want to talk about? Colour the heart.",
-      "sv": "Vilken bild vill du prata om? Färglägg hjärtat."
+      "sv": "Vilken bild vill du prata om? Färglägg hjärtat.",
+      "no": "Hvilket bilde vil du snakke om? Fargelegg hjertet."
     },
     "2": {
       "en": "What do you think is most important? Colour the hearts.",
-      "sv": "Vad tycker du är viktigast? Färglägg hjärtan."
+      "sv": "Vad tycker du är viktigast? Färglägg hjärtan.",
+      "no": "Hva synes du er viktigst? Fargelegg hjertene."
     },
     "3": {
       "en": "What should every child have? Draw.",
-      "sv": "Vad har alla barn rätt till? Rita."
+      "sv": "Vad har alla barn rätt till? Rita.",
+      "no": "Tegn noe du synes alle barn skal få."
     }
   },
   "K-143": {
     "1": {
       "en": "How many candles? Colour as many rings.",
-      "sv": "Hur många ljus är det? Färglägg lika många ringar."
+      "sv": "Hur många ljus är det? Färglägg lika många ringar.",
+      "no": "Tell lysene. Fargelegg like mange ringer."
     },
     "2": {
       "en": "Count the candles and the stars. Colour as many rings.",
-      "sv": "Räkna ljusen och stjärnorna. Färglägg lika många ringar."
+      "sv": "Räkna ljusen och stjärnorna. Färglägg lika många ringar.",
+      "no": "Tell lysene og stjernene. Fargelegg like mange ringer."
     },
     "3": {
       "en": "Count in all three processions. Colour as many rings.",
-      "sv": "Räkna i alla tre tågen. Färglägg lika många ringar."
+      "sv": "Räkna i alla tre tågen. Färglägg lika många ringar.",
+      "no": "Tre luciatog. Tell, og fargelegg like mange ringer."
     }
   },
   "K-144": {
@@ -34599,19 +34665,22 @@
       "en": "Look in the box. Cross out the same thing on the tree.",
       "sv": "Titta i lådan. Kryssa över samma sak i granen.",
       "fr": "Regarde dans la caisse. Barre la même décoration dans le sapin.",
-      "nl": "Kijk in de doos. Streep hetzelfde door in de boom."
+      "nl": "Kijk in de doos. Streep hetzelfde door in de boom.",
+      "no": "Se i kassa. Sett kryss over det samme på treet."
     },
     "2": {
       "en": "Cross out what is in the box. How many are left on the tree? Colour the rings.",
       "sv": "Kryssa över det som ligger i lådan. Räkna resten och färglägg ringarna.",
       "fr": "Barre la décoration déjà rangée. Combien en reste-t-il ?",
-      "nl": "Streep door wat al in de doos ligt. Hoeveel hangt er nog?"
+      "nl": "Streep door wat al in de doos ligt. Hoeveel hangt er nog?",
+      "no": "Sett kryss over det som ligger i kassa. Hvor mange henger igjen?"
     },
     "3": {
       "en": "Cross out everything that is in the box. How many are left on the tree? Colour the rings.",
       "sv": "Kryssa över allt som ligger i lådan. Räkna resten och färglägg ringarna.",
       "fr": "Barre tout ce qui est déjà rangé. Combien en reste-t-il ?",
-      "nl": "Streep alles door wat al in de doos ligt. Hoeveel hangt er nog?"
+      "nl": "Streep alles door wat al in de doos ligt. Hoeveel hangt er nog?",
+      "no": "Sett kryss over alt som ligger i kassa. Hvor mange henger igjen?"
     }
   },
   "K-145": {
@@ -34619,33 +34688,39 @@
       "en": "Who do we show the mushroom to? Circle.",
       "sv": "Vem visar vi svampen för? Ringa in.",
       "fr": "À qui montre-t-on le champignon ? Entoure.",
-      "nl": "Wie roep je bij de paddenstoel? Omcirkel."
+      "nl": "Wie roep je bij de paddenstoel? Omcirkel.",
+      "no": "Hvem viser vi soppen til? Sett ring rundt."
     },
     "2": {
       "en": "What do we do when we find a mushroom? Circle one picture in each row.",
       "sv": "Vad gör vi när vi hittar en svamp? Ringa in en bild i varje rad.",
       "fr": "Que fait-on ? Entoure une image à chaque ligne.",
-      "nl": "Wat doe je? Omcirkel in elke rij één plaatje."
+      "nl": "Wat doe je? Omcirkel in elke rij één plaatje.",
+      "no": "Hva gjør vi? Sett ring rundt ett bilde i hver rad."
     },
     "3": {
       "en": "What do we do first? What do we do next? Cut and glue in order.",
       "sv": "Vad gör vi först? Vad gör vi sedan? Klipp och klistra i ordning.",
       "fr": "Découpe les images. Colle-les dans l’ordre.",
-      "nl": "Knip de plaatjes uit. Plak ze op volgorde."
+      "nl": "Knip de plaatjes uit. Plak ze op volgorde.",
+      "no": "Klipp ut bildene. Lim dem i rekkefølge."
     }
   },
   "K-146": {
     "1": {
       "en": "Where does the rope go? Follow it round with a crayon.",
-      "sv": "Var går repet? Följ det runt med en krita."
+      "sv": "Var går repet? Följ det runt med en krita.",
+      "no": "Følg tauet rundt bålet med fargestiften."
     },
     "2": {
       "en": "What has ended up inside the rope? Circle it.",
-      "sv": "Vad har hamnat innanför repet? Ringa in det."
+      "sv": "Vad har hamnat innanför repet? Ringa in det.",
+      "no": "Én ting ligger innenfor tauet. Sett ring rundt den."
     },
     "3": {
       "en": "Where do we stand? Draw yourself and an adult outside the rope.",
-      "sv": "Var står vi? Rita dig själv och en vuxen utanför repet."
+      "sv": "Var står vi? Rita dig själv och en vuxen utanför repet.",
+      "no": "Tegn deg selv og en voksen utenfor tauet."
     }
   },
   "K-147": {
@@ -34653,19 +34728,22 @@
       "en": "What is missing in the wreath? Draw in the empty rings.",
       "sv": "Vad saknas i kransen? Rita i de tomma ringarna.",
       "fr": "Que manque-t-il dans la couronne ? Dessine.",
-      "nl": "Wat ontbreekt er in de krans? Teken het."
+      "nl": "Wat ontbreekt er in de krans? Teken het.",
+      "no": "Hva mangler i kransen? Tegn det."
     },
     "2": {
       "en": "Continue the pattern. Draw what is missing.",
       "sv": "Fortsätt mönstret. Rita det som saknas.",
       "fr": "Suis la couronne du doigt. Dessine ce qui manque.",
-      "nl": "Ga met je vinger de krans rond. Teken wat er ontbreekt."
+      "nl": "Ga met je vinger de krans rond. Teken wat er ontbreekt.",
+      "no": "Følg kransen rundt med fingeren. Tegn det som mangler."
     },
     "3": {
       "en": "The pattern has three kinds. Draw what is missing.",
       "sv": "Mönstret har tre sorter. Rita det som saknas.",
       "fr": "Trois choses se répètent. Dessine ce qui manque.",
-      "nl": "Drie dingen komen steeds terug. Teken wat er ontbreekt."
+      "nl": "Drie dingen komen steeds terug. Teken wat er ontbreekt.",
+      "no": "Tre ting kommer igjen og igjen. Tegn det som mangler."
     }
   },
   "K-148": {
@@ -34687,19 +34765,22 @@
       "en": "Where is the right hook? Draw a line.",
       "sv": "Var är rätt krok? Dra ett streck.",
       "fr": "Où accroches-tu ton manteau ? Relie.",
-      "nl": "Waar hangt jouw jas? Trek een lijn."
+      "nl": "Waar hangt jouw jas? Trek een lijn.",
+      "no": "Hvor henger jakka di? Trekk en strek."
     },
     "2": {
       "en": "Find the hook with the same mark. Draw lines.",
       "sv": "Hitta kroken med samma märke. Dra streck.",
       "fr": "À chaque image son portemanteau. Relie.",
-      "nl": "Bij elk plaatje hoort een haak. Trek een lijn."
+      "nl": "Bij elk plaatje hoort een haak. Trek een lijn.",
+      "no": "Hvert bilde har sin knagg. Trekk en strek."
     },
     "3": {
       "en": "Look closely at the marks. Draw lines to the right hook.",
       "sv": "Titta noga på märkena. Dra streck till rätt krok.",
       "fr": "Quatre images sont mélangées. Relie chacune à son portemanteau.",
-      "nl": "Vier plaatjes door elkaar. Trek een lijn van elk plaatje naar zijn haak."
+      "nl": "Vier plaatjes door elkaar. Trek een lijn van elk plaatje naar zijn haak.",
+      "no": "Fire bilder om hverandre. Trekk en strek fra hvert bilde til knaggen sin."
     }
   },
   "K-150": {
@@ -34707,19 +34788,22 @@
       "en": "Where are there more birds? Circle.",
       "sv": "Var är det flest fåglar? Ringa in.",
       "fr": "Où y a-t-il le plus d’oiseaux ? Entoure.",
-      "nl": "Waar zitten de meeste vogels? Omcirkel."
+      "nl": "Waar zitten de meeste vogels? Omcirkel.",
+      "no": "Hvor er det flest fugler? Sett ring rundt."
     },
     "2": {
       "en": "Count the birds. Circle the table with the most.",
       "sv": "Räkna fåglarna. Ringa in bordet med flest.",
       "fr": "Compte les oiseaux. Où y en a-t-il le plus ? Entoure.",
-      "nl": "Tel de vogels. Waar zitten de meeste? Omcirkel."
+      "nl": "Tel de vogels. Waar zitten de meeste? Omcirkel.",
+      "no": "Tell fuglene. Hvor er det flest? Sett ring rundt."
     },
     "3": {
       "en": "Count at all three tables. Circle the table with the most birds.",
       "sv": "Räkna vid alla tre borden. Ringa in bordet med flest fåglar.",
       "fr": "Compare les trois mangeoires. Entoure celle où il y a le plus d’oiseaux.",
-      "nl": "Vergelijk de drie voederplanken. Omcirkel de plank met de meeste vogels."
+      "nl": "Vergelijk de drie voederplanken. Omcirkel de plank met de meeste vogels.",
+      "no": "Sammenlign tre fuglebrett. Sett ring rundt det med flest fugler."
     }
   },
   "K-151": {
@@ -34727,19 +34811,22 @@
       "en": "What happens to the peel? Cut and glue in order.",
       "sv": "Vad händer med skalet? Klipp och klistra i ordning.",
       "fr": "Découpe les images. Colle-les dans l’ordre.",
-      "nl": "Knip de plaatjes uit. Plak ze op volgorde."
+      "nl": "Knip de plaatjes uit. Plak ze op volgorde.",
+      "no": "Klipp ut bildene. Lim dem i rekkefølge."
     },
     "2": {
       "en": "What happens to the peel? Cut and glue in order.",
       "sv": "Från skal till ny planta. Klipp och klistra i ordning.",
       "fr": "Que devient l’épluchure ? Découpe et colle dans l’ordre.",
-      "nl": "Wat gebeurt er met de schil? Knip en plak op volgorde."
+      "nl": "Wat gebeurt er met de schil? Knip en plak op volgorde.",
+      "no": "Hva skjer med skrellet? Klipp, og lim i rekkefølge."
     },
     "3": {
       "en": "One picture does not belong. Cut and glue the others in order.",
       "sv": "En bild ska inte vara med. Klipp och klistra de andra i ordning.",
       "fr": "Que devient l’épluchure ? Colle dans l’ordre. Une image est en trop.",
-      "nl": "Wat gebeurt er met de schil? Plak op volgorde. Eén plaatje blijft over."
+      "nl": "Wat gebeurt er met de schil? Plak op volgorde. Eén plaatje blijft over.",
+      "no": "Hva skjer med skrellet? Lim i rekkefølge. Ett bilde blir til overs."
     }
   },
   "K-152": {
@@ -34747,19 +34834,22 @@
       "en": "Choose three cards. Cut and glue your course.",
       "sv": "Välj tre kort. Klipp och klistra din bana.",
       "fr": "Choisis trois obstacles. Colle ton parcours.",
-      "nl": "Kies drie kaartjes. Plak jouw parcours."
+      "nl": "Kies drie kaartjes. Plak jouw parcours.",
+      "no": "Velg tre kort. Lim løypa di."
     },
     "2": {
       "en": "Choose four cards. Cut and glue your course.",
       "sv": "Välj fyra kort. Klipp och klistra din bana.",
       "fr": "Choisis quatre obstacles. Colle ton parcours, puis fais-le.",
-      "nl": "Kies vier kaartjes. Plak jouw parcours en doe het daarna echt."
+      "nl": "Kies vier kaartjes. Plak jouw parcours en doe het daarna echt.",
+      "no": "Velg fire kort. Lim løypa di, og prøv den etterpå."
     },
     "3": {
       "en": "Choose five cards. Cut and glue your course.",
       "sv": "Välj fem kort. Klipp och klistra din bana.",
       "fr": "Choisis cinq obstacles. Tu peux en inventer un.",
-      "nl": "Kies vijf kaartjes. Je mag er zelf een bedenken."
+      "nl": "Kies vijf kaartjes. Je mag er zelf een bedenken.",
+      "no": "Velg fem kort. Du kan finne på et hinder selv."
     }
   },
   "K-153": {
@@ -34767,19 +34857,22 @@
       "en": "Build it with three blocks.",
       "sv": "Bygg likadant med tre klossar.",
       "fr": "Construis la même chose avec tes cubes.",
-      "nl": "Bouw het na. Kleur na elke stap het rondje."
+      "nl": "Bouw het na. Kleur na elke stap het rondje.",
+      "no": "Bygg likt med tre klosser."
     },
     "2": {
       "en": "Look at the picture. Build the same.",
       "sv": "Titta på bilden. Bygg likadant.",
       "fr": "Regarde bien l’ordre des pièces. Construis la même chose.",
-      "nl": "Bouw het na, stap voor stap. In welk plaatje zit een fout?"
+      "nl": "Bouw het na, stap voor stap. In welk plaatje zit een fout?",
+      "no": "Se på bildet. Bygg likt med klossene dine."
     },
     "3": {
       "en": "Look closely at the bridge. Build the same.",
       "sv": "Titta noga på bron. Bygg likadant.",
       "fr": "Regarde les ponts et les toits. Construis la même chose.",
-      "nl": "Welke stap komt hierna? Omcirkel hem. Bouw het daarna na."
+      "nl": "Welke stap komt hierna? Omcirkel hem. Bouw het daarna na.",
+      "no": "Se nøye på bildet. Bygg likt, og fortell hvordan du gjør det."
     }
   },
   "K-154": {
@@ -34787,19 +34880,22 @@
       "en": "What comes next? Put it in the empty box.",
       "sv": "Vad kommer sedan? Lägg det i den tomma rutan.",
       "fr": "Pose les trésors sur les images. Continue.",
-      "nl": "Leg de spullen op de plaatjes. Ga verder."
+      "nl": "Leg de spullen op de plaatjes. Ga verder.",
+      "no": "Legg tingene på bildene. Fortsett."
     },
     "2": {
       "en": "Continue the pattern in the empty boxes.",
       "sv": "Fortsätt mönstret i de tomma rutorna.",
       "fr": "Pose les trésors sur les images. Que vient-il après ? Continue.",
-      "nl": "Leg de spullen op de plaatjes. Wat komt daarna? Ga verder."
+      "nl": "Leg de spullen op de plaatjes. Wat komt daarna? Ga verder.",
+      "no": "Legg tingene på bildene. Hva kommer så? Fortsett."
     },
     "3": {
       "en": "Three kinds make the pattern. Continue in the empty boxes.",
       "sv": "Tre sorter är med. Fortsätt mönstret i de tomma rutorna.",
       "fr": "Trois trésors qui se répètent. Continue le tapis.",
-      "nl": "Drie dingen komen steeds terug. Ga verder met de rij."
+      "nl": "Drie dingen komen steeds terug. Ga verder met de rij.",
+      "no": "Tre ting kommer igjen og igjen. Fortsett rekka."
     }
   },
   "K-155": {
@@ -34807,36 +34903,42 @@
       "en": "What happens first? Cut and glue in order.",
       "sv": "Vad händer först? Klipp och klistra i ordning.",
       "fr": "Chante. Découpe les images. Colle-les dans l’ordre.",
-      "nl": "Zing. Knip de plaatjes uit. Plak ze op volgorde."
+      "nl": "Zing. Knip de plaatjes uit. Plak ze op volgorde.",
+      "no": "Syng. Klipp ut bildene, og lim dem i rekkefølge."
     },
     "2": {
       "en": "What happens next? Cut and glue in order.",
       "sv": "Vad händer sedan? Klipp och klistra i ordning.",
       "fr": "Que se passe-t-il d’abord dans la chanson ? Colle dans l’ordre.",
-      "nl": "Wat komt eerst in het liedje? Plak op volgorde."
+      "nl": "Wat komt eerst in het liedje? Plak op volgorde.",
+      "no": "Hva kommer først i sangen? Lim i rekkefølge."
     },
     "3": {
       "en": "Cut and glue in order. Draw what happens after that.",
       "sv": "Klipp och klistra i ordning. Rita vad som händer sedan.",
       "fr": "Colle la chanson dans l’ordre. Invente la suite.",
-      "nl": "Plak het liedje op volgorde. Teken zelf hoe het verdergaat."
+      "nl": "Plak het liedje op volgorde. Teken zelf hoe het verdergaat.",
+      "no": "Lim sangen i rekkefølge. Tegn hvordan den går videre."
     }
   },
   "K-156": {
     "1": {
       "en": "Colour the flag of Sweden. Draw a flag of your own.",
       "sv": "Färglägg Sveriges flagga. Rita en egen flagga.",
-      "nl": "Kleur Nederland oranje. Welke vorm is Nederland? Omcirkel hem."
+      "nl": "Kleur Nederland oranje. Welke vorm is Nederland? Omcirkel hem.",
+      "no": "Fargelegg flagget. Tegn så et flagg du liker."
     },
     "2": {
       "en": "Colour the flag of Sweden. Draw two flags of your own.",
       "sv": "Färglägg Sveriges flagga. Rita två egna flaggor.",
-      "nl": "Zoek Nederland op de kaart van Europa. Kleur het. Klopt het?"
+      "nl": "Zoek Nederland op de kaart van Europa. Kleur het. Klopt het?",
+      "no": "Fargelegg flagget. Tegn så to flagg du liker."
     },
     "3": {
       "en": "Colour the two flags. Draw a flag of your own.",
       "sv": "Färglägg Sveriges flagga och samernas flagga. Rita en egen flagga.",
-      "nl": "Van klein naar groot: schrijf 1 tot en met 4. Klopt het? Teken."
+      "nl": "Van klein naar groot: schrijf 1 tot en met 4. Klopt het? Teken.",
+      "no": "Fargelegg de to flaggene. Tegn så et flagg du liker."
     }
   },
   "K-157": {
@@ -34844,19 +34946,22 @@
       "en": "Colour one figure for each child who is here.",
       "sv": "Färglägg en figur för varje barn som är här.",
       "fr": "Colorie un bonhomme pour chaque enfant présent.",
-      "nl": "Vraag twee kinderen: hoe heet jij? Wat doe je graag? Teken en kleur."
+      "nl": "Vraag twee kinderen: hoe heet jij? Wat doe je graag? Teken en kleur.",
+      "no": "Vi teller hverandre. Fargelegg en figur for hver av oss."
     },
     "2": {
       "en": "Count the children. Colour one figure for each child.",
       "sv": "Räkna barnen. Färglägg en figur för varje barn.",
       "fr": "Compte les enfants. Colorie un bonhomme pour chacun.",
-      "nl": "Vraag vier kinderen: hoe heet jij? Wat doe je graag? Teken en kleur."
+      "nl": "Vraag vier kinderen: hoe heet jij? Wat doe je graag? Teken en kleur.",
+      "no": "Hvor mange barn er her? Fargelegg like mange figurer."
     },
     "3": {
       "en": "Count everyone who is here. Colour as many figures.",
       "sv": "Räkna alla som är här. Färglägg lika många figurer.",
       "fr": "Compte tous les enfants présents. Colorie autant de bonshommes.",
-      "nl": "Vraag vier kinderen. Kleur het hart als zij hetzelfde kiezen als jij."
+      "nl": "Vraag vier kinderen. Kleur het hart als zij hetzelfde kiezen als jij.",
+      "no": "Tell barna i ringen. Fargelegg én figur for hvert barn."
     }
   },
   "K-158": {
@@ -34864,19 +34969,22 @@
       "en": "Does the bird fly away or stay? Draw a line.",
       "sv": "Flyger fågeln bort eller är den kvar? Dra ett streck.",
       "fr": "L’oiseau part-il ou reste-t-il ? Relie.",
-      "nl": "Vliegt de vogel weg of blijft hij hier? Trek een lijn."
+      "nl": "Vliegt de vogel weg of blijft hij hier? Trek een lijn.",
+      "no": "Reiser fuglen, eller blir den her? Trekk en strek."
     },
     "2": {
       "en": "Which birds fly away and which stay? Draw lines.",
       "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck.",
       "fr": "Quels oiseaux partent, quels oiseaux restent ? Relie.",
-      "nl": "Welke vogels vliegen weg, welke blijven hier? Trek een lijn."
+      "nl": "Welke vogels vliegen weg, welke blijven hier? Trek een lijn.",
+      "no": "Hvilke fugler reiser, og hvilke blir her? Trekk en strek."
     },
     "3": {
       "en": "Which birds fly away and which stay? Draw lines. Draw a bird of your own.",
       "sv": "Vilka fåglar flyger bort och vilka är kvar? Dra streck. Rita en egen fågel.",
       "fr": "Relie chaque oiseau. Dessine aussi le tien.",
-      "nl": "Trek een lijn bij elke vogel. Teken ook een vogel van jezelf."
+      "nl": "Trek een lijn bij elke vogel. Teken ook een vogel van jezelf.",
+      "no": "Trekk en strek fra hver fugl. Tegn også din egen fugl."
     }
   },
   "K-159": {
@@ -34884,19 +34992,22 @@
       "en": "Who is ready? Circle.",
       "sv": "Vem är redo? Ringa in.",
       "fr": "Qui est prêt ? Entoure.",
-      "nl": "Wie is er klaar? Omcirkel."
+      "nl": "Wie is er klaar? Omcirkel.",
+      "no": "Hvem er klar? Sett ring rundt."
     },
     "2": {
       "en": "Who is ready? Circle one picture in each row.",
       "sv": "Vem är redo? Ringa in en bild i varje rad.",
       "fr": "Qui est prêt ? Entoure une image à chaque ligne.",
-      "nl": "Wie is er klaar? Omcirkel in elke rij één plaatje."
+      "nl": "Wie is er klaar? Omcirkel in elke rij één plaatje.",
+      "no": "Hvem er klar? Sett ring rundt ett bilde i hver rad."
     },
     "3": {
       "en": "The jetty, the boat and the ice: who is ready? Circle.",
       "sv": "Bryggan, båten och isen: vem är redo? Ringa in.",
       "fr": "Le ponton, le bateau, la plage : qui est prêt ? Entoure.",
-      "nl": "De steiger, de boot, het strand: wie is er klaar? Omcirkel."
+      "nl": "De steiger, de boot, het strand: wie is er klaar? Omcirkel.",
+      "no": "Brygga, båten og isen: Hvem er klar? Sett ring rundt."
     }
   },
   "G2-036": {

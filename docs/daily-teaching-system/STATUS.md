@@ -67,20 +67,20 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 
 ## French (fr)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 57, math 44, thinking 4, science 11, social 10, theme 36 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 162 of 203 units, 1101 of 1327 lessons; short (lessons, band subject): 1-3 world 0/375, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 759 of 1031 objectives taught or ruled out in 10 frameworks | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 126 of 126 | ✅ |
-| Checks of the year | math 12, literacy 12, science 3, social 3 | ✅ |
+| Units (live, by subject) | literacy 57, math 44, thinking 4, science 41, social 43, theme 36 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 225 of 203 units, 1442 of 1327 lessons; short (lessons, band subject): K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 1008 of 1031 objectives taught or ruled out in 10 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 189 of 189 | ✅ |
+| Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | math 156, literacy 156, science 39, social 39 | ✅ |
-| Checklist / curriculum pages | 10 live; owed by the taught subjects: none (too few taught for a page: fr/programme-2026-histoire-geographie-cycle2, fr/programme-2020-questionner-le-monde, fr/programme-2024-emc-cycle2, fr/programme-2026-sciences-technologie-cycle2) | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 87 gaps: check 64, placement 5, year 18. | ❌ |
+| Sub plans (Vertretung etc.) | math 156, literacy 156, science 156, social 156 | ✅ |
+| Checklist / curriculum pages | 21 live; owed by the taught subjects: none (too few taught for a page: fr/programme-2020-questionner-le-monde) | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none

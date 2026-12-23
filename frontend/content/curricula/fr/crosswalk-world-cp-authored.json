@@ -1,0 +1,191 @@
+{
+ "$comment": "French CP, sciences and histoire-géographie-EMC (batch fr-units-world-1, 2026-12-22): the teaching points → the lines of the programmes in force in CP that the 20 units teach or prepare and that stood in none of the other authored files. Read by scripts/curricula/build-fr.js through maternelle-fr.js, after the EVAR file.",
+ "points": {
+  "1:good-citizen": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "G1-654 and the routine: the pupil holds a job in the class for the week and does it without being asked. The routine: sees what has to be done, begins of his own accord and chooses his job on the board. The jobs keep the plants, the books and the lights of the class in order; the goods of the town are not spoken of."
+  },
+  "1:rules-in-places": {
+   "rows": [
+    {
+     "id": "HG.CP.G1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine and the sheet: at every stop of the visit the pupils say what one does in this place, then link the place with its rule."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "HG.CP.G1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: the pupils make the plan of their class from the model and add its key."
+  },
+  "K:places-on-the-school-map": {
+   "rows": [
+    {
+     "id": "HG.CP.G1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: one pupil leads the group through the school with the plan in hand and says left, right, straight on."
+  },
+  "1:flag-and-national-symbols": {
+   "rows": [
+    {
+     "id": "EMC.CP.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G1-028 and the routine: finds the French flag, colours its bands in order and says where it hangs."
+  },
+  "2:calendar": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-296 and the routine: puts a missing day back between its neighbours, reads the number of days of the month and finds the weekday in its column."
+  },
+  "1:family-generations": {
+   "rows": [
+    {
+     "id": "EV.CP.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G1-387: draws the people who matter to him and says why."
+  },
+  "3:i-messages": {
+   "rows": [
+    {
+     "id": "EV.CP.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CP.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine and the sheet: says in three parts what happened, what he feels and what he would like. The routine: hears the need of the other one and answers it with « J'ai compris que… »."
+  },
+  "1:say-no-go-tell": {
+   "rows": [
+    {
+     "id": "EMC.CP.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CP.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine and the sheet: says no, goes away, tells an adult; his body belongs to him. The routine: asks before touching, hears the answer and respects a no."
+  },
+  "1:from-globe-to-planisphere": {
+   "rows": [
+    {
+     "id": "HG.CP.G2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: turns the globe with a finger on the sea and finds the same land on the planisphere, past its edge."
+  },
+  "3:where-people-live": {
+   "rows": [
+    {
+     "id": "HG.CP.G2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CP.G2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The routine: settles twenty counters on an island and says where people can live. G1-100 and the routine: finds on a dot map where the dots touch and where there are hardly any."
+  },
+  "2:describe-materials": {
+   "rows": [
+    {
+     "id": "ST.CP.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Touches and describes the material of things; who made them is the question of the lessons before and after."
+  },
+  "1:materials-recycling": {
+   "rows": [
+    {
+     "id": "ST.CP.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Says what material a thing is made of; that people made it is the lesson before."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "ST.CP.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Names fruits and vegetables with their season; the group of food and its origin are other lessons."
+  },
+  "1:weather": {
+   "rows": [
+    {
+     "id": "ST.CP.M3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The weather report of the class gives the temperature read on the thermometer of the yard."
+  },
+  "1:animal-classes-coverings": {
+   "rows": [
+    {
+     "id": "ST.CP.V2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Describes what covers an animal's body and sorts; the animals are not those of the near surroundings."
+  },
+  "1:animal-parents": {
+   "rows": [
+    {
+     "id": "ST.CP.V1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Living things have young ones and care for them or not; the sorting living / not living is an earlier unit."
+  },
+  "1:sow-and-plant": {
+   "rows": [
+    {
+     "id": "ST.CP.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CP.V6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "G1-955 and the routine: says which tool does which job in the garden and uses it. Sows with his own hands and watches over the pot."
+  }
+ }
+}

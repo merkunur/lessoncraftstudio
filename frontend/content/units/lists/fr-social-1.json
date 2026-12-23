@@ -19,23 +19,30 @@
      "id": "une-regle-pour-chaque-lieu",
      "title": "Classe, cour, cantine : une règle pour chaque lieu",
      "kind": "sibling",
-     "line": "EMC.CP.2.1"
+     "line": "EMC.CP.2.1 HG.CP.G1.8",
+     "planDays": 2
+    },
+    {
+     "point": "K:school-helpers",
+     "id": "les-adultes-de-l-ecole",
+     "title": "Les adultes de l'école : qui fait quoi ?",
+     "kind": "made",
+     "line": "EMC.CP.2.2",
+     "types": [
+      "G1-082"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:rights-and-duties-at-school",
-     "needs": "fr-social-14",
      "id": "mes-droits-mes-devoirs",
      "title": "Mes droits, mes devoirs à l'école",
-     "kind": "needs",
-     "line": "EMC.CP.2.1"
-    },
-    {
-     "point": "1:adults-at-school",
-     "needs": "fr-social-15",
-     "id": "les-adultes-de-l-ecole",
-     "title": "Les adultes de l'école : qui fait quoi ?",
-     "kind": "needs",
-     "line": "EMC.CP.2.2"
+     "kind": "made",
+     "line": "EMC.CP.2.1 EMC.CP.2.7",
+     "types": [
+      "G1-081"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:good-citizen",
@@ -45,7 +52,8 @@
      "id": "je-rends-service",
      "title": "Je rends service à la classe",
      "kind": "sibling",
-     "line": "EMC.CP.2.3 EMC.CP.2.6"
+     "line": "EMC.CP.2.3 EMC.CP.2.4 EMC.CP.2.6",
+     "planDays": 1
     },
     {
      "point": "K:keep-trying",
@@ -55,7 +63,8 @@
      "id": "je-me-trompe-j-essaie-encore",
      "title": "Je me trompe, j'essaie encore",
      "kind": "sibling",
-     "line": "EMC.CP.2.4 EMC.CP.1.3"
+     "line": "EMC.CP.1.3 EMC.CP.2.4",
+     "planDays": 1
     }
    ]
   },
@@ -77,7 +86,8 @@
      "id": "ou-est-ce-dans-la-classe",
      "title": "Où est-ce dans la classe ?",
      "kind": "sibling",
-     "line": "HG.CP.G1.5 HG.CP.G1.1"
+     "line": "HG.CP.G1.5 HG.CP.G1.1",
+     "planDays": 1
     },
     {
      "point": "K:birds-eye-view",
@@ -87,7 +97,8 @@
      "id": "de-face-de-cote-de-dessus",
      "title": "De face, de côté, de dessus",
      "kind": "sibling",
-     "line": "HG.CP.G1.10 HG.CP.G1.2"
+     "line": "HG.CP.G1.10 HG.CP.G1.2",
+     "planDays": 1
     },
     {
      "point": "K:birds-eye-view",
@@ -97,23 +108,30 @@
      "id": "le-plan-de-la-classe",
      "title": "Le plan de la classe",
      "kind": "sibling",
-     "line": "HG.CP.G1.2 HG.CP.G1.6"
+     "line": "HG.CP.G1.6 HG.CP.G1.2",
+     "planDays": 2
     },
     {
      "point": "1:compare-two-classroom-plans",
-     "needs": "fr-social-16",
      "id": "deux-classes-deux-plans",
      "title": "Deux classes, deux plans : je compare",
-     "kind": "needs",
-     "line": "HG.CP.G1.6"
+     "kind": "made",
+     "line": "HG.CP.G1.6 HG.CP.G1.2",
+     "types": [
+      "G1-083"
+     ],
+     "planDays": 1
     },
     {
-     "point": "1:rooms-of-the-school",
-     "needs": "fr-social-17",
+     "point": "K:places-on-the-school-map",
      "id": "les-lieux-de-l-ecole-sur-le-plan",
      "title": "Les lieux de l'école sur le plan",
-     "kind": "needs",
-     "line": "HG.CP.G1.3 HG.CP.G1.7 HG.CP.G1.8"
+     "kind": "made",
+     "line": "HG.CP.G1.3 HG.CP.G1.7 HG.CP.G1.8",
+     "types": [
+      "G1-084"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:map-key",
@@ -124,7 +142,64 @@
      "id": "je-suis-le-plan",
      "title": "Je me déplace en suivant le plan",
      "kind": "existing",
-     "line": "HG.CP.G1.7 HG.CP.G1.2"
+     "line": "HG.CP.G1.2 HG.CP.G1.7",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "fr1-soc-droits-et-republique",
+   "slug": "droits-enfant-drapeau-marseillaise-cp",
+   "title": "Droits de l'enfant, drapeau et Marseillaise",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "EMC CP : drapeau, Marseillaise, droits | Séquence",
+   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour découvrir ses droits, reconnaître le drapeau et La Marseillaise, comprendre le 11 novembre.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:flag-and-national-symbols",
+     "id": "bleu-blanc-rouge",
+     "title": "Bleu, blanc, rouge : le drapeau français",
+     "kind": "made",
+     "line": "EMC.CP.4.1",
+     "types": [
+      "G1-028"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "1:la-marseillaise",
+     "id": "j-ecoute-la-marseillaise",
+     "title": "J'écoute et je reconnais La Marseillaise",
+     "kind": "made",
+     "line": "EMC.CP.4.2",
+     "types": [
+      "G1-087"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "1:remembrance-days",
+     "id": "le-11-novembre-le-14-juillet",
+     "title": "Le 11 novembre, le 14 juillet : se souvenir, faire la fête",
+     "kind": "made",
+     "line": "HG.CP.H3.3",
+     "types": [
+      "G1-088"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "id": "j-ai-des-droits",
+     "title": "J'ai des droits, comme tous les enfants",
+     "kind": "sibling",
+     "line": "EMC.CP.2.7",
+     "planDays": 2
     }
    ]
   },
@@ -146,7 +221,8 @@
      "id": "pourquoi-fait-il-nuit",
      "title": "Pourquoi fait-il nuit ? Le globe et la lampe",
      "kind": "existing",
-     "line": "HG.CP.H1.2 HG.CP.H1.1"
+     "line": "HG.CP.H1.2",
+     "planDays": 2
     },
     {
      "point": "1:days-months-seasons",
@@ -157,7 +233,8 @@
      "id": "hier-aujourd-hui-demain",
      "title": "Hier, aujourd'hui, demain : les jours de la semaine",
      "kind": "existing",
-     "line": "HG.CP.H2.5 HG.CP.H3.3"
+     "line": "HG.CP.H2.5 HG.CP.H2.4",
+     "planDays": 1
     },
     {
      "point": "1:days-months-seasons",
@@ -168,7 +245,8 @@
      "id": "les-douze-mois",
      "title": "Les douze mois de l'année",
      "kind": "existing",
-     "line": "HG.CP.H2.4 HG.CP.H2.1"
+     "line": "HG.CP.H2.4",
+     "planDays": 2
     },
     {
      "point": "2:calendar",
@@ -178,133 +256,119 @@
      "id": "je-lis-le-calendrier",
      "title": "Je lis le calendrier du mois",
      "kind": "existing",
-     "line": "HG.CP.H2.6 HG.CP.H2.1"
+     "line": "HG.CP.H2.1 HG.CP.H2.6",
+     "planDays": 1
     },
     {
      "point": "1:many-kinds-of-calendars",
-     "needs": "fr-social-18",
      "id": "ephemeride-roue-emploi-du-temps",
      "title": "Éphéméride, roue des jours, emploi du temps",
-     "kind": "needs",
-     "line": "HG.CP.H2.6"
+     "kind": "made",
+     "line": "HG.CP.H2.6 HG.CP.H2.1",
+     "types": [
+      "G1-085"
+     ],
+     "planDays": 1
     },
     {
-     "point": "1:class-events-on-the-calendar",
-     "needs": "fr-social-19",
+     "point": "2:calendar",
      "id": "les-evenements-de-la-classe",
      "title": "Les évènements de la classe sur le calendrier",
-     "kind": "needs",
-     "line": "HG.CP.H3.3"
+     "kind": "made",
+     "line": "HG.CP.H3.3 HG.CP.H2.6",
+     "types": [
+      "G1-086"
+     ],
+     "planDays": 2
     }
    ]
   },
   {
-   "id": "fr1-soc-droits-et-republique",
-   "slug": "droits-enfant-drapeau-marseillaise-cp",
-   "title": "Droits de l'enfant, drapeau et Marseillaise",
+   "id": "fr1-soc-quartier-et-chemin-de-l-ecole",
+   "slug": "quartier-trajet-securite-routiere-cp",
+   "title": "Autour de l'école : le quartier et le bon chemin",
    "grade": "1",
    "subject": "social",
-   "metaTitle": "EMC CP : drapeau, Marseillaise, droits | Séquence",
-   "metaDescription": "Enseignement moral et civique CP : {L} leçons en {W} semaines pour découvrir ses droits, reconnaître le drapeau et La Marseillaise, comprendre le 11 novembre.",
+   "metaTitle": "Autour de l'école au CP : trajet, APER | Séquence",
+   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour relever les repères du quartier, décrire un trajet et choisir où traverser, première éducation à la route.",
    "weeks": 3,
    "points": [
     {
-     "point": "K:rights-of-every-child",
+     "point": "1:be-seen-in-the-dark",
      "types": [
-      "K-751"
+      "G1-758"
      ],
-     "id": "j-ai-des-droits",
-     "title": "J'ai des droits, comme tous les enfants",
+     "id": "etre-vu",
+     "title": "Être vu quand il fait sombre",
      "kind": "sibling",
-     "line": "EMC.CP.2.7"
+     "line": "EMC.CP.2.5",
+     "planDays": 1
     },
     {
-     "point": "1:french-flag",
-     "needs": "fr-social-20",
-     "id": "bleu-blanc-rouge",
-     "title": "Bleu, blanc, rouge : le drapeau français",
-     "kind": "needs",
-     "line": "EMC.CP.4.1"
-    },
-    {
-     "point": "1:la-marseillaise",
-     "needs": "fr-social-21",
-     "id": "j-ecoute-la-marseillaise",
-     "title": "J'écoute et je reconnais La Marseillaise",
-     "kind": "needs",
-     "line": "EMC.CP.4.2"
-    },
-    {
-     "point": "1:remembrance-days",
-     "needs": "fr-social-22",
-     "id": "le-11-novembre-le-14-juillet",
-     "title": "Le 11 novembre, le 14 juillet : se souvenir, faire la fête",
-     "kind": "needs",
-     "line": "HG.CP.H3.3 EMC.CP.4.1"
-    }
-   ]
-  },
-  {
-   "id": "fr1-soc-saisons-et-temps-qui-passe",
-   "slug": "saisons-outils-mesure-temps-cp",
-   "title": "Les saisons et les outils pour mesurer le temps",
-   "grade": "1",
-   "subject": "social",
-   "metaTitle": "Saisons et mesure du temps au CP | Séquence",
-   "metaDescription": "Se repérer dans le temps CP : {L} leçons en {W} semaines pour décrire les saisons, distinguer temps qui revient et temps qui passe, essayer sablier et montre.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:days-months-seasons~season-wheel",
+     "point": "K:road-safety",
      "types": [
-      "G1-323"
+      "G1-767"
      ],
-     "id": "la-roue-des-saisons",
-     "title": "La roue des saisons",
+     "id": "ou-traverser",
+     "title": "Où traverser ? Endroits sûrs, endroits dangereux",
+     "kind": "sibling",
+     "line": "EMC.CP.2.5",
+     "planDays": 2
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "id": "les-panneaux-du-pieton",
+     "title": "Les panneaux que je rencontre",
      "kind": "existing",
-     "line": "HG.CP.H1.3 HG.CP.H2.2"
+     "line": "EMC.CP.2.5",
+     "planDays": 1
     },
     {
-     "point": "1:seasons-where-i-live",
-     "needs": "fr-social-23",
-     "id": "les-saisons-la-ou-je-vis",
-     "title": "Les saisons là où je vis : à Lille, à Saint-Denis de La Réunion",
-     "kind": "needs",
-     "line": "HG.CP.H1.3 HG.CP.H1.1"
-    },
-    {
-     "point": "1:shadow-through-day",
+     "point": "1:explore-the-neighbourhood",
      "types": [
-      "G1-634"
+      "G1-778"
      ],
-     "id": "mon-ombre-dans-la-journee",
-     "title": "Mon ombre au fil de la journée",
+     "id": "la-promenade-dans-le-quartier",
+     "title": "La promenade dans le quartier : je relève ce que je vois",
      "kind": "sibling",
-     "line": "HG.CP.H1.1"
+     "line": "HG.CP.G1.4",
+     "planDays": 1
     },
     {
-     "point": "1:time-comes-back-time-goes-on",
-     "needs": "fr-social-24",
-     "id": "la-roue-et-la-frise",
-     "title": "La roue et la frise : le temps qui revient, le temps qui passe",
-     "kind": "needs",
-     "line": "HG.CP.H2.2 HG.CP.H3.2"
+     "point": "1:our-town-places",
+     "types": [
+      "G1-959"
+     ],
+     "id": "les-lieux-de-la-commune",
+     "title": "Mairie, poste, stade : les lieux de la commune",
+     "kind": "sibling",
+     "line": "HG.CP.G1.4",
+     "planDays": 1
     },
     {
-     "point": "1:tools-that-measure-time",
-     "needs": "fr-social-25",
-     "id": "sablier-pendule-montre-reveil",
-     "title": "Sablier, pendule, montre, réveil",
-     "kind": "needs",
-     "line": "HG.CP.H2.3 HG.CP.H2.7"
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "id": "mon-trajet",
+     "title": "Mon trajet de la maison à l'école",
+     "kind": "sibling",
+     "line": "HG.CP.G1.9 EMC.CP.2.5",
+     "planDays": 1
     },
     {
-     "point": "1:before-after-same-time",
-     "needs": "fr-social-26",
-     "id": "avant-apres-en-meme-temps",
-     "title": "Avant, après, en même temps",
-     "kind": "needs",
-     "line": "HG.CP.H3.1"
+     "point": "1:map-key",
+     "types": [
+      "G1-529"
+     ],
+     "id": "je-decris-le-chemin",
+     "title": "Je décris le chemin : tout droit, à gauche, à droite",
+     "kind": "existing",
+     "line": "HG.CP.G1.2 HG.CP.G1.7",
+     "planDays": 1
     }
    ]
   },
@@ -326,7 +390,8 @@
      "id": "la-frise-de-ma-journee",
      "title": "La frise de ma journée",
      "kind": "sibling",
-     "line": "HG.CP.H3.5 HG.CP.H2.4"
+     "line": "HG.CP.H3.5 HG.CP.H3.1",
+     "planDays": 1
     },
     {
      "point": "1:my-timeline",
@@ -336,7 +401,19 @@
      "id": "la-frise-de-ma-vie",
      "title": "La frise de ma vie, de ma naissance au CP",
      "kind": "sibling",
-     "line": "HG.CP.H3.5 HG.CP.H3.2"
+     "line": "HG.CP.H3.5 HG.CP.H3.2",
+     "planDays": 2
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "id": "des-familles-differentes",
+     "title": "Des familles différentes, des liens forts",
+     "kind": "made",
+     "line": "EV.CP.3.1 EV.CP.3.2",
+     "types": [
+      "G1-093"
+     ],
+     "planDays": 1
     },
     {
      "point": "1:family-generations",
@@ -347,15 +424,8 @@
      "id": "les-generations",
      "title": "Les générations et l'arbre généalogique",
      "kind": "existing",
-     "line": "HG.CP.H3.4 EV.CP.3.1"
-    },
-    {
-     "point": "1:family-ties-many-families",
-     "needs": "fr-social-27",
-     "id": "des-familles-differentes",
-     "title": "Des familles différentes, des liens forts",
-     "kind": "needs",
-     "line": "EV.CP.3.1 EV.CP.3.2"
+     "line": "HG.CP.H3.4 EV.CP.3.1",
+     "planDays": 1
     },
     {
      "point": "1:family-generations",
@@ -365,7 +435,8 @@
      "id": "ceux-qui-comptent-pour-moi",
      "title": "Ceux qui comptent pour moi",
      "kind": "existing",
-     "line": "EV.CP.3.3"
+     "line": "EV.CP.3.3",
+     "planDays": 1
     },
     {
      "point": "1:ask-someone-older",
@@ -375,7 +446,8 @@
      "id": "quand-tu-etais-petite",
      "title": "« Quand tu étais petite… » : j'interroge une personne âgée",
      "kind": "sibling",
-     "line": "HG.CP.H3.2 HG.CP.H3.4"
+     "line": "HG.CP.H3.2 HG.CP.H3.4",
+     "planDays": 2
     },
     {
      "point": "1:school-play-long-ago",
@@ -385,7 +457,8 @@
      "id": "l-ecole-d-autrefois",
      "title": "L'école et les jeux d'autrefois",
      "kind": "sibling",
-     "line": "HG.CP.H3.2"
+     "line": "HG.CP.H3.2",
+     "planDays": 1
     }
    ]
   },
@@ -400,12 +473,15 @@
    "weeks": 3,
    "points": [
     {
-     "point": "1:six-emotions",
-     "needs": "fr-social-28",
+     "point": "K:feelings",
      "id": "six-emotions",
      "title": "Joie, tristesse, peur, colère, dégoût, surprise",
-     "kind": "needs",
-     "line": "EMC.CP.1.1 EV.CP.2.1"
+     "kind": "made",
+     "line": "EMC.CP.1.1 EV.CP.2.1",
+     "types": [
+      "G1-094"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:big-feelings-and-stress",
@@ -415,7 +491,8 @@
      "id": "quand-l-emotion-est-trop-forte",
      "title": "Quand l'émotion est trop forte",
      "kind": "sibling",
-     "line": "EMC.CP.1.2 EV.CP.2.1"
+     "line": "EV.CP.2.1 EMC.CP.1.2",
+     "planDays": 1
     },
     {
      "point": "K:i-can",
@@ -425,15 +502,19 @@
      "id": "mes-reussites",
      "title": "Mes réussites, ce que je sais faire",
      "kind": "sibling",
-     "line": "EMC.CP.1.3 EMC.CP.1.4 EV.CP.1.5"
+     "line": "EMC.CP.1.4 EMC.CP.1.3 EV.CP.1.5",
+     "planDays": 1
     },
     {
-     "point": "1:clear-message",
-     "needs": "fr-social-29",
+     "point": "3:i-messages",
      "id": "le-message-clair",
      "title": "Le message clair",
-     "kind": "needs",
-     "line": "EV.CP.2.2 EMC.CP.1.2"
+     "kind": "made",
+     "line": "EV.CP.2.2 EMC.CP.1.2",
+     "types": [
+      "G1-095"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:make-friends-solve-conflicts",
@@ -443,89 +524,86 @@
      "id": "se-disputer-se-reconcilier",
      "title": "Se disputer, se réconcilier",
      "kind": "sibling",
-     "line": "EV.CP.2.3"
+     "line": "EV.CP.2.3",
+     "planDays": 1
     }
    ]
   },
   {
-   "id": "fr1-soc-quartier-et-chemin-de-l-ecole",
-   "slug": "quartier-trajet-securite-routiere-cp",
-   "title": "Autour de l'école : le quartier et le bon chemin",
+   "id": "fr1-soc-saisons-et-temps-qui-passe",
+   "slug": "saisons-outils-mesure-temps-cp",
+   "title": "Les saisons et les outils pour mesurer le temps",
    "grade": "1",
    "subject": "social",
-   "metaTitle": "Autour de l'école au CP : trajet, APER | Séquence",
-   "metaDescription": "Géographie CP : {L} leçons en {W} semaines pour relever les repères du quartier, décrire un trajet et choisir où traverser, première éducation à la route.",
+   "metaTitle": "Saisons et mesure du temps au CP | Séquence",
+   "metaDescription": "Se repérer dans le temps CP : {L} leçons en {W} semaines pour décrire les saisons, distinguer temps qui revient et temps qui passe, essayer sablier et montre.",
    "weeks": 3,
    "points": [
     {
-     "point": "1:explore-the-neighbourhood",
+     "point": "1:days-months-seasons~season-wheel",
      "types": [
-      "G1-778"
+      "G1-323"
      ],
-     "id": "la-promenade-dans-le-quartier",
-     "title": "La promenade dans le quartier : je relève ce que je vois",
-     "kind": "sibling",
-     "line": "HG.CP.G1.4"
-    },
-    {
-     "point": "1:our-town-places",
-     "types": [
-      "G1-959"
-     ],
-     "id": "les-lieux-de-la-commune",
-     "title": "Mairie, poste, stade : les lieux de la commune",
-     "kind": "sibling",
-     "line": "HG.CP.G1.4"
-    },
-    {
-     "point": "1:my-way-to-school-map",
-     "types": [
-      "G1-777"
-     ],
-     "id": "mon-trajet",
-     "title": "Mon trajet de la maison à l'école",
-     "kind": "sibling",
-     "line": "HG.CP.G1.9 EMC.CP.2.5"
-    },
-    {
-     "point": "1:map-key",
-     "types": [
-      "G1-529"
-     ],
-     "id": "je-decris-le-chemin",
-     "title": "Je décris le chemin : tout droit, à gauche, à droite",
+     "id": "la-roue-des-saisons",
+     "title": "La roue des saisons",
      "kind": "existing",
-     "line": "HG.CP.G1.9"
+     "line": "HG.CP.H1.3 HG.CP.H2.2",
+     "planDays": 1
     },
     {
-     "point": "K:road-safety",
+     "point": "1:seasons-where-i-live",
+     "id": "les-saisons-la-ou-je-vis",
+     "title": "Les saisons là où je vis : à Lille, à Saint-Denis de La Réunion",
+     "kind": "made",
+     "line": "HG.CP.H1.3 HG.CP.H1.1",
      "types": [
-      "G1-767"
+      "G1-089"
      ],
-     "id": "ou-traverser",
-     "title": "Où traverser ? Endroits sûrs, endroits dangereux",
+     "planDays": 2
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "id": "mon-ombre-dans-la-journee",
+     "title": "Mon ombre au fil de la journée",
      "kind": "sibling",
-     "line": "EMC.CP.2.5"
+     "line": "HG.CP.H1.1",
+     "planDays": 1
     },
     {
-     "point": "1:road-signs",
+     "point": "1:time-comes-back-time-goes-on",
+     "id": "la-roue-et-la-frise",
+     "title": "La roue et la frise : le temps qui revient, le temps qui passe",
+     "kind": "made",
+     "line": "HG.CP.H2.2 HG.CP.H3.2",
      "types": [
-      "G1-384"
+      "G1-090"
      ],
-     "id": "les-panneaux-du-pieton",
-     "title": "Les panneaux que je rencontre",
-     "kind": "existing",
-     "line": "EMC.CP.2.5"
+     "planDays": 1
     },
     {
-     "point": "1:be-seen-in-the-dark",
+     "point": "1:tools-that-measure-time",
+     "id": "sablier-pendule-montre-reveil",
+     "title": "Sablier, pendule, montre, réveil",
+     "kind": "made",
+     "line": "HG.CP.H2.7 HG.CP.H2.3",
      "types": [
-      "G1-758"
+      "G1-091"
      ],
-     "id": "etre-vu",
-     "title": "Être vu quand il fait sombre",
-     "kind": "sibling",
-     "line": "EMC.CP.2.5"
+     "planDays": 2
+    },
+    {
+     "point": "1:before-after-same-time",
+     "id": "avant-apres-en-meme-temps",
+     "title": "Avant, après, en même temps",
+     "kind": "made",
+     "line": "HG.CP.H3.1",
+     "types": [
+      "G1-092"
+     ],
+     "planDays": 1
     }
    ]
   },
@@ -547,23 +625,30 @@
      "id": "les-mots-justes-pour-mon-corps",
      "title": "Les mots justes pour mon corps",
      "kind": "sibling",
-     "line": "EV.CP.1.1 EMC.CP.3.1"
+     "line": "EV.CP.1.1 EV.CP.1.4 EMC.CP.3.3",
+     "planDays": 2
     },
     {
      "point": "1:bodies-of-girls-and-boys",
-     "needs": "fr-social-30",
      "id": "filles-et-garcons",
      "title": "Filles et garçons : points communs et différences",
-     "kind": "needs",
-     "line": "EV.CP.1.2"
+     "kind": "made",
+     "line": "EV.CP.1.2 EV.CP.1.1",
+     "types": [
+      "G1-096"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:my-privacy",
-     "needs": "fr-social-31",
      "id": "mon-intimite",
      "title": "Mon intimité : mon corps, mes pensées, mes écrits",
-     "kind": "needs",
-     "line": "EV.CP.1.3 EV.CP.1.4 EMC.CP.3.3"
+     "kind": "made",
+     "line": "EV.CP.1.3 EV.CP.1.4 EMC.CP.3.3",
+     "types": [
+      "G1-097"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:say-no-go-tell",
@@ -573,7 +658,8 @@
      "id": "dire-non-partir-en-parler",
      "title": "Dire non, partir, en parler",
      "kind": "sibling",
-     "line": "EMC.CP.3.1 EV.CP.1.4"
+     "line": "EMC.CP.3.1 EV.CP.1.4",
+     "planDays": 2
     }
    ]
   },
@@ -595,15 +681,19 @@
      "id": "plus-de-mer-ou-plus-de-terre",
      "title": "Plus de mer ou plus de terre ?",
      "kind": "sibling",
-     "line": "HG.CP.G2.1"
+     "line": "HG.CP.G2.1",
+     "planDays": 1
     },
     {
      "point": "1:from-globe-to-planisphere",
-     "needs": "fr-social-32",
      "id": "du-globe-au-planisphere",
      "title": "Du globe au planisphère",
-     "kind": "needs",
-     "line": "HG.CP.G2.2 HG.CP.G2.4 HG.CP.G2.6"
+     "kind": "made",
+     "line": "HG.CP.G2.2 HG.CP.G2.4 HG.CP.G2.6",
+     "types": [
+      "G1-098"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:continents",
@@ -613,7 +703,8 @@
      "id": "les-continents",
      "title": "Les continents",
      "kind": "existing",
-     "line": "HG.CP.G2.5"
+     "line": "HG.CP.G2.5",
+     "planDays": 2
     },
     {
      "point": "3:continents-oceans",
@@ -623,7 +714,8 @@
      "id": "continents-et-oceans",
      "title": "Continents et océans sur la carte",
      "kind": "existing",
-     "line": "HG.CP.G2.1 HG.CP.G2.5"
+     "line": "HG.CP.G2.5 HG.CP.G2.1",
+     "planDays": 2
     },
     {
      "point": "2:cardinal-directions",
@@ -633,23 +725,30 @@
      "id": "nord-sud-est-ouest",
      "title": "Nord, sud, est, ouest",
      "kind": "existing",
-     "line": "HG.CP.G2.4"
+     "line": "HG.CP.G1.7",
+     "planDays": 2
     },
     {
      "point": "1:find-france-on-the-map",
-     "needs": "fr-social-33",
      "id": "ou-est-la-france",
      "title": "Où est la France ? En Europe et outre-mer",
-     "kind": "needs",
-     "line": "HG.CP.G2.7"
+     "kind": "made",
+     "line": "HG.CP.G2.7",
+     "types": [
+      "G1-099"
+     ],
+     "planDays": 2
     },
     {
-     "point": "1:the-world-is-peopled",
-     "needs": "fr-social-34",
+     "point": "3:where-people-live",
      "id": "la-ou-vivent-beaucoup-d-humains",
      "title": "Là où vivent beaucoup d'êtres humains",
-     "kind": "needs",
-     "line": "HG.CP.G2.3 HG.CP.G2.8"
+     "kind": "made",
+     "line": "HG.CP.G2.3 HG.CP.G2.8",
+     "types": [
+      "G1-100"
+     ],
+     "planDays": 1
     }
    ]
   }
@@ -658,12 +757,12 @@
   "1": [
    "fr1-soc-devenir-eleve",
    "fr1-soc-ma-classe-mon-ecole",
-   "fr1-soc-jours-et-calendrier",
    "fr1-soc-droits-et-republique",
-   "fr1-soc-saisons-et-temps-qui-passe",
+   "fr1-soc-jours-et-calendrier",
+   "fr1-soc-quartier-et-chemin-de-l-ecole",
    "fr1-soc-ma-vie-ma-famille",
    "fr1-soc-emotions-et-confiance",
-   "fr1-soc-quartier-et-chemin-de-l-ecole",
+   "fr1-soc-saisons-et-temps-qui-passe",
    "fr1-soc-mon-corps-est-a-moi",
    "fr1-soc-le-monde"
   ]

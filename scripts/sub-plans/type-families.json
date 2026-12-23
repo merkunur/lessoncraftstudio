@@ -1456,6 +1456,12 @@
   "G2-001": {
    "family": "spelling-rules"
   },
+  "G2-023": {
+   "family": "science-sort"
+  },
+  "G2-036": {
+   "family": "science-match"
+  },
   "G2-051": {
    "family": "spelling-rules"
   },
@@ -2270,6 +2276,9 @@
   "G2-597": {
    "family": "science-sort"
   },
+  "G2-600": {
+   "family": "plants"
+  },
   "G2-601": {
    "family": "plants"
   },
@@ -2560,6 +2569,12 @@
   "G2-743": {
    "family": "science-sort"
   },
+  "G2-744": {
+   "family": "science-sequence"
+  },
+  "G2-745": {
+   "family": "science-sequence"
+  },
   "G2-746": {
    "family": "science-sort"
   },
@@ -2587,6 +2602,9 @@
   "G2-755": {
    "family": "science-sequence"
   },
+  "G2-757": {
+   "family": "science-match"
+  },
   "G2-768": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -2609,6 +2627,12 @@
   "G2-830": {
    "family": "family"
   },
+  "G2-832": {
+   "family": "family"
+  },
+  "G2-851": {
+   "family": "science-match"
+  },
   "G2-857": {
    "family": "habitats"
   },
@@ -2617,6 +2641,9 @@
   },
   "G2-873": {
    "family": "syllable-split"
+  },
+  "G2-886": {
+   "family": "maps"
   },
   "G2-887": {
    "family": "reading-comprehension",
@@ -2649,6 +2676,9 @@
   },
   "G2-912": {
    "family": "family"
+  },
+  "G2-917": {
+   "family": "calendar"
   },
   "G2-919": {
    "family": "write-the-word"
@@ -2689,12 +2719,24 @@
   "G3-004": {
    "family": "sentence-building"
   },
+  "G3-023": {
+   "family": "healthy-habits"
+  },
   "G3-033": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },
   "G3-034": {
    "family": "story-sequencing"
+  },
+  "G3-037": {
+   "family": "sorting-categories"
+  },
+  "G3-038": {
+   "family": "sorting-categories"
+  },
+  "G3-042": {
+   "family": "maps"
   },
   "G3-051": {
    "family": "phonological-awareness"
@@ -2781,6 +2823,92 @@
   "G3-117": {
    "family": "spelling-rules"
   },
+  "G3-118": {
+   "family": "science-sort"
+  },
+  "G3-119": {
+   "family": "animal-fact-file"
+  },
+  "G3-120": {
+   "family": "science-sort"
+  },
+  "G3-121": {
+   "family": "science-sort"
+  },
+  "G3-122": {
+   "family": "science-sort"
+  },
+  "G3-123": {
+   "family": "human-body"
+  },
+  "G3-124": {
+   "family": "measurement"
+  },
+  "G3-126": {
+   "family": "plants"
+  },
+  "G3-127": {
+   "family": "graphing-data"
+  },
+  "G3-128": {
+   "family": "animal-life-cycles"
+  },
+  "G3-130": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-131": {
+   "family": "science-sort"
+  },
+  "G3-132": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-133": {
+   "family": "maps"
+  },
+  "G3-134": {
+   "family": "maps"
+  },
+  "G3-135": {
+   "family": "science-sort"
+  },
+  "G3-136": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-137": {
+   "family": "science-match"
+  },
+  "G3-138": {
+   "family": "science-sort"
+  },
+  "G3-139": {
+   "family": "maps"
+  },
+  "G3-140": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-141": {
+   "family": "maps"
+  },
+  "G3-142": {
+   "family": "picture-sort"
+  },
+  "G3-145": {
+   "family": "science-sort"
+  },
+  "G3-146": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-147": {
+   "family": "science-match"
+  },
+  "G3-148": {
+   "family": "maps"
+  },
   "G3-173": {
    "family": "mental-math"
   },
@@ -2798,6 +2926,21 @@
   },
   "G3-201": {
    "family": "matching"
+  },
+  "G3-203": {
+   "family": "science-sort"
+  },
+  "G3-204": {
+   "family": "science-sequence"
+  },
+  "G3-210": {
+   "family": "logic-puzzles"
+  },
+  "G3-213": {
+   "family": "plants"
+  },
+  "G3-214": {
+   "family": "road-safety"
   },
   "G3-215": {
    "family": "science-match"
@@ -2822,6 +2965,9 @@
   },
   "G3-225": {
    "family": "science-sort"
+  },
+  "G3-227": {
+   "family": "graphing-data"
   },
   "G3-230": {
    "family": "science-match"
@@ -3154,11 +3300,41 @@
   "G3-410": {
    "family": "multiplication-tables"
   },
+  "G3-413": {
+   "family": "maps"
+  },
+  "G3-414": {
+   "family": "maps"
+  },
+  "G3-415": {
+   "family": "sorting-categories"
+  },
+  "G3-416": {
+   "family": "story-sequencing"
+  },
   "G3-417": {
    "family": "sorting-categories"
   },
+  "G3-418": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-419": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-421": {
+   "family": "graphing-data"
+  },
   "G3-422": {
    "family": "science-match"
+  },
+  "G3-428": {
+   "family": "science-sequence"
+  },
+  "G3-429": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-436": {
    "family": "spelling-rules"
@@ -3366,6 +3542,9 @@
   "G3-576": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-598": {
+   "family": "habitats"
   },
   "G3-600": {
    "family": "earth-and-space"
@@ -3756,6 +3935,12 @@
   "G3-784": {
    "family": "feelings"
   },
+  "G3-789": {
+   "family": "science-match"
+  },
+  "G3-803": {
+   "family": "healthy-habits"
+  },
   "G3-829": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3779,8 +3964,14 @@
   "G3-869": {
    "family": "plants"
   },
+  "G3-873": {
+   "family": "healthy-habits"
+  },
   "G3-882": {
    "family": "healthy-habits"
+  },
+  "G3-886": {
+   "family": "recycling"
   },
   "G3-893": {
    "family": "family"

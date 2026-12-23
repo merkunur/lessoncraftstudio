@@ -1,0 +1,250 @@
+{
+ "$comment": "French CE2, sciences and histoire-géographie-EMC (batch fr-units-world-3, 2026-12-22): the teaching points → the lines of the programmes in force in CE2 that the 22 units teach or prepare and that stood in none of the other authored files.",
+ "points": {
+  "2:water-is-liquid": {
+   "rows": [
+    {
+     "id": "ST.CE2.M5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-690 and the routine: a solid keeps its shape in the hand, a liquid takes the shape of the glass; sand is discussed. G2-690: sorts solids and liquids by what they do when they are poured."
+  },
+  "3:save-water": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-721 and the routine: looks for the places in the school where water runs for nothing and proposes a rule."
+  },
+  "2:habitats-adaptations": {
+   "rows": [
+    {
+     "id": "ST.CE2.V6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CE2.V7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-036 and the routine: compares flipper, webbed foot and fin and links the shape with the water, the air or the soil. G3-712: describes the layers of the forest and who lives in each."
+  },
+  "3:write-building-instructions": {
+   "rows": [
+    {
+     "id": "ST.CE2.O4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CE2.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-204 and the routine: takes a pen or a clothes peg apart and names each part. G3-204 and the routine: puts it together again from the written steps. G3-204: follows and writes the steps of an assembly."
+  },
+  "3:search-words": {
+   "rows": [
+    {
+     "id": "ST.CE2.O3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-130 and the routine: chooses the words that count, types them in a search engine for children and reads who speaks. G3-130 and the routine: asks who wrote the page before believing it."
+  },
+  "2:people-change-the-land": {
+   "rows": [
+    {
+     "id": "ST.CE2.V10",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-886 and the routine: says for each action what it does well and what it damages. G2-886: gives an opinion on an action that touches the environment of all."
+  },
+  "3:first-humans": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-230 and the routine: says what fire and stone tools made possible for the hunter-gatherers."
+  },
+  "2:who-does-what-in-town": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EMC.CE2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-757 and the routine: finds at the town hall the registry office, the school service and the green spaces. G2-757: says which service of the town to turn to."
+  },
+  "3:ways-to-decide": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-709 and the routine: elects the delegates by secret ballot and says that they speak for all."
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-789 and the routine: hears several opinions and looks for what suits the whole class."
+  },
+  "3:who-helps-in-society": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-238: links each service with what it protects: safety, health, school."
+  },
+  "3:nonprofits-civic-groups": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-898: says what people do together, without pay, for others."
+  },
+  "3:safe-bicycle": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-731 and the routine: checks a real bicycle with the list of what is compulsory."
+  },
+  "3:cycling-signs-and-rules": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-214 and the routine: reads the signs and rides the marked circuit in the yard."
+  },
+  "3:anticipate-traffic-dangers": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-732 and the routine: finds the hidden danger in each scene and says what one does before it happens."
+  },
+  "3:first-aid-small-injuries": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-887 and the routine: practises the first gestures and the call to 15 or 112."
+  },
+  "3:fire-escape-plan": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-607 and the routine: walks the way out with the class and says what to do when there is smoke."
+  },
+  "3:strengths-and-supports": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-802: finds what each one does well and who helps."
+  },
+  "3:parts-of-wellness": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-803: links moving, resting, eating and being with others with feeling well."
+  },
+  "3:boundaries": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-815 and the routine: when one hesitates, one waits and asks again: it is not a yes."
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-878 and the routine: changes one rule of a game so that everyone can play."
+  },
+  "3:respond-to-bullying": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-969 and the routine: practises what the witness can do and never does it alone."
+  },
+  "3:who-can-help": {
+   "rows": [
+    {
+     "id": "QM.2.A2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "G3-608: knows to whom one can speak when something is wrong."
+  },
+  "3:jobs-for-everyone": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-429 and the routine: finds in the photographs of trades women and men where one did not expect them."
+  },
+  "3:timeline-thousands-of-years": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "G3-232: places the first farmers before the birth of Christ on the frieze."
+  }
+ }
+}

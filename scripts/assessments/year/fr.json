@@ -3000,6 +3000,902 @@
    ]
   },
   {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluations-sciences-cp",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lesson": "1:joints-and-bones#articulations-et-os",
+     "n": 2,
+     "title": "Cou, coude, genou : les articulations et quelques os",
+     "type": "G1-065",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-nature-autour-de-l-ecole",
+     "lesson": "1:habitats-needs#qui-vit-ou",
+     "n": 6,
+     "title": "Qui vit où ? Les milieux de vie",
+     "type": "G1-202",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-vivant-ou-non",
+     "lesson": "K:living-nonliving#vivant-ou-non-vivant",
+     "n": 1,
+     "title": "Vivant ou non vivant ?",
+     "type": "K-201",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lesson": "2:thermometer-celsius#je-lis-le-thermometre",
+     "n": 1,
+     "title": "Je lis le thermomètre",
+     "type": "G2-902",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-eau-et-masses",
+     "lesson": "1:sink-float#flotte-ou-coule",
+     "n": 4,
+     "title": "Flotte ou coule ? Je prévois, je vérifie",
+     "type": "G1-399",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-objets-techniques",
+     "lesson": "K:what-things-are-for#un-besoin-un-objet",
+     "n": 6,
+     "title": "Un besoin, un objet : m’habiller, m’éclairer, me déplacer",
+     "type": "G1-078",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-nos-aliments",
+     "lesson": "1:food-groups#les-familles-d-aliments",
+     "n": 1,
+     "title": "Les familles d’aliments",
+     "type": "G1-207",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-printemps-semer",
+     "lesson": "1:life-cycles#de-la-graine-a-la-plante",
+     "n": 3,
+     "title": "De la graine à la plante : le cycle recommence",
+     "type": "G1-388",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-animaux",
+     "lesson": "1:life-cycles#que-se-passe-t-il-ensuite",
+     "n": 3,
+     "title": "De l’œuf à la poule, de la chenille au papillon : et ensuite ?",
+     "type": "G1-203",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-proteger-l-environnement",
+     "lesson": "2:save-water-energy#eau-lumiere-piles",
+     "n": 3,
+     "title": "L’eau, la lumière, les piles : j’économise",
+     "type": "G2-694",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluations-sciences-cp",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lesson": "1:healthy-habits#des-mains-et-des-dents-propres",
+     "n": 5,
+     "title": "Des mains propres, des dents propres",
+     "type": "G1-404",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-nature-autour-de-l-ecole",
+     "lesson": "1:tree-leaves-fruits#a-chaque-arbre-sa-feuille",
+     "n": 3,
+     "title": "À chaque arbre sa feuille et son fruit",
+     "type": "G1-764",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:terrarium-living-nonliving#dans-le-terrarium",
+       "n": 2,
+       "title": "Dans le terrarium des escargots",
+       "type": "G1-876"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste#les-champignons",
+       "n": 5,
+       "title": "Les champignons : je regarde, je ne goûte pas",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "1:habitats-needs#qui-vit-ou",
+       "n": 6,
+       "title": "Qui vit où ? Les milieux de vie",
+       "type": "G1-202"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-sci-nature-autour-de-l-ecole",
+     "lesson": "1:tree-parts#feuillu-ou-conifere",
+     "n": 4,
+     "title": "L’arbre : ses parties, feuillu ou conifère",
+     "type": "G1-754",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-vivant-ou-non",
+     "lesson": "K:living-nonliving#les-signes-de-la-vie",
+     "n": 2,
+     "title": "Naître, se nourrir, grandir : les signes de la vie",
+     "type": "G1-071",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lesson": "1:temperature-log#notre-releve-de-temperature",
+     "n": 2,
+     "title": "Notre relevé : dans la classe, dans la cour",
+     "type": "G1-073",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lesson": "1:weather#le-temps-qu-il-fait",
+     "n": 3,
+     "title": "Le temps qu’il fait, le temps qu’il fera",
+     "type": "G1-362",
+     "rank": null,
+     "ruled": "The words of the weather are used every morning from September on; the unit on water ends too late for January."
+    }
+   ],
+   "taughtBy": {
+    "half": 55.5,
+    "of": 111,
+    "units": [
+     {
+      "unit": "fr1-sci-corps-sante",
+      "lastDay": 13
+     },
+     {
+      "unit": "fr1-sci-nature-autour-de-l-ecole",
+      "lastDay": 28
+     },
+     {
+      "unit": "fr1-sci-vivant-ou-non",
+      "lastDay": 37
+     },
+     {
+      "unit": "fr1-sci-temperature",
+      "lastDay": 46
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lesson": "1:joints-and-bones#articulations-et-os",
+     "reason": "The end of the year asks the joints; one part on the body is enough in January."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluations-sciences-cp",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "K:joints-where-i-bend#ou-mon-corps-se-plie",
+     "n": 3,
+     "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+     "type": "K-001",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:body-in-motion#le-pantin-qui-bouge",
+       "n": 4,
+       "title": "Le pantin articulé : je cours, je saute, je m’assois",
+       "type": "K-003"
+      },
+      {
+       "lesson": "K:five-senses#mes-cinq-sens",
+       "n": 5,
+       "title": "Mes cinq sens",
+       "type": "K-355"
+      },
+      {
+       "lesson": "1:my-timeline#de-bebe-a-six-ans",
+       "n": 6,
+       "title": "De bébé à six ans : comme j’ai grandi !",
+       "type": "G1-756"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-automne-petites-betes",
+     "lesson": "K:autumn-finds-sort#promenade-d-automne",
+     "n": 1,
+     "title": "Promenade d’automne : feuille, graine ou fruit ?",
+     "type": "K-745",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:harvest-festival#ou-ca-pousse",
+       "n": 4,
+       "title": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre",
+       "type": "K-964"
+      },
+      {
+       "lesson": "K:garden-minibeasts#petites-betes-combien-de-pattes",
+       "n": 5,
+       "title": "Les petites bêtes : combien de pattes ?",
+       "type": "K-973"
+      },
+      {
+       "lesson": "K:animals-prepare-for-winter#se-preparer-pour-l-hiver",
+       "n": 6,
+       "title": "Les animaux se préparent pour l’hiver",
+       "type": "K-963"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-des-objets-pour-faire",
+     "lesson": "K:what-things-are-for#a-quoi-sert-cet-objet",
+     "n": 1,
+     "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?",
+     "type": "K-748",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:build-towers-bridges#tours-et-ponts",
+       "n": 2,
+       "title": "Tours et ponts : que ça tienne debout !",
+       "type": "K-749"
+      },
+      {
+       "lesson": "P:baking-steps#les-sables-dans-l-ordre",
+       "n": 4,
+       "title": "Les sablés : la recette dans l’ordre",
+       "type": "K-987"
+      },
+      {
+       "lesson": "K:electricity-detectives#les-detectives-de-l-electricite",
+       "n": 7,
+       "title": "Les détectives de l’électricité",
+       "type": "K-975"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-hiver-eau-et-glace",
+     "lesson": "K:seasons#s-habiller-en-hiver",
+     "n": 1,
+     "title": "Vêtements d’été, vêtements d’hiver",
+     "type": "K-207",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:snow-ice-melt#ou-la-glace-fond-elle",
+       "n": 2,
+       "title": "Où la glace fond-elle le plus vite ?",
+       "type": "K-747"
+      },
+      {
+       "lesson": "K:water-liquid-or-solid#eau-liquide-ou-glace",
+       "n": 3,
+       "title": "L’eau autour de moi : liquide ou solide ?",
+       "type": "K-041"
+      },
+      {
+       "lesson": "K:what-dissolves#sucre-sel-sable",
+       "n": 4,
+       "title": "Sucre, sel, sable, riz : qu’est-ce qui se dissout ?",
+       "type": "K-045"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "lesson": "K:hygiene-habits#je-me-lave-les-mains",
+     "n": 1,
+     "title": "Je me lave les mains : les gestes dans l’ordre",
+     "type": "K-382",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:germ-busters#stop-aux-microbes",
+       "n": 2,
+       "title": "Stop aux microbes : tousser dans son coude",
+       "type": "K-711"
+      },
+      {
+       "lesson": "K:foods-that-help-me-grow#gouter-de-tout",
+       "n": 4,
+       "title": "Goûter de tout pour bien grandir",
+       "type": "K-853"
+      },
+      {
+       "lesson": "K:sleep-play#dormir-jouer-se-reposer",
+       "n": 6,
+       "title": "Dormir, jouer, se reposer",
+       "type": "K-706"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-air-ombre-aimants",
+     "lesson": "K:air-is-there#l-air-est-la",
+     "n": 2,
+     "title": "L’air est là : le sac, la paille, le ballon",
+     "type": "K-051",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:flashlight-shadows#jeux-d-ombres",
+       "n": 3,
+       "title": "Jeux d’ombres avec une lampe de poche",
+       "type": "K-967"
+      },
+      {
+       "lesson": "K:see-through-or-not#transparent-ou-opaque",
+       "n": 4,
+       "title": "Je vois à travers ? Transparent ou opaque",
+       "type": "K-054"
+      },
+      {
+       "lesson": "K:magnets-push-and-pull#attire-par-l-aimant",
+       "n": 5,
+       "title": "Attiré par l’aimant ou non ?",
+       "type": "K-897"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-flotte-ou-coule",
+     "lesson": "K:sink-float#je-teste-dans-l-eau",
+     "n": 1,
+     "title": "Je teste : ce qui flotte, ce qui coule",
+     "type": "K-384",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:one-material-sinks-or-floats#tout-en-bois-tout-en-metal",
+       "n": 2,
+       "title": "Tout en bois, tout en métal : même matière, même résultat",
+       "type": "K-056"
+      },
+      {
+       "lesson": "K:boat-compare#le-bateau-qui-porte-le-plus",
+       "n": 4,
+       "title": "Quel bateau porte le plus de billes ?",
+       "type": "K-974"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-attention-danger",
+     "lesson": "K:sharp-and-dangerous-things#ca-pique-ca-coupe-ca-brule",
+     "n": 1,
+     "title": "Ça pique, ça coupe, ça brûle : j’appelle un adulte",
+     "type": "K-902",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:keep-away-from-harmful-things#produits-et-medicaments",
+       "n": 2,
+       "title": "Produits ménagers, médicaments : je n’y touche pas",
+       "type": "K-806"
+      },
+      {
+       "lesson": "K:safe-places-to-play#un-endroit-sur-pour-jouer",
+       "n": 3,
+       "title": "Un endroit sûr pour jouer",
+       "type": "K-804"
+      },
+      {
+       "lesson": "K:emergency-112#j-appelle-les-secours",
+       "n": 4,
+       "title": "J’appelle les secours : le 15, le 18, le 112",
+       "type": "K-970"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "frk-sci-jardin-de-la-classe",
+     "lesson": "K:plant-needs#de-quoi-la-plante-a-besoin",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "frk-sci-les-animaux",
+     "lesson": "1:animal-classes-coverings#poils-plumes-ecailles",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "frk-sci-proteger-la-nature",
+     "lesson": "K:recycling#le-tri-des-dechets",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluations-histoire-geographie-emc-cp",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lesson": "1:rights-and-duties-at-school#mes-droits-mes-devoirs",
+     "n": 3,
+     "title": "Mes droits, mes devoirs à l’école",
+     "type": "G1-081",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-ma-classe-mon-ecole",
+     "lesson": "K:birds-eye-view#le-plan-de-la-classe",
+     "n": 3,
+     "title": "Le plan de la classe",
+     "type": "G2-678",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-droits-et-republique",
+     "lesson": "K:rights-of-every-child#j-ai-des-droits",
+     "n": 4,
+     "title": "J’ai des droits, comme tous les enfants",
+     "type": "K-751",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-jours-et-calendrier",
+     "lesson": "1:days-months-seasons#les-douze-mois",
+     "n": 3,
+     "title": "Les douze mois de l’année",
+     "type": "G1-320",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+     "lesson": "1:our-town-places#les-lieux-de-la-commune",
+     "n": 5,
+     "title": "Mairie, poste, stade : les lieux de la commune",
+     "type": "G1-959",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-ma-vie-ma-famille",
+     "lesson": "1:family-generations#les-generations",
+     "n": 4,
+     "title": "Les générations et l’arbre généalogique",
+     "type": "G1-385",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-emotions-et-confiance",
+     "lesson": "K:feelings#six-emotions",
+     "n": 1,
+     "title": "Joie, tristesse, peur, colère, dégoût, surprise",
+     "type": "G1-094",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-saisons-et-temps-qui-passe",
+     "lesson": "1:days-months-seasons~season-wheel#la-roue-des-saisons",
+     "n": 1,
+     "title": "La roue des saisons",
+     "type": "G1-323",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-mon-corps-est-a-moi",
+     "lesson": "1:say-no-go-tell#dire-non-partir-en-parler",
+     "n": 4,
+     "title": "Dire non, partir, en parler",
+     "type": "G1-651",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-le-monde",
+     "lesson": "3:continents-oceans#continents-et-oceans",
+     "n": 4,
+     "title": "Continents et océans sur la carte",
+     "type": "G3-396",
+     "rank": null,
+     "placed": "The goal of the unit a CE1 class builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluations-histoire-geographie-emc-cp",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lesson": "1:rules-in-places#une-regle-pour-chaque-lieu",
+     "n": 1,
+     "title": "Classe, cour, cantine : une règle pour chaque lieu",
+     "type": "G1-653",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lesson": "K:school-helpers#les-adultes-de-l-ecole",
+     "n": 2,
+     "title": "Les adultes de l’école : qui fait quoi ?",
+     "type": "G1-082",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:rights-and-duties-at-school#mes-droits-mes-devoirs",
+       "n": 3,
+       "title": "Mes droits, mes devoirs à l’école",
+       "type": "G1-081"
+      },
+      {
+       "lesson": "1:good-citizen#je-rends-service",
+       "n": 4,
+       "title": "Je rends service à la classe",
+       "type": "G1-654"
+      },
+      {
+       "lesson": "K:keep-trying#je-me-trompe-j-essaie-encore",
+       "n": 5,
+       "title": "Je me trompe, j’essaie encore",
+       "type": "K-870"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-soc-ma-classe-mon-ecole",
+     "lesson": "K:birds-eye-view#de-face-de-cote-de-dessus",
+     "n": 2,
+     "title": "De face, de côté, de dessus",
+     "type": "K-783",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-droits-et-republique",
+     "lesson": "1:flag-and-national-symbols#bleu-blanc-rouge",
+     "n": 1,
+     "title": "Bleu, blanc, rouge : le drapeau français",
+     "type": "G1-028",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-jours-et-calendrier",
+     "lesson": "1:days-months-seasons#hier-aujourd-hui-demain",
+     "n": 2,
+     "title": "Hier, aujourd’hui, demain : les jours de la semaine",
+     "type": "G1-319",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+     "lesson": "1:be-seen-in-the-dark#etre-vu",
+     "n": 1,
+     "title": "Être vu quand il fait sombre",
+     "type": "G1-758",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 57,
+    "of": 114,
+    "units": [
+     {
+      "unit": "fr1-soc-devenir-eleve",
+      "lastDay": 11
+     },
+     {
+      "unit": "fr1-soc-ma-classe-mon-ecole",
+      "lastDay": 23
+     },
+     {
+      "unit": "fr1-soc-droits-et-republique",
+      "lastDay": 32
+     },
+     {
+      "unit": "fr1-soc-jours-et-calendrier",
+      "lastDay": 44
+     },
+     {
+      "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+      "lastDay": 55
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluations-histoire-geographie-emc-cp",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:class-rules#nos-regles-de-vie",
+     "n": 1,
+     "title": "Nos règles de vie",
+     "type": "K-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:school-helpers#qui-travaille-a-l-ecole",
+       "n": 2,
+       "title": "Qui travaille à l’école ?",
+       "type": "K-961"
+      },
+      {
+       "lesson": "K:places-on-the-school-map#les-lieux-de-l-ecole",
+       "n": 3,
+       "title": "Les lieux de l’école : qu’y fait-on ?",
+       "type": "K-981"
+      },
+      {
+       "lesson": "K:take-turns-share#chacun-son-tour",
+       "n": 4,
+       "title": "Chacun son tour, on partage",
+       "type": "K-713"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:day-night#le-jour-et-la-nuit",
+     "n": 1,
+     "title": "Le jour et la nuit",
+     "type": "K-208",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:my-day#ma-journee",
+       "n": 2,
+       "title": "Ma journée, du matin au soir",
+       "type": "K-886"
+      },
+      {
+       "lesson": "K:yesterday-today-tomorrow#hier-aujourd-hui-demain",
+       "n": 4,
+       "title": "Hier, aujourd’hui, demain",
+       "type": "K-072"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "lesson": "K:feelings-and-what-helps#nous-ne-ressentons-pas-pareil",
+     "n": 2,
+     "title": "Nous ne ressentons pas tous la même chose",
+     "type": "K-872",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:calm-down#retrouver-mon-calme",
+       "n": 3,
+       "title": "Retrouver mon calme et demander de l’aide",
+       "type": "K-708"
+      },
+      {
+       "lesson": "K:making-a-new-friend#aller-vers-l-autre",
+       "n": 4,
+       "title": "Aller vers l’autre : « Tu veux jouer ? »",
+       "type": "K-807"
+      },
+      {
+       "lesson": "K:kind-words#les-mots-qui-font-du-bien",
+       "n": 6,
+       "title": "Les mots qui font du bien, les mots qui blessent",
+       "type": "K-709"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "lesson": "K:my-left-my-right#ma-gauche-ma-droite",
+     "n": 1,
+     "title": "Ma gauche, ma droite",
+     "type": "K-089",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:birds-eye-view#le-plan-de-la-chambre",
+       "n": 3,
+       "title": "De la maquette au plan : la chambre vue de dessus",
+       "type": "K-794"
+      },
+      {
+       "lesson": "K:arrow-code-paths#le-parcours-flechu",
+       "n": 5,
+       "title": "Le parcours fléché",
+       "type": "K-958"
+      },
+      {
+       "lesson": "K:gym-course-on-paper#le-parcours-de-motricite",
+       "n": 6,
+       "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte",
+       "type": "K-090"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-l-annee-et-ses-saisons",
+     "lesson": "K:seasons#les-quatre-saisons",
+     "n": 1,
+     "title": "Les quatre saisons",
+     "type": "K-322",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:seasons#la-roue-des-saisons",
+       "n": 2,
+       "title": "La roue des saisons",
+       "type": "K-339"
+      },
+      {
+       "lesson": "K:weather-temperature#la-meteo-de-la-classe",
+       "n": 3,
+       "title": "La météo de la classe",
+       "type": "K-364"
+      },
+      {
+       "lesson": "K:school-year-frieze#la-frise-de-notre-annee",
+       "n": 5,
+       "title": "La frise de notre année : rentrée, galette, carnaval, fête",
+       "type": "K-092"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-avant-apres-longtemps",
+     "lesson": "K:already-done-when#ce-qui-etait-deja-fait",
+     "n": 2,
+     "title": "Avant de partir, il avait déjà…",
+     "type": "K-093",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:long-ago-today#autrefois-aujourd-hui",
+       "n": 4,
+       "title": "Autrefois et aujourd’hui",
+       "type": "K-716"
+      },
+      {
+       "lesson": "K:very-long-ago#il-y-a-tres-longtemps",
+       "n": 5,
+       "title": "Il y a très, très longtemps : dinosaure, château, grand-mère, moi",
+       "type": "K-095"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-familles-et-differences",
+     "lesson": "K:me-and-a-friend#toi-et-moi",
+     "n": 3,
+     "title": "Toi et moi : pareils et différents",
+     "type": "K-887",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:things-for-everyone#filles-et-garcons",
+       "n": 4,
+       "title": "Filles et garçons : ce qui est pareil, ce qui est différent",
+       "type": "K-103"
+      },
+      {
+       "lesson": "K:everyone-learns-their-way#chacun-sa-facon",
+       "n": 5,
+       "title": "Chacun sa façon d’apprendre",
+       "type": "K-852"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-autour-de-l-ecole",
+     "lesson": "K:neighborhood-map#le-plan-du-quartier",
+     "n": 1,
+     "title": "Le plan du quartier",
+     "type": "K-723",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:homes-near-school#maison-immeuble-ferme",
+       "n": 2,
+       "title": "Maison, immeuble, ferme : où habite-t-on ?",
+       "type": "K-292"
+      },
+      {
+       "lesson": "K:school-way-practice#sur-le-chemin-de-l-ecole",
+       "n": 5,
+       "title": "Sur le chemin de l’école : où traverser ?",
+       "type": "K-977"
+      },
+      {
+       "lesson": "K:safety-gear#casque-ceinture-rehausseur",
+       "n": 6,
+       "title": "Casque, ceinture, rehausseur",
+       "type": "K-803"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "frk-soc-je-me-protege-je-coopere",
+     "lesson": "K:space-bubble#ma-bulle",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "frk-soc-la-terre-de-loin",
+     "lesson": "K:land-and-water#la-terre-et-la-mer",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ]
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -4084,6 +4980,712 @@
      "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
      "lesson": "1:letter-sound-intro#son-on",
      "reason": "The sound « on » is learnt early in CP; two later sounds are asked."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluations-sciences-ce1",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lesson": "2:milk-teeth-and-adult-teeth#dents-de-lait-dents-definitives",
+     "n": 3,
+     "title": "Dents de lait, dents définitives",
+     "type": "G2-064",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-l-air-existe",
+     "lesson": "2:pour-and-squeeze-air#transvaser-l-air",
+     "n": 2,
+     "title": "Transvaser l’air, le comprimer dans une seringue",
+     "type": "G2-070",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lesson": "1:migrating-birds#partir-ou-rester",
+     "n": 4,
+     "title": "Partir ou rester ? L’hirondelle et le rouge-gorge",
+     "type": "G1-952",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-agir-pour-la-nature",
+     "lesson": "2:avoid-waste#un-gouter-sans-dechets",
+     "n": 4,
+     "title": "Un goûter sans déchets : je choisis, je compte",
+     "type": "G2-693",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-glace-et-eau",
+     "lesson": "2:melt-freeze-back#fondre-puis-geler",
+     "n": 2,
+     "title": "Fondre, puis geler : la fusion et la solidification",
+     "type": "G2-596",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-circuit-electrique",
+     "lesson": "3:electric-circuit#l-ampoule-s-allume-t-elle",
+     "n": 3,
+     "title": "L’ampoule s’allume-t-elle ? Circuit ouvert, circuit fermé",
+     "type": "G3-723",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-objets-et-robot",
+     "lesson": "2:best-material#le-bon-materiau",
+     "n": 2,
+     "title": "Le bon matériau pour le bon objet : est-ce imperméable ?",
+     "type": "G2-585",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-les-plantes",
+     "lesson": "2:plant-parts#le-role-de-chaque-partie",
+     "n": 3,
+     "title": "Racine, tige, feuille : à quoi sert chaque partie ?",
+     "type": "G2-364",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-regimes-relations-sens",
+     "lesson": "2:relations-between-living-things#manger-s-abriter-se-proteger-voyager",
+     "n": 5,
+     "title": "Manger, s’abriter, se protéger, voyager : qui a besoin de qui ?",
+     "type": "G2-068",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-bien-manger-se-concentrer",
+     "lesson": "2:nutrients-and-healthier-choices#ce-que-les-aliments-apportent",
+     "n": 2,
+     "title": "Énergie, eau, minéraux : ce que les aliments apportent",
+     "type": "G2-803",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluations-sciences-ce1",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lesson": "1:healthy-habits#bien-brosser-ses-dents",
+     "n": 5,
+     "title": "Bien se brosser les dents : toutes les faces, deux fois par jour",
+     "type": "G1-752",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lesson": "K:seasons#les-animaux-en-hiver",
+     "n": 6,
+     "title": "Dormir, hiberner, chercher : les animaux en hiver",
+     "type": "G1-753",
+     "rank": null,
+     "ruled": "The sixth part: a skill used again all spring."
+    },
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lesson": "2:small-animals-in-the-grass#les-petites-betes-de-l-herbe",
+     "n": 2,
+     "title": "Petites bêtes de l’herbe : combien de pattes ?",
+     "type": "G2-743",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-l-air-existe",
+     "lesson": "2:wind-is-moving-air#la-girouette",
+     "n": 3,
+     "title": "La girouette : d’où vient le vent ?",
+     "type": "G2-071",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-agir-pour-la-nature",
+     "lesson": "2:materials#l-intrus-du-tri",
+     "n": 3,
+     "title": "Verre, métal, carton, plastique : l’intrus du tri",
+     "type": "G2-348",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-glace-et-eau",
+     "lesson": "2:freeze-and-weigh#meme-masse-plus-de-place",
+     "n": 3,
+     "title": "L’eau qui gèle : la même masse, plus de place",
+     "type": "G2-069",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 59.5,
+    "of": 119,
+    "units": [
+     {
+      "unit": "fr2-sci-grandir-et-dents",
+      "lastDay": 10
+     },
+     {
+      "unit": "fr2-sci-l-air-existe",
+      "lastDay": 20
+     },
+     {
+      "unit": "fr2-sci-nature-au-fil-des-saisons",
+      "lastDay": 36
+     },
+     {
+      "unit": "fr2-sci-agir-pour-la-nature",
+      "lastDay": 46
+     },
+     {
+      "unit": "fr2-sci-glace-et-eau",
+      "lastDay": 56
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lesson": "2:chart-words-and-own-questions#les-pointures-de-la-classe",
+     "reason": "Two parts on this unit are too many in January; the sixth part goes to a unit with longer lessons."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluations-sciences-ce1",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lesson": "1:body-parts#les-parties-du-corps",
+     "n": 1,
+     "title": "Les parties du corps, de la tête aux orteils",
+     "type": "G1-356",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:joints-and-bones#articulations-et-os",
+       "n": 2,
+       "title": "Cou, coude, genou : les articulations et quelques os",
+       "type": "G1-065"
+      },
+      {
+       "lesson": "1:bend-or-turn#plier-ou-tourner",
+       "n": 3,
+       "title": "Plier ou tourner : deux façons de bouger",
+       "type": "G1-066"
+      },
+      {
+       "lesson": "1:daily-rhythm#le-rythme-de-ma-journee",
+       "n": 4,
+       "title": "Le rythme de ma journée : bouger, réfléchir, manger, me reposer, dormir",
+       "type": "G1-067"
+      },
+      {
+       "lesson": "1:healthy-habits#des-mains-et-des-dents-propres",
+       "n": 5,
+       "title": "Des mains propres, des dents propres",
+       "type": "G1-404"
+      },
+      {
+       "lesson": "1:media-in-my-day#les-ecrans-dans-ma-journee",
+       "n": 6,
+       "title": "Les écrans dans ma journée : lire, écouter, regarder",
+       "type": "G1-958"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-sci-nature-autour-de-l-ecole",
+     "lesson": "1:terrarium-living-nonliving#dans-le-terrarium",
+     "n": 2,
+     "title": "Dans le terrarium des escargots",
+     "type": "G1-876",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tree-leaves-fruits#a-chaque-arbre-sa-feuille",
+       "n": 3,
+       "title": "À chaque arbre sa feuille et son fruit",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:tree-parts#feuillu-ou-conifere",
+       "n": 4,
+       "title": "L’arbre : ses parties, feuillu ou conifère",
+       "type": "G1-754"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste#les-champignons",
+       "n": 5,
+       "title": "Les champignons : je regarde, je ne goûte pas",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "1:habitats-needs#qui-vit-ou",
+       "n": 6,
+       "title": "Qui vit où ? Les milieux de vie",
+       "type": "G1-202"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-sci-eau-et-masses",
+     "lesson": "2:water-on-earth#pluie-neige-glace-riviere",
+     "n": 1,
+     "title": "Pluie, neige, banquise, rivière : eau liquide ou eau solide ?",
+     "type": "G1-074",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:heavy-light#gros-et-leger-petit-et-lourd",
+       "n": 2,
+       "title": "Gros et léger, petit et lourd",
+       "type": "G1-075"
+      },
+      {
+       "lesson": "1:compare-weights#la-balance-penche",
+       "n": 3,
+       "title": "La balance penche : du plus léger au plus lourd",
+       "type": "G1-911"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-sci-vivant-ou-non",
+     "lesson": "1:animal-products#ce-que-donnent-les-animaux",
+     "n": 4,
+     "title": "Lait, œuf, laine, miel : de quel animal ?",
+     "type": "G1-751",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lesson": "1:weather-through-the-seasons#le-temps-au-fil-de-l-annee",
+     "n": 4,
+     "title": "Le temps au fil de l’année",
+     "type": "G1-162",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-objets-techniques",
+     "lesson": "1:materials-recycling#de-quelle-matiere",
+     "n": 3,
+     "title": "De quelle matière est chaque objet ?",
+     "type": "G1-364",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-nos-aliments",
+     "lesson": "K:fruit-vegetable#le-calendrier-des-recoltes",
+     "n": 3,
+     "title": "Fraise, courgette, poireau : en quelle saison ?",
+     "type": "G1-763",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-printemps-semer",
+     "lesson": "1:spring-flowers#les-premieres-fleurs",
+     "n": 1,
+     "title": "Les premières fleurs du printemps",
+     "type": "G1-765",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sow-and-plant#semer-au-jardin-de-l-ecole",
+       "n": 2,
+       "title": "Semer au jardin de l’école : outils et étapes",
+       "type": "G1-955"
+      },
+      {
+       "lesson": "1:life-cycles#de-la-graine-a-la-plante",
+       "n": 3,
+       "title": "De la graine à la plante : le cycle recommence",
+       "type": "G1-388"
+      },
+      {
+       "lesson": "1:seedlings-and-parent#jeune-plante-plante-adulte",
+       "n": 4,
+       "title": "Jeune plante, plante adulte",
+       "type": "G1-641"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "fr1-sci-animaux",
+     "lesson": "1:animal-classes-coverings#je-range-les-animaux",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-sci-proteger-l-environnement",
+     "lesson": "2:places-change#ce-que-les-humains-changent",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluations-histoire-geographie-emc-ce1",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lesson": "2:reading-feelings-clues#lire-les-emotions-des-autres",
+     "n": 3,
+     "title": "Lire les émotions des autres : visage, corps, voix",
+     "type": "G2-809",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lesson": "3:timeline-decades#annee-decennie-siecle-millenaire",
+     "n": 3,
+     "title": "Année, décennie, siècle, millénaire : mesurer le temps long",
+     "type": "G3-893",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-egaux-et-amis",
+     "lesson": "2:equal-worth#tous-egaux",
+     "n": 3,
+     "title": "Différents et égaux : que faire devant une injustice ?",
+     "type": "G2-748",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-symboles-de-la-republique",
+     "lesson": "2:liberty-equality-fraternity#liberte-egalite-fraternite",
+     "n": 3,
+     "title": "Liberté, Égalité, Fraternité : trois mots, des exemples",
+     "type": "G2-084",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-traces-du-passe",
+     "lesson": "2:dig-layer-by-layer#la-fouille",
+     "n": 3,
+     "title": "La fouille : plus c’est profond, plus c’est ancien",
+     "type": "G2-092",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-1",
+     "lesson": "2:five-periods-of-history#les-cinq-periodes",
+     "n": 1,
+     "title": "Les cinq grandes périodes de l’histoire sur la frise",
+     "type": "G2-088",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-2",
+     "lesson": "3:inventions#l-ecriture-l-imprimerie-le-train",
+     "n": 4,
+     "title": "L’écriture, l’imprimerie, le train : ranger les inventions",
+     "type": "G3-736",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-reperer-le-danger",
+     "lesson": "2:emergency-call#donner-l-alerte",
+     "n": 2,
+     "title": "15, 17, 18, 112, 114 : donner l’alerte",
+     "type": "G2-686",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-ville-et-campagne",
+     "lesson": "2:cardinal-directions#avec-la-rose-des-vents",
+     "n": 3,
+     "title": "Se repérer avec la rose des vents : nord, sud, est, ouest",
+     "type": "G2-371",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-climats-et-vegetation",
+     "lesson": "3:climates-of-the-world#les-trois-zones",
+     "n": 2,
+     "title": "Zone tropicale, tempérée ou froide : les climats du monde",
+     "type": "G3-865",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-reliefs-et-fleuves",
+     "lesson": "2:river-or-tributary#fleuve-ou-riviere",
+     "n": 3,
+     "title": "Fleuve ou rivière ? De la source à la mer",
+     "type": "G2-096",
+     "rank": null,
+     "placed": "The goal of the unit a CE2 class builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluations-histoire-geographie-emc-ce1",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lesson": "2:class-agreement#la-charte-de-la-classe",
+     "n": 2,
+     "title": "La charte de la classe : nos droits, nos devoirs",
+     "type": "G2-614",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lesson": "2:past-present-future#hier-autrefois-il-y-a-longtemps",
+     "n": 1,
+     "title": "Hier, autrefois, il y a très longtemps : passé proche ou lointain",
+     "type": "G2-911",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lesson": "2:make-a-timeline#lire-une-frise",
+     "n": 4,
+     "title": "Lire et compléter une frise chronologique",
+     "type": "G2-912",
+     "rank": null,
+     "ruled": "The sixth part: a skill used again all spring."
+    },
+    {
+     "unit": "fr2-soc-egaux-et-amis",
+     "lesson": "2:reporting-or-tattling#moquerie-ou-harcelement",
+     "n": 2,
+     "title": "Moquerie ou harcèlement ? En parler, ce n’est pas rapporter",
+     "type": "G2-817",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-symboles-de-la-republique",
+     "lesson": "1:flag-and-national-symbols#marianne-drapeau-devise-14-juillet",
+     "n": 1,
+     "title": "Marianne, le drapeau, la devise, le 14 juillet : les symboles de la République",
+     "type": "G2-083",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-traces-du-passe",
+     "lesson": "3:primary-secondary#objet-ecrit-image-monument",
+     "n": 1,
+     "title": "Objet, écrit, image, monument : quelle trace du passé ?",
+     "type": "G3-735",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 60,
+    "of": 120,
+    "units": [
+     {
+      "unit": "fr2-soc-respecter-les-autres",
+      "lastDay": 10
+     },
+     {
+      "unit": "fr2-soc-passe-proche-passe-lointain",
+      "lastDay": 21
+     },
+     {
+      "unit": "fr2-soc-egaux-et-amis",
+      "lastDay": 34
+     },
+     {
+      "unit": "fr2-soc-symboles-de-la-republique",
+      "lastDay": 44
+     },
+     {
+      "unit": "fr2-soc-traces-du-passe",
+      "lastDay": 56
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lesson": "2:class-agreement#la-charte-de-la-classe",
+     "reason": "Two parts on this unit are too many in January; the sixth part goes to a unit with longer lessons."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluations-histoire-geographie-emc-ce1",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lesson": "1:good-citizen#je-rends-service",
+     "n": 4,
+     "title": "Je rends service à la classe",
+     "type": "G1-654",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-ma-classe-mon-ecole",
+     "lesson": "1:where-in-the-classroom#ou-est-ce-dans-la-classe",
+     "n": 1,
+     "title": "Où est-ce dans la classe ? À gauche, à droite, au fond",
+     "type": "G1-852",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:birds-eye-view#de-face-de-cote-de-dessus",
+       "n": 2,
+       "title": "De face, de côté, de dessus",
+       "type": "K-783"
+      },
+      {
+       "lesson": "K:birds-eye-view#le-plan-de-la-classe",
+       "n": 3,
+       "title": "Le plan de la classe",
+       "type": "G2-678"
+      },
+      {
+       "lesson": "1:compare-two-classroom-plans#deux-classes-deux-plans",
+       "n": 4,
+       "title": "Deux classes, deux plans : je compare",
+       "type": "G1-083"
+      },
+      {
+       "lesson": "K:places-on-the-school-map#les-lieux-de-l-ecole-sur-le-plan",
+       "n": 5,
+       "title": "Les lieux de l’école sur le plan",
+       "type": "G1-084"
+      }
+     ]
+    },
+    {
+     "unit": "fr1-soc-droits-et-republique",
+     "lesson": "1:remembrance-days#le-11-novembre-le-14-juillet",
+     "n": 3,
+     "title": "Le 11 novembre, le 14 juillet : se souvenir, faire la fête",
+     "type": "G1-088",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-jours-et-calendrier",
+     "lesson": "2:calendar#je-lis-le-calendrier",
+     "n": 4,
+     "title": "Je lis le calendrier du mois",
+     "type": "G2-296",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+     "lesson": "1:my-way-to-school-map#mon-trajet",
+     "n": 6,
+     "title": "Mon trajet de la maison à l’école",
+     "type": "G1-777",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-ma-vie-ma-famille",
+     "lesson": "1:my-timeline#la-frise-de-ma-vie",
+     "n": 2,
+     "title": "La frise de ma vie, de ma naissance au CP",
+     "type": "G1-802",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-emotions-et-confiance",
+     "lesson": "1:make-friends-solve-conflicts#se-disputer-se-reconcilier",
+     "n": 5,
+     "title": "Se disputer, se réconcilier",
+     "type": "G1-836",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-saisons-et-temps-qui-passe",
+     "lesson": "1:tools-that-measure-time#sablier-pendule-montre-reveil",
+     "n": 5,
+     "title": "Sablier, pendule, montre, réveil",
+     "type": "G1-091",
+     "rank": null,
+     "placed": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "fr1-soc-mon-corps-est-a-moi",
+     "lesson": "1:my-body-belongs-to-me#les-mots-justes-pour-mon-corps",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fr1-soc-le-monde",
+     "lesson": "1:from-globe-to-planisphere#du-globe-au-planisphere",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     }
    ]
   },
@@ -5187,6 +6789,850 @@
      "reason": "A first text written by hand in September says more than a card about linking words."
     }
    ]
+  },
+  {
+   "id": "year-3-science-end",
+   "grade": "3",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluations-sciences-ce2",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lesson": "3:water-pollution#dans-l-evier-ou-a-la-dechetterie",
+     "n": 3,
+     "title": "Dans l’évier ou à la déchetterie ?",
+     "type": "G3-886",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-classer-le-vivant",
+     "lesson": "3:sort-by-what-they-have#qui-a-quoi",
+     "n": 2,
+     "title": "Qui a quoi ? Des boîtes dans des boîtes",
+     "type": "G3-120",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-solides-liquides-eau",
+     "lesson": "3:changes-of-state#glace-eau-vapeur",
+     "n": 3,
+     "title": "Glace, eau, vapeur : quatre mots pour changer d’état",
+     "type": "G3-719",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-mesurer-et-experimenter",
+     "lesson": "3:same-volume-new-shape#meme-volume-autre-forme",
+     "n": 1,
+     "title": "Même volume, autre forme",
+     "type": "G3-124",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-bouger",
+     "lesson": "3:skeleton-muscles#les-os-et-les-muscles",
+     "n": 3,
+     "title": "Les os et les muscles : ce qui tient, ce qui tire",
+     "type": "G3-215",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-corps-cerveau-bien-etre",
+     "lesson": "3:sleep-screens-play#sommeil-ecrans-sport",
+     "n": 3,
+     "title": "Sommeil, écrans, sport : lire une soirée sur une frise",
+     "type": "G3-604",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-objets-demonter-programmer",
+     "lesson": "3:levers-spin-and-gears#leviers-et-engrenages",
+     "n": 3,
+     "title": "Leviers et engrenages : soulever, faire tourner",
+     "type": "G3-203",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-numerique",
+     "lesson": "3:computer-in-out-store#les-elements-de-l-ordinateur",
+     "n": 1,
+     "title": "Les éléments de l’ordinateur : entrer, traiter, garder, sortir",
+     "type": "G3-221",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-naitre-grandir",
+     "lesson": "3:from-seed-to-fruit#de-la-graine-au-fruit",
+     "n": 2,
+     "title": "De la graine au fruit, et du fruit à la graine",
+     "type": "G3-126",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-milieux-et-chaines",
+     "lesson": "2:food-chains#la-chaine-alimentaire",
+     "n": 3,
+     "title": "Qui mange qui ? La chaîne alimentaire",
+     "type": "G2-698",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-middle",
+   "grade": "3",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluations-sciences-ce2",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lesson": "2:people-change-the-land#effets-positifs-effets-negatifs",
+     "n": 2,
+     "title": "Une haie, une route, un lampadaire : effets positifs, effets négatifs",
+     "type": "G2-886",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lesson": "3:weigh-food-waste#le-gaspillage-a-la-cantine",
+     "n": 4,
+     "title": "Le gaspillage à la cantine : peser pour savoir",
+     "type": "G3-227",
+     "rank": null,
+     "ruled": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-classer-le-vivant",
+     "lesson": "3:identify-meadow-plants#une-cle-pour-trouver-la-plante",
+     "n": 3,
+     "title": "Une clé pour trouver le nom de la plante",
+     "type": "G3-213",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-solides-liquides-eau",
+     "lesson": "2:water-is-liquid#solide-ou-liquide",
+     "n": 1,
+     "title": "Solide ou liquide ? Deux questions suffisent",
+     "type": "G2-690",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-mesurer-et-experimenter",
+     "lesson": "3:build-an-hourglass#fabriquer-un-sablier",
+     "n": 3,
+     "title": "Fabriquer un sablier et mesurer une durée",
+     "type": "G3-125",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-bouger",
+     "lesson": "3:organs-that-move-animals#aile-patte-nageoire",
+     "n": 1,
+     "title": "Aile, patte, nageoire : sur quoi s’appuie-t-il ?",
+     "type": "G3-122",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 60,
+    "of": 120,
+    "units": [
+     {
+      "unit": "fr3-sci-agir-environnement",
+      "lastDay": 10
+     },
+     {
+      "unit": "fr3-sci-classer-le-vivant",
+      "lastDay": 23
+     },
+     {
+      "unit": "fr3-sci-solides-liquides-eau",
+      "lastDay": 36
+     },
+     {
+      "unit": "fr3-sci-mesurer-et-experimenter",
+      "lastDay": 46
+     },
+     {
+      "unit": "fr3-sci-bouger",
+      "lastDay": 59
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lesson": "3:water-pollution#dans-l-evier-ou-a-la-dechetterie",
+     "reason": "June asks this one."
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-beginning",
+   "grade": "3",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluations-sciences-ce2",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lesson": "2:measure-my-growth#ma-taille-mon-pied-ma-main",
+     "n": 1,
+     "title": "Ma taille, mon pied, ma main : je mesure, je compare avec moi-même",
+     "type": "G2-063",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:chart-words-and-own-questions#les-pointures-de-la-classe",
+       "n": 2,
+       "title": "Les pointures de la classe : du 28 au 35, tous différents",
+       "type": "G2-940"
+      },
+      {
+       "lesson": "2:milk-teeth-and-adult-teeth#dents-de-lait-dents-definitives",
+       "n": 3,
+       "title": "Dents de lait, dents définitives",
+       "type": "G2-064"
+      },
+      {
+       "lesson": "2:inside-a-tooth#a-l-interieur-d-une-dent",
+       "n": 4,
+       "title": "À l’intérieur d’une dent : émail, pulpe, racine",
+       "type": "G2-065"
+      },
+      {
+       "lesson": "1:healthy-habits#bien-brosser-ses-dents",
+       "n": 5,
+       "title": "Bien se brosser les dents : toutes les faces, deux fois par jour",
+       "type": "G1-752"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-sci-l-air-existe",
+     "lesson": "2:clean-air#l-air-que-je-respire",
+     "n": 4,
+     "title": "L’air que je respire : propre ou pollué ?",
+     "type": "G2-900",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lesson": "1:same-spot-four-seasons#notre-releve-des-saisons",
+     "n": 1,
+     "title": "Notre relevé : qui vit ici à chaque saison ?",
+     "type": "G1-011",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:small-animals-in-the-grass#les-petites-betes-de-l-herbe",
+       "n": 2,
+       "title": "Petites bêtes de l’herbe : combien de pattes ?",
+       "type": "G2-743"
+      },
+      {
+       "lesson": "2:woodlouse-choice#sec-ou-humide",
+       "n": 3,
+       "title": "Sec ou humide ? Le choix du cloporte",
+       "type": "G2-066"
+      },
+      {
+       "lesson": "1:migrating-birds#partir-ou-rester",
+       "n": 4,
+       "title": "Partir ou rester ? L’hirondelle et le rouge-gorge",
+       "type": "G1-952"
+      },
+      {
+       "lesson": "1:animal-tracks#qui-est-passe-par-la",
+       "n": 5,
+       "title": "Qui est passé par là ? Traces et indices d’animaux",
+       "type": "G1-772"
+      },
+      {
+       "lesson": "K:seasons#les-animaux-en-hiver",
+       "n": 6,
+       "title": "Dormir, hiberner, chercher : les animaux en hiver",
+       "type": "G1-753"
+      },
+      {
+       "lesson": "1:winter-birds#a-la-mangeoire",
+       "n": 7,
+       "title": "À la mangeoire : reconnaître et compter les oiseaux",
+       "type": "G1-957"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-sci-agir-pour-la-nature",
+     "lesson": "2:service-to-community#notre-action-pour-la-nature",
+     "n": 2,
+     "title": "Notre action pour la nature : nichoir, haie ou fleurs ?",
+     "type": "G2-823",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:materials#l-intrus-du-tri",
+       "n": 3,
+       "title": "Verre, métal, carton, plastique : l’intrus du tri",
+       "type": "G2-348"
+      },
+      {
+       "lesson": "2:avoid-waste#un-gouter-sans-dechets",
+       "n": 4,
+       "title": "Un goûter sans déchets : je choisis, je compte",
+       "type": "G2-693"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-sci-glace-et-eau",
+     "lesson": "2:ice-melt-fastest#ou-le-glacon-fond-il",
+     "n": 1,
+     "title": "Où le glaçon fond-il le plus vite ? Je mesure le temps",
+     "type": "G2-595",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:melt-freeze-back#fondre-puis-geler",
+       "n": 2,
+       "title": "Fondre, puis geler : la fusion et la solidification",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:freeze-and-weigh#meme-masse-plus-de-place",
+       "n": 3,
+       "title": "L’eau qui gèle : la même masse, plus de place",
+       "type": "G2-069"
+      },
+      {
+       "lesson": "2:changes-cannot-undo#revenir-en-arriere",
+       "n": 4,
+       "title": "Retour en arrière ? Le beurre, l’œuf, le pain",
+       "type": "G2-597"
+      },
+      {
+       "lesson": "2:dissolving#qui-se-dissout",
+       "n": 5,
+       "title": "Sucre, sel, sable, huile : qui se dissout dans l’eau ?",
+       "type": "G2-691"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-sci-circuit-electrique",
+     "lesson": "2:with-or-without-electricity#avec-ou-sans-electricite",
+     "n": 1,
+     "title": "Avec ou sans électricité : qu’est-ce que ça change ?",
+     "type": "G2-072",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:battery-or-socket#pile-ou-prise",
+       "n": 2,
+       "title": "Pile, batterie ou prise de courant ?",
+       "type": "G2-073"
+      },
+      {
+       "lesson": "3:electric-circuit#l-ampoule-s-allume-t-elle",
+       "n": 3,
+       "title": "L’ampoule s’allume-t-elle ? Circuit ouvert, circuit fermé",
+       "type": "G3-723"
+      },
+      {
+       "lesson": "2:conductor-or-insulator#conducteur-ou-isolant",
+       "n": 4,
+       "title": "Conducteur ou isolant ? Je teste",
+       "type": "G2-074"
+      },
+      {
+       "lesson": "3:electricity-safety#les-dangers-de-l-electricite",
+       "n": 6,
+       "title": "Les dangers de l’électricité à la maison",
+       "type": "G3-724"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-sci-objets-et-robot",
+     "lesson": "2:tool-safety#bien-utiliser-les-outils",
+     "n": 3,
+     "title": "Bien utiliser les outils, sans se blesser",
+     "type": "G2-699",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-sci-les-plantes",
+     "lesson": "2:plants-light-water#avec-ou-sans-lumiere",
+     "n": 1,
+     "title": "Quatre pots, une expérience : l’eau et la lumière",
+     "type": "G2-903",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plant-parts#le-role-de-chaque-partie",
+       "n": 3,
+       "title": "Racine, tige, feuille : à quoi sert chaque partie ?",
+       "type": "G2-364"
+      },
+      {
+       "lesson": "2:plant-parts#les-parties-que-l-on-mange",
+       "n": 4,
+       "title": "Racine, tige, feuille, fleur, fruit ou graine : que mange-t-on ?",
+       "type": "G2-363"
+      },
+      {
+       "lesson": "2:meadow-plants#les-plantes-du-chemin",
+       "n": 5,
+       "title": "Pissenlit, trèfle, coquelicot : les plantes du chemin",
+       "type": "G2-696"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fr2-sci-regimes-relations-sens",
+     "lesson": "1:habitats-needs#herbivore-carnivore-omnivore",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-sci-bien-manger-se-concentrer",
+     "lesson": "2:my-attention#garder-mon-attention",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-end",
+   "grade": "3",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluations-histoire-geographie-emc-ce2",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "fr3-soc-president-maire-devise",
+     "lesson": "3:mayor-and-council#le-maire-et-le-conseil-municipal",
+     "n": 4,
+     "title": "Le maire et le conseil municipal",
+     "type": "G3-415",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-prehistoire",
+     "lesson": "3:stone-age#paleolithique-ou-neolithique",
+     "n": 6,
+     "title": "Paléolithique ou Néolithique ? Je compare",
+     "type": "G3-734",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-mes-droits-mon-corps",
+     "lesson": "3:who-can-help#a-qui-demander-de-l-aide",
+     "n": 7,
+     "title": "À qui demander de l’aide ? 119, 3018, 112",
+     "type": "G3-608",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-vivre-a-rome",
+     "lesson": "3:daily-life-in-rome#se-loger-se-nourrir-se-divertir",
+     "n": 2,
+     "title": "Vivre à Rome : se loger, se nourrir, se déplacer, se divertir",
+     "type": "G3-136",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-gaule-romaine",
+     "lesson": "3:alesia-caesar-augustus#alesia-de-cesar-a-auguste",
+     "n": 1,
+     "title": "Alésia, 52 av. J.-C. : de César à Auguste",
+     "type": "G3-140",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-ou-vit-on-en-france",
+     "lesson": "3:rivers-of-france#les-grands-fleuves-de-france",
+     "n": 2,
+     "title": "Les grands fleuves de France : de la source à la mer",
+     "type": "G3-414",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-se-loger-en-france",
+     "lesson": "3:compare-two-neighbourhoods#deux-quartiers-deux-paysages",
+     "n": 5,
+     "title": "Deux quartiers, deux paysages : comparer vraiment",
+     "type": "G3-145",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-premiers-capetiens",
+     "lesson": "3:royal-lands-on-three-maps#le-domaine-royal-grandit",
+     "n": 3,
+     "title": "Le domaine royal grandit : trois cartes",
+     "type": "G3-148",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-travailler-en-france",
+     "lesson": "3:grain-to-bread#du-ble-au-pain",
+     "n": 2,
+     "title": "Du blé au pain : trois métiers se suivent",
+     "type": "G3-716",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-roi-et-guerre-de-cent-ans",
+     "lesson": "3:capetians-and-valois-frieze#capetiens-et-valois-sur-la-frise",
+     "n": 4,
+     "title": "Capétiens et Valois sur la frise",
+     "type": "G3-416",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-en-securite",
+     "lesson": "3:cycling-signs-and-rules#les-panneaux-du-cycliste",
+     "n": 2,
+     "title": "Les panneaux et les règles du cycliste",
+     "type": "G3-214",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-bien-commun",
+     "lesson": "2:majority-decides-vote#la-majorite-et-les-autres",
+     "n": 1,
+     "title": "La majorité décide : et les autres ?",
+     "type": "G2-747",
+     "rank": null,
+     "placed": "The goal of the unit a CM1 class builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-middle",
+   "grade": "3",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluations-histoire-geographie-emc-ce2",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "fr3-soc-president-maire-devise",
+     "lesson": "3:the-three-words-together#trois-mots-qui-vont-ensemble",
+     "n": 1,
+     "title": "Liberté, Égalité, Fraternité : trois mots qui vont ensemble",
+     "type": "G3-135",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-president-maire-devise",
+     "lesson": "3:ways-to-decide#elire-un-delegue",
+     "n": 2,
+     "title": "Élire une déléguée, un délégué : un vrai vote",
+     "type": "G3-709",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:president-of-the-republic#le-president-de-la-republique",
+       "n": 3,
+       "title": "Le président ou la présidente de la République",
+       "type": "G3-037"
+      },
+      {
+       "lesson": "3:mayor-and-council#le-maire-et-le-conseil-municipal",
+       "n": 4,
+       "title": "Le maire et le conseil municipal",
+       "type": "G3-415"
+      },
+      {
+       "lesson": "2:who-does-what-in-town#a-la-mairie",
+       "n": 5,
+       "title": "À la mairie : état civil, école, environnement",
+       "type": "G2-757"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-soc-prehistoire",
+     "lesson": "3:first-humans#le-feu-et-les-outils",
+     "n": 3,
+     "title": "Le feu et les outils de pierre",
+     "type": "G3-230",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-mes-droits-mon-corps",
+     "lesson": "3:boundaries#oui-non-je-ne-sais-pas",
+     "n": 5,
+     "title": "Oui, non, je ne sais pas : le consentement",
+     "type": "G3-815",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-vivre-a-rome",
+     "lesson": "3:monuments-of-rome#forum-thermes-aqueduc",
+     "n": 3,
+     "title": "Forum, thermes, aqueduc : à quoi ça sert ?",
+     "type": "G3-137",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-gaule-romaine",
+     "lesson": "3:gaulish-roman-or-both#gaulois-romain-ou-les-deux",
+     "n": 3,
+     "title": "Gaulois, romain ou les deux ?",
+     "type": "G3-142",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 61,
+    "of": 122,
+    "units": [
+     {
+      "unit": "fr3-soc-president-maire-devise",
+      "lastDay": 10
+     },
+     {
+      "unit": "fr3-soc-prehistoire",
+      "lastDay": 23
+     },
+     {
+      "unit": "fr3-soc-mes-droits-mon-corps",
+      "lastDay": 36
+     },
+     {
+      "unit": "fr3-soc-vivre-a-rome",
+      "lastDay": 46
+     },
+     {
+      "unit": "fr3-soc-gaule-romaine",
+      "lastDay": 56
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-social-beginning",
+   "grade": "3",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluations-histoire-geographie-emc-ce2",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lesson": "2:polite-requests#les-mots-de-la-civilite",
+     "n": 1,
+     "title": "Les mots de la civilité : bonjour, merci, tu ou vous",
+     "type": "G2-659",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:class-agreement#la-charte-de-la-classe",
+       "n": 2,
+       "title": "La charte de la classe : nos droits, nos devoirs",
+       "type": "G2-614"
+      },
+      {
+       "lesson": "2:reading-feelings-clues#lire-les-emotions-des-autres",
+       "n": 3,
+       "title": "Lire les émotions des autres : visage, corps, voix",
+       "type": "G2-809"
+      },
+      {
+       "lesson": "2:in-your-shoes#a-ta-place",
+       "n": 4,
+       "title": "À ta place, je me sentirais… : comprendre l’autre",
+       "type": "G2-082"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lesson": "2:technology-then-now#telephone-transports-jeux",
+     "n": 2,
+     "title": "Téléphone, transports, jeux d’autrefois et d’aujourd’hui",
+     "type": "G2-830",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-egaux-et-amis",
+     "lesson": "2:good-friends-fix-a-friendship#une-belle-amitie",
+     "n": 1,
+     "title": "Ce qui fait une belle amitié",
+     "type": "G2-810",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:reporting-or-tattling#moquerie-ou-harcelement",
+       "n": 2,
+       "title": "Moquerie ou harcèlement ? En parler, ce n’est pas rapporter",
+       "type": "G2-817"
+      },
+      {
+       "lesson": "2:equal-worth#tous-egaux",
+       "n": 3,
+       "title": "Différents et égaux : que faire devant une injustice ?",
+       "type": "G2-748"
+      },
+      {
+       "lesson": "1:everyone-can#des-jouets-pour-tout-le-monde",
+       "n": 4,
+       "title": "Des jouets pour tout le monde : repérer un stéréotype",
+       "type": "G1-021"
+      },
+      {
+       "lesson": "2:every-body-is-unique#chaque-corps-est-unique",
+       "n": 5,
+       "title": "Chaque corps est unique et change en grandissant",
+       "type": "G2-097"
+      },
+      {
+       "lesson": "1:my-privacy#mon-espace-a-moi",
+       "n": 6,
+       "title": "Mon espace à moi : protéger son intimité",
+       "type": "G2-098"
+      },
+      {
+       "lesson": "2:friendship-love-affection#amitie-amour-affection",
+       "n": 7,
+       "title": "Amitié, amour, affection : des mots pour les liens",
+       "type": "G2-100"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-soc-symboles-de-la-republique",
+     "lesson": "2:freedom-of-conscience#croire-ou-ne-pas-croire",
+     "n": 2,
+     "title": "Croire ou ne pas croire : la laïcité à l’école",
+     "type": "G2-086",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-traces-du-passe",
+     "lesson": "2:old-photo-questions#une-vieille-photo-de-classe",
+     "n": 2,
+     "title": "Une vieille photo de classe : je vois, je pense, je me demande",
+     "type": "G2-625",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-1",
+     "lesson": "2:figures-of-history#l-antiquite-cleopatre-vercingetorix",
+     "n": 3,
+     "title": "L’Antiquité : Cléopâtre et Vercingétorix",
+     "type": "G2-089",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-2",
+     "lesson": "3:double-timeline#qui-a-vecu-quand",
+     "n": 3,
+     "title": "Qui a vécu quand ? Les figures de l’histoire sur la frise",
+     "type": "G3-860",
+     "rank": null,
+     "placed": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-reperer-le-danger",
+     "lesson": "2:remove-accident-sources#les-pieges-de-la-maison",
+     "n": 1,
+     "title": "Les pièges de la maison et de l’école",
+     "type": "G2-416",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:road-signs#quel-panneau-convient",
+       "n": 3,
+       "title": "Quel panneau convient ? Danger, interdiction, obligation",
+       "type": "G2-361"
+      },
+      {
+       "lesson": "2:safe-by-bus#en-car-en-securite",
+       "n": 4,
+       "title": "En car et en bus, en sécurité",
+       "type": "G2-680"
+      },
+      {
+       "lesson": "2:strangers-and-unsafe-situations#une-situation-bizarre",
+       "n": 5,
+       "title": "Une situation me met mal à l’aise : que faire ?",
+       "type": "G2-813"
+      },
+      {
+       "lesson": "2:ad-detective#le-detective-de-la-publicite",
+       "n": 6,
+       "title": "Le détective de la publicité",
+       "type": "G2-677"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fr2-soc-ville-et-campagne",
+     "lesson": "1:city-suburb-town#ville-ou-village",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-soc-climats-et-vegetation",
+     "lesson": "2:weather-or-climate#meteo-ou-climat",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fr2-soc-reliefs-et-fleuves",
+     "lesson": "1:landforms-water-weather#montagne-plaine-plateau-vallee",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ]
   }
  ],
  "rulings": {
@@ -6250,6 +8696,920 @@
       "K:my-left-my-right#ma-gauche-ma-droite"
      ],
      "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    }
+   ]
+  },
+  "year-1-science-middle": {
+   "drop": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lesson": "1:joints-and-bones#articulations-et-os",
+     "reason": "The end of the year asks the joints; one part on the body is enough in January."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr1-sci-temperature",
+     "lesson": "1:weather#le-temps-qu-il-fait",
+     "reason": "The words of the weather are used every morning from September on; the unit on water ends too late for January."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lessons": [
+      "1:healthy-habits#des-mains-et-des-dents-propres"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-nature-autour-de-l-ecole",
+     "lessons": [
+      "1:tree-parts#feuillu-ou-conifere"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-vivant-ou-non",
+     "lessons": [
+      "K:living-nonliving#les-signes-de-la-vie"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lessons": [
+      "1:temperature-log#notre-releve-de-temperature"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-1-science-end": {
+   "place": [
+    {
+     "unit": "fr1-sci-corps-sante",
+     "lessons": [
+      "1:joints-and-bones#articulations-et-os"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-nature-autour-de-l-ecole",
+     "lessons": [
+      "1:habitats-needs#qui-vit-ou"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-vivant-ou-non",
+     "lessons": [
+      "K:living-nonliving#vivant-ou-non-vivant"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lessons": [
+      "2:thermometer-celsius#je-lis-le-thermometre"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-eau-et-masses",
+     "lessons": [
+      "1:sink-float#flotte-ou-coule"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-objets-techniques",
+     "lessons": [
+      "K:what-things-are-for#un-besoin-un-objet"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-nos-aliments",
+     "lessons": [
+      "1:food-groups#les-familles-d-aliments"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-printemps-semer",
+     "lessons": [
+      "1:life-cycles#de-la-graine-a-la-plante"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-animaux",
+     "lessons": [
+      "1:life-cycles#que-se-passe-t-il-ensuite"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-sci-proteger-l-environnement",
+     "lessons": [
+      "2:save-water-energy#eau-lumiere-piles"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    }
+   ]
+  },
+  "year-1-social-middle": {
+   "place": [
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lessons": [
+      "1:rules-in-places#une-regle-pour-chaque-lieu"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-ma-classe-mon-ecole",
+     "lessons": [
+      "K:birds-eye-view#de-face-de-cote-de-dessus"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-droits-et-republique",
+     "lessons": [
+      "1:flag-and-national-symbols#bleu-blanc-rouge"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-jours-et-calendrier",
+     "lessons": [
+      "1:days-months-seasons#hier-aujourd-hui-demain"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+     "lessons": [
+      "1:be-seen-in-the-dark#etre-vu"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-1-social-end": {
+   "place": [
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lessons": [
+      "1:rights-and-duties-at-school#mes-droits-mes-devoirs"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-ma-classe-mon-ecole",
+     "lessons": [
+      "K:birds-eye-view#le-plan-de-la-classe"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-droits-et-republique",
+     "lessons": [
+      "K:rights-of-every-child#j-ai-des-droits"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-jours-et-calendrier",
+     "lessons": [
+      "1:days-months-seasons#les-douze-mois"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+     "lessons": [
+      "1:our-town-places#les-lieux-de-la-commune"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-ma-vie-ma-famille",
+     "lessons": [
+      "1:family-generations#les-generations"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-emotions-et-confiance",
+     "lessons": [
+      "K:feelings#six-emotions"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-saisons-et-temps-qui-passe",
+     "lessons": [
+      "1:days-months-seasons~season-wheel#la-roue-des-saisons"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-mon-corps-est-a-moi",
+     "lessons": [
+      "1:say-no-go-tell#dire-non-partir-en-parler"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    },
+    {
+     "unit": "fr1-soc-le-monde",
+     "lessons": [
+      "3:continents-oceans#continents-et-oceans"
+     ],
+     "reason": "The goal of the unit a CE1 class builds on."
+    }
+   ]
+  },
+  "year-2-science-beginning": {
+   "order": {
+    "reason": "With this order no row of vrai and faux follows a pattern.",
+    "lessons": [
+     "1:body-parts#les-parties-du-corps",
+     "1:terrarium-living-nonliving#dans-le-terrarium",
+     "2:water-on-earth#pluie-neige-glace-riviere",
+     "1:animal-products#ce-que-donnent-les-animaux",
+     "1:weather-through-the-seasons#le-temps-au-fil-de-l-annee",
+     "1:materials-recycling#de-quelle-matiere",
+     "K:fruit-vegetable#le-calendrier-des-recoltes",
+     "1:spring-flowers#les-premieres-fleurs"
+    ]
+   },
+   "place": [
+    {
+     "unit": "fr1-sci-vivant-ou-non",
+     "lessons": [
+      "1:animal-products#ce-que-donnent-les-animaux"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-temperature",
+     "lessons": [
+      "1:weather-through-the-seasons#le-temps-au-fil-de-l-annee"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-objets-techniques",
+     "lessons": [
+      "1:materials-recycling#de-quelle-matiere"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-sci-nos-aliments",
+     "lessons": [
+      "K:fruit-vegetable#le-calendrier-des-recoltes"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    }
+   ]
+  },
+  "year-2-social-beginning": {
+   "place": [
+    {
+     "unit": "fr1-soc-devenir-eleve",
+     "lessons": [
+      "1:good-citizen#je-rends-service"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-droits-et-republique",
+     "lessons": [
+      "1:remembrance-days#le-11-novembre-le-14-juillet"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-jours-et-calendrier",
+     "lessons": [
+      "2:calendar#je-lis-le-calendrier"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-quartier-et-chemin-de-l-ecole",
+     "lessons": [
+      "1:my-way-to-school-map#mon-trajet"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-ma-vie-ma-famille",
+     "lessons": [
+      "1:my-timeline#la-frise-de-ma-vie"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-emotions-et-confiance",
+     "lessons": [
+      "1:make-friends-solve-conflicts#se-disputer-se-reconcilier"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    },
+    {
+     "unit": "fr1-soc-saisons-et-temps-qui-passe",
+     "lessons": [
+      "1:tools-that-measure-time#sablier-pendule-montre-reveil"
+     ],
+     "reason": "The checks of January and June in CP do not ask this lesson: September asks new questions on the same unit."
+    }
+   ]
+  },
+  "year-2-science-middle": {
+   "order": {
+    "reason": "The two parts of the autumn unit stand together, and no row of vrai and faux follows a pattern.",
+    "lessons": [
+     "1:healthy-habits#bien-brosser-ses-dents",
+     "K:seasons#les-animaux-en-hiver",
+     "2:small-animals-in-the-grass#les-petites-betes-de-l-herbe",
+     "2:wind-is-moving-air#la-girouette",
+     "2:materials#l-intrus-du-tri",
+     "2:freeze-and-weigh#meme-masse-plus-de-place"
+    ]
+   },
+   "drop": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lesson": "2:chart-words-and-own-questions#les-pointures-de-la-classe",
+     "reason": "Two parts on this unit are too many in January; the sixth part goes to a unit with longer lessons."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lesson": "K:seasons#les-animaux-en-hiver",
+     "reason": "The sixth part: a skill used again all spring."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lessons": [
+      "1:healthy-habits#bien-brosser-ses-dents"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-l-air-existe",
+     "lessons": [
+      "2:wind-is-moving-air#la-girouette"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lessons": [
+      "2:small-animals-in-the-grass#les-petites-betes-de-l-herbe"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-agir-pour-la-nature",
+     "lessons": [
+      "2:materials#l-intrus-du-tri"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-sci-glace-et-eau",
+     "lessons": [
+      "2:freeze-and-weigh#meme-masse-plus-de-place"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-2-science-end": {
+   "place": [
+    {
+     "unit": "fr2-sci-grandir-et-dents",
+     "lessons": [
+      "2:milk-teeth-and-adult-teeth#dents-de-lait-dents-definitives"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-l-air-existe",
+     "lessons": [
+      "2:pour-and-squeeze-air#transvaser-l-air"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-nature-au-fil-des-saisons",
+     "lessons": [
+      "1:migrating-birds#partir-ou-rester"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-agir-pour-la-nature",
+     "lessons": [
+      "2:avoid-waste#un-gouter-sans-dechets"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-glace-et-eau",
+     "lessons": [
+      "2:melt-freeze-back#fondre-puis-geler"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-circuit-electrique",
+     "lessons": [
+      "3:electric-circuit#l-ampoule-s-allume-t-elle"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-objets-et-robot",
+     "lessons": [
+      "2:best-material#le-bon-materiau"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-les-plantes",
+     "lessons": [
+      "2:plant-parts#le-role-de-chaque-partie"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-regimes-relations-sens",
+     "lessons": [
+      "2:relations-between-living-things#manger-s-abriter-se-proteger-voyager"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-sci-bien-manger-se-concentrer",
+     "lessons": [
+      "2:nutrients-and-healthier-choices#ce-que-les-aliments-apportent"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    }
+   ]
+  },
+  "year-2-social-middle": {
+   "drop": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lesson": "2:class-agreement#la-charte-de-la-classe",
+     "reason": "Two parts on this unit are too many in January; the sixth part goes to a unit with longer lessons."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lesson": "2:make-a-timeline#lire-une-frise",
+     "reason": "The sixth part: a skill used again all spring."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lessons": [
+      "2:class-agreement#la-charte-de-la-classe"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lessons": [
+      "2:past-present-future#hier-autrefois-il-y-a-longtemps"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-egaux-et-amis",
+     "lessons": [
+      "2:reporting-or-tattling#moquerie-ou-harcelement"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-symboles-de-la-republique",
+     "lessons": [
+      "1:flag-and-national-symbols#marianne-drapeau-devise-14-juillet"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr2-soc-traces-du-passe",
+     "lessons": [
+      "3:primary-secondary#objet-ecrit-image-monument"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-2-social-end": {
+   "place": [
+    {
+     "unit": "fr2-soc-respecter-les-autres",
+     "lessons": [
+      "2:reading-feelings-clues#lire-les-emotions-des-autres"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lessons": [
+      "3:timeline-decades#annee-decennie-siecle-millenaire"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-egaux-et-amis",
+     "lessons": [
+      "2:equal-worth#tous-egaux"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-symboles-de-la-republique",
+     "lessons": [
+      "2:liberty-equality-fraternity#liberte-egalite-fraternite"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-traces-du-passe",
+     "lessons": [
+      "2:dig-layer-by-layer#la-fouille"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-1",
+     "lessons": [
+      "2:five-periods-of-history#les-cinq-periodes"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-2",
+     "lessons": [
+      "3:inventions#l-ecriture-l-imprimerie-le-train"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-reperer-le-danger",
+     "lessons": [
+      "2:emergency-call#donner-l-alerte"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-ville-et-campagne",
+     "lessons": [
+      "2:cardinal-directions#avec-la-rose-des-vents"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-climats-et-vegetation",
+     "lessons": [
+      "3:climates-of-the-world#les-trois-zones"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    },
+    {
+     "unit": "fr2-soc-reliefs-et-fleuves",
+     "lessons": [
+      "2:river-or-tributary#fleuve-ou-riviere"
+     ],
+     "reason": "The goal of the unit a CE2 class builds on."
+    }
+   ]
+  },
+  "year-3-science-middle": {
+   "drop": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lesson": "3:water-pollution#dans-l-evier-ou-a-la-dechetterie",
+     "reason": "June asks this one."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lesson": "3:weigh-food-waste#le-gaspillage-a-la-cantine",
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lessons": [
+      "2:people-change-the-land#effets-positifs-effets-negatifs"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-classer-le-vivant",
+     "lessons": [
+      "3:identify-meadow-plants#une-cle-pour-trouver-la-plante"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-solides-liquides-eau",
+     "lessons": [
+      "2:water-is-liquid#solide-ou-liquide"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-mesurer-et-experimenter",
+     "lessons": [
+      "3:build-an-hourglass#fabriquer-un-sablier"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-sci-bouger",
+     "lessons": [
+      "3:organs-that-move-animals#aile-patte-nageoire"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-3-science-end": {
+   "place": [
+    {
+     "unit": "fr3-sci-agir-environnement",
+     "lessons": [
+      "3:water-pollution#dans-l-evier-ou-a-la-dechetterie"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-classer-le-vivant",
+     "lessons": [
+      "3:sort-by-what-they-have#qui-a-quoi"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-solides-liquides-eau",
+     "lessons": [
+      "3:changes-of-state#glace-eau-vapeur"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-mesurer-et-experimenter",
+     "lessons": [
+      "3:same-volume-new-shape#meme-volume-autre-forme"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-bouger",
+     "lessons": [
+      "3:skeleton-muscles#les-os-et-les-muscles"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-corps-cerveau-bien-etre",
+     "lessons": [
+      "3:sleep-screens-play#sommeil-ecrans-sport"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-objets-demonter-programmer",
+     "lessons": [
+      "3:levers-spin-and-gears#leviers-et-engrenages"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-numerique",
+     "lessons": [
+      "3:computer-in-out-store#les-elements-de-l-ordinateur"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-naitre-grandir",
+     "lessons": [
+      "3:from-seed-to-fruit#de-la-graine-au-fruit"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-sci-milieux-et-chaines",
+     "lessons": [
+      "2:food-chains#la-chaine-alimentaire"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    }
+   ]
+  },
+  "year-3-social-middle": {
+   "place": [
+    {
+     "unit": "fr3-soc-president-maire-devise",
+     "lessons": [
+      "3:the-three-words-together#trois-mots-qui-vont-ensemble"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-prehistoire",
+     "lessons": [
+      "3:first-humans#le-feu-et-les-outils"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-mes-droits-mon-corps",
+     "lessons": [
+      "3:boundaries#oui-non-je-ne-sais-pas"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-vivre-a-rome",
+     "lessons": [
+      "3:monuments-of-rome#forum-thermes-aqueduc"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "fr3-soc-gaule-romaine",
+     "lessons": [
+      "3:gaulish-roman-or-both#gaulois-romain-ou-les-deux"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-3-social-end": {
+   "place": [
+    {
+     "unit": "fr3-soc-president-maire-devise",
+     "lessons": [
+      "3:mayor-and-council#le-maire-et-le-conseil-municipal"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-prehistoire",
+     "lessons": [
+      "3:stone-age#paleolithique-ou-neolithique"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-mes-droits-mon-corps",
+     "lessons": [
+      "3:who-can-help#a-qui-demander-de-l-aide"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-vivre-a-rome",
+     "lessons": [
+      "3:daily-life-in-rome#se-loger-se-nourrir-se-divertir"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-gaule-romaine",
+     "lessons": [
+      "3:alesia-caesar-augustus#alesia-de-cesar-a-auguste"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-ou-vit-on-en-france",
+     "lessons": [
+      "3:rivers-of-france#les-grands-fleuves-de-france"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-se-loger-en-france",
+     "lessons": [
+      "3:compare-two-neighbourhoods#deux-quartiers-deux-paysages"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-premiers-capetiens",
+     "lessons": [
+      "3:royal-lands-on-three-maps#le-domaine-royal-grandit"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-travailler-en-france",
+     "lessons": [
+      "3:grain-to-bread#du-ble-au-pain"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-roi-et-guerre-de-cent-ans",
+     "lessons": [
+      "3:capetians-and-valois-frieze#capetiens-et-valois-sur-la-frise"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-en-securite",
+     "lessons": [
+      "3:cycling-signs-and-rules#les-panneaux-du-cycliste"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    },
+    {
+     "unit": "fr3-soc-bien-commun",
+     "lessons": [
+      "2:majority-decides-vote#la-majorite-et-les-autres"
+     ],
+     "reason": "The goal of the unit a CM1 class builds on."
+    }
+   ]
+  },
+  "year-3-science-beginning": {
+   "place": [
+    {
+     "unit": "fr2-sci-l-air-existe",
+     "lessons": [
+      "2:clean-air#l-air-que-je-respire"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-sci-objets-et-robot",
+     "lessons": [
+      "2:tool-safety#bien-utiliser-les-outils"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    }
+   ]
+  },
+  "year-3-social-beginning": {
+   "place": [
+    {
+     "unit": "fr2-soc-passe-proche-passe-lointain",
+     "lessons": [
+      "2:technology-then-now#telephone-transports-jeux"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-symboles-de-la-republique",
+     "lessons": [
+      "2:freedom-of-conscience#croire-ou-ne-pas-croire"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-traces-du-passe",
+     "lessons": [
+      "2:old-photo-questions#une-vieille-photo-de-classe"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-1",
+     "lessons": [
+      "2:figures-of-history#l-antiquite-cleopatre-vercingetorix"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
+    },
+    {
+     "unit": "fr2-soc-grandes-periodes-2",
+     "lessons": [
+      "3:double-timeline#qui-a-vecu-quand"
+     ],
+     "reason": "The unit check and the checks of the year in CE1 print other lessons: September asks cards that no check has printed, in rows of vrai and faux without a pattern."
     }
    ]
   }

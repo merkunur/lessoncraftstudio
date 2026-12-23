@@ -3,7 +3,7 @@
   "subject_math": "Mathématiques",
   "subject_literacy": "Français",
   "subject_science": "Sciences",
-  "subject_social": "Vivre ensemble",
+  "subject_social": "Histoire, géographie et EMC",
   "subject_health": "Santé",
   "subject_arts": "Arts plastiques",
   "subject_thinking": "Logique et raisonnement",
@@ -104,7 +104,7 @@
   "partOfActivity": "Cette activité est l’entraînement sur écran de la leçon {n} (« {lesson} ») de la séquence « {unit} ».",
   "pilotBanner": "Aperçu du format. Cette page n’est liée nulle part, et les moteurs de recherche sont priés de ne pas l’indexer.",
   "dayWord": "Jour {n}",
-  "lessonDays": "{n} jours de classe",
+  "lessonDays": "{n} séances",
   "lessonDay1": "1 séance",
   "dayRespond": "Exploitez les fiches bilan : reprenez la notion avec les élèves qui ne la maîtrisent pas encore, avec l’outil et une nouvelle fiche du générateur ; les autres prennent une fiche plus difficile.",
   "unitEnd": "La séquence se termine par trois jours de plus : un jour de révision, l’évaluation de la séquence et un jour pour exploiter ce que l’évaluation a montré.",
@@ -199,5 +199,6 @@
   "hubPlanLink_P": "Tous les thèmes semaine par semaine : {title}",
   "hubUnitLessons_P": "Activités : {list}",
   "subject_science_K": "Explorer le monde",
-  "subject_social_K": "Temps, espace et vivre ensemble"
+  "subject_social_K": "Temps, espace et vivre ensemble",
+ "unitEnd_2": "La séquence se termine par deux séances de plus : une séance de révision, puis l’évaluation et la reprise de ce qu’elle a montré."
 }

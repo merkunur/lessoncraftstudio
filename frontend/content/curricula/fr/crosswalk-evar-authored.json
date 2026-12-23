@@ -79,14 +79,14 @@
     },
     {
      "id": "EV.CE2.2.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EV.CE2.2.1",
      "rel": "prepares"
     }
    ],
-   "why": "Good secrets are told from bad ones; the sentences say my body is mine, I need not hug anyone, and if one adult does not believe me I tell another; the helpline is that of another country."
+   "why": "Good secrets are told from bad ones; the sentences say my body is mine, I need not hug anyone, and if one adult does not believe me I tell another; the helpline is that of another country. EV.CE2.2.4 teaches: G3-728 and the routine: chooses the trusted adult to whom a heavy secret is told."
   },
   "K:space-bubble": {
    "rows": [
@@ -118,7 +118,7 @@
     },
     {
      "id": "EV.CE2.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EV.CE2.2.3",
@@ -133,7 +133,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "A clear and kind way to refuse is chosen (no hug, my notebook is private) and a friend's stop is respected at once; the word consent and the right behind it are not explained."
+   "why": "A clear and kind way to refuse is chosen (no hug, my notebook is private) and a friend's stop is respected at once; the word consent and the right behind it are not explained. EV.CE2.2.1 teaches: G3-815 and the routine: says yes, no and I do not know with a clear voice and accepts the answer."
   },
   "P:real-and-made-up-bodies": {
    "rows": [
@@ -251,10 +251,10 @@
     },
     {
      "id": "EV.CE2.1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child names his or her own strengths and the people who support him or her."
+   "why": "The child names his or her own strengths and the people who support him or her. EV.CE2.1.2 teaches: The routine: takes one quiet minute to feel how the body is and puts it into words."
   },
   "3:reflect-on-learning": {
    "rows": [
@@ -277,10 +277,10 @@
     },
     {
      "id": "EV.CP.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Faces are matched to feeling words, happy, sad, scared and angry among them, and the child marks how he or she feels today; dealing with a feeling comes later."
+   "why": "Faces are matched to feeling words, happy, sad, scared and angry among them, and the child marks how he or she feels today; dealing with a feeling comes later. EV.CP.2.1 teaches: The routine and the sheet: recognises and names six emotions on faces and in small stories."
   },
   "K:feelings-and-what-helps": {
    "rows": [
@@ -382,14 +382,14 @@
    "rows": [
     {
      "id": "EV.CP.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EV.CE2.1.2",
      "rel": "teaches"
     }
    ],
-   "why": "Good stress is told from hard stress by its signs, with stop, breathe and count: attention to what happens in oneself; the feelings are not all named."
+   "why": "Good stress is told from hard stress by its signs, with stop, breathe and count: attention to what happens in oneself; the feelings are not all named. EV.CP.2.1 teaches: The routine: stops, breathes, says what he feels, and chooses among four ways the one that helps him."
   },
   "2:positive-and-negative-stressors": {
    "rows": [
@@ -597,10 +597,10 @@
    "rows": [
     {
      "id": "EV.CE2.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Telling a trusted adult is one of several answers to bullying, of oneself or of others."
+   "why": "Telling a trusted adult is one of several answers to bullying, of oneself or of others. EV.CE2.2.5 teaches: G3-969: says to which adult one speaks and what 3018 is for."
   },
   "K:screen-feels-bad-get-help": {
    "rows": [
@@ -987,10 +987,10 @@
     },
     {
      "id": "EV.CP.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Several different families are shown, every one is a family, and the child draws everyone at home; the family links are not named."
+   "why": "Several different families are shown, every one is a family, and the child draws everyone at home; the family links are not named. EV.CP.3.1 teaches: The routine and the sheet: reads eight different families, names the ties between the people and says what is the same in all."
   },
   "K:family": {
    "rows": [
@@ -1050,10 +1050,10 @@
    "rows": [
     {
      "id": "EV.CE2.1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Healthy habits are sorted into the parts of well-being: they are recognised, no choice is made."
+   "why": "Healthy habits are sorted into the parts of well-being: they are recognised, no choice is made. EV.CE2.1.3 teaches: G3-803 and the routine: chooses one habit that does good to oneself and one that does good to others."
   },
   "1:help-a-friend": {
    "rows": [
@@ -1095,10 +1095,10 @@
    "rows": [
     {
      "id": "EV.CE1.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone."
+   "why": "The child tests ideas about what girls and boys can do, gives fair answers and rewrites sentences so that they hold for everyone. EV.CE1.3.1 teaches: G1-021 and the routine: says what a stereotype is and spots it in a sentence about boys or girls."
   },
   "K:words-affect-others": {
    "rows": [
@@ -1178,10 +1178,10 @@
     },
     {
      "id": "EV.CE1.1.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child says what is private (body, thoughts, diary), knocks and waits, and tells an adult about a bad secret. A goal marked as prepared comes later or asks for more than this page."
+   "why": "The child says what is private (body, thoughts, diary), knocks and waits, and tells an adult about a bad secret. A goal marked as prepared comes later or asks for more than this page. EV.CE1.1.4 teaches: G2-098 and the routine: describes the place where one can be alone and how the others respect it."
   },
   "K:friendship-and-other-feelings": {
    "rows": [

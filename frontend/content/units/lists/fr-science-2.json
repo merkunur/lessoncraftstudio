@@ -13,35 +13,47 @@
    "points": [
     {
      "point": "2:measure-my-growth",
-     "needs": "fr-science-29",
      "id": "ma-taille-mon-pied-ma-main",
      "title": "Ma taille, mon pied, ma main : je mesure, je compare",
-     "kind": "needs",
-     "line": "QM.2.C12 QM.2.C13 ST.CE1.S3"
+     "kind": "made",
+     "line": "QM.2.C12 QM.2.C13 ST.CE1.S3 EV.CE1.1.1",
+     "types": [
+      "G2-063"
+     ],
+     "planDays": 2
     },
     {
-     "point": "2:shoe-sizes-of-the-class",
-     "needs": "fr-science-30",
+     "point": "2:chart-words-and-own-questions",
      "id": "les-pointures-de-la-classe",
      "title": "Les pointures de la classe : tous différents",
-     "kind": "needs",
-     "line": "QM.2.C13 ST.CE1.S4"
+     "kind": "made",
+     "line": "QM.2.C13 ST.CE1.S4",
+     "types": [
+      "G2-940"
+     ],
+     "planDays": 1
     },
     {
      "point": "2:milk-teeth-and-adult-teeth",
-     "needs": "fr-science-31",
      "id": "dents-de-lait-dents-definitives",
      "title": "Dents de lait, dents définitives",
-     "kind": "needs",
-     "line": "QM.2.C14 ST.CE1.S5"
+     "kind": "made",
+     "line": "QM.2.C14 ST.CE1.S5",
+     "types": [
+      "G2-064"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:inside-a-tooth",
-     "needs": "fr-science-32",
      "id": "a-l-interieur-d-une-dent",
      "title": "À l'intérieur d'une dent : émail, pulpe, racine",
-     "kind": "needs",
-     "line": "QM.2.C14 ST.CE1.S5"
+     "kind": "made",
+     "line": "QM.2.C14 ST.CE1.S6",
+     "types": [
+      "G2-065"
+     ],
+     "planDays": 1
     },
     {
      "point": "1:healthy-habits",
@@ -51,224 +63,8 @@
      "id": "bien-brosser-ses-dents",
      "title": "Bien se brosser les dents : toutes les faces, deux minutes",
      "kind": "sibling",
-     "line": "QM.2.C15 QM.2.A2 ST.CE1.S6"
-    }
-   ]
-  },
-  {
-   "id": "fr2-sci-nature-au-fil-des-saisons",
-   "slug": "nature-saisons-milieux-petites-betes-ce1",
-   "title": "La nature près de l'école, saison après saison",
-   "grade": "2",
-   "subject": "science",
-   "metaTitle": "Le vivant CE1 : la nature et les saisons | Séquence",
-   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour relever qui vit près de l'école, suivre les traces et comprendre ce que deviennent les animaux en hiver.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "2:who-lives-here-each-season",
-     "needs": "fr-science-33",
-     "id": "notre-releve-des-saisons",
-     "title": "Notre relevé : qui vit ici en automne, en hiver, au printemps ?",
-     "kind": "needs",
-     "line": "QM.2.C7 QM.2.C10 ST.CE1.V5"
-    },
-    {
-     "point": "2:small-animals-in-the-grass",
-     "types": [
-      "G2-743"
-     ],
-     "id": "les-petites-betes-de-l-herbe",
-     "title": "Les petites bêtes de l'herbe",
-     "kind": "sibling",
-     "line": "QM.2.C7 ST.CE1.V6"
-    },
-    {
-     "point": "2:woodlouse-choice",
-     "needs": "fr-science-34",
-     "id": "sec-ou-humide",
-     "title": "Sec ou humide ? Le choix du cloporte",
-     "kind": "needs",
-     "line": "QM.2.C6 ST.CE1.V6"
-    },
-    {
-     "point": "1:animal-tracks",
-     "types": [
-      "G1-772"
-     ],
-     "id": "qui-est-passe-par-la",
-     "title": "Qui est passé par là ? Traces et indices",
-     "kind": "sibling",
-     "line": "QM.2.C4 QM.2.C7 ST.CE1.V3"
-    },
-    {
-     "point": "1:migrating-birds",
-     "types": [
-      "G1-952"
-     ],
-     "id": "partir-ou-rester",
-     "title": "Partir ou rester : l'hirondelle et le rouge-gorge",
-     "kind": "sibling",
-     "line": "QM.2.C6 ST.CE1.V5"
-    },
-    {
-     "point": "K:seasons",
-     "types": [
-      "G1-753"
-     ],
-     "id": "les-animaux-en-hiver",
-     "title": "Dormir, hiberner, chercher : les animaux en hiver",
-     "kind": "sibling",
-     "line": "QM.2.C6 ST.CE1.V5"
-    },
-    {
-     "point": "1:winter-birds",
-     "types": [
-      "G1-957"
-     ],
-     "id": "a-la-mangeoire",
-     "title": "À la mangeoire : reconnaître et compter les oiseaux",
-     "kind": "sibling",
-     "line": "QM.2.C7 QM.2.C10 ST.CE1.V8"
-    }
-   ]
-  },
-  {
-   "id": "fr2-sci-regimes-relations-sens",
-   "slug": "regimes-alimentaires-relations-sens-animaux-ce1",
-   "title": "Se nourrir, sentir, s'entraider : la vie des animaux",
-   "grade": "2",
-   "subject": "science",
-   "metaTitle": "Régimes alimentaires CE1 : les animaux | Séquence",
-   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour classer les animaux selon ce qu'ils mangent, trouver leurs organes des sens et décrire leurs relations.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "1:habitats-needs",
-     "types": [
-      "G1-206"
-     ],
-     "id": "herbivore-carnivore-omnivore",
-     "title": "Herbivore ou carnivore ?",
-     "kind": "existing",
-     "line": "QM.2.C4 ST.CE1.V3"
-    },
-    {
-     "point": "2:body-parts-food-water-air",
-     "types": [
-      "G2-857"
-     ],
-     "id": "un-corps-pour-se-nourrir",
-     "title": "Bec, trompe, dents : un corps pour se nourrir",
-     "kind": "sibling",
-     "line": "QM.2.C4 QM.2.A1 ST.CE1.V3"
-    },
-    {
-     "point": "2:animal-senses",
-     "needs": "fr-science-35",
-     "id": "les-sens-des-animaux",
-     "title": "Œil, oreille, antenne, moustaches : les sens des animaux",
-     "kind": "needs",
-     "line": "QM.2.A1 ST.CE1.V4"
-    },
-    {
-     "point": "1:five-senses",
-     "types": [
-      "G1-360",
-      "G1-361"
-     ],
-     "id": "et-moi-mes-organes-des-sens",
-     "title": "Et moi ? Mes organes des sens",
-     "kind": "existing",
-     "line": "QM.2.A1 ST.CE1.V4"
-    },
-    {
-     "point": "2:relations-between-living-things",
-     "needs": "fr-science-36",
-     "id": "manger-s-abriter-se-proteger-voyager",
-     "title": "Manger, s'abriter, se protéger, voyager : qui a besoin de qui ?",
-     "kind": "needs",
-     "line": "QM.2.C6 QM.2.C8 ST.CE1.V7"
-    },
-    {
-     "point": "2:be-a-pollinator",
-     "types": [
-      "G2-601"
-     ],
-     "id": "l-abeille-et-la-fleur",
-     "title": "L'abeille et la fleur",
-     "kind": "sibling",
-     "line": "QM.2.C6 ST.CE1.V7"
-    },
-    {
-     "point": "2:habitats-adaptations",
-     "types": [
-      "G2-380"
-     ],
-     "id": "adapte-a-son-milieu",
-     "title": "Adapté à son milieu",
-     "kind": "existing",
-     "line": "QM.2.C6 QM.2.C7 ST.CE1.V6"
-    }
-   ]
-  },
-  {
-   "id": "fr2-sci-glace-et-eau",
-   "slug": "fusion-solidification-eau-glace-ce1",
-   "title": "Fondre, geler : l'eau change d'état",
-   "grade": "2",
-   "subject": "science",
-   "metaTitle": "Les états de l'eau au CE1 : fondre, geler | Séquence",
-   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour faire fondre et geler l'eau, nommer fusion et solidification et vérifier que la masse ne change pas.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:ice-melt-fastest",
-     "types": [
-      "G2-595"
-     ],
-     "id": "ou-le-glacon-fond-il",
-     "title": "Où le glaçon fond-il le plus vite ?",
-     "kind": "sibling",
-     "line": "QM.1.A1 QM.1.C5 ST.CE1.M2"
-    },
-    {
-     "point": "2:melt-freeze-back",
-     "types": [
-      "G2-596"
-     ],
-     "id": "fondre-puis-geler",
-     "title": "Fondre puis geler : fusion et solidification",
-     "kind": "sibling",
-     "line": "QM.1.A1 QM.1.C5 ST.CE1.M2 ST.CE1.M3"
-    },
-    {
-     "point": "2:freeze-and-weigh",
-     "needs": "fr-science-37",
-     "id": "meme-masse-plus-de-place",
-     "title": "L'eau qui gèle : même masse, plus de place",
-     "kind": "needs",
-     "line": "QM.1.C1 ST.CE1.M4 ST.CE1.M5"
-    },
-    {
-     "point": "2:changes-cannot-undo",
-     "types": [
-      "G2-597"
-     ],
-     "id": "revenir-en-arriere",
-     "title": "Peut-on revenir en arrière ? Le beurre, l'œuf, le pain",
-     "kind": "sibling",
-     "line": "QM.1.C5 ST.CE1.M2"
-    },
-    {
-     "point": "2:dissolving",
-     "types": [
-      "G2-691"
-     ],
-     "id": "qui-se-dissout",
-     "title": "Sucre, sel, sable, huile : qui se dissout dans l'eau ?",
-     "kind": "sibling",
-     "line": "QM.1.C3 QM.1.C4 ST.CE1.M2"
+     "line": "QM.2.C15 QM.2.A2 ST.CE1.S6",
+     "planDays": 1
     }
    ]
   },
@@ -290,23 +86,30 @@
      "id": "le-verre-retourne",
      "title": "Le verre retourné : l'air prend de la place",
      "kind": "sibling",
-     "line": "QM.1.C7 QM.1.C3 ST.CE1.M6"
+     "line": "QM.1.C7 QM.1.C3 ST.CE1.M6",
+     "planDays": 2
     },
     {
      "point": "2:pour-and-squeeze-air",
-     "needs": "fr-science-38",
      "id": "transvaser-l-air",
      "title": "Transvaser l'air, le comprimer dans une seringue",
-     "kind": "needs",
-     "line": "QM.1.C7 QM.1.C3 ST.CE1.M6"
+     "kind": "made",
+     "line": "QM.1.C7 QM.1.C3 ST.CE1.M6",
+     "types": [
+      "G2-070"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:wind-is-moving-air",
-     "needs": "fr-science-39",
      "id": "la-girouette",
      "title": "Le vent, un déplacement d'air : je fabrique une girouette",
-     "kind": "needs",
-     "line": "QM.1.C7 QM.3.C3 ST.CE1.M6"
+     "kind": "made",
+     "line": "QM.1.C7 QM.3.C3",
+     "types": [
+      "G2-071"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:clean-air",
@@ -316,7 +119,221 @@
      "id": "l-air-que-je-respire",
      "title": "L'air que je respire : propre ou pollué ?",
      "kind": "sibling",
-     "line": "QM.1.C7 QM.2.A2 ST.CE1.V10"
+     "line": "QM.1.C7 QM.2.A2 ST.CE1.V10",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "fr2-sci-nature-au-fil-des-saisons",
+   "slug": "nature-saisons-milieux-petites-betes-ce1",
+   "title": "La nature près de l'école, saison après saison",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Le vivant CE1 : la nature et les saisons | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour relever qui vit près de l'école, suivre les traces et comprendre ce que deviennent les animaux en hiver.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:same-spot-four-seasons",
+     "id": "notre-releve-des-saisons",
+     "title": "Notre relevé : qui vit ici en automne, en hiver, au printemps ?",
+     "kind": "made",
+     "line": "QM.2.C7 QM.2.C10 ST.CE1.V5",
+     "types": [
+      "G1-011"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "id": "les-petites-betes-de-l-herbe",
+     "title": "Les petites bêtes de l'herbe",
+     "kind": "sibling",
+     "line": "QM.2.C7 ST.CE1.V6",
+     "planDays": 2
+    },
+    {
+     "point": "2:woodlouse-choice",
+     "id": "sec-ou-humide",
+     "title": "Sec ou humide ? Le choix du cloporte",
+     "kind": "made",
+     "line": "QM.2.C6 ST.CE1.V6",
+     "types": [
+      "G2-066"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "id": "partir-ou-rester",
+     "title": "Partir ou rester : l'hirondelle et le rouge-gorge",
+     "kind": "sibling",
+     "line": "QM.2.C6 ST.CE1.V5",
+     "planDays": 1
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "id": "qui-est-passe-par-la",
+     "title": "Qui est passé par là ? Traces et indices",
+     "kind": "sibling",
+     "line": "QM.2.C4 QM.2.C7 ST.CE1.V6",
+     "planDays": 2
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "G1-753"
+     ],
+     "id": "les-animaux-en-hiver",
+     "title": "Dormir, hiberner, chercher : les animaux en hiver",
+     "kind": "sibling",
+     "line": "QM.2.C6 ST.CE1.V5",
+     "planDays": 2
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "id": "a-la-mangeoire",
+     "title": "À la mangeoire : reconnaître et compter les oiseaux",
+     "kind": "sibling",
+     "line": "QM.2.C7 QM.2.C10 ST.CE1.V5 ST.CE1.V8",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "fr2-sci-agir-pour-la-nature",
+   "slug": "agir-nature-dechets-biodiversite-ce1",
+   "title": "Agir pour la nature, près de l'école",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Biodiversité CE1 : agir près de l'école | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour réduire les déchets du goûter, trier les matières et mener une petite action pour les animaux et les plantes.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:feel-nature",
+     "unit": "Fiche CE1",
+     "id": "mon-carnet-de-nature",
+     "title": "Mon carnet de nature : ce que je vois, ce que je ressens",
+     "kind": "made",
+     "line": "QM.2.C10 ST.CE1.V9",
+     "types": [
+      "G2-081"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:service-to-community",
+     "id": "notre-action-pour-la-nature",
+     "title": "Notre action : un nichoir, une haie, un coin de fleurs",
+     "kind": "made",
+     "line": "QM.2.C10 QM.2.C6 ST.CE1.V8 ST.CE1.V10",
+     "types": [
+      "G2-823"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "id": "l-intrus-du-tri",
+     "title": "L'intrus du tri : quelle matière ?",
+     "kind": "existing",
+     "line": "QM.1.C4 QM.3.C1",
+     "planDays": 1
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "id": "un-gouter-sans-dechets",
+     "title": "Un goûter sans déchets",
+     "kind": "sibling",
+     "line": "QM.2.C10 ST.CE1.V10",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "fr2-sci-glace-et-eau",
+   "slug": "fusion-solidification-eau-glace-ce1",
+   "title": "Fondre, geler : l'eau change d'état",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Les états de l'eau au CE1 : fondre, geler | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour faire fondre et geler l'eau, nommer fusion et solidification et vérifier que la masse ne change pas.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "id": "ou-le-glacon-fond-il",
+     "title": "Où le glaçon fond-il le plus vite ?",
+     "kind": "sibling",
+     "line": "QM.1.A1 QM.1.C5 ST.CE1.M2",
+     "planDays": 2
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "id": "fondre-puis-geler",
+     "title": "Fondre puis geler : fusion et solidification",
+     "kind": "sibling",
+     "line": "QM.1.A1 QM.1.C5 ST.CE1.M3 ST.CE1.M2",
+     "planDays": 1
+    },
+    {
+     "point": "2:freeze-and-weigh",
+     "id": "meme-masse-plus-de-place",
+     "title": "L'eau qui gèle : même masse, plus de place",
+     "kind": "made",
+     "line": "QM.1.C1 ST.CE1.M4 ST.CE1.M5 ST.CE1.M1",
+     "types": [
+      "G2-069"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:changes-cannot-undo",
+     "types": [
+      "G2-597"
+     ],
+     "id": "revenir-en-arriere",
+     "title": "Peut-on revenir en arrière ? Le beurre, l'œuf, le pain",
+     "kind": "sibling",
+     "line": "QM.1.C5 ST.CE1.M2",
+     "planDays": 1
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "id": "qui-se-dissout",
+     "title": "Sucre, sel, sable, huile : qui se dissout dans l'eau ?",
+     "kind": "sibling",
+     "line": "QM.1.C3 QM.1.C4",
+     "planDays": 1
     }
    ]
   },
@@ -332,43 +349,58 @@
    "points": [
     {
      "point": "2:with-or-without-electricity",
-     "needs": "fr-science-40",
      "id": "avec-ou-sans-electricite",
      "title": "Avec ou sans électricité : qu'est-ce que ça change ?",
-     "kind": "needs",
-     "line": "QM.3.C1 QM.3.A1 ST.CE1.O2"
+     "kind": "made",
+     "line": "QM.3.C1 QM.3.A1 ST.CE1.O2",
+     "types": [
+      "G2-072"
+     ],
+     "planDays": 1
     },
     {
      "point": "2:battery-or-socket",
-     "needs": "fr-science-41",
      "id": "pile-ou-prise",
      "title": "Pile, batterie ou prise de courant ?",
-     "kind": "needs",
-     "line": "QM.3.C5 QM.3.C9 ST.CE1.O2"
+     "kind": "made",
+     "line": "QM.3.C5 QM.3.C9 ST.CE1.O2",
+     "types": [
+      "G2-073"
+     ],
+     "planDays": 1
     },
     {
-     "point": "2:close-the-circuit",
-     "needs": "fr-science-42",
+     "point": "3:electric-circuit",
      "id": "l-ampoule-s-allume-t-elle",
      "title": "L'ampoule s'allume-t-elle ? Circuit ouvert, circuit fermé",
-     "kind": "needs",
-     "line": "QM.3.A2 QM.3.C6 QM.3.C8 ST.CE1.M7"
+     "kind": "made",
+     "line": "QM.3.A2 QM.3.C6 QM.3.C8 ST.CE1.M7",
+     "types": [
+      "G3-723"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:conductor-or-insulator",
-     "needs": "fr-science-43",
      "id": "conducteur-ou-isolant",
      "title": "Conducteur ou isolant ? Je teste",
-     "kind": "needs",
-     "line": "QM.3.C4 QM.3.C7 ST.CE1.M8"
+     "kind": "made",
+     "line": "QM.3.C4 QM.3.C7 ST.CE1.M8",
+     "types": [
+      "G2-074"
+     ],
+     "planDays": 1
     },
     {
      "point": "2:light-up-a-model",
-     "needs": "fr-science-44",
      "id": "le-lampadaire-de-la-maquette",
      "title": "Le lampadaire de la maquette",
-     "kind": "needs",
-     "line": "QM.3.A2 QM.3.C3 ST.CE1.O3"
+     "kind": "made",
+     "line": "QM.3.A2 QM.3.C3 ST.CE1.O3",
+     "types": [
+      "G2-075"
+     ],
+     "planDays": 2
     },
     {
      "point": "3:electricity-safety",
@@ -378,7 +410,86 @@
      "id": "les-dangers-de-l-electricite",
      "title": "Les dangers de l'électricité à la maison",
      "kind": "sibling",
-     "line": "QM.3.C9 EMC.CE1.2.2 ST.CE1.O2"
+     "line": "QM.3.C9 EMC.CE1.2.2",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "fr2-sci-objets-et-robot",
+   "slug": "objets-parties-montage-robot-ce1",
+   "title": "Comment c'est fait ? Objets, montages et robot",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Objets techniques CE1 : robot et montage | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour donner le rôle de chaque partie d'un objet, suivre un schéma de montage et programmer un petit robot.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:parts-of-an-object",
+     "id": "le-casque-et-le-manteau",
+     "title": "Le casque, le manteau : chaque partie a son rôle",
+     "kind": "made",
+     "line": "QM.3.C1 QM.3.A1 ST.CE1.O1",
+     "types": [
+      "G2-077"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "id": "le-bon-materiau",
+     "title": "Le bon matériau pour le bon objet",
+     "kind": "sibling",
+     "line": "QM.3.A1 QM.1.C4 ST.CE1.O1",
+     "planDays": 2
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "id": "bien-utiliser-les-outils",
+     "title": "Bien utiliser les outils, sans se blesser",
+     "kind": "sibling",
+     "line": "QM.3.C2 QM.3.C9 EMC.CE1.2.2",
+     "planDays": 1
+    },
+    {
+     "point": "2:build-to-plan",
+     "types": [
+      "G2-702"
+     ],
+     "id": "suivre-un-schema-de-montage",
+     "title": "Suivre un schéma de montage",
+     "kind": "sibling",
+     "line": "QM.3.C3",
+     "planDays": 2
+    },
+    {
+     "point": "2:program-a-path",
+     "id": "avance-pivote",
+     "title": "Avance, pivote : je programme le robot",
+     "kind": "made",
+     "line": "QM.3.A3 ST.CE1.O4",
+     "types": [
+      "G2-078"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G2-505"
+     ],
+     "id": "le-programme-a-corriger",
+     "title": "Le programme à corriger",
+     "kind": "existing",
+     "line": "QM.3.A3 ST.CE1.O4",
+     "planDays": 1
     }
    ]
   },
@@ -400,15 +511,19 @@
      "id": "avec-ou-sans-lumiere",
      "title": "Avec ou sans eau, avec ou sans lumière : l'expérience",
      "kind": "sibling",
-     "line": "QM.2.C5 QM.2.C2 ST.CE1.V1"
+     "line": "QM.2.C5 QM.2.C2 ST.CE1.V1",
+     "planDays": 2
     },
     {
      "point": "1:draw-what-you-observe",
-     "needs": "fr-science-45",
      "id": "ma-plantule-legendee",
      "title": "Ma plantule : un dessin d'observation légendé",
-     "kind": "needs",
-     "line": "QM.2.A1 QM.2.C2 ST.CE1.V2"
+     "kind": "made",
+     "line": "QM.2.A1 QM.2.C2 ST.CE1.V2",
+     "types": [
+      "G2-076"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:plant-parts",
@@ -418,7 +533,8 @@
      "id": "le-role-de-chaque-partie",
      "title": "Racine, tige, feuille : le rôle de chaque partie",
      "kind": "existing",
-     "line": "QM.2.C5 QM.2.A1 ST.CE1.V2"
+     "line": "QM.2.C5 QM.2.A1 ST.CE1.V2",
+     "planDays": 1
     },
     {
      "point": "2:plant-parts",
@@ -428,7 +544,8 @@
      "id": "les-parties-que-l-on-mange",
      "title": "Carotte, poireau, salade : quelle partie mange-t-on ?",
      "kind": "existing",
-     "line": "QM.2.C16 ST.CE1.V2"
+     "line": "QM.2.C16 ST.CE1.V2",
+     "planDays": 1
     },
     {
      "point": "2:meadow-plants",
@@ -438,75 +555,98 @@
      "id": "les-plantes-du-chemin",
      "title": "Pissenlit, trèfle, coquelicot : les plantes du chemin",
      "kind": "sibling",
-     "line": "QM.2.A1 QM.2.C7 ST.CE1.V6"
+     "line": "QM.2.A1 QM.2.C7 ST.CE1.V6",
+     "planDays": 1
     }
    ]
   },
   {
-   "id": "fr2-sci-objets-et-robot",
-   "slug": "objets-parties-montage-robot-ce1",
-   "title": "Comment c'est fait ? Objets, montages et robot",
+   "id": "fr2-sci-regimes-relations-sens",
+   "slug": "regimes-alimentaires-relations-sens-animaux-ce1",
+   "title": "Se nourrir, sentir, s'entraider : la vie des animaux",
    "grade": "2",
    "subject": "science",
-   "metaTitle": "Objets techniques CE1 : robot et montage | Séquence",
-   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour donner le rôle de chaque partie d'un objet, suivre un schéma de montage et programmer un petit robot.",
-   "weeks": 3,
+   "metaTitle": "Régimes alimentaires CE1 : les animaux | Séquence",
+   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour classer les animaux selon ce qu'ils mangent, trouver leurs organes des sens et décrire leurs relations.",
+   "weeks": 5,
    "points": [
     {
-     "point": "2:parts-of-an-object",
-     "needs": "fr-science-46",
-     "id": "le-casque-et-le-manteau",
-     "title": "Le casque, le manteau : chaque partie a son rôle",
-     "kind": "needs",
-     "line": "QM.3.C1 QM.3.A1 ST.CE1.O1"
-    },
-    {
-     "point": "2:best-material",
+     "point": "1:habitats-needs",
      "types": [
-      "G2-585"
+      "G1-206"
      ],
-     "id": "le-bon-materiau",
-     "title": "Le bon matériau pour le bon objet",
-     "kind": "sibling",
-     "line": "QM.3.A1 QM.1.C4 ST.CE1.O1"
-    },
-    {
-     "point": "2:tool-safety",
-     "types": [
-      "G2-699"
-     ],
-     "id": "bien-utiliser-les-outils",
-     "title": "Bien utiliser les outils, sans se blesser",
-     "kind": "sibling",
-     "line": "QM.3.C2 QM.3.C9 ST.CE1.O1"
-    },
-    {
-     "point": "2:build-to-plan",
-     "types": [
-      "G2-702"
-     ],
-     "id": "suivre-un-schema-de-montage",
-     "title": "Suivre un schéma de montage",
-     "kind": "sibling",
-     "line": "QM.3.C3 ST.CE1.O3"
-    },
-    {
-     "point": "2:robot-step-by-step",
-     "needs": "fr-science-47",
-     "id": "avance-pivote",
-     "title": "Avance, pivote : je programme le robot",
-     "kind": "needs",
-     "line": "QM.3.A3 ST.CE1.O4"
-    },
-    {
-     "point": "1:map-key",
-     "types": [
-      "G2-505"
-     ],
-     "id": "le-programme-a-corriger",
-     "title": "Le programme à corriger",
+     "id": "herbivore-carnivore-omnivore",
+     "title": "Herbivore ou carnivore ?",
      "kind": "existing",
-     "line": "QM.3.A3 ST.CE1.O4"
+     "line": "QM.2.C4 ST.CE1.V3",
+     "planDays": 2
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "types": [
+      "G2-857"
+     ],
+     "id": "un-corps-pour-se-nourrir",
+     "title": "Bec, trompe, dents : un corps pour se nourrir",
+     "kind": "sibling",
+     "line": "QM.2.C4 QM.2.A1 ST.CE1.V3",
+     "planDays": 2
+    },
+    {
+     "point": "2:animal-senses",
+     "id": "les-sens-des-animaux",
+     "title": "Œil, oreille, antenne, moustaches : les sens des animaux",
+     "kind": "made",
+     "line": "QM.2.A1 ST.CE1.V4",
+     "types": [
+      "G2-067"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-360",
+      "G1-361"
+     ],
+     "id": "et-moi-mes-organes-des-sens",
+     "title": "Et moi ? Mes organes des sens",
+     "kind": "existing",
+     "line": "QM.2.A1 ST.CE1.V4",
+     "planDays": 2
+    },
+    {
+     "point": "2:relations-between-living-things",
+     "id": "manger-s-abriter-se-proteger-voyager",
+     "title": "Manger, s'abriter, se protéger, voyager : qui a besoin de qui ?",
+     "kind": "made",
+     "line": "QM.2.C6 QM.2.C8 ST.CE1.V7",
+     "types": [
+      "G2-068"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "id": "l-abeille-et-la-fleur",
+     "title": "L'abeille et la fleur",
+     "kind": "sibling",
+     "line": "QM.2.C6 ST.CE1.V7",
+     "planDays": 2
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380"
+     ],
+     "id": "adapte-a-son-milieu",
+     "title": "Adapté à son milieu",
+     "kind": "existing",
+     "line": "QM.2.C6 QM.2.C7 ST.CE1.V6",
+     "planDays": 1
     }
    ]
   },
@@ -521,30 +661,37 @@
    "weeks": 5,
    "points": [
     {
-     "point": "2:what-food-gives-us",
-     "needs": "fr-science-48",
+     "point": "2:my-attention",
+     "id": "garder-mon-attention",
+     "title": "Mon attention : ce qui m'aide, ce qui me distrait",
+     "kind": "made",
+     "line": "QM.2.A2 ST.CE1.S7",
+     "types": [
+      "G2-080"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
      "id": "ce-que-les-aliments-apportent",
      "title": "Énergie, eau, minéraux : ce que les aliments apportent",
-     "kind": "needs",
-     "line": "QM.2.C17 QM.2.C16 ST.CE1.S1"
+     "kind": "made",
+     "line": "QM.2.C17 QM.2.C16 ST.CE1.S1",
+     "types": [
+      "G2-803"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:balanced-menu",
-     "needs": "fr-science-49",
      "id": "le-menu-de-la-cantine",
      "title": "Le menu de la cantine : équilibré sur la semaine ?",
-     "kind": "needs",
-     "line": "QM.2.C18 QM.2.C15 ST.CE1.S2"
-    },
-    {
-     "point": "2:healthy-habits-why",
+     "kind": "made",
+     "line": "QM.2.C18 QM.2.C15 ST.CE1.S2",
      "types": [
-      "G2-379"
+      "G2-079"
      ],
-     "id": "pourquoi-ces-habitudes",
-     "title": "Dormir, bouger, se laver : pourquoi ?",
-     "kind": "existing",
-     "line": "QM.2.A2 QM.2.C15 QM.2.C19 ST.CE1.S6"
+     "planDays": 2
     },
     {
      "point": "2:germs-and-vaccines",
@@ -554,7 +701,8 @@
      "id": "microbes-et-vaccins",
      "title": "Les microbes, le lavage des mains, les vaccins",
      "kind": "sibling",
-     "line": "QM.2.A2 ST.CE1.S6"
+     "line": "QM.2.A2 ST.CE1.S6",
+     "planDays": 2
     },
     {
      "point": "2:sun-heat-cold",
@@ -564,64 +712,19 @@
      "id": "soleil-canicule-grand-froid",
      "title": "Soleil, canicule, grand froid : je me protège",
      "kind": "sibling",
-     "line": "QM.2.A2 EMC.CE1.2.2 ST.CE1.S6"
+     "line": "QM.2.A2 ST.CE1.S6 EMC.CE1.2.2",
+     "planDays": 2
     },
     {
-     "point": "2:my-attention",
-     "needs": "fr-science-50",
-     "id": "garder-mon-attention",
-     "title": "Mon attention : ce qui m'aide, ce qui me distrait",
-     "kind": "needs",
-     "line": "QM.2.A2 ST.CE1.S7"
-    }
-   ]
-  },
-  {
-   "id": "fr2-sci-agir-pour-la-nature",
-   "slug": "agir-nature-dechets-biodiversite-ce1",
-   "title": "Agir pour la nature, près de l'école",
-   "grade": "2",
-   "subject": "science",
-   "metaTitle": "Biodiversité CE1 : agir près de l'école | Séquence",
-   "metaDescription": "Sciences CE1 : {L} leçons en {W} semaines pour réduire les déchets du goûter, trier les matières et mener une petite action pour les animaux et les plantes.",
-   "weeks": 5,
-   "points": [
-    {
-     "point": "2:avoid-waste",
+     "point": "2:healthy-habits-why",
      "types": [
-      "G2-693"
+      "G2-379"
      ],
-     "id": "un-gouter-sans-dechets",
-     "title": "Un goûter sans déchets",
-     "kind": "sibling",
-     "line": "QM.2.C10 ST.CE1.V10"
-    },
-    {
-     "point": "2:materials",
-     "types": [
-      "G2-348"
-     ],
-     "id": "l-intrus-du-tri",
-     "title": "L'intrus du tri : quelle matière ?",
+     "id": "pourquoi-ces-habitudes",
+     "title": "Dormir, bouger, se laver : pourquoi ?",
      "kind": "existing",
-     "line": "QM.1.C4 QM.3.C1 ST.CE1.V10"
-    },
-    {
-     "point": "2:our-class-acts-for-nature",
-     "needs": "fr-science-51",
-     "id": "notre-action-pour-la-nature",
-     "title": "Notre action : un nichoir, une haie, un coin de fleurs",
-     "kind": "needs",
-     "line": "QM.2.C10 QM.2.C6 ST.CE1.V8 ST.CE1.V10"
-    },
-    {
-     "point": "1:feel-nature",
-     "needs": "fr-science-17",
-     "unit": "Fiche CE1",
-     "id": "mon-carnet-de-nature",
-     "title": "Mon carnet de nature : ce que je vois, ce que je ressens",
-     "kind": "needs",
-     "line": "QM.2.C10 ST.CE1.V9"
+     "line": "QM.2.A2 QM.2.C15 QM.2.C19 ST.CE1.S6",
+     "planDays": 1
     }
    ]
   }
@@ -629,15 +732,15 @@
  "plans": {
   "2": [
    "fr2-sci-grandir-et-dents",
-   "fr2-sci-nature-au-fil-des-saisons",
-   "fr2-sci-regimes-relations-sens",
-   "fr2-sci-glace-et-eau",
    "fr2-sci-l-air-existe",
+   "fr2-sci-nature-au-fil-des-saisons",
+   "fr2-sci-agir-pour-la-nature",
+   "fr2-sci-glace-et-eau",
    "fr2-sci-circuit-electrique",
-   "fr2-sci-les-plantes",
    "fr2-sci-objets-et-robot",
-   "fr2-sci-bien-manger-se-concentrer",
-   "fr2-sci-agir-pour-la-nature"
+   "fr2-sci-les-plantes",
+   "fr2-sci-regimes-relations-sens",
+   "fr2-sci-bien-manger-se-concentrer"
   ]
  }
 }

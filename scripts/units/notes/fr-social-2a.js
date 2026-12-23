@@ -1,0 +1,163 @@
+'use strict';
+// Teacher texts of the French CE1, histoire-géographie-EMC, units 1 to 4 (2026-12-22, batch fr-units-world-2): title, objective, what the
+// class does (« Séance 1 … Séance 2 … » where the lesson has two) and the note.
+module.exports = { loc: 'fr', points: {
+// 1. Respecter les autres (semaines 1 à 3)
+'2:polite-requests#les-mots-de-la-civilite': {
+  title: `Les mots de la civilité : bonjour, merci, tu ou vous`,
+  objective: `Les élèves transforment un ordre en demande polie et choisissent tu ou vous selon la personne.`,
+  routine: `« De l'eau ! » Vous le criez à un élève, sans un sourire. Que ressent-on quand on reçoit cette phrase ? Maintenant, dites-la autrement : la classe propose, un s'il te plaît, une question, un regard. Les versions s'écrivent les unes sous les autres et on les joue à deux, avec la voix qui va avec. Puis changez de personne : la même demande au directeur, à la petite sœur, à deux dames dans la rue. Tu, vous ? Une liste des adultes de l'école aide à trancher. Les élèves passent à la fiche, et l'après-midi a une règle du jeu : aucune demande sans son mot poli, même la vôtre.`,
+  note: { mistake: `« Vous » serait le mot des vieux, ou seulement celui de plusieurs personnes. Et le s'il vous plaît est dit en tirant sur la manche.`,
+    words: `« Redis-le comme tu aimerais l'entendre. » « Vous pouvez, tu peux : à qui parles-tu ? »`,
+    watch: `Si vos élèves vous tutoient, dites-le avant la fiche, elle suit l'usage du vouvoiement. Toutes les familles n'apprennent pas à regarder un adulte dans les yeux, n'en faites pas une impolitesse. Le mot « civilité » est celui du programme : c'est tout ce qui rend la vie à plusieurs plus douce.` } },
+'2:class-agreement#la-charte-de-la-classe': {
+  title: `La charte de la classe : nos droits, nos devoirs`,
+  objective: `Les élèves distinguent un droit d'un devoir, donnent la raison d'une règle et écrivent ensemble la charte.`,
+  routine: `Séance 1 : de quoi as-tu besoin pour bien apprendre ici ? Chacun écrit une réponse sur un papier, on les lit toutes. « Du calme », « le droit de me tromper ». Voilà nos droits. Mais si j'ai le droit de parler, que doivent faire les autres ? Écouter. À chaque droit, son devoir, accroché juste à côté. Sur la fiche, on relie la règle à sa raison. Séance 2 : cinq règles, pas dix, écrites en « on » et sans « ne pas » quand c'est possible. On discute celle qui fait débat, on vote, puis tout le monde signe, l'enseignante ou l'enseignant aussi, et l'ATSEM ou l'AESH qui travaille avec nous.`,
+  note: { mistake: `Le droit est compris comme une récompense que l'on perd quand on n'est pas sage. Beaucoup écrivent une liste d'interdits, courir, crier, taper.`,
+    words: `« J'ai le droit de… donc je dois… » « Quelle est la raison de cette règle ? »`,
+    watch: `Une punition n'enlève jamais le droit d'apprendre, de manger ou d'être respecté : relisez vos propres sanctions à cette lumière. La charte vaut aussi pour les adultes, et les élèves le vérifieront. Prévoyez sa relecture en janvier ; une règle qui ne sert plus se change, et c'est une belle leçon de démocratie.` } },
+'2:reading-feelings-clues#lire-les-emotions-des-autres': {
+  title: `Lire les émotions des autres : visage, corps, voix`,
+  objective: `Les élèves cherchent des indices sur le visage, dans le corps et dans la voix pour comprendre ce que l'autre ressent.`,
+  routine: `Séance 1 : sans un mot, vous entrez, vous posez votre sac d'un coup sec, vous croisez les bras. Que m'arrive-t-il ? À quoi le voyez-vous ? Trois colonnes, le visage, le corps, la voix, et les indices s'y rangent. Par deux ensuite, un élève tire une émotion et la montre sans parler ; l'autre ne dit pas le nom, il décrit d'abord ce qu'il a vu. Séance 2 : la même phrase, « On va à la piscine », dite par quatre élèves avec quatre émotions. La fiche propose des indices et des émotions possibles. « Possibles », parce qu'on n'est jamais sûr : comment vérifier ? On lui demande.`,
+  note: { mistake: `Il pleure, donc il est triste. On pleure aussi de joie, de rire ou d'oignons. La peur et la surprise ont les mêmes yeux ouverts.`,
+    words: `« Qu'as-tu vu exactement ? » « J'ai l'impression que tu es inquiet, je me trompe ? »`,
+    watch: `Un visage donne un indice, jamais une preuve. Certains enfants montrent peu ce qu'ils ressentent, d'autres ne lisent pas bien les visages : la question polie est leur meilleure aide. Prenez des situations inventées ou tirées d'un album, et n'analysez pas en public le chagrin du matin d'un élève.` } },
+'2:in-your-shoes#a-ta-place': {
+  title: `À ta place, je me sentirais… : comprendre l'autre`,
+  objective: `Les élèves disent ce qu'un personnage ressent dans une scène et choisissent un geste qui l'aide.`,
+  routine: `Deux chaises face à la classe : sur l'une, Noé, qui vient d'arriver dans l'école ; sur l'autre, Inès, qui joue avec ses amies et l'aperçoit sur le banc. Un élève s'assoit à la place de Noé et finit la phrase : « Je me sentirais… » Un autre prend la place d'Inès. Que sait-elle de lui ? Que ne sait-elle pas ? Les spectateurs proposent un geste, on l'essaie pour de vrai, et le Noé du moment dit si cela l'aide. Les scènes de la fiche se font avec les deux mêmes questions. On termine par ce qu'on peut partager dès cette semaine : une corde à sauter, une place à table, une explication.`,
+  note: { mistake: `« Moi, je m'en ficherais », et l'histoire est réglée. Se mettre à la place de l'autre, c'est chercher ce que lui ressent, avec sa vie à lui.`,
+    words: `« Et lui, que sait-il de ce qui se passe ? » « Quel geste pourrais-tu faire maintenant ? »`,
+    watch: `On joue les scènes de la fiche, pas celle de la récréation de ce matin. Un nouveau dans la classe en ce début d'année ? Changez le personnage, il n'a pas à être le héros de la leçon. Aider ne veut pas dire tout régler : s'asseoir à côté de quelqu'un est déjà beaucoup.` } },
+'3:benefits-and-costs#je-choisis-et-je-dis-pourquoi': {
+  title: `Je choisis et je dis pourquoi : donner ses raisons`,
+  objective: `Les élèves prennent une décision, donnent une raison qui explique et écoutent celle d'un autre.`,
+  routine: `« Ton équipe doit finir la maquette, et il fait un temps magnifique. Dehors ou dedans ? » Un mur pour chaque choix, chacun va se placer. Vous tendez un bâton de parole : celui qui le tient commence par « Je choisis… parce que… ». Une raison convainc ? On a le droit de traverser la salle, et l'on applaudit ceux qui changent d'avis. Quelles raisons n'en étaient pas ? « Parce que c'est comme ça », « parce que les autres sont nuls ». La fiche pose d'autres petits dilemmes, à résoudre seul, avant d'écouter la raison de son voisin et de cocher ce qu'elle a changé.`,
+  note: { mistake: `On suit son meilleur ami d'un mur à l'autre. La raison répète le choix : « Je choisis dehors parce que je veux aller dehors. »`,
+    words: `« Est-ce que cela peut convaincre quelqu'un ? » « Ta raison m'a fait réfléchir. »`,
+    watch: `Vous jugez la raison, pas le choix, et vous gardez le vôtre pour vous. Une question n'a qu'une réponse, celle du jouet trouvé dans la cour : il est à quelqu'un, on le rapporte. Faites écrire avant le jeu les élèves qui n'osent pas parler. Notez deux ou trois décisions à leur laisser vraiment cette semaine.` } },
+// 2. Du passé proche au passé lointain (semaines 4 à 7)
+'2:past-present-future#hier-autrefois-il-y-a-longtemps': {
+  title: `Hier, autrefois, il y a très longtemps : passé proche ou lointain`,
+  objective: `Les élèves distinguent le passé proche du passé lointain et choisissent le mot de temps qui convient.`,
+  routine: `Séance 1 : une seule question au tableau : « Qui peut s'en souvenir ? » Vous lisez des phrases, l'année du CP, la guerre des tranchées, le premier vélo de mamie, un chevalier qui garde son château. Les élèves montrent moi, un adulte que je connais, ou plus personne. Quand quelqu'un de vivant peut encore le raconter, c'est le passé proche. Où finit-il ? On hésite, et c'est normal. Séance 2 : une corde à linge, des étiquettes : hier, la semaine dernière, il y a dix ans, il y a cent ans, autrefois. On les pend dans l'ordre, puis chacun fabrique une phrase vraie pour l'une d'elles. La fiche trie ensuite des phrases et fait choisir le mot.`,
+  note: { mistake: `Tout ce qui s'est passé avant la naissance de l'enfant est « il y a très longtemps » : mamie et les dinosaures vivent ensemble.`,
+    words: `« Est-ce que quelqu'un peut encore te le raconter ? » « Il y a dix ans, tu n'étais pas né. Et tes parents ? »`,
+    watch: `Une dent qui tombe, un chevalier, un silex : dans la phrase, un mot aide à trouver, faites-le entourer. L'imparfait arrive tout seul quand on parle d'autrefois, laissez l'oreille travailler avant la grammaire. Grands-parents absents ou loin : un voisin, la gardienne, le maire se souviennent aussi.` } },
+'2:technology-then-now#telephone-transports-jeux': {
+  title: `Téléphone, transports, jeux d'autrefois et d'aujourd'hui`,
+  objective: `Les élèves relient un objet d'autrefois à celui qui répond aujourd'hui au même besoin.`,
+  routine: `Séance 1 : un objet mystère sur la table, téléphone à cadran, encrier, moulin à café. On ne donne pas son nom. Où met-on la main ? Qu'est-ce qui bouge ? Les hypothèses s'écrivent, même les plus drôles, et l'on fait venir quelqu'un qui s'en est servi, en vrai ou au téléphone. Séance 2 : téléphoner, voyager, laver, écrire, jouer : cinq besoins, cinq affiches. Les groupes y collent une image d'autrefois et une image d'aujourd'hui. Lesquels de ces vieux objets marchent toujours ? La toupie et la bicyclette font sourire. La fiche reprend les couples ; à la fin, chacun prépare deux questions pour une personne âgée.`,
+  note: { mistake: `Autrefois tout était mauvais, ou tout était mieux. L'objet ancien est associé à celui qui lui ressemble, et non à celui qui rend le même service.`,
+    words: `« Quel besoin est resté ? » « Comment faisait-on quand cela n'existait pas ? »`,
+    watch: `Les trains à vapeur roulaient encore dans les années 1970 et le téléphone à cadran dans les années 1980 : pour un grand-parent, c'est hier. Un objet prêté se manipule à deux mains, sur un tapis. Une enveloppe et un timbre pour la réponse, et la personne âgée répondra presque toujours.` } },
+'3:timeline-decades#annee-decennie-siecle-millenaire': {
+  title: `Année, décennie, siècle, millénaire : mesurer le temps long`,
+  objective: `Les élèves connaissent la durée d'une année, d'une décennie, d'un siècle et d'un millénaire et les rangent.`,
+  routine: `Séance 1 : une bande de papier d'un mètre se déroule sur le sol. Elle vaut un siècle. Un centimètre, un an. Où t'arrêtes-tu ? À sept centimètres, tout au début ; vous à quarante, l'arrière-grand-mère de Malo à quatre-vingt-onze. On découpe la bande tous les dix centimètres : dix décennies. Séance 2 : dans la cour, un siècle devient un grand pas. Dix pas, un millénaire. Combien de pas pour rejoindre Cléopâtre ? Un peu plus de vingt, et la classe s'étire d'un bout à l'autre du préau. De retour, la fiche relie chaque mot à sa durée. Et la phrase du jour : je n'ai pas encore vécu une décennie, mais presque.`,
+  note: { mistake: `Une décennie dure « dix mois » ou « dix siècles ». On confond aussi la durée d'une chose et le temps qui nous en sépare.`,
+    words: `« Combien de carreaux de dix ans dans un siècle ? » « Ça a duré… ; c'était il y a… »`,
+    watch: `Les chiffres romains attendent, un siècle s'écrit ici avec ses cent ans. Demandez des âges de personnages ou de personnes d'accord ; ne calculez pas l'âge des parents au tableau. Gardez la bande : elle servira de premier morceau à la grande frise de janvier.` } },
+'2:make-a-timeline#lire-une-frise': {
+  title: `Lire et compléter une frise chronologique`,
+  objective: `Les élèves lisent des dates sur une frise à l'échelle et y placent des évènements.`,
+  routine: `Séance 1 : la vie de Léa en neuf traits, tous à la même distance. Pourquoi la même distance ? Faites poser une règle dessus : un trait, un an. On lit, on compte les sauts entre deux évènements. Puis la frise de notre école : les élèves ont apporté ce qu'ils ont trouvé, une date sur le mur, une plaque, un arbre planté. Séance 2 : cinq évènements, cinq dates en désordre ; on cherche le trait, on écrit la lettre. Ceux qui ont fini font leur propre frise, vraie ou celle d'un héros inventé. Une flèche au bout, toujours : le temps continue après aujourd'hui.`,
+  note: { mistake: `Les évènements sont placés à la queue leu leu, bien serrés, quelle que soit la date. Le plus grand nombre passe pour le plus ancien.`,
+    words: `« 2010 ou 2014 : lequel est arrivé en premier ? » « Pourquoi y a-t-il un grand vide ici ? »`,
+    watch: `Une frise de vie peut ouvrir une porte douloureuse, une adoption, un départ, un deuil : le personnage inventé est proposé à tous, pas seulement à qui on pense. Vérifiez la date de l'école à la mairie. Une frise n'est jamais finie : laissez de la place à droite.` } },
+// 3. Différents, égaux, amis (semaines 8 à 11)
+'2:good-friends-fix-a-friendship#une-belle-amitie': {
+  title: `Ce qui fait une belle amitié`,
+  objective: `Les élèves disent ce qui rend une amitié bonne et savent s'excuser et réparer après une dispute.`,
+  routine: `Un cœur en papier, tout neuf. À chaque phrase blessante que vous lisez, un élève le froisse un peu. On le déplie ensuite avec des excuses : il se remet à plat, les plis restent. Qu'est-ce qu'une vraie excuse, alors ? « Bon, pardon, voilà » ne déplie rien. Dire ce que j'ai fait, demander ce qui aiderait, faire un geste. La fiche remet ces étapes dans l'ordre. En deuxième moitié de séance, chacun complète « Un ami, c'est quelqu'un qui… ». Relisez : a-t-on écrit que l'ami doit être du même sexe, courir vite, être en bonne santé ? Personne. Voilà qui est dit.`,
+  note: { mistake: `L'excuse se termine par un reproche : « Pardon, mais c'est toi qui as commencé. » D'autres croient qu'un vrai ami ne se dispute jamais.`,
+    words: `« Pardon d'avoir… Qu'est-ce qui t'aiderait ? » « Que partagent-ils, ces deux-là, malgré le fauteuil ? »`,
+    watch: `Aucun prénom de la classe, ni pour l'ami ni pour la dispute. Un enfant n'est pas obligé de rester ami avec quelqu'un qui lui fait mal, dites-le clairement. Celui qui joue seul par choix va bien aussi. Repérez celui qui n'a rien écrit, et asseyez-vous près de lui à la récréation.` } },
+'2:reporting-or-tattling#moquerie-ou-harcelement': {
+  title: `Moquerie ou harcèlement ? En parler, ce n'est pas rapporter`,
+  objective: `Les élèves reconnaissent les trois signes du harcèlement et savent à qui parler quand quelqu'un souffre.`,
+  routine: `Séance 1 : deux histoires, l'une après l'autre. Inès et Awa crient pour choisir la musique. Chaque matin, trois élèves empêchent Jeanne de s'asseoir. Quelle différence ? Écrivez les réponses jusqu'à voir apparaître les trois signes : cela se répète, c'est voulu, elle ne peut pas se défendre seule. Sur quoi s'appuient-ils pour se moquer ? Une taille, un accent, des lunettes : un prétexte, jamais une raison. Séance 2 : que peut faire celui qui voit ? Rester près d'elle, l'inviter, prévenir. On s'entraîne à voix haute à la phrase d'alerte : qui, quoi, depuis quand. Chacun note au dos de sa fiche deux adultes à qui il parlerait, et on lit le 3018 affiché près de la porte.`,
+  note: { mistake: `« C'est rapporter, et rapporter c'est mal. » On rapporte pour faire punir, on alerte pour protéger. Une seule bousculade est aussi vite appelée harcèlement.`,
+    words: `« Ce n'est pas ta faute. » « Merci de me l'avoir dit, je m'en occupe. »`,
+    watch: `Si un nom sort, arrêtez la discussion de classe, écoutez l'enfant à part, notez les faits et prévenez le jour même la directrice ou le directeur et l'équipe pHARe. Jamais de face-à-face entre la victime et ceux qui l'ont blessée. Appeler le 3018 ne coûte rien ; la journée nationale contre le harcèlement tombe à la rentrée de novembre.` } },
+'2:equal-worth#tous-egaux': {
+  title: `Différents et égaux : que faire devant une injustice ?`,
+  objective: `Les élèves reconnaissent une discrimination, expliquent pourquoi elle est injuste et choisissent un geste.`,
+  routine: `Séance 1 : toucher un foulard accroché haut, chacun son tour. Tout le monde peut-il gagner ? Non. Est-ce juste ? On pose une marche que vous tenez, et chacun peut le toucher. Même chance ne veut pas dire même chose pour tous. Voilà pourquoi l'on s'entraide : l'aide rend plus égaux. Séance 2 : des phrases à juger, juste ou injuste. « Pas de filles dans l'équipe ! » D'où vient cette idée ? D'une idée toute faite. Et qui reste sur le banc à cause d'elle ? Pour chaque injustice, trois gestes possibles : aider, dire non, prévenir. On choisit celui dont on se sent capable et on l'écrit.`,
+  note: { mistake: `Égal voudrait dire pareil. L'aide donnée à un camarade qui voit mal est jugée injuste, « moi aussi j'en veux ».`,
+    words: `« Est-ce que chacun a sa chance ? » « Différents, et les mêmes droits. »`,
+    watch: `Les phrases injustes se lisent pour être refusées ; on ne les joue pas. Un élève de la classe en a peut-être déjà entendu une : ne lui demandez pas de témoigner, regardez-le simplement avec attention. La loi interdit les discriminations, et la Convention des droits de l'enfant date de novembre 1989 : une date pour la frise.` } },
+'1:everyone-can#des-jouets-pour-tout-le-monde': {
+  title: `Des jouets pour tout le monde : repérer un stéréotype`,
+  objective: `Les élèves savent ce qu'est un stéréotype, en repèrent un dans une phrase et donnent un exemple contraire.`,
+  routine: `Écris sur un papier ton jouet préféré, sans ton prénom. Mélangez, lisez : robot, poupée, ballon, peluche, encore ballon. Peut-on deviner si c'est une fille ou un garçon ? On essaie, on se trompe, on rit. L'idée que l'on avait en tête porte un nom, stéréotype, une idée toute faite sur un groupe entier. Montrez alors le portrait d'un roi : talons hauts, perruque bouclée, dentelles et rubans, à la mode des hommes d'il y a trois siècles. Qui porte cela aujourd'hui ? Les idées toutes faites changent avec les lieux et les époques. Sur la fiche, à chaque stéréotype, un exemple contraire suffit pour le faire trembler.`,
+  note: { mistake: `Toute phrase avec « fille » ou « garçon » est cochée comme un stéréotype. « Mon frère aime le rose » parle d'une seule personne.`,
+    words: `« De tous, ou d'une personne ? » « Qui n'a pas osé jouer à cause de cette phrase ? »`,
+    watch: `La petite fille qui adore les princesses n'a rien fait de mal, et le garçon au camion non plus : le problème, c'est d'interdire. Regardez aussi vos propres habitudes, qui porte les chaises, qui range. Le catalogue de la fiche difficile est inventé ; ceux de décembre arriveront bientôt dans les boîtes aux lettres.` } },
+'2:every-body-is-unique#chaque-corps-est-unique': {
+  title: `Chaque corps est unique et change en grandissant`,
+  objective: `Les élèves disent ce qui change et ce qui reste quand on grandit et parlent du corps des autres avec respect.`,
+  routine: `Chacun encre son pouce et le pose sur une carte. À la loupe, on compare : aucune empreinte n'est pareille, pas même celles de vrais jumeaux. Tu l'avais avant de naître, tu l'auras à cent ans. Qu'est-ce qui reste, et qu'est-ce qui change ? Que savait faire ton corps à trois ans ? Et maintenant ? Et à quinze ans ? Un trait pour ce qui change, la taille, la force, la voix ; un trait pour ce qui reste. Le dessin de la fiche montre des enfants du même âge, tous différents. La phrase que l'on garde : mon corps sait…, et chacun finit avec ce qu'il veut.`,
+  note: { mistake: `Le plus grand serait le plus vieux, et le plus petit « en retard ». Grandir voudrait seulement dire monter en centimètres.`,
+    words: `« Chacun son rythme. » « Dis ce que ton corps sait faire, pas à quoi il ressemble. »`,
+    watch: `Pas de comparaison entre élèves, pas un mot sur le poids. Une remarque blessante se reprend tout de suite et calmement : « On ne parle pas ainsi du corps de quelqu'un. » Un fauteuil, des lunettes, un appareil auditif sont des outils. Cette séance fait partie du programme EVAR, dont les familles ont été informées en début d'année.` } },
+'1:my-privacy#mon-espace-a-moi': {
+  title: `Mon espace à moi : protéger son intimité`,
+  objective: `Les élèves savent qu'ils ont droit à un espace à eux, respectent celui des autres et savent à qui confier un mauvais secret.`,
+  routine: `Fermez les yeux. Pense à un endroit où tu es tranquille, rien qu'à toi. Une chambre, un tiroir, une branche, le dessous de la table. On ne le raconte que si l'on veut. Que fait-on pour qu'il reste à nous ? Jouez la porte : on frappe, on attend, on entre si l'on nous dit oui. Puis d'autres portes que l'on ne voit pas : un carnet, une photo sur une tablette, un bisou que l\'on nous demande. À chaque fois, qui décide ? Sur la fiche, on trie les gestes qui respectent l\'intimité, et sur une feuille on fait une petite affiche pour sa porte ou sa boîte. Puis la dernière règle, lue par vous : un secret qui fait du mal se dit à un adulte de confiance.`,
+  note: { mistake: `L'intimité serait une affaire de grands, ou un manque de gentillesse. Beaucoup pensent qu'une promesse de secret se tient toujours.`,
+    words: `« Mon corps est à moi, je peux dire non. » « Celui-là, il ne faut pas le garder. »`,
+    watch: `Séance annoncée aux familles. Une chambre à soi n'est pas donnée à tout le monde, un tiroir suffit. Si un enfant confie quelque chose de grave, écoutez sans l'interroger, dites-lui que vous le croyez, prévenez la directrice ou le directeur et transmettez l'information préoccupante le jour même. Le 119 répond jour et nuit.` } },
+'2:friendship-love-affection#amitie-amour-affection': {
+  title: `Amitié, amour, affection : des mots pour les liens`,
+  objective: `Les élèves nomment différents liens entre les personnes et disent ce que tous les bons liens ont en commun.`,
+  routine: `Prenez les personnages d'un album que la classe connaît bien. Qui aime qui, et comment ? Quatre mots au tableau : camaraderie, amitié, affection, amour. On place les couples de personnages, et l'on dit l'indice : ils partagent la classe, ils se sont choisis, elle a de la tendresse pour lui, ce sont deux adultes qui s'aiment. L'amour lie aussi des parents et leurs enfants. Peut-on être l'ami de quelqu'un de bien plus âgé ? D'une fille quand on est un garçon ? Bien sûr. La fiche donne des phrases avec leur indice. En conclusion, une seule règle pour les quatre mots : j'écoute l'autre, et son non compte.`,
+  note: { mistake: `Une fille et un garçon qui jouent ensemble seraient « amoureux ». Le mot « aimer » sert à tout, les frites, le chien et sa famille.`,
+    words: `« Ils se sont choisis : quel mot ? » « Chacun choisit qui il aime, et l'autre peut dire non. »`,
+    watch: `Les exemples viennent des livres, jamais de la classe : on n'a pas à deviner qui aime qui. Deux adultes qui s'aiment peuvent être une femme et un homme, deux femmes ou deux hommes ; dites-le comme le reste, sans baisser la voix. Familles informées, programme EVAR. Une phrase qui vous inquiète : écoutez, notez, transmettez.` } },
+'2:my-coat-of-arms#mon-blason': {
+  title: `Mon blason : mes qualités, mes goûts, mes projets`,
+  objective: `Les élèves disent leurs qualités, leurs goûts et un projet sur un blason personnel.`,
+  routine: `Le blason de votre ville au tableau : que raconte-t-il ? Un pont, un poisson, une tour, et l'on devine un peu d'histoire. Que raconterait le tien ? Avant de dessiner, il faut trouver ses qualités, et c'est le plus dur. Mettez un mot dans une boîte pour deux camarades tirés au sort : « Je t'ai vu attendre ton tour sans te fâcher. » Vous relisez tout avant de distribuer. Chacun remplit ensuite les parties du blason, une qualité, un goût, un projet, puis complète « Je suis fier ou fière de… ». L'exposition est ouverte à ceux qui le souhaitent.`,
+  note: { mistake: `« Je n'ai aucune qualité », ou une liste de victoires au foot. Une qualité se voit dans ce que l'on fait, pas dans ce que l'on gagne.`,
+    words: `« Quand as-tu été patiente cette semaine ? » « Quel est le premier petit pas de ton projet ? »`,
+    watch: `Les mots de la boîte passent tous entre vos mains ; un seul mauvais mot gâcherait la séance, et un oubli aussi. Gardez deux ou trois messages prêts, écrits par vous. Un projet peut être tout proche, apprendre à siffler ou à nager. Aucun blason n'est meilleur qu'un autre, on ne vote pas.` } },
+// 4. Les symboles et les principes de la République (semaines 12 à 14)
+'1:flag-and-national-symbols#marianne-drapeau-devise-14-juillet': {
+  title: `Marianne, le drapeau, la devise, le 14 juillet : les symboles de la République`,
+  objective: `Les élèves reconnaissent cinq symboles de la République et disent où on les voit.`,
+  routine: `Une chasse aux symboles devant la mairie, ou devant votre école si elle est loin : cinq minutes de silence, on dessine tout ce qui montre que ce bâtiment appartient à la République. Un drapeau, trois mots gravés, RF au-dessus de la porte, et derrière la vitre, un buste de femme. Qui est-elle ? La reine ? La maire ? Racontez Marianne et son bonnet phrygien. Au retour, un timbre et une pièce de monnaie passent sous la loupe : elle est là aussi. La fiche place les symboles sur une façade ; le cinquième ne se voit pas, il s'entend.`,
+  note: { mistake: `Marianne aurait vraiment vécu, comme une reine de France. La tour Eiffel est citée parmi les symboles de la République : c'est un monument.`,
+    words: `« Elle représente la République, elle n'a pas d'anniversaire. » « Où as-tu déjà vu ces trois mots ? »`,
+    watch: `Les bandes du drapeau ont leur ordre, le bleu près de la hampe : faites-le vérifier sur le dessin de chacun. Le 14 juillet rappelle 1789 et la fête de 1790. Le coq est aussi un symbole, l'Élysée le présente avec les autres ; la Constitution, elle, cite la langue, le drapeau, l'hymne, la devise et le principe. Un appel à la mairie ouvre souvent la salle des mariages à la classe.` } },
+'2:freedom-of-conscience#croire-ou-ne-pas-croire': {
+  title: `Croire ou ne pas croire : la laïcité à l'école`,
+  objective: `Les élèves savent que chacun est libre de croire, de ne pas croire et de changer d'avis, et disent si une situation respecte cette liberté.`,
+  routine: `Commencez par votre propre règle : « Vous ne saurez pas ce que je crois ni pour qui je vote, et je ne vous demanderai jamais ce que croit votre famille. » Pourquoi donc ? Laissez-les chercher. La Charte de la laïcité est affichée dans l'entrée de l'école, on va la lire, deux phrases seulement, celles que l'on comprend. Puis vous racontez des situations. Jeanne croit en Dieu, Malo n'y croit pas, ils sont amis. Un élève en force un autre à prier. Les mains montrent : chacun est respecté, ou non. Qui est libre ici ? Qui est gêné ? La fiche reprend des situations semblables et fait compléter la règle.`,
+  note: { mistake: `La laïcité interdirait de croire. Ou bien l'on pense que la religion de la majorité est la bonne. D'autres mêlent croire en Dieu et croire au père Noël, avancez prudemment.`,
+    words: `« Croire, ne pas croire, changer d'avis : tu es libre. » « Se moquer, obliger : personne n'en a le droit. »`,
+    watch: `N'interrogez aucun élève. S'il parle de lui-même de sa fête, écoutez une minute avec intérêt, puis revenez à la règle commune. On juge le geste, jamais la personne ni la religion. La loi du 9 décembre 1905 explique la date de la Journée de la laïcité à l'école : votre séance tombe juste.` } },
+'2:liberty-equality-fraternity#liberte-egalite-fraternite': {
+  title: `Liberté, Égalité, Fraternité : trois mots, des exemples`,
+  objective: `Les élèves relient chaque mot de la devise à une situation de la vie de l'école et l'expliquent.`,
+  routine: `Séance 1 : trois affiches, un mot chacune, et rien d'autre. Par groupes, on y écrit ce que le mot rappelle ; on tourne toutes les quatre minutes. À la relecture, on barre en discutant : « Liberté, c'est faire ce qu'on veut. » Et si Malo chante à tue-tête pendant la lecture ? Sa liberté s'arrête où elle empêche les autres. Séance 2 : cherchons ces mots dans notre semaine. J'ai choisi mon livre. Au vote, chaque voix comptait pour une. Quelqu'un a porté le plateau du camarade au bras cassé : une fois aidé, il a mangé comme tout le monde. La fraternité rend un peu plus égaux ! La fiche fait choisir le mot ; on souligne ce qui l'a décidé.`,
+  note: { mistake: `Égalité devient « on est tous pareils », et fraternité ne concernerait que les frères. Une même scène peut parler de deux mots.`,
+    words: `« Choisir, les mêmes droits, s'aider : lequel entends-tu ? » « Explique ton mot, je l'accepte. »`,
+    watch: `Certaines scènes se discutent, une réponse bien expliquée vaut autant que celle du corrigé. Les majuscules gardent leurs accents : ÉGALITÉ. Prenez les photos de la semaine seulement avec l'autorisation des familles, un dessin ferait aussi bien. L'affiche reste au mur, on y ajoute un exemple chaque fois qu'un élève en trouve un.` } },
+'1:la-marseillaise#le-premier-couplet': {
+  title: `La Marseillaise : le premier couplet et le refrain`,
+  objective: `Les élèves comprennent le premier couplet et le refrain de l'hymne national et les chantent par cœur.`,
+  routine: `Séance 1 : écoute, tête posée sur les bras. Où avez-vous déjà entendu cela ? Un match, le 14 juillet, une cérémonie. Puis racontez avec calme : nous sommes en 1792, le pays a peur d'être envahi, un officier écrit un chant dans la nuit, à Strasbourg. Le texte est distribué, chacun entoure les mots inconnus, étendard, tyrannie, féroce, et l'on en cherche le sens au lieu de le réciter dans le vide. Séance 2 : on chante. Deux vers, puis deux autres, un groupe lance, l'autre répond. Une minute par jour jusqu'aux vacances, debout près du tableau, et le couplet sera su. La fiche garde les mots et leur sens.`,
+  note: { mistake: `Les paroles se déforment à l'oreille, « féroces soldats » devient « ces rosses soldats ». Le « sang impur » inquiète, ou fait ricaner.`,
+    words: `« En 1792, on avait peur d'être envahi. » « Ces mots sont ceux d'une guerre, ils ne visent personne aujourd'hui. »`,
+    watch: `Un enfant qui a connu la guerre peut avoir du mal avec ces images : prévenez-le, et laissez-le écouter sans chanter. On apprend le chant, on ne note pas la voix ni l'enthousiasme. Le nom vient des volontaires de Marseille, arrivés à Paris en chantant. Le 11 novembre est passé, mais le 8 mai arrive : la commune sera heureuse d'entendre la classe.` } },
+'2:french-language-of-the-republic#le-francais-langue-de-la-republique': {
+  title: `Une langue commune, et toutes les autres`,
+  objective: `Les élèves savent que le français est la langue de la République et respectent les autres langues que l'on parle.`,
+  routine: `« Demat ! » Votre bonjour surprend. Où suis-je ? En Bretagne. Et « kaixo » ? Au Pays basque. Les élèves ajoutent ceux qu'ils connaissent, s'ils le veulent, et la classe les répète avec soin. Une belle collection, mais comment ferait-on à la gare, à l'hôpital, à la mairie, si chacun ne parlait que la sienne ? Il faut une langue que tous comprennent. Lisez alors la phrase de la Constitution : « La langue de la République est le français. » Les langues régionales, elle en parle aussi : elles appartiennent au patrimoine. La fiche reprend la phrase de la Constitution et les bonjours ; la fiche plus facile cherche à quoi sert la langue commune, lieu par lieu.`,
+  note: { mistake: `Le français serait la seule langue permise, même à la maison. Ou parler deux langues ferait qu'on les parle mal toutes les deux.`,
+    words: `« Une langue pour se comprendre tous, et les autres en plus. » « Tu veux bien nous l'apprendre ? »`,
+    watch: `L'élève bilingue est professeur s'il en a envie ; ne le désignez pas. Outre-mer, le créole ou le tahitien ont leur place naturelle dans la collection. Évitez l'accent caricaturé, même pour amuser. Le tour des bonjours fait un rituel tout trouvé jusqu'aux vacances, un par jour, et la carte du monde s'y remplit.` } },
+} };

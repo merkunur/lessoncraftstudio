@@ -1,0 +1,3500 @@
+{
+ "$comment": "What the readers of the checks ruled for the French CE1, « Questionner le monde : sciences » and « Histoire, géographie et EMC » (batch fr-units-world-2, 2026-12-22). Laid over lists/fr.json by build-checks.js.",
+ "otherKinds": "^year-2-(science|social)-beginning$",
+ "pickCards": {
+  "fr2-sci-agir-pour-la-nature|G2-823": {
+   "A": [
+    "^Où\\spose-\\u2060?t-\\u2060?on\\sle\\snichoir\\s\\?.* → en\\shauteur,\\sloin\\sdes\\schats$",
+    "^On\\souvre\\sle\\snichoir\\spour\\svoir\\sles\\spetits\\..* → faux$"
+   ],
+   "B": [
+    "^Quand\\spose-\\u2060?t-\\u2060?on\\sun\\snichoir\\s\\?.* → avant\\sle\\sprintemps$",
+    "^Une\\sfois\\sla\\shaie\\splantée,\\sle\\stravail\\sest\\sfini\\..* → faux$"
+   ]
+  },
+  "fr2-sci-agir-pour-la-nature|G2-348": {
+   "A": [
+    "^Où\\smet-\\u2060?on\\sun\\sbocal\\sen\\sverre\\svide\\s\\?.* → dans\\sle\\sconteneur\\sà\\sverre$",
+    "^On\\smet\\sles\\spiles\\susées\\sdans\\sle\\sbac\\sdes\\semballages\\..* → faux$"
+   ],
+   "B": [
+    "^Un\\sjournal,\\sun\\scahier,\\sun\\scarton,\\sune\\scanette\\s:\\slequel\\sn['’]est\\spas\\sde\\sla\\smême\\smatière\\s\\?.* → la\\scanette$",
+    "^Le\\spapier\\sest\\sfait\\savec\\sdu\\sbois\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-agir-pour-la-nature|G2-693": {
+   "A": [
+    "^Où\\sva\\sle\\strognon\\sde\\spomme\\s\\?.* → au\\scompost$",
+    "^Le\\smeilleur\\sdéchet\\sest\\scelui\\squ['’]on\\sne\\sfabrique\\spas\\..* → vrai$"
+   ],
+   "B": [
+    "^Lundi,\\s4\\semballages\\.\\sMardi,\\s1\\semballage\\.\\sCombien\\sde\\smoins\\s\\?.* → 3\\semballages$",
+    "^Une\\sserviette\\sen\\stissu\\sse\\slave\\set\\sressert\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer|G2-080": {
+   "A": [
+    "^Qu['’]est-\\u2060?ce\\squi\\saide\\sà\\sse\\sconcentrer\\s\\?.* → une\\sbonne\\snuit\\sde\\ssommeil$",
+    "^L['’]attention\\ss['’]entraîne\\..* → vrai$"
+   ],
+   "B": [
+    "^Un\\sjouet\\sest\\ssur\\sma\\stable\\.\\sQue\\sfais-\\u2060?je\\spour\\slire\\s\\?.* → je\\sle\\srange$",
+    "^Une\\spetite\\spause\\speut\\saider\\sà\\sreprendre\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer|G2-803": {
+   "A": [
+    "^Quel\\saliment\\saide\\ssurtout\\sà\\sconstruire\\sles\\smuscles\\s\\?.* → l['’]œuf$",
+    "^Un\\sseul\\saliment\\sapporte\\stout\\sce\\squ['’]il\\sfaut\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\sboisson\\sest\\sindispensable\\s\\?.* → l['’]eau$",
+    "^Les\\sfruits\\sapportent\\ssurtout\\sde\\sl['’]eau\\set\\sdes\\svitamines\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer|G2-079": {
+   "A": [
+    "^Sur\\scombien\\sde\\stemps\\séquilibre-\\u2060?t-\\u2060?on\\sles\\srepas\\s\\?.* → sur\\sla\\ssemaine$",
+    "^Le\\syaourt\\sest\\sun\\sféculent\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\splat\\scontient\\sun\\sféculent\\s\\?.* → la\\spurée\\sde\\spommes\\sde\\sterre$",
+    "^Une\\sorange\\sfait\\spartie\\sdes\\slégumes\\set\\sfruits\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer|G2-800": {
+   "A": [
+    "^À\\squoi\\ssert\\sun\\svaccin\\s\\?.* → à\\spréparer\\sle\\scorps\\sà\\sse\\sdéfendre$",
+    "^On\\svoit\\sles\\smicrobes\\sà\\sl['’]œil\\snu\\..* → faux$"
+   ],
+   "B": [
+    "^Où\\sle\\smédecin\\snote-\\u2060?t-\\u2060?il\\sles\\svaccins\\s\\?.* → dans\\sle\\scarnet\\sde\\ssanté$",
+    "^L['’]eau\\sseule\\snettoie\\saussi\\sbien\\sque\\sle\\ssavon\\..* → faux$"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer|G2-612": {
+   "A": [
+    "^Vigilance\\srouge\\.\\sQue\\sfait\\sla\\sclasse\\s\\?.* → elle\\sreste\\sà\\sl['’]abri$",
+    "^On\\sremet\\sde\\sla\\scrème\\ssolaire\\stoutes\\sles\\sdeux\\sheures\\..* → vrai$"
+   ],
+   "B": [
+    "^Il\\sgèle\\.\\sComment\\ss['’]habiller\\s\\?.* → avec\\splusieurs\\scouches$",
+    "^À\\sl['’]ombre,\\son\\sn['’]a\\spas\\sbesoin\\sde\\sboire\\..* → faux$"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer|G2-379": {
+   "A": [
+    "^Pourquoi\\sbouge-\\u2060?t-\\u2060?on\\schaque\\sjour\\s\\?.* → pour\\savoir\\sdes\\smuscles\\sforts$",
+    "^Regarder\\sun\\smatch\\sfait\\stravailler\\sles\\smuscles\\..* → faux$"
+   ],
+   "B": [
+    "^Pourquoi\\sdort-\\u2060?on\\sassez\\s\\?.* → pour\\sque\\sle\\scorps\\sse\\srepose$",
+    "^Se\\sbrosser\\sles\\sdents\\sévite\\sles\\scaries\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-circuit-electrique|G2-072": {
+   "A": [
+    "^C['’]est\\sla\\spanne\\sde\\scourant\\.\\sQue\\speut-\\u2060?on\\sencore\\sutiliser\\s\\?.* → le\\sfouet$",
+    "^Les\\sciseaux\\smarchent\\spendant\\sune\\spanne\\sde\\scourant\\..* → vrai$"
+   ],
+   "B": [
+    "^Quel\\sobjet\\sélectrique\\srépond\\sau\\smême\\sbesoin\\sque\\sla\\sbougie\\s\\?.* → la\\slampe$",
+    "^Le\\slave-\\u2060?linge\\sa\\sbesoin\\sd['’]électricité\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-circuit-electrique|G2-073": {
+   "A": [
+    "^La\\sbatterie\\sdu\\stéléphone\\sest\\svide\\.\\sQue\\sfait-\\u2060?on\\s\\?.* → on\\sla\\srecharge$",
+    "^Toutes\\sles\\spiles\\sse\\srechargent\\..* → faux$"
+   ],
+   "B": [
+    "^Avec\\squoi\\sfait-\\u2060?on\\sles\\sexpériences\\sen\\sclasse\\s\\?.* → une\\spile\\splate$",
+    "^La\\sprise\\sde\\scourant\\sest\\ssans\\sdanger\\spour\\sles\\senfants\\..* → faux$"
+   ]
+  },
+  "fr2-sci-circuit-electrique|G3-723": {
+   "A": [
+    "^L['’]interrupteur\\sest\\sfermé\\.\\sQue\\sfait\\sl['’]ampoule\\s\\?.* → elle\\sbrille$",
+    "^L['’]interrupteur\\souvre\\set\\sferme\\sle\\scircuit\\..* → vrai$"
+   ],
+   "B": [
+    "^Que\\smanque-\\u2060?t-\\u2060?il\\spour\\sque\\sl['’]ampoule\\sbrille\\s\\?.* → un\\sdeuxième\\sfil$",
+    "^Dans\\sun\\scircuit\\sfermé,\\sle\\scourant\\speut\\sfaire\\sle\\stour\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-circuit-electrique|G2-074": {
+   "A": [
+    "^Pourquoi\\sy\\sa-\\u2060?t-\\u2060?il\\sdu\\splastique\\sautour\\sdu\\sfil\\sélectrique\\s\\?.* → pour\\snous\\sprotéger$",
+    "^Tous\\sles\\smétaux\\slaissent\\spasser\\sle\\scourant\\..* → vrai$"
+   ],
+   "B": [
+    "^On\\smet\\sune\\spièce\\sde\\smonnaie\\sdans\\sle\\scircuit\\.\\sL['’]ampoule\\sbrille\\.\\sQue\\sdit-\\u2060?on\\sde\\sla\\spièce\\s\\?.* → elle\\sest\\sconductrice$",
+    "^L['’]eau\\sdu\\srobinet\\slaisse\\spasser\\sle\\scourant\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-circuit-electrique|G3-724": {
+   "A": [
+    "^Le\\sfil\\sde\\sla\\slampe\\sest\\sabîmé\\.\\sQue\\sfais-\\u2060?tu\\s\\?.* → je\\spréviens\\sun\\sadulte$",
+    "^On\\stouche\\stout\\sde\\ssuite\\sune\\spersonne\\sélectrisée\\spour\\sl['’]aider\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\sgeste\\sest\\ssans\\sdanger\\s\\?.* → allumer\\savec\\sles\\smains\\ssèches$",
+    "^L['’]adulte\\scoupe\\sle\\scourant\\savant\\sde\\schanger\\sl['’]ampoule\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-glace-et-eau|G2-595": {
+   "A": [
+    "^Un\\sglaçon\\sfond\\sen\\s15\\sminutes,\\sl['’]autre\\sen\\s50\\sminutes\\.\\sLequel\\sest\\sle\\splus\\srapide\\s\\?.* → celui\\sde\\s15\\sminutes$",
+    "^L['’]écharpe\\sde\\slaine\\schauffe\\sle\\sglaçon\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\sfaut-\\u2060?il\\spour\\smesurer\\sle\\stemps\\sde\\sla\\sfonte\\s\\?.* → une\\smontre$",
+    "^Plus\\sil\\sfait\\schaud,\\splus\\sle\\sglaçon\\sfond\\svite\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-glace-et-eau|G2-596": {
+   "A": [
+    "^L['’]eau\\sdevient\\sde\\sla\\sglace\\.\\sComment\\sdit-\\u2060?on\\s\\?.* → la\\ssolidification$",
+    "^Un\\sliquide\\sgarde\\ssa\\sforme\\..* → faux$"
+   ],
+   "B": [
+    "^La\\sglace\\sdevient\\sde\\sl['’]eau\\.\\sComment\\sdit-\\u2060?on\\s\\?.* → la\\sfusion$",
+    "^L['’]eau\\squi\\sa\\sgelé\\sne\\speut\\splus\\sredevenir\\sliquide\\..* → faux$"
+   ]
+  },
+  "fr2-sci-glace-et-eau|G2-069": {
+   "A": [
+    "^Le\\sflacon\\sa\\spassé\\sla\\snuit\\sau\\scongélateur\\.\\sLequel\\sest-\\u2060?ce\\s\\?.* → la\\sglace\\sdépasse\\sle\\strait$",
+    "^On\\slaisse\\sde\\sla\\splace\\sdans\\sle\\sflacon\\savant\\sde\\sle\\smettre\\sà\\sgeler\\..* → vrai$"
+   ],
+   "B": [
+    "^Quel\\sobjet\\ssert\\sà\\scomparer\\sdeux\\smasses\\s\\?.* → une\\sbalance$",
+    "^Quand\\sl['’]eau\\sgèle,\\ssa\\smasse\\sne\\schange\\spas\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-glace-et-eau|G2-597": {
+   "A": [
+    "^Lequel\\sne\\speut\\spas\\sredevenir\\scomme\\savant\\s\\?.* → le\\spain\\sgrillé$",
+    "^Tout\\sce\\squi\\sa\\schangé\\speut\\sredevenir\\scomme\\savant\\..* → faux$"
+   ],
+   "B": [
+    "^La\\sbûche\\sa\\sbrûlé\\.\\sQue\\sreste-\\u2060?t-\\u2060?il\\s\\?.* → de\\sla\\scendre$",
+    "^Quand\\sla\\sglace\\sfond,\\son\\speut\\sla\\sfaire\\sgeler\\sde\\snouveau\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-glace-et-eau|G2-691": {
+   "A": [
+    "^Le\\ssucre\\ss['’]est\\sdissous\\.\\sOù\\sest-\\u2060?il\\s\\?.* → dans\\sl['’]eau$",
+    "^Quand\\sle\\ssucre\\sse\\sdissout,\\sil\\sn['’]y\\sen\\sa\\splus\\sdans\\sl['’]eau\\..* → faux$"
+   ],
+   "B": [
+    "^Où\\sva\\sl['’]huile\\sversée\\sdans\\sl['’]eau\\s\\?.* → au-\\u2060?dessus$",
+    "^L['’]eau\\ssalée\\speut\\sêtre\\stransparente\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-grandir-et-dents|G2-063": {
+   "A": [
+    "^Où\\splace-\\u2060?t-\\u2060?on\\sle\\sdébut\\sdu\\spied\\ssur\\sla\\srègle\\s\\?.* → au\\s0$",
+    "^On\\sgrandit\\sde\\sla\\smême\\sfaçon\\schaque\\smois\\..* → faux$"
+   ],
+   "B": [
+    "^Pour\\svoir\\ssi\\smon\\spied\\sgrandit,\\sque\\sdois-\\u2060?je\\snoter\\sà\\scôté\\sde\\sla\\smesure\\s\\?.* → la\\sdate$",
+    "^Tous\\sles\\senfants\\sde\\ssept\\sans\\sont\\sla\\smême\\staille\\..* → faux$"
+   ]
+  },
+  "fr2-sci-grandir-et-dents|G2-940": {
+   "A": [
+    "^Dans\\sle\\stableau,\\s3\\sélèves\\sont\\sdu\\s30\\set\\s6\\sélèves\\sont\\sdu\\s31\\.\\sCombien\\sd['’]élèves\\sen\\stout\\s\\?.* → 9\\sélèves$",
+    "^Celui\\squi\\sa\\sles\\splus\\sgrands\\spieds\\sest\\sle\\splus\\sâgé\\..* → faux$"
+   ],
+   "B": [
+    "^Dans\\sun\\sgraphique\\sdes\\spointures,\\sque\\smontre\\sla\\shauteur\\sd['’]une\\sbarre\\s\\?.* → le\\snombre\\sd['’]élèves$",
+    "^Un\\stableau\\saide\\sà\\scompter\\sles\\spointures\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-grandir-et-dents|G2-064": {
+   "A": [
+    "^Quelle\\sdent\\sécrase\\sles\\saliments\\s\\?.* → la\\smolaire$",
+    "^Une\\sdent\\sdéfinitive\\srepousse\\ssi\\son\\sla\\sperd\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\sdent\\scoupe\\sun\\smorceau\\sde\\spomme\\s\\?.* → l['’]incisive$",
+    "^Les\\spremières\\sdents\\sde\\slait\\stombent\\ssouvent\\svers\\ssix\\sans\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-grandir-et-dents|G2-065": {
+   "A": [
+    "^Quelle\\spartie\\stient\\sla\\sdent\\sdans\\sl['’]os\\s\\?.* → la\\sracine$",
+    "^Le\\sdentiste\\ssoigne\\sune\\scarie\\..* → vrai$"
+   ],
+   "B": [
+    "^Quelle\\scarie\\sest\\sla\\splus\\savancée\\s\\?.* → la\\scarie\\sla\\splus\\sprofonde$",
+    "^La\\sracine\\sest\\scachée\\sdans\\sla\\sgencive\\set\\sdans\\sl['’]os\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-grandir-et-dents|G1-752": {
+   "A": [
+    "^Quel\\sdessin\\smontre\\sle\\sbrossage\\sdu\\sdessus\\sdes\\sdents\\s\\?.* → le\\sdessus$",
+    "^On\\speut\\sboire\\sun\\sjus\\sde\\sfruits\\saprès\\sle\\sbrossage\\sdu\\ssoir\\..* → faux$"
+   ],
+   "B": [
+    "^Dans\\squel\\ssens\\sbrosse-\\u2060?t-\\u2060?on\\s\\?.* → de\\sla\\sgencive\\svers\\sla\\sdent$",
+    "^Plus\\son\\sappuie\\sfort,\\smieux\\sc['’]est\\..* → faux$"
+   ]
+  },
+  "fr2-sci-l-air-existe|G2-682": {
+   "A": [
+    "^Le\\sverre\\spenche\\ssous\\sl['’]eau\\.\\sQue\\svoit-\\u2060?on\\smonter\\s\\?.* → des\\sbulles\\sd['’]air$",
+    "^Pour\\sréussir,\\son\\senfonce\\sle\\sverre\\sbien\\sdroit\\..* → vrai$"
+   ],
+   "B": [
+    "^Pourquoi\\sl['’]eau\\sn['’]entre-\\u2060?t-\\u2060?elle\\spas\\sdans\\sle\\sverre\\s\\?.* → l['’]air\\sprend\\sdéjà\\sla\\splace$",
+    "^On\\sne\\svoit\\spas\\sl['’]air,\\smais\\sil\\sexiste\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-l-air-existe|G2-070": {
+   "A": [
+    "^On\\sfait\\spasser\\sl['’]air\\sd['’]un\\sgobelet\\sà\\sl['’]autre\\.\\sComment\\sdit-\\u2060?on\\s\\?.* → transvaser$",
+    "^Quand\\son\\sserre\\sl['’]air\\sdans\\sla\\sseringue,\\sil\\sdisparaît\\..* → faux$"
+   ],
+   "B": [
+    "^L['’]air\\sentre\\sdans\\sle\\sgobelet\\splein\\sd['’]eau\\.\\sQue\\sfait\\sl['’]eau\\s\\?.* → elle\\sdescend$",
+    "^L['’]eau\\sse\\slaisse\\scomprimer\\sautant\\sque\\sl['’]air\\..* → faux$"
+   ]
+  },
+  "fr2-sci-l-air-existe|G2-071": {
+   "A": [
+    "^La\\sflèche\\srouge\\smontre\\sd['’]où\\svient\\sle\\svent\\.\\sD['’]où\\svient-\\u2060?il\\s\\?.* → du\\snord$",
+    "^La\\sgirouette\\smesure\\sla\\svitesse\\sdu\\svent\\..* → faux$"
+   ],
+   "B": [
+    "^La\\sflèche\\srouge\\smontre\\sd['’]où\\svient\\sle\\svent\\.\\sD['’]où\\svient-\\u2060?il\\s\\?.* → de\\sl['’]ouest$",
+    "^La\\sgirouette\\smontre\\sle\\snord\\..* → faux$"
+   ]
+  },
+  "fr2-sci-l-air-existe|G2-900": {
+   "A": [
+    "^Quel\\strajet\\sne\\ssalit\\spas\\sl['’]air\\s\\?.* → à\\svélo$",
+    "^L['’]air\\spollué\\sse\\svoit\\..* → faux$"
+   ],
+   "B": [
+    "^La\\sclasse\\ssent\\sle\\srenfermé\\.\\sQue\\sfait-\\u2060?on\\s\\?.* → on\\souvre\\sles\\sfenêtres$",
+    "^On\\saère\\sla\\sclasse\\saussi\\sen\\shiver\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-les-plantes|G2-903": {
+   "A": [
+    "^Pour\\ssavoir\\ssi\\sl['’]eau\\scompte,\\sque\\schange-\\u2060?t-\\u2060?on\\sentre\\sdeux\\spots\\s\\?.* → seulement\\sl['’]eau$",
+    "^On\\smet\\sles\\smêmes\\sgraines\\sdans\\stous\\sles\\spots\\..* → vrai$"
+   ],
+   "B": [
+    "^Un\\spot\\sest\\sarrosé,\\smais\\sreste\\sdans\\sle\\snoir\\.\\sComment\\sest\\sla\\splante\\s\\?.* → longue\\set\\sjaune$",
+    "^Une\\splante\\spousse\\smieux\\sdans\\sle\\snoir\\..* → faux$"
+   ]
+  },
+  "fr2-sci-les-plantes|G2-364": {
+   "A": [
+    "^Quelle\\spartie\\spuise\\sl['’]eau\\sdans\\sla\\sterre\\s\\?.* → les\\sracines$",
+    "^Les\\sracines\\spoussent\\svers\\sle\\shaut\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\spartie\\stient\\sla\\splante\\sdroite\\s\\?.* → la\\stige$",
+    "^C['’]est\\sla\\sracine\\squi\\sporte\\sles\\sfeuilles\\..* → faux$"
+   ]
+  },
+  "fr2-sci-les-plantes|G2-363": {
+   "A": [
+    "^Que\\smange-\\u2060?t-\\u2060?on\\sdans\\sla\\scarotte\\s\\?.* → la\\sracine$",
+    "^Dans\\sla\\ssalade,\\son\\smange\\sla\\sracine\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\smange-\\u2060?t-\\u2060?on\\sdans\\sle\\spetit\\spois\\s\\?.* → la\\sgraine$",
+    "^Dans\\sle\\schou-\\u2060?fleur,\\son\\smange\\sla\\sfleur\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-les-plantes|G2-696": {
+   "A": [
+    "^Fleur\\sjaune,\\spuis\\sboule\\sde\\sgraines\\slégères\\.\\sQui\\ssuis-\\u2060?je\\s\\?.* → le\\spissenlit$",
+    "^On\\sreconnaît\\sune\\splante\\sà\\sses\\sfleurs\\set\\sà\\sses\\sfeuilles\\..* → vrai$"
+   ],
+   "B": [
+    "^Grands\\spétales\\srouges\\set\\sfins\\.\\sQui\\ssuis-\\u2060?je\\s\\?.* → le\\scoquelicot$",
+    "^On\\scueille\\stoutes\\sles\\sfleurs\\sdu\\schemin\\..* → faux$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G1-011": {
+   "A": [
+    "^On\\sa\\svu\\sle\\smerle\\saux\\squatre\\ssaisons\\.\\sQue\\sfait-\\u2060?il\\stoute\\sl['’]année\\s\\?.* → il\\sreste\\sici$",
+    "^Pour\\scomparer,\\sil\\sfaut\\schanger\\sd['’]endroit\\sà\\schaque\\ssaison\\..* → faux$"
+   ],
+   "B": [
+    "^Pour\\sl['’]escargot,\\sla\\scase\\sde\\sl['’]hiver\\sest\\svide\\.\\sQue\\sveut-\\u2060?elle\\sdire\\s\\?.* → on\\sne\\sl['’]a\\spas\\svu$",
+    "^On\\snote\\stoujours\\sla\\sdate\\sde\\sl['’]observation\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G2-743": {
+   "A": [
+    "^Lequel\\sest\\sun\\sinsecte\\s\\?.* → la\\sfourmi$",
+    "^L['’]araignée\\sest\\sun\\sinsecte\\..* → faux$"
+   ],
+   "B": [
+    "^Combien\\sde\\spattes\\sa\\sun\\spapillon\\s\\?.* → 6\\spattes$",
+    "^On\\sremet\\sla\\spetite\\sbête\\slà\\soù\\son\\sl['’]a\\strouvée\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G2-066": {
+   "A": [
+    "^Un\\scôté\\sest\\ssombre,\\sl['’]autre\\sest\\sclair\\.\\sTout\\sle\\sreste\\sest\\spareil\\.\\sQue\\steste-\\u2060?t-\\u2060?on\\s\\?.* → la\\slumière$",
+    "^On\\ssecoue\\sla\\sboîte\\savant\\sde\\scompter\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\sfait-\\u2060?on\\sdes\\scloportes\\saprès\\sl['’]expérience\\s\\?.* → on\\sles\\sremet\\sdehors$",
+    "^On\\scorrige\\ssa\\sprévision\\squand\\son\\sconnaît\\sle\\srésultat\\..* → faux$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G1-952": {
+   "A": [
+    "^Comment\\ss['’]appelle\\sle\\sgrand\\svoyage\\sdes\\soiseaux\\s\\?.* → la\\smigration$",
+    "^L['’]hirondelle\\srevient\\sau\\sprintemps\\..* → vrai$"
+   ],
+   "B": [
+    "^Pourquoi\\sla\\smésange\\speut-\\u2060?elle\\srester\\sen\\shiver\\s\\?.* → elle\\smange\\saussi\\sdes\\sgraines$",
+    "^L['’]hirondelle\\sarrive\\sici\\sen\\sautomne\\..* → faux$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G1-772": {
+   "A": [
+    "^Un\\sindice\\s:\\sdes\\sfils\\sfins\\sentre\\sdeux\\sbranches\\.\\sQui\\sest\\spassé\\spar\\slà\\s\\?.* → une\\saraignée$",
+    "^Une\\splume\\stombée\\sest\\sun\\sindice\\..* → vrai$"
+   ],
+   "B": [
+    "^Quelle\\sempreinte\\sest\\scelle\\sd['’]un\\soiseau\\s\\?.* → le\\smerle$",
+    "^Le\\schat\\slaisse\\sla\\smarque\\sde\\sses\\sgriffes\\squand\\sil\\smarche\\..* → faux$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G1-753": {
+   "A": [
+    "^Que\\sfait\\sle\\shérisson\\sen\\shiver\\s\\?.* → il\\shiberne$",
+    "^Il\\sne\\sfaut\\spas\\sréveiller\\sun\\shérisson\\squi\\shiberne\\..* → vrai$"
+   ],
+   "B": [
+    "^Que\\sfait\\sl['’]écureuil\\sen\\shiver\\s\\?.* → il\\sreste\\sactif$",
+    "^Quand\\sun\\sanimal\\shiberne,\\sson\\scœur\\sbat\\strès\\slentement\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons|G1-957": {
+   "A": [
+    "^Quand\\snourrit-\\u2060?on\\sles\\soiseaux\\s\\?.* → en\\shiver$",
+    "^On\\scompte\\sdeux\\sfois\\sle\\smême\\soiseau\\ss['’]il\\srevient\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\smet-\\u2060?on\\sdans\\sla\\smangeoire\\s\\?.* → des\\sgraines\\sde\\stournesol$",
+    "^Pour\\sobserver,\\son\\sreste\\scalme\\sprès\\sde\\sla\\sfenêtre\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-objets-et-robot|G2-077": {
+   "A": [
+    "^Le\\scasque\\sest\\stombé\\strès\\sfort\\.\\sQue\\sfait-\\u2060?on\\s\\?.* → on\\sle\\sremplace$",
+    "^La\\sbande\\sréfléchissante\\sbrille\\sdans\\sles\\sphares\\..* → vrai$"
+   ],
+   "B": [
+    "^Quelle\\spartie\\sdu\\scasque\\sle\\stient\\ssur\\sla\\stête\\s\\?.* → la\\ssangle$",
+    "^Un\\scasque\\strop\\sgrand\\sprotège\\smieux\\..* → faux$"
+   ]
+  },
+  "fr2-sci-objets-et-robot|G2-585": {
+   "A": [
+    "^Quel\\smatériau\\sest\\simperméable\\s\\?.* → le\\scaoutchouc$",
+    "^Le\\spapier\\sest\\sle\\smeilleur\\smatériau\\spour\\sun\\sparapluie\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\smatériau\\sconvient\\spour\\sune\\sserviette\\sde\\sbain\\s\\?.* → le\\scoton$",
+    "^Les\\sbottes\\sde\\spluie\\ssont\\simperméables\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-objets-et-robot|G2-699": {
+   "A": [
+    "^Ton\\scamarade\\sveut\\sles\\sciseaux\\.\\sComment\\sles\\sdonnes-\\u2060?tu\\s\\?.* → fermés,\\sles\\sanneaux\\svers\\slui$",
+    "^On\\spasse\\sle\\sdoigt\\ssur\\sles\\sdents\\sde\\sla\\sscie\\spour\\svoir\\ssi\\selle\\scoupe\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\smet-\\u2060?on\\savant\\sde\\sscier\\s\\?.* → des\\slunettes$",
+    "^L['’]outil\\sretourne\\stoujours\\sà\\ssa\\splace\\saprès\\sle\\stravail\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-objets-et-robot|G2-702": {
+   "A": [
+    "^La\\sbande\\sdu\\spoisson\\stombe\\.\\sQuelle\\spièce\\smanque\\s\\?.* → l['’]attache\\sparisienne$",
+    "^On\\ssuit\\stoutes\\sles\\sétapes,\\sdans\\sl['’]ordre\\..* → vrai$"
+   ],
+   "B": [
+    "^Qui\\sperce\\sle\\strou\\sdans\\sle\\scarton\\s\\?.* → l['’]adulte$",
+    "^Quand\\sun\\sbout\\sdu\\slevier\\sbaisse,\\sl['’]autre\\sbout\\smonte\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-objets-et-robot|G2-505": {
+   "A": [
+    "^J['’]ai\\schangé\\sune\\sflèche\\.\\sQue\\sfait-\\u2060?on\\sensuite\\s\\?.* → on\\sessaie\\sde\\snouveau$",
+    "^Le\\srobot\\sdevine\\soù\\sl['’]on\\sveut\\saller\\..* → faux$"
+   ],
+   "B": [
+    "^Le\\srobot\\sn['’]arrive\\spas\\sau\\sbut\\.\\sComment\\strouver\\sl['’]erreur\\s\\?.* → je\\ssuis\\schaque\\sflèche$",
+    "^Quand\\sune\\sflèche\\sest\\sfausse,\\son\\sefface\\stout\\sle\\sprogramme\\..* → faux$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G1-206": {
+   "A": [
+    "^Le\\ssanglier\\smange\\sdes\\sglands,\\sdes\\svers\\set\\sdes\\sfruits\\.\\sC['’]est\\s:.* → un\\somnivore$",
+    "^Les\\sgros\\sanimaux\\ssont\\sdes\\scarnivores\\..* → faux$"
+   ],
+   "B": [
+    "^Lequel\\sest\\sun\\sherbivore\\s\\?.* → le\\scheval$",
+    "^Un\\somnivore\\smange\\sdes\\splantes\\set\\sdes\\sanimaux\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G2-857": {
+   "A": [
+    "^Ce\\srapace\\sa\\sun\\sbec\\scrochu\\set\\spointu\\.\\sQue\\smange-\\u2060?t-\\u2060?il\\s\\?.* → de\\sla\\sviande$",
+    "^La\\sforme\\sdu\\sbec\\saide\\sà\\sdeviner\\sla\\snourriture\\..* → vrai$"
+   ],
+   "B": [
+    "^À\\squoi\\sressemble\\sla\\strompe\\sdu\\spapillon\\s\\?.* → à\\sune\\spaille$",
+    "^La\\svache\\sa\\sdes\\sdents\\spointues\\spour\\schasser\\..* → faux$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G2-067": {
+   "A": [
+    "^Le\\schien\\ssuit\\sune\\spiste\\.\\sQuel\\ssens\\sutilise-\\u2060?t-\\u2060?il\\s\\?.* → l['’]odorat$",
+    "^Le\\spapillon\\ssent\\sles\\sodeurs\\savec\\sses\\santennes\\..* → vrai$"
+   ],
+   "B": [
+    "^Le\\slièvre\\sdresse\\sles\\soreilles\\.\\sQuel\\ssens\\sutilise-\\u2060?t-\\u2060?il\\s\\?.* → l['’]ouïe$",
+    "^L['’]escargot\\svoit\\strès\\sbien\\sau\\sloin\\..* → faux$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G1-360": {
+   "A": [
+    "^Quel\\ssens\\sutilise\\sla\\speau\\s\\?.* → le\\stoucher$",
+    "^On\\ssent\\sle\\schaud\\savec\\sles\\smains,\\spas\\savec\\sle\\sreste\\sdu\\scorps\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\sest\\sl['’]organe\\sdu\\sgoût\\s\\?.* → la\\slangue$",
+    "^On\\sgoûte\\sun\\sproduit\\sinconnu\\spour\\ssavoir\\sce\\sque\\sc['’]est\\..* → faux$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G2-068": {
+   "A": [
+    "^L['’]écureuil\\soublie\\sdes\\sglands\\.\\sQue\\speut-\\u2060?il\\sarriver\\s\\?.* → un\\schêne\\spousse$",
+    "^Le\\smulot\\sn['’]a\\srien\\sà\\scraindre\\sdu\\shibou\\..* → faux$"
+   ],
+   "B": [
+    "^La\\sgraine\\ss['’]accroche\\sau\\spoil\\sdu\\schien\\.\\sQue\\slui\\sdonne\\sle\\schien\\s\\?.* → un\\stransport$",
+    "^Si\\sl['’]on\\scoupe\\sla\\shaie,\\sdes\\soiseaux\\sperdent\\sleur\\sabri\\..* → vrai$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G2-601": {
+   "A": [
+    "^Que\\stransporte\\sl['’]abeille\\sd['’]une\\sfleur\\sà\\sl['’]autre\\s\\?.* → du\\spollen$",
+    "^Sans\\sinsectes,\\sil\\sy\\saurait\\smoins\\sde\\spommes\\..* → vrai$"
+   ],
+   "B": [
+    "^Le\\spollen\\sest\\stombé\\ssur\\sla\\sfleur\\.\\sQue\\speut-\\u2060?elle\\sformer\\s\\?.* → un\\sfruit$",
+    "^L['’]abeille\\smange\\sla\\sfleur\\..* → faux$"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens|G2-380": {
+   "A": [
+    "^La\\staupe\\screuse\\sdes\\sgaleries\\.\\sQu['’]est-\\u2060?ce\\squi\\sl['’]aide\\s\\?.* → ses\\spattes\\sen\\sforme\\sde\\spelle$",
+    "^Un\\spoisson\\spourrait\\svivre\\sdans\\sla\\sforêt\\..* → faux$"
+   ],
+   "B": [
+    "^Le\\srenard\\spolaire\\sest\\sblanc\\sen\\shiver\\.\\sÀ\\squoi\\scela\\ssert-\\u2060?il\\s\\?.* → à\\sse\\scacher\\sdans\\sla\\sneige$",
+    "^L['’]ours\\spolaire\\svivrait\\sbien\\sdans\\sle\\sdésert\\..* → faux$"
+   ]
+  },
+  "fr2-soc-climats-et-vegetation|G2-093": {
+   "A": [
+    "^Que\\sregarde-\\u2060?t-\\u2060?on\\spour\\ssavoir\\ss['’]il\\sfaut\\sun\\smanteau\\sdemain\\s\\?.* → la\\smétéo$",
+    "^Le\\sclimat,\\sc['’]est\\sle\\stemps\\shabituel\\sd['’]une\\srégion\\..* → vrai$"
+   ],
+   "B": [
+    "^«\\sAu\\spôle\\sSud,\\sil\\sfait\\strès\\sfroid\\stoute\\sl['’]année\\.\\s»\\sQu['’]est-\\u2060?ce\\sque\\sc['’]est\\s\\?.* → le\\sclimat$",
+    "^Un\\sjour\\sde\\sneige\\schange\\sle\\sclimat\\..* → faux$"
+   ]
+  },
+  "fr2-soc-climats-et-vegetation|G3-865": {
+   "A": [
+    "^Dans\\squelle\\szone\\sy\\sa-\\u2060?t-\\u2060?il\\squatre\\ssaisons\\s\\?.* → la\\szone\\stempérée$",
+    "^Il\\sy\\sa\\sdeux\\szones\\sfroides\\ssur\\sla\\sTerre\\..* → vrai$"
+   ],
+   "B": [
+    "^Où\\strouve-\\u2060?t-\\u2060?on\\sles\\szones\\sfroides\\s\\?.* → près\\sdes\\spôles$",
+    "^La\\sFrance\\smétropolitaine\\sest\\sdans\\sla\\szone\\stempérée\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-climats-et-vegetation|G2-094": {
+   "A": [
+    "^On\\spart\\sen\\sGuadeloupe\\sen\\sjanvier\\.\\sQue\\smet-\\u2060?on\\sdans\\sla\\svalise\\s\\?.* → un\\smaillot\\sde\\sbain$",
+    "^La\\sGuadeloupe\\sest\\sune\\sîle\\sde\\sla\\sMéditerranée\\..* → faux$"
+   ],
+   "B": [
+    "^Dans\\squelle\\szone\\sest\\sla\\sGuadeloupe\\s\\?.* → la\\szone\\stropicale$",
+    "^La\\sFrance\\sa\\sdes\\sterres\\sdans\\splusieurs\\socéans\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-climats-et-vegetation|G2-095": {
+   "A": [
+    "^Qu['’]est-\\u2060?ce\\squi\\smanque\\sdans\\sun\\sdésert\\s\\?.* → l['’]eau$",
+    "^Les\\splantes\\sont\\sbesoin\\sd['’]eau,\\sde\\slumière\\set\\sde\\schaleur\\..* → vrai$"
+   ],
+   "B": [
+    "^Quel\\spaysage\\sa\\sune\\ssaison\\ssèche\\set\\sune\\ssaison\\sdes\\spluies\\s\\?.* → la\\ssavane$",
+    "^L['’]Antarctique\\sest\\sun\\sdésert\\sfroid\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-climats-et-vegetation|G2-777": {
+   "A": [
+    "^Au\\sGroenland,\\soù\\svivent\\sles\\sfamilles\\s\\?.* → dans\\sdes\\smaisons\\schauffées$",
+    "^Le\\smilieu\\schange\\sla\\sfaçon\\sde\\sconstruire\\sles\\smaisons\\..* → vrai$"
+   ],
+   "B": [
+    "^Dans\\sl['’]Himalaya,\\scomment\\scultive-\\u2060?t-\\u2060?on\\ssur\\sla\\spente\\s\\?.* → en\\sterrasses$",
+    "^Au\\sSahara,\\sil\\sn['’]y\\sa\\saucune\\sville\\..* → faux$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G2-810": {
+   "A": [
+    "^Mon\\sami\\sjoue\\savec\\squelqu['’]un\\sd['’]autre\\.\\sQue\\sse\\spasse-\\u2060?t-\\u2060?il\\s\\?.* → il\\speut\\savoir\\splusieurs\\samis$",
+    "^Un\\sami\\sa\\sle\\sdroit\\sde\\sme\\sfaire\\smal\\..* → faux$"
+   ],
+   "B": [
+    "^J['’]ai\\scassé\\sson\\sstylo\\.\\sQuelle\\sexcuse\\srépare\\svraiment\\s\\?.* → Pardon\\.\\sJe\\ste\\sprête\\sle\\smien\\.$",
+    "^Une\\sfille\\set\\sun\\sgarçon\\speuvent\\sêtre\\samis\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G2-817": {
+   "A": [
+    "^Deux\\samis\\sse\\sdisputent\\sune\\sseule\\sfois\\spour\\sun\\sballon\\.\\sQu['’]est-\\u2060?ce\\sque\\sc['’]est\\s\\?.* → une\\sdispute$",
+    "^Le\\sharcèlement\\sse\\srépète\\..* → vrai$"
+   ],
+   "B": [
+    "^Je\\svois\\sun\\sélève\\sharcelé\\.\\sQue\\sfais-\\u2060?je\\s\\?.* → je\\spréviens\\sun\\sadulte$",
+    "^Prévenir\\sun\\sadulte\\spour\\sprotéger\\squelqu['’]un,\\sce\\sn['’]est\\spas\\srapporter\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G2-748": {
+   "A": [
+    "^J['’]entends\\sune\\sphrase\\sinjuste\\.\\sQue\\spuis-\\u2060?je\\sfaire\\s\\?.* → dire\\sque\\sce\\sn['’]est\\spas\\sjuste$",
+    "^Nous\\ssommes\\sdifférents\\set\\snous\\savons\\stous\\sles\\smêmes\\sdroits\\..* → vrai$"
+   ],
+   "B": [
+    "^On\\srefuse\\sun\\sélève\\sà\\scause\\sde\\sla\\scouleur\\sde\\ssa\\speau\\.\\sQue\\sdit\\sla\\sloi\\s\\?.* → c['’]est\\sinterdit$",
+    "^Un\\sélève\\sen\\sfauteuil\\sn['’]a\\spas\\sle\\sdroit\\sde\\sjouer\\sdehors\\..* → faux$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G1-021": {
+   "A": [
+    "^Qui\\speut\\sjouer\\sà\\sla\\sdînette\\s\\?.* → tous\\sceux\\squi\\sveulent$",
+    "^Il\\sy\\sa\\sdes\\smétiers\\sinterdits\\saux\\sfilles\\..* → faux$"
+   ],
+   "B": [
+    "^Laquelle\\sest\\sune\\sidée\\stoute\\sfaite\\s\\?.* → Les\\sfilles\\sn['’]aiment\\spas\\sle\\sfoot\\.$",
+    "^Le\\srose\\sest\\sune\\scouleur\\sde\\sfille\\..* → faux$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G2-097": {
+   "A": [
+    "^Deux\\sélèves\\sde\\ssept\\sans\\sn['’]ont\\spas\\sla\\smême\\staille\\.\\sQue\\sdit-\\u2060?on\\s\\?.* → chacun\\sgrandit\\sà\\sson\\srythme$",
+    "^Il\\sn['’]y\\sa\\spas\\sdeux\\scorps\\stout\\sà\\sfait\\spareils\\..* → vrai$"
+   ],
+   "B": [
+    "^On\\sse\\smoque\\sdes\\soreilles\\sd['’]un\\sélève\\.\\sQue\\sdis-\\u2060?tu\\s\\?.* → on\\sne\\sse\\smoque\\spas\\sdu\\scorps$",
+    "^On\\speut\\scommenter\\sle\\scorps\\sdes\\sautres\\ssi\\sc['’]est\\svrai\\..* → faux$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G2-098": {
+   "A": [
+    "^Tante\\sRose\\sveut\\sun\\sbisou,\\smoi\\snon\\.\\sQue\\spuis-\\u2060?je\\sdire\\s\\?.* → je\\spréfère\\sfaire\\scoucou$",
+    "^On\\sgarde\\sun\\ssecret,\\smême\\ss['’]il\\sfait\\smal\\..* → faux$"
+   ],
+   "B": [
+    "^Je\\sveux\\smontrer\\sla\\sphoto\\sd['’]un\\scamarade\\.\\sQue\\sfais-\\u2060?je\\sd['’]abord\\s\\?.* → je\\slui\\sdemande\\sson\\saccord$",
+    "^On\\sfrappe\\savant\\sd['’]ouvrir\\sla\\sporte\\sdes\\stoilettes\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-egaux-et-amis|G2-100": {
+   "A": [
+    "^Qu['’]y\\sa-\\u2060?t-\\u2060?il\\sdans\\stous\\sles\\sbons\\sliens\\s\\?.* → du\\srespect$",
+    "^Une\\sfille\\set\\sun\\sgarçon\\squi\\sjouent\\sensemble\\ssont\\samoureux\\..* → faux$"
+   ],
+   "B": [
+    "^Il\\sdit\\snon\\sà\\smon\\scâlin\\.\\sQue\\sfais-\\u2060?je\\s\\?.* → j['’]accepte\\sson\\snon$",
+    "^On\\speut\\sobliger\\squelqu['’]un\\sà\\snous\\saimer\\..* → faux$"
+   ]
+  },
+  "fr2-soc-grandes-periodes-1|G2-088": {
+   "A": [
+    "^Quelle\\simage\\sva\\savec\\sle\\sMoyen\\sÂge\\s\\?.* → le\\schâteau\\sfort$",
+    "^Les\\sTemps\\smodernes,\\sc['’]est\\smaintenant\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\spériode\\svient\\sjuste\\saprès\\sla\\sPréhistoire\\s\\?.* → l['’]Antiquité$",
+    "^Le\\sMoyen\\sÂge\\sest\\sentre\\sl['’]Antiquité\\set\\sles\\sTemps\\smodernes\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-grandes-periodes-1|G2-089": {
+   "A": [
+    "(?:(?:^Avec\\squoi\\speignait-\\u2060?on\\sdans\\sles\\sgrottes\\s\\?.* → de\\sla\\sterre\\set\\sdu\\scharbon$)|(?:^Contre\\squi\\sVercingétorix\\ss['’]est-\\u2060?il\\sbattu\\s\\?.* → Jules\\sCésar$))|(?:^Qu['’]a\\sdemandé\\sCharlemagne\\spour\\sson\\sempire\\s\\?.* → d['’]ouvrir\\sdes\\sécoles$)",
+    "(?:(?:^Les\\sartistes\\sdes\\sgrottes\\ssignaient\\sleurs\\speintures\\..* → faux$)|(?:^Cléopâtre\\set\\sVercingétorix\\sont\\svécu\\spendant\\sl['’]Antiquité\\..* → vrai$))|(?:^Charlemagne\\sa\\sinventé\\sl['’]école\\..* → faux$)"
+   ],
+   "B": [
+    "(?:(?:^Comment\\ssait-\\u2060?on\\sque\\sLucy\\smarchait\\sdebout\\s\\?.* → grâce\\sà\\sses\\sos$)|(?:^Qui\\sa\\sréuni\\sdes\\speuples\\sgaulois\\s\\?.* → Vercingétorix$))|(?:^Qui\\sest\\sdevenu\\sempereur\\sen\\sl['’]an\\s800\\s\\?.* → Charlemagne$)",
+    "(?:(?:^Lucy\\sa\\svécu\\sbien\\savant\\sles\\sartistes\\sde\\sLascaux\\..* → vrai$)|(?:^Cléopâtre\\sparlait\\splusieurs\\slangues\\..* → vrai$))|(?:^Charlemagne\\set\\sJeanne\\sd['’]Arc\\sse\\ssont\\sparlé\\..* → faux$)"
+   ]
+  },
+  "fr2-soc-grandes-periodes-2|G2-089": {
+   "A": [
+    "(?:^Qui\\sdessinait\\sdes\\smachines\\sdans\\sses\\scarnets\\s\\?.* → Léonard\\sde\\sVinci$)|(?:^Dans\\squel\\spays\\sMarie\\sCurie\\sest-\\u2060?elle\\snée\\s\\?.* → en\\sPologne$)",
+    "(?:^Beaucoup\\sd['’]ouvriers\\sont\\stravaillé\\sà\\sVersailles\\..* → vrai$)|(?:^Pasteur\\set\\sMarie\\sCurie\\sont\\svécu\\sà\\sl['’]époque\\scontemporaine\\..* → vrai$)"
+   ],
+   "B": [
+    "(?:^Quel\\schâteau\\sLouis\\sXIV\\sa-\\u2060?t-\\u2060?il\\sfait\\sagrandir\\s\\?.* → Versailles$)|(?:^Contre\\squelle\\smaladie\\sPasteur\\sa-\\u2060?t-\\u2060?il\\smis\\sau\\spoint\\sun\\svaccin\\s\\?.* → la\\srage$)",
+    "(?:^Léonard\\sde\\sVinci\\sa\\sfait\\sagrandir\\sVersailles\\..* → faux$)|(?:^Marie\\sCurie\\sest\\svenue\\sétudier\\sà\\sParis\\..* → vrai$)"
+   ]
+  },
+  "fr2-soc-grandes-periodes-2|G3-860": {
+   "A": [
+    "^Qui\\sa\\svécu\\sen\\spremier\\s\\?.* → Cléopâtre$",
+    "^Jeanne\\sd['’]Arc\\sa\\svécu\\savant\\sVercingétorix\\..* → faux$"
+   ],
+   "B": [
+    "^Qui\\sa\\svécu\\sen\\sdernier\\s\\?.* → Marie\\sCurie$",
+    "^Deux\\spersonnes\\sd['’]une\\smême\\spériode\\sn['’]ont\\spas\\stoujours\\spu\\sse\\srencontrer\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-grandes-periodes-2|G3-736": {
+   "A": [
+    "^Quelle\\sinvention\\sest\\sla\\splus\\srécente\\s\\?.* → le\\sWeb$",
+    "^Il\\sfallait\\ssavoir\\sécrire\\savant\\sd['’]inventer\\sl['’]imprimerie\\..* → vrai$"
+   ],
+   "B": [
+    "^Qu['’]est-\\u2060?ce\\sque\\sle\\strain\\sa\\schangé\\s\\?.* → on\\svoyage\\splus\\svite$",
+    "^Plusieurs\\spersonnes\\saméliorent\\sune\\sinvention\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-passe-proche-passe-lointain|G2-911": {
+   "A": [
+    "^«\\sMamie\\savait\\sdix\\sans\\.\\sElle\\sme\\sl['’]a\\sraconté\\.\\s»\\sQuel\\spassé\\sest-\\u2060?ce\\s\\?.* → le\\spassé\\sproche$",
+    "^Mes\\sgrands-\\u2060?parents\\sont\\svécu\\sau\\sMoyen\\sÂge\\..* → faux$"
+   ],
+   "B": [
+    "^«\\s…\\s,\\sdes\\sseigneurs\\svivaient\\sdans\\sdes\\schâteaux\\sforts\\.\\s»\\sQuel\\smot\\sconvient\\s\\?.* → Il\\sy\\sa\\strès\\slongtemps$",
+    "^L['’]année\\sdu\\sCP\\sappartient\\sau\\spassé\\sproche\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-passe-proche-passe-lointain|G2-830": {
+   "A": [
+    "^Quel\\sjouet\\sexistait\\sdéjà\\sil\\sy\\sa\\scent\\sans\\s\\?.* → la\\stoupie$",
+    "^Certains\\sobjets\\sanciens\\sservent\\sencore\\..* → vrai$"
+   ],
+   "B": [
+    "^Autrefois,\\son\\slavait\\sle\\slinge\\sau\\slavoir\\.\\sQu['’]est-\\u2060?ce\\squi\\sle\\sremplace\\s\\?.* → la\\smachine\\sà\\slaver$",
+    "^Autrefois\\scomme\\saujourd['’]hui,\\son\\sa\\sbesoin\\sde\\sse\\sparler\\sde\\sloin\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-passe-proche-passe-lointain|G3-893": {
+   "A": [
+    "^Combien\\sd['’]années\\sy\\sa-\\u2060?t-\\u2060?il\\sdans\\sun\\ssiècle\\s\\?.* → 100\\sans$",
+    "^Une\\sannée\\sest\\splus\\slongue\\squ['’]un\\ssiècle\\..* → faux$"
+   ],
+   "B": [
+    "^Combien\\sd['’]années\\sy\\sa-\\u2060?t-\\u2060?il\\sdans\\sune\\sdécennie\\s\\?.* → 10\\sans$",
+    "^Un\\smillénaire\\sdure\\scent\\sans\\..* → faux$"
+   ]
+  },
+  "fr2-soc-passe-proche-passe-lointain|G2-912": {
+   "A": [
+    "^Sur\\sune\\sfrise,\\soù\\splace-\\u2060?t-\\u2060?on\\sle\\splus\\sancien\\s\\?.* → à\\sgauche$",
+    "^Sur\\sla\\sfrise,\\s2020\\sest\\splacé\\savant\\s2012\\..* → faux$"
+   ],
+   "B": [
+    "^Un\\strait\\svaut\\sun\\san\\.\\sCombien\\sde\\straits\\sde\\s2015\\sà\\s2018\\s\\?.* → 3\\straits$",
+    "^La\\sflèche\\smontre\\sque\\sle\\stemps\\scontinue\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-reliefs-et-fleuves|G1-854": {
+   "A": [
+    "^Où\\scoule\\sle\\splus\\ssouvent\\sla\\srivière\\s\\?.* → dans\\sla\\svallée$",
+    "^Une\\smontagne\\sa\\sdes\\spentes\\sfortes\\..* → vrai$"
+   ],
+   "B": [
+    "^C['’]est\\splat\\set\\sen\\shauteur\\.\\sQuel\\srelief\\sest-\\u2060?ce\\s\\?.* → le\\splateau$",
+    "^Le\\splateau\\sest\\sun\\screux\\..* → faux$"
+   ]
+  },
+  "fr2-soc-reliefs-et-fleuves|G2-096": {
+   "A": [
+    "^La\\sGaronne\\sse\\sjette\\sdans\\sl['’]océan\\.\\sC['’]est\\s:.* → un\\sfleuve$",
+    "^Un\\sfleuve\\sest\\stoujours\\splus\\slong\\squ['’]une\\srivière\\..* → faux$"
+   ],
+   "B": [
+    "^La\\sMarne\\sse\\sjette\\sdans\\sla\\sSeine\\.\\sC['’]est\\s:.* → une\\srivière$",
+    "^L['’]eau\\smonte\\sde\\sla\\smer\\svers\\sla\\smontagne\\..* → faux$"
+   ]
+  },
+  "fr2-soc-reliefs-et-fleuves|G3-730": {
+   "A": [
+    "^Sur\\squel\\scontinent\\sest\\sl['’]Himalaya\\s\\?.* → en\\sAsie$",
+    "^Le\\sNil\\sest\\sune\\smontagne\\sd['’]Afrique\\..* → faux$"
+   ],
+   "B": [
+    "^Lequel\\sest\\sun\\sfleuve\\s\\?.* → le\\sNil$",
+    "^Les\\sAndes\\ssont\\sen\\sAmérique\\sdu\\sSud\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-reperer-le-danger|G2-416": {
+   "A": [
+    "^Un\\sproduit\\sinconnu\\scoule\\ssous\\sl['’]évier\\.\\sQue\\sfais-\\u2060?tu\\s\\?.* → je\\sn['’]y\\stouche\\spas$",
+    "^On\\sgarde\\sl['’]escalier\\slibre\\..* → vrai$"
+   ],
+   "B": [
+    "^Pourquoi\\sessuie-\\u2060?t-\\u2060?on\\sl['’]eau\\ssur\\sle\\scarrelage\\s\\?.* → pour\\sne\\spas\\sglisser$",
+    "^Un\\senfant\\scourageux\\srépare\\sun\\sfil\\sélectrique\\..* → faux$"
+   ]
+  },
+  "fr2-soc-reperer-le-danger|G2-686": {
+   "A": [
+    "^La\\smaison\\sdu\\svoisin\\sbrûle\\.\\sQuel\\snuméro\\s\\?.* → le\\s18$",
+    "^On\\ss['’]approche\\sdu\\sfeu\\spour\\smieux\\sle\\sdécrire\\..* → faux$"
+   ],
+   "B": [
+    "^Mamie\\srespire\\strès\\smal\\.\\sQuel\\snuméro\\s\\?.* → le\\s15$",
+    "^On\\sappelle\\sle\\s18\\spour\\ss['’]entraîner\\..* → faux$"
+   ]
+  },
+  "fr2-soc-reperer-le-danger|G2-361": {
+   "A": [
+    "^Un\\spanneau\\srond\\savec\\sun\\sbord\\srouge\\.\\sQue\\sveut-\\u2060?il\\sdire\\s\\?.* → c['’]est\\sinterdit$",
+    "^Tous\\sles\\spanneaux\\savec\\sdu\\srouge\\sveulent\\sdire\\sla\\smême\\schose\\..* → faux$"
+   ],
+   "B": [
+    "^Un\\spanneau\\srond\\set\\sbleu\\.\\sQue\\sveut-\\u2060?il\\sdire\\s\\?.* → c['’]est\\sobligatoire$",
+    "^Le\\spanneau\\sSTOP\\soblige\\sà\\ss['’]arrêter\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-reperer-le-danger|G2-680": {
+   "A": [
+    "^Tu\\ses\\sdescendu\\sdu\\scar\\.\\sQuand\\straverses-\\u2060?tu\\s\\?.* → quand\\sle\\scar\\sest\\sparti$",
+    "^Devant\\sle\\scar,\\sles\\sconducteurs\\sne\\sme\\svoient\\spas\\..* → vrai$"
+   ],
+   "B": [
+    "^Où\\smets-\\u2060?tu\\ston\\ssac\\sdans\\sle\\scar\\s\\?.* → sous\\sle\\ssiège$",
+    "^Dans\\sle\\sbus\\sde\\sville,\\sje\\sme\\stiens\\sà\\sla\\sbarre\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-reperer-le-danger|G2-813": {
+   "A": [
+    "^Quel\\snuméro\\sest\\sfait\\spour\\sles\\senfants\\sà\\squi\\sl['’]on\\sfait\\sdu\\smal\\s\\?.* → le\\s119$",
+    "^Si\\sun\\sadulte\\sme\\sfait\\sdu\\smal,\\sce\\sn['’]est\\sjamais\\sma\\sfaute\\..* → vrai$"
+   ],
+   "B": [
+    "^Dans\\sun\\sjeu\\sen\\sligne,\\son\\ste\\sdemande\\ston\\sadresse\\.\\sQue\\sfais-\\u2060?tu\\s\\?.* → je\\sne\\sla\\sdonne\\spas$",
+    "^Une\\spersonne\\sque\\sl['’]on\\sconnaît\\sne\\speut\\spas\\sfaire\\sde\\smal\\..* → faux$"
+   ]
+  },
+  "fr2-soc-reperer-le-danger|G2-677": {
+   "A": [
+    "^Laquelle\\sest\\sune\\sinformation\\s\\?.* → La\\spiscine\\souvre\\sà\\s10\\sh\\.$",
+    "^Si\\sune\\svedette\\saime\\sun\\sobjet,\\sil\\sest\\sbon\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\sveut\\sune\\spublicité\\s\\?.* → faire\\sacheter$",
+    "^Il\\sy\\sa\\sde\\sla\\spublicité\\sdans\\sdes\\svidéos\\set\\sdes\\sjeux\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-respecter-les-autres|G2-659": {
+   "A": [
+    "^«\\sDonne-\\u2060?moi\\sça\\s!\\s»\\sComment\\sle\\sdire\\smieux\\s\\?.* → Tu\\speux\\sme\\sle\\sprêter,\\ss['’]il\\ste\\splaît\\s\\?$",
+    "^On\\sne\\sdit\\spas\\s«\\smerci\\s»\\sà\\sun\\scamarade\\..* → faux$"
+   ],
+   "B": [
+    "^Tu\\sparles\\sà\\sla\\sdirectrice\\.\\sQuelle\\sphrase\\schoisis-\\u2060?tu\\s\\?.* → Pouvez-\\u2060?vous\\sm['’]aider\\s\\?$",
+    "^On\\sdit\\s«\\svous\\s»\\sà\\sun\\sadulte\\sque\\sl['’]on\\sne\\sconnaît\\spas\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-respecter-les-autres|G2-614": {
+   "A": [
+    "^Tous\\sont\\sle\\sdroit\\sde\\sse\\sreposer\\sau\\scoin\\slecture\\.\\sQuel\\sest\\smon\\sdevoir\\s\\?.* → parler\\stout\\sbas$",
+    "^Une\\srègle\\sde\\sclasse\\sn['’]a\\spas\\sbesoin\\sde\\sraison\\..* → faux$"
+   ],
+   "B": [
+    "^Pourquoi\\slève-\\u2060?t-\\u2060?on\\sle\\sdoigt\\s\\?.* → pour\\sque\\schacun\\ssoit\\sécouté$",
+    "^Un\\sélève\\squi\\sse\\strompe\\sperd\\sle\\sdroit\\sde\\sparler\\..* → faux$"
+   ]
+  },
+  "fr2-soc-respecter-les-autres|G2-809": {
+   "A": [
+    "^Nina\\sbaisse\\sla\\stête\\set\\sparle\\stout\\sbas\\.\\sQue\\sressent-\\u2060?elle\\speut-\\u2060?être\\s\\?.* → de\\sla\\sgêne$",
+    "^Tout\\sle\\smonde\\speut\\savoir\\speur\\..* → vrai$"
+   ],
+   "B": [
+    "^Awa\\srit\\set\\ssaute\\ssur\\splace\\.\\sQue\\sressent-\\u2060?elle\\ssans\\sdoute\\s\\?.* → de\\sla\\sjoie$",
+    "^On\\sdevine\\sles\\sémotions\\sdes\\sautres\\ssans\\sse\\stromper\\..* → faux$"
+   ]
+  },
+  "fr2-soc-respecter-les-autres|G2-082": {
+   "A": [
+    "^Léa\\sa\\sperdu\\sson\\sdoudou\\sde\\svoyage\\.\\sQue\\sressent-\\u2060?elle\\ssans\\sdoute\\s\\?.* → de\\sla\\stristesse$",
+    "^Si\\sje\\sne\\ssuis\\spas\\striste,\\sl['’]autre\\sne\\speut\\spas\\sl['’]être\\..* → faux$"
+   ],
+   "B": [
+    "^Ton\\sami\\sa\\speur\\sde\\sparler\\sdevant\\sla\\sclasse\\.\\sComment\\sl['’]aider\\s\\?.* → je\\sl['’]encourage$",
+    "^Deux\\spersonnes\\speuvent\\svivre\\sla\\smême\\schose\\sautrement\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-symboles-de-la-republique|G2-083": {
+   "A": [
+    "^Dans\\squel\\sordre\\ssont\\sles\\scouleurs\\sdu\\sdrapeau,\\sen\\spartant\\sdu\\smât\\s\\?.* → bleu,\\sblanc,\\srouge$",
+    "^La\\sMarseillaise\\sest\\sl['’]hymne\\snational\\..* → vrai$"
+   ],
+   "B": [
+    "^Quelle\\sfête\\sa\\slieu\\sle\\s14\\sjuillet\\s\\?.* → la\\sfête\\snationale$",
+    "^Le\\sdrapeau\\sfrançais\\sa\\strois\\sbandes\\scouchées\\..* → faux$"
+   ]
+  },
+  "fr2-soc-symboles-de-la-republique|G2-086": {
+   "A": [
+    "^On\\sse\\smoque\\sde\\sla\\scroyance\\sd['’]un\\sélève\\.\\sEst-\\u2060?ce\\spermis\\s\\?.* → non,\\sjamais$",
+    "^On\\speut\\sobliger\\sun\\scamarade\\sà\\sprier\\..* → faux$"
+   ],
+   "B": [
+    "^Qui\\schoisit\\sce\\sque\\sje\\scrois\\s\\?.* → moi$",
+    "^L['’]école\\saccueille\\stous\\sles\\senfants\\sde\\sla\\smême\\sfaçon\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-symboles-de-la-republique|G2-084": {
+   "A": [
+    "^Au\\svote\\sde\\sla\\sclasse,\\schaque\\svoix\\scompte\\spour\\sune\\.\\sQuel\\smot\\s\\?.* → Égalité$",
+    "^La\\sfraternité\\sest\\sréservée\\saux\\sfrères\\set\\ssœurs\\..* → faux$"
+   ],
+   "B": [
+    "^Je\\schoisis\\smoi-\\u2060?même\\smon\\slivre\\.\\sQuel\\smot\\s\\?.* → Liberté$",
+    "^L['’]entraide\\sest\\sun\\sexemple\\sde\\sfraternité\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-symboles-de-la-republique|G2-087": {
+   "A": [
+    "^Un\\sélève\\sparle\\sarabe\\sà\\sla\\smaison\\set\\sfrançais\\sà\\sl['’]école\\.\\sQue\\sdit-\\u2060?on\\s\\?.* → il\\sconnaît\\sdeux\\slangues$",
+    "^Les\\slangues\\srégionales\\sfont\\spartie\\sdu\\spatrimoine\\..* → vrai$"
+   ],
+   "B": [
+    "^Où\\sparle-\\u2060?t-\\u2060?on\\sle\\sbreton\\s\\?.* → en\\sBretagne$",
+    "^On\\sa\\sle\\sdroit\\sde\\sparler\\sune\\sautre\\slangue\\sen\\sfamille\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G3-735": {
+   "A": [
+    "^Lequel\\sest\\sun\\smonument\\s\\?.* → le\\spont\\sromain$",
+    "^Une\\spièce\\sde\\smonnaie\\sancienne\\sest\\sun\\sobjet\\set\\sporte\\sun\\stexte\\..* → vrai$"
+   ],
+   "B": [
+    "^Une\\sphoto\\smontre\\sune\\sclasse\\sen\\s1950\\.\\sQue\\sne\\sdit-\\u2060?elle\\spas\\s\\?.* → s['’]ils\\saimaient\\sl['’]école$",
+    "^Un\\stexte\\sancien\\sne\\speut\\spas\\sse\\stromper\\..* → faux$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G2-625": {
+   "A": [
+    "^Une\\sphoto\\sne\\srépond\\spas\\sà\\sma\\squestion\\.\\sQue\\sfais-\\u2060?je\\s\\?.* → je\\scherche\\sune\\sautre\\strace$",
+    "^Autrefois,\\son\\sprenait\\sdes\\sphotos\\savec\\sun\\stéléphone\\..* → faux$"
+   ],
+   "B": [
+    "^«\\sIl\\sy\\sa\\sdeux\\srangs\\sd['’]élèves\\.\\s»\\sJe\\sle\\svois\\sou\\sje\\sle\\spense\\s\\?.* → je\\sle\\svois$",
+    "^Une\\sphoto\\smontre\\sseulement\\sun\\smoment\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G2-092": {
+   "A": [
+    "^Je\\strouve\\sun\\sobjet\\sancien\\sdans\\sun\\schamp\\.\\sQui\\sprévient-\\u2060?on\\s\\?.* → la\\smairie$",
+    "^On\\speut\\sfouiller\\sun\\schamp\\spour\\schercher\\sdes\\strésors\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\sfait\\sl['’]archéologue\\savant\\sde\\ssortir\\sun\\sobjet\\s\\?.* → il\\snote\\sl['’]endroit$",
+    "^Plus\\sun\\sobjet\\sest\\ssale,\\splus\\sil\\sest\\sancien\\..* → faux$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G3-417": {
+   "A": [
+    "^Qui\\srange\\set\\sprotège\\sles\\svieux\\sdocuments\\s\\?.* → l['’]archiviste$",
+    "^L['’]archéologue\\scherche\\sdes\\sdinosaures\\..* → faux$"
+   ],
+   "B": [
+    "^Où\\smontre-\\u2060?t-\\u2060?on\\sles\\sobjets\\sanciens\\sau\\spublic\\s\\?.* → dans\\sun\\smusée$",
+    "^L['’]historien\\speut\\sinventer\\sce\\squ['’]il\\sne\\ssait\\spas\\..* → faux$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G3-600": {
+   "A": [
+    "^Lequel\\sest\\sun\\sfossile\\s\\?.* → l['’]ammonite$",
+    "^Un\\sfossile\\sest\\stoujours\\sla\\strace\\sd['’]un\\sêtre\\svivant\\..* → vrai$"
+   ],
+   "B": [
+    "^Un\\sfossile\\sde\\spoisson\\sest\\sdans\\sune\\smontagne\\.\\sQue\\snous\\sapprend-\\u2060?il\\s\\?.* → la\\smer\\sétait\\slà$",
+    "^Des\\shumains\\sont\\svu\\svivre\\sles\\sdinosaures\\..* → faux$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G2-901": {
+   "A": [
+    "^Que\\sfaisait-\\u2060?on\\sici\\s\\?.* → on\\slavait\\sle\\slinge$",
+    "^Un\\sancien\\smoulin\\speut\\sdevenir\\sun\\smusée\\..* → vrai$"
+   ],
+   "B": [
+    "^À\\squoi\\sservait\\sle\\smoulin\\s\\?.* → à\\sfaire\\sde\\sla\\sfarine$",
+    "^La\\sforme\\sd['’]un\\sbâtiment\\sdonne\\sun\\sindice\\sde\\sson\\srôle\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-traces-du-passe|G3-201": {
+   "A": [
+    "^Quel\\ssymbole\\sde\\sla\\sRépublique\\svoit-\\u2060?on\\ssur\\sla\\smairie\\s\\?.* → le\\sdrapeau$",
+    "^Une\\srue\\sporte\\sle\\snom\\sde\\scelui\\squi\\sl['’]habite\\..* → faux$"
+   ],
+   "B": [
+    "^«\\sPlace\\sdu\\s11-\\u2060?Novembre\\.\\s»\\sQue\\srappelle\\sce\\snom\\s\\?.* → une\\sdate$",
+    "^Devant\\sle\\smonument\\saux\\smorts,\\son\\sreste\\ssilencieux\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-ville-et-campagne|G2-679": {
+   "A": [
+    "^Quel\\sest\\sun\\savantage\\sde\\sla\\sgrande\\sville\\s\\?.* → l['’]hôpital\\sest\\stout\\sprès$",
+    "^On\\svit\\sforcément\\smieux\\sen\\sville\\squ['’]à\\sla\\scampagne\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\sest\\sun\\savantage\\sdu\\svillage\\s\\?.* → la\\snature\\sest\\stout\\sprès$",
+    "^Une\\sbanlieue\\sest\\sautour\\sd['’]une\\sville\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-ville-et-campagne|G2-753": {
+   "A": [
+    "^Lequel\\sest\\sun\\sélément\\snaturel\\s\\?.* → la\\smer$",
+    "^Un\\simmeuble\\sa\\sété\\sconstruit\\spar\\sdes\\sgens\\..* → vrai$"
+   ],
+   "B": [
+    "^Lequel\\sest\\sun\\sélément\\saménagé\\spar\\sles\\sgens\\s\\?.* → le\\schamp\\sde\\sblé$",
+    "^Un\\scroquis\\sse\\sfait\\savec\\squelques\\straits\\set\\sune\\slégende\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-ville-et-campagne|G2-371": {
+   "A": [
+    "^Qu['’]est-\\u2060?ce\\squi\\sest\\sen\\sface\\sde\\sl['’]ouest\\s\\?.* → l['’]est$",
+    "^La\\sboussole\\smontre\\sle\\snord\\..* → vrai$"
+   ],
+   "B": [
+    "^Sur\\sla\\scarte,\\sla\\smare\\sest\\sau-\\u2060?dessus\\sde\\sla\\smaison\\.\\sLe\\sN\\sest\\sen\\shaut\\.\\sOù\\sest\\sla\\smare\\s\\?.* → au\\snord$",
+    "^Le\\sSoleil\\sapparaît\\stoujours\\sdu\\scôté\\sde\\sl['’]est\\..* → vrai$"
+   ]
+  },
+  "fr2-soc-ville-et-campagne|G2-090": {
+   "A": [
+    "^Qu['’]est-\\u2060?ce\\squ['’]un\\sfoyer\\sde\\speuplement\\s\\?.* → une\\srégion\\strès\\speuplée$",
+    "^En\\strès\\shaute\\smontagne,\\sil\\sy\\sa\\speu\\sd['’]habitants\\..* → vrai$"
+   ],
+   "B": [
+    "^Où\\svivent\\strès\\speu\\sde\\sgens\\s\\?.* → dans\\sle\\sdésert\\sdu\\sSahara$",
+    "^Il\\sy\\sa\\sautant\\sd['’]habitants\\sdans\\schaque\\srégion\\sdu\\smonde\\..* → faux$"
+   ]
+  },
+  "fr2-soc-ville-et-campagne|G2-091": {
+   "A": [
+    "^Sur\\squel\\scontinent\\sest\\sLagos\\s\\?.* → en\\sAfrique$",
+    "^L['’]Afrique\\sest\\sun\\spays\\..* → faux$"
+   ],
+   "B": [
+    "^Laquelle\\sest\\sen\\sEurope\\s\\?.* → Paris$",
+    "^Sydney\\sest\\sen\\sOcéanie\\..* → vrai$"
+   ]
+  },
+  "year-2-science-end|G2-064": {
+   "A": [
+    "^Combien\\sde\\sdents\\sde\\slait\\sa-\\u2060?t-\\u2060?on\\sen\\stout\\s\\?.* → 20\\sdents$",
+    "^Les\\smolaires\\ssont\\sau\\sfond\\sde\\sla\\sbouche\\..* → vrai$"
+   ],
+   "B": [
+    "^Qu['’]est-\\u2060?ce\\squi\\spousse\\ssous\\sune\\sdent\\sde\\slait\\s\\?.* → une\\sdent\\sdéfinitive$",
+    "^On\\sne\\sbrosse\\spas\\sles\\sdents\\sde\\slait,\\spuisqu['’]elles\\svont\\stomber\\..* → faux$"
+   ]
+  },
+  "year-2-science-end|G1-952": {
+   "A": [
+    "^Où\\sl['’]hirondelle\\spasse-\\u2060?t-\\u2060?elle\\sl['’]hiver\\s\\?.* → en\\sAfrique$",
+    "^Tous\\sles\\soiseaux\\spartent\\sen\\shiver\\..* → faux$"
+   ],
+   "B": [
+    "^Pourquoi\\sl['’]hirondelle\\spart-\\u2060?elle\\sen\\sautomne\\s\\?.* → elle\\sne\\strouve\\splus\\sd['’]insectes$",
+    "^Le\\smoineau\\sreste\\stoute\\sl['’]année\\..* → vrai$"
+   ]
+  },
+  "year-2-science-end|G2-693": {
+   "A": [
+    "^Quel\\sgoûter\\sne\\slaisse\\spas\\sd['’]emballage\\s\\?.* → une\\spomme$",
+    "^Un\\semballage\\squi\\sse\\srecycle\\sn['’]est\\spas\\sun\\sdéchet\\..* → faux$"
+   ],
+   "B": [
+    "^Dans\\squoi\\semporter\\sson\\seau\\schaque\\sjour\\s\\?.* → une\\sgourde$",
+    "^Un\\sgoûter\\semballé\\sun\\spar\\sun\\sfait\\smoins\\sde\\sdéchets\\..* → faux$"
+   ]
+  },
+  "year-2-science-end|G2-070": {
+   "A": [
+    "^Le\\sbout\\sest\\sbouché\\.\\sDans\\squelle\\sseringue\\sle\\spiston\\savance-\\u2060?t-\\u2060?il\\sbeaucoup\\s\\?.* → celle\\savec\\sde\\sl['’]air$",
+    "^On\\speut\\sfaire\\spasser\\sde\\sl['’]air\\sd['’]un\\sgobelet\\sà\\sun\\sautre\\..* → vrai$"
+   ],
+   "B": [
+    "^Dans\\squelle\\sseringue\\sl['’]air\\sest-\\u2060?il\\sserré\\s\\?.* → on\\spousse\\sle\\spiston$",
+    "^L['’]air\\spousse\\sle\\spiston\\squand\\son\\sle\\slâche\\..* → vrai$"
+   ]
+  },
+  "year-2-science-end|G2-596": {
+   "A": [
+    "^À\\squelle\\stempérature\\sl['’]eau\\sgèle-\\u2060?t-\\u2060?elle\\s\\?.* → à\\s0\\s°C$",
+    "^La\\sglace\\sest\\sde\\sl['’]eau\\ssolide\\..* → vrai$"
+   ],
+   "B": [
+    "^Le\\sthermomètre\\sdehors\\s:\\squand\\sla\\sflaque\\speut-\\u2060?elle\\sgeler\\s\\?.* → 5\\sdegrés\\ssous\\széro$",
+    "^Le\\sbeurre\\speut\\sfondre,\\spuis\\sdurcir\\sde\\snouveau\\..* → vrai$"
+   ]
+  },
+  "year-2-science-end|G3-723": {
+   "A": [
+    "^Où\\sl['’]ampoule\\sbrille-\\u2060?t-\\u2060?elle\\s\\?.* → le\\scircuit\\sfermé$",
+    "^L['’]ampoule\\sbrille\\saussi\\squand\\selle\\sest\\sdévissée\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\scircuit\\sest\\souvert\\s\\?.* → l['’]interrupteur\\sest\\slevé$",
+    "^Un\\sseul\\sfil\\ssuffit\\sentre\\sla\\spile\\set\\sle\\ssupport\\..* → faux$"
+   ]
+  },
+  "year-2-science-end|G2-585": {
+   "A": [
+    "^Il\\sfaut\\svoir\\sà\\stravers\\.\\sQuel\\smatériau\\schoisit-\\u2060?on\\s\\?.* → le\\sverre$",
+    "^On\\schoisit\\sle\\smatériau\\sd['’]après\\sce\\sque\\sl['’]objet\\sdoit\\sfaire\\..* → vrai$"
+   ],
+   "B": [
+    "^Le\\spapier\\sa\\stenu\\s1\\sgoutte,\\sla\\slaine\\s6\\sgouttes\\.\\sLequel\\slaisse\\spasser\\sl['’]eau\\sle\\splus\\svite\\s\\?.* → le\\spapier$",
+    "^Imperméable\\sveut\\sdire\\s:\\squi\\sboit\\sl['’]eau\\..* → faux$"
+   ]
+  },
+  "year-2-science-end|G2-364": {
+   "A": [
+    "^Quelle\\spartie\\scapte\\sla\\slumière\\s\\?.* → les\\sfeuilles$",
+    "^L['’]eau\\smonte\\sdans\\sla\\stige\\..* → vrai$"
+   ],
+   "B": [
+    "^Quelle\\spartie\\sdonne\\sune\\snouvelle\\splante\\s\\?.* → la\\sgraine$",
+    "^La\\sfleur\\speut\\sattirer\\sles\\sabeilles\\..* → vrai$"
+   ]
+  },
+  "year-2-science-end|G2-068": {
+   "A": [
+    "^La\\smésange\\sélève\\sses\\spetits\\sdans\\sun\\sarbre\\screux\\.\\sQue\\strouve-\\u2060?t-\\u2060?elle\\s\\?.* → un\\sabri$",
+    "^Les\\sanimaux\\speuvent\\svivre\\ssans\\sles\\splantes\\..* → faux$"
+   ],
+   "B": [
+    "^Le\\slapin\\smange\\sdu\\strèfle\\.\\sQue\\slui\\sdonne\\sla\\splante\\s\\?.* → de\\sla\\snourriture$",
+    "^Un\\sseul\\sarbre\\speut\\saider\\sbeaucoup\\sd['’]animaux\\..* → vrai$"
+   ]
+  },
+  "year-2-science-end|G2-803": {
+   "A": [
+    "^Qu['’]apportent\\ssurtout\\sles\\spâtes\\s\\?.* → de\\sl['’]énergie$",
+    "^Le\\scorps\\sn['’]a\\spas\\sbesoin\\sd['’]énergie\\squand\\son\\sdort\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\saliment\\sapporte\\sdu\\scalcium\\spour\\sles\\sos\\s\\?.* → le\\sfromage$",
+    "^Les\\slentilles\\saident\\sle\\scorps\\sà\\sgrandir\\..* → vrai$"
+   ]
+  },
+  "year-2-science-middle|G1-752": {
+   "A": [
+    "^Combien\\sde\\stemps\\sdure\\sun\\sbon\\sbrossage\\s\\?.* → 2\\sminutes$",
+    "^Après\\sle\\sbrossage\\sdu\\ssoir,\\son\\sne\\smange\\splus\\..* → vrai$"
+   ],
+   "B": [
+    "^Combien\\sde\\sfois\\spar\\sjour\\sse\\sbrosse-\\u2060?t-\\u2060?on\\sles\\sdents\\s\\?.* → 2\\sfois$",
+    "^On\\sbrosse\\saussi\\sla\\sface\\sdu\\scôté\\sde\\sla\\slangue\\..* → vrai$"
+   ]
+  },
+  "year-2-science-middle|G2-743": {
+   "A": [
+    "^Laquelle\\sa\\shuit\\spattes\\s\\?.* → l['’]araignée$",
+    "^Toutes\\sles\\spetites\\sbêtes\\ssont\\sdes\\sinsectes\\..* → faux$"
+   ],
+   "B": [
+    "^Lequel\\sn['’]a\\spas\\sde\\spattes\\s\\?.* → le\\sver\\sde\\sterre$",
+    "^Tous\\sles\\sinsectes\\sont\\ssix\\spattes\\..* → vrai$"
+   ]
+  },
+  "year-2-science-middle|G1-753": {
+   "A": [
+    "^Un\\sanimal\\shiberne\\.\\sComment\\sest\\sson\\scorps\\s\\?.* → il\\sdevient\\sfroid$",
+    "^Hiberner,\\sc['’]est\\sfaire\\sune\\spetite\\ssieste\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\sfait\\sle\\shérisson\\savant\\sl['’]hiver\\s\\?.* → il\\smange\\sbeaucoup$",
+    "^L['’]écureuil\\sdort\\sde\\snovembre\\sà\\smars\\..* → faux$"
+   ]
+  },
+  "year-2-science-middle|G2-348": {
+   "A": [
+    "^Lequel\\sest\\sen\\sverre\\s\\?.* → le\\spot\\sde\\sconfiture$",
+    "^Trier\\spermet\\sde\\sfabriquer\\sde\\snouveaux\\sobjets\\..* → vrai$"
+   ],
+   "B": [
+    "^Lequel\\sest\\sen\\smétal\\s\\?.* → la\\scanette$",
+    "^Le\\sverre\\sest\\sdu\\splastique\\sdur\\..* → faux$"
+   ]
+  },
+  "year-2-science-middle|G2-071": {
+   "A": [
+    "^Avec\\squoi\\strouve-\\u2060?t-\\u2060?on\\sle\\snord\\sdans\\sla\\scour\\s\\?.* → une\\sboussole$",
+    "^Le\\svent\\speut\\sfaire\\stourner\\sune\\séolienne\\..* → vrai$"
+   ],
+   "B": [
+    "^Qu['’]est-\\u2060?ce\\sque\\sle\\svent\\s\\?.* → de\\sl['’]air\\squi\\sbouge$",
+    "^Un\\svent\\sdu\\ssud\\svient\\sdu\\ssud\\..* → vrai$"
+   ]
+  },
+  "year-2-science-middle|G2-069": {
+   "A": [
+    "^L['’]eau\\spèse\\s200\\sg\\.\\sElle\\sgèle\\.\\sCombien\\spèse\\sla\\sglace\\s\\?.* → 200\\sg$",
+    "^La\\sglace\\sest\\splus\\slourde\\sque\\sl['’]eau\\squ['’]on\\sa\\sversée\\..* → faux$"
+   ],
+   "B": [
+    "^Pourquoi\\sune\\sbouteille\\spleine\\sse\\sfend-\\u2060?elle\\sau\\scongélateur\\s\\?.* → la\\sglace\\sprend\\splus\\sde\\splace$",
+    "^La\\sglace\\sprend\\smoins\\sde\\splace\\sque\\sl['’]eau\\..* → faux$"
+   ]
+  },
+  "year-2-social-end|G2-809": {
+   "A": [
+    "^Un\\scamarade\\spleure\\sdans\\sla\\scour\\.\\sQue\\sfaire\\sen\\spremier\\s\\?.* → lui\\sparler\\sdoucement$",
+    "^Le\\svisage\\sdit\\sexactement\\sce\\sque\\sl['’]on\\sressent\\..* → faux$"
+   ],
+   "B": [
+    "^Malo\\sserre\\sles\\spoings\\set\\sparle\\sfort\\.\\sQue\\sressent-\\u2060?il\\speut-\\u2060?être\\s\\?.* → de\\sla\\scolère$",
+    "^Tout\\sle\\smonde\\smontre\\sses\\sémotions\\sde\\sla\\smême\\sfaçon\\..* → faux$"
+   ]
+  },
+  "year-2-social-end|G3-893": {
+   "A": [
+    "^Quelle\\sdurée\\sest\\sla\\splus\\slongue\\s\\?.* → un\\smillénaire$",
+    "^Un\\sélève\\sde\\sCE1\\sa\\svécu\\smoins\\sd['’]une\\sdécennie\\..* → vrai$"
+   ],
+   "B": [
+    "^Un\\sarbre\\sa\\s200\\sans\\.\\sCombien\\sde\\ssiècles\\sa-\\u2060?t-\\u2060?il\\svécu\\s\\?.* → 2\\ssiècles$",
+    "^Un\\ssiècle,\\sc['’]est\\sdix\\sdécennies\\..* → vrai$"
+   ]
+  },
+  "year-2-social-end|G2-748": {
+   "A": [
+    "^«\\sPas\\stoi,\\stu\\sas\\sun\\saccent\\s!\\s»\\sQu['’]est-\\u2060?ce\\sque\\sc['’]est\\s\\?.* → une\\sinjustice$",
+    "^Être\\ségaux,\\sc['’]est\\sêtre\\stous\\spareils\\..* → faux$"
+   ],
+   "B": [
+    "^Sami\\svoit\\smal\\sde\\sloin\\.\\sQu['’]est-\\u2060?ce\\squi\\sest\\sjuste\\s\\?.* → l['’]asseoir\\sdevant$",
+    "^Aider\\squelqu['’]un\\speut\\srendre\\sle\\sjeu\\splus\\sjuste\\..* → vrai$"
+   ]
+  },
+  "year-2-social-end|G2-084": {
+   "A": [
+    "^Nous\\sportons\\sle\\ssac\\sd['’]un\\sélève\\sblessé\\.\\sQuel\\smot\\s\\?.* → Fraternité$",
+    "^Une\\sfille\\set\\sun\\sgarçon\\sont\\sles\\smêmes\\sdroits\\..* → vrai$"
+   ],
+   "B": [
+    "^«\\sÊtre\\slibre\\s»,\\squ['’]est-\\u2060?ce\\sque\\scela\\sveut\\sdire\\s\\?.* → choisir\\ssans\\sgêner\\sles\\sautres$",
+    "^L['’]égalité\\sveut\\sdire\\sque\\stout\\sle\\smonde\\sse\\sressemble\\..* → faux$"
+   ]
+  },
+  "year-2-social-end|G2-092": {
+   "A": [
+    "^Avec\\squoi\\sdégage-\\u2060?t-\\u2060?on\\sun\\spot\\sfragile\\s\\?.* → un\\spinceau$",
+    "^Un\\sterrier\\speut\\smélanger\\sles\\scouches\\..* → vrai$"
+   ],
+   "B": [
+    "^Une\\spièce\\sest\\stout\\sen\\sbas,\\sune\\sbille\\stout\\sen\\shaut\\.\\sLaquelle\\sest\\sla\\splus\\sancienne\\s\\?.* → la\\spièce$",
+    "^Le\\ssol\\ss['’]est\\sformé\\scouche\\saprès\\scouche\\..* → vrai$"
+   ]
+  },
+  "year-2-social-end|G2-088": {
+   "A": [
+    "^Quelle\\simage\\sva\\savec\\sl['’]Antiquité\\s\\?.* → le\\stemple$",
+    "^Les\\scinq\\spériodes\\sont\\sla\\smême\\sdurée\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\spériode\\sest\\sla\\splus\\slongue\\s\\?.* → la\\sPréhistoire$",
+    "^Nous\\svivons\\sà\\sl['’]époque\\scontemporaine\\..* → vrai$"
+   ]
+  },
+  "year-2-social-end|G3-736": {
+   "A": [
+    "^Avant\\sl['’]imprimerie,\\scomment\\sfaisait-\\u2060?on\\sun\\sdeuxième\\slivre\\s\\?.* → on\\sle\\srecopiait\\sà\\sla\\smain$",
+    "^Le\\stéléphone\\sest\\splus\\sancien\\sque\\sl['’]écriture\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\sinvention\\sest\\sla\\splus\\sancienne\\s\\?.* → l['’]écriture$",
+    "^Au\\sMoyen\\sÂge,\\son\\svoyageait\\sen\\strain\\..* → faux$"
+   ]
+  },
+  "year-2-social-end|G2-686": {
+   "A": [
+    "^Ton\\sappel\\sest\\sfini\\.\\sQuand\\sraccroches-\\u2060?tu\\s\\?.* → quand\\son\\sme\\sle\\sdit$",
+    "^On\\speut\\sécrire\\sau\\s114\\ssi\\sl['’]on\\sne\\speut\\spas\\sparler\\..* → vrai$"
+   ],
+   "B": [
+    "^Quel\\snuméro\\smarche\\sdans\\stoute\\sl['’]Europe\\s\\?.* → le\\s112$",
+    "^On\\sdit\\stoujours\\soù\\sl['’]on\\sest\\..* → vrai$"
+   ]
+  },
+  "year-2-social-end|G2-371": {
+   "A": [
+    "^La\\spointe\\sorange\\smontre\\sle\\snord\\.\\sOù\\sle\\srond\\sjaune\\sest-\\u2060?il\\sà\\sl['’]est\\s\\?.* → à\\sl['’]est$",
+    "^L['’]est\\sest\\stoujours\\sà\\sma\\sdroite\\..* → faux$"
+   ],
+   "B": [
+    "^La\\spointe\\sorange\\smontre\\sle\\snord\\.\\sOù\\sle\\srond\\sjaune\\sest-\\u2060?il\\sau\\ssud\\s\\?.* → au\\ssud$",
+    "^Le\\snord\\schange\\squand\\sje\\sme\\sretourne\\..* → faux$"
+   ]
+  },
+  "year-2-social-end|G3-865": {
+   "A": [
+    "^Quelle\\szone\\sest\\sautour\\sde\\sl['’]équateur\\s\\?.* → la\\szone\\stropicale$",
+    "^Au\\spôle\\sSud,\\sil\\sfait\\schaud\\..* → faux$"
+   ],
+   "B": [
+    "^Pourquoi\\sfait-\\u2060?il\\schaud\\sà\\sl['’]équateur\\s\\?.* → les\\srayons\\sarrivent\\stout\\sdroit$",
+    "^Dans\\sla\\szone\\stempérée,\\sil\\sne\\sfait\\spas\\sfroid\\sen\\shiver\\..* → faux$"
+   ]
+  },
+  "year-2-social-end|G2-096": {
+   "A": [
+    "^Comment\\ss['’]appelle\\sl['’]endroit\\soù\\sdeux\\scours\\sd['’]eau\\sse\\srejoignent\\s\\?.* → le\\sconfluent$",
+    "^Un\\saffluent\\sse\\sjette\\stoujours\\sdans\\sun\\sautre\\scours\\sd['’]eau\\..* → vrai$"
+   ],
+   "B": [
+    "^Où\\scommence\\sun\\scours\\sd['’]eau\\s\\?.* → à\\sla\\ssource$",
+    "^Un\\spetit\\scours\\sd['’]eau\\squi\\sva\\sjusqu['’]à\\sla\\smer\\sest\\sun\\sfleuve\\..* → vrai$"
+   ]
+  },
+  "year-2-social-middle|G2-614": {
+   "A": [
+    "^Qui\\srespecte\\sla\\scharte\\sde\\sla\\sclasse\\s\\?.* → les\\sélèves\\set\\sles\\sadultes$",
+    "^On\\speut\\schanger\\sune\\srègle\\sen\\sen\\sparlant\\sensemble\\..* → vrai$"
+   ],
+   "B": [
+    "^J['’]ai\\sle\\sdroit\\sd['’]apprendre\\.\\sQuel\\sdevoir\\sva\\savec\\s\\?.* → laisser\\sles\\sautres\\sapprendre$",
+    "^En\\sclasse,\\sj['’]ai\\sle\\sdroit\\sde\\sme\\stromper\\..* → vrai$"
+   ]
+  },
+  "year-2-social-middle|G2-911": {
+   "A": [
+    "^Quel\\smoment\\sest\\sle\\splus\\sloin\\sde\\snous\\s\\?.* → il\\sy\\sa\\smille\\sans$",
+    "^Personne\\sne\\speut\\snous\\sraconter\\sle\\sMoyen\\sÂge\\sde\\smémoire\\..* → vrai$"
+   ],
+   "B": [
+    "^Quel\\smoment\\sest\\sle\\splus\\sprès\\sde\\snous\\s\\?.* → avant-\\u2060?hier$",
+    "^Hier\\sappartient\\sau\\spassé\\slointain\\..* → faux$"
+   ]
+  },
+  "year-2-social-middle|G2-912": {
+   "A": [
+    "^Sur\\sla\\sfrise\\s:\\s2016,\\snaissance\\s;\\s2019,\\sécole\\s;\\s2022,\\sCP\\.\\sQu['’]est-\\u2060?ce\\squi\\sarrive\\sen\\spremier\\s\\?.* → la\\snaissance$",
+    "^Les\\straits\\sd['’]une\\sfrise\\ssont\\sà\\sla\\smême\\sdistance\\..* → vrai$"
+   ],
+   "B": [
+    "^Un\\smusée\\souvre\\sen\\s1985\\.\\sSon\\sjardin\\sest\\splanté\\sen\\s1992\\.\\sLequel\\sest\\sle\\splus\\srécent\\s\\?.* → le\\sjardin$",
+    "^On\\sécrit\\sles\\sévènements\\sdans\\sl['’]ordre\\soù\\sl['’]on\\ss['’]en\\ssouvient\\..* → faux$"
+   ]
+  },
+  "year-2-social-middle|G2-817": {
+   "A": [
+    "^Chaque\\sjour,\\son\\scache\\sle\\sbonnet\\sde\\sLina\\spour\\sla\\sfaire\\spleurer\\.\\sQu['’]est-\\u2060?ce\\sque\\sc['’]est\\s\\?.* → du\\sharcèlement$",
+    "^Si\\sl['’]on\\srit\\sseulement,\\son\\sne\\sfait\\spas\\sde\\smal\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\snuméro\\saide\\sles\\sélèves\\sharcelés\\s\\?.* → le\\s3018$",
+    "^Celui\\squi\\sest\\sharcelé\\sl['’]a\\sbien\\scherché\\..* → faux$"
+   ]
+  },
+  "year-2-social-middle|G2-083": {
+   "A": [
+    "^Quelle\\sest\\sla\\sdevise\\sde\\sla\\sFrance\\s\\?.* → Liberté,\\sÉgalité,\\sFraternité$",
+    "^Marianne\\sétait\\sune\\sreine\\sde\\sFrance\\..* → faux$"
+   ],
+   "B": [
+    "^Qui\\sreprésente\\sla\\sRépublique\\s\\?.* → Marianne$",
+    "^La\\sdevise\\sest\\sécrite\\ssur\\sbeaucoup\\sde\\smairies\\..* → vrai$"
+   ]
+  },
+  "year-2-social-middle|G3-735": {
+   "A": [
+    "^Une\\sgrand-\\u2060?mère\\sraconte\\sson\\sécole\\.\\sQuelle\\strace\\sest-\\u2060?ce\\s\\?.* → un\\stémoignage$",
+    "^On\\scompare\\splusieurs\\straces\\spour\\smieux\\ssavoir\\..* → vrai$"
+   ],
+   "B": [
+    "^Laquelle\\sest\\sune\\strace\\sécrite\\s\\?.* → la\\slettre$",
+    "^Seuls\\sles\\slivres\\snous\\sapprennent\\sle\\spassé\\..* → faux$"
+   ]
+  },
+  "year-2-science-beginning|G1-356": {
+   "A": [
+    "^Entoure\\sle\\sgenou\\..* → le\\sgenou$",
+    "^Le\\spoignet\\sest\\sentre\\sla\\sjambe\\set\\sle\\spied\\..* → faux$"
+   ],
+   "B": [
+    "^Entoure\\sl['’]épaule\\..* → l['’]épaule$",
+    "^Le\\scoude\\sest\\sau\\smilieu\\sdu\\sbras\\..* → vrai$"
+   ]
+  },
+  "year-2-science-beginning|G1-876": {
+   "A": [
+    "^Lequel\\sest\\svivant\\s\\?.* → l['’]escargot$",
+    "^L['’]escargot\\sa\\sbesoin\\sd['’]humidité\\..* → vrai$"
+   ],
+   "B": [
+    "^Que\\sfait-\\u2060?on\\sen\\sdernier\\s\\?.* → le\\scouvercle\\spercé$",
+    "^On\\sgarde\\sles\\sescargots\\sdans\\sla\\sclasse\\stoute\\sl['’]année\\..* → faux$"
+   ]
+  },
+  "year-2-science-beginning|G1-074": {
+   "A": [
+    "^Où\\sl['’]eau\\sest-\\u2060?elle\\ssolide\\s\\?.* → le\\sglacier$",
+    "^La\\sneige\\sest\\sde\\sl['’]eau\\ssolide\\..* → vrai$"
+   ],
+   "B": [
+    "^Que\\sdevient\\sla\\sglace\\squand\\sil\\sfait\\schaud\\s\\?.* → elle\\sfond$",
+    "^L['’]eau\\sliquide\\scoule\\..* → vrai$"
+   ]
+  },
+  "year-2-science-beginning|G1-751": {
+   "A": [
+    "^Qui\\sfait\\sle\\smiel\\s\\?.* → l['’]abeille$",
+    "^La\\slaine\\spousse\\sdans\\sun\\schamp\\..* → faux$"
+   ],
+   "B": [
+    "^Qui\\sdonne\\sles\\sœufs\\s\\?.* → la\\spoule$",
+    "^Une\\schèvre\\sdonne\\sdu\\slait\\..* → vrai$"
+   ]
+  },
+  "year-2-science-beginning|G1-162": {
+   "A": [
+    "^Quelle\\simage\\smontre\\sle\\sprintemps\\s\\?.* → le\\sprintemps$",
+    "^À\\sParis,\\sles\\sfleurs\\ssortent\\ssurtout\\sen\\sdécembre\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\simage\\smontre\\sl['’]été\\s\\?.* → l['’]été$",
+    "^En\\sautomne,\\sbeaucoup\\sde\\sfeuilles\\stombent\\..* → vrai$"
+   ]
+  },
+  "year-2-science-beginning|G1-364": {
+   "A": [
+    "^Lequel\\sest\\sen\\smétal\\s\\?.* → la\\sclé$",
+    "^Le\\sverre\\speut\\sse\\scasser\\..* → vrai$"
+   ],
+   "B": [
+    "^Lequel\\sest\\sen\\sverre\\s\\?.* → le\\sbocal$",
+    "^Le\\smétal\\sse\\sdéchire\\scomme\\sdu\\spapier\\..* → faux$"
+   ]
+  },
+  "year-2-science-beginning|G1-763": {
+   "A": [
+    "^Que\\srécolte-\\u2060?t-\\u2060?on\\sen\\shiver,\\sdans\\sles\\schamps\\sd['’]ici\\s\\?.* → le\\spoireau$",
+    "^Toutes\\sles\\ssaisons\\sdonnent\\sles\\smêmes\\slégumes\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\slit-\\u2060?on\\ssur\\sl['’]étiquette\\sdu\\smarché\\s\\?.* → le\\spays\\sd['’]origine$",
+    "^Les\\scerises\\sd['’]ici\\ssont\\smûres\\sen\\sjanvier\\..* → faux$"
+   ]
+  },
+  "year-2-science-beginning|G1-765": {
+   "A": [
+    "^Quelle\\sfleur\\sa\\sune\\strompette\\sau\\smilieu\\s\\?.* → la\\sjonquille$",
+    "^La\\stulipe\\sfleurit\\sen\\sautomne\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\sfleur\\sblanche\\spenche\\sla\\stête\\s\\?.* → le\\sperce-\\u2060?neige$",
+    "^On\\speut\\sboire\\sl['’]eau\\sdu\\svase\\sdes\\sjonquilles\\..* → faux$"
+   ]
+  },
+  "year-2-social-beginning|G1-654": {
+   "A": [
+    "^Qui\\srend\\sservice\\sà\\sla\\sclasse\\s\\?.* → il\\sarrose\\sla\\splante$",
+    "^Ranger\\sla\\sclasse,\\sc['’]est\\sseulement\\sle\\stravail\\sde\\sla\\smaîtresse\\..* → faux$"
+   ],
+   "B": [
+    "^Un\\scamarade\\sest\\stombé\\.\\sQue\\sfait-\\u2060?on\\s\\?.* → on\\sl['’]aide$",
+    "^Avant\\sd['’]aider,\\sje\\sdemande\\s:\\stu\\sveux\\sde\\sl['’]aide\\s\\?.* → vrai$"
+   ]
+  },
+  "year-2-social-beginning|G1-852": {
+   "A": [
+    "^Sur\\squel\\splan\\sle\\srond\\sest-\\u2060?il\\sprès\\sdu\\stableau\\s\\?.* → près\\sdu\\stableau$",
+    "^Sur\\sce\\splan,\\sle\\srond\\sest\\sà\\sgauche\\..* → vrai$"
+   ],
+   "B": [
+    "^Sur\\squel\\splan\\sle\\srond\\sest-\\u2060?il\\sà\\sgauche\\s\\?.* → à\\sgauche$",
+    "^Sur\\sce\\splan,\\sle\\srond\\sest\\sà\\sdroite\\..* → vrai$"
+   ]
+  },
+  "year-2-social-beginning|G1-088": {
+   "A": [
+    "^Que\\sfait-\\u2060?on\\sle\\s11\\snovembre\\s\\?.* → on\\sse\\ssouvient$",
+    "^Au\\smonument\\saux\\smorts,\\son\\sdanse\\..* → faux$"
+   ],
+   "B": [
+    "^Que\\sfait-\\u2060?on\\ssouvent\\sle\\s14\\sjuillet\\s\\?.* → un\\sfeu\\sd['’]artifice$",
+    "^La\\sfête\\snationale\\sest\\sen\\shiver\\..* → faux$"
+   ]
+  },
+  "year-2-social-beginning|G2-296": {
+   "A": [
+    "^Quel\\sjour\\sest\\sla\\sdate\\sen\\sjaune\\s\\?.* → samedi$",
+    "^Ce\\smois\\sa\\s28\\sjours\\..* → faux$"
+   ],
+   "B": [
+    "^Quel\\sjour\\sest\\sla\\sdate\\sen\\sjaune\\s\\?.* → vendredi$",
+    "^Ce\\smois\\sa\\s30\\sjours\\..* → vrai$"
+   ]
+  },
+  "year-2-social-beginning|G1-777": {
+   "A": [
+    "^Quel\\srepère\\ssera\\sencore\\slà\\sdemain\\s\\?.* → la\\smairie$",
+    "^Un\\srepère\\sm['’]aide\\sà\\sretrouver\\smon\\schemin\\..* → vrai$"
+   ],
+   "B": [
+    "^Quel\\srepère\\ssera\\sencore\\slà\\sdemain\\s\\?.* → le\\sgrand\\sarbre$",
+    "^Un\\snuage\\sest\\sun\\sbon\\srepère\\..* → faux$"
+   ]
+  },
+  "year-2-social-beginning|G1-802": {
+   "A": [
+    "^Quel\\smoment\\sest\\sle\\spremier\\sdans\\sla\\svie\\s\\?.* → les\\spremiers\\spas$",
+    "^On\\sapprend\\sà\\slire\\savant\\sd['’]apprendre\\sà\\smarcher\\..* → faux$"
+   ],
+   "B": [
+    "^Qu['’]est-\\u2060?ce\\squi\\sarrive\\svers\\ssix\\sans\\s\\?.* → on\\sperd\\sune\\sdent$",
+    "^Tous\\sles\\senfants\\smarchent\\sau\\smême\\sâge\\..* → faux$"
+   ]
+  },
+  "year-2-social-beginning|G1-836": {
+   "A": [
+    "^Que\\sfait-\\u2060?on\\sen\\spremier\\saprès\\sune\\sdispute\\s\\?.* → on\\sse\\sparle$",
+    "^Il\\sfaut\\stoujours\\sfaire\\sun\\scâlin\\saprès\\sune\\sdispute\\..* → faux$"
+   ],
+   "B": [
+    "^Quelle\\sphrase\\saide\\sà\\sfaire\\sla\\spaix\\s\\?.* → Et\\stoi,\\sque\\svoulais-\\u2060?tu\\s\\?$",
+    "^Des\\samis\\speuvent\\sse\\sdisputer\\set\\sse\\sréconcilier\\..* → vrai$"
+   ]
+  },
+  "year-2-social-beginning|G1-091": {
+   "A": [
+    "^Je\\sveux\\ssavoir\\squelle\\sheure\\sil\\sest\\.\\sQue\\sfaut-\\u2060?il\\s\\?.* → une\\smontre$",
+    "^Le\\schronomètre\\sdit\\squel\\sjour\\son\\sest\\..* → faux$"
+   ],
+   "B": [
+    "^La\\spartie\\sdure\\strois\\sminutes\\.\\sQue\\sprend-\\u2060?on\\s\\?.* → un\\ssablier$",
+    "^Un\\schronomètre\\smesure\\sune\\sdurée\\..* → vrai$"
+   ]
+  }
+ },
+ "units": {
+  "fr2-sci-grandir-et-dents": {
+   "instruction": {
+    "G2-063": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-940": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-064": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-065": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-752": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-063": 2,
+    "G2-940": 2,
+    "G2-064": 2,
+    "G2-065": 2,
+    "G1-752": 2
+   },
+   "seeds": {
+    "G2-063": 3,
+    "G2-940": 3,
+    "G2-064": 3,
+    "G2-065": 3,
+    "G1-752": 3
+   },
+   "kindOnly": {
+    "G2-063": "fk",
+    "G2-940": "fk",
+    "G2-064": "fk",
+    "G2-065": "fk",
+    "G1-752": "fk"
+   },
+   "mixKinds": [
+    "G2-063",
+    "G2-940",
+    "G2-064",
+    "G2-065",
+    "G1-752"
+   ],
+   "turnPos": [
+    "G2-063",
+    "G2-940",
+    "G2-064",
+    "G2-065",
+    "G1-752"
+   ],
+   "shapesOk": [
+    "G2-063",
+    "G2-940",
+    "G2-064",
+    "G2-065",
+    "G1-752"
+   ]
+  },
+  "fr2-sci-l-air-existe": {
+   "instruction": {
+    "G2-682": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-070": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-071": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-900": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-682": 2,
+    "G2-070": 2,
+    "G2-071": 2,
+    "G2-900": 2
+   },
+   "seeds": {
+    "G2-682": 3,
+    "G2-070": 3,
+    "G2-071": 3,
+    "G2-900": 3
+   },
+   "kindOnly": {
+    "G2-682": "fk",
+    "G2-070": "fk",
+    "G2-071": "fk",
+    "G2-900": "fk"
+   },
+   "mixKinds": [
+    "G2-682",
+    "G2-070",
+    "G2-071",
+    "G2-900"
+   ],
+   "turnPos": [
+    "G2-682",
+    "G2-070",
+    "G2-071",
+    "G2-900"
+   ],
+   "shapesOk": [
+    "G2-682",
+    "G2-070",
+    "G2-071",
+    "G2-900"
+   ]
+  },
+  "fr2-sci-nature-au-fil-des-saisons": {
+   "instruction": {
+    "G1-011": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-743": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-066": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-952": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-772": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-753": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-957": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G1-011": 2,
+    "G2-743": 2,
+    "G2-066": 2,
+    "G1-952": 2,
+    "G1-772": 2,
+    "G1-753": 2,
+    "G1-957": 2
+   },
+   "seeds": {
+    "G1-011": 3,
+    "G2-743": 3,
+    "G2-066": 3,
+    "G1-952": 3,
+    "G1-772": 3,
+    "G1-753": 3,
+    "G1-957": 3
+   },
+   "kindOnly": {
+    "G1-011": "fk",
+    "G2-743": "fk",
+    "G2-066": "fk",
+    "G1-952": "fk",
+    "G1-772": "fk",
+    "G1-753": "fk",
+    "G1-957": "fk"
+   },
+   "mixKinds": [
+    "G1-011",
+    "G2-743",
+    "G2-066",
+    "G1-952",
+    "G1-772",
+    "G1-753",
+    "G1-957"
+   ],
+   "turnPos": [
+    "G1-011",
+    "G2-743",
+    "G2-066",
+    "G1-952",
+    "G1-772",
+    "G1-753",
+    "G1-957"
+   ],
+   "shapesOk": [
+    "G1-011",
+    "G2-743",
+    "G2-066",
+    "G1-952",
+    "G1-772",
+    "G1-753",
+    "G1-957"
+   ]
+  },
+  "fr2-sci-agir-pour-la-nature": {
+   "instruction": {
+    "G2-823": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-348": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-693": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-823": 2,
+    "G2-348": 2,
+    "G2-693": 2
+   },
+   "seeds": {
+    "G2-823": 3,
+    "G2-348": 3,
+    "G2-693": 3
+   },
+   "kindOnly": {
+    "G2-823": "fk",
+    "G2-348": "fk",
+    "G2-693": "fk"
+   },
+   "mixKinds": [
+    "G2-823",
+    "G2-348",
+    "G2-693"
+   ],
+   "turnPos": [
+    "G2-823",
+    "G2-348",
+    "G2-693"
+   ],
+   "shapesOk": [
+    "G2-823",
+    "G2-348",
+    "G2-693"
+   ]
+  },
+  "fr2-sci-glace-et-eau": {
+   "instruction": {
+    "G2-595": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-596": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-069": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-597": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-691": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-595": 2,
+    "G2-596": 2,
+    "G2-069": 2,
+    "G2-597": 2,
+    "G2-691": 2
+   },
+   "seeds": {
+    "G2-595": 3,
+    "G2-596": 3,
+    "G2-069": 3,
+    "G2-597": 3,
+    "G2-691": 3
+   },
+   "kindOnly": {
+    "G2-595": "fk",
+    "G2-596": "fk",
+    "G2-069": "fk",
+    "G2-597": "fk",
+    "G2-691": "fk"
+   },
+   "mixKinds": [
+    "G2-595",
+    "G2-596",
+    "G2-069",
+    "G2-597",
+    "G2-691"
+   ],
+   "turnPos": [
+    "G2-595",
+    "G2-596",
+    "G2-069",
+    "G2-597",
+    "G2-691"
+   ],
+   "shapesOk": [
+    "G2-595",
+    "G2-596",
+    "G2-069",
+    "G2-597",
+    "G2-691"
+   ]
+  },
+  "fr2-sci-circuit-electrique": {
+   "instruction": {
+    "G2-072": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-073": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-723": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-074": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-724": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-072": 2,
+    "G2-073": 2,
+    "G3-723": 2,
+    "G2-074": 2,
+    "G3-724": 2
+   },
+   "seeds": {
+    "G2-072": 3,
+    "G2-073": 3,
+    "G3-723": 3,
+    "G2-074": 3,
+    "G3-724": 3
+   },
+   "kindOnly": {
+    "G2-072": "fk",
+    "G2-073": "fk",
+    "G3-723": "fk",
+    "G2-074": "fk",
+    "G3-724": "fk"
+   },
+   "mixKinds": [
+    "G2-072",
+    "G2-073",
+    "G3-723",
+    "G2-074",
+    "G3-724"
+   ],
+   "turnPos": [
+    "G2-072",
+    "G2-073",
+    "G3-723",
+    "G2-074",
+    "G3-724"
+   ],
+   "shapesOk": [
+    "G2-072",
+    "G2-073",
+    "G3-723",
+    "G2-074",
+    "G3-724"
+   ]
+  },
+  "fr2-sci-objets-et-robot": {
+   "instruction": {
+    "G2-077": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-585": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-699": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-702": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-505": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-077": 2,
+    "G2-585": 2,
+    "G2-699": 2,
+    "G2-702": 2,
+    "G2-505": 2
+   },
+   "seeds": {
+    "G2-077": 3,
+    "G2-585": 3,
+    "G2-699": 3,
+    "G2-702": 3,
+    "G2-505": 3
+   },
+   "kindOnly": {
+    "G2-077": "fk",
+    "G2-585": "fk",
+    "G2-699": "fk",
+    "G2-702": "fk",
+    "G2-505": "fk"
+   },
+   "mixKinds": [
+    "G2-077",
+    "G2-585",
+    "G2-699",
+    "G2-702",
+    "G2-505"
+   ],
+   "turnPos": [
+    "G2-077",
+    "G2-585",
+    "G2-699",
+    "G2-702",
+    "G2-505"
+   ],
+   "shapesOk": [
+    "G2-077",
+    "G2-585",
+    "G2-699",
+    "G2-702",
+    "G2-505"
+   ]
+  },
+  "fr2-sci-les-plantes": {
+   "instruction": {
+    "G2-903": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-364": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-363": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-696": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-903": 2,
+    "G2-364": 2,
+    "G2-363": 2,
+    "G2-696": 2
+   },
+   "seeds": {
+    "G2-903": 3,
+    "G2-364": 3,
+    "G2-363": 3,
+    "G2-696": 3
+   },
+   "kindOnly": {
+    "G2-903": "fk",
+    "G2-364": "fk",
+    "G2-363": "fk",
+    "G2-696": "fk"
+   },
+   "mixKinds": [
+    "G2-903",
+    "G2-364",
+    "G2-363",
+    "G2-696"
+   ],
+   "turnPos": [
+    "G2-903",
+    "G2-364",
+    "G2-363",
+    "G2-696"
+   ],
+   "shapesOk": [
+    "G2-903",
+    "G2-364",
+    "G2-363",
+    "G2-696"
+   ]
+  },
+  "fr2-sci-regimes-relations-sens": {
+   "instruction": {
+    "G1-206": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-857": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-067": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-360": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-068": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-601": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-380": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G1-206": 2,
+    "G2-857": 2,
+    "G2-067": 2,
+    "G1-360": 2,
+    "G2-068": 2,
+    "G2-601": 2,
+    "G2-380": 2
+   },
+   "seeds": {
+    "G1-206": 3,
+    "G2-857": 3,
+    "G2-067": 3,
+    "G1-360": 3,
+    "G2-068": 3,
+    "G2-601": 3,
+    "G2-380": 3
+   },
+   "kindOnly": {
+    "G1-206": "fk",
+    "G2-857": "fk",
+    "G2-067": "fk",
+    "G1-360": "fk",
+    "G2-068": "fk",
+    "G2-601": "fk",
+    "G2-380": "fk"
+   },
+   "mixKinds": [
+    "G1-206",
+    "G2-857",
+    "G2-067",
+    "G1-360",
+    "G2-068",
+    "G2-601",
+    "G2-380"
+   ],
+   "turnPos": [
+    "G1-206",
+    "G2-857",
+    "G2-067",
+    "G1-360",
+    "G2-068",
+    "G2-601",
+    "G2-380"
+   ],
+   "shapesOk": [
+    "G1-206",
+    "G2-857",
+    "G2-067",
+    "G1-360",
+    "G2-068",
+    "G2-601",
+    "G2-380"
+   ]
+  },
+  "fr2-sci-bien-manger-se-concentrer": {
+   "instruction": {
+    "G2-080": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-803": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-079": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-800": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-612": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-379": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-080": 2,
+    "G2-803": 2,
+    "G2-079": 2,
+    "G2-800": 2,
+    "G2-612": 2,
+    "G2-379": 2
+   },
+   "seeds": {
+    "G2-080": 3,
+    "G2-803": 3,
+    "G2-079": 3,
+    "G2-800": 3,
+    "G2-612": 3,
+    "G2-379": 3
+   },
+   "kindOnly": {
+    "G2-080": "fk",
+    "G2-803": "fk",
+    "G2-079": "fk",
+    "G2-800": "fk",
+    "G2-612": "fk",
+    "G2-379": "fk"
+   },
+   "mixKinds": [
+    "G2-080",
+    "G2-803",
+    "G2-079",
+    "G2-800",
+    "G2-612",
+    "G2-379"
+   ],
+   "turnPos": [
+    "G2-080",
+    "G2-803",
+    "G2-079",
+    "G2-800",
+    "G2-612",
+    "G2-379"
+   ],
+   "shapesOk": [
+    "G2-080",
+    "G2-803",
+    "G2-079",
+    "G2-800",
+    "G2-612",
+    "G2-379"
+   ]
+  },
+  "fr2-soc-respecter-les-autres": {
+   "instruction": {
+    "G2-659": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-614": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-809": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-082": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-659": 2,
+    "G2-614": 2,
+    "G2-809": 2,
+    "G2-082": 2
+   },
+   "seeds": {
+    "G2-659": 3,
+    "G2-614": 3,
+    "G2-809": 3,
+    "G2-082": 3
+   },
+   "kindOnly": {
+    "G2-659": "fk",
+    "G2-614": "fk",
+    "G2-809": "fk",
+    "G2-082": "fk"
+   },
+   "mixKinds": [
+    "G2-659",
+    "G2-614",
+    "G2-809",
+    "G2-082"
+   ],
+   "turnPos": [
+    "G2-659",
+    "G2-614",
+    "G2-809",
+    "G2-082"
+   ],
+   "shapesOk": [
+    "G2-659",
+    "G2-614",
+    "G2-809",
+    "G2-082"
+   ]
+  },
+  "fr2-soc-passe-proche-passe-lointain": {
+   "instruction": {
+    "G2-911": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-830": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-893": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-912": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-911": 2,
+    "G2-830": 2,
+    "G3-893": 2,
+    "G2-912": 2
+   },
+   "seeds": {
+    "G2-911": 3,
+    "G2-830": 3,
+    "G3-893": 3,
+    "G2-912": 3
+   },
+   "kindOnly": {
+    "G2-911": "fk",
+    "G2-830": "fk",
+    "G3-893": "fk",
+    "G2-912": "fk"
+   },
+   "mixKinds": [
+    "G2-911",
+    "G2-830",
+    "G3-893",
+    "G2-912"
+   ],
+   "turnPos": [
+    "G2-911",
+    "G2-830",
+    "G3-893",
+    "G2-912"
+   ],
+   "shapesOk": [
+    "G2-911",
+    "G2-830",
+    "G3-893",
+    "G2-912"
+   ]
+  },
+  "fr2-soc-egaux-et-amis": {
+   "instruction": {
+    "G2-810": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-817": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-748": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-021": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-097": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-098": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-100": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-810": 2,
+    "G2-817": 2,
+    "G2-748": 2,
+    "G1-021": 2,
+    "G2-097": 2,
+    "G2-098": 2,
+    "G2-100": 2
+   },
+   "seeds": {
+    "G2-810": 3,
+    "G2-817": 3,
+    "G2-748": 3,
+    "G1-021": 3,
+    "G2-097": 3,
+    "G2-098": 3,
+    "G2-100": 3
+   },
+   "kindOnly": {
+    "G2-810": "fk",
+    "G2-817": "fk",
+    "G2-748": "fk",
+    "G1-021": "fk",
+    "G2-097": "fk",
+    "G2-098": "fk",
+    "G2-100": "fk"
+   },
+   "mixKinds": [
+    "G2-810",
+    "G2-817",
+    "G2-748",
+    "G1-021",
+    "G2-097",
+    "G2-098",
+    "G2-100"
+   ],
+   "turnPos": [
+    "G2-810",
+    "G2-817",
+    "G2-748",
+    "G1-021",
+    "G2-097",
+    "G2-098",
+    "G2-100"
+   ],
+   "shapesOk": [
+    "G2-810",
+    "G2-817",
+    "G2-748",
+    "G1-021",
+    "G2-097",
+    "G2-098",
+    "G2-100"
+   ]
+  },
+  "fr2-soc-symboles-de-la-republique": {
+   "instruction": {
+    "G2-083": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-086": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-084": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-087": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-083": 2,
+    "G2-086": 2,
+    "G2-084": 2,
+    "G2-087": 2
+   },
+   "seeds": {
+    "G2-083": 3,
+    "G2-086": 3,
+    "G2-084": 3,
+    "G2-087": 3
+   },
+   "kindOnly": {
+    "G2-083": "fk",
+    "G2-086": "fk",
+    "G2-084": "fk",
+    "G2-087": "fk"
+   },
+   "mixKinds": [
+    "G2-083",
+    "G2-086",
+    "G2-084",
+    "G2-087"
+   ],
+   "turnPos": [
+    "G2-083",
+    "G2-086",
+    "G2-084",
+    "G2-087"
+   ],
+   "shapesOk": [
+    "G2-083",
+    "G2-086",
+    "G2-084",
+    "G2-087"
+   ]
+  },
+  "fr2-soc-traces-du-passe": {
+   "instruction": {
+    "G3-735": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-625": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-092": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-417": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-600": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-901": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-201": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G3-735": 2,
+    "G2-625": 2,
+    "G2-092": 2,
+    "G3-417": 2,
+    "G3-600": 2,
+    "G2-901": 2,
+    "G3-201": 2
+   },
+   "seeds": {
+    "G3-735": 3,
+    "G2-625": 3,
+    "G2-092": 3,
+    "G3-417": 3,
+    "G3-600": 3,
+    "G2-901": 3,
+    "G3-201": 3
+   },
+   "kindOnly": {
+    "G3-735": "fk",
+    "G2-625": "fk",
+    "G2-092": "fk",
+    "G3-417": "fk",
+    "G3-600": "fk",
+    "G2-901": "fk",
+    "G3-201": "fk"
+   },
+   "mixKinds": [
+    "G3-735",
+    "G2-625",
+    "G2-092",
+    "G3-417",
+    "G3-600",
+    "G2-901",
+    "G3-201"
+   ],
+   "turnPos": [
+    "G3-735",
+    "G2-625",
+    "G2-092",
+    "G3-417",
+    "G3-600",
+    "G2-901",
+    "G3-201"
+   ],
+   "shapesOk": [
+    "G3-735",
+    "G2-625",
+    "G2-092",
+    "G3-417",
+    "G3-600",
+    "G2-901",
+    "G3-201"
+   ]
+  },
+  "fr2-soc-grandes-periodes-1": {
+   "instruction": {
+    "G2-088": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-089": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-088": 2,
+    "G2-089": 2
+   },
+   "seeds": {
+    "G2-088": 3,
+    "G2-089": 14
+   },
+   "kindOnly": {
+    "G2-088": "fk",
+    "G2-089": "fk"
+   },
+   "mixKinds": [
+    "G2-088",
+    "G2-089"
+   ],
+   "turnPos": [
+    "G2-088",
+    "G2-089"
+   ],
+   "shapesOk": [
+    "G2-088",
+    "G2-089"
+   ],
+   "onlyHtmlLesson": {
+    "G2-089@2:figures-of-history#la-prehistoire-les-artistes-des-grottes": "data-f2-g=\"p\"",
+    "G2-089@2:figures-of-history#l-antiquite-cleopatre-vercingetorix": "data-f2-g=\"a\"",
+    "G2-089@2:figures-of-history#le-moyen-age-charlemagne-jeanne-d-arc": "data-f2-g=\"m\""
+   }
+  },
+  "fr2-soc-grandes-periodes-2": {
+   "instruction": {
+    "G2-089": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-860": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-736": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-089": 2,
+    "G3-860": 2,
+    "G3-736": 2
+   },
+   "seeds": {
+    "G2-089": 14,
+    "G3-860": 3,
+    "G3-736": 3
+   },
+   "kindOnly": {
+    "G2-089": "fk",
+    "G3-860": "fk",
+    "G3-736": "fk"
+   },
+   "mixKinds": [
+    "G2-089",
+    "G3-860",
+    "G3-736"
+   ],
+   "turnPos": [
+    "G2-089",
+    "G3-860",
+    "G3-736"
+   ],
+   "shapesOk": [
+    "G2-089",
+    "G3-860",
+    "G3-736"
+   ],
+   "onlyHtmlLesson": {
+    "G2-089@2:figures-of-history#les-temps-modernes-leonard-louis-xiv": "data-f2-g=\"t\"",
+    "G2-089@2:figures-of-history#l-epoque-contemporaine-marie-curie": "data-f2-g=\"c\""
+   }
+  },
+  "fr2-soc-reperer-le-danger": {
+   "instruction": {
+    "G2-416": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-686": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-361": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-680": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-813": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-677": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-416": 2,
+    "G2-686": 2,
+    "G2-361": 2,
+    "G2-680": 2,
+    "G2-813": 2,
+    "G2-677": 2
+   },
+   "seeds": {
+    "G2-416": 3,
+    "G2-686": 3,
+    "G2-361": 3,
+    "G2-680": 3,
+    "G2-813": 3,
+    "G2-677": 3
+   },
+   "kindOnly": {
+    "G2-416": "fk",
+    "G2-686": "fk",
+    "G2-361": "fk",
+    "G2-680": "fk",
+    "G2-813": "fk",
+    "G2-677": "fk"
+   },
+   "mixKinds": [
+    "G2-416",
+    "G2-686",
+    "G2-361",
+    "G2-680",
+    "G2-813",
+    "G2-677"
+   ],
+   "turnPos": [
+    "G2-416",
+    "G2-686",
+    "G2-361",
+    "G2-680",
+    "G2-813",
+    "G2-677"
+   ],
+   "shapesOk": [
+    "G2-416",
+    "G2-686",
+    "G2-361",
+    "G2-680",
+    "G2-813",
+    "G2-677"
+   ]
+  },
+  "fr2-soc-ville-et-campagne": {
+   "instruction": {
+    "G2-679": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-753": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-371": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-090": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-091": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-679": 2,
+    "G2-753": 2,
+    "G2-371": 2,
+    "G2-090": 2,
+    "G2-091": 2
+   },
+   "seeds": {
+    "G2-679": 3,
+    "G2-753": 3,
+    "G2-371": 3,
+    "G2-090": 3,
+    "G2-091": 3
+   },
+   "kindOnly": {
+    "G2-679": "fk",
+    "G2-753": "fk",
+    "G2-371": "fk",
+    "G2-090": "fk",
+    "G2-091": "fk"
+   },
+   "mixKinds": [
+    "G2-679",
+    "G2-753",
+    "G2-371",
+    "G2-090",
+    "G2-091"
+   ],
+   "turnPos": [
+    "G2-679",
+    "G2-753",
+    "G2-371",
+    "G2-090",
+    "G2-091"
+   ],
+   "shapesOk": [
+    "G2-679",
+    "G2-753",
+    "G2-371",
+    "G2-090",
+    "G2-091"
+   ]
+  },
+  "fr2-soc-climats-et-vegetation": {
+   "instruction": {
+    "G2-093": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-865": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-094": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-095": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-777": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-093": 2,
+    "G3-865": 2,
+    "G2-094": 2,
+    "G2-095": 2,
+    "G2-777": 2
+   },
+   "seeds": {
+    "G2-093": 3,
+    "G3-865": 3,
+    "G2-094": 3,
+    "G2-095": 3,
+    "G2-777": 3
+   },
+   "kindOnly": {
+    "G2-093": "fk",
+    "G3-865": "fk",
+    "G2-094": "fk",
+    "G2-095": "fk",
+    "G2-777": "fk"
+   },
+   "mixKinds": [
+    "G2-093",
+    "G3-865",
+    "G2-094",
+    "G2-095",
+    "G2-777"
+   ],
+   "turnPos": [
+    "G2-093",
+    "G3-865",
+    "G2-094",
+    "G2-095",
+    "G2-777"
+   ],
+   "shapesOk": [
+    "G2-093",
+    "G3-865",
+    "G2-094",
+    "G2-095",
+    "G2-777"
+   ]
+  },
+  "fr2-soc-reliefs-et-fleuves": {
+   "instruction": {
+    "G1-854": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-096": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-730": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G1-854": 2,
+    "G2-096": 2,
+    "G3-730": 2
+   },
+   "seeds": {
+    "G1-854": 3,
+    "G2-096": 3,
+    "G3-730": 3
+   },
+   "kindOnly": {
+    "G1-854": "fk",
+    "G2-096": "fk",
+    "G3-730": "fk"
+   },
+   "mixKinds": [
+    "G1-854",
+    "G2-096",
+    "G3-730"
+   ],
+   "turnPos": [
+    "G1-854",
+    "G2-096",
+    "G3-730"
+   ],
+   "shapesOk": [
+    "G1-854",
+    "G2-096",
+    "G3-730"
+   ]
+  },
+  "year-2-science-middle": {
+   "instruction": {
+    "G2-063": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-940": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-064": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-065": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-752": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-682": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-070": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-071": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-900": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-011": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-743": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-066": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-952": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-772": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-753": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-957": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-823": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-348": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-693": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-595": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-596": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-069": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-597": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-691": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-072": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-073": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-723": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-074": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-724": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-077": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-585": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-699": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-702": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-505": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-903": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-364": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-363": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-696": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-206": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-857": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-067": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-360": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-068": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-601": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-380": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-080": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-803": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-079": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-800": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-612": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-379": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-063": 2,
+    "G2-940": 2,
+    "G2-064": 2,
+    "G2-065": 2,
+    "G1-752": 2,
+    "G2-682": 2,
+    "G2-070": 2,
+    "G2-071": 2,
+    "G2-900": 2,
+    "G1-011": 2,
+    "G2-743": 2,
+    "G2-066": 2,
+    "G1-952": 2,
+    "G1-772": 2,
+    "G1-753": 2,
+    "G1-957": 2,
+    "G2-823": 2,
+    "G2-348": 2,
+    "G2-693": 2,
+    "G2-595": 2,
+    "G2-596": 2,
+    "G2-069": 2,
+    "G2-597": 2,
+    "G2-691": 2,
+    "G2-072": 2,
+    "G2-073": 2,
+    "G3-723": 2,
+    "G2-074": 2,
+    "G3-724": 2,
+    "G2-077": 2,
+    "G2-585": 2,
+    "G2-699": 2,
+    "G2-702": 2,
+    "G2-505": 2,
+    "G2-903": 2,
+    "G2-364": 2,
+    "G2-363": 2,
+    "G2-696": 2,
+    "G1-206": 2,
+    "G2-857": 2,
+    "G2-067": 2,
+    "G1-360": 2,
+    "G2-068": 2,
+    "G2-601": 2,
+    "G2-380": 2,
+    "G2-080": 2,
+    "G2-803": 2,
+    "G2-079": 2,
+    "G2-800": 2,
+    "G2-612": 2,
+    "G2-379": 2
+   },
+   "seeds": {
+    "G2-063": 3,
+    "G2-940": 3,
+    "G2-064": 3,
+    "G2-065": 3,
+    "G1-752": 3,
+    "G2-682": 3,
+    "G2-070": 3,
+    "G2-071": 3,
+    "G2-900": 3,
+    "G1-011": 3,
+    "G2-743": 3,
+    "G2-066": 3,
+    "G1-952": 3,
+    "G1-772": 3,
+    "G1-753": 3,
+    "G1-957": 3,
+    "G2-823": 3,
+    "G2-348": 3,
+    "G2-693": 3,
+    "G2-595": 3,
+    "G2-596": 3,
+    "G2-069": 3,
+    "G2-597": 3,
+    "G2-691": 3,
+    "G2-072": 3,
+    "G2-073": 3,
+    "G3-723": 3,
+    "G2-074": 3,
+    "G3-724": 3,
+    "G2-077": 3,
+    "G2-585": 3,
+    "G2-699": 3,
+    "G2-702": 3,
+    "G2-505": 3,
+    "G2-903": 3,
+    "G2-364": 3,
+    "G2-363": 3,
+    "G2-696": 3,
+    "G1-206": 3,
+    "G2-857": 3,
+    "G2-067": 3,
+    "G1-360": 3,
+    "G2-068": 3,
+    "G2-601": 3,
+    "G2-380": 3,
+    "G2-080": 3,
+    "G2-803": 3,
+    "G2-079": 3,
+    "G2-800": 3,
+    "G2-612": 3,
+    "G2-379": 3
+   },
+   "kindOnly": {
+    "G2-063": "fk",
+    "G2-940": "fk",
+    "G2-064": "fk",
+    "G2-065": "fk",
+    "G1-752": "fk",
+    "G2-682": "fk",
+    "G2-070": "fk",
+    "G2-071": "fk",
+    "G2-900": "fk",
+    "G1-011": "fk",
+    "G2-743": "fk",
+    "G2-066": "fk",
+    "G1-952": "fk",
+    "G1-772": "fk",
+    "G1-753": "fk",
+    "G1-957": "fk",
+    "G2-823": "fk",
+    "G2-348": "fk",
+    "G2-693": "fk",
+    "G2-595": "fk",
+    "G2-596": "fk",
+    "G2-069": "fk",
+    "G2-597": "fk",
+    "G2-691": "fk",
+    "G2-072": "fk",
+    "G2-073": "fk",
+    "G3-723": "fk",
+    "G2-074": "fk",
+    "G3-724": "fk",
+    "G2-077": "fk",
+    "G2-585": "fk",
+    "G2-699": "fk",
+    "G2-702": "fk",
+    "G2-505": "fk",
+    "G2-903": "fk",
+    "G2-364": "fk",
+    "G2-363": "fk",
+    "G2-696": "fk",
+    "G1-206": "fk",
+    "G2-857": "fk",
+    "G2-067": "fk",
+    "G1-360": "fk",
+    "G2-068": "fk",
+    "G2-601": "fk",
+    "G2-380": "fk",
+    "G2-080": "fk",
+    "G2-803": "fk",
+    "G2-079": "fk",
+    "G2-800": "fk",
+    "G2-612": "fk",
+    "G2-379": "fk"
+   },
+   "mixKinds": [
+    "G2-063",
+    "G2-940",
+    "G2-064",
+    "G2-065",
+    "G1-752",
+    "G2-682",
+    "G2-070",
+    "G2-071",
+    "G2-900",
+    "G1-011",
+    "G2-743",
+    "G2-066",
+    "G1-952",
+    "G1-772",
+    "G1-753",
+    "G1-957",
+    "G2-823",
+    "G2-348",
+    "G2-693",
+    "G2-595",
+    "G2-596",
+    "G2-069",
+    "G2-597",
+    "G2-691",
+    "G2-072",
+    "G2-073",
+    "G3-723",
+    "G2-074",
+    "G3-724",
+    "G2-077",
+    "G2-585",
+    "G2-699",
+    "G2-702",
+    "G2-505",
+    "G2-903",
+    "G2-364",
+    "G2-363",
+    "G2-696",
+    "G1-206",
+    "G2-857",
+    "G2-067",
+    "G1-360",
+    "G2-068",
+    "G2-601",
+    "G2-380",
+    "G2-080",
+    "G2-803",
+    "G2-079",
+    "G2-800",
+    "G2-612",
+    "G2-379"
+   ],
+   "turnPos": [
+    "G2-063",
+    "G2-940",
+    "G2-064",
+    "G2-065",
+    "G1-752",
+    "G2-682",
+    "G2-070",
+    "G2-071",
+    "G2-900",
+    "G1-011",
+    "G2-743",
+    "G2-066",
+    "G1-952",
+    "G1-772",
+    "G1-753",
+    "G1-957",
+    "G2-823",
+    "G2-348",
+    "G2-693",
+    "G2-595",
+    "G2-596",
+    "G2-069",
+    "G2-597",
+    "G2-691",
+    "G2-072",
+    "G2-073",
+    "G3-723",
+    "G2-074",
+    "G3-724",
+    "G2-077",
+    "G2-585",
+    "G2-699",
+    "G2-702",
+    "G2-505",
+    "G2-903",
+    "G2-364",
+    "G2-363",
+    "G2-696",
+    "G1-206",
+    "G2-857",
+    "G2-067",
+    "G1-360",
+    "G2-068",
+    "G2-601",
+    "G2-380",
+    "G2-080",
+    "G2-803",
+    "G2-079",
+    "G2-800",
+    "G2-612",
+    "G2-379"
+   ],
+   "shapesOk": [
+    "G2-063",
+    "G2-940",
+    "G2-064",
+    "G2-065",
+    "G1-752",
+    "G2-682",
+    "G2-070",
+    "G2-071",
+    "G2-900",
+    "G1-011",
+    "G2-743",
+    "G2-066",
+    "G1-952",
+    "G1-772",
+    "G1-753",
+    "G1-957",
+    "G2-823",
+    "G2-348",
+    "G2-693",
+    "G2-595",
+    "G2-596",
+    "G2-069",
+    "G2-597",
+    "G2-691",
+    "G2-072",
+    "G2-073",
+    "G3-723",
+    "G2-074",
+    "G3-724",
+    "G2-077",
+    "G2-585",
+    "G2-699",
+    "G2-702",
+    "G2-505",
+    "G2-903",
+    "G2-364",
+    "G2-363",
+    "G2-696",
+    "G1-206",
+    "G2-857",
+    "G2-067",
+    "G1-360",
+    "G2-068",
+    "G2-601",
+    "G2-380",
+    "G2-080",
+    "G2-803",
+    "G2-079",
+    "G2-800",
+    "G2-612",
+    "G2-379"
+   ]
+  },
+  "year-2-science-end": {
+   "instruction": {
+    "G2-064": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-070": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-952": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-693": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-596": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-723": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-585": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-364": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-068": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-803": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-064": 2,
+    "G2-070": 2,
+    "G1-952": 2,
+    "G2-693": 2,
+    "G2-596": 2,
+    "G3-723": 2,
+    "G2-585": 2,
+    "G2-364": 2,
+    "G2-068": 2,
+    "G2-803": 2
+   },
+   "seeds": {
+    "G2-064": 3,
+    "G2-070": 3,
+    "G1-952": 3,
+    "G2-693": 3,
+    "G2-596": 3,
+    "G3-723": 3,
+    "G2-585": 3,
+    "G2-364": 3,
+    "G2-068": 3,
+    "G2-803": 3
+   },
+   "kindOnly": {
+    "G2-064": "fk",
+    "G2-070": "fk",
+    "G1-952": "fk",
+    "G2-693": "fk",
+    "G2-596": "fk",
+    "G3-723": "fk",
+    "G2-585": "fk",
+    "G2-364": "fk",
+    "G2-068": "fk",
+    "G2-803": "fk"
+   },
+   "mixKinds": [
+    "G2-064",
+    "G2-070",
+    "G1-952",
+    "G2-693",
+    "G2-596",
+    "G3-723",
+    "G2-585",
+    "G2-364",
+    "G2-068",
+    "G2-803"
+   ],
+   "turnPos": [
+    "G2-064",
+    "G2-070",
+    "G1-952",
+    "G2-693",
+    "G2-596",
+    "G3-723",
+    "G2-585",
+    "G2-364",
+    "G2-068",
+    "G2-803"
+   ],
+   "shapesOk": [
+    "G2-064",
+    "G2-070",
+    "G1-952",
+    "G2-693",
+    "G2-596",
+    "G3-723",
+    "G2-585",
+    "G2-364",
+    "G2-068",
+    "G2-803"
+   ]
+  },
+  "year-2-social-middle": {
+   "instruction": {
+    "G2-659": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-614": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-809": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-082": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-911": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-830": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-893": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-912": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-810": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-817": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-748": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-021": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-097": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-098": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-100": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-083": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-086": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-084": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-087": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-735": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-625": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-092": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-417": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-600": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-901": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-201": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-088": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-089": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-860": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-736": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-416": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-686": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-361": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-680": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-813": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-677": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-679": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-753": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-371": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-090": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-091": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-093": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-865": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-094": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-095": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-777": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G1-854": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-096": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-730": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-659": 2,
+    "G2-614": 2,
+    "G2-809": 2,
+    "G2-082": 2,
+    "G2-911": 2,
+    "G2-830": 2,
+    "G3-893": 2,
+    "G2-912": 2,
+    "G2-810": 2,
+    "G2-817": 2,
+    "G2-748": 2,
+    "G1-021": 2,
+    "G2-097": 2,
+    "G2-098": 2,
+    "G2-100": 2,
+    "G2-083": 2,
+    "G2-086": 2,
+    "G2-084": 2,
+    "G2-087": 2,
+    "G3-735": 2,
+    "G2-625": 2,
+    "G2-092": 2,
+    "G3-417": 2,
+    "G3-600": 2,
+    "G2-901": 2,
+    "G3-201": 2,
+    "G2-088": 2,
+    "G2-089": 2,
+    "G3-860": 2,
+    "G3-736": 2,
+    "G2-416": 2,
+    "G2-686": 2,
+    "G2-361": 2,
+    "G2-680": 2,
+    "G2-813": 2,
+    "G2-677": 2,
+    "G2-679": 2,
+    "G2-753": 2,
+    "G2-371": 2,
+    "G2-090": 2,
+    "G2-091": 2,
+    "G2-093": 2,
+    "G3-865": 2,
+    "G2-094": 2,
+    "G2-095": 2,
+    "G2-777": 2,
+    "G1-854": 2,
+    "G2-096": 2,
+    "G3-730": 2
+   },
+   "seeds": {
+    "G2-659": 3,
+    "G2-614": 3,
+    "G2-809": 3,
+    "G2-082": 3,
+    "G2-911": 3,
+    "G2-830": 3,
+    "G3-893": 3,
+    "G2-912": 3,
+    "G2-810": 3,
+    "G2-817": 3,
+    "G2-748": 3,
+    "G1-021": 3,
+    "G2-097": 3,
+    "G2-098": 3,
+    "G2-100": 3,
+    "G2-083": 3,
+    "G2-086": 3,
+    "G2-084": 3,
+    "G2-087": 3,
+    "G3-735": 3,
+    "G2-625": 3,
+    "G2-092": 3,
+    "G3-417": 3,
+    "G3-600": 3,
+    "G2-901": 3,
+    "G3-201": 3,
+    "G2-088": 3,
+    "G2-089": 3,
+    "G3-860": 3,
+    "G3-736": 3,
+    "G2-416": 3,
+    "G2-686": 3,
+    "G2-361": 3,
+    "G2-680": 3,
+    "G2-813": 3,
+    "G2-677": 3,
+    "G2-679": 3,
+    "G2-753": 3,
+    "G2-371": 3,
+    "G2-090": 3,
+    "G2-091": 3,
+    "G2-093": 3,
+    "G3-865": 3,
+    "G2-094": 3,
+    "G2-095": 3,
+    "G2-777": 3,
+    "G1-854": 3,
+    "G2-096": 3,
+    "G3-730": 3
+   },
+   "kindOnly": {
+    "G2-659": "fk",
+    "G2-614": "fk",
+    "G2-809": "fk",
+    "G2-082": "fk",
+    "G2-911": "fk",
+    "G2-830": "fk",
+    "G3-893": "fk",
+    "G2-912": "fk",
+    "G2-810": "fk",
+    "G2-817": "fk",
+    "G2-748": "fk",
+    "G1-021": "fk",
+    "G2-097": "fk",
+    "G2-098": "fk",
+    "G2-100": "fk",
+    "G2-083": "fk",
+    "G2-086": "fk",
+    "G2-084": "fk",
+    "G2-087": "fk",
+    "G3-735": "fk",
+    "G2-625": "fk",
+    "G2-092": "fk",
+    "G3-417": "fk",
+    "G3-600": "fk",
+    "G2-901": "fk",
+    "G3-201": "fk",
+    "G2-088": "fk",
+    "G2-089": "fk",
+    "G3-860": "fk",
+    "G3-736": "fk",
+    "G2-416": "fk",
+    "G2-686": "fk",
+    "G2-361": "fk",
+    "G2-680": "fk",
+    "G2-813": "fk",
+    "G2-677": "fk",
+    "G2-679": "fk",
+    "G2-753": "fk",
+    "G2-371": "fk",
+    "G2-090": "fk",
+    "G2-091": "fk",
+    "G2-093": "fk",
+    "G3-865": "fk",
+    "G2-094": "fk",
+    "G2-095": "fk",
+    "G2-777": "fk",
+    "G1-854": "fk",
+    "G2-096": "fk",
+    "G3-730": "fk"
+   },
+   "mixKinds": [
+    "G2-659",
+    "G2-614",
+    "G2-809",
+    "G2-082",
+    "G2-911",
+    "G2-830",
+    "G3-893",
+    "G2-912",
+    "G2-810",
+    "G2-817",
+    "G2-748",
+    "G1-021",
+    "G2-097",
+    "G2-098",
+    "G2-100",
+    "G2-083",
+    "G2-086",
+    "G2-084",
+    "G2-087",
+    "G3-735",
+    "G2-625",
+    "G2-092",
+    "G3-417",
+    "G3-600",
+    "G2-901",
+    "G3-201",
+    "G2-088",
+    "G2-089",
+    "G2-089",
+    "G3-860",
+    "G3-736",
+    "G2-416",
+    "G2-686",
+    "G2-361",
+    "G2-680",
+    "G2-813",
+    "G2-677",
+    "G2-679",
+    "G2-753",
+    "G2-371",
+    "G2-090",
+    "G2-091",
+    "G2-093",
+    "G3-865",
+    "G2-094",
+    "G2-095",
+    "G2-777",
+    "G1-854",
+    "G2-096",
+    "G3-730"
+   ],
+   "turnPos": [
+    "G2-659",
+    "G2-614",
+    "G2-809",
+    "G2-082",
+    "G2-911",
+    "G2-830",
+    "G3-893",
+    "G2-912",
+    "G2-810",
+    "G2-817",
+    "G2-748",
+    "G1-021",
+    "G2-097",
+    "G2-098",
+    "G2-100",
+    "G2-083",
+    "G2-086",
+    "G2-084",
+    "G2-087",
+    "G3-735",
+    "G2-625",
+    "G2-092",
+    "G3-417",
+    "G3-600",
+    "G2-901",
+    "G3-201",
+    "G2-088",
+    "G2-089",
+    "G2-089",
+    "G3-860",
+    "G3-736",
+    "G2-416",
+    "G2-686",
+    "G2-361",
+    "G2-680",
+    "G2-813",
+    "G2-677",
+    "G2-679",
+    "G2-753",
+    "G2-371",
+    "G2-090",
+    "G2-091",
+    "G2-093",
+    "G3-865",
+    "G2-094",
+    "G2-095",
+    "G2-777",
+    "G1-854",
+    "G2-096",
+    "G3-730"
+   ],
+   "shapesOk": [
+    "G2-659",
+    "G2-614",
+    "G2-809",
+    "G2-082",
+    "G2-911",
+    "G2-830",
+    "G3-893",
+    "G2-912",
+    "G2-810",
+    "G2-817",
+    "G2-748",
+    "G1-021",
+    "G2-097",
+    "G2-098",
+    "G2-100",
+    "G2-083",
+    "G2-086",
+    "G2-084",
+    "G2-087",
+    "G3-735",
+    "G2-625",
+    "G2-092",
+    "G3-417",
+    "G3-600",
+    "G2-901",
+    "G3-201",
+    "G2-088",
+    "G2-089",
+    "G2-089",
+    "G3-860",
+    "G3-736",
+    "G2-416",
+    "G2-686",
+    "G2-361",
+    "G2-680",
+    "G2-813",
+    "G2-677",
+    "G2-679",
+    "G2-753",
+    "G2-371",
+    "G2-090",
+    "G2-091",
+    "G2-093",
+    "G3-865",
+    "G2-094",
+    "G2-095",
+    "G2-777",
+    "G1-854",
+    "G2-096",
+    "G3-730"
+   ]
+  },
+  "year-2-social-end": {
+   "instruction": {
+    "G2-809": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-893": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-748": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-084": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-092": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-088": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-736": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-686": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-371": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G3-865": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux.",
+    "G2-096": "Lis, puis entoure la bonne réponse. Coche verte : vrai. Croix rouge : faux."
+   },
+   "take": {
+    "G2-809": 2,
+    "G3-893": 2,
+    "G2-748": 2,
+    "G2-084": 2,
+    "G2-092": 2,
+    "G2-088": 2,
+    "G3-736": 2,
+    "G2-686": 2,
+    "G2-371": 2,
+    "G3-865": 2,
+    "G2-096": 2
+   },
+   "seeds": {
+    "G2-809": 3,
+    "G3-893": 3,
+    "G2-748": 3,
+    "G2-084": 3,
+    "G2-092": 3,
+    "G2-088": 3,
+    "G3-736": 3,
+    "G2-686": 3,
+    "G2-371": 3,
+    "G3-865": 3,
+    "G2-096": 3
+   },
+   "kindOnly": {
+    "G2-809": "fk",
+    "G3-893": "fk",
+    "G2-748": "fk",
+    "G2-084": "fk",
+    "G2-092": "fk",
+    "G2-088": "fk",
+    "G3-736": "fk",
+    "G2-686": "fk",
+    "G2-371": "fk",
+    "G3-865": "fk",
+    "G2-096": "fk"
+   },
+   "mixKinds": [
+    "G2-809",
+    "G3-893",
+    "G2-748",
+    "G2-084",
+    "G2-092",
+    "G2-088",
+    "G3-736",
+    "G2-686",
+    "G2-371",
+    "G3-865",
+    "G2-096"
+   ],
+   "turnPos": [
+    "G2-809",
+    "G3-893",
+    "G2-748",
+    "G2-084",
+    "G2-092",
+    "G2-088",
+    "G3-736",
+    "G2-686",
+    "G2-371",
+    "G3-865",
+    "G2-096"
+   ],
+   "shapesOk": [
+    "G2-809",
+    "G3-893",
+    "G2-748",
+    "G2-084",
+    "G2-092",
+    "G2-088",
+    "G3-736",
+    "G2-686",
+    "G2-371",
+    "G3-865",
+    "G2-096"
+   ]
+  }
+ },
+ "drop": {
+  "fr2-sci-agir-pour-la-nature": {
+   "1:feel-nature#mon-carnet-de-nature": "[fr-units-world-2] What the child sees, hears and feels outdoors: every honest answer is right."
+  },
+  "fr2-sci-circuit-electrique": {
+   "2:light-up-a-model#le-lampadaire-de-la-maquette": "[fr-units-world-2] Building the circuit is watched, not circled: the last part of the check."
+  },
+  "fr2-sci-objets-et-robot": {
+   "2:program-a-path#avance-pivote": "[fr-units-world-2] Programming the robot is watched, not circled: the last part of the check."
+  },
+  "fr2-sci-les-plantes": {
+   "1:draw-what-you-observe#ma-plantule-legendee": "[fr-units-world-2] A drawing is looked at, not circled: the teacher scores it with the guide of the last part."
+  },
+  "fr2-soc-respecter-les-autres": {
+   "3:benefits-and-costs#je-choisis-et-je-dis-pourquoi": "[fr-units-world-2] Both choices are right; giving a reason is heard: the last part of the check."
+  },
+  "fr2-soc-egaux-et-amis": {
+   "2:my-coat-of-arms#mon-blason": "[fr-units-world-2] The child's own qualities and tastes: every answer is right."
+  },
+  "fr2-soc-symboles-de-la-republique": {
+   "1:la-marseillaise#le-premier-couplet": "[fr-units-world-2] Singing and explaining the anthem is heard: the last part of the check."
+  },
+  "fr2-soc-reliefs-et-fleuves": {
+   "2:landform-model#la-maquette-du-paysage": "[fr-units-world-2] Building the landscape is watched, not circled: the last part of the check."
+  }
+ }
+}

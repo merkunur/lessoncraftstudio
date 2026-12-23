@@ -1,0 +1,156 @@
+'use strict';
+// Teacher texts of the French CE2, sciences, units 5 to 8 (2026-12-22, batch fr-units-world-3): title, objective, what the class does
+// (« Séance 1 … Séance 2 … » where the lesson has two) and the note.
+module.exports = { loc: 'fr', points: {
+// 5. Bouger : les animaux et moi (semaines 15 à 18)
+'3:organs-that-move-animals#aile-patte-nageoire': {
+  title: `Aile, patte, nageoire : sur quoi s'appuie-t-il ?`,
+  objective: `Les élèves relient l'organe d'un animal à sa façon de se déplacer et au milieu qu'il pousse pour avancer.`,
+  routine: `Séance 1 : en salle de motricité, traversez comme un lapin, comme une couleuvre, comme un canard. À chaque passage, une question : quelle partie du corps a travaillé, et contre quoi ? Le lapin pousse le sol. Et l'hirondelle ? Agitez un cahier comme une aile, on sent l'air qui part. En classe, trois affiches : le sol, l'air, l'eau, où l'on colle les animaux avec le nom de leur organe. Séance 2 : la fiche demande le déplacement le plus habituel. Avant de cocher, chacun mime discrètement à son voisin. Puis on ouvre le cas de la cane, qui marche, nage et vole ; une patte palmée est-elle un pied, une rame, les deux ?`,
+  note: { mistake: `L'oiseau « vole parce qu'il a des plumes ». Une poule a des plumes et vole mal. C'est l'aile qui pousse l'air ; les plumes l'aident.`,
+    words: `« Sur quoi s'appuie-t-il ? » « Pour aller vers l'avant, il pousse vers l'arrière. »`,
+    watch: `Le criquet et le lapin sautent, le ver de terre rampe sans pattes, l'escargot glisse sur un pied musclé : préparez ces réponses, on vous les demandera. Des vidéos au ralenti montrent mieux que des photos ce que fait la nageoire. Un élève en fauteuil ou plâtré prend le rôle de celui qui observe et décrit.` } },
+'2:habitats-adaptations#des-formes-qui-se-ressemblent': {
+  title: `Même milieu, formes semblables`,
+  objective: `Les élèves comparent deux animaux différents d'un même milieu et disent quelle forme ils ont en commun.`,
+  routine: `Cachez les noms et montrez deux silhouettes, la truite et le dauphin. L'un est un poisson, l'autre un mammifère qui respire à la surface. Pourquoi ont-ils presque le même corps ? Passez votre main dans une bassine, d'abord à plat, ensuite par la tranche. Laquelle avance sans effort ? Les élèves essaient, la réponse est dans les doigts. À deux, ils cherchent ensuite ce qui rapproche la taupe et la courtilière, puis l'hirondelle et la chauve-souris. La fiche relie chaque paire à sa ressemblance. Gardez cinq minutes pour inventer un animal des sables mous : de quels pieds a-t-il besoin ?`,
+  note: { mistake: `« Ils se ressemblent, donc ils sont de la même famille. » La chauve-souris a des poils, l'hirondelle des plumes ; c'est le milieu qui leur donne des formes proches.`,
+    words: `« Où vivent-ils tous les deux ? » « Qu'est-ce que cette forme permet de faire dans l'eau ? »`,
+    watch: `La courtilière est inconnue de presque tous, montrez une photographie de ses pattes avant : deux petites pelles. Évitez « l'animal a voulu des nageoires », il est né avec elles, comme ses parents. L'animal inventé se juge sur une seule chose, l'utilité de sa forme.` } },
+'3:skeleton-muscles#les-os-et-les-muscles': {
+  title: `Les os et les muscles : ce qui tient, ce qui tire`,
+  objective: `Les élèves nomment cinq os et disent à quoi servent les os, les articulations et les muscles.`,
+  routine: `Séance 1 : cherchez sur vous ce qui est dur et ce qui est mou. Le front, le genou, la bosse du coude ; puis la joue, le mollet. Un élève s'allonge sur une grande feuille, on trace le contour, et la classe dessine les os là où elle les a sentis. Le vrai squelette du livre sert de correction : que manquait-il ? Séance 2 : essayez de ramasser un crayon sans plier un seul doigt, puis de vous asseoir les jambes raides. Le mot articulation devient indispensable. Sur la fiche, chaque os se montre d'abord sur soi, et ensuite on écrit la lettre. Il reste une question à garder pour la semaine prochaine : si un muscle tire, qu'est-ce qui remet le bras droit ?`,
+  note: { mistake: `Les os du dessin se plient au milieu, comme des tuyaux souples. Pliez une règle, puis deux règles reliées par un ruban : où cela plie-t-il ?`,
+    words: `« Touche-le avant de le nommer. » « Que protège-t-il ? »`,
+    watch: `Une image de squelette de livre documentaire suffit, choisissez-la sobre. Demandez à l'élève allongé s'il est d'accord pour servir de modèle, et gardez le contour de quelqu'un d'habillé. Un bras plâtré dans la classe est une chance : son propriétaire explique, s'il en a envie, pourquoi l'os ne doit plus bouger.` } },
+'3:model-of-an-arm#le-bras-articule': {
+  title: `Le bras articulé : biceps et triceps`,
+  objective: `Les élèves fabriquent un bras en carton et montrent quel muscle travaille pour plier et pour tendre.`,
+  routine: `Séance 1 : la main gauche sur le bras droit, pliez lentement. Quelque chose gonfle et durcit. Tendez, et posez la main derrière : c'est l'autre qui travaille. Donnez les deux noms, biceps et triceps, puis le matériel : deux bandes de carton percées, une attache parisienne, une ficelle rouge, une ficelle bleue. Les élèves montent leur bras et tirent. Séance 2 : que se passe-t-il si l'on coupe la ficelle bleue ? Certains l'annoncent, un volontaire essaie : le bras reste plié. La maquette répond ainsi à la question de la semaine passée. Sur la fiche, le muscle qui travaille se colorie en rouge ; gardez la maquette devant soi pour choisir.`,
+  note: { mistake: `« Le muscle pousse le bras. » Aucun ne pousse. La ficelle le montre bien : essayez donc de pousser avec une ficelle.`,
+    words: `« Lequel est devenu court et dur ? » « Tire sur la rouge. Et pour revenir ? »`,
+    watch: `Percez les cartons vous-même avant la séance. L'attache serrée à fond bloque le coude, celle qui flotte le fait tomber : laissez un petit jeu. Le mot tendon sort du texte à trous ; il attache le muscle à l'os. Placez la ficelle rouge devant, pour le biceps, et la bleue derrière, pour le triceps. Collez les bras au mur, ils se démontent en deux jours au fond d'un casier.` } },
+'3:measure-pulse#mon-pouls-apres-l-effort': {
+  title: `Mon pouls au repos, mon pouls après l'effort`,
+  objective: `Les élèves mesurent leur pouls en trente secondes, calculent pour une minute et comparent avant et après l'effort.`,
+  routine: `Séance 1 : assis, calmes, deux doigts sur le poignet. Il faut du temps pour le trouver, comptez cinq vraies minutes de silence. Vous donnez le départ, vous arrêtez à trente secondes, chacun écrit son nombre et le double. Pourquoi le double ? Séance 2 : dans la cour, première mesure au repos, trente petits sauts, deuxième mesure aussitôt, puis on marche doucement et l'on mesure encore deux minutes plus tard. Trois nombres pour chacun, à regarder comme une histoire : il monte, il redescend. La fiche fait calculer les nombres d'Hugo et complète la phrase importante : les muscles demandent plus de sang, alors le cœur accélère.`,
+  note: { mistake: `Le pouce sert à compter, et l'élève trouve son propre pouls au bout du doigt. Index et majeur, posés, sans serrer.`,
+    words: `« Tu te compares à toi, avant et après. » « Une minute, c'est deux fois trente secondes. »`,
+    watch: `Les nombres ne se lisent pas à voix haute et ne se classent pas : un cœur plus lent n'est pas un meilleur cœur. Vérifiez les dispenses avant de sortir ; un élève asthmatique, malade ou essoufflé tient le chronomètre. On arrête au moindre vertige. Au cou, un seul côté à la fois, et jamais fort.` } },
+'3:lungs-and-breathing#inspirer-expirer': {
+  title: `Inspirer, expirer : le trajet de l'air`,
+  objective: `Les élèves décrivent le trajet de l'air et comparent le nombre de respirations au repos et après l'effort.`,
+  routine: `Une main sur la poitrine, l'autre sur le ventre, on respire normalement. Quelle main bouge ? Mesurez le tour de poitrine d'un volontaire avec un ruban passé par-dessus le pull, air dehors puis air dedans : deux ou trois centimètres de plus. Où est allé l'air ? Suivez le trajet du doigt, du nez à la trachée et aux poumons. Puis comptez par deux : l'un respire, l'autre compte pendant une minute ; on recommence après trente petits sauts. Mettez ces nombres à côté de ceux du pouls. Les deux montent, les deux redescendent. La fiche fait dessiner la barre qui manque et demande pourquoi.`,
+  note: { mistake: `Inspirer et expirer s'échangent. Le geste aide : les bras s'ouvrent quand l'air entre, ils se referment quand il sort.`,
+    words: `« L'air entre : que fait ta poitrine ? » « Une respiration, c'est monter et redescendre. »`,
+    watch: `Celui qui sait qu'on le compte respire autrement ; proposez de lui faire regarder par la fenêtre. Aucun concours d'apnée, même pour rire. Un élève asthmatique compte pour son équipe et n'a pas à expliquer pourquoi.` } },
+// 6. Mon cerveau, mon sommeil, mon bien-être (semaines 19 et 20)
+'3:your-growing-brain#mon-cerveau-apprend': {
+  title: `Mon cerveau apprend : essayer, se tromper, dormir`,
+  objective: `Les élèves disent ce qui aide le cerveau à apprendre et pourquoi le sommeil en fait partie.`,
+  routine: `Écrivez votre prénom de l'autre main. Les rires passés, comptez les secondes et recommencez cinq fois. La cinquième est-elle plus lisible, plus rapide ? Que s'est-il passé entre les deux, à part le mouvement de la main ? Lisez alors le texte de la fiche, où l'on apprend à jongler : les liens se créent, puis ils deviennent solides. On cherche dans le texte la phrase qui prouve chaque réponse. Qu'avons-nous appris depuis septembre que nous ne savions pas faire ? Les tables, la clarinette, la nage sur le dos. Terminez en refaisant demain le même exercice de la main, au même moment, pour voir ce qu'a fait la nuit.`,
+  note: { mistake: `« Il est doué, moi pas. » Faites raconter combien de fois il a essayé avant.`,
+    words: `« Tu n'y arrives pas encore. » « Cette erreur, qu'est-ce qu'elle t'apprend ? »`,
+    watch: `Le cerveau ne s'éteint pas la nuit, il range : cette phrase étonne et reste. Aucune étude sérieuse ne confirme qu'il y aurait des enfants « visuels » et d'autres « auditifs » ; évitez d'en parler ainsi. Le résultat de l'autre main varie d'un élève à l'autre, certains reculent même en fin de journée.` } },
+'3:ways-to-learn-well#mes-methodes-pour-apprendre': {
+  title: `Mes méthodes pour apprendre : relire ou se tester ?`,
+  objective: `Les élèves comparent deux façons d'apprendre une liste et préparent des révisions en plusieurs fois.`,
+  routine: `Séance 1 : dix mots nouveaux au tableau, dix minutes. La moitié de la classe les relit autant de fois qu'elle veut, l'autre moitié cache la liste, se récite, vérifie. On range tout et l'on change d'activité. Demain, sur une feuille sans nom, chacun écrit les mots qui lui restent. Séance 2 : additionnez les deux paquets et comparez les méthodes. Que montrent les nombres de la fiche ? Et les vôtres ? Vient ensuite le plan : une leçon à savoir pour lundi, un calendrier vide, de petits moments éparpillés. Un élève montre comment il cache sa leçon avec un cahier. Chacun note deux conseils à essayer dès ce soir.`,
+  note: { mistake: `« J'ai relu trois fois, donc je sais. » On reconnaît le texte, on ne sait pas encore le redire. Fermez le livre et essayez.`,
+    words: `« Cache, dis, vérifie. » « Un peu lundi, un peu mercredi, un peu samedi. »`,
+    watch: `Comparez les groupes, pas les élèves, et ramassez les feuilles sans prénom. Il arrive que les deux méthodes fassent jeu égal avec vingt enfants et dix mots : dites-le, puis recommencez avec d'autres mots en échangeant les groupes. Le plan de la fiche est libre, vérifiez seulement qu'il compte plusieurs jours.` } },
+'3:sleep-screens-play#sommeil-ecrans-sport': {
+  title: `Sommeil, écrans, sport : lire une soirée sur une frise`,
+  objective: `Les élèves lisent des durées sur une frise et disent ce qui aide à bien dormir.`,
+  routine: `Tracez au tableau une ligne du temps, de la sortie de l'école au coucher, et placez-y la soirée d'un personnage, Nina : goûter, judo, dîner, écran, lecture. Combien de temps dure le judo ? On compte les graduations, une petite vaut une demi-heure. Puis le grand calcul : endormie à 20 h 30, levée à 7 h, combien d'heures ? Deux méthodes apparaissent, laissez-les s'expliquer. À huit ans, on a besoin de neuf à onze heures. Que pourrait-on déplacer dans une soirée trop pleine ? La fiche facile trie ce qui aide à s'endormir et ce qui en empêche. Terminez par une minute de calme, lumières éteintes, têtes sur les bras : comment se sent-on après ?`,
+  note: { mistake: `Pour passer minuit, on calcule vingt heures trente moins sept. Passez par minuit en deux bonds : jusqu'à minuit, puis après minuit.`,
+    words: `« Que faisait Nina juste avant de dormir ? » « Et si l'écran passait avant le dîner ? »`,
+    watch: `On parle de Nina, jamais de la soirée d'un élève. Le carnet de quatre jours de la fiche difficile appartient à celui qui le remplit : ni ramassé, ni lu. Certains dorment à deux adresses, d'autres dans une chambre à quatre ; ce que l'on peut changer n'est pas partout pareil.` } },
+'3:read-the-label#lire-une-etiquette': {
+  title: `Lire une étiquette : ingrédients, allergènes, sucres`,
+  objective: `Les élèves trouvent sur une étiquette le premier ingrédient, les allergènes et la quantité de sucres pour 100 grammes.`,
+  routine: `Deux emballages vides circulent, un paquet de biscuits et un pot de compote. Mission : trouver la liste des ingrédients sans aide. Une fois trouvée, pourquoi la farine est-elle écrite en premier ? Parce qu'il y en a le plus. Que veulent dire les mots en gras ? Vient le tableau « pour 100 g ». Posez cent grammes de biscuits sur la balance, puis six morceaux de sucre à côté : c'est à peu près ce qu'ils contiennent. La fiche compare quatre aliments, on les range du moins sucré au plus sucré. Pourquoi toujours cent grammes ? Laissez la classe trouver : sinon, on comparerait un gros paquet avec un petit.`,
+  note: { mistake: `Le nombre de l'étiquette est pris pour celui de la portion. Trente-quatre grammes pour cent grammes, et non pour un biscuit.`,
+    words: `« Où est-ce écrit ? » « On en mange souvent, ou de temps en temps ? »`,
+    watch: `Aucun aliment n'est « mauvais », et l'on ne parle ni de poids ni de régime. Une allergie est une chose sérieuse : l'élève concerné n'a pas à servir d'exemple, prenez le Tom de la fiche. « Peut contenir » se prend au sérieux aussi. Rien ne se mange pendant cette séance. Cachez les marques avec du papier collant.` } },
+// 7. Démonter, assembler, programmer (semaines 21 à 24)
+'3:write-building-instructions#le-stylo-et-la-pince-a-linge': {
+  title: `Démonter, remonter : le stylo et la pince à linge`,
+  objective: `Les élèves nomment les pièces d'un objet, disent le rôle de chacune et écrivent comment le remonter.`,
+  routine: `Séance 1 : combien de pièces dans un stylo à bille ? Les réponses vont de deux à dix. Dévissez au-dessus d'une feuille, posez chaque pièce dans l'ordre où elle sort. Chacune reçoit un nom et un rôle : si je l'enlève, que se passe-t-il ? Essayez sans le ressort. Puis tout se remonte, et le stylo doit écrire. Séance 2 : une pince à linge en bois pour deux. Trois pièces seulement, et pourtant la remonter demande de la patience. Ceux qui ont réussi écrivent la notice, un verbe par phrase : pose, glisse, appuie. Un autre groupe la suit à la lettre, sans aide. Là où il se bloque, il manque un mot.`,
+  note: { mistake: `La notice dit « tu mets le truc dans l'autre ». Interdisez truc et machin, les noms des pièces sont faits pour cela.`,
+    words: `« À quoi sert cette pièce ? Enlève-la et regarde. » « Ta première phrase commence par quel verbe ? »`,
+    watch: `Le ressort saute : lunettes de piscine ou visage reculé, et un adulte près du groupe. On ne démonte jamais un objet qui se branche, ni un objet à pile bouton. Comptez un tiers de pinces en plus, certaines rainures en plastique ne reviennent jamais. Un dessin des pièces en ligne porte un nom, vue éclatée.` } },
+'3:how-a-device-works#la-sonnette-et-la-lampe-torche': {
+  title: `Comment ça marche ? La sonnette et la lampe torche`,
+  objective: `Les élèves expliquent le chemin du mouvement dans une sonnette et celui du courant dans une lampe.`,
+  routine: `Ouvrez une vieille sonnette de vélo et passez-la de table en table : le pouce pousse le levier, les roues dentées tournent, le marteau frappe. Les élèves racontent dans l'ordre, l'un après l'autre, sans sauter d'étape. Fermez les volets et prenez la lampe. Où est le pouce, ici ? Il ne donne pas la lumière, il ferme le chemin. Suivez ce chemin avec le doigt sur le dessin, de la pile à l'interrupteur, à l'ampoule, puis retour. Sur la fiche, on met les lettres avant de compléter le texte. La lampe ne s'allume plus : que vérifier d'abord ?`,
+  note: { mistake: `« L'interrupteur donne le courant. » Les piles le donnent ; l'interrupteur laisse passer ou coupe.`,
+    words: `« Et juste après, que se passe-t-il ? » « On vérifie une seule chose à la fois. »`,
+    watch: `Rien de ce qui se branche sur une prise ne s'ouvre, à l'école comme ailleurs, et vous le dites en montrant la prise. Les piles usées partent au bac de collecte. Beaucoup de lampes récentes ont des LED que l'on ne remplace pas ; apportez un vieux modèle, ou parlez de la différence.` } },
+'3:levers-spin-and-gears#leviers-et-engrenages': {
+  title: `Leviers et engrenages : soulever, faire tourner`,
+  objective: `Les élèves reconnaissent un levier et un engrenage et prévoient le sens de rotation d'une roue dentée.`,
+  routine: `Séance 1 : un gros dictionnaire à soulever avec un seul doigt. Impossible ? Glissez une règle dessous et un taille-crayon sous la règle, près du livre. Il monte. On déplace le taille-crayon, tantôt c'est plus dur, tantôt plus facile. Cherchez d'autres barres qui basculent : les ciseaux, le décapsuleur, la brouette. Séance 2 : deux roues dentées, une dent marquée au feutre sur chacune. Si la première tourne vers la droite, que fait la deuxième ? Et la troisième ? Chacun lève la main du bon côté avant l'essai. L'essoreuse à salade termine la séance : une manivelle lente, un panier rapide, et la fiche qui demande de prévoir.`,
+  note: { mistake: `Les roues tourneraient toutes dans le même sens. Mettez une gommette sur chaque dent de départ et tournez très lentement.`,
+    words: `« Où est le point qui ne bouge pas ? » « Droite, gauche, droite : et la suivante ? »`,
+    watch: `« Vers la droite » se comprend en haut de la roue, comme les aiguilles d'une montre ; montrez-le, sinon la moitié de la classe regarde le bas. Les doigts restent hors des dents. Sans jeu d'engrenages, des roues en carton ondulé tiennent le temps d'une séance.` } },
+'3:one-need-many-objects#un-besoin-plusieurs-objets': {
+  title: `Un besoin, plusieurs objets : comment choisir ?`,
+  objective: `Les élèves comparent des objets qui répondent au même besoin et justifient un choix par la situation.`,
+  routine: `Sur la table : une montre, un sablier fabriqué en décembre, un minuteur de cuisine. Le besoin est le même, mesurer le temps. Distribuez des situations sur des cartes : cuire un œuf et être prévenu, savoir quand partir à la gare, jouer sans bruit à la bibliothèque. Chaque groupe choisit et doit convaincre. Deux groupes peuvent prendre deux objets différents, et avoir raison tous les deux. Le tableau de la fiche aide à comparer l'énergie et l'avantage de chacun. En fin de séance, on dresse la liste de ce que doit savoir faire la corde à sauter idéale de l'école : les adultes appellent cela un cahier des charges.`,
+  note: { mistake: `Le plus moderne gagne toujours. Coupez les piles en imagination : lequel marche encore ?`,
+    words: `« Pour quelle situation ? » « Je le choisis parce qu'il… »`,
+    watch: `Refusez poliment « c'est le plus beau », sauf si le besoin est de décorer. Le prix compte aussi, dans la fiche difficile, et il se discute sans parler de ce que chacun a chez soi.` } },
+'3:paper-profiles#un-pont-de-papier': {
+  title: `Un pont de papier : la forme fait la force`,
+  objective: `Les élèves testent plusieurs formes d'une même feuille, comptent les pièces portées et comparent la solidité.`,
+  routine: `Séance 1 : deux piles de livres, quinze centimètres entre elles, une feuille à plat. Une pièce de dix centimes, deux, elle s'effondre. Avec la même feuille, sans colle et sans ruban, qui fera mieux ? Prévision écrite, puis essai, puis nombre. Les pièces se posent au milieu, une par une, et le pont est tombé quand il touche la table. Séance 2 : toutes les formes au tableau, à plat, bords pliés, accordéon, tubes, avec les résultats des groupes. D'un groupe à l'autre, cela varie beaucoup, qu'est-ce qui est pourtant pareil partout ? La fiche donne un autre relevé à ranger. Cherchez ensuite cette forme autour de vous : le carton ondulé, le toit du préau.`,
+  note: { mistake: `On double la feuille au lieu de changer sa forme, et l'on compare deux choses à la fois. Une feuille, une seule.`,
+    words: `« Qu'as-tu changé ? » « Regarde-le de côté : où est-il devenu haut ? »`,
+    watch: `Une classe trouve trente pièces, une autre douze : les nombres dépendent du papier et de la manière de poser. Notez les vôtres et gardez l'ordre des formes comme conclusion. Prévoyez cent pièces ou des rondelles identiques, comptées avant et après.` } },
+'3:program-a-sequence#quel-programme-pour-ce-trajet': {
+  title: `Quel programme pour ce trajet ?`,
+  objective: `Les élèves lisent, écrivent et corrigent un programme de déplacement avec avancer, pivoter à droite et pivoter à gauche.`,
+  routine: `Séance 1 : un élève est le robot, il n'obéit qu'à trois ordres. « Avancer de deux cases, pivoter à droite, avancer de trois. » Il doit atteindre la chaise. La classe découvre que pivoter ne fait pas avancer, et que la droite du robot n'est pas toujours la nôtre. Sur un quadrillage de craie, on écrit le programme avant de le lancer, puis on corrige. Séance 2 : même travail sur la fiche avec un petit personnage tenu au bout d'un crayon. Ceux qui ont fini cherchent la ligne fausse d'un programme, en le jouant pas à pas jusqu'à la première erreur. Et « répéter quatre fois : avancer de deux, pivoter à droite », qu'est-ce que cela dessine ?`,
+  note: { mistake: `Pivoter à droite est compris comme « une case à droite ». Le robot tourne sur place, faites poser les deux pieds dans la même case.`,
+    words: `« Mets-toi derrière lui : où est sa droite ? » « À quelle ligne s'est-il trompé ? »`,
+    watch: `Si l'école possède un petit robot de sol, il remplace l'élève et ne rit jamais de l'erreur. Plusieurs programmes peuvent mener au même drapeau ; vérifiez en les jouant, pas en les comparant au vôtre. Tourner la feuille aide certains, laissez faire.` } },
+'3:controlled-by-a-program#commande-par-un-programme': {
+  title: `Commandé par un programme : si… alors…`,
+  objective: `Les élèves reconnaissent un objet commandé par un programme et disent ce que détecte son capteur.`,
+  routine: `Deux élèves devant la classe. L'un est le capteur, il ne parle que s'il voit quelqu'un passer ; l'autre est la porte, il ouvre les bras au signal. Qu'y a-t-il entre les deux ? Une règle que quelqu'un a écrite : si une personne approche, alors j'ouvre. Changez la règle, et la porte devient un arrosage, une lampe d'escalier. Par deux, les élèves inventent la leur et la jouent sans la dire ; les autres la retrouvent. La fiche relie des débuts et des fins de règles, puis met dans l'ordre le programme du lave-linge. Combien d'objets de l'école suivent un programme ? Comptez sur le chemin de la cantine.`,
+  note: { mistake: `« La porte me voit, elle sait que je veux entrer. » Elle détecte un mouvement, même celui d'un chien, et n'a envie de rien.`,
+    words: `« Que détecte-t-il ? Que fait-il ensuite ? » « Tu as dit si. Où est ton alors ? »`,
+    watch: `Le casse-noix et la brouette n'ont aucun programme, et servent très bien. « Intelligent » est un mot de publicité : revenez à la règle écrite par une personne. Pour le lave-linge de la fiche, l'ordre est celui d'un cycle courant.` } },
+// 8. L'ordinateur : écrire, chercher, se protéger (semaines 25 et 26)
+'3:computer-in-out-store#les-elements-de-l-ordinateur': {
+  title: `Les éléments de l'ordinateur : entrer, traiter, garder, sortir`,
+  objective: `Les élèves nomment les éléments d'un ordinateur et disent lesquels servent à la saisie, au traitement et à la restitution.`,
+  routine: `Débranchez l'écran d'un ordinateur allumé. A-t-il arrêté de travailler ? Appuyez sur une touche qui fait un son : non. Alors qui travaille ? Jouez la scène à quatre : le clavier chuchote un mot au processeur, qui le met en majuscules, la mémoire l'écrit sur un papier, l'écran le montre à la classe. On échange les rôles, on ajoute l'imprimante. Entrée, sortie : une flèche vers l'ordinateur, une flèche vers nous. La fiche demande les lettres, puis les mots. Restent les objets qui font les deux, comme l'écran d'une tablette ; où les ranger ?`,
+  note: { mistake: `« L'ordinateur, c'est l'écran. » L'écran montre, le processeur calcule, dans le boîtier ou sous le clavier du portable.`,
+    words: `« Est-ce que je lui donne une information, ou est-ce qu'il m'en donne une ? »`,
+    watch: `Un vieux boîtier ouvert, débranché depuis longtemps, passionne tout le monde ; vous l'ouvrez, on regarde sans y mettre les doigts. Sur un portable ou une tablette, tout est caché dans la même coque : dites-le avant que quelqu'un ne cherche la tour.` } },
+'3:type-correct-save#saisir-corriger-enregistrer': {
+  title: `Saisir, corriger, enregistrer un texte`,
+  objective: `Les élèves tapent une phrase au clavier, la corrigent et l'enregistrent sous un nom clair.`,
+  routine: `Séance 1 : dix minutes sur le clavier dessiné de la fiche. Où sont A, Z, E, R, T, Y ? Où se cachent é, è, ç ? Comment fait-on une majuscule ? Puis chacun tape le titre de son poème préféré et corrige avec la touche retour arrière. Séance 2 : au tableau, « le hérissondort tout l'hiver ». Trois choses manquent, la classe les trouve. À deux par poste, l'un dicte, l'autre tape une phrase du cahier de sciences, puis on relit deux fois, une pour les mots, une pour les points. Reste à l'enregistrer. « Document 1 » ou « herisson-malo » ? Fermez tout, rouvrez : le texte est-il là ?`,
+  note: { mistake: `Toute la ligne est effacée pour une lettre fausse. Montrez comment placer le curseur juste derrière la lettre.`,
+    words: `« Où clignote le curseur ? » « Sous quel nom le retrouveras-tu dans un mois ? »`,
+    watch: `Avec six ordinateurs pour vingt-cinq, faites deux groupes, l'autre travaille au clavier de papier. On met une espace avant le point d'interrogation et le deux-points, aucune avant la virgule. Certains tapent chez eux tous les jours, d'autres jamais : formez les paires sans le dire.` } },
+'3:search-words#chercher-avec-des-mots-cles': {
+  title: `Chercher avec des mots-clés, vérifier qui répond`,
+  objective: `Les élèves choisissent les mots utiles d'une question et regardent qui a écrit le résultat.`,
+  routine: `« Combien de dents a un enfant de huit ans ? » Écrivez la question et passez l'éponge sur les petits mots. Que reste-t-il ? Dents, enfant. Essayez avec deux questions venues de la classe, puis tapez-les devant tout le monde dans un moteur de recherche pour enfants. Avant de cliquer, on lit : quel titre, qui écrit, de quand cela date, est-ce une annonce ? La page de résultats de la fiche, inventée, sert d'entraînement. Prenez ensuite une information et cherchez-la une deuxième fois ailleurs, dans un livre de la classe. Disent-ils la même chose ?`,
+  note: { mistake: `Le premier résultat est le bon « puisqu'il est en haut ». Une annonce est payée pour être là.`,
+    words: `« Quels mots gardes-tu ? » « Qui parle ici ? Le sait-on ? »`,
+    watch: `La recherche se fait avec vous, sur un moteur pour enfants essayé la veille avec les mêmes mots. Une réponse écrite par une machine peut se tromper avec beaucoup d'aplomb, vérifiez-la comme les autres. Gardez les questions sans réponse sur une affiche ; elles serviront au prochain passage à la bibliothèque.` } },
+'3:media-safety#ce-que-je-ne-donne-pas-en-ligne': {
+  title: `Ce que je ne donne pas en ligne`,
+  objective: `Les élèves reconnaissent une information personnelle et savent à qui demander de l'aide.`,
+  routine: `Portrait mystère, avec un personnage inventé. Premier indice : il aime les crêpes. Peut-on le retrouver ? Non. Deuxième : il va à l'école des Tilleuls. Troisième : sa photo devant le portail. À quel moment un inconnu saurait-il où l'attendre ? De ces indices naît la règle : une information personnelle permet de me reconnaître ou de me retrouver. Les phrases de la fiche facile se trient ainsi. Discutez ensuite les petites situations : un jeu demande la date de naissance, quelqu'un écrit que c'est un secret, on veut publier la photo d'un ami. À chaque fois, une même issue existe : appeler un adulte avant de répondre.`,
+  note: { mistake: `Le mot de passe se confie au meilleur ami, « lui, ce n'est pas pareil ». Il ne se dit qu'aux adultes de la maison.`,
+    words: `« Si un inconnu lisait cela, pourrait-il te retrouver ? » « Tu as bien fait de m'en parler. »`,
+    watch: `Personne n'est grondé pour avoir déjà donné quelque chose ; l'enfant qui a peur de la punition se tait. Affichez le 3018 : tous les jours de 9 h à 23 h, l'appel ne coûte rien et reste confidentiel. Les adultes peuvent appeler aussi. On ne demande pas qui a déjà un compte. Si un élève vient vous parler après, écoutez, notez ses mots et prévenez la direction.` } },
+} };

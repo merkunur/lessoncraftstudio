@@ -269,7 +269,8 @@ for (const c of out.filter((x) => x.time === 'middle')) {
     const next = ranked(u.unit).find((x) => !c.parts.some((q) => q.unit === u.unit && q.n === x.lesson));
     if (next) c.parts.push(partOf(u.unit, next, 2, { topUp: 'after a ruling' }));
   }
-  c.parts.sort(order(plan));
+  const own = (rulings[c.id] || {}).order, at = (p) => { const i = own ? own.lessons.indexOf(p.lesson) : -1; return i < 0 ? 99 : i; };   // (fr-units-world-2, 2026-12-23) ordered(c): the order of a ruling stands here too
+  c.parts.sort(order(plan)); if (own) c.parts.sort((a, b) => at(a) - at(b));
 }
 // ---- the ALTERNATES of a part: the other parts of its unit's check, best first, not already a part of this check. The
 // build takes the first that gives a part when the part's own lesson cannot (a worksheet of few tasks — ten teen numbers,

@@ -6754,6 +6754,2598 @@
    ]
   },
   {
+   "id": "sciences-cp",
+   "slug": "attendus-sciences-cp",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2026-sciences-technologie-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de sciences et technologie du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-07/ensel650_annexe1ok.pdf",
+   "grade": "1",
+   "gradeLabel": "CP",
+   "subject": "science",
+   "title": "Attendus de CP en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CP en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CP en sciences et technologie (programme 2026, en vigueur au CP) : température, eau, vivant, corps, aliments, objets, et nos leçons.",
+   "counts": {
+    "objectives": 18,
+    "taught": 18,
+    "near": 0,
+    "open": 0,
+    "lessons": 44,
+    "parts": 9,
+    "partsTaught": 9
+   },
+   "groups": [
+    {
+     "title": "La matière, les mesures, l’électricité",
+     "items": [
+      {
+       "code": "",
+       "title": "Masse, volumes et mesure de température",
+       "key": "part-la-matiere-les-mesures-l-electricite-masse-volumes-et-mesure-de-temperature",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "comparer-des-longueurs-et-des-masses-grande-section",
+         "unitTitle": "Comparer des longueurs et des masses",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Lourd ou léger ?"
+          }
+         ]
+        },
+        {
+         "unit": "thermometre-temperature-meteo-cp",
+         "unitTitle": "Chaud ou froid ? Lire la température",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je lis le thermomètre"
+          },
+          {
+           "n": 2,
+           "title": "Notre relevé : dans la classe, dans la cour"
+          }
+         ]
+        },
+        {
+         "unit": "eau-liquide-solide-lourd-leger-cp",
+         "unitTitle": "L’eau dans la nature, le lourd et le léger",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gros et léger, petit et lourd"
+          },
+          {
+           "n": 3,
+           "title": "La balance penche : du plus léger au plus lourd"
+          },
+          {
+           "n": 4,
+           "title": "Flotte ou coule ? Je prévois, je vérifie"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "États physiques de la matière",
+       "key": "part-la-matiere-les-mesures-l-electricite-etats-physiques-de-la-matiere",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "eau-liquide-solide-lourd-leger-cp",
+         "unitTitle": "L’eau dans la nature, le lourd et le léger",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pluie, neige, banquise, rivière : eau liquide ou eau solide ?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Les êtres vivants dans leur environnement",
+     "items": [
+      {
+       "code": "",
+       "title": "Unité et diversité du vivant",
+       "key": "part-les-etres-vivants-dans-leur-environnement-unite-et-diversite-du-vivant",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "nature-arbres-champignons-plan-cour-cp",
+         "unitTitle": "Dehors ! Les êtres vivants autour de l’école",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Dans le terrarium des escargots"
+          }
+         ]
+        },
+        {
+         "unit": "vivant-non-vivant-elabore-cp",
+         "unitTitle": "Vivant, non vivant ou fabriqué par un être vivant ?",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vivant ou non vivant ?"
+          },
+          {
+           "n": 2,
+           "title": "Naître, se nourrir, grandir : les signes de la vie"
+          },
+          {
+           "n": 3,
+           "title": "Trois boîtes pour trier : vivant, non vivant, fait par un être vivant"
+          },
+          {
+           "n": 4,
+           "title": "Lait, œuf, laine, miel : de quel animal ?"
+          }
+         ]
+        },
+        {
+         "unit": "printemps-fleurs-semer-plante-cp",
+         "unitTitle": "Le printemps : fleurs, graines et semis",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "De la graine à la plante : le cycle recommence"
+          },
+          {
+           "n": 4,
+           "title": "Jeune plante, plante adulte"
+          }
+         ]
+        },
+        {
+         "unit": "animaux-corps-petits-soins-cp",
+         "unitTitle": "Les animaux : les ranger, les nourrir, les respecter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "De l’œuf à la poule, de la chenille au papillon : et ensuite ?"
+          },
+          {
+           "n": 4,
+           "title": "Ce dont un animal a besoin : se nourrir, s’abriter"
+          },
+          {
+           "n": 5,
+           "title": "Prendre soin d’un animal, chaque jour"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Observer et décrire son environnement proche",
+       "key": "part-les-etres-vivants-dans-leur-environnement-observer-et-decrire-son-environnement-proche",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "nature-arbres-champignons-plan-cour-cp",
+         "unitTitle": "Dehors ! Les êtres vivants autour de l’école",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mon premier dessin d’observation : une petite bête"
+          },
+          {
+           "n": 3,
+           "title": "À chaque arbre sa feuille et son fruit"
+          },
+          {
+           "n": 4,
+           "title": "L’arbre : ses parties, feuillu ou conifère"
+          },
+          {
+           "n": 5,
+           "title": "Les champignons : je regarde, je ne goûte pas"
+          },
+          {
+           "n": 6,
+           "title": "Qui vit où ? Les milieux de vie"
+          },
+          {
+           "n": 7,
+           "title": "Le plan de la cour et de ses habitants"
+          }
+         ]
+        },
+        {
+         "unit": "printemps-fleurs-semer-plante-cp",
+         "unitTitle": "Le printemps : fleurs, graines et semis",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les premières fleurs du printemps"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Agir pour protéger l’environnement",
+       "key": "part-les-etres-vivants-dans-leur-environnement-agir-pour-proteger-l-environnement",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "nature-arbres-champignons-plan-cour-cp",
+         "unitTitle": "Dehors ! Les êtres vivants autour de l’école",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Assis dans la nature : ce que je vois, ce que je ressens"
+          }
+         ]
+        },
+        {
+         "unit": "proteger-environnement-tri-eau-energie-cp",
+         "unitTitle": "Des gestes pour l’environnement de l’école",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avant, après : ce que les humains ont changé"
+          },
+          {
+           "n": 2,
+           "title": "Je trie : trois choses de la vie de tous les jours"
+          },
+          {
+           "n": 3,
+           "title": "L’eau, la lumière, les piles : j’économise"
+          },
+          {
+           "n": 4,
+           "title": "Notre cour, notre affaire : ce que nous pouvons faire"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Le corps humain et la santé",
+     "items": [
+      {
+       "code": "",
+       "title": "Alimentation",
+       "key": "part-le-corps-humain-et-la-sante-alimentation",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "vivant-non-vivant-elabore-cp",
+         "unitTitle": "Vivant, non vivant ou fabriqué par un être vivant ?",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lait, œuf, laine, miel : de quel animal ?"
+          }
+         ]
+        },
+        {
+         "unit": "aliments-familles-origine-gouter-cp",
+         "unitTitle": "Nos aliments : familles et origine",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les familles d’aliments"
+          },
+          {
+           "n": 2,
+           "title": "Origine animale, végétale ou minérale ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Croissance et mouvement",
+       "key": "part-le-corps-humain-et-la-sante-croissance-et-mouvement",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "corps-articulations-hygiene-de-vie-cp",
+         "unitTitle": "Mon corps : articulations, mouvement, bonnes habitudes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les parties du corps, de la tête aux orteils"
+          },
+          {
+           "n": 2,
+           "title": "Cou, coude, genou : les articulations et quelques os"
+          },
+          {
+           "n": 3,
+           "title": "Plier ou tourner : deux façons de bouger"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Santé et hygiène de vie",
+       "key": "part-le-corps-humain-et-la-sante-sante-et-hygiene-de-vie",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "corps-articulations-hygiene-de-vie-cp",
+         "unitTitle": "Mon corps : articulations, mouvement, bonnes habitudes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Le rythme de ma journée : bouger, réfléchir, manger, me reposer, dormir"
+          },
+          {
+           "n": 5,
+           "title": "Des mains propres, des dents propres"
+          },
+          {
+           "n": 6,
+           "title": "Les écrans dans ma journée : lire, écouter, regarder"
+          },
+          {
+           "n": 7,
+           "title": "Ma semaine de bonnes habitudes"
+          }
+         ]
+        },
+        {
+         "unit": "aliments-familles-origine-gouter-cp",
+         "unitTitle": "Nos aliments : familles et origine",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mon goûter : je varie"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Les objets techniques",
+     "items": [
+      {
+       "code": "",
+       "title": "Les objets techniques au cœur de la société",
+       "key": "part-les-objets-techniques-au-coeur-de-la-societe",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "objets-techniques-besoins-materiaux-cp",
+         "unitTitle": "Les objets techniques : une réponse à un besoin",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Naturel ou fabriqué ?"
+          },
+          {
+           "n": 2,
+           "title": "Objet technique ou non ?"
+          },
+          {
+           "n": 5,
+           "title": "De la laine au pull, de l’argile à la tuile"
+          },
+          {
+           "n": 6,
+           "title": "Un besoin, un objet : m’habiller, m’éclairer, me déplacer"
+          }
+         ]
+        },
+        {
+         "unit": "printemps-fleurs-semer-plante-cp",
+         "unitTitle": "Le printemps : fleurs, graines et semis",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Semer au jardin de l’école : outils et étapes"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histoire-geo-cp",
+   "slug": "attendus-histoire-geographie-cp",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fr",
+   "framework": "programme-2026-histoire-geographie-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’histoire-géographie pour le cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/sites/default/files/document/annexe-3-programme-d-histoire-geographie-cycle-2-516776.pdf",
+   "grade": "1",
+   "gradeLabel": "CP",
+   "subject": "social",
+   "title": "Attendus de CP en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CP en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CP en histoire-géographie (programme 2026) : jours, mois et saisons, frises, plan de la classe, trajet, globe et planisphère, et nos leçons.",
+   "counts": {
+    "objectives": 33,
+    "taught": 33,
+    "near": 0,
+    "open": 0,
+    "lessons": 39,
+    "parts": 5,
+    "partsTaught": 5
+   },
+   "groups": [
+    {
+     "title": "Programme d’histoire-géographie pour le cycle 2 — CP",
+     "items": [
+      {
+       "code": "",
+       "title": "Thème 1 : Les manifestations naturelles du temps",
+       "key": "part-hg-cp-h1",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "thermometre-temperature-meteo-cp",
+         "unitTitle": "Chaud ou froid ? Lire la température",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Le temps au fil de l’année"
+          }
+         ]
+        },
+        {
+         "unit": "jours-semaine-calendrier-date-cp",
+         "unitTitle": "Les jours, la semaine, le calendrier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pourquoi fait-il nuit ? Le globe et la lampe"
+          }
+         ]
+        },
+        {
+         "unit": "saisons-outils-mesure-temps-cp",
+         "unitTitle": "Les saisons et les outils pour mesurer le temps",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La roue des saisons"
+          },
+          {
+           "n": 2,
+           "title": "Les saisons là où je vis : à Lille, à La Réunion"
+          },
+          {
+           "n": 3,
+           "title": "Mon ombre au fil de la journée"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 2 : Les représentations humaines du temps",
+       "key": "part-hg-cp-h2",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "mesurer-des-longueurs-et-lire-l-heure-cp",
+         "unitTitle": "Longueurs, masses et heures",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Lire l’heure : les heures entières"
+          }
+         ]
+        },
+        {
+         "unit": "lire-l-heure-et-rendre-la-monnaie-ce1",
+         "unitTitle": "Lire l’heure et rendre la monnaie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lire l’heure : heures pile et demies"
+          }
+         ]
+        },
+        {
+         "unit": "l-heure-et-les-durees-ce2",
+         "unitTitle": "L’heure et les durées",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "L’heure en lettres"
+          }
+         ]
+        },
+        {
+         "unit": "jours-semaine-calendrier-date-cp",
+         "unitTitle": "Les jours, la semaine, le calendrier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hier, aujourd’hui, demain : les jours de la semaine"
+          },
+          {
+           "n": 3,
+           "title": "Les douze mois de l’année"
+          },
+          {
+           "n": 4,
+           "title": "Je lis le calendrier du mois"
+          },
+          {
+           "n": 5,
+           "title": "Éphéméride, roue des jours, emploi du temps"
+          },
+          {
+           "n": 6,
+           "title": "Les évènements de la classe sur le calendrier"
+          }
+         ]
+        },
+        {
+         "unit": "saisons-outils-mesure-temps-cp",
+         "unitTitle": "Les saisons et les outils pour mesurer le temps",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La roue des saisons"
+          },
+          {
+           "n": 4,
+           "title": "La roue et la frise : le temps qui revient, le temps qui passe"
+          },
+          {
+           "n": 5,
+           "title": "Sablier, pendule, montre, réveil"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 3 : Situer des évènements dans le temps",
+       "key": "part-hg-cp-h3",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "droits-enfant-drapeau-marseillaise-cp",
+         "unitTitle": "Droits de l’enfant, drapeau et Marseillaise",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Le 11 novembre, le 14 juillet : se souvenir, faire la fête"
+          }
+         ]
+        },
+        {
+         "unit": "jours-semaine-calendrier-date-cp",
+         "unitTitle": "Les jours, la semaine, le calendrier",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Les évènements de la classe sur le calendrier"
+          }
+         ]
+        },
+        {
+         "unit": "frise-de-vie-generations-famille-cp",
+         "unitTitle": "Ma vie, ma famille, les générations",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La frise de ma journée"
+          },
+          {
+           "n": 2,
+           "title": "La frise de ma vie, de ma naissance au CP"
+          },
+          {
+           "n": 4,
+           "title": "Les générations et l’arbre généalogique"
+          },
+          {
+           "n": 6,
+           "title": "« Quand tu étais petite… » : j’interroge une personne âgée"
+          },
+          {
+           "n": 7,
+           "title": "L’école et les jeux d’autrefois"
+          }
+         ]
+        },
+        {
+         "unit": "saisons-outils-mesure-temps-cp",
+         "unitTitle": "Les saisons et les outils pour mesurer le temps",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "La roue et la frise : le temps qui revient, le temps qui passe"
+          },
+          {
+           "n": 6,
+           "title": "Avant, après, en même temps"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 1 : Autour de l’école (trois périodes)",
+       "key": "part-hg-cp-g1",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 10
+       },
+       "units": [
+        {
+         "unit": "devenir-eleve-regles-droits-devoirs-cp",
+         "unitTitle": "Devenir élève : règles, droits et devoirs",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Classe, cour, cantine : une règle pour chaque lieu"
+          }
+         ]
+        },
+        {
+         "unit": "plan-classe-ecole-se-reperer-cp",
+         "unitTitle": "Ma classe, mon école : se repérer et lire un plan",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Où est-ce dans la classe ? À gauche, à droite, au fond"
+          },
+          {
+           "n": 2,
+           "title": "De face, de côté, de dessus"
+          },
+          {
+           "n": 3,
+           "title": "Le plan de la classe"
+          },
+          {
+           "n": 4,
+           "title": "Deux classes, deux plans : je compare"
+          },
+          {
+           "n": 5,
+           "title": "Les lieux de l’école sur le plan"
+          },
+          {
+           "n": 6,
+           "title": "Je me déplace en suivant le plan"
+          }
+         ]
+        },
+        {
+         "unit": "quartier-trajet-securite-routiere-cp",
+         "unitTitle": "Autour de l’école : le quartier et le bon chemin",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "La promenade dans le quartier : je relève ce que je vois"
+          },
+          {
+           "n": 5,
+           "title": "Mairie, poste, stade : les lieux de la commune"
+          },
+          {
+           "n": 6,
+           "title": "Mon trajet de la maison à l’école"
+          },
+          {
+           "n": 7,
+           "title": "Je décris le chemin : tout droit, à gauche, à droite"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 2 : Des représentations du monde (deux périodes)",
+       "key": "part-hg-cp-g2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "globe-planisphere-continents-oceans-cp",
+         "unitTitle": "Du globe au planisphère : continents et océans",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Plus de mer ou plus de terre ? Le ballon globe"
+          },
+          {
+           "n": 2,
+           "title": "Du globe au planisphère"
+          },
+          {
+           "n": 3,
+           "title": "Les continents : six grandes terres"
+          },
+          {
+           "n": 4,
+           "title": "Continents et océans sur la carte"
+          },
+          {
+           "n": 6,
+           "title": "Où est la France ? En Europe et outre-mer"
+          },
+          {
+           "n": 7,
+           "title": "Là où vivent beaucoup d’êtres humains"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emc-cp",
+   "slug": "attendus-emc-cp",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fr",
+   "framework": "programme-2024-emc-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’enseignement moral et civique du cours préparatoire à la classe terminale, cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A",
+   "grade": "1",
+   "gradeLabel": "CP",
+   "subject": "social",
+   "title": "Attendus de CP en EMC : le programme 2024 et nos leçons",
+   "metaTitle": "Attendus CP en EMC : programme 2024 et leçons",
+   "metaDescription": "Les contenus d’enseignement moral et civique au CP (programme 2024) : émotions, règles, droits, hygiène, intimité, drapeau et Marseillaise, et nos leçons.",
+   "counts": {
+    "objectives": 16,
+    "taught": 16,
+    "near": 0,
+    "open": 0,
+    "lessons": 32,
+    "parts": 4,
+    "partsTaught": 4
+   },
+   "groups": [
+    {
+     "title": "CP : Se reconnaitre comme individu et élève",
+     "items": [
+      {
+       "code": "",
+       "title": "Connaissance et maîtrise de soi",
+       "key": "part-emc-cp-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "emotions-amitie-mots-gentils-grande-section",
+         "unitTitle": "Mes émotions, mes amis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Retrouver mon calme et demander de l’aide"
+          }
+         ]
+        },
+        {
+         "unit": "devenir-eleve-regles-droits-devoirs-cp",
+         "unitTitle": "Devenir élève : règles, droits et devoirs",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Je me trompe, j’essaie encore"
+          }
+         ]
+        },
+        {
+         "unit": "emotions-confiance-message-clair-cp",
+         "unitTitle": "Mes émotions, ma confiance, nos disputes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Joie, tristesse, peur, colère, dégoût, surprise"
+          },
+          {
+           "n": 2,
+           "title": "Quand l’émotion est trop forte"
+          },
+          {
+           "n": 3,
+           "title": "Mes réussites, ce que je sais faire"
+          },
+          {
+           "n": 4,
+           "title": "Le message clair"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Les règles collectives et l’autonomie",
+       "key": "part-emc-cp-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "rentree-vivre-ensemble-ecole-grande-section",
+         "unitTitle": "La rentrée : vivre ensemble à l’école",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nos règles de vie"
+          },
+          {
+           "n": 2,
+           "title": "Qui travaille à l’école ?"
+          }
+         ]
+        },
+        {
+         "unit": "nature-arbres-champignons-plan-cour-cp",
+         "unitTitle": "Dehors ! Les êtres vivants autour de l’école",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Les champignons : je regarde, je ne goûte pas"
+          }
+         ]
+        },
+        {
+         "unit": "aliments-familles-origine-gouter-cp",
+         "unitTitle": "Nos aliments : familles et origine",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Allergique ? Je fais attention à mon camarade"
+          }
+         ]
+        },
+        {
+         "unit": "animaux-corps-petits-soins-cp",
+         "unitTitle": "Les animaux : les ranger, les nourrir, les respecter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Comprendre le chien et le chat"
+          }
+         ]
+        },
+        {
+         "unit": "proteger-environnement-tri-eau-energie-cp",
+         "unitTitle": "Des gestes pour l’environnement de l’école",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Notre cour, notre affaire : ce que nous pouvons faire"
+          }
+         ]
+        },
+        {
+         "unit": "devenir-eleve-regles-droits-devoirs-cp",
+         "unitTitle": "Devenir élève : règles, droits et devoirs",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Classe, cour, cantine : une règle pour chaque lieu"
+          },
+          {
+           "n": 2,
+           "title": "Les adultes de l’école : qui fait quoi ?"
+          },
+          {
+           "n": 3,
+           "title": "Mes droits, mes devoirs à l’école"
+          },
+          {
+           "n": 4,
+           "title": "Je rends service à la classe"
+          }
+         ]
+        },
+        {
+         "unit": "droits-enfant-drapeau-marseillaise-cp",
+         "unitTitle": "Droits de l’enfant, drapeau et Marseillaise",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "J’ai des droits, comme tous les enfants"
+          }
+         ]
+        },
+        {
+         "unit": "quartier-trajet-securite-routiere-cp",
+         "unitTitle": "Autour de l’école : le quartier et le bon chemin",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Être vu quand il fait sombre"
+          },
+          {
+           "n": 2,
+           "title": "Où traverser ? Endroits sûrs, endroits dangereux"
+          },
+          {
+           "n": 3,
+           "title": "Les panneaux que je rencontre"
+          },
+          {
+           "n": 6,
+           "title": "Mon trajet de la maison à l’école"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Règles d’hygiène et exigence d’intimité",
+       "key": "part-emc-cp-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "hygiene-sommeil-repas-grande-section",
+         "unitTitle": "Prendre soin de moi : me laver, manger, dormir",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je me lave les mains : les gestes dans l’ordre"
+          },
+          {
+           "n": 2,
+           "title": "Stop aux microbes : tousser dans son coude"
+          },
+          {
+           "n": 3,
+           "title": "Je me brosse les dents, matin et soir"
+          }
+         ]
+        },
+        {
+         "unit": "dire-non-cooperer-adultes-confiance-grande-section",
+         "unitTitle": "Dire non, coopérer, demander de l’aide",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ma bulle : je demande avant"
+          }
+         ]
+        },
+        {
+         "unit": "corps-articulations-hygiene-de-vie-cp",
+         "unitTitle": "Mon corps : articulations, mouvement, bonnes habitudes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Des mains propres, des dents propres"
+          },
+          {
+           "n": 7,
+           "title": "Ma semaine de bonnes habitudes"
+          }
+         ]
+        },
+        {
+         "unit": "corps-intimite-dire-non-cp",
+         "unitTitle": "Mon corps est à moi : l’intimité et le respect",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les mots justes pour mon corps"
+          },
+          {
+           "n": 3,
+           "title": "Mon intimité : mon corps, mes pensées, mes écrits"
+          },
+          {
+           "n": 4,
+           "title": "Dire non, partir, en parler"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Être élève à l’école de la République",
+       "key": "part-emc-cp-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "droits-enfant-drapeau-marseillaise-cp",
+         "unitTitle": "Droits de l’enfant, drapeau et Marseillaise",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bleu, blanc, rouge : le drapeau français"
+          },
+          {
+           "n": 2,
+           "title": "J’écoute et je reconnais La Marseillaise"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evar-cp",
+   "slug": "evar-cp",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’éducation à la vie affective et relationnelle, école maternelle et cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2025",
+   "officialDocument": "https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A",
+   "grade": "1",
+   "gradeLabel": "CP",
+   "subject": "social",
+   "title": "EVAR au CP : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CP : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CP (programme 2025) : corps, intimité, émotions, conflits, familles, égalité, et nos leçons pour chacun.",
+   "counts": {
+    "objectives": 11,
+    "taught": 11,
+    "near": 0,
+    "open": 0,
+    "lessons": 14,
+    "parts": 3,
+    "partsTaught": 3
+   },
+   "groups": [
+    {
+     "title": "Le corps, les émotions, les relations et la famille",
+     "items": [
+      {
+       "code": "",
+       "title": "Se connaître, vivre et grandir avec son corps",
+       "key": "part-se-connaitre-vivre-et-grandir-avec-son-corps",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "production-d-ecrit-cp-premiers-textes-cp",
+         "unitTitle": "Écrire ses premiers textes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "J’écris sur moi : je m’appelle, j’aime, je sais"
+          }
+         ]
+        },
+        {
+         "unit": "emotions-confiance-message-clair-cp",
+         "unitTitle": "Mes émotions, ma confiance, nos disputes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mes réussites, ce que je sais faire"
+          }
+         ]
+        },
+        {
+         "unit": "corps-intimite-dire-non-cp",
+         "unitTitle": "Mon corps est à moi : l’intimité et le respect",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les mots justes pour mon corps"
+          },
+          {
+           "n": 2,
+           "title": "Filles et garçons : points communs et différences"
+          },
+          {
+           "n": 3,
+           "title": "Mon intimité : mon corps, mes pensées, mes écrits"
+          },
+          {
+           "n": 4,
+           "title": "Dire non, partir, en parler"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Rencontrer les autres et construire des relations, s’y épanouir",
+       "key": "part-rencontrer-les-autres-et-construire-des-relations-s-y-epanouir",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "emotions-confiance-message-clair-cp",
+         "unitTitle": "Mes émotions, ma confiance, nos disputes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Joie, tristesse, peur, colère, dégoût, surprise"
+          },
+          {
+           "n": 2,
+           "title": "Quand l’émotion est trop forte"
+          },
+          {
+           "n": 4,
+           "title": "Le message clair"
+          },
+          {
+           "n": 5,
+           "title": "Se disputer, se réconcilier"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Trouver sa place dans la société, y être libre et responsable",
+       "key": "part-trouver-sa-place-dans-la-societe-y-etre-libre-et-responsable",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "familles-ressemblances-differences-grande-section",
+         "unitTitle": "Ma famille, toi et moi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Toutes sortes de familles"
+          },
+          {
+           "n": 3,
+           "title": "Toi et moi : pareils et différents"
+          }
+         ]
+        },
+        {
+         "unit": "frise-de-vie-generations-famille-cp",
+         "unitTitle": "Ma vie, ma famille, les générations",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Des familles différentes, des liens forts"
+          },
+          {
+           "n": 5,
+           "title": "Ceux qui comptent pour moi"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences-ce1",
+   "slug": "attendus-sciences-ce1",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2026-sciences-technologie-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de sciences et technologie du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-07/ensel650_annexe1ok.pdf",
+   "grade": "2",
+   "gradeLabel": "CE1",
+   "subject": "science",
+   "title": "Attendus de CE1 en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE1 en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CE1 en sciences et technologie (programme 2026, au CE1 dès la rentrée 2027) : air, glace, circuit, vivant, santé, objets, et nos leçons.",
+   "counts": {
+    "objectives": 29,
+    "taught": 29,
+    "near": 0,
+    "open": 0,
+    "lessons": 51,
+    "parts": 11,
+    "partsTaught": 11
+   },
+   "groups": [
+    {
+     "title": "La matière, les mesures, l’électricité",
+     "items": [
+      {
+       "code": "",
+       "title": "Masse et volumes",
+       "key": "part-la-matiere-les-mesures-l-electricite-masse-et-volumes",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "longueurs-et-masses-ce1",
+         "unitTitle": "Longueurs et masses : mesurer, comparer, choisir l’unité",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Lire la balance en grammes"
+          }
+         ]
+        },
+        {
+         "unit": "masses-contenances-et-monnaie-ce2",
+         "unitTitle": "Masses, contenances, graduations et monnaie",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Lire les graduations : masses et contenances"
+          }
+         ]
+        },
+        {
+         "unit": "fusion-solidification-eau-glace-ce1",
+         "unitTitle": "Fondre, geler : l’eau change d’état",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "L’eau qui gèle : la même masse, plus de place"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "États physiques de la matière",
+       "key": "part-la-matiere-les-mesures-l-electricite-etats-physiques-de-la-matiere",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "air-matiere-vent-experiences-ce1",
+         "unitTitle": "L’air existe : des expériences pour le prouver",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le verre retourné : l’air prend de la place"
+          },
+          {
+           "n": 2,
+           "title": "Transvaser l’air, le comprimer dans une seringue"
+          }
+         ]
+        },
+        {
+         "unit": "fusion-solidification-eau-glace-ce1",
+         "unitTitle": "Fondre, geler : l’eau change d’état",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Où le glaçon fond-il le plus vite ? Je mesure le temps"
+          },
+          {
+           "n": 2,
+           "title": "Fondre, puis geler : la fusion et la solidification"
+          },
+          {
+           "n": 3,
+           "title": "L’eau qui gèle : la même masse, plus de place"
+          },
+          {
+           "n": 4,
+           "title": "Retour en arrière ? Le beurre, l’œuf, le pain"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "L’électricité",
+       "key": "part-la-matiere-les-mesures-l-electricite-l-electricite",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "circuit-electrique-pile-ampoule-ce1",
+         "unitTitle": "Allumer une ampoule : le circuit électrique",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "L’ampoule s’allume-t-elle ? Circuit ouvert, circuit fermé"
+          },
+          {
+           "n": 4,
+           "title": "Conducteur ou isolant ? Je teste"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Les êtres vivants dans leur environnement",
+     "items": [
+      {
+       "code": "",
+       "title": "Nutrition des êtres vivants",
+       "key": "part-les-etres-vivants-dans-leur-environnement-nutrition-des-etres-vivants",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "plantes-besoins-racine-tige-feuille-ce1",
+         "unitTitle": "Les plantes : leurs besoins, leurs organes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Quatre pots, une expérience : l’eau et la lumière"
+          },
+          {
+           "n": 2,
+           "title": "Ma plantule de haricot : un dessin d’observation légendé"
+          },
+          {
+           "n": 3,
+           "title": "Racine, tige, feuille : à quoi sert chaque partie ?"
+          },
+          {
+           "n": 4,
+           "title": "Racine, tige, feuille, fleur, fruit ou graine : que mange-t-on ?"
+          }
+         ]
+        },
+        {
+         "unit": "regimes-alimentaires-relations-sens-animaux-ce1",
+         "unitTitle": "Se nourrir, sentir, s’entraider : la vie des animaux",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Herbivore ou carnivore ? Que mangent les animaux ?"
+          },
+          {
+           "n": 2,
+           "title": "Bec, trompe, dents : un corps pour se nourrir"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Sens et perception chez les animaux",
+       "key": "part-les-etres-vivants-dans-leur-environnement-sens-et-perception-chez-les-animaux",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "regimes-alimentaires-relations-sens-animaux-ce1",
+         "unitTitle": "Se nourrir, sentir, s’entraider : la vie des animaux",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Œil, oreille, antenne, moustaches : les sens des animaux"
+          },
+          {
+           "n": 4,
+           "title": "Et moi ? Mes organes des sens, comparés à ceux des animaux"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Observer et décrire son environnement proche",
+       "key": "part-les-etres-vivants-dans-leur-environnement-observer-et-decrire-son-environnement-proche",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "nature-saisons-milieux-petites-betes-ce1",
+         "unitTitle": "La nature près de l’école, saison après saison",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Notre relevé : qui vit ici à chaque saison ?"
+          },
+          {
+           "n": 2,
+           "title": "Petites bêtes de l’herbe : combien de pattes ?"
+          },
+          {
+           "n": 3,
+           "title": "Sec ou humide ? Le choix du cloporte"
+          },
+          {
+           "n": 4,
+           "title": "Partir ou rester ? L’hirondelle et le rouge-gorge"
+          },
+          {
+           "n": 5,
+           "title": "Qui est passé par là ? Traces et indices d’animaux"
+          },
+          {
+           "n": 6,
+           "title": "Dormir, hiberner, chercher : les animaux en hiver"
+          },
+          {
+           "n": 7,
+           "title": "À la mangeoire : reconnaître et compter les oiseaux"
+          }
+         ]
+        },
+        {
+         "unit": "plantes-besoins-racine-tige-feuille-ce1",
+         "unitTitle": "Les plantes : leurs besoins, leurs organes",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Pissenlit, trèfle, coquelicot : les plantes du chemin"
+          }
+         ]
+        },
+        {
+         "unit": "regimes-alimentaires-relations-sens-animaux-ce1",
+         "unitTitle": "Se nourrir, sentir, s’entraider : la vie des animaux",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Manger, s’abriter, se protéger, voyager : qui a besoin de qui ?"
+          },
+          {
+           "n": 6,
+           "title": "L’abeille et la fleur : comment le pollen voyage"
+          },
+          {
+           "n": 7,
+           "title": "Nageoires, bosses, bec : adapté à son milieu"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Agir pour protéger l’environnement",
+       "key": "part-les-etres-vivants-dans-leur-environnement-agir-pour-proteger-l-environnement",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "air-matiere-vent-experiences-ce1",
+         "unitTitle": "L’air existe : des expériences pour le prouver",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "L’air que je respire : propre ou pollué ?"
+          }
+         ]
+        },
+        {
+         "unit": "nature-saisons-milieux-petites-betes-ce1",
+         "unitTitle": "La nature près de l’école, saison après saison",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "À la mangeoire : reconnaître et compter les oiseaux"
+          }
+         ]
+        },
+        {
+         "unit": "agir-nature-dechets-biodiversite-ce1",
+         "unitTitle": "Agir pour la nature, près de l’école",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mon carnet de nature : ce que je vois, ce que je ressens"
+          },
+          {
+           "n": 2,
+           "title": "Notre action pour la nature : nichoir, haie ou fleurs ?"
+          },
+          {
+           "n": 4,
+           "title": "Un goûter sans déchets : je choisis, je compte"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Le corps humain et la santé",
+     "items": [
+      {
+       "code": "",
+       "title": "Alimentation",
+       "key": "part-le-corps-humain-et-la-sante-alimentation",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "equilibre-alimentaire-attention-hygiene-ce1",
+         "unitTitle": "Bien manger, bien bouger, rester attentif",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Énergie, eau, minéraux : ce que les aliments apportent"
+          },
+          {
+           "n": 3,
+           "title": "Le menu de la cantine : équilibré sur la semaine ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Croissance et mouvement",
+       "key": "part-le-corps-humain-et-la-sante-croissance-et-mouvement",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "croissance-taille-pointure-dents-ce1",
+         "unitTitle": "Je grandis : taille, pointure et dents",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ma taille, mon pied, ma main : je mesure, je compare avec moi-même"
+          },
+          {
+           "n": 2,
+           "title": "Les pointures de la classe : du 28 au 35, tous différents"
+          },
+          {
+           "n": 3,
+           "title": "Dents de lait, dents définitives"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Santé et hygiène de vie",
+       "key": "part-le-corps-humain-et-la-sante-sante-et-hygiene-de-vie",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "croissance-taille-pointure-dents-ce1",
+         "unitTitle": "Je grandis : taille, pointure et dents",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "À l’intérieur d’une dent : émail, pulpe, racine"
+          },
+          {
+           "n": 5,
+           "title": "Bien se brosser les dents : toutes les faces, deux fois par jour"
+          }
+         ]
+        },
+        {
+         "unit": "equilibre-alimentaire-attention-hygiene-ce1",
+         "unitTitle": "Bien manger, bien bouger, rester attentif",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mon attention : ce qui m’aide, ce qui me distrait"
+          },
+          {
+           "n": 4,
+           "title": "Les microbes, le lavage des mains et les vaccins"
+          },
+          {
+           "n": 5,
+           "title": "Soleil, canicule, grand froid : je me protège"
+          },
+          {
+           "n": 6,
+           "title": "Pourquoi ces habitudes ? Je relie le geste à sa raison"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Matière, vivant, corps et objets techniques",
+     "items": [
+      {
+       "code": "",
+       "title": "Les objets techniques au cœur de la société",
+       "key": "part-les-objets-techniques-au-coeur-de-la-societe",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "circuit-electrique-pile-ampoule-ce1",
+         "unitTitle": "Allumer une ampoule : le circuit électrique",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Avec ou sans électricité : qu’est-ce que ça change ?"
+          },
+          {
+           "n": 2,
+           "title": "Pile, batterie ou prise de courant ?"
+          },
+          {
+           "n": 5,
+           "title": "Le lampadaire de la maquette : je suis le schéma"
+          }
+         ]
+        },
+        {
+         "unit": "objets-parties-montage-robot-ce1",
+         "unitTitle": "Comment c’est fait ? Objets, montages et robot",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le casque, le manteau : chaque partie a son rôle"
+          },
+          {
+           "n": 2,
+           "title": "Le bon matériau pour le bon objet : est-ce imperméable ?"
+          },
+          {
+           "n": 5,
+           "title": "Avance, pivote : je programme le robot"
+          },
+          {
+           "n": 6,
+           "title": "Le programme à corriger : trouver la flèche fausse"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histoire-geo-ce1",
+   "slug": "attendus-histoire-geographie-ce1",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fr",
+   "framework": "programme-2026-histoire-geographie-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’histoire-géographie pour le cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/sites/default/files/document/annexe-3-programme-d-histoire-geographie-cycle-2-516776.pdf",
+   "grade": "2",
+   "gradeLabel": "CE1",
+   "subject": "social",
+   "title": "Attendus de CE1 en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE1 en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CE1 en histoire-géographie (programme 2026) : traces du passé, grandes périodes, ville et campagne, climats, reliefs, et nos leçons.",
+   "counts": {
+    "objectives": 26,
+    "taught": 26,
+    "near": 0,
+    "open": 0,
+    "lessons": 31,
+    "parts": 5,
+    "partsTaught": 5
+   },
+   "groups": [
+    {
+     "title": "Programme d’histoire-géographie pour le cycle 2 — CE1",
+     "items": [
+      {
+       "code": "",
+       "title": "Thème 1 : Du passé proche au passé lointain",
+       "key": "part-hg-ce1-h1",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "passe-proche-lointain-siecle-frise-ce1",
+         "unitTitle": "Du passé proche au passé lointain",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hier, autrefois, il y a très longtemps : passé proche ou lointain"
+          },
+          {
+           "n": 2,
+           "title": "Téléphone, transports, jeux d’autrefois et d’aujourd’hui"
+          },
+          {
+           "n": 3,
+           "title": "Année, décennie, siècle, millénaire : mesurer le temps long"
+          },
+          {
+           "n": 4,
+           "title": "Lire et compléter une frise chronologique"
+          }
+         ]
+        },
+        {
+         "unit": "frise-temps-modernes-epoque-contemporaine-ce1",
+         "unitTitle": "La grande frise : des Temps modernes à nos jours",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "L’écriture, l’imprimerie, le train : ranger les inventions"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 2 : Les grandes périodes de l’histoire",
+       "key": "part-hg-ce1-h2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "passe-proche-lointain-siecle-frise-ce1",
+         "unitTitle": "Du passé proche au passé lointain",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Année, décennie, siècle, millénaire : mesurer le temps long"
+          }
+         ]
+        },
+        {
+         "unit": "frise-periodes-prehistoire-antiquite-moyen-age-ce1",
+         "unitTitle": "La grande frise de l’histoire : de la Préhistoire au Moyen Âge",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les cinq grandes périodes de l’histoire sur la frise"
+          },
+          {
+           "n": 2,
+           "title": "La Préhistoire : Lucy et les artistes des grottes"
+          },
+          {
+           "n": 3,
+           "title": "L’Antiquité : Cléopâtre et Vercingétorix"
+          },
+          {
+           "n": 4,
+           "title": "Le Moyen Âge : Charlemagne et Jeanne d’Arc"
+          }
+         ]
+        },
+        {
+         "unit": "frise-temps-modernes-epoque-contemporaine-ce1",
+         "unitTitle": "La grande frise : des Temps modernes à nos jours",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les Temps modernes : Léonard de Vinci et Louis XIV"
+          },
+          {
+           "n": 2,
+           "title": "L’époque contemporaine : Marie Curie et Louis Pasteur"
+          },
+          {
+           "n": 3,
+           "title": "Qui a vécu quand ? Les figures de l’histoire sur la frise"
+          },
+          {
+           "n": 4,
+           "title": "L’écriture, l’imprimerie, le train : ranger les inventions"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 3 : Les traces du passé",
+       "key": "part-hg-ce1-h3",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "traces-passe-archeologue-fossiles-monuments-ce1",
+         "unitTitle": "Les traces du passé : une enquête",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Objet, écrit, image, monument : quelle trace du passé ?"
+          },
+          {
+           "n": 2,
+           "title": "Une vieille photo de classe : je vois, je pense, je me demande"
+          },
+          {
+           "n": 3,
+           "title": "La fouille : plus c’est profond, plus c’est ancien"
+          },
+          {
+           "n": 4,
+           "title": "Archéologue, historienne, archiviste : qui fait quoi ?"
+          },
+          {
+           "n": 5,
+           "title": "Les fossiles : des traces de vie très anciennes"
+          },
+          {
+           "n": 6,
+           "title": "Château fort, rempart, moulin : à quoi servaient-ils ?"
+          },
+          {
+           "n": 7,
+           "title": "Monument, plaque, nom de rue : ma commune raconte"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 1 : La Terre est peuplée (une ou deux périodes)",
+       "key": "part-hg-ce1-g1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "ville-campagne-paysage-planisphere-ce1",
+         "unitTitle": "Villes et campagnes du monde",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ville ou village ? Comparer deux lieux de vie"
+          },
+          {
+           "n": 2,
+           "title": "Lire un paysage : du premier plan à l’arrière-plan"
+          },
+          {
+           "n": 4,
+           "title": "Les grands foyers de peuplement sur le planisphère"
+          },
+          {
+           "n": 5,
+           "title": "Une grande ville par continent"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 2 : Découvrir les lieux où vivent les êtres humains (trois ou quatre périodes)",
+       "key": "part-hg-ce1-g2",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "ville-campagne-paysage-planisphere-ce1",
+         "unitTitle": "Villes et campagnes du monde",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Lire un paysage : du premier plan à l’arrière-plan"
+          }
+         ]
+        },
+        {
+         "unit": "zones-climatiques-foret-savane-desert-ce1",
+         "unitTitle": "Zones chaudes, tempérées et froides",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Zone tropicale, tempérée ou froide : les climats du monde"
+          },
+          {
+           "n": 3,
+           "title": "La France sous trois climats"
+          },
+          {
+           "n": 4,
+           "title": "Forêt, prairie, savane, désert : la végétation du monde"
+          },
+          {
+           "n": 5,
+           "title": "Vivre dans des milieux différents"
+          }
+         ]
+        },
+        {
+         "unit": "montagne-plaine-plateau-fleuve-ce1",
+         "unitTitle": "Montagnes, plaines, fleuves et déserts",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Montagne, plaine, plateau, vallée : les reliefs"
+          },
+          {
+           "n": 2,
+           "title": "La maquette du paysage : je construis montagne, plaine et vallée"
+          },
+          {
+           "n": 3,
+           "title": "Fleuve ou rivière ? De la source à la mer"
+          },
+          {
+           "n": 4,
+           "title": "Alpes, Nil, Sahara : montagnes, fleuves et déserts du monde"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emc-ce1",
+   "slug": "attendus-emc-ce1",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fr",
+   "framework": "programme-2024-emc-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’enseignement moral et civique du cours préparatoire à la classe terminale, cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2024",
+   "officialDocument": "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A",
+   "grade": "2",
+   "gradeLabel": "CE1",
+   "subject": "social",
+   "title": "Attendus de CE1 en EMC : le programme 2024 et nos leçons",
+   "metaTitle": "Attendus CE1 en EMC : programme 2024 et leçons",
+   "metaDescription": "Les contenus d’enseignement moral et civique au CE1 (programme 2024) : respect, égalité, devise, laïcité, langue française, dangers, et nos leçons.",
+   "counts": {
+    "objectives": 13,
+    "taught": 13,
+    "near": 0,
+    "open": 0,
+    "lessons": 22,
+    "parts": 3,
+    "partsTaught": 3
+   },
+   "groups": [
+    {
+     "title": "CE1 : Respecter les autres",
+     "items": [
+      {
+       "code": "",
+       "title": "Altérité et sociabilité",
+       "key": "part-emc-ce1-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "respecter-autres-politesse-empathie-ce1",
+         "unitTitle": "Respecter les autres : politesse, écoute, entraide",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lire les émotions des autres : visage, corps, voix"
+          },
+          {
+           "n": 4,
+           "title": "À ta place, je me sentirais… : comprendre l’autre"
+          }
+         ]
+        },
+        {
+         "unit": "egalite-amitie-stereotypes-harcelement-ce1",
+         "unitTitle": "Différents, égaux, amis",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Moquerie ou harcèlement ? En parler, ce n’est pas rapporter"
+          },
+          {
+           "n": 3,
+           "title": "Différents et égaux : que faire devant une injustice ?"
+          }
+         ]
+        },
+        {
+         "unit": "marianne-devise-marseillaise-laicite-ce1",
+         "unitTitle": "Les symboles et les principes de la République",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Liberté, Égalité, Fraternité : trois mots, des exemples"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Règles collectives et prise d’initiative",
+       "key": "part-emc-ce1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "se-presenter-ecouter-parler-grande-section",
+         "unitTitle": "La rentrée : se présenter, écouter, parler",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Nos règles de parole au coin regroupement"
+          }
+         ]
+        },
+        {
+         "unit": "circuit-electrique-pile-ampoule-ce1",
+         "unitTitle": "Allumer une ampoule : le circuit électrique",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Les dangers de l’électricité à la maison"
+          }
+         ]
+        },
+        {
+         "unit": "objets-parties-montage-robot-ce1",
+         "unitTitle": "Comment c’est fait ? Objets, montages et robot",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Bien utiliser les outils, sans se blesser"
+          }
+         ]
+        },
+        {
+         "unit": "equilibre-alimentaire-attention-hygiene-ce1",
+         "unitTitle": "Bien manger, bien bouger, rester attentif",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Soleil, canicule, grand froid : je me protège"
+          }
+         ]
+        },
+        {
+         "unit": "respecter-autres-politesse-empathie-ce1",
+         "unitTitle": "Respecter les autres : politesse, écoute, entraide",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les mots de la civilité : bonjour, merci, tu ou vous"
+          },
+          {
+           "n": 2,
+           "title": "La charte de la classe : nos droits, nos devoirs"
+          },
+          {
+           "n": 5,
+           "title": "Je choisis et je dis pourquoi : donner ses raisons"
+          }
+         ]
+        },
+        {
+         "unit": "dangers-secours-route-publicite-ce1",
+         "unitTitle": "Repérer le danger, donner l’alerte",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les pièges de la maison et de l’école"
+          },
+          {
+           "n": 2,
+           "title": "15, 17, 18, 112, 114 : donner l’alerte"
+          },
+          {
+           "n": 3,
+           "title": "Quel panneau convient ? Danger, interdiction, obligation"
+          },
+          {
+           "n": 4,
+           "title": "En car et en bus, en sécurité"
+          },
+          {
+           "n": 5,
+           "title": "Une situation me met mal à l’aise : que faire ?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Principes et symboles de la République",
+       "key": "part-emc-ce1-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "marianne-devise-marseillaise-laicite-ce1",
+         "unitTitle": "Les symboles et les principes de la République",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Marianne, le drapeau, la devise, le 14 juillet : les symboles de la République"
+          },
+          {
+           "n": 2,
+           "title": "Croire ou ne pas croire : la laïcité à l’école"
+          },
+          {
+           "n": 3,
+           "title": "Liberté, Égalité, Fraternité : trois mots, des exemples"
+          },
+          {
+           "n": 4,
+           "title": "La Marseillaise : le premier couplet et le refrain"
+          },
+          {
+           "n": 5,
+           "title": "Une langue commune, et toutes les autres"
+          }
+         ]
+        },
+        {
+         "unit": "traces-passe-archeologue-fossiles-monuments-ce1",
+         "unitTitle": "Les traces du passé : une enquête",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Monument, plaque, nom de rue : ma commune raconte"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evar-ce1",
+   "slug": "evar-ce1",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’éducation à la vie affective et relationnelle, école maternelle et cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2025",
+   "officialDocument": "https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A",
+   "grade": "2",
+   "gradeLabel": "CE1",
+   "subject": "social",
+   "title": "EVAR au CE1 : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CE1 : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CE1 (programme 2025) : corps, intimité, amitié, égalité, aide et protection, et nos leçons.",
+   "counts": {
+    "objectives": 15,
+    "taught": 15,
+    "near": 0,
+    "open": 0,
+    "lessons": 12,
+    "parts": 3,
+    "partsTaught": 3
+   },
+   "groups": [
+    {
+     "title": "Le corps, l’intimité, les relations et l’égalité",
+     "items": [
+      {
+       "code": "",
+       "title": "Se connaître, vivre et grandir avec son corps",
+       "key": "part-se-connaitre-vivre-et-grandir-avec-son-corps",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "production-d-ecrit-cp-premiers-textes-cp",
+         "unitTitle": "Écrire ses premiers textes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "J’écris sur moi : je m’appelle, j’aime, je sais"
+          }
+         ]
+        },
+        {
+         "unit": "croissance-taille-pointure-dents-ce1",
+         "unitTitle": "Je grandis : taille, pointure et dents",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ma taille, mon pied, ma main : je mesure, je compare avec moi-même"
+          }
+         ]
+        },
+        {
+         "unit": "egalite-amitie-stereotypes-harcelement-ce1",
+         "unitTitle": "Différents, égaux, amis",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Chaque corps est unique et change en grandissant"
+          },
+          {
+           "n": 6,
+           "title": "Mon espace à moi : protéger son intimité"
+          },
+          {
+           "n": 8,
+           "title": "Mon blason : mes qualités, mes goûts, mes projets"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Rencontrer les autres et construire des relations, s’y épanouir",
+       "key": "part-rencontrer-les-autres-et-construire-des-relations-s-y-epanouir",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "respecter-autres-politesse-empathie-ce1",
+         "unitTitle": "Respecter les autres : politesse, écoute, entraide",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "La charte de la classe : nos droits, nos devoirs"
+          }
+         ]
+        },
+        {
+         "unit": "egalite-amitie-stereotypes-harcelement-ce1",
+         "unitTitle": "Différents, égaux, amis",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ce qui fait une belle amitié"
+          },
+          {
+           "n": 7,
+           "title": "Amitié, amour, affection : des mots pour les liens"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Trouver sa place dans la société, y être libre et responsable",
+       "key": "part-trouver-sa-place-dans-la-societe-y-etre-libre-et-responsable",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "egalite-amitie-stereotypes-harcelement-ce1",
+         "unitTitle": "Différents, égaux, amis",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Moquerie ou harcèlement ? En parler, ce n’est pas rapporter"
+          },
+          {
+           "n": 3,
+           "title": "Différents et égaux : que faire devant une injustice ?"
+          },
+          {
+           "n": 4,
+           "title": "Des jouets pour tout le monde : repérer un stéréotype"
+          }
+         ]
+        },
+        {
+         "unit": "dangers-secours-route-publicite-ce1",
+         "unitTitle": "Repérer le danger, donner l’alerte",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Le détective de la publicité"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "francais-ce1",
    "slug": "attendus-francais-ce1",
    "status": "live",
@@ -8065,6 +10657,998 @@
           {
            "n": 2,
            "title": "J’ai été, j’ai eu : être et avoir au passé composé"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences-ce2",
+   "slug": "attendus-sciences-ce2",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2026-sciences-technologie-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme de sciences et technologie du cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://bulletin-officiel-dsfr.education.gouv.fr/sites/default/files/2026-07/ensel650_annexe1ok.pdf",
+   "grade": "3",
+   "gradeLabel": "CE2",
+   "subject": "science",
+   "title": "Attendus de CE2 en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE2 en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CE2 en sciences et technologie (programme 2026, au CE2 dès la rentrée 2027) : états de l’eau, classement, squelette, fleur, et nos leçons.",
+   "counts": {
+    "objectives": 30,
+    "taught": 30,
+    "near": 0,
+    "open": 0,
+    "lessons": 55,
+    "parts": 10,
+    "partsTaught": 10
+   },
+   "groups": [
+    {
+     "title": "La matière, les mesures, l’électricité",
+     "items": [
+      {
+       "code": "",
+       "title": "Masse, volumes et mesure du temps",
+       "key": "part-la-matiere-les-mesures-l-electricite-masse-volumes-et-mesure-du-temps",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "masses-contenances-et-monnaie-ce2",
+         "unitTitle": "Masses, contenances, graduations et monnaie",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Problèmes de masses : le colis, la recette, le sac"
+          }
+         ]
+        },
+        {
+         "unit": "mesurer-volumes-durees-sablier-ce2",
+         "unitTitle": "Mesurer pour comprendre : volumes et durées",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Même volume, autre forme"
+          },
+          {
+           "n": 3,
+           "title": "Fabriquer un sablier et mesurer une durée"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "États physiques de la matière",
+       "key": "part-la-matiere-les-mesures-l-electricite-etats-physiques-de-la-matiere",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "solides-liquides-cycle-de-l-eau-ce2",
+         "unitTitle": "Solides, liquides et voyage de l’eau",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Solide ou liquide ? Deux questions suffisent"
+          },
+          {
+           "n": 2,
+           "title": "La surface de l’eau au repos : toujours horizontale"
+          },
+          {
+           "n": 3,
+           "title": "Glace, eau, vapeur : quatre mots pour changer d’état"
+          },
+          {
+           "n": 4,
+           "title": "Où va l’eau de la flaque ? Le journal d’une disparition"
+          }
+         ]
+        },
+        {
+         "unit": "mesurer-volumes-durees-sablier-ce2",
+         "unitTitle": "Mesurer pour comprendre : volumes et durées",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Même volume, autre forme"
+          },
+          {
+           "n": 4,
+           "title": "Mon compte rendu d’expérience : flotte ou coule ?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Les êtres vivants dans leur environnement",
+     "items": [
+      {
+       "code": "",
+       "title": "Unité et diversité du vivant",
+       "key": "part-les-etres-vivants-dans-leur-environnement-unite-et-diversite-du-vivant",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "classification-vivant-fiche-identite-sol-ce2",
+         "unitTitle": "Classer les êtres vivants, explorer le sol",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La fiche d’identité d’un être vivant"
+          },
+          {
+           "n": 2,
+           "title": "Qui a quoi ? Des boîtes dans des boîtes"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Reproduction, croissance et développement",
+       "key": "part-les-etres-vivants-dans-leur-environnement-reproduction-croissance-et-developpement",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "cycle-de-vie-graine-fruit-metamorphose-ce2",
+         "unitTitle": "Naître, grandir, se transformer",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les parties de la fleur : sépales, pétales, étamines, pistil"
+          },
+          {
+           "n": 2,
+           "title": "De la graine au fruit, et du fruit à la graine"
+          },
+          {
+           "n": 3,
+           "title": "Le voyage des graines : vent, eau, animaux"
+          },
+          {
+           "n": 4,
+           "title": "La métamorphose : qui va-t-il devenir ?"
+          },
+          {
+           "n": 5,
+           "title": "Le papillon et la grenouille : comparer deux vies"
+          },
+          {
+           "n": 6,
+           "title": "Grandir avec ou sans mue"
+          },
+          {
+           "n": 7,
+           "title": "Mesurer la croissance d’un haricot, semaine après semaine"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Locomotion chez les animaux",
+       "key": "part-les-etres-vivants-dans-leur-environnement-locomotion-chez-les-animaux",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "locomotion-animaux-muscles-pouls-ce2",
+         "unitTitle": "Bouger : les animaux et moi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Aile, patte, nageoire : sur quoi s’appuie-t-il ?"
+          },
+          {
+           "n": 2,
+           "title": "Même milieu, formes semblables"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Observer et décrire son environnement proche",
+       "key": "part-les-etres-vivants-dans-leur-environnement-observer-et-decrire-son-environnement-proche",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "classification-vivant-fiche-identite-sol-ce2",
+         "unitTitle": "Classer les êtres vivants, explorer le sol",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Une clé pour trouver le nom de la plante"
+          },
+          {
+           "n": 4,
+           "title": "Le sol est vivant : qui habite sous les feuilles mortes ?"
+          },
+          {
+           "n": 5,
+           "title": "Que devient la feuille morte ?"
+          }
+         ]
+        },
+        {
+         "unit": "milieux-foret-mare-littoral-chaine-alimentaire-ce2",
+         "unitTitle": "Forêt, mare et bord de mer : les chaînes alimentaires",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les étages de la forêt : qui vit où ?"
+          },
+          {
+           "n": 2,
+           "title": "La vie dans la mare : sur l’eau, dans l’eau, au bord"
+          },
+          {
+           "n": 3,
+           "title": "Qui mange qui ? La chaîne alimentaire"
+          },
+          {
+           "n": 4,
+           "title": "Le réseau de la forêt : quand les chaînes se croisent"
+          },
+          {
+           "n": 5,
+           "title": "Se cacher pour vivre : le camouflage"
+          },
+          {
+           "n": 6,
+           "title": "L’estran : vivre entre la marée haute et la marée basse"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Agir pour protéger l’environnement",
+       "key": "part-les-etres-vivants-dans-leur-environnement-agir-pour-proteger-l-environnement",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "environnement-actions-humaines-projet-ce2",
+         "unitTitle": "Les humains et l’environnement : comprendre et agir",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Un lieu de nature que j’aime : s’asseoir, se taire, écouter"
+          },
+          {
+           "n": 2,
+           "title": "Une haie, une route, un lampadaire : effets positifs, effets négatifs"
+          },
+          {
+           "n": 3,
+           "title": "Dans l’évier ou à la déchetterie ?"
+          },
+          {
+           "n": 4,
+           "title": "Le gaspillage à la cantine : peser pour savoir"
+          },
+          {
+           "n": 5,
+           "title": "Notre projet pour l’environnement : un but que l’on peut mesurer"
+          }
+         ]
+        },
+        {
+         "unit": "solides-liquides-cycle-de-l-eau-ce2",
+         "unitTitle": "Solides, liquides et voyage de l’eau",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Le voyage de l’eau dans la nature"
+          },
+          {
+           "n": 6,
+           "title": "Filtrer une eau trouble : limpide ne veut pas dire potable"
+          }
+         ]
+        },
+        {
+         "unit": "mesurer-volumes-durees-sablier-ce2",
+         "unitTitle": "Mesurer pour comprendre : volumes et durées",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "L’eau est précieuse : compter les litres"
+          }
+         ]
+        },
+        {
+         "unit": "milieux-foret-mare-littoral-chaine-alimentaire-ce2",
+         "unitTitle": "Forêt, mare et bord de mer : les chaînes alimentaires",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Le réseau de la forêt : quand les chaînes se croisent"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Le corps humain et la santé",
+     "items": [
+      {
+       "code": "",
+       "title": "Croissance et mouvement",
+       "key": "part-le-corps-humain-et-la-sante-croissance-et-mouvement",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "locomotion-animaux-muscles-pouls-ce2",
+         "unitTitle": "Bouger : les animaux et moi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Les os et les muscles : ce qui tient, ce qui tire"
+          },
+          {
+           "n": 4,
+           "title": "Le bras articulé : biceps et triceps"
+          },
+          {
+           "n": 5,
+           "title": "Mon pouls au repos, mon pouls après l’effort"
+          },
+          {
+           "n": 6,
+           "title": "Inspirer, expirer : le trajet de l’air"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Santé et hygiène de vie",
+       "key": "part-le-corps-humain-et-la-sante-sante-et-hygiene-de-vie",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "cerveau-sommeil-sport-etiquettes-ce2",
+         "unitTitle": "Mon cerveau, mon sommeil, mon bien-être",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mon cerveau apprend : essayer, se tromper, dormir"
+          },
+          {
+           "n": 2,
+           "title": "Mes méthodes pour apprendre : relire ou se tester ?"
+          },
+          {
+           "n": 3,
+           "title": "Sommeil, écrans, sport : lire une soirée sur une frise"
+          },
+          {
+           "n": 4,
+           "title": "Lire une étiquette : ingrédients, allergènes, sucres"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Matière, vivant, corps et objets techniques",
+     "items": [
+      {
+       "code": "",
+       "title": "Les objets techniques au cœur de la société",
+       "key": "part-les-objets-techniques-au-coeur-de-la-societe",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "demonter-assembler-programmer-robot-ce2",
+         "unitTitle": "Démonter, assembler, programmer",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Démonter, remonter : le stylo et la pince à linge"
+          },
+          {
+           "n": 2,
+           "title": "Comment ça marche ? La sonnette et la lampe torche"
+          },
+          {
+           "n": 3,
+           "title": "Leviers et engrenages : soulever, faire tourner"
+          },
+          {
+           "n": 4,
+           "title": "Un besoin, plusieurs objets : comment choisir ?"
+          },
+          {
+           "n": 5,
+           "title": "Un pont de papier : la forme fait la force"
+          },
+          {
+           "n": 6,
+           "title": "Quel programme pour ce trajet ?"
+          },
+          {
+           "n": 7,
+           "title": "Commandé par un programme : si… alors…"
+          }
+         ]
+        },
+        {
+         "unit": "ordinateur-traitement-de-texte-recherche-ce2",
+         "unitTitle": "L’ordinateur : écrire, chercher, se protéger",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les éléments de l’ordinateur : entrer, traiter, garder, sortir"
+          },
+          {
+           "n": 2,
+           "title": "Saisir, corriger, enregistrer un texte"
+          },
+          {
+           "n": 3,
+           "title": "Chercher avec des mots-clés, vérifier qui répond"
+          },
+          {
+           "n": 4,
+           "title": "Ce que je ne donne pas en ligne"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "histoire-geo-ce2",
+   "slug": "attendus-histoire-geographie-ce2",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fr",
+   "framework": "programme-2026-histoire-geographie-cycle2",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’histoire-géographie pour le cycle 2",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/sites/default/files/document/annexe-3-programme-d-histoire-geographie-cycle-2-516776.pdf",
+   "grade": "3",
+   "gradeLabel": "CE2",
+   "subject": "social",
+   "title": "Attendus de CE2 en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE2 en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CE2 en histoire-géographie (programme 2026) : Préhistoire, Rome, Gaule romaine, Capétiens, habiter et travailler en France, et nos leçons.",
+   "counts": {
+    "objectives": 27,
+    "taught": 27,
+    "near": 0,
+    "open": 0,
+    "lessons": 39,
+    "parts": 6,
+    "partsTaught": 6
+   },
+   "groups": [
+    {
+     "title": "Programme d’histoire-géographie pour le cycle 2 — CE2",
+     "items": [
+      {
+       "code": "",
+       "title": "Thème 1 : La vie des femmes et des hommes au Paléolithique et au Néolithique (environ 3 millions d'années à 3000 av. J.-C.) (première période)",
+       "key": "part-hg-ce2-h1",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "paleolithique-neolithique-prehistoire-ce2",
+         "unitTitle": "La Préhistoire : Paléolithique et Néolithique",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Chasseurs-cueilleurs et nomades au Paléolithique"
+          },
+          {
+           "n": 3,
+           "title": "Le feu et les outils de pierre"
+          },
+          {
+           "n": 4,
+           "title": "Lascaux et Chauvet : lire une peinture de grotte"
+          },
+          {
+           "n": 5,
+           "title": "Les premiers paysans du Néolithique"
+          },
+          {
+           "n": 6,
+           "title": "Paléolithique ou Néolithique ? Je compare"
+          },
+          {
+           "n": 7,
+           "title": "Ötzi, l’homme des glaces : une enquête"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 2 : Vivre à Rome et en Gaule romaine du Ier siècle avant J.-C. au IIe siècle après J.-C. (deuxième et troisième périodes)",
+       "key": "part-hg-ce2-h2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "rome-antique-monuments-vie-quotidienne-ce2",
+         "unitTitle": "Vivre à Rome",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La carte de l’Empire romain : une mer au milieu"
+          },
+          {
+           "n": 2,
+           "title": "Vivre à Rome : se loger, se nourrir, se déplacer, se divertir"
+          },
+          {
+           "n": 3,
+           "title": "Forum, thermes, aqueduc : à quoi ça sert ?"
+          },
+          {
+           "n": 4,
+           "title": "À Rome, une société inégale"
+          }
+         ]
+        },
+        {
+         "unit": "gaule-romaine-alesia-gallo-romain-ce2",
+         "unitTitle": "La Gaule romaine",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Alésia, 52 av. J.-C. : de César à Auguste"
+          },
+          {
+           "n": 2,
+           "title": "Une ville et une villa de la Gaule romaine"
+          },
+          {
+           "n": 3,
+           "title": "Gaulois, romain ou les deux ?"
+          },
+          {
+           "n": 4,
+           "title": "Ma fiche de visite : regarder comme une historienne, un historien"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 3 : La construction du royaume de France (Xe – XVe siècles) (quatrième et cinquième périodes)",
+       "key": "part-hg-ce2-h3",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "hugues-capet-capetiens-sacre-royaume-ce2",
+         "unitTitle": "Le royaume de France : les Capétiens",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "987 : Hugues Capet devient roi"
+          },
+          {
+           "n": 2,
+           "title": "Le sacre à Reims : devenir roi devant tous"
+          },
+          {
+           "n": 3,
+           "title": "Le domaine royal grandit : trois cartes"
+          },
+          {
+           "n": 4,
+           "title": "Philippe Auguste, roi bâtisseur"
+          },
+          {
+           "n": 5,
+           "title": "Aliénor d’Aquitaine et Blanche de Castille"
+          }
+         ]
+        },
+        {
+         "unit": "pouvoir-roi-guerre-de-cent-ans-valois-ce2",
+         "unitTitle": "Le roi affirme son autorité : Capétiens et Valois",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Impôts, monnaie, justice, armée : comment le roi se fait obéir"
+          },
+          {
+           "n": 2,
+           "title": "La guerre de Cent Ans, 1337-1453"
+          },
+          {
+           "n": 3,
+           "title": "Jeanne d’Arc et Charles VII"
+          },
+          {
+           "n": 4,
+           "title": "Capétiens et Valois sur la frise"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 1 : L’inégale répartition de la population en France (une période)",
+       "key": "part-hg-ce2-g1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "population-france-villes-fleuves-montagnes-ce2",
+         "unitTitle": "Où l’on vit en France",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les montagnes de France"
+          },
+          {
+           "n": 2,
+           "title": "Les grands fleuves de France : de la source à la mer"
+          },
+          {
+           "n": 3,
+           "title": "Les cinq plus grandes agglomérations"
+          },
+          {
+           "n": 4,
+           "title": "La France d’outre-mer : dans trois océans"
+          },
+          {
+           "n": 5,
+           "title": "Beaucoup ou peu d’habitants ? Lire une carte de la population"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 2 : Se loger en France (deux périodes)",
+       "key": "part-hg-ce2-g2",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "se-loger-centre-ville-lotissement-village-ce2",
+         "unitTitle": "Se loger en France",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le centre-ville historique"
+          },
+          {
+           "n": 2,
+           "title": "Le grand ensemble et le quartier récent"
+          },
+          {
+           "n": 3,
+           "title": "Le lotissement pavillonnaire"
+          },
+          {
+           "n": 4,
+           "title": "Le village, sa place et ses champs"
+          },
+          {
+           "n": 5,
+           "title": "Deux quartiers, deux paysages : comparer vraiment"
+          },
+          {
+           "n": 6,
+           "title": "Notre quartier sur le plan"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Thème 3 : Travailler en France (deux périodes)",
+       "key": "part-hg-ce2-g3",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "travailler-usine-champs-commerces-tourisme-ce2",
+         "unitTitle": "Travailler en France",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le paysage agricole : champs, vigne, élevage"
+          },
+          {
+           "n": 2,
+           "title": "Du blé au pain : trois métiers se suivent"
+          },
+          {
+           "n": 3,
+           "title": "Le paysage industriel : usines, port, entrepôts"
+          },
+          {
+           "n": 4,
+           "title": "La zone commerciale et le quartier d’affaires"
+          },
+          {
+           "n": 5,
+           "title": "La station touristique : quand les autres sont en vacances"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evar-ce2",
+   "slug": "evar-ce2",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’éducation à la vie affective et relationnelle, école maternelle et cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2025",
+   "officialDocument": "https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A",
+   "grade": "3",
+   "gradeLabel": "CE2",
+   "subject": "social",
+   "title": "EVAR au CE2 : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CE2 : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CE2 (programme 2025) : bien-être, accord et refus, secrets, égalité, aide, et nos leçons.",
+   "counts": {
+    "objectives": 13,
+    "taught": 13,
+    "near": 0,
+    "open": 0,
+    "lessons": 10,
+    "parts": 3,
+    "partsTaught": 3
+   },
+   "groups": [
+    {
+     "title": "Le corps, le consentement, les relations et l’égalité",
+     "items": [
+      {
+       "code": "",
+       "title": "Se connaître, vivre et grandir avec son corps",
+       "key": "part-se-connaitre-vivre-et-grandir-avec-son-corps",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "droits-enfant-consentement-aide-119-ce2",
+         "unitTitle": "Mes droits, mon corps, mon accord",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mes forces, mes appuis"
+          },
+          {
+           "n": 2,
+           "title": "Être en bonne santé : le corps, la tête, les autres"
+          },
+          {
+           "n": 7,
+           "title": "À qui demander de l’aide ? 119, 3018, 112"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Rencontrer les autres et construire des relations, s’y épanouir",
+       "key": "part-rencontrer-les-autres-et-construire-des-relations-s-y-epanouir",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "droits-enfant-consentement-aide-119-ce2",
+         "unitTitle": "Mes droits, mon corps, mon accord",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Chacune, chacun a sa place : changer la règle"
+          },
+          {
+           "n": 4,
+           "title": "Cible, auteur, témoin : agir contre le harcèlement"
+          },
+          {
+           "n": 5,
+           "title": "Oui, non, je ne sais pas : le consentement"
+          },
+          {
+           "n": 6,
+           "title": "Bon secret, mauvais secret"
+          },
+          {
+           "n": 7,
+           "title": "À qui demander de l’aide ? 119, 3018, 112"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Trouver sa place dans la société, y être libre et responsable",
+       "key": "part-trouver-sa-place-dans-la-societe-y-etre-libre-et-responsable",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "droits-enfant-consentement-aide-119-ce2",
+         "unitTitle": "Mes droits, mon corps, mon accord",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Chacune, chacun a sa place : changer la règle"
+          },
+          {
+           "n": 8,
+           "title": "La Convention des droits de l’enfant"
+          }
+         ]
+        },
+        {
+         "unit": "travailler-usine-champs-commerces-tourisme-ce2",
+         "unitTitle": "Travailler en France",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Tous les métiers, pour les femmes et les hommes"
+          }
+         ]
+        },
+        {
+         "unit": "bien-commun-associations-information-ce2",
+         "unitTitle": "Le bien commun : agir pour tout le monde",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "L’école pour toutes et tous"
           }
          ]
         }

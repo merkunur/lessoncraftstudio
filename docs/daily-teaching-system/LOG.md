@@ -3072,3 +3072,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - `fix-deck-heads.js`: 20,115 pages in memory needed 4 GB (a cut-out string keeps its whole page alive); titles that move between two pages: the old hash goes first.
 - Search identity: new baseline 12-23 (six intended changes: sv homepage and activities, one fr page).
 - A live check of a hub can read a stored copy for 10 minutes after a deploy; the server itself (127.0.0.1:3000) is the truth.
+
+## 2026-12-23 (3) — PARALLEL ROUND 17 (FRENCH: world years of CP, CE1, CE2)
+
+- Readers: 300 live in sv, fr, no, nl (unchanged).
+- French live with this release: 63 units (341 lessons) sciences and histoire-géographie-EMC, 6 year plans, 63 unit checks, 18 checks of the year (paper + screen), 234 substitute lessons, 11 checklist pages. French: 225 units / 1442 lessons, coverage 0 gaps, every owed curriculum line taught or near (0 open); left: 2 thinking lessons of GS, page texts, renewals (batch fr-last).
+- Dutch release verified: 5,175 + 2,946 checks on the live pages pass.
+- New goals of a batch that is not online yet: `stage-p/publish/dropgoals.js <copy> <READY.md>…` takes them out of a release copy (else every registry misses their rows).
+- `sub-plans/apply-texts.js` drops every text that stands only in the merged file: nl (3 pages) and fr (16 points) now have their text files; `--check` passes for all languages.

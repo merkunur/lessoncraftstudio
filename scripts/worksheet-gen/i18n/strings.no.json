@@ -7070,5 +7070,172 @@
   "G2-144": {
     "title": "Divali: Rama og Sita",
     "instruction": "Les fortellingen. Skriv 1 til 5. Hvem er det? Trekk strek."
+  },
+  "K-149": {
+    "title": "Plassen min og bildet mitt",
+    "instruction": "Hvert bilde har sin knagg. Trekk en strek.",
+    "printTitle": "Plassen min og bildet mitt"
+  },
+  "K-157": {
+    "title": "Hvor mange er vi i dag?",
+    "instruction": "Hvor mange barn er her? Fargelegg like mange figurer.",
+    "printTitle": "Hvor mange er vi i dag?"
+  },
+  "K-088": {
+    "title": "Tell høyt og beveg deg",
+    "instruction": "Tell høyt til bildene, og beveg deg samtidig."
+  },
+  "K-768": {
+    "title": "Hva er borte?",
+    "instruction": "Se godt etter. Hva er borte? Sett ring rundt."
+  },
+  "K-984": {
+    "title": "Høstbordet vårt",
+    "instruction": "Tell hvert slag. Fargelegg like mange ringer."
+  },
+  "K-796": {
+    "title": "Mat på gryta: oppskrift i bilder",
+    "instruction": "Følg oppskriften. Fargelegg en ring for alt som skal oppi.",
+    "printTitle": "Mat på gryta: oppskrift i bilder"
+  },
+  "K-994": {
+    "title": "Hva har brannfolkene med seg?",
+    "instruction": "Hva bruker brannfolkene når det brenner? Sett ring rundt tre ting.",
+    "printTitle": "Hva har brannfolkene med seg?"
+  },
+  "K-152": {
+    "title": "Hinderløypa vår",
+    "instruction": "Velg fire kort. Lim løypa di, og prøv den etterpå."
+  },
+  "K-154": {
+    "title": "Mønster med ting fra skogen",
+    "instruction": "Legg tingene på bildene. Hva kommer så? Fortsett.",
+    "printTitle": "Mønster med ting fra skogen"
+  },
+  "K-145": {
+    "title": "Sopp: se, og vis en voksen",
+    "instruction": "Hva gjør vi? Sett ring rundt ett bilde i hver rad.",
+    "printTitle": "Sopp: se, og vis en voksen"
+  },
+  "K-998": {
+    "title": "Naturbingo",
+    "instruction": "Hva finner du ute? Fargelegg ringen ved hver ting."
+  },
+  "K-885": {
+    "title": "Hvor er det plass til mest vann?",
+    "instruction": "Hva tror du? Sett ring rundt. Prøv etterpå med vann.",
+    "printTitle": "Hvor er det plass til mest vann?"
+  },
+  "K-151": {
+    "title": "Hvor blir det av skrellet?",
+    "instruction": "Hva skjer med skrellet? Klipp, og lim i rekkefølge.",
+    "printTitle": "Hvor blir det av skrellet?"
+  },
+  "K-153": {
+    "title": "Bygg som på bildet",
+    "instruction": "Se på bildet. Bygg likt med klossene dine."
+  },
+  "K-986": {
+    "title": "Ei rekke med lykter",
+    "instruction": "Si fargene høyt. Gjør hver rekke ferdig."
+  },
+  "K-997": {
+    "title": "Ser du meg i mørket?",
+    "instruction": "Hva skinner når lyset treffer det? Sett ring rundt tre ting."
+  },
+  "K-142": {
+    "title": "Dette har alle barn rett til",
+    "instruction": "Hva synes du er viktigst? Fargelegg hjertene.",
+    "printTitle": "Dette har alle barn rett til"
+  },
+  "K-988": {
+    "title": "Vi tenner lysene i advent",
+    "instruction": "Tell prikkene. Tegn like mange flammer.",
+    "printTitle": "Vi tenner lysene i advent"
+  },
+  "K-987": {
+    "title": "Vi baker, steg for steg",
+    "instruction": "Hva gjør vi først, og hva gjør vi så? Klipp og lim."
+  },
+  "K-155": {
+    "title": "En sang i bilder",
+    "instruction": "Hva kommer først i sangen? Lim i rekkefølge."
+  },
+  "K-143": {
+    "title": "Hvor mange lys er det i luciatoget?",
+    "instruction": "Tell lysene og stjernene. Fargelegg like mange ringer.",
+    "printTitle": "Hvor mange lys er det i luciatoget?"
+  },
+  "K-144": {
+    "title": "Pynten av juletreet",
+    "instruction": "Sett kryss over det som ligger i kassa. Hvor mange henger igjen?"
+  },
+  "K-989": {
+    "title": "To og to: votter og støvler",
+    "instruction": "Se på farge og mønster. Trekk en strek mellom de to i paret.",
+    "printTitle": "To og to: votter og støvler"
+  },
+  "K-991": {
+    "title": "Hva tar du på først?",
+    "instruction": "Hva tar du på først, og hva så? Klipp og lim."
+  },
+  "K-150": {
+    "title": "Hvem kom til fuglebrettet?",
+    "instruction": "Tell fuglene. Hvor er det flest? Sett ring rundt.",
+    "printTitle": "Hvem kom til fuglebrettet?"
+  },
+  "K-990": {
+    "title": "Hvem har gått her? Spor i snøen",
+    "instruction": "Se nøye på hvert spor. Trekk en strek til den som gikk her.",
+    "printTitle": "Hvem har gått her? Spor i snøen"
+  },
+  "K-156": {
+    "title": "Flagg vi feirer med",
+    "instruction": "Fargelegg flagget. Tegn så to flagg du liker."
+  },
+  "K-992": {
+    "title": "En maske med to like sider",
+    "instruction": "Tegn de samme formene på den andre siden.",
+    "printTitle": "En maske med to like sider"
+  },
+  "K-159": {
+    "title": "Alltid en voksen ved vannet",
+    "instruction": "Hvem er klar? Sett ring rundt ett bilde i hver rad.",
+    "printTitle": "Alltid en voksen ved vannet"
+  },
+  "K-158": {
+    "title": "Hvem flyr sørover, og hvem blir her?",
+    "instruction": "Hvilke fugler reiser, og hvilke blir her? Trekk en strek.",
+    "printTitle": "Hvem flyr sørover, og hvem blir her?"
+  },
+  "K-995": {
+    "title": "Egg med striper",
+    "instruction": "Fortsett stripene. Lag det siste egget selv."
+  },
+  "K-782": {
+    "title": "Skilt til hyllene våre",
+    "instruction": "Hva bor her? Tegn skiltet."
+  },
+  "K-770": {
+    "title": "Hva kan rundingen bli?",
+    "instruction": "Dette er to rundinger. Hva kan de bli? Tegn."
+  },
+  "K-996": {
+    "title": "Fra larve til sommerfugl",
+    "instruction": "Hvordan blir egget til en sommerfugl? Klipp og lim.",
+    "printTitle": "Fra larve til sommerfugl"
+  },
+  "K-692": {
+    "title": "Hva trenger frosken?",
+    "instruction": "Hva finnes der frosken bor? Sett ring rundt tre ting."
+  },
+  "K-147": {
+    "title": "En krans av blomster",
+    "instruction": "Følg kransen rundt med fingeren. Tegn det som mangler."
+  },
+  "K-146": {
+    "title": "Bålet: Vi står utenfor tauet",
+    "instruction": "Én ting ligger innenfor tauet. Sett ring rundt den.",
+    "printTitle": "Bålet: Vi står utenfor tauet"
   }
 }

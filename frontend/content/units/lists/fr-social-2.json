@@ -12,12 +12,15 @@
    "weeks": 3,
    "points": [
     {
-     "point": "2:polite-words",
-     "needs": "fr-social-35",
+     "point": "2:polite-requests",
      "id": "les-mots-de-la-civilite",
      "title": "Les mots de la civilité",
-     "kind": "needs",
-     "line": "EMC.CE1.2.1"
+     "kind": "made",
+     "line": "EMC.CE1.2.1",
+     "types": [
+      "G2-659"
+     ],
+     "planDays": 1
     },
     {
      "point": "2:class-agreement",
@@ -27,7 +30,8 @@
      "id": "la-charte-de-la-classe",
      "title": "La charte de la classe : nos droits, nos devoirs",
      "kind": "sibling",
-     "line": "EMC.CE1.2.1 EV.CE1.2.5"
+     "line": "EMC.CE1.2.1 EV.CE1.2.5",
+     "planDays": 2
     },
     {
      "point": "2:reading-feelings-clues",
@@ -37,23 +41,30 @@
      "id": "lire-les-emotions-des-autres",
      "title": "Lire les émotions des autres",
      "kind": "sibling",
-     "line": "EMC.CE1.1.1 EMC.CE1.1.2"
+     "line": "EMC.CE1.1.1 EMC.CE1.1.2",
+     "planDays": 2
     },
     {
      "point": "2:in-your-shoes",
-     "needs": "fr-social-36",
      "id": "a-ta-place",
      "title": "À ta place, je me sentirais…",
-     "kind": "needs",
-     "line": "EMC.CE1.1.2 EMC.CE1.1.3"
+     "kind": "made",
+     "line": "EMC.CE1.1.2 EMC.CE1.1.3",
+     "types": [
+      "G2-082"
+     ],
+     "planDays": 1
     },
     {
-     "point": "2:choose-and-say-why",
-     "needs": "fr-social-37",
+     "point": "3:benefits-and-costs",
      "id": "je-choisis-et-je-dis-pourquoi",
      "title": "Je choisis et je dis pourquoi",
-     "kind": "needs",
-     "line": "EMC.CE1.2.3"
+     "kind": "made",
+     "line": "EMC.CE1.2.3",
+     "types": [
+      "G3-790"
+     ],
+     "planDays": 1
     }
    ]
   },
@@ -68,12 +79,15 @@
    "weeks": 4,
    "points": [
     {
-     "point": "2:near-past-far-past",
-     "needs": "fr-social-38",
+     "point": "2:past-present-future",
      "id": "hier-autrefois-il-y-a-longtemps",
      "title": "Hier, autrefois, il y a très longtemps",
-     "kind": "needs",
-     "line": "HG.CE1.H1.1 HG.CE1.H1.2"
+     "kind": "made",
+     "line": "HG.CE1.H1.1 HG.CE1.H1.2",
+     "types": [
+      "G2-911"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:technology-then-now",
@@ -83,15 +97,19 @@
      "id": "telephone-transports-jeux",
      "title": "Téléphone, transports, jeux : du temps de mes arrière-grands-parents",
      "kind": "sibling",
-     "line": "HG.CE1.H1.1"
+     "line": "HG.CE1.H1.1",
+     "planDays": 2
     },
     {
-     "point": "2:year-decade-century-millennium",
-     "needs": "fr-social-39",
+     "point": "3:timeline-decades",
      "id": "annee-decennie-siecle-millenaire",
      "title": "Année, décennie, siècle, millénaire",
-     "kind": "needs",
-     "line": "HG.CE1.H1.2"
+     "kind": "made",
+     "line": "HG.CE1.H1.2 HG.CE1.H2.1",
+     "types": [
+      "G3-893"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:make-a-timeline",
@@ -101,7 +119,108 @@
      "id": "lire-une-frise",
      "title": "Lire et compléter une frise chronologique",
      "kind": "sibling",
-     "line": "HG.CE1.H1.3"
+     "line": "HG.CE1.H1.3",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "fr2-soc-egaux-et-amis",
+   "slug": "egalite-amitie-stereotypes-harcelement-ce1",
+   "title": "Différents, égaux, amis",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "EMC CE1 : amitié, égalité, stéréotypes | Séquence",
+   "metaDescription": "Vie affective et relationnelle CE1 : {L} leçons en {W} semaines pour connaître ses qualités, protéger son intimité, vivre l'amitié et repérer un stéréotype.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "id": "une-belle-amitie",
+     "title": "Ce qui fait une belle amitié",
+     "kind": "sibling",
+     "line": "EV.CE1.2.2 EV.CE1.2.3",
+     "planDays": 1
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "id": "moquerie-ou-harcelement",
+     "title": "Moquerie ou harcèlement ? En parler, ce n'est pas rapporter",
+     "kind": "sibling",
+     "line": "EMC.CE1.1.4 EV.CE1.3.4",
+     "planDays": 2
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "id": "tous-egaux",
+     "title": "Différents et égaux : que faire devant une injustice ?",
+     "kind": "sibling",
+     "line": "EMC.CE1.1.4 EMC.CE1.1.5 EV.CE1.3.3",
+     "planDays": 2
+    },
+    {
+     "point": "1:everyone-can",
+     "id": "des-jouets-pour-tout-le-monde",
+     "title": "Des jouets pour tout le monde : repérer un stéréotype",
+     "kind": "made",
+     "line": "EV.CE1.3.1 EV.CE1.3.2 EV.CE1.3.3",
+     "types": [
+      "G1-021"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:every-body-is-unique",
+     "id": "chaque-corps-est-unique",
+     "title": "Chaque corps est unique et change en grandissant",
+     "kind": "made",
+     "line": "EV.CE1.1.1 EV.CE1.1.2 EV.CE1.1.3",
+     "types": [
+      "G2-097"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "1:my-privacy",
+     "id": "mon-espace-a-moi",
+     "title": "Mon espace à moi : protéger son intimité",
+     "kind": "made",
+     "line": "EV.CE1.1.4",
+     "types": [
+      "G2-098"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:friendship-love-affection",
+     "id": "amitie-amour-affection",
+     "title": "Amitié, amour, affection",
+     "kind": "made",
+     "line": "EV.CE1.2.1 EV.CE1.2.4",
+     "types": [
+      "G2-100"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:my-coat-of-arms",
+     "id": "mon-blason",
+     "title": "Mon blason : mes qualités, mes goûts, mes projets",
+     "kind": "made",
+     "line": "EV.CE1.1.5",
+     "types": [
+      "G2-099"
+     ],
+     "planDays": 1
     }
    ]
   },
@@ -116,44 +235,148 @@
    "weeks": 3,
    "points": [
     {
-     "point": "2:symbols-of-the-republic",
-     "needs": "fr-social-40",
+     "point": "1:flag-and-national-symbols",
      "id": "marianne-drapeau-devise-14-juillet",
      "title": "Marianne, le drapeau, la devise, l'hymne, le 14 juillet",
-     "kind": "needs",
-     "line": "EMC.CE1.3.1"
-    },
-    {
-     "point": "2:liberty-equality-fraternity",
-     "needs": "fr-social-41",
-     "id": "liberte-egalite-fraternite",
-     "title": "Liberté, Égalité, Fraternité : trois mots, des exemples",
-     "kind": "needs",
-     "line": "EMC.CE1.3.3 EMC.CE1.1.5"
-    },
-    {
-     "point": "2:sing-la-marseillaise",
-     "needs": "fr-social-42",
-     "id": "le-premier-couplet",
-     "title": "La Marseillaise : le premier couplet et le refrain",
-     "kind": "needs",
-     "line": "EMC.CE1.3.2"
+     "kind": "made",
+     "line": "EMC.CE1.3.1",
+     "types": [
+      "G2-083"
+     ],
+     "planDays": 1
     },
     {
      "point": "2:freedom-of-conscience",
-     "needs": "fr-social-43",
      "id": "croire-ou-ne-pas-croire",
      "title": "Croire, ne pas croire : la laïcité à l'école",
-     "kind": "needs",
-     "line": "EMC.CE1.3.4"
+     "kind": "made",
+     "line": "EMC.CE1.3.4",
+     "types": [
+      "G2-086"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:liberty-equality-fraternity",
+     "id": "liberte-egalite-fraternite",
+     "title": "Liberté, Égalité, Fraternité : trois mots, des exemples",
+     "kind": "made",
+     "line": "EMC.CE1.3.3 EMC.CE1.1.5",
+     "types": [
+      "G2-084"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:la-marseillaise",
+     "id": "le-premier-couplet",
+     "title": "La Marseillaise : le premier couplet et le refrain",
+     "kind": "made",
+     "line": "EMC.CE1.3.2",
+     "types": [
+      "G2-085"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:french-language-of-the-republic",
-     "needs": "fr-social-44",
      "id": "le-francais-langue-de-la-republique",
      "title": "Le français, langue de la République",
-     "kind": "needs",
-     "line": "EMC.CE1.3.5"
+     "kind": "made",
+     "line": "EMC.CE1.3.5",
+     "types": [
+      "G2-087"
+     ],
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "fr2-soc-traces-du-passe",
+   "slug": "traces-passe-archeologue-fossiles-monuments-ce1",
+   "title": "Les traces du passé : une enquête",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Les traces du passé CE1 : l'archéologue | Séquence",
+   "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour trier les traces du passé, fouiller comme un archéologue et faire parler une photo, un château, un nom de rue.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:primary-secondary",
+     "id": "objet-ecrit-image-monument",
+     "title": "Objet, écrit, image, monument, témoignage : quelle trace ?",
+     "kind": "made",
+     "line": "HG.CE1.H3.1 HG.CE1.H3.4",
+     "types": [
+      "G3-735"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "id": "une-vieille-photo-de-classe",
+     "title": "Une vieille photo de classe",
+     "kind": "sibling",
+     "line": "HG.CE1.H3.2 HG.CE1.H3.4",
+     "planDays": 1
+    },
+    {
+     "point": "2:dig-layer-by-layer",
+     "id": "la-fouille",
+     "title": "La fouille : plus c'est profond, plus c'est ancien",
+     "kind": "made",
+     "line": "HG.CE1.H3.1 HG.CE1.H3.2",
+     "types": [
+      "G2-092"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:museum-and-archive",
+     "id": "archeologue-historienne-archiviste",
+     "title": "Archéologue, historienne, archiviste : qui fait quoi ?",
+     "kind": "made",
+     "line": "HG.CE1.H3.3",
+     "types": [
+      "G3-417"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "3:fossils",
+     "types": [
+      "G3-600"
+     ],
+     "id": "les-fossiles",
+     "title": "Les fossiles racontent",
+     "kind": "sibling",
+     "line": "HG.CE1.H3.4",
+     "planDays": 1
+    },
+    {
+     "point": "2:famous-buildings",
+     "types": [
+      "G2-901"
+     ],
+     "id": "chateau-rempart-moulin",
+     "title": "Château fort, rempart, moulin : à quoi servaient-ils ?",
+     "kind": "sibling",
+     "line": "HG.CE1.H3.4",
+     "planDays": 1
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "id": "ce-que-ma-commune-raconte",
+     "title": "Monument aux morts, plaque, nom de rue : ce que ma commune raconte",
+     "kind": "sibling",
+     "line": "HG.CE1.H3.4 EMC.CE1.3.1",
+     "planDays": 2
     }
    ]
   },
@@ -165,42 +388,54 @@
    "subject": "social",
    "metaTitle": "Les périodes de l'histoire CE1 : la frise | Séquence",
    "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour ranger les cinq grandes périodes et rencontrer des figures de la Préhistoire, de l'Antiquité et du Moyen Âge.",
-   "weeks": 4,
+   "weeks": 3,
    "points": [
     {
      "point": "2:five-periods-of-history",
-     "needs": "fr-social-45",
      "id": "les-cinq-periodes",
      "title": "Les cinq grandes périodes sur la frise",
-     "kind": "needs",
-     "line": "HG.CE1.H2.1 HG.CE1.H2.4"
+     "kind": "made",
+     "line": "HG.CE1.H2.4 HG.CE1.H2.1",
+     "types": [
+      "G2-088"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:figures-of-history",
-     "needs": "fr-social-46",
      "unit": "Préhistoire",
      "id": "la-prehistoire-les-artistes-des-grottes",
      "title": "La Préhistoire : Lucy et les artistes des grottes",
-     "kind": "needs",
-     "line": "HG.CE1.H2.2 HG.CE1.H2.3"
+     "kind": "made",
+     "line": "HG.CE1.H2.2 HG.CE1.H2.3",
+     "types": [
+      "G2-089"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:figures-of-history",
-     "needs": "fr-social-46",
      "unit": "Antiquité",
      "id": "l-antiquite-cleopatre-vercingetorix",
      "title": "L'Antiquité : Cléopâtre et Vercingétorix",
-     "kind": "needs",
-     "line": "HG.CE1.H2.2 HG.CE1.H2.3"
+     "kind": "made",
+     "line": "HG.CE1.H2.2 HG.CE1.H2.3",
+     "types": [
+      "G2-089"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:figures-of-history",
-     "needs": "fr-social-46",
      "unit": "Moyen Âge",
      "id": "le-moyen-age-charlemagne-jeanne-d-arc",
      "title": "Le Moyen Âge : Charlemagne et Jeanne d'Arc",
-     "kind": "needs",
-     "line": "HG.CE1.H2.2 HG.CE1.H2.3"
+     "kind": "made",
+     "line": "HG.CE1.H2.2 HG.CE1.H2.3",
+     "types": [
+      "G2-089"
+     ],
+     "planDays": 2
     }
    ]
   },
@@ -216,351 +451,49 @@
    "points": [
     {
      "point": "2:figures-of-history",
-     "needs": "fr-social-46",
      "unit": "Temps modernes",
      "id": "les-temps-modernes-leonard-louis-xiv",
      "title": "Les Temps modernes : Léonard de Vinci et Louis XIV",
-     "kind": "needs",
-     "line": "HG.CE1.H2.2 HG.CE1.H2.3"
+     "kind": "made",
+     "line": "HG.CE1.H2.2 HG.CE1.H2.3",
+     "types": [
+      "G2-089"
+     ],
+     "planDays": 2
     },
     {
      "point": "2:figures-of-history",
-     "needs": "fr-social-46",
      "unit": "Époque contemporaine",
      "id": "l-epoque-contemporaine-marie-curie",
      "title": "L'époque contemporaine : Louis Pasteur et Marie Curie",
-     "kind": "needs",
-     "line": "HG.CE1.H2.2 HG.CE1.H2.3"
+     "kind": "made",
+     "line": "HG.CE1.H2.2 HG.CE1.H2.3",
+     "types": [
+      "G2-089"
+     ],
+     "planDays": 2
     },
     {
-     "point": "2:who-lived-when",
-     "needs": "fr-social-47",
+     "point": "3:double-timeline",
      "id": "qui-a-vecu-quand",
      "title": "Qui a vécu quand ? Les figures sur la frise",
-     "kind": "needs",
-     "line": "HG.CE1.H2.3 HG.CE1.H2.1"
+     "kind": "made",
+     "line": "HG.CE1.H2.3 HG.CE1.H2.1",
+     "types": [
+      "G3-860"
+     ],
+     "planDays": 1
     },
     {
-     "point": "2:inventions-on-the-frieze",
-     "needs": "fr-social-48",
+     "point": "3:inventions",
      "id": "l-ecriture-l-imprimerie-le-train",
      "title": "L'écriture, l'imprimerie, le train : avant ou après ?",
-     "kind": "needs",
-     "line": "HG.CE1.H2.1 HG.CE1.H1.3"
-    }
-   ]
-  },
-  {
-   "id": "fr2-soc-ville-et-campagne",
-   "slug": "ville-campagne-paysage-planisphere-ce1",
-   "title": "Villes et campagnes du monde",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Ville et campagne CE1 : lire un paysage | Séquence",
-   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour distinguer ville et village, décrire un paysage par plans et situer les grandes villes du monde.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:city-suburb-town",
+     "kind": "made",
+     "line": "HG.CE1.H1.3 HG.CE1.H2.1",
      "types": [
-      "G2-679"
+      "G3-736"
      ],
-     "id": "ville-ou-village",
-     "title": "Ville ou village ?",
-     "kind": "sibling",
-     "line": "HG.CE1.G1.6 HG.CE1.G1.3"
-    },
-    {
-     "point": "2:read-a-landscape",
-     "needs": "fr-social-49",
-     "id": "premier-plan-arriere-plan",
-     "title": "Lire un paysage : premier plan, arrière-plan",
-     "kind": "needs",
-     "line": "HG.CE1.G2.9 HG.CE1.G1.3"
-    },
-    {
-     "point": "2:where-the-world-lives",
-     "needs": "fr-social-50",
-     "id": "les-grands-foyers-de-peuplement",
-     "title": "Les grands foyers de peuplement",
-     "kind": "needs",
-     "line": "HG.CE1.G1.1 HG.CE1.G1.4"
-    },
-    {
-     "point": "2:big-cities-of-the-world",
-     "needs": "fr-social-51",
-     "id": "une-grande-ville-par-continent",
-     "title": "Une grande ville par continent",
-     "kind": "needs",
-     "line": "HG.CE1.G1.2 HG.CE1.G1.5"
-    },
-    {
-     "point": "2:cardinal-directions",
-     "types": [
-      "G2-371"
-     ],
-     "id": "avec-la-rose-des-vents",
-     "title": "Se repérer sur une carte avec la rose des vents",
-     "kind": "existing",
-     "line": "HG.CE1.G1.4"
-    }
-   ]
-  },
-  {
-   "id": "fr2-soc-traces-du-passe",
-   "slug": "traces-passe-archeologue-fossiles-monuments-ce1",
-   "title": "Les traces du passé : une enquête",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Les traces du passé CE1 : l'archéologue | Séquence",
-   "metaDescription": "Histoire CE1 : {L} leçons en {W} semaines pour trier les traces du passé, fouiller comme un archéologue et faire parler une photo, un château, un nom de rue.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:kinds-of-traces",
-     "needs": "fr-social-52",
-     "id": "objet-ecrit-image-monument",
-     "title": "Objet, écrit, image, monument, témoignage : quelle trace ?",
-     "kind": "needs",
-     "line": "HG.CE1.H3.1 HG.CE1.H3.4"
-    },
-    {
-     "point": "2:who-studies-the-past",
-     "needs": "fr-social-53",
-     "id": "archeologue-historienne-archiviste",
-     "title": "Archéologue, historienne, archiviste : qui fait quoi ?",
-     "kind": "needs",
-     "line": "HG.CE1.H3.3"
-    },
-    {
-     "point": "2:dig-layer-by-layer",
-     "needs": "fr-social-54",
-     "id": "la-fouille",
-     "title": "La fouille : plus c'est profond, plus c'est ancien",
-     "kind": "needs",
-     "line": "HG.CE1.H3.2 HG.CE1.H3.1"
-    },
-    {
-     "point": "3:fossils",
-     "types": [
-      "G3-600"
-     ],
-     "id": "les-fossiles",
-     "title": "Les fossiles racontent",
-     "kind": "sibling",
-     "line": "HG.CE1.H3.4"
-    },
-    {
-     "point": "2:old-photo-questions",
-     "types": [
-      "G2-625"
-     ],
-     "id": "une-vieille-photo-de-classe",
-     "title": "Une vieille photo de classe",
-     "kind": "sibling",
-     "line": "HG.CE1.H3.2 HG.CE1.H3.4"
-    },
-    {
-     "point": "2:famous-buildings",
-     "types": [
-      "G2-901"
-     ],
-     "id": "chateau-rempart-moulin",
-     "title": "Château fort, rempart, moulin : à quoi servaient-ils ?",
-     "kind": "sibling",
-     "line": "HG.CE1.H3.4"
-    },
-    {
-     "point": "3:what-our-place-remembers",
-     "types": [
-      "G3-201"
-     ],
-     "id": "ce-que-ma-commune-raconte",
-     "title": "Monument aux morts, plaque, nom de rue : ce que ma commune raconte",
-     "kind": "sibling",
-     "line": "HG.CE1.H3.4 EMC.CE1.3.1"
-    }
-   ]
-  },
-  {
-   "id": "fr2-soc-climats-et-vegetation",
-   "slug": "zones-climatiques-foret-savane-desert-ce1",
-   "title": "Zones chaudes, tempérées et froides",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Zones climatiques CE1 : climat, végétation | Séquence",
-   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour distinguer météo et climat, colorier les trois zones, y placer la France et comparer les végétations.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:weather-or-climate",
-     "needs": "fr-social-55",
-     "id": "meteo-ou-climat",
-     "title": "Météo ou climat ?",
-     "kind": "needs",
-     "line": "HG.CE1.G2.1"
-    },
-    {
-     "point": "2:three-climate-zones",
-     "needs": "fr-social-56",
-     "id": "les-trois-zones",
-     "title": "Tropicale, tempérée, froide : les trois zones",
-     "kind": "needs",
-     "line": "HG.CE1.G2.1 HG.CE1.G2.6 HG.CE1.G2.7"
-    },
-    {
-     "point": "2:france-in-three-zones",
-     "needs": "fr-social-57",
-     "id": "la-france-sous-trois-climats",
-     "title": "La France sous trois climats",
-     "kind": "needs",
-     "line": "HG.CE1.G2.6 HG.CE1.G2.7"
-    },
-    {
-     "point": "2:forest-savanna-meadow-desert",
-     "needs": "fr-social-58",
-     "id": "foret-prairie-savane-desert",
-     "title": "Forêt, prairie, savane, désert",
-     "kind": "needs",
-     "line": "HG.CE1.G2.2 HG.CE1.G2.8 HG.CE1.G2.6"
-    },
-    {
-     "point": "2:places-and-ways-of-life",
-     "types": [
-      "G2-777"
-     ],
-     "id": "vivre-dans-des-milieux-differents",
-     "title": "Vivre dans des milieux différents",
-     "kind": "sibling",
-     "line": "HG.CE1.G2.5"
-    }
-   ]
-  },
-  {
-   "id": "fr2-soc-reliefs-et-fleuves",
-   "slug": "montagne-plaine-plateau-fleuve-ce1",
-   "title": "Montagnes, plaines, fleuves et déserts",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Montagne, plaine, plateau, vallée au CE1 | Séquence",
-   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour nommer les reliefs, les modeler, distinguer fleuve et rivière et placer montagnes et déserts du monde.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:mountain-plain-plateau-valley",
-     "needs": "fr-social-59",
-     "id": "montagne-plaine-plateau-vallee",
-     "title": "Montagne, plaine, plateau, vallée",
-     "kind": "needs",
-     "line": "HG.CE1.G2.3 HG.CE1.G2.6"
-    },
-    {
-     "point": "2:landform-model",
-     "types": [
-      "G2-588"
-     ],
-     "id": "la-maquette-du-paysage",
-     "title": "La maquette du paysage",
-     "kind": "sibling",
-     "line": "HG.CE1.G2.3 HG.CE1.G2.9"
-    },
-    {
-     "point": "2:river-or-tributary",
-     "needs": "fr-social-60",
-     "id": "fleuve-ou-riviere",
-     "title": "Fleuve ou rivière ? De la source à la mer",
-     "kind": "needs",
-     "line": "HG.CE1.G2.4"
-    },
-    {
-     "point": "2:mountains-rivers-deserts-of-the-world",
-     "needs": "fr-social-61",
-     "id": "les-alpes-le-nil-le-sahara",
-     "title": "Les Alpes, le Nil, le Sahara sur le planisphère",
-     "kind": "needs",
-     "line": "HG.CE1.G2.7"
-    }
-   ]
-  },
-  {
-   "id": "fr2-soc-egaux-et-amis",
-   "slug": "egalite-amitie-stereotypes-harcelement-ce1",
-   "title": "Différents, égaux, amis",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "EMC CE1 : amitié, égalité, stéréotypes | Séquence",
-   "metaDescription": "Vie affective et relationnelle CE1 : {L} leçons en {W} semaines pour connaître ses qualités, protéger son intimité, vivre l'amitié et repérer un stéréotype.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "2:every-body-is-unique",
-     "needs": "fr-social-62",
-     "id": "chaque-corps-est-unique",
-     "title": "Chaque corps est unique et change en grandissant",
-     "kind": "needs",
-     "line": "EV.CE1.1.1 EV.CE1.1.2 EV.CE1.1.3"
-    },
-    {
-     "point": "2:a-place-of-my-own",
-     "needs": "fr-social-63",
-     "id": "mon-espace-a-moi",
-     "title": "Mon espace à moi : protéger son intimité",
-     "kind": "needs",
-     "line": "EV.CE1.1.4"
-    },
-    {
-     "point": "2:my-coat-of-arms",
-     "needs": "fr-social-64",
-     "id": "mon-blason",
-     "title": "Mon blason : mes qualités, mes goûts, mes projets",
-     "kind": "needs",
-     "line": "EV.CE1.1.5"
-    },
-    {
-     "point": "2:friendship-love-affection",
-     "needs": "fr-social-65",
-     "id": "amitie-amour-affection",
-     "title": "Amitié, amour, affection",
-     "kind": "needs",
-     "line": "EV.CE1.2.1 EV.CE1.2.4"
-    },
-    {
-     "point": "2:good-friends-fix-a-friendship",
-     "types": [
-      "G2-810"
-     ],
-     "id": "une-belle-amitie",
-     "title": "Ce qui fait une belle amitié",
-     "kind": "sibling",
-     "line": "EV.CE1.2.2 EV.CE1.2.3"
-    },
-    {
-     "point": "2:equal-worth",
-     "types": [
-      "G2-748"
-     ],
-     "id": "tous-egaux",
-     "title": "Différents et égaux : que faire devant une injustice ?",
-     "kind": "sibling",
-     "line": "EMC.CE1.1.4 EMC.CE1.1.5 EV.CE1.3.4"
-    },
-    {
-     "point": "2:spot-a-stereotype",
-     "needs": "fr-social-66",
-     "id": "des-jouets-pour-tout-le-monde",
-     "title": "Des jouets pour tout le monde : repérer un stéréotype",
-     "kind": "needs",
-     "line": "EV.CE1.3.1 EV.CE1.3.2 EV.CE1.3.3"
-    },
-    {
-     "point": "2:reporting-or-tattling",
-     "types": [
-      "G2-817"
-     ],
-     "id": "moquerie-ou-harcelement",
-     "title": "Moquerie ou harcèlement ? En parler, ce n'est pas rapporter",
-     "kind": "sibling",
-     "line": "EMC.CE1.1.4 EV.CE1.3.4"
+     "planDays": 2
     }
    ]
   },
@@ -582,7 +515,8 @@
      "id": "les-pieges-de-la-maison",
      "title": "Les pièges de la maison et de l'école",
      "kind": "sibling",
-     "line": "EMC.CE1.2.2"
+     "line": "EMC.CE1.2.2",
+     "planDays": 1
     },
     {
      "point": "2:emergency-call",
@@ -592,7 +526,8 @@
      "id": "donner-l-alerte",
      "title": "15, 17, 18, 112, 114 : donner l'alerte",
      "kind": "sibling",
-     "line": "EMC.CE1.2.2"
+     "line": "EMC.CE1.2.2",
+     "planDays": 2
     },
     {
      "point": "2:road-signs",
@@ -603,7 +538,8 @@
      "id": "quel-panneau-convient",
      "title": "Quel panneau convient ?",
      "kind": "existing",
-     "line": "EMC.CE1.2.2"
+     "line": "EMC.CE1.2.2",
+     "planDays": 2
     },
     {
      "point": "2:safe-by-bus",
@@ -613,7 +549,8 @@
      "id": "en-car-en-securite",
      "title": "En car et en bus, en sécurité",
      "kind": "sibling",
-     "line": "EMC.CE1.2.2"
+     "line": "EMC.CE1.2.2",
+     "planDays": 1
     },
     {
      "point": "2:strangers-and-unsafe-situations",
@@ -623,7 +560,8 @@
      "id": "une-situation-bizarre",
      "title": "Une situation me met mal à l'aise : que faire ?",
      "kind": "sibling",
-     "line": "EMC.CE1.2.2"
+     "line": "EMC.CE1.2.2",
+     "planDays": 1
     },
     {
      "point": "2:ad-detective",
@@ -633,7 +571,198 @@
      "id": "le-detective-de-la-publicite",
      "title": "Le détective de la publicité",
      "kind": "sibling",
-     "line": "EV.CE1.3.5"
+     "line": "EV.CE1.3.5",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "fr2-soc-ville-et-campagne",
+   "slug": "ville-campagne-paysage-planisphere-ce1",
+   "title": "Villes et campagnes du monde",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Ville et campagne CE1 : lire un paysage | Séquence",
+   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour distinguer ville et village, décrire un paysage par plans et situer les grandes villes du monde.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:city-suburb-town",
+     "types": [
+      "G2-679"
+     ],
+     "id": "ville-ou-village",
+     "title": "Ville ou village ?",
+     "kind": "sibling",
+     "line": "HG.CE1.G1.6 HG.CE1.G1.3",
+     "planDays": 2
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "id": "premier-plan-arriere-plan",
+     "title": "Lire un paysage : premier plan, arrière-plan",
+     "kind": "made",
+     "line": "HG.CE1.G2.9 HG.CE1.G1.3",
+     "types": [
+      "G2-753"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-371"
+     ],
+     "id": "avec-la-rose-des-vents",
+     "title": "Se repérer sur une carte avec la rose des vents",
+     "kind": "existing",
+     "line": "",
+     "planDays": 1
+    },
+    {
+     "point": "3:where-people-live",
+     "id": "les-grands-foyers-de-peuplement",
+     "title": "Les grands foyers de peuplement",
+     "kind": "made",
+     "line": "HG.CE1.G1.1 HG.CE1.G1.4",
+     "types": [
+      "G2-090"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:big-cities-of-the-world",
+     "id": "une-grande-ville-par-continent",
+     "title": "Une grande ville par continent",
+     "kind": "made",
+     "line": "HG.CE1.G1.2 HG.CE1.G1.5",
+     "types": [
+      "G2-091"
+     ],
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "fr2-soc-climats-et-vegetation",
+   "slug": "zones-climatiques-foret-savane-desert-ce1",
+   "title": "Zones chaudes, tempérées et froides",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Zones climatiques CE1 : climat, végétation | Séquence",
+   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour distinguer météo et climat, colorier les trois zones, y placer la France et comparer les végétations.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:weather-or-climate",
+     "id": "meteo-ou-climat",
+     "title": "Météo ou climat ?",
+     "kind": "made",
+     "line": "",
+     "types": [
+      "G2-093"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "id": "les-trois-zones",
+     "title": "Tropicale, tempérée, froide : les trois zones",
+     "kind": "made",
+     "line": "HG.CE1.G2.1 HG.CE1.G2.6 HG.CE1.G2.7",
+     "types": [
+      "G3-865"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:france-in-three-zones",
+     "id": "la-france-sous-trois-climats",
+     "title": "La France sous trois climats",
+     "kind": "made",
+     "line": "HG.CE1.G2.6 HG.CE1.G2.7",
+     "types": [
+      "G2-094"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:forest-savanna-meadow-desert",
+     "id": "foret-prairie-savane-desert",
+     "title": "Forêt, prairie, savane, désert",
+     "kind": "made",
+     "line": "HG.CE1.G2.2 HG.CE1.G2.8",
+     "types": [
+      "G2-095"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "id": "vivre-dans-des-milieux-differents",
+     "title": "Vivre dans des milieux différents",
+     "kind": "sibling",
+     "line": "HG.CE1.G2.5",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "fr2-soc-reliefs-et-fleuves",
+   "slug": "montagne-plaine-plateau-fleuve-ce1",
+   "title": "Montagnes, plaines, fleuves et déserts",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Montagne, plaine, plateau, vallée au CE1 | Séquence",
+   "metaDescription": "Géographie CE1 : {L} leçons en {W} semaines pour nommer les reliefs, les modeler, distinguer fleuve et rivière et placer montagnes et déserts du monde.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:landforms-water-weather",
+     "id": "montagne-plaine-plateau-vallee",
+     "title": "Montagne, plaine, plateau, vallée",
+     "kind": "made",
+     "line": "HG.CE1.G2.3 HG.CE1.G2.6",
+     "types": [
+      "G1-854"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "id": "la-maquette-du-paysage",
+     "title": "La maquette du paysage",
+     "kind": "sibling",
+     "line": "HG.CE1.G2.3 HG.CE1.G2.9",
+     "planDays": 2
+    },
+    {
+     "point": "2:river-or-tributary",
+     "id": "fleuve-ou-riviere",
+     "title": "Fleuve ou rivière ? De la source à la mer",
+     "kind": "made",
+     "line": "HG.CE1.G2.4",
+     "types": [
+      "G2-096"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:continents-oceans",
+     "id": "les-alpes-le-nil-le-sahara",
+     "title": "Les Alpes, le Nil, le Sahara sur le planisphère",
+     "kind": "made",
+     "line": "HG.CE1.G2.7",
+     "types": [
+      "G3-730"
+     ],
+     "planDays": 2
     }
    ]
   }
@@ -642,15 +771,15 @@
   "2": [
    "fr2-soc-respecter-les-autres",
    "fr2-soc-passe-proche-passe-lointain",
+   "fr2-soc-egaux-et-amis",
    "fr2-soc-symboles-de-la-republique",
+   "fr2-soc-traces-du-passe",
    "fr2-soc-grandes-periodes-1",
    "fr2-soc-grandes-periodes-2",
+   "fr2-soc-reperer-le-danger",
    "fr2-soc-ville-et-campagne",
-   "fr2-soc-traces-du-passe",
    "fr2-soc-climats-et-vegetation",
-   "fr2-soc-reliefs-et-fleuves",
-   "fr2-soc-egaux-et-amis",
-   "fr2-soc-reperer-le-danger"
+   "fr2-soc-reliefs-et-fleuves"
   ]
  }
 }

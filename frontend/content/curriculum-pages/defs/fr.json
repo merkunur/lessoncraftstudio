@@ -420,6 +420,138 @@
    "metaDescription": "Les attendus de CP en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
   },
   {
+   "id": "sciences-cp",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-sciences-technologie-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Les objets techniques",
+   "subject": "science",
+   "grades": [
+    "1"
+   ],
+   "gradeLabel": "CP",
+   "slug": "attendus-sciences-cp",
+   "title": "Attendus de CP en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CP en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CP en sciences et technologie (programme 2026, en vigueur au CP) : température, eau, vivant, corps, aliments, objets, et nos leçons."
+  },
+  {
+   "id": "histoire-geo-cp",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-histoire-geographie-cycle2",
+   "partsTitle": "Le temps, l’école et le monde",
+   "subject": "social",
+   "grades": [
+    "1"
+   ],
+   "gradeLabel": "CP",
+   "slug": "attendus-histoire-geographie-cp",
+   "title": "Attendus de CP en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CP en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CP en histoire-géographie (programme 2026) : jours, mois et saisons, frises, plan de la classe, trajet, globe et planisphère, et nos leçons."
+  },
+  {
+   "id": "emc-cp",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2024-emc-cycle2",
+   "partsTitle": "Se reconnaitre comme individu et élève",
+   "subject": "social",
+   "grades": [
+    "1"
+   ],
+   "gradeLabel": "CP",
+   "slug": "attendus-emc-cp",
+   "title": "Attendus de CP en EMC : le programme 2024 et nos leçons",
+   "metaTitle": "Attendus CP en EMC : programme 2024 et leçons",
+   "metaDescription": "Les contenus d’enseignement moral et civique au CP (programme 2024) : émotions, règles, droits, hygiène, intimité, drapeau et Marseillaise, et nos leçons."
+  },
+  {
+   "id": "evar-cp",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "partBy": "domain",
+   "partsTitle": "Le corps, les émotions, les relations et la famille",
+   "subject": "social",
+   "grades": [
+    "1"
+   ],
+   "gradeLabel": "CP",
+   "slug": "evar-cp",
+   "title": "EVAR au CP : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CP : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CP (programme 2025) : corps, intimité, émotions, conflits, familles, égalité, et nos leçons pour chacun."
+  },
+  {
+   "id": "sciences-ce1",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-sciences-technologie-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Matière, vivant, corps et objets techniques",
+   "subject": "science",
+   "grades": [
+    "2"
+   ],
+   "gradeLabel": "CE1",
+   "slug": "attendus-sciences-ce1",
+   "title": "Attendus de CE1 en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE1 en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CE1 en sciences et technologie (programme 2026, au CE1 dès la rentrée 2027) : air, glace, circuit, vivant, santé, objets, et nos leçons."
+  },
+  {
+   "id": "histoire-geo-ce1",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-histoire-geographie-cycle2",
+   "partsTitle": "Le passé, ses traces et les espaces du monde",
+   "subject": "social",
+   "grades": [
+    "2"
+   ],
+   "gradeLabel": "CE1",
+   "slug": "attendus-histoire-geographie-ce1",
+   "title": "Attendus de CE1 en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE1 en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CE1 en histoire-géographie (programme 2026) : traces du passé, grandes périodes, ville et campagne, climats, reliefs, et nos leçons."
+  },
+  {
+   "id": "emc-ce1",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2024-emc-cycle2",
+   "partsTitle": "Respect de l’autre, règles et symboles de la République",
+   "subject": "social",
+   "grades": [
+    "2"
+   ],
+   "gradeLabel": "CE1",
+   "slug": "attendus-emc-ce1",
+   "title": "Attendus de CE1 en EMC : le programme 2024 et nos leçons",
+   "metaTitle": "Attendus CE1 en EMC : programme 2024 et leçons",
+   "metaDescription": "Les contenus d’enseignement moral et civique au CE1 (programme 2024) : respect, égalité, devise, laïcité, langue française, dangers, et nos leçons."
+  },
+  {
+   "id": "evar-ce1",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "partBy": "domain",
+   "partsTitle": "Le corps, l’intimité, les relations et l’égalité",
+   "subject": "social",
+   "grades": [
+    "2"
+   ],
+   "gradeLabel": "CE1",
+   "slug": "evar-ce1",
+   "title": "EVAR au CE1 : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CE1 : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CE1 (programme 2025) : corps, intimité, amitié, égalité, aide et protection, et nos leçons."
+  },
+  {
    "id": "francais-ce1",
    "status": "live",
    "registry": "fr",
@@ -435,6 +567,56 @@
    "title": "Attendus de CE1 en français : le programme 2024 avec nos leçons",
    "metaTitle": "Attendus CE1 en français : programme 2024 et leçons",
    "metaDescription": "Les attendus de CE1 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons."
+  },
+  {
+   "id": "sciences-ce2",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-sciences-technologie-cycle2",
+   "partBy": "domain",
+   "partsTitle": "Matière, vivant, corps et objets techniques",
+   "subject": "science",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "CE2",
+   "slug": "attendus-sciences-ce2",
+   "title": "Attendus de CE2 en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE2 en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CE2 en sciences et technologie (programme 2026, au CE2 dès la rentrée 2027) : états de l’eau, classement, squelette, fleur, et nos leçons."
+  },
+  {
+   "id": "histoire-geo-ce2",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-histoire-geographie-cycle2",
+   "partsTitle": "De la Préhistoire au Moyen Âge, et les espaces français",
+   "subject": "social",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "CE2",
+   "slug": "attendus-histoire-geographie-ce2",
+   "title": "Attendus de CE2 en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE2 en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CE2 en histoire-géographie (programme 2026) : Préhistoire, Rome, Gaule romaine, Capétiens, habiter et travailler en France, et nos leçons."
+  },
+  {
+   "id": "evar-ce2",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "partBy": "domain",
+   "partsTitle": "Le corps, le consentement, les relations et l’égalité",
+   "subject": "social",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "CE2",
+   "slug": "evar-ce2",
+   "title": "EVAR au CE2 : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CE2 : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CE2 (programme 2025) : bien-être, accord et refus, secrets, égalité, aide, et nos leçons."
   },
   {
    "id": "francais-ce2",

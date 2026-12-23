@@ -7,7 +7,7 @@
  *   - and form B is neither form A over again nor its exact opposite, in the unit checks and in the checks of the year.
  * The right places of the questions follow the same idea: no row in one place, none that turns 1 2 3 1 2 3.
  *
- *   node scripts/assessments/vf-pattern.js [--dir=out/assessments/fr] [--ids='^fr1-(sci|soc)-|^year-1-(science|social)-']      reads the dump.json of the built checks
+ *   node scripts/assessments/vf-pattern.js [--dir=out/assessments/fr] [--ids='^fr[123]-(sci|soc)-|^year-[123]-(science|social)-']      reads the dump.json of the built checks
  *   node scripts/assessments/vf-pattern.js --poison      plants each fault in the built rows and expects it to be found
  */
 'use strict';
@@ -47,7 +47,7 @@ function rowBad(r) {
 module.exports = { vfBad, pairBad, rowBad };
 if (require.main === module) {
   const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };
-  const dir = path.resolve(arg('dir', path.join(__dirname, '..', '..', 'out', 'assessments', 'fr'))), ids = new RegExp(arg('ids', '^fr1-(sci|soc)-|^year-1-(science|social)-'));
+  const dir = path.resolve(arg('dir', path.join(__dirname, '..', '..', 'out', 'assessments', 'fr'))), ids = new RegExp(arg('ids', '^fr[123]-(sci|soc)-|^year-[123]-(science|social)-'));
   const rows = [], list = (d) => (fs.existsSync(d) ? fs.readdirSync(d) : []);
   for (const [d, sub] of [[dir, ''], [path.join(dir, 'year'), 'year/']]) for (const u of list(d).filter((x) => ids.test(x)).sort()) {
     const f = path.join(d, u, 'dump.json'); if (!fs.existsSync(f)) continue;

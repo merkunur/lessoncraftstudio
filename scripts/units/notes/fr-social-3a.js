@@ -1,0 +1,148 @@
+'use strict';
+// Teacher texts of the French CE2, histoire, géographie, EMC, units 1 to 3 (2026-12-22, batch fr-units-world-3): title, objective, what the
+// class does (« Séance 1 … Séance 2 … » where the lesson has two) and the note.
+module.exports = { loc: 'fr', points: {
+// 1. Le président, le maire et la devise (semaines 1 à 3)
+'3:the-three-words-together#trois-mots-qui-vont-ensemble': {
+  title: `Liberté, Égalité, Fraternité : trois mots qui vont ensemble`,
+  objective: `Les élèves expliquent les trois mots de la devise et reconnaissent, dans une histoire, celui qui manque.`,
+  routine: `Première semaine d'école, un nouvel élève arrive dans une classe imaginaire. Chacun a le droit de parler, la règle est la même pour tous, et pourtant personne ne lui adresse un mot. Que manque-t-il ici ? Ce ne sont ni la liberté ni l'égalité. Écrivez les trois mots au tableau et cherchez ensemble, pour chacun, une chose vue dans la cour depuis la rentrée. Les histoires de la fiche fonctionnent de la même façon : deux mots sont là, le troisième fait défaut. On le nomme, puis on répare l'histoire. En sortant à midi, levez les yeux vers la façade de l'école. Où est-ce écrit ?`,
+  note: { mistake: `« La liberté, c'est faire tout ce qu'on veut. » Et si ma liberté empêche celle du voisin ? Partez du ballon, tout le monde comprend.`,
+    words: `« Lequel des trois est déjà respecté ? » « Que faudrait-il changer pour que le mot revienne ? »`,
+    watch: `En CE1, les élèves ont appris ce que veut dire chaque mot ; cette année, on montre qu'aucun ne suffit seul. Choisissez des exemples de bonnes actions avec des prénoms, et des exemples d'injustice sans prénom. L'affiche des trois mots ressortira le 9 décembre, jour de la laïcité.` } },
+'3:ways-to-decide#elire-un-delegue': {
+  title: `Élire une déléguée, un délégué : un vrai vote`,
+  objective: `Les élèves connaissent les étapes d'un vote secret et calculent si une majorité est atteinte.`,
+  routine: `Séance 1 : à quoi sert un délégué ? On liste ce qu'il fera cette année : noter les idées, les porter au conseil, rapporter la réponse. Commander n'est pas dans la liste. Celles et ceux qui se présentent préparent deux phrases pour demain. La fiche facile range les étapes, du bulletin au comptage. Séance 2 : jour de vote. Un carton d'isoloir, une urne fermée, une liste à signer, et la formule « A voté ! » à chaque enveloppe. Deux élèves dépouillent, deux tracent les bâtons par paquets de cinq. Combien de voix en tout ? Combien en faut-il pour avoir plus de la moitié ? S'il n'y a pas de majorité absolue, on revote entre ceux qui restent.`,
+  note: { mistake: `La moitié est confondue avec la majorité absolue. Sur 24 voix, 12 ne suffisent pas, il en faut 13.`,
+    words: `« Ton vote est secret, même pour ta meilleure amie. » « Merci à toutes celles et tous ceux qui se sont présentés. »`,
+    watch: `Beaucoup d'écoles élisent leurs délégués en octobre ; voyez la date et les règles avec la direction. Lisez les résultats sans commenter les petits scores, ou donnez seulement les noms des élus si une candidate n'a que sa propre voix. Un binôme fille et garçon marche bien.` } },
+'3:president-of-the-republic#le-president-de-la-republique': {
+  title: `Le président ou la présidente de la République`,
+  objective: `Les élèves disent qui élit le chef de l'État, pour combien de temps et ce qu'il fait.`,
+  routine: `Séance 1 : montrez une photographie du palais de l'Élysée. À qui ce bureau sert-il ? Les élèves disent ce qu'ils ont entendu, vous écrivez sans trier. Lisez ensuite le texte de la fiche, crayon en main : on souligne ce qui répond à qui, combien de temps, où. Deux idées du tableau tombent, d'autres sont confirmées. Séance 2 : comparez avec votre vote de classe. Qui votait ? Qui vote pour la présidence ? Pour combien de temps chacun est-il élu ? Un tableau à deux colonnes suffit. Puis cherchez trois verbes que l'on peut mettre après « il ou elle » : représente, commande, nomme. Une carte de France au mur, une épingle sur Paris.`,
+  note: { mistake: `Le président ferait toutes les lois et déciderait de tout. Les lois se votent au Parlement ; à huit ans, retenez qu'il n'est pas seul.`,
+    words: `« Où le texte le dit-il ? » « Il ou elle, pour cinq ans. »`,
+    watch: `On étudie une fonction. Ni parti, ni opinion, ni imitation : si un nom sort, dites oui, c'est la personne élue aujourd'hui, et revenez au texte. Une année d'élection présidentielle, laissez les affiches dehors. Quelques élèves viennent d'un pays qui a un roi, une reine ou un chancelier ; la comparaison est bienvenue.` } },
+'3:mayor-and-council#le-maire-et-le-conseil-municipal': {
+  title: `Le maire et le conseil municipal`,
+  objective: `Les élèves expliquent que les habitants élisent le conseil municipal et que le conseil élit le maire.`,
+  routine: `Dix-neuf chaises en rond, voilà le conseil municipal. Qui a choisi ces personnes ? Les habitants, le reste de la classe, qui dépose un bulletin de couleur. Et le maire ? Ce sont les conseillers qui votent maintenant, entre eux. L'étonnement est général. Un projet arrive aussitôt : réparer le toit de l'école. On discute deux minutes, on lève la main, on compte les pour et les contre. Est-ce accepté ? La fiche raconte la même histoire avec d'autres nombres. Finissez par la vraie commune : son nom, celui de sa mairie, l'endroit où elle se trouve par rapport à l'école.`,
+  note: { mistake: `« On a voté pour le maire. » Les parents le disent aussi. Rejouez l'enchaînement : habitants, conseil, maire.`,
+    words: `« Qui a voté, cette fois ? » « Combien de voix pour ? Est-ce plus de la moitié ? »`,
+    watch: `Le conseil est élu pour six ans. Prenez les règles générales de la fiche et contrôlez les exceptions locales : Paris, Lyon et Marseille ont aussi des arrondissements. Aucun nom de liste ni d'affiche électorale. La réunion du conseil est publique, une classe peut y assister ou recevoir une élue.` } },
+'2:who-does-what-in-town#a-la-mairie': {
+  title: `À la mairie : état civil, école, environnement`,
+  objective: `Les élèves associent un besoin des habitants au service de la mairie qui s'en occupe.`,
+  routine: `Un comptoir, trois pancartes : état civil, école, environnement. Les habitants font la queue avec leur besoin sur une carte. « Bonjour, je voudrais déclarer une naissance. » « Bonjour, la place est sale après le marché. » L'employée ou l'employé envoie au bon guichet, et l'on applaudit les formules de politesse. Au bout de dix clients, on échange. Quel guichet a le plus travaillé ? La fiche reprend le jeu, ligne par ligne. Et chez nous ? Un dépliant ou le site de la commune montre les vrais services, parfois sous d'autres noms. La classe prépare une question à envoyer, par exemple sur les arbres de la cour.`,
+  note: { mistake: `Tout ce qui concerne les enfants va au guichet de l'école, même la naissance. De quoi parle-t-on, d'une personne ou d'un bâtiment ?`,
+    words: `« De quoi parle ce besoin ? » « Qui s'en occupe dans notre commune ? »`,
+    watch: `Dans un village, une même personne tient les trois guichets, et c'est tout aussi vrai. Les déchets sont souvent gérés par plusieurs communes ensemble. L'état civil enregistre aussi les décès : le mot peut passer dans la liste, sobrement, si un élève le demande. Envoyez la question de la classe pour de bon.` } },
+// 2. La Préhistoire (semaines 4 à 7)
+'3:timeline-thousands-of-years#avant-et-apres-jesus-christ': {
+  title: `Avant et après Jésus-Christ : lire les dates`,
+  objective: `Les élèves lisent des dates avant et après J.-C. et les rangent de la plus ancienne à la plus récente.`,
+  routine: `Séance 1 : une corde en travers du préau, une pince à linge rouge au milieu. À droite, un mètre pour cent ans, vingt mètres et l'on arrive à nous. Un élève tient notre année, un autre 987, un troisième 476. Et à gauche de la pince ? Là aussi il s'est passé des choses. Les marins grecs fondent Marseille vers 600 avant J.-C. : combien de pas ? Séance 2 : deux dates à gauche, 600 et 52. Laquelle est la plus ancienne ? La classe hésite, puis va voir sur la corde. Ce n'est qu'ensuite que l'on range les lettres sur la frise de la fiche. Où faudrait-il aller pour trouver les artistes de Lascaux ? Avec notre corde, à deux cents mètres.`,
+  note: { mistake: `52 est placé avant 600 « parce que c'est plus petit ». Avant J.-C., le grand nombre est le plus loin de nous.`,
+    words: `« Mets-toi sur la pince : de quel côté vas-tu ? » « Qui est venu en premier ? »`,
+    watch: `Il s'agit d'une manière de compter partagée par tous, pas d'une leçon de religion ; d'autres calendriers existent et des élèves les connaissent. Il n'y a pas d'année zéro. Les abréviations se lisent en entier à voix haute tout le mois. Laissez la corde dessinée à la craie, elle servira jusqu'en juin.` } },
+'3:paleolithic-hunter-gatherers#chasseurs-cueilleurs-et-nomades': {
+  title: `Chasseurs-cueilleurs et nomades au Paléolithique`,
+  objective: `Les élèves décrivent comment les groupes du Paléolithique se logeaient, se nourrissaient, s'habillaient et se déplaçaient.`,
+  routine: `Regardez l'image du campement sans parler, deux minutes à la montre. Puis chacun dit une seule chose qu'il a vue. La tente, le renne, l'eau, une personne qui coud, une autre qui cueille. Et que ne voit-on pas ? Ni champ, ni maison, ni vache. La lecture du texte vient répondre aux questions restées ouvertes, pourquoi sont-ils là, où iront-ils au printemps. Le mot nomade s'écrit à ce moment, quand la classe en a besoin. La fiche fait chercher dans le texte de quoi remplir « se nourrir, se loger, s'habiller ». Si vous deviez partir demain à pied, qu'emporteriez-vous ?`,
+  note: { mistake: `Tous dans une grotte, tout le temps. On vivait surtout dehors, sous des tentes ou à l'abri d'un rocher ; le fond des grottes était noir et humide.`,
+    words: `« À quoi le vois-tu ? » « Personne ne sème : alors, que mange-t-on ? »`,
+    watch: `Ces femmes et ces hommes n'avaient rien de brutes : ils cousaient, peignaient, connaissaient les plantes. Femmes et hommes chassaient sans doute l'un et l'autre, évitez de distribuer les rôles. Les dinosaures avaient disparu depuis plus de soixante millions d'années, la question viendra. Cherchez un site près de chez vous.` } },
+'3:first-humans#le-feu-et-les-outils': {
+  title: `Le feu et les outils de pierre`,
+  objective: `Les élèves associent un outil à son usage et disent ce que le feu a changé dans la vie des groupes.`,
+  routine: `Volets fermés, une lampe jaune posée par terre. Il fait nuit, il fait froid, la viande est crue. Que permet cette lumière ? Se voir, se chauffer, cuire, durcir une pointe, éloigner les bêtes, se raconter la journée. Écrivez tout. Rallumez et montrez les outils en images, un par un, sans leur nom : biface, pointe, harpon, aiguille. La forme aide à deviner, comme pour un ouvre-boîte. Chacun propose, on se justifie, on relie sur la fiche. Une question reste pour les plus attentifs : quels travaux se faisaient très bien sans feu ?`,
+  note: { mistake: `L'aiguille en os est donnée comme le premier outil. Les plus anciens sont de gros galets cassés ; les outils fins viennent bien plus tard.`,
+    words: `« Regarde la pointe : que pourrait-elle faire ? » « Grâce au feu, ou sans le feu ? »`,
+    watch: `Aucune flamme et aucun silex taillé en classe : les éclats coupent comme du verre. Si vous avez un vrai outil ou un moulage prêté par un musée, il circule sur un plateau. L'âge du premier feu se discute encore entre savants, « environ 400 000 ans en Europe » suffit largement.` } },
+'3:read-a-cave-painting#lire-une-peinture-de-grotte': {
+  title: `Lascaux et Chauvet : lire une peinture de grotte`,
+  objective: `Les élèves décrivent une peinture de grotte et séparent ce que l'on sait de ce que l'on imagine.`,
+  routine: `Séance 1 : dans le noir, à la lampe de poche, promenez un rond de lumière sur une grande reproduction de Lascaux. Un œil, une corne, un dos. Chacun dit ce qu'il croit voir avant que l'image n'apparaisse en entier. On décrit : quels animaux, quelles couleurs, quelle taille, dessus ou dessous ? La notice se lit ensuite et la fiche de l'œuvre se remplit. Séance 2 : deux colonnes, « on le sait », « on l'imagine ». Elles ont environ 21 000 ans ? On l'a mesuré. C'était pour porter chance à la chasse ? Personne n'a laissé d'explication. Puis chacun peint un animal sur du papier froissé, avec les doigts et une éponge, en ocre, brun et noir.`,
+  note: { mistake: `« C'est mal dessiné, c'était il y a longtemps. » Regardez comment un creux ou une bosse du rocher sert parfois à dessiner un animal. Essayez d'en faire autant.`,
+    words: `« Le sait-on, ou l'imagine-t-on ? » « Avec quoi a-t-on fait ce noir ? »`,
+    watch: `Les élèves ont rencontré Lascaux au CE1 comme repère de la Préhistoire ; cette année, on lit l'œuvre. Chauvet est beaucoup plus ancien, environ 36 000 ans, et tout aussi beau, de quoi abandonner l'idée d'un progrès en ligne droite. Les dessins de la fiche sont dans le style des grottes, montrez aussi une vraie photographie. On visite aujourd'hui des copies, dites pourquoi.` } },
+'3:first-farmers#les-premiers-paysans': {
+  title: `Les premiers paysans du Néolithique`,
+  objective: `Les élèves expliquent ce que l'agriculture et l'élevage ont changé et emploient le mot sédentaire.`,
+  routine: `Séance 1 : une poignée de blé, deux pierres plates. Chaque groupe écrase pendant cinq minutes et montre sa farine. Une cuillerée. Combien d'heures pour un pain ? Et d'où viennent ces grains, s'il faut en avoir toute l'année ? Il faut semer, attendre, garder. Peut-on alors partir derrière les troupeaux ? La classe comprend pourquoi l'on reste. Séance 2 : projetez les deux dessins de la fiche facile, l'un caché, l'autre à décrire, puis échangez. Ce qui a changé se dit alors tout seul : l'enclos, la maison, la hache polie, le pot de terre. Les mots agriculture, élevage, sédentaire se placent dans le texte, puis les objets retrouvent leur usage.`,
+  note: { mistake: `« Un jour, quelqu'un a inventé l'agriculture. » Il a fallu des milliers d'années, en plusieurs endroits du monde.`,
+    words: `« Que faut-il faire avant de manger ce blé ? » « Pourquoi ne peut-il plus partir ? »`,
+    watch: `Du blé entier se trouve en magasin biologique ; vérifiez les allergies au gluten avant de moudre, la poussière suffit parfois. On continue à chasser et à cueillir au Néolithique. La vie n'est pas devenue plus facile d'un coup, il y a plus de travail et, certaines années, une mauvaise récolte : laissez la classe peser les deux.` } },
+'3:stone-age#paleolithique-ou-neolithique': {
+  title: `Paléolithique ou Néolithique ? Je compare`,
+  objective: `Les élèves comparent les deux modes de vie : habitat, nourriture, outils, déplacements.`,
+  routine: `Deux coins de la classe, « on suit les animaux » et « on reste au village ». Vous montrez une image, chacun marche vers son coin sans parler. Le biface, la poterie, la tente, le menhir. À la hache, les élèves se séparent : il faut regarder de près, est-elle taillée ou polie ? Revenus à leur place, ils remplissent le tableau de la fiche ligne après ligne. Une colonne est donnée, l'autre se déduit. En dernier, racontez deux journées, celle d'un enfant du Paléolithique et celle d'un enfant du Néolithique, avec une erreur glissée dans chacune. Qui l'entend ?`,
+  note: { mistake: `Les deux mots s'échangent sans cesse. Paléo, ancien, pierre taillée ; néo, nouveau, pierre polie : faites toucher un galet cassé et un galet lisse.`,
+    words: `« Compare la même chose des deux côtés. » « Taillée ou polie ? »`,
+    watch: `Le Paléolithique dure infiniment plus longtemps ; sur la corde du préau, le Néolithique ne tient qu'au bout. La chasse n'a pas disparu au Néolithique, un élève qui la met des deux côtés mérite d'être entendu, avant de choisir ce qui domine. Le mot Mésolithique ne se demande pas.` } },
+'3:otzi-and-first-metals#otzi': {
+  title: `Ötzi, l'homme des glaces : une enquête`,
+  objective: `Les élèves tirent des indices d'une découverte pour décrire la vie d'un homme et l'usage du premier métal.`,
+  routine: `Racontez : le 19 septembre 1991, deux randonneurs, dans les Alpes, voient quelque chose dépasser de la glace. Un homme très ancien, avec toutes ses affaires. Distribuez les images des objets, comme sur une table d'enquête : la hache à lame de cuivre, l'arc, le bonnet, les chaussures garnies d'herbe. Chaque équipe reçoit un indice et doit terminer la phrase : « J'observe… donc je comprends… » On a trouvé du blé dans son ventre, donc quelqu'un en cultivait. Les phrases s'alignent, un portrait se dessine. La fiche garde la trace de l'enquête. Sur la corde des dates, où l'accrocher ?`,
+  note: { mistake: `L'indice est raconté sans la conclusion : « Il a une hache. » Et donc ? La moitié importante de la phrase vient après.`,
+    words: `« Qu'est-ce que tu observes ? Qu'est-ce que tu en déduis ? » « Le sait-on, ou le suppose-t-on ? »`,
+    watch: `C'est le corps d'un homme, on en parle avec respect et sans montrer de photographie ; des élèves trouveront des images chez eux, prévenez les familles d'un mot. S'ils demandent comment il est mort, dites que d'autres l'ont blessé et passez aux objets. Le cuivre est mou et brillant, un vieux fil électrique dénudé le montre.` } },
+// 3. Mes droits, mon corps, mon accord (semaines 8 à 11)
+'3:strengths-and-supports#mes-forces-mes-appuis': {
+  title: `Mes forces, mes appuis`,
+  objective: `Les élèves nomment ce qu'ils savent bien faire et les personnes, lieux ou activités qui les aident.`,
+  routine: `Une minute, les yeux fermés, les pieds au sol : comment est mon corps, là, maintenant ? Lourd, léger, agité ? Chacun garde sa réponse ou la dit en un mot. Donnez ensuite votre propre exemple, simple : « Je sais écouter. Quand je suis triste, je marche. » À deux, les élèves se disent une force qu'ils ont remarquée chez l'autre ; entendre la sienne dans la bouche d'un camarade change le visage. La fiche demande de relier une difficulté à une aide possible, puis de noter ses propres appuis. Un appui peut être une personne, un coin tranquille, une activité.`,
+  note: { mistake: `« Je n'ai pas de force. » On cherche seulement du côté des notes et du sport. Savoir pardonner, faire rire, attendre son tour en sont aussi.`,
+    words: `« Moi, j'ai remarqué que tu… » « Qui ou quoi t'aide quand c'est difficile ? »`,
+    watch: `Ces séances font partie du programme de vie affective et relationnelle ; les familles en sont informées avant de commencer. La fiche reste à l'élève, personne ne la lit tout haut. Dites « les adultes de la maison », jamais « papa et maman ». À un enfant qui n'écrit personne, dites quelques mots en privé, et parlez-en à la direction si cela vous inquiète.` } },
+'3:parts-of-wellness#etre-en-bonne-sante': {
+  title: `Être en bonne santé : le corps, la tête, les autres`,
+  objective: `Les élèves distinguent trois côtés de la santé et proposent un petit geste pour chacun.`,
+  routine: `Un tabouret à trois pieds au milieu de la classe. Que se passe-t-il si l'on en retire un ? Collez une étiquette sur chaque pied : mon corps, ma tête, les autres. Les élèves apportent des gestes écrits sur des bandelettes, dormir, dessiner ce que je ressens, inviter quelqu'un à jouer, et choisissent un pied. Certains gestes pourraient aller sur deux. Lisez alors la journée d'Hugo sur la fiche, qui a joué jusqu'à minuit et se retrouve seul à la récréation. Que lui conseiller ? Un conseil pour le corps, un pour la tête ou pour les autres. Chacun retient un geste à essayer cette semaine et le garde pour lui.`,
+  note: { mistake: `La santé, ce serait seulement ne pas être malade. Une personne en fauteuil ou avec un diabète peut se sentir bien ; dites-le.`,
+    words: `« Est-ce surtout pour le corps, pour la tête, pour les autres ? » « Que pourrait-il essayer demain ? »`,
+    watch: `Aucune remarque sur le poids ou l'apparence, même gentille. « Il faut cacher sa tristesse » est faux, et certains entendent le contraire tous les jours. Une tristesse qui dure se signale à un adulte. Les horaires de coucher de la classe ne se comparent pas, Hugo suffit.` } },
+'3:support-and-acceptance#chacun-a-sa-place': {
+  title: `Chacune, chacun a sa place : changer la règle`,
+  objective: `Les élèves reconnaissent ce qui accueille ou exclut et transforment une règle pour que tout le monde participe.`,
+  routine: `Annoncez une règle pour le ballon : « Seuls les plus rapides jouent. » Qui reste sur le banc ? Que se dit-il ? Par quatre, on invente une autre règle qui fait entrer tout le monde sans gâcher le jeu : deux passes avant de tirer, un but plus large, un rôle qui tourne. Essayez-en une dans la cour, dix minutes, puis on ajuste. La fiche montre d'autres situations : Rose entend mal, Adam n'aime pas le bruit, Paul ne mange pas de viande. À chaque fois, change-t-on la personne, ou change-t-on quelque chose autour d'elle ?`,
+  note: { mistake: `« On le laisse gagner pour lui faire plaisir. » Ce n'est pas une règle, c'est de la pitié. Cherchez un jeu où sa présence compte.`,
+    words: `« Qu'est-ce qu'on peut changer dans le jeu ? » « Une règle dit ce qu'on fait. »`,
+    watch: `Aucun élève n'est prié d'expliquer son handicap, sa langue ou ce qu'il mange. Prenez des prénoms qui n'existent pas dans la classe. Essayez la règle retenue pendant une semaine et demandez ensuite à ceux qui jouaient peu si elle leur convient, à part et sans public.` } },
+'3:respond-to-bullying#cible-auteur-temoin': {
+  title: `Cible, auteur, témoin : agir contre le harcèlement`,
+  objective: `Les élèves distinguent dispute et harcèlement, nomment les rôles et disent ce que peut faire un témoin.`,
+  routine: `Séance 1 : deux histoires. Deux amis se fâchent pour un ballon, puis rejouent. Depuis un mois, personne ne laisse Rose entrer dans le jeu. Où est la différence ? La deuxième se répète, et Rose est seule. Le mot harcèlement s'écrit, avec ces deux idées dessous. On trouve ensuite les rôles dans l'histoire de la fiche : cible, auteur, témoins. Lequel d'entre eux peut changer les choses sans danger ? Séance 2 : les phrases du témoin. « Viens avec nous. » « Je ne trouve pas ça drôle. » « Je vais chercher la maîtresse. » On les essaie à deux, plusieurs fois, jusqu'à ce qu'elles sortent toutes seules. Puis on cherche dans l'école les adultes à prévenir et l'on affiche leur photo.`,
+  note: { mistake: `« Il faut frapper l'auteur. » Ou, à l'inverse, rire avec les autres « pour ne pas avoir d'ennuis ». Refuser de rire est déjà agir.`,
+    words: `« Prévenir pour aider, ce n'est pas rapporter. » « Ce n'est jamais la faute de la cible. »`,
+    watch: `On ne joue pas la scène de harcèlement, on joue l'aide. Pas un prénom de la classe, pas un fait récent. Un auteur peut changer : parlez de ce qu'il fait, pas de ce qu'il est. Si une situation apparaît, elle va à l'équipe de l'école formée pour cela, et jamais la cible et les auteurs ne sont réunis pour s'expliquer. Le 3018 répond tous les jours, de 9 h à 23 h, aux enfants comme aux parents.` } },
+'3:boundaries#oui-non-je-ne-sais-pas': {
+  title: `Oui, non, je ne sais pas : le consentement`,
+  objective: `Les élèves reconnaissent un oui clair, respectent un non et savent quoi faire quand quelqu'un hésite.`,
+  routine: `Séance 1 : jeu des demandes, sans rien de gênant. « Je peux emprunter ta gomme ? » « Tu veux jouer aux billes ? » L'autre répond oui, non, ou reste muet. La classe regarde aussi le visage, les épaules, les pieds. Que dit quelqu'un qui recule en souriant ? Écrivez la règle avec leurs mots, par exemple : seul un oui clair est un oui. Séance 2 : les situations de la fiche, une à une, à deux. Pour chaque « pas sûr », que peut-on dire ? « Prends ton temps. » « On fait autre chose ? » Ajoutez enfin le changement d'avis : Zoé voulait bien qu'on la coiffe, maintenant elle ne veut plus. Est-ce permis ? Bien sûr, et tout de suite.`,
+  note: { mistake: `« Elle n'a pas dit non, donc c'est oui. » Se taire n'est pas répondre. Dans le doute, on s'arrête et on demande.`,
+    words: `« Comment sais-tu qu'il est d'accord ? » « Merci de me l'avoir dit. » Voilà une belle réponse à un non.`,
+    watch: `Restez sur le jeu, la photo, le vélo, la bise, les chatouilles. Le corps de chacun lui appartient, et cela vaut aussi quand un adulte demande un bisou. Un enfant qui n'a pas osé dire non n'a commis aucune faute. Si l'un d'eux se confie, écoutez, n'insistez pas, notez ses mots et transmettez le jour même ; le 119 répond jour et nuit.` } },
+'3:good-and-bad-secrets#bon-secret-mauvais-secret': {
+  title: `Bon secret, mauvais secret`,
+  objective: `Les élèves distinguent le secret qui prépare une joie de celui qui fait peur, et savent qu'on peut toujours en parler.`,
+  routine: `Deux boîtes sur le bureau. Dans la première, un paquet enrubanné : la surprise pour Mamie. Que ressent-on quand on garde ce secret ? On a envie de rire, et bientôt tout le monde saura. La seconde est lourde, remplie de cailloux. Quelqu'un a dit : « Ne le raconte à personne. » Que fait-on d'une boîte si lourde ? On la donne à un adulte. Lisez les situations de la fiche, la classe montre la boîte légère ou la lourde. Puis chacun pense en silence à deux adultes, sans les nommer. Une phrase se répète ensemble avant de ranger : je peux toujours en parler.`,
+  note: { mistake: `« J'ai promis, donc je n'ai pas le droit. » Une promesse arrachée par la peur ne compte pas. Dites-le deux fois.`,
+    words: `« Ce secret est-il léger ou lourd ? » « Ce n'est jamais ta faute, même si tu as attendu. »`,
+    watch: `Aucun élève ne raconte un secret devant la classe ; annoncez-le au début et dites où vous serez à la récréation. Si quelqu'un vient, remerciez-le, croyez-le, ne promettez pas de vous taire et prévenez la direction dans la journée. Le 119 répond jour et nuit, l'appel ne coûte rien et n'apparaît pas sur la facture. Placez la séance le matin, jamais avant un départ en vacances.` } },
+'3:who-can-help#a-qui-demander-de-l-aide': {
+  title: `À qui demander de l'aide ? 119, 3018, 112`,
+  objective: `Les élèves choisissent la bonne personne ou le bon numéro et savent commencer à parler.`,
+  routine: `Trois téléphones de carton : 119, 3018, 112. Vous lisez une situation, un élève se lève et va vers le sien. « Ma tante ne se réveille pas. » « On envoie des messages méchants sur moi. » « Un adulte me fait du mal. » Où hésite-t-on ? C'est là que l'on s'arrête. Souvent, avant le téléphone, il y a une personne tout près : la maîtresse, l'infirmière, une voisine. La fiche range ces numéros. Reste le plus difficile, commencer. À deux, avec un petit problème inventé, chacun essaie la phrase : « J'ai besoin de te parler. » Et si l'adulte est occupé ? On recommence, ou l'on va voir quelqu'un d'autre.`,
+  note: { mistake: `Le 112 sert à tout. Il est pour l'urgence, quand une vie est en danger maintenant. Pour un enfant en danger, le 119 écoute jour et nuit.`,
+    words: `« J'ai besoin de te parler. » « Si le premier n'entend pas, j'en cherche un autre. »`,
+    watch: `Les numéros s'apprennent et ne s'essaient pas : personne n'appelle pour voir. La liste des personnes de confiance de la fiche difficile est privée et peut garder une ligne vide. L'affiche du 119 est obligatoire dans l'école, allez la voir ensemble. Le 3018 ferme la nuit, à 23 heures.` } },
+'3:childrens-rights#la-convention-des-droits-de-l-enfant': {
+  title: `La Convention des droits de l'enfant`,
+  objective: `Les élèves connaissent quelques droits de l'enfant et disent s'ils sont respectés dans une situation.`,
+  routine: `Le 20 novembre 1989, l'Organisation des Nations unies a adopté un texte pour les enfants : la Convention internationale des droits de l'enfant. Depuis, presque tous les pays du monde ont promis par écrit de le respecter. Que mettriez-vous dedans ? Chaque groupe écrit trois droits sur des feuilles volantes. Affichez ensuite six droits de la vraie Convention, l'école, la santé, le jeu, la vie privée, donner son avis, être protégé. Lesquels aviez-vous trouvés ? Lesquels vous surprennent ? La fiche présente des scènes : quel droit, respecté ou oublié ? Pour finir, chacun écrit celui qui compte le plus pour lui et l'on compose l'affiche du 20 novembre avec toutes les phrases.`,
+  note: { mistake: `« J'ai le droit d'avoir une tablette. » Une envie n'est pas un droit. Demandez : peut-on bien grandir sans cela ?`,
+    words: `« Quel droit vois-tu ici ? » « Et si on l'avait oublié, que faudrait-il faire ? »`,
+    watch: `Dans la Convention, un enfant est une personne de moins de dix-huit ans, les élèves ont du mal à le croire. Évitez les images d'enfants malheureux d'ailleurs, ces droits se vérifient ici aussi. Si le 20 novembre tombe un mercredi ou un week-end, choisissez le jour d'école le plus proche.` } },
+} };

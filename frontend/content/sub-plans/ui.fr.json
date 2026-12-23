@@ -195,7 +195,7 @@
  "verSpare_pdfBell_1": "Les fiches sont ramassées et les tables rangées avant ce moment. Les pages sur la classe disent ce qui suit la séance : récréation, autre séance, cantine ou sortie. Si c'est la dernière séance de la journée et que vous ne savez pas comment un enfant rentre chez lui, s'il va à la garderie ou qui a le droit de venir le chercher, demandez à la direction ; ne laissez rien au hasard.",
  "verSpareHandOut_2": "« {title} » : ne la distribuez pas pendant la séance. Elle sert plus tard dans la journée, le lendemain, ou à l'élève qui a tout fini et qui la demande. Quelques exemplaires suffisent.",
  "verSpareInside_2": "{n} fiches : deux pour les temps de travail et deux fiches de réserve pour plus tard, avec, quand il y en a, une fiche plus facile et une fiche pour ceux qui finissent tôt",
- "verSpare_pdfIntro_2": "Toute la séance est faite de révisions ; il n'y a rien de nouveau à enseigner. Elle a quatre temps : un jeu de mots tous ensemble, deux temps de travail avec une fiche et une fin de séance au calme, sans fiche. Les deux fiches de réserve attendent un autre moment de la journée. Les durées sont indicatives, pour 45 minutes en tout. À la fin, les pages sur la classe expliquent nos habitudes.",
+ "verSpare_pdfIntro_2": "Toute la séance est faite de révisions ; il n'y a rien de nouveau à enseigner. Elle a quatre temps : un jeu tous ensemble, deux temps de travail avec une fiche et une fin de séance au calme, sans fiche. Les deux fiches de réserve attendent un autre moment de la journée. Les durées sont indicatives, pour 45 minutes en tout. À la fin, les pages sur la classe expliquent nos habitudes.",
  "verSpare_pdfBefore2_2": "Posez les fiches des deux temps de travail en piles, dans l'ordre de la liste ci-dessous, avec les exemplaires plus faciles dessous. Mettez les fiches de réserve de côté. S'il manque des photocopies, demandez à la direction ou à un collègue.",
  "verSpare_pdfBefore4_2": "Lisez d'avance le jeu du début et le moment calme de la fin. Il faut seulement le tableau, les ardoises et quelquefois un livre de la classe.",
  "verSpare_pdfAny2_2": "Un élève qui finit tôt prend la fiche pour ceux qui finissent tôt, quand il y en a une, ou un livre. Si presque toute la classe a fini, ramassez les fiches et passez au temps suivant.",
@@ -203,7 +203,7 @@
  "verSpare_pdfBell_2": "Les fiches sont ramassées et les tables rangées avant ce moment. Les pages sur la classe disent ce qui suit la séance : récréation, autre séance, cantine ou sortie. Si c'est la dernière séance de la journée et que vous ne savez pas comment un enfant rentre chez lui, s'il va à la garderie ou qui a le droit de venir le chercher, demandez à la direction ; ne laissez rien au hasard.",
  "verSpareHandOut_3": "« {title} » : ne la distribuez pas pendant la séance. Elle sert plus tard dans la journée, le lendemain, ou à l'élève qui a tout fini et qui la demande. Quelques exemplaires suffisent.",
  "verSpareInside_3": "{n} fiches : deux pour les temps de travail et deux fiches de réserve pour plus tard, avec, quand il y en a, une fiche plus facile et une fiche pour ceux qui finissent tôt",
- "verSpare_pdfIntro_3": "Toute la séance est faite de révisions ; il n'y a rien de nouveau à enseigner. Elle a quatre temps : un jeu de mots tous ensemble, deux temps de travail avec une fiche et une fin de séance au calme, sans fiche. Les deux fiches de réserve attendent un autre moment de la journée. Les durées sont indicatives, pour 45 minutes en tout. À la fin, les pages sur la classe expliquent nos habitudes.",
+ "verSpare_pdfIntro_3": "Toute la séance est faite de révisions ; il n'y a rien de nouveau à enseigner. Elle a quatre temps : un jeu tous ensemble, deux temps de travail avec une fiche et une fin de séance au calme, sans fiche. Les deux fiches de réserve attendent un autre moment de la journée. Les durées sont indicatives, pour 45 minutes en tout. À la fin, les pages sur la classe expliquent nos habitudes.",
  "verSpare_pdfBefore2_3": "Posez les fiches des deux temps de travail en piles, dans l'ordre de la liste ci-dessous, avec les exemplaires plus faciles dessous. Mettez les fiches de réserve de côté. S'il manque des photocopies, demandez à la direction ou à un collègue.",
  "verSpare_pdfBefore4_3": "Lisez d'avance le jeu du début et le moment calme de la fin. Il faut seulement le tableau, les ardoises et quelquefois un livre de la classe.",
  "verSpare_pdfAny2_3": "Un élève qui finit tôt prend la fiche pour ceux qui finissent tôt, quand il y en a une, ou un livre. Si presque toute la classe a fini, ramassez les fiches et passez au temps suivant.",
@@ -218,5 +218,13 @@
  "hubWeeksSubject_science_K": "Explorer le monde",
  "hubWeeksSubject_social_K": "Temps, espace et vivre ensemble",
  "block_science_K": "Explorer le monde",
- "block_social_K": "Vivre ensemble et se repérer"
+ "block_social_K": "Vivre ensemble et se repérer",
+ "hubWeeksSubject_science": "Sciences",
+ "hubWeeksSubject_social": "Histoire, géographie et EMC",
+ "block_reading_science_2": "Révision",
+ "block_writing_science_2": "Révision",
+ "block_logic_science_2": "Révision",
+ "block_reading_social_2": "Révision",
+ "block_writing_social_2": "Révision",
+ "block_logic_social_2": "Révision"
 }

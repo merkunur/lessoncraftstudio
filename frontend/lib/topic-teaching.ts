@@ -115,7 +115,10 @@ export async function teachingForTopic(locale: string, axis: string, axisKey: st
     }
   }
   if (!lessons.length) return hub;
-  return { ...base, ...all, kind: 'type', lessons: lessons.slice(0, 3), lessonsTotal: lessons.length, look: lookFor(lessons[0].grade) };
+  // a band that names lessons of the year before school only takes that year's own title, where the language wrote one (optional key partOfTitle_K)
+  const shownLessons = lessons.slice(0, 3);
+  const typeUi = unitUi.partOfTitle_K && shownLessons.every((l) => l.grade === 'K') ? { ...unitUi, partOfTitle: unitUi.partOfTitle_K } : unitUi;
+  return { ...base, ...all, unitUi: typeUi, kind: 'type', lessons: shownLessons, lessonsTotal: lessons.length, look: lookFor(lessons[0].grade) };
 }
 
 /** the short form for a hub page (worksheets, makers, tools, activities): the way into the lesson plans by grade, and the plan */

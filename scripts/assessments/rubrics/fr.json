@@ -1362,5 +1362,1985 @@
     }
    }
   ]
+ },
+ "fr1-sci-nature-autour-de-l-ecole": {
+  "type": "G1-068",
+  "level": 2,
+  "taskA": "feuille",
+  "taskB": "coquille",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Observe, dessine, puis raconte ton dessin.",
+  "childNote": "Prends une feuille blanche. Tu peux utiliser la loupe.",
+  "teacherNote": "Posez l’objet au milieu de la table, une feuille d’arbre pour la version A, une coquille d’escargot vide et lavée pour la version B. Quatre élèves à la fois, dix minutes. Un beau dessin n’est pas demandé : c’est un dessin juste que l’on cherche. Dictez les lettres du mot à qui vous le demande.",
+  "ui": {
+   "observeLine": "Partie {part} : le dessin d’observation, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le dessin d’observation",
+   "tpObsPart": "Le dessin d’observation",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève observe un objet réel et le dessine, puis il vous le présente. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CP. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "ressemblance",
+    "name": "Dessiner ce que l’on voit",
+    "kind": "content",
+    "label": "Voir",
+    "notYet": {
+     "shows": "L’élève dessine de mémoire, sans regarder l’objet.",
+     "example": "Il fait un escargot qui sourit, avec des yeux."
+    },
+    "nearly": {
+     "shows": "L’élève regarde l’objet au début ; la forme générale est juste.",
+     "example": "La feuille a sa forme, mais aucune nervure."
+    },
+    "secure": {
+     "shows": "L’élève revient plusieurs fois à l’objet ; la forme et au moins deux détails sont justes.",
+     "example": "La spirale tourne du bon côté et la coquille a ses rayures."
+    },
+    "next": {
+     "notYet": "Leçon 1, « Mon premier dessin d’observation : une petite bête » : l’élève suit le contour de l’objet avec le doigt avant de prendre le crayon.",
+     "nearly": "Leçon 1 : demandez « Que vois-tu à l’intérieur du contour ? », et l’élève ajoute un détail.",
+     "secure": "L’élève observe le même objet à la loupe et dessine une partie en plus grand."
+    }
+   },
+   {
+    "id": "soin",
+    "name": "Faire un dessin que les autres comprennent",
+    "kind": "content",
+    "label": "Netteté",
+    "notYet": {
+     "shows": "On ne reconnaît pas l’objet, ou des couleurs inventées le recouvrent.",
+     "example": "La feuille verte est coloriée en rose et bleu."
+    },
+    "nearly": {
+     "shows": "On reconnaît l’objet, mais il est très petit ou le trait est effacé plusieurs fois.",
+     "example": "La coquille tient dans un ongle au coin de la feuille."
+    },
+    "secure": {
+     "shows": "Le dessin est grand, le trait est net, les couleurs sont celles de l’objet.",
+     "example": "La feuille occupe la moitié de la page."
+    },
+    "next": {
+     "notYet": "Leçon 1 : l’élève dessine d’abord au crayon de papier, sans couleur.",
+     "nearly": "Donnez un cadre de la taille d’une main : le dessin doit le remplir.",
+     "secure": "L’élève compare son dessin avec celui d’un camarade et dit ce qui est juste."
+    }
+   },
+   {
+    "id": "mots",
+    "name": "Nommer ce que montre le dessin",
+    "kind": "conventions",
+    "label": "Mots",
+    "notYet": {
+     "shows": "L’élève ne dit pas ce qu’il a dessiné.",
+     "example": "« C’est un truc. »"
+    },
+    "nearly": {
+     "shows": "L’élève nomme l’objet entier.",
+     "example": "« C’est une feuille. »"
+    },
+    "secure": {
+     "shows": "L’élève nomme l’objet et une de ses parties, à l’oral ou avec un mot écrit.",
+     "example": "« Là, c’est la tige. »"
+    },
+    "next": {
+     "notYet": "Leçon 1 : l’élève répète avec vous le nom de l’objet et le montre.",
+     "nearly": "Leçon 1 : cherchez ensemble le nom d’une partie dans la liste de la classe.",
+     "secure": "L’élève relie deux mots à son dessin avec un trait à la règle."
+    }
+   }
+  ]
+ },
+ "fr1-sci-eau-et-masses": {
+  "type": "G1-399",
+  "level": 2,
+  "taskA": "bouchon",
+  "taskB": "crayon",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Prévois, essaie, raconte.",
+  "childNote": "Dis d’abord ce que tu penses. Après, tu poses un objet dans l’eau, puis l’autre.",
+  "teacherNote": "Prenez une bassine transparente remplie aux deux tiers, posée sur une serviette, et restez à côté. Version A : un bouchon de liège et une pièce de monnaie ; version B : un crayon de bois et une bille. Deux élèves à la fois, trois minutes. Une prévision fausse n’enlève aucun point.",
+  "ui": {
+   "observeLine": "Partie {part} : l’essai dans l’eau, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : l’essai dans l’eau",
+   "tpObsPart": "L’essai dans l’eau",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève prévoit, essaie et raconte. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CP. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "prevoir",
+    "name": "Prévoir avant d’essayer",
+    "kind": "content",
+    "label": "Prévoir",
+    "notYet": {
+     "shows": "L’élève lâche l’objet sans rien prévoir.",
+     "example": "Il met les deux objets d’un coup."
+    },
+    "nearly": {
+     "shows": "L’élève prévoit, sans raison.",
+     "example": "« Ça va couler. »"
+    },
+    "secure": {
+     "shows": "L’élève prévoit et donne une raison.",
+     "example": "« Il va flotter, parce que c’est du bois. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « Flotte ou coule ? Je prévois, je vérifie » : l’élève montre sa prévision avec la main, en haut ou en bas, avant chaque essai.",
+     "nearly": "Leçon 4 : demandez « Qu’est-ce qui te fait penser cela ? » pour chaque objet.",
+     "secure": "L’élève choisit lui-même un objet de la classe et donne sa raison avant l’essai."
+    }
+   },
+   {
+    "id": "essayer",
+    "name": "Essayer et regarder le résultat",
+    "kind": "content",
+    "label": "Essayer",
+    "notYet": {
+     "shows": "L’élève joue avec l’eau et ne regarde pas l’objet.",
+     "example": "Il remue, on ne voit plus rien."
+    },
+    "nearly": {
+     "shows": "L’élève regarde un des deux objets.",
+     "example": "« Le bouchon est en haut. »"
+    },
+    "secure": {
+     "shows": "L’élève pose un objet à la fois, attend que l’eau se calme et compare avec sa prévision.",
+     "example": "« La bille est au fond, je m’étais trompé. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : posez l’objet ensemble et comptez jusqu’à cinq avant de parler.",
+     "nearly": "Leçon 4 : l’élève coche le résultat juste après chaque essai.",
+     "secure": "L’élève essaie le même objet deux fois et vérifie que le résultat est le même."
+    }
+   },
+   {
+    "id": "raconter",
+    "name": "Raconter avec les mots justes",
+    "kind": "conventions",
+    "label": "Mots",
+    "notYet": {
+     "shows": "L’élève montre du doigt, sans parler.",
+     "example": "« Là. »"
+    },
+    "nearly": {
+     "shows": "L’élève parle avec ses mots à lui.",
+     "example": "« Il est tombé dans l’eau. »"
+    },
+    "secure": {
+     "shows": "L’élève utilise « flotte » et « coule » au bon moment.",
+     "example": "« Le crayon flotte, la bille coule. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : l’élève répète la phrase après vous, l’objet sous les yeux.",
+     "nearly": "Leçon 4 : donnez le début, « Le bouchon… », l’élève finit la phrase.",
+     "secure": "L’élève raconte son essai à un camarade qui ne l’a pas vu."
+    }
+   }
+  ]
+ },
+ "fr1-soc-ma-classe-mon-ecole": {
+  "type": "G1-528",
+  "level": 2,
+  "taskA": "aller",
+  "taskB": "retour",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Suis le chemin du plan. Je te regarde.",
+  "childNote": "Prends le plan. Montre-moi avec le doigt où tu es, puis pars.",
+  "teacherNote": "Tracez deux chemins de même longueur, avec deux virages chacun, sur deux copies du plan de votre classe : l’un pour la version A, l’autre pour la version B. Un élève à la fois, deux minutes, pendant que les autres lisent. S’il tourne le plan en marchant, c’est une bonne méthode.",
+  "ui": {
+   "observeLine": "Partie {part} : le déplacement avec un plan, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le déplacement avec un plan",
+   "tpObsPart": "Se déplacer avec un plan",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève marche dans la classe, le plan en main. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CP. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "orienter",
+    "name": "Se situer sur le plan",
+    "kind": "content",
+    "label": "Se situer",
+    "notYet": {
+     "shows": "L’élève ne trouve pas sa place sur le plan.",
+     "example": "Il montre un endroit au hasard."
+    },
+    "nearly": {
+     "shows": "L’élève trouve sa place avec un repère que vous lui donnez.",
+     "example": "« Le tableau est ici, alors je suis là. »"
+    },
+    "secure": {
+     "shows": "L’élève montre seul où il est et où est le tableau.",
+     "example": "Il pose le doigt sur sa table du premier coup."
+    },
+    "next": {
+     "notYet": "Leçon 3, « Le plan de la classe » : l’élève pose un jeton sur le plan pour chaque meuble que vous touchez.",
+     "nearly": "Leçon 3 : l’élève tourne le plan jusqu’à ce que le tableau du plan soit du côté du vrai tableau.",
+     "secure": "L’élève cache un objet et marque la cachette d’une croix pour un camarade."
+    }
+   },
+   {
+    "id": "suivre",
+    "name": "Suivre le chemin",
+    "kind": "content",
+    "label": "Suivre",
+    "notYet": {
+     "shows": "L’élève marche sans regarder le plan.",
+     "example": "Il va droit à la porte."
+    },
+    "nearly": {
+     "shows": "L’élève suit le début du chemin et se trompe à un virage.",
+     "example": "Il contourne la table par la gauche au lieu de la droite."
+    },
+    "secure": {
+     "shows": "L’élève suit tout le chemin et arrive au bon endroit.",
+     "example": "Il s’arrête un instant à chaque virage et regarde le plan."
+    },
+    "next": {
+     "notYet": "Leçon 6, « Je me déplace en suivant le plan » : marchez à côté de l’élève, son doigt sur le plan.",
+     "nearly": "Leçon 6 : l’élève s’arrête à chaque virage et dit de quel côté il tourne.",
+     "secure": "L’élève suit un chemin de quatre virages, puis revient au départ."
+    }
+   },
+   {
+    "id": "dire",
+    "name": "Dire où il arrive",
+    "kind": "conventions",
+    "label": "Mots",
+    "notYet": {
+     "shows": "L’élève ne dit rien ou dit « là ».",
+     "example": "« Je suis là. »"
+    },
+    "nearly": {
+     "shows": "L’élève nomme l’endroit.",
+     "example": "« À l’armoire. »"
+    },
+    "secure": {
+     "shows": "L’élève nomme l’endroit et le situe avec un mot de l’espace.",
+     "example": "« Je suis devant l’armoire, à côté de la fenêtre. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Où est-ce dans la classe ? À gauche, à droite, au fond » : jouez à cacher un objet et à dire où il est.",
+     "nearly": "Leçon 1 : donnez deux mots au choix, « devant ou derrière ? ».",
+     "secure": "L’élève décrit un endroit de la classe et un camarade devine lequel."
+    }
+   }
+  ]
+ },
+ "fr1-soc-quartier-et-chemin-de-l-ecole": {
+  "type": "G1-767",
+  "level": 2,
+  "taskA": "passage",
+  "taskB": "feu",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Traverse et dis tout haut ce que tu fais.",
+  "childNote": "Tu es au bord du trottoir. Pars quand tu penses que tu peux.",
+  "teacherNote": "Tracez la rue à la craie dans la cour ou avec du ruban dans le gymnase, jamais dans la vraie rue. Un camarade joue la voiture et arrive une fois de chaque côté. Pour la version B, montrez une carte rouge puis verte ; la voiture arrive aussi pendant le vert. Un élève à la fois, une minute.",
+  "ui": {
+   "observeLine": "Partie {part} : la traversée dans la cour, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : la traversée dans la cour",
+   "tpObsPart": "Traverser la rue de la cour",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève traverse une rue tracée dans la cour et dit ce qu’il fait. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CP. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "ordre",
+    "name": "S’arrêter, regarder, puis traverser",
+    "kind": "content",
+    "label": "Regarder",
+    "notYet": {
+     "shows": "L’élève part sans s’arrêter.",
+     "example": "Il court jusqu’à l’autre trottoir."
+    },
+    "nearly": {
+     "shows": "L’élève s’arrête, mais regarde d’un seul côté.",
+     "example": "Il regarde à gauche et part."
+    },
+    "secure": {
+     "shows": "L’élève s’arrête au bord, regarde à gauche, à droite, encore à gauche, et écoute.",
+     "example": "Il attend que la voiture soit arrêtée, puis il marche."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Où traverser ? Endroits sûrs, endroits dangereux » : marchez à côté de l’élève et dites les gestes ensemble.",
+     "nearly": "Leçon 2 : la voiture vient de la droite, l’élève doit la voir avant de partir.",
+     "secure": "L’élève montre les gestes à un camarade et vérifie qu’il n’en oublie pas."
+    }
+   },
+   {
+    "id": "voiture",
+    "name": "Faire attention à la voiture",
+    "kind": "content",
+    "label": "Danger",
+    "notYet": {
+     "shows": "L’élève ne voit pas la voiture ou pense qu’elle s’arrête toujours.",
+     "example": "« C’est vert, je passe. »"
+    },
+    "nearly": {
+     "shows": "L’élève voit la voiture et ne sait pas que faire.",
+     "example": "Il s’arrête au milieu de la rue."
+    },
+    "secure": {
+     "shows": "L’élève attend sur le trottoir que la voiture soit arrêtée, même au vert.",
+     "example": "« J’attends, elle roule encore. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève joue le conducteur, il sent qu’une voiture ne s’arrête pas d’un coup.",
+     "nearly": "Leçon 2 : décidez ensemble de la règle « Si j’ai un doute, je reste sur le trottoir ».",
+     "secure": "Leçon 1, « Être vu quand il fait sombre » : l’élève explique pourquoi il faut aussi être vu."
+    }
+   },
+   {
+    "id": "dire",
+    "name": "Dire ce que l’on fait",
+    "kind": "conventions",
+    "label": "Mots",
+    "notYet": {
+     "shows": "L’élève traverse sans rien dire.",
+     "example": "Il est déjà de l’autre côté."
+    },
+    "nearly": {
+     "shows": "L’élève dit un geste.",
+     "example": "« Je regarde. »"
+    },
+    "secure": {
+     "shows": "L’élève dit les gestes dans l’ordre.",
+     "example": "« Je m’arrête, je regarde des deux côtés, la voiture est arrêtée, je passe. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : la classe dit la suite des gestes en chœur pendant qu’un élève traverse.",
+     "nearly": "Leçon 2 : demandez « Et avant ? Et après ? » pour chaque geste.",
+     "secure": "L’élève dicte à la classe les quatre phrases de l’affiche."
+    }
+   }
+  ]
+ },
+ "fr1-soc-ma-vie-ma-famille": {
+  "type": "G1-657",
+  "level": 2,
+  "taskA": "ecole",
+  "taskB": "jeux",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Pose tes questions, écoute, puis raconte.",
+  "childNote": "Dis bonjour, pose ta question et écoute toute la réponse.",
+  "teacherNote": "Invitez une personne âgée ou un adulte de l’école qui a connu la classe autrefois ; la visite dure un quart d’heure. Prévenez-la : elle répond en deux ou trois phrases. Les élèves viennent par deux, et chacun raconte seul ensuite. Aucun élève n’a besoin d’interroger sa propre famille.",
+  "ui": {
+   "observeLine": "Partie {part} : l’entretien sur autrefois, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : l’entretien sur autrefois",
+   "tpObsPart": "Interroger une personne sur autrefois",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève pose ses questions et raconte. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CP. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "question",
+    "name": "Poser une question sur autrefois",
+    "kind": "content",
+    "label": "Questions",
+    "notYet": {
+     "shows": "L’élève ne pose pas de question, ou parle d’autre chose.",
+     "example": "« Moi, j’ai un chat. »"
+    },
+    "nearly": {
+     "shows": "L’élève pose une question à laquelle on répond par oui ou par non.",
+     "example": "« Tu aimais l’école ? »"
+    },
+    "secure": {
+     "shows": "L’élève pose une question qui fait raconter.",
+     "example": "« À quoi jouiez-vous à la récréation ? »"
+    },
+    "next": {
+     "notYet": "Leçon 6, l’entretien avec une personne âgée : l’élève choisit une question de la fiche et la répète avec vous.",
+     "nearly": "Leçon 6 : transformez ensemble la question pour qu’elle commence par « comment », « où » ou « à quoi ».",
+     "secure": "L’élève écoute la réponse et pose une question de plus."
+    }
+   },
+   {
+    "id": "comparer",
+    "name": "Comparer autrefois et aujourd’hui",
+    "kind": "content",
+    "label": "Comparer",
+    "notYet": {
+     "shows": "L’élève ne raconte rien de ce qu’il a entendu.",
+     "example": "« Elle était gentille. »"
+    },
+    "nearly": {
+     "shows": "L’élève raconte une chose d’autrefois.",
+     "example": "« Ils écrivaient à la plume. »"
+    },
+    "secure": {
+     "shows": "L’élève raconte une chose d’autrefois et dit comment c’est aujourd’hui.",
+     "example": "« Ils jouaient aux billes, nous aussi. Mais ils n’avaient pas de ballon en plastique. »"
+    },
+    "next": {
+     "notYet": "Leçon 7, « L’école et les jeux d’autrefois » : l’élève pose une image du côté « autrefois » ou « aujourd’hui ».",
+     "nearly": "Leçon 7 : après chaque chose d’autrefois, demandez « Et chez nous ? ».",
+     "secure": "L’élève dessine les deux côtés et explique son dessin à la classe."
+    }
+   },
+   {
+    "id": "parler",
+    "name": "Parler avec politesse et se faire comprendre",
+    "kind": "conventions",
+    "label": "Parole",
+    "notYet": {
+     "shows": "L’élève coupe la parole ou s’en va avant la fin de la réponse.",
+     "example": "« Oui, mais moi… »"
+    },
+    "nearly": {
+     "shows": "L’élève écoute la réponse ; il oublie le bonjour ou le merci.",
+     "example": "« C’était comment ? »"
+    },
+    "secure": {
+     "shows": "L’élève salue, attend la fin de la réponse et remercie.",
+     "example": "« Bonjour madame. Merci beaucoup. »"
+    },
+    "next": {
+     "notYet": "Avant la visite, jouez l’entretien à deux : l’un pose, l’autre répond.",
+     "nearly": "Avant la visite, rappelez les trois moments : bonjour, question, merci.",
+     "secure": "L’élève présente la personne à la classe au début de la visite."
+    }
+   }
+  ]
+ },
+ "fr1-soc-emotions-et-confiance": {
+  "type": "G1-095",
+  "level": 2,
+  "taskA": "crayon",
+  "taskB": "file",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Dis ton message clair à ton camarade.",
+  "childNote": "C’est un jeu : personne n’est vraiment fâché. Dis ce qui s’est passé, ce que tu ressens, ce que tu veux.",
+  "teacherNote": "Racontez la scène, puis faites-la jouer par deux élèves ; vous n’utilisez jamais une vraie dispute de la classe. Le camarade écoute et répond. Vous pouvez laisser l’affiche des trois étapes au mur. Deux élèves à la fois, deux minutes, puis ils changent de rôle avec l’autre scène.",
+  "ui": {
+   "observeLine": "Partie {part} : le message clair, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le message clair",
+   "tpObsPart": "Le message clair",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : deux élèves jouent une petite scène inventée et l’un dit son message. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CP. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "fait",
+    "name": "Dire ce qui s’est passé",
+    "kind": "content",
+    "label": "Le fait",
+    "notYet": {
+     "shows": "L’élève accuse ou se plaint sans dire le fait.",
+     "example": "« T’es méchant ! »"
+    },
+    "nearly": {
+     "shows": "L’élève dit le fait, avec un reproche.",
+     "example": "« Tu prends toujours tout. »"
+    },
+    "secure": {
+     "shows": "L’élève dit seulement ce qui s’est passé.",
+     "example": "« Tu as pris mon crayon sans me demander. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « Le message clair » : l’élève répète « Quand tu as… » et finit la phrase avec vous.",
+     "nearly": "Leçon 4 : demandez « Qu’aurait vu une caméra ? » pour enlever le reproche.",
+     "secure": "L’élève aide un camarade à trouver le fait dans une autre scène."
+    }
+   },
+   {
+    "id": "ressenti",
+    "name": "Dire ce que l’on ressent et ce que l’on demande",
+    "kind": "content",
+    "label": "Le ressenti",
+    "notYet": {
+     "shows": "L’élève ne parle ni de son émotion ni de ce qu’il veut.",
+     "example": "« C’est nul. »"
+    },
+    "nearly": {
+     "shows": "L’élève dit l’un des deux.",
+     "example": "« Ça m’a énervé. »"
+    },
+    "secure": {
+     "shows": "L’élève dit son émotion et fait une demande que l’autre peut accepter.",
+     "example": "« Je suis en colère. Je voudrais que tu me demandes avant. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Joie, tristesse, peur, colère, dégoût, surprise » : l’élève choisit la carte de l’émotion, puis dit son nom.",
+     "nearly": "Leçon 4 : l’élève ajoute la dernière phrase, « Je voudrais que… ».",
+     "secure": "Leçon 5, « Se disputer, se réconcilier » : l’élève cherche avec l’autre une idée qui convient aux deux."
+    }
+   },
+   {
+    "id": "voix",
+    "name": "Parler calmement",
+    "kind": "conventions",
+    "label": "Voix",
+    "notYet": {
+     "shows": "L’élève crie, ou s’adresse à vous au lieu de parler à l’autre.",
+     "example": "« Dis-lui de me le rendre ! »"
+    },
+    "nearly": {
+     "shows": "L’élève parle à son camarade, mais trop vite pour être compris.",
+     "example": "Le camarade demande « Quoi ? »."
+    },
+    "secure": {
+     "shows": "L’élève s’adresse à son camarade d’une voix posée.",
+     "example": "Il attend ensuite la réponse."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Quand l’émotion est trop forte » : respirez ensemble trois fois avant la scène.",
+     "nearly": "Leçon 4 : l’élève dit le même message une seconde fois, plus lentement.",
+     "secure": "L’élève joue celui qui écoute et redit le message avec ses mots."
+    }
+   }
+  ]
+ },
+ "fr2-sci-l-air-existe": {
+  "type": "G2-682",
+  "level": 2,
+  "taskA": "mouchoir",
+  "taskB": "bouchon",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Prévois, fais l’expérience, puis explique.",
+  "childNote": "Dis d’abord ce qui va se passer. Tu peux recommencer.",
+  "teacherNote": "Préparez une bassine transparente à moitié pleine sur une serviette. Version A : un verre en plastique transparent et un mouchoir en papier que l’on coince au fond ; version B : le même verre et un bouchon de liège qui flotte. Deux élèves à la fois, quatre minutes. Une prévision fausse n’enlève aucun point.",
+  "ui": {
+   "observeLine": "Partie {part} : l’expérience du verre, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : l’expérience du verre",
+   "tpObsPart": "L’expérience du verre",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève fait l’expérience et l’explique. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "prevoir",
+    "name": "Prévoir et donner sa raison",
+    "kind": "content",
+    "label": "Prévoir",
+    "notYet": {
+     "shows": "L’élève plonge le verre sans rien prévoir.",
+     "example": "Il met tout de suite la main dans l’eau."
+    },
+    "nearly": {
+     "shows": "L’élève prévoit, sans raison.",
+     "example": "Version A : « Le mouchoir va être mouillé. » Version B : « Le bouchon va descendre. »"
+    },
+    "secure": {
+     "shows": "L’élève prévoit et dit pourquoi.",
+     "example": "Version A : « Il va rester sec, parce que le verre est plein d’air. » Version B : « Le bouchon va descendre, l’air le pousse. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Le verre retourné : l’air prend de la place » : l’élève choisit entre « sec » et « mouillé » avant de plonger le verre.",
+     "nearly": "Leçon 1 : demandez « Qu’est-ce qui te fait penser cela ? ».",
+     "secure": "Leçon 2, « Transvaser l’air, le comprimer dans une seringue » : l’élève prévoit où iront les bulles."
+    }
+   },
+   {
+    "id": "faire",
+    "name": "Faire l’expérience avec soin",
+    "kind": "content",
+    "label": "Faire",
+    "notYet": {
+     "shows": "L’élève penche le verre ou le lâche.",
+     "example": "Les bulles sortent ; le mouchoir est trempé, ou le bouchon remonte."
+    },
+    "nearly": {
+     "shows": "L’élève réussit quand vous lui rappelez de tenir le verre droit.",
+     "example": "Au deuxième essai, il enfonce le verre lentement."
+    },
+    "secure": {
+     "shows": "L’élève enfonce seul le verre bien droit et le remonte sans le pencher.",
+     "example": "Il regarde à travers la paroi pour vérifier."
+    },
+    "next": {
+     "notYet": "Leçon 1 : posez vos mains sur celles de l’élève pour le premier essai.",
+     "nearly": "Leçon 1 : l’élève dit lui-même la règle « bien droit, lentement ».",
+     "secure": "L’élève penche un peu le verre exprès et explique ce qui change."
+    }
+   },
+   {
+    "id": "expliquer",
+    "name": "Expliquer avec le mot « air »",
+    "kind": "conventions",
+    "label": "Expliquer",
+    "notYet": {
+     "shows": "L’élève décrit sans expliquer.",
+     "example": "« Ça marche. »"
+    },
+    "nearly": {
+     "shows": "L’élève parle de l’air, sans dire ce qu’il fait.",
+     "example": "« C’est à cause de l’air. »"
+    },
+    "secure": {
+     "shows": "L’élève dit que l’air occupe la place et empêche l’eau d’entrer.",
+     "example": "« L’air est déjà dans le verre, alors l’eau n’a pas la place. »"
+    },
+    "next": {
+     "notYet": "Leçon 1 : l’élève complète avec vous la phrase « Dans le verre, il y a… ».",
+     "nearly": "Leçon 1 : demandez « Et que fait l’air ? ».",
+     "secure": "L’élève explique l’expérience à un camarade qui ne l’a pas vue."
+    }
+   }
+  ]
+ },
+ "fr2-sci-circuit-electrique": {
+  "type": "G2-075",
+  "level": 2,
+  "taskA": "interrupteur",
+  "taskB": "panne",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Fais ton montage, puis montre-moi le chemin du courant.",
+  "childNote": "Travaille seulement avec la pile. On ne touche jamais une prise de courant.",
+  "teacherNote": "Version A : une pile plate de 4,5 volts, une ampoule sur son support, un interrupteur et trois fils à pinces. Version B : le même matériel déjà monté, avec un fil débranché de la pile et l’ampoule un peu dévissée. Quatre élèves à la fois, chacun son matériel, cinq minutes. Vérifiez d’abord que la pile et l’ampoule marchent.",
+  "ui": {
+   "observeLine": "Partie {part} : le montage du circuit, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le montage du circuit",
+   "tpObsPart": "Le montage du circuit",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève construit un circuit et l’explique. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "monter",
+    "name": "Faire briller l’ampoule",
+    "kind": "content",
+    "label": "Monter",
+    "notYet": {
+     "shows": "L’élève relie un seul fil, ou des éléments au hasard.",
+     "example": "Les deux pinces sont sur la même lame de la pile."
+    },
+    "nearly": {
+     "shows": "L’ampoule brille après une question de votre part.",
+     "example": "« Combien de lames a ta pile ? » L’élève corrige."
+    },
+    "secure": {
+     "shows": "L’élève ferme seul le circuit et l’ampoule brille.",
+     "example": "Il branche une pince sur chaque lame."
+    },
+    "next": {
+     "notYet": "Leçon 3, « L’ampoule s’allume-t-elle ? » : l’élève suit le circuit avec le doigt sur l’image, de la pile à la pile.",
+     "nearly": "Leçon 3 : l’élève cherche ce qui manque dans trois circuits ouverts.",
+     "secure": "L’élève ajoute au circuit un objet en métal, puis un objet en plastique, et compare."
+    }
+   },
+   {
+    "id": "interrupteur",
+    "name": "Utiliser l’interrupteur",
+    "kind": "content",
+    "label": "Allumer",
+    "notYet": {
+     "shows": "L’interrupteur n’est pas dans le circuit.",
+     "example": "Il est posé à côté."
+    },
+    "nearly": {
+     "shows": "L’interrupteur est branché, mais l’élève débranche un fil pour éteindre.",
+     "example": "Il tire sur la pince."
+    },
+    "secure": {
+     "shows": "L’élève allume et éteint avec l’interrupteur.",
+     "example": "« Quand je l’ouvre, le courant ne passe plus. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Le lampadaire de la maquette » : l’élève place l’interrupteur en suivant le schéma.",
+     "nearly": "Leçon 5 : demandez « Que fait le courant quand l’interrupteur est ouvert ? ».",
+     "secure": "L’élève dessine le schéma de son montage pour un camarade."
+    }
+   },
+   {
+    "id": "mots",
+    "name": "Parler avec les mots de la leçon",
+    "kind": "conventions",
+    "label": "Mots",
+    "notYet": {
+     "shows": "L’élève montre sans nommer.",
+     "example": "« Ça, ça va là. »"
+    },
+    "nearly": {
+     "shows": "L’élève nomme deux éléments.",
+     "example": "« La pile et l’ampoule. »"
+    },
+    "secure": {
+     "shows": "L’élève nomme les éléments et dit « circuit fermé » ou « circuit ouvert ».",
+     "example": "« Le circuit est fermé, l’ampoule brille. »"
+    },
+    "next": {
+     "notYet": "Leçon 5 : l’élève pose une étiquette sur chaque élément du montage.",
+     "nearly": "Leçon 3 : l’élève classe des images en « ouvert » et « fermé » et lit les mots.",
+     "secure": "L’élève explique la panne à la classe."
+    }
+   }
+  ]
+ },
+ "fr2-sci-objets-et-robot": {
+  "type": "G2-078",
+  "level": 2,
+  "taskA": "aller",
+  "taskB": "retour",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Écris ton programme, essaie-le, corrige-le.",
+  "childNote": "Trois instructions : avance d’une case, pivote à droite, pivote à gauche.",
+  "teacherNote": "Tracez au sol ou sur une table un quadrillage de quatre cases sur quatre, avec un départ et une flèche qui montre où regarde le robot. Version A : la gomme est trois cases plus loin, après un virage à droite ; version B : le crayon est trois cases plus loin, après un virage à gauche. Sans robot, un camarade ou une figurine exécute les flèches. Deux élèves à la fois, cinq minutes.",
+  "ui": {
+   "observeLine": "Partie {part} : le programme du robot, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le programme du robot",
+   "tpObsPart": "Programmer le robot",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève écrit un programme, l’essaie et le corrige. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "programme",
+    "name": "Écrire les instructions dans l’ordre",
+    "kind": "content",
+    "label": "Programmer",
+    "notYet": {
+     "shows": "L’élève pose des flèches sans suivre le chemin.",
+     "example": "Il écrit seulement des « avance »."
+    },
+    "nearly": {
+     "shows": "Le programme est juste jusqu’au virage.",
+     "example": "Il oublie de pivoter."
+    },
+    "secure": {
+     "shows": "Le programme mène au but, avec le bon virage.",
+     "example": "« Avance, avance, pivote à droite, avance. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Avance, pivote : je programme le robot » : l’élève marche le chemin et vous posez une flèche à chaque geste.",
+     "nearly": "Leçon 5 : l’élève avance la figurine case par case en lisant ses flèches.",
+     "secure": "L’élève écrit un second programme qui mène au même but par un autre chemin."
+    }
+   },
+   {
+    "id": "corriger",
+    "name": "Essayer et corriger",
+    "kind": "content",
+    "label": "Corriger",
+    "notYet": {
+     "shows": "L’élève efface tout quand le robot se trompe, ou ne vérifie pas.",
+     "example": "« C’est nul, je recommence. »"
+    },
+    "nearly": {
+     "shows": "L’élève voit que le robot se trompe et a besoin d’aide pour trouver la flèche.",
+     "example": "« Il part du mauvais côté. »"
+    },
+    "secure": {
+     "shows": "L’élève trouve la flèche fausse et ne change qu’elle, ou montre case par case que son programme est juste.",
+     "example": "« C’est la troisième, il doit pivoter. »"
+    },
+    "next": {
+     "notYet": "Leçon 6, « Le programme à corriger » : arrêtez le robot à chaque case et demandez « Est-ce le bon endroit ? ».",
+     "nearly": "Leçon 6 : l’élève pose un jeton à côté de la flèche où le robot se trompe.",
+     "secure": "L’élève glisse une erreur dans son programme et un camarade la cherche."
+    }
+   },
+   {
+    "id": "dire",
+    "name": "Lire son programme à voix haute",
+    "kind": "conventions",
+    "label": "Lire",
+    "notYet": {
+     "shows": "L’élève montre avec la main, sans les mots.",
+     "example": "« Il va là, puis là. »"
+    },
+    "nearly": {
+     "shows": "L’élève mélange « avance » et « pivote », ou la droite et la gauche.",
+     "example": "« Il tourne à gauche… non, à droite. »"
+    },
+    "secure": {
+     "shows": "L’élève lit chaque instruction avec le bon mot.",
+     "example": "« Pivote à droite » : il tourne sans changer de case."
+    },
+    "next": {
+     "notYet": "Leçon 5 : la classe dit les trois instructions et fait le geste.",
+     "nearly": "Leçon 5 : donnez un repère à la main droite, un bracelet par exemple.",
+     "secure": "L’élève dicte son programme à un camarade qui ne voit pas le quadrillage."
+    }
+   }
+  ]
+ },
+ "fr2-sci-les-plantes": {
+  "type": "G2-076",
+  "level": 2,
+  "taskA": "haricot",
+  "taskB": "lentille",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Observe, dessine, écris les légendes.",
+  "childNote": "Regarde souvent la plante. Un trait à la règle pour chaque mot.",
+  "teacherNote": "Semez deux semaines plus tôt, sur du coton humide, des haricots pour la version A et des lentilles pour la version B. Donnez une plantule pour deux élèves et une loupe. Écrivez au tableau les mots racine, tige, feuilles, cotylédons pour le haricot ; racine, tige, feuilles, graine pour la lentille. Dix minutes. Un beau dessin n’est pas demandé : on cherche un dessin juste.",
+  "ui": {
+   "observeLine": "Partie {part} : le dessin d’observation légendé, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le dessin d’observation légendé",
+   "tpObsPart": "Le dessin légendé",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève observe une vraie plantule, la dessine et écrit les légendes. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "observer",
+    "name": "Dessiner ce que l’on voit",
+    "kind": "content",
+    "label": "Voir",
+    "notYet": {
+     "shows": "L’élève dessine une plante de mémoire.",
+     "example": "Il fait une fleur avec un soleil."
+    },
+    "nearly": {
+     "shows": "La forme générale est juste, mais il manque une partie visible.",
+     "example": "Les racines sont oubliées."
+    },
+    "secure": {
+     "shows": "Toutes les parties visibles sont là, à la bonne place.",
+     "example": "Les racines partent de la graine et la tige monte."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Ma plantule de haricot : un dessin d’observation légendé » : l’élève suit la plante avec le doigt, du bas vers le haut, avant de dessiner.",
+     "nearly": "Leçon 2 : demandez « Que vois-tu sous la graine ? ».",
+     "secure": "L’élève dessine la même plantule trois jours plus tard et compare."
+    }
+   },
+   {
+    "id": "legender",
+    "name": "Placer les légendes",
+    "kind": "content",
+    "label": "Légendes",
+    "notYet": {
+     "shows": "Il n’y a pas de légende, ou les mots ne vont pas avec les parties.",
+     "example": "« Racine » est écrit à côté de la feuille."
+    },
+    "nearly": {
+     "shows": "Deux ou trois légendes sont justes.",
+     "example": "« Tige » et « feuille » sont bien placées."
+    },
+    "secure": {
+     "shows": "Tous les mots du tableau sont bien placés, avec un trait qui touche la partie.",
+     "example": "Haricot : racine, tige, feuilles et cotylédons ; lentille : racine, tige, feuilles et graine."
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève pose des étiquettes sur la vraie plante avant de les écrire.",
+     "nearly": "Leçon 3, « Racine, tige, feuille : à quoi sert chaque partie ? » : l’élève retrouve le mot qui manque.",
+     "secure": "L’élève ajoute à chaque mot le rôle de la partie."
+    }
+   },
+   {
+    "id": "presenter",
+    "name": "Faire un dessin scientifique",
+    "kind": "conventions",
+    "label": "Netteté",
+    "notYet": {
+     "shows": "On reconnaît mal la plante ; les traits se croisent.",
+     "example": "Le dessin tient dans un coin de la feuille."
+    },
+    "nearly": {
+     "shows": "Le dessin est assez grand, sans titre ou avec des traits à main levée.",
+     "example": "Les mots sont lisibles."
+    },
+    "secure": {
+     "shows": "Le dessin est grand et net, les traits sont à la règle, il y a un titre et une date.",
+     "example": "« Ma plantule de haricot, 14 mars. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : donnez un cadre que le dessin doit remplir.",
+     "nearly": "Leçon 2 : affichez les quatre règles, « grand, net, à la règle, avec un titre ».",
+     "secure": "L’élève vérifie le dessin d’un camarade avec les quatre règles."
+    }
+   }
+  ]
+ },
+ "fr2-soc-respecter-les-autres": {
+  "type": "G3-790",
+  "level": 2,
+  "taskA": "jeu",
+  "taskB": "livre",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Choisis, donne ta raison, puis écoute.",
+  "childNote": "Les deux choix sont bons. C’est ta raison qui compte.",
+  "teacherNote": "Deux élèves à la fois, trois minutes. Lisez la question, laissez une demi-minute de silence, puis donnez la parole au premier. Le second commence sa réponse par « Tu penses que… ». On n’évalue pas le choix : jouer dehors ou finir la fresque, les deux réponses valent la même chose.",
+  "ui": {
+   "observeLine": "Partie {part} : l’avis et les raisons, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : l’avis et les raisons",
+   "tpObsPart": "Donner son avis, écouter celui de l’autre",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève choisit, donne sa raison et écoute un camarade. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "raison",
+    "name": "Donner une raison",
+    "kind": "content",
+    "label": "Raison",
+    "notYet": {
+     "shows": "L’élève choisit sans raison, ou ne choisit pas.",
+     "example": "« Dehors. »"
+    },
+    "nearly": {
+     "shows": "L’élève donne une raison qui ne parle que de lui.",
+     "example": "« Parce que moi, j’aime bien. »"
+    },
+    "secure": {
+     "shows": "L’élève donne une raison que les autres peuvent comprendre et discuter.",
+     "example": "« On est restés assis toute la matinée, tout le monde a besoin de bouger. »"
+    },
+    "next": {
+     "notYet": "Leçon 5, « Je choisis et je dis pourquoi : donner ses raisons » : l’élève finit la phrase « Je choisis…, parce que… ».",
+     "nearly": "Leçon 5 : demandez « Et pour la classe, qu’est-ce que cela apporte ? ».",
+     "secure": "L’élève cherche une bonne raison pour l’autre choix."
+    }
+   },
+   {
+    "id": "ecouter",
+    "name": "Écouter et redire l’avis de l’autre",
+    "kind": "content",
+    "label": "Écouter",
+    "notYet": {
+     "shows": "L’élève n’écoute pas ou coupe la parole.",
+     "example": "« Non, c’est nul ! »"
+    },
+    "nearly": {
+     "shows": "L’élève écoute et redit une partie.",
+     "example": "« Il veut le livre. »"
+    },
+    "secure": {
+     "shows": "L’élève redit le choix et la raison de l’autre.",
+     "example": "« Tu penses que l’album est mieux, parce que tout le monde peut le lire. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « À ta place, je me sentirais… » : à deux, l’un parle, l’autre répète avant de répondre.",
+     "nearly": "Leçon 5 : demandez « Pourquoi pense-t-il cela ? ».",
+     "secure": "L’élève dit s’il a changé d’avis et pourquoi."
+    }
+   },
+   {
+    "id": "parler",
+    "name": "Parler avec respect",
+    "kind": "conventions",
+    "label": "Parole",
+    "notYet": {
+     "shows": "L’élève se moque ou crie.",
+     "example": "« T’es bizarre, toi. »"
+    },
+    "nearly": {
+     "shows": "L’élève parle correctement, mais ne laisse pas le temps de répondre.",
+     "example": "« Moi je pense que… et puis aussi… »"
+    },
+    "secure": {
+     "shows": "L’élève s’adresse à son camarade et parle posément.",
+     "example": "« Je ne suis pas d’accord avec toi, parce que… »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Les mots de la civilité » : préparez ensemble deux phrases polies pour dire que l’on n’est pas d’accord.",
+     "nearly": "Leçon 1 : l’élève dit une phrase, puis demande « Et toi ? ».",
+     "secure": "L’élève anime l’échange de deux autres camarades."
+    }
+   }
+  ]
+ },
+ "fr2-soc-symboles-de-la-republique": {
+  "type": "G2-085",
+  "level": 2,
+  "taskA": "couplet",
+  "taskB": "refrain",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Chante ou dis ce passage, puis explique un mot.",
+  "childNote": "Tu peux chanter ou parler. Prends ton temps.",
+  "teacherNote": "Deux élèves à la fois, trois minutes. Version A : les quatre premiers vers du premier couplet ; version B : le refrain. L’élève qui préfère ne pas chanter dit le texte : cela n’enlève aucun point. Expliquez vous-même les mots « sang impur » si on vous le demande : ils parlent des ennemis d’une guerre d’autrefois, pas des gens d’aujourd’hui.",
+  "ui": {
+   "observeLine": "Partie {part} : La Marseillaise, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : La Marseillaise",
+   "tpObsPart": "La Marseillaise : dire et expliquer",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève chante ou dit une partie de l’hymne et en explique un mot. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "texte",
+    "name": "Connaître le texte",
+    "kind": "content",
+    "label": "Texte",
+    "notYet": {
+     "shows": "L’élève connaît un ou deux mots.",
+     "example": "« Allons enfants… »"
+    },
+    "nearly": {
+     "shows": "L’élève dit le passage avec votre aide.",
+     "example": "Il s’arrête, vous donnez le mot suivant."
+    },
+    "secure": {
+     "shows": "L’élève dit ou chante tout le passage, avec au plus une hésitation.",
+     "example": "Il repart seul après un oubli."
+    },
+    "next": {
+     "notYet": "Leçon 4, « La Marseillaise : le premier couplet et le refrain » : apprenez un vers à la fois, en écho.",
+     "nearly": "Leçon 4 : l’élève chante avec un camarade qui sait le texte.",
+     "secure": "L’élève apprend l’autre partie, le couplet ou le refrain."
+    }
+   },
+   {
+    "id": "sens",
+    "name": "Expliquer un mot ou l’idée",
+    "kind": "content",
+    "label": "Sens",
+    "notYet": {
+     "shows": "L’élève ne sait pas de quoi parle le chant.",
+     "example": "« C’est une chanson de foot. »"
+    },
+    "nearly": {
+     "shows": "L’élève dit que c’est l’hymne de la France.",
+     "example": "« On le chante le 14 juillet. »"
+    },
+    "secure": {
+     "shows": "L’élève explique un mot avec les siens.",
+     "example": "« La patrie, c’est le pays. “Allons”, ça veut dire qu’ils partent le défendre. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Marianne, le drapeau, la devise, le 14 juillet » : l’élève retrouve l’hymne parmi les symboles.",
+     "nearly": "Leçon 4 : l’élève relie trois mots difficiles à leur sens.",
+     "secure": "L’élève dit quand l’hymne a été écrit et pourquoi."
+    }
+   },
+   {
+    "id": "clarte",
+    "name": "Dire le texte clairement",
+    "kind": "conventions",
+    "label": "Clarté",
+    "notYet": {
+     "shows": "On ne distingue pas les mots.",
+     "example": "« Zallons enfants… »"
+    },
+    "nearly": {
+     "shows": "On comprend le début, la fin des vers se perd.",
+     "example": "« Le jour de gloire est… »"
+    },
+    "secure": {
+     "shows": "On comprend chaque mot, du début à la fin.",
+     "example": "L’élève attend le silence pour commencer."
+    },
+    "next": {
+     "notYet": "Leçon 4 : chantez en petit groupe avant de chanter à deux.",
+     "nearly": "Leçon 4 : l’élève articule le texte en chuchotant, puis à voix haute.",
+     "secure": "L’élève lance le chant pour la classe."
+    }
+   }
+  ]
+ },
+ "fr2-soc-reperer-le-danger": {
+  "type": "G2-686",
+  "level": 2,
+  "taskA": "chute",
+  "taskB": "fumee",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Joue ton appel. Je suis la personne qui répond.",
+  "childNote": "C’est un jeu : on ne compose jamais le numéro pour de vrai.",
+  "teacherNote": "Prenez un vieux téléphone débranché ou un téléphone en carton. Vous jouez la personne des secours : « Que se passe-t-il ? Où es-tu ? Comment t’appelles-tu ? Que fait la personne ? ». Donnez à l’élève une adresse inventée sur un carton. Un élève à la fois, deux minutes. Rassurez : à la fin, tout le monde va bien.",
+  "ui": {
+   "observeLine": "Partie {part} : l’appel aux secours, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : l’appel aux secours",
+   "tpObsPart": "Donner l’alerte",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève joue un appel aux secours avec un téléphone débranché. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "numero",
+    "name": "Choisir le bon numéro",
+    "kind": "content",
+    "label": "Numéro",
+    "notYet": {
+     "shows": "L’élève ne sait pas qui appeler.",
+     "example": "« J’appelle maman au travail. »"
+    },
+    "nearly": {
+     "shows": "L’élève choisit un numéro qui aide, après une hésitation ou avec l’affiche.",
+     "example": "Il cherche le 18 sur l’affiche."
+    },
+    "secure": {
+     "shows": "L’élève choisit tout de suite un numéro juste.",
+     "example": "Le 15, le 18 ou le 112 : les trois conviennent."
+    },
+    "next": {
+     "notYet": "Leçon 2, « 15, 17, 18, 112, 114 : donner l’alerte » : apprenez d’abord un seul numéro, le 112.",
+     "nearly": "Leçon 2 : l’élève associe trois situations à leur numéro.",
+     "secure": "L’élève explique à quoi sert le 114."
+    }
+   },
+   {
+    "id": "message",
+    "name": "Dire où et quoi",
+    "kind": "content",
+    "label": "Message",
+    "notYet": {
+     "shows": "L’élève dit seulement « Au secours ! ».",
+     "example": "« Venez vite ! »"
+    },
+    "nearly": {
+     "shows": "L’élève dit ce qui se passe ; il faut lui demander l’adresse.",
+     "example": "« Papi est tombé. »"
+    },
+    "secure": {
+     "shows": "L’élève dit où il est, ce qui se passe et comment va la personne.",
+     "example": "« Je suis au 6, rue des Lilas. Papi est tombé, il ne répond plus. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève répond aux trois questions, une carte pour chacune : où, quoi, qui.",
+     "nearly": "Leçon 2 : l’élève commence toujours par l’adresse.",
+     "secure": "L’élève apprend sa vraie adresse avec sa famille."
+    }
+   },
+   {
+    "id": "calme",
+    "name": "Parler clairement et rester en ligne",
+    "kind": "conventions",
+    "label": "Calme",
+    "notYet": {
+     "shows": "L’élève raccroche tout de suite.",
+     "example": "Il pose le téléphone après une phrase."
+    },
+    "nearly": {
+     "shows": "L’élève répond aux questions, puis raccroche trop tôt.",
+     "example": "« Voilà, au revoir. »"
+    },
+    "secure": {
+     "shows": "L’élève parle lentement, répond et attend que l’on dise de raccrocher.",
+     "example": "« Je peux raccrocher ? »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : jouez l’appel ensemble, l’élève répète chaque phrase.",
+     "nearly": "Leçon 2 : rappelez la règle, « Je raccroche quand on me le dit ».",
+     "secure": "L’élève joue la personne des secours et pose les questions."
+    }
+   }
+  ]
+ },
+ "fr2-soc-reliefs-et-fleuves": {
+  "type": "G2-588",
+  "level": 2,
+  "taskA": "montagne",
+  "taskB": "plateau",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Construis ton paysage, puis présente-le.",
+  "childNote": "Fais des reliefs que l’on reconnaît. La rivière va du haut vers le bas.",
+  "teacherNote": "Donnez à chaque élève un plateau, de la pâte à modeler de deux couleurs ou du sable humide, et un bout de laine bleue pour la rivière. Six élèves à la fois, dix minutes, puis une minute chacun pour présenter. Version A : une montagne, une plaine, une rivière ; version B : un plateau, une vallée, une rivière.",
+  "ui": {
+   "observeLine": "Partie {part} : la maquette du paysage, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : la maquette du paysage",
+   "tpObsPart": "La maquette du paysage",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève construit un paysage, le montre et nomme ses reliefs. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE1. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "reliefs",
+    "name": "Construire les bons reliefs",
+    "kind": "content",
+    "label": "Reliefs",
+    "notYet": {
+     "shows": "Les formes ne se distinguent pas.",
+     "example": "Il fait une boule et une galette."
+    },
+    "nearly": {
+     "shows": "Un des deux reliefs est juste.",
+     "example": "La montagne a un sommet, la plaine est en hauteur."
+    },
+    "secure": {
+     "shows": "Les deux reliefs demandés se reconnaissent.",
+     "example": "Le plateau est plat et haut, la vallée est creusée dedans."
+    },
+    "next": {
+     "notYet": "Leçon 1, « Montagne, plaine, plateau, vallée : les reliefs » : l’élève fait le relief avec ses mains avant de le modeler.",
+     "nearly": "Leçon 1 : comparez deux formes, « Est-ce plat ? Est-ce haut ? ».",
+     "secure": "L’élève ajoute un relief que l’on n’a pas demandé."
+    }
+   },
+   {
+    "id": "riviere",
+    "name": "Faire couler la rivière",
+    "kind": "content",
+    "label": "Rivière",
+    "notYet": {
+     "shows": "La rivière monte, ou elle est posée n’importe où.",
+     "example": "La laine passe sur le sommet."
+    },
+    "nearly": {
+     "shows": "La rivière descend, mais ne va nulle part.",
+     "example": "Elle s’arrête au milieu de la pente."
+    },
+    "secure": {
+     "shows": "La rivière naît en haut et coule vers le bas, dans la partie la plus basse.",
+     "example": "Elle suit la vallée jusqu’au bord du plateau de travail."
+    },
+    "next": {
+     "notYet": "Leçon 2, « La maquette du paysage » : versez une goutte d’eau sur la maquette et regardez-la descendre.",
+     "nearly": "Leçon 3, « Fleuve ou rivière ? » : l’élève montre la source et la fin du cours d’eau.",
+     "secure": "L’élève ajoute un affluent qui rejoint la rivière."
+    }
+   },
+   {
+    "id": "mots",
+    "name": "Présenter avec les mots de la leçon",
+    "kind": "conventions",
+    "label": "Mots",
+    "notYet": {
+     "shows": "L’élève montre sans nommer.",
+     "example": "« Là, c’est haut. »"
+    },
+    "nearly": {
+     "shows": "L’élève nomme un relief.",
+     "example": "« Ça, c’est la montagne. »"
+    },
+    "secure": {
+     "shows": "L’élève nomme tous les reliefs et en décrit un.",
+     "example": "« Le plateau est plat et en hauteur, la rivière coule dans la vallée. »"
+    },
+    "next": {
+     "notYet": "Leçon 1 : l’élève pose les étiquettes des mots sur une maquette.",
+     "nearly": "Leçon 1 : l’élève complète « La plaine est… et… ».",
+     "secure": "L’élève dessine le croquis de sa maquette avec une légende."
+    }
+   }
+  ]
+ },
+ "fr3-sci-mesurer-et-experimenter": {
+  "type": "G3-400",
+  "level": 2,
+  "taskA": "sucre",
+  "taskB": "sel",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Écris ton hypothèse, fais l’expérience, puis écris le résultat et la conclusion.",
+  "childNote": "Vous faites l’expérience à plusieurs, mais chacun écrit son compte rendu.",
+  "teacherNote": "Version A : deux verres d’eau, l’une froide, l’autre tiède au robinet, et deux morceaux de sucre semblables. Version B : deux verres d’eau à la même température, une cuillère de sel fin, une cuillère de gros sel. Un chronomètre par groupe. Quatre élèves font l’expérience ensemble, chacun écrit son compte rendu. Les durées changent d’un groupe à l’autre : on évalue la démarche, non le nombre de secondes. On ne goûte pas.",
+  "ui": {
+   "observeLine": "Partie {part} : le compte rendu d’expérience, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le compte rendu d’expérience",
+   "tpObsPart": "Le compte rendu d’expérience",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève fait l’expérience et en écrit le compte rendu. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "hypothese",
+    "name": "Écrire une hypothèse avant l’essai",
+    "kind": "content",
+    "label": "Hypothèse",
+    "notYet": {
+     "shows": "L’élève n’écrit rien avant l’essai, ou recopie la question.",
+     "example": "« Est-ce que le sucre se dissout ? »"
+    },
+    "nearly": {
+     "shows": "L’élève écrit ce qu’il croit, sans raison.",
+     "example": "« Je pense que l’eau tiède va gagner. »"
+    },
+    "secure": {
+     "shows": "L’élève écrit ce qu’il croit et pourquoi.",
+     "example": "« Je pense que ce sera l’eau tiède, parce que mon chocolat se mélange mieux quand c’est chaud. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « Mon compte rendu d’expérience : flotte ou coule ? » : l’élève commence par la phrase « Je pense que… ».",
+     "nearly": "Leçon 4 : demandez « Qu’est-ce qui te le fait penser ? » et faites ajouter « parce que ».",
+     "secure": "Leçon 3, « Fabriquer un sablier et mesurer une durée » : l’élève prévoit la durée avec moins de sable."
+    }
+   },
+   {
+    "id": "comparer",
+    "name": "Ne changer qu’une seule chose",
+    "kind": "content",
+    "label": "Comparer",
+    "notYet": {
+     "shows": "L’élève change plusieurs choses à la fois.",
+     "example": "Il met deux sucres dans un verre et un seul dans l’autre."
+    },
+    "nearly": {
+     "shows": "L’élève compare justement après votre question.",
+     "example": "« Ah oui, il faut la même quantité d’eau. »"
+    },
+    "secure": {
+     "shows": "L’élève garde tout pareil sauf une chose, et la nomme.",
+     "example": "« Même verre, même eau. Seule la température change. »"
+    },
+    "next": {
+     "notYet": "Leçon 1, « Même volume, autre forme » : l’élève prépare deux verres avec la même quantité.",
+     "nearly": "Leçon 4 : l’élève dit ce qui est pareil avant de commencer.",
+     "secure": "Leçon 4 : l’élève trouve ce qui manque dans l’expérience d’un camarade."
+    }
+   },
+   {
+    "id": "conclure",
+    "name": "Écrire le résultat, puis conclure",
+    "kind": "conventions",
+    "label": "Conclure",
+    "notYet": {
+     "shows": "L’élève n’écrit ni résultat ni conclusion, ou écrit ce qu’il espérait.",
+     "example": "« J’ai gagné. »"
+    },
+    "nearly": {
+     "shows": "L’élève écrit le résultat, sans répondre à la question.",
+     "example": "« Le verre A a mis moins de temps. »"
+    },
+    "secure": {
+     "shows": "L’élève écrit le résultat et répond à la question.",
+     "example": "« Le verre tiède a fini en premier. Le sucre se dissout plus vite dans l’eau tiède. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : l’élève dit à voix haute ce qu’il a vu, puis l’écrit.",
+     "nearly": "Leçon 4 : relisez la question, l’élève y répond d’une phrase.",
+     "secure": "Leçon 4 : l’élève compare sa conclusion et son hypothèse."
+    }
+   }
+  ]
+ },
+ "fr3-sci-bouger": {
+  "type": "G3-123",
+  "level": 2,
+  "taskA": "plier",
+  "taskB": "tendre",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Montre et explique ce que font les os, le coude et les deux muscles.",
+  "childNote": "Tu peux toucher ton propre bras pour vérifier.",
+  "teacherNote": "Préparez une maquette en état de marche. Trois minutes par élève, pendant que les autres terminent leur page. Version A : plier ; version B : tendre. Un geste compte autant qu’un mot, dès lors qu’il montre la bonne pièce.",
+  "ui": {
+   "observeLine": "Partie {part} : le bras articulé, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le bras articulé",
+   "tpObsPart": "Le bras articulé",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève manipule la maquette et explique le mouvement. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "nommer",
+    "name": "Dire ce que représente chaque pièce",
+    "kind": "content",
+    "label": "Nommer",
+    "notYet": {
+     "shows": "L’élève nomme les objets de la maquette, sans le corps.",
+     "example": "« Là, c’est du carton et de la ficelle. »"
+    },
+    "nearly": {
+     "shows": "L’élève fait le lien pour les os ou pour les muscles.",
+     "example": "« Le carton, c’est l’os. La ficelle, je ne sais plus. »"
+    },
+    "secure": {
+     "shows": "L’élève fait le lien pour les os, l’articulation et les muscles.",
+     "example": "« Le carton, ce sont les os, l’attache est le coude et les ficelles sont les muscles. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « Le bras articulé : biceps et triceps » : posez la maquette à côté du bras de l’élève.",
+     "nearly": "Leçon 4 : l’élève colle les étiquettes sur la maquette.",
+     "secure": "Leçon 3, « Les os et les muscles : ce qui tient, ce qui tire » : l’élève cherche les mêmes pièces pour la jambe."
+    }
+   },
+   {
+    "id": "mouvement",
+    "name": "Faire et décrire le mouvement",
+    "kind": "content",
+    "label": "Mouvement",
+    "notYet": {
+     "shows": "L’élève bouge le carton à la main, sans les ficelles.",
+     "example": "Il lève l’avant-bras avec le doigt."
+    },
+    "nearly": {
+     "shows": "L’élève tire la bonne ficelle, sans dire ce que fait le muscle.",
+     "example": "« Je tire là et ça monte. »"
+    },
+    "secure": {
+     "shows": "L’élève tire la bonne ficelle et dit quel muscle se raccourcit.",
+     "example": "« Le muscle de devant se raccourcit et le bras se plie. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : l’élève tire une ficelle, puis l’autre, et dit ce qu’il voit.",
+     "nearly": "Leçon 3 : l’élève pose la main sur son bras et sent le muscle durcir.",
+     "secure": "Leçon 4 : l’élève explique le mouvement contraire."
+    }
+   },
+   {
+    "id": "deux-muscles",
+    "name": "Expliquer pourquoi il faut deux muscles",
+    "kind": "conventions",
+    "label": "Deux muscles",
+    "notYet": {
+     "shows": "L’élève parle d’un seul muscle.",
+     "example": "« Le biceps fait tout. »"
+    },
+    "nearly": {
+     "shows": "L’élève dit qu’il y en a deux, sans expliquer.",
+     "example": "« Il y en a un devant et un derrière. »"
+    },
+    "secure": {
+     "shows": "L’élève dit qu’un muscle tire et ne pousse pas.",
+     "example": "« Un muscle ne peut que tirer, alors il en faut un pour chaque sens. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : enlevez une ficelle et demandez de tendre le bras.",
+     "nearly": "Leçon 4 : l’élève essaie de pousser avec la ficelle.",
+     "secure": "Leçon 3 : l’élève cherche les deux muscles de la cuisse."
+    }
+   }
+  ]
+ },
+ "fr3-sci-objets-demonter-programmer": {
+  "type": "G3-204",
+  "level": 2,
+  "taskA": "stylo",
+  "taskB": "torche",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Démonte l’objet, dis à quoi sert chaque pièce, puis remonte-le.",
+  "childNote": "Pose les pièces dans l’ordre sur la feuille.",
+  "teacherNote": "Version A : un stylo à bouton. Version B : une petite lampe torche à piles rondes, sans ouvrir les piles ni l’ampoule. Un plateau à rebord évite de perdre le ressort. Cinq minutes par élève ; trois élèves peuvent travailler côte à côte. Rien n’est branché.",
+  "ui": {
+   "observeLine": "Partie {part} : l’objet démonté, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : l’objet démonté",
+   "tpObsPart": "Démonter et remonter un objet",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève démonte un objet, explique le rôle des pièces et le remonte. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "ordre",
+    "name": "Garder l’ordre des pièces",
+    "kind": "content",
+    "label": "Ordre",
+    "notYet": {
+     "shows": "L’élève pose les pièces en vrac et ne sait plus les remettre.",
+     "example": "Le ressort roule sous la table."
+    },
+    "nearly": {
+     "shows": "L’élève remonte l’objet après un ou deux essais guidés.",
+     "example": "« Attends, le ressort allait avant. »"
+    },
+    "secure": {
+     "shows": "L’élève range les pièces dans l’ordre et remonte l’objet seul.",
+     "example": "Il aligne les pièces et les dessine avant de remonter."
+    },
+    "next": {
+     "notYet": "Leçon 1, « Démonter, remonter : le stylo et la pince à linge » : l’élève démonte une seule pièce, puis la remet.",
+     "nearly": "Leçon 1 : l’élève numérote les pièces sur son dessin.",
+     "secure": "Leçon 2, « Comment ça marche ? La sonnette et la lampe torche » : l’élève écrit les étapes pour un camarade."
+    }
+   },
+   {
+    "id": "role",
+    "name": "Dire le rôle des pièces",
+    "kind": "conventions",
+    "label": "Rôle",
+    "notYet": {
+     "shows": "L’élève nomme une pièce, sans son rôle.",
+     "example": "« Ça, c’est un ressort. »"
+    },
+    "nearly": {
+     "shows": "L’élève donne le rôle d’une ou deux pièces.",
+     "example": "« La recharge, c’est l’encre. »"
+    },
+    "secure": {
+     "shows": "L’élève donne le rôle de trois pièces au moins.",
+     "example": "« Le ressort fait remonter la pointe, le bouton la pousse et la recharge contient l’encre. »"
+    },
+    "next": {
+     "notYet": "Leçon 1 : demandez « Que se passe-t-il sans cette pièce ? » et essayez.",
+     "nearly": "Leçon 1 : l’élève complète « Cette pièce sert à… ».",
+     "secure": "Leçon 3, « Leviers et engrenages : soulever, faire tourner » : l’élève cherche une pièce qui a le même rôle ailleurs."
+    }
+   },
+   {
+    "id": "marche",
+    "name": "Vérifier que l’objet marche",
+    "kind": "content",
+    "label": "Vérifier",
+    "notYet": {
+     "shows": "L’élève s’arrête dès que l’objet est refermé.",
+     "example": "La lampe ne s’allume pas, il ne le voit pas."
+    },
+    "nearly": {
+     "shows": "L’élève essaie l’objet, sans chercher la panne.",
+     "example": "« Elle ne marche plus. »"
+    },
+    "secure": {
+     "shows": "L’élève essaie l’objet et corrige s’il le faut.",
+     "example": "« Une pile est à l’envers, je la retourne. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève allume la lampe avant et après.",
+     "nearly": "Leçon 2 : donnez une liste de deux choses à vérifier.",
+     "secure": "Leçon 5, « Un pont de papier : la forme fait la force » : l’élève améliore ce qu’il a fabriqué."
+    }
+   }
+  ]
+ },
+ "fr3-sci-numerique": {
+  "type": "G3-129",
+  "level": 2,
+  "taskA": "foret",
+  "taskB": "mare",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Tape le texte, corrige-le, puis enregistre-le sous un nom clair.",
+  "childNote": "Relis avec le doigt sur l’écran.",
+  "teacherNote": "Un ordinateur ou une tablette avec clavier par élève, traitement de texte ouvert. Dix minutes. La vitesse ne compte pas : arrêtez après la première phrase un élève qui se fatigue, et évaluez sur cette phrase. Version A et version B ont la même longueur, à peu de chose près.",
+  "ui": {
+   "observeLine": "Partie {part} : le texte saisi, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le texte saisi",
+   "tpObsPart": "Saisir, corriger, enregistrer",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève tape un court texte, le corrige et l’enregistre. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "saisir",
+    "name": "Saisir avec les bonnes touches",
+    "kind": "content",
+    "label": "Saisir",
+    "notYet": {
+     "shows": "L’élève cherche les touches et oublie espaces et majuscules.",
+     "example": "« laforêtaplusieursétages »"
+    },
+    "nearly": {
+     "shows": "L’élève tape le texte avec quelques oublis.",
+     "example": "Il manque la majuscule et un point."
+    },
+    "secure": {
+     "shows": "L’élève met espaces, majuscules et points.",
+     "example": "Il se sert de la touche Maj sans qu’on le lui rappelle."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Saisir, corriger, enregistrer un texte » : l’élève tape son prénom, puis une phrase de trois mots.",
+     "nearly": "Leçon 2 : l’élève lit la phrase et pointe les majuscules avant de taper.",
+     "secure": "Leçon 2 : l’élève tape la légende d’une affiche de la classe."
+    }
+   },
+   {
+    "id": "corriger",
+    "name": "Relire et corriger",
+    "kind": "conventions",
+    "label": "Corriger",
+    "notYet": {
+     "shows": "L’élève ne relit pas.",
+     "example": "« J’ai fini. »"
+    },
+    "nearly": {
+     "shows": "L’élève corrige ce que l’écran souligne.",
+     "example": "Il change un mot souligné en rouge."
+    },
+    "secure": {
+     "shows": "L’élève relit et corrige aussi ce qui n’est pas souligné.",
+     "example": "« Il manque un s à étages, ce n’était pas souligné. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : lisez à voix haute pendant que l’élève suit à l’écran.",
+     "nearly": "Leçon 2 : cherchez ensemble une faute que l’ordinateur laisse passer.",
+     "secure": "Leçon 2 : l’élève relit le texte d’un camarade."
+    }
+   },
+   {
+    "id": "enregistrer",
+    "name": "Enregistrer et retrouver le document",
+    "kind": "content",
+    "label": "Enregistrer",
+    "notYet": {
+     "shows": "L’élève ferme la fenêtre, le texte est perdu.",
+     "example": "« Il va le garder tout seul. »"
+    },
+    "nearly": {
+     "shows": "L’élève enregistre, avec un nom qui ne dit rien.",
+     "example": "« document 1 »"
+    },
+    "secure": {
+     "shows": "L’élève enregistre sous un nom clair et rouvre le fichier.",
+     "example": "« texte forêt Lina », puis il l’ouvre pour vérifier."
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève enregistre après la première phrase.",
+     "nearly": "Leçon 2 : choisissez ensemble un nom qui dit ce qu’il y a dedans.",
+     "secure": "Leçon 1, « Les éléments de l’ordinateur : entrer, traiter, garder, sortir » : l’élève explique où est gardé son texte."
+    }
+   }
+  ]
+ },
+ "fr3-soc-mes-droits-mon-corps": {
+  "type": "G3-815",
+  "level": 2,
+  "taskA": "velo",
+  "taskB": "photo",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Demande, écoute la réponse et montre que tu la respectes.",
+  "childNote": "Ta réponse peut être oui, non ou je ne sais pas.",
+  "teacherNote": "Laissez les élèves choisir avec qui ils jouent, et permettez de jouer avec vous. Version A : le vélo ; version B : la photo. Chacun joue les deux rôles. On n’évalue pas le choix de la réponse : un oui et un non valent autant. Pas de scène avec un contact du corps, pas de public si l’élève préfère.",
+  "ui": {
+   "observeLine": "Partie {part} : le jeu de rôle, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le jeu de rôle",
+   "tpObsPart": "Demander et respecter la réponse",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : deux élèves jouent une demande et y répondent. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "demander",
+    "name": "Demander clairement",
+    "kind": "conventions",
+    "label": "Demander",
+    "notYet": {
+     "shows": "L’élève fait le geste sans demander.",
+     "example": "Il prend le vélo et part avec."
+    },
+    "nearly": {
+     "shows": "L’élève prévient au lieu de demander.",
+     "example": "« Je prends ton vélo, d’accord ? » et il le prend déjà."
+    },
+    "secure": {
+     "shows": "L’élève demande et attend.",
+     "example": "« Est-ce que je peux essayer ton vélo ? » Il ne touche rien."
+    },
+    "next": {
+     "notYet": "Leçon 5, « Oui, non, je ne sais pas : le consentement » : l’élève apprend la question « Est-ce que je peux… ? ».",
+     "nearly": "Leçon 5 : jouez la même scène en comptant trois secondes de silence.",
+     "secure": "Leçon 5 : l’élève trouve une demande de la vraie vie de la classe."
+    }
+   },
+   {
+    "id": "repondre",
+    "name": "Dire sa réponse",
+    "kind": "content",
+    "label": "Répondre",
+    "notYet": {
+     "shows": "L’élève ne donne aucune réponse dans la scène.",
+     "example": "Ni oui, ni non, ni « je ne sais pas »."
+    },
+    "nearly": {
+     "shows": "L’élève donne une réponse que l’on peut comprendre de deux façons.",
+     "example": "« Ben… si tu veux… »"
+    },
+    "secure": {
+     "shows": "L’élève donne une réponse claire, avec des mots, une carte ou un geste.",
+     "example": "« Non, je n’ai pas envie qu’on me prenne en photo. »"
+    },
+    "next": {
+     "notYet": "Leçon 5 : l’élève choisit d’abord une carte oui, non ou je ne sais pas.",
+     "nearly": "Leçon 5 : l’élève redit sa réponse avec une phrase claire, une carte ou un geste.",
+     "secure": "Leçon 5 : l’élève change d’avis au milieu de la scène et le dit."
+    }
+   },
+   {
+    "id": "respecter",
+    "name": "Respecter la réponse",
+    "kind": "content",
+    "label": "Respecter",
+    "notYet": {
+     "shows": "L’élève insiste ou se fâche.",
+     "example": "« Allez, s’il te plaît, allez ! »"
+    },
+    "nearly": {
+     "shows": "L’élève s’arrête après un rappel.",
+     "example": "« Bon, tant pis, mais t’es pas sympa. »"
+    },
+    "secure": {
+     "shows": "L’élève accepte et propose autre chose.",
+     "example": "« D’accord. On joue au ballon, alors ? »"
+    },
+    "next": {
+     "notYet": "Leçon 5 : rejouez la fin de la scène, avec la phrase « D’accord ».",
+     "nearly": "Leçon 5 : demandez ce que ressent celui à qui l’on insiste.",
+     "secure": "Leçon 6, « Bon secret, mauvais secret » : l’élève dit à qui parler si l’autre n’écoute pas."
+    }
+   }
+  ]
+ },
+ "fr3-soc-se-loger-en-france": {
+  "type": "G3-413",
+  "level": 2,
+  "taskA": "mairie",
+  "taskB": "parc",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Montre les deux lieux, puis explique le chemin.",
+  "childNote": "Suis le chemin avec ton doigt.",
+  "teacherNote": "Prenez un exemplaire de la fiche « Notre quartier sur le plan » que la classe n’a pas utilisé, ou le plan de votre commune. Deux minutes par élève. Version A : de l’école à la mairie ; version B : de l’école au parc. Jouez vous-même la personne qui ne connaît pas le quartier. Plusieurs chemins sont justes.",
+  "ui": {
+   "observeLine": "Partie {part} : le chemin sur le plan, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : le chemin sur le plan",
+   "tpObsPart": "Expliquer un chemin sur le plan",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève se repère sur le plan du quartier et explique un chemin. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "reperer",
+    "name": "Trouver les lieux avec la légende",
+    "kind": "content",
+    "label": "Se repérer",
+    "notYet": {
+     "shows": "L’élève cherche au hasard.",
+     "example": "Il montre un immeuble pour l’école."
+    },
+    "nearly": {
+     "shows": "L’élève trouve un lieu seul, l’autre avec votre aide.",
+     "example": "« L’école, elle est là. Et la mairie… »"
+    },
+    "secure": {
+     "shows": "L’élève trouve les deux lieux grâce à la légende.",
+     "example": "« Le petit drapeau, c’est la mairie. »"
+    },
+    "next": {
+     "notYet": "Leçon 6, « Notre quartier sur le plan » : l’élève lit d’abord la légende, signe après signe.",
+     "nearly": "Leçon 6 : l’élève pose un jeton sur trois lieux.",
+     "secure": "Leçon 6 : l’élève ajoute un lieu et son signe."
+    }
+   },
+   {
+    "id": "chemin",
+    "name": "Donner un chemin que l’on peut suivre",
+    "kind": "content",
+    "label": "Le chemin",
+    "notYet": {
+     "shows": "L’élève montre du doigt sans rien dire.",
+     "example": "« C’est par là. »"
+    },
+    "nearly": {
+     "shows": "L’élève donne une partie du chemin.",
+     "example": "« Tu vas tout droit et après tu tournes. »"
+    },
+    "secure": {
+     "shows": "L’élève dit les rues, les directions et un repère.",
+     "example": "« Tu prends la grande rue, tu tournes à droite après la boulangerie. »"
+    },
+    "next": {
+     "notYet": "Leçon 6 : l’élève déplace une figurine et dit chaque virage.",
+     "nearly": "Leçon 6 : demandez « À droite ou à gauche ? Après quoi ? ».",
+     "secure": "Leçon 6 : l’élève propose un second chemin et dit lequel est le plus court."
+    }
+   },
+   {
+    "id": "mots",
+    "name": "Employer les mots de la géographie",
+    "kind": "conventions",
+    "label": "Les mots",
+    "notYet": {
+     "shows": "L’élève dit « là », « ici », « le truc ».",
+     "example": "« Le truc vert. »"
+    },
+    "nearly": {
+     "shows": "L’élève emploie un ou deux mots appris.",
+     "example": "« Le parc, à côté des immeubles. »"
+    },
+    "secure": {
+     "shows": "L’élève nomme les types de logements, de rues ou de quartiers.",
+     "example": "« On passe devant le grand ensemble, puis on entre dans le lotissement. »"
+    },
+    "next": {
+     "notYet": "Leçons 1 à 4, sur les façons de se loger : l’élève nomme ce qu’il voit sur l’image.",
+     "nearly": "Leçon 5, « Deux quartiers, deux paysages : comparer vraiment » : l’élève compare avec trois mots donnés.",
+     "secure": "Leçon 5 : l’élève décrit son image à un camarade qui la dessine."
+    }
+   }
+  ]
+ },
+ "fr3-soc-en-securite": {
+  "type": "G3-887",
+  "level": 2,
+  "taskA": "brulure",
+  "taskB": "nez",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Montre ce que tu fais, dans l’ordre, et ce que tu dis à l’adulte.",
+  "childNote": "Tout est pour de faux : fais les gestes doucement.",
+  "teacherNote": "Un lavabo ou une bassine vide, un chronomètre, des mouchoirs, une poupée si l’élève préfère. Version A : la brûlure ; version B : le nez qui saigne. Vous jouez l’adulte que l’on prévient. Deux minutes par élève. Si un geste dangereux est montré, corrigez-le tout de suite, devant l’élève seulement.",
+  "ui": {
+   "observeLine": "Partie {part} : les premiers gestes, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : les premiers gestes",
+   "tpObsPart": "Les premiers gestes",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève montre les gestes sur un camarade ou une poupée et prévient l’adulte. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "alerter",
+    "name": "Prévenir un adulte",
+    "kind": "content",
+    "label": "Prévenir",
+    "notYet": {
+     "shows": "L’élève n’appelle personne.",
+     "example": "Il s’occupe seul de son camarade."
+    },
+    "nearly": {
+     "shows": "L’élève prévient, sans dire ce qui se passe.",
+     "example": "« Maîtresse, viens vite ! »"
+    },
+    "secure": {
+     "shows": "L’élève dit qui, où et quoi.",
+     "example": "« Samir s’est brûlé la main dans la cuisine. »"
+    },
+    "next": {
+     "notYet": "Leçon 4, « Les premiers gestes pour une petite blessure » : l’élève répète la phrase « Je préviens un adulte ».",
+     "nearly": "Leçon 4 : l’élève répond à vos trois questions, qui, où, quoi.",
+     "secure": "Leçon 5, « En cas d’incendie : sortir ou se protéger » : l’élève joue l’appel au 18."
+    }
+   },
+   {
+    "id": "geste",
+    "name": "Faire le bon geste",
+    "kind": "content",
+    "label": "Le geste",
+    "notYet": {
+     "shows": "L’élève fait un geste qui peut nuire.",
+     "example": "Il met de la glace, ou penche la tête en arrière."
+    },
+    "nearly": {
+     "shows": "L’élève fait le bon geste, trop court ou incomplet.",
+     "example": "Il passe la main sous l’eau trois secondes."
+    },
+    "secure": {
+     "shows": "L’élève fait le bon geste, assez longtemps.",
+     "example": "« Sous l’eau du robinet, au moins dix minutes. » Ou : « Tête en avant, je pince dix minutes. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : l’élève refait le geste avec vous, et vous dites pourquoi.",
+     "nearly": "Leçon 4 : lancez le chronomètre pour montrer ce que durent dix minutes.",
+     "secure": "Leçon 4 : l’élève explique le geste à un camarade."
+    }
+   },
+   {
+    "id": "calme",
+    "name": "Rassurer la personne",
+    "kind": "conventions",
+    "label": "Rassurer",
+    "notYet": {
+     "shows": "L’élève s’éloigne ou rit.",
+     "example": "« Beurk ! »"
+    },
+    "nearly": {
+     "shows": "L’élève reste, sans rien faire pour rassurer.",
+     "example": "Il attend l’adulte à côté de son camarade."
+    },
+    "secure": {
+     "shows": "L’élève reste près de la personne et la rassure, d’un mot ou d’un signe.",
+     "example": "« Assieds-toi, un adulte arrive. »"
+    },
+    "next": {
+     "notYet": "Leçon 4 : donnez une première phrase à dire.",
+     "nearly": "Leçon 4 : demandez ce que l’on aimerait entendre à sa place.",
+     "secure": "Leçon 4 : l’élève rejoue la scène sans votre aide."
+    }
+   }
+  ]
+ },
+ "fr3-soc-bien-commun": {
+  "type": "G3-789",
+  "level": 2,
+  "taskA": "place",
+  "taskB": "salle",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Donne ton avis et ta raison, écoute les autres, puis cherche ce qui convient à beaucoup de gens.",
+  "childNote": "Commence par « Je pense que… car… ».",
+  "teacherNote": "Quatre ou cinq élèves autour d’une table, cinq minutes. Version A : la place vide ; version B : la salle libre. Tous les avis se défendent : on évalue la raison et l’écoute. Notez trois mots par élève, un groupe par jour suffit.",
+  "ui": {
+   "observeLine": "Partie {part} : la discussion, à observer et à évaluer avec la grille des pages de l’enseignant ({n} critères, de 0 à 2 points chacun)",
+   "obsScoreTitle": "Comment évaluer : la discussion",
+   "tpObsPart": "Donner son avis et chercher l’intérêt de tous",
+   "tpObsLead": "Cette partie n’est pas une fiche à entourer : l’élève prend part à une discussion en petit groupe. Pour chaque critère, comptez 0, 1 ou 2 points : le niveau dont la description correspond à ce que vous voyez et entendez. Les exemples viennent d’élèves de CE2. Évaluez les versions A et B de la même façon.",
+   "tpHow3Observe": "Évaluez la dernière partie pendant que l’élève travaille, avec la grille de ces pages : 0, 1 ou 2 points par critère."
+  },
+  "points": [
+   {
+    "id": "raison",
+    "name": "Donner une raison",
+    "kind": "content",
+    "label": "Raison",
+    "notYet": {
+     "shows": "L’élève donne son choix seul.",
+     "example": "« Moi, le terrain de jeux. »"
+    },
+    "nearly": {
+     "shows": "L’élève donne une raison pour lui.",
+     "example": "« Le terrain, car j’aime le foot. »"
+    },
+    "secure": {
+     "shows": "L’élève donne une raison qui vaut pour d’autres.",
+     "example": "« Un jardin, car les personnes âgées pourraient s’asseoir. »"
+    },
+    "next": {
+     "notYet": "Leçon 2, « Une question, plusieurs avis » : l’élève finit la phrase « … car … ».",
+     "nearly": "Leçon 2 : demandez « Et pour les autres habitants ? ».",
+     "secure": "Leçon 2 : l’élève trouve une raison pour l’avis contraire."
+    }
+   },
+   {
+    "id": "ecoute",
+    "name": "Écouter et répondre",
+    "kind": "conventions",
+    "label": "Écouter",
+    "notYet": {
+     "shows": "L’élève coupe la parole ou répète son avis.",
+     "example": "« Non, moi j’ai dit le terrain ! »"
+    },
+    "nearly": {
+     "shows": "L’élève attend son tour, sans revenir sur ce qui a été dit.",
+     "example": "Il lève la main et redit son idée."
+    },
+    "secure": {
+     "shows": "L’élève reprend l’idée d’un autre avant de répondre.",
+     "example": "« Lina dit que c’est bruyant, je suis d’accord, mais… »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : l’élève redit la phrase de son voisin avant de parler.",
+     "nearly": "Leçon 2 : donnez le début « Tu dis que… ».",
+     "secure": "Leçon 1, « La majorité décide : et les autres ? » : l’élève résume les avis du groupe."
+    }
+   },
+   {
+    "id": "accord",
+    "name": "Chercher ce qui convient à beaucoup de gens",
+    "kind": "content",
+    "label": "Accord",
+    "notYet": {
+     "shows": "L’élève veut que son choix gagne.",
+     "example": "« On vote et c’est tout. »"
+    },
+    "nearly": {
+     "shows": "L’élève accepte la proposition d’un autre.",
+     "example": "« D’accord pour le jardin. »"
+    },
+    "secure": {
+     "shows": "L’élève propose une solution qui réunit plusieurs raisons.",
+     "example": "« Un jardin avec un petit coin pour jouer. »"
+    },
+    "next": {
+     "notYet": "Leçon 2 : comptez ensemble à qui sert chaque proposition.",
+     "nearly": "Leçon 1 : demandez « Que peut-on faire pour ceux qui voulaient l’autre ? ».",
+     "secure": "Leçon 4, « Les associations : s’engager ensemble » : l’élève applique cela au projet de son groupe."
+    }
+   }
+  ]
  }
 }

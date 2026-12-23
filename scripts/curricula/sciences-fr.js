@@ -86,8 +86,8 @@ function addStRows(rows, nodes, problems) {
   }
   for (const [pid, ids] of got) {
     if (!rows[pid]) { out.waiting++; continue; }
-    const add = [...ids].map((id) => ({ id, rel: 'teaches', grade: byId.get(id).grade }));
     const e = rows[pid];
+    const add = [...ids].filter((id) => !(e.rows || []).some((r) => r.id === id)).map((id) => ({ id, rel: 'teaches', grade: byId.get(id).grade }));   // (fr-units-world-1) a line another file has already given is not written twice
     if (e.none) rows[pid] = { rows: add, by: e.by, noneSchool: e.none }; else e.rows = e.rows.concat(add);
     out.points++; out.teaches += add.length;
   }

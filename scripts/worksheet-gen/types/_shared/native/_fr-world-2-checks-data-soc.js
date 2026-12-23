@@ -18,7 +18,7 @@ add('G2-614',
   Q('Pourquoi lève-t-on le doigt ?', 'pour que chacun soit écouté | pour montrer sa main | pour gagner'),
   Q('J\'ai le droit d\'apprendre. Quel devoir va avec ?', 'laisser les autres apprendre | toujours réussir | finir le premier'),
   Q('Qui respecte la charte de la classe ?', 'les élèves et les adultes | seulement les élèves | seulement les grands'),
-  V(true, 'En classe, j\'ai le droit de me tromper.'), V(false, 'Un élève puni n\'a plus le droit d\'apprendre.'), V(true, 'On peut changer une règle en en parlant ensemble.'), V(false, 'Une règle de classe n\'a pas besoin de raison.'));
+  V(true, 'En classe, j\'ai le droit de me tromper.'), V(false, 'Un élève qui se trompe perd le droit de parler.'), V(true, 'On peut changer une règle en en parlant ensemble.'), V(false, 'Une règle de classe n\'a pas besoin de raison.'));
 add('G2-809',
   Q('Malo serre les poings et parle fort. Que ressent-il peut-être ?', 'de la colère | de la joie | de l\'ennui'),
   Q('Je crois que mon amie est triste. Comment en être sûr ?', 'je lui demande | je le dis à tous | je ris avec elle'),
@@ -45,7 +45,7 @@ add('G2-830',
   P('Lequel servait autrefois à téléphoner ?', '@telmur=(le téléphone mural) | @web=(l\'ordinateur) | @console=(la console)'),
   P('Quel jouet existait déjà il y a cent ans ?', '@toupie=(la toupie) | @console=(la console)'),
   Q('Autrefois, on lavait le linge au lavoir. Qu\'est-ce qui le remplace ?', 'la machine à laver | l\'aspirateur | le grille-pain', '@lavoir'),
-  Q('Avant les trains rapides, avec quoi voyageait-on ?', 'des trains à vapeur | des avions à réaction | des trains électriques', '@tgv'),
+  Q('Avant les trains rapides, avec quoi voyageait-on ?', 'des trains à vapeur | des avions à réaction | des fusées', '@tgv'),
   V(true, 'Autrefois comme aujourd\'hui, on a besoin de se parler de loin.'), V(false, 'Il y a cent ans, chaque famille avait un ordinateur.'), V(true, 'Certains objets anciens servent encore.'), V(false, 'Les enfants d\'autrefois n\'avaient aucun jeu.'));
 add('G3-893',
   Q('Combien d\'années y a-t-il dans un siècle ?', '100 ans | 10 ans | 1 000 ans'),

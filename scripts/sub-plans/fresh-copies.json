@@ -17,12 +17,20 @@
   "fr 3 math",
   "no 1 literacy",
   "fr K science",
-  "fr K social"
+  "fr K social",
+  "fr 1 science",
+  "fr 1 social",
+  "fr 2 science",
+  "fr 2 social",
+  "fr 3 science",
+  "fr 3 social"
  ],
  "never": [
   "fr K science",
   "fr K social",
   "fr 2 science",
-  "fr 2 social"
+  "fr 2 social",
+  "fr 3 science",
+  "fr 3 social"
  ]
 }

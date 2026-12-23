@@ -9,7 +9,7 @@
    "subject": "science",
    "metaTitle": "Corps humain CP : articulations, hygiène | Séquence",
    "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour nommer les articulations et quelques os, comprendre un mouvement et relier hygiène, sommeil et santé.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "1:body-parts",
@@ -19,31 +19,41 @@
      "id": "les-parties-du-corps",
      "title": "Les parties du corps",
      "kind": "existing",
-     "line": "QM.2.C11 ST.CP.S2"
+     "line": "QM.2.C11 ST.CP.S2",
+     "planDays": 1
     },
     {
      "point": "1:joints-and-bones",
-     "needs": "fr-science-12",
      "id": "articulations-et-os",
      "title": "Cou, coude, genou : les articulations et quelques os",
-     "kind": "needs",
-     "line": "QM.2.C11 ST.CP.S2"
+     "kind": "made",
+     "line": "QM.2.C11 ST.CP.S2",
+     "types": [
+      "G1-065"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:bend-or-turn",
-     "needs": "fr-science-13",
      "id": "plier-ou-tourner",
      "title": "Plier ou tourner : deux façons de bouger",
-     "kind": "needs",
-     "line": "QM.2.C11 ST.CP.S3"
+     "kind": "made",
+     "line": "QM.2.C11 ST.CP.S3",
+     "types": [
+      "G1-066"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:daily-rhythm",
-     "needs": "fr-science-14",
      "id": "le-rythme-de-ma-journee",
      "title": "Le rythme de ma journée : bouger, réfléchir, me reposer, dormir",
-     "kind": "needs",
-     "line": "QM.2.C20 QM.2.C15 ST.CP.S4"
+     "kind": "made",
+     "line": "QM.2.C20 QM.2.C15 ST.CP.S4",
+     "types": [
+      "G1-067"
+     ],
+     "planDays": 1
     },
     {
      "point": "1:healthy-habits",
@@ -54,7 +64,8 @@
      "id": "des-mains-et-des-dents-propres",
      "title": "Des mains propres, des dents propres",
      "kind": "existing",
-     "line": "QM.2.A2 QM.2.C15 EMC.CP.3.2 ST.CP.S5"
+     "line": "QM.2.A2 QM.2.C15 EMC.CP.3.2 ST.CP.S5",
+     "planDays": 2
     },
     {
      "point": "1:media-in-my-day",
@@ -64,7 +75,8 @@
      "id": "les-ecrans-dans-ma-journee",
      "title": "Les écrans dans ma journée",
      "kind": "sibling",
-     "line": "QM.2.A2 QM.2.C20 ST.CP.S5"
+     "line": "QM.2.A2 QM.2.C20 ST.CP.S5",
+     "planDays": 1
     },
     {
      "point": "1:healthy-habits",
@@ -74,7 +86,8 @@
      "id": "ma-semaine-de-bonnes-habitudes",
      "title": "Ma semaine de bonnes habitudes",
      "kind": "existing",
-     "line": "QM.2.C15 QM.2.C20 EMC.CP.3.2 ST.CP.S5"
+     "line": "QM.2.C15 QM.2.C20 EMC.CP.3.2 ST.CP.S5",
+     "planDays": 1
     }
    ]
   },
@@ -90,11 +103,25 @@
    "points": [
     {
      "point": "1:draw-what-you-observe",
-     "needs": "fr-science-15",
      "id": "mon-dessin-d-observation",
      "title": "Mon premier dessin d'observation : une petite bête",
-     "kind": "needs",
-     "line": "QM.2.A1 ST.CP.V2"
+     "kind": "made",
+     "line": "QM.2.A1 ST.CP.V2",
+     "types": [
+      "G1-068"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "1:terrarium-living-nonliving",
+     "types": [
+      "G1-876"
+     ],
+     "id": "dans-le-terrarium",
+     "title": "Dans le terrarium des escargots",
+     "kind": "sibling",
+     "line": "QM.2.C1 QM.2.C10 ST.CP.V1",
+     "planDays": 2
     },
     {
      "point": "1:tree-leaves-fruits",
@@ -104,7 +131,8 @@
      "id": "a-chaque-arbre-sa-feuille",
      "title": "À chaque arbre sa feuille et son fruit",
      "kind": "sibling",
-     "line": "QM.2.A1 QM.2.C7 ST.CP.V2"
+     "line": "QM.2.A1 QM.2.C7 ST.CP.V2",
+     "planDays": 2
     },
     {
      "point": "1:tree-parts",
@@ -114,7 +142,8 @@
      "id": "feuillu-ou-conifere",
      "title": "L'arbre : ses parties, feuillu ou conifère",
      "kind": "sibling",
-     "line": "QM.2.A1 ST.CP.V2"
+     "line": "QM.2.A1 ST.CP.V2",
+     "planDays": 1
     },
     {
      "point": "1:mushrooms-look-never-taste",
@@ -124,7 +153,8 @@
      "id": "les-champignons",
      "title": "Les champignons : je regarde, je ne goûte pas",
      "kind": "sibling",
-     "line": "QM.2.C1 EMC.CP.2.5 ST.CP.V2"
+     "line": "QM.2.C1 EMC.CP.2.5 ST.CP.V2",
+     "planDays": 1
     },
     {
      "point": "1:habitats-needs",
@@ -135,24 +165,31 @@
      "id": "qui-vit-ou",
      "title": "Qui vit où ? Les milieux de vie",
      "kind": "existing",
-     "line": "QM.2.C7 QM.2.C6 ST.CP.V2"
+     "line": "QM.2.C7 QM.2.C6 ST.CP.V2",
+     "planDays": 1
     },
     {
      "point": "1:living-things-on-a-plan",
-     "needs": "fr-science-16",
      "id": "la-cour-et-ses-habitants",
      "title": "Le plan de la cour et de ses habitants",
-     "kind": "needs",
-     "line": "QM.2.C10 HG.CP.G1.4 ST.CP.V3"
+     "kind": "made",
+     "line": "QM.2.C10 ST.CP.V3 ST.CP.V2",
+     "types": [
+      "G1-069"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:feel-nature",
-     "needs": "fr-science-17",
      "unit": "Fiche CP",
      "id": "assis-dans-la-nature",
      "title": "Assis dans la nature : ce que je vois, ce que je ressens",
-     "kind": "needs",
-     "line": "QM.2.C10 ST.CP.V6"
+     "kind": "made",
+     "line": "QM.2.C10 ST.CP.V6",
+     "types": [
+      "G1-070"
+     ],
+     "planDays": 1
     }
    ]
   },
@@ -164,7 +201,7 @@
    "subject": "science",
    "metaTitle": "Vivant ou non vivant CP : trier, justifier | Séquence",
    "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour trier des collections, donner les signes de la vie et reconnaître ce qu'un être vivant a fabriqué.",
-   "weeks": 4,
+   "weeks": 3,
    "points": [
     {
      "point": "K:living-nonliving",
@@ -174,33 +211,30 @@
      "id": "vivant-ou-non-vivant",
      "title": "Vivant ou non vivant ?",
      "kind": "existing",
-     "line": "QM.2.C1 ST.CP.V1"
+     "line": "QM.2.C1 ST.CP.V1",
+     "planDays": 1
     },
     {
-     "point": "1:signs-of-life",
-     "needs": "fr-science-18",
+     "point": "K:living-nonliving",
      "id": "les-signes-de-la-vie",
      "title": "Naître, se nourrir, grandir : les signes de la vie",
-     "kind": "needs",
-     "line": "QM.2.A1 QM.2.C1 ST.CP.V1"
+     "kind": "made",
+     "line": "QM.2.A1 QM.2.C1 ST.CP.V1",
+     "types": [
+      "G1-071"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:living-nonliving-or-made-by-living",
-     "needs": "fr-science-19",
      "id": "trois-boites-pour-trier",
      "title": "Trois boîtes pour trier : vivant, non vivant, élaboré par le vivant",
-     "kind": "needs",
-     "line": "QM.2.C1 ST.CP.V1"
-    },
-    {
-     "point": "1:terrarium-living-nonliving",
+     "kind": "made",
+     "line": "QM.2.C1 ST.CP.V1",
      "types": [
-      "G1-876"
+      "G1-072"
      ],
-     "id": "dans-le-terrarium",
-     "title": "Dans le terrarium des escargots",
-     "kind": "sibling",
-     "line": "QM.2.C1 QM.2.C10 ST.CP.V1"
+     "planDays": 2
     },
     {
      "point": "1:animal-products",
@@ -210,7 +244,8 @@
      "id": "ce-que-donnent-les-animaux",
      "title": "Lait, œuf, laine, miel : de quel animal ?",
      "kind": "sibling",
-     "line": "QM.2.C1 QM.2.C16 ST.CP.V1 ST.CP.S1"
+     "line": "QM.2.C1 QM.2.C16 ST.CP.S1 ST.CP.V1",
+     "planDays": 1
     }
    ]
   },
@@ -232,15 +267,19 @@
      "id": "je-lis-le-thermometre",
      "title": "Je lis le thermomètre",
      "kind": "sibling",
-     "line": "QM.1.C1 ST.CP.M3"
+     "line": "QM.1.C1 ST.CP.M3",
+     "planDays": 2
     },
     {
      "point": "1:temperature-log",
-     "needs": "fr-science-20",
      "id": "notre-releve-de-temperature",
      "title": "Notre relevé : dans la classe, dans la cour",
-     "kind": "needs",
-     "line": "QM.1.C1 ST.CP.M3"
+     "kind": "made",
+     "line": "QM.1.C1 ST.CP.M3",
+     "types": [
+      "G1-073"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:weather",
@@ -251,7 +290,8 @@
      "id": "le-temps-qu-il-fait",
      "title": "Le temps qu'il fait, le temps qu'il fera",
      "kind": "existing",
-     "line": "QM.1.C2 ST.CP.M3"
+     "line": "QM.1.C2",
+     "planDays": 1
     },
     {
      "point": "1:weather-through-the-seasons",
@@ -261,7 +301,8 @@
      "id": "le-temps-au-fil-de-l-annee",
      "title": "Le temps au fil de l'année",
      "kind": "sibling",
-     "line": "HG.CP.H1.3 QM.1.C2 ST.CP.M3"
+     "line": "QM.1.C2 HG.CP.H1.3",
+     "planDays": 1
     }
    ]
   },
@@ -276,28 +317,37 @@
    "weeks": 3,
    "points": [
     {
-     "point": "1:water-in-nature",
-     "needs": "fr-science-21",
+     "point": "2:water-on-earth",
      "id": "pluie-neige-glace-riviere",
      "title": "Pluie, neige, banquise, rivière : eau liquide ou eau solide ?",
-     "kind": "needs",
-     "line": "QM.1.A1 QM.1.C2 QM.1.C6 ST.CP.M4"
+     "kind": "made",
+     "line": "QM.1.A1 QM.1.C2 QM.1.C6 ST.CP.M4",
+     "types": [
+      "G1-074"
+     ],
+     "planDays": 2
     },
     {
-     "point": "1:big-is-not-heavy",
-     "needs": "fr-science-22",
+     "point": "K:heavy-light",
      "id": "gros-et-leger-petit-et-lourd",
      "title": "Gros et léger, petit et lourd",
-     "kind": "needs",
-     "line": "QM.1.C4 ST.CP.M1 ST.CP.M2"
+     "kind": "made",
+     "line": "QM.1.C4 ST.CP.M1 ST.CP.M2",
+     "types": [
+      "G1-075"
+     ],
+     "planDays": 2
     },
     {
-     "point": "1:balance-heavier-lighter",
-     "needs": "fr-science-23",
+     "point": "1:compare-weights",
      "id": "la-balance-penche",
      "title": "La balance penche : du plus léger au plus lourd",
-     "kind": "needs",
-     "line": "QM.1.C4 ST.CP.M1 ST.CP.M2"
+     "kind": "made",
+     "line": "QM.1.C4 ST.CP.M1 ST.CP.M2",
+     "types": [
+      "G1-911"
+     ],
+     "planDays": 1
     },
     {
      "point": "1:sink-float",
@@ -308,7 +358,8 @@
      "id": "flotte-ou-coule",
      "title": "Flotte ou coule ? Je prévois, je vérifie",
      "kind": "existing",
-     "line": "QM.1.C3 ST.CP.M1"
+     "line": "QM.1.C3 ST.CP.M1",
+     "planDays": 2
     }
    ]
   },
@@ -330,15 +381,19 @@
      "id": "naturel-ou-fabrique",
      "title": "Naturel ou fabriqué ?",
      "kind": "existing",
-     "line": "QM.3.C1 QM.2.C1 ST.CP.O1"
+     "line": "QM.3.C1 QM.2.C1 ST.CP.O1",
+     "planDays": 1
     },
     {
-     "point": "1:technical-object-or-not",
-     "needs": "fr-science-24",
+     "point": "K:natural-made",
      "id": "objet-technique-ou-non",
      "title": "Objet technique ou non ?",
-     "kind": "needs",
-     "line": "QM.3.C1 QM.3.A1 ST.CP.O1"
+     "kind": "made",
+     "line": "QM.3.C1 QM.3.A1 ST.CP.O1",
+     "types": [
+      "G1-076"
+     ],
+     "planDays": 1
     },
     {
      "point": "1:materials-recycling",
@@ -348,7 +403,8 @@
      "id": "de-quelle-matiere",
      "title": "De quelle matière est chaque objet ?",
      "kind": "existing",
-     "line": "QM.3.C1 QM.1.C4 ST.CP.O1"
+     "line": "QM.3.C1 QM.1.C4",
+     "planDays": 1
     },
     {
      "point": "2:describe-materials",
@@ -358,75 +414,30 @@
      "id": "lisse-rugueux-mou-dur",
      "title": "Lisse, rugueux, mou, dur : je décris les matières",
      "kind": "sibling",
-     "line": "QM.1.C4 ST.CP.O1"
+     "line": "QM.1.C4",
+     "planDays": 2
     },
     {
      "point": "1:raw-material-to-object",
-     "needs": "fr-science-25",
      "id": "de-la-laine-au-pull",
      "title": "De la laine au pull, de l'argile à la tuile",
-     "kind": "needs",
-     "line": "QM.3.A1 QM.2.C1 ST.CP.O1"
+     "kind": "made",
+     "line": "QM.3.A1 QM.2.C1 ST.CP.O1",
+     "types": [
+      "G1-077"
+     ],
+     "planDays": 2
     },
     {
-     "point": "1:a-need-an-object",
-     "needs": "fr-science-26",
+     "point": "K:what-things-are-for",
      "id": "un-besoin-un-objet",
      "title": "Un besoin, un objet : m'habiller, m'éclairer, me déplacer",
-     "kind": "needs",
-     "line": "QM.3.C2 QM.3.A1 ST.CP.O2"
-    }
-   ]
-  },
-  {
-   "id": "fr1-sci-printemps-semer",
-   "slug": "printemps-fleurs-semer-plante-cp",
-   "title": "Le printemps : fleurs, graines et semis",
-   "grade": "1",
-   "subject": "science",
-   "metaTitle": "Les plantes au CP : semer au printemps | Séquence",
-   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour nommer les fleurs du printemps, semer avec les bons outils et suivre la plante de la graine à la fleur.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:spring-flowers",
+     "kind": "made",
+     "line": "QM.3.C2 QM.3.A1 ST.CP.O2",
      "types": [
-      "G1-765"
+      "G1-078"
      ],
-     "id": "les-premieres-fleurs",
-     "title": "Les premières fleurs du printemps",
-     "kind": "sibling",
-     "line": "QM.2.A1 ST.CP.V2"
-    },
-    {
-     "point": "1:sow-and-plant",
-     "types": [
-      "G1-955"
-     ],
-     "id": "semer-au-jardin-de-l-ecole",
-     "title": "Semer au jardin de l'école : outils et étapes",
-     "kind": "sibling",
-     "line": "QM.2.C2 QM.3.C2 ST.CP.V7"
-    },
-    {
-     "point": "1:life-cycles",
-     "types": [
-      "G1-388"
-     ],
-     "id": "de-la-graine-a-la-plante",
-     "title": "De la graine à la plante",
-     "kind": "existing",
-     "line": "QM.2.C2 QM.2.C3 ST.CP.V1"
-    },
-    {
-     "point": "1:seedlings-and-parent",
-     "types": [
-      "G1-641"
-     ],
-     "id": "jeune-plante-plante-adulte",
-     "title": "Jeune plante, plante adulte",
-     "kind": "sibling",
-     "line": "QM.2.C2 ST.CP.V1"
+     "planDays": 1
     }
    ]
   },
@@ -448,15 +459,19 @@
      "id": "les-familles-d-aliments",
      "title": "Les familles d'aliments",
      "kind": "existing",
-     "line": "QM.2.C16 ST.CP.S1"
+     "line": "QM.2.C16 ST.CP.S1",
+     "planDays": 1
     },
     {
      "point": "1:where-food-comes-from",
-     "needs": "fr-science-27",
      "id": "animal-vegetal-mineral",
      "title": "Origine animale, végétale ou minérale ?",
-     "kind": "needs",
-     "line": "QM.2.C16 QM.2.C1 ST.CP.S1"
+     "kind": "made",
+     "line": "QM.2.C16 QM.2.C1 ST.CP.S1",
+     "types": [
+      "G1-079"
+     ],
+     "planDays": 2
     },
     {
      "point": "K:fruit-vegetable",
@@ -466,7 +481,8 @@
      "id": "le-calendrier-des-recoltes",
      "title": "Cerise, courge, pomme : en quelle saison ?",
      "kind": "sibling",
-     "line": "QM.2.C16 ST.CP.S1"
+     "line": "QM.2.C16",
+     "planDays": 1
     },
     {
      "point": "1:healthy-lunchbox",
@@ -476,7 +492,8 @@
      "id": "mon-gouter-varie",
      "title": "Mon goûter : je varie",
      "kind": "sibling",
-     "line": "QM.2.C15 QM.2.C18 ST.CP.S5"
+     "line": "QM.2.C15 QM.2.C18 ST.CP.S5",
+     "planDays": 1
     },
     {
      "point": "1:common-food-allergies",
@@ -486,7 +503,64 @@
      "id": "allergique-et-alors",
      "title": "Allergique ? Je fais attention à mon camarade",
      "kind": "sibling",
-     "line": "QM.2.A2 EMC.CP.2.5 ST.CP.S5"
+     "line": "QM.2.A2 EMC.CP.2.5",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "fr1-sci-printemps-semer",
+   "slug": "printemps-fleurs-semer-plante-cp",
+   "title": "Le printemps : fleurs, graines et semis",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Les plantes au CP : semer au printemps | Séquence",
+   "metaDescription": "Sciences CP : {L} leçons en {W} semaines pour nommer les fleurs du printemps, semer avec les bons outils et suivre la plante de la graine à la fleur.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "id": "les-premieres-fleurs",
+     "title": "Les premières fleurs du printemps",
+     "kind": "sibling",
+     "line": "QM.2.A1 ST.CP.V2",
+     "planDays": 1
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "id": "semer-au-jardin-de-l-ecole",
+     "title": "Semer au jardin de l'école : outils et étapes",
+     "kind": "sibling",
+     "line": "QM.2.C2 QM.3.C2",
+     "planDays": 2
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "id": "de-la-graine-a-la-plante",
+     "title": "De la graine à la plante",
+     "kind": "existing",
+     "line": "QM.2.C2 QM.2.C3 ST.CP.V1",
+     "planDays": 2
+    },
+    {
+     "point": "1:seedlings-and-parent",
+     "types": [
+      "G1-641"
+     ],
+     "id": "jeune-plante-plante-adulte",
+     "title": "Jeune plante, plante adulte",
+     "kind": "sibling",
+     "line": "QM.2.C2 ST.CP.V1",
+     "planDays": 2
     }
    ]
   },
@@ -508,7 +582,8 @@
      "id": "je-range-les-animaux",
      "title": "Je range les animaux",
      "kind": "existing",
-     "line": "QM.2.A1 ST.CP.V2"
+     "line": "QM.2.A1",
+     "planDays": 2
     },
     {
      "point": "1:animal-parents",
@@ -518,7 +593,8 @@
      "id": "les-parents-et-leurs-petits",
      "title": "Les parents prennent soin de leurs petits",
      "kind": "sibling",
-     "line": "QM.2.C2 QM.2.C6 ST.CP.V1"
+     "line": "QM.2.C2 QM.2.C6",
+     "planDays": 2
     },
     {
      "point": "1:life-cycles",
@@ -529,7 +605,8 @@
      "id": "que-se-passe-t-il-ensuite",
      "title": "De l'œuf à la poule : que se passe-t-il ensuite ?",
      "kind": "existing",
-     "line": "QM.2.C3 QM.2.C2 ST.CP.V1"
+     "line": "QM.2.C3 QM.2.C2 ST.CP.V1",
+     "planDays": 2
     },
     {
      "point": "1:habitats-needs",
@@ -539,7 +616,8 @@
      "id": "ce-dont-un-animal-a-besoin",
      "title": "Ce dont un animal a besoin",
      "kind": "existing",
-     "line": "QM.2.C6 QM.2.C4 ST.CP.V1"
+     "line": "QM.2.C6 QM.2.C4 ST.CP.V1",
+     "planDays": 2
     },
     {
      "point": "1:pet-care",
@@ -549,7 +627,8 @@
      "id": "prendre-soin-d-un-animal",
      "title": "Prendre soin d'un animal, chaque jour",
      "kind": "sibling",
-     "line": "QM.2.C10 EMC.CP.2.6 ST.CP.V1"
+     "line": "QM.2.C10 EMC.CP.2.3 ST.CP.V1",
+     "planDays": 2
     },
     {
      "point": "1:dog-cat-body-language",
@@ -559,7 +638,8 @@
      "id": "comprendre-le-chien-et-le-chat",
      "title": "Comprendre le chien et le chat",
      "kind": "sibling",
-     "line": "EMC.CP.2.5 QM.2.A1 ST.CP.V1"
+     "line": "QM.2.A1 EMC.CP.2.5",
+     "planDays": 2
     }
    ]
   },
@@ -574,12 +654,15 @@
    "weeks": 4,
    "points": [
     {
-     "point": "1:before-and-after-people",
-     "needs": "fr-science-28",
+     "point": "2:places-change",
      "id": "ce-que-les-humains-changent",
      "title": "Avant, après : ce que les humains ont changé",
-     "kind": "needs",
-     "line": "QM.2.C10 QM.2.C6 ST.CP.V4"
+     "kind": "made",
+     "line": "QM.2.C10 QM.2.C6 ST.CP.V4",
+     "types": [
+      "G1-080"
+     ],
+     "planDays": 2
     },
     {
      "point": "1:materials-recycling",
@@ -589,7 +672,8 @@
      "id": "je-trie-a-la-maison",
      "title": "Je trie : trois emballages de la maison",
      "kind": "existing",
-     "line": "QM.2.C10 ST.CP.V5"
+     "line": "QM.2.C10 ST.CP.V5",
+     "planDays": 1
     },
     {
      "point": "2:save-water-energy",
@@ -599,7 +683,8 @@
      "id": "eau-lumiere-piles",
      "title": "L'eau, la lumière, les piles : j'économise",
      "kind": "sibling",
-     "line": "QM.3.C1 EMC.CP.2.6 ST.CP.V5"
+     "line": "QM.3.C1 ST.CP.V5",
+     "planDays": 2
     },
     {
      "point": "1:caring-for-places",
@@ -609,7 +694,8 @@
      "id": "notre-cour-notre-affaire",
      "title": "Notre cour, notre affaire : ce que nous pouvons faire",
      "kind": "sibling",
-     "line": "EMC.CP.2.6 QM.2.C10 ST.CP.V7"
+     "line": "QM.2.C10 EMC.CP.2.6 ST.CP.V7",
+     "planDays": 2
     }
    ]
   }
@@ -622,8 +708,8 @@
    "fr1-sci-temperature",
    "fr1-sci-eau-et-masses",
    "fr1-sci-objets-techniques",
-   "fr1-sci-printemps-semer",
    "fr1-sci-nos-aliments",
+   "fr1-sci-printemps-semer",
    "fr1-sci-animaux",
    "fr1-sci-proteger-l-environnement"
   ]

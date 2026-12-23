@@ -1,6 +1,32 @@
 {
  "$comment": "Pages that the lessons of ONE school year and subject do not hand out (read by scripts/sub-plans/assemble.js and lists/build-sv-weeks.js; 2026-12-13). A page here has a defect found in review and queued for the content-fix session, while older lessons already hand it out: the global skip-pages.json would move their pages, so only the new lessons skip it and take the next copy. Remove an entry when its page is fixed only together with a rebuild of those lessons.",
  "fr": {
+  "3 science": [
+   { "slug": "conjugaison-au-present-g2338-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "division-avec-reste-choses-qui-volent-g3377-48", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "division-avec-reste-g3382-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "fractions-cuisine-nb-g3320-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "fractions-g3317-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-ete-g2247-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-g3342-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "logigrammes-animaux-de-la-ferme-g3378-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "logigrammes-jouets-g3379-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "prefixes-et-suffixes-g3399-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" }
+  ],
+  "3 social": [
+   { "slug": "conjugaison-au-present-g2338-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "division-avec-reste-choses-qui-volent-g3377-48", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "division-avec-reste-g3382-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "fractions-cuisine-nb-g3320-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "fractions-g3317-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-ete-g2247-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-g3342-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "logigrammes-animaux-de-la-ferme-g3378-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "logigrammes-jouets-g3379-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "prefixes-et-suffixes-g3399-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" }
+  ],
   "2 science": [
    { "slug": "conjugaison-au-present-g2317-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
    { "slug": "conjugaison-au-present-g2337-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },

@@ -138,9 +138,9 @@ module.exports = { loc: 'no', points: {
   objective: "Elevene finner på en ting som løser et lite problem, tegner den og forklarer hva delene gjør.",
   routine: "Dag 1: hold opp to votter med ei snor mellom. Hvilket problem løser snora? Samle hverdagsproblemer på tavla: Blyanten triller ned, melka velter, skoen blir våt. To og to velger ett og sier minst to løsninger før de tegner. Dag 2: bygg en modell av esker, teip og snor, eller tegn med piler som viser hva delene gjør. Avslutt med en utstilling der oppfinnerne står ved bordet sitt og svarer på spørsmål.",
   note: {
-    mistake: "Oppfinnelsen blir en robot som kan alt. Da har eleven glemt hvilket problem den skulle løse, og pilene peker på knapper.",
+    mistake: "Oppfinnelsen blir en robot som kan alt. Da er problemet som skulle løses, glemt, og pilene peker på knapper.",
     words: "Før alle tilbake til problemet: «Sekken er tung. Hva gjør denne delen med det?» Og til publikum: «Spør oppfinneren om noe dere lurer på.»",
-    watch: "Gode ideer kan være helt små, og det kan du vise med snora mellom vottene. En elev som ikke vil stå fram, kan spille inn forklaringen eller la naboen vise mens den selv peker. På grunnarket er problemet gitt: Skoen blir våt. Det vanskeligere lar elevene velge selv og skrive hva som kan bli bedre. Fortell gjerne om Erik Rotheim, nordmannen som fant opp sprayboksen.",
+    watch: "Gode ideer kan være helt små, og det kan du vise med snora mellom vottene. En elev som ikke vil stå fram, kan spille inn forklaringen eller peke mens naboen viser. På grunnarket er problemet gitt: Skoen blir våt. Det vanskeligere lar elevene velge selv og skrive hva som kan bli bedre. Fortell gjerne om Erik Rotheim, nordmannen som fant opp sprayboksen.",
   },
 },
 // 7. Vår, blomster og dyr (uke 30-37)

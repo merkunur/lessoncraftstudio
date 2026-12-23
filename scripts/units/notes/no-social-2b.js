@@ -69,7 +69,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Det må være noen hjemme, ellers er det feil. Eller det er for sent å si noe som skjedde for lenge siden.",
     words: "Si: «Går du til én og det ikke hjelper, går du til neste.» Og: «Det er aldri for sent.»",
-    watch: "Arket er elevens eget. Samle det ikke inn på bordet, og les ingen navn høyt. Den som bare finner én, eller ingen, hjelper du med å finne to på skolen, helt stille. Forteller et barn deg noe alvorlig, lover du ikke å holde det hemmelig. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen, har du selv plikt til å melde til barnevernstjenesten, også når du ellers har taushetsplikt. 116 111 står på tavla hele uka.",
+    watch: "Arket er elevens eget. Samle det ikke inn på bordet, og les ingen navn høyt. Den som bare finner én, eller ingen, hjelper du med å finne to på skolen, helt stille. Forteller et barn deg noe alvorlig, lover du ikke å holde det hemmelig. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold, også når du ellers har taushetsplikt. Du trenger ikke tillatelse fra rektor eller foreldrene. 116 111 står på tavla hele uka.",
   },
 },
 // 6. Mange folk og hele verden (uke 19-22)

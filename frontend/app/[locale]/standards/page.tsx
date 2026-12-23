@@ -164,7 +164,8 @@ export default async function StandardsIndexPage({
             {t('standardsBreadcrumb')}
           </h1>
           <p className="text-sm md:text-base text-stone-700 max-w-2xl mx-auto leading-relaxed">
-            {framework}
+            {/* the codes listed below are Common Core codes: say so beside the national framework (2026-12-23) */}
+            {locale === 'en' ? framework : `${framework} · Common Core`}
           </p>
         </header>
 

@@ -1761,18 +1761,18 @@ add('K:make-a-picture-graph#kita-gesund-essen',
   'Auf dem Blatt zählt das Kind zwei Sorten (4 Äpfel, 2 Erdbeeren) und malt für jedes Bild einen Punkt in ein Kästchen, vom Anfang her; dann kreist es ein, wovon es am meisten und am wenigsten gibt. Die Lösung steht auf der Seite für die Erwachsenen. Die Dreijährigen legen echtes Obst ins Diagramm.');
 
 add('K:healthy-food#kita-gesund-essen',
-  'Gesund und ungesund: Was tut uns gut?',
+  'Jeden Tag oder nur manchmal: Was tut uns gut?',
   'Die Kinder sortieren Bilder von Essen und Trinken in zwei Gruppen und lernen: Manches essen wir jeden Tag, anderes nur manchmal.',
   'Zwei Körbe am Tisch: Ein Korb mit Sonne (jeden Tag) und einer mit Stern (nur manchmal). Echte oder Spiel-Lebensmittel liegen bereit: Apfel, Brokkoli, Wasser, Brot, Keks, Limonade, Gummibärchen. Die Kinder legen jedes Stück in einen Korb und begründen. Sag: „Keks ist nicht verboten. Wir essen ihn nur manchmal.“',
   ['Zwei Körbe: jeden Tag oder nur manchmal? Lebensmittel sortieren.',
     'Begründen: Warum essen wir das jeden Tag? Was macht es mit unserem Körper?',
-    'Arbeitsblatt: Gesunde und ungesunde Lebensmittel; jedes Bild mit der Gruppe verbinden.',
+    'Arbeitsblatt: Gesund essen: jeden Tag oder nur manchmal? Jedes Bild mit der Gruppe verbinden.',
     'Zuckerwürfel zeigen: so viel Zucker ist in einer Limonade; nur anschauen.',
     'Gesundes Frühstück gemeinsam planen und zubereiten.'],
   'Sagt bei Essen und Trinken, ob wir es jeden Tag oder nur manchmal essen',
   'Die Kinder halten alles Süße für „böse“ und schämen sich für ihre Brotdose. Manche halten Saft für gesund wie Wasser.',
-  'Frag: „Was gibt dir Kraft zum Spielen? Was essen wir nur manchmal?“ Sag: „Es kommt darauf an, wie viel wir davon essen.“ Lies die Wörter gesund und ungesund vor.',
-  'Das Blatt hat zwei Kästen, „gesund“ und „ungesund“, und sechs Bilder (Kuchen, Möhre, Orange, Apfel, Cupcake, Limonade); die Wörter liest du vor. Besprich danach, dass es auf die Menge ankommt: Kuchen essen wir manchmal. Bewerte nie die Brotdose eines einzelnen Kindes und denke an Allergien und Essensregeln der Familien.');
+  'Frag: „Was gibt dir Kraft zum Spielen? Was essen wir nur manchmal?“ Sag: „Es kommt darauf an, wie viel wir davon essen.“ Lies „Jeden Tag“ und „Nur manchmal“ vor.',
+  'Das Blatt hat zwei Kästen, „Jeden Tag“ und „Nur manchmal“, und sechs Bilder (Kuchen, Möhre, Orange, Apfel, Cupcake, Limonade); die Wörter liest du vor. Besprich danach, dass es auf die Menge ankommt: Kuchen essen wir manchmal. Bewerte nie die Brotdose eines einzelnen Kindes und denke an Allergien und Essensregeln der Familien.');
 
 add('K:pre-writing-strokes#kita-gesund-essen',
   'Wo fange ich an? Bilder auf der Treppe',

@@ -2661,17 +2661,17 @@
   "standardsPage": {
     "meta": {
       "title": "Gratis {code}-aktiviteter & arbetsblad på 11 språk",
-      "description": "Gratis interaktiva F-3-aktiviteter och utskrivbara arbetsblad anpassade till Lgr22 {code} ({strand}). Tillgängliga på 11 språk."
+      "description": "Interaktiva övningar och arbetsblad till Lgr22 för förskoleklass till årskurs 3: {strand}. Koden {code} kommer från den amerikanska standarden Common Core."
     },
     "pageTitle": "{code} — Gratis aktiviteter & arbetsblad",
-    "intro": "Gratis Lgr22 {code}-aktiviteter och arbetsblad för {grade}, anpassade till området {strand}. Interaktiva övningar som kan spelas i webbläsaren plus utskrivbara PDF:er, tillgängliga på alla 11 språk som stöds.",
+    "intro": "Övningar och arbetsblad för {grade}, anpassade till Lgr22, området {strand}. Koden {code} kommer från Common Core, den amerikanska standarden för skolan. De interaktiva övningarna görs i webbläsaren och arbetsbladen skrivs ut som PDF.",
     "activitiesHeading": "Interaktiva aktiviteter",
     "noActivitiesYet": "Det finns inga aktiviteter till det här området ännu.",
     "relatedStandardsHeading": "Andra delar av {domain}",
     "relatedCodeLinkAriaLabel": "Visa aktiviteter till {code}",
     "gradeLabel": "Årskurs",
     "tryItLink": "Prova",
-    "standardsBreadcrumb": "Läroplanen",
+    "standardsBreadcrumb": "Standarder",
     "worksheetsHeading": "Arbetsblad till det här området"
   },
   "aboutPage": {

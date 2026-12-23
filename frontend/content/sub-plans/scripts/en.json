@@ -108,9 +108,6 @@
     }
    },
    "byPage": {
-    "rhyming-words-g1309-2-at": {
-     "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are shirt (drum, flag, skirt), frog (pool, dog, guitar), bat (clock, snail, cat), swing (ring, truck, vest), nose (rose, glass, moose), brain (balloon, bear, train); the rhymes are skirt, dog, cat, ring, rose, train."
-    },
     "rhyming-words-g1309-3-at": {
      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are flag (guitar, bag, truck), house (stamp, mouse, glue), brain (train, plate, cart), cat (grass, bat, moose), clock (sock, elf, map), frog (vest, hand, log); the rhymes are bag, mouse, train, bat, sock, log."
     },
@@ -119,6 +116,9 @@
     },
     "rhyming-words-g1343-3-at": {
      "stuck": "Say the small picture with each big picture and stretch the endings. For your own reference, the rhyming families are pie, tie, eye; bear, pear, chair; bat, hat, cat."
+    },
+    "rhyming-words-g1309-4-at": {
+     "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rhymes are stamp and lamp, fan and can, pie and tie, cat and bat, bed and sled, grass and glass."
     }
    }
   },
@@ -294,11 +294,11 @@
     }
    },
    "byPage": {
-    "write-the-word-food-bw-g1258-2": {
-     "first": "Read the words in the bank aloud together: bread, cheese, donut, fish, pizza, taco. Name the pictures together. Do the first one together on the board: find its word in the bank and finish it after the first letter."
-    },
     "write-the-word-accessories-g1258-3": {
      "first": "Read the words in the bank aloud together and name the pictures: hat, mask, scarf, wallet, medal, vest. Do the first one together on the board: find its word in the bank and finish it after the first letter."
+    },
+    "write-the-word-household-bw-g1258-4": {
+     "first": "Read the words in the bank aloud together: bucket, cup, lamp, plant, sink, sofa. Name the pictures together. Do the first one together on the board: find its word in the bank and finish it after the first letter."
     }
    }
   },
@@ -352,9 +352,6 @@
     }
    },
    "byPage": {
-    "sound-boxes-things-that-fly-g1312-2": {
-     "first": "Name the pictures together: swan, jet, rocket, duck, seagull, balloon. Do \"jet\" on the board: say j-e-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty. Some sounds take two letters, like ck in duck."
-    },
     "sound-boxes-toys-g1312-3": {
      "first": "Name the pictures together: blocks, swing, cards, boat, rocket, shovel. Do \"boat\" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty."
     },
@@ -363,6 +360,9 @@
     },
     "sound-boxes-camping-g1312-5": {
      "first": "Name the pictures together: hat, raccoon, boots, grill, bear, vest. Do \"hat\" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty."
+    },
+    "sound-boxes-farm-animals-g1312-6": {
+     "first": "Name the pictures together: turkey, rooster, goat, pig, horse, chicken. Do \"pig\" on the board: say p-i-g, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty. Some sounds take two letters, like oa in goat and ch in chicken."
     }
    }
   },
@@ -637,7 +637,7 @@
      "first": "Hold up the page and point to the picture in the frame and to the dashed picture next to it. Trace a few dashes with your finger. Have the children trace with a finger first, then with a pencil, one part of the animal at a time."
     },
     "K-421": {
-     "say": "\"Start at each dot and trace round and round, like the letter o.\"",
+     "say": "\"Start at each dot and trace around and around, like the letter o.\"",
      "first": "Draw a big circle on the board, starting at the top and going to the left, like the letter o. Have the children draw circles in the air. Then they trace each round picture on the page from its dot."
     },
     "K-422": {
@@ -646,7 +646,7 @@
     },
     "K-424": {
      "say": "\"Trace the spirals and loops: the snail, the lollipop, the bow, the pretzel, and the pinwheel.\"",
-     "first": "Draw a spiral on the board, starting in the middle and going round and round outward. Have the children draw spirals in the air. Then they trace each picture on the page, one at a time, slowly."
+     "first": "Draw a spiral on the board, starting in the middle and going around and around outward. Have the children draw spirals in the air. Then they trace each picture on the page, one at a time, slowly."
     }
    }
   },
@@ -831,12 +831,11 @@
      "say": "\"There is a big shape on the page. Circle every picture that is INSIDE the big shape.\"",
      "first": "Trace the edge of the big shape with your finger. Ask, \"Which pictures are inside the line? Which are outside?\" Find one inside together and circle it.",
      "stuck": "Have the child trace the edge of the shape with a finger: a picture inside the line gets a circle."
-    }
-   },
-   "byPage": {
-    "position-words-shapes-k064": {
-     "say": "\"Each card names a place: ON the box, UNDER the box, or BESIDE the box. Circle the shape that is in that place.\"",
-     "first": "Put a book on a chair, then under it, then beside it, and have the class say the word each time. Read the words under each card aloud: ON the box, UNDER the box, BESIDE the box, UNDER the box. Do the first card together: \"Which shape is ON the box?\" Circle it."
+    },
+    "K-064": {
+     "say": "\"Each card names a place: ON the box, UNDER the box, or BESIDE the box. Circle the picture that is in that place.\"",
+     "first": "Put a book on a chair, then under it, then beside it, and have the class say the word each time. Read the words under each card aloud. Do the first card together: point to the box, find the picture in that place, and circle it.",
+     "stuck": "Have the child show the word with a hand and the desk: \"Put your hand ON the desk. Now UNDER the desk. Now BESIDE it.\" Then go back to the card and read its word again."
     }
    }
   },
@@ -912,11 +911,13 @@
     }
    },
    "byPage": {
+    "letter-of-the-week-k328-10-g": {
+     "say": "\"Say the name of each picture. Does it begin with g, like go, or with j, like jump? Circle g or j.\"",
+     "first": "Write g and j on the board and say their sounds, as in go and jump. Name the pictures together: jellyfish, jar, globe, glue, guitar, jumpsuit. Do the first one together: \"jellyfish. Does it start like go or like jump?\" Circle j. For your own reference: g: globe, glue, guitar; j: jellyfish, jar, jumpsuit.",
+     "stuck": "Say go, jump, and the picture word one after the other. Which of the first two starts the same way? Then point to that letter on the board."
+    },
     "beginning-sounds-k228": {
      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: bus, bee, cow, sun, bag, seal, cake, cup, sock. Do the first one together: \"bus. What is the first sound?\" Draw a line to B. For your own reference: B: bus, bee, bag; C: cow, cake, cup; S: sun, seal, sock."
-    },
-    "beginning-sounds-k228-2": {
-     "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: seal, bus, spoon, cup, sock, car, bun (the bread), cow, bat. Do the first one together: \"seal. What is the first sound?\" Draw a line to S. For your own reference: B: bus, bun, bat; C: cup, car, cow; S: seal, spoon, sock."
     },
     "beginning-sounds-k228-3": {
      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: bed, sock, bat, car, cup, sun, cake, bus, spoon. Do the first one together: \"bed. What is the first sound?\" Draw a line to B. For your own reference: B: bed, bat, bus; C: car, cup, cake; S: sock, sun, spoon."
@@ -941,6 +942,9 @@
     }
    },
    "byPage": {
+    "rhyming-words-k352-6-at": {
+     "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: swing and ring, coat and goat, moon and snail, map and drum, flag and bag, pie and stamp, brain and stool, hat and cat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: swing and ring, coat and goat, flag and bag, hat and cat; the other four do not."
+    },
     "phonological-awareness-k232-3": {
      "first": "Name all the pictures together, so that everyone uses the same words: on the left bed, star, moon, cat, sock; on the right hat, spoon, clock, sled, car. Say the first picture on the left with each picture on the right: \"bed, hat… bed, sled.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are bed and sled, star and car, moon and spoon, cat and hat, sock and clock."
     },
@@ -949,9 +953,6 @@
     },
     "rhyming-words-k352": {
      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: cake and hand, shirt and bag, lock and sock, rug and brain, car and guitar, cart and plate, log and frog, hat and cat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: lock and sock, car and guitar, log and frog, hat and cat; the other four do not."
-    },
-    "rhyming-words-k352-2-at": {
-     "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: log and train, sweater and jar, hat and bat, balloon and spoon, clock and chair, ear and rose, ring and swing, heart and cart. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: hat and bat, balloon and spoon, ring and swing, heart and cart; the other four do not."
     },
     "rhyming-words-k352-3-at": {
      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: elf and flag, bat and cat, nail and whale, ring and skirt, shoe and glue, bear and chair, sled and rose, lamp and rake. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: bat and cat, nail and whale, shoe and glue, bear and chair; the other four do not."
@@ -1027,6 +1028,11 @@
      "first": "Write a, e, i, o, u on the board. Name the pictures together: bus, bat, bed, cup, fox, fish, cap, lock. Do the first one together: say \"b-u-s\" slowly and stretch the middle: \"buuus.\" Ask, \"Which vowel?\" Write u. For your own reference: bus u, bat a, bed e, cup u, fox o, fish i, cap a, lock o.",
      "stuck": "Say the word slowly and hold the middle sound. Then say each vowel sound on the board and ask which one matches."
     }
+   },
+   "byPage": {
+    "phonological-awareness-k227-4": {
+     "first": "Write a, e, i, o, u on the board. Name the pictures together: cap, lock, fox, bus, bat, pen, pig, cup. Do the first one together: say \"c-a-p\" slowly and stretch the middle: \"caaap.\" Ask, \"Which vowel?\" Write a. For your own reference: cap a, lock o, fox o, bus u, bat a, pen e, pig i, cup u."
+    }
    }
   },
   "K:count-syllables": {
@@ -1040,8 +1046,8 @@
     }
    },
    "byPage": {
-    "phonological-awareness-k233-2": {
-     "first": "Clap a few children's names together: \"Ma-ri-a, three claps.\" Name all the pictures together: fan, flamingo, banana, parrot, key, rabbit, skeleton, shovel. Clap the first picture's word together and write the number on the board. For your own reference: fan 1, flamingo 3, banana 3, parrot 2, key 1, rabbit 2, skeleton 3, shovel 2."
+    "phonological-awareness-k233-5": {
+     "first": "Clap a few children's names together: \"Ma-ri-a, three claps.\" Name all the pictures together: eye, grater, pyramid, mitten, lollipop, zebra, ant, log. Clap the first picture's word together and write the number on the board. For your own reference: eye 1, grater 2, pyramid 3, mitten 2, lollipop 3, zebra 2, ant 1, log 1."
     }
    }
   },
@@ -1126,6 +1132,9 @@
    "first": "Name all the pictures together. Do the first word on the board: point to each letter, say its sound, and blend the sounds into the word. Ask, \"Which picture is that?\" Draw the line together.",
    "stuck": "Have the child say the sound of each letter and then say the sounds faster. If that does not work, ask for the first sound only and look for the pictures that begin with it. Read the word for the child if they are still stuck.",
    "byPage": {
+    "picture-vocabulary-k225-5": {
+     "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: ham, fox, bus, ox (the animal with horns), bun (the bread), egg. Do the first word together and draw the line."
+    },
     "picture-vocabulary-k225-2": {
      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: bus, can (a soup can), key, ox (the animal with horns), fox, bun (the bread). Do the first word together and draw the line."
     },
@@ -1160,9 +1169,6 @@
     },
     "word-building-k224-5": {
      "first": "Name all the pictures together: lid, bed, dog, bus, fan, fox, fig, bun (the bread). Do the first word on the board: say the word slowly, point to each letter as you say its sound, and stop at the empty space. Ask, \"Which sound belongs here? Which letter makes it?\" Write it in and read the word together."
-    },
-    "word-building-k231-2": {
-     "first": "Name all the pictures together: fig, lid, bee, bus, cup, jam. Do the first word on the board: say the word slowly and ask, \"What is the first sound? The next sound? The last sound?\" Write a letter for each sound and read the word together. \"Bee\" has two e's that make one sound."
     },
     "word-building-k231-3": {
      "first": "Name all the pictures together: ham, jar, egg, arm, ant, jet. Do the first word on the board: say the word slowly and ask, \"What is the first sound? The next sound? The last sound?\" Write a letter for each sound and read the word together. \"Egg\" ends with two g's."
@@ -1308,14 +1314,14 @@
     "word-classes-toys-g2275": {
      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are skateboard, girl, dinosaur, and ball; the verbs swim, throw, sit, and jump; the adjectives blue, wet, tall, and fast."
     },
-    "word-classes-post-office-g2275-2": {
-     "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are envelope, scale, package, and letter; the verbs hop, pull, climb, and dance; the adjectives heavy, brave, soft, and happy."
-    },
     "word-classes-fruits-g2286": {
      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are persimmon, kiwi, blueberry, and raspberry; the verbs run, climb, read, and catch; the adjectives hot, brave, shiny, and purple."
     },
     "word-classes-body-parts-g2286-2": {
      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are eyebrow, heel, nose, and face; the verbs pull, eat, catch, and jump; the adjectives big, happy, fluffy, and loud. Face can be a verb too (\"face the board\"): it is right in either bin when the child can say a sentence that uses it that way."
+    },
+    "word-classes-vegetables-g2275-4": {
+     "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are corn, onion, tomato, and eggplant; the verbs eat, run, sleep, and read; the adjectives loud, red, small, and purple."
     }
    }
   },
@@ -2368,6 +2374,11 @@
     "K-209": {
      "first": "Read the two boxes aloud, Farm Animals and Wild Animals, and name every animal together. Do the first one together: ask, \"Does this animal live on a farm, or in the wild?\" Draw the line from the dot under it to its box."
     }
+   },
+   "byPage": {
+    "science-sort-k204-3": {
+     "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. Hamsters and cats are pets."
+    }
    }
   },
   "K:articles": {
@@ -2427,7 +2438,7 @@
    "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
   },
   "K:healthy-food": {
-   "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Healthy and Not Healthy. Draw a line from each picture to the box where it belongs.\"",
+   "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Everyday Foods and Sometimes Foods. Draw a line from each picture to the box where it belongs.\"",
    "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this good for our body every day, or is it a treat for once in a while?\" Draw the line from the dot under the picture to its box. A treat is fine once in a while; the page only asks which foods to eat every day.",
    "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
   },
@@ -2441,8 +2452,8 @@
     }
    },
    "byPage": {
-    "human-body-k354-2": {
-     "stuck": "Have the child touch the part on their own body and say its name. Then find the word in the box together; the first letter helps: \"Hand starts with h. Where is the word that starts with h?\""
+    "human-body-k354-3": {
+     "stuck": "Have the child touch the part on their own body and say its name. Then find the word in the box together; the first letter helps: \"Neck starts with n. Where is the word that starts with n?\""
     }
    }
   },
@@ -2688,11 +2699,11 @@
     "phonological-awareness-g1495": {
      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: rake, nose, stove, slide; short: chick, bag, fish, nest."
     },
-    "phonological-awareness-g1495-2": {
-     "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: tape, stove, globe, beet; short: shrimp, nest, leg, sled."
-    },
     "phonological-awareness-g1495-3": {
      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: flute, goat, cube, face; short: rock, sack, hen, shrimp."
+    },
+    "phonological-awareness-g1495-4": {
+     "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: whale, boat, cake, train; short: nest, cat, duck, fish."
     }
    }
   },
@@ -3072,9 +3083,6 @@
     "syllable-split-g3512": {
      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are hu|mid, e|mu, pro|gram, ra|ven, la|bel, ten|nis, so|lo, pu|pil, ha|lo, mi|nus, po|lo, bi|son, lo|go, pup|pet, hu|man, and pen|cil; a part that ends with a vowel gets O, a part that ends with a consonant gets C. The sentences take silo, unit, music, bacon, hotel, and photo."
     },
-    "syllable-split-g3512-2": {
-     "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are cac|tus, si|lo, e|mu, mo|ment, mo|tel, si|lent, ro|dent, pic|nic, ba|con, hu|mid, si|ren, dol|phin, to|ken, ten|nis, po|lo, and ra|ven; a part that ends with a vowel gets O, a part that ends with a consonant gets C. The sentences take program, frozen, broken, pupil, halo, and label."
-    },
     "syllable-split-g3512-3": {
      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are lo|go, pho|to, si|ren, o|val, to|tal, i|tem, si|lo, pup|pet, pic|nic, ha|lo, to|ken, ro|dent, e|mu, pen|cil, u|nit, and pro|gram; a part that ends with a vowel gets O, a part that ends with a consonant gets C. The sentences take even, broken, solo, human, raven, and minus."
     },
@@ -3083,6 +3091,9 @@
     },
     "syllable-split-g3513-2": {
      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the words with a closed first syllable are ab|sent, in|vent, mag|ic, tun|nel, pet|al, and rob|in; the words with an open first syllable are lo|go, ro|dent, u|nit, and li|lac. The answers to the sentences are yes, no, no, yes, no, no."
+    },
+    "syllable-split-g3512-5": {
+     "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are si|lo, la|bel, i|tem, bo|nus, pho|to, bi|son, si|lent, pro|gram, e|mu, hu|man, kit|ten, ra|ven, lo|go, e|ven, and pic|nic; magnet splits after the g."
     }
    }
   },

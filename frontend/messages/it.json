@@ -4182,10 +4182,10 @@
   "standardsPage": {
     "meta": {
       "title": "Attività e schede {code} gratuite in 11 lingue",
-      "description": "Attività interattive dall'infanzia alla classe terza e schede stampabili gratuite allineate al Indicazioni nazionali {code} ({strand}). Disponibili in 11 lingue."
+      "description": "Attività interattive e schede da stampare in linea con le Indicazioni nazionali, dall’infanzia alla terza: {strand}. Il codice {code} viene dallo standard USA Common Core."
     },
     "pageTitle": "{code} — Attività e schede gratuite",
-    "intro": "Attività e schede gratuite per {grade} ({code}), in linea con le Indicazioni nazionali, nucleo tematico {strand}. Esercizi interattivi da svolgere nel browser più PDF stampabili, disponibili in tutte le 11 lingue supportate.",
+    "intro": "Attività e schede per {grade}, in linea con le Indicazioni nazionali, ambito {strand}. Il codice {code} viene dai Common Core State Standards, gli standard scolastici degli Stati Uniti. Gli esercizi interattivi si svolgono nel browser; le schede si stampano in PDF.",
     "activitiesHeading": "Attività interattive",
     "noActivitiesYet": "Nessuna attività allineata a questo standard è stata ancora pubblicata. Torna presto.",
     "relatedStandardsHeading": "Standard correlati in {domain}",

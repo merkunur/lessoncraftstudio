@@ -2650,10 +2650,10 @@
   "standardsPage": {
     "meta": {
       "title": "Ilmaisia {code}-tehtäviä ja työarkkeja 11 kielellä",
-      "description": "Ilmaisia interaktiivisia esi- ja alkuopetuksen tehtäviä ja tulostettavia työarkkeja OPS 2014 {code} ({strand}) -mukaisesti. Saatavilla 11 kielellä."
+      "description": "Interaktiivisia harjoituksia ja tulostettavia tehtäviä OPS 2014:n mukaan esiopetuksesta 3. luokalle: {strand}. Koodi {code} on Yhdysvaltojen Common Core -standardista."
     },
     "pageTitle": "{code} — Ilmaisia tehtäviä ja työarkkeja",
-    "intro": "Ilmaisia OPS 2014 {code} -tehtäviä ja työarkkeja {grade}-tasolle, {strand} -osa-alueeseen sidottuna. Selaimessa pelattavia interaktiivisia harjoituksia sekä tulostettavia PDF-tiedostoja, saatavilla kaikilla 11 tuetulla kielellä.",
+    "intro": "Harjoituksia ja tehtäviä OPS 2014:n mukaan. Taso: {grade}. Osa-alue: {strand}. Koodi {code} on Common Core -standardista, jota käytetään Yhdysvaltojen kouluissa. Interaktiiviset harjoitukset tehdään selaimessa, ja tehtävät tulostetaan PDF-tiedostoina.",
     "activitiesHeading": "Interaktiiviset tehtävät",
     "noActivitiesYet": "Tähän standardiin sidottuja tehtäviä ei ole vielä julkaistu. Käy pian uudelleen.",
     "relatedStandardsHeading": "Aiheeseen liittyvät standardit kohdassa {domain}",

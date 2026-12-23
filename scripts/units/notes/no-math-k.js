@@ -59,7 +59,7 @@ module.exports = {
       objective: 'Barna ordner fire bilder etter høyde og nummererer dem fra 1 (lavest) til 4 (høyest).',
       note: {
         mistake: 'Barna nummererer fra venstre mot høyre uten å se på høyden, eller de blander høy og stor og gir 4 til det bredeste bildet. Når to bilder er nesten like høye, gjetter de.',
-        words: 'Still fire barn på rad og ordne dem fra lavest til høyest sammen med gruppa: «Hvem er lavest? Hun får 1. Hvem er lavest av dem som er igjen?» På arket sier du: «Se fra bunnen og opp.» Bruk «lavere enn» og «høyere enn».',
+        words: 'Still fire barn på rad og ordne dem fra lavest til høyest sammen med gruppa: «Hvem er lavest? Det barnet får 1. Hvem er lavest av dem som er igjen?» På arket sier du: «Se fra bunnen og opp.» Bruk «lavere enn» og «høyere enn».',
         watch: 'Se på de to bildene som er nesten like høye: der ser du hvem som sammenligner og hvem som gjetter. La barnet legge en blyant vannrett over toppen av de to bildene for å se hvilket som rekker høyest.',
       },
     },

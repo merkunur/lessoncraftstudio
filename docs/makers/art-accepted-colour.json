@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 861,
+ "count": 867,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -885,6 +885,13 @@
    "row": "#311 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "de-images/flagge": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German flag for the German pages",
+   "accepted": "2026-12-23"
+  },
   "desserts and sweets/milkshake": {
    "kind": "redraw",
    "vocabKey": "milkshake",
@@ -1110,6 +1117,13 @@
    "page": true,
    "row": "French symmetry pages: half watermelon and blueberry whose two halves mirror (lib/colour-art.js LOC_PICTURES)",
    "accepted": "2026-12-22"
+  },
+  "fr-images/pot-de-miel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pot-de-miel: a glass jar of honey for the French recycling pages (fr-last)",
+   "accepted": "2026-12-23"
   },
   "fr-images/sel": {
    "kind": "new",
@@ -1345,6 +1359,34 @@
    "vocabKey": "trombone",
    "row": "#138 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "nl-images/kam": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (vlag, pad, kam)",
+   "accepted": "2026-12-23"
+  },
+  "nl-images/korenbloem": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (korenbloem)",
+   "accepted": "2026-12-23"
+  },
+  "nl-images/pad": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (vlag, pad, kam)",
+   "accepted": "2026-12-23"
+  },
+  "nl-images/vlag": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (vlag, pad, kam)",
+   "accepted": "2026-12-23"
   },
   "occupations/chef": {
    "kind": "redraw",

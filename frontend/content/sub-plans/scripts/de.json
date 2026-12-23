@@ -1739,7 +1739,14 @@
   "3:look-up-base-form": {
    "say": "„Im Wörterbuch steht jedes Wort in seiner Grundform: bei Nomen die Einzahl, bei Verben die Grundform auf -en oder -n. Lest den Text. Schreibt zu jedem markierten Wort die Grundform auf, schlagt sie nach, schreibt die Seite auf und macht ein Häkchen.“",
    "first": "Lesen Sie die Beispiele oben vor: Häuser wird zu Haus, er schläft wird zu schlafen. Lösen Sie das erste markierte Wort gemeinsam an der Tafel. Fragen Sie, wo die Wörterbücher der Klasse sind; ohne Wörterbuch schreiben die Kinder nur die Grundform auf.",
-   "stuck": "Bei Nomen fragt das Kind: „ein … ?“ Bei Verben setzt es „wir“ davor: „wir schlafen“. So findet es die Grundform, die im Wörterbuch steht."
+   "stuck": "Bei Nomen fragt das Kind: „ein … ?“ Bei Verben setzt es „wir“ davor: „wir schlafen“. So findet es die Grundform, die im Wörterbuch steht.",
+   "byPage": {
+    "rechtschreibregeln-leicht-g3666-5": {
+     "say": "„Im Wörterbuch steht jedes Nomen in seiner Grundform, der Einzahl. Lest den Text. Schreibt zu jedem markierten Wort die Einzahl auf, schlagt sie nach, schreibt die Seite auf und macht ein Häkchen.“",
+     "first": "Lesen Sie das Beispiel oben vor: Häuser wird zu Haus. Lösen Sie das erste markierte Wort gemeinsam an der Tafel. Fragen Sie, wo die Wörterbücher der Klasse sind; ohne Wörterbuch schreiben die Kinder nur die Grundform auf.",
+     "stuck": "Das Kind sagt „ein“ oder „eine“ vor dem Wort. So hört es die Einzahl, die im Wörterbuch steht."
+    }
+   }
   },
   "3:mark-key-words": {
    "say": "„Lest zuerst euer Leseziel: Das ist die Frage, auf die der Text eine Antwort gibt. Lest dann alle vier Absätze, auch die auf Seite 2. Kreist nur Wörter ein, die euer Leseziel beantworten, höchstens fünf in einem Absatz. Unterstreicht unbekannte Wörter.“",
@@ -1769,7 +1776,14 @@
   "3:past-tense-verbs": {
    "say": "„Was jetzt ist, steht im Präsens: Heute spiele ich. Was war, steht im Präteritum: Gestern spielte ich. Schreibt zu jedem Verb die Form von gestern und von heute. Achtet auf die Person vor dem Schreibfeld. Setzt dann in jeden Satz das Verb in der richtigen Zeitform ein.“",
    "first": "Lesen Sie die Erklärung oben vor. Bilden Sie an der Tafel mit einem Verb vom Blatt beide Formen für zwei Personen: ich lache, ich lachte; wir lachen, wir lachten. Lösen Sie dann den ersten Satz unten gemeinsam: Ein Wort wie gestern oder heute im Satz zeigt die Zeitform.",
-   "stuck": "Das Kind sagt den Satz mit „gestern“ oder „heute“ davor laut und hört, welche Form passt. Bei der Person vor dem Feld fragt es: „ich, du, er, wir?“"
+   "stuck": "Das Kind sagt den Satz mit „gestern“ oder „heute“ davor laut und hört, welche Form passt. Bei der Person vor dem Feld fragt es: „ich, du, er, wir?“",
+   "byType": {
+    "G3-261": {
+     "say": "„Lest jeden Satz und achtet auf die Zeitangabe: gestern, früher, jetzt, morgen. Welche Verbform passt dazu? Kreist sie ein.“",
+     "first": "Schreiben Sie an die Tafel: „Gestern ___ wir im Park.“ und „Jetzt ___ wir im Park.“ Fragen Sie: „Spielen oder spielten? Woran habt ihr es gemerkt?“ Lösen Sie den ersten Satz auf dem Blatt gemeinsam.",
+     "stuck": "Das Kind unterstreicht zuerst die Zeitangabe und sagt, ob das schon vorbei ist oder gerade geschieht. Dann liest es den Satz mit beiden Formen laut."
+    }
+   }
   },
   "3:perfect-tense": {
    "say": "„Wenn ihr erzählt, nehmt ihr meist das Perfekt: Ich habe gemalt. Ich bin gegangen. Es besteht aus haben oder sein und dem Partizip. Unterstreicht in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreist in der Tabelle habe oder bin ein und schreibt das Partizip auf.“",
@@ -2310,7 +2324,7 @@
    }
   },
   "K:healthy-food": {
-   "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Gesund und Ungesund. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
+   "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Jeden Tag und Nur manchmal. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
    "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie dabei auf die Kästen. Fragen Sie: „Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?“ Nehmen Sie das erste Bild gemeinsam: Ein Kind sagt, was es sieht, die Klasse zeigt auf die passende Gruppe, dann ziehen alle die Linie.",
    "stuck": "Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag."
   },
@@ -3030,7 +3044,12 @@
   "3:states-of-matter-changes": {
    "say": "„Stoffe können fest, flüssig oder gasförmig sein, und beim Erwärmen oder Abkühlen verändern sie sich. Kreist bei jeder Karte ein, ob der Stoff fest, flüssig oder gasförmig ist. Dann kreuzt ihr an, was am wahrscheinlichsten passiert.“",
    "first": "Zeigen Sie etwas Festes, zum Beispiel einen Radiergummi, und, wenn eines da ist, ein Glas Wasser, und fragen Sie: „Was behält seine Form? Was nimmt die Form des Glases an? Und was ist in einem aufgeblasenen Ballon?“ Erinnern Sie: Wärme lässt manches Feste schmelzen, Kälte macht Flüssiges wieder fest, und an etwas Kaltem wird Wasserdampf aus der Luft zu Tropfen. Lösen Sie die erste Karte gemeinsam.",
-   "stuck": "Das Kind fragt bei jedem Stoff: „Kann ich ihn in die Hand nehmen, und er behält seine Form? Fließt er? Oder sieht man ihn kaum, und er füllt alles aus?“ Bei den Aufgaben unten fragt es: „Wird es hier wärmer oder kälter?“"
+   "stuck": "Das Kind fragt bei jedem Stoff: „Kann ich ihn in die Hand nehmen, und er behält seine Form? Fließt er? Oder sieht man ihn kaum, und er füllt alles aus?“ Bei den Aufgaben unten fragt es: „Wird es hier wärmer oder kälter?“",
+   "byPage": {
+    "sachunterricht-sortieren-g3919-3": {
+     "first": "Zeigen Sie etwas Festes, zum Beispiel einen Radiergummi, und, wenn einer da ist, einen Becher Wasser, und fragen Sie: „Was behält seine Form? Was nimmt die Form des Bechers an? Und was ist in einem aufgeblasenen Ballon?“ Erinnern Sie: Wärme lässt manches Feste schmelzen, Kälte macht Flüssiges wieder fest. Lösen Sie die erste Karte gemeinsam."
+    }
+   }
   },
   "2:discussion-roles": {
    "say": "„In einer Gesprächsrunde hat jedes Kind eine Rolle: Gesprächsleitung, Zeitwächter, Regelwächter und Zuhörprofi. Jeder sagt die Sätze von seiner Karte. Der Regelwächter macht einen Strich, wenn ein Kind eine Regel einhält.“",
@@ -3105,6 +3124,11 @@
      "say": "„In jeder Reihe sind fünf Bilder durcheinander. Sucht zuerst das kleinste und schreibt eine 1 darunter. Dann kommt das nächstgrößere mit der 2, bis zum größten mit der 5.“",
      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zählen Sie gemeinsam an den Fingern bis 5. Lösen Sie die erste Reihe zusammen: „Welches ist das kleinste? Das bekommt die 1.“ So geht es weiter bis zur 5.",
      "stuck": "Das Kind sucht immer nur das kleinste Bild, das noch keine Zahl hat, und schreibt die nächste Zahl darunter. Bei zwei fast gleich großen Bildern legt es den Finger auf beide und vergleicht genau."
+    },
+    "K-036": {
+     "say": "„In jeder Reihe stehen vier Bilder. Sucht zuerst das niedrigste und schreibt eine 1 dazu. Dann kommt das nächsthöhere mit der 2, bis zum höchsten mit der 4.“",
+     "first": "Stellen Sie drei Dinge aus dem Raum nebeneinander und ordnen Sie sie gemeinsam: Was ist niedrig, was ist höher, was ist am höchsten? Lesen Sie die Aufgabe vor und lösen Sie die erste Reihe zusammen.",
+     "stuck": "Das Kind legt ein Blatt Papier waagerecht an die Bilder und schiebt es nach oben: Welches Bild ist zuerst ganz zu sehen? Das ist das niedrigste."
     }
    }
   },
@@ -3146,7 +3170,14 @@
   "K:tally-marks": {
    "say": "„Zählt die Bilder in jedem Kästchen. Für jedes Bild malt ihr einen Strich. Der fünfte Strich geht quer über die vier anderen.“",
    "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die Zählstriche an einem Blatt Papier: vier Striche nebeneinander, der fünfte quer darüber. Lösen Sie das erste Kästchen gemeinsam: ein Bild antippen, einen Strich malen.",
-   "stuck": "Das Kind tippt ein Bild an, macht einen kleinen Punkt darauf und malt dann einen Strich. Erst dann kommt das nächste Bild. Zum Schluss zählt es die Striche nach."
+   "stuck": "Das Kind tippt ein Bild an, macht einen kleinen Punkt darauf und malt dann einen Strich. Erst dann kommt das nächste Bild. Zum Schluss zählt es die Striche nach.",
+   "byType": {
+    "K-025": {
+     "say": "„Auf der einen Seite stehen Zahlen, auf der anderen Zählstriche. Zählt die Striche und verbindet sie mit der passenden Zahl.“",
+     "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie an der Tafel ein Fünferbündel: vier Striche nebeneinander, der fünfte quer darüber. Zählen Sie die ersten Striche gemeinsam und ziehen Sie die erste Linie.",
+     "stuck": "Das Kind sagt beim ersten Bündel gleich „fünf“ und zählt von da an weiter: sechs, sieben. Ohne Bündel zählt es jeden Strich mit dem Finger."
+    }
+   }
   },
   "K:real-life-word-connections": {
    "say": "„Wir benennen zuerst die Bilder. Ich lese euch die Frage zu jeder Reihe vor, zum Beispiel: Ist es laut oder leise? Malt den Punkt unter der richtigen Antwort an.“",

@@ -36,7 +36,7 @@ module.exports = {
       'Skriv de tolv månedene i rekkefølge på tavla. Eleven finner den neste måneden der først og så på arket.'),
     '1:doubles-halves': {
       ...T('«Å doble er å ta like mange en gang til. Det er like mange på begge sider av den stiplede streken. Hvor mange er det til sammen?»',
-          'Hold opp tre fingre på hver hand: «Tre og tre til er seks. Det dobbelte av tre er seks.» Løs så nummer 1 på tavla, og la elevene fortelle hvordan.',
+          'Hold opp tre fingre på hver hånd: «Tre og tre til er seks. Det dobbelte av tre er seks.» Løs så nummer 1 på tavla, og la elevene fortelle hvordan.',
           'Eleven kan telle den ene siden, huske tallet og telle videre på den andre. For tall større enn fem hjelper det å vite at 5 + 5 er 10.'),
       byType: {
         'G1-298': T('«Å doble er å ta det samme tallet en gang til. Her er det ingen bilder å telle. Regn i hodet, og skriv svaret.»',
@@ -169,7 +169,7 @@ module.exports = {
       },
     },
     '1:near-doubles': T('«Disse regnestykkene er nesten en dobling. Finn doblingen først, for eksempel 6 + 6, og legg til én. Skriv doblingen og så svaret.»',
-      'Tegn to rader med prikker på tavla: to i den øverste og én i den nederste. «En og en er to, og én til er tre.» Skriv 2 + 1 = 1 + 1 + 1 = 3. La så en elev forklare nummer 1 for de andre.',
+      'Tegn to rader med prikker på tavla: to i den øverste og én i den nederste. «Én og én er to, og én til er tre.» Skriv 2 + 1 = 1 + 1 + 1 = 3. La så en elev forklare nummer 1 for de andre.',
       'Be eleven sette ring rundt det minste av de to tallene. Det tallet skal skrives to ganger, og + 1 står der allerede.'),
     '1:number-line-placement': {
       ...T('«På tallinja står bare 0, 10 og 20. Hver strek er én mer. Tell fra det nærmeste tallet fram til pila, og skriv tallet i ruta.»',
@@ -226,7 +226,7 @@ module.exports = {
       byType: {
         'G1-124': T('«Nå teller vi med fem om gangen. Les tallene som står der, og skriv dem som mangler.»',
           'Tell i kor fra 0 til 100 med fem om gangen. Den ene halvdelen av klassen sier 5, den andre 10, og så videre. Fyll så ut den øverste raden på tavla.',
-          'Se på siste siffer: Det er 5 og 0 annenhver gang. Eleven kan også vise en hel hand med fingre for hvert steg.'),
+          'Se på siste siffer: Det er 5 og 0 annenhver gang. Eleven kan også vise en hel hånd med fingre for hvert steg.'),
         'G1-285': T('«Begynn på den oransje prikken, på 2. Tell med to om gangen, og trekk strek til neste prikk, helt til 20. Da blir tegningen ferdig.»',
           'Tell sammen med to om gangen til 20. Finn den oransje prikken og så 4, og tegn den første streken i lufta.',
           'Nederst på arket står tallene i rekkefølge. Eleven stryker hvert tall som er brukt, og ser hvilket som kommer nå.'),

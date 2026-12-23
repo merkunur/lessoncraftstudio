@@ -26,16 +26,18 @@ const POSITIONS = {
 const firstWeeks = (G, w) => G.id === '1' && w <= 3;
 const sheets = (n) => '2 arbeidsark og ' + (n - 2) + ' i reserve';
 // (no-units-k) the area of the barnehage is «språk», the subject of the school «norsk»
-const area = (S, G) => (G.id === 's' && S.id === 'no' ? 'språk' : S.word), areaSlug = (S, G) => (G.id === 's' && S.id === 'no' ? 'sprak' : S.slug);
+// (no-units-world-k) and the areas «natur» and «nærmiljø og samfunn», not naturfag and samfunnsfag
+const AREA = { no: ['språk', 'sprak'], nf: ['natur', 'natur'], sf: ['nærmiljø og samfunn', 'naermiljo-og-samfunn'] };
+const area = (S, G) => (G.id === 's' && AREA[S.id] ? AREA[S.id][0] : S.word), areaSlug = (S, G) => (G.id === 's' && AREA[S.id] ? AREA[S.id][1] : S.slug);
 module.exports = {
-  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38, typeCap: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 3 : g === '2' && s === 'science' ? 6 : 4), preferFresh: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 5000 : 0),
+  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38, typeCap: (g, s) => (g === 'K' && s !== 'math' ? 9 : ['2', '3'].includes(g) && s === 'literacy' ? 3 : g === '2' && s === 'science' ? 6 : g === '3' && /^(science|social)$/.test(s) ? 6 : 4), preferFresh: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 5000 : 0),
   weekSlug: 'uke',
   slug: (S, G) => 'vikartime-' + areaSlug(S, G) + '-' + G.slug,
   // «uke 36» is the calendar week for a Norwegian teacher: the weeks are counted as «skoleuke» (barnehagen: «uke n i barnehageåret»)
   week: (S, G, w, n) => (G.id === 's' ? {
     title: 'Vikaropplegg i ' + area(S, G) + ' før skolestart: uke ' + w,
-    metaTitle: 'Vikaropplegg ' + area(S, G) + ' før skolestart, uke ' + w + ': ' + (S.id === 'no' ? 'språklek' : 'repetisjon'),
-    metaDescription: 'Vikaropplegg i ' + area(S, G) + ' for året før skolestart, uke ' + w + ' i barnehageåret: ' + sheets(n) + ', bare kjent stoff, med gjennomgang til vikaren.',
+    metaTitle: S.id === 'sf' ? 'Vikaropplegg ' + area(S, G) + ', barnehage: uke ' + w : 'Vikaropplegg ' + area(S, G) + ' før skolestart, uke ' + w + ': ' + (S.id === 'no' ? 'språklek' : S.id === 'nf' ? 'kjent stoff' : 'repetisjon'),
+    metaDescription: 'Vikaropplegg i ' + area(S, G) + ' for året før skolestart, uke ' + w + ' i barnehageåret: ' + sheets(n) + ', bare kjent stoff, med gjennomgang' + (S.id === 'sf' ? '.' : ' til vikaren.'),
   } : {
     title: 'Vikartime i ' + S.word + ', ' + G.word + ': skoleuke ' + w,
     metaTitle: 'Vikartime ' + S.word + ' ' + G.word + ', skoleuke ' + w + ': ' + (firstWeeks(G, w) ? 'kjent stoff' : 'repetisjon'),
@@ -43,8 +45,8 @@ module.exports = {
   }),
   fixed: (S, G, P, n) => (G.id === 's' ? {
     title: 'Vikaropplegg i ' + area(S, G) + ' før skolestart: ' + P.word.replace('skoleåret', 'barnehageåret'),
-    metaTitle: 'Vikaropplegg ' + area(S, G) + ' før skolestart: ' + P.word.replace('skoleåret', 'året'),
-    metaDescription: 'Vikaropplegg i ' + area(S, G) + ' for året før skolestart, ' + P.meta.replace('skoleåret', 'barnehageåret') + ': ' + sheets(n) + ', bare kjent stoff, med gjennomgang til vikaren.',
+    metaTitle: 'Vikaropplegg ' + area(S, G) + (S.id === 'sf' ? ', barnehage: ' : ' før skolestart: ') + P.word.replace('skoleåret', 'året'),
+    metaDescription: 'Vikaropplegg i ' + area(S, G) + ' for året før skolestart, ' + P.meta.replace('skoleåret', 'barnehageåret') + ': ' + sheets(n) + ', bare kjent stoff, med gjennomgang' + (S.id === 'sf' ? '.' : ' til vikaren.'),
   } : {
     title: 'Vikartime i ' + S.word + ', ' + G.word + ': ' + P.word,
     metaTitle: 'Vikartime ' + S.word + ' ' + G.word + ': ' + P.word,
@@ -54,7 +56,8 @@ module.exports = {
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
   // plan, lessons or pool do not exist yet is skipped; a NEW group goes at the END, so the lessons before it keep their pages.
   // (no-units-world-1) the spare sheet of the closing moment has a new drawing every time: it may come back more often
-  capClosing: (g, s) => (/^[12]$/.test(g) && /^(science|social)$/.test(s) ? 6 : 0),
+  capClosing: (g, s) => (g === 'K' && s !== 'math' ? 9 : /^[123]$/.test(g) && /^(science|social)$/.test(s) ? (g === '3' ? 5 : 6) : 0),
+  capLowerG3: (g, s, e) => (/^(science|social)$/.test(s) ? (/^(closing|morning)$/.test(e.kind) ? 5 : 2) : 0),   // 3. trinn, naturfag and samfunnsfag: a calm sheet with a new picture every time
   ORDER: [
     ...['K', '1', '2', '3'].flatMap((g) => [['fixed', g, 'math'], ['fixed', g, 'literacy']]).filter(([, g, s]) => !(['K', '1', '2', '3'].includes(g) && s === 'literacy')),
     ...['K', '1', '2', '3'].flatMap((g) => [['weeks', g, 'literacy'], ['weeks', g, 'math']]).filter(([, g, s]) => !(['K', '1', '2', '3'].includes(g) && s === 'literacy')),
@@ -67,10 +70,14 @@ module.exports = {
     ['fixed', '1', 'science'], ['weeks', '1', 'science'], ['fixed', '1', 'social'], ['weeks', '1', 'social'],
     // naturfag and samfunnsfag of 2. trinn: at the end (no-units-world-2)
     ['fixed', '2', 'science'], ['weeks', '2', 'science'], ['fixed', '2', 'social'], ['weeks', '2', 'social'],
+    // natur and nærmiljø og samfunn of the last year in barnehage: at the end (no-units-world-k)
+    ['fixed', 'K', 'science'], ['weeks', 'K', 'science'], ['fixed', 'K', 'social'], ['weeks', 'K', 'social'],
+    // naturfag and samfunnsfag of 3. trinn: at the end (no-units-world-3)
+    ['fixed', '3', 'science'], ['weeks', '3', 'science'], ['fixed', '3', 'social'], ['weeks', '3', 'social'],
   ],
   // (no-units-1) norsk of 1. trinn: a game in the ring and an ending together, two sheets between them, two spare ones
-  oral: (...a) => require('./no-rings-k.js')(...a) || require('./no-rings.js')(...a) || require('./no-rings-2.js')(...a) || require('./no-rings-3.js')(...a) || require('./no-rings-world-1.js')(...a) || require('./no-rings-world-2.js')(...a),   // norsk of 2. trinn: no-units-2
-  pause: (...a) => require('./no-rings-k.js').pause(...a),   // (no-units-k) half a minute of movement between the two sheets
+  oral: (...a) => require('./no-rings-k.js')(...a) || require('./no-rings.js')(...a) || require('./no-rings-2.js')(...a) || require('./no-rings-3.js')(...a) || require('./no-rings-world-1.js')(...a) || require('./no-rings-world-2.js')(...a) || require('./no-rings-world-k.js')(...a) || require('./no-rings-world-3.js')(...a),   // norsk of 2. trinn: no-units-2
+  pause: (...a) => require('./no-rings-k.js').pause(...a) || require('./no-rings-world-k.js').pause(...a),   // (no-units-k) half a minute of movement between the two sheets
   // a picture task stands under «Ord og språk», not under «Lesing» (review 2026-12-22)
   keyOf: (subject, e) => (subject === 'literacy' && e.kind === 'reading' && ['K:category-sort', 'K:opposites', 'K:story-sequencing'].includes(e.point) ? 'phonics' : e.kind),
   EXCLUDED: { ...require('./_lesson-excluded.js') },
@@ -78,7 +85,15 @@ module.exports = {
   // opens the lesson, the last one closes it, 35 to 45 minutes. Every block is review (scripts/sub-plans/position.js). Model:
   // LESSONS in lists/build-sv-defs.js
   LESSONS: {
-    K: { literacy: {
+    K: { science: {
+      early: [['morning', 10, 'P:harvest-table-count', 'K-984'], ['science', 15, 'P:birds-that-leave', 'K-158'], ['logic', 10, 'K:what-is-missing', 'K-768'], ['closing', 10, 'K:mazes', 'K-271']],
+      middle: [['morning', 10, 'K:weather-ready', 'K-690'], ['science', 15, 'K:sleep-play', 'K-706'], ['logic', 10, 'K:fish-to-table', 'K-312'], ['closing', 10, 'K:pre-writing-strokes', 'K-423']],
+      late: [['morning', 10, 'K:school-way-practice', 'K-977'], ['science', 15, 'K:repair-not-throw-away', 'K-976'], ['logic', 10, 'K:caring-for-animals', 'K-971'], ['closing', 10, 'K:pre-writing-strokes', 'K-422']],
+    }, social: {
+      early: [['morning', 10, 'P:fire-brigade-kit', 'K-994'], ['social', 15, 'K:picture-signs-for-order', 'K-782'], ['logic', 10, 'P:bonfire-distance', 'K-146'], ['closing', 10, 'K:same-different-visual', 'K-078']],
+      middle: [['morning', 10, 'K:pre-writing-strokes', 'K-386'], ['social', 15, 'K:rights-of-every-child', 'K-751'], ['reading', 10, 'K:kind-words', 'K-709'], ['closing', 10, 'K:real-life-word-connections', 'K-936']],
+      late: [['morning', 10, 'K:pre-writing-strokes', 'K-419'], ['social', 15, 'K:pretend-bakery', 'K-888'], ['logic', 10, 'K:school-helpers', 'K-725'], ['closing', 10, 'K:places-on-the-school-map', 'K-812']],
+    }, literacy: {
       early: [['morning', 10, 'K:fruit-vegetable', 'K-202'], ['reading', 15, 'K:talk-rules', 'K-735'], ['writing', 10, 'K:pre-writing-strokes', 'K-387'], ['closing', 10, 'K:feelings', 'K-331']],
       middle: [['morning', 10, 'K:fruit-vegetable', 'K-202'], ['phonics', 15, 'K:long-and-short-words', 'K-904'], ['reading', 10, 'K:two-meanings', 'K-909'], ['closing', 10, 'K:pre-writing-strokes', 'K-418']],
       late: [['morning', 10, 'K:fruit-vegetable', 'K-202'], ['reading', 15, 'K:retell-beginning-middle-end', 'K-941'], ['phonics', 10, 'K:listening-to-noises', 'K-903'], ['closing', 10, 'K:pre-writing-strokes', 'K-425']],
@@ -121,7 +136,15 @@ module.exports = {
       middle: [['morning', 10, '1:one-ten-more-less', 'G1-131'], ['math', 15, '1:mental-math-to-100', 'G1-558'], ['numbers', 10, '2:number-line-not-from-zero', 'G2-305'], ['closing', 10, '1:find-the-differences', 'G1-413']],
       late: [['morning', 10, '1:mental-math-to-100', 'G1-559'], ['math', 15, '1:coins', 'G1-229'], ['numbers', 10, '2:2d-attributes', 'G2-241'], ['closing', 10, '2:skip-count-5-10-100', 'G2-304']],
     } },
-    3: { literacy: {
+    3: { science: {
+      early: [['morning', 10, '2:mass-grams', 'G2-262'], ['science', 15, '2:simple-machines', 'G2-746'], ['reading', 10, '2:describe-materials', 'G2-584'], ['closing', 10, '1:find-the-differences', 'G1-415']],
+      middle: [['morning', 10, '2:line-plots', 'G2-240'], ['science', 15, '3:camouflage', 'G3-598'], ['reading', 10, '3:wolf-and-dog', 'G3-928'], ['closing', 10, '1:find-the-differences', 'G1-412']],
+      late: [['morning', 10, '2:bar-graphs', 'G2-239'], ['science', 15, '3:friction', 'G3-583'], ['reading', 10, '3:migration-hibernation-dormancy', 'G3-924'], ['closing', 10, '1:spell-picture-words', 'G1-244']],
+    }, social: {
+      early: [['morning', 10, '2:calendar', 'G2-297'], ['social', 15, '2:natural-cultural-landscape', 'G2-753'], ['reading', 10, '2:money-then-now', 'G2-754'], ['closing', 10, '2:describe-a-picture', 'G2-278']],
+      middle: [['morning', 10, '2:cardinal-directions', 'G2-371'], ['social', 15, '3:childrens-rights', 'G3-708'], ['reading', 10, '3:where-people-live-sweden', 'G3-240'], ['closing', 10, '1:read-and-follow', 'G1-242']],
+      late: [['morning', 10, '2:technology-then-now', 'G2-830'], ['social', 15, '3:primary-secondary', 'G3-735'], ['reading', 10, '3:stone-age', 'G3-734'], ['closing', 10, '1:find-the-differences', 'G1-415']],
+    }, literacy: {
       early: [['morning', 10, '2:word-classes', 'G2-285'], ['reading', 15, '2:read-and-answer', 'G2-273'], ['writing', 10, '2:sentence-boundaries', 'G2-282'], ['closing', 10, '2:describe-a-picture', 'G2-278']],
       middle: [['morning', 10, '3:noun-four-forms', 'G3-151'], ['reading', 15, '3:main-idea-key-details', 'G3-672'], ['writing', 10, '3:sin-or-hans', 'G3-001'], ['closing', 10, '3:describe-the-setting', 'G3-745']],
       late: [['morning', 10, '3:capital-or-small-letter', 'G3-769'], ['reading', 15, '3:answer-with-evidence', 'G3-760'], ['writing', 10, '3:joining-words', 'G3-971'], ['closing', 10, '3:cursive-sentences', 'G3-401']],

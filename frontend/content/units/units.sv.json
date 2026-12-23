@@ -2349,7 +2349,7 @@
       "kind": "activity",
       "id": "choice-board.beginning-sound.rf-k-3-a",
       "slug": "forsta-ljudet",
-      "title": "Första Ljudet"
+      "title": "Första ljudet"
      },
      "exit": {
       "slug": "forsta-ljudet-k228-2",
@@ -9310,7 +9310,7 @@
       "kind": "activity",
       "id": "choice-board.ten-more-less.1-nbt-c-5",
       "slug": "tio-mer-tio-mindre",
-      "title": "Tio Mer, Tio Mindre"
+      "title": "Tio mer, tio mindre"
      },
      "exit": {
       "slug": "hundraruta-g1131-2",
@@ -9375,7 +9375,7 @@
       "kind": "activity",
       "id": "choice-board.ten-more-less.1-nbt-c-5",
       "slug": "tio-mer-tio-mindre",
-      "title": "Tio Mer, Tio Mindre"
+      "title": "Tio mer, tio mindre"
      },
      "exit": {
       "slug": "hundrarutans-pusselbitar-g2321-2",
@@ -30765,7 +30765,7 @@
       "kind": "activity",
       "id": "choice-board.beginning-sound.rf-k-3-a",
       "slug": "forsta-ljudet",
-      "title": "Första Ljudet"
+      "title": "Första ljudet"
      },
      "exit": {
       "slug": "forsta-ljudet-k535-2",

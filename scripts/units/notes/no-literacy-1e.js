@@ -46,7 +46,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser en setning med et hull og bruker meningen i setningen og bildet til å finne ordet.",
     routine: "Dag 1: du leser ei kjent bildebok høyt og hopper over ett ord på hver side. Klassen roper det inn. Hvordan visste dere det? Snakk om det som sto foran, og det som kom etter. Dag 2: les ordbanken på første ark høyt, så setningene i par. Dag 3 er ikke nødvendig hvis det andre arket gjøres som en rask runde: der trekker elevene strek til bildet som passer i luka. Rett sammen ved å lese hele setninger.",
     note: {
-      mistake: "Eleven velger et ord fra banken før setningen er lest ut, ofte det første. Eller den stopper ved hullet og glemmer å lese det som står bak.",
+      mistake: "Eleven velger et ord fra banken før setningen er lest ut, ofte det første. Eller eleven stopper ved hullet og glemmer å lese det som står bak.",
       words: "Si: «Nynn i hullet og les videre: En mmm har to hjul og pedaler.» Etter at ordet er satt inn: «Les alt på nytt. Høres det ut som noe du kunne sagt?»",
       watch: "Setningene er lengre enn det mange leser alene, så gi alle en lesevenn. I ordbanken på grunnarket er det ett ord mer enn det er bilder; den som blir usikker, kan stryke de brukte. Hval og havet, ferge og fjorden krever at elevene vet noe om verden, og det kan dere prate om. Når svaret er et annet ord som gir mening, for eksempel båt for ferge, er tanken riktig, og da ser dere på ordbanken igjen.",
     },
@@ -78,7 +78,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "Oppå og over blir det samme for mange: figuren svever der den skulle stått. Mellom tegnes ved siden av når det bare er plass på én side.",
       words: "Si: «Vis det med to viskelær først.» Spør om forskjellen: «Ligger den nedpå, eller er det luft under?» Etterpå: «Les setningen og sjekk tegningen som om noen andre har tegnet den.»",
-      watch: "På har mange betydninger på norsk: vi er på skolen og på bussen. Barn som lærer språket, trenger å høre de vanlige uttrykkene ofte, ikke en regel. Sekskant og kvadrat er kjente ord fra matematikken for noen, nye for andre; skriv dem på tavla med tegning. Vil eleven heller bygge enn å tegne, legger den klosser etter setningene. Det lettere arket har fire setninger, det vanskeligere seks, og der er både over og bak med.",
+      watch: "På har mange betydninger på norsk: vi er på skolen og på bussen. Barn som lærer språket, trenger å høre de vanlige uttrykkene ofte, ikke en regel. Sekskant og kvadrat er kjente ord fra matematikken for noen, nye for andre; skriv dem på tavla med tegning. Vil eleven heller bygge enn å tegne, kan setningene bygges med klosser. Det lettere arket har fire setninger, det vanskeligere seks, og der er både over og bak med.",
     },
   },
   'K:read-decodable-text': {
@@ -86,7 +86,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser en tekst på rundt 40 ord flere ganger, slik at ordene henger sammen, og finner svar i teksten.",
     routine: "Dag 1: les om Omar og lua én gang for klassen, helt vanlig, og en gang som en robot. Hvilken var best å høre på? Så ekkolesing: du leser en setning, alle svarer med den samme. Dag 2: elevene leser i par på arket, tre ganger, med en ny oppgave hver gang. Bygg så den lille boka om kongen som ikke sover: brett, les og tegn det som mangler på hver side. Den går med hjem eller i leseboksen.",
     note: {
-      mistake: "Eleven leser ord for ord, som en liste, og vet ikke hva som skjedde. Eller den kan teksten utenat etter to ganger og ser ikke lenger på bokstavene.",
+      mistake: "Eleven leser ord for ord, som en liste, og vet ikke hva som skjedde. Eller eleven kan teksten utenat etter to ganger og ser ikke lenger på bokstavene.",
       words: "Si: «Les det slik du ville sagt det til Omar.» For den som kan alt utenat: «Pek under ordene mens du sier dem.» Spør til slutt: «Hvordan fikk han ned lua?»",
       watch: "Flyt er ikke fart, så ikke ta tida. Sitt sammen med to elever hver dag og hør dem lese tre linjer; skriv ned hvilke ord de stopper ved, og se etter et mønster. Boka om kongen har bare ord som kan lyderes, med ng og nk som det nye. Har noen lest seg ut av slike tekster, henter de en småbok på et høyere nivå. Tekster på 40 ord kan være for mye, og da deler dere den etter «Lua flyr opp i et tre!».",
     },
@@ -117,7 +117,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser en kort fortelling selv og går tilbake i teksten for å finne svar på hvem, hva og hvor.",
     routine: "Dag 1: gjem en nøkkel i rommet, let etter den og tenk høyt mens du leter. Les så fortellingen om Ali én gang høyt mens alle følger med. Hvor ville dere lett? Elevene leser den sammen to og to. Dag 2: svarjakten. Les spørsmålet, sett fingeren på linja der svaret står, rop «her!», og les linja. Først etter det settes ringen på arket. Kort oppsummering: hvilke spørsmål kunne dere svare på uten å lete, og var det riktig?",
     note: {
-      mistake: "Eleven svarer etter hukommelsen eller etter det den selv ville gjort. På «Hvor lå nøkkelen?» svarer mange «i sekken», for det var det første stedet Ali så.",
+      mistake: "Eleven svarer etter hukommelsen eller etter hva eleven selv ville gjort. På «Hvor lå nøkkelen?» svarer mange «i sekken», for det var det første stedet Ali så.",
       words: "Si: «Ikke fortell meg svaret, vis meg det.» Når de er på feil linje: «Hva leter vi etter, et sted eller en person?»",
       watch: "Teksten har omtrent 60 ord, og for noen er det mye. Del den etter kongla. Klarer ikke eleven å lese den selv, leser du, og eleven leter etter svarene på siden: det er også leseforståelse. På det vanskeligere arket er det ett spørsmål der svaret ikke står noe sted: Hvorfor ler Ali? Der godtar du alt som bygger på det som skjer. Skriv opp hvem som leser spørsmålet på nytt når de er i tvil; det er en god vane.",
     },
@@ -157,7 +157,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser hver sin rolle i et lite skuespill, vet når det er deres tur, og bruker en stemme som passer.",
     routine: "Dag 1: les hele stykket om suppa for klassen med fire stemmer. Hvem snakker? Vis at navnet foran kolonet er en beskjed til skuespilleren og ikke skal leses høyt. Grupper på fire deler rollene og merker sin egen med farge. Dag 2: øv to ganger sittende, én gang stående. En bolle og en tresleiv er alt som trengs. Så spiller hver gruppe for en annen gruppe, ikke for hele klassen, og arket fylles ut etterpå.",
     note: {
-      mistake: "Navnet leses med: «Bjørn kolon mm». Eleven venter på tur så lenge at den faller ut, eller leser den andres replikk fordi den er lettere.",
+      mistake: "Navnet leses med: «Bjørn kolon mm». Eleven venter på tur så lenge at tankene vandrer, eller leser den andres replikk fordi den er lettere.",
       words: "Si: «Når Hare er ferdig, er det deg. Hvilket ord sier hun sist?» For stemmen: «Bjørnen er stor og sulten. Hvordan høres han ut da?» Til gruppa: «Alle sier: Rør, rør, rør!»",
       watch: "Rollen som mus har korte replikker og er fin for den som leser litt; reven begynner og bør være trygg. En elev som ikke vil spille, kan være den som rører, eller lese sammen med en annen. Å lese samme replikk ti ganger er lesetrening de gjør frivillig. Fem i en gruppe går også: la to være bjørner. Hør om den som pleier å lese ord for ord, plutselig leser i ett: det skjer ofte når det er noen å snakke til.",
     },

@@ -171,7 +171,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: 'Barnet forteller om noe helt annet fordi det endelig fikk ordet. Eller det gjentar det barnet før sa: «Jeg også falt med sykkelen.»',
       words: 'Si: «Så spennende. Hva i boka fikk deg til å tenke på det?» Hjelp det tilbake: «I boka ble de uvenner. Har du vært litt uvenn med noen?»',
-      watch: 'Noen minner er såre. Pass er alltid lov, og barnet bestemmer selv hvor mye det vil si. Forteller et barn noe som gjør deg urolig, lytter du, lar være å grave foran de andre og følger rutinene i barnehagen. Etterpå snakker dere videre om boka.',
+      watch: 'Noen minner er såre. Pass er alltid lov, og barnet bestemmer selv hvor mye det vil si. Forteller et barn noe som gjør deg urolig, lytter du, lar være å grave foran de andre og følger rutinene i barnehagen. Har du grunn til å tro at barnet blir eller vil bli mishandlet eller utsatt for alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold. Du trenger ikke tillatelse fra styreren eller foreldrene. Etterpå snakker dere videre om boka.',
     },
   },
   'K:fact-book-or-story-book#fortelling-eller-faktabok': {

@@ -107,7 +107,7 @@ module.exports = {
       note: {
         mistake: 'Elevene trekker det minste sifferet fra det største i hver kolonne, uansett hvilket som står øverst: 352 − 127 blir 235. Andre veksler en tier til ti enere, men glemmer å gjøre tierne én mindre.',
         words: 'Si: «2 enere minus 7 enere? Ikke nok. Veksle én tier til ti enere: nå er det 12 enere, og tierne blir én mindre.» Stryk over og skriv det nye tallet over: «5 tiere blir 4 tiere.»',
-        watch: 'Sjekk at eleven alltid trekker det nederste fra det øverste. Be eleven legge svaret til tallet som ble trukket fra: kommer hun tilbake til det første tallet? Det er den raskeste kontrollen.',
+        watch: 'Sjekk at eleven alltid trekker det nederste fra det øverste. Be eleven legge svaret til tallet som ble trukket fra: kommer eleven tilbake til det første tallet? Det er den raskeste kontrollen.',
       },
     },
     '3:column-regrouping#addisjon-og-subtraksjon-til-1000': {
@@ -125,7 +125,7 @@ module.exports = {
       note: {
         mistake: 'Elevene mister oversikten når det er mange enere og hopper over et tall, eller de skriver hele enersummen under streken. Når enerne blir mer enn 19, skriver de bare én ny tier.',
         words: 'Si: «Finn to enere som blir ti, og stryk dem. Legg så til resten.» Spør: «Hvor mange enere til sammen? Hvor mange tiere er det i 23 enere?» Si: «To tiere går opp i den lille ruta, tre enere blir stående.»',
-        watch: 'Be eleven peke på hver ener mens hun legger sammen. Sjekk oppgavene der enerne blir 20 eller mer; der viser det seg om eleven forstår hva tallet i den lille ruta betyr.',
+        watch: 'Be eleven peke på enerne, én for én, og legge sammen. Sjekk oppgavene der enerne blir 20 eller mer; der viser det seg om eleven forstår hva tallet i den lille ruta betyr.',
       },
     },
     '3:column-regrouping#addisjon-og-subtraksjon-til-1000-2': {
@@ -387,7 +387,7 @@ module.exports = {
       note: {
         mistake: 'Elevene velger regneart etter hva forrige oppgave var, eller ganger fordi tallene er små. I de to delefortellingene tror de at bare den ene er deling, fordi den andre ikke «deler ut» noe.',
         words: 'Spør før regningen: «Hva vet vi, og hva spør fortellingen om?» Si om de to delefortellingene: «Den ene spør hvor mange hver får. Den andre spør hvor mange grupper det blir. Begge er deling: 20 : 4.»',
-        watch: 'Be eleven fortelle med egne ord hva hver fortelling spør om før hun regner. Den som kan si «hvor mange grupper» og «hvor mange i hver», har skjønt forskjellen; skriv begge setningene på tavla.',
+        watch: 'Be eleven først fortelle med egne ord hva hver fortelling spør om, og så regne. Den som kan si «hvor mange grupper» og «hvor mange i hver», har skjønt forskjellen; skriv begge setningene på tavla.',
       },
     },
     '3:two-step-word-problems': {

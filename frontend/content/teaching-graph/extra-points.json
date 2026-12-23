@@ -12617,6 +12617,27 @@
    "strand": "Social-Emotional Learning",
    "code": "READINESS:goodbye-kindergarten",
    "skill": "Remember the time in kindergarten, tell about it and say goodbye in a good way"
+  },
+  {
+   "tp": "2:peoples-of-norway-research",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:peoples-of-norway-research",
+   "skill": "Find out something about a people in Norway and say who made the source"
+  },
+  {
+   "tp": "3:sami-indigenous-status-research",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:sami-indigenous-status-research",
+   "skill": "Give reasons why the Sami have the status of an indigenous people, from sources that Sami people have made"
+  },
+  {
+   "tp": "3:meal-customs-research",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:meal-customs-research",
+   "skill": "Find out how people eat together in different cultures and talk about why it is good to share a meal"
   }
  ]
 }

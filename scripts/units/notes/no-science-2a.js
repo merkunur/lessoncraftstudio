@@ -187,7 +187,7 @@ module.exports = { loc: 'no', points: {
 '2:doctor-or-dentist': {
   title: "Lege, legevakt, tannlege eller helsesykepleier?",
   objective: "Elevene sier hvem som hjelper når noe er galt med kroppen, eller når de trenger noen å snakke med.",
-  routine: "Heng fire skilt på veggen: fastlegen, legevakta, tannlegen, helsesykepleieren. Les korte hendelser, og la elevene stille seg ved skiltet de mener. Hva er klokka, og haster det? Be helsesykepleieren komme innom og vise hvor kontoret er; mange vet ikke at de kan banke på selv. Arket tar opp fire hendelser, og nederst skriver hver elev hvem den kan snakke med.",
+  routine: "Heng fire skilt på veggen: fastlegen, legevakta, tannlegen, helsesykepleieren. Les korte hendelser, og la elevene stille seg ved skiltet de mener. Hva er klokka, og haster det? Be helsesykepleieren komme innom og vise hvor kontoret er; mange vet ikke at de kan banke på selv. Arket tar opp fire hendelser, og nederst skriver hver elev navnet på en trygg person å snakke med.",
   note: {
     mistake: "Legevakta er der de hyggelige legene er, så alle vil dit. Til helsesykepleieren går en bare for å få sprøyte.",
     words: "To spørsmål hjelper hver gang: «Er det natt eller helg?» og «Kan det vente til i morgen?»",

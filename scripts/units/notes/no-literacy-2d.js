@@ -62,7 +62,7 @@ module.exports = { loc: 'no', points: {
   title: `Småbok med stumme bokstaver`,
   objective: `Elevene leser en liten bok der flere av ordene har bokstaver de ikke hører.`,
   routine: `Dag 1: i den hvite båten sitter morfar og Jonas. Sjøen er blank. Så er det noe som puster og blåser … Hva kan det være? Så langt forteller du, før noen har sett boka. Brett den, les den én gang med lesemakkeren og én gang for deg selv. Hvor er det stumme bokstaver? Finn hvalen, hvite og hva. Dag 2: les med innlevelse, særlig der hvalen slår med halen, og tegn til hver side. Til slutt stiller hver elev et spørsmål til Jonas, og en annen svarer som om det var ham. Boka går i leseposen hjem.`,
-  note: { mistake: `Eleven leser h-en i hval og hvit, eller stopper for å stave hvert ord den ikke har sett før, og mister fortellingen.`,
+  note: { mistake: `Eleven leser h-en i hval og hvit, eller stopper for å stave hvert nye ord, og mister fortellingen.`,
     words: `Si: «Hvilken bokstav lyver litt her?» Og når siden er ferdig: «Les den en gang til, så vi hører hvor blank sjøen er.»`,
     watch: `Har noen allerede lest denne, finnes «Regn på gården» på trinnet over, der grisen vil være ute i regnet. Den har stum d, t og g. For elever som fortsatt strever med enkle ord, er et trinn lavere et riktig valg, og det sier du som en selvfølge. En småbok er for å lese flytende i, så ta ikke diktat av den. La gjerne elever lese for noen på 1. trinn: Da leser de den fire ganger til uten å merke det.` } },
 // 12. Verb og pronomen
@@ -106,7 +106,7 @@ module.exports = { loc: 'no', points: {
   title: `Faktaark om et dyr`,
   objective: `Elevene finner og skriver enkle fakta om et dyr og vet at fakta kan sjekkes.`,
   routine: `Dag 1: Hva tror vi, og hva vet vi om pinnsvinet? Skriv alt klassen sier i to kolonner. Noen kaller det piggsvin; det er samme dyr. På det første arket er det to eller tre valg i hver rad: Hvor lever det? Hva spiser det? Hvor mange bein? Dag 2: ta fram en bok og sjekk kolonnen med det dere trodde. Stemte det? Det andre arket har en ordbank, og elevene skriver faktaene selv. Husk at noen ord ikke hører hjemme hos pinnsvinet. Dag 3: elevene lager et like stort ark om et dyr de velger, med de samme overskriftene, og dere henger dem ved siden av hverandre.`,
-  note: { mistake: `«Pinnsvinet er søtt.» Eleven tror at det den selv synes, er et faktum. Noen ringer rundt planter, siden dyret bor i hagen.`,
+  note: { mistake: `«Pinnsvinet er søtt.» Eleven tror at sin egen mening er et faktum. Noen ringer rundt planter, siden dyret bor i hagen.`,
     words: `Spør: «Hvordan kan vi finne ut om det er sant?» «Kan vi sjekke at det er søtt?» «Hva står det i boka?»`,
     watch: `Pinnsvin spiser snegler, insekter og meitemark, men også bær og nedfallsfrukt, derfor «begge deler». Gi aldri et pinnsvin melk; det tåler den dårlig, og det er noe elevene gjerne forteller videre hjemme. Mange steder i landet finnes det ikke pinnsvin; velg gjerne et dyr dere har like ved i tillegg. La elevene se et bilde av piggene på nært hold før de skriver linja «Kroppen er dekket av». På skjermen har Atlas' faktabok flere dyr.` } },
 '2:animal-fact-file#fra-faktaark-til-egne-setninger': {
@@ -121,7 +121,7 @@ module.exports = { loc: 'no', points: {
   objective: `Elevene leser to faktaark og skriver hva dyrene har felles, og hva som skiller dem.`,
   routine: `Dag 1: to elever holder hver sin gjenstand, en kopp og et glass. Hva er likt? Hva er ulikt? Bruk ordene begge og men: «Begge kan vi drikke av, men glasset er gjennomsiktig.» Så over til dyr dere kjenner: hund og katt, måke og kråke. Dag 2: på arket står marihøna og ørnen. De virker svært ulike. Likevel er to av radene like. Hvilke? Elevene setter ring rundt likt eller ulikt og skriver to setninger om det som er likt, og to om det som er ulikt. Hvem finner noe som ikke står på arket?`,
   note: { mistake: `«Marihøna er liten.» Det er sant, men sammenlignet med hva? Eleven beskriver ett dyr om gangen og glemmer å stille dem mot hverandre.`,
-    words: `Si: «Begynn med begge.» Og: «Marihøna har skall, men ørnen …?» La eleven fullføre før den skriver.`,
+    words: `Si: «Begynn med begge.» Og: «Marihøna har skall, men ørnen …?» La eleven fullføre muntlig først og så skrive.`,
     watch: `Marihøner spiser bladlus, og det er derfor det står «dyr» på begge arkene; for mange er det dagens overraskelse. At to så ulike dyr begge kan fly, er noe de gjerne finner selv. Ordene likt og ulikt er de samme som i emnet om eventyr. Noen vil trenge et skjema med tre felt: bare den ene, begge, bare den andre. Lag gjerne et slikt på gulvet med to rockeringer og lapper, så kan alle være med på å flytte.` } },
 '2:text-features': {
   title: `Finn fakta i en faktabok`,

@@ -2921,6 +2921,9 @@
   "G3-004": {
    "family": "sentence-building"
   },
+  "G3-022": {
+   "family": "animal-fact-file"
+  },
   "G3-023": {
    "family": "healthy-habits"
   },
@@ -2933,6 +2936,10 @@
   },
   "G3-034": {
    "family": "story-sequencing"
+  },
+  "G3-036": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-037": {
    "family": "sorting-categories"
@@ -3028,6 +3035,36 @@
   },
   "G3-081": {
    "family": "maps"
+  },
+  "G3-083": {
+   "family": "sorting-categories"
+  },
+  "G3-084": {
+   "family": "matching"
+  },
+  "G3-085": {
+   "family": "sorting-categories"
+  },
+  "G3-086": {
+   "family": "matching"
+  },
+  "G3-089": {
+   "family": "science-sequence"
+  },
+  "G3-090": {
+   "family": "matching"
+  },
+  "G3-092": {
+   "family": "matching"
+  },
+  "G3-093": {
+   "family": "story-sequencing"
+  },
+  "G3-094": {
+   "family": "matching"
+  },
+  "G3-100": {
+   "family": "matching"
   },
   "G3-101": {
    "family": "spelling-rules"
@@ -3222,11 +3259,23 @@
   "G3-201": {
    "family": "matching"
   },
+  "G3-202": {
+   "family": "science-sequence"
+  },
   "G3-203": {
    "family": "science-sort"
   },
   "G3-204": {
    "family": "science-sequence"
+  },
+  "G3-205": {
+   "family": "science-match"
+  },
+  "G3-208": {
+   "family": "maps"
+  },
+  "G3-209": {
+   "family": "science-sort"
   },
   "G3-210": {
    "family": "logic-puzzles"
@@ -3242,6 +3291,9 @@
   },
   "G3-215": {
    "family": "science-match"
+  },
+  "G3-216": {
+   "family": "science-sequence"
   },
   "G3-217": {
    "family": "science-sequence"
@@ -3649,6 +3701,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G3-431": {
+   "family": "sorting-categories"
+  },
   "G3-436": {
    "family": "spelling-rules"
   },
@@ -3867,6 +3922,9 @@
   },
   "G3-596": {
    "family": "animal-life-cycles"
+  },
+  "G3-597": {
+   "family": "habitats"
   },
   "G3-598": {
    "family": "habitats"
@@ -4339,6 +4397,9 @@
   "G3-893": {
    "family": "family"
   },
+  "G3-894": {
+   "family": "money"
+  },
   "G3-898": {
    "family": "family"
   },
@@ -4356,6 +4417,9 @@
   },
   "G3-912": {
    "family": "fractions"
+  },
+  "G3-915": {
+   "family": "science-sequence"
   },
   "G3-916": {
    "family": "earth-and-space"

@@ -3457,15 +3457,6 @@
    ],
    "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page."
   },
-  "K:emergency-numbers": {
-   "rows": [
-    {
-     "id": "BG.3.4.1",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say."
-  },
   "K:fish-to-table": {
    "rows": [
     {
@@ -3487,6 +3478,28 @@
     }
    ],
    "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "BG.4.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "BG.6.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "BG.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say."
   },
   "K:constitution-day": {
    "rows": [
@@ -3531,19 +3544,6 @@
     }
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page."
-  },
-  "K:national-minorities": {
-   "rows": [
-    {
-     "id": "BG.4.4.1",
-     "rel": "prepares"
-    },
-    {
-     "id": "BG.6.3.3",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

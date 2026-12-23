@@ -2658,10 +2658,10 @@
   "standardsPage": {
     "meta": {
       "title": "Gratis {code}-aktiviteter & arbejdsark på 11 sprog",
-      "description": "Gratis interaktive aktiviteter til 0.–3. klasse og printbare arbejdsark tilpasset Fælles Mål {code} ({strand}). Tilgængelige på 11 sprog."
+      "description": "Interaktive øvelser og opgaver til print til Fælles Mål, 0.–3. klasse: {strand}. Koden {code} kommer fra den amerikanske standard Common Core."
     },
     "pageTitle": "{code} — Gratis aktiviteter & arbejdsark",
-    "intro": "Gratis Fælles Mål {code}-aktiviteter og arbejdsark til {grade}, tilpasset området {strand}. Interaktive øvelser der kan spilles i browseren plus printbare PDF'er, tilgængelige på alle 11 understøttede sprog.",
+    "intro": "Øvelser og opgaveark til {grade}, tilpasset Fælles Mål, området {strand}. Koden {code} kommer fra Common Core, den amerikanske standard for skolen. De interaktive øvelser laves i browseren, og opgavearkene printes som PDF.",
     "activitiesHeading": "Interaktive aktiviteter",
     "noActivitiesYet": "Der er endnu ikke udgivet aktiviteter tilpasset denne standard. Kig forbi snart.",
     "relatedStandardsHeading": "Relaterede standarder i {domain}",

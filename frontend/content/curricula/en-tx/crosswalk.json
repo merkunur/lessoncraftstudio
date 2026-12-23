@@ -4698,7 +4698,23 @@
    "by": "authored"
   },
   "K:make-a-list": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.IV.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:spoken-written-words": {
@@ -4751,7 +4767,23 @@
    "by": "authored"
   },
   "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.III.B.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.8.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.2.A.i",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:one-rhyme-two-ways": {
@@ -4785,7 +4817,23 @@
    "by": "authored"
   },
   "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.C.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.2.A.iv",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:how-many-words": {
@@ -5093,7 +5141,13 @@
    "by": "authored"
   },
   "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.VIII.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:act-out-verbs": {
@@ -5177,7 +5231,28 @@
    "by": "authored"
   },
   "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.I.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.D.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.5.F",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.6.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:story-who-where": {
@@ -5271,7 +5346,13 @@
    "by": "authored"
   },
   "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.III.D.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:tale-characters": {
@@ -5388,7 +5469,18 @@
    "by": "authored"
   },
   "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.A.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.1.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -5422,11 +5514,38 @@
    "by": "authored"
   },
   "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.I.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.III.D.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.6.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.A.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:voice-that-fits": {
@@ -5444,7 +5563,18 @@
    "by": "authored"
   },
   "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.B.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.I.C.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:greet-ask-and-tell": {
@@ -5507,7 +5637,13 @@
    "by": "authored"
   },
   "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.E.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:say-what-i-did": {
@@ -5580,7 +5716,23 @@
    "by": "authored"
   },
   "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.D.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.D.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.6.F",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:speak-clearly": {
@@ -5594,7 +5746,18 @@
    "by": "authored"
   },
   "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.II.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.II.B.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -6320,7 +6483,23 @@
    "by": "authored"
   },
   "K:my-own-message": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "PK4.IV.A.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "PK4.IV.C.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "ELAR.K.11.B",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:what-to-share-online": {
@@ -20434,6 +20613,16 @@
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "authored"
   },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "SS.2.15.C",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "rows": [
     {
@@ -21580,6 +21769,16 @@
   },
   "3:mayor-and-council": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "SS.3.14.B",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:president-of-the-republic": {
@@ -24265,6 +24464,16 @@
    "by": "authored"
   },
   "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "SS.3.2.B",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:meal-customs-research": {
    "rows": [
     {
      "id": "SS.3.2.B",

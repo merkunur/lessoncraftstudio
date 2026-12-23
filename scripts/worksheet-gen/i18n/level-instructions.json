@@ -41216,6 +41216,20 @@
       "no": "Hvem sier det? Lytt, og sett ring rundt den som sier det. Tegn deg selv som voksen."
     }
   },
+  "K-521": {
+    "1": {
+      "en": "Listen. Which picture fits? Circle it.",
+      "no": "Lytt. Hvilket bilde passer? Sett ring rundt det."
+    },
+    "2": {
+      "en": "Listen to all of it first. Do you remember? Circle the right picture.",
+      "no": "Lytt til alt først. Husker du det? Sett ring rundt riktig bilde."
+    },
+    "3": {
+      "en": "Listen, and circle the picture. Draw something your family looks after.",
+      "no": "Lytt til gåta. Sett ring rundt bildet som passer. Tegn noe familien din tar vare på."
+    }
+  },
   "K-528": {
     "1": {
       "en": "What belongs to 17 May? Circle four things. Color the flag.",
@@ -41285,6 +41299,48 @@
       "sv": "Läs varje ordkort och skriv det under en eller ett.",
       "da": "Læs hvert ord, og skriv det i kassen med en eller et.",
       "fi": "Lue sana ja kirjoita se oikean otsikon alle."
+    }
+  },
+  "G2-149": {
+    "1": {
+      "en": "Which people do you read about? Tick, draw and write a word.",
+      "no": "Hvilket folk leser dere om? Kryss av, tegn, og skriv et ord."
+    },
+    "2": {
+      "en": "Tick the people. Write the source and what you found out.",
+      "no": "Kryss av for folket. Skriv hvem som forteller, og hva dere fant ut."
+    },
+    "3": {
+      "en": "Compare two peoples in the table. Tick, and write what is the same.",
+      "no": "Sammenlign to folk i tabellen. Kryss av, og skriv hva som er likt."
+    }
+  },
+  "G3-168": {
+    "1": {
+      "en": "Name your source and write one reason. Write about then and now, and tick.",
+      "no": "Skriv navnet på kilden og en grunn. Skriv om før og nå, og kryss av."
+    },
+    "2": {
+      "en": "Write who made the sources, two reasons, and what was before and is now.",
+      "no": "Skriv hvem som har laget kildene. Skriv to grunner, og om før og nå."
+    },
+    "3": {
+      "en": "Compare two sources. Write the reasons and what you will say to the class.",
+      "no": "Sammenlign to kilder. Skriv grunnene og det dere vil si til klassen."
+    }
+  },
+  "G3-169": {
+    "1": {
+      "en": "Tick the meal. Write in the table what you found out. Tick an answer.",
+      "no": "Kryss av for måltidet dere leser om. Skriv i tabellen det dere fant ut."
+    },
+    "2": {
+      "en": "Fill in the table about three meals. Write why we eat together.",
+      "no": "Fyll ut tabellen om tre måltider. Skriv hvorfor vi spiser sammen."
+    },
+    "3": {
+      "en": "Compare three meals. Write what is the same, and what the class can do.",
+      "no": "Sammenlign tre måltider. Skriv hva som er likt, og hva klassen kan gjøre."
     }
   }
 }

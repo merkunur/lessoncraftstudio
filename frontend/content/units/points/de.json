@@ -3361,9 +3361,9 @@
    "note": {
     "mistake": "Kinder sagen „ungesund“ und meinen „verboten“; manche schämen sich dann für ihr Pausenbrot. Saft und Milch halten sie für Durstlöscher wie Wasser. Ein Kind, das Süßes mitbringt, wird von anderen ausgelacht.",
     "words": "Sag: „Kuchen und Bonbons sind nicht verboten. Wir essen sie nur manchmal, Obst, Gemüse und Brot jeden Tag.“ Frage: „Was macht dich bis zur Pause satt?“ Zum Trinken: „Am meisten trinken wir Wasser.“",
-    "watch": "Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt kennt nur die zwei Kästen „gesund“ und „ungesund“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien."
+    "watch": "Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt hat zwei Kästen, „Jeden Tag“ und „Nur manchmal“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien."
    },
-   "routine": "Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „gesund“ oder „ungesund“ und malen danach ihre Wunschbrotdose."
+   "routine": "Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „Jeden Tag“ oder „Nur manchmal“ und malen danach ihre Wunschbrotdose."
   },
   "1:nutrition-circle": {
    "title": "Der Ernährungskreis",
@@ -8566,18 +8566,18 @@
    "check": "Zählt eine kleine Menge Obst und zeigt die passende Zahl"
   },
   "K:healthy-food#kita-gesund-essen": {
-   "title": "Gesund und ungesund: Was tut uns gut?",
+   "title": "Jeden Tag oder nur manchmal: Was tut uns gut?",
    "objective": "Die Kinder sortieren Bilder von Essen und Trinken in zwei Gruppen und lernen: Manches essen wir jeden Tag, anderes nur manchmal.",
    "note": {
     "mistake": "Die Kinder halten alles Süße für „böse“ und schämen sich für ihre Brotdose. Manche halten Saft für gesund wie Wasser.",
-    "words": "Frag: „Was gibt dir Kraft zum Spielen? Was essen wir nur manchmal?“ Sag: „Es kommt darauf an, wie viel wir davon essen.“ Lies die Wörter gesund und ungesund vor.",
-    "watch": "Das Blatt hat zwei Kästen, „gesund“ und „ungesund“, und sechs Bilder (Kuchen, Möhre, Orange, Apfel, Cupcake, Limonade); die Wörter liest du vor. Besprich danach, dass es auf die Menge ankommt: Kuchen essen wir manchmal. Bewerte nie die Brotdose eines einzelnen Kindes und denke an Allergien und Essensregeln der Familien."
+    "words": "Frag: „Was gibt dir Kraft zum Spielen? Was essen wir nur manchmal?“ Sag: „Es kommt darauf an, wie viel wir davon essen.“ Lies „Jeden Tag“ und „Nur manchmal“ vor.",
+    "watch": "Das Blatt hat zwei Kästen, „Jeden Tag“ und „Nur manchmal“, und sechs Bilder (Kuchen, Möhre, Orange, Apfel, Cupcake, Limonade); die Wörter liest du vor. Besprich danach, dass es auf die Menge ankommt: Kuchen essen wir manchmal. Bewerte nie die Brotdose eines einzelnen Kindes und denke an Allergien und Essensregeln der Familien."
    },
    "routine": "Zwei Körbe am Tisch: Ein Korb mit Sonne (jeden Tag) und einer mit Stern (nur manchmal). Echte oder Spiel-Lebensmittel liegen bereit: Apfel, Brokkoli, Wasser, Brot, Keks, Limonade, Gummibärchen. Die Kinder legen jedes Stück in einen Korb und begründen. Sag: „Keks ist nicht verboten. Wir essen ihn nur manchmal.“",
    "week": [
     "Zwei Körbe: jeden Tag oder nur manchmal? Lebensmittel sortieren.",
     "Begründen: Warum essen wir das jeden Tag? Was macht es mit unserem Körper?",
-    "Arbeitsblatt: Gesunde und ungesunde Lebensmittel; jedes Bild mit der Gruppe verbinden.",
+    "Arbeitsblatt: Gesund essen: jeden Tag oder nur manchmal? Jedes Bild mit der Gruppe verbinden.",
     "Zuckerwürfel zeigen: so viel Zucker ist in einer Limonade; nur anschauen.",
     "Gesundes Frühstück gemeinsam planen und zubereiten."
    ],

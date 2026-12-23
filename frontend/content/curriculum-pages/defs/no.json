@@ -116,35 +116,153 @@
   },
   {
    "id": "lk20-naturfag",
-   "status": "pilot",
+   "status": "live",
    "registry": "no",
    "framework": "lk20-naturfag",
    "partsTitle": "Naturfag",
    "subject": "science",
    "grades": [
-    "1-2"
+    "1-2",
+    "3-4"
    ],
-   "gradeLabel": "1. og 2. trinn",
+   "gradeLabel": "1.–3. trinn",
    "slug": "kompetansemal-naturfag-2-trinn",
-   "title": "Kompetansemål i naturfag etter 2. trinn, med økter til 1. og 2. trinn",
-   "metaTitle": "Kompetansemål naturfag 1.–2. trinn (LK20), med økter",
-   "metaDescription": "Alle kompetansemålene i naturfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: natur, vær, kroppen, stoffer og teknologi."
+   "title": "Kompetansemål i naturfag etter 2. og 4. trinn, med økter til 1.–3. trinn",
+   "metaTitle": "Kompetansemål naturfag etter 2. og 4. trinn (LK20)",
+   "metaDescription": "Kompetansemålene i naturfag etter 2. og 4. trinn i LK20, med øktene og arbeidsarkene våre til 1.–3. trinn: natur, vær, kroppen, stoffer, energi og teknologi.",
+   "place": [
+    [
+     "no3-nat-hosting",
+     3,
+     "KM13819",
+     "teaches",
+     "the class explores its own nature area and discusses what it stands and what wears it down"
+    ]
+   ]
   },
   {
    "id": "lk20-samfunnsfag",
-   "status": "pilot",
+   "status": "live",
    "registry": "no",
    "framework": "lk20-samfunnsfag",
    "partsTitle": "Samfunnsfag",
    "subject": "social",
    "grades": [
-    "1-2"
+    "1-2",
+    "3-4"
    ],
-   "gradeLabel": "1. og 2. trinn",
+   "gradeLabel": "1.–3. trinn",
    "slug": "kompetansemal-samfunnsfag-2-trinn",
-   "title": "Kompetansemål i samfunnsfag etter 2. trinn, med økter til 1. og 2. trinn",
-   "metaTitle": "Kompetansemål samfunnsfag 1.–2. trinn (LK20), med økter",
-   "metaDescription": "Kompetansemålene i samfunnsfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: regler, vennskap, kart, før i tida og miljø."
+   "title": "Kompetansemål i samfunnsfag etter 2. og 4. trinn, med økter til 1.–3. trinn",
+   "metaTitle": "Kompetansemål samfunnsfag etter 2. og 4. trinn (LK20)",
+   "metaDescription": "Kompetansemålene i samfunnsfag etter 2. og 4. trinn i LK20, med øktene og arbeidsarkene våre til 1.–3. trinn: demokrati, kart, historie, nettvett og miljø."
+  },
+  {
+   "id": "lk20-krle",
+   "status": "live",
+   "registry": "no",
+   "framework": "lk20-krle",
+   "partsTitle": "KRLE",
+   "subject": "krle",
+   "grades": [
+    "1-4"
+   ],
+   "gradeLabel": "1.–3. trinn",
+   "slug": "kompetansemal-krle-4-trinn",
+   "title": "Kompetansemål i KRLE etter 4. trinn, med økter til 1.–3. trinn",
+   "metaTitle": "Kompetansemål KRLE etter 4. trinn (LK20), med økter",
+   "metaDescription": "Kompetansemålene i KRLE etter 4. trinn i LK20, med øktene og arbeidsarkene våre til 1.–3. trinn: fortellinger, høytider, livssyn, kunst, filosofi og etikk.",
+   "place": [
+    [
+     "no1-sam-familien",
+     4,
+     "KM14594",
+     "teaches",
+     "two homes, one parent, four ways to eat together: the class describes different ways to live together in a family"
+    ]
+   ]
+  },
+  {
+   "id": "lk20-mat-og-helse",
+   "status": "live",
+   "registry": "no",
+   "framework": "lk20-mat-og-helse",
+   "partsTitle": "Mat og helse",
+   "subject": "food",
+   "grades": [
+    "1-4"
+   ],
+   "gradeLabel": "1.–3. trinn",
+   "slug": "kompetansemal-mat-og-helse-4-trinn",
+   "title": "Kompetansemål i mat og helse etter 4. trinn, med økter til 1.–3. trinn",
+   "metaTitle": "Kompetansemål mat og helse etter 4. trinn (LK20)",
+   "metaDescription": "Kompetansemålene i mat og helse etter 4. trinn i LK20, med øktene og arbeidsarkene våre til 1.–3. trinn: hygiene, enkle retter, smak, råvarer og avfall.",
+   "place": [
+    [
+     "no3-nat-blande",
+     4,
+     "KM13618",
+     "teaches",
+     "the class cooks soup, sorts the waste while it cooks and says why each thing goes where"
+    ]
+   ]
+  },
+  {
+   "id": "rammeplan-natur-miljo-teknologi",
+   "status": "live",
+   "registry": "no",
+   "framework": "rammeplan-barnehagen",
+   "areas": [
+    "RP.9.4"
+   ],
+   "partsTitle": "Fagområdet",
+   "subject": "science",
+   "grades": [
+    "P"
+   ],
+   "unitGrades": [
+    "K"
+   ],
+   "gradeLabel": "barnehagens siste år",
+   "slug": "rammeplan-natur-miljo-og-teknologi",
+   "title": "Natur, miljø og teknologi i rammeplanen, med øktene våre til de eldste barna i barnehagen",
+   "metaTitle": "Natur, miljø og teknologi i rammeplanen: økter",
+   "metaDescription": "Fagområdet natur, miljø og teknologi i Rammeplan for barnehagen, punkt for punkt, med øktene våre: turer, dyr, vær, vann, magneter, rampe og klosser.",
+   "notGoals": {
+    "RP.9.4.8": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»",
+    "RP.9.4.9": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»"
+   }
+  },
+  {
+   "id": "rammeplan-etikk-naermiljo-samfunn",
+   "status": "live",
+   "registry": "no",
+   "framework": "rammeplan-barnehagen",
+   "areas": [
+    "RP.9.6",
+    "RP.9.7"
+   ],
+   "partsTitle": "Fagområdene",
+   "subject": "social",
+   "grades": [
+    "P"
+   ],
+   "unitGrades": [
+    "K"
+   ],
+   "gradeLabel": "barnehagens siste år",
+   "slug": "rammeplan-etikk-religion-filosofi-naermiljo-og-samfunn",
+   "title": "«Etikk, religion og filosofi» og «Nærmiljø og samfunn» i rammeplanen, med øktene våre til de eldste barna i barnehagen",
+   "metaTitle": "Etikk, religion og nærmiljø i rammeplanen: økter",
+   "metaDescription": "«Etikk, religion og filosofi» og «Nærmiljø og samfunn» i Rammeplan for barnehagen, punkt for punkt, med øktene og arkene våre til de eldste barna.",
+   "notGoals": {
+    "RP.9.6.6": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»",
+    "RP.9.6.7": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»",
+    "RP.9.6.8": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»",
+    "RP.9.7.8": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»",
+    "RP.9.7.9": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»",
+    "RP.9.7.10": "a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»"
+   }
   },
   {
    "id": "rammeplan-antall-rom-form",

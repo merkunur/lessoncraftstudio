@@ -21893,7 +21893,7 @@
      "paper": [
       {
        "type": "K-712",
-       "title": "Unsere Klassenregeln",
+       "title": "Unsere Regeln",
        "core": "gefuehle-erkennen-k712",
        "easy": "gefuehle-erkennen-leicht-k712-6",
        "hard": "gefuehle-erkennen-schwer-k712-11"
@@ -21902,7 +21902,7 @@
      "routine": "Tag 1: Ihr sammelt im Sitzkreis, was in der Klasse stört und was hilft. Aus den Vorschlägen formuliert ihr höchstens fünf Regeln als Ich-Sätze („Ich höre zu, wenn jemand spricht.“), jedes Kind malt zu einer Regel ein Bild, und alle unterschreiben das Regelplakat. Tag 2: Auf dem Blatt kreisen die Kinder in jeder Reihe das Bild ein, auf dem die Regel eingehalten wird, und streichen das andere durch; danach spielen zwei Kinder eine Regel vor.",
      "exit": {
       "slug": "gefuehle-erkennen-k712-2",
-      "title": "Unsere Klassenregeln"
+      "title": "Unsere Regeln"
      },
      "note": {
       "mistake": "Regeln werden als lange Verbotsliste gesammelt („Nicht rennen, nicht schreien, nicht …“), die sich niemand merkt. Kinder streichen auf dem Blatt das Bild durch, das ihnen nicht gefällt, statt auf das Verhalten zu achten. Manche halten eine Regel für eine Strafe statt für eine Hilfe für alle.",
@@ -21933,7 +21933,7 @@
      "paper": [
       {
        "type": "K-726",
-       "title": "Unsere Klassenabstimmung",
+       "title": "Wir stimmen ab",
        "core": "diagramme-k726",
        "easy": "diagramme-leicht-k726-6",
        "hard": "diagramme-schwer-k726-11"
@@ -21942,7 +21942,7 @@
      "routine": "Tag 1: Du legst die Bücher vom Blatt aus, jedes Kind legt einen Muggelstein oder eine Wäscheklammer zu seinem Buch. Gemeinsam zählt ihr die Stimmen und malt für jede Stimme ein Kästchen an die Tafel. Das Buch mit den meisten Stimmen wird vorgelesen. Tag 2: Die Kinder tragen dieselbe Abstimmung auf ihrem Blatt ein. Danach spielt ihr einen Streit um ein Spielzeug vor und sucht Wege: abwechseln, teilen, abstimmen.",
      "exit": {
       "slug": "diagramme-k726-2",
-      "title": "Unsere Klassenabstimmung"
+      "title": "Wir stimmen ab"
      },
      "note": {
       "mistake": "Kinder stimmen zweimal ab oder ändern ihre Stimme, wenn sie sehen, wo die meisten liegen. Wer verloren hat, ist beleidigt und hält die Abstimmung für ungerecht. Beim Ausmalen färben manche mehr Kästchen, als Stimmen gezählt wurden.",
@@ -23024,16 +23024,16 @@
      "paper": [
       {
        "type": "K-203",
-       "title": "Gesunde und ungesunde Lebensmittel",
+       "title": "Gesund essen: jeden Tag oder nur manchmal?",
        "core": "sachunterricht-sortieren-k203",
        "easy": "sachunterricht-sortieren-leicht-k203-2",
        "hard": "sachunterricht-sortieren-schwer-k203-7"
       }
      ],
-     "routine": "Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „gesund“ oder „ungesund“ und malen danach ihre Wunschbrotdose.",
+     "routine": "Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „Jeden Tag“ oder „Nur manchmal“ und malen danach ihre Wunschbrotdose.",
      "exit": {
       "slug": "sachunterricht-sortieren-k203-2",
-      "title": "Gesunde und ungesunde Lebensmittel"
+      "title": "Gesund essen: jeden Tag oder nur manchmal?"
      },
      "maker": {
       "id": "sorting",
@@ -23044,7 +23044,7 @@
      "note": {
       "mistake": "Kinder sagen „ungesund“ und meinen „verboten“; manche schämen sich dann für ihr Pausenbrot. Saft und Milch halten sie für Durstlöscher wie Wasser. Ein Kind, das Süßes mitbringt, wird von anderen ausgelacht.",
       "words": "Sag: „Kuchen und Bonbons sind nicht verboten. Wir essen sie nur manchmal, Obst, Gemüse und Brot jeden Tag.“ Frage: „Was macht dich bis zur Pause satt?“ Zum Trinken: „Am meisten trinken wir Wasser.“",
-      "watch": "Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt kennt nur die zwei Kästen „gesund“ und „ungesund“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien."
+      "watch": "Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt hat zwei Kästen, „Jeden Tag“ und „Nur manchmal“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien."
      },
      "days": 2
     },
@@ -27218,7 +27218,7 @@
      "paper": [
       {
        "type": "G2-742",
-       "title": "Artensuche im Wald: Feldblatt mit Bildschlüssel",
+       "title": "Artensuche im Wald: Beobachtungsblatt",
        "core": "sachunterricht-sortieren-g2742",
        "easy": "sachunterricht-sortieren-leicht-g2742-3",
        "hard": "sachunterricht-sortieren-schwer-g2742-5"
@@ -27227,7 +27227,7 @@
      "routine": "Vor dem Waldgang füllt ihr eine Fühlkiste mit Fundstücken: Zapfen, Moos, Rinde, eine Feder, ein Fichtenzweig. Die Kinder ertasten und benennen sie. Im Wald bekommt jede Kleingruppe einen Eierkarton als Waldschatzkiste für Dinge, die schon am Boden liegen; lebende Pflanzen werden nicht ausgerissen. Ihr bleibt auf dem Weg, probiert nie Beeren oder Pilze und sucht euch danach nach Zecken ab.",
      "exit": {
       "slug": "sachunterricht-sortieren-g2742-2",
-      "title": "Artensuche im Wald: Feldblatt mit Bildschlüssel"
+      "title": "Artensuche im Wald: Beobachtungsblatt"
      },
      "note": {
       "mistake": "Kinder ordnen Moos und Pilze als Bäume oder alle Pilze als Pflanzen ein. Den Specht hören sie nur, sehen ihn aber nicht, und haken ihn deshalb nicht ab. Ein Eichhörnchen und ein Reh sind schnell weg, und die Kinder vergessen, dass auch Spuren zählen.",
@@ -51260,7 +51260,7 @@
      "paper": [
       {
        "type": "K-712",
-       "title": "Unsere Klassenregeln",
+       "title": "Unsere Regeln",
        "core": "gefuehle-erkennen-leicht-k712-6",
        "level": 1
       }
@@ -51305,7 +51305,7 @@
      "paper": [
       {
        "type": "K-726",
-       "title": "Unsere Klassenabstimmung",
+       "title": "Wir stimmen ab",
        "core": "diagramme-leicht-k726-6",
        "level": 1
       }
@@ -57350,7 +57350,7 @@
      "point": "K:healthy-food",
      "id": "K:healthy-food#kita-gesund-essen",
      "strand": "science",
-     "title": "Gesund und ungesund: Was tut uns gut?",
+     "title": "Jeden Tag oder nur manchmal: Was tut uns gut?",
      "objective": "Die Kinder sortieren Bilder von Essen und Trinken in zwei Gruppen und lernen: Manches essen wir jeden Tag, anderes nur manchmal.",
      "standards": [
       {
@@ -57363,7 +57363,7 @@
      "paper": [
       {
        "type": "K-203",
-       "title": "Gesunde und ungesunde Lebensmittel",
+       "title": "Gesund essen: jeden Tag oder nur manchmal?",
        "core": "sachunterricht-sortieren-k203-4"
       }
      ],
@@ -57376,13 +57376,13 @@
      },
      "note": {
       "mistake": "Die Kinder halten alles Süße für „böse“ und schämen sich für ihre Brotdose. Manche halten Saft für gesund wie Wasser.",
-      "words": "Frag: „Was gibt dir Kraft zum Spielen? Was essen wir nur manchmal?“ Sag: „Es kommt darauf an, wie viel wir davon essen.“ Lies die Wörter gesund und ungesund vor.",
-      "watch": "Das Blatt hat zwei Kästen, „gesund“ und „ungesund“, und sechs Bilder (Kuchen, Möhre, Orange, Apfel, Cupcake, Limonade); die Wörter liest du vor. Besprich danach, dass es auf die Menge ankommt: Kuchen essen wir manchmal. Bewerte nie die Brotdose eines einzelnen Kindes und denke an Allergien und Essensregeln der Familien."
+      "words": "Frag: „Was gibt dir Kraft zum Spielen? Was essen wir nur manchmal?“ Sag: „Es kommt darauf an, wie viel wir davon essen.“ Lies „Jeden Tag“ und „Nur manchmal“ vor.",
+      "watch": "Das Blatt hat zwei Kästen, „Jeden Tag“ und „Nur manchmal“, und sechs Bilder (Kuchen, Möhre, Orange, Apfel, Cupcake, Limonade); die Wörter liest du vor. Besprich danach, dass es auf die Menge ankommt: Kuchen essen wir manchmal. Bewerte nie die Brotdose eines einzelnen Kindes und denke an Allergien und Essensregeln der Familien."
      },
      "week": [
       "Zwei Körbe: jeden Tag oder nur manchmal? Lebensmittel sortieren.",
       "Begründen: Warum essen wir das jeden Tag? Was macht es mit unserem Körper?",
-      "Arbeitsblatt: Gesunde und ungesunde Lebensmittel; jedes Bild mit der Gruppe verbinden.",
+      "Arbeitsblatt: Gesund essen: jeden Tag oder nur manchmal? Jedes Bild mit der Gruppe verbinden.",
       "Zuckerwürfel zeigen: so viel Zucker ist in einer Limonade; nur anschauen.",
       "Gesundes Frühstück gemeinsam planen und zubereiten."
      ],
@@ -62313,7 +62313,7 @@
       "Bilderbuch: Was ist gesund?",
       "Obst und Gemüse zählen und Zahlen nachspuren",
       "Unser Obstkorb: ein Bilddiagramm",
-      "Gesund und ungesund: Was tut uns gut?",
+      "Jeden Tag oder nur manchmal: Was tut uns gut?",
       "Essen aus aller Welt: Womit isst man das?",
       "Wo fange ich an? Bilder auf der Treppe"
      ],

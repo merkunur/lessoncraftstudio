@@ -2665,10 +2665,10 @@
   "standardsPage": {
     "meta": {
       "title": "Gratis {code}-aktiviteter & arbeidsark på 11 språk",
-      "description": "Gratis interaktive aktiviteter for barnehagen og 1.–3. trinn og utskriftsvennlige arbeidsark tilpasset LK20 {code} ({strand}). Tilgjengelige på 11 språk."
+      "description": "Interaktive oppgaver og arbeidsark til LK20 for barnehagen og 1.–3. trinn: {strand}. Koden {code} kommer fra den amerikanske standarden Common Core."
     },
     "pageTitle": "{code} — Gratis aktiviteter & arbeidsark",
-    "intro": "Gratis LK20 {code}-aktiviteter og arbeidsark for {grade}, tilpasset området {strand}. Interaktive øvelser som kan spilles i nettleseren pluss utskriftsvennlige PDF-er, tilgjengelige på alle 11 språk som støttes.",
+    "intro": "Oppgaver og arbeidsark for {grade}, tilpasset LK20, området {strand}. Koden {code} kommer fra Common Core, den amerikanske standarden for skolen. De interaktive oppgavene gjøres i nettleseren, og arbeidsarkene skrives ut som PDF.",
     "activitiesHeading": "Interaktive aktiviteter",
     "noActivitiesYet": "Det er ennå ikke publisert aktiviteter tilpasset denne standarden. Kom tilbake snart.",
     "relatedStandardsHeading": "Relaterte standarder i {domain}",

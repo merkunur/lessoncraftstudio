@@ -248,5 +248,7 @@
   "planPdfColDone_P": "Ferdig",
   "planAllUnits_P": "Alle temaer og opplegg",
   "hubPlanLink_P": "Alle temaene uke for uke: {title}",
-  "hubUnitLessons_P": "Aktiviteter: {list}"
+  "hubUnitLessons_P": "Aktiviteter: {list}",
+  "subject_science_K": "Natur",
+  "subject_social_K": "Nærmiljø og samfunn"
 }

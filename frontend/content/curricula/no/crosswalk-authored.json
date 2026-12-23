@@ -5455,9 +5455,14 @@
    "review": "batch-k 2026-11-23"
   },
   "3:who-can-help": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "Violence against children is forbidden and never the fault of the child; the class draws the map of help with 116 111 and the school nurse: what violence is and where to get help.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23",
+   "rows": [
+    {
+     "id": "KM14676",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:big-feelings": {
    "rows": [
@@ -7284,11 +7289,11 @@
    "rows": [
     {
      "id": "KM14676",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Tells a good secret from a bad one, knows that a bad one may be told and where to get help.",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "Tells a good secret from a bad one and practises telling a grown-up; limits, what violence is and where to get help follow in the two lessons after it.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:safe-bicycle": {
    "rows": [
@@ -9397,8 +9402,14 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
   },
   "3:budget": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "The child writes money in and out for four weeks; the link to consumption is drawn in the lesson on shopping.",
+   "rows": [
+    {
+     "id": "KM14680",
+     "rel": "prepares"
+    }
+   ],
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:business-founders": {
    "none": "not yet read against this curriculum",
@@ -10614,15 +10625,15 @@
    "rows": [
     {
      "id": "KM14675",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "KM14674",
      "rel": "prepares"
     }
    ],
-   "why": "Knows what to do about bullying in class and online: say stop, do not answer, save, stand by, tell.",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "Knows what to do about bullying in class and in a group chat; rules for privacy and sharing are taught in the lesson on safety online.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "K:arrow-code-paths": {
    "none": "not yet read against this curriculum",
@@ -11540,15 +11551,15 @@
    "rows": [
     {
      "id": "KM14672",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "KM14673",
      "rel": "prepares"
     }
    ],
-   "why": "Chooses the map that answers a question and tells what a map shows that a photo does not.",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "Chooses the map that answers a question and reads a walking map; it describes no landscape.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:museum-and-archive": {
    "rows": [
@@ -11594,9 +11605,18 @@
    "review": "g5-de 2026-12-17"
   },
   "3:mayor-and-council": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "The class gathers proposals, finds out whether the school or the municipality decides, and follows one proposal from idea to decision, with a letter to the council.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23",
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14678",
+     "rel": "prepares"
+    }
+   ]
   },
   "3:media-functions": {
    "none": "not yet read against this curriculum",
@@ -12294,9 +12314,18 @@
    "review": "de-g6 2026-12-21"
   },
   "3:landmarks-nature-and-technique": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "The class finds monuments near the school on a map, tells their age and use (storehouse, boathouse, burial mound), visits one and says how we take care of it.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23",
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14672",
+     "rel": "prepares"
+    }
+   ]
   },
   "3:code-or-encryption": {
    "none": "not yet read against this curriculum",
@@ -12506,11 +12535,11 @@
     },
     {
      "id": "KM13618",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Weighs the food waste of a week, draws the bars and suggests how the school can waste less.",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "Weighs the food waste of a week, draws the bars and suggests how the school can waste less. In the lesson at the kitchen counter the class cooks soup, sorts the waste while it cooks and says why each thing goes where.",
+   "review": "no-last5, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:class-environment-plan": {
    "rows": [
@@ -12540,15 +12569,15 @@
    "rows": [
     {
      "id": "KM14669",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "KM14672",
      "rel": "prepares"
     }
    ],
-   "why": "Puts in order how the ice melted and people came to Norway, and how they lived.",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "Puts in order how the ice melted and people came; monuments and the comparison with today are taught in the lessons after it.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:timeline-thousands-of-years": {
    "rows": [
@@ -12643,9 +12672,14 @@
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "3:where-people-live-sweden": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "The child finds the biggest towns on the map and gives reasons why people settled there (harbour, river, soil).",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23",
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares"
+    }
+   ]
   },
   "3:news-five-questions": {
    "rows": [
@@ -13231,15 +13265,15 @@
    "rows": [
     {
      "id": "KM13821",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "KM13525",
      "rel": "prepares"
     }
    ],
-   "why": "The child matches the parts of a school bag to the need they meet, asks two people what is a nuisance, draws two solutions with their parts named and says why one is chosen.",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "why": "The class reads a list of requirements for a bird feeder, draws the plan, builds it, tests it with water and two decilitres of seed, changes one thing and tests again: the goal itself.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:mixing-substances": {
    "rows": [
@@ -13353,11 +13387,11 @@
    "rows": [
     {
      "id": "KM14672",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child finds mountain, forest, plain, archipelago, lake and river on a map of the country and tells how people use each kind of nature and why the fields lie on the plain.",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "why": "The class places six Norwegian landscapes on the map, says what nature and what people have made, and describes one so that others can draw it.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:riksdag-government-king": {
    "rows": [
@@ -15999,11 +16033,11 @@
    "rows": [
     {
      "id": "KM14669",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The child draws a detail of an old place or a museum object, fills in its card and writes a panel for visitors.",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "why": "In Norway the field sheet looks for traces of religions and world views where the class lives: map, two questions of its own, a walk or the web pages of the municipality, the finds on the map.",
+   "review": "no-units-world-3, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:where-people-live-landscapes": {
    "rows": [
@@ -17063,6 +17097,16 @@
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-8, 2026-12-23"
   },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "KM14728",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
   "K:emergency-numbers": {
    "rows": [
     {
@@ -17087,50 +17131,6 @@
   },
   "K:goodbye-kindergarten": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
-   "review": "crosswalk-new-8, 2026-12-23"
-  },
-  "3:double-halve-two-digit": {
-   "rows": [
-    {
-     "id": "KM13254",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child doubles and halves two-digit numbers in the head and uses it to multiply by 4, 8 and 5 and to divide by 4.",
-   "review": "gaps-nl-no, 2026-12-23"
-  },
-  "3:coordinate-points": {
-   "rows": [
-    {
-     "id": "KM13251",
-     "rel": "teaches"
-    },
-    {
-     "id": "KM13252",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child reads and plots points in the first quadrant, continues a pattern of points and follows, corrects and writes step instructions and the rules of a game on it.",
-   "review": "gaps-nl-no, 2026-12-23"
-  },
-  "1:numbers-in-play-nature-music": {
-   "rows": [
-    {
-     "id": "KM13229",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
-   "review": "gaps-nl-no, 2026-12-23"
-  },
-  "K:national-minorities": {
-   "rows": [
-    {
-     "id": "KM14728",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-8, 2026-12-23"
   },
   "3:right-to-roam": {
@@ -17163,11 +17163,11 @@
     },
     {
      "id": "KM13819",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child reads a harvest calendar, says where things grow, decides whether enough is left for next year and plans a harvest near the school. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-8, 2026-12-23"
+   "why": "The child reads a harvest calendar, says where things grow, decides whether enough is left for next year and plans a harvest near the school. In the lesson about its own nature area the class walks along a line, lists plants and tracks, and discusses what the place stands and what wears it down.",
+   "review": "no-last5, read against the goal texts, the notes and the sheets 2026-12-23"
   },
   "3:animal-welfare": {
    "rows": [
@@ -17338,6 +17338,78 @@
    ],
    "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "KM13254",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child doubles and halves two-digit numbers in the head and uses it to multiply by 4, 8 and 5 and to divide by 4.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "KM13251",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13252",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and plots points in the first quadrant, continues a pattern of points and follows, corrects and writes step instructions and the rules of a game on it.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "KM13229",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "KM14728",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14718",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class finds out about the Sami people and one more people in Norway from sources, with the family and the language, says who made the source and names what is alike and different: the goal, with its Sami part.",
+   "review": "no-last5, read against the goal texts, the notes and the sheets 2026-12-23"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "KM14671",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14673",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The groups take the reasons for the status as an indigenous people from Sametinget and present them, and describe school, work, art, taking part or childhood then and now from Sami sources: the goal itself.",
+   "review": "no-last5, read against the goal texts, the notes and the sheets 2026-12-23"
+  },
+  "3:meal-customs-research": {
+   "rows": [
+    {
+     "id": "KM13624",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class compares a Norwegian, a Sami and another meal from sources, eats together and agrees on two reasons why eating together is good: the goal itself.",
+   "review": "no-last5, read against the goal texts, the notes and the sheets 2026-12-23"
   }
  }
 }

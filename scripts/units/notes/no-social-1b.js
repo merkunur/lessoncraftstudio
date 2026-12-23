@@ -29,7 +29,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Eleven tror at alle rammene må fylles, og finner på en onkel. Eller spør om hunden får være med, og om en som er død.",
     words: "Si: «Du bestemmer hvem som er i treet ditt.» Til hunden: «Er den viktig for deg? Da er det plass.» Til den som er død: «Ja, du kan tegne henne. Vil du fortelle om henne?»",
-    watch: "En familie kan være én voksen, to mammaer, to pappaer, to hjem, besteforeldre eller fosterforeldre. Kjenner du til at en elev har det vanskelig hjemme eller nettopp har mistet noen, snakker du med den og de hjemme på forhånd. Tegningene henger opp bare for dem som ønsker det. På det lettere arket er det færre rammer nederst; det sier ingenting om familien, bare om hvor mye det er å tegne.",
+    watch: "En familie kan være én voksen, to mammaer, to pappaer, to hjem, besteforeldre eller fosterforeldre. Kjenner du til at en elev har det vanskelig hjemme eller nettopp har mistet noen, snakker du med eleven og de hjemme på forhånd. Tegningene henger opp bare for dem som ønsker det. På det lettere arket er det færre rammer nederst; det sier ingenting om familien, bare om hvor mye det er å tegne.",
   },
 },
 '1:how-families-meet-needs': {
@@ -110,7 +110,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Ordene er «stygge», og man må ikke si dem til en voksen. Å si nei til en klem fra noen man er glad i, er uhøflig.",
     words: "Si: «Dette er vanlige ord. Bruk dem når noe klør eller er vondt.» Og: «Det er kroppen din. Du kan si nei til alle, også til dem du er glad i.»",
-    watch: "Fortell hjemmene på forhånd hva dere skal snakke om, og hvilke ord dere bruker. Fniser noen, så la dem fnise ferdig. Forteller en elev om noe som har skjedd, lytter du rolig, spør lite, lover ikke å holde det hemmelig og melder fra til barnevernet eller politiet samme dag; ikke ta kontakt med den det gjelder. Det er aldri barnets feil, og det sier du høyt til hele klassen.",
+    watch: "Fortell hjemmene på forhånd hva dere skal snakke om, og hvilke ord dere bruker. Fniser noen, så la dem fnise ferdig. Forteller en elev om noe som har skjedd, lytter du rolig, spør lite, lover ikke å holde det hemmelig og melder selv fra til barnevernet eller politiet samme dag; ikke ta kontakt med den det gjelder. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold, også når du ellers har taushetsplikt. Du trenger ikke tillatelse fra rektor eller foreldrene. Det er aldri barnets feil, og det sier du høyt til hele klassen.",
   },
 },
 '1:say-no-go-tell': {
@@ -120,7 +120,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Hvis man ikke klarte å si nei, er det ens egen feil. Eller at man må finne fem voksne for å få det riktig.",
     words: "Si: «Noen ganger klarer man ikke å si nei. Da kan du fortelle det etterpå, også lenge etterpå.» Til hånda: «Én finger er nok til å begynne med.»",
-    watch: "Alarmtelefonen for barn og unge, 116 111, svarer hele døgnet og koster ingenting. Hjelp den som ikke finner noen voksne, uten å spørre hvorfor, og tilby deg selv eller helsesykepleieren. Hendene kan ligge i skuffen til eleven i stedet for å henge på veggen. Forteller noen om vold eller redsel hjemme, har du plikt til å melde fra; tenk gjennom på forhånd hvem på skolen du går til.",
+    watch: "Alarmtelefonen for barn og unge, 116 111, svarer hele døgnet og koster ingenting. Hjelp den som ikke finner noen voksne, uten å spørre hvorfor, og tilby deg selv eller helsesykepleieren. Hendene kan ligge i skuffen til eleven i stedet for å henge på veggen. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold, også når du ellers har taushetsplikt. Du trenger ikke tillatelse fra rektor eller foreldrene. Finn nummeret til barnevernet i kommunen før timen.",
   },
 },
 '1:media-in-my-day': {
@@ -138,7 +138,7 @@ module.exports = { loc: 'no', points: {
   objective: "Elevene vet hva de skal gjøre når noe på skjermen er ekkelt: legge den ned, gå til en voksen og fortelle.",
   routine: "Dag 1: øv med et ekte nettbrett uten nett. Du viser et tegnet spøkelse, og eleven legger skjermen med glasset ned, går til en voksen og sier: «Det kom noe ekkelt.» Alle får prøve. Den voksne svarer hver gang: «Så bra at du kom.» Dag 2: hva er lurt? Klassen svarer med tommelen: spørre før man tar bilde, holde passordet hemmelig, trykke på alt som blinker. Så arket med stegene i rekkefølge og spørsmålene.",
   note: {
-    mistake: "Eleven tror den får kjeft eller mister nettbrettet hvis den forteller, og klikker seg heller vekk. Passordet deles med bestevennen, for det er jo en venn.",
+    mistake: "Eleven er redd for å få kjeft eller miste nettbrettet, og klikker seg vekk i stedet for å si fra. Passordet deles med bestevennen, for det er jo en venn.",
     words: "Lær de tre stegene som en regle: «Skjermen ned, bort til en voksen, fortell.» Og: «Vi spør før vi tar bilde av noen.»",
     watch: "Be de hjemme om å svare det samme som du gjør: Så bra at du kom. Ikke vis noe skummelt for å gjøre poenget klart. Passordet er hemmelig for venner, men de hjemme kan vite det. Har en elev sett noe som skremte, trøster du først og snakker etterpå. Har en ukjent voksen tatt kontakt med et barn på nett, tar dere vare på meldingen, og hjemmet eller skolen tipser politiet.",
   },
@@ -212,7 +212,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Et sted uten severdigheter «har ingenting». Og skiltet eller benken er natur fordi den står ute.",
     words: "Spør: «Hvem har satt den her? Hvorfor, tror du?» Og: «Hvordan så det ut her før huset ble bygd?»",
-    watch: "Dere finner ikke alt på arket, og det er heller ikke meningen; de tomme rutene er også kunnskap om stedet. Gå turen på forhånd, og avtal hvor dere stopper før en vei. Refleksvester og nok voksne er med. En elev med rullestol eller som blir fort sliten, skal ha en runde den kan være med på hele veien. Spør gjerne en som har bodd der lenge, hvorfor veien heter det den heter.",
+    watch: "Dere finner ikke alt på arket, og det er heller ikke meningen; de tomme rutene er også kunnskap om stedet. Gå turen på forhånd, og avtal hvor dere stopper før en vei. Refleksvester og nok voksne er med. En elev med rullestol eller som blir fort sliten, skal ha en runde som er mulig hele veien. Spør gjerne en som har bodd der lenge, hvorfor veien heter det den heter.",
   },
 },
 '1:our-town-places': {

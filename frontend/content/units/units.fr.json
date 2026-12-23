@@ -25493,7 +25493,7 @@
       "kind": "activity",
       "id": "ten-frame.quick-facts-to-5.k-oa-a-5",
       "slug": "additions-soustractions-rapides-jusqua-5",
-      "title": "Additions et Soustractions Rapides Jusqu’à 5"
+      "title": "Additions et soustractions rapides jusqu’à 5"
      },
      "maker": {
       "id": "color-by-number",
@@ -26437,7 +26437,7 @@
       "kind": "activity",
       "id": "choice-board.compare-two-digit.1-nbt-b-3",
       "slug": "comparer-les-nombres-a-deux-chiffres",
-      "title": "Comparer Les Nombres À Deux Chiffres"
+      "title": "Comparer les nombres à deux chiffres"
      },
      "maker": {
       "id": "compare-numbers",
@@ -26490,7 +26490,7 @@
       "kind": "activity",
       "id": "choice-board.ten-more-less.1-nbt-c-5",
       "slug": "dix-de-plus-dix-de-moins",
-      "title": "Dix de Plus, Dix de Moins"
+      "title": "Dix de plus, dix de moins"
      },
      "exit": {
       "slug": "tableau-des-nombres-g1131-2",
@@ -28986,7 +28986,7 @@
       "kind": "activity",
       "id": "choice-board.ten-more-less.1-nbt-c-5",
       "slug": "dix-de-plus-dix-de-moins",
-      "title": "Dix de Plus, Dix de Moins"
+      "title": "Dix de plus, dix de moins"
      },
      "exit": {
       "slug": "tableau-des-nombres-morceaux-g2321-2",

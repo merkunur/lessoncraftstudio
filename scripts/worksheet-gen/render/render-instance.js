@@ -8,13 +8,17 @@
 // pages and pushed 47 live keys past the footer). Every other type keeps 'Title — Answer Key', so its keys do not change.
 const keyHead = (type, head, o) => (type && type.keyLabelOnKey ? { title: head, keyLabel: o.answerKeySuffix || null } : { title: head + (o.answerKeySuffix ? ' — ' + o.answerKeySuffix : '') });
 const path = require('path');
-const { measureKeyPage, judgeKey } = require('../qa/key-text-measure.js');   // every answer key is measured before it ships
+const keyMeasure = require('../qa/key-text-measure.js');   // every answer key is measured before it ships
+// (2026-12-23) page, screen page and key print in the fonts of the site: 5,055 live pages had printed Arial unseen (qa/page-fonts.js)
+const { pageFonts } = require('../qa/page-fonts.js');
+const measureKeyPage = async (page) => ({ ...(await keyMeasure.measureKeyPage(page)), fonts: await pageFonts(page) });
+const judgeKey = (m, tag) => keyMeasure.judgeKey(m, tag).concat(m.fonts.map((f) => tag + ': ' + f));
 const fs = require('fs');
 const { buildPage } = require('../page/shell.js');
 const { makeRng, instanceSeed } = require('../lib/rng.js');
 const { frPrint, asPrinted } = require('../lib/fr-print.js');   // the typographic apostrophe of a French page, in the PDF and the pictures only
 const lints0 = require('../qa/lints.js');
-const runLints = (page, x) => asPrinted(page, page.__lcsRaw ? 'fr' : null, () => lints0.runLints(page, x));
+const runLints = async (page, x) => (await asPrinted(page, page.__lcsRaw ? 'fr' : null, () => lints0.runLints(page, x))).concat(await pageFonts(page));
 const { resolveUnitTokens } = require('../lib/unit-axis.js');
 
 /**

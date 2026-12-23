@@ -13,11 +13,11 @@ module.exports = { loc: 'no', points: {
   },
   '1:write-a-sentence': {
     title: "Skriv en setning til bildet",
-    objective: "Elevene ser hvem som er på bildet og hva den gjør, sier setningen høyt og skriver den.",
-    routine: "Dag 1: frysbilder. En elev fryser midt i noe: hopper, sover, sykler. Klassen sier: hvem, hva gjør den? Du skriver én av setningene på tavla mens alle teller ordene på fingrene. Dag 2: les ordene i ruta på arket sammen, og si en setning til hvert av de tre bildene. Så skriver elevene setningene sine og sjekker stor bokstav, mellomrom og punktum. På det lettere arket velger de setningen som passer, skriver av én og tegner noe de liker å gjøre. De som vil, tegner på et eget papir, og tegningene henges ute med teksten under.",
+    objective: "Elevene ser hvem som er på bildet og hva personen gjør, sier setningen høyt og skriver den.",
+    routine: "Dag 1: frysbilder. En elev fryser midt i noe: hopper, sover, sykler. Klassen sier: Hvem er det, og hva gjør eleven? Du skriver én av setningene på tavla mens alle teller ordene på fingrene. Dag 2: les ordene i ruta på arket sammen, og si en setning til hvert av de tre bildene. Så skriver elevene setningene sine og sjekker stor bokstav, mellomrom og punktum. På det lettere arket velger de setningen som passer, skriver av én og tegner noe de liker å gjøre. De som vil, tegner på et eget papir, og tegningene henges ute med teksten under.",
     note: {
       mistake: "Det kommer bare ett ord: «fotball». Eller setningen blir så lang i hodet at eleven glemmer slutten før begynnelsen er skrevet.",
-      words: "Spør: «Hvem er det? Hva gjør hun?» Sett svarene sammen: «Si det én gang til. Nå har du en setning. Skriv den.» Når den stopper: «Les det du har. Hva kom så?»",
+      words: "Spør: «Hvem er det? Hva gjør hun?» Sett svarene sammen: «Si det én gang til. Nå har du en setning. Skriv den.» Når eleven stopper: «Les det du har. Hva kom så?»",
       watch: "Lydrett skriving er fint. Se etter om setningen har noen som gjør noe, og la rettskrivingen være i fred på dette arket. Barn som ikke skriver ennå, forteller, og du skriver det de sier, ord for ord. Setningene i fasit er eksempler, og andre som passer, er like gode. Det vanskeligere arket har et bilde fra 17. mai; ligger dagen langt fram, tar dere det muntlig eller sparer det. Bruk ordet setning ofte.",
     },
   },
@@ -28,7 +28,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "Alle skriver det samme som den som sitter ved siden av: «Jeg liker is.» Noen sier at de ikke er gode til noe, og mener det.",
       words: "Si: «Hva gjør du som gjør at andre smiler?» eller «Hva klarer du nå som du ikke klarte i august?» Å lytte, vente, trøste og bygge er også noe å være god til.",
-      watch: "Spør ikke om familie, bosted, ferie eller språk hjemme; vil eleven ha det med, bestemmer den det selv. Ha noen forslag klare til den som blir stille, ting du virkelig har sett. Sammenlign ikke tegningene av kropper. Er arket med tre halvferdige setninger for lite, tar eleven det med egne setninger. Dette er tekster barna er stolte av, så hvis du vil vise skrivemåten, skriver du elevens ord med vanlig rettskriving under, aldri oppå.",
+      watch: "Spør ikke om familie, bosted, ferie eller språk hjemme; om det skal med, bestemmer eleven selv. Ha noen forslag klare til den som blir stille, ting du virkelig har sett. Sammenlign ikke tegningene av kropper. Er arket med tre halvferdige setninger for lite, tar eleven det med egne setninger. Dette er tekster barna er stolte av, så hvis du vil vise skrivemåten, skriver du elevens ord med vanlig rettskriving under, aldri oppå.",
     },
   },
   '1:list-and-note': {
@@ -48,7 +48,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "Det blir tre setninger som ikke henger sammen: «Det regner. Her er en sølepytt. Regnbue.» Ingen gjør noe. Andre skriver hele fortellingen i den første ruta.",
       words: "Spør: «Hvem var der da det regnet? Hva gjorde den?» Så får fortellingen en person. Videre: «Hva skjedde da?» og «Hvordan vet jeg at den er slutt?»",
-      watch: "Tre setninger er en hel fortelling i 1. trinn. Klarer eleven én, skriver du de to andre mens den forteller, og eleven leser dem opp. Bildene kan tolkes fritt; den som ser et romskip i sølepytten, får ha det. Rett ikke mens de skriver. Støtteordene plask, våt og støvler er til for å brukes, men ingen skal måtte ha dem med. På det vanskeligere arket er den siste ruta tom, og eleven finner på slutten og tittelen selv.",
+      watch: "Tre setninger er en hel fortelling i 1. trinn. Klarer eleven én, skriver du de to andre mens eleven forteller, og så leser eleven dem opp. Bildene kan tolkes fritt; den som ser et romskip i sølepytten, får ha det. Rett ikke mens de skriver. Støtteordene plask, våt og støvler er til for å brukes, men ingen skal måtte ha dem med. På det vanskeligere arket er den siste ruta tom, og eleven finner på slutten og tittelen selv.",
     },
   },
   '1:revise-and-edit-checklist': {
@@ -87,7 +87,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser en kort faktatekst, finner svarene i den og sier hva de visste fra før, og hva som var nytt.",
     routine: "Dag 1: hva vet vi om reven? Skriv alt på grønne lapper, også det som ikke stemmer. Les så teksten, linje for linje, med ordene våren og valper lest sammen først. Dag 2: flytt lappene: dette sto der, dette må vi sjekke, dette var feil. Elevene svarer på arket med fingeren på riktig linje. Så tegner de reven og viser noe de har lest, ikke bare en rev. La noen fortelle hva på tegningen som er fakta.",
     note: {
-      mistake: "Eleven svarer med det den tror fra eventyrene: reven er slu, reven spiser høner. Teksten sier noe annet, men den blir ikke sjekket.",
+      mistake: "Eleven svarer etter eventyrene: reven er slu, reven spiser høner. Teksten sier noe annet, men den blir ikke sjekket.",
       words: "Si: «Det kan godt være. Hva sier teksten?» For letingen: «Hvilket ord i spørsmålet kan vi finne igjen?» Hver gang noe nytt dukker opp: «Hadde du trodd det?»",
       watch: "Andre utgaver av arket har elg, sel, frosk og piggsvin, og de er laget likt. Den som er ferdig, kan ta ett av dem og bli klassens ekspert på dyret. Høytlesing av teksten er lov, og da er det forståelsen du ser. Noen barn har dyr de er redde for, eller lite erfaring med skog; bilder og en liten film gjør det lettere. Skriv de lappene ingen fant svar på, på en egen liste. De blir til spørsmål på biblioteket.",
     },
@@ -200,7 +200,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "En brukes om alt, for det er vanligst, og da er det flest rette uten at eleven vet hvorfor. Noen ser etter en regel i bildet: små ting er et, tror de.",
       words: "Si: «Prøv begge høyt: en eple, et eple. Hvilken har du hørt?» Ved nye ord sier du dem alltid sammen med det lille ordet foran: «et tre», ikke bare «tre».",
-      watch: "Det finnes ingen regel barna kan bruke; det er øret som må læres opp. Ei er også riktig på bokmål: ei bok, ei jente, ei hytte. Sier eleven ei, er det rett, og på arket setter den ring rundt en. I noen dialekter er enkelte ord et annet kjønn enn i ordboka. For elever med norsk som andrespråk er dette noe av det seigeste, og det tar år; ros at de prøver. Dette er den siste økta i norskåret: la hver elev velge ett ark fra august og ett fra juni og fortelle deg hva som er forskjellen.",
+      watch: "Det finnes ingen regel barna kan bruke; det er øret som må læres opp. Ei er også riktig på bokmål: ei bok, ei jente, ei hytte. Sier eleven ei, er det rett, og på arket setter eleven ring rundt en. I noen dialekter er enkelte ord et annet kjønn enn i ordboka. For elever med norsk som andrespråk er dette noe av det seigeste, og det tar år; ros at de prøver. Dette er den siste økta i norskåret: la hver elev velge ett ark fra august og ett fra juni og fortelle deg hva som er forskjellen.",
     },
   },
 } };

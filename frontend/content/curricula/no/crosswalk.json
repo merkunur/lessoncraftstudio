@@ -15883,7 +15883,7 @@
    "rows": [
     {
      "id": "KM13821",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     },
     {
@@ -16149,7 +16149,7 @@
     },
     {
      "id": "KM13819",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     },
     {
@@ -16174,7 +16174,7 @@
     },
     {
      "id": "KM13618",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-4"
     },
     {
@@ -19066,6 +19066,21 @@
    ],
    "by": "authored"
   },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "KM14728",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14718",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19467,14 +19482,20 @@
    "by": "authored"
   },
   "3:where-people-live-sweden": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:landscape-types-of-sweden": {
    "rows": [
     {
      "id": "KM14672",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -19508,7 +19529,18 @@
    "by": "authored"
   },
   "3:landmarks-nature-and-technique": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:community-problem": {
@@ -19580,7 +19612,7 @@
    "rows": [
     {
      "id": "KM14672",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3-4"
     },
     {
@@ -19695,7 +19727,7 @@
    "rows": [
     {
      "id": "KM14589",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-4"
     }
    ],
@@ -19721,8 +19753,13 @@
    "rows": [
     {
      "id": "KM14669",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3-4"
+    },
+    {
+     "id": "KM14586",
+     "rel": "teaches",
+     "grade": "1-4"
     }
    ],
    "by": "authored"
@@ -19900,7 +19937,13 @@
    "by": "authored"
   },
   "3:budget": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "KM14680",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:profit-at-the-fair": {
@@ -19916,7 +19959,33 @@
    "by": "authored"
   },
   "3:mayor-and-council": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14678",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "KM14671",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14673",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:president-of-the-republic": {
@@ -20095,7 +20164,7 @@
    "rows": [
     {
      "id": "KM14669",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3-4"
     },
     {
@@ -22356,7 +22425,7 @@
    "rows": [
     {
      "id": "KM14676",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],
@@ -22467,6 +22536,16 @@
    ],
    "by": "authored"
   },
+  "3:meal-customs-research": {
+   "rows": [
+    {
+     "id": "KM13624",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:sleep-screens-play": {
    "rows": [
     {
@@ -22516,7 +22595,13 @@
    "by": "authored"
   },
   "3:who-can-help": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "KM14676",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:emergency-at-the-water": {
@@ -22787,7 +22872,7 @@
    "rows": [
     {
      "id": "KM14675",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3-4"
     },
     {

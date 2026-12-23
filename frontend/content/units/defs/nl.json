@@ -17725,10 +17725,7 @@
      "standards": [
       "JK.P.TAAL.3.8",
       "JK.P.TAAL.5.2"
-     ],
-     "standardsRel": {
-      "JK.P.TAAL.5.2": "teaches"
-     }
+     ]
     },
     {
      "strand": "literacy",
@@ -18444,10 +18441,7 @@
      "standards": [
       "JK.P.TAAL.4.3",
       "JK.P.TAAL.5.2"
-     ],
-     "standardsRel": {
-      "JK.P.TAAL.5.2": "teaches"
-     }
+     ]
     },
     {
      "strand": "math",
@@ -18760,10 +18754,7 @@
      "standards": [
       "JK.P.SEO.4.5",
       "JK.P.TAAL.5.2"
-     ],
-     "standardsRel": {
-      "JK.P.TAAL.5.2": "teaches"
-     }
+     ]
     },
     {
      "strand": "literacy",
@@ -19090,10 +19081,7 @@
      "standards": [
       "JK.P.SEO.10.5",
       "JK.P.SEO.15.1"
-     ],
-     "standardsRel": {
-      "JK.P.SEO.10.5": "teaches"
-     }
+     ]
     },
     {
      "strand": "motor",
@@ -19500,10 +19488,7 @@
      "standards": [
       "JK.P.REK.14.4",
       "JK.P.REK.13.4"
-     ],
-     "standardsRel": {
-      "JK.P.REK.14.4": "teaches"
-     }
+     ]
     },
     {
      "strand": "motor",
@@ -19599,10 +19584,7 @@
       "JK.P.OJW.16.2",
       "JK.P.SEO.3.2",
       "JK.P.OJW.2.3"
-     ],
-     "standardsRel": {
-      "JK.P.OJW.16.2": "teaches"
-     }
+     ]
     },
     {
      "strand": "motor",
@@ -21018,10 +21000,7 @@
      "standards": [
       "JK.P.KO.2.6",
       "JK.P.TAAL.5.2"
-     ],
-     "standardsRel": {
-      "JK.P.TAAL.5.2": "teaches"
-     }
+     ]
     },
     {
      "strand": "literacy",
@@ -21362,10 +21341,7 @@
       "JK.P.SEO.10.3",
       "JK.P.SEO.14.2",
       "JK.P.SEO.14.3"
-     ],
-     "standardsRel": {
-      "JK.P.SEO.10.3": "teaches"
-     }
+     ]
     },
     {
      "strand": "motor",

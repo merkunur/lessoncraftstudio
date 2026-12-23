@@ -3113,10 +3113,21 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 ## 2026-12-23 (7) — PARALLEL ROUND 21 (DUTCH: all years complete; French checks round 3; topic texts of 11 languages)
 
 - Readers: 300 live in sv, fr, no, nl.
-- Dutch live with this release: 240 units / 1,476 lessons (was 195 / 1,207): natuur en techniek + mens en maatschappij of groep 2 and groep 5, with checks, checks of the year, placement, 688 substitute lessons, checklist pages. Coverage 0 gaps, breadth >= 80 % everywhere, every owed curriculum line taught or ruled out: DUTCH COMPLETE by every measured row (renewals of older pages still run).
+- Dutch live with this release: 240 units / 1,476 lessons (was 195 / 1,207): natuur en techniek + mens en maatschappij of groep 2 and groep 5, with checks, checks of the year, placement, 688 substitute lessons, checklist pages. Coverage 0 gaps, breadth >= 80 % everywhere, 615 of 620 owed curriculum lines taught or ruled out (5 preschool lines are only prepared: in work). CORRECTION: this entry first called Dutch complete; `status.js` names only the FIRST open language, read every row.
 - French: checks round 3 (balanced true/false, teacher pages), 0 gaps.
 - Topic texts, tool texts, hub texts of 11 languages: no "everything is free", the real limits (1 download a month, 10 plays a day), whole sentences, no calques; new HARD gate `scripts/teacher-gate/free-texts-gate.js` (817,987 texts, 0 findings).
 - Pages published: yql (no 3. trinn, 1,755), typeface fr 3,255 + nl 1,800. In the queue: d3n (nl 3,487), f4 (sv fr de en 4,051), f5 (no 3,897 + 255), f6-f9 (true/false sentences without give-away words, 2,300), g1 (closing 1,400).
 - New rule in every world gate (`qa/_vf-words.js`): words like "always, never, only" stand as often in true as in false sentences.
 - Duty to report (barnevernet): texts now follow barnehageloven § 46 / opplæringslova § 24-3.
 - `apply-texts.js` has `--loc=` and names every text it would remove; every Norwegian script text has a source file now.
+
+## 2026-12-23 (8) — PARALLEL ROUND 22 (NORWEGIAN complete; Swedish, French, Norwegian, Dutch meet every measured row)
+
+- Readers: 300 live in sv, fr, no, nl.
+- Norwegian live with this release: 209 units / 1,329 lessons (was 169 units): world of the last barnehage year and of 3. trinn, with checks, checks of the year, 647 substitute lessons, 10 goal pages. Coverage 0 gaps, 210 of 210 owed curriculum lines.
+- Dutch: the last 5 preschool lines are really taught (five lessons deepened): 620 of 620.
+- Three owed LK20 goals speak of Sami life: research lessons (G2-149, G3-168, G3-169, wave yqt, 45 pages) in which the class takes its answers from Sami sources; our own pages about Sami life stay held.
+- `status.js` now names EVERY open language (round 21 called Dutch complete with 5 lines open).
+- TRAP: a renewal list made by hand misses waves. `P/publish/rewgap2.js` compares each live PDF's date with the change of its printed instruction: 318 pages in five languages had been missed (108 of wave w10 in Norwegian), and 48 with an old moose/nest/peach drawing; all built and in the queue.
+- English footer gone from 1,316 checks (de sv no); standards pages: the codes come from the American Common Core, said so in 10 languages; arrow glyph of our own in checks.
+- Dutch live check: 10,502 + 5,236 checks, 0 failed; French 9,625, 0 failed.

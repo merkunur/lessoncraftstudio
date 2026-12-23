@@ -80,8 +80,9 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229"
+     "point": "K:word-sentence-tracing",
+     "type": "K-289",
+     "pin": "^(word-tracing-food-bw-k289-138|word-tracing-easy-miscellaneous-k289-59|word-tracing-hard-furniture-k289-238)$"
     },
     {
      "key": "math",
@@ -98,8 +99,9 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:position-words",
-     "type": "K-064"
+     "point": "K:compare-groups",
+     "type": "K-009",
+     "pin": "^(comparing-groups-vehicles-k009)$"
     },
     {
      "key": "logic",
@@ -1479,7 +1481,8 @@
      "key": "math",
      "minutes": 10,
      "point": "K:position-words",
-     "type": "K-064"
+     "type": "K-064",
+     "pin": "^(position-words-animals-k064)$"
     },
     {
      "key": "numbers",
@@ -1529,7 +1532,8 @@
      "minutes": 15,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Trace the Letter I i"
+     "pin": "^(letter-tracing-k238-16-o|letter-tracing-easy-k238-29-b|letter-tracing-hard-k238-55-b)$",
+     "title": "Trace the Letter O o"
     },
     {
      "key": "math",
@@ -1795,13 +1799,15 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Trace the Number 0"
+     "pin": "^(number-tracing-k237-5-3|number-tracing-easy-k237-25-1|number-tracing-hard-k237-47-1)$",
+     "title": "Trace the Number 3"
     },
     {
      "key": "reading",
      "minutes": 15,
      "point": "K:class-rules",
-     "type": "K-712"
+     "type": "K-712",
+     "pin": "^(feelings-k712-3|feelings-easy-k712-7|feelings-hard-k712-12)$"
     },
     {
      "key": "phonics",
@@ -1916,8 +1922,9 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:scene-search",
-     "type": "K-059"
+     "point": "K:count-how-many",
+     "type": "K-002",
+     "pin": "^(counting-pictures-fruits-k002)$"
     },
     {
      "key": "reading",
@@ -1984,7 +1991,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:word-picture-match",
-     "type": "K-225"
+     "type": "K-225",
+     "pin": "^(picture-vocabulary-k225-5)$"
     },
     {
      "key": "phonics",
@@ -2020,7 +2028,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:take-turns-share",
-     "type": "K-713"
+     "type": "K-713",
+     "pin": "^(feelings-k713-3|feelings-easy-k713-7|feelings-hard-k713-12)$"
     }
    ]
   },
@@ -2063,13 +2072,15 @@
      "key": "math",
      "minutes": 10,
      "point": "K:shape-naming",
-     "type": "K-368"
+     "type": "K-368",
+     "pin": "^(2d-shapes-k368-4|2d-shapes-easy-k368-8|2d-shapes-hard-k368-13)$"
     },
     {
      "key": "numbers",
      "minutes": 10,
      "point": "K:conservation",
-     "type": "K-445"
+     "type": "K-445",
+     "pin": "^(counting-pictures-objects-bw-k445-5|counting-pictures-easy-objects-bw-k445-2|counting-pictures-hard-apparel-bw-k445-2)$"
     },
     {
      "key": "logic",
@@ -2138,7 +2149,8 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Help the Pig Reach the Mud Puddle"
+     "pin": "^(maze-puzzles-k405-15|maze-puzzles-easy-k405-3|maze-puzzles-hard-k405-25)$",
+     "title": "Help the Mouse Reach the Pumpkin"
     },
     {
      "key": "closing",
@@ -2175,7 +2187,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "K:count-syllables",
-     "type": "K-233"
+     "type": "K-233",
+     "pin": "^(phonological-awareness-k233-5)$"
     },
     {
      "key": "writing",
@@ -2199,7 +2212,8 @@
      "key": "logic",
      "minutes": 10,
      "point": "K:shadow-closure",
-     "type": "K-057"
+     "type": "K-057",
+     "pin": "^(visual-matching-summer-k057-3|visual-matching-easy-winter-k057-2|visual-matching-hard-furniture-k057-2)$"
     },
     {
      "key": "closing",
@@ -2285,7 +2299,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:count-forward-missing",
-     "type": "K-019"
+     "type": "K-019",
+     "pin": "^(number-charts-forest-creatures-k019-5|number-charts-easy-food-bw-k019-2|number-charts-hard-zoo-animals-bw-k019-2)$"
     },
     {
      "key": "reading",
@@ -2327,7 +2342,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:healthy-food",
-     "type": "K-203"
+     "type": "K-203",
+     "pin": "^(science-sort-k203-3|science-sort-easy-k203-3|science-sort-hard-k203-8)$"
     }
    ]
   },
@@ -2357,8 +2373,9 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "K:cvc-build",
-     "type": "K-231"
+     "point": "K:sound-position",
+     "type": "K-227",
+     "pin": "^(phonological-awareness-k227-4)$"
     },
     {
      "key": "writing",
@@ -2369,8 +2386,9 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018"
+     "point": "K:shape-naming",
+     "type": "K-368",
+     "pin": "^(2d-shapes-k368-5|2d-shapes-easy-k368-10|2d-shapes-hard-k368-15)$"
     },
     {
      "key": "numbers",
@@ -2419,7 +2437,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "K:rhyme",
-     "type": "K-352"
+     "type": "K-352",
+     "pin": "^(rhyming-words-k352-6-at|rhyming-words-easy-k352-11-at|rhyming-words-hard-k352-14-at)$"
     },
     {
      "key": "writing",
@@ -2431,7 +2450,8 @@
      "key": "math",
      "minutes": 10,
      "point": "K:compare-groups",
-     "type": "K-606"
+     "type": "K-606",
+     "pin": "^(comparing-numbers-k606-2|comparing-numbers-easy-k606-9|comparing-numbers-hard-k606-12)$"
     },
     {
      "key": "numbers",
@@ -2475,13 +2495,16 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:story-sequencing",
-     "type": "K-379"
+     "type": "K-379",
+     "pin": "^(story-sequencing-k379-5|story-sequencing-easy-k379-8|story-sequencing-hard-k379-13)$"
     },
     {
      "key": "phonics",
      "minutes": 10,
      "point": "K:beginning-sounds",
-     "type": "K-228"
+     "type": "K-328",
+     "pin": "^(letter-of-the-week-k328-10-g|letter-of-the-week-easy-k328-22-s)$",
+     "title": "G or J? Hear the Difference"
     },
     {
      "key": "writing",
@@ -2560,8 +2583,9 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-out-n",
-     "type": "K-011"
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "pin": "^(dot-to-dot-k295-2|dot-to-dot-easy-k295-7|dot-to-dot-hard-k295-12)$"
     },
     {
      "key": "logic",
@@ -2622,7 +2646,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "K:before-after-back",
-     "type": "K-021"
+     "type": "K-021",
+     "pin": "^(number-charts-k021-4|number-charts-easy-k021-8|number-charts-hard-k021-11)$"
     },
     {
      "key": "logic",
@@ -2659,7 +2684,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:word-sentence-tracing",
-     "type": "K-289"
+     "type": "K-289",
+     "pin": "^(word-tracing-breakfast-k289-122|word-tracing-easy-dessert-b-w-k289-34|word-tracing-hard-clothing-k289-222)$"
     },
     {
      "key": "phonics",
@@ -2676,8 +2702,9 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:combine-groups",
-     "type": "K-028"
+     "point": "K:one-more-one-less",
+     "type": "K-443",
+     "pin": "^(counting-pictures-vegetables-k443-4|counting-pictures-easy-apparel-bw-k443-2|counting-pictures-hard-insects-and-bugs-k443-3)$"
     },
     {
      "key": "numbers",
@@ -2757,7 +2784,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:animal-groups-homes",
-     "type": "K-204"
+     "type": "K-204",
+     "pin": "^(science-sort-k204-3|science-sort-easy-k204-3|science-sort-hard-k204-8)$"
     }
    ]
   },
@@ -2905,7 +2933,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:capital-letter",
-     "type": "K-660"
+     "type": "K-660",
+     "pin": "^(capitals-punctuation-k660-3|capitals-punctuation-easy-k660-7|capitals-punctuation-hard-k660-12)$"
     },
     {
      "key": "phonics",
@@ -2930,7 +2959,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "K:draw-shapes",
-     "type": "K-372"
+     "type": "K-372",
+     "pin": "^(2d-shapes-k372-3|2d-shapes-easy-k372-8|2d-shapes-hard-k372-13)$"
     },
     {
      "key": "logic",
@@ -3029,7 +3059,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:human-body",
-     "type": "K-354"
+     "type": "K-354",
+     "pin": "^(human-body-k354-3|human-body-easy-k354-8|human-body-hard-k354-13)$"
     },
     {
      "key": "phonics",
@@ -3053,7 +3084,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "K:count-on",
-     "type": "K-444"
+     "type": "K-444",
+     "pin": "^(counting-pictures-sports-bw-2-k444-3|counting-pictures-easy-vegetables-bw-2-k444-2|counting-pictures-hard-food-bw-k444-2)$"
     },
     {
      "key": "logic",
@@ -3084,7 +3116,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:count-forward-missing",
-     "type": "K-632"
+     "type": "K-632",
+     "pin": "^(number-charts-around-the-house-k632-4|number-charts-easy-food-bw-k632-2|number-charts-hard-vehicles-bw-2-k632-2)$"
     },
     {
      "key": "reading",
@@ -3169,7 +3202,8 @@
      "key": "math",
      "minutes": 10,
      "point": "K:count-how-many",
-     "type": "K-640"
+     "type": "K-640",
+     "pin": "^(counting-pictures-around-the-house-k640-4|counting-pictures-easy-food-bw-k640-2|counting-pictures-hard-vehicles-bw-2-k640-2)$"
     },
     {
      "key": "numbers",
@@ -3212,7 +3246,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:singular-plural",
-     "type": "K-302"
+     "type": "K-302",
+     "pin": "^(singular-plural-accessories-k302-3|singular-plural-easy-apparel-bw-k302-2|singular-plural-hard-tools-bw-k302-2)$"
     },
     {
      "key": "writing",
@@ -3242,7 +3277,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:fruit-vegetable",
-     "type": "K-202"
+     "type": "K-202",
+     "pin": "^(science-sort-k202-3|science-sort-easy-k202-3|science-sort-hard-k202-8)$"
     }
    ]
   },
@@ -3273,7 +3309,8 @@
      "key": "phonics",
      "minutes": 20,
      "point": "1:rhyming",
-     "type": "G1-309"
+     "type": "G1-309",
+     "pin": "^(rhyming-words-g1309-4-at|rhyming-words-easy-g1309-11-og|rhyming-words-hard-g1309-14-at)$"
     },
     {
      "key": "writing",
@@ -3298,7 +3335,9 @@
      "minutes": 15,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Help the Rabbit Find the Cabbage"
+     "level": "easy",
+     "pin": "^(maze-puzzles-easy-g1420-3|maze-puzzles-hard-g1420-11)$",
+     "title": "Help the Badger Find the Chestnut Tree"
     },
     {
      "key": "closing",
@@ -3335,7 +3374,8 @@
      "key": "phonics",
      "minutes": 20,
      "point": "1:phoneme-boxes",
-     "type": "G1-312"
+     "type": "G1-312",
+     "pin": "^(sound-boxes-farm-animals-g1312-6)$"
     },
     {
      "key": "writing",
@@ -3353,7 +3393,8 @@
      "key": "numbers",
      "minutes": 20,
      "point": "1:count-on-back-hops",
-     "type": "G1-116"
+     "type": "G1-116",
+     "pin": "^(number-lines-g1116-4|number-lines-easy-g1116-8|number-lines-hard-g1116-13)$"
     },
     {
      "key": "logic",
@@ -3402,7 +3443,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "1:spell-picture-words",
-     "type": "G1-258"
+     "type": "G1-258",
+     "pin": "^(write-the-word-household-bw-g1258-4|write-the-word-easy-apparel-bw-g1258-2|write-the-word-hard-sea-life-bw-2-g1258-2)$"
     },
     {
      "key": "math",
@@ -3445,7 +3487,8 @@
      "key": "morning",
      "minutes": 15,
      "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "type": "G1-214",
+     "pin": "^(mental-math-g1214-4|mental-math-easy-g1214-8|mental-math-hard-g1214-13)$"
     },
     {
      "key": "reading",
@@ -3775,7 +3818,8 @@
      "key": "math",
      "minutes": 20,
      "point": "1:true-false-equations",
-     "type": "G1-443"
+     "type": "G1-443",
+     "pin": "^(mental-math-g1443-4|mental-math-easy-g1443-7|mental-math-hard-g1443-12)$"
     },
     {
      "key": "numbers",
@@ -3940,7 +3984,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "1:story-key-details",
-     "type": "G1-579"
+     "type": "G1-579",
+     "pin": "^(reading-comprehension-g1579-4|reading-comprehension-easy-g1579-7|reading-comprehension-hard-g1579-12)$"
     },
     {
      "key": "phonics",
@@ -4001,7 +4046,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "1:retell-and-lesson",
-     "type": "G1-581"
+     "type": "G1-581",
+     "pin": "^(reading-comprehension-g1581-3|reading-comprehension-easy-g1581-7|reading-comprehension-hard-g1581-12)$"
     },
     {
      "key": "phonics",
@@ -4056,7 +4102,8 @@
      "key": "morning",
      "minutes": 15,
      "point": "1:missing-number-equations",
-     "type": "G1-218"
+     "type": "G1-218",
+     "pin": "^(mental-math-g1218-3|mental-math-easy-g1218-8|mental-math-hard-g1218-13)$"
     },
     {
      "key": "reading",
@@ -4074,7 +4121,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "1:unscramble-sentence",
-     "type": "G1-282"
+     "type": "G1-282",
+     "pin": "^(sentence-building-accessories-g1282-3|sentence-building-easy-apparel-bw-g1282-2|sentence-building-hard-tools-bw-g1282-2)$"
     },
     {
      "key": "math",
@@ -4098,7 +4146,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:family-generations",
-     "type": "G1-385"
+     "type": "G1-385",
+     "pin": "^(family-g1385-4|family-easy-g1385-8|family-hard-g1385-13)$"
     }
    ]
   },
@@ -4313,7 +4362,8 @@
      "key": "phonics",
      "minutes": 20,
      "point": "1:word-classes",
-     "type": "G1-293"
+     "type": "G1-293",
+     "pin": "^(word-classes-winter-g1293-4|word-classes-easy-flowers-g1293-2|word-classes-hard-birds-g1293-4)$"
     },
     {
      "key": "writing",
@@ -4368,7 +4418,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "1:characters-setting-events",
-     "type": "G1-580"
+     "type": "G1-580",
+     "pin": "^(reading-comprehension-g1580-3|reading-comprehension-easy-g1580-7|reading-comprehension-hard-g1580-12)$"
     },
     {
      "key": "phonics",
@@ -4497,7 +4548,8 @@
      "key": "phonics",
      "minutes": 20,
      "point": "1:long-or-short-vowel",
-     "type": "G1-495"
+     "type": "G1-495",
+     "pin": "^(phonological-awareness-g1495-4|phonological-awareness-easy-g1495-7)$"
     },
     {
      "key": "writing",
@@ -4552,7 +4604,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "1:cloze",
-     "type": "G1-350"
+     "type": "G1-350",
+     "pin": "^(cloze-g1350-3|cloze-easy-g1350-7|cloze-hard-g1350-9)$"
     },
     {
      "key": "phonics",
@@ -4589,7 +4642,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "type": "G1-658",
+     "pin": "^(family-g1658-3|family-easy-g1658-7|family-hard-g1658-12)$"
     }
    ]
   },
@@ -4749,7 +4803,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "1:joining-words",
-     "type": "G1-594"
+     "type": "G1-594",
+     "pin": "^(sentence-building-g1594-3|sentence-building-easy-g1594-7|sentence-building-hard-g1594-12)$"
     },
     {
      "key": "math",
@@ -4792,25 +4847,29 @@
      "key": "morning",
      "minutes": 15,
      "point": "1:alphabetical-order",
-     "type": "G1-262"
+     "type": "G1-262",
+     "pin": "^(alphabetical-order-beach-g1262-5|alphabetical-order-easy-animals-bw-5-g1262-2|alphabetical-order-hard-sea-life-bw-2-g1262-2)$"
     },
     {
      "key": "reading",
      "minutes": 20,
      "point": "1:info-text-key-details",
-     "type": "G1-575"
+     "type": "G1-575",
+     "pin": "^(reading-comprehension-g1575-3|reading-comprehension-easy-g1575-7|reading-comprehension-hard-g1575-12)$"
     },
     {
      "key": "phonics",
      "minutes": 20,
      "point": "1:shades-of-meaning",
-     "type": "G1-396"
+     "type": "G1-396",
+     "pin": "^(synonyms-g1396-3|synonyms-easy-g1396-8|synonyms-hard-g1396-13)$"
     },
     {
      "key": "writing",
      "minutes": 20,
      "point": "1:pronouns",
-     "type": "G1-352"
+     "type": "G1-352",
+     "pin": "^(pronouns-g1352-3|pronouns-easy-g1352-8|pronouns-hard-g1352-13)$"
     },
     {
      "key": "math",
@@ -4822,7 +4881,8 @@
      "key": "problems",
      "minutes": 20,
      "point": "1:word-problems",
-     "type": "G1-240"
+     "type": "G1-240",
+     "pin": "^(word-problems-desserts-and-sweets-g1240-3|word-problems-easy-food-bw-2-g1240-2|word-problems-hard-kitchen-tools-g1240-3)$"
     },
     {
      "key": "logic",
@@ -4860,7 +4920,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "1:main-topic-key-details",
-     "type": "G1-576"
+     "type": "G1-576",
+     "pin": "^(reading-comprehension-g1576-3|reading-comprehension-easy-g1576-7|reading-comprehension-hard-g1576-12)$"
     },
     {
      "key": "phonics",
@@ -4872,7 +4933,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "1:verb-tense",
-     "type": "G1-595"
+     "type": "G1-595",
+     "pin": "^(verb-forms-g1595-3|verb-forms-easy-g1595-7|verb-forms-hard-g1595-12)$"
     },
     {
      "key": "math",
@@ -4916,7 +4978,8 @@
      "key": "morning",
      "minutes": 15,
      "point": "1:one-ten-more-less",
-     "type": "G1-131"
+     "type": "G1-131",
+     "pin": "^(number-charts-g1131-3|number-charts-easy-g1131-8|number-charts-hard-g1131-11)$"
     },
     {
      "key": "reading",
@@ -4995,7 +5058,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "1:capitals-names-days-months",
-     "type": "G1-593"
+     "type": "G1-593",
+     "pin": "^(capitals-punctuation-g1593-3|capitals-punctuation-easy-g1593-7|capitals-punctuation-hard-g1593-12)$"
     },
     {
      "key": "math",
@@ -5050,19 +5114,22 @@
      "key": "phonics",
      "minutes": 20,
      "point": "1:opposites",
-     "type": "G1-307"
+     "type": "G1-307",
+     "pin": "^(opposites-g1307-3|opposites-easy-g1307-8|opposites-hard-g1307-13)$"
     },
     {
      "key": "writing",
      "minutes": 25,
      "point": "1:true-story-plan-and-draft",
-     "type": "G1-616"
+     "type": "G1-616",
+     "pin": "^(story-sequencing-g1616-3|story-sequencing-easy-g1616-7|story-sequencing-hard-g1616-12)$"
     },
     {
      "key": "math",
      "minutes": 20,
      "point": "1:measure-length-units",
-     "type": "G1-139"
+     "type": "G1-139",
+     "pin": "^(measurement-food-bw-g1139-2|measurement-easy-vehicles-g1139|measurement-hard-vehicles-g1139)$"
     },
     {
      "key": "numbers",
@@ -5143,7 +5210,9 @@
      "minutes": 15,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Find 10 Differences: In the Park"
+     "level": "easy",
+     "pin": "^(find-the-differences-easy-g2388-3|find-the-differences-hard-g2388-8)$",
+     "title": "Find 10 Differences: In the Forest"
     },
     {
      "key": "closing",
@@ -5302,7 +5371,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
+     "type": "G2-304",
+     "pin": "^(dot-to-dot-g2304-4|dot-to-dot-easy-g2304-7|dot-to-dot-hard-g2304-12)$"
     },
     {
      "key": "reading",
@@ -5393,7 +5463,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:expanded-form-digit-value",
-     "type": "G2-401"
+     "type": "G2-401",
+     "pin": "^(base-ten-g2401-2|base-ten-easy-g2401-7|base-ten-hard-g2401-14)$"
     },
     {
      "key": "numbers",
@@ -5436,7 +5507,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "2:hundred-more-less",
-     "type": "G2-226"
+     "type": "G2-226",
+     "pin": "^(number-charts-g2226-5|number-charts-easy-g2226-8|number-charts-hard-g2226-13)$"
     },
     {
      "key": "reading",
@@ -5448,7 +5520,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:vowel-teams-long-a-e-o",
-     "type": "G2-531"
+     "type": "G2-531",
+     "pin": "^(spelling-rules-g2531-4|spelling-rules-easy-g2531-7|spelling-rules-hard-g2531-12)$"
     },
     {
      "key": "writing",
@@ -5460,7 +5533,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:bundle-ten-ones",
-     "type": "G2-404"
+     "type": "G2-404",
+     "pin": "^(base-ten-g2404-2|base-ten-easy-g2404-8|base-ten-hard-g2404-12)$"
     },
     {
      "key": "numbers",
@@ -5528,7 +5602,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:number-line-not-from-zero",
-     "type": "G2-305"
+     "type": "G2-305",
+     "pin": "^(number-lines-g2305-4|number-lines-easy-g2305-8|number-lines-hard-g2305-13)$"
     },
     {
      "key": "problems",
@@ -5596,7 +5671,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:hundreds-chart-moves",
-     "type": "G2-321"
+     "type": "G2-321",
+     "pin": "^(hundreds-chart-puzzles-g2321-3|hundreds-chart-puzzles-easy-g2321-8|hundreds-chart-puzzles-hard-g2321-13)$"
     },
     {
      "key": "numbers",
@@ -5706,7 +5782,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-313"
+     "type": "G2-313",
+     "pin": "^(number-walls-g2313-5|number-walls-easy-g2313-8|number-walls-hard-g2313-13)$"
     },
     {
      "key": "reading",
@@ -5718,7 +5795,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:root-words",
-     "type": "G2-375"
+     "type": "G2-375",
+     "pin": "^(word-parts-g2375-4|word-parts-easy-g2375-8|word-parts-hard-g2375-13)$"
     },
     {
      "key": "writing",
@@ -5785,7 +5863,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:synonyms",
-     "type": "G2-358"
+     "type": "G2-358",
+     "pin": "^(synonyms-g2358-4|synonyms-easy-g2358-8|synonyms-hard-g2358-13)$"
     },
     {
      "key": "writing",
@@ -6007,7 +6086,8 @@
      "key": "numbers",
      "minutes": 15,
      "point": "1:coins",
-     "type": "G1-229"
+     "type": "G1-229",
+     "pin": "^(money-g1229-4|money-easy-g1229-8|money-hard-g1229-13)$"
     },
     {
      "key": "social",
@@ -6056,7 +6136,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:words-in-real-life",
-     "type": "G2-549"
+     "type": "G2-549",
+     "pin": "^(word-classes-g2549-3|word-classes-easy-g2549-7|word-classes-hard-g2549-12)$"
     },
     {
      "key": "writing",
@@ -6203,7 +6284,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:subtract-with-blocks",
-     "type": "G2-513"
+     "type": "G2-513",
+     "pin": "^(base-ten-g2513-3|base-ten-easy-g2513-7|base-ten-hard-g2513-12)$"
     },
     {
      "key": "numbers",
@@ -6258,13 +6340,15 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:word-classes",
-     "type": "G2-275"
+     "type": "G2-275",
+     "pin": "^(word-classes-vegetables-g2275-4|word-classes-easy-farm-animals-g2275-2|word-classes-hard-zoo-animals-g2275-2)$"
     },
     {
      "key": "writing",
      "minutes": 20,
      "point": "2:describe-a-picture",
-     "type": "G2-299"
+     "type": "G2-299",
+     "pin": "^(picture-writing-household-bw-g2299-4|picture-writing-easy-apparel-bw-g2299-2|picture-writing-hard-sea-life-bw-2-g2299-2)$"
     },
     {
      "key": "math",
@@ -6327,7 +6411,8 @@
      "minutes": 15,
      "point": "2:digraphs",
      "type": "G2-372",
-     "title": "Digraphs in Sentences: Circle and Count ng"
+     "pin": "^(digraphs-g2372-3|digraphs-easy-g2372-10)$",
+     "title": "Digraphs in Sentences: Circle and Count oo"
     },
     {
      "key": "writing",
@@ -6400,7 +6485,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "2:pronouns",
-     "type": "G2-353"
+     "type": "G2-353",
+     "pin": "^(pronouns-g2353-4|pronouns-easy-g2353-8|pronouns-hard-g2353-13)$"
     },
     {
      "key": "math",
@@ -6522,7 +6608,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "2:steps-in-order",
-     "type": "G2-522"
+     "type": "G2-522",
+     "pin": "^(reading-comprehension-g2522-3|reading-comprehension-easy-g2522-7|reading-comprehension-hard-g2522-12)$"
     },
     {
      "key": "phonics",
@@ -6632,7 +6719,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:time-5-min-quarter",
-     "type": "G2-249"
+     "type": "G2-249",
+     "pin": "^(telling-time-g2249-4|telling-time-easy-g2249-3|telling-time-hard-g2249-8)$"
     }
    ]
   },
@@ -6663,7 +6751,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:short-or-long-vowel",
-     "type": "G2-530"
+     "type": "G2-530",
+     "pin": "^(spelling-rules-g2530-3|spelling-rules-easy-g2530-7|spelling-rules-hard-g2530-12)$"
     },
     {
      "key": "writing",
@@ -6725,13 +6814,15 @@
      "key": "reading",
      "minutes": 20,
      "point": "2:diagram-and-text",
-     "type": "G2-521"
+     "type": "G2-521",
+     "pin": "^(reading-comprehension-g2521-3|reading-comprehension-easy-g2521-7|reading-comprehension-hard-g2521-12)$"
     },
     {
      "key": "phonics",
      "minutes": 15,
      "point": "2:er-ir-ur",
-     "type": "G2-534"
+     "type": "G2-534",
+     "pin": "^(spelling-rules-g2534-3|spelling-rules-easy-g2534-7|spelling-rules-hard-g2534-12)$"
     },
     {
      "key": "writing",
@@ -6761,7 +6852,8 @@
      "key": "logic",
      "minutes": 15,
      "point": "2:grid-coordinates",
-     "type": "G2-279"
+     "type": "G2-279",
+     "pin": "^(grid-coordinates-g2279-4|grid-coordinates-easy-g2279-8|grid-coordinates-hard-g2279-13)$"
     },
     {
      "key": "closing",
@@ -6798,7 +6890,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:suffixes-ful-less-ly",
-     "type": "G2-536"
+     "type": "G2-536",
+     "pin": "^(word-parts-g2536-3|word-parts-easy-g2536-7|word-parts-hard-g2536-12)$"
     },
     {
      "key": "writing",
@@ -6822,7 +6915,8 @@
      "key": "social",
      "minutes": 15,
      "point": "2:community-laws",
-     "type": "G2-615"
+     "type": "G2-615",
+     "pin": "^(science-match-g2615-3|science-match-easy-g2615-7|science-match-hard-g2615-12)$"
     },
     {
      "key": "logic",
@@ -6927,7 +7021,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "2:two-versions-of-a-tale",
-     "type": "G2-580"
+     "type": "G2-580",
+     "pin": "^(reading-comprehension-g2580-3|reading-comprehension-easy-g2580-7|reading-comprehension-hard-g2580-12)$"
     },
     {
      "key": "phonics",
@@ -7000,7 +7095,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:adjective-or-adverb",
-     "type": "G2-551"
+     "type": "G2-551",
+     "pin": "^(word-classes-g2551-3|word-classes-easy-g2551-7|word-classes-hard-g2551-12)$"
     },
     {
      "key": "writing",
@@ -7092,7 +7188,8 @@
      "key": "social",
      "minutes": 15,
      "point": "2:family-relationships",
-     "type": "G2-362"
+     "type": "G2-362",
+     "pin": "^(family-g2362-4|family-easy-g2362-8|family-hard-g2362-11)$"
     },
     {
      "key": "logic",
@@ -7129,7 +7226,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "2:cloze-context",
-     "type": "G2-350"
+     "type": "G2-350",
+     "pin": "^(cloze-g2350-3|cloze-easy-g2350-6|cloze-hard-g2350-10)$"
     },
     {
      "key": "phonics",
@@ -7197,7 +7295,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "2:character-challenge",
-     "type": "G2-526"
+     "type": "G2-526",
+     "pin": "^(reading-comprehension-g2526-3|reading-comprehension-easy-g2526-7|reading-comprehension-hard-g2526-12)$"
     },
     {
      "key": "phonics",
@@ -7215,7 +7314,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:fraction-of-a-set",
-     "type": "G2-233"
+     "type": "G2-233",
+     "pin": "^(fractions-sea-life-bw-2-g2233-2|fractions-easy-vehicles-g2233|fractions-hard-vehicles-g2233)$"
     },
     {
      "key": "numbers",
@@ -7731,7 +7831,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "3:input-output",
-     "type": "G3-328"
+     "type": "G3-328",
+     "pin": "^(number-charts-g3328-5|number-charts-easy-g3328-7|number-charts-hard-g3328-13)$"
     },
     {
      "key": "reading",
@@ -7806,13 +7907,15 @@
      "key": "reading",
      "minutes": 20,
      "point": "3:story-evidence",
-     "type": "G3-502"
+     "type": "G3-502",
+     "pin": "^(reading-comprehension-g3502-4|reading-comprehension-easy-g3502-7|reading-comprehension-hard-g3502-12)$"
     },
     {
      "key": "phonics",
      "minutes": 15,
      "point": "3:closed-open-syllables",
-     "type": "G3-512"
+     "type": "G3-512",
+     "pin": "^(syllable-split-g3512-5|syllable-split-easy-g3512-7|syllable-split-hard-g3512-12)$"
     },
     {
      "key": "writing",
@@ -7879,7 +7982,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "3:suffixes-able-ment-ness-ful-less",
-     "type": "G3-516"
+     "type": "G3-516",
+     "pin": "^(word-parts-g3516-5|word-parts-easy-g3516-7|word-parts-hard-g3516-12)$"
     },
     {
      "key": "writing",
@@ -8026,7 +8130,8 @@
      "key": "math",
      "minutes": 15,
      "point": "3:division-sharing",
-     "type": "G3-309"
+     "type": "G3-309",
+     "pin": "^(arrays-multiplication-faces-bw-g3309-2|arrays-multiplication-easy-zoo-animals-bw-g3309-2|arrays-multiplication-hard-farm-bw-g3309-2)$"
     },
     {
      "key": "problems",
@@ -8363,7 +8468,8 @@
      "key": "math",
      "minutes": 15,
      "point": "3:time-to-minute",
-     "type": "G3-354"
+     "type": "G3-354",
+     "pin": "^(telling-time-g3354-4|telling-time-easy-g3354-3|telling-time-hard-g3354-8)$"
     },
     {
      "key": "numbers",
@@ -8479,7 +8585,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "3:answer-with-evidence",
-     "type": "G3-494"
+     "type": "G3-494",
+     "pin": "^(reading-comprehension-g3494-3|reading-comprehension-easy-g3494-7|reading-comprehension-hard-g3494-12)$"
     },
     {
      "key": "phonics",
@@ -8616,7 +8723,8 @@
      "key": "reading",
      "minutes": 20,
      "point": "3:events-cause-effect",
-     "type": "G3-500"
+     "type": "G3-500",
+     "pin": "^(reading-comprehension-g3500-3|reading-comprehension-easy-g3500-7|reading-comprehension-hard-g3500-12)$"
     },
     {
      "key": "phonics",
@@ -8628,7 +8736,8 @@
      "key": "writing",
      "minutes": 20,
      "point": "3:linking-words",
-     "type": "G3-550"
+     "type": "G3-550",
+     "pin": "^(sentence-building-g3550-4|sentence-building-easy-g3550-7|sentence-building-hard-g3550-12)$"
     },
     {
      "key": "math",
@@ -8826,7 +8935,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "3:past-tense-verbs",
-     "type": "G3-534"
+     "type": "G3-534",
+     "pin": "^(verb-forms-g3534-3|verb-forms-easy-g3534-7|verb-forms-hard-g3534-12)$"
     },
     {
      "key": "writing",
@@ -8932,7 +9042,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "3:thermometer",
-     "type": "G3-345"
+     "type": "G3-345",
+     "pin": "^(measurement-g3345-4|measurement-easy-g3345-7|measurement-hard-g3345-12)$"
     }
    ]
   },
@@ -8981,7 +9092,8 @@
      "key": "numbers",
      "minutes": 15,
      "point": "3:rounding",
-     "type": "G3-323"
+     "type": "G3-323",
+     "pin": "^(number-lines-g3323-3|number-lines-easy-g3323-8|number-lines-hard-g3323-13)$"
     },
     {
      "key": "social",
@@ -9067,7 +9179,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "3:elapsed-duration",
-     "type": "G3-344"
+     "type": "G3-344",
+     "pin": "^(telling-time-g3344-3|telling-time-easy-g3344-3|telling-time-hard-g3344-8)$"
     }
    ]
   },
@@ -9100,7 +9213,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "3:possessive-nouns",
-     "type": "G3-526"
+     "type": "G3-526",
+     "pin": "^(capitals-punctuation-g3526-3|capitals-punctuation-easy-g3526-7|capitals-punctuation-hard-g3526-12)$"
     },
     {
      "key": "writing",
@@ -9296,13 +9410,15 @@
      "key": "reading",
      "minutes": 20,
      "point": "3:central-message",
-     "type": "G3-505"
+     "type": "G3-505",
+     "pin": "^(reading-comprehension-g3505-3|reading-comprehension-easy-g3505-7|reading-comprehension-hard-g3505-12)$"
     },
     {
      "key": "phonics",
      "minutes": 15,
      "point": "3:plural-nouns",
-     "type": "G3-533"
+     "type": "G3-533",
+     "pin": "^(singular-plural-g3533-3|singular-plural-easy-g3533-7|singular-plural-hard-g3533-12)$"
     },
     {
      "key": "writing",

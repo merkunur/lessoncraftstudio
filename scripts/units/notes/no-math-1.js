@@ -181,7 +181,7 @@ module.exports = {
       note: {
         mistake: 'Elevene teller alle hoppene én og én i stedet for å dele dem i to. Mange vet ikke hvor mange som trengs til tieren, og deler tallet feil: 8 + 5 blir 8 + 3 + 2.',
         words: 'Si: «Hvor mange trenger 8 for å bli 10? To. Hvor mange er igjen av femmeren? Tre.» Les det som på arket: «8 + 5 = 8 + 2 + 3 = 13.» For minus: «Hopp først tilbake til tieren, så resten.»',
-        watch: 'Se om eleven bruker tiervennene til det første hoppet. Den som ikke kan dem ennå, tar tiervennene igjen i den daglige hoderegningen før den tar flere ark som dette.',
+        watch: 'Se om eleven bruker tiervennene til det første hoppet. Den som ikke kan dem ennå, tar tiervennene igjen i den daglige hoderegningen og venter med flere ark som dette.',
       },
     },
     '1:fact-families#dobling-og-tallpyramider': {
@@ -190,7 +190,7 @@ module.exports = {
       note: {
         mistake: 'Elevene regner hvert stykke fra begynnelsen og ser ikke at svaret er det samme. Noen tror at stykket med det største tallet først gir et større svar.',
         words: 'Spør: «Hva oppdager du?» og vent. Si: «Tre og fem er åtte. Fem og tre er også åtte. Vi kan bytte plass på tallene i et plusstykke.» Spør: «Hvilken rekkefølge er lettest å telle videre fra?»',
-        watch: 'Lytt etter elever som sier regelen med egne ord. Den som starter på det største tallet når den teller videre, bruker regelen allerede.',
+        watch: 'Lytt etter elever som sier regelen med egne ord. Den som teller videre fra det største tallet, bruker regelen allerede.',
       },
     },
     '1:fact-families#dobling-og-tallpyramider-2': {
@@ -253,7 +253,7 @@ module.exports = {
       note: {
         mistake: 'Elevene bestemmer om tallet er partall eller oddetall ut fra hvordan det ser ut, eller de glemmer ett bilde som blir til overs. Når de deler, gir mange flere til den ene og glemmer å skrive hvor mange som er igjen.',
         words: 'Si: «Lag par. Blir det én til overs? Da er det et oddetall.» Når de deler: «Én til deg, én til meg. Hvor mange fikk hver? Ble noen igjen?» Tell to og to høyt: «to, fire, seks …»',
-        watch: 'Se hvem som ser på enersifferet og sier om tallet er partall eller oddetall uten å lage par. Den eleven har sett mønsteret; be den forklare det for en makker.',
+        watch: 'Se hvem som ser på enersifferet og sier om tallet er partall eller oddetall uten å lage par. Den eleven har sett mønsteret; be eleven forklare det for en makker.',
       },
     },
 
@@ -273,7 +273,7 @@ module.exports = {
       note: {
         mistake: 'Elevene tegner viserne like lange, så klokka ikke kan leses. Ved halv time tegner mange timeviseren rett på tallet i stedet for mellom to tall.',
         words: 'Si: «Den korte viseren er timeviseren. Tegn den kort og tykk.» For halv: «Ved halv tre står timeviseren midt mellom 2 og 3, fordi den er på vei mot 3.»',
-        watch: 'Be eleven lese klokka den har tegnet. Den som ser at timeviseren må stå mellom tallene ved halv, har forstått hvordan viserne går sammen.',
+        watch: 'Be eleven lese av klokka på sin egen tegning. Den som ser at timeviseren må stå mellom tallene ved halv, har forstått hvordan viserne går sammen.',
       },
     },
     '1:time-read#klokka-og-kalenderen': {
@@ -328,7 +328,7 @@ module.exports = {
       objective: 'Elevene leser eller lytter til regnefortellinger, bruker bildene og skriver svaret i ruten, innenfor 10 og innenfor 20.',
       note: {
         mistake: 'Elevene plukker ut de to tallene og legger sammen, uansett hva fortellingen sier. Andre skriver det siste tallet de leste.',
-        words: 'Les fortellingen høyt én gang mens elevene følger med. Spør: «Hva skjer? Kommer det flere, eller går noen?» Be eleven fortelle med egne ord før den regner.',
+        words: 'Les fortellingen høyt én gang mens elevene følger med. Spør: «Hva skjer? Kommer det flere, eller går noen?» Be eleven fortelle med egne ord først og så regne.',
         watch: 'Lytt etter om eleven kan gjenfortelle fortellingen. Den som regner riktig på fortellinger der noen går, har hørt handlingen og ikke bare tallene.',
       },
     },
@@ -347,7 +347,7 @@ module.exports = {
       note: {
         mistake: 'Elevene legger sammen de to tallene i fortellingen, også når det ene er det hele. De setter spørsmålstegnet i feil del av blokkmodellen.',
         words: 'Spør: «Hva vet vi? Hva vet vi ikke?» Si: «Den lange blokka er det hele. Hvilken del mangler?» Skriv regnestykket fra modellen: «Det hele er 15, den ene delen er 9: 15 − 9 = 6, eller 9 + 6 = 15.»',
-        watch: 'Se hvor eleven setter spørsmålstegnet. Den som kan forklare hvorfor det står der, har forstått fortellingen, uansett om den skriver pluss eller minus.',
+        watch: 'Se hvor eleven setter spørsmålstegnet. Den som kan forklare hvorfor det står der, har forstått fortellingen, enten det står pluss eller minus på arket.',
       },
     },
     '1:word-problems#regnefortellinger-til-20-4': {
@@ -374,7 +374,7 @@ module.exports = {
       note: {
         mistake: 'Elevene glemmer det tredje tallet i fortellingen. Andre regner fra venstre og overser tiervennene.',
         words: 'Si: «Hvor mange tall er det i fortellingen? Skriv alle tre.» Spør: «Hvilke to tall blir 10?» Tegn enkelt: én ring for hver ting.',
-        watch: 'Se om eleven skriver tre tall. Den som setter ring rundt tiervennene før den regner, bruker strategien fra emnet om dobling og tallpyramider.',
+        watch: 'Se om eleven skriver tre tall. Den som først setter ring rundt tiervennene og så regner, bruker strategien fra emnet om dobling og tallpyramider.',
       },
     },
     '1:word-problems#regnefortellinger-til-20-6': {

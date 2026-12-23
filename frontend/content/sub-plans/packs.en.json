@@ -207,15 +207,17 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229",
-     "title": "Find the Letter",
-     "instruction": "Circle every letter that matches the one in the box.",
-     "core": "letter-knowledge-k229-2",
+     "point": "K:word-sentence-tracing",
+     "type": "K-289",
+     "title": "Trace Your First Words",
+     "instruction": "Trace the dashed word, then write it on the empty line.",
+     "core": "word-tracing-food-bw-k289-138",
+     "hard": "word-tracing-hard-furniture-k289-238",
+     "easy": "word-tracing-easy-miscellaneous-k289-59",
      "script": {
-      "say": "\"Look at the letter in the box. Your job is to find every letter in the row that is the same, and circle it.\"",
-      "first": "Do the first row together. Point to the letter in the box and say its name. Move your finger along the row and stop at each letter: \"Is this one the same? Look closely.\" Circle the ones that match. Tell the children that some letters look almost alike, so they have to look closely.",
-      "stuck": "Cover the row with a sheet of paper and uncover one letter at a time. Have the child hold a finger under the letter in the box and compare. If the child circles a letter that only looks similar, put the two side by side and ask what is different."
+      "say": "\"Each picture has its word next to it. Read the word, trace the dashed word, then write it on the empty line.\"",
+      "first": "Name the pictures together and read each word aloud. Do the first word together: read it, trace it with your finger, and write it on the board once more, saying each letter.",
+      "stuck": "Read the word for the child and have the child say it back while pointing to it. For the writing, have the child copy one letter at a time and keep the letters close together."
      }
     },
     {
@@ -251,15 +253,15 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:position-words",
-     "type": "K-064",
-     "title": "On, Under, Beside",
-     "instruction": "Each card names a place: ON, UNDER, or BESIDE the box. Circle the picture that is there.",
-     "core": "position-words-animals-k064",
+     "point": "K:compare-groups",
+     "type": "K-009",
+     "title": "Which Has Fewer?",
+     "instruction": "Look at both groups. Circle the group that has FEWER.",
+     "core": "comparing-groups-vehicles-k009",
      "script": {
-      "say": "\"Look at where each animal is: on the box, under the box, or beside the box. In every picture, circle the animal that is ON the box.\"",
-      "first": "Put a book on a chair, then under it, then beside it, and have the class say the word each time. Then do the first picture on the page together: \"Which animal is ON the box?\" Circle it. Ask about the others, too: \"Which one is under the box? Which one is beside it?\"",
-      "stuck": "Have the child show the word with a hand and the desk: \"Put your hand ON the desk. Now UNDER the desk.\" Then go back to the picture and ask the child to point to the top of the box."
+      "say": "\"In each box there are two groups. Count both groups. Then circle the group that has FEWER.\"",
+      "first": "Do the first box together: count one group aloud, then the other. Ask, \"Which number is less?\" Circle that group: it has fewer. Tell the children that fewer means not as many.",
+      "stuck": "Have the child draw a line from each thing in one group to one thing in the other group. The group with things left over has more."
      }
     },
     {
@@ -4397,11 +4399,11 @@
      "type": "K-064",
      "title": "On, Under, Beside",
      "instruction": "Each card names a place: ON, UNDER, or BESIDE the box. Circle the picture that is there.",
-     "core": "position-words-shapes-k064",
+     "core": "position-words-animals-k064",
      "script": {
-      "say": "\"Each card names a place: ON the box, UNDER the box, or BESIDE the box. Circle the shape that is in that place.\"",
-      "first": "Put a book on a chair, then under it, then beside it, and have the class say the word each time. Read the words under each card aloud: ON the box, UNDER the box, BESIDE the box, UNDER the box. Do the first card together: \"Which shape is ON the box?\" Circle it.",
-      "stuck": "Have the child show the word with a hand and the desk: \"Put your hand ON the desk. Now UNDER the desk.\" Then go back to the picture and ask the child to point to the top of the box."
+      "say": "\"Each card names a place: ON the box, UNDER the box, or BESIDE the box. Circle the picture that is in that place.\"",
+      "first": "Put a book on a chair, then under it, then beside it, and have the class say the word each time. Read the words under each card aloud. Do the first card together: point to the box, find the picture in that place, and circle it.",
+      "stuck": "Have the child show the word with a hand and the desk: \"Put your hand ON the desk. Now UNDER the desk. Now BESIDE it.\" Then go back to the card and read its word again."
      }
     },
     {
@@ -4541,9 +4543,9 @@
      "minutes": 15,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Trace the Letter I i",
+     "title": "Trace the Letter O o",
      "instruction": "Trace each letter, then write one on your own at the end of the line. Start at the orange dot and follow the arrows.",
-     "core": "letter-tracing-k238-10-i",
+     "core": "letter-tracing-k238-16-o",
      "hard": "letter-tracing-hard-k238-55-b",
      "easy": "letter-tracing-easy-k238-29-b",
      "script": {
@@ -4601,13 +4603,13 @@
      "minutes": 10,
      "point": "K:healthy-food",
      "type": "K-203",
-     "title": "Healthy and Not Healthy Foods",
+     "title": "Everyday Foods and Sometimes Foods",
      "instruction": "Draw a line from each picture to the group it belongs to.",
      "core": "science-sort-k203",
      "hard": "science-sort-hard-k203-7",
      "easy": "science-sort-easy-k203-2",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Healthy and Not Healthy. Draw a line from each picture to the box where it belongs.\"",
+      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Everyday Foods and Sometimes Foods. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this good for our body every day, or is it a treat for once in a while?\" Draw the line from the dot under the picture to its box. A treat is fine once in a while; the page only asks which foods to eat every day.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
@@ -5322,9 +5324,9 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Trace the Number 0",
+     "title": "Trace the Number 3",
      "instruction": "Trace the number. Start at the orange dot and follow the arrows. Then write it yourself in the empty space.",
-     "core": "number-tracing-k237-2-0",
+     "core": "number-tracing-k237-5-3",
      "hard": "number-tracing-hard-k237-47-1",
      "easy": "number-tracing-easy-k237-25-1",
      "script": {
@@ -5340,7 +5342,7 @@
      "type": "K-712",
      "title": "Our Class Rules",
      "instruction": "Look at the two pictures in each row. Circle the picture that follows a class rule. Cross out the one that does not.",
-     "core": "feelings-k712-2",
+     "core": "feelings-k712-3",
      "hard": "feelings-hard-k712-12",
      "easy": "feelings-easy-k712-7",
      "script": {
@@ -5681,15 +5683,15 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:scene-search",
-     "type": "K-059",
-     "title": "Find and Circle",
-     "instruction": "Find every picture like the one in the box. Circle them all.",
-     "core": "counting-pictures-shapes-k059",
+     "point": "K:count-how-many",
+     "type": "K-002",
+     "title": "Count and Circle",
+     "instruction": "Count the pictures in each box. Circle the right number.",
+     "core": "counting-pictures-fruits-k002",
      "script": {
-      "say": "\"Look at the picture in the box at the top. Find every picture on the page that is just like it, and circle them all.\"",
-      "first": "Point to the picture in the box and name it together. Find one like it on the page together and circle it. Tell the children to look across the page row by row, like reading, so they do not miss any.",
-      "stuck": "Have the child cover the page with a sheet of paper and slide it down slowly, looking at one row at a time."
+      "say": "\"Count the pictures in each box. Touch each one as you count. Then circle the number that tells how many.\"",
+      "first": "Count the first box aloud together, touching each picture on your page as the class counts. Ask, \"So how many are there?\" Circle that number among the numbers in the box.",
+      "stuck": "Have the child cross out each shape while counting it, so that none is counted twice. If the child does not know how to write the number, point to it on the board."
      }
     },
     {
@@ -5880,10 +5882,10 @@
      "type": "K-225",
      "title": "Match Word to Picture",
      "instruction": "Draw a line from each word to the picture it names.",
-     "core": "picture-vocabulary-k225-2",
+     "core": "picture-vocabulary-k225-5",
      "script": {
       "say": "\"Read each word. Then draw a line from the word to its picture.\"",
-      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: bus, can (a soup can), key, ox (the animal with horns), fox, bun (the bread). Do the first word together and draw the line.",
+      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: ham, fox, bus, ox (the animal with horns), bun (the bread), egg. Do the first word together and draw the line.",
       "stuck": "Have the child say the sound of each letter and then say the sounds faster. If that does not work, ask for the first sound only and look for the pictures that begin with it. Read the word for the child if they are still stuck."
      }
     },
@@ -5970,7 +5972,7 @@
      "type": "K-713",
      "title": "Taking Turns and Sharing",
      "instruction": "Look at each picture. Circle the friends who take turns, share or help. Cross out the pictures that are not kind.",
-     "core": "feelings-k713-2",
+     "core": "feelings-k713-3",
      "hard": "feelings-hard-k713-12",
      "easy": "feelings-easy-k713-7",
      "script": {
@@ -6105,7 +6107,7 @@
      "type": "K-368",
      "title": "2D Shapes",
      "instruction": "Look at each shape, even the turned and skinny ones, and circle its name.",
-     "core": "2d-shapes-k368-2",
+     "core": "2d-shapes-k368-4",
      "hard": "2d-shapes-hard-k368-13",
      "easy": "2d-shapes-easy-k368-8",
      "script": {
@@ -6121,7 +6123,7 @@
      "type": "K-445",
      "title": "Same Number?",
      "instruction": "Count each group and write how many. Do both groups have the same number? Circle ✓ for yes or ✗ for no.",
-     "core": "counting-pictures-camping-k445-2",
+     "core": "counting-pictures-objects-bw-k445-5",
      "hard": "counting-pictures-hard-apparel-bw-k445-2",
      "easy": "counting-pictures-easy-objects-bw-k445-2",
      "script": {
@@ -6227,7 +6229,7 @@
      "hard": "picture-tracing-hard-k421-12",
      "easy": "picture-tracing-easy-k421-2",
      "script": {
-      "say": "\"Start at each dot and trace round and round, like the letter o.\"",
+      "say": "\"Start at each dot and trace around and around, like the letter o.\"",
       "first": "Draw a big circle on the board, starting at the top and going to the left, like the letter o. Have the children draw circles in the air. Then they trace each round picture on the page from its dot.",
       "stuck": "Check the grip: the pencil is pinched between the thumb and the pointer finger and rests on the middle finger. If a child starts at the wrong end, put your finger on the orange dot and say, \"Start here.\" A wobbly line is fine; do not have the child erase."
      }
@@ -6314,9 +6316,9 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Help the Pig Reach the Mud Puddle",
-     "instruction": "Help the pig get to the mud puddle. Draw a line along the way.",
-     "core": "maze-puzzles-k405-13",
+     "title": "Help the Mouse Reach the Pumpkin",
+     "instruction": "Help the mouse get to the pumpkin. Draw a line along the way.",
+     "core": "maze-puzzles-k405-15",
      "hard": "maze-puzzles-hard-k405-25",
      "easy": "maze-puzzles-easy-k405-3",
      "script": {
@@ -6436,10 +6438,10 @@
      "type": "K-233",
      "title": "Count the Syllables",
      "instruction": "Write how many syllables you hear in each word.",
-     "core": "phonological-awareness-k233-2",
+     "core": "phonological-awareness-k233-5",
      "script": {
       "say": "\"Words have beats, like music. The beats are called syllables. Say the name of each picture, clap the beats, and write how many claps you made.\"",
-      "first": "Clap a few children's names together: \"Ma-ri-a, three claps.\" Name all the pictures together: fan, flamingo, banana, parrot, key, rabbit, skeleton, shovel. Clap the first picture's word together and write the number on the board. For your own reference: fan 1, flamingo 3, banana 3, parrot 2, key 1, rabbit 2, skeleton 3, shovel 2.",
+      "first": "Clap a few children's names together: \"Ma-ri-a, three claps.\" Name all the pictures together: eye, grater, pyramid, mitten, lollipop, zebra, ant, log. Clap the first picture's word together and write the number on the board. For your own reference: eye 1, grater 2, pyramid 3, mitten 2, lollipop 3, zebra 2, ant 1, log 1.",
       "stuck": "Have the child put a hand under the chin and say the word at normal speed: the chin drops once for each syllable. If the child claps every sound, say the word together the way you would say it when talking."
      }
     },
@@ -6496,7 +6498,7 @@
      "type": "K-057",
      "title": "Match the Shadow",
      "instruction": "Draw a line from each picture to its shadow.",
-     "core": "visual-matching-vehicles-k057",
+     "core": "visual-matching-summer-k057-3",
      "hard": "visual-matching-hard-furniture-k057-2",
      "easy": "visual-matching-easy-winter-k057-2",
      "script": {
@@ -6764,7 +6766,7 @@
      "type": "K-019",
      "title": "Missing Numbers to 10",
      "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-vehicles-k019",
+     "core": "number-charts-forest-creatures-k019-5",
      "hard": "number-charts-hard-zoo-animals-bw-k019-2",
      "easy": "number-charts-easy-food-bw-k019-2",
      "script": {
@@ -6870,13 +6872,13 @@
      "minutes": 10,
      "point": "K:healthy-food",
      "type": "K-203",
-     "title": "Healthy and Not Healthy Foods",
+     "title": "Everyday Foods and Sometimes Foods",
      "instruction": "Draw a line from each picture to the group it belongs to.",
-     "core": "science-sort-k203-2",
+     "core": "science-sort-k203-3",
      "hard": "science-sort-hard-k203-8",
      "easy": "science-sort-easy-k203-3",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Healthy and Not Healthy. Draw a line from each picture to the box where it belongs.\"",
+      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Everyday Foods and Sometimes Foods. Draw a line from each picture to the box where it belongs.\"",
       "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this good for our body every day, or is it a treat for once in a while?\" Draw the line from the dot under the picture to its box. A treat is fine once in a while; the page only asks which foods to eat every day.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
@@ -6974,15 +6976,15 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "K:cvc-build",
-     "type": "K-231",
-     "title": "Build the Word",
-     "instruction": "Use the letters to build the word for each picture.",
-     "core": "word-building-k231-2",
+     "point": "K:sound-position",
+     "type": "K-227",
+     "title": "Middle Sounds",
+     "instruction": "Write the vowel you hear in the middle of each word.",
+     "core": "phonological-awareness-k227-4",
      "script": {
-      "say": "\"Next to each picture are the letters of its word, but they are mixed up. Say the word, listen to its sounds, and write the letters in the right order.\"",
-      "first": "Name all the pictures together: fig, lid, bee, bus, cup, jam. Do the first word on the board: say the word slowly and ask, \"What is the first sound? The next sound? The last sound?\" Write a letter for each sound and read the word together. \"Bee\" has two e's that make one sound.",
-      "stuck": "Have the child say the word slowly and hold up one finger for each sound. Ask which of the letters makes the first sound, and cross each letter out when it is used. Then have the child read the word they wrote."
+      "say": "\"Say the name of each picture and listen for the sound in the MIDDLE. Write the vowel you hear: a, e, i, o, or u.\"",
+      "first": "Write a, e, i, o, u on the board. Name the pictures together: cap, lock, fox, bus, bat, pen, pig, cup. Do the first one together: say \"c-a-p\" slowly and stretch the middle: \"caaap.\" Ask, \"Which vowel?\" Write a. For your own reference: cap a, lock o, fox o, bus u, bat a, pen e, pig i, cup u.",
+      "stuck": "Say the word slowly and hold the middle sound. Then say each vowel sound on the board and ask which one matches."
      }
     },
     {
@@ -7004,15 +7006,17 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018",
-     "title": "How Many? Quick!",
-     "instruction": "Look quickly and circle how many you see.",
-     "core": "counting-frames-fruits-k018",
+     "point": "K:shape-naming",
+     "type": "K-368",
+     "title": "2D Shapes",
+     "instruction": "Look at each shape, even the turned and skinny ones, and circle its name.",
+     "core": "2d-shapes-k368-5",
+     "hard": "2d-shapes-hard-k368-15",
+     "easy": "2d-shapes-easy-k368-10",
      "script": {
-      "say": "\"Look at each group very quickly, without counting one by one. How many do you see? Circle the number.\"",
-      "first": "Hold up three fingers for a second and hide them: \"How many?\" Do the same with five. Then look at the first group on the page together for a moment and circle the number. Tell the children that it is fine to check by counting after they have guessed.",
-      "stuck": "Have the child look for small groups inside the big one: \"I see two and two. That makes four.\" Then count to check."
+      "say": "\"Look at each shape. It may be turned or skinny, but it is still the same shape. Circle its name.\"",
+      "first": "Draw a circle, a triangle, a square, and a rectangle on the board and name them. Do the first shape together: count its sides and read the three names next to it. Circle the right one.",
+      "stuck": "Have the child count the sides with a finger: 3 sides is a triangle; 4 sides of the same length is a square; 4 sides, two long and two short, is a rectangle; round with no sides is a circle."
      }
     },
     {
@@ -7157,12 +7161,12 @@
      "type": "K-352",
      "title": "Rhyme or Not?",
      "instruction": "Say both pictures out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.",
-     "core": "rhyming-words-k352-2-at",
+     "core": "rhyming-words-k352-6-at",
      "hard": "rhyming-words-hard-k352-14-at",
      "easy": "rhyming-words-easy-k352-11-at",
      "script": {
       "say": "\"In each box there are two pictures. Say both names out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.\"",
-      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: log and train, sweater and jar, hat and bat, balloon and spoon, clock and chair, ear and rose, ring and swing, heart and cart. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: hat and bat, balloon and spoon, ring and swing, heart and cart; the other four do not.",
+      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: swing and ring, coat and goat, moon and snail, map and drum, flag and bag, pie and stamp, brain and stool, hat and cat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: swing and ring, coat and goat, flag and bag, hat and cat; the other four do not.",
       "stuck": "Say the two words one after the other and stretch their endings. If the endings sound the same, they rhyme."
      }
     },
@@ -7191,7 +7195,7 @@
      "instruction": "Look at the two numbers in each box. Color the greater number.",
      "core": "comparing-numbers-k606-2",
      "hard": "comparing-numbers-hard-k606-12",
-     "easy": "comparing-numbers-easy-k606-7",
+     "easy": "comparing-numbers-easy-k606-9",
      "script": {
       "say": "\"Each box has two numbers. Which number is greater, which one means more? Color the greater number.\"",
       "first": "Write the numbers 1 to 20 on the board. Do the first box together: find both numbers on the board and ask, \"Which one comes later when we count?\" That one is greater. Color it.",
@@ -7325,7 +7329,7 @@
      "type": "K-379",
      "title": "Story Sequencing: Number the Pictures",
      "instruction": "Look at what changes in each story, then write the numbers in the boxes to put the pictures in order.",
-     "core": "story-sequencing-k379-2",
+     "core": "story-sequencing-k379-5",
      "hard": "story-sequencing-hard-k379-13",
      "easy": "story-sequencing-easy-k379-8",
      "script": {
@@ -7338,14 +7342,15 @@
      "key": "phonics",
      "minutes": 10,
      "point": "K:beginning-sounds",
-     "type": "K-228",
-     "title": "Sort by Beginning Sound",
-     "instruction": "Draw a line from each picture to the letter it begins with.",
-     "core": "beginning-sounds-k228-2",
+     "type": "K-328",
+     "title": "G or J? Hear the Difference",
+     "instruction": "Say each picture. Circle the letter it begins with: g or j.",
+     "core": "letter-of-the-week-k328-10-g",
+     "easy": "letter-of-the-week-easy-k328-22-s",
      "script": {
-      "say": "\"At the bottom are three boxes, each with a letter. Say the name of each picture and listen for its first sound. Draw a line from the picture to the letter it begins with.\"",
-      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: seal, bus, spoon, cup, sock, car, bun (the bread), cow, bat. Do the first one together: \"seal. What is the first sound?\" Draw a line to S. For your own reference: B: bus, bun, bat; C: cup, car, cow; S: seal, spoon, sock.",
-      "stuck": "Say the word and stretch the first sound. Then say the sound of each letter on the boxes and ask which one matches."
+      "say": "\"Say the name of each picture. Does it begin with g, like go, or with j, like jump? Circle g or j.\"",
+      "first": "Write g and j on the board and say their sounds, as in go and jump. Name the pictures together: jellyfish, jar, globe, glue, guitar, jumpsuit. Do the first one together: \"jellyfish. Does it start like go or like jump?\" Circle j. For your own reference: g: globe, glue, guitar; j: jellyfish, jar, jumpsuit.",
+      "stuck": "Say go, jump, and the picture word one after the other. Which of the first two starts the same way? Then point to that letter on the board."
      }
     },
     {
@@ -7558,15 +7563,17 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:count-out-n",
-     "type": "K-011",
-     "title": "Count and Color",
-     "instruction": "Color exactly as many pictures as the number shows.",
-     "core": "counting-pictures-fruits-k011",
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "title": "Dot-to-Dot 11 to 20",
+     "instruction": "Start at the orange dot. Connect the dots from 11 to 20 to finish the picture.",
+     "core": "dot-to-dot-k295-2",
+     "hard": "dot-to-dot-hard-k295-12",
+     "easy": "dot-to-dot-easy-k295-7",
      "script": {
-      "say": "\"Look at the number at the start of each row. Color that many pictures in the row, no more and no fewer. Leave the other pictures white.\"",
-      "first": "Read the first number together. Touch the pictures of that row one by one as the class counts aloud, and color one picture for each number said. Stop at the number. Count the colored pictures once more to check.",
-      "stuck": "Have the child put a finger on the first picture and say \"one\" while coloring it, then \"two\" on the next. Stop when the count reaches the number in the circle. If the child has colored too many, count the colored ones together and start a fresh row more slowly."
+      "say": "\"This is a dot-to-dot. Start at the orange dot, at number 11. Draw a line to 12, then to 13, and keep counting until you get to 20.\"",
+      "first": "Count from 11 to 20 aloud together. Find the orange dot, number 11, together and put a finger on it. Ask, \"What comes after 11?\" Find 12 and draw the first line together.",
+      "stuck": "Have the child say the number they are on and count one more; that is the number to look for. Point to the part of the page where the next dot is. If a line went to the wrong dot, leave it and go on from the right one."
      }
     },
     {
@@ -7744,7 +7751,7 @@
      "type": "K-021",
      "title": "Before and After",
      "instruction": "Write the number that comes before and the one that comes after.",
-     "core": "number-charts-k021-2",
+     "core": "number-charts-k021-4",
      "hard": "number-charts-hard-k021-11",
      "easy": "number-charts-easy-k021-8",
      "script": {
@@ -7866,7 +7873,7 @@
      "type": "K-289",
      "title": "Trace Your First Words",
      "instruction": "Trace the dashed word, then write it on the empty line.",
-     "core": "word-tracing-accessories-k289-103",
+     "core": "word-tracing-breakfast-k289-122",
      "hard": "word-tracing-hard-clothing-k289-222",
      "easy": "word-tracing-easy-dessert-b-w-k289-34",
      "script": {
@@ -7908,15 +7915,17 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:combine-groups",
-     "type": "K-028",
-     "title": "How Many Altogether?",
-     "instruction": "Count both groups together. Write how many in all.",
-     "core": "counting-pictures-shapes-k028",
+     "point": "K:one-more-one-less",
+     "type": "K-443",
+     "title": "One More, One Less",
+     "instruction": "Count the pictures. Draw one more in the empty box. Write how many there are now.",
+     "core": "counting-pictures-vegetables-k443-4",
+     "hard": "counting-pictures-hard-insects-and-bugs-k443-3",
+     "easy": "counting-pictures-easy-apparel-bw-k443-2",
      "script": {
-      "say": "\"In each box there are two groups. Count all the things in both groups together, and write how many there are in all.\"",
-      "first": "Do the first box together: count the first group aloud and keep counting through the second group without starting over. Ask, \"How many in all?\" Write the number on the board.",
-      "stuck": "Have the child touch each picture while counting and keep going from the first group into the second. If the child starts again at one for the second group, count with them once."
+      "say": "\"In each row, count the pictures. Then read the label. For one more, draw one more picture in the empty box. Write how many there are now.\"",
+      "first": "Read the first label aloud: \"1 more.\" Count the pictures together, then draw one more in the empty box (a circle is fine). Count again and write the new number after the arrow. Tell the children that one more is always the next number when we count.",
+      "stuck": "Have the child count the pictures and then say the next number: \"Four… then five.\" That is how many there are with one more."
      }
     },
     {
@@ -8139,12 +8148,12 @@
      "type": "K-204",
      "title": "Pets and Wild Animals",
      "instruction": "Draw a line from each animal to the group it belongs to.",
-     "core": "science-sort-k204-2",
+     "core": "science-sort-k204-3",
      "hard": "science-sort-hard-k204-8",
      "easy": "science-sort-easy-k204-3",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes for two kinds of animals. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. Goldfish and hamsters are pets.",
+      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. Hamsters and cats are pets.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
     }
@@ -8596,7 +8605,7 @@
      "type": "K-660",
      "title": "Fix the First Letter",
      "instruction": "Circle the sentence that starts with a capital letter. Then write that capital letter in the box.",
-     "core": "capitals-punctuation-k660-2",
+     "core": "capitals-punctuation-k660-3",
      "hard": "capitals-punctuation-hard-k660-12",
      "easy": "capitals-punctuation-easy-k660-7",
      "script": {
@@ -8658,7 +8667,7 @@
      "type": "K-372",
      "title": "Draw 2D Shapes on Dot Paper",
      "instruction": "Read the shape name and connect the dots to draw it. Start at the thick line if there is one.",
-     "core": "2d-shapes-k372-2",
+     "core": "2d-shapes-k372-3",
      "hard": "2d-shapes-hard-k372-13",
      "easy": "2d-shapes-easy-k372-8",
      "script": {
@@ -8959,13 +8968,13 @@
      "type": "K-354",
      "title": "Parts of the Body",
      "instruction": "Copy each word from the bank onto the line that points to that part of the body.",
-     "core": "human-body-k354-2",
+     "core": "human-body-k354-3",
      "hard": "human-body-hard-k354-13",
      "easy": "human-body-easy-k354-8",
      "script": {
       "say": "\"Look at the picture. Each line points to a part of the body. The words are in the box at the top. Copy the right word onto each line.\"",
       "first": "Read the words in the box aloud and have the children touch that part of their own body for each one. Do the first line together: follow it with your finger to the part it points to, say its name, find the word in the box, and copy it onto the line letter by letter.",
-      "stuck": "Have the child touch the part on their own body and say its name. Then find the word in the box together; the first letter helps: \"Hand starts with h. Where is the word that starts with h?\""
+      "stuck": "Have the child touch the part on their own body and say its name. Then find the word in the box together; the first letter helps: \"Neck starts with n. Where is the word that starts with n?\""
      }
     },
     {
@@ -9022,7 +9031,7 @@
      "type": "K-444",
      "title": "Count On from the Box",
      "instruction": "The number on the box tells how many are hidden inside. Start at that number and count on. Write how many there are in all.",
-     "core": "counting-pictures-flowers-k444-2",
+     "core": "counting-pictures-sports-bw-2-k444-3",
      "hard": "counting-pictures-hard-food-bw-k444-2",
      "easy": "counting-pictures-easy-vegetables-bw-2-k444-2",
      "script": {
@@ -9128,7 +9137,7 @@
      "type": "K-632",
      "title": "Count On from Any Number",
      "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-birds-bw-2-k632-3",
+     "core": "number-charts-around-the-house-k632-4",
      "hard": "number-charts-hard-vehicles-bw-2-k632-2",
      "easy": "number-charts-easy-food-bw-k632-2",
      "script": {
@@ -9373,7 +9382,7 @@
      "type": "K-640",
      "title": "Count and Write: 11 to 20",
      "instruction": "Count all the pictures. Write how many there are in all.",
-     "core": "counting-pictures-birds-bw-2-k640-3",
+     "core": "counting-pictures-around-the-house-k640-4",
      "hard": "counting-pictures-hard-vehicles-bw-2-k640-2",
      "easy": "counting-pictures-easy-food-bw-k640-2",
      "script": {
@@ -9511,7 +9520,7 @@
      "type": "K-302",
      "title": "One and Many: First Words",
      "instruction": "One or many? Trace the word that names more than one.",
-     "core": "singular-plural-food-bw-3-k302-2",
+     "core": "singular-plural-accessories-k302-3",
      "hard": "singular-plural-hard-tools-bw-k302-2",
      "easy": "singular-plural-easy-apparel-bw-k302-2",
      "script": {
@@ -9587,7 +9596,7 @@
      "type": "K-202",
      "title": "Fruits and Vegetables",
      "instruction": "Draw a line from each food to the group it belongs to.",
-     "core": "science-sort-k202-2",
+     "core": "science-sort-k202-3",
      "hard": "science-sort-hard-k202-8",
      "easy": "science-sort-easy-k202-3",
      "script": {
@@ -9689,13 +9698,13 @@
      "type": "G1-309",
      "title": "Rhyming Words: Rhyme and Write",
      "instruction": "Say the first picture. Circle the picture that rhymes with it, then write its word on the line.",
-     "core": "rhyming-words-g1309-2-at",
+     "core": "rhyming-words-g1309-4-at",
      "hard": "rhyming-words-hard-g1309-14-at",
      "easy": "rhyming-words-easy-g1309-11-og",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. On this page you find the picture that rhymes, then you write its word.\"",
       "first": "Name the pictures of each row together, so that everyone uses the same words (they are below). Do the first row together: say the first picture with each of the others and ask which one rhymes. Circle it and write its word on the line. Spelling it the way it sounds is fine.",
-      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are shirt (drum, flag, skirt), frog (pool, dog, guitar), bat (clock, snail, cat), swing (ring, truck, vest), nose (rose, glass, moose), brain (balloon, bear, train); the rhymes are skirt, dog, cat, ring, rose, train."
+      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rhymes are stamp and lamp, fan and can, pie and tie, cat and bat, bed and sled, grass and glass."
      }
     },
     {
@@ -9751,11 +9760,11 @@
      "minutes": 15,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Help the Rabbit Find the Cabbage",
-     "instruction": "Look at the whole maze first. Then draw the rabbit's way to the cabbage.",
-     "core": "maze-puzzles-g1420-6",
+     "title": "Help the Badger Find the Chestnut Tree",
+     "instruction": "Look at the whole maze first. Then draw the badger's way to the chestnut tree.",
+     "core": "maze-puzzles-easy-g1420-3",
+     "level": "easy",
      "hard": "maze-puzzles-hard-g1420-11",
-     "easy": "maze-puzzles-easy-g1420-3",
      "script": {
       "say": "\"Time for a maze. Before you pick up your pencil, look at the whole picture and find the start and the end.\"",
       "first": "Hold up the page and show the start and the end. Tell the children to trace the way with a finger first and to draw only when the finger has found a way.",
@@ -9874,10 +9883,10 @@
      "type": "G1-312",
      "title": "Sound Strip: How Many Sounds?",
      "instruction": "Say the word slowly. Write one sound in each box, starting from the left. Leave the boxes you do not need empty.",
-     "core": "sound-boxes-things-that-fly-g1312-2",
+     "core": "sound-boxes-farm-animals-g1312-6",
      "script": {
       "say": "\"Say the word for each picture slowly, like a turtle. Write one sound in each box, starting on the left. If the word has fewer sounds than boxes, leave the last boxes empty.\"",
-      "first": "Name the pictures together: swan, jet, rocket, duck, seagull, balloon. Do \"jet\" on the board: say j-e-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty. Some sounds take two letters, like ck in duck.",
+      "first": "Name the pictures together: turkey, rooster, goat, pig, horse, chicken. Do \"pig\" on the board: say p-i-g, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty. Some sounds take two letters, like oa in goat and ch in chicken.",
       "stuck": "Have the child say the word slowly and push a finger forward for each sound. Two letters that make one sound, such as sh, go in one box together. A child who fills every box, whether the word needs them all or not, is spelling letter by letter and not listening for sounds; say the word together again and tap one box for each sound."
      }
     },
@@ -9917,7 +9926,7 @@
      "type": "G1-116",
      "title": "Count On!",
      "instruction": "Start at the dot. Hop forward and write where you land.",
-     "core": "number-lines-g1116-2",
+     "core": "number-lines-g1116-4",
      "hard": "number-lines-hard-g1116-13",
      "easy": "number-lines-easy-g1116-8",
      "script": {
@@ -10066,12 +10075,12 @@
      "type": "G1-258",
      "title": "Write the Word: The First Letter Is Given",
      "instruction": "Say the name of each picture. Find the word in the word bank and finish it after the first letter.",
-     "core": "write-the-word-food-bw-g1258-2",
+     "core": "write-the-word-household-bw-g1258-4",
      "hard": "write-the-word-hard-sea-life-bw-2-g1258-2",
      "easy": "write-the-word-easy-apparel-bw-g1258-2",
      "script": {
       "say": "\"Say the name of each picture. Find its word in the word bank. The first letter is already there; you write the rest of the word.\"",
-      "first": "Read the words in the bank aloud together: bread, cheese, donut, fish, pizza, taco. Name the pictures together. Do the first one together on the board: find its word in the bank and finish it after the first letter.",
+      "first": "Read the words in the bank aloud together: bucket, cup, lamp, plant, sink, sofa. Name the pictures together. Do the first one together on the board: find its word in the bank and finish it after the first letter.",
       "stuck": "Have the child say the picture word and listen for its first sound, then look in the word bank for a word that starts with the letter that is already written. Read the words in the word bank for a child who cannot read them."
      }
     },
@@ -10203,7 +10212,7 @@
      "type": "G1-214",
      "title": "Mental Math to 10",
      "instruction": "Solve each problem in your head. Write the missing number in the box.",
-     "core": "mental-math-g1214-2",
+     "core": "mental-math-g1214-4",
      "hard": "mental-math-hard-g1214-13",
      "easy": "mental-math-easy-g1214-8",
      "script": {
@@ -11179,7 +11188,7 @@
      "type": "G1-443",
      "title": "True or False?",
      "instruction": "Is each equation true? Circle the check mark if it is true and the X if it is false.",
-     "core": "mental-math-g1443-2",
+     "core": "mental-math-g1443-4",
      "hard": "mental-math-hard-g1443-12",
      "easy": "mental-math-easy-g1443-7",
      "script": {
@@ -11684,7 +11693,7 @@
      "type": "G1-579",
      "title": "Find the Answer in the Story",
      "instruction": "Read the story. Then finish the answer to each question.",
-     "core": "reading-comprehension-g1579-2",
+     "core": "reading-comprehension-g1579-4",
      "hard": "reading-comprehension-hard-g1579-12",
      "easy": "reading-comprehension-easy-g1579-7",
      "script": {
@@ -11865,7 +11874,7 @@
      "type": "G1-581",
      "title": "Retell the Story and Tell Its Lesson",
      "instruction": "Read the story. Write what happens at the beginning, in the middle, and at the end. Use the word bank. Then circle the lesson.",
-     "core": "reading-comprehension-g1581-2",
+     "core": "reading-comprehension-g1581-3",
      "hard": "reading-comprehension-hard-g1581-12",
      "easy": "reading-comprehension-easy-g1581-7",
      "script": {
@@ -12034,7 +12043,7 @@
      "type": "G1-218",
      "title": "Missing Number Problems to 10",
      "instruction": "Work out the missing number in your head. Write it in the box.",
-     "core": "mental-math-g1218-2",
+     "core": "mental-math-g1218-3",
      "hard": "mental-math-hard-g1218-13",
      "easy": "mental-math-easy-g1218-8",
      "script": {
@@ -12082,7 +12091,7 @@
      "type": "G1-282",
      "title": "Unscramble the Sentence: With Clues",
      "instruction": "Put the words in order and write the sentence on the line. The capital letter and the end mark show where it begins and ends.",
-     "core": "sentence-building-food-bw-g1282-2",
+     "core": "sentence-building-accessories-g1282-3",
      "hard": "sentence-building-hard-tools-bw-g1282-2",
      "easy": "sentence-building-easy-apparel-bw-g1282-2",
      "script": {
@@ -12144,7 +12153,7 @@
      "type": "G1-385",
      "title": "Family Generations: Oldest to Youngest",
      "instruction": "In each row, write 1, 2 and 3 in the boxes to put the family words in order from the oldest generation to the youngest.",
-     "core": "family-g1385-2",
+     "core": "family-g1385-4",
      "hard": "family-hard-g1385-13",
      "easy": "family-easy-g1385-8",
      "script": {
@@ -12803,7 +12812,7 @@
      "type": "G1-293",
      "title": "Nouns and Verbs: Two Bins",
      "instruction": "Read each word. Is it a noun or a verb? Write it in the right bin.",
-     "core": "word-classes-reptiles-and-amphibians-g1293-2",
+     "core": "word-classes-winter-g1293-4",
      "hard": "word-classes-hard-birds-g1293-4",
      "easy": "word-classes-easy-flowers-g1293-2",
      "script": {
@@ -12970,7 +12979,7 @@
      "type": "G1-580",
      "title": "Characters, Setting, and Events",
      "instruction": "Read the story. Write who is in it, where it takes place, and what happens.",
-     "core": "reading-comprehension-g1580-2",
+     "core": "reading-comprehension-g1580-3",
      "hard": "reading-comprehension-hard-g1580-12",
      "easy": "reading-comprehension-easy-g1580-7",
      "script": {
@@ -13354,12 +13363,12 @@
      "type": "G1-495",
      "title": "Long or Short Vowel?",
      "instruction": "Say each word. Is the colored vowel sound long or short? Circle the line if it is long. Circle the curve if it is short.",
-     "core": "phonological-awareness-g1495-2",
+     "core": "phonological-awareness-g1495-4",
      "easy": "phonological-awareness-easy-g1495-7",
      "script": {
       "say": "\"Say each word. Listen to the colored vowel. Does it say its name, like the a in rake? That is a long vowel: circle the line. Does it make its short sound, like the a in bag? Circle the curve.\"",
       "first": "Write rake and bag on the board and say both: \"rake, a says its name: long. bag, a says /a/: short.\" Read the words on the page aloud together. Do the first one together and circle the line or the curve.",
-      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: tape, stove, globe, beet; short: shrimp, nest, leg, sled."
+      "stuck": "Say the word slowly and hold the vowel. Then say the letter's name: if the word says the name, it is long. For your own reference: long: whale, boat, cake, train; short: nest, cat, duck, fish."
      }
     },
     {
@@ -13519,7 +13528,7 @@
      "type": "G1-350",
      "title": "Fill-in-the-Blank Sentences",
      "instruction": "Look at the picture. Find the word that fits the sentence in the word bank and write it in the box.",
-     "core": "cloze-g1350-2",
+     "core": "cloze-g1350-3",
      "hard": "cloze-hard-g1350-9",
      "easy": "cloze-easy-g1350-7",
      "script": {
@@ -13615,7 +13624,7 @@
      "type": "G1-658",
      "title": "School and Play Long Ago and Today",
      "instruction": "Circle long ago or today for each picture and for each thing a child said.",
-     "core": "family-g1658-2",
+     "core": "family-g1658-3",
      "hard": "family-hard-g1658-12",
      "easy": "family-easy-g1658-7",
      "script": {
@@ -14105,7 +14114,7 @@
      "type": "G1-594",
      "title": "Joining Words: and, but, so, because",
      "instruction": "A joining word puts two sentences together. Circle the one that fits best in each sentence. Then join two sentences and write them as one.",
-     "core": "sentence-building-g1594-2",
+     "core": "sentence-building-g1594-3",
      "hard": "sentence-building-hard-g1594-12",
      "easy": "sentence-building-easy-g1594-7",
      "script": {
@@ -14242,7 +14251,7 @@
      "type": "G1-262",
      "title": "ABC Order: Number the Words",
      "instruction": "Number the four cards to put the words in ABC order.",
-     "core": "alphabetical-order-food-bw-g1262-2",
+     "core": "alphabetical-order-beach-g1262-5",
      "hard": "alphabetical-order-hard-sea-life-bw-2-g1262-2",
      "easy": "alphabetical-order-easy-animals-bw-5-g1262-2",
      "script": {
@@ -14258,7 +14267,7 @@
      "type": "G1-575",
      "title": "Read the Facts",
      "instruction": "Read the text. Write the answer to each question. Finish the sentence.",
-     "core": "reading-comprehension-g1575-2",
+     "core": "reading-comprehension-g1575-3",
      "hard": "reading-comprehension-hard-g1575-12",
      "easy": "reading-comprehension-easy-g1575-7",
      "script": {
@@ -14274,7 +14283,7 @@
      "type": "G1-396",
      "title": "Shades of Meaning: From a Little to a Lot",
      "instruction": "Read the three words in each row and write 1, 2 and 3 in the boxes, from the weakest word to the strongest.",
-     "core": "synonyms-g1396-2",
+     "core": "synonyms-g1396-3",
      "hard": "synonyms-hard-g1396-13",
      "easy": "synonyms-easy-g1396-8",
      "script": {
@@ -14290,7 +14299,7 @@
      "type": "G1-352",
      "title": "Personal Pronouns",
      "instruction": "Look at the person and read the name. Circle the word we use instead of the name.",
-     "core": "pronouns-g1352-2",
+     "core": "pronouns-g1352-3",
      "hard": "pronouns-hard-g1352-13",
      "easy": "pronouns-easy-g1352-8",
      "script": {
@@ -14322,7 +14331,7 @@
      "type": "G1-240",
      "title": "Word Problems Within 10",
      "instruction": "Read each story. Use the pictures to help you. Write the answer in the box.",
-     "core": "word-problems-toys-bw-g1240-2",
+     "core": "word-problems-desserts-and-sweets-g1240-3",
      "hard": "word-problems-hard-kitchen-tools-g1240-3",
      "easy": "word-problems-easy-food-bw-2-g1240-2",
      "script": {
@@ -14443,7 +14452,7 @@
      "type": "G1-576",
      "title": "Main Topic and Key Details",
      "instruction": "Read the text. Write the main topic. Then write two key details from the text.",
-     "core": "reading-comprehension-g1576-2",
+     "core": "reading-comprehension-g1576-3",
      "hard": "reading-comprehension-hard-g1576-12",
      "easy": "reading-comprehension-easy-g1576-7",
      "script": {
@@ -14475,7 +14484,7 @@
      "type": "G1-595",
      "title": "Yesterday, Today, and Tomorrow",
      "instruction": "A verb tells when: yesterday I walked, today I walk, tomorrow I will walk. Write the missing verbs. Then circle the verb that fits.",
-     "core": "verb-forms-g1595-2",
+     "core": "verb-forms-g1595-3",
      "hard": "verb-forms-hard-g1595-12",
      "easy": "verb-forms-easy-g1595-7",
      "script": {
@@ -14612,7 +14621,7 @@
      "type": "G1-131",
      "title": "1 More, 1 Less",
      "instruction": "Write the number that is 1 less and the number that is 1 more.",
-     "core": "number-charts-g1131-2",
+     "core": "number-charts-g1131-3",
      "hard": "number-charts-hard-g1131-11",
      "easy": "number-charts-easy-g1131-8",
      "script": {
@@ -14845,7 +14854,7 @@
      "type": "G1-593",
      "title": "Capital Letter or Small Letter?",
      "instruction": "Names and the days of the week start with a capital letter. Other words do not, unless they start the sentence.",
-     "core": "capitals-punctuation-g1593-2",
+     "core": "capitals-punctuation-g1593-3",
      "hard": "capitals-punctuation-hard-g1593-12",
      "easy": "capitals-punctuation-easy-g1593-7",
      "script": {
@@ -15013,7 +15022,7 @@
      "type": "G1-307",
      "title": "Opposites: Write the Opposite Word",
      "instruction": "Read the word on each card. Find its opposite in the word bank and write it on the line.",
-     "core": "opposites-g1307-2",
+     "core": "opposites-g1307-3",
      "hard": "opposites-hard-g1307-13",
      "easy": "opposites-easy-g1307-8",
      "script": {
@@ -15029,7 +15038,7 @@
      "type": "G1-616",
      "title": "Plan a True Story",
      "instruction": "Time words like first, next, and last tell the order of a story.",
-     "core": "story-sequencing-g1616-2",
+     "core": "story-sequencing-g1616-3",
      "hard": "story-sequencing-hard-g1616-12",
      "easy": "story-sequencing-easy-g1616-7",
      "script": {
@@ -15045,7 +15054,7 @@
      "type": "G1-139",
      "title": "Square by Square",
      "instruction": "Each object sits on unit squares. Count them and write the length.",
-     "core": "measurement-shapes-g1139",
+     "core": "measurement-food-bw-g1139-2",
      "hard": "measurement-hard-vehicles-g1139",
      "easy": "measurement-easy-vehicles-g1139",
      "script": {
@@ -15272,11 +15281,11 @@
      "minutes": 15,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Find 10 Differences: In the Park",
+     "title": "Find 10 Differences: In the Forest",
      "instruction": "Circle the 10 differences, 5 in each pair of pictures, and check a box under the pair for every one you find.",
-     "core": "find-the-differences-g2388-4",
+     "core": "find-the-differences-easy-g2388-3",
+     "level": "easy",
      "hard": "find-the-differences-hard-g2388-8",
-     "easy": "find-the-differences-easy-g2388-3",
      "script": {
       "say": "\"Here is a spot-the-difference puzzle with two pairs of pictures. In each pair, the picture on the right is different in 5 places. Circle each difference, and check a box under the pair for every one you find.\"",
       "first": "Find one difference in the top pair together: ask a child to point to it and say what changed. Circle it in the picture on the right and check off one box.",
@@ -15768,7 +15777,7 @@
      "type": "G2-304",
      "title": "Dot-to-Dot: Count by Fives",
      "instruction": "Start at the orange dot. Count by fives from 5 to 50 and connect the dots. Part of the picture is already drawn.",
-     "core": "dot-to-dot-g2304-2",
+     "core": "dot-to-dot-g2304-4",
      "hard": "dot-to-dot-hard-g2304-12",
      "easy": "dot-to-dot-easy-g2304-7",
      "script": {
@@ -16037,7 +16046,7 @@
      "title": "Expanded Form Both Ways",
      "instruction": "Put the parts together, or break each number into hundreds, tens and ones. Write the numbers in the boxes.",
      "core": "base-ten-g2401-2",
-     "hard": "base-ten-hard-g2401-12",
+     "hard": "base-ten-hard-g2401-14",
      "easy": "base-ten-easy-g2401-7",
      "script": {
       "say": "\"Every digit in a number is worth something. In 479, the 4 is worth 400, the 7 is worth 70, and the 9 is worth 9. This page goes both ways. When the parts are printed, put them together and write the number in the box. When the number is printed, break it into its hundreds, its tens, and its ones.\"",
@@ -16175,7 +16184,7 @@
      "type": "G2-226",
      "title": "100 More, 100 Less",
      "instruction": "Write the number that is 100 less and the number that is 100 more.",
-     "core": "number-charts-g2226-2",
+     "core": "number-charts-g2226-5",
      "hard": "number-charts-hard-g2226-13",
      "easy": "number-charts-easy-g2226-8",
      "script": {
@@ -16207,7 +16216,7 @@
      "type": "G2-531",
      "title": "Vowel Teams for Long a, e, and o",
      "instruction": "ai and ay spell long a. ee and ea spell long e. oa and ow spell long o.",
-     "core": "spelling-rules-g2531-2",
+     "core": "spelling-rules-g2531-4",
      "hard": "spelling-rules-hard-g2531-12",
      "easy": "spelling-rules-easy-g2531-7",
      "script": {
@@ -16241,7 +16250,7 @@
      "instruction": "Count the blocks. Ten ones make a ten, and ten tens make a hundred. Write the number.",
      "core": "base-ten-g2404-2",
      "hard": "base-ten-hard-g2404-12",
-     "easy": "base-ten-easy-g2404-7",
+     "easy": "base-ten-easy-g2404-8",
      "script": {
       "say": "\"Count the blocks in each picture. Ten small cubes make a ten, and ten tens make a hundred. Write the number they show.\"",
       "first": "Draw a flat (a hundred), two rods, and four small cubes on the board. Count together: \"one hundred, one hundred ten, one hundred twenty, and four more: one hundred twenty-four.\" Tell the children that when there are ten or more cubes of one kind, they bundle ten into the next place. Do the first picture together.",
@@ -16442,7 +16451,7 @@
      "type": "G2-305",
      "title": "Where on the Number Line? 40 to 60",
      "instruction": "This line does not start at zero. Count on from the nearest printed number and write the number each arrow points to.",
-     "core": "number-lines-g2305-2",
+     "core": "number-lines-g2305-4",
      "hard": "number-lines-hard-g2305-13",
      "easy": "number-lines-easy-g2305-8",
      "script": {
@@ -16643,7 +16652,7 @@
      "type": "G2-321",
      "title": "Jump Puzzles: Follow the Arrows",
      "instruction": "Start at the number and follow the arrows: up is 10 less, down is 10 more, left is 1 less, right is 1 more. Write where you land.",
-     "core": "hundreds-chart-puzzles-g2321-2",
+     "core": "hundreds-chart-puzzles-g2321-3",
      "hard": "hundreds-chart-puzzles-hard-g2321-13",
      "easy": "hundreds-chart-puzzles-easy-g2321-8",
      "script": {
@@ -16981,7 +16990,7 @@
      "type": "G2-313",
      "title": "Number Walls with Two-Digit Answers",
      "instruction": "The numbers go past 20. Add each pair of bricks and write the sum in the brick above.",
-     "core": "number-walls-g2313-2",
+     "core": "number-walls-g2313-5",
      "hard": "number-walls-hard-g2313-13",
      "easy": "number-walls-easy-g2313-8",
      "script": {
@@ -17013,7 +17022,7 @@
      "type": "G2-375",
      "title": "Find the Root Word",
      "instruction": "Circle the part the three words share and write that root word in the empty stone.",
-     "core": "word-parts-g2375-2",
+     "core": "word-parts-g2375-4",
      "hard": "word-parts-hard-g2375-13",
      "easy": "word-parts-easy-g2375-8",
      "script": {
@@ -17216,7 +17225,7 @@
      "type": "G2-358",
      "title": "Synonyms: Circle the Word That Means the Same",
      "instruction": "Read the big word on each card and circle the word under it that means the same.",
-     "core": "synonyms-g2358-2",
+     "core": "synonyms-g2358-4",
      "hard": "synonyms-hard-g2358-13",
      "easy": "synonyms-easy-g2358-8",
      "script": {
@@ -17873,7 +17882,7 @@
      "type": "G1-229",
      "title": "Counting Money: All the Coins",
      "instruction": "Count the coins. Write how much money there is in all.",
-     "core": "money-g1229-2",
+     "core": "money-g1229-4",
      "hard": "money-hard-g1229-13",
      "easy": "money-easy-g1229-8",
      "script": {
@@ -18027,7 +18036,7 @@
      "type": "G2-549",
      "title": "Describing Words in Real Life",
      "instruction": "Describing words tell what real things are like: a warm hat, a cold drink.",
-     "core": "word-classes-g2549-2",
+     "core": "word-classes-g2549-3",
      "hard": "word-classes-hard-g2549-12",
      "easy": "word-classes-easy-g2549-7",
      "script": {
@@ -18464,7 +18473,7 @@
      "type": "G2-513",
      "title": "Subtract with Regrouping: Tens-and-Ones Mat",
      "instruction": "The first number is drawn on the mat. Are there enough ones to take away? Mark yes or no. If there are not enough, cross out one stick and draw ten dots for it. Cross out what is taken away and write what is left.",
-     "core": "base-ten-g2513-2",
+     "core": "base-ten-g2513-3",
      "hard": "base-ten-hard-g2513-12",
      "easy": "base-ten-easy-g2513-7",
      "script": {
@@ -18635,13 +18644,13 @@
      "type": "G2-275",
      "title": "Nouns, Verbs, and Adjectives",
      "instruction": "Read every word. Is it a noun (naming word), a verb (action word), or an adjective (describing word)? Write it in the right bin.",
-     "core": "word-classes-post-office-g2275-2",
+     "core": "word-classes-vegetables-g2275-4",
      "hard": "word-classes-hard-zoo-animals-g2275-2",
      "easy": "word-classes-easy-farm-animals-g2275-2",
      "script": {
       "say": "\"A noun names a person, an animal, a place, or a thing. A verb is something you can do. An adjective tells what something is like. Read every word and write each one in the right bin.\"",
       "first": "Read all the words on the page aloud with the class. Do the first two words together: \"Is it a naming word, an action word, or a describing word?\" Write each in its bin.",
-      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are envelope, scale, package, and letter; the verbs hop, pull, climb, and dance; the adjectives heavy, brave, soft, and happy."
+      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are corn, onion, tomato, and eggplant; the verbs eat, run, sleep, and read; the adjectives loud, red, small, and purple."
      }
     },
     {
@@ -18651,7 +18660,7 @@
      "type": "G2-299",
      "title": "Write About the Picture: What You See",
      "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
-     "core": "picture-writing-food-bw-g2299-2",
+     "core": "picture-writing-household-bw-g2299-4",
      "hard": "picture-writing-hard-sea-life-bw-2-g2299-2",
      "easy": "picture-writing-easy-apparel-bw-g2299-2",
      "script": {
@@ -18835,9 +18844,9 @@
      "minutes": 15,
      "point": "2:digraphs",
      "type": "G2-372",
-     "title": "Digraphs in Sentences: Circle and Count ng",
-     "instruction": "Read the sentences. Circle every ng. Write how many you found in each sentence in its box.",
-     "core": "digraphs-g2372-2",
+     "title": "Digraphs in Sentences: Circle and Count oo",
+     "instruction": "Read the sentences. Circle every oo. Write how many you found in each sentence in its box.",
+     "core": "digraphs-g2372-3",
      "easy": "digraphs-easy-g2372-10",
      "script": {
       "say": "\"Read the sentences. Circle every letter team the title names. Write how many you found in each sentence in its box.\"",
@@ -19054,7 +19063,7 @@
      "type": "G2-353",
      "title": "Who Is He? Pronouns in Sentences",
      "instruction": "Read the sentences. Draw a line from each word in a box to the name it stands for.",
-     "core": "pronouns-g2353-2",
+     "core": "pronouns-g2353-4",
      "hard": "pronouns-hard-g2353-13",
      "easy": "pronouns-easy-g2353-8",
      "script": {
@@ -19428,7 +19437,7 @@
      "type": "G2-522",
      "title": "Steps in Order",
      "instruction": "Read the text. Write the four steps in order. The first word of each step is given.",
-     "core": "reading-comprehension-g2522-2",
+     "core": "reading-comprehension-g2522-3",
      "hard": "reading-comprehension-hard-g2522-12",
      "easy": "reading-comprehension-easy-g2522-7",
      "script": {
@@ -19743,7 +19752,7 @@
      "type": "G2-249",
      "title": "What Time Is It?",
      "instruction": "Read each clock. Circle the matching time.",
-     "core": "telling-time-g2249-2",
+     "core": "telling-time-g2249-4",
      "hard": "telling-time-hard-g2249-8",
      "easy": "telling-time-easy-g2249-3",
      "script": {
@@ -19851,7 +19860,7 @@
      "type": "G2-530",
      "title": "Short or Long Vowel?",
      "instruction": "A short vowel says its sound: hop. A long vowel says its name: hope.",
-     "core": "spelling-rules-g2530-2",
+     "core": "spelling-rules-g2530-3",
      "hard": "spelling-rules-hard-g2530-12",
      "easy": "spelling-rules-easy-g2530-7",
      "script": {
@@ -20038,7 +20047,7 @@
      "type": "G2-521",
      "title": "What the Diagram Shows",
      "instruction": "Read the text and study the diagram. Write each answer. Questions 1 to 3 ask about the diagram. Questions 4 and 5 ask about the text and the diagram.",
-     "core": "reading-comprehension-g2521-2",
+     "core": "reading-comprehension-g2521-3",
      "hard": "reading-comprehension-hard-g2521-12",
      "easy": "reading-comprehension-easy-g2521-7",
      "script": {
@@ -20054,7 +20063,7 @@
      "type": "G2-534",
      "title": "er, ir, and ur: One Sound, Three Spellings",
      "instruction": "er, ir, and ur say the same sound: her, first, turn.",
-     "core": "spelling-rules-g2534-2",
+     "core": "spelling-rules-g2534-3",
      "hard": "spelling-rules-hard-g2534-12",
      "easy": "spelling-rules-easy-g2534-7",
      "script": {
@@ -20132,7 +20141,7 @@
      "type": "G2-279",
      "title": "Grid Coordinates",
      "instruction": "Find each square by its letter and number, like B2. Color it with the color of its group to reveal the picture.",
-     "core": "grid-coordinates-g2279-2",
+     "core": "grid-coordinates-g2279-4",
      "hard": "grid-coordinates-hard-g2279-13",
      "easy": "grid-coordinates-easy-g2279-8",
      "script": {
@@ -20255,7 +20264,7 @@
      "type": "G2-536",
      "title": "Suffixes -ful, -less, and -ly",
      "instruction": "-ful means full of, and -less means without.",
-     "core": "word-parts-g2536-2",
+     "core": "word-parts-g2536-3",
      "hard": "word-parts-hard-g2536-12",
      "easy": "word-parts-easy-g2536-7",
      "script": {
@@ -20319,7 +20328,7 @@
      "type": "G2-615",
      "title": "Laws in Our Community",
      "instruction": "Read each law. Write the letter of the problem the law stops. Use each letter one time.",
-     "core": "science-match-g2615-2",
+     "core": "science-match-g2615-3",
      "hard": "science-match-hard-g2615-12",
      "easy": "science-match-easy-g2615-7",
      "script": {
@@ -20643,7 +20652,7 @@
      "type": "G2-580",
      "title": "Two Versions of One Tale: Sort the Facts",
      "instruction": "Two versions of a tale can have different characters and settings.",
-     "core": "reading-comprehension-g2580-2",
+     "core": "reading-comprehension-g2580-3",
      "hard": "reading-comprehension-hard-g2580-12",
      "easy": "reading-comprehension-easy-g2580-7",
      "script": {
@@ -20862,7 +20871,7 @@
      "type": "G2-551",
      "title": "Adjective or Adverb?",
      "instruction": "An adjective tells about a noun. An adverb tells about a verb: how it is done.",
-     "core": "word-classes-g2551-2",
+     "core": "word-classes-g2551-3",
      "hard": "word-classes-hard-g2551-12",
      "easy": "word-classes-easy-g2551-7",
      "script": {
@@ -21129,7 +21138,7 @@
      "type": "G2-362",
      "title": "Family Relationships: Riddles",
      "instruction": "Read each riddle and write the right family word from the box on the line; one word can fit more than one riddle.",
-     "core": "family-g2362-2",
+     "core": "family-g2362-4",
      "hard": "family-hard-g2362-11",
      "easy": "family-easy-g2362-8",
      "script": {
@@ -21251,7 +21260,7 @@
      "type": "G2-350",
      "title": "Fill in the Blank Story",
      "instruction": "Read the whole story. The three pictures show the missing words. Write each word from the bank in its box.",
-     "core": "cloze-g2350-2",
+     "core": "cloze-g2350-3",
      "hard": "cloze-hard-g2350-10",
      "easy": "cloze-easy-g2350-6",
      "script": {
@@ -21455,7 +21464,7 @@
      "type": "G2-526",
      "title": "How a Character Meets a Challenge",
      "instruction": "Read the story. Then write the answer to each question.",
-     "core": "reading-comprehension-g2526-2",
+     "core": "reading-comprehension-g2526-3",
      "hard": "reading-comprehension-hard-g2526-12",
      "easy": "reading-comprehension-easy-g2526-7",
      "script": {
@@ -21502,7 +21511,7 @@
      "type": "G2-233",
      "title": "Share the Set",
      "instruction": "Circle the fraction of the pictures. Write how many that is.",
-     "core": "fractions-vehicles-g2233",
+     "core": "fractions-sea-life-bw-2-g2233-2",
      "hard": "fractions-hard-vehicles-g2233",
      "easy": "fractions-easy-vehicles-g2233",
      "script": {
@@ -23057,7 +23066,7 @@
      "type": "G3-328",
      "title": "Number Machines",
      "instruction": "Each machine uses its rule on every number. Fill in the missing ones.",
-     "core": "number-charts-g3328-2",
+     "core": "number-charts-g3328-5",
      "hard": "number-charts-hard-g3328-13",
      "easy": "number-charts-easy-g3328-7",
      "script": {
@@ -23273,7 +23282,7 @@
      "type": "G3-502",
      "title": "Show Where the Story Says It",
      "instruction": "Read the story. Write each answer. In the box, write the number of the paragraph that proves your answer.",
-     "core": "reading-comprehension-g3502-2",
+     "core": "reading-comprehension-g3502-4",
      "hard": "reading-comprehension-hard-g3502-12",
      "easy": "reading-comprehension-easy-g3502-7",
      "script": {
@@ -23289,13 +23298,13 @@
      "type": "G3-512",
      "title": "Closed and Open Syllables",
      "instruction": "An open syllable ends with a vowel, and the vowel says its name: ro | bot.",
-     "core": "syllable-split-g3512-2",
+     "core": "syllable-split-g3512-5",
      "hard": "syllable-split-hard-g3512-12",
      "easy": "syllable-split-easy-g3512-7",
      "script": {
       "say": "\"A closed syllable ends with a consonant, and its vowel is short: rab in rabbit. An open syllable ends with a vowel, and the vowel says its name: ro in robot. Read each word, draw a line between its syllables, and write C or O for each one.\"",
       "first": "Read the box at the top aloud. Write robot and rabbit on the board, split them together (ro|bot, rab|bit), and mark each part C or O. Read the first word on the page together and do it.",
-      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are cac|tus, si|lo, e|mu, mo|ment, mo|tel, si|lent, ro|dent, pic|nic, ba|con, hu|mid, si|ren, dol|phin, to|ken, ten|nis, po|lo, and ra|ven; a part that ends with a vowel gets O, a part that ends with a consonant gets C. The sentences take program, frozen, broken, pupil, halo, and label."
+      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed. For your own reference, on this page the splits are si|lo, la|bel, i|tem, bo|nus, pho|to, bi|son, si|lent, pro|gram, e|mu, hu|man, kit|ten, ra|ven, lo|go, e|ven, and pic|nic; magnet splits after the g."
      }
     },
     {
@@ -23491,7 +23500,7 @@
      "type": "G3-516",
      "title": "Base Words and Suffixes",
      "instruction": "A suffix at the end changes the word: kind + ness = kindness.",
-     "core": "word-parts-g3516-2",
+     "core": "word-parts-g3516-5",
      "hard": "word-parts-hard-g3516-12",
      "easy": "word-parts-easy-g3516-7",
      "script": {
@@ -23931,7 +23940,7 @@
      "type": "G3-309",
      "title": "Divide It Up",
      "instruction": "Share the pile equally into the bins. Write how many each gets.",
-     "core": "arrays-multiplication-vehicles-g3309",
+     "core": "arrays-multiplication-faces-bw-g3309-2",
      "hard": "arrays-multiplication-hard-farm-bw-g3309-2",
      "easy": "arrays-multiplication-easy-zoo-animals-bw-g3309-2",
      "script": {
@@ -24948,7 +24957,7 @@
      "type": "G3-354",
      "title": "To the Minute",
      "instruction": "Read each clock. Circle the matching time.",
-     "core": "telling-time-g3354-2",
+     "core": "telling-time-g3354-4",
      "hard": "telling-time-hard-g3354-8",
      "easy": "telling-time-easy-g3354-3",
      "script": {
@@ -25305,7 +25314,7 @@
      "type": "G3-494",
      "title": "Answer with Evidence",
      "instruction": "Read the text. Write each answer. In the box, write the number of the paragraph that proves your answer.",
-     "core": "reading-comprehension-g3494-2",
+     "core": "reading-comprehension-g3494-3",
      "hard": "reading-comprehension-hard-g3494-12",
      "easy": "reading-comprehension-easy-g3494-7",
      "script": {
@@ -25713,7 +25722,7 @@
      "type": "G3-500",
      "title": "Events in Order",
      "instruction": "Read the text. Then write the four events or steps in order.",
-     "core": "reading-comprehension-g3500-2",
+     "core": "reading-comprehension-g3500-3",
      "hard": "reading-comprehension-hard-g3500-12",
      "easy": "reading-comprehension-easy-g3500-7",
      "script": {
@@ -25745,7 +25754,7 @@
      "type": "G3-550",
      "title": "Choose the Linking Word",
      "instruction": "Because and since tell why. Therefore tells what happens as a result.",
-     "core": "sentence-building-g3550-2",
+     "core": "sentence-building-g3550-4",
      "hard": "sentence-building-hard-g3550-12",
      "easy": "sentence-building-easy-g3550-7",
      "script": {
@@ -26336,7 +26345,7 @@
      "type": "G3-534",
      "title": "Past Tense: Regular and Irregular Verbs",
      "instruction": "Regular verbs add -ed in the past. Irregular verbs change: go, went.",
-     "core": "verb-forms-g3534-2",
+     "core": "verb-forms-g3534-3",
      "hard": "verb-forms-hard-g3534-12",
      "easy": "verb-forms-easy-g3534-7",
      "script": {
@@ -26636,7 +26645,7 @@
      "type": "G3-345",
      "title": "Hot or Cold?",
      "instruction": "Read each thermometer. Write the temperature it shows.",
-     "core": "measurement-g3345-2",
+     "core": "measurement-g3345-4",
      "hard": "measurement-hard-g3345-12",
      "easy": "measurement-easy-g3345-7",
      "script": {
@@ -26792,7 +26801,7 @@
      "type": "G3-323",
      "title": "Round to the Hundred",
      "instruction": "Look at the dot. Circle the hundred it is closer to.",
-     "core": "number-lines-g3323-2",
+     "core": "number-lines-g3323-3",
      "hard": "number-lines-hard-g3323-13",
      "easy": "number-lines-easy-g3323-8",
      "script": {
@@ -27040,7 +27049,7 @@
      "type": "G3-344",
      "title": "How Much Time Passed?",
      "instruction": "Compare the two clocks. Write how much time passed.",
-     "core": "telling-time-g3344-2",
+     "core": "telling-time-g3344-3",
      "hard": "telling-time-hard-g3344-8",
      "easy": "telling-time-easy-g3344-3",
      "script": {
@@ -27148,7 +27157,7 @@
      "type": "G3-526",
      "title": "Possessive Nouns: One Owner or More",
      "instruction": "One owner: the bee’s hive. More than one owner: the bees’ hives.",
-     "core": "capitals-punctuation-g3526-2",
+     "core": "capitals-punctuation-g3526-3",
      "hard": "capitals-punctuation-hard-g3526-12",
      "easy": "capitals-punctuation-easy-g3526-7",
      "script": {
@@ -27738,7 +27747,7 @@
      "type": "G3-505",
      "title": "Retell the Story",
      "instruction": "Read the story. Then retell it: write the four main events in order.",
-     "core": "reading-comprehension-g3505-2",
+     "core": "reading-comprehension-g3505-3",
      "hard": "reading-comprehension-hard-g3505-12",
      "easy": "reading-comprehension-easy-g3505-7",
      "script": {
@@ -27754,7 +27763,7 @@
      "type": "G3-533",
      "title": "Which Plural Is Right?",
      "instruction": "A plural noun names more than one. Its spelling follows a rule.",
-     "core": "singular-plural-g3533-2",
+     "core": "singular-plural-g3533-3",
      "hard": "singular-plural-hard-g3533-12",
      "easy": "singular-plural-easy-g3533-7",
      "script": {
@@ -29504,7 +29513,7 @@
      "minutes": 10,
      "point": "K:healthy-food",
      "type": "K-203",
-     "title": "Healthy and Not-Healthy Foods",
+     "title": "Everyday Foods and Sometimes Foods",
      "instruction": "Draw a line from each picture to the group it belongs to.",
      "core": "science-sort-easy-k203-3",
      "use": "show",

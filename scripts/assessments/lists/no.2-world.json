@@ -2636,6 +2636,9 @@
   },
   "no2-sam-penger-miljo": {
    "2:class-flea-market": "[no-units-world-2] A fair swap is seen on the day itself, not on paper."
+  },
+  "no2-sam-mange-folk": {
+   "2:peoples-of-norway-research": "[no-last5] A research lesson: the answers come from the sources the class chose, so no printed item can have one right answer."
   }
  }
 }

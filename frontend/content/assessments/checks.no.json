@@ -896,7 +896,7 @@
       ],
       [
        "a47ecba1031f4f8f",
-       "6fb906f990fc6961",
+       "727a413c2be409fb",
        "941b51b75d215d5a"
       ]
      ],
@@ -13062,7 +13062,7 @@
      "pages": 4,
      "cards": [
       [
-       "8c1647cda00345af"
+       "36e43818f465e731"
       ],
       [
        "b8aac5126e999e4e"
@@ -19205,6 +19205,2610 @@
        0
       ]
      ]
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-host-ute",
+   "slug": "host-ute-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Høsttur: Vi samler og sorterer",
+     "type": "K-745",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Dyrene gjør seg klare for vinteren",
+     "type": "K-963",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4e7e6dffdbac8f2c",
+       "a1676323982132ed"
+      ],
+      [
+       "4e3fb4b74eec1bca",
+       "0f12f9c6b3ebb139"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cdffc2cf2001cbff",
+       "d463993ed447b8fa"
+      ],
+      [
+       "f2eb61b6abac0340",
+       "e74950ae0cd8146f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-962",
+    "level": 2,
+    "taskA": "stamme",
+    "taskB": "blad",
+    "points": [
+     {
+      "id": "sanser",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: undersøke treet. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-mat",
+   "slug": "mat-fra-jord-og-fjord-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vi høster: Hvor vokste maten?",
+     "type": "K-964",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Matallergi: Vi passer på hverandre",
+     "type": "K-802",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "df921875a472ba6b",
+       "1c8e4be18b4a77e1"
+      ],
+      [
+       "859aa218f06403e3",
+       "ab33317369b4a28e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a9bd080a3616d9bb",
+       "2db7d536e7b592f9"
+      ],
+      [
+       "dbfb71bc6672ada5",
+       "e39eba18300efaf6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-969",
+    "level": 2,
+    "taskA": "to",
+    "taskB": "fire",
+    "points": [
+     {
+      "id": "en",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: dekke bordet. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-kroppen",
+   "slug": "kroppen-og-sansene-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Sansene mine",
+     "type": "K-355",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hva trenger kroppen min?",
+     "type": "K-687",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Fra baby til gammel: et menneskeliv",
+     "type": "K-471",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "41bd8b61b2277826",
+       "6879b80024b5de5e",
+       "c945d21e677c0482"
+      ],
+      [
+       "627ff6c56bdeea93",
+       "581768c225d05efa"
+      ],
+      [
+       "5fa6518de73a156d",
+       "c7a40e779ce08dd8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a5abb3e510971083",
+       "4464bbedba86eba1",
+       "0dbb369b4a64882c"
+      ],
+      [
+       "82dd9595a22ae75f",
+       "7632702def48ba4f"
+      ],
+      [
+       "5349cd185926281a",
+       "30b8ef64fa4e32d1"
+      ]
+     ],
+     "pos": [
+      [
+       4,
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-380",
+    "level": 2,
+    "taskA": "selv",
+    "taskB": "dukke",
+    "points": [
+     {
+      "id": "rekke",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "alle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: vaske hendene. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-vinter",
+   "slug": "vinter-vaer-snoe-og-lys-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Lyst, skumring og mørkt: Lys hjelper oss å se",
+     "type": "K-898",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Kle på seg etter været",
+     "type": "K-690",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Vindvakta: Hvor mye blåser det?",
+     "type": "K-688",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "69879f055e566b8c",
+       "575787b12d43668f"
+      ],
+      [
+       "81e11bf9d9598fea",
+       "fa1fd179527446cd"
+      ],
+      [
+       "316758e184f30f92",
+       "dba0db92eb9b256a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3264c827bc0e0b4c",
+       "37b5c759308c5729"
+      ],
+      [
+       "f9eeae10817e1ff9",
+       "1c55a9e724c1a76a"
+      ],
+      [
+       "a49ba8fd48e1ecb5",
+       "e60fc3e91e09738d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-967",
+    "level": 2,
+    "taskA": "bamse",
+    "taskB": "kloss",
+    "points": [
+     {
+      "id": "skygge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forklare",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: leke med lys og skygge. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-krefter",
+   "slug": "dytte-dra-og-rulle-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Forskerverktøy: lupe, vekt, linjal og målebeger",
+     "type": "K-896",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Dytte eller dra?",
+     "type": "K-694",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Hva drar magneten til seg?",
+     "type": "K-897",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "dce5087a37b52a10",
+       "23c68aaea696102c"
+      ],
+      [
+       "edd1f8899c90db00",
+       "03189a8329a26021"
+      ],
+      [
+       "41bd4aeee1097fe5",
+       "8c29d60dd23133a7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "38612cc762cda5a7",
+       "461da9a4a2446ad1"
+      ],
+      [
+       "fa98d93e824bdf40",
+       "70a4648e4e3a3c3d"
+      ],
+      [
+       "75c3a2300daeec80",
+       "014dfa17c4e8d03e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-697",
+    "level": 2,
+    "taskA": "bil",
+    "taskB": "ball",
+    "points": [
+     {
+      "id": "tro",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "endre",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: bygge ei rampe og prøve. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-vann-og-bygg",
+   "slug": "vann-bater-og-byggverk-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Flyter eller synker?",
+     "type": "K-384",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Hva bruker vi det til?",
+     "type": "K-748",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Strømdetektivene",
+     "type": "K-975",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4edc72823c13ad2c",
+       "2053762ed8d56e36"
+      ],
+      [
+       "4daa1d7dce60bce1",
+       "cb3dce0da6f6c797"
+      ],
+      [
+       "3cf5286de64347a5",
+       "0fcb13649f27b3cb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "758b6d5ca1fee9ac",
+       "0f0ac4b58d346df6"
+      ],
+      [
+       "e69fdb40da64ede5",
+       "78a8837c1fa13888"
+      ],
+      [
+       "cb9362518f9288d1",
+       "1927754bf5015f80"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-749",
+    "level": 2,
+    "taskA": "bru",
+    "taskB": "hus",
+    "points": [
+     {
+      "id": "virker",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forsok",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: bygge noe som skal virke. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-var",
+   "slug": "var-spirer-og-smakryp-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 5,
+     "title": "Hva spiser dyrene?",
+     "type": "K-691",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "Så, vanne og høste i pallekarmen",
+     "type": "K-972",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 9,
+     "title": "Småkryp: meitemark, snegl, marihøne og maur",
+     "type": "K-973",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2e71e9d2c80da1eb",
+       "57223287ba8c687e"
+      ],
+      [
+       "c137e5dd8ca21849",
+       "36d3fb6508ba385a"
+      ],
+      [
+       "8e3cf386ed47782f",
+       "c3bb8134f6b99b9e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3fc16692f527c99f",
+       "b8c40aae37f26f0b"
+      ],
+      [
+       "89efaa99f0e19458",
+       "0c4950b7d7a30b41"
+      ],
+      [
+       "fefaf6b83c1f1916",
+       "015facc7995569ba"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-383",
+    "level": 2,
+    "taskA": "gard",
+    "taskB": "skog",
+    "points": [
+     {
+      "id": "trenger",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: bygge et hjem til et dyr. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nat-ta-vare",
+   "slug": "vi-tar-vare-pa-naturen-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Reparere i stedet for å kaste",
+     "type": "K-976",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Bra for jorda i morgen",
+     "type": "K-778",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e4f0492ac29b09e2",
+       "840a33c2d342fdd5"
+      ],
+      [
+       "c4d7d3aea5b4eead",
+       "ceac67e75e9bbf15"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4ee5526d72dca05d",
+       "51ac0680e2b6b8a6"
+      ],
+      [
+       "a9d832821f8940ca",
+       "3c32c36dd080a180"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-829",
+    "level": 2,
+    "taskA": "voksen",
+    "taskB": "venn",
+    "points": [
+     {
+      "id": "se",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "presis",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: beskrive en stein. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-gruppa",
+   "slug": "folelser-og-vennskap-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Reglene i gruppa vår",
+     "type": "K-960",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Hvordan har jeg det?",
+     "type": "K-335",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Snille ord og snille hender",
+     "type": "K-709",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "65bbdc473ecc0586",
+       "c59f2111c957402f"
+      ],
+      [
+       "e337cf2e6032d7f8",
+       "509c1c92285e3f68"
+      ],
+      [
+       "ffc40c398e826e64",
+       "ad9ae966a61f29ad"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cf7d3b6cf713f539",
+       "b869dbfdb17e6db3"
+      ],
+      [
+       "059983825c1c3b7b",
+       "89bfe7126b7eb7dd"
+      ],
+      [
+       "5ac1e2a0fc0b3b40",
+       "43b2dd200577be9a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-708",
+    "level": 2,
+    "taskA": "bamse",
+    "taskB": "dukke",
+    "points": [
+     {
+      "id": "folelse",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hjelp",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: leke at bamsen blir rolig. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-familie",
+   "slug": "familien-min-for-og-na-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Familier er forskjellige",
+     "type": "K-714",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Før og nå",
+     "type": "K-716",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "db78351b8410e933",
+       "1a09d07aa8edfefa"
+      ],
+      [
+       "fbbd4ea7540d9e1f",
+       "a5f21eee00f086d1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8422cce89a70d5ad",
+       "e52e5dc1954e46aa"
+      ],
+      [
+       "3011bda09d5f4e03",
+       "b9e677b2247d1bc2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-105",
+    "level": 2,
+    "taskA": "bilde",
+    "taskB": "ting",
+    "points": [
+     {
+      "id": "se",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sporre",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: fortelle om før og nå. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-medvirkning",
+   "slug": "rettferdig-og-med-pa-a-bestemme-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Barnemøte: Vi stemmer",
+     "type": "K-966",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Alle barn har rettigheter",
+     "type": "K-751",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e1f964a2cd19f87a",
+       "0e6c87bbb90ae047"
+      ],
+      [
+       "4f56099ad92842b7",
+       "43d56b7116dc0b8a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6cb1a762a66b40ca",
+       "fa43838c8dd313b0"
+      ],
+      [
+       "d7cd4495622e9c2b",
+       "c21c69daf55e03ff"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-900",
+    "level": 2,
+    "taskA": "sykkel",
+    "taskB": "spade",
+    "points": [
+     {
+      "id": "begge",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "losning",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: leke at to dukker blir enige. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-hoytider",
+   "slug": "hoytider-og-store-sporsmal-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Høytider i familiene våre",
+     "type": "K-965",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kirke, moské, synagoge og tempel",
+     "type": "K-780",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Å hjelpe: Hvem trenger hva?",
+     "type": "K-786",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ffad1bebf5806527",
+       "e941da3b439e715d"
+      ],
+      [
+       "b4d0f5afc7aed8a5",
+       "94beadfce09c8fee"
+      ],
+      [
+       "011d67886c412f98",
+       "180b5fe1b366648d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "46d0380dee913f62",
+       "a435226e9a31dc2f"
+      ],
+      [
+       "8ec927de63a137a5",
+       "1a3e31429515476d"
+      ],
+      [
+       "8a0e505ec907d0db",
+       "6d5a30c222fd52d3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-785",
+    "level": 2,
+    "taskA": "venn",
+    "taskB": "tid",
+    "points": [
+     {
+      "id": "mene",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lytte",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: tenke sammen om et stort spørsmål. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-mange-folk",
+   "slug": "mange-folk-og-sprak-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Det gjør vi hjemme hos oss",
+     "type": "K-978",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Sanger fra hele verden",
+     "type": "K-791",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8c30382ceb3b4425",
+       "9c54661695870af5"
+      ],
+      [
+       "a4e2960883f6e4b4",
+       "fd6d221c6fe507d7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4aed45d7d3128d70",
+       "5d01d117e0b254bf"
+      ],
+      [
+       "9b46f56238b15eac",
+       "e16298a202f5fc7e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-791",
+    "level": 2,
+    "taskA": "syng",
+    "taskB": "bamse",
+    "points": [
+     {
+      "id": "sang",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vite",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: synge og bevege seg. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-trygg",
+   "slug": "trygg-ute-hjemme-og-pa-skjerm-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Belte, barnesete og hjelm",
+     "type": "K-803",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvor er det trygt å leke?",
+     "type": "K-804",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "110, 112 og 113: Vi ringer etter hjelp",
+     "type": "K-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "304619578cb500c2",
+       "a630fa48e1117f39"
+      ],
+      [
+       "fce64fed40b7e90a",
+       "f61445bc26b913a8"
+      ],
+      [
+       "7a6bfe618fc71bf1",
+       "6281a7bb7189ff6a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f8f18b1cbc282b20",
+       "fc615b40cce3a6e9"
+      ],
+      [
+       "ba151a3aee37acdf",
+       "32e90d899d13ebad"
+      ],
+      [
+       "ddc1da2f5255d95d",
+       "47b67d74d4cc3841"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-374",
+    "level": 2,
+    "taskA": "selv",
+    "taskB": "dukke",
+    "points": [
+     {
+      "id": "stopp",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forklare",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: gå over veien på liksom. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-stedet-vart",
+   "slug": "stedet-vart-og-17-mai-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvem jobber der vi bor?",
+     "type": "K-213",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "By eller bygd?",
+     "type": "K-777",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Land og hav på globusen",
+     "type": "K-980",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d2a37304e5296e35",
+       "ea79b49ace12cd2f"
+      ],
+      [
+       "92ecfc3c6af79420",
+       "941bf855a3cf3da9"
+      ],
+      [
+       "eb7c66537e4176f2",
+       "efc86851fb0e5c6f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ea77a5310f7fc2db",
+       "eafe2345389f0877"
+      ],
+      [
+       "3ee60d1670530727",
+       "818bcfa728059b14"
+      ],
+      [
+       "ee08e1ae4143ce63",
+       "2956eec3590f7969"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-723",
+    "level": 2,
+    "taskA": "bygge",
+    "taskB": "kjore",
+    "points": [
+     {
+      "id": "steder",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vei",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: bygge stedet vårt. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-sam-skolestart",
+   "slug": "fra-barnehage-til-skole",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hva skjer på skolen, og hva skjer på SFO?",
+     "type": "K-559",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Rommene på skolen",
+     "type": "K-812",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hvem møter jeg på skolen?",
+     "type": "K-725",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "900803fc54590ac4",
+       "0f65b5f462f0b7d5"
+      ],
+      [
+       "54b4c40d9ce0d032",
+       "24ab21ee25262a0b"
+      ],
+      [
+       "710e740f0bb7b9c2",
+       "05eb06920f516afb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ecc3add86e2f0015",
+       "336cd6bba9dc4fd8"
+      ],
+      [
+       "9e362317a563e156",
+       "efe116e7c31bb174"
+      ],
+      [
+       "6582cf89ea95ecbe",
+       "ddda64d54d1423ee"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-705",
+    "level": 2,
+    "taskA": "kan",
+    "taskB": "over",
+    "points": [
+     {
+      "id": "vise",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvordan",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: vise noe du kan eller øver på. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
     }
    }
   },
@@ -26192,7 +28796,9 @@
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -27497,6 +30103,4889 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-hosting",
+   "slug": "hosting-og-friluftsliv-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Allemannsretten: rettigheter og plikter på tur",
+     "type": "G3-083",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vi høster: bær, sopp og fisk",
+     "type": "G3-084",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Kamuflasje: Gjem deg og overlev",
+     "type": "G3-598",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Trekk, dvale og vinterro",
+     "type": "G3-924",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Geirfuglen og fjellreven: Hvorfor dør noen arter ut?",
+     "type": "G3-022",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "aeddfd7112b470cb",
+       "88b21f9f4f9cb2be"
+      ],
+      [
+       "a69a7c94ed8a3387",
+       "9b70730b19dcfd90"
+      ],
+      [
+       "76bcf9a81979981e",
+       "b2c5b6555fe7a4a0"
+      ],
+      [
+       "23b08a55e3e4c2d1",
+       "2cd1b2f640967b77"
+      ],
+      [
+       "a1bedb0dc68eb34f",
+       "bd0b34a6f82074a4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "18f0d54823b49d0a",
+       "a0c89d377cd9b8e8"
+      ],
+      [
+       "4bef2367c8fdc469",
+       "76b84b539028f5bf"
+      ],
+      [
+       "5196ad64f41732bb",
+       "59a81bc2ff5c13aa"
+      ],
+      [
+       "2a603748a1f6ca1a",
+       "09b06b708931b689"
+      ],
+      [
+       "1805d8bff8ecefc3",
+       "d40d8950b6b169ff"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-forsker",
+   "slug": "vi-forsker-med-hypotese-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Vi måler temperatur",
+     "type": "G3-345",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Klasserommet som modell",
+     "type": "G3-208",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Modell av sola, jorda og månen",
+     "type": "G3-916",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Planetene i riktig rekkefølge",
+     "type": "G3-394",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c11e3227aa3ba6dc",
+       "08669b0df759453f"
+      ],
+      [
+       "f621ac89733eae52",
+       "7ee080cc824f3247"
+      ],
+      [
+       "2e6e86a4c78d3bc2",
+       "7d028f93e89e0865"
+      ],
+      [
+       "dd3d82711bbc8236",
+       "a9fbd84a064c91bd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "17f5a6961c4bcd81",
+       "a70e05f64d680a92"
+      ],
+      [
+       "ebf9d789cb921933",
+       "e4a7905063c055f5"
+      ],
+      [
+       "564376ab8d69790c",
+       "5c309df854744583"
+      ],
+      [
+       "06ead918bd77aaec",
+       "545f5dc27ffd13c8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-219",
+    "level": 2,
+    "taskA": "teppe",
+    "taskB": "last",
+    "points": [
+     {
+      "id": "likt",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "maale",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "konklusjon",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Gjøre et rettferdig forsøk. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-dyrevelferd",
+   "slug": "dyrevelferd-og-dyr-i-flokk-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "God dyrevelferd: høna, kua, laksen og hunden",
+     "type": "G3-085",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ulv og hund",
+     "type": "G3-928",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Dyr som lever i flokk",
+     "type": "G3-597",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Næringsnettet i skogen",
+     "type": "G3-713",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "83733d21badb89b3",
+       "9e71d0bf327bfeb9"
+      ],
+      [
+       "d6df7d3b301e9110",
+       "3ebb9da85e40df8f"
+      ],
+      [
+       "cf8e283e1163f97e",
+       "b5b40faef896f456"
+      ],
+      [
+       "9b151fd3c63874ee",
+       "eb7c309d107eb02f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0b04e8f9915381c5",
+       "2c9629401994e02c"
+      ],
+      [
+       "5cf0fe96307328b3",
+       "a5b96c4af19b5ad3"
+      ],
+      [
+       "14380ba62f771620",
+       "60d35f13744105b1"
+      ],
+      [
+       "ed91ba8de9bdcad6",
+       "a1926046efe6830e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-kroppen",
+   "slug": "kroppen-i-arbeid-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skjelettet og musklene",
+     "type": "G3-215",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hjertet og pulsen",
+     "type": "G3-216",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kroppens ytre forsvar",
+     "type": "G3-086",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Fysisk og psykisk helse",
+     "type": "G3-803",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Søvn, skjerm og bevegelse",
+     "type": "G3-604",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Et nytt liv: fra befruktet egg til baby",
+     "type": "G3-087",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    7,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "93e78365e7e78cd5",
+       "561f8be5bedaf4b1"
+      ],
+      [
+       "f98b365af6060ad5",
+       "d6950e250ac1ecd5"
+      ],
+      [
+       "242b6bac9c6b8fd1",
+       "8768a96c31f642ac"
+      ],
+      [
+       "cc36b67f03138fbb",
+       "f8d47863670d7018"
+      ],
+      [
+       "2d8b15f0b1bbd573",
+       "5e7525b8df289f08"
+      ],
+      [
+       "45da7256945dd633",
+       "7676379456e35572"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "9e112f82dee26ee4",
+       "924e38264a63d4cf"
+      ],
+      [
+       "36e5dc8fff6391a6",
+       "7d813c4b58d00e60"
+      ],
+      [
+       "c9a2e7913b3f9358",
+       "53ca9fb916af8368"
+      ],
+      [
+       "9f44fcd9d0d826f4",
+       "ee7b4ab414945a3c"
+      ],
+      [
+       "484b51944e004f2c",
+       "45f4df158d06cb62"
+      ],
+      [
+       "227ee0353e4b1aa0",
+       "19c4edf88294692f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G3-887",
+    "level": 2,
+    "taskA": "brann",
+    "taskB": "blod",
+    "points": [
+     {
+      "id": "gjore",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voksen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ro",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Vise førstehjelp. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-energi",
+   "slug": "energi-og-strom-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Energi finnes overalt",
+     "type": "G3-920",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Fart og energi i akebakken",
+     "type": "G3-915",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Energikjeder: fra fjellvannet til lampa",
+     "type": "G3-089",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vann, vind, sol, olje og gass",
+     "type": "G3-725",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ballongtriks: statisk elektrisitet",
+     "type": "G3-584",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Trygg med strøm",
+     "type": "G3-724",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "e17cb6983681ab6c",
+       "11b18d0c80e76d61"
+      ],
+      [
+       "2a41abb7f00a376a",
+       "1a69812e7b46810c"
+      ],
+      [
+       "0274f3df9ede3858",
+       "4b76d6c163f56453"
+      ],
+      [
+       "15ed90013a1b5aa1",
+       "ff69927e5e50d33b"
+      ],
+      [
+       "5e8b9711e418bbc2",
+       "f8f6fccfc4790227"
+      ],
+      [
+       "0958ad7f88e8acd0",
+       "2580569829efeea1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ef54d60d2c6708f2",
+       "d678bde1b1bd33d2"
+      ],
+      [
+       "5402b694f1afa2fd",
+       "0532fc933342e877"
+      ],
+      [
+       "271ca1f790391b09",
+       "0fb58569f4002ade"
+      ],
+      [
+       "b69963aa61caa787",
+       "1f220b96c9b66866"
+      ],
+      [
+       "f208ea9295c98846",
+       "0bbb3a982ac6b963"
+      ],
+      [
+       "2be5674a3c41fb00",
+       "b4053980d5e92122"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G3-723",
+    "level": 2,
+    "taskA": "metall",
+    "taskB": "gummi",
+    "points": [
+     {
+      "id": "koble",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "teste",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forklare",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Lage og prøve en strømkrets. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-krefter",
+   "slug": "magneter-krefter-og-systemer-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hva trekker magneten til seg?",
+     "type": "G3-585",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Nordpol og sørpol",
+     "type": "G3-722",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Friksjon: glatt eller ru?",
+     "type": "G3-583",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Huska og skålvekta",
+     "type": "G3-422",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Sykkelklokka og lykta: Hvordan virker de?",
+     "type": "G3-428",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Styrt av et program",
+     "type": "G3-222",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Inn, behandling, ut: panteautomaten",
+     "type": "G3-209",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    9,
+    10
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "7732e06c12b65b59",
+       "f1e0bf584cd45172"
+      ],
+      [
+       "ae3c7b32bd719227",
+       "d82f0bcd1ae0c66f"
+      ],
+      [
+       "c3106dbb2182d760",
+       "949abce579661baa"
+      ],
+      [
+       "73f9e1c57c5e286a",
+       "b95910d50f67b4f2"
+      ],
+      [
+       "d1020215d17f7662",
+       "b50c16dc93d936fc"
+      ],
+      [
+       "4f9d7d86c96477f8",
+       "776d1a1e636dcd43"
+      ],
+      [
+       "7b68751dacb58fcf",
+       "c7ce45810bf16049"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c9d5a21faf8d883e",
+       "6b53b9d9cad16dec"
+      ],
+      [
+       "b7cdcc8cc91b67c3",
+       "0ca2c47d26ab4a36"
+      ],
+      [
+       "f0780074dad0265a",
+       "9817a0c811ea516d"
+      ],
+      [
+       "6f3ece52c01ee2cf",
+       "5f92f1d0d9ca1ad3"
+      ],
+      [
+       "689381a7dafb4a93",
+       "7c6705badb4e721f"
+      ],
+      [
+       "cfc6d3202b1cb8dd",
+       "b1740ebc9e19a888"
+      ],
+      [
+       "0e3b4e9bc423fa82",
+       "8a90ed709a010821"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-vann",
+   "slug": "vannets-kretslop-og-varet-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vannets kretsløp",
+     "type": "G3-385",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Værdata i tabell og diagram",
+     "type": "G3-864",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Værmeldingen: Hvem trenger den?",
+     "type": "G3-904",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vannet er dyrebart",
+     "type": "G3-721",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Hva kan vi ikke skylle ned?",
+     "type": "G3-886",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "08c56235cacfd2db",
+       "277e1703ee27f304"
+      ],
+      [
+       "ecbee637ad2b10b8",
+       "c9b5eff6baf5a28b"
+      ],
+      [
+       "dc14905aa3204aab",
+       "8119efd4c73ce257"
+      ],
+      [
+       "408031d91694ad81",
+       "e5762380f72afaea"
+      ],
+      [
+       "76cbce012cd13f7a",
+       "b916e4fc9f624f1d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b59a12e24a97aad5",
+       "d1816fce1b0b80c3"
+      ],
+      [
+       "93bb04a89d126881",
+       "baf8db77e69de1f8"
+      ],
+      [
+       "20d3b65e62ff9ecd",
+       "9c3a671744e006de"
+      ],
+      [
+       "ddfea2e007d84392",
+       "c0db8beca8ba2bac"
+      ],
+      [
+       "776d880c430a7d92",
+       "b70e1345fc0dd224"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-blande",
+   "slug": "stoffer-mat-og-maltid-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fast stoff, væske og gass",
+     "type": "G3-919",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Natron og eddik, olje og vann: Hva skjer?",
+     "type": "G3-024",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Poteten: fra settepotet til poteter",
+     "type": "G3-869",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Måltider i Norge og verden",
+     "type": "G3-090",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3b64e22f1d0936e0",
+       "17cede8a7c3a9fcc"
+      ],
+      [
+       "827fd235f9c6a87b",
+       "e90f968ad6c3e55f"
+      ],
+      [
+       "6fcecad2c18fea84",
+       "0fa66b01d9b96b92"
+      ],
+      [
+       "c05678127cf46923",
+       "abb04fb320c57b70"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "306c6aca83de13c7",
+       "5c94c4476ee125b2"
+      ],
+      [
+       "81f6769ad1ea5641",
+       "283f16f16bcf57b2"
+      ],
+      [
+       "bca7d1cb7b368148",
+       "7414c1a274b2cfb5"
+      ],
+      [
+       "c2560b1affb08d10",
+       "bdf4202ba97023e6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-227",
+    "level": 2,
+    "taskA": "suppe",
+    "taskB": "frukt",
+    "points": [
+     {
+      "id": "sortere",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "svinn",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "rent",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Sortere avfall fra matlaging. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-nat-planter-vann",
+   "slug": "blomster-tjern-og-hav-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Blomstens deler",
+     "type": "G3-392",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vi bestemmer planter med nøkkel",
+     "type": "G3-213",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sommerfuglen og frosken: to livssykluser",
+     "type": "G3-393",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Livet i tjernet",
+     "type": "G3-224",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Livet i havet",
+     "type": "G3-225",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "528dacba5f0c163d",
+       "eab32fba8bd6b5a4"
+      ],
+      [
+       "b751ba81edfd7f85",
+       "1571ba9bd17c94bc"
+      ],
+      [
+       "7a189bea7aec0fc8",
+       "f69d99f0f1ea683a"
+      ],
+      [
+       "1dfea4605ec748ab",
+       "fcd7f5033961ae6a"
+      ],
+      [
+       "a2eaaf82efb0b008",
+       "18bcc82680ae38f8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c3dca95a5854c152",
+       "dc2d75dc2bf0ad86"
+      ],
+      [
+       "c6585bf97058ec6b",
+       "5de28029bc0f6e6c"
+      ],
+      [
+       "0f4a2d6c3f2d83ef",
+       "d84ebcfb8fffb57f"
+      ],
+      [
+       "c0c245262dccc19f",
+       "c51cf7387a480162"
+      ],
+      [
+       "b637a6efd2ad1021",
+       "f8e2cb208796dc7c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-fellesskap",
+   "slug": "fellesskap-og-konflikter-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Å stå utenfor, og å bli tatt med",
+     "type": "G3-091",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Mobbing og nettmobbing: Hva gjør vi?",
+     "type": "G3-969",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Barn har rettigheter",
+     "type": "G3-708",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvorfor har vi menneskerettigheter?",
+     "type": "G3-036",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Gode og vonde hemmeligheter",
+     "type": "G3-728",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Vold og overgrep er aldri barnets skyld",
+     "type": "G3-608",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "274f9980a090108a",
+       "87b7089d4c57b952"
+      ],
+      [
+       "88fac6d79722dc3c",
+       "0e521c8fec5391af"
+      ],
+      [
+       "e44b94e47677d83a",
+       "e3d7bc007006324c"
+      ],
+      [
+       "228112b6379c2564",
+       "6eaaaa5ab1d9f232"
+      ],
+      [
+       "8b526420f562a060",
+       "1227eb7c1b877625"
+      ],
+      [
+       "eb0c75b558c30778",
+       "7ed047ebfc0e3a7f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "2f877aff2bfea9c3",
+       "d05b60c89f5bdcaa"
+      ],
+      [
+       "6637a7748836f0ac",
+       "aedca603befd1fe0"
+      ],
+      [
+       "0883e432c01874a2",
+       "66f7b52b1d84ed2b"
+      ],
+      [
+       "0acb9bedccb4b992",
+       "f1763bcb7ad734f0"
+      ],
+      [
+       "ec056165b437a268",
+       "3df18c53e62decc3"
+      ],
+      [
+       "b897de6971ee7883",
+       "e0b8cbbea618f76a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G3-610",
+    "level": 2,
+    "taskA": "huske",
+    "taskB": "lag",
+    "points": [
+     {
+      "id": "jeg",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hore",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "losning",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Løse en uenighet. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-norge",
+   "slug": "norge-pa-kartet-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fylkene i Norge",
+     "type": "G3-071",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvilket kart hjelper meg?",
+     "type": "G3-888",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Målestokk: fra modell til kart",
+     "type": "G3-729",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Fjord, vidde, skog og kyst: landskap i Norge",
+     "type": "G3-042",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Hvor bor folk i Norge, og hvorfor?",
+     "type": "G3-240",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Hva lever vi av i Norge?",
+     "type": "G3-092",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    8,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "344692e2ea99914b",
+       "7d01f2e3d84132e4"
+      ],
+      [
+       "20446758db502f09",
+       "2a57de1f1d1fef29"
+      ],
+      [
+       "d2bfe7280bce9ff9",
+       "72e045cc4cf4f31b"
+      ],
+      [
+       "1dd336b4fb361a76",
+       "102c26452afc4caa"
+      ],
+      [
+       "cbaef3c9df1b8ba5",
+       "e94078a06fef2c68"
+      ],
+      [
+       "ca910d35d6f6412c",
+       "842cdb1dcddaae38"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "fbfab1053eaf8a07",
+       "ded43e833db16790"
+      ],
+      [
+       "d983e96f93596009",
+       "d3b87de227d8902f"
+      ],
+      [
+       "e706f46656d7a259",
+       "b41914dc2e2a038d"
+      ],
+      [
+       "50a9cac212090f15",
+       "910362278267ccc2"
+      ],
+      [
+       "2efc11b0a9eec249",
+       "3a63ddd47fe90419"
+      ],
+      [
+       "67828e7356459669",
+       "f1d61bf2c5e58385"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G3-432",
+    "level": 2,
+    "taskA": "port",
+    "taskB": "tre",
+    "points": [
+     {
+      "id": "nord",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "rute",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Finne veien med kompass. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-krle-livssyn",
+   "slug": "tro-og-livssyn-der-vi-bor-krle-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fagord: Hvilken religion hører ordet til?",
+     "type": "G3-094",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Feltark: Religion og livssyn der vi bor",
+     "type": "G3-143",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Humanismen: et livssyn uten gud",
+     "type": "G3-099",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Hvor vet vi det fra? Kilder om religion",
+     "type": "G3-861",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0f1b8f4712c51808",
+       "51e1d430f1a9f26f"
+      ],
+      [
+       "0c4daf410360362b",
+       "516dfc7e00146c8a"
+      ],
+      [
+       "be2a8842a06c58ea",
+       "527b0fa3fe410fca"
+      ],
+      [
+       "12daaf49eedc78b1",
+       "28d1e286273f7acf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ba0a52aceb7ab1aa",
+       "f567eb1c935174e7"
+      ],
+      [
+       "8281b414cc48abf9",
+       "38411ac25d74f702"
+      ],
+      [
+       "5be993fb9f0128ec",
+       "56b0dbe89d24bc58"
+      ],
+      [
+       "f807623555d07213",
+       "d516f4cec52c6483"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-krle-kunst-hoytid",
+   "slug": "hoytider-navnefester-og-kunst-krle-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Høytider i fem religioner",
+     "type": "G3-710",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vi undersøker en høytid og presenterer",
+     "type": "G3-207",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Når et barn får navn",
+     "type": "G3-095",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ikon, kalligrafi, mandala og stavkirke",
+     "type": "G3-096",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3399b71b2fb17ea1",
+       "9dad1de917cd271b"
+      ],
+      [
+       "8832279d21273548",
+       "cec0d6829e92d70a"
+      ],
+      [
+       "89e017d05692af38",
+       "af6072093df9326d"
+      ],
+      [
+       "ca969aa21560c955",
+       "5bc8011da05e5a95"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f6881ab625726156",
+       "031312d2ddab6eda"
+      ],
+      [
+       "6d1713fb25098d19",
+       "4db468ee97e4367f"
+      ],
+      [
+       "2cde2d4049e0bae4",
+       "b252cdd8331d8f92"
+      ],
+      [
+       "5120c97ff56835f0",
+       "4dc34e1053b8d665"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-krle-etikk",
+   "slug": "rett-galt-og-menneskeverd-krle-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Menneskeverd, respekt og toleranse",
+     "type": "G3-100",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ærlig, modig, rettferdig: Hva krever situasjonen?",
+     "type": "G3-612",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "To syn på samme sak",
+     "type": "G3-789",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cda71c11fcc605ec",
+       "d40a30c4b9edea63"
+      ],
+      [
+       "a3796cf12ec8e724",
+       "c4a68fb396de2a17"
+      ],
+      [
+       "c305a82d9a8c3c27",
+       "adbfd40774812ae8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1dc5c33175588b35",
+       "f47f41d294b6353c"
+      ],
+      [
+       "be1f357993405bfa",
+       "119de63ef2dad541"
+      ],
+      [
+       "04d575a994514e57",
+       "854690824fc82786"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-044",
+    "level": 2,
+    "taskA": "spill",
+    "taskB": "gave",
+    "points": [
+     {
+      "id": "begge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "velge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "voksen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Tenke gjennom et dilemma. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-forhistorie",
+   "slug": "fra-istid-til-vikingtid-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De første menneskene",
+     "type": "G3-230",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Isen smelter: Folk kommer til Norge",
+     "type": "G3-231",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Livet i steinalderen",
+     "type": "G3-734",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tidslinja: før og etter vår tidsregning",
+     "type": "G3-232",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Helleristninger: Vi leser bilder i stein",
+     "type": "G3-233",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Vikingene: reiser, funn og myter",
+     "type": "G3-235",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Norrøne guder: Odin, Tor og Frøya",
+     "type": "G3-236",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0df7d806adf0fd54",
+       "677ba9666f22a373"
+      ],
+      [
+       "ece4db113349f299",
+       "6905ca0e9f20f09f"
+      ],
+      [
+       "80ed22734668a8f2",
+       "bd0c51f28c25b740"
+      ],
+      [
+       "03d17972a3517a6b",
+       "0cd82a3cdebf08a9"
+      ],
+      [
+       "433a139f3454246d",
+       "f50ca1e515368c1c"
+      ],
+      [
+       "7d6e04553e817f69",
+       "9d2c26b7a6f9cf28"
+      ],
+      [
+       "d24f85ae904bbec1",
+       "08475d3dd6542c0c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "78fa057adc199f34",
+       "07563fc0761ff5fd"
+      ],
+      [
+       "0ade445cf8e6b480",
+       "bbe09f97c9adb4da"
+      ],
+      [
+       "34639b36be450aad",
+       "70e34fae767aa655"
+      ],
+      [
+       "81d8ea3e6eca883b",
+       "35dd3158b9fa553d"
+      ],
+      [
+       "73a4f35980f8d9a5",
+       "ed797351e66944d7"
+      ],
+      [
+       "50e55c0903461bd0",
+       "3f2c99028cdf5dfa"
+      ],
+      [
+       "2fa234c0a6d8d49b",
+       "8f9f88e628e6541b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-kilder",
+   "slug": "kulturminner-og-kilder-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Levning eller fortelling? Spor fra fortida",
+     "type": "G3-735",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kulturminner i Norge",
+     "type": "G3-205",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Museum og arkiv",
+     "type": "G3-417",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Hva husker stedet vårt? Bauta, skilt og gatenavn",
+     "type": "G3-201",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Livet for hundre år siden",
+     "type": "G3-626",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "348c08c20c77c941",
+       "5f86b3c67dfc4263"
+      ],
+      [
+       "efe705a0608fb60a",
+       "1a71425656d42b01"
+      ],
+      [
+       "0b7884ccf5968a46",
+       "d1fe91a81b3795a3"
+      ],
+      [
+       "ddfd74da70bcb4ee",
+       "2d4211d85a388183"
+      ],
+      [
+       "1b783995149ff375",
+       "c634ee2be76fc0f5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f949d3fe33b21107",
+       "f718501743ae7f9d"
+      ],
+      [
+       "c5f165bf8a1eba3a",
+       "a9227c02bd43c0d9"
+      ],
+      [
+       "dd30d114a86f4e0a",
+       "160e97c5006ef5f9"
+      ],
+      [
+       "218d7a84de6e5de9",
+       "aabc14e7caa52247"
+      ],
+      [
+       "12abcccb98ec88af",
+       "d7365fa51eaf90ea"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-krle-fortellinger",
+   "slug": "fortellinger-og-tro-krle-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Olav den hellige og kristendommen i Norge",
+     "type": "G3-097",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Den bortkomne sønnen",
+     "type": "G3-043",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Muhammad og Koranen",
+     "type": "G2-031",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Siddhartha blir Buddha",
+     "type": "G3-098",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a5e65f4aa5d87ca3",
+       "24e3d36670ccda35"
+      ],
+      [
+       "10dd8b902e2c58e4",
+       "47c10bf4f55379c9"
+      ],
+      [
+       "8b9b55d89aadf22e",
+       "cad74a6ce593a77f"
+      ],
+      [
+       "e4b0381c46f0f4c1",
+       "6f5d010c33c8c355"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fba2fcfa8b803335",
+       "1eb49b395233e5e4"
+      ],
+      [
+       "a8bbcb0d66c349da",
+       "fcd70fe919ad31f4"
+      ],
+      [
+       "42bf24580e7029f9",
+       "4230e7a3e7f30c37"
+      ],
+      [
+       "9dfbee75148d38be",
+       "a7073b3f05798952"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-nett-trafikk",
+   "slug": "nett-kilder-og-sykkel-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Personvern: Hva deler jeg på nettet?",
+     "type": "G3-882",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kan vi stole på det? Fakta, reklame eller mening",
+     "type": "G3-468",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Retusjert? Bilder i reklamen",
+     "type": "G3-902",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Farer i trafikken: Blindsonen",
+     "type": "G3-732",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b0a8a45ab5b91b12",
+       "fc0fd936f2f609dd"
+      ],
+      [
+       "244fd177e0dfce7e",
+       "56e8c087caa7275f"
+      ],
+      [
+       "225d2070f41ae346",
+       "80abf586abc4f66d"
+      ],
+      [
+       "ee284195c069fc8f",
+       "08fac48a167e93d6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "071150334fd39f40",
+       "429ff84864014871"
+      ],
+      [
+       "19f281f738625deb",
+       "c71fc72b1de27294"
+      ],
+      [
+       "a884cd679d07de03",
+       "f77c575acdc2c6c5"
+      ],
+      [
+       "28c1b75116926ae4",
+       "a6c6ac0aa08e0df0"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-731",
+    "level": 2,
+    "taskA": "bremser",
+    "taskB": "lys",
+    "points": [
+     {
+      "id": "sjekke",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hva",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "klar",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Sjekke en sykkel. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-demokrati",
+   "slug": "hvem-bestemmer-i-norge-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Stortinget, regjeringen og kongen",
+     "type": "G3-037",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kommunestyret og ordføreren",
+     "type": "G3-415",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vi stemmer og teller",
+     "type": "G3-709",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvem hjelper i samfunnet?",
+     "type": "G3-238",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Skatt: Vi spleiser på det vi trenger",
+     "type": "G3-038",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Nyheter for barn: hvem, hva, hvor, når, hvorfor",
+     "type": "G3-241",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 9,
+     "title": "1814: Grunnloven blir til på Eidsvoll",
+     "type": "G3-093",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "bc6aaf62a5e9245a",
+       "069579e4596ca146"
+      ],
+      [
+       "600e95bc453446c6",
+       "6671f007ae623ecc"
+      ],
+      [
+       "552134713a23035a",
+       "0fdfa3385f81c418"
+      ],
+      [
+       "e5838b9b5b99d9cc",
+       "a3dd7070c518f854"
+      ],
+      [
+       "926c034b73bef44a",
+       "a6e357dd50f2e5ed"
+      ],
+      [
+       "32279d8d17972940",
+       "ee169a24927b5fb6"
+      ],
+      [
+       "42634ad346d3ad84",
+       "ebdea14659eff6ff"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "743dc2afdfeb0c75",
+       "e0e3f756111688d0"
+      ],
+      [
+       "cd7bcc7982023872",
+       "f3435aa5f60303f1"
+      ],
+      [
+       "359e1e770a7d8953",
+       "a8b49682b4a87a24"
+      ],
+      [
+       "66056df54acfd6b7",
+       "3db9997cf17284f8"
+      ],
+      [
+       "d4f73d8a9c6c6aed",
+       "f522076318fe03bc"
+      ],
+      [
+       "cad68c7e9b515e50",
+       "b4cb5e0e77fab465"
+      ],
+      [
+       "0a553e2a4c517e36",
+       "80d215c8834f86c6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-sam-forbruk",
+   "slug": "penger-og-barekraft-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Ukepenger, sparing og et lite budsjett",
+     "type": "G3-894",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Handle bærekraftig",
+     "type": "G3-901",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "En T-skjorte: Hva koster den jorda?",
+     "type": "G3-202",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Lukt og smak: Best før, ikke dårlig etter",
+     "type": "G3-868",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Vi veier matsvinnet",
+     "type": "G3-227",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Kortreist eller langreist?",
+     "type": "G3-431",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ffff2b17964229dd",
+       "a678efc05b75e715"
+      ],
+      [
+       "51ea7e460a624814",
+       "6ef6ff6c8a527242"
+      ],
+      [
+       "a79dd4fcbad8bc92",
+       "e76651ecc6800e5f"
+      ],
+      [
+       "424b924958606841",
+       "a333cd6c3accda8b"
+      ],
+      [
+       "70c55e45e4df27d6",
+       "8ac2e55d3a038827"
+      ],
+      [
+       "e8fcfa765ccadb38",
+       "ca89f060e673d1b7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1ca8d50ad16f7a5e",
+       "2095bba791cfc249"
+      ],
+      [
+       "7dc14d39f95cd459",
+       "a13f3a7a4bdf1949"
+      ],
+      [
+       "a4146276d808e2ae",
+       "7321009ce09d68d4"
+      ],
+      [
+       "198c4f58d9b93b3c",
+       "8d473b746d23473a"
+      ],
+      [
+       "e69333da41608685",
+       "e2bcf2f1cf2211b7"
+      ],
+      [
+       "bd69f1b2d9aa111a",
+       "e0b37bbb9343a204"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0

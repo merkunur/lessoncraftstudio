@@ -9785,6 +9785,1267 @@
    ]
   },
   {
+   "id": "nok-nat-host-ute",
+   "slug": "host-ute-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Høst ute: trær, blader og dyr",
+   "metaTitle": "Høst i naturen med førskolegruppa | Opplegg",
+   "metaDescription": "Høst i naturen med førskolegruppa: {L} økter over {W} uker der barna samler og sorterer funn, følger et tre, ser etter dyrene og lærer allemannsretten.",
+   "lessons": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k201-5",
+      "sortere-i-naturfag-lett-k201-2",
+      "sortere-i-naturfag-vanskelig-k201-8"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k201",
+      "sortere-i-naturfag-k201-2",
+      "sortere-i-naturfag-k201-3",
+      "sortere-i-naturfag-k201-4",
+      "sortere-i-naturfag-lett-k201-3",
+      "sortere-i-naturfag-vanskelig-k201-7"
+     ]
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nok-nat-mat",
+   "slug": "mat-fra-jord-og-fjord-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Mat fra jord og fjord",
+   "metaTitle": "Mat fra jord og fjord i barnehagen | Opplegg",
+   "metaDescription": "Mat i førskolegruppa: {L} økter over {W} uker der barna finner ut hvor maten vokser, følger fisken til bordet, dekker på og passer på venner med allergi.",
+   "lessons": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k202-4",
+      "sortere-i-naturfag-lett-k202-2",
+      "sortere-i-naturfag-vanskelig-k202-7"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k202",
+      "sortere-i-naturfag-k202-2",
+      "sortere-i-naturfag-k202-3",
+      "sortere-i-naturfag-k202-5",
+      "sortere-i-naturfag-lett-k202-4",
+      "sortere-i-naturfag-vanskelig-k202-8"
+     ]
+    },
+    {
+     "point": "K:fish-to-table",
+     "types": [
+      "K-312"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "sortere-i-naturfag-lett-k203-3",
+      "sortere-i-naturfag-lett-k203-4",
+      "sortere-i-naturfag-lett-k203-5",
+      "sortere-i-naturfag-vanskelig-k203-7",
+      "sortere-i-naturfag-vanskelig-k203-8",
+      "sortere-i-naturfag-vanskelig-k203-9"
+     ]
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nok-nat-kroppen",
+   "slug": "kroppen-og-sansene-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Kroppen min og sansene",
+   "metaTitle": "Kroppen og sansene i barnehagen | Opplegg",
+   "metaDescription": "Kroppen og sansene i førskolegruppa: {L} økter over {W} uker om kroppsdeler, sanser, håndvask, tannpuss, søvn og livet fra baby til gammel.",
+   "lessons": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-363",
+      "K-360",
+      "K-362"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sansene-vare-k355",
+      "sansene-vare-k355-6",
+      "sansene-vare-lett-k355-8"
+     ],
+     "avoid": [
+      "sansene-vare-k355-2",
+      "sansene-vare-k355-3",
+      "sansene-vare-k355-4",
+      "sansene-vare-k355-5"
+     ]
+    },
+    {
+     "point": "K:body-needs",
+     "types": [
+      "K-687"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "hygiene-og-gode-vaner-k380-2",
+      "hygiene-og-gode-vaner-k380-3",
+      "hygiene-og-gode-vaner-k380-4"
+     ]
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nok-nat-vinter",
+   "slug": "vinter-vaer-snoe-og-lys-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Vinter: lys, vær og snø",
+   "metaTitle": "Vinter i barnehagen: lys, vær og snø | Opplegg",
+   "metaDescription": "Vinter med førskolegruppa: {L} økter over {W} uker der barna leker med lys og skygge, fører værdagbok, kler seg etter været og smelter snø.",
+   "lessons": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k208",
+      "sortere-i-naturfag-lett-k208-2"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k208-2",
+      "sortere-i-naturfag-k208-3",
+      "sortere-i-naturfag-k208-4",
+      "sortere-i-naturfag-k208-5"
+     ]
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-364"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#kaldt-varmt-eller-hett",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k211",
+      "sortere-i-naturfag-lett-k211-5",
+      "sortere-i-naturfag-vanskelig-k211-10"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k211-2",
+      "sortere-i-naturfag-k211-3",
+      "sortere-i-naturfag-k211-4",
+      "sortere-i-naturfag-k211-5",
+      "sortere-i-naturfag-lett-k211-3",
+      "sortere-i-naturfag-vanskelig-k211-8"
+     ]
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "nok-nat-krefter",
+   "slug": "dytte-dra-og-rulle-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Vi forsker: dytte, dra og rulle",
+   "metaTitle": "Vi forsker i barnehagen: dytte og dra | Opplegg",
+   "metaDescription": "Små forskere i førskolegruppa: {L} økter over {W} uker der barna bruker forskerverktøy, dytter og drar, ruller baller i rampe og prøver magneter.",
+   "lessons": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:push-strength",
+     "types": [
+      "K-695"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nok-nat-vann-og-bygg",
+   "slug": "vann-bater-og-byggverk-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Vann, båter og byggverk",
+   "metaTitle": "Vi bygger båter, tårn og bruer | Opplegg",
+   "metaDescription": "Bygging og vann i førskolegruppa: {L} økter over {W} uker der barna prøver hva som flyter, bygger båter, tårn og bruer og ser hva redskaper er til.",
+   "lessons": [
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:boat-test",
+     "types": [
+      "K-700"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nok-nat-var",
+   "slug": "var-spirer-og-smakryp-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Vår: spirer, småkryp og dyreunger",
+   "metaTitle": "Vår i barnehagen: spirer og småkryp | Opplegg",
+   "metaDescription": "Vår med førskolegruppa: {L} økter over {W} uker der barna sår, fører spiredagbok, blir kjent med dyreunger og dyrehjem og leter etter småkryp.",
+   "lessons": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "plantens-deler-k376-2"
+     ]
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "avoid": [
+      "para-sammen-i-naturfag-k205-4"
+     ]
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k204-5",
+      "sortere-i-naturfag-lett-k204-3",
+      "sortere-i-naturfag-vanskelig-k204-9"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k204",
+      "sortere-i-naturfag-k204-3",
+      "sortere-i-naturfag-lett-k204-4",
+      "sortere-i-naturfag-lett-k204-6",
+      "sortere-i-naturfag-vanskelig-k204-7",
+      "sortere-i-naturfag-vanskelig-k204-8",
+      "sortere-i-naturfag-vanskelig-k204-10",
+      "sortere-i-naturfag-vanskelig-k204-8",
+      "sortere-i-naturfag-k209-3",
+      "sortere-i-naturfag-k209-4",
+      "sortere-i-naturfag-k209-5",
+      "sortere-i-naturfag-lett-k209-5",
+      "sortere-i-naturfag-lett-k209-6",
+      "sortere-i-naturfag-vanskelig-k209-9",
+      "sortere-i-naturfag-vanskelig-k209-10"
+     ]
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#hvor-bor-dyrene",
+     "types": [
+      "K-383"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "nok-nat-ta-vare",
+   "slug": "vi-tar-vare-pa-naturen-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Vi tar vare på naturen",
+   "metaTitle": "Ta vare på naturen i barnehagen | Opplegg",
+   "metaDescription": "Miljø i førskolegruppa: {L} økter over {W} uker der barna kildesorterer og reparerer, finner ut hva naturen har laget, og ser nøye på steiner.",
+   "lessons": [
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k214",
+      "sortere-i-naturfag-lett-k214-2",
+      "sortere-i-naturfag-vanskelig-k214-8"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k214-5",
+      "sortere-i-naturfag-lett-k214-3",
+      "sortere-i-naturfag-vanskelig-k214-7"
+     ]
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "kildesortering-k366",
+      "kildesortering-k366-3"
+     ],
+     "avoid": [
+      "kildesortering-k366-2",
+      "kildesortering-k366-4",
+      "kildesortering-k366-5",
+      "kildesortering-k366-6",
+      "kildesortering-k366-4",
+      "kildesortering-k366-5",
+      "kildesortering-k366-6"
+     ]
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nok-sam-gruppa",
+   "slug": "folelser-og-vennskap-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Vi er en gruppe: følelser og vennskap",
+   "metaTitle": "Følelser og vennskap i barnehagen | Opplegg",
+   "metaDescription": "Følelser og vennskap i førskolegruppa: {L} økter over {W} uker der barna setter ord på følelser, lager gruppas regler, deler og blir kjent med nye venner.",
+   "lessons": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-335",
+      "K-331"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-k331-2",
+      "folelsene-mine-lett-k331-8",
+      "folelsene-mine-vanskelig-k331-14"
+     ],
+     "avoid": [
+      "folelsene-mine-k331",
+      "folelsene-mine-k331-5",
+      "folelsene-mine-lett-k331-7",
+      "folelsene-mine-vanskelig-k331-13",
+      "folelsene-mine-k331-3",
+      "folelsene-mine-k331-4",
+      "folelsene-mine-k331-6",
+      "folelsene-mine-lett-k331-9",
+      "folelsene-mine-vanskelig-k331-15"
+     ]
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nok-sam-familie",
+   "slug": "familien-min-for-og-na-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Familien min, før og nå",
+   "metaTitle": "Familie, før og nå i barnehagen | Opplegg",
+   "metaDescription": "Familien i førskolegruppa: {L} økter over {W} uker om hvem som hører til, ulike familier, og hvordan det var her da besteforeldrene var små.",
+   "lessons": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "types": [
+      "K-105"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nok-sam-medvirkning",
+   "slug": "rettferdig-og-med-pa-a-bestemme-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Rettferdig, og med på å bestemme",
+   "metaTitle": "Barns medvirkning i barnehagen | Opplegg",
+   "metaDescription": "Medvirkning i førskolegruppa: {L} økter over {W} uker der barna undersøker hva som er rettferdig, løser en krangel, stemmer på barnemøte og lærer om rettigheter.",
+   "lessons": [
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k212-5",
+      "sortere-i-naturfag-lett-k212-5",
+      "sortere-i-naturfag-vanskelig-k212-10"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k212-4"
+     ]
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nok-sam-hoytider",
+   "slug": "hoytider-og-store-sporsmal-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Høytider og store spørsmål",
+   "metaTitle": "Høytider og store spørsmål | Opplegg",
+   "metaDescription": "Høytider og undring i førskolegruppa: {L} økter over {W} uker der barna møter høytider i ulike religioner, ser hellige bygg, hjelper andre og filosoferer.",
+   "lessons": [
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "types": [
+      "K-780"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nok-sam-mange-folk",
+   "slug": "mange-folk-og-sprak-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Mange folk, mange språk",
+   "metaTitle": "Mangfold i barnehagen: mange språk | Opplegg",
+   "metaDescription": "Mangfold i førskolegruppa: {L} økter over {W} uker om det vi gjør hjemme, mat og sanger fra hele verden, og de nasjonale minoritetene i Norge.",
+   "lessons": [
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:national-minorities",
+     "types": [
+      "K-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildekort-k906-3",
+      "bildekort-lett-k906-8",
+      "bildekort-vanskelig-k906-13"
+     ],
+     "avoid": [
+      "bildekort-k906",
+      "bildekort-k906-2",
+      "bildekort-lett-k906-6",
+      "bildekort-lett-k906-7",
+      "bildekort-vanskelig-k906-11",
+      "bildekort-vanskelig-k906-12"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nok-sam-trygg",
+   "slug": "trygg-ute-hjemme-og-pa-skjerm-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Trygg ute, hjemme og på skjerm",
+   "metaTitle": "Trygghet og trafikk i barnehagen | Opplegg",
+   "metaDescription": "Trygghet i førskolegruppa: {L} økter over {W} uker om å krysse veien, bilbelte og hjelm, nødnumrene 110, 112 og 113, trygge voksne og skjermbruk.",
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "trafikkskilt-og-trafikkregler-k369-5",
+      "trafikkskilt-og-trafikkregler-lett-k369-7",
+      "trafikkskilt-og-trafikkregler-vanskelig-k369-13"
+     ],
+     "avoid": [
+      "trafikkskilt-og-trafikkregler-k369-6",
+      "trafikkskilt-og-trafikkregler-k369",
+      "trafikkskilt-og-trafikkregler-k369-2",
+      "trafikkskilt-og-trafikkregler-k369-3",
+      "trafikkskilt-og-trafikkregler-k369-4",
+      "trafikkskilt-og-trafikkregler-lett-k369-8",
+      "trafikkskilt-og-trafikkregler-vanskelig-k369-12"
+     ]
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:emergency-numbers",
+     "types": [
+      "K-970"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nok-sam-stedet-vart",
+   "slug": "stedet-vart-og-17-mai-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "17. mai og stedet vårt",
+   "metaTitle": "Nærmiljøet og 17. mai i barnehagen | Opplegg",
+   "metaDescription": "Nærmiljøet i førskolegruppa: {L} økter over {W} uker om yrker, kart, by og bygd, reiser, land og hav, og barnetoget 17. mai.",
+   "lessons": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "para-sammen-i-naturfag-k213",
+      "para-sammen-i-naturfag-lett-k213-6"
+     ],
+     "avoid": [
+      "para-sammen-i-naturfag-k213-2",
+      "para-sammen-i-naturfag-k213-3",
+      "para-sammen-i-naturfag-k213-4",
+      "para-sammen-i-naturfag-lett-k213-3",
+      "para-sammen-i-naturfag-lett-k213-4",
+      "para-sammen-i-naturfag-lett-k213-5"
+     ]
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "kart-og-himmelretninger-k377-5",
+      "kart-og-himmelretninger-lett-k377-7",
+      "kart-og-himmelretninger-vanskelig-k377-16"
+     ],
+     "avoid": [
+      "kart-og-himmelretninger-k377-6",
+      "kart-og-himmelretninger-lett-k377-8",
+      "kart-og-himmelretninger-lett-k377-9",
+      "kart-og-himmelretninger-lett-k377-10",
+      "kart-og-himmelretninger-lett-k377-11"
+     ]
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-naturfag-k210-3",
+      "sortere-i-naturfag-lett-k210-3",
+      "sortere-i-naturfag-vanskelig-k210-8"
+     ],
+     "avoid": [
+      "sortere-i-naturfag-k210-4",
+      "sortere-i-naturfag-k210-5",
+      "sortere-i-naturfag-lett-k210-2",
+      "sortere-i-naturfag-vanskelig-k210-7"
+     ]
+    },
+    {
+     "point": "K:land-and-water",
+     "types": [
+      "K-980"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:constitution-day",
+     "types": [
+      "K-528"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "nok-sam-skolestart",
+   "slug": "fra-barnehage-til-skole",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Snart skolebarn",
+   "metaTitle": "Overgang fra barnehage til skole | Opplegg",
+   "metaDescription": "Overgangen fra barnehage til skole: {L} økter over {W} uker om skoledagen, SFO, skoleveien, det barna kan og gleder seg til, og et godt farvel.",
+   "lessons": [
+    {
+     "point": "K:school-day-and-sfo",
+     "types": [
+      "K-559"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-812"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-725"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "types": [
+      "K-589"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "types": [
+      "K-590"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ],
+   "weeks": 5
+  },
+  {
    "id": "no1-sma-detektiver",
    "slug": "sma-detektiver-1-trinn",
    "status": "live",
@@ -11856,6 +13117,15 @@
      "tool": null,
      "activity": null,
      "planDays": 2
+    },
+    {
+     "point": "2:peoples-of-norway-research",
+     "types": [
+      "G2-149"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
     }
    ],
    "weeks": 4
@@ -12190,6 +13460,1490 @@
      ]
     }
    ]
+  },
+  {
+   "id": "no3-nat-hosting",
+   "slug": "hosting-og-friluftsliv-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Høsting og friluftsliv",
+   "metaTitle": "Naturfag 3. trinn: Høsting, friluftsliv og arter | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker om allemannsretten, bær, sopp og fisk, naturområdet ved skolen, dyrenes tilpasninger og hvorfor geirfuglen døde ut.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:right-to-roam",
+     "types": [
+      "G3-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:sustainable-harvest",
+     "types": [
+      "G3-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G3-084"
+     ],
+     "standards": [
+      "KM13827",
+      "KM14679",
+      "KM13819",
+      "KM14593"
+     ],
+     "standardsRel": {
+      "KM13819": "prepares"
+     }
+    },
+    {
+     "point": "3:sustainable-harvest",
+     "id": "3:sustainable-harvest#naturomradet-vart",
+     "types": [
+      "G3-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G3-084": 3
+     },
+     "noEasy": [
+      "G3-084"
+     ],
+     "standards": [
+      "KM13819",
+      "KM13827"
+     ],
+     "standardsRel": {
+      "KM13819": "teaches"
+     }
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "no3-nat-forsker",
+   "slug": "vi-forsker-med-hypotese-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Vi forsker: hypotese, forsøk, modell",
+   "metaTitle": "Naturfag 3. trinn: Hypotese, forsøk og modell | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene lager hypoteser, tester rettferdig, leser av termometeret og finner ut hva en modell viser og ikke viser.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:model-and-reality",
+     "types": [
+      "G3-208"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "no3-nat-dyrevelferd",
+   "slug": "dyrevelferd-og-dyr-i-flokk-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Dyrevelferd og dyreliv",
+   "metaTitle": "Naturfag 3. trinn: Dyrevelferd og dyreliv | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker om god dyrevelferd for høne, ku, laks og hund, likheter mellom ulv og hund, og dyr som lever i flokk.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:animals-in-groups",
+     "types": [
+      "G3-597"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "no3-nat-kroppen",
+   "slug": "kroppen-i-arbeid-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Kroppen i arbeid",
+   "metaTitle": "Naturfag 3. trinn: Skjelett, muskler og helse | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker om skjelett og muskler, puls, kroppens forsvar mot sykdom, psykisk helse, vaner og hvordan et nytt liv blir til.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:outer-defence",
+     "types": [
+      "G3-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:parts-of-wellness",
+     "types": [
+      "G3-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:new-life",
+     "types": [
+      "G3-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:alike-and-different",
+     "types": [
+      "G3-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "no3-nat-energi",
+   "slug": "energi-og-strom-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Energi og strøm",
+   "metaTitle": "Naturfag 3. trinn: Energi og energikjeder | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene finner energi rundt seg, bygger energikjeder fra vannkraft til lampe og kobler en strømkrets.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:energy-all-around",
+     "types": [
+      "G3-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ramps-speed-energy",
+     "types": [
+      "G3-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:energy-chains",
+     "types": [
+      "G3-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:static-electricity",
+     "types": [
+      "G3-584"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-nat-krefter",
+   "slug": "magneter-krefter-og-systemer-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Magneter, krefter og teknologiske systemer",
+   "metaTitle": "Naturfag 3. trinn: Magneter, krefter og teknologi | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene tester magneter og friksjon, ser hvordan delene i et system virker sammen, og lager et produkt etter krav.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:what-magnets-pull",
+     "types": [
+      "G3-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:friction",
+     "types": [
+      "G3-583"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:gravity-falling-balls",
+     "types": [
+      "G3-218"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:balance-devices",
+     "types": [
+      "G3-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:input-processing-output",
+     "types": [
+      "G3-209"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:improve-the-school-bag",
+     "types": [
+      "G3-027"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "no3-nat-vann",
+   "slug": "vannets-kretslop-og-varet-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Vannets kretsløp og været",
+   "metaTitle": "Naturfag 3. trinn: Vannets kretsløp og været | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene navngir vannets kretsløp, leser værmeldinger, fører værdata og finner ut hvorfor vi må ta vare på vannet.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-nat-blande",
+   "slug": "stoffer-mat-og-maltid-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Stoffer, mat og måltid",
+   "metaTitle": "Naturfag 3. trinn: Stoffer, mat og måltid | Opplegg",
+   "metaDescription": "Naturfag og mat og helse 3. trinn: {L} økter over {W} uker der elevene blander stoffer, følger poteten, lager mat, sorterer avfallet og sammenligner måltider.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:states-of-matter-changes",
+     "types": [
+      "G3-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mixing-substances",
+     "types": [
+      "G3-024"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:potato",
+     "types": [
+      "G3-869"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "id": "3:weigh-food-waste#mat-og-avfall",
+     "types": [
+      "G3-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G3-227": 3
+     },
+     "noEasy": [
+      "G3-227"
+     ],
+     "standards": [
+      "KM13618"
+     ],
+     "standardsRel": {
+      "KM13618": "teaches"
+     }
+    },
+    {
+     "point": "3:meals-in-norway-sapmi-world",
+     "types": [
+      "G3-090"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:meal-customs-research",
+     "types": [
+      "G3-169"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-nat-planter-vann",
+   "slug": "blomster-tjern-og-hav-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Blomster, tjern og hav",
+   "metaTitle": "Naturfag 3. trinn: Blomster, tjern og hav | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene navngir blomstens deler, bestemmer planter, håver i tjernet og sammenligner livet i ferskvann og hav.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "no3-sam-fellesskap",
+   "slug": "fellesskap-og-konflikter-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Fellesskap og konflikter",
+   "metaTitle": "Samfunnsfag 3. trinn: Fellesskap og konflikter | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene løser konflikter, ser hvordan det er å stå utenfor, kjenner rettighetene sine og setter grenser.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:being-left-out",
+     "types": [
+      "G3-091"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:human-rights-why",
+     "types": [
+      "G3-036"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:who-can-help",
+     "types": [
+      "G3-608"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-sam-norge",
+   "slug": "norge-pa-kartet-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Norge på kartet",
+   "metaTitle": "Samfunnsfag 3. trinn: Norge på kartet | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene finner fylkene, leser målestokk og kompass og ser hvorfor folk bor og arbeider der de gjør.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:where-people-live-sweden",
+     "types": [
+      "G3-240"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:what-norway-lives-off",
+     "types": [
+      "G3-092"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "no3-krle-livssyn",
+   "slug": "tro-og-livssyn-der-vi-bor-krle-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Tro og livssyn der vi bor",
+   "metaTitle": "KRLE 3. trinn: Tro og livssyn der vi bor | Opplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker der elevene leter etter religion og livssyn i nærmiljøet, lærer fagord, møter humanismen og vurderer kilder om religion.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:words-of-religions",
+     "types": [
+      "G3-094"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:site-visit-sheet",
+     "types": [
+      "G3-143"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:humanism",
+     "types": [
+      "G3-099"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:who-made-a-source",
+     "types": [
+      "G3-861"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "no3-krle-kunst-hoytid",
+   "slug": "hoytider-navnefester-og-kunst-krle-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Høytider, navnefester og kunst",
+   "metaTitle": "KRLE 3. trinn: Høytider, dåp og kunst | Undervisningsopplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker der elevene undersøker en høytid, sammenligner hvordan barn får navn, og ser på ikon, kalligrafi og mandala.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:birth-and-name",
+     "types": [
+      "G3-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:art-in-religions",
+     "types": [
+      "G3-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "no3-krle-etikk",
+   "slug": "rett-galt-og-menneskeverd-krle-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Rett, galt og menneskeverd",
+   "metaTitle": "KRLE 3. trinn: Etikk, menneskeverd og respekt | Opplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker med dilemmaer, filosofisk samtale og menneskeverd, der elevene begrunner og setter seg inn i andres syn.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:human-dignity",
+     "types": [
+      "G3-100"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:civic-virtues",
+     "types": [
+      "G3-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dilemma-cards",
+     "types": [
+      "G3-044"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "no3-sam-forhistorie",
+   "slug": "fra-istid-til-vikingtid-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Fra istid til vikingtid",
+   "metaTitle": "Samfunnsfag 3. trinn: Steinalder til vikingtid | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene følger menneskene til Norge etter istiden, leser helleristninger og skiller funn fra vikingmyter.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:first-humans",
+     "types": [
+      "G3-230"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:bronze-age-rock-carvings",
+     "types": [
+      "G3-233"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:runes-younger-futhark",
+     "types": [
+      "G3-234"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:vikings-journeys-and-myths",
+     "types": [
+      "G3-235"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "no3-sam-kilder",
+   "slug": "kulturminner-og-kilder-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Kulturminner og kilder",
+   "metaTitle": "Samfunnsfag 3. trinn: Kulturminner og kilder | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene skiller levning og beretning, kjenner igjen norske kulturminner og lager stedets tidslinje.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:landmarks-nature-and-technique",
+     "types": [
+      "G3-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sami-indigenous-status-research",
+     "types": [
+      "G3-168"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-krle-fortellinger",
+   "slug": "fortellinger-og-tro-krle-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Fortellinger og tro",
+   "metaTitle": "KRLE 3. trinn: Fortellinger fra religionene | Opplegg",
+   "metaDescription": "KRLE 3. trinn: {L} økter over {W} uker der elevene ordner og tolker fortellinger om Olav den hellige, den bortkomne sønnen, Muhammad og Siddhartha.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:olav-and-stiklestad",
+     "types": [
+      "G3-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:good-samaritan",
+     "types": [
+      "G3-043"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muhammad-and-the-quran",
+     "types": [
+      "G2-031"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:siddhartha-four-sights",
+     "types": [
+      "G3-098"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-sam-nett-trafikk",
+   "slug": "nett-kilder-og-sykkel-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Trygg på nett og sykkel",
+   "metaTitle": "Samfunnsfag 3. trinn: Nettvett, kilder og sykkel | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker om personvern, deling av bilder, kildekritikk, retusjerte reklamebilder, trygg sykkel og farer i trafikken.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "no3-sam-demokrati",
+   "slug": "hvem-bestemmer-i-norge-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Hvem bestemmer i Norge?",
+   "metaTitle": "Samfunnsfag 3. trinn: Hvem bestemmer i Norge? | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene lærer om 1814, Stortinget og kommunestyret, viktige institusjoner, skatt, dugnad og barns påvirkning.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:riksdag-government-king",
+     "types": [
+      "G3-037"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:community-role-play",
+     "types": [
+      "G3-211"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "types": [
+      "G3-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:eidsvoll-1814",
+     "types": [
+      "G3-093"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "no3-sam-forbruk",
+   "slug": "penger-og-barekraft-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Penger og bærekraft",
+   "metaTitle": "Samfunnsfag 3. trinn: Penger, forbruk og bærekraft | Opplegg",
+   "metaDescription": "Samfunnsfag 3. trinn: {L} økter over {W} uker der elevene lager et lite budsjett, måler matsvinn, følger en T-skjorte og lager klassens miljøplan.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:budget",
+     "types": [
+      "G3-894"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:food-waste",
+     "types": [
+      "G3-868"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "G3-227"
+     ],
+     "standards": [
+      "KM14679",
+      "KM13817",
+      "KM13618",
+      "KM14593"
+     ],
+     "standardsRel": {
+      "KM13618": "prepares"
+     }
+    },
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
   },
   {
    "id": "nop-velkommen",
@@ -15830,6 +18584,44 @@
    ]
   },
   {
+   "id": "plan-k-science",
+   "subject": "science",
+   "slug": "arsplan-natur-siste-ar-i-barnehagen",
+   "title": "Natur siste år i barnehagen: årsplan for {weeks} uker",
+   "metaTitle": "Årsplan for natur siste år i barnehagen: {units} temaer",
+   "metaDescription": "Årsplan for førskolegruppa: {units} temaer over {weeks} uker om natur, kropp, mat, vær og bygging, etter rammeplanen, fra høstturen til steinene om sommeren.",
+   "grade": "K",
+   "units": [
+    "nok-nat-host-ute",
+    "nok-nat-mat",
+    "nok-nat-kroppen",
+    "nok-nat-vinter",
+    "nok-nat-krefter",
+    "nok-nat-vann-og-bygg",
+    "nok-nat-var",
+    "nok-nat-ta-vare"
+   ]
+  },
+  {
+   "id": "plan-k-social",
+   "subject": "social",
+   "slug": "arsplan-naermiljo-siste-ar-i-barnehagen",
+   "title": "Vi og stedet vårt siste år i barnehagen: årsplan for {weeks} uker",
+   "metaTitle": "Årsplan siste år i barnehagen: vennskap og nærmiljø",
+   "metaDescription": "Årsplan for førskolegruppa: {units} temaer over {weeks} uker om vennskap, familie, høytider, trafikk og nærmiljø, etter rammeplanen, fram til skolestart.",
+   "grade": "K",
+   "units": [
+    "nok-sam-gruppa",
+    "nok-sam-familie",
+    "nok-sam-medvirkning",
+    "nok-sam-hoytider",
+    "nok-sam-mange-folk",
+    "nok-sam-trygg",
+    "nok-sam-stedet-vart",
+    "nok-sam-skolestart"
+   ]
+  },
+  {
    "id": "plan-1-literacy",
    "slug": "arsplan-norsk-1-trinn",
    "grade": "1",
@@ -16044,6 +18836,48 @@
     "no3-areal-og-omkrets",
     "no3-maling-og-diagram",
     "no3-vinkler-symmetri-koordinater"
+   ]
+  },
+  {
+   "id": "plan-3-science",
+   "subject": "science",
+   "slug": "arsplan-naturfag-mat-og-helse-3-trinn",
+   "title": "Årsplan i naturfag og mat og helse for 3. trinn: {weeks} uker",
+   "metaTitle": "Årsplan naturfag 3. trinn (LK20), med mat og helse",
+   "metaDescription": "Årsplan for 3. trinn i naturfag og mat og helse (LK20): {units} emner over {weeks} uker, fra høsting og friluftsliv i august til håving i tjernet i juni.",
+   "grade": "3",
+   "units": [
+    "no3-nat-hosting",
+    "no3-nat-forsker",
+    "no3-nat-dyrevelferd",
+    "no3-nat-kroppen",
+    "no3-nat-energi",
+    "no3-nat-krefter",
+    "no3-nat-vann",
+    "no3-nat-blande",
+    "no3-nat-planter-vann"
+   ]
+  },
+  {
+   "id": "plan-3-social",
+   "subject": "social",
+   "slug": "arsplan-samfunnsfag-krle-3-trinn",
+   "title": "Årsplan i samfunnsfag, KRLE og trafikk for 3. trinn: {weeks} uker",
+   "metaTitle": "Årsplan samfunnsfag og KRLE 3. trinn (LK20), med trafikk",
+   "metaDescription": "Årsplan for 3. trinn i samfunnsfag, KRLE og trafikk (LK20): {units} emner over {weeks} uker, fra fellesskap og fylkene til vikingtid, 17. mai og klassens miljøplan.",
+   "grade": "3",
+   "units": [
+    "no3-sam-fellesskap",
+    "no3-sam-norge",
+    "no3-krle-livssyn",
+    "no3-krle-kunst-hoytid",
+    "no3-krle-etikk",
+    "no3-sam-forhistorie",
+    "no3-sam-kilder",
+    "no3-krle-fortellinger",
+    "no3-sam-nett-trafikk",
+    "no3-sam-demokrati",
+    "no3-sam-forbruk"
    ]
   },
   {

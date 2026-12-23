@@ -2681,10 +2681,10 @@
   "standardsPage": {
     "meta": {
       "title": "Activités et fiches gratuites {code} en 11 langues",
-      "description": "Activités interactives de la maternelle au CE2 et fiches imprimables gratuites alignées au Programmes officiels {code} ({strand}). Disponibles en 11 langues."
+      "description": "Activités interactives et fiches à imprimer, de la maternelle au CE2, conformes aux programmes : {strand}. Le code {code} vient du standard américain Common Core."
     },
     "pageTitle": "{code} — Activités et fiches gratuites",
-    "intro": "Activités et fiches gratuites pour {grade} ({code}), conformes aux programmes officiels, domaine {strand}. Exercices interactifs à faire dans le navigateur et fiches imprimables, disponibles dans les 11 langues prises en charge.",
+    "intro": "Activités et fiches pour {grade}, conformes aux programmes officiels, domaine {strand}. Le code {code} vient des Common Core State Standards, les standards scolaires des États-Unis. Les exercices interactifs se font dans le navigateur ; les fiches s’impriment en PDF.",
     "activitiesHeading": "Activités interactives",
     "noActivitiesYet": "Aucune activité alignée à cette norme n'est encore publiée. Reviens bientôt.",
     "relatedStandardsHeading": "Normes connexes dans {domain}",

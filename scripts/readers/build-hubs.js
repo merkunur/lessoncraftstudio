@@ -194,12 +194,15 @@ const TEXT = {
     },
     checkSkill: false,
     soundExample: SOUND_EXAMPLE_SV,
-    setTitle: (n, sk) => [`Ljudenliga småböcker att skriva ut, steg ${n}: ${sk.skill}`, `Ljudenliga småböcker, steg ${n}: ${sk.skill}`].find((t) => t.length <= 60) || `Småböcker, steg ${n}: ${sk.skill}`,
+    // (2026-12-23) ljudenlig = every sound has its own letter: true to steg 8; from steg 9 (c, x, z, w, q), 10 (o with the å sound),
+    // 11 (double letters) and 12 to 15 (ng, sj, tj, j) the books are plain småböcker
+    setTitle: (n, sk) => [`${n <= 8 ? 'Ljudenliga småböcker' : 'Småböcker'} att skriva ut, steg ${n}: ${sk.skill}`, `${n <= 8 ? 'Ljudenliga småböcker' : 'Småböcker'}, steg ${n}: ${sk.skill}`].find((t) => t.length <= 60) || `Småböcker, steg ${n}: ${sk.skill}`,
     setDescription: (st, sk) => {
       const letters = /^[A-ZÅÄÖ](, | och |$)/.test(sk.skill);
       const what = letters ? (sk.skill.includes(' och ') ? 'de nya bokstäverna ' : 'den nya bokstaven ') + sk.skill : sk.skill;
       const hearts = st.heart.length ? (st.heart.length === 1 ? ` och hjärtordet ${st.heart[0]}` : ` och hjärtorden ${ochList(st.heart)}`) : '';
-      const heads = [`Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}${hearts}.`, `Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}.`];
+      const books = st.n <= 8 ? 'Ljudenliga småböcker' : 'Småböcker';
+      const heads = [`${books} att skriva ut, steg ${st.n}: ${what}${hearts}.`, `${books} att skriva ut, steg ${st.n}: ${what}.`];
       const who = !st.grades ? 'förskoleklass och åk 1' : st.grades[0] === st.grades[1] ? `åk ${st.grades[0]}` : `åk ${st.grades[0]} och ${st.grades[1]}`;   // steg 10 to 15 are åk 2
       const tails = [`Varje bok viks av ett papper och har frågor till texten. För ${who}.`, `För ${who}.`];
       return heads.flatMap((h) => tails.map((t) => `${h} ${t}`)).find((x) => x.length <= 160) || `${heads[1]} ${tails[1]}`;
@@ -212,7 +215,7 @@ const TEXT = {
     notLetter: /[^a-zåäöé' ]+/g,
     index: {
       metaTitle: 'Småböcker att skriva ut för förskoleklass till åk 3',
-      metaDescription: 'Ljudenliga småböcker steg för steg och småböcker med bilder från nivå A och uppåt. Skriv ut, vik ihop och läs, med frågor att prata om till varje bok.',
+      metaDescription: 'Småböcker steg för steg, de första ljudenliga, och småböcker med bilder från nivå A och uppåt. Skriv ut, vik ihop och läs, med frågor att prata om till varje bok.',
     },
   },
 };

@@ -19,7 +19,10 @@ const { mountHtml } = require('../worksheet-gen/lib/platform/page-shim.js');
 // (round 10, lib/colour-art.js: a template builds in its page context — a redrawn drawing's native read is lifted only in its
 //  language and role; with no passed read this is type.build itself)
 const colourArt = require('../worksheet-gen/lib/colour-art.js');
-const buildIn = (type, locale, params, c) => colourArt.withPage(type.id, locale, () => type.build(params, c));
+const buildIn = (type, locale, params, c) => colourArt.withPage(type.id, locale, () => type.build(params, c), params && params.theme);
+/** the address of the picture a page of this template shows for theme/noun when the language has its own (lib/colour-art.js
+ *  LOC_PICTURES: the Dutch flag, a cone with a point), else null: the screen's picker tile shows what the page will show */
+const ownPicture = (typeId, locale, theme, noun, pageTheme) => colourArt.withPage(typeId, locale, () => (colourArt.localPicture(theme, noun) ? require('../worksheet-gen/image-cache/resolve.js').fileUri(theme, noun) : null), pageTheme);
 
 /**
  * @param {object} o
@@ -294,4 +297,4 @@ async function screenFor(o, mount) {
   }
 }
 
-module.exports = { makePage, gatePage, generate, mountHtml, platform, keyMarks, screenFor, screen: require('./screen.js') };
+module.exports = { makePage, gatePage, generate, ownPicture, mountHtml, platform, keyMarks, screenFor, screen: require('./screen.js') };

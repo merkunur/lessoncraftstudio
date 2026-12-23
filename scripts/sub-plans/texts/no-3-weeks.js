@@ -47,7 +47,7 @@ module.exports = {
       'Be eleven sette et merke ved hver ledetråd som er brukt. Når en hake er satt, stryker eleven resten av raden og kolonnen. Let så etter en rad med tre kryss.'),
     '3:mult-div-relationship': T('«Bildene står i rader. Du vet hvor mange det er i hver rad, og hvor mange det er i alt. Hvor mange rader er det? Skriv tallet som mangler.»',
       'Tegn 3 rader med 4 prikker på tavla, og skriv ▢ · 4 = 12. «Hvor mange rader? Tre. Da er 12 : 4 = 3.» Ta så den første i fellesskap.',
-      'La eleven gi hver rad et nummer. Eleven kan også si gangetabellen til den er framme ved svaret, og holde styr på hvor mange ganger på fingrene.'),
+      'La eleven gi hver rad et nummer. Eleven kan også si gangetabellen til svaret kommer, og holde styr på hvor mange ganger på fingrene.'),
     '3:mult-equal-groups': T('«I hver ramme er det like mange. Tell rammene, og tell hvor mange det er i én av dem. Da har du gangestykket. Regn det ut.»',
       'Tegn to rammer med fem prikker i hver på tavla. «To grupper med fem: 2 · 5 er 10.» Gjør så første oppgave sammen, og pek på hvilket tall som er rammene.',
       'Eleven kan skrive antallet over hver ramme og legge sammen én om gangen. For store grupper er det lurt å dele: 3 · 8 er 3 · 5 og 3 · 3.'),

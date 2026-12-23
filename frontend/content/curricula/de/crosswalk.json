@@ -4394,7 +4394,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:spoken-written-words": {
    "rows": [
@@ -4475,6 +4475,11 @@
   "K:finish-the-rhyme": {
    "rows": [
     {
+     "id": "D.5.5.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.3",
      "rel": "teaches",
      "grade": "P"
@@ -4485,8 +4490,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:one-rhyme-two-ways": {
    "rows": [
@@ -4528,13 +4532,17 @@
   "K:make-the-sounds": {
    "rows": [
     {
+     "id": "D.5.7.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.3",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:how-many-words": {
    "rows": [
@@ -4845,7 +4853,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -4933,7 +4941,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:story-who-where": {
    "rows": [
@@ -5032,7 +5040,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:tale-characters": {
    "rows": [
@@ -5150,13 +5158,17 @@
   "K:listen-to-an-explanation": {
    "rows": [
     {
+     "id": "D.1.2.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:talk-rules": {
    "rows": [
@@ -5177,6 +5189,11 @@
   "K:opinions-i-hear": {
    "rows": [
     {
+     "id": "D.1.3.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
@@ -5187,19 +5204,27 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:look-back-on-a-talk": {
    "rows": [
+    {
+     "id": "D.1.3.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.1.3.7",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
     {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5231,13 +5256,17 @@
   "K:why-we-talk": {
    "rows": [
     {
+     "id": "D.5.1.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5304,13 +5333,17 @@
   "K:stay-on-topic": {
    "rows": [
     {
+     "id": "D.1.1.5",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5408,13 +5441,17 @@
   "K:use-new-words-in-talk": {
    "rows": [
     {
+     "id": "D.1.1.2",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:speak-clearly": {
    "rows": [
@@ -5430,13 +5467,22 @@
   "K:watch-your-listeners": {
    "rows": [
     {
+     "id": "D.1.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.1.1.6",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
      "id": "GR.3.2.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -6006,7 +6052,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:what-to-share-online": {
    "none": "not yet read against this curriculum",
@@ -13727,6 +13773,10 @@
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
   },
+  "2:peoples-of-norway-research": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for finding out about the peoples of a country from sources that they made themselves",
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14162,6 +14212,10 @@
   },
   "3:mayor-and-council": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:sami-indigenous-status-research": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the status of an indigenous people, answered from its own sources",
    "by": "authored"
   },
   "3:president-of-the-republic": {
@@ -15576,6 +15630,10 @@
   },
   "3:meals-in-norway-sapmi-world": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for meals and table customs in different countries",
+   "by": "authored"
+  },
+  "3:meal-customs-research": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for meal customs of different cultures and the worth of eating together",
    "by": "authored"
   },
   "3:sleep-screens-play": {

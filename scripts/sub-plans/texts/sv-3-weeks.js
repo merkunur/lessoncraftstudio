@@ -356,20 +356,17 @@ const CHANGES = [
 // the blocks that hand out fewer than three levels (the published pages of the type ran short): [lesson, point, type, core page, which]
 const FEWER = [
   ['sv3-vecka-2', '2:compound-words', 'G2-330', 'sammansatta-ord-g2330-2', 'no-easy'],
-  ['sv3-vecka-4', '3:central-message', 'G3-740', 'lasforstaelse-g3740-2', 'no-hard'],
   ['sv3-vecka-9', '2:spelling-rules', 'G2-704', 'stavningsregler-g2704-2', 'no-hard'],
-  ['sv3-vecka-9', '3:dialogue-and-description', 'G3-747', 'stor-bokstav-och-skiljetecken-g3747-2', 'no-hard'],
   ['sv3-vecka-10', '2:m-or-mm', 'G2-708', 'stavningsregler-g2708-2', 'no-easy'],
   ['sv3-vecka-10', '2:compound-words', 'G2-330', 'sammansatta-ord-g2330-4', 'no-easy'],
   ['sv3-vecka-13', '2:sj-sound', 'G2-720', 'bokstavskombinationer-g2720-2', 'one'],
   ['sv3-vecka-13', '2:mystery-animal', 'G2-343', 'faktablad-om-djur-skogsdjur-g2343', 'one'],
-  ['sv3-vecka-14', '3:know-an-author', 'G3-757', 'lasforstaelse-g3757-2', 'no-hard'],
   ['sv3-vecka-15', '2:compare-two-animals', 'G2-342', 'faktablad-om-djur-skogsdjur-g2342', 'one'],
   ['sv3-vecka-16', '2:spelling-rules', 'G2-704', 'stavningsregler-g2704-3', 'no-hard'],
   ['sv3-vecka-17', '2:m-or-mm', 'G2-708', 'stavningsregler-g2708-3', 'no-easy'],
   ['sv3-vecka-18', '2:vowel-length-word-pairs', 'G2-706', 'stavningsregler-g2706-3', 'no-easy'],
   ['sv3-vecka-18', '2:compound-words', 'G2-330', 'sammansatta-ord-g2330-5', 'no-easy'],
-  ['sv3-vecka-19', '3:och-or-att', 'G3-759', 'fyll-i-ratt-ord-g3759-2', 'no-hard'],
+  ['sv3-vecka-19', '3:och-or-att', 'G3-759', 'fyll-i-ratt-ord-latt-g3759-4', 'one'],
   ['sv3-vecka-20', '2:spoken-and-written-language', 'G2-729', 'meningsbyggnad-g2729-3', 'no-hard'],
   ['sv3-vecka-20', '2:synonyms', 'G2-358', 'synonymer-g2358-5', 'no-easy'],
   ['sv3-vecka-21', '2:articles-definite-indefinite', 'G2-717', 'ordklasser-g2717-3', 'no-easy'],
@@ -383,11 +380,14 @@ const FEWER = [
   ['sv3-vecka-28', '2:spoken-and-written-language', 'G2-729', 'meningsbyggnad-g2729-5', 'no-hard'],
   ['sv3-vecka-28', '2:hard-and-soft-vowels', 'G2-719', 'stavningsregler-g2719-5', 'no-easy'],
   ['sv3-vecka-22', '2:spelling-rules', 'G2-704', 'stavningsregler-g2704-4', 'no-hard'],
-  ['sv3-vecka-27', '3:commas-in-lists', 'G3-768', 'stor-bokstav-och-skiljetecken-g3768-2', 'no-hard'],
   ['sv3-vecka-30', '2:m-or-mm', 'G2-708', 'stavningsregler-g2708-5', 'no-easy'],
   ['sv3-vecka-30', '2:articles-definite-indefinite', 'G2-717', 'ordklasser-g2717-5', 'no-easy'],
-  ['sv3-vecka-31', '3:story-evidence', 'G3-738', 'lasforstaelse-g3738-4', 'no-easy'],
   ['sv3-vecka-32', '2:compound-words', 'G2-332', 'sammansatta-ord-g2332', 'no-easy'],
+  ['sv3-vecka-14', '2:plural-nouns', 'G2-349', 'fyll-i-ratt-ord-latt-g2349-4', 'no-easy'],
+  ['sv3-vecka-26', '2:compound-words', 'G2-332', 'sammansatta-ord-g2332-2', 'no-easy'],
+  ['sv3-vecka-26', '3:och-or-att', 'G3-759', 'fyll-i-ratt-ord-latt-g3759-6', 'one'],
+  ['sv3-vecka-27', '2:plural-nouns', 'G2-349', 'fyll-i-ratt-ord-latt-g2349-6', 'no-easy'],
+  ['sv3-vecka-28', '3:och-or-att', 'G3-759', 'fyll-i-ratt-ord-latt-g3759-7', 'one'],
 ];
 const BY_PACK = {};
 const put = (pack, point, parts) => { BY_PACK[point] = BY_PACK[point] || {}; BY_PACK[point][pack] = Object.assign(BY_PACK[point][pack] || {}, parts); };

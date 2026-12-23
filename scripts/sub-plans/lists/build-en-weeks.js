@@ -153,18 +153,22 @@ const before = new Map(file.packs.filter((p) => p.position === 'week').map((p) =
 const problems = [];
 
 /** the assembler's way of handing out pages (scripts/sub-plans/assemble.js): core (or hard), then hard, then easy */
+let GRADE = '';
+const freeOf = (used) => (y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug);
+const NOT_EXIT = (list, ok) => require('../assemble.js').notExit('en', unitsFile.units, GRADE, list, ok, list.find(ok));   // never the exit sheet of a lesson of the class (fresh-copies.json `exit`)
 function takePages(used, type, level) {
   const pg = pages.get(type);
-  const pick = (r) => { const x = pg[r].find((y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
+  const pick = (r) => { const x = NOT_EXIT(pg[r], freeOf(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
-const hasPage = (used, type, level) => { const pg = pages.get(type); return !!pg && pg[level === 'hard' ? 'hard' : 'core'].some((y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug)); };
+const hasPage = (used, type, level) => { const pg = pages.get(type); return !!pg && !!NOT_EXIT(pg[level === 'hard' ? 'hard' : 'core'], freeOf(used)); };
 
 const weekPacks = [], plan = [], report = {};
 for (const grade of ['K', '1', '2', '3'].filter((g) => !ONLY.length || ONLY.includes(g))) {
+  GRADE = grade;
   const G = GRADES[grade];
   const N = Math.max(...unitsFile.plans.filter((p) => String(p.grade) === grade).map((p) => p.weeks));
   const pool = parsePool(grade);

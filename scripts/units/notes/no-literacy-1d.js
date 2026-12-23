@@ -117,7 +117,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser et langt ord én stavelse om gangen, setter delene sammen og finner ut hva det betyr.",
     routine: "Dag 1: saks og ord. Skriv trommeslager på en lang papirstrimmel. Klassen klapper, du klipper mellom hver stavelse, og fire barn holder hver sin bit. Les dem én for én, og så tett sammen. Dag 2: første ark i par, der du leser det første kortet med dem: lam + pe. Det andre arket har ord med bindestrek og bilder øverst; les bildenavnene høyt på forhånd. Verktøyet Klapp stavelsene er god støtte for den som vil prøve egne ord.",
     note: {
-      mistake: "Eleven leser hver del riktig, men setter dem ikke sammen til et ord den kjenner. Da blir slan-ge til «slan» og «ge», med hard g.",
+      mistake: "Eleven leser hver del riktig, men setter dem ikke sammen til et kjent ord. Da blir slan-ge til «slan» og «ge», med hard g.",
       words: "Si: «Si det to ganger: sakte, og så som du pleier å si det.» Når slan-ge blir rart: «Kjenner du et dyr som nesten heter det?» Meningen retter opp uttalen.",
       watch: "Alle har det samme arket denne gangen, og dere gjør det sammen, for å lese i stavelser er nytt. Streken i ordet er en hjelp på arket og hører ikke hjemme når eleven skriver ordet: vis forskjellen. Øverst på det andre arket er det ett bilde mer enn det er ord, så ett blir til overs. Senere kan elevene selv legge en blyant midt i lange ord i ei bok. Det er lesetrikset dere møter igjen i faktaemnet.",
     },
@@ -128,8 +128,8 @@ module.exports = { loc: 'no', points: {
     routine: "Dag 1: lommelyktlesing. Mørklegg rommet, og lys på ett ord om gangen på veggen; klassen leser det høyt før lyset er borte. Ta og, det, på, som, til, var, ikke og med. Dag 2: legg kortene i en stige på gulvet, og hopp fra ord til ord mens dere leser. Arket kommer til slutt. Elevene leser rekka tre ganger, og de sammenligner bare med seg selv: gikk det lettere den siste gangen?",
     note: {
       mistake: "Når det skal gå fort, blir på til «så» og som til «rom». Noen blir så opptatt av farten at de sier et ord som ikke står der.",
-      words: "Si: «Først riktig, så glatt.» Møter eleven et ord den nøler ved, sier du det med en gang og går videre: «Det er som. Ta det en gang til.»",
-      watch: "Her trengs ingen klokke og ingen vinner. Fem kort hver morgen gjør mer enn ett ark. Når et ord sitter, byttes det ut, og eleven får beholde kortet. Noen barn leser setninger bedre enn løse ord, for der får de hjelp av meningen; vis dem at det også er lesing. På grunnarket mangler det et ord i hver setning. La en som strever, få ordene på kort å legge i hullene før den setter ring.",
+      words: "Si: «Først riktig, så glatt.» Nøler eleven ved et ord, sier du det med en gang og går videre: «Det er som. Ta det en gang til.»",
+      watch: "Her trengs ingen klokke og ingen vinner. Fem kort hver morgen gjør mer enn ett ark. Når et ord sitter, byttes det ut, og eleven får beholde kortet. Noen barn leser setninger bedre enn løse ord, for der får de hjelp av meningen; vis dem at det også er lesing. På grunnarket mangler det et ord i hver setning. La en som strever, få ordene på kort å legge i hullene først og så sette ring.",
     },
   },
   '1:spell-picture-words#diktat-skriv-ordene-du-horer': {
@@ -137,7 +137,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene deler et ord i lyder, skriver én bokstav for hver lyd og leser over det de har skrevet.",
     routine: "Dag 1: usynlig diktat. Du sier hus, elevene skriver det med en finger på ryggen til hverandre, eller på pulten for dem som heller vil det, og den som kjenner det, sier hvilke bokstaver det var. Så åpner dere Diktatpulten på storskjermen og tar tre ord sammen. Dag 2: arket. Si ordet, la klassen gjenta det, vent. Etter hvert ord skriver du det på tavla, og alle sjekker sitt eget. Avslutt med at elevene farger ringen ved det de fikk til.",
     note: {
-      mistake: "Eleven rekker ikke å lytte til slutten av ordet, fordi den begynner å skrive på den første lyden. Hage blir «hag», løpe blir «løp».",
+      mistake: "Eleven begynner å skrive på den første lyden og rekker ikke å lytte til slutten av ordet. Hage blir «hag», løpe blir «løp».",
       words: "Si: «Blyanten ned. Si ordet selv. Hvor mange lyder? Nå kan du skrive.» Etterpå: «Pek under hver bokstav og les. Sier den det jeg sa?»",
       watch: "Kall det gjerne øving; dette er ikke noe som skal gis poeng. Ordene er valgt fordi hver lyd har sin bokstav, så en feil forteller deg akkurat hvilken lyd som er usikker. Skriv den ned, og ta den med i lydkortene neste morgen. Det vanskeligere arket har ti ord og en setning. Uttal ordene slik du pleier; elever som er vant til en annen dialekt enn din, må få høre dem en gang til. Med dette er emnet ferdig, og klassen er klar for hele setninger.",
     },
@@ -146,7 +146,7 @@ module.exports = { loc: 'no', points: {
   'K:letter-formation#sma-bokstaver-begynn-riktig-og-stopp': {
     title: "Små bokstaver: begynn riktig og stopp på linja",
     objective: "Elevene skriver de små bokstavene fra g til z med riktig start og retning, og vet hvilke som går ned under linja.",
-    routine: "Dag 1: tre familier på tavla: de høye (h, k, l, t), de som blir på gulvet (i, m, n, o, r, s, u, v, w, x, z), og de med hale (g, j, p, q, y). Elevene reiser seg, setter seg eller huker seg ned når du viser en bokstav. Vis på det store skriveverkstedet, og ta første ark. Dag 2: ett ark til, eller to for de raske. Hver elev finner bokstaven den trenger mest, og skriver den fem ganger på en strimmel til å ha på pulten.",
+    routine: "Dag 1: tre familier på tavla: de høye (h, k, l, t), de som blir på gulvet (i, m, n, o, r, s, u, v, w, x, z), og de med hale (g, j, p, q, y). Elevene reiser seg, setter seg eller huker seg ned når du viser en bokstav. Vis på det store skriveverkstedet, og ta første ark. Dag 2: ett ark til, eller to for de raske. Hver elev finner den bokstaven som trenger mest øving, og skriver den fem ganger på en strimmel til å ha på pulten.",
     note: {
       mistake: "Halen på g, j og p ender på linja, så bokstavene ser ut som om de svever. N og r begynner nederst, og da får de en ekstra strek.",
       words: "Si: «Høy, lav eller kjeller?» før blyanten rører arket. For den som begynner feil: «Finn den oransje prikken. Hvilken vei peker pila?»",

@@ -338,6 +338,16 @@
      ],
      "kind": "made",
      "planDays": 2
+    },
+    {
+     "point": "2:peoples-of-norway-research",
+     "title": "Folkegrupper i Norge: Vi finner ut mer",
+     "line": "KM14728 KM14718",
+     "types": [
+      "G2-149"
+     ],
+     "kind": "made",
+     "planDays": 2
     }
    ]
   },

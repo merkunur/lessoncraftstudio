@@ -152,7 +152,7 @@ for (const [what, grade, subject] of ORDER) {
         // (no, 2026-12-22) cfg.typeCap: a worksheet type at most this many times a school year, so a class does not hear the same speech week after week
         // (nl-units-1, 2026-12-22) typeCap and preferFresh may be a function of the subject: the rulings of one subject's review do not move another's weeks
         if (perSubject(cfg.typeCap) && (typeUses.get(e.type) || 0) >= perSubject(cfg.typeCap)) continue;
-        if (grade === '3' && !e.type.startsWith('G3-') && ktu >= ((e.kind === 'closing' && cfg.capClosing && cfg.capClosing(grade, subject, e)) || CAP_LOWER_G3)) continue;   // (nl-units-world-3) a quiet spare sheet follows capClosing
+        if (grade === '3' && !e.type.startsWith('G3-') && ktu >= ((cfg.capLowerG3 && cfg.capLowerG3(grade, subject, e)) || ((e.kind === 'closing' && cfg.capClosing && cfg.capClosing(grade, subject, e)) || CAP_LOWER_G3))) continue;   // (no-units-world-3, 2026-12-23) capLowerG3: one subject may use a sheet of a lower year more often   // (nl-units-world-3) a quiet spare sheet follows capClosing
         const clash = familyClash(e.type, todayTypes);
         if (typeof clash === 'string') { problems.push(grade + ' pool: ' + clash); continue; }
         if (clash) continue;

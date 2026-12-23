@@ -4180,10 +4180,10 @@
   "standardsPage": {
     "meta": {
       "title": "Actividades y hojas {code} gratis en 11 idiomas",
-      "description": "Actividades interactivas de preescolar a tercer grado y hojas de trabajo imprimibles gratis alineadas con los planes y programas de estudio (SEP) {code} ({strand}). Disponibles en 11 idiomas."
+      "description": "Actividades interactivas y hojas de trabajo acordes con los programas de la SEP, de preescolar a tercero: {strand}. El código {code} viene del estándar Common Core de EE. UU."
     },
     "pageTitle": "{code} — Actividades y hojas gratis",
-    "intro": "Actividades y hojas de trabajo {code} gratis para {grade}, alineadas con los planes y programas de estudio (SEP) en el eje {strand}. Ejercicios interactivos jugables en el navegador más PDFs imprimibles, disponibles en los 11 idiomas soportados.",
+    "intro": "Actividades y hojas de trabajo para {grade}, acordes con los planes y programas de estudio de la SEP, área {strand}. El código {code} viene de Common Core, los estándares escolares de Estados Unidos. Las actividades interactivas se hacen en el navegador y las hojas se imprimen en PDF.",
     "activitiesHeading": "Actividades interactivas",
     "noActivitiesYet": "Aún no hay actividades publicadas alineadas a este estándar. Vuelve pronto.",
     "relatedStandardsHeading": "Estándares relacionados en {domain}",

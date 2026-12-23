@@ -4724,13 +4724,22 @@
   "K:make-a-list": {
    "rows": [
     {
+     "id": "F.1.4",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.12",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:spoken-written-words": {
    "rows": [
@@ -4810,13 +4819,22 @@
   "K:finish-the-rhyme": {
    "rows": [
     {
+     "id": "F.1.5",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.11",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:one-rhyme-two-ways": {
    "rows": [
@@ -4867,13 +4885,22 @@
   "K:make-the-sounds": {
    "rows": [
     {
+     "id": "F.1.5",
+     "rel": "prepares",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.11",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:how-many-words": {
    "rows": [
@@ -5246,13 +5273,22 @@
   "K:decorate-a-word": {
    "rows": [
     {
+     "id": "F.1.4",
+     "rel": "prepares",
+     "grade": "F"
+    },
+    {
+     "id": "F.2.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
      "id": "LPFO.2.2.9",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -5358,6 +5394,16 @@
   "K:feel-with-a-character": {
    "rows": [
     {
+     "id": "F.1.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.1.2",
      "rel": "teaches",
      "grade": "P"
@@ -5368,8 +5414,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-who-where": {
    "rows": [
@@ -5506,13 +5551,22 @@
   "K:real-or-made-up": {
    "rows": [
     {
+     "id": "F.1.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.1.3",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
      "id": "LPFO.2.2.10",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:tale-characters": {
    "rows": [
@@ -5673,13 +5727,22 @@
   "K:listen-to-an-explanation": {
    "rows": [
     {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.8",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:talk-rules": {
    "rows": [
@@ -5709,24 +5772,47 @@
   "K:opinions-i-hear": {
    "rows": [
     {
-     "id": "LPFO.2.2.5",
+     "id": "F.1.1",
      "rel": "teaches",
-     "grade": "P"
-    }
-   ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
-  },
-  "K:look-back-on-a-talk": {
-   "rows": [
+     "grade": "F"
+    },
+    {
+     "id": "F.1.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
     {
      "id": "LPFO.2.2.5",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
+  },
+  "K:look-back-on-a-talk": {
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "LPFO.2.2.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5767,13 +5853,22 @@
   "K:why-we-talk": {
    "rows": [
     {
+     "id": "F.1.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.11",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5864,13 +5959,27 @@
   "K:stay-on-topic": {
    "rows": [
     {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.2.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.11",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5968,13 +6077,22 @@
   "K:use-new-words-in-talk": {
    "rows": [
     {
+     "id": "F.1.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.4.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.11",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:speak-clearly": {
    "rows": [
@@ -5995,13 +6113,27 @@
   "K:watch-your-listeners": {
    "rows": [
     {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.1.8",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.11",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -6871,13 +7003,22 @@
   "K:my-own-message": {
    "rows": [
     {
+     "id": "F.1.4",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
      "id": "LPFO.2.2.12",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:what-to-share-online": {
    "rows": [
@@ -18819,6 +18960,16 @@
    ],
    "by": "authored"
   },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19651,6 +19802,16 @@
     },
     {
      "id": "SO.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -22287,6 +22448,10 @@
      "grade": "F"
     }
    ],
+   "by": "authored"
+  },
+  "3:meal-customs-research": {
+   "none": "no content of the Swedish syllabuses registered here asks for meal customs of different cultures and the worth of eating together",
    "by": "authored"
   },
   "3:sleep-screens-play": {

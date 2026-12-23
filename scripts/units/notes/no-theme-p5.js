@@ -170,7 +170,7 @@ module.exports = { loc: 'no', points: {
 "K:sink-float#tema-vann": {
   title: "Flyter det, eller synker det?",
   objective: "Barna undersøker hva som flyter og hva som synker, og ser at en ting kan gjøre begge deler.",
-  routine: "Hva tror du: Flyter den, eller synker den? Et blad, en stor stein, en trekloss, ei skje, en appelsin. Hver sier hva den tror, og slipper oppi. Oi! Og hvis vi skreller appelsinen? Prøv: Nå synker den! Bygg så en båt av aluminiumsfolie. Hvor mange klosser kan den bære før den går under? Se nøye på det øyeblikket.",
+  routine: "Hva tror du: Flyter den, eller synker den? Et blad, en stor stein, en trekloss, ei skje, en appelsin. Alle sier hva de tror, og én slipper tingen oppi. Oi! Og hvis vi skreller appelsinen? Prøv: Nå synker den! Bygg så en båt av aluminiumsfolie. Hvor mange klosser kan den bære før den går under? Se nøye på det øyeblikket.",
   week: [
     "Prøv sammen med en voksen: Flyter det, eller synker det?",
     "Appelsinen med skall og uten skall. Hva skjer?",

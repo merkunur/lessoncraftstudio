@@ -1027,14 +1027,14 @@
     },
     {
      "id": "JK.P.TAAL.5.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "JK.K.TAAL.6.3",
      "rel": "teaches"
     }
    ],
-   "why": "A first picture book is leafed through and read from its pictures, later by the child itself."
+   "why": "A first picture book is leafed through and read from its pictures, later by the child itself. In the theme year the children live along with a story: they look like Lot, whisper with her, say what they would tell her and act the scene out."
   },
   "K:singular-plural": {
    "rows": [
@@ -3266,7 +3266,7 @@
     },
     {
      "id": "JK.P.SEO.10.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "JK.K.SEO.13.2",
@@ -3281,7 +3281,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "The child chooses a corner, says its choice and tells afterwards how it went. Chooses on the board what to do, does it and tells whether the plan worked."
+   "why": "The child chooses a corner, says its choice, starts by itself without a sign from the teacher, also with a job it knows, and tells afterwards how it went. Chooses on the board what to do, does it and tells whether the plan worked."
   },
   "K:put-materials-back": {
    "rows": [
@@ -3334,7 +3334,7 @@
     },
     {
      "id": "JK.P.OJW.16.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "JK.K.SEO.3.2",
@@ -3349,7 +3349,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Children find and tell what is the same and what is different between them and a friend."
+   "why": "Children look in the mirror, name their own hair and eyes, and find and tell what is the same and what is different between them and a friend."
   },
   "K:turn-a-shape-into-a-picture": {
    "rows": [
@@ -4634,14 +4634,14 @@
     },
     {
      "id": "JK.P.SEO.10.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "JK.K.SEO.9.5",
      "rel": "teaches"
     }
    ],
-   "why": "Clothes are chosen for the cold and put on in the order that works. Puts clothes on in the order that works and dresses itself."
+   "why": "Clothes are chosen for the cold and put on in the order that works. Every child takes off and puts on its own coat, socks and shoes and asks for help only with a zip or a button."
   },
   "P:pictures-of-the-great": {
    "rows": [
@@ -4673,10 +4673,10 @@
    "rows": [
     {
      "id": "JK.P.REK.14.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Finding the mirrored half of a mask prepares the play with real mirrors."
+   "why": "The children try out real mirrors on their own face, on blocks, dolls and photos, slide and turn them, then finish a mask with two equal halves."
   },
   "K:food-from-around-the-world": {
    "rows": [

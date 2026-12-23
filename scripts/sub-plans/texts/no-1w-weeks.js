@@ -20,12 +20,12 @@ module.exports = {
         "nf1-uke-4": {
           "say": "«Bak prikkene gjemmer det seg et bilde. Start på den oransje prikken, og trekk strek i riktig rekkefølge.»",
           "first": "Finn den oransje prikken. Si de tre neste sammen, og trekk de første strekene. La ingen røpe bildet.",
-          "stuck": "Eleven sier rekken høyt og finner den neste prikken før den trekker streken. Blyanten kan hvile på prikken imens."
+          "stuck": "Eleven sier rekken høyt, finner den neste prikken og trekker så streken. Blyanten kan hvile på prikken imens."
         },
         "nf1-uke-14": {
           "say": "«Bak prikkene gjemmer det seg et bilde. Start på den oransje prikken, og trekk strek i riktig rekkefølge.»",
           "first": "Finn den oransje prikken. Si de tre neste sammen, og trekk de første strekene. La ingen røpe bildet.",
-          "stuck": "Eleven sier rekken høyt og finner den neste prikken før den trekker streken. Blyanten kan hvile på prikken imens."
+          "stuck": "Eleven sier rekken høyt, finner den neste prikken og trekker så streken. Blyanten kan hvile på prikken imens."
         },
         "nos-uke-31": {
           "say": "«Begynn på den oransje prikken, på 1. Finn 2, og trekk en strek dit. Fortsett sånn helt til 20. Hva blir det?»",

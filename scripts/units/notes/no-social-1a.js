@@ -39,7 +39,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Den som bruker hørselvern eller lydbok, får «lettere», og det er urettferdig. Andre krysser av det samme som bestevennen.",
     words: "Si: «Briller er ikke juks. De gjør at vi ser det samme.» Og: «Hjelper det deg, eller ser det bare gøy ut? Prøv en gang til.»",
-    watch: "Svarene om dem selv har ingen fasit og kan skifte fra uke til uke. Ingen elev skal brukes som eksempel, og ingen må fortelle hva som er vanskelig. La hjelpemidlene ligge framme også etter denne økta, ellers var det bare en utstilling. Hvis du ser at en elev alltid trenger å stå eller gå når den hører etter, har du fått vite noe nyttig om klasserommet.",
+    watch: "Svarene om dem selv har ingen fasit og kan skifte fra uke til uke. Ingen elev skal brukes som eksempel, og ingen må fortelle hva som er vanskelig. La hjelpemidlene ligge framme også etter denne økta, ellers var det bare en utstilling. Hvis du ser at en elev alltid trenger å stå eller gå for å høre etter, har du fått vite noe nyttig om klasserommet.",
   },
 },
 '1:teasing-or-bullying': {
@@ -90,7 +90,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Eleven svarer med det som er størst eller finest på kartet, ikke det som kommer først langs linja. På egne kart blir huset og skolen naboer.",
     words: "Si: «Sett fingeren på huset. Kjør langs den gule linja. Hvem møter du først?» Til tegningen: «Hva ser du rett etter at du har gått ut døra?»",
-    watch: "Ingen adresser og ingen fulle navn på kartene, særlig hvis de skal henge framme. En elev kan ha to hjem, og da er det to skoleveier: La den velge en eller tegne begge. Den som kjører bil eller taxi hver dag, ser også ting på veien. Snakk om hvor det er trygt å krysse på hver tegning, og gi foresatte beskjed hvis noen har et vanskelig punkt.",
+    watch: "Ingen adresser og ingen fulle navn på kartene, særlig hvis de skal henge framme. En elev kan ha to hjem, og da er det to skoleveier: La eleven velge én eller tegne begge. Den som kjører bil eller taxi hver dag, ser også ting på veien. Snakk om hvor det er trygt å krysse på hver tegning, og gi foresatte beskjed hvis noen har et vanskelig punkt.",
   },
 },
 '1:grown-ups-phone-number': {
@@ -100,7 +100,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Eleven ringer 113 for et skrubbsår, eller tør ikke ringe i det hele tatt fordi det kan være feil nummer.",
     words: "Si: «Er det farlig, og haster det? Da ringer vi. Ringer du feil nummer, hjelper de deg likevel.» Øv på adressen: «Vi er på … skole i …»",
-    watch: "Bruk lekemobil eller en mobil uten strøm: en låst telefon kan ringe nødnummer. Noen elever har opplevd brann, sykdom eller politi hjemme; spill rolig, og unngå sirener og blod. Kan en elev ikke adressen sin, øver dere på den med foresatte, ikke høyt i klassen. Er en voksen i nærheten, roper vi på den først. Er det den voksne som trenger hjelp, ringer du selv. Vi ringer aldri på tull.",
+    watch: "Bruk lekemobil eller en mobil uten strøm: en låst telefon kan ringe nødnummer. Noen elever har opplevd brann, sykdom eller politi hjemme; spill rolig, og unngå sirener og blod. Kan en elev ikke adressen sin, øver dere på den med foresatte, ikke høyt i klassen. Er en voksen i nærheten, roper vi på den voksne først. Er det den voksne som trenger hjelp, ringer du selv. Vi ringer aldri på tull.",
   },
 },
 '1:be-seen-in-the-dark': {
@@ -151,7 +151,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Klassen vil stemme over hvem som har rett. Noen tror også at alle som tror på Gud, tror på den samme fortellingen.",
     words: "Bruk kildene hver gang: «Bilal forteller hva muslimer tror.» «Oskar forteller hva forskere har funnet ut.» Til spørsmålet «Hva er sant?»: «Det har mennesker tenkt på til alle tider. Hva lurer du på?»",
-    watch: "Ingen elev skal måtte si hva den eller familien tror. «Jeg vet ikke» er et godt svar. Gi de fire like mye tid, og unngå «bare» og «egentlig». Forskerne har funnet ut at universet er nesten 14 milliarder år gammelt, og det kan du si som det er; mange troende synes at begge deler hører hjemme. Skriv til hjemmene på forhånd hva dere skal snakke om.",
+    watch: "Ingen elever skal måtte si hva de selv eller familien tror. «Jeg vet ikke» er et godt svar. Gi de fire like mye tid, og unngå «bare» og «egentlig». Forskerne har funnet ut at universet er nesten 14 milliarder år gammelt, og det kan du si som det er; mange troende synes at begge deler hører hjemme. Skriv til hjemmene på forhånd hva dere skal snakke om.",
   },
 },
 // 4. Høytider gjennom året (uke 13-17)

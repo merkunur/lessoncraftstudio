@@ -68,7 +68,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "W blir skrevet som to v-er med mellomrom, og z vender feil vei og ligner et 2-tall eller en s. Q og g blandes fordi begge har mage og hale.",
       words: "Si navnet denne gangen, for det er navnet barna trenger: «dobbelt-ve», «eks», «sett». Spør: «Hvilken av våre egne bokstaver kunne gjort jobben her?»",
-      watch: "Dette er de eneste bokstavene der navnet er viktigere enn lyden. Noen i klassen har kanskje en av dem i navnet sitt og har brukt den siden før skolestart; la den eleven være ekspert hvis den vil. Pizza sier vi med ts, kiwi med v, taxi med ks. Det trengs ingen mengdetrening. På det vanskeligere arket mangler bokstaven i ordet, og elevene skriver den inn etter at du har lest ordet.",
+      watch: "Dette er de eneste bokstavene der navnet er viktigere enn lyden. Noen i klassen har kanskje en av dem i navnet sitt og har brukt den siden før skolestart; spør om den eleven vil være ekspert. Pizza sier vi med ts, kiwi med v, taxi med ks. Det trengs ingen mengdetrening. På det vanskeligere arket mangler bokstaven i ordet, og elevene skriver den inn etter at du har lest ordet.",
     },
   },
   'K:alphabet-order': {

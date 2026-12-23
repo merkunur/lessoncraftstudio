@@ -432,7 +432,7 @@ module.exports = { loc: 'no', points: {
   ],
   check: "Hva sier barnet at det ser fra den nye plassen?",
   note: {
-    mistake: "Barnet tegner koppen med hank, for den er der, også når den ikke ser den. Det vet mer enn det ser. La det kjenne på hanken etterpå.",
+    mistake: "Barnet tegner koppen med hank, for den er der, også når den ikke synes. Det vet mer enn det ser. La det kjenne på hanken etterpå.",
     words: "«Fra her er det bare en sirkel. Hva tror du det er? Kom hit og se!»",
     watch: "Bare én om gangen på stolen, og en voksen holder i den. Ingen klatrer opp i vinduskarmer for å se.",
   },

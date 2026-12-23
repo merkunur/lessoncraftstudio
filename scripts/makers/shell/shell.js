@@ -767,7 +767,7 @@ async function openPicker(i, role, idx) {
   const isPic = !!slotInfo.theme || multi;
   const picTheme = slotInfo.theme || state.theme;
   const split = (key) => { const k = String(key), j = k.indexOf('/'); return multi ? [k.slice(0, j), k.slice(j + 1)] : [picTheme, k]; };
-  const imgOf = (key) => { const [th, noun] = split(key); const n = ((picManifest.themes[th] || {}).nouns || {})[noun]; return n ? picUrl(th, n) : null; };
+  const imgOf = (key) => { const [th, noun] = split(key); const n = ((picManifest.themes[th] || {}).nouns || {})[noun]; const own = n && mod.ownPicture ? mod.ownPicture(tplOf(i).id, LANG, th, noun, state.theme) : null; return own || (n ? picUrl(th, n) : null); };
   // a picture already on the page — in this slot or in another card's (a page with a slot per card: row0, pan1 …) —
   // is greyed: the page never shows one picture twice
   const onPage = new Set(Object.values(r.slots).filter((x) => !!x.multi === multi && (x.theme || null) === (slotInfo.theme || null)).flatMap((x) => x.values));

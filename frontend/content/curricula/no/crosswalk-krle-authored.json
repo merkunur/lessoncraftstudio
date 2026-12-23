@@ -328,10 +328,10 @@
    "rows": [
     {
      "id": "KM14589",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Asking who made a source and why is the skill the aim uses for sources about religions."
+   "why": "The child picks the source that fits a question about a religion and says why: the goal itself."
   },
   "3:primary-secondary": {
    "rows": [
@@ -1089,6 +1089,15 @@
     }
    ],
    "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class."
+  },
+  "3:site-visit-sheet": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In Norway the field sheet looks for traces of religions and world views where the class lives: map, two questions of its own, a walk or the web pages of the municipality, the finds on the map."
   }
  }
 }

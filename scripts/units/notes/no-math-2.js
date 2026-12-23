@@ -115,7 +115,7 @@ module.exports = {
       note: {
         mistake: 'Elevene sammenligner enerne («29 er mer enn 41 fordi 9 er mer enn 1») eller legger sammen sifrene. På det andre arket nummererer de fra minst igjen, fordi de ikke har lest at rekkefølgen er snudd.',
         words: 'Si: «Se på tierne først. Flere tiere betyr et større tall. Bare når tierne er like, ser du på enerne.» Før de begynner: «Hvilket tall får nummer 1 på dette arket, det minste eller det største?»',
-        watch: 'La eleven peke på tierne i alle tre tallene før hun nummererer. Se særlig på rader der to tall har samme tier, som 47 og 42; der må enerne avgjøre.',
+        watch: 'La eleven først peke på tierne i alle tre tallene og så nummerere. Se særlig på rader der to tall har samme tier, som 47 og 42; der må enerne avgjøre.',
       },
     },
     '1:number-of-the-day#tiere-og-enere': {
@@ -180,7 +180,7 @@ module.exports = {
       note: {
         mistake: 'Elevene teller merkene fra venstre ende som 1, 2, 3, som om linja startet på null. Andre starter på et trykt tall og teller det merket som første hopp, og havner én feil.',
         words: 'Spør før alt annet: «Hvor starter denne tallinja? Hvor mye er hvert hopp verdt?» Si: «Finn nærmeste trykte tall. Tell videre fra det, eller tell bakover.» Sjekk: «Ligger tallet ditt mellom de to trykte tallene rundt det?»',
-        watch: 'Se etter svar som 3 eller 7 på en linje fra 40 til 60; den eleven har oversett de trykte tallene. På linja fra 60 til 100 står hvert femte tall; la eleven si startallet og hvor stort ett hopp er før han skriver.',
+        watch: 'Se etter svar som 3 eller 7 på en linje fra 40 til 60; den eleven har oversett de trykte tallene. På linja fra 60 til 100 står hvert femte tall; la eleven først si starttallet og hvor stort ett hopp er, og så skrive.',
       },
     },
     '2:number-line-not-from-zero#hundrerruta-og-tallinja': {
@@ -301,7 +301,7 @@ module.exports = {
       note: {
         mistake: 'Elevene legger sammen de to tallene de ser, også når det hele er gitt. De måler blokken med øynene og gjetter, selv om blokkene ikke er tegnet i målestokk.',
         words: 'Arket kaller dem staver; det er den samme blokkmodellen dere bruker i regnefortellingene. Si: «Den lange blokken er det hele. De to korte er delene.» Spør: «Mangler det hele eller en del?» Tell med tiere: «førti, femti, seksti.»',
-        watch: 'Se om eleven finner ut om det er det hele eller en del som mangler, før den regner. Den som legger sammen der det hele er gitt, bygger modellen med tierstaver og tar bort delen den kjenner.',
+        watch: 'Se om eleven først finner ut om det er det hele eller en del som mangler, og så regner. Den som legger sammen der det hele er gitt, bygger modellen med tierstaver og tar bort den kjente delen.',
       },
     },
     '2:two-step-word-problems': {
@@ -411,7 +411,7 @@ module.exports = {
       note: {
         mistake: 'Ved vekslepenger legger elevene prisen og pengene sammen i stedet for å trekke fra. Ved «er det nok?» ser de på antallet mynter: mange mynter føles som mye penger.',
         words: 'Spør: «Hvor mye betaler du? Hva koster det? Hvor mye er igjen?» Tell opp fra prisen: «Det koster 37 kroner. 38, 39, 40, og 10 til er 50. Du får 13 kroner igjen.» Ved «er det nok?»: «Tell pengene først. Er det mer eller mindre enn prisen?»',
-        watch: 'Se om eleven skriver summen av myntene før hun velger ja eller nei. La en elev i hver gruppe spille butikk med lekepenger: betale, telle opp og gi tilbake.',
+        watch: 'Se om eleven først skriver summen av myntene og så velger ja eller nei. La en elev i hver gruppe spille butikk med lekepenger: betale, telle opp og gi tilbake.',
       },
     },
     '2:shopping-money#klokka-kalenderen-penger-2': {
@@ -420,7 +420,7 @@ module.exports = {
       note: {
         mistake: 'Elevene setter ring rundt mynter til de har «nok» og stopper over prisen. Andre teller antall mynter i stedet for verdien, eller begynner med de minste myntene og går tom.',
         words: 'Si: «Begynn med den største mynten som ikke er for mye. Hvor mye mangler da?» Tell høyt mens dere ringer inn: «20, 30, 35 … 37. Nøyaktig 37 kroner.»',
-        watch: 'Be eleven si summen av myntene hun har ringet inn. Den som ender over prisen, trenger ordet «nøyaktig» og spørsmålet «hvor mye mangler?» etter hver mynt. Spør de raske om det finnes en annen måte å betale det samme på.',
+        watch: 'Be eleven si summen av myntene som har fått ring. Den som ender over prisen, trenger ordet «nøyaktig» og spørsmålet «hvor mye mangler?» etter hver mynt. Spør de raske om det finnes en annen måte å betale det samme på.',
       },
     },
 

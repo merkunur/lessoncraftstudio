@@ -182,7 +182,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Barnet snakker kanskje om is og om hunden sin når du spør hva alle trenger. Lytt etter det som ligger under: noe godt, noen å være glad i.",
     words: "«Alle barn har rett til å leke. Er det noen som ikke får være med hos oss? Hva kan vi gjøre?»",
-    watch: "Forteller et barn noe som bekymrer deg, så lytt rolig, og lov ikke å holde det hemmelig. Har du grunn til å tro at et barn blir mishandlet eller lider alvorlig, skal du melde fra til barnevernet selv, uten å vente. Treåringene fargelegger hjertet ved ett bilde som de vil snakke om.",
+    watch: "Forteller et barn noe som bekymrer deg, så lytt rolig, og lov ikke å holde det hemmelig. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold, også når du ellers har taushetsplikt. Du trenger ikke tillatelse fra styreren eller foreldrene. Er barnet i fare nå, ringer du 112. Treåringene fargelegger hjertet ved ett bilde som de vil snakke om.",
   },
 },
 "K:human-body#tema-rett": {
@@ -200,7 +200,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "Når leken er vill, hører barn ikke stoppet. Da er det du som er bremsen: «Lina sa stopp. Vi venter alle sammen.»",
     words: "«Du snudde deg bort. Er det nok? Da slutter jeg. Kroppen din er din.»",
-    watch: "Bruk riktige navn på alle kroppsdeler, også kjønnsorganene. Press ingen til å gi klem, ikke når noen reiser heller. Forteller et barn om noe som har skjedd, gjelder meldeplikten.",
+    watch: "Bruk riktige navn på alle kroppsdeler, også kjønnsorganene. Press ingen til å gi klem, ikke når noen reiser heller. Forteller et barn om noe som har skjedd, lytter du rolig og skriver ned ordene. Har du grunn til å tro at barnet blir eller vil bli mishandlet eller utsatt for alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold. Du trenger ikke tillatelse fra styreren eller foreldrene. Gjelder det vold eller overgrep, ringer du barnevernet før du sier noe til foreldrene.",
   },
 },
 "K:teach-a-game#tema-rett": {
@@ -577,7 +577,7 @@ module.exports = { loc: 'no', points: {
   check: "Hvordan forestiller barnet seg reisen til kortet?",
   note: {
     mistake: "Kortet er jo borte når det har falt ned i kassa. For noen er det trist, og de vil ha det igjen! Ta en kopi først, og si at det kommer til noen som blir glad.",
-    words: "«Kortet er på vei. Hvem tror du åpner det? Hva sier den når den ser tegningen din?»",
+    words: "«Kortet er på vei. Hvem tror du åpner det? Hva tror du de sier når de ser tegningen din?»",
     watch: "La barna velge en mottaker de kjenner, også en i barnehagen. Skriv aldri full adresse på noe som henger framme. Gå til postkassa på fortauet, og kryss bare der det er trygt. Opptak gjør dere bare på barnehagens eget utstyr, når familien har sagt ja, og dere sletter dem etterpå.",
   },
 },

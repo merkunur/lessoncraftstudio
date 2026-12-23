@@ -466,7 +466,7 @@ module.exports = { loc: 'no', points: {
     "Spill konge, kanin og bollebaker.",
     "Dans i rekke, og bytt på hvem som er først.",
   ],
-  check: "Hvem vil barnet være, og hva gjør det som den?",
+  check: "Hvem vil barnet være, og hva gjør barnet i rollen?",
   note: {
     mistake: "Noen blir utrygge når ansiktene forsvinner under maling og masker. Vis at det er deg som er under. Et barn som ikke vil ha kostyme, er bare «seg selv i dag».",
     words: "«Kongen fikk to boller, og kaninen fikk tre! Hva spiser kaninen egentlig?»",

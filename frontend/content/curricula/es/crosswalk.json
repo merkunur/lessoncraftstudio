@@ -3554,7 +3554,18 @@
    "by": "authored"
   },
   "K:make-a-list": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.7.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:spoken-written-words": {
@@ -3585,7 +3596,13 @@
    "by": "authored"
   },
   "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:one-rhyme-two-ways": {
@@ -3612,7 +3629,13 @@
    "by": "authored"
   },
   "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:how-many-words": {
@@ -3786,7 +3809,18 @@
    "by": "authored"
   },
   "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:act-out-verbs": {
@@ -3833,7 +3867,18 @@
    "by": "authored"
   },
   "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.4.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:story-who-where": {
@@ -3867,7 +3912,13 @@
    "by": "authored"
   },
   "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:tale-characters": {
@@ -3913,7 +3964,18 @@
    "by": "authored"
   },
   "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.LEN.9.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -3921,11 +3983,33 @@
    "by": "authored"
   },
   "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.8.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.6.GP3.5",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:voice-that-fits": {
@@ -3937,7 +4021,18 @@
    "by": "authored"
   },
   "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.4.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:greet-ask-and-tell": {
@@ -3967,7 +4062,18 @@
    "by": "authored"
   },
   "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:say-what-i-did": {
@@ -3995,7 +4101,18 @@
    "by": "authored"
   },
   "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:speak-clearly": {
@@ -4003,7 +4120,18 @@
    "by": "authored"
   },
   "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -4319,7 +4447,18 @@
    "by": "authored"
   },
   "K:my-own-message": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.6.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:what-to-share-online": {
@@ -10945,6 +11084,16 @@
    ],
    "by": "authored"
   },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "F3.LEN.8",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11416,6 +11565,16 @@
   },
   "3:mayor-and-council": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "F4.LEN.5.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:president-of-the-republic": {
@@ -12773,6 +12932,16 @@
    "by": "authored"
   },
   "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "F4.ENS.7.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:meal-customs-research": {
    "rows": [
     {
      "id": "F4.ENS.7.G3.2",

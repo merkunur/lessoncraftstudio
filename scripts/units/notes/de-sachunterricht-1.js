@@ -180,11 +180,11 @@ module.exports = {
     'K:healthy-food': {
       title: 'Ein gesundes Frühstück und Pausenbrot',
       objective: 'Die Kinder unterscheiden Lebensmittel, die sie oft essen sollen, von solchen, die es nur manchmal gibt, und stellen sich ein gesundes Frühstück und eine Brotdose zusammen.',
-      routine: 'Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „gesund“ oder „ungesund“ und malen danach ihre Wunschbrotdose.',
+      routine: 'Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „Jeden Tag“ oder „Nur manchmal“ und malen danach ihre Wunschbrotdose.',
       note: {
         mistake: 'Kinder sagen „ungesund“ und meinen „verboten“; manche schämen sich dann für ihr Pausenbrot. Saft und Milch halten sie für Durstlöscher wie Wasser. Ein Kind, das Süßes mitbringt, wird von anderen ausgelacht.',
         words: 'Sag: „Kuchen und Bonbons sind nicht verboten. Wir essen sie nur manchmal, Obst, Gemüse und Brot jeden Tag.“ Frage: „Was macht dich bis zur Pause satt?“ Zum Trinken: „Am meisten trinken wir Wasser.“',
-        watch: 'Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt kennt nur die zwei Kästen „gesund“ und „ungesund“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien.',
+        watch: 'Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt hat zwei Kästen, „Jeden Tag“ und „Nur manchmal“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien.',
       },
     },
     '1:nutrition-circle': {

@@ -10,7 +10,7 @@
  *
  *   node scripts/assessments/build-checks.js --loc=en [--subject=math] [--grades=K,1] [--unit=<id>] [--png]
  *     → out/assessments/<loc>/<unit id>/{check-a,check-b,key-a,key-b}.pdf   (+ page pictures with --png)
- *   … --reprint --to=<folder>     the published checks printed again, the same cards (see REPRINT)
+ *   … --reprint --to=<folder>     the published checks printed again, the same cards (see REPRINT); --no-says: a key that was printed without the picture names keeps none
  *     → out/assessments/<loc>/checks.json   what was built (read by the next steps: the teacher pages, the unit page)
  *
  * A unit gets a check when at least MIN_SECTIONS of its lessons have such a type; the others are named in checks.json.
@@ -62,8 +62,11 @@ const PIN = SCREEN || REPRINT;
 /** (--screen) a printed card that today's pool no longer cuts, from the cut cache (scripts/assessments/screen-recover-index.js);
  *  only while every picture it shows is still in the picture cache, and with the style sheet its cut had */
 const RECOVER = PIN ? (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'out', 'assessments', '_screen-recover.json'), 'utf8')); } catch (e) { return {}; } })() : {};
-function recovered(sig, plan, form) {
-  const r = RECOVER[loc + '|' + sig];
+// (nl-units-world-2, 2026-12-23) _screen-paper.json: { "<loc>|<check>|<form>|<part>|<box>": { f, i, type } }, the printed card itself in the cut cache,
+// for a box whose task is cut today with another drawing only (seven nectarines printed, seven papayas today)
+const PAPER_CUT = PIN ? (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'out', 'assessments', '_screen-paper.json'), 'utf8')); } catch (e) { return {}; } })() : {};
+function recovered(sig, plan, form, own) {
+  const r = own || RECOVER[loc + '|' + sig];
   if (!r || r.type !== plan.type) return null;
   let j; try { j = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'out', 'assessments', '_cut-cache', r.f), 'utf8')); } catch (e) { return null; }
   const c = j.cards && j.cards[r.i];
@@ -173,6 +176,10 @@ const STYLE = `<style>
 .tc-key .ws-pattern-chip[data-lcs-key-badge]{position:relative}
 .tc-key .ws-pattern-chip[data-lcs-key-badge]::after{content:attr(data-lcs-key-badge);position:absolute;right:-7px;top:-9px;min-width:22px;height:22px;box-sizing:border-box;padding:0 5px;border-radius:11px;background:#C9552E;color:#fff;font-family:'Baloo 2',cursive;font-weight:800;font-size:14px;line-height:22px;text-align:center}
 .tc-key svg[data-lcs-mode="solution"] [data-lcs-tan]{stroke:#C9552E}
+/* (2026-12-23) a rule with eight letter chips beside its two model words is wider than the 600 px of a check's rule box: closer
+   together, and the dashed frame as wide as what stands in it */
+.tc-wrap [data-lcs-rulebox]:has([data-lcs-chips]>:nth-child(8)){width:max-content !important;min-width:600px;max-width:100%;gap:10px !important}
+.tc-wrap [data-lcs-rulebox] [data-lcs-chips]:has(>:nth-child(8)){gap:4px !important}
 </style>`;
 // (list saysBeside, no 2026-12-22) a card whose picture stands high in its middle: the names in a narrow column beside it, not over it
 const BESIDE_CSS = (baseRules.saysBeside || []).length ? '<style>.tc-key [data-tc-beside][data-tc-says]::before{max-width:88px;text-align:right;line-height:1.28;background:none}</style>' : '';
@@ -208,7 +215,7 @@ const sectionHtml = (s, n, key) => s.writing ? writingHtml(s, n, key) : `<sectio
   // (a check of the year: the key note of the part's SOURCE unit, kept on the section; a unit check: its unit's list)
   (key && (YEAR ? s.keyNote : (rules.keyNote || {})[s.type]) ? `<p class="tc-keynote">${esc(YEAR ? s.keyNote : rules.keyNote[s.type])}</p>` : '') + (key ? readsHtml(s) : '') + (key ? namesHtml(s) : '') +
   (s.styles || []).join('') + (key && (s.keyStyles || []).length ? '<style>' + s.keyStyles.map((r) => { const at = r.indexOf('{'); return r.slice(0, at).split(',').map((x) => '[data-tc-part="' + n + '"] ' + x.trim()).join(',') + r.slice(at); }).join('') + '</style>' : '') +                                                    // the style sheet a worksheet type carries in its page
-  `<div class="tc-cards" style="grid-template-columns:repeat(${s.perRow},${s.w}px);grid-auto-rows:${s.h}px">${s.cards.map((c, i) => { const h0 = renumber(key && c.keyHtml ? c.keyHtml : c.html, i + 1); const h = s.marks && s.marks[i] ? MARKS.dress(h0, s.marks[i]) : s.cards.length > 1 && s.cards.some(readsOf) && !/ws-card-badge/.test(h0) ? h0.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-row="' + (i + 1) + '"') : h0; return key && said(c) ? h.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-says="' + esc(said(c)) + '"' + ((baseRules.saysBeside || []).includes(s.type) ? ' data-tc-beside=""' : '')) : h; }).join('')}</div></section>`;
+  `<div class="tc-cards" style="grid-template-columns:repeat(${s.perRow},${s.w}px);grid-auto-rows:${s.h}px">${s.cards.map((c, i) => { const h0 = renumber(key && c.keyHtml ? c.keyHtml : c.html, i + 1); const h = s.marks && s.marks[i] ? MARKS.dress(h0, s.marks[i]) : s.cards.length > 1 && s.cards.some(readsOf) && !/ws-card-badge/.test(h0) ? h0.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-row="' + (i + 1) + '"') : h0; return key && said(c) && !has('no-says') ? h.replace('data-tc-unit=""', 'data-tc-unit="" data-tc-says="' + esc(said(c)) + '"' + ((baseRules.saysBeside || []).includes(s.type) ? ' data-tc-beside=""' : '')) : h; }).join('')}</div></section>`;
 const renumber = (html, n) => html.replace(/(<span class="ws-card-badge">)\d+(<\/span>)/, '$1' + n + '$2').replace(/data-lcs-card="\d+"/, 'data-lcs-card="' + n + '"')
   .replace(/(<[^>]*data-tc-badge[^>]*>)\s*\d+\s*(<)/, '$1' + n + '$2');          // the badge of a row (cut-cards.js marks it)
 /** (Wave 4) the writing part (s.writing): the rubric's direction; the form's task in a box (its picture beside it); on the
@@ -273,9 +280,10 @@ const madeBy = (html) => (ui.madeWith ? html.split(require(path.join(WG, 'page',
 // (fr, REVIEW-3 2026-12-22) the words inside a card come from the worksheets and the authored parts with a straight apostrophe:
 // the printed page and the screen show the typographic one, as the directions do (French only; attributes, drawings, styles stay)
 const cardType = (html) => (loc === 'fr' ? html.replace(/<style[^]*?<\/style>|<svg[^]*?<\/svg>|data-tc-says="[^"]*"|>[^<]+/g, (m) => (m[1] === 's' ? m : m.replace(/(\p{L})'/gu, '$1\u2019'))) : html);
+const withArrow = (html) => require('./lib/arrow-font').arrowFont(html) + html;   // the arrow in a typeface of the site
 const pageHtml = (title, sections, first, opts) => madeBy(cardType(buildPage({
   title, instruction: PAGE_INSTR || ui.pageInstruction, locale: loc, pageSize: loc === 'en' ? 'letter' : 'a4', ...(opts || {}),
-  bodyHtml: STYLE + BESIDE_CSS + `<div class="tc-wrap${opts && opts.keyLabel ? ' tc-key' : ''}">` + sections.map((s, i) => sectionHtml(s, first + i, !!(opts && opts.keyLabel))).join('') + '</div>',
+  bodyHtml: withArrow(STYLE + BESIDE_CSS + `<div class="tc-wrap${opts && opts.keyLabel ? ' tc-key' : ''}">` + sections.map((s, i) => sectionHtml(s, first + i, !!(opts && opts.keyLabel))).join('') + '</div>'),
 })));
 // the key: every answer the cards carry, written where the child writes it
 const showAnswers = () => {
@@ -388,7 +396,7 @@ const KEPT = REPRINT && arg('kept') ? JSON.parse(fs.readFileSync(arg('kept'), 'u
 function keptPage(o) {
   const m = KEPT && /^check\|(.+)\|([AB])(\d*)$/.exec(o.seed), L = m && KEPT[[loc, m[1], m[2], o.typeId.split('@')[0]].join('|')];
   if (!L || L.length > SEEDS) return null;
-  const pages = L.map(([f, own]) => { const j = JSON.parse(fs.readFileSync(path.join(CACHE, f), 'utf8')); return Object.assign(j, { cards: own.map((i) => j.cards[i]).concat(has('kept-all') ? j.cards.filter((c, i) => !own.includes(i)) : []) }); });
+  const pages = L.map(([f, own]) => { const j = JSON.parse(fs.readFileSync(path.join(CACHE, f), 'utf8')); return Object.assign(j, { cards: own.map((i) => Object.assign(j.cards[i], { printed: 1 })).concat(j.cards.filter((c, i) => !own.includes(i))) }); });
   if (pages.some((j) => j.cols !== pages[0].cols || j.cards.some((c) => (c.html + (c.keyHtml || '')).match(/file:\/\/\/[^"')\s]+/g)?.some((u) => !fs.existsSync(decodeURIComponent(u.slice(8))))))) return null;
   return pages[(Number(m[3] || 1) - 1) % pages.length];
 }
@@ -779,6 +787,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     };
     // (fr-units-world-k) list pickCards { "<check id>|<type>": { A: [patterns], B: [patterns] } } over "text → answer": the cards a review names
     const named = (plan, form, pool) => { const p = (baseRules.pickCards || {})[u.id + '|' + plan.type]; if (!p) return null; const no = [], got = matching(pool, p[form], no); if (!got.length) throw new Error(u.id + ' ' + plan.type + ' ' + form + ': ' + no.join('; ')); return got; };
+    // (nl-units-world-2, 2026-12-23) the listing of the printed check (dump.json of its paper): the box of a part, or nothing where it is not on this disk
+    let printed_ = null; if (PUB) { try { printed_ = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'assessments', loc, PLACEMENT ? 'placement' : YEAR ? 'year' : '', u.id, 'dump.json'), 'utf8')); } catch (e) { printed_ = null; } }
+    const paperBox = (form, k, type, j) => { const p = printed_ && (printed_.parts || [])[k]; return (p && p.type === type && (p['form' + form] || [])[j]) || null; };
     const forced = (plan, form, i, pool) => {
       if (!PUB) return null;
       // (a unit check) the committed part of the same lesson: a lesson that builds no part today must not shift the rest
@@ -795,11 +806,18 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         const tk = ((((P.more || [])[k] || [])[j]) || []).find((x) => x.startsWith('tk:')), none = (x) => (x == null ? null : x);
         const task = (c) => !tk || moreOf(c, plan.type).includes(tk), named = (c) => !pats || pats.some((re) => new RegExp(re).test(textOf(c) + ' → ' + c.ans));
         const kind = (c) => (pats ? LEVEL.levelOf(textOf(c), c.ans) : c.kind) === kinds[j], place = (c) => none(c.pos) === none(poss[j]);
-        const l = pool.concat(whole).filter((c) => sigOfC(c) === w && task(c) && named(c));
+        const l = pool.concat(whole).filter((c) => sigOfC(c) === w && (c.printed || (task(c) && named(c))));
         const kept = l.length ? null : recovered(w, plan, form);
-        return l.find((c) => kind(c) && place(c)) || l.find(kind) || l[0] || (kept && task(kept) && named(kept) ? kept : null);
+        // … and where the listing of the printed check is on this disk, the card that prints its words, its answer and its pictures
+        const told = paperBox(form, k, plan.type, j), says = (c) => told && String(c.ans) === String(told.answer) && (textOf(c) || boxText(c.html).replace(/^\d+\s*/, '')).replace(/\s/g, '') === String(told.text).replace(/\s/g, '');
+        const same = told ? l.filter(says) : [], drawn = same.find((c) => c.printed && boxPics(c.html).join() === (told.pictures || []).join()) || same.find((c) => boxPics(c.html).join() === (told.pictures || []).join());
+        // (--reprint) the fingerprint of a type may be counted otherwise since: the card with the words, the answer and the pictures of the print is the printed one
+        if (REPRINT && !l.length && told) { const c = pool.concat(whole, plan.a.cards, plan.b.cards).find((c) => says(c) && boxPics(c.html).join() === (told.pictures || []).join()); if (c) return Object.assign({}, c); if (process.env.SCREEN_DEBUG) console.log('      [told] ' + JSON.stringify(told).slice(0, 200) + ' | ' + pool.concat(whole).slice(0, 6).map((c) => JSON.stringify([textOf(c) || boxText(c.html), c.ans, boxPics(c.html)]).slice(0, 160)).join(' | ')); }
+        const own = drawn ? null : PAPER_CUT[[loc, u.id, form, k + 1, j + 1].join('|')], cut = own ? recovered(w, plan, form, own) : null;
+        return drawn || cut || l.find((c) => c.printed) || same.find((c) => kind(c) && place(c)) || same[0] || l.find((c) => kind(c) && place(c)) || l.find(kind) || l[0] || (kept && task(kept) && named(kept) ? kept : null);
       };
       const got = want.map(twin);
+      if (REPRINT) got.forEach((c, j) => { if (c) c.printedAs = want[j]; });   // (a type may count its fingerprints otherwise since)
       if (!got.every(Boolean) && process.env.SCREEN_DEBUG) console.log('      [screen] ' + form + ' part ' + (i + 1) + ' ' + plan.type + ': not found: ' + want.filter((w, j) => !got[j]).join(', '));
       return got.every(Boolean) ? got : null;
     };
@@ -817,7 +835,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     ITEMS_A = new Set(); ITEMS_B = new Set();          // (second fix round) the items each form asks
     // (Swedish NO and SO, 2026-12-22) the check at the start of åk 2 asks åk 1 lessons, whose parts the teacher reads aloud
     const heard = YEAR && ui['pageInstructionReaders_' + u.subject] && u.lessons.every((l) => /^[K1]$/.test(String(l.unitGrade)));
-    CHECK_SUBJ = u.subject; PAGE_INSTR = (!heard && /^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || ((CHECK_K = !PLACEMENT && String(u.grade) === 'K') && (ui['pageInstruction_K_' + u.subject] || ui.pageInstruction_K)) || ui.pageInstruction;
+    CHECK_K = !PLACEMENT && String(u.grade) === 'K';   // (2026-12-23) first of all: for grades 2 and 3 the line below never reached it, and a check printed after one of the kindergarten kept its title
+    CHECK_SUBJ = u.subject; PAGE_INSTR = (!heard && /^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || (CHECK_K && (ui['pageInstruction_K_' + u.subject] || ui.pageInstruction_K)) || ui.pageInstruction;
     soloA = new Set(); soloB = new Set();                // the single numbers a form has asked (9 pictures: once in a form)
     const took = new Set();                              // (a check of the year: the lessons its parts are cut from)
     for (const l0 of u.lessons) {
@@ -849,7 +868,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       for (const extra of [YEAR && baseRules.year, PLACEMENT && baseRules.placement, YEAR && (baseRules.checks || {})[u.id]]) if (extra) { const own = rules; rules = { ...own }; for (const [kind, v] of Object.entries(extra)) if (!kind.startsWith('$')) rules[kind] = Array.isArray(v) ? [...(own[kind] || []), ...v] : (v && typeof v === 'object') ? { ...(own[kind] || {}), ...v } : v; }
       // a ruling names a lesson by its key (its id, or its teaching point): the number of a lesson moves when lessons are added
       // (nl, 2026-12-22) a step of a placement check whose cards are written by hand for this very check stands, also where the unit check leaves its lesson out
-      const dropWhy = PLACEMENT && AUTHORED && AUTHORED.P[u.id + '|' + l.unitId + '|' + (l.id || l.point)] ? null : (rules.drop[l.unitId || u.id] || {})[l.id || l.point];
+      const dropWhy = REPRINT ? null : PLACEMENT && AUTHORED && AUTHORED.P[u.id + '|' + l.unitId + '|' + (l.id || l.point)] ? null : (rules.drop[l.unitId || u.id] || {})[l.id || l.point];
       if (dropWhy) { if (l === l0) { dropped = true; if (has('debug')) console.log('      lesson ' + l.n + ' is left out by a ruling: ' + dropWhy); } continue; }
       // (a check of the year: first clear of the boxes of the unit checks and of the earlier checks of the year, then, when that
       // leaves the lesson without a part, clear of the unit checks' boxes only. A unit check: one pass, as before)
@@ -862,10 +881,14 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         if (PIN && PLACEMENT && PUB && Array.isArray(PUB.steps || PUB.parts) && !(PUB.steps || PUB.parts).some((x) => x.type === p.type)) continue;
         const file = typeFiles.get(p.type);
         if (!file || !strings[p.type]) continue;
-        const own = AUTHORED ? AUTHORED.kit.partOf(AUTHORED.P, u.id, l.unitId || u.id, l.id || l.point, p.type) : null;
+        // (--reprint, a unit check) only the worksheet the printed part of this lesson is cut from
+        if (REPRINT && !YEAR && !PLACEMENT && PUB && Array.isArray(PUB.parts) && !PUB.parts.some((x) => x.lesson === l.n && x.type === p.type)) continue;
+        let own = AUTHORED ? AUTHORED.kit.partOf(AUTHORED.P, u.id, l.unitId || u.id, l.id || l.point, p.type) : null;
         if (own === 'skip') continue;
         if (own) rules = Object.assign(Object.fromEntries(Object.entries(rules).map(([k, v]) => [k, Array.isArray(v) ? [] : v && typeof v === 'object' ? {} : v])), { instruction: { [p.type]: own.instr || rules.instruction[p.type] }, instructionLesson: {}, keyNote: rules.keyNote || {}, noCheck: rules.noCheck, drop: rules.drop, avoidPicturesOf: own.A ? {} : rules.avoidPicturesOf || {}, seeds: own.seeds ? { [p.type]: own.seeds } : {}, level: own.level ? { [p.type]: own.level } : {}, theme: rules.theme || {}, take: { [p.type]: (own.A || own.pickA).length } });
-        if ((rules.dropType || {})[p.type]) { why.push(p.type + ': left out by a ruling (' + rules.dropType[p.type].slice(0, 60) + '…)'); continue; }
+        // (--reprint) a part picked by patterns whose printed cards are kept: the kept cards, not the patterns of today
+        if (own && !own.A && KEPT && ['A', 'B'].every((f) => KEPT[[loc, u.id, f, p.type].join('|')])) own = null;
+        if ((rules.dropType || {})[p.type] && !REPRINT) { why.push(p.type + ': left out by a ruling (' + rules.dropType[p.type].slice(0, 60) + '…)'); continue; }
         // the cards a form may choose from: the worksheet page of a type built with SEEDS seeds of the form
         const poolOf = async (typeId, form) => {
           const file = typeFiles.get(typeId), type = nativePages(require(file)), p = { type: typeId };
@@ -887,7 +910,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
             // attribute of its markup tell them apart, so the pool holds every seed's card and form B can take another one
             const ka = (rules.keyAttr || {})[typeId];
             for (const c of r.cards) { if (ka) { c.attrVals = [...c.html.matchAll(new RegExp('data-lcs-' + ka + '="([^"]*)"', 'g'))].map((m) => m[1]); c.key = 'a:' + c.attrVals.join('|'); }
-              if (seen.has(c.key + '#' + c.kind)) continue; seen.add(c.key + '#' + c.kind); cards.push(c); }
+              if (seen.has(c.key + '#' + c.kind)) { if (c.printed) { const i = cards.findIndex((y) => y.key === c.key && y.kind === c.kind); if (i >= 0 && !cards[i].printed) cards[i] = c; } continue; } seen.add(c.key + '#' + c.kind); cards.push(c); }
           }
           return { cols, cards, styles, keyStyles, instruction: strings[p.type].instruction, title: strings[p.type].printTitle || strings[p.type].title };
         };
@@ -919,6 +942,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         // number; a pair that shares neither is not taken)
         const listed = (name) => (rules[name] || []).includes(p.type);
         const gcd = (x, y) => (y ? gcd(y, x % y) : x);
+        // (--reprint) the printed cards stay in the pool, also where a ruling made after the print would no longer take them
+        const printed = REPRINT ? [a, b].map((x) => x.cards.filter((c) => c.printed)) : null;
         for (const pool of [a, b]) {
           // (Stage C-2) a check of the year never prints a box that a unit check or an earlier check of the year prints
           if (YEAR_EXCLUDE && !PIN) { const n0 = pool.cards.length;   // (--screen: the committed cards are taken by fingerprint, as printed)
@@ -993,10 +1018,11 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
           if (own.A) { const both = new Set(a.cards.map((c) => c.key).filter((k) => b.cards.some((y) => y.key === k))); for (const c of a.cards.concat(b.cards)) if (both.has(c.key)) c.key += '|' + crypto.createHash('sha1').update(c.html.replace(/\s(?:id|style)="[^"]*"|ws-card-badge"[^>]*>\d*/g, '')).digest('hex').slice(0, 10); }   // (the same box in both forms keeps one key and is refused)
           { const turned = LEVEL.inOrder(a.cards, b.cards); if (turned) b.cards = turned; else console.log('      [authored] ' + u.id + ' lesson ' + l.n + ' ' + p.type + ': the cards of form B are not at the level of form A: ' + [a, b].map((x) => x.cards.map((c) => c.kind).join(' ; ')).join(' <> ')); }
         }
+        if (printed) [a, b].forEach((x, i) => x.cards.unshift(...printed[i].filter((c) => !x.cards.includes(c))));
         // (Stage C-2) a check of the year whose pool is emptied by the boxes of other checks has no part of this type
         if (YEAR_EXCLUDE && (a.cards.length < 1 || b.cards.length < 1)) { why.push(p.type + ': no box is left once the boxes of the unit checks (and of the earlier checks of the year) and the rulings are taken out'); continue; }
-        if ((rules.onlyHtmlLesson || {})[p.type + '@' + (l.id || l.point)] && (a.cards.length < 2 || b.cards.length < 2)) { why.push(p.type + ': the rulings leave too few cards'); continue; }
-        if ((listed('lowestTerms') || (rules.avoidAns || {})[p.type] || (rules.avoidPicturesOf || {})[p.type] || (rules.avoidNums || {})[p.type] || (rules.nearWrong || {})[p.type] || listed('pairKind') || (rules.onlyPictures || {})[p.type] || (rules.onlyText || {})[p.type] || (rules.plainChunks || {})[p.type] || listed('avoidEcho')) && !(own && (own.pickA || []).length === 1) && (a.cards.length < 2 || b.cards.length < 2)) { why.push(p.type + ': the rulings leave too few cards'); continue; }
+        if (!(printed && printed[0].length && printed[1].length) && (rules.onlyHtmlLesson || {})[p.type + '@' + (l.id || l.point)] && (a.cards.length < 2 || b.cards.length < 2)) { why.push(p.type + ': the rulings leave too few cards'); continue; }
+        if (!(printed && printed[0].length && printed[1].length) && (listed('lowestTerms') || (rules.avoidAns || {})[p.type] || (rules.avoidPicturesOf || {})[p.type] || (rules.avoidNums || {})[p.type] || (rules.nearWrong || {})[p.type] || listed('pairKind') || (rules.onlyPictures || {})[p.type] || (rules.onlyText || {})[p.type] || (rules.plainChunks || {})[p.type] || listed('avoidEcho')) && !(own && (own.pickA || []).length === 1) && (a.cards.length < 2 || b.cards.length < 2)) { why.push(p.type + ': the rulings leave too few cards'); continue; }
         // a task of sounds whose answer is a number only the key writes (how many syllables, how many sounds): that
         // number is its size (a part does not ask the same count twice; form B asks about as many)
         { const all = a.cards.concat(b.cards), num = (c) => c.mag === 0 && /^[tp]:/.test(c.key) && /^\d+$/.test(String(c.ans));
@@ -1035,6 +1061,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         // (nl-math-checks) --screen: a part whose cards are picked by a pattern takes the printed ones too (forced() is null without --screen)
         const forcedA = own ? (own.pickA && forced(plan, 'A', plans.length, plan.a.cards)) || plan.a.cards.slice() : forced(plan, 'A', plans.length, plan.a.cards) || named(plan, 'A', plan.a.cards);
         plan.forcedB = own ? (own.pickA && forced(plan, 'B', plans.length, plan.b.cards)) || plan.b.cards.slice() : forcedA ? forced(plan, 'B', plans.length, plan.b.cards) || named(plan, 'B', plan.b.cards) : null;
+        // (--reprint) a part written by hand: its cards are the printed ones when they say what the listing of the print says
+        if (REPRINT && own && own.A && PUB) for (const [form, L] of [['A', forcedA], ['B', plan.forcedB]]) { const k = pubIndex(PUB, plan.lesson, plan.type, plans.length), w = k >= 0 ? (PUB.forms[form].cards || [])[k] || [] : [];
+          L.forEach((c, j) => { const t = paperBox(form, k, plan.type, j); if (t && w[j] && String(c.ans) === String(t.answer) && (textOf(c) || boxText(c.html).replace(/^\d+\s*/, '')).replace(/\s/g, '') === String(t.text).replace(/\s/g, '') && boxPics(c.html).join() === (t.pictures || []).join()) c.printedAs = w[j]; }); }
         const cardsA = forcedA || chooseA(plan, usedA, soloA);
         if (!plan.forcedB && (!cardsA.length || chooseB(plan, cardsA, new Set([...usedA, ...cardsA.flatMap(facts)]), usedB, soloB).length < cardsA.length)) { why.push(p.type + ': the two forms cannot both be filled (the same kind and size, no task twice)'); continue; }
         for (const c of cardsA) { for (const k of itemKeys(c, p.type)) ITEMS_A.add(k); for (const k of facts(c)) usedA.add(k); if (solo(c)) soloA.add(solo(c)); for (const p of picsOf(c)) PICS_A.add(p); if (textId(c)) TEXTS_A.add(textId(c)); if (plan.disjointForm) for (const w of wordsOf(c)) WORDS_A.add(w); }
@@ -1286,7 +1315,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       continue;
     }
     if (REPRINT) {
-      const sigsNow = (k) => JSON.stringify(sections[k].map((s) => s.cards.map((c) => crypto.createHash('sha1').update(c.key.startsWith('n:') ? c.key : s.type + '|' + c.key).digest('hex').slice(0, 16)))), pub = published(u.id);
+      const sigsNow = (k) => JSON.stringify(sections[k].map((s) => s.cards.map((c) => c.printedAs || crypto.createHash('sha1').update(c.key.startsWith('n:') ? c.key : s.type + '|' + c.key).digest('hex').slice(0, 16)))), pub = published(u.id);
       if (['A', 'B'].some((k) => sigsNow(k) !== JSON.stringify(pub.forms[k].cards))) { screenStats.mismatch.push(u.id); for (const k of ['A', 'B']) pub.forms[k].cards.forEach((w, i) => { const n = (JSON.parse(sigsNow(k)) || [])[i]; if (JSON.stringify(n) !== JSON.stringify(w)) console.log('      [reprint] ' + k + ' part ' + (i + 1) + ' ' + ((pub.parts || pub.steps || [])[i] || {}).type + ': printed ' + w.join(' ') + ', now ' + (n || []).join(' ')); }); console.log('MISMATCH ' + u.id + ': the cards of today are not the committed ones; not printed'); fs.rmSync(dir, { recursive: true, force: true }); continue; }
     }
     const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}), ...((s.marks || []).some(Boolean) ? { marksA: s.marks, marksB: sections.B[i].marks, saysA: s.cards.map((c) => MARKS.saysOf(c.html, readsOf(c))), saysB: sections.B[i].cards.map((c) => MARKS.saysOf(c.html, readsOf(c))) } : {}), ...(s.also ? { also: s.also } : {}), ...(PLACEMENT && ui.tpPlaceNamesTitle ? fpNames(s, sections.B[i]) : {}) })), notCovered: YEAR ? left : left.filter((n) => !sections.A.some((s) => (s.also || []).some((x) => x.lesson === n))), forms: {} };

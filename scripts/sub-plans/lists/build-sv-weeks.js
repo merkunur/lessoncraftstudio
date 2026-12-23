@@ -170,9 +170,10 @@ const free = (used) => (y) => !used.has(y.slug) && !holidayPage('sv', y.slug) &&
 // or numeral is no copy of another one: it stays the one the class has met, and the block is pinned to it (`pin`).
 const LESSON_COPIES = readJson(path.join(__dirname, '..', 'fresh-copies.json')).locales.includes('sv') ? require('../assemble.js').lessonPages(readJson(path.join(REPO, 'frontend', 'content', 'units', 'units.sv.json')).units) : null;
 const ONE_SIGN = new Set(['K-237', 'K-238']);
+const NOT_EXIT = (list, ok, x) => require('../assemble.js').notExit('sv', unitsLive.units, SCOPE.split(' ')[0], list, ok, x);   // never the exit sheet of a lesson of the class (fresh-copies.json `exit`)
 function takePages(used, type, level, spare, pin) {
   const pg = pages.get(type), re = pin ? new RegExp(pin) : null, ok = (y) => (!re || re.test(y.slug)) && free(used)(y);
-  const pick = (r) => { const x = (LESSON_COPIES && !ONE_SIGN.has(type) && pg[r].find((y) => ok(y) && !LESSON_COPIES.has(y.slug))) || pg[r].find(ok); if (x) used.add(x.slug); return x ? x.slug : null; };
+  const pick = (r) => { let x = (LESSON_COPIES && !ONE_SIGN.has(type) && pg[r].find((y) => ok(y) && !LESSON_COPIES.has(y.slug))) || pg[r].find(ok); x = NOT_EXIT(pg[r], ok, x); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
@@ -180,7 +181,7 @@ function takePages(used, type, level, spare, pin) {
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
 const pinOf = (type, pg) => (LESSON_COPIES && ONE_SIGN.has(type) ? { pin: '^(' + [pg.core, pg.hard, pg.easy].filter(Boolean).join('|') + ')$' } : {});
-const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.core.some(free(used)); };
+const hasPage = (used, type) => { const pg = pages.get(type), ok = free(used); return !!pg && !!NOT_EXIT(pg.core, ok, (LESSON_COPIES && !ONE_SIGN.has(type) && pg.core.find((y) => ok(y) && !LESSON_COPIES.has(y.slug))) || pg.core.find(ok)); };
 
 const out = [], plan = [], report = {};
 /**

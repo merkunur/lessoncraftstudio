@@ -326,9 +326,9 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Großbuchstaben nachspuren",
+     "title": "Buchstabe X x nachspuren",
      "instruction": "Spure jeden Buchstaben nach. Beginne am orangen Punkt und folge den Pfeilen. Schreibe ihn dann selbst am Ende der Zeile.",
-     "core": "buchstaben-nachspuren-k238",
+     "core": "buchstaben-nachspuren-k238-25-x",
      "hard": "buchstaben-nachspuren-schwer-k238-62-a",
      "easy": "buchstaben-nachspuren-leicht-k238-32-a",
      "script": {
@@ -1678,14 +1678,14 @@
      "key": "math",
      "minutes": 15,
      "point": "K:position-words",
-     "type": "K-064",
-     "title": "Auf, unter, neben",
-     "instruction": "Auf jeder Karte steht, wo du schauen sollst: AUF, UNTER oder NEBEN der Kiste. Kreise das Bild ein, das dort ist.",
-     "core": "lagebeziehungen-tiere-k064",
+     "type": "K-065",
+     "title": "Links und rechts",
+     "instruction": "Kreise jedes Bild auf der LINKEN Seite der Linie ein.",
+     "core": "lagebeziehungen-tiere-k065",
      "script": {
-      "say": "„Auf jeder Karte steht, wo ihr schauen sollt: auf der Kiste, unter der Kiste oder neben der Kiste. Kreist das Bild ein, das genau dort ist.“",
-      "first": "Stellen Sie eine Schachtel oder ein Mäppchen auf den Tisch und legen Sie einen Stift einmal darauf, einmal darunter und einmal daneben. Die Kinder sagen jedes Mal, wo er liegt. Lesen Sie dann die Wörter auf den Karten der Reihe nach vor, denn die Kinder lesen sie noch nicht selbst; alle legen dabei den Finger auf die Karte. Lösen Sie die erste Karte gemeinsam.",
-      "stuck": "Lesen Sie dem Kind das Wort auf der Karte vor. Es legt den Finger auf die Kiste und bewegt ihn nach oben, nach unten oder zur Seite, bis es das Bild an dieser Stelle findet."
+      "say": "„Auf eurem Blatt sind Bilder links und rechts von einer Linie. Kreist jedes Bild auf der linken Seite der Linie ein. Die Bilder rechts bleiben frei.“",
+      "first": "Stellen Sie sich mit dem Rücken zur Gruppe, damit Ihr Links das Links der Kinder ist, und heben Sie die linke Hand; alle machen mit. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zeigen Sie die Linie. Kreisen Sie gemeinsam das erste Bild links ein.",
+      "stuck": "Tippen Sie dem Kind auf die linke Hand und sagen Sie: „Das ist deine linke Hand.“ Das Kind legt diese Hand flach neben das Blatt. Die Seite, auf der die Hand liegt, ist links. Dann kreist es nur die Bilder auf dieser Seite der Linie ein."
      }
     },
     {
@@ -1711,7 +1711,7 @@
      "type": "G1-158",
      "title": "Bilder-Sudoku",
      "instruction": "Jede Reihe, Spalte und Box braucht alle vier Bilder. Male oder schreibe, was fehlt.",
-     "core": "logikraetsel-spielzeug-g1158",
+     "core": "logikraetsel-aktivitaten-g1158-3",
      "hard": "logikraetsel-schwer-essen-sw-2-g1158-2",
      "easy": "logikraetsel-leicht-zootiere-sw-g1158-2",
      "script": {
@@ -1759,7 +1759,7 @@
      "type": "G1-315",
      "title": "Fehlende Ordnungszahlen eintragen",
      "instruction": "Einige Plätze stehen schon da. Schreibe die fehlenden Ordnungszahlen in die leeren Kästchen. Zähle von der Fahne aus.",
-     "core": "ordnungszahlen-emotionen-g1315-2",
+     "core": "ordnungszahlen-camping-g1315-5",
      "hard": "ordnungszahlen-schwer-haustiere-g1315-2",
      "easy": "ordnungszahlen-leicht-strand-g1315-2",
      "script": {
@@ -2231,7 +2231,7 @@
      "type": "G1-219",
      "title": "Aufgabenfamilien bis 10",
      "instruction": "Nimm die drei Zahlen auf dem Dach. Vervollständige die vier Aufgaben, die dazugehören.",
-     "core": "aufgabenfamilien-g1219-2",
+     "core": "aufgabenfamilien-g1219-3",
      "hard": "aufgabenfamilien-schwer-g1219-11",
      "easy": "aufgabenfamilien-leicht-g1219-8",
      "script": {
@@ -2293,9 +2293,9 @@
      "type": "G1-218",
      "title": "Platzhalteraufgaben bis 10",
      "instruction": "Welche Zahl fehlt im Kästchen? Rechne im Kopf und schreibe sie hinein.",
-     "core": "kopfrechnen-g1218-2",
+     "core": "kopfrechnen-leicht-g1218-8",
+     "level": "easy",
      "hard": "kopfrechnen-schwer-g1218-13",
-     "easy": "kopfrechnen-leicht-g1218-8",
      "script": {
       "say": "„In jeder Aufgabe fehlt eine Zahl. Sie kann vorne, in der Mitte oder hinten fehlen. Rechnet im Kopf und schreibt die fehlende Zahl in das Kästchen.“",
       "first": "Schreiben Sie zwei Aufgaben an die Tafel, eine mit der Lücke am Ende und eine mit der Lücke in der Mitte. Lösen Sie die zweite gemeinsam: „Wie viel muss ich dazutun?“ Zählen Sie von der ersten Zahl bis zum Ergebnis weiter. Prüfen Sie die Lösung, indem Sie die ganze Aufgabe vorlesen.",
@@ -2463,7 +2463,7 @@
      "title": "Schreibe die Rechnung zum Bild",
      "instruction": "Schau dir die Bilder an. Schreibe die passende Rechnung.",
      "core": "rechnen-mit-bildern-formen-g1444-2",
-     "hard": "rechnen-mit-bildern-schwer-haus-und-natur-sw-g1444-2",
+     "hard": "rechnen-mit-bildern-schwer-formen-g1444-3",
      "easy": "rechnen-mit-bildern-leicht-bildung-sw-g1444-4",
      "script": {
       "say": "„Schaut euch die Bilder in jedem Feld an. Was passiert da? Schreibt die passende Rechnung dazu.“",
@@ -2796,9 +2796,9 @@
      "type": "G1-223",
      "title": "Zahlwörter bis 20",
      "instruction": "Lies die Zahl. Kreise das Zahlwort ein, das genau dazu passt.",
-     "core": "zahlwoerter-g1223-2",
+     "core": "zahlwoerter-leicht-g1223-8",
+     "level": "easy",
      "hard": "zahlwoerter-schwer-g1223-12",
-     "easy": "zahlwoerter-leicht-g1223-8",
      "script": {
       "say": "„In jedem Feld steht eine Zahl. Darunter stehen drei Zahlwörter. Lest sie genau und kreist das Zahlwort ein, das zu der Zahl passt.“",
       "first": "Schreiben Sie die Zahlen von 1 bis 20 an die Tafel und lesen Sie sie gemeinsam. Schreiben Sie zu zwei Zahlen das Zahlwort dazu, zum Beispiel 4 vier und 14 vierzehn, und zeigen Sie den Unterschied. Lösen Sie das erste Feld auf dem Blatt gemeinsam: alle drei Wörter vorlesen, dann einkreisen.",
@@ -3254,7 +3254,7 @@
      "type": "G1-449",
      "title": "Nachbaraufgaben zum Verdoppeln",
      "instruction": "Nutze eine Verdopplungsaufgabe, die du kennst. Schreibe sie auf, rechne eins dazu und schreibe das Ergebnis.",
-     "core": "verdoppeln-und-halbieren-g1449-2",
+     "core": "verdoppeln-und-halbieren-g1449-3",
      "hard": "verdoppeln-und-halbieren-schwer-g1449-7",
      "script": {
       "say": "„Diese Aufgaben sind fast Verdopplungsaufgaben. Nutzt eine Verdopplungsaufgabe, die ihr kennt. Schreibt sie auf, rechnet eins dazu und schreibt das Ergebnis.“",
@@ -3332,7 +3332,7 @@
      "type": "G1-148",
      "title": "Volle Stunden",
      "instruction": "Lies jede Uhr ab. Kreise die passende Uhrzeit ein.",
-     "core": "uhrzeit-g1148-2",
+     "core": "uhrzeit-g1148-4",
      "hard": "uhrzeit-schwer-g1148-8",
      "easy": "uhrzeit-leicht-g1148-3",
      "script": {
@@ -3396,7 +3396,7 @@
      "type": "G1-125",
      "title": "In Zweierschritten zählen",
      "instruction": "Zähle in 2er-Schritten. Schreibe jede fehlende Zahl auf.",
-     "core": "hundertertafel-spielzeug-g1125",
+     "core": "hundertertafel-kleidung-g1125-5",
      "hard": "hundertertafel-schwer-weltraum-sw-g1125-2",
      "easy": "hundertertafel-leicht-kleidung-sw-g1125-2",
      "script": {
@@ -3651,7 +3651,7 @@
      "type": "G1-233",
      "title": "Uhrzeiger einzeichnen: volle Stunden",
      "instruction": "Lies die Uhrzeit. Zeichne den Stundenzeiger und den Minutenzeiger in die Uhr ein.",
-     "core": "uhrzeit-g1233-2",
+     "core": "uhrzeit-g1233-3",
      "easy": "uhrzeit-leicht-g1233-7",
      "script": {
       "say": "„Unter jeder Uhr steht eine volle Stunde. Zeichnet den Stundenzeiger und den Minutenzeiger in die Uhr ein. Der große Zeiger zeigt bei vollen Stunden immer auf die 12.“",
@@ -3727,7 +3727,7 @@
      "type": "G1-228",
      "title": "Münzen zählen: erste Schritte",
      "instruction": "Zähle die Münzen in jedem Geldbeutel. Schreibe den Betrag in das Kästchen.",
-     "core": "rechnen-mit-geld-g1228-2",
+     "core": "rechnen-mit-geld-g1228-3",
      "hard": "rechnen-mit-geld-schwer-g1228-11",
      "easy": "rechnen-mit-geld-leicht-g1228-8",
      "script": {
@@ -3903,7 +3903,7 @@
      "type": "G1-213",
      "title": "Rechengeschichten mit Bildern",
      "instruction": "Lies jede Rechengeschichte. Die Bilder helfen dir. Schreibe die Antwort in das Kästchen.",
-     "core": "sachaufgaben-tiere-g1213",
+     "core": "sachaufgaben-kuchenwerkzeuge-g1213-3",
      "hard": "sachaufgaben-schwer-gemuse-g1213-3",
      "easy": "sachaufgaben-leicht-desserts-und-sussigkeiten-g1213-3",
      "script": {
@@ -4040,7 +4040,7 @@
      "type": "G1-139",
      "title": "Kästchen für Kästchen",
      "instruction": "Jeder Gegenstand liegt auf Kästchen. Zähle sie und schreibe die Länge auf.",
-     "core": "messen-tiere-g1139",
+     "core": "messen-mobel-sw-g1139-2",
      "hard": "messen-schwer-tiere-g1139",
      "easy": "messen-leicht-fruchte-g1139",
      "script": {
@@ -4282,7 +4282,7 @@
      "type": "K-323",
      "title": "Das bin ich",
      "instruction": "Schreibe deinen Namen und dein Alter, zeichne dich und deine Familie und dann deine drei Lieblingsdinge.",
-     "core": "das-bin-ich-k323-2",
+     "core": "das-bin-ich-k323-4",
      "script": {
       "say": "„Dieses Blatt erzählt von euch. Schreibt oben euren Namen und euer Alter. Dann malt ihr euch und eure Familie. Unten malt ihr eure Lieblingsdinge: euer Lieblingstier, euer Lieblingsessen und eure Lieblingsfarbe.“",
       "first": "Zeigen Sie am hochgehaltenen Blatt die Felder von oben nach unten und lesen Sie vor, was über jedem Feld steht. Erzählen Sie kurz von sich als Beispiel: Ihren Namen, Ihr Lieblingstier, Ihre Lieblingsfarbe. Wer schon schreiben mag, darf zu einem Bild ein Wort schreiben; gemalt ist es genauso richtig.",
@@ -4725,10 +4725,10 @@
      "point": "1:letter-sound-intro",
      "type": "G1-681",
      "title": "Die Buchstaben M m und A a",
-     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit M oder A beginnen. Lies die Silben und das Wort. Verbinde das Wort mit seinem Bild.",
-     "core": "buchstabeneinfuehrung-g1681-2",
+     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit M oder A beginnen. Schreibe dann von jedem Buchstaben eine Reihe.",
+     "core": "buchstabeneinfuehrung-leicht-g1681-7",
+     "level": "easy",
      "hard": "buchstabeneinfuehrung-schwer-g1681-12",
-     "easy": "buchstabeneinfuehrung-leicht-g1681-7",
      "script": {
       "say": "„Auf diesem Blatt geht es um zwei Buchstaben. Spurt sie oben nach. Kreist alle Bilder ein, deren Wort mit einem der beiden Buchstaben beginnt. Lest dann die Silben und das Wort und verbindet das Wort mit seinem Bild.“",
       "first": "Schreiben Sie die beiden Buchstaben des Blattes groß und klein an die Tafel und sprechen Sie ihren Laut. Benennen Sie alle Bilder gemeinsam; die Kinder hören bei jedem Wort auf den ersten Laut. Das Kästchen mit der Hand ist für die Lautgebärde der Klasse; kennen Sie sie nicht, lassen die Kinder es leer oder zeigen sie Ihnen.",
@@ -4974,9 +4974,9 @@
      "type": "K-352",
      "title": "Reimt sich das?",
      "instruction": "Sag laut, wie die beiden Bilder heißen. Wenn sich die zwei Wörter reimen, kreise den Haken ein. Wenn nicht, kreise das Kreuz ein.",
-     "core": "reimwoerter-k352-2-and",
+     "core": "reimwoerter-leicht-k352-11-and",
+     "level": "easy",
      "hard": "reimwoerter-schwer-k352-14-and",
-     "easy": "reimwoerter-leicht-k352-11-and",
      "script": {
       "say": "„In jedem Feld seht ihr zwei Bilder. Sagt laut, wie sie heißen. Wenn sich die beiden Wörter reimen, kreist den Haken ein. Wenn nicht, das Kreuz.“",
       "first": "Benennen Sie zuerst alle Bildpaare gemeinsam, damit jedes Kind dieselben Wörter spricht. Fällt der Klasse für ein Bild ein zweiter Name ein, sprechen Sie beide aus. Lösen Sie das erste Feld zusammen: „Klingt das Ende gleich?“",
@@ -5053,10 +5053,10 @@
      "point": "K:story-sequencing",
      "type": "K-379",
      "title": "Bildergeschichte ordnen: Bilder nummerieren",
-     "instruction": "Schau genau, was sich verändert, und schreibe 1, 2, 3 und 4 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
-     "core": "bildergeschichten-k379-2",
+     "instruction": "Schau genau, was sich verändert, und schreibe 1, 2 und 3 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
+     "core": "bildergeschichten-leicht-k379-8",
+     "level": "easy",
      "hard": "bildergeschichten-schwer-k379-13",
-     "easy": "bildergeschichten-leicht-k379-8",
      "script": {
       "say": "„Auf diesem Blatt sind die Bilder einer Geschichte durcheinandergeraten. Schaut genau, was sich von Bild zu Bild verändert, und schreibt die Zahlen der Reihe nach in die Kästchen: 1 für das erste Bild, dann 2, 3 und so weiter.“",
       "first": "Nehmen Sie die erste Geschichte gemeinsam. Fragen Sie: „Was passiert ganz am Anfang? Und was ist am Ende anders?“ Die Kinder schreiben zuerst die 1 in das Kästchen des Anfangsbildes und die letzte Zahl in das Kästchen des Schlussbildes, dann ordnen alle die Bilder dazwischen.",
@@ -5102,7 +5102,7 @@
      "type": "K-245",
      "title": "Schwungübungen: Wellen und Bögen",
      "instruction": "Spure jede Linie mit dem Stift nach. Beginne am orangen Punkt und folge dem Pfeil.",
-     "core": "schwunguebungen-strand-sw-2-k245-2",
+     "core": "schwunguebungen-gemuse-k245-3",
      "hard": "schwunguebungen-schwer-mobel-sw-k245-2",
      "easy": "schwunguebungen-leicht-fahrzeuge-sw-3-k245-2",
      "script": {
@@ -5746,10 +5746,10 @@
      "point": "1:similar-sounds",
      "type": "G1-699",
      "title": "Deutlich sprechen: b oder p, d oder t, g oder k?",
-     "instruction": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Bei p, t und k spürst du einen Luftstoß. Kreise den ersten Buchstaben ein.",
-     "core": "anlaute-g1699-2",
+     "instruction": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Spürst du einen Luftstoß, ist es p. Kreise den ersten Buchstaben ein: b oder p.",
+     "core": "anlaute-leicht-g1699-7",
+     "level": "easy",
      "hard": "anlaute-schwer-g1699-9",
-     "easy": "anlaute-leicht-g1699-7",
      "script": {
       "say": "„b und p, d und t, g und k klingen ähnlich. Haltet die Hand vor den Mund und sprecht jedes Bildwort deutlich. Bei p, t und k spürt ihr einen Luftstoß. Kreist den ersten Buchstaben ein.“",
       "first": "Halten Sie die Hand vor den Mund und sprechen Sie „Puppe“ und „Bus“ deutlich: Bei Puppe spürt man Luft, bei Bus kaum. Alle probieren es aus. Benennen Sie dann alle Bilder gemeinsam, damit jedes Kind dasselbe Wort spricht, und lösen Sie das erste zusammen.",
@@ -5777,7 +5777,7 @@
      "type": "G1-413",
      "title": "Wie viele Unterschiede findest du?",
      "instruction": "Kreise im unteren Bild jeden Unterschied ein, den du findest (etwas kann auch fehlen), und schreibe dann in das Kästchen, wie viele es sind.",
-     "core": "fehlersuchbilder-g1413-10",
+     "core": "fehlersuchbilder-g1413-12",
      "hard": "fehlersuchbilder-schwer-g1413-20",
      "easy": "fehlersuchbilder-leicht-g1413-3",
      "script": {
@@ -6136,7 +6136,7 @@
      "type": "G1-690",
      "title": "Die Buchstaben T t und Ei ei",
      "instruction": "Spure die Buchstaben und Buchstabengruppen nach. Kreise alle Bilder ein, die mit T oder Ei beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern.",
-     "core": "buchstabeneinfuehrung-g1690-2",
+     "core": "buchstabeneinfuehrung-g1690-4",
      "hard": "buchstabeneinfuehrung-schwer-g1690-12",
      "easy": "buchstabeneinfuehrung-leicht-g1690-7",
      "script": {
@@ -6152,9 +6152,9 @@
      "type": "G1-334",
      "title": "Silbenwörter lesen und das Bild finden",
      "instruction": "Lies jedes Wort Silbe für Silbe. Suche sein Bild oben in der Bildleiste und schreibe die Nummer des Bildes in das Kästchen.",
-     "core": "silbenteppich-g1334-2",
+     "core": "silbenteppich-leicht-g1334-8",
+     "level": "easy",
      "hard": "silbenteppich-schwer-g1334-13",
-     "easy": "silbenteppich-leicht-g1334-8",
      "script": {
       "say": "„Diese Wörter sind in Silben geschrieben. Lest jedes Wort Silbe für Silbe und dann ganz. Sucht sein Bild oben in der Bildleiste und schreibt die Nummer des Bildes in das Kästchen.“",
       "first": "Lesen Sie mit der Klasse die Nummern der Bildleiste und lassen Sie die Kinder sagen, was sie auf den Bildern sehen. Lesen Sie das erste Wort gemeinsam: Silbe für Silbe mit Klatschen, dann zusammen. Die Kinder suchen das Bild und schreiben die Nummer.",
@@ -6166,9 +6166,9 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hilf dem Kaninchen zum Kohl",
-     "instruction": "Schau dir zuerst das ganze Labyrinth an. Zeichne dann den Weg vom Kaninchen zum Kohl.",
-     "core": "labyrinth-raetsel-g1420-6",
+     "title": "Hilf der Möwe zum Boot",
+     "instruction": "Schau dir zuerst das ganze Labyrinth an. Zeichne dann den Weg von der Möwe zum Boot.",
+     "core": "labyrinth-raetsel-g1420-9",
      "hard": "labyrinth-raetsel-schwer-g1420-11",
      "easy": "labyrinth-raetsel-leicht-g1420-3",
      "script": {
@@ -6216,7 +6216,7 @@
      "type": "G1-329",
      "title": "Silbenkönig: Der Vokal in jeder Silbe",
      "instruction": "Jede Silbe hat einen König: einen Vokal. Schau dir das Beispiel an und setze in jedem Silbenbogen einen Punkt auf den König.",
-     "core": "silbenboegen-backerei-g1329-3",
+     "core": "silbenboegen-winter-g1329-6",
      "hard": "silbenboegen-schwer-sommer-g1329-2",
      "easy": "silbenboegen-leicht-klassenzimmer-g1329-2",
      "script": {
@@ -6248,7 +6248,7 @@
      "type": "G1-415",
      "title": "Spiegelbild: Finde die Unterschiede",
      "instruction": "Bild 2 ist spiegelverkehrt; kreise die 4 Dinge oder leeren Stellen ein, die anders sind, hake je ein Kästchen ab und falte zum Prüfen an der Linie.",
-     "core": "fehlersuchbilder-g1415-11",
+     "core": "fehlersuchbilder-g1415-13",
      "hard": "fehlersuchbilder-schwer-g1415-21",
      "easy": "fehlersuchbilder-leicht-g1415-3",
      "script": {
@@ -6453,7 +6453,7 @@
      "type": "G1-312",
      "title": "Lautstreifen: Wie viele Laute hat das Wort?",
      "instruction": "Sprich das Wort langsam. Schreibe von links beginnend in jedes Kästchen einen Laut. Die Kästchen, die du nicht brauchst, bleiben leer.",
-     "core": "laute-hoeren-und-schreiben-dinge-die-fliegen-g1312-2",
+     "core": "laute-hoeren-und-schreiben-korperteile-g1312-4",
      "hard": "laute-hoeren-und-schreiben-schwer-klassenzimmer-g1312-2",
      "script": {
       "say": "„Sprecht das Wort zu jedem Bild ganz langsam. Schreibt von links beginnend in jedes Kästchen einen Laut. Die Kästchen, die ihr nicht braucht, bleiben leer.“",
@@ -6530,9 +6530,9 @@
      "minutes": 15,
      "point": "1:digraphs",
      "type": "G1-380",
-     "title": "Buchstabengruppen ei, au und ng: Welche hörst du?",
+     "title": "Buchstabengruppen ng, sch und au: Welche hörst du?",
      "instruction": "Sprich den Namen jedes Bildes und kreise die Buchstabengruppe ein, die du hörst.",
-     "core": "buchstabengruppen-g1380-2",
+     "core": "buchstabengruppen-g1380-4",
      "hard": "buchstabengruppen-schwer-g1380-16",
      "easy": "buchstabengruppen-leicht-g1380-9",
      "script": {
@@ -7006,7 +7006,7 @@
      "type": "G1-309",
      "title": "Reimwörter: Reimen und schreiben",
      "instruction": "Sag, wie das erste Bild heißt. Kreise das Bild ein, das sich darauf reimt, und schreibe sein Wort auf die Linie.",
-     "core": "reimwoerter-g1309-2-and",
+     "core": "reimwoerter-g1309-3-and",
      "hard": "reimwoerter-schwer-g1309-14-and",
      "easy": "reimwoerter-leicht-g1309-11-ose",
      "script": {
@@ -7643,7 +7643,7 @@
      "type": "G2-305",
      "title": "Zahlenstrahl von 40 bis 60",
      "instruction": "Dieser Zahlenstrahl beginnt nicht bei 0, sondern bei 40. Zähle von der nächsten Zahl aus weiter und schreibe auf, wohin jeder Pfeil zeigt.",
-     "core": "zahlenstrahl-g2305-2",
+     "core": "zahlenstrahl-g2305-5",
      "hard": "zahlenstrahl-schwer-g2305-13",
      "easy": "zahlenstrahl-leicht-g2305-8",
      "script": {
@@ -8113,7 +8113,7 @@
      "type": "G2-313",
      "title": "Zahlenmauern bis 100",
      "instruction": "Rechne Reihe für Reihe bis zum Deckstein hinauf. Die Zahlen gehen bis 100.",
-     "core": "zahlenmauern-g2313-2",
+     "core": "zahlenmauern-g2313-3",
      "hard": "zahlenmauern-schwer-g2313-13",
      "easy": "zahlenmauern-leicht-g2313-8",
      "script": {
@@ -8286,10 +8286,10 @@
      "point": "2:two-step-word-problems",
      "type": "G2-506",
      "title": "Sachaufgaben bis 100: Frage, Rechnung, Antwort",
-     "instruction": "Lies jede Sachaufgabe. Wenn die Frage fehlt, schreibe eine passende Frage auf. Schreibe dann die Rechnung und die Antwort auf.",
-     "core": "sachaufgaben-gemuse-g2506-2",
+     "instruction": "Lies jede Sachaufgabe und ihre Frage. Schreibe die Rechnung und die Antwort auf.",
+     "core": "sachaufgaben-leicht-fruchte-sw-g2506-2",
+     "level": "easy",
      "hard": "sachaufgaben-schwer-spielzeug-g2506-3",
-     "easy": "sachaufgaben-leicht-fruchte-sw-g2506-2",
      "script": {
       "say": "„Lest jede Sachaufgabe genau. Wenn die Frage fehlt, schreibt eine passende Frage auf. Schreibt dann die Rechnung und die Antwort auf.“",
       "first": "Lesen Sie die erste Aufgabe gemeinsam. Fragen Sie: „Was wissen wir? Was wollen wir wissen? Wird es mehr oder weniger?“ Schreiben Sie Frage, Rechnung und Antwortsatz an die Tafel. Bei einer Aufgabe ohne Frage überlegen Sie gemeinsam, was man fragen könnte.",
@@ -8541,7 +8541,7 @@
      "type": "G2-321",
      "title": "Sprungrätsel: Folge den Pfeilen",
      "instruction": "Beginne bei der Zahl und folge den Pfeilen: nach oben 10 weniger, nach unten 10 mehr, links 1 weniger, rechts 1 mehr. Schreibe auf, wo du landest.",
-     "core": "hundertertafel-puzzle-g2321-2",
+     "core": "hundertertafel-puzzle-g2321-5",
      "hard": "hundertertafel-puzzle-schwer-g2321-13",
      "easy": "hundertertafel-puzzle-leicht-g2321-8",
      "script": {
@@ -9172,7 +9172,7 @@
      "type": "G2-304",
      "title": "Von Punkt zu Punkt in Fünferschritten",
      "instruction": "Verbinde die Punkte in Fünferschritten von 5 bis 50.",
-     "core": "punkt-zu-punkt-g2304-2",
+     "core": "punkt-zu-punkt-g2304-4",
      "hard": "punkt-zu-punkt-schwer-g2304-12",
      "easy": "punkt-zu-punkt-leicht-g2304-7",
      "script": {
@@ -9220,7 +9220,7 @@
      "type": "G2-235",
      "title": "Messen mit dem Lineal",
      "instruction": "Alles beginnt bei 0. Lies das Lineal ab und schreibe die Länge in Einheiten auf.",
-     "core": "messen-spielzeug-g2235",
+     "core": "messen-kleidung-sw-g2235-4",
      "hard": "messen-schwer-kleidung-g2235",
      "easy": "messen-leicht-tiere-g2235",
      "script": {
@@ -9296,7 +9296,7 @@
      "type": "G2-236",
      "title": "Wie viel länger?",
      "instruction": "Miss beide Gegenstände. Schreibe auf, um wie viele Einheiten einer länger ist.",
-     "core": "messen-formen-g2236",
+     "core": "messen-sport-sw-g2236-2",
      "hard": "messen-schwer-spielzeug-g2236",
      "easy": "messen-leicht-spielzeug-g2236",
      "script": {
@@ -9376,7 +9376,7 @@
      "type": "G2-249",
      "title": "Wie spät ist es?",
      "instruction": "Lies jede Uhr ab. Kreise die passende Uhrzeit ein.",
-     "core": "uhrzeit-g2249-2",
+     "core": "uhrzeit-g2249-3",
      "hard": "uhrzeit-schwer-g2249-8",
      "easy": "uhrzeit-leicht-g2249-3",
      "script": {
@@ -9612,7 +9612,7 @@
      "type": "G2-240",
      "title": "X-Diagramm lesen",
      "instruction": "Zähle die X über jeder Zahl. Schreibe auf, wie viele es sind.",
-     "core": "diagramme-spielzeug-g2240",
+     "core": "diagramme-dinge-die-fliegen-g2240-2",
      "hard": "diagramme-schwer-strand-g2240-3",
      "easy": "diagramme-leicht-desserts-und-sussigkeiten-g2240-2",
      "script": {
@@ -9692,7 +9692,7 @@
      "type": "G2-238",
      "title": "Jedes Bild zählt doppelt",
      "instruction": "Jedes Bild steht für 2! Schreibe die echte Anzahl für jede Reihe auf.",
-     "core": "diagramme-fruchte-g2238",
+     "core": "diagramme-kleidung-g2238-2",
      "hard": "diagramme-schwer-zootiere-g2238-2",
      "easy": "diagramme-leicht-strand-g2238-3",
      "script": {
@@ -10165,7 +10165,7 @@
      "type": "G2-351",
      "title": "Gerade oder ungerade? Zwei gleiche Summanden",
      "instruction": "Kreise die Punkte immer zu zweit ein. Schreibe die Zahl als zwei gleiche Teile und in das kleine Kästchen, was übrig bleibt.",
-     "core": "gerade-und-ungerade-zahlen-g2351-2",
+     "core": "gerade-und-ungerade-zahlen-g2351-3",
      "hard": "gerade-und-ungerade-zahlen-schwer-g2351-13",
      "easy": "gerade-und-ungerade-zahlen-leicht-g2351-8",
      "script": {
@@ -10195,9 +10195,9 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-422",
-     "title": "Der kürzeste Weg zum Jungen",
-     "instruction": "Viele Straßen führen zum Jungen. Zeichne den kürzesten Weg für den Bus und schreib auf, wie viele Straßenstücke es sind.",
-     "core": "labyrinth-raetsel-g1422-5",
+     "title": "Der kürzeste Weg zum Mechaniker",
+     "instruction": "Viele Straßen führen zum Mechaniker. Zeichne den kürzesten Weg für den Rennwagen und schreib auf, wie viele Straßenstücke es sind.",
+     "core": "labyrinth-raetsel-g1422-7",
      "hard": "labyrinth-raetsel-schwer-g1422-9",
      "easy": "labyrinth-raetsel-leicht-g1422-3",
      "script": {
@@ -10719,10 +10719,10 @@
      "point": "2:voice-and-effect",
      "type": "G2-658",
      "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
-     "instruction": "Lies jeden Satz. Wie sprichst du ihn? Kreise bei jedem Satz die passenden Zeichen ein. Sprich den Satz dann so vor.",
-     "core": "gefuehle-erkennen-g2658-2",
+     "instruction": "Lies jeden Satz. Wie sprichst du ihn: laut oder leise? Kreise das passende Zeichen ein. Sprich den Satz dann so einem anderen Kind vor.",
+     "core": "gefuehle-erkennen-leicht-g2658-7",
+     "level": "easy",
      "hard": "gefuehle-erkennen-schwer-g2658-11",
-     "easy": "gefuehle-erkennen-leicht-g2658-7",
      "script": {
       "say": "„Wie man einen Satz spricht, verändert, was er sagt. Lest jeden Satz. Überlegt, wie ihr ihn sprecht: fröhlich, traurig oder ängstlich, laut oder leise, schnell oder langsam. Kreist die passenden Zeichen ein und sprecht den Satz dann so vor.“",
       "first": "Sprechen Sie einen Satz zweimal: einmal fröhlich und laut, einmal leise und ängstlich. Die Klasse sagt, wie Sie geklungen haben. Lesen Sie den ersten Satz auf dem Blatt vor und lassen Sie zwei Kinder ihn so sprechen, wie es passt.",
@@ -10798,10 +10798,10 @@
      "point": "2:polite-requests",
      "type": "G2-659",
      "title": "Höflich bitten: Wie wirkt mein Satz?",
-     "instruction": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab.",
-     "core": "gefuehle-erkennen-g2659-2",
+     "instruction": "Lies beide Sätze zu jedem Bild. Welcher Satz ist eine höfliche Bitte? Male in den Kreis daneben ein freundliches Gesicht. Male neben den Befehl ein ärgerliches Gesicht.",
+     "core": "gefuehle-erkennen-leicht-g2659-7",
+     "level": "easy",
      "hard": "gefuehle-erkennen-schwer-g2659-10",
-     "easy": "gefuehle-erkennen-leicht-g2659-7",
      "script": {
       "say": "„Zu jedem Bild gibt es zwei Sätze: eine höfliche Bitte und einen Befehl. Lest beide. Malt neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibt unten eine Bitte ab.“",
       "first": "Sagen Sie zwei Sätze vor, einmal „Gib mir die Schere!“ und einmal „Gibst du mir bitte die Schere?“ Fragen Sie: „Wie fühlt sich das an, wenn jemand so mit euch spricht?“ Sammeln Sie, was eine Bitte höflich macht: bitte, eine Frage, ein freundlicher Ton. Lösen Sie das erste Bild gemeinsam.",
@@ -11037,7 +11037,7 @@
      "type": "G2-282",
      "title": "Punkt oder Fragezeichen setzen",
      "instruction": "Schreibe jeden Satz richtig auf: Achte auf große Anfangsbuchstaben und auf Namen. Manche Sätze sind Fragen – setze das passende Satzzeichen.",
-     "core": "satzanfang-und-satzzeichen-vogel-sw-g2282-2",
+     "core": "satzanfang-und-satzzeichen-accessoires-g2282-5",
      "hard": "satzanfang-und-satzzeichen-schwer-mobel-sw-g2282-2",
      "easy": "satzanfang-und-satzzeichen-leicht-fahrzeuge-sw-3-g2282-2",
      "script": {
@@ -11351,10 +11351,10 @@
      "point": "2:sentence-types",
      "type": "G2-638",
      "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz",
-     "instruction": "Lies jeden Satz laut mit der passenden Satzmelodie. Schreibe einen Punkt, ein Fragezeichen oder ein Ausrufezeichen in das Kästchen am Ende.",
-     "core": "satzanfang-und-satzzeichen-g2638-2",
+     "instruction": "Lies jeden Satz laut. Erzählst du etwas oder fragst du? Schreibe einen Punkt oder ein Fragezeichen in das Kästchen am Ende.",
+     "core": "satzanfang-und-satzzeichen-leicht-g2638-7",
+     "level": "easy",
      "hard": "satzanfang-und-satzzeichen-schwer-g2638-12",
-     "easy": "satzanfang-und-satzzeichen-leicht-g2638-7",
      "script": {
       "say": "„Es gibt Aussagesätze, Fragesätze und Ausrufesätze. Lest jeden Satz laut mit der passenden Satzmelodie. Schreibt dann einen Punkt, ein Fragezeichen oder ein Ausrufezeichen in das Kästchen am Ende.“",
       "first": "Lesen Sie die Erklärung oben auf dem Blatt vor. Sprechen Sie drei Sätze vor: „Ich male ein Bild.“ „Malst du ein Bild?“ „Mal doch endlich!“ Die Kinder sagen, welches Zeichen jeweils passt. Achten Sie auf die Stimme: Bei der Frage geht sie oft am Ende hoch. Lösen Sie den ersten Satz gemeinsam.",
@@ -11447,7 +11447,7 @@
      "type": "G2-275",
      "title": "Nomen, Verben und Adjektive",
      "instruction": "Lies jedes Wort. Ist es ein Nomen, ein Verb oder ein Adjektiv? Schreibe es in den richtigen Kasten.",
-     "core": "wortarten-fruhling-g2275-2",
+     "core": "wortarten-strand-g2275-6",
      "hard": "wortarten-schwer-dinge-die-fliegen-g2275-2",
      "easy": "wortarten-leicht-fruchte-g2275-2",
      "script": {
@@ -11686,9 +11686,9 @@
      "type": "G2-317",
      "title": "Verbformen: ich, du, er, wir, ihr, sie",
      "instruction": "Schau das Bild an und lies das Verb. Schreibe seine Personalformen in die gestrichelten Kästchen und vervollständige dann die Sätze.",
-     "core": "verbformen-g2317-2",
+     "core": "verbformen-leicht-g2317-6",
+     "level": "easy",
      "hard": "verbformen-schwer-g2317-12",
-     "easy": "verbformen-leicht-g2317-6",
      "script": {
       "say": "„Lest den Satz. Darunter stehen drei Formen eines Verbs. Kreist die Form ein, die zu der Person im Satz passt.“",
       "first": "Schreiben Sie an die Tafel: ich male, du malst, er malt, wir malen, ihr malt, sie malen. Lesen Sie den ersten Satz auf dem Blatt vor, setzen Sie jede der drei Formen ein und fragen Sie, was richtig klingt. Zeigen Sie: Das Wort vor der Lücke sagt, welche Form passt.",
@@ -11765,7 +11765,7 @@
      "type": "G2-639",
      "title": "Der Begleiter: der, die, das und ein, eine",
      "instruction": "Schreibe zu jedem Bild das Nomen zweimal: mit der, die oder das und mit ein oder eine.",
-     "core": "der-die-das-g2639-2",
+     "core": "der-die-das-g2639-5",
      "hard": "der-die-das-schwer-g2639-12",
      "easy": "der-die-das-leicht-g2639-7",
      "script": {
@@ -11985,9 +11985,9 @@
      "minutes": 15,
      "point": "2:digraphs",
      "type": "G2-372",
-     "title": "Wörter mit ei in Sätzen finden und zählen",
-     "instruction": "Lies die Sätze, kreise jedes ei ein und schreibe in das Kästchen, wie oft es im Satz vorkommt.",
-     "core": "buchstabengruppen-g2372-2",
+     "title": "Wörter mit ng in Sätzen finden und zählen",
+     "instruction": "Lies die Sätze, kreise jedes ng ein und schreibe in das Kästchen, wie oft es im Satz vorkommt.",
+     "core": "buchstabengruppen-g2372-5",
      "easy": "buchstabengruppen-leicht-g2372-9",
      "script": {
       "say": "„Die Überschrift nennt eine Buchstabengruppe. Lest die Sätze, kreist jedes Mal diese Buchstabengruppe ein und schreibt in das Kästchen, wie oft sie im Satz vorkommt.“",
@@ -12158,7 +12158,7 @@
      "type": "G2-645",
      "title": "Doppelte Mitlaute nach kurzem Selbstlaut",
      "instruction": "Sprich jedes Wort in Silben. Mach unter den ersten Selbstlaut oder Umlaut einen Punkt (kurz) oder einen Strich (lang). Schreibe einen oder zwei Mitlaute in die Lücke. Mach die Einsilber länger.",
-     "core": "rechtschreibregeln-g2645-2",
+     "core": "rechtschreibregeln-g2645-5",
      "easy": "rechtschreibregeln-leicht-g2645-7",
      "script": {
       "say": "„Sprecht jedes Wort in Silben. Ist der erste Selbstlaut kurz, macht ihr einen Punkt darunter, ist er lang, einen Strich. Hört ihr nach einem kurzen Selbstlaut nur einen Mitlaut, schreibt ihr ihn doppelt. Nach einem langen Selbstlaut steht nur ein Mitlaut.“",
@@ -12315,9 +12315,9 @@
      "minutes": 10,
      "point": "2:read-and-answer",
      "type": "G2-272",
-     "title": "Lesen und verstehen: Das vergessene Pausenbrot",
+     "title": "Lesen und verstehen: Noah liest vor",
      "instruction": "Lies die Geschichte genau. Kreise dann bei jeder Frage die richtige Antwort ein.",
-     "core": "leseverstaendnis-g2272-2",
+     "core": "leseverstaendnis-g2272-4",
      "hard": "leseverstaendnis-schwer-g2272-13",
      "easy": "leseverstaendnis-leicht-g2272-8",
      "script": {
@@ -12365,9 +12365,9 @@
      "type": "G2-358",
      "title": "Synonyme: Wörter mit gleicher Bedeutung finden",
      "instruction": "Lies das große Wort auf jeder Karte und kreise darunter das Wort ein, das dasselbe bedeutet.",
-     "core": "wortfelder-und-synonyme-g2358-2",
+     "core": "wortfelder-und-synonyme-leicht-g2358-8",
+     "level": "easy",
      "hard": "wortfelder-und-synonyme-schwer-g2358-13",
-     "easy": "wortfelder-und-synonyme-leicht-g2358-8",
      "script": {
       "say": "„Lest das große Wort auf jeder Karte. Kreist darunter das Wort ein, das dasselbe bedeutet.“",
       "first": "Lösen Sie die erste Karte gemeinsam. Lesen Sie das große Wort und die Wörter darunter. Setzen Sie jedes in denselben kurzen Satz ein. Eingekreist wird das Wort, bei dem der Satz dasselbe sagt. Lesen Sie die Wörter der anderen Karten einmal vor; einige sind für Zweitklässler neu.",
@@ -12476,7 +12476,7 @@
      "type": "G2-374",
      "title": "Wortfeld „sagen“: das passende Verb einsetzen",
      "instruction": "Lies jeden Satz und schreibe das Wort aus der Sprechblase, das statt „sagt“ am besten passt, in das Kästchen.",
-     "core": "wortfelder-und-synonyme-g2374-2",
+     "core": "wortfelder-und-synonyme-g2374-5",
      "hard": "wortfelder-und-synonyme-schwer-g2374-13",
      "easy": "wortfelder-und-synonyme-leicht-g2374-8",
      "script": {
@@ -13014,7 +13014,7 @@
      "type": "G2-350",
      "title": "Lückentexte: kleine Geschichte",
      "instruction": "Lies die ganze Geschichte. Die drei Bilder zeigen die fehlenden Wörter. Schreibe jedes in sein Kästchen.",
-     "core": "lueckentext-g2350-2",
+     "core": "lueckentext-g2350-4",
      "hard": "lueckentext-schwer-g2350-10",
      "easy": "lueckentext-leicht-g2350-6",
      "script": {
@@ -13424,7 +13424,7 @@
      "type": "G2-378",
      "title": "Bildergeschichte schreiben mit Worthilfen",
      "instruction": "Schreibe zu jedem Bild auf die Linien, was passiert, und fang mit dem Wort an, das schon auf der ersten Linie steht.",
-     "core": "bildergeschichten-g2378-2",
+     "core": "bildergeschichten-g2378-3",
      "hard": "bildergeschichten-schwer-g2378-13",
      "easy": "bildergeschichten-leicht-g2378-8",
      "script": {
@@ -13727,7 +13727,7 @@
      "title": "Den Zahlenstrahl beschriften",
      "instruction": "Finde die Schrittweite aus den Zahlen, die du siehst. Schreibe die fehlenden Zahlen in die Kästchen.",
      "core": "zahlenstrahl-g2395-2",
-     "hard": "zahlenstrahl-schwer-g2395-12",
+     "hard": "zahlenstrahl-schwer-g2395-13",
      "easy": "zahlenstrahl-leicht-g2395-7",
      "script": {
       "say": "„Auf diesen Zahlenstrahlen stehen nur wenige Zahlen. Findet heraus, wie groß ein Schritt von Strich zu Strich ist. Schreibt dann die fehlenden Zahlen in die Kästchen.“",
@@ -14046,7 +14046,7 @@
      "type": "G2-226",
      "title": "100 mehr, 100 weniger",
      "instruction": "Schreibe die Zahl, die 100 weniger ist, und die Zahl, die 100 mehr ist.",
-     "core": "hundertertafel-g2226-2",
+     "core": "hundertertafel-g2226-5",
      "hard": "hundertertafel-schwer-g2226-13",
      "easy": "hundertertafel-leicht-g2226-8",
      "script": {
@@ -14108,9 +14108,9 @@
      "type": "G3-633",
      "title": "Rechnen mit Hunderter- und Zehnerzahlen",
      "instruction": "Rechne zuerst die kleine Aufgabe. Sie hilft dir bei der großen Aufgabe: 3 + 4 = 7, also 300 + 400 = 700. Ergänze unten bis zum nächsten Hunderter.",
-     "core": "kopfrechnen-g3633-2",
+     "core": "kopfrechnen-leicht-g3633-7",
+     "level": "easy",
      "hard": "kopfrechnen-schwer-g3633-12",
-     "easy": "kopfrechnen-leicht-g3633-7",
      "script": {
       "say": "„Rechnet zuerst die kleine Aufgabe. Sie hilft euch bei der großen Aufgabe: 3 plus 4 ist 7, also ist 300 plus 400 gleich 700. Ergänzt unten bis zum nächsten Hunderter und bis 1000.“",
       "first": "Schreiben Sie an die Tafel: 5 + 3 = 8, also 500 + 300 = 800. Dann 7 − 2 = 5, also 70 − 20 = 50. Zeigen Sie: Mit Hundertern und Zehnern rechnet man wie mit Einern. Lösen Sie die erste Ergänzungsaufgabe unten zusammen: Wie viel fehlt bis zum nächsten Hunderter?",
@@ -14124,9 +14124,9 @@
      "type": "G3-630",
      "title": "Halbschriftlich addieren: den Rechenweg aufschreiben und erklären",
      "instruction": "Rechne schrittweise: Beginne bei der ersten Zahl und rechne erst die Hunderter, dann die Zehner, dann die Einer der zweiten Zahl dazu. Zeichne die Sprünge am Rechenstrich ein und schreibe jeden Schritt als Aufgabe auf. Erkläre unten, wie du die letzte Aufgabe gerechnet hast. Lass ein anderes Kind deinen Rechenweg nachrechnen.",
-     "core": "zahlenstrahl-g3630-2",
+     "core": "zahlenstrahl-leicht-g3630-7",
+     "level": "easy",
      "hard": "zahlenstrahl-schwer-g3630-12",
-     "easy": "zahlenstrahl-leicht-g3630-7",
      "script": {
       "say": "„Heute rechnet ihr halbschriftlich: Ihr beginnt bei der ersten Zahl und rechnet erst die Hunderter, dann die Zehner, dann die Einer der zweiten Zahl dazu. Zeichnet die Sprünge am Rechenstrich ein und schreibt jeden Schritt als Aufgabe auf.“",
       "first": "Schreiben Sie die erste Aufgabe an die Tafel und zeichnen Sie einen Rechenstrich. Machen Sie die drei Sprünge gemeinsam: erst die Hunderter, dann die Zehner, dann die Einer, und schreiben Sie unter jeden Sprung die Aufgabe. Unten erklärt jedes Kind seinen Weg in einem Satz; dann rechnet ein Nachbarkind ihn nach.",
@@ -14362,7 +14362,7 @@
      "type": "G3-323",
      "title": "Auf Hunderter runden",
      "instruction": "Schau auf den Punkt. Kreise den Hunderter ein, der näher liegt.",
-     "core": "zahlenstrahl-g3323-2",
+     "core": "zahlenstrahl-g3323-3",
      "hard": "zahlenstrahl-schwer-g3323-13",
      "easy": "zahlenstrahl-leicht-g3323-8",
      "script": {
@@ -14538,9 +14538,9 @@
      "type": "G3-389",
      "title": "Runden und überschlagen: Summe schätzen",
      "instruction": "Runde beide Zahlen auf den nächsten Zehner und schreibe sie in die Kästchen. Rechne dann die gerundeten Zahlen zusammen.",
-     "core": "zahlen-runden-g3389-2",
+     "core": "zahlen-runden-leicht-g3389-8",
+     "level": "easy",
      "hard": "zahlen-runden-schwer-g3389-13",
-     "easy": "zahlen-runden-leicht-g3389-8",
      "script": {
       "say": "„Vor dem genauen Rechnen kann man überschlagen. Rundet beide Zahlen auf den nächsten Zehner und schreibt sie in die Kästchen. Rechnet dann die gerundeten Zahlen zusammen.“",
       "first": "Lesen Sie die Rundungsregel oben gemeinsam: Bei 0 bis 4 wird abgerundet, bei 5 bis 9 aufgerundet. Lösen Sie das Beispiel oben an der Tafel noch einmal und dann die erste Aufgabe zusammen. Sagen Sie: Das Ergebnis ist ungefähr, nicht genau; genau das soll es sein.",
@@ -15267,7 +15267,7 @@
      "type": "G3-353",
      "title": "Sortieren mit zwei Kreisen",
      "instruction": "Schreibe die Nummer jedes Bildes an seinen Platz: in den linken Kreis, was darüber zu sehen ist, in den rechten Kreis große Bilder, in die Mitte, was in beide passt, und in den Kasten außerhalb der Kreise, was in keinen passt.",
-     "core": "logikraetsel-tiere-g3353",
+     "core": "logikraetsel-meeresleben-g3353-3",
      "hard": "logikraetsel-schwer-strand-sw-g3353-2",
      "easy": "logikraetsel-leicht-spielzeug-sw-2-g3353-2",
      "script": {
@@ -15394,7 +15394,7 @@
      "type": "G3-639",
      "title": "Meter und Kilometer: Wie weit ist ein Kilometer?",
      "instruction": "Lies die Längen der Wege auf dem Ortsplan genau ab und rechne. Ergänze bis 1 km. Denke daran: 1 km = 1000 m. Verbinde unten jede Strecke mit der passenden Karte.",
-     "core": "messen-g3639-2",
+     "core": "messen-g3639-3",
      "hard": "messen-schwer-g3639-12",
      "easy": "messen-leicht-g3639-7",
      "script": {
@@ -15471,7 +15471,7 @@
      "type": "G3-640",
      "title": "Mit Komma schreiben: Geld und Längen",
      "instruction": "Schreibe jeden Geldbetrag und jede Länge auf drei Arten. Mit Komma: Vor dem Komma stehen die Euro (die Meter), nach dem Komma immer zwei Ziffern für die Cent (die Zentimeter). Achtung: 4 € 5 ct sind 4,05 €. Wandle unten jede Angabe in die andere Schreibweise um.",
-     "core": "rechnen-mit-geld-g3640-2",
+     "core": "rechnen-mit-geld-g3640-3",
      "hard": "rechnen-mit-geld-schwer-g3640-12",
      "easy": "rechnen-mit-geld-leicht-g3640-7",
      "script": {
@@ -15549,7 +15549,7 @@
      "type": "G3-354",
      "title": "Minutengenau ablesen",
      "instruction": "Lies jede Uhr ab. Kreise die passende Uhrzeit ein.",
-     "core": "uhrzeit-g3354-2",
+     "core": "uhrzeit-g3354-4",
      "hard": "uhrzeit-schwer-g3354-8",
      "easy": "uhrzeit-leicht-g3354-3",
      "script": {
@@ -15866,7 +15866,7 @@
      "type": "G3-344",
      "title": "Wie viel Zeit ist vergangen?",
      "instruction": "Vergleiche die beiden Uhren. Schreibe auf, wie viele Stunden vergangen sind.",
-     "core": "uhrzeit-g3344-2",
+     "core": "uhrzeit-g3344-3",
      "hard": "uhrzeit-schwer-g3344-8",
      "easy": "uhrzeit-leicht-g3344-3",
      "script": {
@@ -15944,7 +15944,7 @@
      "type": "G3-356",
      "title": "Zeit dazurechnen und abziehen",
      "instruction": "Lies die Startzeit ab. Rechne die neue Uhrzeit aus und schreibe sie auf.",
-     "core": "uhrzeit-g3356-2",
+     "core": "uhrzeit-g3356-3",
      "hard": "uhrzeit-schwer-g3356-8",
      "easy": "uhrzeit-leicht-g3356-3",
      "script": {
@@ -16178,7 +16178,7 @@
      "type": "G3-313",
      "title": "Kästchen zählen",
      "instruction": "Zähle die Kästchen im Rechteck. Vervollständige die Malaufgabe.",
-     "core": "einmaleins-g3313-2",
+     "core": "einmaleins-g3313-3",
      "hard": "einmaleins-schwer-g3313-13",
      "easy": "einmaleins-leicht-g3313-8",
      "script": {
@@ -16254,9 +16254,9 @@
      "minutes": 15,
      "point": "3:same-perimeter",
      "type": "G3-339",
-     "title": "Gleicher Zaun, neuer Garten",
+     "title": "Même clôture, autre jardin",
      "instruction": "Kreise das Rechteck mit dem GLEICHEN Umfang ein.",
-     "core": "geometrie-g3339-2",
+     "core": "geometrie-g3339-3",
      "hard": "geometrie-schwer-g3339-13",
      "easy": "geometrie-leicht-g3339-8",
      "script": {
@@ -16272,7 +16272,7 @@
      "type": "G3-631",
      "title": "Überschlag und Probe: Kann das stimmen?",
      "instruction": "Mache zu jeder fertigen Rechnung den Überschlag und kreise ein, was der Überschlag zeigt: kann stimmen oder kann nicht stimmen. Rechne unten die Probe zu den genannten Aufgaben. Ist eine Rechnung falsch, schreibe das richtige Ergebnis auf.",
-     "core": "schriftlich-rechnen-g3631-2",
+     "core": "schriftlich-rechnen-g3631-5",
      "hard": "schriftlich-rechnen-schwer-g3631-12",
      "easy": "schriftlich-rechnen-leicht-g3631-7",
      "script": {
@@ -16522,7 +16522,7 @@
      "type": "G3-346",
      "title": "Würfeltürme",
      "instruction": "Zähle alle Würfel in jedem Turm. Schreibe die Anzahl auf.",
-     "core": "messen-g3346-2",
+     "core": "messen-g3346-4",
      "hard": "messen-schwer-g3346-12",
      "easy": "messen-leicht-g3346-7",
      "script": {
@@ -16887,10 +16887,10 @@
      "point": "3:i-messages",
      "type": "G3-692",
      "title": "Ich-Botschaften im Streit",
-     "instruction": "Lies die Du-Botschaft in jeder Szene. Schreibe eine Ich-Botschaft: Wie fühlst du dich, warum, und was wünschst du dir?",
-     "core": "gefuehle-erkennen-g3692-2",
+     "instruction": "Lies die Du-Botschaft in jeder Szene. Mach daraus eine Ich-Botschaft: Schreibe ein Gefühlswort auf die Linie und in die Kästchen den Buchstaben und die Zahl der passenden Bausteine.",
+     "core": "gefuehle-erkennen-leicht-g3692-7",
+     "level": "easy",
      "hard": "gefuehle-erkennen-schwer-g3692-11",
-     "easy": "gefuehle-erkennen-leicht-g3692-7",
      "script": {
       "say": "„In jeder Szene sagt jemand eine Du-Botschaft, die den anderen verletzt. Schreibt eine Ich-Botschaft: Wie fühlt ihr euch, warum, und was wünscht ihr euch? Die Satzanfänge und Gefühlswörter oben helfen euch.“",
       "first": "Lesen Sie die Bauanleitung oben vor: Ich fühle mich …, weil … Ich wünsche mir, dass … Lesen Sie die erste Du-Botschaft laut und fragen Sie: „Wie fühlt sich die Person? Warum?“ Formulieren Sie die Ich-Botschaft gemeinsam und schreiben Sie sie an die Tafel.",
@@ -17206,10 +17206,10 @@
      "point": "3:du-or-sie",
      "type": "G3-696",
      "title": "Du oder Sie? So spreche ich mit wem",
-     "instruction": "Kreuze bei jeder Person an, wie du sie ansprichst: A oder B. Kreise dann in jedem Satz das passende Wort ein. Achte darauf, mit wem das Kind spricht.",
-     "core": "schuettelsaetze-g3696-2",
+     "instruction": "Lies die Bitte in den Fassungen A und B. Kreuze bei jeder Person an, wie du sie ansprichst: A oder B.",
+     "core": "schuettelsaetze-leicht-g3696-5",
+     "level": "easy",
      "hard": "schuettelsaetze-schwer-g3696-10",
-     "easy": "schuettelsaetze-leicht-g3696-5",
      "script": {
       "say": "„Mit Freunden spricht man anders als mit Erwachsenen, die man nicht gut kennt. Kreuzt bei jeder Person an, wie ihr sie ansprecht: A oder B. Kreist dann in jedem Satz das passende Wort ein. Achtet darauf, mit wem das Kind spricht.“",
       "first": "Lesen Sie die beiden Fassungen oben vor: „Kannst du mir bitte helfen?“ und „Können Sie mir bitte helfen?“ Fragen Sie: „Wen würdet ihr so ansprechen? Euren Freund? Den Busfahrer?“ Sagen Sie: Familie, Freunde und Kinder sprechen wir mit du an, fremde Erwachsene mit Sie. Manche Lehrkräfte duzen die Kinder; gefragt wird, wie das Kind die Person anspricht.",
@@ -17350,10 +17350,10 @@
      "point": "3:word-fields",
      "type": "G3-397",
      "title": "Wortfelder „gehen“ und „sehen“: Verben sortieren",
-     "instruction": "Lies die zehn Wörter und schreibe jedes in das Wortfeld des Verbs, zu dem es gehört.",
-     "core": "wortfelder-und-synonyme-g3397-2",
+     "instruction": "Lies die sechs Wörter und schreibe jedes in das Wortfeld des Verbs, zu dem es gehört.",
+     "core": "wortfelder-und-synonyme-leicht-g3397-8",
+     "level": "easy",
      "hard": "wortfelder-und-synonyme-schwer-g3397-13",
-     "easy": "wortfelder-und-synonyme-leicht-g3397-8",
      "script": {
       "say": "„Manche Wörter gehören zusammen, weil sie etwas Ähnliches bedeuten: Sie bilden ein Wortfeld. Lest die Wörter oben und schreibt jedes in das Wortfeld des Verbs, zu dem es gehört.“",
       "first": "Lesen Sie die Wörter und die beiden Wortfelder gemeinsam. Spielen Sie zwei der Wörter vor oder lassen Sie Kinder sie vormachen. Fragen Sie: „Zu welchem Wortfeld gehört das?“ Die Kinder streichen oben jedes Wort durch, das sie eingetragen haben.",
@@ -17431,9 +17431,9 @@
      "type": "G3-399",
      "title": "Wortfamilien im Satz",
      "instruction": "Schreibe jedes Wort von den vier Karten in den Satz, in den es passt.",
-     "core": "wortfamilien-und-wortbausteine-g3399-2",
+     "core": "wortfamilien-und-wortbausteine-leicht-g3399-8",
+     "level": "easy",
      "hard": "wortfamilien-und-wortbausteine-schwer-g3399-13",
-     "easy": "wortfamilien-und-wortbausteine-leicht-g3399-8",
      "script": {
       "say": "„Die Wörter auf den Karten gehören zu einer Wortfamilie: In allen steckt derselbe Wortstamm. Jedes Wort passt in einen der Sätze. Lest jeden Satz und schreibt das passende Wort in die Lücke. Jedes Wort wird einmal gebraucht.“",
       "first": "Lesen Sie die Wörter der ersten Familie gemeinsam und kreisen Sie den gemeinsamen Wortstamm ein. Lösen Sie den ersten Satz zusammen, indem Sie die Wörter nacheinander in die Lücke einsetzen und laut lesen. Die Kinder streichen jedes verwendete Wort durch.",
@@ -17829,10 +17829,10 @@
      "point": "3:noun-suffixes-ung-heit-keit",
      "type": "G3-653",
      "title": "Nomen mit -⁠ung, -⁠heit und -⁠keit",
-     "instruction": "Welche Nachsilbe passt: -ung oder -heit? Kreise sie ein und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile.",
-     "core": "wortfamilien-und-wortbausteine-g3653-2",
+     "instruction": "Lies den Merkkasten. Hänge an jedes Verb die Nachsilbe -ung und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile.",
+     "core": "wortfamilien-und-wortbausteine-leicht-g3653-7",
+     "level": "easy",
      "hard": "wortfamilien-und-wortbausteine-schwer-g3653-12",
-     "easy": "wortfamilien-und-wortbausteine-leicht-g3653-7",
      "script": {
       "say": "„Aus Verben und Adjektiven werden Nomen, wenn man -ung, -heit oder -keit anhängt: wohnen wird zur Wohnung, krank wird zur Krankheit. Diese Nomen haben immer den Begleiter die und werden großgeschrieben. Bearbeitet das Blatt der Reihe nach.“",
       "first": "Lesen Sie die Erklärung oben gemeinsam. Bilden Sie an der Tafel drei Beispiele: wohnen – die Wohnung, frei – die Freiheit, freundlich – die Freundlichkeit. Probieren Sie bei einem Wort beide Nachsilben laut aus und hören Sie, welche passt.",
@@ -17846,7 +17846,7 @@
      "type": "G3-654",
      "title": "Präsens und Präteritum: Was ist jetzt, was war?",
      "instruction": "Schreibe zu jedem Verb die Form von gestern und die Form von heute. Achte auf die Person vor dem Schreibfeld. Setze dann in jeden Satz das Verb in der richtigen Zeitform ein.",
-     "core": "verbformen-g3654-2",
+     "core": "verbformen-g3654-5",
      "hard": "verbformen-schwer-g3654-12",
      "easy": "verbformen-leicht-g3654-7",
      "script": {
@@ -18002,10 +18002,10 @@
      "point": "3:perfect-tense",
      "type": "G3-656",
      "title": "Das Perfekt: ich habe gespielt, ich bin gelaufen",
-     "instruction": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf.",
-     "core": "verbformen-g3656-2",
+     "instruction": "Lies die Sprechblasen. Welches Wort fehlt: habe oder bin? Kreise es ein und schreibe es in die Lücke. Unterstreiche dann das Partizip rot.",
+     "core": "verbformen-leicht-g3656-7",
+     "level": "easy",
      "hard": "verbformen-schwer-g3656-12",
-     "easy": "verbformen-leicht-g3656-7",
      "script": {
       "say": "„Wenn ihr erzählt, nehmt ihr meist das Perfekt: Ich habe gemalt. Ich bin gegangen. Es besteht aus haben oder sein und dem Partizip. Unterstreicht in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreist in der Tabelle habe oder bin ein und schreibt das Partizip auf.“",
       "first": "Lesen Sie die Erklärung oben gemeinsam. Erzählen Sie kurz, was Sie heute Morgen gemacht haben, im Perfekt, und lassen Sie die Kinder die beiden Teile heraushören. Sagen Sie: Bei vielen Verben der Bewegung nimmt man sein, wie gehen, laufen, springen.",
@@ -18082,10 +18082,10 @@
      "point": "3:comparing-adjectives-adverbs",
      "type": "G3-657",
      "title": "Adjektive steigern: groß, größer, am größten",
-     "instruction": "Schreibe unter jede Treppe die Vergleichsstufe und die Höchststufe. Achte auf den Umlaut. Fülle die Tabelle aus und setze „als“ oder „wie“ ein.",
-     "core": "wortarten-g3657-2",
+     "instruction": "Schreibe unter jede Treppe die Vergleichsstufe und die Höchststufe. Fülle die Tabelle aus. Setze dann „als“ oder „wie“ ein.",
+     "core": "wortarten-leicht-g3657-7",
+     "level": "easy",
      "hard": "wortarten-schwer-g3657-12",
-     "easy": "wortarten-leicht-g3657-7",
      "script": {
       "say": "„Adjektive kann man steigern: klein, kleiner, am kleinsten. Schreibt unter jede Treppe die Vergleichsstufe und die Höchststufe. Achtet auf den Umlaut. Füllt die Tabelle aus und setzt als oder wie ein.“",
       "first": "Lesen Sie die Erklärung oben gemeinsam. Steigern Sie an der Tafel zwei Adjektive: schnell, schneller, am schnellsten; alt, älter, am ältesten. Zeigen Sie die Regel für als und wie: anders ist es mit als, gleich ist es mit so … wie.",
@@ -18142,16 +18142,16 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:abstract-nouns",
-     "type": "G3-658",
-     "title": "Nomen für Gefühle: Wörter, die man nicht anfassen kann",
-     "instruction": "Schreibe zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibe dann die Sätze richtig ab: Mach die Begleiterprobe und schreibe die Nomen groß.",
-     "core": "wortarten-g3658-2",
-     "hard": "wortarten-schwer-g3658-8",
+     "point": "3:past-tense-verbs",
+     "type": "G3-261",
+     "title": "Zeitstufen: gestern, früher, jetzt, morgen",
+     "instruction": "Kreise die Verbform ein, die zur Zeitangabe passt.",
+     "core": "verbformen-leicht-g3261-3",
+     "level": "easy",
      "script": {
-      "say": "„Auch Wörter für Gefühle und Gedanken sind Nomen, obwohl man sie nicht anfassen kann: die Freude, der Mut. Schreibt zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibt dann die Sätze richtig ab und schreibt die Nomen groß.“",
-      "first": "Lesen Sie den Merksatz und den Wortspeicher oben gemeinsam. Machen Sie die Begleiterprobe an der Tafel: „die Freude? Ja. die freuen? Nein.“ Lösen Sie das erste Gesicht zusammen. Zeigen Sie bei den Sätzen unten, wie man mit der Begleiterprobe die Nomen findet, die großgeschrieben werden müssen.",
-      "stuck": "Das Kind fragt bei jedem Wort: „Kann ich der, die oder das davorsetzen?“ Bei Gefühlswörtern hilft auch die Frage: „Ich habe …?“ Ich habe Angst, ich habe Mut: Das sind Nomen."
+      "say": "„Lest jeden Satz und achtet auf die Zeitangabe: gestern, früher, jetzt, morgen. Welche Verbform passt dazu? Kreist sie ein.“",
+      "first": "Schreiben Sie an die Tafel: „Gestern ___ wir im Park.“ und „Jetzt ___ wir im Park.“ Fragen Sie: „Spielen oder spielten? Woran habt ihr es gemerkt?“ Lösen Sie den ersten Satz auf dem Blatt gemeinsam.",
+      "stuck": "Das Kind unterstreicht zuerst die Zeitangabe und sagt, ob das schon vorbei ist oder gerade geschieht. Dann liest es den Satz mit beiden Formen laut."
      }
     },
     {
@@ -18306,7 +18306,7 @@
      "title": "Nomen für Gefühle: Wörter, die man nicht anfassen kann",
      "instruction": "Schreibe zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibe dann die Sätze richtig ab: Mach die Begleiterprobe und schreibe die Nomen groß.",
      "core": "wortarten-g3658-3",
-     "hard": "wortarten-schwer-g3658-9",
+     "hard": "wortarten-schwer-g3658-8",
      "script": {
       "say": "„Auch Wörter für Gefühle und Gedanken sind Nomen, obwohl man sie nicht anfassen kann: die Freude, der Mut. Schreibt zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibt dann die Sätze richtig ab und schreibt die Nomen groß.“",
       "first": "Lesen Sie den Merksatz und den Wortspeicher oben gemeinsam. Machen Sie die Begleiterprobe an der Tafel: „die Freude? Ja. die freuen? Nein.“ Lösen Sie das erste Gesicht zusammen. Zeigen Sie bei den Sätzen unten, wie man mit der Begleiterprobe die Nomen findet, die großgeschrieben werden müssen.",
@@ -18320,7 +18320,7 @@
      "type": "G3-660",
      "title": "Das Prädikat: das Verb im Satz",
      "instruction": "Male in jedem Satz das Prädikat rot an. Hat es zwei Teile, malst du beide an. Schreibe die Grundform auf und ergänze die Regel.",
-     "core": "schuettelsaetze-g3660-2",
+     "core": "schuettelsaetze-g3660-5",
      "hard": "schuettelsaetze-schwer-g3660-8",
      "script": {
       "say": "„Das Prädikat sagt, was jemand tut oder was geschieht. Malt in jedem Satz das Prädikat rot an. Manchmal hat es zwei Teile, die weit auseinanderstehen; dann malt ihr beide an. Schreibt die Grundform auf und ergänzt die Regel.“",
@@ -18399,7 +18399,7 @@
      "type": "G3-661",
      "title": "Das Subjekt: Wer oder was?",
      "instruction": "Frage bei jedem Satz: Wer oder was? Das Subjekt steht nicht immer vorn. Male das Subjekt blau und das Prädikat rot an. Schreibe das Subjekt auf.",
-     "core": "schuettelsaetze-g3661-2",
+     "core": "schuettelsaetze-g3661-5",
      "hard": "schuettelsaetze-schwer-g3661-8",
      "script": {
       "say": "„Das Subjekt findet ihr mit der Frage: Wer oder was? Es steht nicht immer vorn. Malt das Subjekt blau und das Prädikat rot an. Schreibt das Subjekt auf.“",
@@ -18541,10 +18541,10 @@
      "point": "3:dictionary-glossary",
      "type": "G3-665",
      "title": "Das Wörterbuch: nach dem Abc suchen",
-     "instruction": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc: Achte auf den zweiten Buchstaben. Suche sie in deinem Wörterbuch und schreibe die Seite auf.",
-     "core": "alphabetisch-ordnen-g3665-2",
+     "instruction": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc. Suche sie in deinem Wörterbuch und schreibe die Seite auf.",
+     "core": "alphabetisch-ordnen-leicht-g3665-7",
+     "level": "easy",
      "hard": "alphabetisch-ordnen-schwer-g3665-12",
-     "easy": "alphabetisch-ordnen-leicht-g3665-7",
      "script": {
       "say": "„Heute arbeitet ihr mit dem Wörterbuch. Lest die Wörterbuchseite auf dem Blatt und beantwortet die Suchaufträge. Nummeriert die Wörter nach dem Abc; achtet dabei auf den zweiten Buchstaben. Sucht sie in eurem Wörterbuch und schreibt die Seite auf.“",
       "first": "Lesen Sie die Hinweise oben gemeinsam: Das gesuchte Wort heißt Stichwort; ä, ö und ü stehen im Wörterbuch wie a, o und u. Lösen Sie den ersten Suchauftrag mit der gedruckten Wörterbuchseite. Fragen Sie, wo die Wörterbücher der Klasse sind; ohne Wörterbuch lassen die Kinder die Seitenzahlen weg.",
@@ -18715,14 +18715,14 @@
      "point": "3:look-up-base-form",
      "type": "G3-666",
      "title": "Wörter in der Grundform nachschlagen",
-     "instruction": "Lies den Text. Schreibe zu jedem markierten Wort die Grundform auf: bei Nomen die Einzahl, bei Verben die Grundform (sie endet auf -en oder -n). Schlage sie nach, schreibe die Seite auf und mache ein Häkchen.",
-     "core": "rechtschreibregeln-g3666-2",
+     "instruction": "Lies den Text. Schreibe zu jedem markierten Nomen die Grundform in der Einzahl auf. Schlage sie im Wörterbuch nach, schreibe die Seite auf und mache ein Häkchen.",
+     "core": "rechtschreibregeln-leicht-g3666-5",
+     "level": "easy",
      "hard": "rechtschreibregeln-schwer-g3666-8",
-     "easy": "rechtschreibregeln-leicht-g3666-5",
      "script": {
-      "say": "„Im Wörterbuch steht jedes Wort in seiner Grundform: bei Nomen die Einzahl, bei Verben die Grundform auf -en oder -n. Lest den Text. Schreibt zu jedem markierten Wort die Grundform auf, schlagt sie nach, schreibt die Seite auf und macht ein Häkchen.“",
-      "first": "Lesen Sie die Beispiele oben vor: Häuser wird zu Haus, er schläft wird zu schlafen. Lösen Sie das erste markierte Wort gemeinsam an der Tafel. Fragen Sie, wo die Wörterbücher der Klasse sind; ohne Wörterbuch schreiben die Kinder nur die Grundform auf.",
-      "stuck": "Bei Nomen fragt das Kind: „ein … ?“ Bei Verben setzt es „wir“ davor: „wir schlafen“. So findet es die Grundform, die im Wörterbuch steht."
+      "say": "„Im Wörterbuch steht jedes Nomen in seiner Grundform, der Einzahl. Lest den Text. Schreibt zu jedem markierten Wort die Einzahl auf, schlagt sie nach, schreibt die Seite auf und macht ein Häkchen.“",
+      "first": "Lesen Sie das Beispiel oben vor: Häuser wird zu Haus. Lösen Sie das erste markierte Wort gemeinsam an der Tafel. Fragen Sie, wo die Wörterbücher der Klasse sind; ohne Wörterbuch schreiben die Kinder nur die Grundform auf.",
+      "stuck": "Das Kind sagt „ein“ oder „eine“ vor dem Wort. So hört es die Einzahl, die im Wörterbuch steht."
      }
     },
     {
@@ -18731,10 +18731,10 @@
      "point": "3:dialogue-and-description",
      "type": "G3-663",
      "title": "Wörtliche Rede: Redezeichen setzen",
-     "instruction": "Male in jedem Satz das Gesagte gelb an. Setze die Redezeichen in die Kästchen. Das Satzzeichen findest du in der Sprechblase.",
-     "core": "satzanfang-und-satzzeichen-g3663-2",
+     "instruction": "Male in jedem Satz das Gesagte gelb an. Spure die Redezeichen nach: den Doppelpunkt, die Anführungszeichen unten und oben und das Satzzeichen.",
+     "core": "satzanfang-und-satzzeichen-leicht-g3663-7",
+     "level": "easy",
      "hard": "satzanfang-und-satzzeichen-schwer-g3663-12",
-     "easy": "satzanfang-und-satzzeichen-leicht-g3663-7",
      "script": {
       "say": "„In jedem Satz spricht jemand. Sucht zuerst, was genau gesagt wird. Dann setzt ihr die Redezeichen: Doppelpunkt nach dem Begleitsatz, Anführungszeichen unten am Anfang und oben am Ende des Gesagten. Macht dabei genau, was auf eurem Blatt steht: gelb anmalen, nachspuren oder den ganzen Satz schreiben.“",
       "first": "Lesen Sie das Beispiel im Kasten vor und zeigen Sie an der Tafel die Reihenfolge: Begleitsatz, Doppelpunkt, Anführungszeichen unten, das Gesagte mit seinem Satzzeichen, Anführungszeichen oben. Nehmen Sie den ersten Satz des Blattes gemeinsam: Wer spricht? Was sagt die Person genau?",
@@ -18780,9 +18780,9 @@
      "type": "G3-662",
      "title": "Das Komma bei Aufzählungen",
      "instruction": "Schau, was in jedem Behälter ist. Schreibe einen Satz mit Kommas, der alles aufzählt. Setze dann in den Sätzen die Kommas in die Kästchen. In jedem Satz bleibt ein Kästchen leer.",
-     "core": "satzanfang-und-satzzeichen-g3662-2",
+     "core": "satzanfang-und-satzzeichen-leicht-g3662-7",
+     "level": "easy",
      "hard": "satzanfang-und-satzzeichen-schwer-g3662-12",
-     "easy": "satzanfang-und-satzzeichen-leicht-g3662-7",
      "script": {
       "say": "„Bei einer Aufzählung trennt ein Komma die Teile. Vor und und oder steht kein Komma. Schreibt zu jedem Behälter einen Satz, der alles aufzählt, was darin ist. Setzt dann in den Sätzen die Kommas in die Kästchen. In jedem Satz bleibt ein Kästchen leer.“",
       "first": "Schreiben Sie an die Tafel: Im Korb sind Äpfel, Birnen und Pflaumen. Zeigen Sie: zwischen den ersten Teilen ein Komma, vor und keins. Lösen Sie den ersten Behälter gemeinsam und dann den ersten Satz unten: Bei jedem Kästchen fragen Sie, ob dort ein und folgt.",
@@ -18811,10 +18811,10 @@
      "point": "3:proofread-own-text",
      "type": "G3-668",
      "title": "Der Fehlerdetektiv: meinen Text prüfen",
-     "instruction": "Prüfe den Text mit der Checkliste. Im Text stecken zehn Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben.",
-     "core": "rechtschreibregeln-g3668-2",
+     "instruction": "Prüfe den Text mit der Checkliste. In jeder Zeile mit einem Stift steckt ein Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben.",
+     "core": "rechtschreibregeln-leicht-g3668-7",
+     "level": "easy",
      "hard": "rechtschreibregeln-schwer-g3668-12",
-     "easy": "rechtschreibregeln-leicht-g3668-7",
      "script": {
       "say": "„Heute seid ihr Fehlerdetektive. Prüft den Text mit der Checkliste, Schritt für Schritt. Schreibt das richtige Wort über den Fehler und die Nummer des Schritts daneben.“",
       "first": "Lesen Sie die Checkliste mit der Klasse und zeigen Sie: Jeder Schritt ist eine eigene Suche. Lesen Sie den ersten Satz des Textes gemeinsam und gehen Sie die Schritte der Reihe nach durch: Satzanfang groß? Nomen groß? Satzzeichen gesetzt? Lassen Sie die Kinder am Ende zählen, wie viele Fehler sie gefunden haben, und das Ergebnis eintragen.",
@@ -19110,10 +19110,10 @@
      "point": "3:story-arc",
      "type": "G3-697",
      "title": "Der Aufbau einer Erzählung: die Spannungskurve",
-     "instruction": "Lies die sechs Abschnitte. Schreibe die Buchstaben in der richtigen Reihenfolge in die Kästchen auf der Kurve. Male einen Stern an den Abschnitt mit dem Höhepunkt.",
-     "core": "bildergeschichten-g3697-2",
+     "instruction": "Lies die drei Abschnitte. Welcher ist die Einleitung, welcher der Höhepunkt, welcher der Schluss? Schreibe die Buchstaben in die Kästchen auf der Kurve.",
+     "core": "bildergeschichten-leicht-g3697-5",
+     "level": "easy",
      "hard": "bildergeschichten-schwer-g3697-8",
-     "easy": "bildergeschichten-leicht-g3697-5",
      "script": {
       "say": "„Eine Erzählung hat einen Aufbau: Einleitung, Hauptteil mit dem Höhepunkt und Schluss. Lest die Abschnitte der Geschichte. Schreibt die Buchstaben in der richtigen Reihenfolge in die Kästchen auf der Kurve. Malt einen Stern an den Abschnitt mit dem Höhepunkt.“",
       "first": "Zeichnen Sie die Spannungskurve an die Tafel und erklären Sie: Am Anfang ist es ruhig, dann wird es spannender bis zum Höhepunkt, danach löst sich alles. Lesen Sie die Abschnitte gemeinsam. Fragen Sie: „Womit fängt die Geschichte an? Wo ist es am spannendsten?“",
@@ -19128,7 +19128,7 @@
      "title": "Nomen für Gefühle: Wörter, die man nicht anfassen kann",
      "instruction": "Schreibe zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibe dann die Sätze richtig ab: Mach die Begleiterprobe und schreibe die Nomen groß.",
      "core": "wortarten-g3658-4",
-     "hard": "wortarten-schwer-g3658-10",
+     "hard": "wortarten-schwer-g3658-9",
      "script": {
       "say": "„Auch Wörter für Gefühle und Gedanken sind Nomen, obwohl man sie nicht anfassen kann: die Freude, der Mut. Schreibt zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibt dann die Sätze richtig ab und schreibt die Nomen groß.“",
       "first": "Lesen Sie den Merksatz und den Wortspeicher oben gemeinsam. Machen Sie die Begleiterprobe an der Tafel: „die Freude? Ja. die freuen? Nein.“ Lösen Sie das erste Gesicht zusammen. Zeigen Sie bei den Sätzen unten, wie man mit der Begleiterprobe die Nomen findet, die großgeschrieben werden müssen.",
@@ -19428,7 +19428,7 @@
      "type": "G3-702",
      "title": "Die Reinschrift: Überschrift, Rand und Absätze",
      "instruction": "Lies den Text ohne Absätze. Schreibe auf, mit welchem Satz der Hauptteil und der Schluss beginnen. Schreibe die Geschichte dann auf Seite 2 mit Absätzen ins Reine.",
-     "core": "bildergeschichten-g3702-2",
+     "core": "bildergeschichten-g3702-3",
      "hard": "bildergeschichten-schwer-g3702-8",
      "easy": "bildergeschichten-leicht-g3702-5",
      "script": {
@@ -19493,7 +19493,7 @@
      "title": "Nomen für Gefühle: Wörter, die man nicht anfassen kann",
      "instruction": "Schreibe zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibe dann die Sätze richtig ab: Mach die Begleiterprobe und schreibe die Nomen groß.",
      "core": "wortarten-g3658-5",
-     "hard": "wortarten-schwer-g3658-11",
+     "hard": "wortarten-schwer-g3658-10",
      "script": {
       "say": "„Auch Wörter für Gefühle und Gedanken sind Nomen, obwohl man sie nicht anfassen kann: die Freude, der Mut. Schreibt zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibt dann die Sätze richtig ab und schreibt die Nomen groß.“",
       "first": "Lesen Sie den Merksatz und den Wortspeicher oben gemeinsam. Machen Sie die Begleiterprobe an der Tafel: „die Freude? Ja. die freuen? Nein.“ Lösen Sie das erste Gesicht zusammen. Zeigen Sie bei den Sätzen unten, wie man mit der Begleiterprobe die Nomen findet, die großgeschrieben werden müssen.",
@@ -19666,7 +19666,7 @@
      "type": "G3-707",
      "title": "Gesprochen und geschrieben: Was ist anders?",
      "instruction": "Lies die Sprechblasen und den geschriebenen Anfang. Schreibe die drei Sätze so, wie man sie in einem Bericht schreibt.",
-     "core": "schuettelsaetze-g3707-2",
+     "core": "schuettelsaetze-g3707-3",
      "hard": "schuettelsaetze-schwer-g3707-7",
      "easy": "schuettelsaetze-leicht-g3707-5",
      "script": {
@@ -19730,7 +19730,7 @@
      "type": "G3-972",
      "title": "Nach dem dritten Buchstaben ordnen",
      "instruction": "Nummeriere die vier Wörter jeder Reihe nach dem Abc.",
-     "core": "alphabetisch-ordnen-g3972-2",
+     "core": "alphabetisch-ordnen-g3972-3",
      "hard": "alphabetisch-ordnen-schwer-g3972-11",
      "easy": "alphabetisch-ordnen-leicht-g3972-7",
      "script": {
@@ -19981,7 +19981,7 @@
      "minutes": 15,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712",
      "hard": "gefuehle-erkennen-schwer-k712-11",
@@ -20138,11 +20138,11 @@
      "minutes": 15,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
-     "core": "gefuehle-erkennen-k712-2",
+     "core": "gefuehle-erkennen-leicht-k712-7",
+     "level": "easy",
      "hard": "gefuehle-erkennen-schwer-k712-12",
-     "easy": "gefuehle-erkennen-leicht-k712-7",
      "script": {
       "say": "„Regeln helfen uns, gut zusammen zu lernen. In jeder Reihe seht ihr zwei Bilder. Kreist das Bild ein, auf dem das Kind eine Klassenregel einhält, und streicht das andere durch.“",
       "first": "Fragen Sie: „Welche Regeln habt ihr in eurer Klasse?“ Sammeln Sie zwei oder drei. Lösen Sie die erste Reihe gemeinsam: Was macht das Kind auf jedem Bild? Welches hält sich an die Regel?",
@@ -20376,10 +20376,10 @@
      "point": "1:class-meeting",
      "type": "G1-669",
      "title": "Gesprächsregeln und Klassendienste",
-     "instruction": "Kreuze jede Gesprächsregel an, an die du dich gehalten hast. Schreibe, was du gehört hast und was du denkst. Kreise dann einen Dienst ein und wie oft die Dienste wechseln.",
-     "core": "gefuehle-erkennen-g1669-2",
+     "instruction": "Nimm das Blatt mit in den Gesprächskreis. Kreuze jede Gesprächsregel an, an die du dich gehalten hast. Male deine Idee für unsere Klassendienste.",
+     "core": "gefuehle-erkennen-leicht-g1669-7",
+     "level": "easy",
      "hard": "gefuehle-erkennen-schwer-g1669-12",
-     "easy": "gefuehle-erkennen-leicht-g1669-7",
      "script": {
       "say": "„Wenn wir miteinander reden, helfen uns Gesprächsregeln. Kreuzt jede Regel an, an die ihr euch gehalten habt, und schreibt auf, was ein anderes Kind gesagt hat und was ihr selbst denkt. Unten kreist ihr einen Klassendienst ein, den ihr gern macht.“",
       "first": "Lesen Sie die Gesprächsregeln vor und halten Sie mit der Klasse ein kurzes Gespräch im Kreis, zum Beispiel: „Was hat euch in dieser Woche Freude gemacht?“ Achten Sie gemeinsam auf die Regeln: Einer spricht, die anderen schauen das Kind an, das spricht, und warten, bis sie dran sind. Fragt das Blatt, wie oft die Dienste wechseln, fragen Sie die Klasse: „Wie oft wechseln bei euch die Dienste?“ Danach füllen die Kinder das Blatt aus.",
@@ -20642,8 +20642,8 @@
      "point": "1:mazes",
      "type": "G1-423",
      "title": "Wem gehört der Drachen oder Ballon?",
-     "instruction": "Folge jeder Schnur von einem Tier bis zu seinem Drachen oder Ballon. Schreib die Nummer des Tieres in das Kästchen darüber.",
-     "core": "labyrinth-raetsel-g1423-5",
+     "instruction": "Folge jeder Schnur von einem Kind oder Spielzeug bis zu seinem Drachen oder Ballon. Schreib seine Nummer in das Kästchen darüber.",
+     "core": "labyrinth-raetsel-g1423-7",
      "hard": "labyrinth-raetsel-schwer-g1423-9",
      "easy": "labyrinth-raetsel-leicht-g1423-3",
      "script": {
@@ -20705,7 +20705,7 @@
      "minutes": 10,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712-3",
      "hard": "gefuehle-erkennen-schwer-k712-13",
@@ -20942,7 +20942,7 @@
      "type": "G1-754",
      "title": "Der Baum: Teile, Laubbaum und Nadelbaum",
      "instruction": "Schreibe die Wörter zu den Zahlen. Kreuze dann an: Laubbaum oder Nadelbaum?",
-     "core": "teile-der-pflanze-g1754-2",
+     "core": "teile-der-pflanze-g1754-4",
      "hard": "teile-der-pflanze-schwer-g1754-12",
      "easy": "teile-der-pflanze-leicht-g1754-7",
      "script": {
@@ -21022,7 +21022,7 @@
      "type": "K-322",
      "title": "Die vier Jahreszeiten: Bilder zuordnen",
      "instruction": "Verbinde den Punkt an jedem Bild mit dem Kasten der Jahreszeit, zu der es gehört.",
-     "core": "die-vier-jahreszeiten-k322-2",
+     "core": "die-vier-jahreszeiten-k322-4",
      "hard": "die-vier-jahreszeiten-schwer-k322-13",
      "easy": "die-vier-jahreszeiten-leicht-k322-8",
      "script": {
@@ -21549,7 +21549,7 @@
      "type": "G1-356",
      "title": "Der Körper: Wörter schreiben",
      "instruction": "Suche jeden nummerierten Körperteil an der Figur und schreibe seinen Namen, ein Buchstabe in jedes Kästchen.",
-     "core": "der-koerper-g1356-2",
+     "core": "der-koerper-g1356-5",
      "script": {
       "say": "„Bei jeder Zahl an der Figur zeigt ein Strich auf einen Körperteil. Sucht ihn und schreibt seinen Namen, ein Buchstabe in jedes Kästchen.“",
       "first": "Lösen Sie die erste Zahl gemeinsam: Die Kinder zeigen an sich selbst auf das Teil und sprechen den Namen langsam. Schreiben Sie das Wort an die Tafel und zeigen Sie: In jedes Kästchen kommt ein Buchstabe.",
@@ -21563,7 +21563,7 @@
      "type": "K-369",
      "title": "Verkehrserziehung: Was zeigt die Ampel?",
      "instruction": "Schau, welche Lampe leuchtet, und kreise ein, was man jetzt tun muss.",
-     "core": "verkehrserziehung-k369-2",
+     "core": "verkehrserziehung-k369-4",
      "hard": "verkehrserziehung-schwer-k369-13",
      "easy": "verkehrserziehung-leicht-k369-8",
      "script": {
@@ -21639,7 +21639,7 @@
      "minutes": 10,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712-4",
      "hard": "gefuehle-erkennen-schwer-k712-14",
@@ -21873,7 +21873,7 @@
      "minutes": 10,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712-5",
      "hard": "gefuehle-erkennen-schwer-k712-15",
@@ -21938,9 +21938,9 @@
      "type": "G1-376",
      "title": "Teile der Pflanze",
      "instruction": "Folge jedem Strich von der Zahl zur Pflanze und schreibe den Namen des Teils aus dem Wörterkasten in die Zeile mit derselben Zahl.",
-     "core": "teile-der-pflanze-g1376-2",
+     "core": "teile-der-pflanze-leicht-g1376-5",
+     "level": "easy",
      "hard": "teile-der-pflanze-schwer-g1376-8",
-     "easy": "teile-der-pflanze-leicht-g1376-5",
      "script": {
       "say": "„Eine Pflanze hat Wurzel, Stängel, Blatt, Blüte, Frucht und Samen. Folgt jedem Strich von der Zahl zur Pflanze und schreibt den Namen des Teils in die Zeile mit derselben Zahl.“",
       "first": "Zeichnen Sie eine blühende Pflanze an die Tafel und benennen Sie die Teile von unten nach oben. Lesen Sie die Wörter im Kasten vor. Folgen Sie auf dem Blatt gemeinsam dem ersten Strich mit dem Finger und schreiben Sie das Wort.",
@@ -22075,13 +22075,13 @@
      "minutes": 10,
      "point": "K:healthy-food",
      "type": "K-203",
-     "title": "Gesunde und ungesunde Lebensmittel",
+     "title": "Gesund essen: jeden Tag oder nur manchmal?",
      "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
      "core": "sachunterricht-sortieren-k203",
      "hard": "sachunterricht-sortieren-schwer-k203-7",
      "easy": "sachunterricht-sortieren-leicht-k203-2",
      "script": {
-      "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Gesund und Ungesund. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
+      "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Jeden Tag und Nur manchmal. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
       "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie dabei auf die Kästen. Fragen Sie: „Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?“ Nehmen Sie das erste Bild gemeinsam: Ein Kind sagt, was es sieht, die Klasse zeigt auf die passende Gruppe, dann ziehen alle die Linie.",
       "stuck": "Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag."
      }
@@ -22336,7 +22336,7 @@
      "type": "G1-357",
      "title": "Die fünf Sinne: nach Sinn sortieren",
      "instruction": "Schau dir jedes Bild an und ziehe eine Linie von seinem Punkt zu dem Kasten des Sinns, den du dafür brauchst.",
-     "core": "die-fuenf-sinne-g1357-2",
+     "core": "die-fuenf-sinne-g1357-4",
      "script": {
       "say": "„Schaut euch jedes Bild an und zieht eine Linie von seinem Punkt zu dem Kasten des Sinns, den ihr dafür am meisten braucht: sehen, hören, riechen, schmecken oder fühlen.“",
       "first": "Lesen Sie die fünf Sinne vor und zeigen Sie bei jedem auf den Körperteil. Lösen Sie das erste Bild gemeinsam: Was macht man damit, und mit welchem Sinn merkt man es am besten?",
@@ -22414,7 +22414,7 @@
      "type": "G1-379",
      "title": "Kartenzeichen und Legende lesen",
      "instruction": "Schau dir die Legende an, finde jedes Zeichen auf der Karte und schreibe in das Kästchen, wie viele es sind.",
-     "core": "karten-und-himmelsrichtungen-g1379-2",
+     "core": "karten-und-himmelsrichtungen-g1379-3",
      "hard": "karten-und-himmelsrichtungen-schwer-g1379-13",
      "easy": "karten-und-himmelsrichtungen-leicht-g1379-8",
      "script": {
@@ -22570,7 +22570,7 @@
      "type": "G1-833",
      "title": "Wie viel Zucker steckt darin?",
      "instruction": "Sortiere das Essen. Lies dann die Zutatenlisten und finde den zugesetzten Zucker.",
-     "core": "hygiene-und-koerperpflege-g1833-2",
+     "core": "hygiene-und-koerperpflege-g1833-4",
      "hard": "hygiene-und-koerperpflege-schwer-g1833-12",
      "easy": "hygiene-und-koerperpflege-leicht-g1833-7",
      "script": {
@@ -22615,13 +22615,13 @@
      "minutes": 10,
      "point": "K:healthy-food",
      "type": "K-203",
-     "title": "Gesunde und ungesunde Lebensmittel",
+     "title": "Gesund essen: jeden Tag oder nur manchmal?",
      "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
-     "core": "sachunterricht-sortieren-k203-2",
+     "core": "sachunterricht-sortieren-k203-3",
      "hard": "sachunterricht-sortieren-schwer-k203-8",
      "easy": "sachunterricht-sortieren-leicht-k203-3",
      "script": {
-      "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Gesund und Ungesund. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
+      "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Jeden Tag und Nur manchmal. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
       "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie dabei auf die Kästen. Fragen Sie: „Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?“ Nehmen Sie das erste Bild gemeinsam: Ein Kind sagt, was es sieht, die Klasse zeigt auf die passende Gruppe, dann ziehen alle die Linie.",
       "stuck": "Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag."
      }
@@ -22633,7 +22633,7 @@
      "type": "G1-762",
      "title": "Der Ernährungskreis",
      "instruction": "In welches Feld des Ernährungskreises gehört es? Schreibe die Zahl in das Kästchen.",
-     "core": "hygiene-und-koerperpflege-g1762-2",
+     "core": "hygiene-und-koerperpflege-g1762-3",
      "hard": "hygiene-und-koerperpflege-schwer-g1762-11",
      "easy": "hygiene-und-koerperpflege-leicht-g1762-6",
      "script": {
@@ -22850,7 +22850,7 @@
      "type": "G1-207",
      "title": "Lebensmittelgruppen",
      "instruction": "Verbinde jedes Lebensmittel mit seiner Lebensmittelgruppe.",
-     "core": "sachunterricht-sortieren-g1207-2",
+     "core": "sachunterricht-sortieren-g1207-3",
      "hard": "sachunterricht-sortieren-schwer-g1207-8",
      "easy": "sachunterricht-sortieren-leicht-g1207-3",
      "script": {
@@ -23336,7 +23336,7 @@
      "type": "G2-676",
      "title": "Einkaufen mit Taschengeld",
      "instruction": "Schau dir die Preise an. Du hast 5 €: Kreuze an, ob das Geld reicht. Rechne dann aus, wie viel Geld übrig bleibt.",
-     "core": "rechnen-mit-geld-g2676-2",
+     "core": "rechnen-mit-geld-g2676-4",
      "hard": "rechnen-mit-geld-schwer-g2676-12",
      "easy": "rechnen-mit-geld-leicht-g2676-7",
      "script": {
@@ -23636,9 +23636,9 @@
      "type": "K-212",
      "title": "Wünsche und Bedürfnisse",
      "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
-     "core": "sachunterricht-sortieren-k212-2",
+     "core": "sachunterricht-sortieren-leicht-k212-3",
+     "level": "easy",
      "hard": "sachunterricht-sortieren-schwer-k212-8",
-     "easy": "sachunterricht-sortieren-leicht-k212-3",
      "script": {
       "say": "„Auf diesem Blatt sortiert ihr Dinge danach, ob man sie wirklich braucht. Es gibt zwei Gruppen: Bedürfnisse und Wünsche. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
       "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie dabei auf die Kästen. Fragen Sie: „Was braucht jeder Mensch zum Leben? Was wäre schön, aber man braucht es nicht?“ Nehmen Sie das erste Bild gemeinsam: Ein Kind sagt, was es sieht, die Klasse zeigt auf die passende Gruppe, dann ziehen alle die Linie.",
@@ -24664,15 +24664,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:emergency-call",
-     "type": "G2-686",
-     "title": "Notruf 112 und erste Hilfe",
-     "instruction": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst.",
-     "core": "sachunterricht-zuordnen-g2686-2",
+     "point": "2:family-relationships",
+     "type": "G2-362",
+     "title": "Verwandtschaft in der Familie: Rätsel",
+     "instruction": "Lies jedes Rätsel und schreibe das passende Familienwort aus dem Kasten auf die Linie, ein Wort kann zu mehreren Rätseln passen.",
+     "core": "familie-und-verwandtschaft-g2362-4",
+     "hard": "familie-und-verwandtschaft-schwer-g2362-11",
+     "easy": "familie-und-verwandtschaft-leicht-g2362-8",
      "script": {
-      "say": "„Im Notfall wählt man 112. Verbindet die W-Fragen mit den Antworten. Kreuzt dann an, welche Nummer ihr wählt.“",
-      "first": "Schreiben Sie 112 an die Tafel. Lesen Sie die W-Fragen vor und lösen Sie die erste gemeinsam. Sagen Sie: Nicht auflegen, bis man es euch sagt.",
-      "stuck": "Das Kind liest eine W-Frage und sucht die Antwort, die genau darauf antwortet: Wo heißt ein Ort, Was heißt was passiert ist, Wie viele heißt eine Zahl."
+      "say": "„Lest jedes Rätsel über eine Familie und schreibt das passende Familienwort aus dem Kasten auf die Linie. Ein Wort kann zu mehreren Rätseln passen.“",
+      "first": "Lesen Sie die Wörter im Kasten vor. Zeichnen Sie einen kleinen Stammbaum an die Tafel. Lösen Sie das erste Rätsel gemeinsam am Stammbaum: Wer ist die Mutter meiner Mutter?",
+      "stuck": "Das Kind zeichnet sich die Familie als kleinen Stammbaum auf ein Schmierblatt und geht dem Rätsel Schritt für Schritt nach."
      }
     },
     {
@@ -24833,10 +24835,10 @@
      "point": "K:weather-ready",
      "type": "G2-683",
      "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
-     "instruction": "Welche Regel gehört zu welchem Wetter? Kreuze an. Kreuze dann an, wo du bei Gewitter am sichersten bist.",
-     "core": "wettersymbole-g2683-2",
+     "instruction": "Was tust du bei diesem Wetter? Verbinde. Kreuze dann an, wo du bei Gewitter am sichersten bist, und male dich im Schatten.",
+     "core": "wettersymbole-leicht-g2683-5",
+     "level": "easy",
      "hard": "wettersymbole-schwer-g2683-10",
-     "easy": "wettersymbole-leicht-g2683-5",
      "script": {
       "say": "„Bei Gewitter, Hitze und Glätte gelten Regeln, die uns schützen. Kreuzt an, welche Regel zu welchem Wetter gehört. Kreuzt dann an, wo ihr bei Gewitter am sichersten seid.“",
       "first": "Lesen Sie die drei Wörter vor: Gewitter, Hitze, Glätte. Lassen Sie die Kinder sagen, was sie dabei erleben. Lesen Sie die erste Regel vor und fragen Sie: „Bei welchem Wetter hilft das?“",
@@ -24910,7 +24912,7 @@
      "minutes": 10,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712",
      "hard": "gefuehle-erkennen-schwer-k712-11",
@@ -25226,7 +25228,7 @@
      "type": "G2-680",
      "title": "Sicher unterwegs mit dem Bus",
      "instruction": "In welcher Reihenfolge? Schreibe 1 bis 4. Kreuze dann an, wann du über die Straße gehst und ob der Satz stimmt.",
-     "core": "verkehrserziehung-g2680-2",
+     "core": "verkehrserziehung-g2680-3",
      "hard": "verkehrserziehung-schwer-g2680-8",
      "script": {
       "say": "„Mit dem Bus kommt man sicher an, wenn man die Regeln kennt. Bringt die Schritte in die richtige Reihenfolge. Kreuzt dann an, wann ihr über die Straße geht und ob die Sätze stimmen.“",
@@ -25303,7 +25305,7 @@
      "minutes": 10,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712-2",
      "hard": "gefuehle-erkennen-schwer-k712-12",
@@ -25522,7 +25524,7 @@
      "minutes": 15,
      "point": "K:class-rules",
      "type": "K-712",
-     "title": "Unsere Klassenregeln",
+     "title": "Unsere Regeln",
      "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch.",
      "core": "gefuehle-erkennen-k712-3",
      "hard": "gefuehle-erkennen-schwer-k712-13",
@@ -25786,11 +25788,11 @@
      "minutes": 10,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Finde 10 Unterschiede: Im Park",
+     "title": "Finde 10 Unterschiede: Im Wald",
      "instruction": "Kreise die 10 Unterschiede ein, 5 in jedem Bildpaar, und setze unter dem Paar für jeden gefundenen Unterschied ein Häkchen.",
-     "core": "fehlersuchbilder-g2388-4",
+     "core": "fehlersuchbilder-leicht-g2388-3",
+     "level": "easy",
      "hard": "fehlersuchbilder-schwer-g2388-8",
-     "easy": "fehlersuchbilder-leicht-g2388-3",
      "script": {
       "say": "„In jedem Bildpaar sind Unterschiede versteckt. Kreist alle Unterschiede ein und setzt unter dem Paar für jeden gefundenen Unterschied ein Häkchen.“",
       "first": "Zeigen Sie am hochgehaltenen Blatt, wie man Stück für Stück vergleicht: immer dieselbe Stelle in beiden Bildern. Suchen Sie den ersten Unterschied gemeinsam. Die Überschrift sagt, wie viele Unterschiede es sind.",
@@ -25990,7 +25992,7 @@
      "type": "G1-364",
      "title": "Mülltrennung: Woraus ist es gemacht?",
      "instruction": "Woraus ist jedes Ding gemacht? Schreibe das Wort aus dem Kasten auf die Linie.",
-     "core": "muelltrennung-g1364-2",
+     "core": "muelltrennung-g1364-3",
      "script": {
       "say": "„Dinge sind aus verschiedenen Materialien gemacht: Plastik, Papier, Pappe, Glas oder Metall. Schreibt zu jedem Ding das Wort aus dem Kasten auf die Linie.“",
       "first": "Lesen Sie die Wörter im Kasten vor. Halten Sie Dinge aus dem Klassenzimmer hoch, zum Beispiel ein Blatt Papier, und fragen Sie: „Woraus ist das?“ Lösen Sie das erste Ding auf dem Blatt gemeinsam.",
@@ -26082,7 +26084,7 @@
      "type": "G2-689",
      "title": "Wie ein Schatten entsteht",
      "instruction": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt.",
-     "core": "sachunterricht-zuordnen-g2689-2",
+     "core": "sachunterricht-zuordnen-g2689-3",
      "script": {
       "say": "„Ein Schatten entsteht, wenn etwas das Licht abhält. Kreuzt an, wo der Schatten richtig liegt und wo er größer ist. Kreuzt dann an, ob die Sätze stimmen.“",
       "first": "Halten Sie Ihre Hand in das Licht des Fensters oder einer Deckenlampe und zeigen Sie den Schatten auf dem Tisch. Fragen Sie: „Auf welcher Seite der Hand liegt er?“ Er liegt immer auf der Seite, die von der Lampe weg zeigt. Lösen Sie das erste Bild gemeinsam.",
@@ -26295,10 +26297,10 @@
      "point": "3:childrens-rights",
      "type": "G3-708",
      "title": "Kinder haben Rechte",
-     "instruction": "Welches Kinderrecht passt zu welchem Beispiel? Verbinde. Kreuze dann an: Ist das ein Recht für alle Kinder oder ein Wunsch?",
-     "core": "sachunterricht-zuordnen-g3708-2",
+     "instruction": "Welches Kinderrecht passt zu welchem Beispiel? Verbinde. Kreuze dann an: Ist das ein Recht oder ein Wunsch? Schreibe zum Schluss auf, wie deine Schule ein Kinderrecht umsetzt.",
+     "core": "sachunterricht-zuordnen-leicht-g3708-5",
+     "level": "easy",
      "hard": "sachunterricht-zuordnen-schwer-g3708-10",
-     "easy": "sachunterricht-zuordnen-leicht-g3708-5",
      "script": {
       "say": "„Alle Kinder auf der Welt haben Rechte. Verbindet jedes Beispiel mit dem Kinderrecht, das dazu passt. Kreuzt dann an, ob etwas ein Recht für alle Kinder ist oder ein Wunsch.“",
       "first": "Lesen Sie die Kinderrechte auf dem Blatt vor. Fragen Sie: „Was brauchen Kinder, damit es ihnen gut geht?“ Lösen Sie das erste Beispiel gemeinsam.",
@@ -26925,7 +26927,7 @@
      "type": "G3-714",
      "title": "Lebensräume vergleichen: Wald, Wiese und Teich",
      "instruction": "Lies die drei Thermometer ab und schreibe die Temperatur. Rechne dann die Unterschiede aus.",
-     "core": "messen-g3714-2",
+     "core": "messen-g3714-4",
      "hard": "messen-schwer-g3714-11",
      "easy": "messen-leicht-g3714-6",
      "script": {
@@ -27787,16 +27789,17 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:changes-of-state",
-     "type": "G3-719",
-     "title": "Eis, Wasser, Wasserdampf",
-     "instruction": "Welches Fachwort passt zu dem, was passiert? Kreuze an. Kreuze dann an, ob der Satz stimmt.",
-     "core": "sachunterricht-zuordnen-g3719-2",
-     "hard": "sachunterricht-zuordnen-schwer-g3719-5",
+     "point": "2:clean-air",
+     "type": "G2-900",
+     "title": "Saubere Luft: Was macht die Luft schmutzig?",
+     "instruction": "Kreuze an, was die Luft schmutzig macht und was sie sauber hält.",
+     "core": "sachunterricht-sortieren-g2900-3",
+     "hard": "sachunterricht-sortieren-schwer-g2900-9",
+     "easy": "sachunterricht-sortieren-leicht-g2900-6",
      "script": {
-      "say": "„Wasser kann fest, flüssig oder gasförmig sein. Kreuzt bei jedem Satz das Fachwort an, das passt: schmelzen, gefrieren, verdunsten oder kondensieren. Kreuzt dann an, ob die Sätze stimmen.“",
-      "first": "Schreiben Sie die vier Fachwörter an die Tafel und klären Sie sie mit der Klasse: Eis wird zu Wasser (schmelzen), Wasser wird zu Eis (gefrieren), Wasser wird zu Dampf (verdunsten), Dampf wird zu Tropfen (kondensieren). Lösen Sie den ersten Satz gemeinsam.",
-      "stuck": "Das Kind fragt sich: „Womit fängt es an, und was wird daraus?“ Es sucht an der Tafel die Zeile mit diesem Paar. Warm macht Eis flüssig und Wasser zu Dampf, Kälte macht Wasser zu Eis und Dampf zu Tropfen."
+      "say": "„Manches macht die Luft schmutzig, anderes hält sie sauber. Kreuzt bei jedem Satz an, was er mit der Luft macht. Dann kreuzt ihr richtig oder falsch an.“",
+      "first": "Fragen Sie: „Was kommt hinten aus einem Auto heraus, wenn der Motor läuft?“ Erklären Sie: Wo etwas verbrannt wird, entstehen Abgase oder Rauch. Lesen Sie den ersten Satz des Blattes gemeinsam. Niemand wird dafür bewertet, wie seine Familie unterwegs ist.",
+      "stuck": "Das Kind fragt bei jedem Satz: „Wird hier etwas verbrannt, zum Beispiel Benzin, Kohle oder Holz, oder fährt oder fliegt etwas mit einem Motor? Dann macht es die Luft schmutzig. Kommt die Kraft aus Wind, Sonnenlicht oder aus den eigenen Beinen? Dann hält es die Luft sauber.“ Pflanzen geben Sauerstoff an die Luft ab."
      }
     },
     {
@@ -28116,10 +28119,10 @@
      "point": "3:media-safety",
      "type": "G3-882",
      "title": "Sicher im Internet: persönliche Daten schützen",
-     "instruction": "Kreise bei jeder Karte ein. Kreuze dann an, was du bei jedem Problem tust.",
-     "core": "hygiene-und-koerperpflege-g3882-2",
+     "instruction": "Lies den Kasten. Darf ich das sagen, oder behalte ich es für mich?",
+     "core": "hygiene-und-koerperpflege-leicht-g3882-7",
+     "level": "easy",
      "hard": "hygiene-und-koerperpflege-schwer-g3882-12",
-     "easy": "hygiene-und-koerperpflege-leicht-g3882-7",
      "script": {
       "say": "„Im Internet schützen wir uns. Kreist bei jeder Karte ein, ob ihr das im Internet sagen dürft oder für euch behaltet. Lest dann jede Aufgabe und kreuzt die beste Antwort an.“",
       "first": "Lesen Sie den Kasten oben vor. Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Karte gemeinsam. Sagen Sie deutlich: Kommt euch im Netz etwas komisch oder gemein vor, erzählt es einem Erwachsenen.",
@@ -28133,7 +28136,7 @@
      "type": "G3-612",
      "title": "Werte im Schulalltag",
      "instruction": "Lies jede Situation. Schreibe den Wert auf, der passt. Nimm jedes Wort einmal. Schreibe dann auf, was richtig wäre.",
-     "core": "gefuehle-erkennen-g3612-2",
+     "core": "gefuehle-erkennen-g3612-4",
      "hard": "gefuehle-erkennen-schwer-g3612-12",
      "easy": "gefuehle-erkennen-leicht-g3612-7",
      "script": {
@@ -28355,7 +28358,7 @@
      "type": "G3-393",
      "title": "Schmetterling und Frosch: Entwicklung im Vergleich",
      "instruction": "Lies jeden Satz und kreuze den Schmetterling, den Frosch oder beide an, wenn der Satz für das Tier stimmt.",
-     "core": "entwicklung-von-tieren-g3393-2",
+     "core": "entwicklung-von-tieren-g3393-4",
      "script": {
       "say": "„Schmetterling und Frosch entwickeln sich beide aus einem Ei, aber auf verschiedenen Wegen. Lest jeden Satz und kreuzt an, ob er für den Schmetterling, für den Frosch oder für beide stimmt.“",
       "first": "Schreiben Sie an die Tafel zwei Reihen: Ei, Raupe, Puppe, Schmetterling und Laich, Kaulquappe, Frosch. Lesen Sie den ersten Satz vor und prüfen Sie ihn mit der Klasse an beiden Reihen: Stimmt er für eines der Tiere oder für beide?",
@@ -28430,10 +28433,10 @@
      "point": "3:electricity-safety",
      "type": "G3-724",
      "title": "Sicher mit Strom umgehen",
-     "instruction": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt.",
-     "core": "sachunterricht-zuordnen-g3724-2",
+     "instruction": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde dann jede Gefahr mit der passenden Regel.",
+     "core": "sachunterricht-zuordnen-leicht-g3724-4",
+     "level": "easy",
      "hard": "sachunterricht-zuordnen-schwer-g3724-6",
-     "easy": "sachunterricht-zuordnen-leicht-g3724-4",
      "script": {
       "say": "„Strom ist nützlich, aber auch gefährlich. Sucht die vier Gefahren im Bild und kreist sie ein. Verbindet jede Gefahr mit ihrer Regel und kreuzt an, ob die Sätze stimmen.“",
       "first": "Fragen Sie: „Wo gibt es bei euch zu Hause Strom?“ Suchen Sie die erste Gefahr im Bild gemeinsam. Heute wird nichts angefasst und nichts ausprobiert.",
@@ -28807,8 +28810,8 @@
      "point": "2:healthy-habits-why",
      "type": "G3-727",
      "title": "Den Körper schützen: Lärm, Sonne, Drogen",
-     "instruction": "Kreuze an, ob dich das schützt oder dir schadet und ob der Satz stimmt. Kreuze dann an, was das Schild bedeutet.",
-     "core": "der-koerper-g3727-2",
+     "instruction": "Kreuze an, ob dich das schützt oder dir schadet. Kreuze an, ob der Satz stimmt, und was das Schild bedeutet.",
+     "core": "der-koerper-g3727-3",
      "hard": "der-koerper-schwer-g3727-10",
      "easy": "der-koerper-leicht-g3727-5",
      "script": {
@@ -28823,8 +28826,8 @@
      "point": "3:save-water",
      "type": "G3-721",
      "title": "Wasser ist kostbar: schützen und sparen",
-     "instruction": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
-     "core": "sachunterricht-sortieren-g3721-2",
+     "instruction": "Kreuze an: Spart das Wasser, oder verschwendet es Wasser? Rechne dann mit Litern.",
+     "core": "sachunterricht-sortieren-g3721-3",
      "hard": "sachunterricht-sortieren-schwer-g3721-12",
      "easy": "sachunterricht-sortieren-leicht-g3721-7",
      "script": {
@@ -29042,7 +29045,7 @@
      "type": "G3-712",
      "title": "Die Stockwerke des Waldes",
      "instruction": "Schreibe zu jedem Stockwerk den Buchstaben aus dem Bild. Schreibe dann auf, in welchem Stockwerk die Dinge sind.",
-     "core": "lebensraeume-der-tiere-g3712-2",
+     "core": "lebensraeume-der-tiere-g3712-3",
      "hard": "lebensraeume-der-tiere-schwer-g3712-9",
      "easy": "lebensraeume-der-tiere-leicht-g3712-7",
      "script": {
@@ -29074,7 +29077,7 @@
      "type": "G2-748",
      "title": "Gleich viel wert: Wenn jemand schlecht behandelt wird",
      "instruction": "Kreuze an: richtig oder falsch, und kreuze das Beste an, was du tun kannst.",
-     "core": "gefuehle-erkennen-g2748-2",
+     "core": "gefuehle-erkennen-g2748-3",
      "easy": "gefuehle-erkennen-leicht-g2748-7",
      "script": {
       "say": "„Alle Menschen sind gleich viel wert, egal woher sie kommen, wie sie aussehen, welche Sprache sie sprechen oder woran sie glauben. Kreuzt bei jedem Satz an, ob er stimmt. Dann kreuzt ihr an, was ihr am besten tun könnt, wenn jemand schlecht behandelt wird.“",
@@ -29105,12 +29108,12 @@
      "type": "G3-919",
      "title": "Fest, flüssig, gasförmig: Stoffe verändern sich",
      "instruction": "Kreise ein. Kreuze dann an, was beim Erwärmen oder Abkühlen passiert.",
-     "core": "sachunterricht-sortieren-g3919-2",
+     "core": "sachunterricht-sortieren-g3919-3",
      "hard": "sachunterricht-sortieren-schwer-g3919-12",
      "easy": "sachunterricht-sortieren-leicht-g3919-7",
      "script": {
       "say": "„Stoffe können fest, flüssig oder gasförmig sein, und beim Erwärmen oder Abkühlen verändern sie sich. Kreist bei jeder Karte ein, ob der Stoff fest, flüssig oder gasförmig ist. Dann kreuzt ihr an, was am wahrscheinlichsten passiert.“",
-      "first": "Zeigen Sie etwas Festes, zum Beispiel einen Radiergummi, und, wenn eines da ist, ein Glas Wasser, und fragen Sie: „Was behält seine Form? Was nimmt die Form des Glases an? Und was ist in einem aufgeblasenen Ballon?“ Erinnern Sie: Wärme lässt manches Feste schmelzen, Kälte macht Flüssiges wieder fest, und an etwas Kaltem wird Wasserdampf aus der Luft zu Tropfen. Lösen Sie die erste Karte gemeinsam.",
+      "first": "Zeigen Sie etwas Festes, zum Beispiel einen Radiergummi, und, wenn einer da ist, einen Becher Wasser, und fragen Sie: „Was behält seine Form? Was nimmt die Form des Bechers an? Und was ist in einem aufgeblasenen Ballon?“ Erinnern Sie: Wärme lässt manches Feste schmelzen, Kälte macht Flüssiges wieder fest. Lösen Sie die erste Karte gemeinsam.",
       "stuck": "Das Kind fragt bei jedem Stoff: „Kann ich ihn in die Hand nehmen, und er behält seine Form? Fließt er? Oder sieht man ihn kaum, und er füllt alles aus?“ Bei den Aufgaben unten fragt es: „Wird es hier wärmer oder kälter?“"
      }
     },
@@ -29183,7 +29186,7 @@
      "type": "G3-920",
      "title": "Energie um uns herum: Licht, Schall, Wärme, Bewegung",
      "instruction": "Kreise ein. Kreuze dann die Energie in jeder Situation an.",
-     "core": "sachunterricht-sortieren-g3920-2",
+     "core": "sachunterricht-sortieren-g3920-3",
      "hard": "sachunterricht-sortieren-schwer-g3920-12",
      "easy": "sachunterricht-sortieren-leicht-g3920-7",
      "script": {
@@ -29422,15 +29425,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:position-words",
-     "type": "K-065",
-     "title": "Links und rechts",
-     "instruction": "Kreise jedes Bild auf der LINKEN Seite der Linie ein.",
-     "core": "lagebeziehungen-tiere-k065",
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Was ist das?",
+     "instruction": "Nur ein Teil des Bildes ist zu sehen. Kreise das ganze Bild ein, zu dem es gehört.",
+     "core": "visuelle-wahrnehmung-tiere-k069",
+     "hard": "visuelle-wahrnehmung-schwer-klassenzimmer-k069-2",
+     "easy": "visuelle-wahrnehmung-leicht-weltraum-k069-2",
      "script": {
-      "say": "„Auf eurem Blatt sind Bilder links und rechts von einer Linie. Kreist jedes Bild auf der linken Seite der Linie ein. Die Bilder rechts bleiben frei.“",
-      "first": "Stellen Sie sich mit dem Rücken zur Gruppe, damit Ihr Links das Links der Kinder ist, und heben Sie die linke Hand; alle machen mit. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und zeigen Sie die Linie. Kreisen Sie gemeinsam das erste Bild links ein.",
-      "stuck": "Tippen Sie dem Kind auf die linke Hand und sagen Sie: „Das ist deine linke Hand.“ Das Kind legt diese Hand flach neben das Blatt. Die Seite, auf der die Hand liegt, ist links. Dann kreist es nur die Bilder auf dieser Seite der Linie ein."
+      "say": "„In jedem Feld seht ihr nur ein Stück von einem Bild. Überlegt, zu welchem ganzen Bild das Stück gehört, und kreist das ganze Bild ein.“",
+      "first": "Decken Sie an der Tafel eine Zeichnung zur Hälfte mit einem Blatt ab und lassen Sie raten, was es ist. Lösen Sie dann das erste Feld gemeinsam: „Was sehen wir von dem Bild? Welches ganze Bild hat genau diesen Teil?“",
+      "stuck": "Das Kind beschreibt das Stück: Welche Farbe hat es, welche Form, ist es rund oder spitz? Dann prüft es jedes ganze Bild, ob genau dieser Teil darin vorkommt."
      }
     },
     {
@@ -29440,7 +29445,7 @@
      "type": "K-355",
      "title": "Die fünf Sinne",
      "instruction": "Verbinde jedes Bild mit dem Körperteil, das du dafür brauchst.",
-     "core": "die-fuenf-sinne-k355-2",
+     "core": "die-fuenf-sinne-k355-5",
      "easy": "die-fuenf-sinne-leicht-k355-8",
      "script": {
       "say": "„Wir haben fünf Sinne: sehen, hören, riechen, schmecken und fühlen. Verbindet jedes Bild mit dem Körperteil, das ihr dafür braucht.“",
@@ -29516,14 +29521,16 @@
      "key": "math",
      "minutes": 10,
      "point": "K:scene-search",
-     "type": "K-059",
-     "title": "Suchen und Einkreisen",
-     "instruction": "Finde alle Bilder wie das im Kasten. Kreise sie alle ein.",
-     "core": "bilder-zaehlen-tiere-k059",
+     "type": "K-371",
+     "title": "Geometrische Formen in der Umwelt",
+     "instruction": "Schau dir jedes Bild an und male die Form an, die es hat: den Kreis oder das Rechteck.",
+     "core": "geometrische-formen-leicht-k371-6",
+     "level": "easy",
+     "hard": "geometrische-formen-schwer-k371-10",
      "script": {
-      "say": "„Im Kasten seht ihr ein Bild. Es ist auf dem Blatt noch oft versteckt. Sucht jedes Bild, das genauso aussieht, und kreist es ein.“",
-      "first": "Halten Sie das Blatt hoch und zeigen Sie auf das Bild im Kasten. Fragen Sie: „Wie sieht es aus? Welche Form, welche Farbe?“ Suchen Sie gemeinsam ein gleiches Bild auf dem Blatt und kreisen Sie es mit dem Finger ein. Sagen Sie: Ein Bild, das nur ähnlich aussieht, bleibt frei.",
-      "stuck": "Das Kind legt einen Finger auf das Bild im Kasten und sucht mit dem anderen Finger Stück für Stück, von oben nach unten. Jedes gefundene Bild wird sofort eingekreist. Zum Schluss schaut es noch einmal über das ganze Blatt."
+      "say": "„Auf diesem Blatt seht ihr Dinge, die es überall gibt. Schaut, welche Form jedes Ding hat. Malt bei jedem Ding die passende Form an.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor; sie sagt, zwischen welchen Formen die Kinder wählen. Zeichnen Sie die Formen mit dem Finger in die Luft und sagen Sie ihre Namen. Lösen Sie das erste Bild gemeinsam: „Ist es rund oder hat es Ecken?“",
+      "stuck": "Das Kind fährt mit dem Finger am Rand des Dings entlang: Ist der Rand rund oder hat er Ecken? Dann fährt es die beiden Formen daneben nach und malt die an, die genauso aussieht."
      }
     },
     {
@@ -29606,9 +29613,9 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hilf dem Schwein zur Matschpfütze",
-     "instruction": "Hilf dem Schwein, zur Matschpfütze zu kommen. Zeichne eine Linie entlang des Weges.",
-     "core": "labyrinth-raetsel-k405-13",
+     "title": "Hilf der Maus zum Kürbis",
+     "instruction": "Hilf der Maus, zum Kürbis zu kommen. Zeichne eine Linie entlang des Weges.",
+     "core": "labyrinth-raetsel-k405-15",
      "hard": "labyrinth-raetsel-schwer-k405-25",
      "easy": "labyrinth-raetsel-leicht-k405-3",
      "script": {
@@ -29823,15 +29830,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:one-to-one",
-     "type": "K-012",
-     "title": "Eins für jeden",
-     "instruction": "Jedes Bild bekommt einen Partner. Verbinde sie Paar für Paar.",
-     "core": "bilder-zaehlen-tiere-k012",
+     "point": "K:rhyme",
+     "type": "K-232",
+     "title": "Reimpaare",
+     "instruction": "Verbinde immer zwei Bilder, die sich reimen.",
+     "core": "laute-und-silben-k232-3",
      "script": {
-      "say": "„Jedes Bild bekommt einen Partner. Verbindet immer ein Bild mit genau einem anderen Bild. Kein Bild bleibt allein und keines bekommt zwei Linien.“",
-      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Ziehen Sie mit dem Finger am Blatt die erste Linie vor und sagen Sie: „Dieses Bild hat jetzt seinen Partner.“ Zeigen Sie, dass jedes Bild genau eine Linie bekommt.",
-      "stuck": "Das Kind macht an jedes Bild, das schon eine Linie hat, einen kleinen Haken. Dann sucht es das nächste Bild ohne Haken. So sieht es, wer noch einen Partner braucht."
+      "say": "„Wörter, die sich reimen, klingen am Ende gleich: Haus und Maus. Sprecht die Namen der Bilder laut. Verbindet immer zwei Bilder, die sich reimen.“",
+      "first": "Benennen Sie zuerst alle Bilder gemeinsam, damit jedes Kind dieselben Wörter spricht. Fällt der Klasse für ein Bild ein zweiter Name ein, probieren Sie beide aus: Gemeint ist der Name, der sich mit einem anderen Bild reimt. Lösen Sie das erste Paar zusammen.",
+      "stuck": "Sprechen Sie mit dem Kind den Namen eines Bildes deutlich und fragen Sie: „Welches andere Bild klingt am Ende genauso?“ Gehen Sie die Bilder nacheinander durch."
      }
     },
     {
@@ -29963,7 +29970,7 @@
      "type": "K-910",
      "title": "Kinderreime und Abzählreime klatschen",
      "instruction": "Sprich den Reim und klatsche mit. Verbinde oben die Bilder, die sich reimen. Kreise unten das Bild ein, das sich reimt.",
-     "core": "reimwoerter-k910-2",
+     "core": "reimwoerter-k910-5",
      "hard": "reimwoerter-schwer-k910-12",
      "easy": "reimwoerter-leicht-k910-7",
      "script": {
@@ -29993,7 +30000,7 @@
      "type": "K-039",
      "title": "Gleich und anders",
      "instruction": "Schau dir jede Reihe an. Kreise das Bild ein, das anders ist.",
-     "core": "visuelle-wahrnehmung-tiere-k039",
+     "core": "visuelle-wahrnehmung-desserts-und-sussigkeiten-k039-3",
      "hard": "visuelle-wahrnehmung-schwer-musik-k039-3",
      "easy": "visuelle-wahrnehmung-leicht-mobel-sw-k039-2",
      "script": {
@@ -30119,7 +30126,7 @@
      "type": "K-235",
      "title": "Nach Kategorien sortieren",
      "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört.",
-     "core": "wortschatz-mit-bildern-k235-2",
+     "core": "wortschatz-mit-bildern-k235-5",
      "script": {
       "say": "„Oben seht ihr Bilder, unten stehen Gruppen. Jedes Bild gehört in eine Gruppe. Verbindet jedes Bild mit einer Linie mit seiner Gruppe.“",
       "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie auf jedes Feld; die Kinder müssen sie noch nicht selbst lesen können. Benennen Sie danach alle Bilder gemeinsam. Machen Sie das erste Bild zusammen: „Was ist das? Zu welcher Gruppe gehört es?“ Ziehen Sie die Linie gemeinsam.",
@@ -30129,15 +30136,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018",
-     "title": "Wie viele auf einen Blick?",
-     "instruction": "Schau schnell hin und kreise ein, wie viele du siehst.",
-     "core": "zehnerfeld-tiere-k018",
+     "point": "K:compare-size-extremes",
+     "type": "K-079",
+     "title": "Große und kleine Formen",
+     "instruction": "Kreise in jeder Reihe die GRÖSSTE Form ein.",
+     "core": "groessen-vergleichen-k079",
      "script": {
-      "say": "„Schaut auf jedes Feld nur ganz kurz und zählt nicht einzeln. Wie viele seht ihr auf einen Blick? Kreist die Zahl ein.“",
-      "first": "Halten Sie eine Hand hoch und zeigen Sie kurz zwei, drei oder fünf Finger; die Kinder rufen, wie viele es sind, ohne zu zählen. Lesen Sie dann die Aufgabe vor und lösen Sie das erste Feld gemeinsam: kurz hinschauen, Zahl sagen, Zahl einkreisen.",
-      "stuck": "Das Kind sucht im Feld kleine Gruppen, etwa zwei und zwei, und legt sie in Gedanken zusammen. Zur Kontrolle darf es danach mit dem Finger nachzählen."
+      "say": "„Schaut euch jede Reihe genau an. Welches Bild ist das größte? Kreist in jeder Reihe genau ein Bild ein.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die erste Reihe und vergleichen Sie gemeinsam: „Welches ist größer, dieses oder dieses?“ So lange, bis das größte gefunden ist.",
+      "stuck": "Das Kind vergleicht immer nur zwei Bilder: Es legt den Finger auf das größere und vergleicht es mit dem nächsten. Der Finger bleibt immer auf dem größeren, bis die Reihe zu Ende ist."
      }
     },
     {
@@ -30284,14 +30291,14 @@
      "key": "math",
      "minutes": 10,
      "point": "K:order-by-size",
-     "type": "K-033",
-     "title": "Klein, mittel, groß",
-     "instruction": "Nummeriere die Bilder von 1 (am kleinsten) bis 3 (am größten).",
-     "core": "groessen-vergleichen-tiere-k033",
+     "type": "K-036",
+     "title": "Von niedrig nach hoch",
+     "instruction": "Nummeriere die Bilder von 1 (am niedrigsten) bis 4 (am höchsten).",
+     "core": "groessen-vergleichen-spielzeug-k036",
      "script": {
-      "say": "„In jeder Reihe sind die Bilder durcheinander. Sucht zuerst das kleinste und schreibt eine 1 darunter. Dann kommt das nächstgrößere mit der 2, bis zum größten.“",
-      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Lösen Sie die erste Reihe gemeinsam: „Welches ist das kleinste? Das bekommt die 1.“ Fragen Sie dann nach dem nächsten, bis jedes Bild eine Zahl hat.",
-      "stuck": "Das Kind sucht immer nur das kleinste Bild, das noch keine Zahl hat. Es schreibt die nächste Zahl darunter und sucht weiter. Die Zahlen darf es vorher an den Fingern abzählen."
+      "say": "„In jeder Reihe stehen vier Bilder. Sucht zuerst das niedrigste und schreibt eine 1 dazu. Dann kommt das nächsthöhere mit der 2, bis zum höchsten mit der 4.“",
+      "first": "Stellen Sie drei Dinge aus dem Raum nebeneinander und ordnen Sie sie gemeinsam: Was ist niedrig, was ist höher, was ist am höchsten? Lesen Sie die Aufgabe vor und lösen Sie die erste Reihe zusammen.",
+      "stuck": "Das Kind legt ein Blatt Papier waagerecht an die Bilder und schiebt es nach oben: Welches Bild ist zuerst ganz zu sehen? Das ist das niedrigste."
      }
     },
     {
@@ -30429,7 +30436,7 @@
      "type": "K-379",
      "title": "Bildergeschichte ordnen: Bilder nummerieren",
      "instruction": "Schau genau, was sich verändert, und schreibe 1, 2, 3 und 4 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
-     "core": "bildergeschichten-k379-2",
+     "core": "bildergeschichten-k379-5",
      "hard": "bildergeschichten-schwer-k379-13",
      "easy": "bildergeschichten-leicht-k379-8",
      "script": {
@@ -30509,7 +30516,7 @@
      "type": "K-445",
      "title": "Gleich viele?",
      "instruction": "Zähle jede Gruppe und schreibe auf, wie viele es sind. Sind es in beiden Gruppen gleich viele? Kreise ✓ für ja oder ✗ für nein ein.",
-     "core": "bilder-zaehlen-kleidung-k445-2",
+     "core": "bilder-zaehlen-verschiedenes-k445-4",
      "hard": "bilder-zaehlen-schwer-klassenzimmer-s-w-k445-2",
      "easy": "bilder-zaehlen-leicht-weltraum-sw-k445-2",
      "script": {
@@ -30613,15 +30620,15 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:position-words",
-     "type": "K-067",
-     "title": "Innen und außen",
-     "instruction": "Kreise jedes Bild ein, das IN der großen Form ist.",
-     "core": "lagebeziehungen-spielzeug-k067",
+     "point": "K:mazes",
+     "type": "K-242",
+     "title": "Durch das Labyrinth",
+     "instruction": "Starte oben. Zeichne einen Weg durch das Labyrinth bis zum Ziel unten.",
+     "core": "labyrinthe-spielzeug-k242",
      "script": {
-      "say": "„Auf eurem Blatt ist eine große Form. Manche Bilder sind darin, manche draußen. Kreist jedes Bild ein, das in der großen Form ist.“",
-      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Fahren Sie den Rand der großen Form mit dem Finger nach und sagen Sie: „Alles hier drin ist innen.“ Kreisen Sie gemeinsam das erste Bild innen ein.",
-      "stuck": "Das Kind fährt den Rand der großen Form mit einem Buntstift ganz leicht nach. Dann kreist es nur die Bilder ein, die ganz in diesem Rand liegen."
+      "say": "„Das ist ein Labyrinth. Ihr startet oben und sucht einen Weg bis zum Ziel unten. Erst mit dem Finger, dann mit dem Stift.“",
+      "first": "Halten Sie das Blatt hoch und zeigen Sie den Start oben und das Ziel unten. Fahren Sie das erste Stück des Weges mit dem Finger vor. Sagen Sie: Der Stift geht nicht über die Wände; wer in eine Sackgasse kommt, geht zurück und probiert den anderen Weg.",
+      "stuck": "Das Kind sucht den Weg rückwärts: vom Ziel unten zurück nach oben. Erst wenn der Finger den ganzen Weg gefunden hat, wird gezeichnet. Ein falscher Strich darf durchgestrichen werden."
      }
     }
    ]
@@ -30805,9 +30812,9 @@
      "type": "K-294",
      "title": "Von Punkt zu Punkt: 1 bis 10",
      "instruction": "Beginne am orangen Punkt. Verbinde die Punkte von 1 bis 10. Die Zahlenreihe unten hilft dir.",
-     "core": "punkt-zu-punkt-k294-2",
+     "core": "punkt-zu-punkt-leicht-k294-7",
+     "level": "easy",
      "hard": "punkt-zu-punkt-schwer-k294-12",
-     "easy": "punkt-zu-punkt-leicht-k294-7",
      "script": {
       "say": "„Auf diesem Blatt versteckt sich ein Bild. Verbindet die Punkte der Reihe nach, von 1 bis 10. Los geht es am orangen Punkt.“",
       "first": "Zählen Sie mit der Gruppe laut bis 10. Halten Sie das Blatt hoch, zeigen Sie den orangen Punkt und ziehen Sie gemeinsam mit dem Finger den ersten Strich zur 2. Wo unten eine Zahlenreihe steht, hilft sie beim Weiterzählen. Wer fertig ist, darf das Bild ausmalen.",
@@ -31209,7 +31216,7 @@
      "type": "K-933",
      "title": "Mal-Diktat: Hör zu und male",
      "instruction": "Hör genau zu: In jedem Auftrag stecken zwei Dinge. Male an, was du hörst.",
-     "core": "lese-mal-blaetter-k933-2",
+     "core": "lese-mal-blaetter-k933-4",
      "easy": "lese-mal-blaetter-leicht-k933-7",
      "script": {
       "say": "„Heute ist Mal-Diktat. Ich sage euch, was ihr malen sollt. Hört gut zu: In jedem Auftrag stecken zwei Dinge.“",
@@ -31304,7 +31311,7 @@
      "type": "K-926",
      "title": "Ein neues Wort aus dem Bilderbuch",
      "instruction": "Hör den Satz. Kreise das Bild vom neuen Wort ein.",
-     "core": "wortschatz-mit-bildern-k926-2",
+     "core": "wortschatz-mit-bildern-k926-3",
      "hard": "wortschatz-mit-bildern-schwer-k926-12",
      "easy": "wortschatz-mit-bildern-leicht-k926-7",
      "script": {
@@ -31379,15 +31386,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:mirror-image",
-     "type": "K-063",
-     "title": "Spieglein, Spieglein",
-     "instruction": "Kreise das Bild ein, das das Spiegelbild zeigt.",
-     "core": "visuelle-wahrnehmung-tiere-k063",
+     "point": "K:patterns",
+     "type": "K-049",
+     "title": "Muster vervollständigen",
+     "instruction": "Ein Bild fehlt. Kreise ein, was in das leere Kästchen gehört.",
+     "core": "muster-fortsetzen-spielzeug-k049",
      "script": {
-      "say": "„Neben jedem Bild seht ihr mehrere Bilder. Nur eines zeigt das Spiegelbild. Kreist es ein.“",
-      "first": "Halten Sie beide Hände nebeneinander hoch, die Handflächen zur Gruppe: Die Daumen zeigen zueinander, die eine Hand ist das Spiegelbild der anderen. Gibt es im Raum einen Spiegel, zeigen Sie es dort. Halten Sie dann das Blatt hoch, lesen Sie die Aufgabe vor und lösen Sie die erste Reihe gemeinsam. Fragen Sie: „Wohin schaut das Bild? Wohin müsste es im Spiegel schauen?“",
-      "stuck": "Das Kind sucht am Bild eine Stelle, die nur auf einer Seite ist, etwa einen Kopf oder einen Griff. Dann schaut es, auf welcher Seite diese Stelle beim Spiegelbild sein muss: auf der anderen."
+      "say": "„In jeder Reihe wiederholt sich ein Muster, aber ein Bild fehlt, mitten im Muster. Überlegt, was in das leere Kästchen gehört, und kreist es ein.“",
+      "first": "Sprechen Sie die erste Reihe gemeinsam im Chor, Bild für Bild. Am leeren Kästchen sagen alle „hm“ und sprechen danach weiter. Fragen Sie: „Was hätte an der leeren Stelle gepasst?“ Kreisen Sie es gemeinsam ein.",
+      "stuck": "Das Kind sucht zuerst den Teil, der sich wiederholt, und spricht ihn laut. Dann spricht es die Reihe bis zur Lücke und sagt, was dort kommen müsste."
      }
     },
     {
@@ -31504,7 +31511,7 @@
      "type": "K-019",
      "title": "Fehlende Zahlen bis 10",
      "instruction": "Zähle den Zahlenstreifen entlang. Schreibe jede fehlende Zahl auf.",
-     "core": "hundertertafel-fruchte-k019",
+     "core": "hundertertafel-desserts-und-sussigkeiten-k019-3",
      "hard": "hundertertafel-schwer-musik-k019-3",
      "easy": "hundertertafel-leicht-mobel-sw-k019-2",
      "script": {
@@ -31610,7 +31617,7 @@
      "type": "K-904",
      "title": "Lange Wörter, kurze Wörter",
      "instruction": "Sprich und klatsche beide Wörter. Kreise das längere Wort ein. Pass auf: Ein großes Ding kann ein kurzes Wort haben!",
-     "core": "silbenboegen-k904-2",
+     "core": "silbenboegen-k904-3",
      "hard": "silbenboegen-schwer-k904-12",
      "easy": "silbenboegen-leicht-k904-7",
      "script": {
@@ -31672,7 +31679,7 @@
      "type": "K-535",
      "title": "Gleicher Anlaut?",
      "instruction": "Sag, wie die beiden Bilder heißen. Wenn sie mit dem gleichen Laut anfangen, kreise den Haken ein. Wenn nicht, kreise das Kreuz ein.",
-     "core": "anlaute-k535-2",
+     "core": "anlaute-k535-3",
      "hard": "anlaute-schwer-k535-12",
      "easy": "anlaute-leicht-k535-7",
      "script": {
@@ -31685,14 +31692,14 @@
      "key": "math",
      "minutes": 10,
      "point": "K:tally-marks",
-     "type": "K-014",
-     "title": "Strichliste machen",
-     "instruction": "Zähle die Bilder. Male Zählstriche in das Kästchen.",
-     "core": "strichlisten-fruchte-k014",
+     "type": "K-025",
+     "title": "Strichliste zuordnen",
+     "instruction": "Verbinde jede Zahl mit den passenden Zählstrichen.",
+     "core": "strichlisten-k025",
      "script": {
-      "say": "„Zählt die Bilder in jedem Kästchen. Für jedes Bild malt ihr einen Strich. Der fünfte Strich geht quer über die vier anderen.“",
-      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie die Zählstriche an einem Blatt Papier: vier Striche nebeneinander, der fünfte quer darüber. Lösen Sie das erste Kästchen gemeinsam: ein Bild antippen, einen Strich malen.",
-      "stuck": "Das Kind tippt ein Bild an, macht einen kleinen Punkt darauf und malt dann einen Strich. Erst dann kommt das nächste Bild. Zum Schluss zählt es die Striche nach."
+      "say": "„Auf der einen Seite stehen Zahlen, auf der anderen Zählstriche. Zählt die Striche und verbindet sie mit der passenden Zahl.“",
+      "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor. Zeigen Sie an der Tafel ein Fünferbündel: vier Striche nebeneinander, der fünfte quer darüber. Zählen Sie die ersten Striche gemeinsam und ziehen Sie die erste Linie.",
+      "stuck": "Das Kind sagt beim ersten Bündel gleich „fünf“ und zählt von da an weiter: sechs, sieben. Ohne Bündel zählt es jeden Strich mit dem Finger."
      }
     },
     {
@@ -31998,9 +32005,9 @@
      "type": "K-371",
      "title": "Geometrische Formen in der Umwelt",
      "instruction": "Schau dir jedes Bild an und male die Form an, die es hat: den Kreis oder das Rechteck.",
-     "core": "geometrische-formen-k371-2",
+     "core": "geometrische-formen-leicht-k371-5",
+     "level": "easy",
      "hard": "geometrische-formen-schwer-k371-9",
-     "easy": "geometrische-formen-leicht-k371-5",
      "script": {
       "say": "„Auf diesem Blatt seht ihr Dinge, die es überall gibt. Schaut, welche Form jedes Ding hat. Malt bei jedem Ding die passende Form an.“",
       "first": "Halten Sie das Blatt hoch und lesen Sie die Aufgabe vor; sie sagt, zwischen welchen Formen die Kinder wählen. Zeichnen Sie die Formen mit dem Finger in die Luft und sagen Sie ihre Namen. Lösen Sie das erste Bild gemeinsam: „Ist es rund oder hat es Ecken?“",
@@ -32046,7 +32053,7 @@
      "type": "G1-430",
      "title": "Bild und Wort",
      "instruction": "Spure das Bild nach. Sag, wie es heißt. Spure dann das Wort darunter nach.",
-     "core": "bilder-nachspuren-g1430-7",
+     "core": "bilder-nachspuren-g1430-9",
      "hard": "bilder-nachspuren-schwer-g1430-13",
      "easy": "bilder-nachspuren-leicht-g1430-3",
      "script": {
@@ -32150,7 +32157,7 @@
      "type": "K-954",
      "title": "Weg ist weg: Wie viele sind noch da?",
      "instruction": "Hör die Bildgeschichte. Was durchgestrichen ist, ist weg. Zähle nur, was noch da ist, und kreise die Zahl ein.",
-     "core": "bilder-zaehlen-k954-2",
+     "core": "bilder-zaehlen-k954-3",
      "hard": "bilder-zaehlen-schwer-k954-12",
      "easy": "bilder-zaehlen-leicht-k954-7",
      "script": {

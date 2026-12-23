@@ -1,0 +1,2915 @@
+{
+ "$comment": "What the readers of the checks ruled for 3. trinn, naturfag og mat og helse, samfunnsfag, KRLE og trafikk (batch no-units-world-3, 2026-12-23). Laid over lists/no.json by build-checks.js. Written by drafts/checks.build.js.",
+ "pickCards": {
+  "no3-nat-hosting|G3-083": {
+   "A": [
+    "^Hva\\små\\sdu\\sspørre\\sgrunneieren\\som\\sførst\\?.* → å\\stelte\\sfem\\snetter\\spå\\ssamme\\ssted$",
+    "^Allemannsretten\\sgir\\soss\\slov\\stil\\så\\sta\\sepler\\si\\sen\\shage\\..* → usant$"
+   ],
+   "B": [
+    "^Hvilket\\ssted\\ser\\sinnmark\\?.* → en\\såker$",
+    "^Du\\skan\\sbade\\sfra\\sen\\sstrand\\si\\sutmark\\..* → sant$"
+   ]
+  },
+  "no3-nat-hosting|G3-084": {
+   "A": [
+    "^Hva\\sbetyr\\sdet\\sat\\svi\\shøster\\sbærekraftig\\?.* → at\\sdet\\sblir\\snok\\sneste\\sår$",
+    "^Vi\\shøster\\sbærekraftig\\snår\\svi\\sbrekker\\sav\\shele\\sbusken\\..* → usant$"
+   ],
+   "B": [
+    "^Du\\sfår\\sen\\sveldig\\sliten\\sfisk\\spå\\skroken\\.\\sHva\\sgjør\\sdu\\?.* → slipper\\sden\\sut$",
+    "^Sopp\\ssom\\sser\\sfin\\sut,\\ser\\strygg\\så\\sspise\\..* → usant$"
+   ]
+  },
+  "no3-nat-hosting|G3-598": {
+   "A": [
+    "^Hvor\\ser\\sdet\\slettest\\så\\sfå\\søye\\spå\\sei\\shvit\\srype\\?.* → på\\sbar\\sjord$",
+    "^Haren\\sfår\\shvit\\spels\\som\\svinteren\\..* → sant$"
+   ],
+   "B": [
+    "^Hvorfor\\ser\\smarihøna\\sså\\srød\\?.* → for\\så\\sadvare$",
+    "^Et\\srovdyr\\skan\\sogså\\sha\\snytte\\sav\\skamuflasje\\..* → sant$"
+   ]
+  },
+  "no3-nat-hosting|G3-924": {
+   "A": [
+    "^Hva\\sgjør\\spinnsvinet\\som\\svinteren\\?.* → går\\si\\sdvale$",
+    "^Bjørnen\\ser\\spå\\sjakt\\sgjennom\\shele\\svinteren\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\sreiser\\slåvesvala\\stil\\sAfrika\\?.* → Der\\ser\\sdet\\sinsekter\\.$",
+    "^I\\sdvale\\sslår\\shjertet\\snoen\\sfå\\sganger\\si\\sminuttet\\..* → sant$"
+   ]
+  },
+  "no3-nat-hosting|G3-022": {
+   "A": [
+    "^Hva\\sbetyr\\sdet\\sat\\sen\\sart\\ser\\sutdødd\\?.* → Den\\sfinnes\\sikke\\.$",
+    "^Når\\sfjellet\\sblir\\svarmere,\\sfår\\sfjellreven\\sdet\\slettere\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\shjelper\\sfjellreven\\?.* → mat\\sfra\\sautomater$",
+    "^Fjellreven\\ser\\sfredet\\si\\sNorge\\..* → sant$"
+   ]
+  },
+  "no3-nat-forsker|G3-345": {
+   "A": [
+    "^Hva\\småler\\svi\\smed\\set\\stermometer\\?.* → temperatur$",
+    "^To\\sgrader\\ser\\svarmere\\senn\\stjue\\sgrader\\..* → usant$"
+   ],
+   "B": [
+    "^Ved\\shvilken\\stemperatur\\sfryser\\svann\\stil\\sis\\?.* → null\\sgrader$",
+    "^Vi\\sleser\\sav\\setter\\sat\\stermometeret\\ser\\statt\\sopp\\sav\\svannet\\..* → usant$"
+   ]
+  },
+  "no3-nat-forsker|G3-208": {
+   "A": [
+    "^Hva\\ser\\sen\\smodell\\sav\\sjorda\\?.* → en\\sglobus$",
+    "^En\\smodell\\ser\\slike\\sstor\\ssom\\sdet\\sden\\sviser\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\sbygger\\svi\\sen\\smodell\\sav\\sklasserommet\\?.* → for\\så\\sse\\shvor\\salt\\sstår$",
+    "^En\\smodell\\skan\\svære\\smye\\smindre\\senn\\sdet\\sden\\sviser\\..* → sant$"
+   ]
+  },
+  "no3-nat-forsker|G3-916": {
+   "A": [
+    "^Hva\\sgjør\\sjorda\\spå\\sett\\sdøgn\\?.* → snurrer\\srundt$",
+    "^Det\\ser\\sdag\\soveralt\\spå\\sjorda\\ssamtidig\\..* → usant$"
+   ],
+   "B": [
+    "^Hvor\\slang\\stid\\sbruker\\smånen\\srundt\\sjorda\\?.* → omtrent\\sfire\\suker$",
+    "^Sola\\ser\\smye\\sstørre\\senn\\sjorda\\..* → sant$"
+   ]
+  },
+  "no3-nat-forsker|G3-394": {
+   "A": [
+    "^Hvilken\\splanet\\ser\\snærmest\\ssola\\?.* → Merkur$",
+    "^Neptun\\ser\\slangt\\sfra\\ssola\\..* → sant$"
+   ],
+   "B": [
+    "^Hvilken\\splanet\\ser\\sen\\skjempeplanet\\?.* → Jupiter$",
+    "^Månen\\ser\\sen\\splanet\\..* → usant$"
+   ]
+  },
+  "no3-nat-dyrevelferd|G3-085": {
+   "A": [
+    "^Hvorfor\\strenger\\shøna\\ssand\\seller\\sstrø\\?.* → for\\så\\sbade\\si\\sdet$",
+    "^En\\skanin\\strenger\\sikke\\splass\\stil\\så\\ssnu\\sseg\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sbetyr\\sdet\\sat\\set\\sdyr\\shar\\segenverdi\\?.* → Det\\ser\\sverdt\\snoe\\si\\sseg\\sselv\\.$",
+    "^En\\shund\\shar\\sdet\\sbra\\sså\\slenge\\sden\\shar\\sen\\smyk\\sseng\\..* → usant$"
+   ]
+  },
+  "no3-nat-dyrevelferd|G3-928": {
+   "A": [
+    "^Hva\\ser\\slikt\\shos\\sulv\\sog\\shund\\?.* → De\\sbruker\\snesa\\smye\\.$",
+    "^Alle\\shunder\\sstammer\\sfra\\sulven\\..* → sant$"
+   ],
+   "B": [
+    "^Du\\svil\\shilse\\spå\\sen\\shund\\sdu\\sikke\\skjenner\\.\\sHva\\sgjør\\sdu\\?.* → spør\\seieren$",
+    "^Ulven\\sjakter\\smest\\salene\\..* → usant$"
+   ]
+  },
+  "no3-nat-dyrevelferd|G3-597": {
+   "A": [
+    "^Hvilket\\sdyr\\slever\\smest\\salene\\?.* → gaupa$",
+    "^Dyr\\si\\sflokk\\sdeler\\spå\\smaten\\..* → sant$"
+   ],
+   "B": [
+    "^Hvorfor\\sstår\\smoskuskalvene\\smidt\\si\\sringen\\?.* → Der\\ser\\sde\\strygge\\.$",
+    "^Maurene\\si\\sen\\stue\\sgreier\\sseg\\sbest\\shver\\sfor\\sseg\\..* → usant$"
+   ]
+  },
+  "no3-nat-dyrevelferd|G3-713": {
+   "A": [
+    "^Hva\\sbetyr\\spila\\sfra\\smusa\\stil\\sugla\\?.* → Ugla\\sspiser\\smusa\\.$",
+    "^Når\\smusene\\sblir\\sborte,\\sfår\\sreven\\smer\\smat\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sspiser\\shjorten\\?.* → blader\\sog\\sknopper$",
+    "^Mennesker\\spåvirker\\sogså\\sskogen\\..* → sant$"
+   ]
+  },
+  "no3-nat-kroppen|G3-215": {
+   "A": [
+    "^Hvor\\ser\\sdet\\set\\sledd\\?.* → i\\skneet$",
+    "^Beina\\si\\skroppen\\sslutter\\så\\svokse\\snår\\sdu\\sbegynner\\spå\\sskolen\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\skan\\sen\\smuskel\\sgjøre\\?.* → trekke$",
+    "^Beina\\si\\skroppen\\ser\\slike\\sdøde\\ssom\\sen\\sstein\\..* → usant$"
+   ]
+  },
+  "no3-nat-kroppen|G3-216": {
+   "A": [
+    "^Hva\\sskjer\\smed\\spulsen\\snår\\sdu\\shopper\\?.* → Den\\sgår\\sopp\\.$",
+    "^Pulsen\\ser\\sulik\\sfra\\sbarn\\stil\\sbarn\\..* → sant$"
+   ],
+   "B": [
+    "^Hvorfor\\sslår\\shjertet\\sfortere\\snår\\sdu\\sløper\\?.* → Musklene\\strenger\\soksygen\\.$",
+    "^Vi\\småler\\spulsen\\smed\\stommelen\\..* → usant$"
+   ]
+  },
+  "no3-nat-kroppen|G3-086": {
+   "A": [
+    "^Hva\\sgjør\\sslimet\\si\\snesa\\?.* → fanger\\sstøv$",
+    "^Såpe\\shjelper\\smot\\ssmitte\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sstenger\\sbakterier\\sute\\sfra\\shele\\skroppen\\?.* → huden$",
+    "^Vi\\sblir\\ssyke\\sav\\shver\\sbakterie\\svi\\smøter\\..* → usant$"
+   ]
+  },
+  "no3-nat-kroppen|G3-803": {
+   "A": [
+    "^Hva\\shandler\\spsykisk\\shelse\\som\\?.* → tanker\\sog\\sfølelser$",
+    "^Psykisk\\shelse\\ser\\snoe\\svi\\sførst\\sfår\\ssom\\svoksne\\..* → usant$"
+   ],
+   "B": [
+    "^Du\\shar\\sgrudd\\sdeg\\si\\smange\\sdager\\.\\sHva\\ser\\slurt\\?.* → å\\ssi\\sdet\\stil\\sen\\svoksen$",
+    "^En\\stur\\sute\\ser\\sbra\\sfor\\sbåde\\skropp\\sog\\stanker\\..* → sant$"
+   ]
+  },
+  "no3-nat-kroppen|G3-604": {
+   "A": [
+    "^Hvor\\smye\\ssøvn\\strenger\\set\\sbarn\\spå\\såtte\\sår\\?.* → mellom\\sni\\sog\\selleve\\stimer$",
+    "^Fra\\sklokka\\sni\\stil\\sklokka\\ssju\\ser\\sdet\\såtte\\stimer\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\sdet\\slettere\\så\\ssovne\\?.* → å\\slese\\sen\\srolig\\sbok$",
+    "^Kroppen\\shar\\sgodt\\sav\\sbevegelse\\shver\\sdag\\..* → sant$"
+   ]
+  },
+  "no3-nat-kroppen|G3-087": {
+   "A": [
+    "^Hvordan\\sfår\\sfosteret\\smat\\?.* → gjennom\\snavlestrengen$",
+    "^Alle\\smennesker\\shar\\svært\\set\\sfoster\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\slenge\\svokser\\sfosteret\\sfør\\sdet\\sblir\\sfødt\\?.* → omtrent\\sførti\\suker$",
+    "^En\\seggcelle\\ser\\slike\\sstor\\ssom\\set\\shønseegg\\..* → usant$"
+   ]
+  },
+  "no3-nat-energi|G3-920": {
+   "A": [
+    "^Hva\\sgir\\sen\\slyktestolpe\\smest\\sav\\?.* → lys$",
+    "^Et\\sbatteri\\shar\\senergi\\slagret\\si\\sseg\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\sfår\\skroppen\\senergien\\ssin\\sfra\\?.* → maten$",
+    "^Plantene\\sfår\\senergien\\ssin\\sfra\\smånen\\..* → usant$"
+   ]
+  },
+  "no3-nat-energi|G3-915": {
+   "A": [
+    "^Hvordan\\sfår\\sakebrettet\\smer\\sfart\\?.* → Vi\\sstarter\\shøyere\\soppe\\.$",
+    "^Farten\\ser\\sstørst\\sfør\\svi\\shar\\sbegynt\\så\\sgli\\..* → usant$"
+   ],
+   "B": [
+    "^Hvor\\shar\\sakebrettet\\smest\\senergi\\slagret\\?.* → øverst\\si\\sbakken$",
+    "^Et\\stomt\\sakebrett\\skan\\sogså\\sgli\\snedover\\..* → sant$"
+   ]
+  },
+  "no3-nat-energi|G3-089": {
+   "A": [
+    "^Hva\\sfår\\sturbinen\\stil\\så\\ssnurre\\?.* → vannet$",
+    "^Når\\sdet\\sregner\\slite,\\sblir\\sdet\\smer\\svann\\stil\\skraftverket\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\slager\\sgeneratoren\\?.* → strøm$",
+    "^Det\\smeste\\sav\\sstrømmen\\ssom\\sblir\\slaget\\si\\sNorge,\\skommer\\sfra\\svannkraft\\..* → sant$"
+   ]
+  },
+  "no3-nat-energi|G3-725": {
+   "A": [
+    "^Hvilken\\senergikilde\\star\\sslutt\\sen\\sgang\\?.* → olje$",
+    "^Kull\\sblir\\slaget\\spå\\snytt\\shver\\svinter\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sbetyr\\sdet\\sat\\sen\\senergikilde\\ser\\sfornybar\\?.* → Den\\star\\sikke\\sslutt\\.$",
+    "^Kull,\\solje\\sog\\sgass\\star\\sslutt\\snår\\svi\\sbruker\\smye\\sav\\sdem\\..* → sant$"
+   ]
+  },
+  "no3-nat-energi|G3-584": {
+   "A": [
+    "^Hva\\sgjør\\svi\\sfor\\så\\slade\\sballongen\\?.* → gnir\\sden\\smot\\shår$",
+    "^En\\sladet\\sballong\\skan\\strekke\\stil\\sseg\\spapirbiter\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\strenger\\sballongforsøket\\?.* → tørr\\sluft$",
+    "^Ballongen\\shenger\\spå\\sveggen\\sfordi\\sden\\ser\\smagnetisk\\..* → usant$"
+   ]
+  },
+  "no3-nat-energi|G3-724": {
+   "A": [
+    "^Dragen\\sdin\\shenger\\si\\sen\\shøyspentledning\\.\\sHva\\sgjør\\sdu\\?.* → går\\sunna\\sog\\ssier\\sfra$",
+    "^Vi\\skan\\sbruke\\sen\\spinne\\sav\\stre\\sfor\\så\\sflytte\\sen\\sledning\\ssom\\sligger\\spå\\sbakken\\..* → usant$"
+   ],
+   "B": [
+    "^Ledningen\\stil\\slampa\\ser\\sødelagt\\.\\sHva\\sgjør\\sdu\\?.* → henter\\sen\\svoksen$",
+    "^Mobilen\\slades\\sbest\\sunder\\sputa\\..* → usant$"
+   ]
+  },
+  "no3-nat-krefter|G3-585": {
+   "A": [
+    "^Hvilken\\sting\\strekker\\smagneten\\stil\\sseg\\?.* → en\\sspiker\\sav\\sjern$",
+    "^Magneten\\strekker\\stil\\sseg\\salt\\sav\\smetall\\..* → usant$"
+   ],
+   "B": [
+    "^Magneten\\sfester\\sseg\\sikke\\spå\\sen\\sboks\\.\\sHva\\skan\\sden\\svære\\slaget\\sav\\?.* → aluminium$",
+    "^En\\smagnet\\strenger\\sbatteri\\..* → usant$"
+   ]
+  },
+  "no3-nat-krefter|G3-722": {
+   "A": [
+    "^Hva\\sskjer\\snår\\sto\\snordpoler\\smøtes\\?.* → De\\sdytter\\shverandre\\sbort\\.$",
+    "^Magneter\\skan\\svirke\\spå\\savstand\\..* → sant$"
+   ],
+   "B": [
+    "^To\\stogvogner\\sklikker\\ssammen\\.\\sHvilke\\spoler\\smøtes\\?.* → nord\\sog\\ssør$",
+    "^En\\smagnet\\ssom\\sblir\\sdelt\\si\\sto,\\smister\\sden\\sene\\spolen\\..* → usant$"
+   ]
+  },
+  "no3-nat-krefter|G3-583": {
+   "A": [
+    "^Hvor\\ser\\sfriksjonen\\sliten\\?.* → under\\sskøyter\\spå\\sis$",
+    "^Hendene\\sblir\\skaldere\\snår\\svi\\sgnir\\sdem\\smot\\shverandre\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\sstrør\\svi\\ssand\\spå\\sisen\\?.* → for\\så\\sfå\\smer\\sfriksjon$",
+    "^Olje\\sgjør\\sfriksjonen\\smindre\\..* → sant$"
+   ]
+  },
+  "no3-nat-krefter|G3-422": {
+   "A": [
+    "^Det\\ser\\sén\\skloss\\spå\\shver\\sside\\sav\\svippa\\.\\sNår\\ser\\sden\\si\\sbalanse\\?.* → når\\sde\\sstår\\slike\\slangt\\sute$",
+    "^Siden\\smed\\sflest\\sklosser\\sgår\\sned,\\ssamme\\shvor\\sde\\sstår\\..* → usant$"
+   ],
+   "B": [
+    "^Tre\\sklosser\\sstår\\spå\\splass\\s2\\.\\sHvor\\små\\sto\\sklosser\\sstå\\sfor\\så\\sfå\\sbalanse\\?.* → på\\splass\\s3$",
+    "^En\\sskålvekt\\svirker\\spå\\ssamme\\småte\\ssom\\sen\\svippehuske\\..* → sant$"
+   ]
+  },
+  "no3-nat-krefter|G3-428": {
+   "A": [
+    "^Hva\\sgjør\\sbryteren\\spå\\slykta\\?.* → slår\\slyset\\sav\\sog\\spå$",
+    "^Delene\\si\\sen\\sgjenstand\\svirker\\ssammen\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sskjer\\sførst\\snår\\ssykkelklokka\\sringer\\?.* → Tommelen\\strykker\\spå\\sarmen\\.$",
+    "^Lykta\\slyser\\ssterkest\\snår\\sbatteriet\\ser\\stomt\\..* → usant$"
+   ]
+  },
+  "no3-nat-krefter|G3-222": {
+   "A": [
+    "^Hva\\ser\\set\\sprogram\\?.* → trinn\\ssom\\sen\\smaskin\\sfølger$",
+    "^En\\srobotstøvsuger\\svelger\\sselv\\shva\\sden\\sliker\\..* → usant$"
+   ],
+   "B": [
+    "^Gatelykta\\stenner\\sseg\\sselv\\.\\sHva\\shar\\ssensoren\\smerket\\?.* → at\\sdet\\ser\\smørkt$",
+    "^En\\ssaks\\ser\\sstyrt\\sav\\set\\sprogram\\..* → usant$"
+   ]
+  },
+  "no3-nat-krefter|G3-209": {
+   "A": [
+    "^Du\\spanter\\sei\\sflaske\\.\\sHva\\skommer\\sut\\sav\\sautomaten\\?.* → en\\slapp\\smed\\sbeløpet$",
+    "^En\\sboks\\sav\\saluminium\\skan\\spantes\\..* → sant$"
+   ],
+   "B": [
+    "^Tenk\\spå\\sbrødristeren\\.\\sHva\\ser\\sbehandlingen\\?.* → at\\sbrødet\\sblir\\sstekt$",
+    "^Pantede\\sflasker\\sblir\\stil\\snye\\sting\\..* → sant$"
+   ]
+  },
+  "no3-nat-vann|G3-385": {
+   "A": [
+    "^Hva\\sheter\\sdet\\snår\\svann\\sblir\\stil\\sdamp\\?.* → fordamping$",
+    "^Alle\\sdyr\\sog\\splanter\\strenger\\svann\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sheter\\sdet\\snår\\sdampen\\sblir\\stil\\ssmå\\sdråper\\sigjen\\?.* → kondensasjon$",
+    "^Når\\sen\\ssølepytt\\størker,\\ser\\svannet\\sbrukt\\sopp\\..* → usant$"
+   ]
+  },
+  "no3-nat-vann|G3-864": {
+   "A": [
+    "^Hvor\\sskal\\stermometeret\\shenge\\?.* → i\\sskyggen$",
+    "^Regn\\sblir\\smålt\\si\\smillimeter\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sviser\\sden\\shøyeste\\sstolpen\\si\\sdiagrammet\\sover\\sgrader\\?.* → den\\svarmeste\\sdagen$",
+    "^Vi\\sfår\\srettferdige\\smålinger\\snår\\svi\\småler\\stil\\sulik\\stid\\shver\\sdag\\..* → usant$"
+   ]
+  },
+  "no3-nat-vann|G3-904": {
+   "A": [
+    "^Hvem\\slager\\sværmeldingen\\?.* → meteorologer$",
+    "^Bønder\\splanlegger\\sarbeidet\\setter\\sværmeldingen\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sbetyr\\sdet\\sat\\sregn\\ser\\ssannsynlig\\?.* → at\\sdet\\snok\\sblir\\sregn$",
+    "^En\\sværmelding\\skan\\sta\\sfeil\\..* → sant$"
+   ]
+  },
+  "no3-nat-vann|G3-721": {
+   "A": [
+    "^Dusjen\\sbruker\\s10\\sliter\\si\\sminuttet\\.\\sHvor\\smye\\sblir\\sdet\\spå\\s5\\sminutter\\?.* → 50\\sliter$",
+    "^Vi\\ssparer\\svann\\snår\\skranen\\sstår\\spå\\smens\\svi\\spusser\\stennene\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\ssparer\\svann\\?.* → en\\skort\\sdusj$",
+    "^Det\\slille\\sspylet\\spå\\sdo\\ssparer\\svann\\..* → sant$"
+   ]
+  },
+  "no3-nat-vann|G3-886": {
+   "A": [
+    "^Hva\\skan\\sdu\\sskylle\\sned\\si\\sdo\\?.* → dopapir$",
+    "^Fett\\skan\\stette\\srørene\\sunder\\sgata\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\sskal\\sgamle\\smedisiner\\?.* → på\\sapoteket$",
+    "^Rester\\sav\\smaling\\sskal\\si\\svasken\\..* → usant$"
+   ]
+  },
+  "no3-nat-blande|G3-919": {
+   "A": [
+    "^Hva\\ser\\sen\\svæske\\?.* → saft$",
+    "^En\\sgass\\skan\\sforsvinne\\sut\\sav\\set\\sglass\\suten\\slokk\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\sen\\sgass\\?.* → sprer\\sseg\\si\\srommet$",
+    "^Et\\sfast\\sstoff\\star\\sform\\setter\\sglasset\\sdet\\sligger\\si\\..* → usant$"
+   ]
+  },
+  "no3-nat-blande|G3-024": {
+   "A": [
+    "^Hva\\sskjer\\snår\\svi\\sheller\\solje\\si\\svann\\?.* → Det\\sblir\\sto\\slag\\.$",
+    "^Vi\\ssmaker\\spå\\sblandingen\\sfor\\så\\sfinne\\sut\\shva\\sdet\\ser\\..* → usant$"
+   ],
+   "B": [
+    "^Natron\\sog\\seddik\\sbruser\\.\\sHva\\sblir\\sdet\\slaget\\?.* → en\\sgass$",
+    "^Alt\\svi\\sblander,\\sblir\\stil\\set\\snytt\\sstoff\\..* → usant$"
+   ]
+  },
+  "no3-nat-blande|G3-869": {
+   "A": [
+    "^Hvilken\\sdel\\sav\\spotetplanten\\sspiser\\svi\\?.* → knollene$",
+    "^Én\\ssettepotet\\skan\\sgi\\smange\\snye\\spoteter\\..* → sant$"
+   ],
+   "B": [
+    "^Når\\slegger\\sbonden\\ssettepotetene\\si\\sjorda\\?.* → om\\svåren$",
+    "^Potetene\\shenger\\spå\\sgreinene\\ssom\\sepler\\..* → usant$"
+   ]
+  },
+  "no3-nat-blande|G3-090": {
+   "A": [
+    "^Hvor\\skommer\\ssushi\\sfra\\?.* → Japan$",
+    "^Folk\\si\\sdet\\ssamme\\slandet\\sspiser\\sulik\\smat\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sinjera\\?.* → et\\smykt\\sflatbrød$",
+    "^En\\sgjest\\skan\\sspørre\\shvordan\\smaten\\sskal\\sspises\\..* → sant$"
+   ]
+  },
+  "no3-nat-planter-vann|G3-392": {
+   "A": [
+    "^Hvilken\\sdel\\sav\\sblomsten\\shar\\softe\\ssterke\\sfarger\\?.* → kronbladene$",
+    "^Støvveien\\ser\\sen\\sdel\\sav\\sblomsten\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\si\\sblomsten\\sfinner\\svi\\spollen\\?.* → på\\sstøvbærerne$",
+    "^Røttene\\ssitter\\sinni\\sblomsten\\..* → usant$"
+   ]
+  },
+  "no3-nat-planter-vann|G3-213": {
+   "A": [
+    "^Hva\\sgjør\\svi\\smed\\sen\\sbestemmelsesnøkkel\\?.* → finner\\snavnet\\spå\\sen\\splante$",
+    "^Løvetann\\shar\\sblå\\sblomster\\..* → usant$"
+   ],
+   "B": [
+    "^Hvilken\\splante\\shar\\shvite\\skronblad\\srundt\\sen\\sgul\\smidte\\?.* → prestekrage$",
+    "^Vi\\ssmaker\\spå\\splanten\\sfor\\så\\sfinne\\snavnet\\..* → usant$"
+   ]
+  },
+  "no3-nat-planter-vann|G3-393": {
+   "A": [
+    "^Hvilket\\sdyr\\ser\\sen\\spuppe\\sen\\sstund\\?.* → sommerfuglen$",
+    "^Den\\svoksne\\ssommerfuglen\\shar\\sseks\\sbein\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\slikt\\sfor\\ssommerfuglen\\sog\\sfrosken\\?.* → Begge\\sbegynner\\ssom\\segg\\.$",
+    "^Froskens\\sunge\\ssvømmer\\smed\\shalen\\..* → sant$"
+   ]
+  },
+  "no3-nat-planter-vann|G3-224": {
+   "A": [
+    "^Hvilket\\sdyr\\slever\\si\\stjernet\\?.* → gjedde$",
+    "^Larva\\stil\\søyenstikkeren\\slever\\si\\svann\\..* → sant$"
+   ],
+   "B": [
+    "^Hvem\\sstår\\spå\\soverflata\\sav\\svannet\\smed\\slange,\\stynne\\sbein\\?.* → vannløperen$",
+    "^Nøkkerosen\\sflyter\\srundt\\suten\\srot\\..* → usant$"
+   ]
+  },
+  "no3-nat-planter-vann|G3-225": {
+   "A": [
+    "^Hvem\\slever\\si\\sfjæra\\?.* → strandsneglen$",
+    "^Bittesmå\\salger\\ser\\smat\\sfor\\ssmå\\sdyr\\si\\shavet\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sspiser\\ssilda\\?.* → raudåte$",
+    "^Fjæra\\ser\\slike\\størr\\shele\\sdøgnet\\..* → usant$"
+   ]
+  },
+  "no3-sam-fellesskap|G3-091": {
+   "A": [
+    "^Jonas\\sser\\sat\\sMina\\ssitter\\salene\\spå\\strappa\\.\\sHva\\shjelper\\?.* → å\\sspørre\\som\\shun\\svil\\svære\\smed$",
+    "^Det\\ser\\slæreren\\ssom\\små\\sspørre\\som\\snoen\\svil\\svære\\smed\\..* → usant$"
+   ],
+   "B": [
+    "^Hvilken\\ssetning\\star\\sen\\sannen\\smed\\?.* → «Kom\\sog\\ssitt\\sher\\shos\\soss\\.»$",
+    "^Den\\ssom\\sstår\\sutenfor,\\shar\\svalgt\\sdet\\sselv\\..* → usant$"
+   ]
+  },
+  "no3-sam-fellesskap|G3-969": {
+   "A": [
+    "^Hva\\ser\\smobbing\\?.* → at\\snoen\\sblir\\splaget\\sgang\\spå\\sgang$",
+    "^Vi\\shjelper\\snår\\svi\\sler\\sdet\\sbort\\..* → usant$"
+   ],
+   "B": [
+    "^Du\\sfår\\sen\\sstygg\\smelding\\som\\sen\\si\\sklassen\\.\\sHva\\sgjør\\sdu\\?.* → viser\\sden\\stil\\sen\\svoksen$",
+    "^Den\\ssom\\sblir\\smobbet,\\sbør\\sordne\\sopp\\sselv\\..* → usant$"
+   ]
+  },
+  "no3-sam-fellesskap|G3-708": {
+   "A": [
+    "^Hva\\ser\\sen\\srettighet\\sfor\\salle\\sbarn\\?.* → å\\sfå\\sgå\\spå\\sskole$",
+    "^Barn\\ssom\\shar\\sflyktet,\\shar\\sde\\ssamme\\srettighetene\\ssom\\sandre\\sbarn\\..* → sant$"
+   ],
+   "B": [
+    "^Noen\\sleser\\sdagboka\\sdi\\suten\\slov\\.\\sHvilken\\srettighet\\sgjelder\\?.* → retten\\stil\\sprivatliv$",
+    "^Barn\\shar\\srett\\stil\\så\\ssi\\shva\\sde\\smener\\..* → sant$"
+   ]
+  },
+  "no3-sam-fellesskap|G3-036": {
+   "A": [
+    "^Hvem\\sgjelder\\smenneskerettighetene\\sfor\\?.* → alle\\smennesker$",
+    "^Et\\sbarn\\shar\\srettigheter\\sfra\\sdet\\sblir\\sfødt\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\shadde\\sskjedd\\sfør\\slandene\\sskrev\\smenneskerettighetene\\si\\s1948\\?.* → en\\sstor\\skrig$",
+    "^Land\\sfra\\shele\\sverden\\ssamarbeider\\si\\sFN\\..* → sant$"
+   ]
+  },
+  "no3-sam-fellesskap|G3-728": {
+   "A": [
+    "^Hvilken\\shemmelighet\\ser\\sgod\\?.* → en\\sbursdagsgave$",
+    "^Vi\\skan\\sfortelle\\sen\\svond\\shemmelighet,\\sogså\\snår\\svi\\shar\\slovet\\så\\sikke\\ssi\\snoe\\..* → sant$"
+   ],
+   "B": [
+    "^En\\shemmelighet\\sgir\\sdeg\\svondt\\si\\smagen\\.\\sHva\\sgjør\\sdu\\?.* → sier\\sdet\\stil\\sen\\svoksen$",
+    "^Etter\\sen\\suke\\ser\\sdet\\sfor\\sseint\\så\\sfortelle\\..* → usant$"
+   ]
+  },
+  "no3-sam-fellesskap|G3-608": {
+   "A": [
+    "^Hvem\\shar\\sskylden\\snår\\sen\\svoksen\\sslår\\set\\sbarn\\?.* → den\\svoksne$",
+    "^Vold\\ser\\sgreit\\snår\\snoen\\sber\\som\\sunnskyldning\\setterpå\\..* → usant$"
+   ],
+   "B": [
+    "^En\\svenn\\sforteller\\sat\\snoen\\sslår\\sham\\.\\sHva\\sgjør\\sdu\\?.* → går\\stil\\sen\\svoksen\\smed\\sham$",
+    "^Voksne\\shar\\slov\\stil\\så\\sslå\\snår\\sde\\ser\\ssinte\\..* → usant$"
+   ]
+  },
+  "no3-sam-norge|G3-071": {
+   "A": [
+    "^Hvor\\smange\\sfylker\\ser\\sdet\\si\\sNorge\\?.* → femten$",
+    "^Innlandet\\sligger\\sute\\sved\\shavet\\..* → usant$"
+   ],
+   "B": [
+    "^Hvilket\\sfylke\\ser\\sstørst\\si\\sareal\\?.* → Finnmark$",
+    "^Troms\\sgrenser\\stil\\sFinnmark\\..* → sant$"
+   ]
+  },
+  "no3-sam-norge|G3-888": {
+   "A": [
+    "^Hvilket\\skart\\sviser\\shvor\\sdypt\\sdet\\ser\\?.* → sjøkartet$",
+    "^Et\\skart\\skan\\svære\\spå\\sen\\sskjerm\\..* → sant$"
+   ],
+   "B": [
+    "^Du\\sskal\\sgå\\spå\\sfjellet\\.\\sHvilket\\skart\\star\\sdu\\smed\\?.* → turkartet$",
+    "^Et\\sværkart\\sviser\\snavnene\\spå\\sgatene\\..* → usant$"
+   ]
+  },
+  "no3-sam-norge|G3-729": {
+   "A": [
+    "^Hva\\sviser\\smålestokken\\spå\\set\\skart\\?.* → hvor\\slangt\\sdet\\ser\\spå\\sordentlig$",
+    "^På\\set\\skart\\sser\\svi\\sansiktene\\stil\\sfolk\\..* → usant$"
+   ],
+   "B": [
+    "^Én\\srute\\spå\\skartet\\ser\\sén\\smeter\\.\\sBordet\\ser\\stre\\sruter\\slangt\\.\\sHvor\\slangt\\ser\\sbordet\\?.* → 3\\smeter$",
+    "^Et\\skart\\skan\\svise\\sland,\\smen\\sikke\\shav\\..* → usant$"
+   ]
+  },
+  "no3-sam-norge|G3-042": {
+   "A": [
+    "^Hva\\ser\\sen\\sfjord\\?.* → en\\slang\\sarm\\sav\\shavet$",
+    "^På\\svidda\\ser\\sskogen\\stett\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\shar\\sgravd\\sut\\sfjordene\\?.* → isen$",
+    "^I\\shøyfjellet\\skan\\sdet\\sligge\\ssnø\\som\\ssommeren\\..* → sant$"
+   ]
+  },
+  "no3-sam-norge|G3-240": {
+   "A": [
+    "^Hvilken\\sby\\ser\\sstørst\\si\\sNorge\\?.* → Oslo$",
+    "^I\\sNorge\\sbor\\sde\\sfleste\\spå\\sen\\sgård\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\svokste\\sBergen\\stil\\sen\\sstor\\sby\\?.* → Den\\shadde\\sen\\sgod\\shavn\\.$",
+    "^En\\selv\\skan\\sgi\\sarbeid\\stil\\smange\\..* → sant$"
+   ]
+  },
+  "no3-sam-norge|G3-092": {
+   "A": [
+    "^Hvilken\\sressurs\\star\\sslutt\\?.* → olje$",
+    "^Fisken\\skommer\\sigjen\\snår\\svi\\slar\\snok\\sfisk\\svære\\si\\shavet\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sfår\\svi\\sfra\\sskogbruket\\?.* → tømmer$",
+    "^Bonden\\sgir\\soss\\skorn\\sog\\smelk\\..* → sant$"
+   ]
+  },
+  "no3-krle-livssyn|G3-094": {
+   "A": [
+    "^Hva\\sheter\\shuset\\sder\\smange\\smuslimer\\smøtes\\?.* → moské$",
+    "^En\\simam\\ser\\sen\\sleder\\si\\sjødedommen\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sheter\\sden\\shellige\\sboka\\si\\skristendommen\\?.* → Bibelen$",
+    "^Noen\\smennesker\\shar\\singen\\sreligion\\..* → sant$"
+   ]
+  },
+  "no3-krle-livssyn|G3-143": {
+   "A": [
+    "^Dere\\sfinner\\set\\ssymbol\\sdere\\sikke\\skjenner\\.\\sHva\\sgjør\\sdere\\?.* → tegner\\sdet\\sog\\sslår\\sdet\\sopp$",
+    "^En\\sgravstein\\skan\\svære\\set\\sspor\\sav\\sreligion\\seller\\slivssyn\\..* → sant$"
+   ],
+   "B": [
+    "^Dere\\sbesøker\\set\\shus\\sder\\snoen\\sber\\.\\sHva\\sgjør\\sdere\\?.* → er\\sstille$",
+    "^Når\\svi\\ser\\spå\\sbesøk,\\skan\\svi\\sta\\spå\\sdet\\svi\\svil\\..* → usant$"
+   ]
+  },
+  "no3-krle-livssyn|G3-099": {
+   "A": [
+    "^Hva\\ser\\shumanismen\\?.* → et\\slivssyn\\suten\\sgud$",
+    "^Mange\\shumanister\\sog\\skristne\\ssynger\\snår\\sde\\sfeirer\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sen\\shumanistisk\\snavnefest\\?.* → en\\sfeiring\\sav\\set\\snytt\\sbarn$",
+    "^Humanister\\smener\\sat\\salle\\smennesker\\ser\\slike\\smye\\sverdt\\..* → sant$"
+   ]
+  },
+  "no3-krle-livssyn|G3-861": {
+   "A": [
+    "^Du\\svil\\svite\\shvor\\smange\\ssom\\ser\\smed\\si\\sen\\sreligion\\.\\sHvilken\\skilde\\svelger\\sdu\\?.* → tall\\sfra\\sStatistisk\\ssentralbyrå$",
+    "^To\\skilder\\skan\\sgi\\sulike\\ssvar\\..* → sant$"
+   ],
+   "B": [
+    "^Du\\svil\\svite\\shva\\sAisha\\sspiser\\setter\\sfasten\\.\\sHva\\ser\\sbest\\?.* → å\\ssnakke\\smed\\sAisha$",
+    "^En\\sgjenstand\\skan\\svære\\sen\\skilde\\..* → sant$"
+   ]
+  },
+  "no3-krle-kunst-hoytid|G3-710": {
+   "A": [
+    "^Når\\sfeirer\\smange\\smuslimer\\sid\\sal-\\u2060?fitr\\?.* → når\\sramadan\\ser\\sover$",
+    "^Lys\\ser\\sviktig\\si\\sflere\\shøytider\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\shandler\\sdivali\\som\\?.* → at\\slyset\\svinner$",
+    "^Noen\\sfeirer\\singen\\sreligiøse\\shøytider\\..* → sant$"
+   ]
+  },
+  "no3-krle-kunst-hoytid|G3-207": {
+   "A": [
+    "^Hva\\ser\\set\\sgodt\\sspørsmål\\stil\\sen\\sundersøkelse\\?.* → «Hvorfor\\stenner\\smange\\slys\\stil\\sdivali\\?»$",
+    "^Når\\sen\\skilde\\ser\\slang,\\strenger\\svi\\sikke\\sflere\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\svi\\sførst\\snår\\svi\\sskal\\sundersøke\\snoe\\?.* → lager\\set\\sspørsmål$",
+    "^Stikkord\\ser\\snoen\\sfå\\sord\\..* → sant$"
+   ]
+  },
+  "no3-krle-kunst-hoytid|G3-095": {
+   "A": [
+    "^Hva\\sheller\\spresten\\sover\\shodet\\stil\\sbarnet\\si\\sen\\skristen\\sdåp\\?.* → vann$",
+    "^I\\smange\\smuslimske\\sfamilier\\shvisker\\sen\\svoksen\\sord\\som\\sGud\\si\\søret\\stil\\sbarnet\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sskjer\\spå\\sen\\shumanistisk\\snavnefest\\?.* → Noen\\sholder\\sen\\stale\\.$",
+    "^Et\\sbarn\\sfår\\snavnet\\ssitt\\sførst\\snår\\sdet\\sblir\\sdøpt\\..* → usant$"
+   ]
+  },
+  "no3-krle-kunst-hoytid|G3-096": {
+   "A": [
+    "^Hva\\ser\\skalligrafi\\?.* → vakker\\sskrift$",
+    "^En\\sstavkirke\\ser\\sbygd\\sav\\stre\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\set\\sikon\\?.* → et\\shellig\\sbilde$",
+    "^Munker\\skan\\slage\\sen\\smandala\\sav\\sfarget\\ssand\\..* → sant$"
+   ]
+  },
+  "no3-krle-etikk|G3-100": {
+   "A": [
+    "^Hva\\sbetyr\\smenneskeverd\\?.* → at\\salle\\ser\\slike\\smye\\sverdt$",
+    "^Den\\ssom\\sgjør\\snoe\\sgalt,\\smister\\smenneskeverdet\\ssitt\\..* → usant$"
+   ],
+   "B": [
+    "^En\\svenn\\sber\\sen\\sstille\\sbønn\\sfør\\smaten\\.\\sHva\\ser\\srespekt\\?.* → å\\svente\\slitt$",
+    "^Toleranse\\sbetyr\\sat\\snoen\\sfår\\slov\\stil\\så\\sskade\\sandre\\..* → usant$"
+   ]
+  },
+  "no3-krle-etikk|G3-612": {
+   "A": [
+    "^Kasper\\strekker\\slodd\\som\\shvem\\ssom\\sfår\\ssitte\\sved\\svinduet\\.\\sHvilket\\sord\\spasser\\?.* → rettferdig$",
+    "^Vi\\skan\\srette\\sopp\\snoe\\svi\\shar\\sgjort\\sgalt\\..* → sant$"
+   ],
+   "B": [
+    "^Sunniva\\sgir\\stilbake\\spenger\\shun\\sfikk\\sfor\\smye\\si\\sbutikken\\.\\sHvilket\\sord\\spasser\\?.* → ærlig$",
+    "^Modig\\ser\\sdet\\ssamme\\ssom\\ssterk\\..* → usant$"
+   ]
+  },
+  "no3-krle-etikk|G3-789": {
+   "A": [
+    "^Du\\sforstår\\sikke\\smeningen\\stil\\sen\\sannen\\.\\sHva\\sspør\\sdu\\som\\?.* → «Hvorfor\\ser\\sdet\\sviktig\\sfor\\sdeg\\?»$",
+    "^To\\ssom\\ser\\suenige,\\skan\\sbegge\\sha\\sen\\sgod\\sgrunn\\..* → sant$"
+   ],
+   "B": [
+    "^Naboen\\sBakir\\slegger\\sseg\\stidlig\\.\\sHva\\ser\\sviktig\\sfor\\sham\\?.* → ro\\som\\skvelden$",
+    "^Jeg\\skan\\sforstå\\sdeg\\suten\\så\\svære\\senig\\smed\\sdeg\\..* → sant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-230": {
+   "A": [
+    "^Hvor\\slevde\\sde\\sførste\\smenneskene\\?.* → i\\sAfrika$",
+    "^Mennesker\\sjaktet\\spå\\sdinosaurer\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\sflyttet\\sde\\sførste\\smenneskene\\sså\\softe\\?.* → De\\sfulgte\\smaten\\.$",
+    "^De\\sførste\\smenneskene\\sbrukte\\sverktøy\\sav\\sstein\\..* → sant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-231": {
+   "A": [
+    "^Hva\\sdekket\\sNorge\\sfør\\sde\\sførste\\smenneskene\\skom\\?.* → en\\stykk\\sis$",
+    "^De\\sførste\\smenneskene\\si\\sNorge\\sjaktet\\spå\\srein\\sog\\ssel\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\skom\\sde\\sførste\\smenneskene\\stil\\si\\sNorge\\?.* → til\\skysten$",
+    "^Landet\\shevet\\sseg\\sda\\sisen\\sble\\sborte\\..* → sant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-734": {
+   "A": [
+    "^Hva\\småtte\\sfolk\\sgjøre\\sda\\sde\\sbegynte\\så\\sdyrke\\skorn\\?.* → bli\\spå\\sett\\ssted$",
+    "^Mange\\sbønder\\sjaktet\\sog\\sfisket\\sogså\\..* → sant$"
+   ],
+   "B": [
+    "^Hvorfor\\svar\\sdet\\slurt\\så\\størke\\sog\\slagre\\skorn\\?.* → De\\shadde\\smat\\som\\svinteren\\.$",
+    "^Sauer\\sga\\sfolk\\sull\\..* → sant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-232": {
+   "A": [
+    "^Hva\\skom\\sførst\\?.* → år\\s500\\sf\\.Kr\\.$",
+    "^År\\s1000\\skom\\setter\\sår\\s800\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sbetyr\\sf\\.Kr\\.\\?.* → før\\sKristus$",
+    "^De\\sførste\\smenneskene\\slevde\\si\\sår\\s1\\..* → usant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-233": {
+   "A": [
+    "^Hva\\ser\\sen\\shelleristning\\?.* → et\\sbilde\\shogd\\sinn\\si\\sberget$",
+    "^Vi\\skan\\sgå\\soppå\\shelleristningene\\snår\\svi\\shar\\srene\\ssko\\..* → usant$"
+   ],
+   "B": [
+    "^Hvem\\slagde\\shelleristningene\\si\\sAlta\\?.* → jegere\\sog\\sfiskere$",
+    "^Folk\\sskrev\\snavnet\\ssitt\\sunder\\shvert\\sbilde\\si\\sberget\\..* → usant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-235": {
+   "A": [
+    "^Hva\\slevde\\sde\\sfleste\\si\\svikingtida\\sav\\?.* → gårdsarbeid$",
+    "^Vikingene\\shadde\\shorn\\spå\\shjelmene\\..* → usant$"
+   ],
+   "B": [
+    "^Hvordan\\svet\\svi\\shva\\svikingene\\sspiste\\?.* → Vi\\sfinner\\sbein\\sog\\skorn\\si\\sjorda\\.$",
+    "^Noen\\svikinger\\sreiste\\sfor\\så\\shandle\\..* → sant$"
+   ]
+  },
+  "no3-sam-forhistorie|G3-236": {
+   "A": [
+    "^Hvilken\\sgud\\sstyrte\\stordenet\\?.* → Tor$",
+    "^Sleipner\\ser\\snavnet\\spå\\shammeren\\stil\\sTor\\..* → usant$"
+   ],
+   "B": [
+    "^Hvem\\shar\\sett\\søye\\sog\\sto\\sravner\\?.* → Odin$",
+    "^Odin\\sog\\sTor\\svar\\sgreske\\sguder\\..* → usant$"
+   ]
+  },
+  "no3-sam-kilder|G3-735": {
+   "A": [
+    "^Hva\\ser\\sen\\slevning\\?.* → en\\sting\\sfra\\sfortida$",
+    "^To\\skilder\\ser\\stryggere\\senn\\sén\\..* → sant$"
+   ],
+   "B": [
+    "^Hvem\\skan\\sfortelle\\som\\sskolen\\sfor\\sfemti\\sår\\ssiden\\?.* → en\\ssom\\sgikk\\spå\\sskolen\\sda$",
+    "^En\\sny\\sbok\\som\\svikinger\\ser\\sen\\slevning\\sfra\\svikingtida\\..* → usant$"
+   ]
+  },
+  "no3-sam-kilder|G3-205": {
+   "A": [
+    "^Du\\sfinner\\sen\\sgammel\\sting\\si\\sjorda\\.\\sHva\\sgjør\\sdu\\?.* → lar\\sden\\sligge\\sog\\ssier\\sfra$",
+    "^Den\\ssom\\sfinner\\set\\svikingsverd,\\sfår\\sbeholde\\sdet\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sbrukte\\sfolk\\set\\sstabbur\\stil\\?.* → å\\slagre\\smat$",
+    "^Vi\\skan\\sta\\smed\\sén\\sstein\\sfra\\sgravhaugen\\..* → usant$"
+   ]
+  },
+  "no3-sam-kilder|G3-417": {
+   "A": [
+    "^Hvor\\shører\\set\\sgammelt\\sbrev\\stil\\sordføreren\\shjemme\\?.* → i\\set\\sarkiv$",
+    "^Gammelt\\spapir\\shar\\sdet\\sbest\\spå\\sbadet\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\set\\smuseum\\?.* → viser\\sfram\\sgamle\\sting$",
+    "^Sterkt\\slys\\skan\\sskade\\sgamle\\sfarger\\..* → sant$"
+   ]
+  },
+  "no3-sam-kilder|G3-201": {
+   "A": [
+    "^Hva\\ser\\sen\\sbauta\\?.* → en\\sminnestein$",
+    "^Et\\sgatenavn\\skan\\skomme\\sfra\\sen\\sgammel\\sgård\\..* → sant$"
+   ],
+   "B": [
+    "^En\\sgate\\sheter\\sSagveien\\.\\sHva\\slå\\skanskje\\sder\\sfør\\?.* → et\\ssagbruk$",
+    "^Folk\\skan\\svære\\suenige\\som\\sen\\sstatue\\..* → sant$"
+   ]
+  },
+  "no3-sam-kilder|G3-626": {
+   "A": [
+    "^Hva\\sbrukte\\smange\\stil\\slys\\sfor\\shundre\\sår\\ssiden\\?.* → en\\sparafinlampe$",
+    "^For\\shundre\\sår\\ssiden\\shadde\\sde\\sfleste\\shus\\spå\\slandet\\sdo\\sinne\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\skastet\\sfolk\\smindre\\sfor\\shundre\\sår\\ssiden\\?.* → De\\sreparerte\\stingene\\.$",
+    "^Barna\\shadde\\smobil\\spå\\sskolen\\sfor\\shundre\\sår\\ssiden\\..* → usant$"
+   ]
+  },
+  "no3-krle-fortellinger|G3-097": {
+   "A": [
+    "^Hvor\\sdøde\\sOlav\\sden\\shellige\\?.* → på\\sStiklestad$",
+    "^Kristendommen\\skom\\stil\\sNorge\\slitt\\setter\\slitt\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sen\\slegende\\?.* → en\\sfortelling\\svi\\sikke\\skan\\sbevise$",
+    "^Sagaene\\som\\sOlav\\sble\\sskrevet\\slenge\\setter\\sat\\shan\\sdøde\\..* → sant$"
+   ]
+  },
+  "no3-krle-fortellinger|G3-043": {
+   "A": [
+    "^Hva\\ser\\sen\\slignelse\\?.* → en\\sfortelling\\smed\\sen\\stanke\\sbak$",
+    "^Jesus\\sfortalte\\slignelsen\\som\\sde\\sto\\ssønnene\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\sfaren\\snår\\sden\\syngste\\ssønnen\\skommer\\shjem\\?.* → Han\\sgir\\sham\\sen\\sklem\\.$",
+    "^Den\\seldste\\ssønnen\\sgledet\\sseg\\stil\\sfesten\\sfra\\sførste\\sstund\\..* → usant$"
+   ]
+  },
+  "no3-krle-fortellinger|G2-031": {
+   "A": [
+    "^Hva\\sheter\\sfastemåneden\\si\\sislam\\?.* → ramadan$",
+    "^Mange\\smuslimer\\slærer\\sdeler\\sav\\sKoranen\\sutenat\\..* → sant$"
+   ],
+   "B": [
+    "^Muslimer\\sforteller\\sat\\snoen\\skom\\stil\\sMuhammad\\smed\\sord\\sfra\\sGud\\.\\sHvem\\svar\\sdet\\?.* → en\\sengel$",
+    "^Mekka\\ser\\sen\\sviktig\\sby\\si\\sislam\\..* → sant$"
+   ]
+  },
+  "no3-krle-fortellinger|G3-098": {
+   "A": [
+    "^Hva\\sville\\sSiddhartha\\sfinne\\sut\\sda\\shan\\sdro\\sfra\\spalasset\\?.* → hvorfor\\sfolk\\shar\\sdet\\svondt$",
+    "^Siddhartha\\sble\\skonge\\setter\\sfaren\\ssin\\..* → usant$"
+   ],
+   "B": [
+    "^Siddhartha\\slette\\setter\\ssvar\\.\\sHvor\\ssatt\\shan\\sda\\shan\\sforsto\\sdet\\?.* → under\\set\\stre$",
+    "^Buddhister\\sbor\\si\\smange\\sland\\..* → sant$"
+   ]
+  },
+  "no3-sam-nett-trafikk|G3-882": {
+   "A": [
+    "^En\\sdu\\sikke\\skjenner\\si\\set\\sspill,\\sspør\\shvor\\sdu\\sbor\\.\\sHva\\ssvarer\\sdu\\?.* → «Det\\svil\\sjeg\\sikke\\sfortelle\\.»$",
+    "^Det\\ser\\strygt\\så\\sgi\\spassordet\\stil\\sbestevennen\\sdin\\..* → usant$"
+   ],
+   "B": [
+    "^Du\\svil\\sdele\\set\\sbilde\\sav\\sen\\svenn\\.\\sHva\\sgjør\\sdu\\sførst\\?.* → spør\\svennen\\som\\slov$",
+    "^Et\\skallenavn\\ser\\stryggere\\senn\\shele\\snavnet\\si\\set\\sspill\\..* → sant$"
+   ]
+  },
+  "no3-sam-nett-trafikk|G3-468": {
+   "A": [
+    "^Hva\\ser\\sfakta\\?.* → En\\sedderkopp\\shar\\såtte\\sbein\\.$",
+    "^Det\\sen\\skjent\\sperson\\ssier\\spå\\snettet,\\ser\\ssant\\..* → usant$"
+   ],
+   "B": [
+    "^To\\snettsteder\\ssier\\shver\\ssin\\sting\\.\\sHva\\sgjør\\sdu\\?.* → sjekker\\set\\stredje\\ssted$",
+    "^Det\\ssom\\sstår\\sførst\\si\\ssøket,\\ser\\ssant\\..* → usant$"
+   ]
+  },
+  "no3-sam-nett-trafikk|G3-902": {
+   "A": [
+    "^Hvorfor\\sforandrer\\snoen\\spå\\sbildet\\sav\\sen\\shamburger\\?.* → for\\sat\\svi\\sskal\\skjøpe\\sden$",
+    "^Leken\\ser\\sbest\\snår\\sbarna\\si\\sreklamen\\sler\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\skan\\sde\\sgjøre\\smed\\set\\sbilde\\spå\\sdatamaskin\\?.* → fjerne\\sfolk\\sfra\\sbildet$",
+    "^Maten\\si\\sreklamen\\sser\\sut\\ssom\\sden\\svi\\sfår\\spå\\stallerkenen\\..* → usant$"
+   ]
+  },
+  "no3-sam-nett-trafikk|G3-732": {
+   "A": [
+    "^Du\\ssykler,\\sog\\slastebilen\\sskal\\ssvinge\\.\\sHvor\\sventer\\sdu\\?.* → godt\\sbak\\slastebilen$",
+    "^En\\stung\\slastebil\\sbruker\\slang\\stid\\spå\\så\\sstoppe\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sblindsonen\\?.* → det\\ssjåføren\\sikke\\sser$",
+    "^Sjåføren\\shører\\sdeg\\snår\\sdu\\sroper\\sfra\\sfortauet\\..* → usant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-037": {
+   "A": [
+    "^Hvem\\slager\\slovene\\si\\sNorge\\?.* → Stortinget$",
+    "^På\\sStortinget\\ssitter\\sdet\\sfolk\\sfra\\shele\\slandet\\..* → sant$"
+   ],
+   "B": [
+    "^Hvem\\sdømmer\\snår\\snoen\\shar\\sbrutt\\sloven\\?.* → domstolen$",
+    "^Kongen\\svelger\\shvem\\ssom\\sskal\\ssitte\\spå\\sStortinget\\..* → usant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-415": {
+   "A": [
+    "^Hva\\sbestemmer\\skommunen\\?.* → når\\sbiblioteket\\ser\\såpent$",
+    "^Kommunen\\sbestemmer\\shvem\\ssom\\svinner\\si\\sfotball\\..* → usant$"
+   ],
+   "B": [
+    "^Hvem\\sleder\\smøtene\\si\\skommunestyret\\?.* → ordføreren$",
+    "^Elevrådet\\skan\\ssende\\set\\sforslag\\stil\\skommunen\\..* → sant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-709": {
+   "A": [
+    "^Hvorfor\\ser\\set\\svalg\\shemmelig\\?.* → så\\salle\\skan\\svelge\\sfritt$",
+    "^To\\skan\\stelle\\sstemmene\\ssammen\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\srettferdig\\snår\\svi\\sstemmer\\?.* → at\\salle\\sfår\\sén\\sstemme$",
+    "^Læreren\\skan\\skreve\\så\\sfå\\svite\\shva\\sdu\\sstemte\\..* → usant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-238": {
+   "A": [
+    "^Et\\shus\\sbrenner\\.\\sHva\\sgjør\\sdere\\?.* → Vi\\sringer\\s110\\.$",
+    "^Helsesykepleieren\\shjelper\\sbarn\\spå\\sskolen\\..* → sant$"
+   ],
+   "B": [
+    "^Noen\\ser\\slivstruende\\ssyke\\.\\sHva\\sgjør\\sdere\\?.* → Vi\\sringer\\s113\\.$",
+    "^Politiet\\shjelper\\spå\\sdagtid\\sog\\shar\\sstengt\\som\\snatta\\..* → usant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-038": {
+   "A": [
+    "^Hva\\sblir\\sbetalt\\smed\\sskatt\\?.* → veien\\sved\\sskolen$",
+    "^Skatt\\ser\\sdet\\ssamme\\ssom\\sukepenger\\..* → usant$"
+   ],
+   "B": [
+    "^Hvem\\sbetaler\\sskatt\\sav\\slønna\\ssi\\?.* → de\\ssom\\sarbeider$",
+    "^Brannstasjonen\\sblir\\sbetalt\\smed\\sskatt\\..* → sant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-241": {
+   "A": [
+    "^Hvilket\\sspørsmål\\ssvarer\\s«tirsdag\\smorgen»\\spå\\?.* → når$",
+    "^En\\snyhet\\sforteller\\som\\snoe\\ssom\\shar\\sskjedd\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sen\\soverskrift\\?.* → ordene\\søverst\\si\\ssaken$",
+    "^En\\sjournalist\\ssjekker\\som\\sdet\\ser\\ssant\\..* → sant$"
+   ]
+  },
+  "no3-sam-demokrati|G3-093": {
+   "A": [
+    "^Hva\\sskrev\\smennene\\spå\\sEidsvoll\\si\\s1814\\?.* → Grunnloven$",
+    "^Alle\\svoksne\\si\\sNorge\\skunne\\sstemme\\si\\s1814\\..* → usant$"
+   ],
+   "B": [
+    "^Hvem\\sfikk\\sikke\\sstemme\\si\\s1814\\?.* → kvinnene$",
+    "^En\\skonge\\sskrev\\sGrunnloven\\salene\\..* → usant$"
+   ]
+  },
+  "no3-sam-forbruk|G3-894": {
+   "A": [
+    "^Hva\\ser\\set\\sbudsjett\\?.* → en\\splan\\sfor\\spengene$",
+    "^En\\sgave\\spå\\s50\\skroner\\ser\\spenger\\sinn\\..* → sant$"
+   ],
+   "B": [
+    "^Jonas\\sfår\\s200\\skroner\\sog\\sbruker\\s60\\.\\sHvor\\smye\\shar\\shan\\sigjen\\?.* → 140\\skroner$",
+    "^En\\sutgift\\ser\\spenger\\svi\\sfår\\..* → usant$"
+   ]
+  },
+  "no3-sam-forbruk|G3-901": {
+   "A": [
+    "^Det\\ser\\shull\\spå\\skneet\\si\\sbuksa\\.\\sHva\\ssparer\\sjorda\\smest\\?.* → å\\ssy\\spå\\sen\\slapp$",
+    "^Det\\ssom\\ser\\spå\\stilbud,\\ser\\snoe\\svi\\strenger\\..* → usant$"
+   ],
+   "B": [
+    "^Hjelmen\\shar\\sfått\\sen\\ssprekk\\.\\sHva\\sgjør\\sdu\\?.* → bytter\\sden\\si\\sen\\sny$",
+    "^Vi\\sfår\\smindre\\ssøppel\\snår\\svi\\sreparerer\\sting\\..* → sant$"
+   ]
+  },
+  "no3-sam-forbruk|G3-202": {
+   "A": [
+    "^Hva\\sblir\\sen\\sT-\\u2060?skjorte\\sav\\sbomull\\slaget\\sav\\?.* → en\\splante$",
+    "^Klær\\sav\\sbomull\\sblir\\ssydd\\suten\\sat\\snoen\\sarbeider\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\ssparer\\sjorda\\smest\\?.* → å\\sbruke\\sklærne\\slenge$",
+    "^En\\sT-\\u2060?skjorte\\skan\\sreise\\smed\\sskip\\stil\\sNorge\\..* → sant$"
+   ]
+  },
+  "no3-sam-forbruk|G3-868": {
+   "A": [
+    "^Hva\\sbetyr\\s«best\\sfør»\\?.* → Maten\\skan\\svære\\sgod\\setterpå\\.$",
+    "^Mat\\si\\sfryseren\\sholder\\sseg\\slenger\\..* → sant$"
+   ],
+   "B": [
+    "^Siste\\sforbruksdag\\spå\\sfisken\\svar\\sfor\\sto\\sdager\\ssiden\\.\\sHva\\sgjør\\sdu\\?.* → kaster\\sden$",
+    "^En\\skrokete\\sagurk\\ser\\sdårlig\\smat\\..* → usant$"
+   ]
+  },
+  "no3-sam-forbruk|G3-227": {
+   "A": [
+    "^Hvorfor\\sveier\\sklassen\\smatavfallet\\?.* → for\\så\\sse\\shvor\\smye\\svi\\skaster$",
+    "^Et\\sdiagram\\sgjør\\sdet\\slett\\så\\ssammenligne\\sdager\\..* → sant$"
+   ],
+   "B": [
+    "^Hvordan\\sblir\\sveiingen\\srettferdig\\?.* → Vi\\sveier\\spå\\ssamme\\småte\\shver\\sdag\\.$",
+    "^Den\\shøyeste\\sstolpen\\sviser\\sdagen\\sklassen\\skastet\\sminst\\..* → usant$"
+   ]
+  },
+  "no3-sam-forbruk|G3-431": {
+   "A": [
+    "^Hva\\svokser\\sute\\si\\sNorge\\?.* → epler$",
+    "^Mat\\sfra\\sbutikken\\ser\\slaget\\ssamme\\sdag\\..* → usant$"
+   ],
+   "B": [
+    "^Når\\splukker\\svi\\sjordbær\\sute\\si\\sNorge\\?.* → i\\sjuni\\sog\\sjuli$",
+    "^Appelsiner\\svokser\\sute\\som\\svinteren\\si\\sNorge\\..* → usant$"
+   ]
+  },
+  "year-3-science-beginning|G2-380": {
+   "A": [
+    "^Hva\\sbruker\\sanda\\sde\\sbrede\\sføttene\\ssine\\stil\\?.* → å\\ssvømme$",
+    "^Ugla\\ssover\\som\\snatta\\sog\\sjakter\\som\\sdagen\\..* → usant$"
+   ],
+   "B": [
+    "^Hvorfor\\shar\\spinnsvinet\\spigger\\?.* → for\\så\\sbeskytte\\sseg$",
+    "^Moldvarpen\\shar\\ssmå,\\smyke\\sføtter\\stil\\så\\sgrave\\smed\\..* → usant$"
+   ]
+  },
+  "year-3-science-beginning|G2-904": {
+   "A": [
+    "^Du\\shar\\svondt\\si\\sen\\stann\\.\\sHvem\\skan\\shjelpe\\?.* → tannlegen$",
+    "^Vi\\sgår\\stil\\slegen\\sbare\\snår\\svi\\shar\\sfeber\\..* → usant$"
+   ],
+   "B": [
+    "^Det\\ser\\smandag,\\sog\\sdu\\shar\\shatt\\svondt\\si\\søret\\si\\stre\\sdager\\.\\sHvor\\sgår\\sdere\\?.* → til\\sfastlegen$",
+    "^Helsesykepleieren\\sarbeider\\spå\\sskolen\\..* → sant$"
+   ]
+  },
+  "year-3-science-beginning|G2-368": {
+   "A": [
+    "^Hvorfor\\sblir\\sdet\\snatt\\shos\\soss\\?.* → Jorda\\shar\\ssnurret\\.$",
+    "^Sola\\slyser\\spå\\shalve\\sjorda\\som\\sgangen\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\slang\\stid\\sbruker\\sjorda\\spå\\så\\ssnurre\\srundt\\sén\\sgang\\?.* → ett\\sdøgn$",
+    "^Når\\sdet\\ser\\smidt\\spå\\sdagen\\sher,\\ser\\sdet\\snatt\\set\\sannet\\ssted\\..* → sant$"
+   ]
+  },
+  "year-3-science-beginning|G2-744": {
+   "A": [
+    "^Vannet\\si\\sen\\sskål\\ser\\sborte\\setter\\snoen\\sdager\\.\\sHvor\\ser\\sdet\\?.* → i\\slufta$",
+    "^Vann\\ssom\\sfordamper,\\ser\\sblitt\\stil\\singenting\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sfår\\svann\\stil\\så\\sfordampe\\sfortere\\?.* → sol\\sog\\svind$",
+    "^Klær\\størker\\sfortest\\snår\\sde\\sligger\\si\\sen\\shaug\\..* → usant$"
+   ]
+  },
+  "year-3-science-beginning|G2-601": {
+   "A": [
+    "^Hva\\strenger\\sepletreet\\sfor\\så\\sfå\\sepler\\?.* → at\\sinsekter\\sflytter\\spollen$",
+    "^En\\shumle\\sspiser\\sepler\\sfor\\så\\sfå\\spollen\\..* → usant$"
+   ],
+   "B": [
+    "^Hvor\\sfår\\shumla\\spollen\\spå\\sseg\\?.* → i\\sblomsten$",
+    "^Humla\\slager\\spollen\\si\\smagen\\..* → usant$"
+   ]
+  },
+  "year-3-science-middle|G3-083": {
+   "A": [
+    "^Hvor\\slangt\\sfra\\set\\shus\\sder\\sfolk\\sbor,\\små\\steltet\\sstå\\?.* → minst\\s150\\smeter$",
+    "^Søppelet\\sfra\\sturen\\sskal\\smed\\shjem\\..* → sant$"
+   ],
+   "B": [
+    "^Når\\ser\\sdet\\sbålforbud\\si\\sskogen\\?.* → fra\\sapril\\stil\\sseptember$",
+    "^En\\shage\\ser\\sutmark\\snår\\sporten\\ser\\såpen\\..* → usant$"
+   ]
+  },
+  "year-3-science-middle|G3-598": {
+   "A": [
+    "^Hva\\sgjør\\sdet\\senda\\svanskeligere\\så\\sse\\sen\\share\\?.* → at\\sden\\ssitter\\sstille$",
+    "^Ei\\skråke\\ser\\svanskelig\\så\\sse\\si\\ssnøen\\..* → usant$"
+   ],
+   "B": [
+    "^En\\sgrønn\\slarve\\svil\\sgjemme\\sseg\\.\\sHvor\\ser\\sden\\sbest\\sskjult\\?.* → på\\set\\sgrønt\\sblad$",
+    "^Et\\sdyr\\smed\\skamuflasje\\ser\\slike\\sgodt\\sskjult\\soveralt\\..* → usant$"
+   ]
+  },
+  "year-3-science-middle|G3-916": {
+   "A": [
+    "^Hvor\\ser\\sdet\\snatt\\?.* → på\\ssiden\\sbort\\sfra\\ssola$",
+    "^Sola\\sgår\\srundt\\sjorda\\shver\\sdag\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sbruker\\sjorda\\set\\shelt\\sår\\spå\\?.* → å\\sgå\\srundt\\ssola$",
+    "^I\\sklassens\\smodell\\ser\\ssola\\sen\\slampe\\..* → sant$"
+   ]
+  },
+  "year-3-science-middle|G3-085": {
+   "A": [
+    "^Hva\\sskal\\skyr\\si\\sNorge\\sfå\\som\\ssommeren\\?.* → gå\\sute\\spå\\sbeite$",
+    "^Loven\\sgjelder\\sfor\\salle\\ssom\\shar\\sdyr\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\shjelper\\slaksen\\si\\smerden\\?.* → rent\\svann\\sog\\sgod\\splass$",
+    "^Et\\ssykt\\sdyr\\sskal\\sfå\\shjelp\\..* → sant$"
+   ]
+  },
+  "year-3-science-middle|G3-215": {
+   "A": [
+    "^Du\\sbøyer\\sarmen\\.\\sHvilken\\smuskel\\strekker\\?.* → den\\sforan\\spå\\soverarmen$",
+    "^Et\\sbrukket\\sbein\\skan\\sgro\\ssammen\\..* → sant$"
+   ],
+   "B": [
+    "^Hvilken\\sdel\\sbeskytter\\shjernen\\?.* → hodeskallen$",
+    "^Biceps\\ser\\sen\\smuskel\\..* → sant$"
+   ]
+  },
+  "year-3-science-middle|G3-086": {
+   "A": [
+    "^Hva\\sgjør\\stårene\\?.* → skyller\\søyet$",
+    "^De\\sfleste\\sbakterier\\ser\\sufarlige\\..* → sant$"
+   ],
+   "B": [
+    "^Hvilken\\sdel\\sav\\sforsvaret\\sligger\\si\\smagen\\?.* → magesyra$",
+    "^Vi\\skan\\sse\\sbakterier\\suten\\smikroskop\\..* → usant$"
+   ]
+  },
+  "year-3-science-end|G3-084": {
+   "A": [
+    "^Hvem\\små\\svære\\smed\\snår\\sklassen\\splukker\\ssopp\\?.* → en\\svoksen\\ssom\\skjenner\\ssoppen$",
+    "^Vi\\slar\\snoen\\sbær\\sstå\\sigjen\\stil\\sdyra\\..* → sant$"
+   ],
+   "B": [
+    "^Kantareller\\svokser\\sfra\\sjuli\\stil\\soktober\\.\\sNår\\skan\\svi\\splukke\\sdem\\?.* → i\\sseptember$",
+    "^Vi\\sspør\\sfør\\svi\\splukker\\sbær\\si\\sen\\shage\\..* → sant$"
+   ]
+  },
+  "year-3-science-end|G3-345": {
+   "A": [
+    "^Hvor\\svarmt\\ser\\sdet\\somtrent\\si\\set\\sklasserom\\?.* → 20\\sgrader$",
+    "^Søylen\\sstiger\\snår\\sdet\\sblir\\svarmere\\..* → sant$"
+   ],
+   "B": [
+    "^Søylen\\sstår\\sén\\sstrek\\sover\\s10\\.\\sHver\\sstrek\\ser\\sén\\sgrad\\.\\sHva\\ser\\stemperaturen\\?.* → 11\\sgrader$",
+    "^Vi\\sventer\\slitt\\sfør\\svi\\sleser\\sav\\stermometeret\\..* → sant$"
+   ]
+  },
+  "year-3-science-end|G3-713": {
+   "A": [
+    "^Hva\\ser\\set\\snæringsnett\\?.* → mange\\skjeder\\ssammen$",
+    "^Både\\sugla\\sog\\sreven\\sspiser\\smus\\..* → sant$"
+   ],
+   "B": [
+    "^Alle\\slarvene\\sblir\\sborte\\.\\sHvem\\smister\\smat\\sførst\\?.* → meisa$",
+    "^Reven\\slar\\sbær\\sog\\sfrukt\\svære\\si\\sfred\\..* → usant$"
+   ]
+  },
+  "year-3-science-end|G3-216": {
+   "A": [
+    "^Du\\steller\\s40\\sslag\\spå\\set\\shalvt\\sminutt\\.\\sHvor\\smange\\sslag\\ser\\sdet\\si\\sminuttet\\?.* → 80\\sslag$",
+    "^Pulsen\\ser\\slavest\\srett\\setter\\sen\\sløpetur\\..* → usant$"
+   ],
+   "B": [
+    "^Hvor\\skan\\sdu\\skjenne\\spulsen\\sdin\\?.* → på\\shåndleddet$",
+    "^Hjertet\\sslår\\shele\\stida,\\sdet\\star\\saldri\\spause\\..* → sant$"
+   ]
+  },
+  "year-3-science-end|G3-089": {
+   "A": [
+    "^Hva\\sheter\\sdet\\sstore\\svannet\\sder\\svannkraftverket\\ssamler\\svann\\?.* → et\\smagasin$",
+    "^Generatoren\\sdriver\\sturbinen\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sførst\\si\\skjeden\\snår\\sdu\\sdrikker\\smelk\\?.* → sola$",
+    "^Vannet\\srenner\\svidere\\setter\\sat\\sdet\\shar\\svært\\si\\sturbinen\\..* → sant$"
+   ]
+  },
+  "year-3-science-end|G3-585": {
+   "A": [
+    "^Hvorfor\\shenger\\stegningen\\sfast\\spå\\skjøleskapet\\?.* → Magneten\\svirker\\sgjennom\\spapir\\.$",
+    "^En\\smagnet\\svirker\\sogså\\si\\svann\\..* → sant$"
+   ],
+   "B": [
+    "^Hvilken\\sav\\sdisse\\stingene\\strekker\\sen\\smagnet\\stil\\sseg\\?.* → en\\sbinders\\sav\\sstål$",
+    "^Kobber\\ser\\set\\smetall,\\smen\\smagneten\\sslipper\\sdet\\..* → sant$"
+   ]
+  },
+  "year-3-science-end|G3-209": {
+   "A": [
+    "^Du\\svasker\\sklær\\si\\smaskinen\\.\\sHva\\sgår\\sinn\\?.* → skitne\\sklær\\sog\\ssåpe$",
+    "^Automaten\\sgir\\sdet\\ssamme\\sbeløpet\\sfor\\sstore\\sog\\ssmå\\sflasker\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\spanteautomaten\\smed\\sflaska\\?.* → leser\\sstrekkoden$",
+    "^Panteautomaten\\sgjetter\\shvilken\\sflaske\\sden\\shar\\sfått\\..* → usant$"
+   ]
+  },
+  "year-3-science-end|G3-385": {
+   "A": [
+    "^Hva\\ser\\snedbør\\?.* → regn\\sog\\ssnø$",
+    "^Vannet\\sgår\\si\\sring\\si\\snaturen\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sfår\\svannet\\si\\ssjøen\\stil\\så\\sstige\\sopp\\si\\slufta\\?.* → varmen\\sfra\\ssola$",
+    "^Regnskyene\\slager\\snytt\\svann\\..* → usant$"
+   ]
+  },
+  "year-3-science-end|G3-024": {
+   "A": [
+    "^Hvordan\\sfår\\svi\\ssand\\sut\\sav\\svann\\?.* → med\\set\\sfilter$",
+    "^Vi\\sfår\\stilbake\\ssaltet\\snår\\svannet\\sfordamper\\..* → sant$"
+   ],
+   "B": [
+    "^Vi\\srører\\ssalt\\si\\svann\\.\\sHvor\\ser\\ssaltet\\snå\\?.* → Det\\ser\\sløst\\si\\svannet\\.$",
+    "^Saft\\sog\\svann\\ser\\sen\\sblanding\\..* → sant$"
+   ]
+  },
+  "year-3-science-end|G3-392": {
+   "A": [
+    "^Hvilken\\sdel\\ser\\sikke\\sen\\sdel\\sav\\sselve\\sblomsten\\?.* → rota$",
+    "^Støvbærerne\\ssuger\\sopp\\svann\\sfra\\sjorda\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sheter\\sde\\sgrønne\\sbladene\\slike\\sunder\\sblomsten\\?.* → begerblad$",
+    "^Kronbladene\\skan\\sha\\ssterke\\sfarger\\..* → sant$"
+   ]
+  },
+  "year-3-social-beginning|G2-138": {
+   "A": [
+    "^Noen\\sbarn\\sfår\\sikke\\svære\\smed\\spå\\sskolen\\.\\sHvilken\\srettighet\\sblir\\sbrutt\\?.* → retten\\stil\\så\\sgå\\spå\\sskole$",
+    "^Barn\\små\\svente\\stil\\sde\\ser\\sstore\\smed\\så\\ssi\\sfra\\..* → usant$"
+   ],
+   "B": [
+    "^En\\svoksen\\shar\\sgjort\\snoe\\ssom\\sgjorde\\sdeg\\sredd\\.\\sHva\\ser\\slurt\\?.* → å\\ssi\\sdet\\stil\\sen\\svoksen\\sjeg\\sstoler\\spå$",
+    "^Den\\ssom\\ssier\\sfra,\\ssladrer\\..* → usant$"
+   ]
+  },
+  "year-3-social-beginning|G2-142": {
+   "A": [
+    "^Hva\\sheter\\shuset\\sder\\smange\\shinduer\\sber\\?.* → tempel$",
+    "^I\\set\\stempel\\sgår\\sbesøkende\\sinn\\smed\\ssko\\spå\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\smange\\sfor\\så\\svise\\srespekt\\si\\stemplet\\?.* → går\\sinn\\suten\\ssko$",
+    "^I\\set\\sbuddhistisk\\stempel\\skan\\sdet\\sstå\\sen\\sstatue\\sav\\sBuddha\\..* → sant$"
+   ]
+  },
+  "year-3-social-beginning|G2-912": {
+   "A": [
+    "^Skolen\\sble\\sbygd\\si\\s1950,\\sog\\sgymsalen\\skom\\si\\s1970\\.\\sHva\\ser\\seldst\\?.* → skolen$",
+    "^Det\\snyeste\\sstår\\slengst\\stil\\shøyre\\spå\\stidslinja\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\sbruker\\svi\\sen\\stidslinje\\stil\\?.* → å\\sse\\shva\\ssom\\sskjedde\\sførst$",
+    "^Et\\sår\\skan\\sha\\smange\\shendelser\\spå\\sen\\stidslinje\\..* → sant$"
+   ]
+  },
+  "year-3-social-beginning|G2-753": {
+   "A": [
+    "^Hva\\shar\\snaturen\\slaget\\?.* → en\\sfoss$",
+    "^Elva\\skan\\sforme\\slandet\\srundt\\sseg\\..* → sant$"
+   ],
+   "B": [
+    "^Hvilket\\slandskap\\ser\\sformet\\smest\\sav\\sfolk\\?.* → en\\sby$",
+    "^Et\\shus\\ser\\sen\\sdel\\sav\\snaturlandskapet\\..* → usant$"
+   ]
+  },
+  "year-3-social-beginning|G2-677": {
+   "A": [
+    "^Hvem\\slager\\sreklamen\\sfor\\sen\\sbutikk\\?.* → de\\ssom\\svil\\sselge\\snoe$",
+    "^«Skoene\\ser\\sde\\speneste»\\ser\\snoe\\svi\\skan\\småle\\..* → usant$"
+   ],
+   "B": [
+    "^«Verdens\\sbeste\\sis!»\\sHva\\ser\\sdette\\?.* → reklame$",
+    "^Reklame\\sbruker\\softe\\ssterke\\sfarger\\sog\\sglade\\sfolk\\..* → sant$"
+   ]
+  },
+  "year-3-social-middle|G3-708": {
+   "A": [
+    "^Hvem\\sgjelder\\sbarnekonvensjonen\\sfor\\?.* → alle\\sunder\\s18\\sår$",
+    "^Barn\\sfår\\sflere\\srettigheter\\snår\\sde\\ser\\sflinke\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\ser\\set\\sønske\\sog\\sikke\\sen\\srettighet\\?.* → å\\sfå\\sen\\sny\\ssykkel$",
+    "^Rettighetene\\sgjelder\\spå\\sskolen,\\smen\\sikke\\shjemme\\..* → usant$"
+   ]
+  },
+  "year-3-social-middle|G3-728": {
+   "A": [
+    "^En\\sdu\\sikke\\skjenner\\si\\set\\sspill,\\svil\\sha\\sbilder\\sav\\sdeg\\.\\sHva\\sgjør\\sdu\\?.* → viser\\sdet\\stil\\sen\\svoksen$",
+    "^Det\\ser\\sriktig\\så\\sfortelle\\som\\sen\\svond\\shemmelighet\\..* → sant$"
+   ],
+   "B": [
+    "^Hvem\\skan\\ssvare\\snår\\sdu\\sringer\\s116\\s111\\?.* → Alarmtelefonen\\sfor\\sbarn\\sog\\sunge$",
+    "^En\\soverraskelse\\stil\\sbursdagen\\ser\\sen\\svond\\shemmelighet\\..* → usant$"
+   ]
+  },
+  "year-3-social-middle|G3-071": {
+   "A": [
+    "^Hvilket\\sfylke\\ser\\sminst\\si\\sareal\\?.* → Oslo$",
+    "^Oslo\\ser\\sbåde\\set\\sfylke\\sog\\sen\\skommune\\..* → sant$"
+   ],
+   "B": [
+    "^Hvilket\\sfylke\\sligger\\slengst\\smot\\ssør\\?.* → Agder$",
+    "^Finnmark\\sog\\sAgder\\ser\\snaboer\\..* → usant$"
+   ]
+  },
+  "year-3-social-middle|G3-042": {
+   "A": [
+    "^Hva\\ser\\set\\skulturlandskap\\?.* → et\\sjorde\\smed\\sgjerde\\srundt$",
+    "^Norge\\shadde\\sisbreer\\sfør,\\smen\\sden\\ssiste\\ser\\ssmeltet\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sfinner\\svi\\spå\\sen\\svidde\\?.* → lyng\\sog\\ssmå\\svann$",
+    "^Vannet\\si\\sfjorden\\ser\\ssalt\\..* → sant$"
+   ]
+  },
+  "year-3-social-middle|G3-094": {
+   "A": [
+    "^Hvilken\\sreligion\\shar\\srabbinere\\sog\\ssynagoger\\?.* → jødedommen$",
+    "^Koranen\\ser\\sden\\shellige\\sboka\\si\\skristendommen\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sheter\\sden\\shellige\\sboka\\si\\sislam\\?.* → Koranen$",
+    "^Både\\shinduer\\sog\\sbuddhister\\skan\\sha\\stempler\\..* → sant$"
+   ]
+  },
+  "year-3-social-middle|G3-710": {
+   "A": [
+    "^Hva\\sfeirer\\skristne\\si\\spåsken\\?.* → at\\sJesus\\ssto\\sopp$",
+    "^To\\sfamilier\\ssom\\sfeirer\\sjul,\\sgjør\\sdet\\slikt\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sskjer\\shver\\skveld\\sunder\\shanukka\\?.* → Et\\snytt\\slys\\sblir\\stent\\.$",
+    "^Vesak\\ser\\sen\\shøytid\\si\\sjødedommen\\..* → usant$"
+   ]
+  },
+  "year-3-social-end|G3-729": {
+   "A": [
+    "^Hvordan\\ser\\set\\sklasserom\\stegnet\\spå\\set\\skart\\?.* → rett\\sovenfra$",
+    "^Tegnforklaringen\\ssier\\shva\\sfargene\\spå\\skartet\\sbetyr\\..* → sant$"
+   ],
+   "B": [
+    "^Én\\scentimeter\\spå\\skartet\\ser\\sén\\skilometer\\.\\sHvor\\slangt\\ser\\sfire\\scentimeter\\?.* → 4\\skilometer$",
+    "^Et\\skart\\ser\\smindre\\senn\\sstedet\\sdet\\sviser\\..* → sant$"
+   ]
+  },
+  "year-3-social-end|G3-734": {
+   "A": [
+    "^Hvem\\sflyttet\\setter\\sreinen\\?.* → jegerne$",
+    "^Folk\\si\\sNorge\\ssluttet\\så\\sfiske\\sda\\sde\\slærte\\så\\sdyrke\\skorn\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\shadde\\sde\\sførste\\sbøndene\\ssom\\sjegerne\\sikke\\shadde\\?.* → en\\såker$",
+    "^Jegerne\\sbodde\\si\\sdet\\ssamme\\shuset\\shele\\såret\\..* → usant$"
+   ]
+  },
+  "year-3-social-end|G3-235": {
+   "A": [
+    "^Hva\\sbrukte\\svikingene\\stil\\så\\sreise\\sover\\shavet\\?.* → skip$",
+    "^De\\sfleste\\svikingene\\slevde\\sav\\så\\splyndre\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\svar\\sen\\strell\\?.* → en\\ssom\\sikke\\svar\\sfri$",
+    "^Vikingene\\skunne\\sskrive\\smed\\sruner\\..* → sant$"
+   ]
+  },
+  "year-3-social-end|G3-205": {
+   "A": [
+    "^Hva\\ser\\set\\snaust\\?.* → et\\shus\\stil\\sbåten$",
+    "^Vi\\små\\saldri\\sgrave\\si\\set\\skulturminne\\..* → sant$"
+   ],
+   "B": [
+    "^Hva\\ser\\sen\\sgravhaug\\?.* → en\\sgrav\\sunder\\sen\\shaug\\sav\\sjord\\sog\\sstein$",
+    "^Vi\\skan\\sse\\spå\\sen\\sgravhaug\\sog\\sta\\sbilder\\..* → sant$"
+   ]
+  },
+  "year-3-social-end|G3-097": {
+   "A": [
+    "^Hva\\sgjør\\sen\\spilegrim\\?.* → går\\stil\\set\\shellig\\ssted$",
+    "^Norge\\svar\\skristent\\slenge\\sfør\\sOlav\\sble\\sfødt\\..* → usant$"
+   ],
+   "B": [
+    "^Hvor\\sligger\\sNidarosdomen\\?.* → i\\sTrondheim$",
+    "^Olsok\\ser\\snavnet\\spå\\set\\sfjell\\..* → usant$"
+   ]
+  },
+  "year-3-social-end|G3-882": {
+   "A": [
+    "^Hva\\sholder\\svi\\sprivat\\spå\\snettet\\?.* → passordet$",
+    "^Et\\sbilde\\sdu\\ssletter,\\ser\\sborte\\soveralt\\..* → usant$"
+   ],
+   "B": [
+    "^Det\\skommer\\sopp\\snoe\\sekkelt\\spå\\sskjermen\\.\\sHva\\sgjør\\sdu\\?.* → henter\\sen\\svoksen$",
+    "^Noen\\spå\\snettet\\slater\\ssom\\som\\sde\\ser\\sen\\sannen\\..* → sant$"
+   ]
+  },
+  "year-3-social-end|G3-037": {
+   "A": [
+    "^Hvem\\sstyrer\\slandet\\sfra\\sdag\\stil\\sdag\\?.* → regjeringen$",
+    "^Kongen\\såpner\\sStortinget\\som\\shøsten\\..* → sant$"
+   ],
+   "B": [
+    "^Hvor\\softe\\ser\\sdet\\sstortingsvalg\\?.* → hvert\\sfjerde\\sår$",
+    "^Domstolen\\sbygger\\sveier\\..* → usant$"
+   ]
+  },
+  "year-3-social-end|G3-238": {
+   "A": [
+    "^Hva\\sforteller\\sdu\\snår\\sdu\\sringer\\set\\snødnummer\\?.* → hva\\ssom\\shar\\sskjedd,\\sog\\shvor$",
+    "^Vi\\sblir\\si\\ssamtalen\\stil\\sde\\ssier\\sat\\svi\\skan\\slegge\\spå\\..* → sant$"
+   ],
+   "B": [
+    "^Dere\\ser\\si\\sfare\\sfordi\\snoen\\struer\\sdere\\.\\sHva\\sgjør\\sdere\\?.* → Vi\\sringer\\s112\\.$",
+    "^Vi\\sringer\\s110\\snår\\svi\\shar\\smistet\\sen\\svott\\..* → usant$"
+   ]
+  },
+  "year-3-social-end|G3-901": {
+   "A": [
+    "^Du\\svil\\sprøve\\set\\sspill\\sén\\sgang\\.\\sHva\\ser\\slurt\\?.* → å\\slåne\\sdet\\spå\\sbiblioteket$",
+    "^Det\\ser\\sflaut\\så\\sarve\\sklær\\..* → usant$"
+   ],
+   "B": [
+    "^Hva\\sgjør\\svi\\spå\\sen\\sbyttedag\\?.* → gir\\sog\\sfår\\sting\\svi\\skan\\sbruke$",
+    "^Naboer\\skan\\sdele\\sen\\sdrill\\..* → sant$"
+   ]
+  }
+ },
+ "units": {
+  "no3-nat-hosting": {
+   "instruction": {
+    "G3-083": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-084": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-598": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-924": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-022": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-083": 2,
+    "G3-084": 2,
+    "G3-598": 2,
+    "G3-924": 2,
+    "G3-022": 2
+   },
+   "seeds": {
+    "G3-083": 3,
+    "G3-084": 3,
+    "G3-598": 3,
+    "G3-924": 3,
+    "G3-022": 3
+   },
+   "kindOnly": {
+    "G3-083": "fk",
+    "G3-084": "fk",
+    "G3-598": "fk",
+    "G3-924": "fk",
+    "G3-022": "fk"
+   },
+   "mixKinds": [
+    "G3-083",
+    "G3-084",
+    "G3-598",
+    "G3-924",
+    "G3-022"
+   ],
+   "turnPos": [
+    "G3-083",
+    "G3-084",
+    "G3-598",
+    "G3-924",
+    "G3-022"
+   ],
+   "shapesOk": [
+    "G3-083",
+    "G3-084",
+    "G3-598",
+    "G3-924",
+    "G3-022"
+   ]
+  },
+  "no3-nat-forsker": {
+   "instruction": {
+    "G3-345": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-208": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-916": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-394": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-345": 2,
+    "G3-208": 2,
+    "G3-916": 2,
+    "G3-394": 2
+   },
+   "seeds": {
+    "G3-345": 3,
+    "G3-208": 3,
+    "G3-916": 3,
+    "G3-394": 3
+   },
+   "kindOnly": {
+    "G3-345": "fk",
+    "G3-208": "fk",
+    "G3-916": "fk",
+    "G3-394": "fk"
+   },
+   "mixKinds": [
+    "G3-345",
+    "G3-208",
+    "G3-916",
+    "G3-394"
+   ],
+   "turnPos": [
+    "G3-345",
+    "G3-208",
+    "G3-916",
+    "G3-394"
+   ],
+   "shapesOk": [
+    "G3-345",
+    "G3-208",
+    "G3-916",
+    "G3-394"
+   ]
+  },
+  "no3-nat-dyrevelferd": {
+   "instruction": {
+    "G3-085": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-928": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-597": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-713": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-085": 2,
+    "G3-928": 2,
+    "G3-597": 2,
+    "G3-713": 2
+   },
+   "seeds": {
+    "G3-085": 3,
+    "G3-928": 3,
+    "G3-597": 3,
+    "G3-713": 3
+   },
+   "kindOnly": {
+    "G3-085": "fk",
+    "G3-928": "fk",
+    "G3-597": "fk",
+    "G3-713": "fk"
+   },
+   "mixKinds": [
+    "G3-085",
+    "G3-928",
+    "G3-597",
+    "G3-713"
+   ],
+   "turnPos": [
+    "G3-085",
+    "G3-928",
+    "G3-597",
+    "G3-713"
+   ],
+   "shapesOk": [
+    "G3-085",
+    "G3-928",
+    "G3-597",
+    "G3-713"
+   ]
+  },
+  "no3-nat-kroppen": {
+   "instruction": {
+    "G3-215": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-216": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-086": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-803": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-604": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-087": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-215": 2,
+    "G3-216": 2,
+    "G3-086": 2,
+    "G3-803": 2,
+    "G3-604": 2,
+    "G3-087": 2
+   },
+   "seeds": {
+    "G3-215": 3,
+    "G3-216": 3,
+    "G3-086": 3,
+    "G3-803": 3,
+    "G3-604": 3,
+    "G3-087": 3
+   },
+   "kindOnly": {
+    "G3-215": "fk",
+    "G3-216": "fk",
+    "G3-086": "fk",
+    "G3-803": "fk",
+    "G3-604": "fk",
+    "G3-087": "fk"
+   },
+   "mixKinds": [
+    "G3-215",
+    "G3-216",
+    "G3-086",
+    "G3-803",
+    "G3-604",
+    "G3-087"
+   ],
+   "turnPos": [
+    "G3-215",
+    "G3-216",
+    "G3-086",
+    "G3-803",
+    "G3-604",
+    "G3-087"
+   ],
+   "shapesOk": [
+    "G3-215",
+    "G3-216",
+    "G3-086",
+    "G3-803",
+    "G3-604",
+    "G3-087"
+   ]
+  },
+  "no3-nat-energi": {
+   "instruction": {
+    "G3-920": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-915": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-089": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-725": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-584": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-724": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-920": 2,
+    "G3-915": 2,
+    "G3-089": 2,
+    "G3-725": 2,
+    "G3-584": 2,
+    "G3-724": 2
+   },
+   "seeds": {
+    "G3-920": 3,
+    "G3-915": 3,
+    "G3-089": 3,
+    "G3-725": 3,
+    "G3-584": 3,
+    "G3-724": 3
+   },
+   "kindOnly": {
+    "G3-920": "fk",
+    "G3-915": "fk",
+    "G3-089": "fk",
+    "G3-725": "fk",
+    "G3-584": "fk",
+    "G3-724": "fk"
+   },
+   "mixKinds": [
+    "G3-920",
+    "G3-915",
+    "G3-089",
+    "G3-725",
+    "G3-584",
+    "G3-724"
+   ],
+   "turnPos": [
+    "G3-920",
+    "G3-915",
+    "G3-089",
+    "G3-725",
+    "G3-584",
+    "G3-724"
+   ],
+   "shapesOk": [
+    "G3-920",
+    "G3-915",
+    "G3-089",
+    "G3-725",
+    "G3-584",
+    "G3-724"
+   ]
+  },
+  "no3-nat-krefter": {
+   "instruction": {
+    "G3-585": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-722": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-583": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-422": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-428": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-222": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-209": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-585": 2,
+    "G3-722": 2,
+    "G3-583": 2,
+    "G3-422": 2,
+    "G3-428": 2,
+    "G3-222": 2,
+    "G3-209": 2
+   },
+   "seeds": {
+    "G3-585": 3,
+    "G3-722": 3,
+    "G3-583": 3,
+    "G3-422": 3,
+    "G3-428": 3,
+    "G3-222": 3,
+    "G3-209": 3
+   },
+   "kindOnly": {
+    "G3-585": "fk",
+    "G3-722": "fk",
+    "G3-583": "fk",
+    "G3-422": "fk",
+    "G3-428": "fk",
+    "G3-222": "fk",
+    "G3-209": "fk"
+   },
+   "mixKinds": [
+    "G3-585",
+    "G3-722",
+    "G3-583",
+    "G3-422",
+    "G3-428",
+    "G3-222",
+    "G3-209"
+   ],
+   "turnPos": [
+    "G3-585",
+    "G3-722",
+    "G3-583",
+    "G3-422",
+    "G3-428",
+    "G3-222",
+    "G3-209"
+   ],
+   "shapesOk": [
+    "G3-585",
+    "G3-722",
+    "G3-583",
+    "G3-422",
+    "G3-428",
+    "G3-222",
+    "G3-209"
+   ]
+  },
+  "no3-nat-vann": {
+   "instruction": {
+    "G3-385": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-864": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-904": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-721": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-886": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-385": 2,
+    "G3-864": 2,
+    "G3-904": 2,
+    "G3-721": 2,
+    "G3-886": 2
+   },
+   "seeds": {
+    "G3-385": 3,
+    "G3-864": 3,
+    "G3-904": 3,
+    "G3-721": 3,
+    "G3-886": 3
+   },
+   "kindOnly": {
+    "G3-385": "fk",
+    "G3-864": "fk",
+    "G3-904": "fk",
+    "G3-721": "fk",
+    "G3-886": "fk"
+   },
+   "mixKinds": [
+    "G3-385",
+    "G3-864",
+    "G3-904",
+    "G3-721",
+    "G3-886"
+   ],
+   "turnPos": [
+    "G3-385",
+    "G3-864",
+    "G3-904",
+    "G3-721",
+    "G3-886"
+   ],
+   "shapesOk": [
+    "G3-385",
+    "G3-864",
+    "G3-904",
+    "G3-721",
+    "G3-886"
+   ]
+  },
+  "no3-nat-blande": {
+   "instruction": {
+    "G3-919": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-024": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-869": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-090": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-919": 2,
+    "G3-024": 2,
+    "G3-869": 2,
+    "G3-090": 2
+   },
+   "seeds": {
+    "G3-919": 3,
+    "G3-024": 3,
+    "G3-869": 3,
+    "G3-090": 3
+   },
+   "kindOnly": {
+    "G3-919": "fk",
+    "G3-024": "fk",
+    "G3-869": "fk",
+    "G3-090": "fk"
+   },
+   "mixKinds": [
+    "G3-919",
+    "G3-024",
+    "G3-869",
+    "G3-090"
+   ],
+   "turnPos": [
+    "G3-919",
+    "G3-024",
+    "G3-869",
+    "G3-090"
+   ],
+   "shapesOk": [
+    "G3-919",
+    "G3-024",
+    "G3-869",
+    "G3-090"
+   ]
+  },
+  "no3-nat-planter-vann": {
+   "instruction": {
+    "G3-392": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-213": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-393": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-224": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-225": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-392": 2,
+    "G3-213": 2,
+    "G3-393": 2,
+    "G3-224": 2,
+    "G3-225": 2
+   },
+   "seeds": {
+    "G3-392": 3,
+    "G3-213": 3,
+    "G3-393": 3,
+    "G3-224": 3,
+    "G3-225": 3
+   },
+   "kindOnly": {
+    "G3-392": "fk",
+    "G3-213": "fk",
+    "G3-393": "fk",
+    "G3-224": "fk",
+    "G3-225": "fk"
+   },
+   "mixKinds": [
+    "G3-392",
+    "G3-213",
+    "G3-393",
+    "G3-224",
+    "G3-225"
+   ],
+   "turnPos": [
+    "G3-392",
+    "G3-213",
+    "G3-393",
+    "G3-224",
+    "G3-225"
+   ],
+   "shapesOk": [
+    "G3-392",
+    "G3-213",
+    "G3-393",
+    "G3-224",
+    "G3-225"
+   ]
+  },
+  "no3-sam-fellesskap": {
+   "instruction": {
+    "G3-091": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-969": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-708": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-036": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-728": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-608": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-091": 2,
+    "G3-969": 2,
+    "G3-708": 2,
+    "G3-036": 2,
+    "G3-728": 2,
+    "G3-608": 2
+   },
+   "seeds": {
+    "G3-091": 3,
+    "G3-969": 3,
+    "G3-708": 3,
+    "G3-036": 3,
+    "G3-728": 3,
+    "G3-608": 3
+   },
+   "kindOnly": {
+    "G3-091": "fk",
+    "G3-969": "fk",
+    "G3-708": "fk",
+    "G3-036": "fk",
+    "G3-728": "fk",
+    "G3-608": "fk"
+   },
+   "mixKinds": [
+    "G3-091",
+    "G3-969",
+    "G3-708",
+    "G3-036",
+    "G3-728",
+    "G3-608"
+   ],
+   "turnPos": [
+    "G3-091",
+    "G3-969",
+    "G3-708",
+    "G3-036",
+    "G3-728",
+    "G3-608"
+   ],
+   "shapesOk": [
+    "G3-091",
+    "G3-969",
+    "G3-708",
+    "G3-036",
+    "G3-728",
+    "G3-608"
+   ]
+  },
+  "no3-sam-norge": {
+   "instruction": {
+    "G3-071": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-888": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-729": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-042": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-240": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-092": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-071": 2,
+    "G3-888": 2,
+    "G3-729": 2,
+    "G3-042": 2,
+    "G3-240": 2,
+    "G3-092": 2
+   },
+   "seeds": {
+    "G3-071": 3,
+    "G3-888": 3,
+    "G3-729": 3,
+    "G3-042": 3,
+    "G3-240": 3,
+    "G3-092": 3
+   },
+   "kindOnly": {
+    "G3-071": "fk",
+    "G3-888": "fk",
+    "G3-729": "fk",
+    "G3-042": "fk",
+    "G3-240": "fk",
+    "G3-092": "fk"
+   },
+   "mixKinds": [
+    "G3-071",
+    "G3-888",
+    "G3-729",
+    "G3-042",
+    "G3-240",
+    "G3-092"
+   ],
+   "turnPos": [
+    "G3-071",
+    "G3-888",
+    "G3-729",
+    "G3-042",
+    "G3-240",
+    "G3-092"
+   ],
+   "shapesOk": [
+    "G3-071",
+    "G3-888",
+    "G3-729",
+    "G3-042",
+    "G3-240",
+    "G3-092"
+   ]
+  },
+  "no3-krle-livssyn": {
+   "instruction": {
+    "G3-094": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-143": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-099": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-861": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-094": 2,
+    "G3-143": 2,
+    "G3-099": 2,
+    "G3-861": 2
+   },
+   "seeds": {
+    "G3-094": 3,
+    "G3-143": 3,
+    "G3-099": 3,
+    "G3-861": 3
+   },
+   "kindOnly": {
+    "G3-094": "fk",
+    "G3-143": "fk",
+    "G3-099": "fk",
+    "G3-861": "fk"
+   },
+   "mixKinds": [
+    "G3-094",
+    "G3-143",
+    "G3-099",
+    "G3-861"
+   ],
+   "turnPos": [
+    "G3-094",
+    "G3-143",
+    "G3-099",
+    "G3-861"
+   ],
+   "shapesOk": [
+    "G3-094",
+    "G3-143",
+    "G3-099",
+    "G3-861"
+   ]
+  },
+  "no3-krle-kunst-hoytid": {
+   "instruction": {
+    "G3-710": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-207": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-095": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-096": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-710": 2,
+    "G3-207": 2,
+    "G3-095": 2,
+    "G3-096": 2
+   },
+   "seeds": {
+    "G3-710": 3,
+    "G3-207": 3,
+    "G3-095": 3,
+    "G3-096": 3
+   },
+   "kindOnly": {
+    "G3-710": "fk",
+    "G3-207": "fk",
+    "G3-095": "fk",
+    "G3-096": "fk"
+   },
+   "mixKinds": [
+    "G3-710",
+    "G3-207",
+    "G3-095",
+    "G3-096"
+   ],
+   "turnPos": [
+    "G3-710",
+    "G3-207",
+    "G3-095",
+    "G3-096"
+   ],
+   "shapesOk": [
+    "G3-710",
+    "G3-207",
+    "G3-095",
+    "G3-096"
+   ]
+  },
+  "no3-krle-etikk": {
+   "instruction": {
+    "G3-100": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-612": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-789": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-100": 2,
+    "G3-612": 2,
+    "G3-789": 2
+   },
+   "seeds": {
+    "G3-100": 3,
+    "G3-612": 3,
+    "G3-789": 3
+   },
+   "kindOnly": {
+    "G3-100": "fk",
+    "G3-612": "fk",
+    "G3-789": "fk"
+   },
+   "mixKinds": [
+    "G3-100",
+    "G3-612",
+    "G3-789"
+   ],
+   "turnPos": [
+    "G3-100",
+    "G3-612",
+    "G3-789"
+   ],
+   "shapesOk": [
+    "G3-100",
+    "G3-612",
+    "G3-789"
+   ]
+  },
+  "no3-sam-forhistorie": {
+   "instruction": {
+    "G3-230": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-231": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-734": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-232": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-233": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-235": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-236": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-230": 2,
+    "G3-231": 2,
+    "G3-734": 2,
+    "G3-232": 2,
+    "G3-233": 2,
+    "G3-235": 2,
+    "G3-236": 2
+   },
+   "seeds": {
+    "G3-230": 3,
+    "G3-231": 3,
+    "G3-734": 3,
+    "G3-232": 3,
+    "G3-233": 3,
+    "G3-235": 3,
+    "G3-236": 3
+   },
+   "kindOnly": {
+    "G3-230": "fk",
+    "G3-231": "fk",
+    "G3-734": "fk",
+    "G3-232": "fk",
+    "G3-233": "fk",
+    "G3-235": "fk",
+    "G3-236": "fk"
+   },
+   "mixKinds": [
+    "G3-230",
+    "G3-231",
+    "G3-734",
+    "G3-232",
+    "G3-233",
+    "G3-235",
+    "G3-236"
+   ],
+   "turnPos": [
+    "G3-230",
+    "G3-231",
+    "G3-734",
+    "G3-232",
+    "G3-233",
+    "G3-235",
+    "G3-236"
+   ],
+   "shapesOk": [
+    "G3-230",
+    "G3-231",
+    "G3-734",
+    "G3-232",
+    "G3-233",
+    "G3-235",
+    "G3-236"
+   ]
+  },
+  "no3-sam-kilder": {
+   "instruction": {
+    "G3-735": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-205": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-417": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-201": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-626": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-735": 2,
+    "G3-205": 2,
+    "G3-417": 2,
+    "G3-201": 2,
+    "G3-626": 2
+   },
+   "seeds": {
+    "G3-735": 3,
+    "G3-205": 3,
+    "G3-417": 3,
+    "G3-201": 3,
+    "G3-626": 3
+   },
+   "kindOnly": {
+    "G3-735": "fk",
+    "G3-205": "fk",
+    "G3-417": "fk",
+    "G3-201": "fk",
+    "G3-626": "fk"
+   },
+   "mixKinds": [
+    "G3-735",
+    "G3-205",
+    "G3-417",
+    "G3-201",
+    "G3-626"
+   ],
+   "turnPos": [
+    "G3-735",
+    "G3-205",
+    "G3-417",
+    "G3-201",
+    "G3-626"
+   ],
+   "shapesOk": [
+    "G3-735",
+    "G3-205",
+    "G3-417",
+    "G3-201",
+    "G3-626"
+   ]
+  },
+  "no3-krle-fortellinger": {
+   "instruction": {
+    "G3-097": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-043": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-031": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-098": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-097": 2,
+    "G3-043": 2,
+    "G2-031": 2,
+    "G3-098": 2
+   },
+   "seeds": {
+    "G3-097": 3,
+    "G3-043": 3,
+    "G2-031": 3,
+    "G3-098": 3
+   },
+   "kindOnly": {
+    "G3-097": "fk",
+    "G3-043": "fk",
+    "G2-031": "fk",
+    "G3-098": "fk"
+   },
+   "mixKinds": [
+    "G3-097",
+    "G3-043",
+    "G2-031",
+    "G3-098"
+   ],
+   "turnPos": [
+    "G3-097",
+    "G3-043",
+    "G2-031",
+    "G3-098"
+   ],
+   "shapesOk": [
+    "G3-097",
+    "G3-043",
+    "G2-031",
+    "G3-098"
+   ]
+  },
+  "no3-sam-nett-trafikk": {
+   "instruction": {
+    "G3-882": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-468": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-902": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-732": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-882": 2,
+    "G3-468": 2,
+    "G3-902": 2,
+    "G3-732": 2
+   },
+   "seeds": {
+    "G3-882": 3,
+    "G3-468": 3,
+    "G3-902": 3,
+    "G3-732": 3
+   },
+   "kindOnly": {
+    "G3-882": "fk",
+    "G3-468": "fk",
+    "G3-902": "fk",
+    "G3-732": "fk"
+   },
+   "mixKinds": [
+    "G3-882",
+    "G3-468",
+    "G3-902",
+    "G3-732"
+   ],
+   "turnPos": [
+    "G3-882",
+    "G3-468",
+    "G3-902",
+    "G3-732"
+   ],
+   "shapesOk": [
+    "G3-882",
+    "G3-468",
+    "G3-902",
+    "G3-732"
+   ]
+  },
+  "no3-sam-demokrati": {
+   "instruction": {
+    "G3-037": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-415": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-709": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-238": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-038": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-241": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-093": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-037": 2,
+    "G3-415": 2,
+    "G3-709": 2,
+    "G3-238": 2,
+    "G3-038": 2,
+    "G3-241": 2,
+    "G3-093": 2
+   },
+   "seeds": {
+    "G3-037": 3,
+    "G3-415": 3,
+    "G3-709": 3,
+    "G3-238": 3,
+    "G3-038": 3,
+    "G3-241": 3,
+    "G3-093": 3
+   },
+   "kindOnly": {
+    "G3-037": "fk",
+    "G3-415": "fk",
+    "G3-709": "fk",
+    "G3-238": "fk",
+    "G3-038": "fk",
+    "G3-241": "fk",
+    "G3-093": "fk"
+   },
+   "mixKinds": [
+    "G3-037",
+    "G3-415",
+    "G3-709",
+    "G3-238",
+    "G3-038",
+    "G3-241",
+    "G3-093"
+   ],
+   "turnPos": [
+    "G3-037",
+    "G3-415",
+    "G3-709",
+    "G3-238",
+    "G3-038",
+    "G3-241",
+    "G3-093"
+   ],
+   "shapesOk": [
+    "G3-037",
+    "G3-415",
+    "G3-709",
+    "G3-238",
+    "G3-038",
+    "G3-241",
+    "G3-093"
+   ]
+  },
+  "no3-sam-forbruk": {
+   "instruction": {
+    "G3-894": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-901": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-202": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-868": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-227": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-431": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-894": 2,
+    "G3-901": 2,
+    "G3-202": 2,
+    "G3-868": 2,
+    "G3-227": 2,
+    "G3-431": 2
+   },
+   "seeds": {
+    "G3-894": 3,
+    "G3-901": 3,
+    "G3-202": 3,
+    "G3-868": 3,
+    "G3-227": 3,
+    "G3-431": 3
+   },
+   "kindOnly": {
+    "G3-894": "fk",
+    "G3-901": "fk",
+    "G3-202": "fk",
+    "G3-868": "fk",
+    "G3-227": "fk",
+    "G3-431": "fk"
+   },
+   "mixKinds": [
+    "G3-894",
+    "G3-901",
+    "G3-202",
+    "G3-868",
+    "G3-227",
+    "G3-431"
+   ],
+   "turnPos": [
+    "G3-894",
+    "G3-901",
+    "G3-202",
+    "G3-868",
+    "G3-227",
+    "G3-431"
+   ],
+   "shapesOk": [
+    "G3-894",
+    "G3-901",
+    "G3-202",
+    "G3-868",
+    "G3-227",
+    "G3-431"
+   ]
+  },
+  "year-3-science-beginning": {
+   "instruction": {
+    "G2-380": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-904": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-368": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-744": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-601": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G2-380": 2,
+    "G2-904": 2,
+    "G2-368": 2,
+    "G2-744": 2,
+    "G2-601": 2
+   },
+   "seeds": {
+    "G2-380": 3,
+    "G2-904": 3,
+    "G2-368": 3,
+    "G2-744": 3,
+    "G2-601": 3
+   },
+   "kindOnly": {
+    "G2-380": "fk",
+    "G2-904": "fk",
+    "G2-368": "fk",
+    "G2-744": "fk",
+    "G2-601": "fk"
+   },
+   "mixKinds": [
+    "G2-380",
+    "G2-904",
+    "G2-368",
+    "G2-744",
+    "G2-601"
+   ],
+   "turnPos": [
+    "G2-380",
+    "G2-904",
+    "G2-368",
+    "G2-744",
+    "G2-601"
+   ],
+   "shapesOk": [
+    "G2-380",
+    "G2-904",
+    "G2-368",
+    "G2-744",
+    "G2-601"
+   ]
+  },
+  "year-3-science-middle": {
+   "instruction": {
+    "G3-083": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-598": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-916": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-085": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-215": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-086": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-083": 2,
+    "G3-598": 2,
+    "G3-916": 2,
+    "G3-085": 2,
+    "G3-215": 2,
+    "G3-086": 2
+   },
+   "seeds": {
+    "G3-083": 3,
+    "G3-598": 3,
+    "G3-916": 3,
+    "G3-085": 3,
+    "G3-215": 3,
+    "G3-086": 3
+   },
+   "kindOnly": {
+    "G3-083": "fk",
+    "G3-598": "fk",
+    "G3-916": "fk",
+    "G3-085": "fk",
+    "G3-215": "fk",
+    "G3-086": "fk"
+   },
+   "mixKinds": [
+    "G3-083",
+    "G3-598",
+    "G3-916",
+    "G3-085",
+    "G3-215",
+    "G3-086"
+   ],
+   "turnPos": [
+    "G3-083",
+    "G3-598",
+    "G3-916",
+    "G3-085",
+    "G3-215",
+    "G3-086"
+   ],
+   "shapesOk": [
+    "G3-083",
+    "G3-598",
+    "G3-916",
+    "G3-085",
+    "G3-215",
+    "G3-086"
+   ]
+  },
+  "year-3-science-end": {
+   "instruction": {
+    "G3-084": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-345": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-713": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-216": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-089": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-585": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-209": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-385": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-024": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-392": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-084": 2,
+    "G3-345": 2,
+    "G3-713": 2,
+    "G3-216": 2,
+    "G3-089": 2,
+    "G3-585": 2,
+    "G3-209": 2,
+    "G3-385": 2,
+    "G3-024": 2,
+    "G3-392": 2
+   },
+   "seeds": {
+    "G3-084": 3,
+    "G3-345": 3,
+    "G3-713": 3,
+    "G3-216": 3,
+    "G3-089": 3,
+    "G3-585": 3,
+    "G3-209": 3,
+    "G3-385": 3,
+    "G3-024": 3,
+    "G3-392": 3
+   },
+   "kindOnly": {
+    "G3-084": "fk",
+    "G3-345": "fk",
+    "G3-713": "fk",
+    "G3-216": "fk",
+    "G3-089": "fk",
+    "G3-585": "fk",
+    "G3-209": "fk",
+    "G3-385": "fk",
+    "G3-024": "fk",
+    "G3-392": "fk"
+   },
+   "mixKinds": [
+    "G3-084",
+    "G3-345",
+    "G3-713",
+    "G3-216",
+    "G3-089",
+    "G3-585",
+    "G3-209",
+    "G3-385",
+    "G3-024",
+    "G3-392"
+   ],
+   "turnPos": [
+    "G3-084",
+    "G3-345",
+    "G3-713",
+    "G3-216",
+    "G3-089",
+    "G3-585",
+    "G3-209",
+    "G3-385",
+    "G3-024",
+    "G3-392"
+   ],
+   "shapesOk": [
+    "G3-084",
+    "G3-345",
+    "G3-713",
+    "G3-216",
+    "G3-089",
+    "G3-585",
+    "G3-209",
+    "G3-385",
+    "G3-024",
+    "G3-392"
+   ]
+  },
+  "year-3-social-beginning": {
+   "instruction": {
+    "G2-138": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-142": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-912": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-753": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G2-677": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G2-138": 2,
+    "G2-142": 2,
+    "G2-912": 2,
+    "G2-753": 2,
+    "G2-677": 2
+   },
+   "seeds": {
+    "G2-138": 3,
+    "G2-142": 3,
+    "G2-912": 3,
+    "G2-753": 3,
+    "G2-677": 3
+   },
+   "kindOnly": {
+    "G2-138": "fk",
+    "G2-142": "fk",
+    "G2-912": "fk",
+    "G2-753": "fk",
+    "G2-677": "fk"
+   },
+   "mixKinds": [
+    "G2-138",
+    "G2-142",
+    "G2-912",
+    "G2-753",
+    "G2-677"
+   ],
+   "turnPos": [
+    "G2-138",
+    "G2-142",
+    "G2-912",
+    "G2-753",
+    "G2-677"
+   ],
+   "shapesOk": [
+    "G2-138",
+    "G2-142",
+    "G2-912",
+    "G2-753",
+    "G2-677"
+   ]
+  },
+  "year-3-social-middle": {
+   "instruction": {
+    "G3-708": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-728": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-071": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-042": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-094": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-710": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-708": 2,
+    "G3-728": 2,
+    "G3-071": 2,
+    "G3-042": 2,
+    "G3-094": 2,
+    "G3-710": 2
+   },
+   "seeds": {
+    "G3-708": 3,
+    "G3-728": 3,
+    "G3-071": 3,
+    "G3-042": 3,
+    "G3-094": 3,
+    "G3-710": 3
+   },
+   "kindOnly": {
+    "G3-708": "fk",
+    "G3-728": "fk",
+    "G3-071": "fk",
+    "G3-042": "fk",
+    "G3-094": "fk",
+    "G3-710": "fk"
+   },
+   "mixKinds": [
+    "G3-708",
+    "G3-728",
+    "G3-071",
+    "G3-042",
+    "G3-094",
+    "G3-710"
+   ],
+   "turnPos": [
+    "G3-708",
+    "G3-728",
+    "G3-071",
+    "G3-042",
+    "G3-094",
+    "G3-710"
+   ],
+   "shapesOk": [
+    "G3-708",
+    "G3-728",
+    "G3-071",
+    "G3-042",
+    "G3-094",
+    "G3-710"
+   ]
+  },
+  "year-3-social-end": {
+   "instruction": {
+    "G3-729": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-734": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-235": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-205": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-097": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-882": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-037": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-238": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant.",
+    "G3-901": "Lytt, og sett ring rundt det riktige svaret. Grønn hake betyr sant. Rødt kryss betyr usant."
+   },
+   "take": {
+    "G3-729": 2,
+    "G3-734": 2,
+    "G3-235": 2,
+    "G3-205": 2,
+    "G3-097": 2,
+    "G3-882": 2,
+    "G3-037": 2,
+    "G3-238": 2,
+    "G3-901": 2
+   },
+   "seeds": {
+    "G3-729": 3,
+    "G3-734": 3,
+    "G3-235": 3,
+    "G3-205": 3,
+    "G3-097": 3,
+    "G3-882": 3,
+    "G3-037": 3,
+    "G3-238": 3,
+    "G3-901": 3
+   },
+   "kindOnly": {
+    "G3-729": "fk",
+    "G3-734": "fk",
+    "G3-235": "fk",
+    "G3-205": "fk",
+    "G3-097": "fk",
+    "G3-882": "fk",
+    "G3-037": "fk",
+    "G3-238": "fk",
+    "G3-901": "fk"
+   },
+   "mixKinds": [
+    "G3-729",
+    "G3-734",
+    "G3-235",
+    "G3-205",
+    "G3-097",
+    "G3-882",
+    "G3-037",
+    "G3-238",
+    "G3-901"
+   ],
+   "turnPos": [
+    "G3-729",
+    "G3-734",
+    "G3-235",
+    "G3-205",
+    "G3-097",
+    "G3-882",
+    "G3-037",
+    "G3-238",
+    "G3-901"
+   ],
+   "shapesOk": [
+    "G3-729",
+    "G3-734",
+    "G3-235",
+    "G3-205",
+    "G3-097",
+    "G3-882",
+    "G3-037",
+    "G3-238",
+    "G3-901"
+   ]
+  }
+ },
+ "drop": {
+  "no3-nat-hosting": {
+   "3:sustainable-harvest#naturomradet-vart": "[no-units-world-3] The nature area is the class's own and every class finds something else: there is no key."
+  },
+  "no3-nat-forsker": {
+   "3:investigation": "[no-units-world-3] The question of the investigation is the child's own: there is no key.",
+   "3:fair-test-ramp": "[no-units-world-3] Planning a fair test and measuring is seen while the car rolls: the part the teacher watches at the end of this check."
+  },
+  "no3-nat-kroppen": {
+   "3:first-aid-small-injuries": "[no-units-world-3] First aid is shown on a teddy bear: the part the teacher watches at the end of this check.",
+   "3:big-feelings": "[no-units-world-3] What helps a child is the child's own: no feeling is right or wrong.",
+   "3:alike-and-different": "[no-units-world-3] The lesson opens a talk about fixed ideas of boys and girls: it is no matter for a mark on paper."
+  },
+  "no3-nat-energi": {
+   "3:electric-circuit": "[no-units-world-3] A circuit is seen when the hands build it: the part the teacher watches at the end of this check."
+  },
+  "no3-nat-krefter": {
+   "3:gravity-falling-balls": "[no-units-world-3] Length: a check has seven short parts at most; what falls first is tried in the lesson and depends on the air.",
+   "3:paper-profiles": "[no-units-world-3] Length: a check has seven short parts at most; the numbers of the bridges are the class's own.",
+   "3:improve-the-school-bag": "[no-units-world-3] The product is tested against its own list of demands in the lesson, not on paper."
+  },
+  "no3-nat-blande": {
+   "3:weigh-food-waste#mat-og-avfall": "[no-units-world-3] Sorting waste while cooking is seen at the counter: the part the teacher watches at the end of this check.",
+   "3:meal-customs-research": "[no-last5] A research lesson: the answers come from the sources the class chose, so no printed item can have one right answer."
+  },
+  "no3-nat-planter-vann": {
+   "3:pond-dipping-field-sheet": "[no-units-world-3] What a class finds in the water differs from place to place: there is no key."
+  },
+  "no3-sam-fellesskap": {
+   "3:solve-a-conflict": "[no-units-world-3] Solving a disagreement is heard between two children: the part the teacher watches at the end of this check.",
+   "3:boundaries": "[no-units-world-3] A child's boundaries are its own; whom to tell is asked in the part on secrets."
+  },
+  "no3-sam-norge": {
+   "3:compass-and-sun": "[no-units-world-3] Finding north is seen outdoors with a compass: the part the teacher watches at the end of this check.",
+   "3:continents-oceans": "[no-units-world-3] Length: a check has seven short parts at most; the continents are checked on the map of the lesson.",
+   "3:why-people-move": "[no-units-world-3] Some children in the class may have fled: moving is talked about, not marked."
+  },
+  "no3-krle-etikk": {
+   "3:dilemma-cards": "[no-units-world-3] Giving a reason for two sides is heard: the part the teacher watches at the end of this check."
+  },
+  "no3-sam-forhistorie": {
+   "3:runes-younger-futhark": "[no-units-world-3] Length: a check has seven short parts at most; runes are read with the key of the lesson beside them."
+  },
+  "no3-sam-kilder": {
+   "3:local-history-timeline": "[no-units-world-3] Length: a check of this unit keeps to five short parts; the class makes a timeline of its own place.",
+   "3:sami-indigenous-status-research": "[no-last5] A research lesson: the answers come from the sources the class chose, so no printed item can have one right answer."
+  },
+  "no3-sam-nett-trafikk": {
+   "3:safe-bicycle": "[no-units-world-3] Checking a bicycle is seen at the bicycle: the part the teacher watches at the end of this check."
+  },
+  "no3-sam-demokrati": {
+   "3:community-role-play": "[no-units-world-3] Giving a reason and finding a compromise is heard in the role play itself.",
+   "3:nonprofits-civic-groups": "[no-units-world-3] Length: a check has seven short parts at most; the dugnad is planned and done together."
+  },
+  "no3-sam-forbruk": {
+   "3:class-environment-plan": "[no-units-world-3] The plan and its numbers are the class's own and run for four weeks: there is no key."
+  }
+ },
+ "sheetTitle": {
+  "Hvem bestemmer i Norge?": "Hvem bestemmer i Norge"
+ }
+}

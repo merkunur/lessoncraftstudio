@@ -29,7 +29,11 @@
   "no 1 science",
   "no 1 social",
   "no 2 science",
-  "no 2 social"
+  "no 2 social",
+  "no K science",
+  "no K social",
+  "no 3 science",
+  "no 3 social"
  ],
  "never": [
   "fr K science",
@@ -52,6 +56,9 @@
   "fr 1 social"
  ],
  "exit": [
-  "no"
+  "sv",
+  "no",
+  "de",
+  "en"
  ]
 }

@@ -276,9 +276,9 @@
     "instruction": "Draw a line from each food to the group it belongs to."
   },
   "K-203": {
-    "title": "Healthy and Not-Healthy Foods",
+    "title": "Healthy Eating: Everyday Foods and Sometimes Foods",
     "instruction": "Draw a line from each picture to the group it belongs to.",
-    "printTitle": "Healthy and Not Healthy Foods"
+    "printTitle": "Everyday Foods and Sometimes Foods"
   },
   "K-204": {
     "title": "Pets and Wild Animals",
@@ -845,7 +845,7 @@
   },
   "K-357": {
     "title": "Recycling Sort",
-    "instruction": "Each thing is empty or finished. Draw a line from it to the bin it goes in."
+    "instruction": "We are done with these things. Draw a line from each one to the bin it goes in."
   },
   "K-358": {
     "title": "Easy Tangram Puzzles: Draw the Lines for 2 and 3 Pieces",
@@ -857,7 +857,7 @@
   },
   "K-360": {
     "title": "Parts of the Body: How Many?",
-    "instruction": "How many of each do you have? Count on your own body and write the number in the box."
+    "instruction": "Look at the child in the picture. How many of each do you see? Write the number in the box."
   },
   "K-361": {
     "title": "Parts of the Body: Color by Legend",
@@ -869,7 +869,7 @@
   },
   "K-363": {
     "title": "Parts of the Body: Which Come in Twos?",
-    "instruction": "Circle every part of the body that you have two of."
+    "instruction": "Look at the child in the picture. Circle every body part the child has two of."
   },
   "K-364": {
     "title": "Weather Chart, Monday to Sunday",
@@ -881,7 +881,7 @@
   },
   "K-366": {
     "title": "Recycling Sort: Which Bin?",
-    "instruction": "Look at each thing and circle the bin it goes in when it is empty or finished."
+    "instruction": "Look at each thing and circle the bin it goes in when we throw it away."
   },
   "K-367": {
     "title": "Recycling Sort: Color the Bins",
@@ -2181,7 +2181,7 @@
     "instruction": "Circle every difference in the bottom picture (some things may be gone), then write how many you found in the box."
   },
   "G1-414": {
-    "title": "What Changed? Tick the Words",
+    "title": "What Changed? Check the Words",
     "instruction": "Circle the 3 differences in the bottom picture, then check the words of the things that changed.",
     "printTitle": "What Changed? Check the Words"
   },
@@ -2679,7 +2679,7 @@
     "instruction": "The line starts at sixty. Count on from the nearest printed number and write the number each arrow points to."
   },
   "G2-311": {
-    "title": "Two Sentences: Full Stop or Question Mark?",
+    "title": "Two Sentences: Period or Question Mark?",
     "instruction": "Split the two sentences. End each with the right mark.",
     "printTitle": "Two Sentences: Period or Question Mark?"
   },
@@ -7112,7 +7112,7 @@
   },
   "G2-640": {
     "title": "Joined Handwriting: the Small Letters (German)",
-    "instruction": "Start at the green dot and follow the arrows. Trace the grey letters. Then write each letter, joined, on the empty line."
+    "instruction": "Start at the green dot and follow the arrows. Trace the gray letters. Then write each letter, joined, on the empty line."
   },
   "G2-641": {
     "title": "Joined Handwriting: the Capital Letters (German)",
@@ -14034,6 +14034,10 @@
     "title": "From Baby to Old Age: A Human Life (Norwegian)",
     "instruction": "Write 1 to 6, from youngest to oldest. Circle the one who is like you."
   },
+  "K-521": {
+    "title": "Many Peoples in Norway (Norwegian)",
+    "instruction": "Listen to all of it first. Do you remember? Circle the right picture."
+  },
   "K-528": {
     "title": "17 May: The Children's Parade (Norwegian)",
     "instruction": "Look at the parade. Count, and color as many rings."
@@ -14049,5 +14053,17 @@
   "K-590": {
     "title": "Goodbye, Kindergarten: My Memory Page (Norwegian)",
     "instruction": "Three memories: listen, and draw in each frame."
+  },
+  "G2-149": {
+    "title": "Peoples of Norway: We Find Out (Norwegian)",
+    "instruction": "Tick the people. Write the source and what you found out."
+  },
+  "G3-168": {
+    "title": "Why Are the Sami an Indigenous People? We Research (Norwegian)",
+    "instruction": "Write who made the sources, two reasons, and what was before and is now."
+  },
+  "G3-169": {
+    "title": "Meal Customs: We Ask and Compare (Norwegian)",
+    "instruction": "Fill in the table about three meals. Write why we eat together."
   }
 }

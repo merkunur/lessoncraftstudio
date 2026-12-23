@@ -144,6 +144,16 @@
      "say": "”Spåra och skriv bokstaven, stor och liten. Läs orden. Hur låter bokstaven som är understruken, som s eller som ks? Ringa in.”",
      "first": "Läs rutan på bladet med bokstävernas ljud högt tillsammans: c låter s före e, i och y, x låter ks, z låter s. Skriv bokstäverna på tavlan och säg ljuden tillsammans.",
      "stuck": "Läs ordet tillsammans med barnet och lyssna på den understrukna bokstaven. Barnet tittar på rutan med ljuden och väljer s eller ks."
+    },
+    "G1-716": {
+     "say": "”Spåra och skriv U, F och Å, stora och små. Ringa in bilderna som börjar på f, och bilderna där ni hör u eller å. Säg till sist orden i sista raden och ringa in vokalen ni hör.”",
+     "first": "Sidan Till läraren är bara för dig: där står vad bilderna heter. Gå igenom bilderna tillsammans med de orden. Säg vokalerna långsamt efter varandra: u, o, å. Låt klassen titta på munnen och säga efter.",
+     "stuck": "Säg ordet långsamt och dra ut på vokalen. Barnet härmar munnen: är den liten och rund som i u, eller större som i å?"
+    },
+    "G1-719": {
+     "say": "”Spåra och skriv K, Ä och V, stora och små. Ringa in bilderna som börjar på bokstaven. Läs sedan orden och dra ett streck till rätt bild.”",
+     "first": "Sidan Till läraren är bara för dig: där står vad bilderna heter. Gå igenom bilderna tillsammans med de orden innan barnen ringar in. Läs sedan det första ordet ihop, ljud för ljud, och dra strecket.",
+     "stuck": "Barnet ljudar ordet med fingret under bokstäverna och säger det en gång till, snabbare. Sedan letar det efter bilden."
     }
    }
   },
@@ -398,7 +408,14 @@
   "1:word-families-syllable-reading": {
    "say": "”Läs orden på läsmattan högt. Säg sedan vad varje bild heter och ringa in ordet under bilden som passar.”",
    "first": "Läs läsmattan tillsammans, ord för ord. Visa hur man ljudar ett ord: första ljudet, nästa ljud, sedan hela ordet. Gör den första bilden tillsammans.",
-   "stuck": "Barnet säger vad bilden heter och lyssnar på det första ljudet. Sedan läser det orden under bilden och jämför."
+   "stuck": "Barnet säger vad bilden heter och lyssnar på det första ljudet. Sedan läser det orden under bilden och jämför.",
+   "byType": {
+    "G1-306": {
+     "say": "”Läs alla orden på läsmattan högt. Säg sedan vad den första bilden heter, hitta ordet på mattan och skriv det på raden.”",
+     "first": "Läs läsmattan tillsammans, ord för ord. Visa hur man ljudar ett ord: första ljudet, nästa ljud, sedan hela ordet. Gör den första bilden ihop: säg ordet, peka på det på mattan och skriv det.",
+     "stuck": "Fråga: ”Vilket ljud hör du först?” Barnet letar bara bland de ord på mattan som börjar så, och läser dem högt."
+    }
+   }
   },
   "1:word-problems": {
    "say": "”Läs räknehändelsen. Ta hjälp av bilderna och skriv svaret i rutan.”",
@@ -511,6 +528,9 @@
     },
     "sv3-vecka-32": {
      "first": "Skriv ”fotboll” och ”måla” på tavlan. Fråga: ”I vilket ord hittar ni två ord?” Dela fotboll: fot + boll. Läs alla orden på bladet högt tillsammans och hitta det första sammansatta ordet. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
+    },
+    "sv3-vecka-26": {
+     "first": "Skriv ”fotboll” och ”måla” på tavlan. Fråga: ”I vilket ord hittar ni två ord?” Dela fotboll: fot + boll. Läs alla orden på bladet högt tillsammans och hitta det första sammansatta ordet. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
     }
    }
   },
@@ -522,7 +542,14 @@
   "2:describe-a-picture": {
    "say": "”Titta på bilden och skriv vad ni ser. Meningsstarterna hjälper er att komma igång, och ordbanken har ord för det som finns på bilden.”",
    "first": "Läs meningsstarterna och orden i ordbanken högt tillsammans. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
-   "stuck": "Barnet väljer en meningsstart och säger meningen högt först. Sedan skriver det av ordet från ordbanken och sätter punkt."
+   "stuck": "Barnet väljer en meningsstart och säger meningen högt först. Sedan skriver det av ordet från ordbanken och sätter punkt.",
+   "byType": {
+    "G2-278": {
+     "say": "”Titta noga på bilden. Vad ser ni, och vad händer? Skriv hela meningar. Ta hjälp av orden i ordbanken.”",
+     "first": "Låt några barn berätta vad de ser på bilden. Läs orden i ordbanken högt. Säg en mening om bilden tillsammans och skriv den på tavlan, med stor bokstav och punkt.",
+     "stuck": "Fråga: ”Vem eller vad är med? Vad gör den?” Eleven svarar högt och skriver ner just det svaret."
+    }
+   }
   },
   "2:equal-groups-times": {
    "say": "”Räkna de lika stora grupperna. Gör klart multiplikationen.”",
@@ -639,6 +666,12 @@
    "byPack": {
     "sv3-vecka-5": {
      "first": "Skriv på tavlan: en stol – två stolar, en penna – två pennor, ett bord – två bord. Visa att ordet får olika ändelser: -ar, -or, -er, -n eller ingen alls. Några ord byter vokal, till exempel en gås – två gäss. Läs den första meningen på bladet tillsammans och skriv ordet."
+    },
+    "sv3-vecka-14": {
+     "first": "Skriv på tavlan: en stol – två stolar, en penna – två pennor, ett bord – två bord. Visa att ordet får olika ändelser: -ar, -or, -er, -n eller ingen alls. Läs den första meningen på bladet tillsammans och skriv ordet. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
+    },
+    "sv3-vecka-27": {
+     "first": "Skriv på tavlan: en stol – två stolar, en penna – två pennor, ett bord – två bord. Visa att ordet får olika ändelser: -ar, -or, -er, -n eller ingen alls. Läs den första meningen på bladet tillsammans och skriv ordet. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
     }
    }
   },
@@ -710,6 +743,18 @@
    "say": "”Säg vad bilden föreställer. Är vokalen före luckan kort, skriver ni två likadana konsonanter. Är den lång, skriver ni en. Ringa till sist in det ord i varje ordpar som tecknet visar.”",
    "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans.",
    "stuck": "Barnet säger ordet två gånger: en gång med utdragen vokal och en gång kort. Vilket låter rätt? Kort vokal, två konsonanter.",
+   "byType": {
+    "G2-705": {
+     "say": "”Säg ordet och läs det. Ringa in vokalen och konsonanterna efter den. Är det samma bokstav två gånger eller två olika? Skriv ordet i rätt ruta.”",
+     "first": "Skriv satt och sant på tavlan. Ringa in tt och nt: i satt är det samma bokstav två gånger, i sant är det två olika. Vokalen är kort i båda. Gör det första ordet på bladet tillsammans. Sidan Till läraren har facit och är bara för dig.",
+     "stuck": "Eleven pekar på vokalen först och tittar sedan bara på de två bokstäverna som kommer efter: ser de likadana ut?"
+    },
+    "G2-707": {
+     "say": "”Säg vad bilden föreställer och lyssna på vokalen före k-ljudet. Är den kort, skriver ni ck. Är den lång, skriver ni k. Skriv sedan ordet i rätt ruta.”",
+     "first": "Skriv tack och tak på tavlan. Säg orden och lyssna: i tack är vokalen kort, alltså ck; i tak är den lång, alltså k. Gör den första bilden på bladet tillsammans. Sidan Till läraren har facit och är bara för dig.",
+     "stuck": "Eleven säger ordet och försöker dra ut på vokalen. Går det bra att dra ut på den är den lång, och då räcker det med k."
+    }
+   },
    "byPack": {
     "sv3-vecka-9": {
      "first": "Skriv på tavlan: kort vokal, två konsonanter (glass); lång vokal, en konsonant (glas). Säg orden tillsammans och lyssna på vokalen. Gör den första bilden på bladet tillsammans. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
@@ -764,6 +809,13 @@
    "say": "”Läs det stora ordet på varje kort och ringa in ordet under som betyder samma sak.”",
    "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans.",
    "stuck": "Barnet sätter in varje ord i en mening i stället för det stora ordet: ”Hon var …” Vilket ord betyder samma sak?",
+   "byType": {
+    "G2-373": {
+     "say": "”Läs orden till vänster och orden till höger. Dra ett streck mellan de två ord som betyder samma sak.”",
+     "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. De kallas synonymer. Läs alla orden på bladet högt och dra det första strecket tillsammans.",
+     "stuck": "Eleven hittar på en kort mening med ordet och byter sedan in orden till höger, ett i taget. Vilket passar utan att meningen ändrar betydelse?"
+    }
+   },
    "byPack": {
     "sv3-vecka-20": {
      "first": "Skriv ”glad” på tavlan och fråga efter ord som betyder samma sak: lycklig, nöjd. Förklara att de kallas synonymer. Läs det första kortet på bladet och alla orden under tillsammans. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
@@ -1009,7 +1061,14 @@
   "K:beginning-sounds": {
    "say": "”Säg vad varje bild heter, långsamt. Lyssna på det första ljudet. Dra sedan ett streck från bilden till bokstaven som ordet börjar med.”",
    "first": "Skriv bokstäverna från bladet på tavlan och säg deras ljud tillsammans. Peka sedan på varje bild på bladet och låt klassen säga vad den heter, så att alla använder samma ord. Gör den första bilden tillsammans: säg ordet, dra ut det första ljudet och hitta bokstaven.",
-   "stuck": "Säg ordet långsamt med barnet och dra ut det första ljudet. Fråga: ”Vilken bokstav låter så?” och låt barnet jämföra med bokstäverna på bladet. Hjälp gärna till med vad bilden heter, men låt barnet själv höra ljudet."
+   "stuck": "Säg ordet långsamt med barnet och dra ut det första ljudet. Fråga: ”Vilken bokstav låter så?” och låt barnet jämföra med bokstäverna på bladet. Hjälp gärna till med vad bilden heter, men låt barnet själv höra ljudet.",
+   "byType": {
+    "K-221": {
+     "say": "”Säg vad varje bild heter, långsamt. Vilket ljud hör ni först? Skriv den bokstaven i rutan vid bilden.”",
+     "first": "Gå igenom bilderna på bladet tillsammans, så att alla säger samma ord. Dra ut på det första ljudet i den första bilden, fråga vilken bokstav som låter så och skriv den stort på tavlan.",
+     "stuck": "Säg ordet och stanna kvar på det första ljudet. Barnet härmar och letar upp bokstaven i klassrummets alfabet. Då kan det skriva av den."
+    }
+   }
   },
   "K:book-parts": {
    "say": "”Det här är framsidan på en bok. Här står vad boken heter, vem som har skrivit den och vem som har ritat bilderna. Ringa in titeln med rött, författaren med blått och illustratören med grönt. Rita sist vad ni tror att boken handlar om.”",
@@ -1136,7 +1195,14 @@
   "K:count-syllables": {
    "say": "”Säg vad bilden heter och klappa ordet, en klapp för varje stavelse. Skriv hur många stavelser ni hör.”",
    "first": "Klappa några av barnens namn tillsammans och räkna klapparna. Gå sedan igenom bilderna på bladet och bestäm tillsammans vad de heter. Klappa den första bilden och skriv talet.",
-   "stuck": "Klappa ordet långsamt tillsammans med barnet och räkna klapparna. Eller: barnet lägger handen under hakan och säger ordet; varje gång hakan går ner är det en stavelse."
+   "stuck": "Klappa ordet långsamt tillsammans med barnet och räkna klapparna. Eller: barnet lägger handen under hakan och säger ordet; varje gång hakan går ner är det en stavelse.",
+   "byType": {
+    "K-234": {
+     "say": "”Säg vad bilden heter och klappa ordet, en klapp för varje stavelse. Dra sedan ett streck från bilden till rätt tal: 1, 2 eller 3.”",
+     "first": "Klappa några av barnens namn tillsammans och räkna klapparna. Gå igenom bilderna på bladet och bestäm vad de heter. Klappa den första bilden ihop, hitta talet och dra strecket.",
+     "stuck": "Barnet säger ordet och lägger ett finger på bordet för varje klapp. Sedan räknar det fingrarna och letar upp talet."
+    }
+   }
   },
   "K:dot-to-dot-sequence": {
    "say": "”Börja vid den orangea pricken. Dra streck från prick till prick i talens ordning, så kommer en bild fram.”",
@@ -1568,9 +1634,6 @@
    "byPack": {
     "sv3-vecka-24": {
      "first": "Skriv på tavlan: Svaret står i texten. Tänk själv, svaret står mellan raderna. Läs texten högt en gång medan barnen följer med. Gör den första frågan tillsammans: leta upp meningen som svarar och stryk under den. Ta sedan en fråga om hur någon känner sig eller varför något händer och fråga: ”Vad i texten får oss att tro det?” Barnen behöver färgpennor. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Facit säger om frågan vad Lisa förstod på eftermiddagen bara ”Varför de inte åkte ut och fiskade”. Rätt svar är att morfar hade rätt: det blåste för mycket för att åka ut (ledtråd: På eftermiddagen blåste det så mycket att flaggan smällde mot stången. Nu förstår jag, sa Lisa.). Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
-    },
-    "sv3-vecka-31": {
-     "first": "Skriv på tavlan: Svaret står i texten. Tänk själv, svaret står mellan raderna. Läs texten högt en gång medan barnen följer med. Gör den första frågan tillsammans: leta upp meningen som svarar och stryk under den. Ta sedan en fråga om hur någon känner sig eller varför något händer och fråga: ”Vad i texten får oss att tro det?” Barnen behöver färgpennor. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en lättare. Hjälp den som behöver det att komma igång med de första uppgifterna."
     }
    }
   },
@@ -1582,12 +1645,7 @@
   "3:central-message": {
    "say": "”Läs fabeln. Vad vill berättelsen lära oss? Kryssa i eller skriv budskapet. Skriv och rita sedan vad berättelsen påminner dig om.”",
    "first": "Förklara: en fabel är en kort berättelse, ofta om djur, som vill lära oss något. Budskapet är det berättelsen vill säga. Läs fabeln högt medan barnen följer med. Fråga: ”Vad lärde sig djuren?” Låt några barn säga det med egna ord innan de börjar skriva. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-   "stuck": "Fråga barnet: ”Hur var det i början, och hur blev det i slutet? Vad har ändrats?” Det som ändrades leder ofta till budskapet. Har bladet svar att kryssa i, prövar ni varje svar mot berättelsen.",
-   "byPack": {
-    "sv3-vecka-4": {
-     "first": "Förklara: en fabel är en kort berättelse, ofta om djur, som vill lära oss något. Budskapet är det berättelsen vill säga. Läs fabeln högt medan barnen följer med. Fråga: ”Vad lärde sig djuren?” Låt några barn säga det med egna ord innan de börjar skriva. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
-    }
-   }
+   "stuck": "Fråga barnet: ”Hur var det i början, och hur blev det i slutet? Vad har ändrats?” Det som ändrades leder ofta till budskapet. Har bladet svar att kryssa i, prövar ni varje svar mot berättelsen."
   },
   "3:future-tense": {
    "say": "”Färglägg rutan vid varje verb med färgen för i går, i dag eller i morgon. Gör sedan skrivuppgiften längst ner på bladet.”",
@@ -1617,12 +1675,7 @@
   "3:dialogue-and-description": {
    "say": "”Skriv det personerna säger som repliker: varje replik på en ny rad med ett pratminus först. Skriv också ett ord för hur personen säger det, till exempel ropade eller viskade.”",
    "first": "Skriv på tavlan: – Kom hit! ropade Ella. Visa pratminuset, att repliken står först och att ropade och namnet kommer efter. Skriv orden för att säga: sa, frågade, ropade, viskade, svarade. Gör den första repliken på bladet tillsammans. På det svåraste bladet skriver barnet en egen dialog. Andra ord för att säga som passar är också rätt. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-   "stuck": "Barnet skriver av bubblans ord efter pratminuset och frågar sig: ”Säger hen det högt, tyst, eller är det en fråga?” Sedan väljer det ett ord från tavlan och skriver namnet.",
-   "byPack": {
-    "sv3-vecka-9": {
-     "first": "Skriv på tavlan: – Kom hit! ropade Ella. Visa pratminuset, att repliken står först och att ropade och namnet kommer efter. Skriv orden för att säga: sa, frågade, ropade, viskade, svarade. Gör den första repliken på bladet tillsammans. På det svåraste bladet skriver barnet en egen dialog. Andra ord för att säga som passar är också rätt. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
-    }
-   }
+   "stuck": "Barnet skriver av bubblans ord efter pratminuset och frågar sig: ”Säger hen det högt, tyst, eller är det en fråga?” Sedan väljer det ett ord från tavlan och skriver namnet."
   },
   "3:revise-a-story": {
    "say": "”Läs texten och gå igenom checklistan: kryssa i ja eller inte än. Skriv sedan två stjärnor, två saker som är bra, och en önskan, en sak som kan bli bättre.”",
@@ -1652,12 +1705,7 @@
   "3:know-an-author": {
    "say": "”Läs om författaren. Leta reda på fakta och fyll i författarporträttet. Rita på tidslinjen när författaren levde.”",
    "first": "Fråga vilka böcker av Astrid Lindgren eller Elsa Beskow barnen känner till. Läs texten på bladet högt. Visa tidslinjen: hitta året författaren föddes och året hon dog och dra ett streck mellan dem. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-   "stuck": "Barnet läser en rad i porträttet, till exempel Född år, och letar efter ett årtal i texten. För kända böcker letar det efter boktitlar, som börjar med stor bokstav.",
-   "byPack": {
-    "sv3-vecka-14": {
-     "first": "Fråga vilka böcker av Astrid Lindgren eller Elsa Beskow barnen känner till. Läs texten på bladet högt. Visa tidslinjen: hitta året författaren föddes och året hon dog och dra ett streck mellan dem. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
-    }
-   }
+   "stuck": "Barnet läser en rad i porträttet, till exempel Född år, och letar efter ett årtal i texten. För kända böcker letar det efter boktitlar, som börjar med stor bokstav."
   },
   "3:comics-and-picture-books": {
    "say": "”Titta på serien. Ringa in pratbubblor, tankebubblor och ljudord med rätt färg. Gör sedan uppgiften på bladet: skriv i de tomma bubblorna eller planera och rita en egen serie.”",
@@ -1670,7 +1718,13 @@
    "stuck": "Barnet läser ordet efter luckan och sätter ska framför högt: ”ska spela”. Låter det rätt, skriver det att.",
    "byPack": {
     "sv3-vecka-19": {
-     "first": "Skriv på tavlan: Jag tycker om __ baka. Jag köper mjöl __ socker. Säg ”ska baka”: det låter rätt, alltså att. ”Ska socker” låter inte rätt, alltså och. Visa att båda orden ofta uttalas å; därför blir det lätt fel. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
+     "first": "Skriv på tavlan: Jag tycker om __ baka. Jag köper mjöl __ socker. Säg ”ska baka”: det låter rätt, alltså att. ”Ska socker” låter inte rätt, alltså och. Visa att båda orden ofta uttalas å; därför blir det lätt fel. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i en nivå. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
+    },
+    "sv3-vecka-26": {
+     "first": "Skriv på tavlan: Jag tycker om __ baka. Jag köper mjöl __ socker. Säg ”ska baka”: det låter rätt, alltså att. ”Ska socker” låter inte rätt, alltså och. Visa att båda orden ofta uttalas å; därför blir det lätt fel. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i en nivå. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
+    },
+    "sv3-vecka-28": {
+     "first": "Skriv på tavlan: Jag tycker om __ baka. Jag köper mjöl __ socker. Säg ”ska baka”: det låter rätt, alltså att. ”Ska socker” låter inte rätt, alltså och. Visa att båda orden ofta uttalas å; därför blir det lätt fel. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i en nivå. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
     }
    }
   },
@@ -1712,12 +1766,7 @@
   "3:commas-in-lists": {
    "say": "”Skriv kommatecken mellan sakerna i uppräkningarna. Före och står inget kommatecken. Skriv sedan en egen mening om vad du packar i ryggsäcken.”",
    "first": "Skriv på tavlan: I dag kommer Ella Omar Leo och Saga. Läs meningen högt, fråga var man gör små pauser och sätt kommatecken där: Ella, Omar, Leo och Saga. Visa att det inte står något kommatecken före och. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut.",
-   "stuck": "Barnet ringar in varje sak i uppräkningen och sätter ett kommatecken mellan två saker som står bredvid varandra, utom där det står och.",
-   "byPack": {
-    "sv3-vecka-27": {
-     "first": "Skriv på tavlan: I dag kommer Ella Omar Leo och Saga. Läs meningen högt, fråga var man gör små pauser och sätt kommatecken där: Ella, Omar, Leo och Saga. Visa att det inte står något kommatecken före och. Facit står på sidan Till läraren, sist i utskriften; den sidan delar du inte ut. Det här bladet finns bara i två nivåer, inte i en svårare. Den som blir klar tidigt ritar till uppgiften eller läser tyst i sin bänkbok."
-    }
-   }
+   "stuck": "Barnet ringar in varje sak i uppräkningen och sätter ett kommatecken mellan två saker som står bredvid varandra, utom där det står och."
   },
   "3:capital-or-small-letter": {
    "say": "”Namn, platser och gator skrivs med stor bokstav. Dagar, månader och högtider skrivs med liten bokstav. Skriv orden rätt i rätt ruta och skriv sedan meningarna eller texten rätt.”",
@@ -3108,6 +3157,28 @@
    "say": "”Läs fabeln. Berätta vad som händer först, sedan och till sist. Kryssa i vad fabeln vill lära oss.”",
    "first": "Läs berättelsen på bladet högt. Fråga: ”Vilka är med? Vad händer först?” Gör den första uppgiften på bladet tillsammans.",
    "stuck": "Läs berättelsen i små bitar. Efter varje bit berättar barnet med egna ord vad som hände."
+  },
+  "2:question-words": {
+   "say": "”Meningen är ett svar. Titta på de markerade orden: vad är det de berättar? Skriv frågan som man får det svaret på.”",
+   "first": "Skriv ”Lova läser i soffan.” på tavlan och stryk under i soffan. Fråga: ”Vilket frågeord frågar efter en plats?” Skriv: Var läser Lova? Gå igenom fler frågeord: vem, vad, var, när, hur många. Visa stor bokstav och frågetecken.",
+   "stuck": "Eleven bestämmer först vad de markerade orden är: en person, en sak, en plats, en tid eller ett antal. Då vet man vilket frågeord frågan börjar med."
+  },
+  "2:pronouns": {
+   "say": "”Läs meningen. Skriv den en gång till på linjerna, men byt namnet mot han, hon eller de.”",
+   "first": "Skriv ”Amir springer till skolan.” på tavlan. Byt ut namnet: ”Han springer till skolan.” Gör likadant med ”Amir och Elsa”: de. Påminn om stor bokstav och punkt. Gör den första meningen på bladet tillsammans.",
+   "stuck": "Fråga: ”Handlar meningen om en eller flera?” Är de flera blir det alltid de. Är det en, frågar eleven en kompis: ”Säger man han eller hon om Maja?”",
+   "byType": {
+    "G2-353": {
+     "say": "”Läs meningarna. Han och hon står i stället för ett namn. Vem är det? Dra ett streck från ordet i rutan till rätt namn. Skriv sedan två egna meningar på baksidan, en med namn och en med han, hon eller de.”",
+     "first": "Skriv på tavlan: ”Amir och Elsa är ute. Hon springer fortast.” Fråga: ”Vem springer fortast? Hur vet du det?” Dra ett streck från Hon till Elsa. Läs den första uppgiften på bladet tillsammans.",
+     "stuck": "Eleven byter ordet mot ett av namnen och läser meningen högt: ”Alva äter ett äpple.” Stämmer det med hon?"
+    }
+   }
+  },
+  "3:sin-or-hans": {
+   "say": "”Läs meningarna. Vem äger saken? Är det den som gör något i meningen skriver ni sin. Är saken någon annans skriver ni hans eller hennes.”",
+   "first": "Spela upp det: låt ett barn skriva med sin egen penna, ”Leo skriver med sin penna”. Låt sedan en kompis låna den: ”Moa skriver med hans penna.” Läs rutan överst på bladet och gör den första uppgiften ihop.",
+   "stuck": "Eleven stryker under den som gör något i meningen och frågar: ”Är det den personens sak?” Ja: sin. Nej: hans eller hennes."
   }
  }
 }

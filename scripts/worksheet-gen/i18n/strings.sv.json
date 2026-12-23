@@ -1788,7 +1788,7 @@
   },
   "G3-375": {
     "title": "Gånger och delat blandat",
-    "instruction": "En uppgift bildar lika stora grupper, den andra delar upp dem. Lös båda och skriv svaren."
+    "instruction": "I den ena uppgiften finns lika stora grupper, i den andra delar du upp en mängd. Lös båda och skriv svaren."
   },
   "G3-376": {
     "title": "Tre blandade räknehändelser",
@@ -2261,11 +2261,11 @@
   },
   "K-352": {
     "title": "Rimmar det? Ja eller nej",
-    "instruction": "Säg båda bilderna högt. Om orden rimmar ringar du in bocken. Om de inte rimmar ringar du in krysset."
+    "instruction": "Säg högt vad de två bilderna föreställer. Om orden rimmar ringar du in bocken. Om de inte rimmar ringar du in krysset."
   },
   "G1-343": {
     "title": "Sortera rimorden",
-    "instruction": "Säg varje bild i banken. Hitta den stora bilden som den rimmar på och skriv bildens ord på en rad under den stora bilden."
+    "instruction": "Säg vad varje bild i banken föreställer. Hitta den stora bilden som den rimmar på och skriv bildens ord på en rad under den stora bilden."
   },
   "G1-344": {
     "title": "Gör rimmet färdigt",
@@ -2273,7 +2273,7 @@
   },
   "G1-345": {
     "title": "Rimkedjor: tre ord som rimmar",
-    "instruction": "Säg varje bild. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
+    "instruction": "Säg vad varje bild föreställer. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
   },
   "G1-346": {
     "title": "Hitta på egna rimord",

@@ -324,6 +324,8 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
       // (a second setContent on the same page never reaches "network idle" again: the fonts are loaded, so `load` + fonts.ready)
       await page.setContent(docOf(unit.title + ' — ' + ui.guideChecklist, checklistSection(unit)), { waitUntil: 'load', timeout: 120000 });
       await page.evaluate(() => document.fonts.ready);
+      // (2026-12-23) long column heads take the compact form here too, as in the guide: two sheets printed a second page of heads only
+      if ((await runsOver()).length) await page.evaluate(() => document.querySelectorAll('section.page.checklist').forEach((x) => x.classList.add('many')));
       const cfile = path.join(dir, 'observation-checklist.pdf');
       const cbuf = await page.pdf({ path: cfile, format: PAPER, printBackground: true, preferCSSPageSize: true });
       const cpages = (Buffer.from(cbuf).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;

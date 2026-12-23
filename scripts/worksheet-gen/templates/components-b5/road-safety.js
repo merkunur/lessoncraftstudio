@@ -272,9 +272,10 @@ function rsLetterCard({ letter, signHtml, w, cls }) {
 
 /** F4 — a meaning-class bin: its word label and `boxes` EMPTY letter boxes (one box per sign; every group the same size). */
 function rsClassBin({ label, cls, boxes, cols, boxW, boxH, w }) {
+  const long = !/\s/.test(label) && label.length >= 19;   // nl «waarschuwingsborden» stood out of its card on both sides (2026-12-23)
   const cells = Array.from({ length: boxes }, () => blankNumeralBox({ w: boxW, h: boxH, answer: '', attrs: 'data-lcs-bin-box' })).join('');
   return `<div class="rs-bin" data-lcs-bin="${esc(cls)}" style="box-sizing:border-box;width:${w}px;padding:10px 12px 12px;border:2.5px solid ${T.teal};border-radius:16px;background:${T.tealSoft};display:flex;flex-direction:column;align-items:center;gap:10px">` +
-    `<span class="rs-binlabel" data-lcs-bin-label style="box-sizing:border-box;padding:2px 16px;border-radius:999px;background:${T.white};border:2px solid ${T.teal};font-family:'Baloo 2',cursive;font-weight:700;font-size:18px;line-height:26px;color:${T.teal};text-align:center">${esc(label)}</span>` +
+    `<span class="rs-binlabel" data-lcs-bin-label style="box-sizing:border-box;padding:2px ${long ? 8 : 16}px;border-radius:999px;background:${T.white};border:2px solid ${T.teal};font-family:'Baloo 2',cursive;font-weight:700;font-size:${long ? 16 : 18}px;line-height:26px;color:${T.teal};text-align:center">${esc(label)}</span>` +
     `<div style="display:grid;grid-template-columns:repeat(${cols},${boxW}px);gap:10px">${cells}</div></div>`;
 }
 

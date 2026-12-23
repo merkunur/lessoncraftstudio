@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 861,
+ "count": 867,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -150,6 +150,7 @@
   "colors/lime": "ddc421c01ae9ae5ad3e13f006176a12deb8ad18a",
   "colors/palette": "634629f3006608464922babbaf28c4318507fbe4",
   "colors/violet": "e66f14465ab214c68fa4c69e144272daaa0f53b8",
+  "de-images/flagge": "8f8144626c1b1c4a244781794ec2913664a6212a",
   "desserts and sweets/milkshake": "050889f535ed1236521ea967d80f34fad96855af",
   "desserts and sweets/pancake": "d1a12529ba4dcfe9f4f731f6dc4af84d393f30be",
   "dinosaurs/velociraptor": "1d53abb2d501edfb2847cbecb7ed295253d8023d",
@@ -186,6 +187,7 @@
   "fr-images/drapeau": "8ebaab844330c78eca0455845402710625c807e3",
   "fr-images/myrtille": "8c5018bebc98e4f7d8b494baa06d166b59f34b41",
   "fr-images/pasteque": "a2e80c9a77c4e794356b5beb6d64d2fffcc7e6d6",
+  "fr-images/pot-de-miel": "44291f6511efc318d01d090aa534fa977687b19d",
   "fr-images/sel": "73ed1d92538292e4d5cf319e01f02d2703340b5e",
   "fruits/blueberry": "adb9f9f9e3ead8fdc8fd40ed5fa0f0c6d039a8b6",
   "fruits/cherry": "908aef64ed20ef77c7f8794a7235c4041d679e49",
@@ -225,6 +227,10 @@
   "music/keyboard": "c17a954c7aff7ebc5b4bdf738ad28eb6827bcee9",
   "music/stage": "5c463ab3ebeaa2615a16bc3726b83adb826b7679",
   "music/trombone": "110f1c3cdf2d2d9e3800c15867b0ad16a6d72d57",
+  "nl-images/kam": "633e4f5e4c00c8b461f24ea5f8e89eac9a5aee48",
+  "nl-images/korenbloem": "f3c66c07d8268d678c8d2954a978728f353e5b40",
+  "nl-images/pad": "363aceb7a2100e6e61685372a271439f2fe9dd1d",
+  "nl-images/vlag": "434de29c66a0d5edafd3f25b973391bf97f9e860",
   "occupations/chef": "f0595e75729304c260729ce13e378c830350a12f",
   "ocean life/dolphin": "9a8c0c2b764a7a05e976e516443433abaed9724f",
   "ocean life/narwhal": "a149bea30795a79ce91cf341a62fb8a3f34f9df9",
@@ -1748,6 +1754,13 @@
    "row": "#311 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "de-images/flagge": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German flag for the German pages",
+   "accepted": "2026-12-23"
+  },
   "desserts and sweets/milkshake": {
    "kind": "redraw",
    "vocabKey": "milkshake",
@@ -1973,6 +1986,13 @@
    "page": true,
    "row": "French symmetry pages: half watermelon and blueberry whose two halves mirror (lib/colour-art.js LOC_PICTURES)",
    "accepted": "2026-12-22"
+  },
+  "fr-images/pot-de-miel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "pot-de-miel: a glass jar of honey for the French recycling pages (fr-last)",
+   "accepted": "2026-12-23"
   },
   "fr-images/sel": {
    "kind": "new",
@@ -2208,6 +2228,34 @@
    "vocabKey": "trombone",
    "row": "#138 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "nl-images/kam": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (vlag, pad, kam)",
+   "accepted": "2026-12-23"
+  },
+  "nl-images/korenbloem": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (korenbloem)",
+   "accepted": "2026-12-23"
+  },
+  "nl-images/pad": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (vlag, pad, kam)",
+   "accepted": "2026-12-23"
+  },
+  "nl-images/vlag": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "nl-defects: Dutch pictures in place of a library picture (vlag, pad, kam)",
+   "accepted": "2026-12-23"
   },
   "occupations/chef": {
    "kind": "redraw",

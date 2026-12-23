@@ -264,5 +264,11 @@
  "hubWeeksSubject_literacy_K": "språk",
  "allPacks_K": "Alle vikaropplegg",
  "hubWeeksSubject_science": "naturfag",
- "hubWeeksSubject_social": "samfunnsfag og KRLE"
+ "hubWeeksSubject_social": "samfunnsfag og KRLE",
+ "block_science_K": "Natur",
+ "block_social_K": "Nærmiljø og samfunn",
+ "block_logic_science_K": "Tenke og finne ut",
+ "block_logic_social_K": "Tenke og finne ut",
+ "hubWeeksSubject_science_K": "natur",
+ "hubWeeksSubject_social_K": "nærmiljø og samfunn"
 }

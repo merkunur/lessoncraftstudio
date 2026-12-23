@@ -445,6 +445,8 @@ GERMAN_TX['G2-747'] = NOSO({ ...VOTE,
   'Vad kan klassen göra för dem som röstade på något annat? Skriv.': 'Was kann die Klasse für die Kinder tun, die für etwas anderes gestimmt haben? Schreibe.', 'Vad vann omröstningen?': 'Was hat bei der Abstimmung gewonnen?',
   'Varför ska alla få säga vad de tycker? Skriv.': 'Warum sollen alle sagen dürfen, was sie denken? Schreibe.',
 }, '');
+/* (review 2026-12-23) «das Gespensterbuch» ran into the first tally mark: the column of the vote names is wider in German */
+GERMAN_TX['G2-747'].html = (h) => h.replace(/<div style="width:150px">(?=<span class="s1-word")/g, '<div style="width:190px;flex-shrink:0">');
 GERMAN_TX['G2-748'] = NOSO({
     "Titta på bilden. Vad är lika och vad är olika? Prata med varandra.": "Schaut euch das Bild an. Was ist gleich und was ist verschieden? Sprecht darüber.",
     "Jag pekar på eleven och skrattar.": "Ich zeige auf das Kind und lache.",

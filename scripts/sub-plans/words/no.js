@@ -26,8 +26,11 @@ module.exports = {
     // library entries that are Norwegian verbs or colours of the directions
     'lese', 'skrive', 'tegne', 'male', 'gå', 'hoppe', 'løpe', 'stå', 'sitte', 'spise', 'leke', 'synge', 'telle', 'sove', 'drikke', 'rød', 'blå', 'grønn', 'gul', 'svart', 'hvit', 'rosa', 'lilla', 'brun', 'grå']),
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
-  homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever', 'regn', 'telt', 'ender', 'høy']),
+  homographs: new Set(['skje', 'timer', 'pass', 'rør', 'lime', 'koster', 'husker', 'huske', 'elev', 'elever', 'regn', 'telt', 'ender', 'høy', 'hatt']),
   examples: {
+    // natur and nærmiljø og samfunn of the last year in barnehage (no-units-world-k)
+    'K:animal-home': { frosk: 'the page is about the frog', frosker: 'the children hop like the animal of the page' }, 'P:safe-at-the-water': { vest: 'the children on the page wear one' },
+    'K:shared-meal': { tallerken: 'the children pretend before the page', glass: 'the children pretend before the page' }, 'K:human-life-cycle': { krabber: 'how a baby moves' }, 'K:flashlight-shadows': { bamse: 'a toy of the room before the page' }, 'K:food-from-around-the-world': { suppe: 'the children pretend before the page', brød: 'the children pretend before the page' }, 'K:what-things-are-for': { kopp: 'a cup of the room before the page' }, 'K:animal-food': { ekorn: 'the children pretend before the page' }, 'K:calm-down': { blomst: 'the children pretend before the page' }, 'K:making-a-new-friend': { bamser: 'a toy of the room before the page' }, 'K:helping-others': { bamse: 'a toy of the room before the page' }, 'K:safety-gear': { sykler: 'what the child on the page does' }, 'K:safe-places-to-play': { bil: 'a word of the talk, no picture' }, 'K:town-and-country': { skog: 'the place where the children live' },
     // naturfag and samfunnsfag of 1. trinn (no-units-world-1)
     '1:map-key': { kart: 'the page is a map' },
     // norsk of 2. trinn (no-units-2)

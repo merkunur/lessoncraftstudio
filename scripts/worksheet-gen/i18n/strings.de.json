@@ -829,7 +829,7 @@
     "instruction": "Verbinde jedes Lebensmittel mit der Gruppe, zu der es gehört."
   },
   "K-203": {
-    "title": "Gesunde und ungesunde Lebensmittel",
+    "title": "Gesund essen: jeden Tag oder nur manchmal?",
     "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört."
   },
   "K-204": {
@@ -908,7 +908,7 @@
   },
   "K-221": {
     "title": "Anlaute",
-    "instruction": "Schreibe den Buchstaben, mit dem jedes Bild beginnt."
+    "instruction": "Sprich das Wort zu jedem Bild. Schreibe den Buchstaben für den Anlaut."
   },
   "K-222": {
     "title": "Groß- und Kleinbuchstaben",
@@ -2414,7 +2414,7 @@
   },
   "K-357": {
     "title": "Mülltrennung",
-    "instruction": "Jedes Ding ist leer oder aufgebraucht. Ziehe eine Linie von ihm zu der Tonne, in die es gehört."
+    "instruction": "Diese Dinge brauchen wir nicht mehr. Ziehe von jedem eine Linie zu der Tonne, in die es gehört."
   },
   "G1-350": {
     "title": "Lückentext",
@@ -5711,8 +5711,8 @@
     "instruction": "Was zeigt das Tier? Kreuze in jeder Reihe an."
   },
   "K-726": {
-    "title": "Unsere Klassenabstimmung",
-    "instruction": "Stimme für ein Buch: Kreise es ein. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an. Hat dein Buch gewonnen?"
+    "title": "Wir stimmen ab",
+    "instruction": "Stimme für ein Buch: Kreise es ein. Zählt gemeinsam die Stimmen. Male für jede Stimme ein Kästchen an. Hat dein Buch gewonnen?"
   },
   "K-713": {
     "title": "Abwechseln, teilen, helfen",
@@ -5731,7 +5731,7 @@
     "instruction": "Schau dir unsere Bohne alle paar Tage an. Schreibe den Tag auf, male, was du im Becher siehst, und kreise ein: größer oder gleich."
   },
   "K-712": {
-    "title": "Unsere Klassenregeln",
+    "title": "Unsere Regeln",
     "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch."
   },
   "K-710": {
@@ -7680,7 +7680,7 @@
     "instruction": "Lies die Ortskarten. Schreibe zu jedem Satz den Buchstaben des Ortes."
   },
   "G2-742": {
-    "title": "Artensuche im Wald: Feldblatt mit Bildschlüssel",
+    "title": "Artensuche im Wald: Beobachtungsblatt",
     "instruction": "Hake die Arten ab, die du im Wald findest. Kreuze an: Baum, andere Pflanze, Tier oder Pilz."
   },
   "G2-746": {
@@ -8084,7 +8084,7 @@
     "instruction": "Kreuze an, was du von oben siehst und unter welchem Ding der Schatz liegt."
   },
   "K-795": {
-    "title": "Meine Bilder vom Großen: Himmel und Herz",
+    "title": "Himmel und Herz: Meine Bilder",
     "instruction": "Male, was dir ganz wichtig ist, und male, woran du beim Blick in den Himmel denkst."
   },
   "K-796": {

@@ -137,7 +137,7 @@ const GRAPHEMES = {
   it: ['ch','gh','gn','gl','sc','ci','gi','ll','tt','ss','nn','mm','rr','pp','cc','bb','zz','ff','gg','dd',
        /* heart-word additions */ 'sci','cqu','gli','à','è','é','ì','ò','ù'],
   /* nl: NO 'sch' — Dutch sch = s + ch = TWO klanken (opposite of German) */
-  nl: ['aa','ee','oo','uu','oe','ie','ij','ei','ui','eu','ou','au','ch','ng','nk',
+  nl: ['aa','ee','oo','uu','oe','ie','ij','ei','ui','eu','ou','au','ch','ng',
        /* heart-word additions */ 'eeu','ieu','aai','ooi','oei'],
   sv: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','ck','ng','sj','skj','stj','kj','tj','hj','lj','dj','gj',
        /* heart-word additions */ 'rs','rt','rd','rn','rl','ig'],

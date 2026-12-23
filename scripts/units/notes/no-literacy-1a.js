@@ -6,7 +6,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene lytter til den som snakker, venter på tur og sier noe som henger sammen med det en annen nettopp sa.",
     routine: "Dag 1: samling i ring med en samtalestein. Du sier «Jeg så en stor hund på vei til skolen» og gir steinen videre. Den som får den, spør om hunden eller legger til noe om hunden. Vis også hvordan det høres ut når noen begynner på noe helt annet: «Jeg har nye støvler!» Dag 2: det samme tre og tre, med en stein i hver gruppe. Så arbeidsarket: du leser replikkene fra lærerarket to ganger, elevene velger svar 1 eller 2. Til slutt tegner de det gruppa snakket om.",
     note: {
-      mistake: "Eleven venter pent på tur, men sier så noe den har gått og tenkt på hele tida, uten å ha hørt den forrige. Andre gjentar bare det som ble sagt, og tror det er å bygge videre.",
+      mistake: "Eleven venter pent på tur, men sier så noe helt annet, som eleven har gått og tenkt på hele tida, uten å ha hørt den forrige. Andre gjentar bare det som ble sagt, og tror det er å bygge videre.",
       words: "Si: «Hva sa Ali? Finn på et spørsmål om akkurat det.» Bruk to faste åpninger de første ukene: «Jeg lurer på …» og «Det minner meg om …». Når ringen går i stå, kan du si: «Hvem vil vite mer om ekornet?»",
       watch: "Dette er de første skoledagene, og elevene leser ikke: tallene 1 og 2 viser hvilket svar de mener. Ingen skal måtte snakke i stor gruppe; noen sier det til læringsvennen sin eller nikker. Det vanskeligere arket skiller mellom å spørre, å legge til og å snakke om noe annet. Skriv ned hvem som lytter godt uten å si så mye, for de blir lett oversett. Steinen sendes videre med hånda, aldri kastet.",
     },
@@ -28,7 +28,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "Eleven setter i gang etter det første leddet og hører aldri det andre. Når det går fort, blir ring og strek byttet om: riktig bilde, feil tegn.",
       words: "Si: «Blyanten ligger til jeg er ferdig.» La en elev gjenta før dere gjør det: «Først … og så …». Får noen det ikke med seg, sier du hele beskjeden om igjen med de samme ordene, ikke bare slutten.",
-      watch: "Navnene på bildene tar dere sammen først, for saks, ugle og lampe (på det lettere arket sau, tromme og bjørn) må være kjent før beskjeden kan forstås. På grunnarket er rekkefølgen viktig i noen av beskjedene; det lettere har ett bilde til hvert tegn. Den som alltid ser på naboen, trenger kanskje at du står nær eller viser med hendene. Snakk med foresatte og helsesykepleier hvis en elev ofte ikke reagerer når du snakker bak ryggen på den.",
+      watch: "Navnene på bildene tar dere sammen først, for saks, ugle og lampe (på det lettere arket sau, tromme og bjørn) må være kjent før beskjeden kan forstås. På grunnarket er rekkefølgen viktig i noen av beskjedene; det lettere har ett bilde til hvert tegn. Den som alltid ser på naboen, trenger kanskje at du står nær eller viser med hendene. Snakk med foresatte og helsesykepleier hvis en elev ofte ikke reagerer når du sier noe bakfra.",
     },
   },
   '1:language-portrait': {
@@ -37,7 +37,7 @@ module.exports = { loc: 'no', points: {
     routine: "Dag 1: hilserunde. Dere sier hei på alle språkene som står på arket, og på dem klassen har i tillegg. Den som kan et av dem, får vise hvordan det høres ut hvis den vil. Vis ditt eget portrett: «Dialekten min er i magen, engelsk er i hodet.» Dag 2: hver elev velger farger og plasser i kroppen. Avslutt med en utstilling der alle går stille rundt, og der du leser hilsenene en gang til.",
     note: {
       mistake: "Noen tror at bare skolespråk teller, og at dialekten hjemme, tegnspråk eller noen få ord fra besteforeldre ikke er «ordentlige» språk. Andre fargelegger hele figuren før de har bestemt hva fargene betyr.",
-      words: "Spør: «Hvilket språk trøster du noen på? Hvilket teller du på?» Si: «Alt du forstår, får være med, også om du ikke snakker det.» Skriv navnet på språket for eleven når den ber om det.",
+      words: "Spør: «Hvilket språk trøster du noen på? Hvilket teller du på?» Si: «Alt du forstår, får være med, også om du ikke snakker det.» Skriv navnet på språket når eleven ber om det.",
       watch: "Eleven bestemmer selv hva som skal vises, og ingen blir satt til å snakke språket sitt høyt. Et portrett med én farge er like helt som et med seks: snakk om hvor mye som får plass i ett språk. Marhaba og pryvit står på arket med hjelp til uttalen; la elever som kan dem, rette på deg. Bures er nordsamisk; trykket ligger på første stavelse. På det vanskeligere arket hører elevene hvor mange språk tre barn bruker. Heng opp bare portretter som eleven har sagt ja til.",
     },
   },
@@ -58,7 +58,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "«Fordi den var fin» er ikke noen grunn ennå; eleven sier det samme om igjen. Noen bytter mening når bestevennen står ved et annet ansikt.",
       words: "Spør én gang til: «Hva i boka gjorde at du tenkte det?» Hjelp med starten: «Jeg synes den var skummel fordi …» Når to er uenige: «Så fint, da har vi to grunner å høre på.»",
-      watch: "Synes er for noe vi har sett, lest eller smakt; tror er for det vi ikke vet. Rett ikke på det, men bruk det riktig selv. Begge setningene i oppgave 1 er lov å si, men bare den ene har en grunn. På det vanskeligere arket sier du hva eleven skal gi grunn til, eller skriver ned det den forteller. Denne økta passer som avslutning på et emne der skolestarten har fått tid: samle tegningene i ei klassebok om boka.",
+      watch: "Synes er for noe vi har sett, lest eller smakt; tror er for det vi ikke vet. Rett ikke på det, men bruk det riktig selv. Begge setningene i oppgave 1 er lov å si, men bare den ene har en grunn. På det vanskeligere arket sier du hva eleven skal gi grunn til, eller skriver ned det eleven forteller. Denne økta passer som avslutning på et emne der skolestarten har fått tid: samle tegningene i ei klassebok om boka.",
     },
   },
 
@@ -125,7 +125,7 @@ module.exports = { loc: 'no', points: {
   'K:word-picture-match#les-de-forste-ordene': {
     title: "Les de første ordene",
     objective: "Elevene leser ord som ris, sel, lim og rose på egen hånd og finner bildet som hører til.",
-    routine: "Dag 1: lesestien. Legg ordkort på gulvet mellom døra og tavla; hver elev går stien og leser ordet før den tar neste steg. Bildene ligger med baksiden opp og snus først når ordet er sagt. Dag 2: bygg bildeordveggen på storskjermen med de samme ordene. Elevene gjør arket og leser det etterpå høyt for en voksen. Heng opp en plakat: «Ord vi kan lese», og la den vokse gjennom høsten.",
+    routine: "Dag 1: lesestien. Legg ordkort på gulvet mellom døra og tavla; hver elev går stien og leser ordet før hvert nye steg. Bildene ligger med baksiden opp og snus først når ordet er sagt. Dag 2: bygg bildeordveggen på storskjermen med de samme ordene. Elevene gjør arket og leser det etterpå høyt for en voksen. Heng opp en plakat: «Ord vi kan lese», og la den vokse gjennom høsten.",
     note: {
       mistake: "Bildet får bestemme: eleven ser en sel, leser s og sier sel også når det står sol. Noen leser den første bokstaven riktig og finner på resten.",
       words: "Si: «Hånda over bildene. Hva står det?» Etterpå: «Se på den siste lyden i ordet. Stemmer den med det du sa?» Når det går bra, sier du hva eleven gjorde: «Du ventet på alle lydene.»",
@@ -137,7 +137,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene leser og skriver ordene og, en, er og jeg og vet hvilken del av ordet de må huske utenat.",
     routine: "Dag 1: skriv og på tavla, og be klassen si lydene. Så avslører du at ordet uttales /å/. Tegn et lite hjerte under det dere må huske. Gjør det samme med er på storskjermen i verktøyet Hjerteord. Dag 2: ta en og jeg, og les korte setninger om barn i klassen: «Siri er … og Emil er …» Elevene leter i raden på arket, sporer ordene og skriver dem. Et hjerteord på en lapp ved døra leses hver gang noen går ut.",
     note: {
-      mistake: "Eleven lyderer jeg og får /j/-/e/-/g/, og tror at den har lest feil bokstaver. Ordene en og er blir blandet, fordi bare siste bokstav skiller dem.",
+      mistake: "Eleven lyderer jeg og får /j/-/e/-/g/, og tror at det er de gale bokstavene. Ordene en og er blir blandet, fordi bare siste bokstav skiller dem.",
       words: "Si: «Her er ordet lurt. Hvilken bokstav hører vi ikke?» Når en og er blandes: «Se på halen av ordet: n eller r?» Skriv det i rutene, dekk over, skriv igjen og sjekk.",
       watch: "Uttalen av jeg er ulik rundt om i landet: «jæi», «æ», «eg», «i». Alle er riktige; det er skrivemåten i bokmål som er den samme på arket. Elever som skal lese nynorsk, møter eg, og det sier du gjerne. To ord om dagen er nok, og de gamle er alltid med igjen. Ikke lag hjerteord av alt: de fleste ordene i klassen kan lyderes. Dette er siste økt i emnet, så ta fram ordplakaten og les alt dere kan nå.",
     },

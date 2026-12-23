@@ -194,4 +194,6 @@ out.push('', unindexed.length ? `⚠ **Planning files not yet in the index — r
 const text = out.join('\n') + '\n';
 process.stdout.write(text);
 if (next) console.log("NEXT LANGUAGE: " + next);
+// every open language, not only the first (2026-12-23: Dutch was reported complete with 5 lines open)
+for (const m of text.matchAll(/^## (.+)\r?\n(?:(?!^## )[\s\S])*?\*\*Not complete\. Open: (.+?)\*\*/gm)) console.log("OPEN " + m[1] + ": " + m[2].slice(0, 160));
 if (!only) fs.writeFileSync(path.join(ROOT, 'docs', 'daily-teaching-system', 'STATUS.md'), text);

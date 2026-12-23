@@ -189,7 +189,6 @@ module.exports = {
       stuck: 'Say the word slowly and hold the vowel. Then say the letter\'s name: if the word says the name, it is long.',
       byPage: {
         'phonological-awareness-g1495': { stuck: 'Say the word slowly and hold the vowel. Then say the letter\'s name: if the word says the name, it is long. For your own reference: long: rake, nose, stove, slide; short: chick, bag, fish, nest.' },
-        'phonological-awareness-g1495-2': { stuck: 'Say the word slowly and hold the vowel. Then say the letter\'s name: if the word says the name, it is long. For your own reference: long: tape, stove, globe, beet; short: shrimp, nest, leg, sled.' },
         'phonological-awareness-g1495-3': { stuck: 'Say the word slowly and hold the vowel. Then say the letter\'s name: if the word says the name, it is long. For your own reference: long: flute, goat, cube, face; short: rock, sack, hen, shrimp.' },
       },
     },
@@ -390,7 +389,6 @@ module.exports = {
         'G1-312@w': { first: 'Do the first picture together: say its word slowly, one sound at a time, holding up a finger for each sound. Write one sound in each box from the left. Leave the boxes you do not need empty. Name all the pictures first, so that everyone uses the same words (they are below).' },
       },
       byPage: {
-        'sound-boxes-things-that-fly-g1312-2': { first: 'Name the pictures together: swan, jet, rocket, duck, seagull, balloon. Do "jet" on the board: say j-e-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty. Some sounds take two letters, like ck in duck.' },
         'sound-boxes-toys-g1312-3': { first: 'Name the pictures together: blocks, swing, cards, boat, rocket, shovel. Do "boat" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty.' },
         'sound-boxes-beach-g1312-4': { first: 'Name the pictures together: fish, chair, sailboat, seagull, hat, bucket. Do "fish" on the board: say f-i-sh, one finger for each sound, and write one sound in each box: sh is one sound. Leave the boxes you do not need empty.' },
         'sound-boxes-camping-g1312-5': { first: 'Name the pictures together: hat, raccoon, boots, grill, bear, vest. Do "hat" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty.' },
@@ -418,7 +416,6 @@ module.exports = {
         },
       },
       byPage: {
-        'rhyming-words-g1309-2-at': { stuck: 'Say the first picture with each choice and stretch the endings. For your own reference, the rows are shirt (drum, flag, skirt), frog (pool, dog, guitar), bat (clock, snail, cat), swing (ring, truck, vest), nose (rose, glass, moose), brain (balloon, bear, train); the rhymes are skirt, dog, cat, ring, rose, train.' },
         'rhyming-words-g1309-3-at': { stuck: 'Say the first picture with each choice and stretch the endings. For your own reference, the rows are flag (guitar, bag, truck), house (stamp, mouse, glue), brain (train, plate, cart), cat (grass, bat, moose), clock (sock, elf, map), frog (vest, hand, log); the rhymes are bag, mouse, train, bat, sock, log.' },
         'rhyming-words-g1343-2-at': { stuck: 'Say the small picture with each big picture and stretch the endings. For your own reference, the rhyming families are hat, bat, cat; balloon, spoon, raccoon; jar, star, guitar.' },
         'rhyming-words-g1343-3-at': { stuck: 'Say the small picture with each big picture and stretch the endings. For your own reference, the rhyming families are pie, tie, eye; bear, pear, chair; bat, hat, cat.' },
@@ -437,7 +434,6 @@ module.exports = {
         'G1-304': { say: '"Say the name of each picture. Use every clue to write its word: the word bank, the letter boxes, and the first letter."', first: 'Read the words in the bank aloud together and name the pictures. Do the first one together: find the word in the bank, check its first letter, and write one letter in each box.' },
       },
       byPage: {
-        'write-the-word-food-bw-g1258-2': { first: 'Read the words in the bank aloud together: bread, cheese, donut, fish, pizza, taco. Name the pictures together. Do the first one together on the board: find its word in the bank and finish it after the first letter.' },
         'write-the-word-accessories-g1258-3': { first: 'Read the words in the bank aloud together and name the pictures: hat, mask, scarf, wallet, medal, vest. Do the first one together on the board: find its word in the bank and finish it after the first letter.' },
       },
     },

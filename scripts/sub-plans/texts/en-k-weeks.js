@@ -134,7 +134,7 @@ module.exports = {
       // pages on 2026-11-23 and the pages republished, so no K-202 page shows a tomato)
       return s;
     })(),
-    'K:healthy-food': sortScript('two boxes, Healthy and Not Healthy', 'ask, "Is this good for our body every day, or is it a treat for once in a while?"', 'A treat is fine once in a while; the page only asks which foods to eat every day.'),
+    'K:healthy-food': sortScript('two boxes, Everyday Foods and Sometimes Foods', 'ask, "Is this good for our body every day, or is it a treat for once in a while?"', 'A treat is fine once in a while; the page only asks which foods to eat every day.'),
     'K:human-body': {
       say: '"Look at the picture. Each line points to a part of the body. The words are in the box at the top. Copy the right word onto each line."',
       first: 'Read the words in the box aloud and have the children touch that part of their own body for each one. Do the first line together: follow it with your finger to the part it points to, say its name, find the word in the box, and copy it onto the line letter by letter.',
@@ -144,7 +144,6 @@ module.exports = {
       },
       // a page whose word box is arm, hand, neck, shoulder (no eye or ear): its own first-letter example
       byPage: {
-        'human-body-k354-2': { stuck: 'Have the child touch the part on their own body and say its name. Then find the word in the box together; the first letter helps: "Hand starts with h. Where is the word that starts with h?"' },
       },
     },
     'K:living-nonliving': sortScript('two boxes, Living and Non-living', 'ask, "Does it grow and need water and air? Then it is living." Plants are living too, even though they do not walk or run.'),
@@ -268,7 +267,6 @@ module.exports = {
       },
       byPage: {
         'beginning-sounds-k228': { first: 'Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: bus, bee, cow, sun, bag, seal, cake, cup, sock. Do the first one together: "bus. What is the first sound?" Draw a line to B. For your own reference: B: bus, bee, bag; C: cow, cake, cup; S: sun, seal, sock.' },
-        'beginning-sounds-k228-2': { first: 'Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: seal, bus, spoon, cup, sock, car, bun (the bread), cow, bat. Do the first one together: "seal. What is the first sound?" Draw a line to S. For your own reference: B: bus, bun, bat; C: cup, car, cow; S: seal, spoon, sock.' },
         'beginning-sounds-k228-3': { first: 'Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: bed, sock, bat, car, cup, sun, cake, bus, spoon. Do the first one together: "bed. What is the first sound?" Draw a line to B. For your own reference: B: bed, bat, bus; C: car, cup, cake; S: sock, sun, spoon.' },
         'beginning-sounds-k228-4': { first: 'Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: sun, cake, bus, car, cup, bag, bee, seal, spoon. Do the first one together: "sun. What is the first sound?" Draw a line to S. For your own reference: B: bus, bag, bee; C: cake, car, cup; S: sun, seal, spoon.' },
         'beginning-sounds-k228-5': { first: 'Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: cow, sun, sock, bat, cake, cat, seal, bee, bed. Do the first one together: "cow. What is the first sound?" Draw a line to C. For your own reference: B: bat, bee, bed; C: cow, cake, cat; S: sun, sock, seal.' },
@@ -310,7 +308,6 @@ module.exports = {
         },
       },
       byPage: {
-        'phonological-awareness-k233-2': { first: 'Clap a few children\'s names together: "Ma-ri-a, three claps." Name all the pictures together: fan, flamingo, banana, parrot, key, rabbit, skeleton, shovel. Clap the first picture\'s word together and write the number on the board. For your own reference: fan 1, flamingo 3, banana 3, parrot 2, key 1, rabbit 2, skeleton 3, shovel 2.' },
       },
     },
     'K:cvc-build': {
@@ -318,7 +315,6 @@ module.exports = {
         'word-building-k224-2': { first: 'Name all the pictures together: fig, bun (the bread), jet, jam, lid, dog, cap, fox. Do the first word on the board: say the word slowly, point to each letter as you say its sound, and stop at the empty space. Ask, "Which sound belongs here? Which letter makes it?" Write it in and read the word together.' },
         'word-building-k224-4': { first: 'Name all the pictures together: dog, bag, bed, leg, jug, bus, bat, fig. Do the first word on the board: say the word slowly, point to each letter as you say its sound, and stop at the empty space. Ask, "Which sound belongs here? Which letter makes it?" Write it in and read the word together.' },
         'word-building-k224-5': { first: 'Name all the pictures together: lid, bed, dog, bus, fan, fox, fig, bun (the bread). Do the first word on the board: say the word slowly, point to each letter as you say its sound, and stop at the empty space. Ask, "Which sound belongs here? Which letter makes it?" Write it in and read the word together.' },
-        'word-building-k231-2': { first: 'Name all the pictures together: fig, lid, bee, bus, cup, jam. Do the first word on the board: say the word slowly and ask, "What is the first sound? The next sound? The last sound?" Write a letter for each sound and read the word together. "Bee" has two e\'s that make one sound.' },
         'word-building-k231-3': { first: 'Name all the pictures together: ham, jar, egg, arm, ant, jet. Do the first word on the board: say the word slowly and ask, "What is the first sound? The next sound? The last sound?" Write a letter for each sound and read the word together. "Egg" ends with two g\'s.' },
         'word-building-k231-4': { first: 'Name all the pictures together: can, jet, cup, bun (the bread), lid, cat. Do the first word on the board: say the word slowly and ask, "What is the first sound? The next sound? The last sound?" Write a letter for each sound and read the word together.' },
       },
@@ -411,19 +407,15 @@ module.exports = {
         'K-067': { say: '"There is a big shape on the page. Circle every picture that is INSIDE the big shape."', first: 'Trace the edge of the big shape with your finger. Ask, "Which pictures are inside the line? Which are outside?" Find one inside together and circle it.', stuck: 'Have the child trace the edge of the shape with a finger: a picture inside the line gets a circle.' },
       },
       byPage: {
-        'position-words-shapes-k064': {
-          say: '"Each card names a place: ON the box, UNDER the box, or BESIDE the box. Circle the shape that is in that place."',
-          first: 'Put a book on a chair, then under it, then beside it, and have the class say the word each time. Read the words under each card aloud: ON the box, UNDER the box, BESIDE the box, UNDER the box. Do the first card together: "Which shape is ON the box?" Circle it.',
-        },
       },
     },
     'K:pre-writing-strokes': {
       byType: {
         'K-419': { say: '"Start at the dot on the whale. Trace the big whale slowly, all the way around, without lifting your pencil."', first: 'Hold up the page and trace the whale in the air with your finger, slowly, from the dot all the way around. Have the children trace it on the page with a finger first, then with a pencil. Remind them to go slowly: this is not a race.' },
         'K-420': { say: '"Look at the animal in the frame. The same animal next to it is drawn with dashes. Trace it."', first: 'Hold up the page and point to the picture in the frame and to the dashed picture next to it. Trace a few dashes with your finger. Have the children trace with a finger first, then with a pencil, one part of the animal at a time.' },
-        'K-421': { say: '"Start at each dot and trace round and round, like the letter o."', first: 'Draw a big circle on the board, starting at the top and going to the left, like the letter o. Have the children draw circles in the air. Then they trace each round picture on the page from its dot.' },
+        'K-421': { say: '"Start at each dot and trace around and around, like the letter o."', first: 'Draw a big circle on the board, starting at the top and going to the left, like the letter o. Have the children draw circles in the air. Then they trace each round picture on the page from its dot.' },
         'K-422': { say: '"Each column has an arrow at the top. Trace the lines in that column the way the arrow points: down, then across, then slanted."', first: 'Point to the three arrows and show each way with your hand: down, across, slanted. Trace the first line of the first column in the air with the class, from the top down. Tell the children to do one column at a time.' },
-        'K-424': { say: '"Trace the spirals and loops: the snail, the lollipop, the bow, the pretzel, and the pinwheel."', first: 'Draw a spiral on the board, starting in the middle and going round and round outward. Have the children draw spirals in the air. Then they trace each picture on the page, one at a time, slowly.' },
+        'K-424': { say: '"Trace the spirals and loops: the snail, the lollipop, the bow, the pretzel, and the pinwheel."', first: 'Draw a spiral on the board, starting in the middle and going around and around outward. Have the children draw spirals in the air. Then they trace each picture on the page, one at a time, slowly.' },
       },
     },
     'K:rhyme': {
@@ -438,7 +430,6 @@ module.exports = {
         'phonological-awareness-k232-3': { first: 'Name all the pictures together, so that everyone uses the same words: on the left bed, star, moon, cat, sock; on the right hat, spoon, clock, sled, car. Say the first picture on the left with each picture on the right: "bed, hat… bed, sled." Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are bed and sled, star and car, moon and spoon, cat and hat, sock and clock.' },
         'phonological-awareness-k232-5': { first: 'Name all the pictures together, so that everyone uses the same words: on the left bed, sock, cat, star, moon; on the right clock, spoon, sled, hat, car. Say the first picture on the left with each picture on the right: "bed, clock… bed, sled." Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are bed and sled, sock and clock, cat and hat, star and car, moon and spoon.' },
         'rhyming-words-k352': { first: 'Say "cat, hat" and "cat, dog" and ask which pair rhymes. Name the pictures together, two by two: cake and hand, shirt and bag, lock and sock, rug and brain, car and guitar, cart and plate, log and frog, hat and cat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: lock and sock, car and guitar, log and frog, hat and cat; the other four do not.' },
-        'rhyming-words-k352-2-at': { first: 'Say "cat, hat" and "cat, dog" and ask which pair rhymes. Name the pictures together, two by two: log and train, sweater and jar, hat and bat, balloon and spoon, clock and chair, ear and rose, ring and swing, heart and cart. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: hat and bat, balloon and spoon, ring and swing, heart and cart; the other four do not.' },
         'rhyming-words-k352-3-at': { first: 'Say "cat, hat" and "cat, dog" and ask which pair rhymes. Name the pictures together, two by two: elf and flag, bat and cat, nail and whale, ring and skirt, shoe and glue, bear and chair, sled and rose, lamp and rake. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: bat and cat, nail and whale, shoe and glue, bear and chair; the other four do not.' },
         'rhyming-words-k352-4-at': { first: 'Say "cat, hat" and "cat, dog" and ask which pair rhymes. Name the pictures together, two by two: coat and goat, eye and swing, ear and egg, key and bee, flag and lock, nest and vest, nose and shirt, bat and hat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: coat and goat, key and bee, nest and vest, bat and hat; the other four do not.' },
       },

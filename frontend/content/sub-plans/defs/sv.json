@@ -24,9 +24,11 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:position-words",
-     "type": "K-064",
-     "pause": "Gå på stället som i djup snö, sedan som på hal is och till sist på tå. Skaka loss benen."
+     "point": "K:count-how-many",
+     "type": "K-027",
+     "pause": "Gå på stället som i djup snö, sedan som på hal is och till sist på tå. Skaka loss benen.",
+     "level": "easy",
+     "pin": "^(multiplikation-bilder-latt-saker-som-flyger-k027|multiplikation-bilder-svar-insekter-och-kryp-k027)$"
     },
     {
      "key": "numbers",
@@ -39,7 +41,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-405",
-     "together": "Säg var handen ska vara: ”på huvudet, under stolen, bakom ryggen, mellan knäna”. Barnen flyttar handen. Låt sedan ett barn säga nästa plats. Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag.",
+     "together": "Knacka i bordet, först tre gånger och sedan sju. Barnen räknar tyst och visar talet med fingrarna. Låt ett barn knacka nästa gång. Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag.",
      "spare": true
     }
    ]
@@ -75,8 +77,9 @@
     {
      "key": "numbers",
      "minutes": 15,
-     "point": "K:subitize",
-     "type": "K-018"
+     "point": "K:count-sides",
+     "type": "K-076",
+     "pin": "^(geometri-k076-4|geometri-latt-k076-9|geometri-svar-k076-14)$"
     },
     {
      "key": "closing",
@@ -1452,10 +1455,12 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:category-odd-one-out",
-     "type": "K-043",
+     "point": "K:mazes",
+     "type": "K-408",
      "spare": true,
-     "together": "Säg ett ord och låt barnen hitta på ett till: ”snö …” (snöboll, snögubbe, snöflinga). Ta ”sol …” också. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
+     "together": "Säg ett ord och låt barnen hitta på ett till: ”snö …” (snöboll, snögubbe, snöflinga). Ta ”sol …” också. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "level": "easy",
+     "pin": "^(labyrintpyssel-latt-k408-2)$"
     }
    ]
   },
@@ -1543,7 +1548,9 @@
      "point": "K:same-different-visual",
      "type": "K-039",
      "spare": true,
-     "together": "Skriv ett av bladets ord stort i luften tillsammans, bokstav för bokstav. Säg ordet högt när ni är klara. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
+     "together": "Skriv ett av bladets ord stort i luften tillsammans, bokstav för bokstav. Säg ordet högt när ni är klara. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen.",
+     "level": "easy",
+     "pin": "^(visuell-perception-latt-klader-sv-k039-4)$"
     }
    ]
   },
@@ -1580,7 +1587,10 @@
      "key": "reading",
      "minutes": 15,
      "point": "K:follow-steps-in-order",
-     "type": "K-934"
+     "type": "K-934",
+     "level": "easy",
+     "pin": "^(las-och-gor-latt-k934-10|las-och-gor-svar-k934-15)$",
+     "title": "Lyssna och gör: först och sedan"
     },
     {
      "key": "closing",
@@ -1612,7 +1622,9 @@
      "type": "K-903",
      "spare": true,
      "together": "Skriv i luften: visa en bokstav som klassen har på väggen. Skriv den stort i luften med hela armen tillsammans och säg ljudet. Låt ett barn peka ut nästa bokstav.",
-     "group": true
+     "group": true,
+     "level": "easy",
+     "pin": "^(vara-sinnen-latt-k903-8)$"
     },
     {
      "key": "writing",
@@ -1836,9 +1848,9 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven I i",
+     "title": "Spåra bokstaven K k",
      "spare": true,
-     "pin": "^(spara-bokstaver-k238-10-i)$",
+     "pin": "^(spara-bokstaver-k238-12-k)$",
      "together": "Första ljudet: ”Jag ser något som börjar på sss.” (Till exempel stol, sax eller sko.) Dra ut ljudet, säg inte bokstavens namn. Låt barnen gissa. Fortsätt med mmm och lll."
     },
     {
@@ -1941,7 +1953,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "K:count-syllables",
-     "type": "K-233"
+     "type": "K-234",
+     "pin": "^(fonologisk-medvetenhet-k234-2)$"
     },
     {
      "key": "closing",
@@ -1973,7 +1986,9 @@
      "type": "K-910",
      "spare": true,
      "together": "Två saker i ordning: ”Klappa i händerna och ta dig på näsan.” Barnen väntar tills du har sagt allt och gör det sedan i rätt ordning. Fortsätt med nya par av rörelser. Låt ett par barn hitta på var sin uppmaning.",
-     "group": true
+     "group": true,
+     "level": "easy",
+     "pin": "^(rimord-latt-k910-7)$"
     },
     {
      "key": "phonics",
@@ -2031,8 +2046,10 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:onset-rime-blend",
-     "type": "K-729"
+     "point": "K:listening-to-noises",
+     "type": "K-903",
+     "level": "easy",
+     "pin": "^(vara-sinnen-latt-k903-9|vara-sinnen-svar-k903-14)$"
     },
     {
      "key": "closing",
@@ -2076,8 +2093,9 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "K:spoken-written-words",
-     "type": "K-738"
+     "point": "K:word-sentence-tracing",
+     "type": "K-284",
+     "pin": "^(spara-ord-saker-som-flyger-k284-102|spara-ord-latt-tillbehor-k284-8|spara-ord-svar-tillbehor-k284-197)$"
     },
     {
      "key": "closing",
@@ -2121,7 +2139,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "K:beginning-sounds",
-     "type": "K-228"
+     "type": "K-221",
+     "pin": "^(forsta-ljudet-k221-2)$"
     },
     {
      "key": "closing",
@@ -2159,9 +2178,11 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:story-who-where",
-     "type": "K-742",
-     "pause": "Var ett popcorn: börja på huk, låt det bli varmare och varmare och poppa upp när du klappar."
+     "point": "K:opposites",
+     "type": "K-351",
+     "pause": "Var ett popcorn: börja på huk, låt det bli varmare och varmare och poppa upp när du klappar.",
+     "level": "easy",
+     "pin": "^(motsatsord-latt-k351-3)$"
     },
     {
      "key": "phonics",
@@ -2176,7 +2197,7 @@
      "type": "K-410",
      "title": "Från a till ö med snigeln till salladen",
      "spare": true,
-     "together": "Låt barnen spela upp en liten bit av berättelsen på sin plats, utan ord. Fråga: ”Vad hände sist?” Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
+     "together": "Säg ett ord och låt klassen svara med motsatsen i kör: ”stor – liten, varm – kall, lång – kort, tung – lätt”. Låt sedan ett barn säga ett ord som de andra svarar på. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
    ]
   },
@@ -2240,17 +2261,19 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229",
+     "point": "K:mazes",
+     "type": "K-409",
      "spare": true,
-     "together": "Skriv i luften: visa en bokstav som klassen har på väggen. Skriv den stort i luften med hela armen tillsammans och säg ljudet. Låt ett barn peka ut nästa bokstav."
+     "together": "Skriv i luften: visa en bokstav som klassen har på väggen. Skriv den stort i luften med hela armen tillsammans och säg ljudet. Låt ett barn peka ut nästa bokstav.",
+     "pin": "^(labyrintpyssel-k409)$"
     },
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:book-parts",
-     "type": "K-741",
-     "pause": "Smyg på stället som en katt, stampa som en elefant och hoppa som en hare. Sätt er tyst som en mus."
+     "point": "K:fact-text-key-details",
+     "type": "K-945",
+     "pause": "Smyg på stället som en katt, stampa som en elefant och hoppa som en hare. Sätt er tyst som en mus.",
+     "pin": "^(faktablad-om-djur-k945-4|faktablad-om-djur-latt-k945-8|faktablad-om-djur-svar-k945-13)$"
     },
     {
      "key": "phonics",
@@ -2265,7 +2288,7 @@
      "type": "K-428",
      "title": "Klädaffären",
      "spare": true,
-     "together": "Visa framsidan på en bok i klassrummet. ”Vad tror ni att den handlar om?” Låt tre barn gissa. Lägg den där klassens lärare ser den. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
+     "together": "Säg en sak som stod i texten och en sak som ni hittar på. Barnen sträcker upp handen när det stod i texten. Låt sedan två barn göra var sin sak som de andra får svara på. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
     }
    ]
   },
@@ -2295,7 +2318,8 @@
      "minutes": 15,
      "point": "K:position-words",
      "type": "K-064",
-     "pause": "Lyft axlarna mot öronen, håll kvar och släpp. Gör det tre gånger. Gäspa stort och sträck på hela kroppen."
+     "pause": "Lyft axlarna mot öronen, håll kvar och släpp. Gör det tre gånger. Gäspa stort och sträck på hela kroppen.",
+     "pin": "^(lageord-djur-k064)$"
     },
     {
      "key": "logic",
@@ -2338,8 +2362,10 @@
      "key": "math",
      "minutes": 15,
      "point": "K:scene-search",
-     "type": "K-059",
-     "pause": "Res er. Sträck er mot taket, skaka loss händerna och hoppa tio små hopp på stället."
+     "type": "K-371",
+     "pause": "Res er. Sträck er mot taket, skaka loss händerna och hoppa tio små hopp på stället.",
+     "level": "easy",
+     "pin": "^(geometriska-former-latt-k371-5|geometriska-former-svar-k371-10)$"
     },
     {
      "key": "logic",
@@ -2390,7 +2416,9 @@
      "key": "logic",
      "minutes": 15,
      "point": "K:shadow-closure",
-     "type": "K-057"
+     "type": "K-057",
+     "level": "easy",
+     "pin": "^(para-ihop-bilder-latt-djurparksdjur-k057-3|para-ihop-bilder-svar-frukter-k057-3)$"
     },
     {
      "key": "closing",
@@ -2511,14 +2539,16 @@
      "point": "K:subitize",
      "type": "K-018",
      "spare": true,
-     "together": "Räkna runt i ringen från 1 till 10: varje barn säger nästa tal, och den som säger tio sätter sig på huk. Börja om från 1 med nästa barn, tills alla sitter på huk. Den som är osäker får hjälp av hela ringen."
+     "together": "Räkna runt i ringen från 1 till 10: varje barn säger nästa tal, och den som säger tio sätter sig på huk. Börja om från 1 med nästa barn, tills alla sitter på huk. Den som är osäker får hjälp av hela ringen.",
+     "pin": "^(tioram-djur-k018)$"
     },
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:count-out-n",
-     "type": "K-011",
-     "pause": "Stå på ett ben medan du räknar till tio. Byt ben. Den som vill blundar en liten stund."
+     "point": "K:count-how-many",
+     "type": "K-007",
+     "pause": "Stå på ett ben medan du räknar till tio. Byt ben. Den som vill blundar en liten stund.",
+     "pin": "^(rakna-bilder-djur-k007)$"
     },
     {
      "key": "logic",
@@ -2532,7 +2562,7 @@
      "point": "K:patterns",
      "type": "K-050",
      "spare": true,
-     "together": "”Visa sju fingrar. Visa sju på ett annat sätt.” Titta på varandras händer: hur många sätt blev det? Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
+     "together": "Räkna er själva tillsammans: gå runt, ett tal för varje barn, och säg det sista talet en gång till i kör. ”Så många är vi här i dag.” Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
     }
    ]
   },
@@ -2554,9 +2584,9 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 0",
+     "title": "Spåra talet 10",
      "spare": true,
-     "pin": "^(spara-siffror-k237-2-0)$",
+     "pin": "^(spara-siffror-k237-12-10)$",
      "together": "Fingerlek: ”Visa tre fingrar. Visa tre på ett annat sätt. Visa fem med två händer.” Titta på varandras händer: hur många olika sätt finns det? Fortsätt med fyra och sex."
     },
     {
@@ -2569,8 +2599,10 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:matrix-logic",
-     "type": "K-068"
+     "point": "K:scene-search",
+     "type": "K-371",
+     "level": "easy",
+     "pin": "^(geometriska-former-latt-k371-6)$"
     },
     {
      "key": "closing",
@@ -2749,8 +2781,9 @@
     {
      "key": "numbers",
      "minutes": 15,
-     "point": "K:one-to-one",
-     "type": "K-012"
+     "point": "K:count-how-many",
+     "type": "K-007",
+     "pin": "^(rakna-bilder-former-k007)$"
     },
     {
      "key": "closing",
@@ -2794,7 +2827,9 @@
      "key": "numbers",
      "minutes": 15,
      "point": "K:heavy-light",
-     "type": "K-038"
+     "type": "K-038",
+     "level": "easy",
+     "pin": "^(matning-latt-fordon-k038-3)$"
     },
     {
      "key": "closing",
@@ -3019,8 +3054,9 @@
     {
      "key": "numbers",
      "minutes": 15,
-     "point": "K:mirror-image",
-     "type": "K-063"
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "pin": "^(prick-till-prick-k308-5|prick-till-prick-latt-k308-7|prick-till-prick-svar-k308-12)$"
     },
     {
      "key": "closing",
@@ -3119,7 +3155,9 @@
      "point": "K:scene-search",
      "type": "K-371",
      "spare": true,
-     "together": "”Vi är fem fingrar. Tre står upp. Hur många ligger ner?” Låt barnen visa och säga: tre och två är fem. Tacka barnen för att de visade dig hur de arbetar i sin klass."
+     "together": "”Vi är fem fingrar. Tre står upp. Hur många ligger ner?” Låt barnen visa och säga: tre och två är fem. Tacka barnen för att de visade dig hur de arbetar i sin klass.",
+     "level": "easy",
+     "pin": "^(geometriska-former-latt-k371-7)$"
     }
    ]
   },
@@ -3147,9 +3185,10 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:classify-count-kinds",
-     "type": "K-013",
-     "pause": "Smyg på stället som en katt, stampa som en elefant och hoppa som en hare. Sätt er tyst som en mus."
+     "point": "K:ordinal-position",
+     "type": "K-320",
+     "pause": "Smyg på stället som en katt, stampa som en elefant och hoppa som en hare. Sätt er tyst som en mus.",
+     "pin": "^(ordningstal-faglar-k320-59|ordningstal-latt-runt-huset-k320-7|ordningstal-svar-runt-huset-k320-106)$"
     },
     {
      "key": "numbers",
@@ -3164,7 +3203,7 @@
      "type": "K-430",
      "title": "Formslottet",
      "spare": true,
-     "together": "Lägg några kritor och några suddgummin i en hög. Låt två barn sortera dem i två högar. Räkna varje hög högt tillsammans. Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
+     "together": "Säg tre rörelser: ”Först klappar vi, sedan snurrar vi, sist sätter vi oss.” Gör dem. Fråga: ”Vad gjorde vi som nummer två?” Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
     }
    ]
   },
@@ -3335,8 +3374,9 @@
     {
      "key": "numbers",
      "minutes": 15,
-     "point": "K:count-sides",
-     "type": "K-075"
+     "point": "K:number-bonds-k",
+     "type": "K-414",
+     "pin": "^(tiokompisar-k414|tiokompisar-latt-k414-4|tiokompisar-svar-k414-6)$"
     },
     {
      "key": "closing",
@@ -3470,8 +3510,10 @@
     {
      "key": "numbers",
      "minutes": 15,
-     "point": "K:compare-groups",
-     "type": "K-606"
+     "point": "K:number-bonds-k",
+     "type": "K-273",
+     "level": "easy",
+     "pin": "^(tiokompisar-latt-k273-3|tiokompisar-svar-k273-5)$"
     },
     {
      "key": "closing",
@@ -3516,7 +3558,9 @@
      "key": "numbers",
      "minutes": 15,
      "point": "K:count-on",
-     "type": "K-444"
+     "type": "K-444",
+     "level": "easy",
+     "pin": "^(rakna-bilder-latt-mobler-k444-5)$"
     },
     {
      "key": "closing",
@@ -4001,8 +4045,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:patterns-missing",
-     "type": "G1-155"
+     "point": "K:before-after-back",
+     "type": "K-308",
+     "pin": "^(prick-till-prick-k308|prick-till-prick-latt-k308-6|prick-till-prick-svar-k308-11)$"
     }
    ]
   },
@@ -4101,7 +4146,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:fluency-within-20",
-     "type": "G1-214"
+     "type": "G1-208",
+     "pin": "^(huvudrakning-g1208|huvudrakning-latt-g1208-7|huvudrakning-svar-g1208-12)$"
     },
     {
      "key": "math",
@@ -4348,7 +4394,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "1:add-three-addends",
-     "type": "G1-112"
+     "type": "G1-570",
+     "pin": "^(raknehandelser-klassrum-s-v-g1570|raknehandelser-latt-kok-sv-g1570-2|raknehandelser-svar-leksaker-g1570)$"
     },
     {
      "key": "closing",
@@ -4695,7 +4742,8 @@
      "key": "math",
      "minutes": 15,
      "point": "1:subtract-cross-out",
-     "type": "G1-103"
+     "type": "G1-104",
+     "pin": "^(rakna-med-bilder-frukter-g1104)$"
     },
     {
      "key": "numbers",
@@ -5656,7 +5704,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "1:letter-sound-intro",
-     "type": "G1-711"
+     "type": "G1-716",
+     "pin": "^(veckans-bokstav-g1716-3|veckans-bokstav-latt-g1716-7|veckans-bokstav-svar-g1716-12)$"
     },
     {
      "key": "closing",
@@ -5684,7 +5733,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:rhyming",
-     "type": "G1-309"
+     "type": "G1-346",
+     "pin": "^(rimord-g1346-5-att|rimord-latt-g1346-9-att|rimord-svar-g1346-16-att)$"
     },
     {
      "key": "reading",
@@ -5778,7 +5828,8 @@
      "key": "reading",
      "minutes": 10,
      "point": "1:word-families-syllable-reading",
-     "type": "G1-330"
+     "type": "G1-306",
+     "pin": "^(ljuda-ihop-ord-g1306-5-o|ljuda-ihop-ord-latt-g1306-8|ljuda-ihop-ord-svar-g1306-13)$"
     },
     {
      "key": "closing",
@@ -5859,7 +5910,8 @@
      "key": "reading",
      "minutes": 10,
      "point": "1:read-and-follow",
-     "type": "G1-251"
+     "type": "G1-339",
+     "pin": "^(las-och-gor-djurparksdjur-g1339-4|las-och-gor-latt-djurparksdjur-g1339-3)$"
     },
     {
      "key": "closing",
@@ -6014,7 +6066,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "1:syllables-split",
-     "type": "G1-326"
+     "type": "G1-327",
+     "pin": "^(dela-upp-ord-i-stavelser-koksredskap-g1327-4|dela-upp-ord-i-stavelser-latt-var-g1327-3|dela-upp-ord-i-stavelser-svar-camping-g1327-3)$"
     },
     {
      "key": "writing",
@@ -6530,7 +6583,8 @@
      "key": "problems",
      "minutes": 10,
      "point": "2:two-step-word-problems",
-     "type": "G2-506"
+     "type": "G2-512",
+     "pin": "^(raknehandelser-mat-sv-2-g2512|raknehandelser-latt-gronsaker-sv-g2512-2|raknehandelser-svar-leksaker-g2512)$"
     },
     {
      "key": "closing",
@@ -6913,7 +6967,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "3:times-tables",
-     "type": "G3-364"
+     "type": "G3-365",
+     "pin": "^(multiplikationstabeller-g3365-2|multiplikationstabeller-latt-g3365-5|multiplikationstabeller-svar-g3365-7)$"
     },
     {
      "key": "math",
@@ -7071,7 +7126,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "2:skip-count-5-10-100",
-     "type": "G2-304"
+     "type": "G2-314",
+     "pin": "^(prick-till-prick-g2314-2|prick-till-prick-latt-g2314-7|prick-till-prick-svar-g2314-12)$"
     },
     {
      "key": "math",
@@ -7676,7 +7732,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "2:spelling-rules",
-     "type": "G2-704"
+     "type": "G2-705",
+     "pin": "^(stavningsregler-g2705-3|stavningsregler-latt-g2705-7|stavningsregler-svar-g2705-12)$"
     },
     {
      "key": "closing",
@@ -7792,8 +7849,9 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:m-or-mm",
-     "type": "G2-708"
+     "point": "2:question-words",
+     "type": "G2-356",
+     "pin": "^(frageord-g2356-4|frageord-latt-g2356-8|frageord-svar-g2356-13)$"
     },
     {
      "key": "closing",
@@ -7871,8 +7929,10 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "2:vowel-length-word-pairs",
-     "type": "G2-706"
+     "point": "2:spelling-rules",
+     "type": "G2-707",
+     "level": "easy",
+     "pin": "^(stavningsregler-latt-g2707-4|stavningsregler-svar-g2707-9)$"
     },
     {
      "key": "closing",
@@ -8018,7 +8078,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "2:synonyms",
-     "type": "G2-358"
+     "type": "G2-373",
+     "pin": "^(synonymer-g2373-2|synonymer-latt-g2373-8|synonymer-svar-g2373-13)$"
     },
     {
      "key": "phonics",
@@ -8068,8 +8129,10 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "2:hard-words-detective",
-     "type": "G2-712"
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "level": "easy",
+     "pin": "^(lasforstaelse-latt-g2768-10|lasforstaelse-svar-g2768-15)$"
     },
     {
      "key": "closing",
@@ -8188,7 +8251,8 @@
      "key": "writing",
      "minutes": 10,
      "point": "2:sentence-boundaries",
-     "type": "G2-274"
+     "type": "G2-281",
+     "pin": "^(stor-bokstav-och-skiljetecken-frukter-sv-g2281-3|stor-bokstav-och-skiljetecken-svar-kroppsdelar-g2281-2)$"
     },
     {
      "key": "closing",
@@ -8259,8 +8323,9 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "2:tj-sound",
-     "type": "G2-721"
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719",
+     "pin": "^(stavningsregler-g2719-5|stavningsregler-svar-g2719-12)$"
     },
     {
      "key": "reading",
@@ -8306,7 +8371,8 @@
      "key": "writing",
      "minutes": 10,
      "point": "2:describe-a-picture",
-     "type": "G2-299"
+     "type": "G2-278",
+     "pin": "^(skriv-till-bilden-fordon-g2278|skriv-till-bilden-latt-i-snabbkopet-g2278-2|skriv-till-bilden-svar-i-snabbkopet-g2278-199)$"
     },
     {
      "key": "closing",
@@ -8385,7 +8451,9 @@
      "key": "phonics",
      "minutes": 10,
      "point": "2:plural-nouns",
-     "type": "G2-349"
+     "type": "G2-349",
+     "level": "easy",
+     "pin": "^(fyll-i-ratt-ord-latt-g2349-7)$"
     },
     {
      "key": "closing",
@@ -8846,7 +8914,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "3:times-tables",
-     "type": "G3-367"
+     "type": "G3-407",
+     "pin": "^(multiplikationstabeller-g3407-4|multiplikationstabeller-latt-g3407-9)$"
     },
     {
      "key": "math",
@@ -9576,8 +9645,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:thermometer",
-     "type": "G3-345"
+     "point": "3:same-area",
+     "type": "G3-338",
+     "pin": "^(geometri-g3338-4|geometri-latt-g3338-9|geometri-svar-g3338-14)$"
     }
    ]
   },
@@ -9648,8 +9718,9 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "3:parity-of-sums",
-     "type": "G3-386"
+     "point": "3:input-output",
+     "type": "G3-328",
+     "pin": "^(hundraruta-g3328-5|hundraruta-latt-g3328-10|hundraruta-svar-g3328-15)$"
     },
     {
      "key": "closing",
@@ -9912,8 +9983,10 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:central-message",
-     "type": "G3-740"
+     "point": "2:read-and-answer",
+     "type": "G2-269",
+     "title": "Läsförståelse: Alma på simskolan",
+     "pin": "^(lasforstaelse-g2269|lasforstaelse-latt-g2269-7|lasforstaelse-svar-g2269-12)$"
     },
     {
      "key": "phonics",
@@ -9990,8 +10063,9 @@
     {
      "key": "writing",
      "minutes": 15,
-     "point": "3:story-opening",
-     "type": "G3-744"
+     "point": "2:pronouns",
+     "type": "G2-355",
+     "pin": "^(pronomen-han-hon-eller-de-g2355-2|pronomen-han-hon-eller-de-latt-g2355-8|pronomen-han-hon-eller-de-svar-g2355-13)$"
     },
     {
      "key": "reading",
@@ -10107,8 +10181,9 @@
     {
      "key": "writing",
      "minutes": 15,
-     "point": "3:dialogue-and-description",
-     "type": "G3-747"
+     "point": "2:pronouns",
+     "type": "G2-353",
+     "pin": "^(pronomen-han-hon-eller-de-g2353-4|pronomen-han-hon-eller-de-latt-g2353-8|pronomen-han-hon-eller-de-svar-g2353-13)$"
     },
     {
      "key": "reading",
@@ -10302,14 +10377,18 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "3:know-an-author",
-     "type": "G3-757"
+     "point": "2:read-and-answer",
+     "type": "G2-269",
+     "title": "Läsförståelse: Edvin åker tåg",
+     "pin": "^(lasforstaelse-g2269-2|lasforstaelse-latt-g2269-8|lasforstaelse-svar-g2269-13)$"
     },
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "3:parts-of-speech",
-     "type": "G3-743"
+     "point": "2:plural-nouns",
+     "type": "G2-349",
+     "level": "easy",
+     "pin": "^(fyll-i-ratt-ord-latt-g2349-4|fyll-i-ratt-ord-svar-g2349-9)$"
     },
     {
      "key": "closing",
@@ -10341,8 +10420,9 @@
     {
      "key": "writing",
      "minutes": 15,
-     "point": "3:comics-and-picture-books",
-     "type": "G3-758"
+     "point": "3:sin-or-hans",
+     "type": "G3-001",
+     "pin": "^(pronomen-han-hon-eller-de-g3001-3|pronomen-han-hon-eller-de-latt-g3001-7|pronomen-han-hon-eller-de-svar-g3001-12)$"
     },
     {
      "key": "reading",
@@ -10510,7 +10590,9 @@
      "key": "closing",
      "minutes": 10,
      "point": "3:och-or-att",
-     "type": "G3-759"
+     "type": "G3-759",
+     "level": "easy",
+     "pin": "^(fyll-i-ratt-ord-latt-g3759-5)$"
     }
    ]
   },
@@ -10764,14 +10846,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "3:future-tense",
-     "type": "G3-742"
+     "point": "2:compound-words",
+     "type": "G2-332",
+     "pin": "^(sammansatta-ord-g2332-2|sammansatta-ord-svar-g2332-3)$"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:dictionary-glossary",
-     "type": "G3-772"
+     "point": "3:och-or-att",
+     "type": "G3-759",
+     "level": "easy",
+     "pin": "^(fyll-i-ratt-ord-latt-g3759-6)$"
     },
     {
      "key": "reading",
@@ -10809,8 +10894,10 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:commas-in-lists",
-     "type": "G3-768"
+     "point": "2:plural-nouns",
+     "type": "G2-349",
+     "level": "easy",
+     "pin": "^(fyll-i-ratt-ord-latt-g2349-6|fyll-i-ratt-ord-svar-g2349-11)$"
     },
     {
      "key": "reading",
@@ -10854,8 +10941,10 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "3:end-marks-own-texts",
-     "type": "G3-767"
+     "point": "3:och-or-att",
+     "type": "G3-759",
+     "level": "easy",
+     "pin": "^(fyll-i-ratt-ord-latt-g3759-7)$"
     },
     {
      "key": "closing",
@@ -11070,8 +11159,9 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:compare-size-extremes",
-     "type": "K-032"
+     "point": "K:safe-places-to-play",
+     "type": "K-804",
+     "pin": "^(hygien-och-goda-vanor-k804-5|hygien-och-goda-vanor-latt-k804-8|hygien-och-goda-vanor-svar-k804-13)$"
     },
     {
      "key": "closing",
@@ -11166,10 +11256,12 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:patterns",
-     "type": "K-046",
+     "point": "K:shadow-closure",
+     "type": "K-057",
      "spare": true,
-     "together": "Säg ett ord i taget: ”äpple, morot, päron, kål, banan, lök”. Är det en frukt klappar klassen i händerna, är det en grönsak trummar den på knäna. Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
+     "together": "Säg ett ord i taget: ”äpple, morot, päron, kål, banan, lök”. Är det en frukt klappar klassen i händerna, är det en grönsak trummar den på knäna. Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst.",
+     "level": "easy",
+     "pin": "^(para-ihop-bilder-latt-koksredskap-k057-4)$"
     }
    ]
   },
@@ -11189,10 +11281,12 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:order-by-size",
-     "type": "K-033",
+     "point": "K:mazes",
+     "type": "K-405",
      "spare": true,
-     "together": "Frysleken: alla rör sig fritt på sin plats. När du säger ”hösten” dalar alla ner som löv, när du säger ”vintern” fryser de till is. Säg ”våren”, så tinar ni och sträcker på er. Gör om några gånger."
+     "together": "Frysleken: alla rör sig fritt på sin plats. När du säger ”hösten” dalar alla ner som löv, när du säger ”vintern” fryser de till is. Säg ”våren”, så tinar ni och sträcker på er. Gör om några gånger.",
+     "title": "Hjälp musen till pumpan",
+     "pin": "^(labyrintpyssel-k405-15)$"
     },
     {
      "key": "science",
@@ -11521,7 +11615,9 @@
      "key": "logic",
      "minutes": 15,
      "point": "K:dot-to-dot-sequence",
-     "type": "K-294"
+     "type": "K-294",
+     "level": "easy",
+     "pin": "^(prick-till-prick-latt-k294-7|prick-till-prick-svar-k294-12)$"
     },
     {
      "key": "closing",
@@ -12021,10 +12117,11 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:patterns",
-     "type": "K-048",
+     "point": "K:spot-the-difference",
+     "type": "K-399",
      "spare": true,
-     "together": "Låt ett barn visa utan ord hur man använder en sak, till exempel en sax eller ett paraply. Klassen gissar vad det är och vad den är till för. Låt två barn till prova. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
+     "together": "Låt ett barn visa utan ord hur man använder en sak, till exempel en sax eller ett paraply. Klassen gissar vad det är och vad den är till för. Låt två barn till prova. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag.",
+     "pin": "^(finn-fem-fel-k399-16)$"
     }
    ]
   },
@@ -12136,7 +12233,9 @@
      "point": "K:fruit-vegetable",
      "type": "K-202",
      "spare": true,
-     "together": "Fröet: alla är små frön på golvet. Du regnar med fingrarna och är solen med armarna. Då växer fröna sakta: först en rot, sedan en stjälk och till sist en blomma som öppnar sig. Gör om, och låt ett barn vara solen."
+     "together": "Fröet: alla är små frön på golvet. Du regnar med fingrarna och är solen med armarna. Då växer fröna sakta: först en rot, sedan en stjälk och till sist en blomma som öppnar sig. Gör om, och låt ett barn vara solen.",
+     "level": "easy",
+     "pin": "^(sortera-i-naturen-latt-k202-6)$"
     },
     {
      "key": "science",
@@ -12232,9 +12331,10 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "K:plant-needs",
-     "type": "K-376",
-     "pause": "Var ett popcorn: börja på huk, låt det bli varmare och varmare och poppa upp när du klappar."
+     "point": "K:animal-food",
+     "type": "K-691",
+     "pause": "Var ett popcorn: börja på huk, låt det bli varmare och varmare och poppa upp när du klappar.",
+     "pin": "^(djurens-livsmiljoer-k691-5|djurens-livsmiljoer-latt-k691-7|djurens-livsmiljoer-svar-k691-12)$"
     },
     {
      "key": "logic",
@@ -12248,7 +12348,7 @@
      "point": "K:ordinal-position",
      "type": "K-320",
      "spare": true,
-     "together": "Fråga: ”Vad händer om växten står i ett mörkt skåp? Och om ingen vattnar den?” Låt tre barn svara. (Den blir blek och svag, eller vissnar.) Titta om det finns en växt i klassrummet som behöver vatten. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
+     "together": "Fråga: ”Vem äter gräs? Vem äter nötter och kottar? Vem äter mask?” Klassen svarar i kör. (Till exempel haren, ekorren och igelkotten.) Fråga till sist: ”Vad äter ingen av dem?” Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
    ]
   },
@@ -12965,8 +13065,9 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:category-sort",
-     "type": "K-042"
+     "point": "K:road-safety",
+     "type": "K-373",
+     "pin": "^(trafikmarken-och-trafikregler-k373-3)$"
     },
     {
      "key": "closing",
@@ -13062,10 +13163,12 @@
     {
      "key": "closing",
      "minutes": 5,
-     "point": "K:patterns",
-     "type": "K-053",
+     "point": "K:shadow-closure",
+     "type": "K-057",
      "spare": true,
-     "together": "Fråga: ”Vem har delat med sig av något i dag, eller väntat på sin tur?” Låt tre barn berätta om en kompis som gjorde det. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
+     "together": "Fråga: ”Vem har delat med sig av något i dag, eller väntat på sin tur?” Låt tre barn berätta om en kompis som gjorde det. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen.",
+     "level": "easy",
+     "pin": "^(para-ihop-bilder-latt-frukost-k057-5)$"
     }
    ]
   },
@@ -13323,13 +13426,16 @@
      "minutes": 15,
      "point": "K:class-vote",
      "type": "K-726",
-     "pause": "Res er. Sträck er mot taket, skaka loss händerna och hoppa tio små hopp på stället."
+     "pause": "Res er. Sträck er mot taket, skaka loss händerna och hoppa tio små hopp på stället.",
+     "pin": "^(diagram-k726-4|diagram-latt-k726-6|diagram-svar-k726-15)$"
     },
     {
      "key": "drawing",
      "minutes": 15,
      "point": "K:draw-shapes",
-     "type": "K-372"
+     "type": "K-372",
+     "level": "easy",
+     "pin": "^(geometriska-former-latt-k372-11|geometriska-former-svar-k372-16)$"
     },
     {
      "key": "closing",
@@ -13598,8 +13704,11 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "K:story-sequencing",
-     "type": "K-379"
+     "point": "K:mazes",
+     "type": "K-407",
+     "level": "easy",
+     "pin": "^(labyrintpyssel-latt-k407-3|labyrintpyssel-svar-k407-12)$",
+     "title": "Styr segelbåten till ön"
     },
     {
      "key": "closing",
@@ -15975,14 +16084,16 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:class-rules",
-     "type": "K-712"
+     "point": "1:our-town-places",
+     "type": "G1-959",
+     "pin": "^(kartor-och-vaderstreck-g1959-4|kartor-och-vaderstreck-latt-g1959-8|kartor-och-vaderstreck-svar-g1959-13)$"
     },
     {
      "key": "social",
      "minutes": 15,
      "point": "3:inventions",
-     "type": "G3-736"
+     "type": "G3-736",
+     "pin": "^(ordningsfoljd-och-livscykler-g3736|ordningsfoljd-och-livscykler-svar-g3736-12)$"
     },
     {
      "key": "logic",
@@ -16107,8 +16218,10 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "point": "K:right-of-public-access",
+     "type": "K-746",
+     "level": "easy",
+     "pin": "^(sortera-i-naturen-latt-k746-3)$"
     },
     {
      "key": "drawing",
@@ -16122,7 +16235,7 @@
      "point": "K:mazes",
      "type": "K-242",
      "spare": true,
-     "together": "Sitt som i skolan förr i en halv minut: rak rygg, händerna på bordet och helt tyst. Slappna av och fråga: ”Vad är bättre i dag?” Låt tre barn svara. Tacka klassen, och låt barnen vinka hej då till den som sitter bredvid."
+     "together": "Säg en sak i taget: ”plocka blåbär, lämna skräp, gå i skogen, bryta grenar”. Får man göra så visar barnen tummen upp, annars tummen ner. Säg till sist tillsammans: ”Inte störa, inte förstöra.” Tacka klassen, och låt barnen vinka hej då till den som sitter bredvid."
     }
    ]
   },
@@ -18284,7 +18397,8 @@
      "key": "logic",
      "minutes": 15,
      "point": "3:inventions",
-     "type": "G3-736"
+     "type": "G3-736",
+     "pin": "^(ordningsfoljd-och-livscykler-g3736|ordningsfoljd-och-livscykler-latt-g3736-7)$"
     },
     {
      "key": "closing",
@@ -18818,8 +18932,9 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:bible-stories-order",
-     "type": "G2-750"
+     "point": "1:school-play-long-ago",
+     "type": "G1-658",
+     "pin": "^(familj-och-slakt-g1658-2|familj-och-slakt-latt-g1658-4)$"
     },
     {
      "key": "logic",
@@ -18834,7 +18949,7 @@
      "type": "G1-419",
      "title": "Rita steg för steg: en flodhäst",
      "spare": true,
-     "together": "Säg en ledtråd i taget ur en av berättelserna på bladet tills klassen kommer på vilken det är. Säg: ”Så berättar man i Bibeln, som är kristendomens heliga bok.” Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
+     "together": "Fråga: ”Vilken lek från förr skulle ni vilja prova på rasten?” Låt tre barn svara. Säg att hoppa hage och spela kula fungerar lika bra i dag. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
    ]
   },
@@ -18861,7 +18976,9 @@
      "key": "social",
      "minutes": 15,
      "point": "2:religions-symbols-places",
-     "type": "G2-751"
+     "type": "G2-751",
+     "level": "easy",
+     "pin": "^(para-ihop-i-naturen-latt-g2751-10|para-ihop-i-naturen-svar-g2751-15)$"
     },
     {
      "key": "drawing",
@@ -19814,8 +19931,9 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:people-in-space-timeline",
-     "type": "G3-220"
+     "point": "2:habitats-adaptations",
+     "type": "G2-380",
+     "pin": "^(djurens-livsmiljoer-g2380)$"
     },
     {
      "key": "writing",
@@ -19830,7 +19948,7 @@
      "type": "G3-348",
      "title": "Stor bildsudoku",
      "spare": true,
-     "together": "Säg två händelser ur tidslinjen på bladet i taget. Klassen säger vilken som kom först. Fråga till sist: ”Vad skulle ni fråga en astronaut?” Låt två barn svara. Tacka klassen för att de visade dig hur de arbetar."
+     "together": "Säg ett djur och låt klassen svara vad som hjälper det där det bor: ”fisken” (gälar och fenor), ”ekorren” (vassa klor och lång svans), ”mullvaden” (breda framtassar). Tacka klassen för att de visade dig hur de arbetar."
     }
    ]
   },
@@ -20308,8 +20426,9 @@
     {
      "key": "science",
      "minutes": 15,
-     "point": "3:life-in-a-lake",
-     "type": "G3-224"
+     "point": "3:controlled-by-a-program",
+     "type": "G3-222",
+     "pin": "^(sortera-i-naturen-g3222-5|sortera-i-naturen-latt-g3222-9|sortera-i-naturen-svar-g3222-14)$"
     },
     {
      "key": "writing",
@@ -20323,7 +20442,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "spare": true,
-     "together": "Låt fyra barn ställa sig i en näringskedja från sjön: växtplankton, djurplankton, abborre och gädda. Fråga: ”Vad händer om abborrarna försvinner?” Låt två barn svara. (Gäddan får mindre mat.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
+     "together": "Fråga: ”Vad i skolan styrs av ett program?” Låt fyra barn svara. (Till exempel datorn, projektorn, ringklockan eller diskmaskinen i köket.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
    ]
   },
@@ -20516,8 +20635,9 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:stone-age",
-     "type": "G3-734"
+     "point": "2:old-photo-questions",
+     "type": "G2-625",
+     "pin": "^(familj-och-slakt-g2625|familj-och-slakt-latt-g2625-6|familj-och-slakt-svar-g2625-11)$"
     },
     {
      "key": "logic",
@@ -20532,7 +20652,7 @@
      "type": "G1-417",
      "title": "Rita en groda vid dammen",
      "spare": true,
-     "together": "Säg en sak i taget: ”jaga, odla korn, flytta efter djuren, bygga hus och stanna”. Klassen svarar jägare eller bonde. (Jägare, bonde, jägare, bonde.) Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
+     "together": "Fråga: ”Om du fick ställa en enda fråga till någon på bilden, vilken skulle det vara?” Låt fyra barn säga sin fråga. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
    ]
   },
@@ -21096,7 +21216,9 @@
      "key": "social",
      "minutes": 15,
      "point": "3:media-safety",
-     "type": "G3-882"
+     "type": "G3-882",
+     "level": "easy",
+     "pin": "^(hygien-och-goda-vanor-latt-g3882-5|hygien-och-goda-vanor-svar-g3882-9)$"
     },
     {
      "key": "logic",
@@ -21818,8 +21940,9 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "1:syllable-vowel",
-     "type": "G1-329"
+     "point": "1:letter-sound-intro",
+     "type": "G1-719",
+     "pin": "^(veckans-bokstav-g1719-3|veckans-bokstav-latt-g1719-7|veckans-bokstav-svar-g1719-12)$"
     },
     {
      "key": "reading",
@@ -22140,8 +22263,9 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "3:story-evidence",
-     "type": "G3-738"
+     "point": "3:text-features-search-tools",
+     "type": "G3-761",
+     "pin": "^(lasforstaelse-g3761-4|lasforstaelse-latt-g3761-7|lasforstaelse-svar-g3761-12)$"
     },
     {
      "key": "closing",

@@ -3841,7 +3841,18 @@
    "noneSchool": "Writing with marks or letters for many purposes is a goal of the Head Start ELOF (P-LIT 6, P-LIT 2); the Kindergarten writing standards (W.K.1 to W.K.3) ask for a whole opinion, fact or story text."
   },
   "K:make-a-list": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "W.K.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:spoken-written-words": {
@@ -3879,7 +3890,18 @@
    "by": "code"
   },
   "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "RF.K.2.a",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:one-rhyme-two-ways": {
@@ -3917,7 +3939,18 @@
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "SL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "review"
   },
   "K:how-many-words": {
@@ -4152,7 +4185,13 @@
    "by": "code"
   },
   "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "P-PMP 3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:act-out-verbs": {
@@ -4224,7 +4263,28 @@
    "by": "review"
   },
   "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "RL.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "RL.K.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:story-who-where": {
@@ -4305,7 +4365,18 @@
    "by": "review"
   },
   "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "P-LIT 5",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RL.K.5",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
    "by": "review"
   },
   "K:tale-characters": {
@@ -4402,7 +4473,18 @@
    "noneSchool": "Following spoken directions of one to three steps is a goal of the Head Start ELOF (P-LC 2); the Common Core names no Kindergarten standard for it."
   },
   "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SL.K.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:talk-rules": {
@@ -4422,11 +4504,43 @@
    "by": "review"
   },
   "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "W.K.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "D2.Civ.10.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "P-LC 5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SL.K.1.a",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:voice-that-fits": {
@@ -4452,7 +4566,18 @@
    "by": "review"
   },
   "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "P-LC 4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-SE 5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:greet-ask-and-tell": {
@@ -4511,7 +4636,23 @@
    "by": "code"
   },
   "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:say-what-i-did": {
@@ -4583,7 +4724,23 @@
    "noneSchool": "Using new words from a read-aloud is a goal of the Head Start ELOF (P-LC 6); the Common Core asks it of Kindergarten (L.K.6)."
   },
   "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "L.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:speak-clearly": {
@@ -4597,7 +4754,23 @@
    "by": "review"
   },
   "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "P-LC 3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "P-LC 4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:pictures-and-words": {
@@ -5165,7 +5338,18 @@
    "by": "code"
   },
   "K:my-own-message": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "W.K.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "review"
   },
   "K:what-to-share-online": {
@@ -14909,6 +15093,16 @@
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "review"
   },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "D2.His.11.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:cost-to-make": {
    "rows": [
     {
@@ -15823,6 +16017,21 @@
   "3:mayor-and-council": {
    "none": "the point names no standard of these documents (\"DE:mayor-and-council\")",
    "by": "code"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.13.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:president-of-the-republic": {
    "rows": [
@@ -18014,6 +18223,16 @@
    "by": "code"
   },
   "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:meal-customs-research": {
    "rows": [
     {
      "id": "D2.Geo.4.3-5",

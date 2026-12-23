@@ -2,6 +2,77 @@
  "$comment": "3. trinn, Naturfag (med mat og helse): the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
  "units": [
   {
+   "id": "no3-nat-hosting",
+   "slug": "hosting-og-friluftsliv-3-trinn",
+   "title": "Høsting og friluftsliv",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Naturfag 3. trinn: Høsting, friluftsliv og arter | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker om allemannsretten, bær, sopp og fisk, naturområdet ved skolen, dyrenes tilpasninger og hvorfor geirfuglen døde ut.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:right-to-roam",
+     "title": "Allemannsretten: rettigheter og plikter på tur",
+     "line": "KM13819 KM14679 KM13827",
+     "types": [
+      "G3-083"
+     ],
+     "kind": "made",
+     "planDays": 2
+    },
+    {
+     "point": "3:sustainable-harvest",
+     "title": "Vi høster: bær, sopp og fisk",
+     "line": "KM13827 KM14679",
+     "types": [
+      "G3-084"
+     ],
+     "kind": "made",
+     "planDays": 2
+    },
+    {
+     "point": "3:sustainable-harvest",
+     "id": "naturomradet-vart",
+     "title": "Naturområdet vårt: Hva kan vi bruke, og hva sparer vi?",
+     "types": [
+      "G3-084"
+     ],
+     "kind": "made",
+     "planDays": 2,
+     "line": "KM13819 KM13827"
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "title": "Kamuflasje: Gjem deg og overlev",
+     "line": "KM13825",
+     "planDays": 2
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Trekk, dvale og vinterro",
+     "line": "KM13825",
+     "planDays": 2
+    },
+    {
+     "point": "3:species-that-came-back",
+     "title": "Hvorfor dør noen arter ut? Geirfuglen og fjellreven",
+     "line": "KM13825",
+     "types": [
+      "G3-022"
+     ],
+     "kind": "made",
+     "planDays": 2
+    }
+   ]
+  },
+  {
    "id": "no3-nat-forsker",
    "slug": "vi-forsker-med-hypotese-3-trinn",
    "title": "Vi forsker: hypotese, forsøk, modell",
@@ -9,7 +80,7 @@
    "subject": "science",
    "metaTitle": "Naturfag 3. trinn: Hypotese, forsøk og modell | Opplegg",
    "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene lager hypoteser, tester rettferdig, leser av termometeret og finner ut hva en modell viser og ikke viser.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "3:investigation",
@@ -17,7 +88,8 @@
       "G3-400"
      ],
      "title": "Forskerrapporten min: hypotese og forsøk",
-     "line": "KM13816 KM13817"
+     "line": "KM13816 KM13817",
+     "planDays": 2
     },
     {
      "point": "3:fair-test-ramp",
@@ -25,7 +97,8 @@
       "G3-219"
      ],
      "title": "Rettferdig forsøk: Hvor langt ruller bilen?",
-     "line": "KM13816 KM13817 KM13823"
+     "line": "KM13816 KM13817",
+     "planDays": 2
     },
     {
      "point": "3:thermometer",
@@ -33,7 +106,8 @@
       "G3-345"
      ],
      "title": "Vi måler temperatur",
-     "line": "KM13823"
+     "line": "KM13823",
+     "planDays": 1
     },
     {
      "point": "3:model-and-reality",
@@ -41,7 +115,8 @@
       "G3-208"
      ],
      "title": "Klasserommet som modell",
-     "line": "KM13818"
+     "line": "KM13818",
+     "planDays": 2
     },
     {
      "point": "3:models-sun-earth-moon",
@@ -49,7 +124,8 @@
       "G3-916"
      ],
      "title": "Modell av sola, jorda og månen",
-     "line": "KM13818"
+     "line": "KM13818",
+     "planDays": 2
     },
     {
      "point": "3:planets",
@@ -58,61 +134,8 @@
       "G3-395"
      ],
      "title": "Planetene i riktig rekkefølge",
-     "line": "KM13818"
-    }
-   ]
-  },
-  {
-   "id": "no3-nat-hosting",
-   "slug": "hosting-og-friluftsliv-3-trinn",
-   "title": "Høsting og friluftsliv",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Naturfag 3. trinn: Høsting, friluftsliv og arter | Opplegg",
-   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker om allemannsretten, bær, sopp og fisk, dyrenes tilpasninger og hvorfor geirfuglen døde ut.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "3:right-to-roam",
-     "needs": "no-science-16",
-     "title": "Allemannsretten: rettigheter og plikter på tur",
-     "line": "KM13819"
-    },
-    {
-     "point": "3:sustainable-harvest",
-     "needs": "no-science-17",
-     "title": "Vi høster: bær, sopp og fisk",
-     "line": "KM13827 KM13819"
-    },
-    {
-     "point": "2:compare-two-animals",
-     "types": [
-      "G2-342"
-     ],
-     "title": "Vi sammenligner to dyr",
-     "line": "KM13825"
-    },
-    {
-     "point": "3:camouflage",
-     "types": [
-      "G3-598"
-     ],
-     "title": "Kamuflasje: Gjem deg og overlev",
-     "line": "KM13825"
-    },
-    {
-     "point": "3:migration-hibernation-dormancy",
-     "types": [
-      "G3-924"
-     ],
-     "title": "Trekk, dvale og vinterro",
-     "line": "KM13825"
-    },
-    {
-     "point": "3:why-species-die-out",
-     "needs": "no-science-18",
-     "title": "Hvorfor dør noen arter ut? Geirfuglen og fjellreven",
-     "line": "KM13825 KM13819"
+     "line": "",
+     "planDays": 2
     }
    ]
   },
@@ -128,9 +151,13 @@
    "points": [
     {
      "point": "3:animal-welfare",
-     "needs": "no-science-19",
      "title": "God dyrevelferd: Hva trenger høna, kua, laksen og hunden?",
-     "line": "KM13826"
+     "line": "KM13826",
+     "types": [
+      "G3-085"
+     ],
+     "kind": "made",
+     "planDays": 2
     },
     {
      "point": "3:wolf-and-dog",
@@ -138,7 +165,8 @@
       "G3-928"
      ],
      "title": "Ulv og hund",
-     "line": "KM13825 KM13826"
+     "line": "KM13825 KM13826",
+     "planDays": 1
     },
     {
      "point": "3:animals-in-groups",
@@ -146,7 +174,8 @@
       "G3-597"
      ],
      "title": "Dyr som lever i flokk",
-     "line": "KM13825"
+     "line": "KM13825",
+     "planDays": 1
     },
     {
      "point": "3:forest-food-web",
@@ -154,7 +183,8 @@
       "G3-713"
      ],
      "title": "Næringsnettet i skogen",
-     "line": "KM13825 KM13819"
+     "line": "KM13825 KM13819",
+     "planDays": 2
     }
    ]
   },
@@ -166,7 +196,7 @@
    "subject": "science",
    "metaTitle": "Naturfag 3. trinn: Skjelett, muskler og helse | Opplegg",
    "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker om skjelett og muskler, puls, kroppens forsvar mot sykdom, psykisk helse, vaner og hvordan et nytt liv blir til.",
-   "weeks": 5,
+   "weeks": 6,
    "points": [
     {
      "point": "3:skeleton-muscles",
@@ -174,7 +204,8 @@
       "G3-215"
      ],
      "title": "Skjelettet og musklene",
-     "line": "KM13831"
+     "line": "KM13831",
+     "planDays": 2
     },
     {
      "point": "3:measure-pulse",
@@ -182,13 +213,18 @@
       "G3-216"
      ],
      "title": "Hjertet og pulsen",
-     "line": "KM13831 KM13817"
+     "line": "KM13817",
+     "planDays": 2
     },
     {
      "point": "3:outer-defence",
-     "needs": "no-science-20",
      "title": "Kroppens ytre forsvar",
-     "line": "KM13830"
+     "line": "KM13830",
+     "types": [
+      "G3-086"
+     ],
+     "kind": "made",
+     "planDays": 1
     },
     {
      "point": "3:first-aid-small-injuries",
@@ -196,7 +232,8 @@
       "G3-887"
      ],
      "title": "Førstehjelp ved små skader",
-     "line": "KM13830"
+     "line": "KM13830",
+     "planDays": 2
     },
     {
      "point": "3:parts-of-wellness",
@@ -204,15 +241,8 @@
       "G3-803"
      ],
      "title": "Fysisk og psykisk helse",
-     "line": "KM13832"
-    },
-    {
-     "point": "3:big-feelings",
-     "types": [
-      "G3-609"
-     ],
-     "title": "Store følelser: Hva hjelper meg?",
-     "line": "KM13832"
+     "line": "KM13832",
+     "planDays": 1
     },
     {
      "point": "3:sleep-screens-play",
@@ -220,71 +250,37 @@
       "G3-604"
      ],
      "title": "Søvn, skjerm og bevegelse",
-     "line": "KM13832"
+     "line": "KM13832",
+     "planDays": 1
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "title": "Store følelser: Hva hjelper meg?",
+     "line": "KM13832",
+     "planDays": 2
     },
     {
      "point": "3:new-life",
-     "needs": "no-science-21",
      "title": "Et nytt liv: fra befruktet egg til baby",
-     "line": "KM13829"
+     "line": "KM13829",
+     "types": [
+      "G3-087"
+     ],
+     "kind": "made",
+     "planDays": 2
     },
     {
      "point": "3:alike-and-different",
-     "needs": "no-science-22",
      "title": "Gutt, jente eller bare meg? Det meste er likt",
-     "line": "KM13829 KM14728"
-    }
-   ]
-  },
-  {
-   "id": "no3-nat-vann",
-   "slug": "vannets-kretslop-og-varet-3-trinn",
-   "title": "Vannets kretsløp og været",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Naturfag 3. trinn: Vannets kretsløp og været | Opplegg",
-   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene navngir vannets kretsløp, leser værmeldinger, fører værdata og finner ut hvorfor vi må ta vare på vannet.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "3:water-cycle",
+     "line": "KM13829 KM14595",
      "types": [
-      "G3-385"
+      "G3-088"
      ],
-     "title": "Vannets kretsløp",
-     "line": "KM13828"
-    },
-    {
-     "point": "3:weather-data",
-     "types": [
-      "G3-864"
-     ],
-     "title": "Værdata i tabell og diagram",
-     "line": "KM13817"
-    },
-    {
-     "point": "3:weather-forecast-online",
-     "types": [
-      "G3-904"
-     ],
-     "title": "Værmeldingen: Hvem trenger den?",
-     "line": "KM13817"
-    },
-    {
-     "point": "3:save-water",
-     "types": [
-      "G3-721"
-     ],
-     "title": "Vannet er dyrebart",
-     "line": "KM13828"
-    },
-    {
-     "point": "3:water-pollution",
-     "types": [
-      "G3-886"
-     ],
-     "title": "Hva kan vi ikke skylle ned?",
-     "line": "KM13828 KM14679"
+     "kind": "made",
+     "planDays": 1
     }
    ]
   },
@@ -304,21 +300,8 @@
       "G3-920"
      ],
      "title": "Energi finnes overalt",
-     "line": "KM13824"
-    },
-    {
-     "point": "3:energy-chains",
-     "needs": "no-science-23",
-     "title": "Energikjeder: fra fjellvannet til lampa",
-     "line": "KM13824 KM13820"
-    },
-    {
-     "point": "3:energy-sources",
-     "types": [
-      "G3-725"
-     ],
-     "title": "Vann, vind, sol, olje og gass",
-     "line": "KM13824 KM14679"
+     "line": "KM13824",
+     "planDays": 1
     },
     {
      "point": "3:ramps-speed-energy",
@@ -326,23 +309,27 @@
       "G3-915"
      ],
      "title": "Fart og energi i akebakken",
-     "line": "KM13823"
+     "line": "KM13823",
+     "planDays": 2
     },
     {
-     "point": "3:electric-circuit",
+     "point": "3:energy-chains",
+     "title": "Energikjeder: fra fjellvannet til lampa",
+     "line": "KM13824",
      "types": [
-      "G3-723"
+      "G3-089"
      ],
-     "title": "Strømkretsen",
-     "line": "KM13820"
+     "kind": "made",
+     "planDays": 2
     },
     {
-     "point": "3:electricity-safety",
+     "point": "3:energy-sources",
      "types": [
-      "G3-724"
+      "G3-725"
      ],
-     "title": "Trygg med strøm",
-     "line": "KM13820"
+     "title": "Vann, vind, sol, olje og gass",
+     "line": "KM14679",
+     "planDays": 1
     },
     {
      "point": "3:static-electricity",
@@ -350,7 +337,26 @@
       "G3-584"
      ],
      "title": "Ballongtriks: statisk elektrisitet",
-     "line": "KM13816"
+     "line": "KM13816",
+     "planDays": 1
+    },
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "title": "Strømkretsen",
+     "line": "KM13820",
+     "planDays": 2
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "title": "Trygg med strøm",
+     "line": "KM13820",
+     "planDays": 1
     }
    ]
   },
@@ -370,7 +376,8 @@
       "G3-585"
      ],
      "title": "Hva trekker magneten på?",
-     "line": "KM13816 KM13817"
+     "line": "KM13816",
+     "planDays": 1
     },
     {
      "point": "3:magnet-poles",
@@ -378,7 +385,8 @@
       "G3-722"
      ],
      "title": "Nordpol og sørpol: Magneter tiltrekker og frastøter",
-     "line": "KM13816"
+     "line": "KM13816",
+     "planDays": 1
     },
     {
      "point": "3:friction",
@@ -386,7 +394,8 @@
       "G3-583"
      ],
      "title": "Friksjon: glatt eller ru?",
-     "line": "KM13823 KM13816"
+     "line": "KM13816",
+     "planDays": 2
     },
     {
      "point": "3:gravity-falling-balls",
@@ -394,7 +403,8 @@
       "G3-218"
      ],
      "title": "Tyngdekraften: Hvilken ball lander først?",
-     "line": "KM13816 KM13823"
+     "line": "KM13816",
+     "planDays": 1
     },
     {
      "point": "3:balance-devices",
@@ -402,7 +412,8 @@
       "G3-422"
      ],
      "title": "Huska og skålvekta",
-     "line": "KM13820"
+     "line": "KM13816",
+     "planDays": 1
     },
     {
      "point": "3:how-a-device-works",
@@ -410,7 +421,8 @@
       "G3-428"
      ],
      "title": "Sykkelklokka og lommelykta: Hvordan virker de?",
-     "line": "KM13820"
+     "line": "KM13820",
+     "planDays": 2
     },
     {
      "point": "3:controlled-by-a-program",
@@ -418,7 +430,8 @@
       "G3-222"
      ],
      "title": "Styrt av et program",
-     "line": "KM13820"
+     "line": "KM13820",
+     "planDays": 2
     },
     {
      "point": "3:input-processing-output",
@@ -426,7 +439,8 @@
       "G3-209"
      ],
      "title": "Inn, behandling, ut: panteautomaten",
-     "line": "KM13820"
+     "line": "KM13820",
+     "planDays": 1
     },
     {
      "point": "3:paper-profiles",
@@ -434,13 +448,75 @@
       "G3-421"
      ],
      "title": "Papir blir sterkt: brette, rulle, folde",
-     "line": "KM13821 KM13816"
+     "line": "KM13816 KM13817",
+     "planDays": 1
     },
     {
-     "point": "3:product-with-requirements",
-     "needs": "no-science-24",
+     "point": "3:improve-the-school-bag",
      "title": "Vi lager en fuglemater etter kravspesifikasjon",
-     "line": "KM13821 KM13820"
+     "line": "KM13821",
+     "types": [
+      "G3-027"
+     ],
+     "kind": "made",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "no3-nat-vann",
+   "slug": "vannets-kretslop-og-varet-3-trinn",
+   "title": "Vannets kretsløp og været",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Naturfag 3. trinn: Vannets kretsløp og været | Opplegg",
+   "metaDescription": "Naturfag 3. trinn: {L} økter over {W} uker der elevene navngir vannets kretsløp, leser værmeldinger, fører værdata og finner ut hvorfor vi må ta vare på vannet.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "title": "Vannets kretsløp",
+     "line": "KM13828",
+     "planDays": 2
+    },
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "title": "Værdata i tabell og diagram",
+     "line": "KM13817",
+     "planDays": 2
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "title": "Værmeldingen: Hvem trenger den?",
+     "line": "KM13817",
+     "planDays": 2
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "title": "Vannet er dyrebart",
+     "line": "KM14679",
+     "planDays": 2
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "title": "Hva kan vi ikke skylle ned?",
+     "line": "KM14679",
+     "planDays": 1
     }
    ]
   },
@@ -451,8 +527,8 @@
    "grade": "3",
    "subject": "science",
    "metaTitle": "Naturfag 3. trinn: Stoffer, mat og måltid | Opplegg",
-   "metaDescription": "Naturfag og mat og helse 3. trinn: {L} økter over {W} uker der elevene blander stoffer, følger poteten fra jord til bord og sammenligner måltider.",
-   "weeks": 3,
+   "metaDescription": "Naturfag og mat og helse 3. trinn: {L} økter over {W} uker der elevene blander stoffer, følger poteten, lager mat, sorterer avfallet og sammenligner måltider.",
+   "weeks": 4,
    "points": [
     {
      "point": "3:states-of-matter-changes",
@@ -460,13 +536,18 @@
       "G3-919"
      ],
      "title": "Fast stoff, væske og gass",
-     "line": "KM13822 KM13828"
+     "line": "KM13828",
+     "planDays": 1
     },
     {
      "point": "3:mixing-substances",
-     "needs": "no-science-25",
      "title": "Natron og eddik, olje og vann: Hva skjer?",
-     "line": "KM13822 KM13816"
+     "line": "KM13822 KM13816",
+     "types": [
+      "G3-024"
+     ],
+     "kind": "made",
+     "planDays": 2
     },
     {
      "point": "3:potato",
@@ -474,13 +555,39 @@
       "G3-869"
      ],
      "title": "Poteten: fra settepotet til poteter",
-     "line": "KM13827 KM13617"
+     "line": "KM13827 KM13617",
+     "planDays": 2
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "id": "mat-og-avfall",
+     "title": "Vi lager mat og sorterer avfallet",
+     "types": [
+      "G3-227"
+     ],
+     "kind": "made",
+     "planDays": 2,
+     "line": "KM13618 KM13619"
     },
     {
      "point": "3:meals-in-norway-sapmi-world",
-     "needs": "no-science-26",
      "title": "Måltider i Norge, Sápmi og verden",
-     "line": "KM13624 KM13620"
+     "line": "KM13624 KM13620",
+     "types": [
+      "G3-090"
+     ],
+     "kind": "made",
+     "planDays": 2
+    },
+    {
+     "point": "3:meal-customs-research",
+     "title": "Måltidsskikker: Vi spør og sammenligner",
+     "line": "KM13624",
+     "types": [
+      "G3-169"
+     ],
+     "kind": "made",
+     "planDays": 2
     }
    ]
   },
@@ -500,15 +607,8 @@
       "G3-392"
      ],
      "title": "Blomstens deler",
-     "line": "KM13825"
-    },
-    {
-     "point": "3:life-cycles-compare",
-     "types": [
-      "G3-393"
-     ],
-     "title": "Sommerfugl og frosk: to livssykluser",
-     "line": "KM13825"
+     "line": "KM13825",
+     "planDays": 2
     },
     {
      "point": "3:identify-meadow-plants",
@@ -516,7 +616,17 @@
       "G3-213"
      ],
      "title": "Vi bestemmer planter med nøkkel",
-     "line": "KM13825 KM13816"
+     "line": "KM13819 KM13825",
+     "planDays": 2
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "title": "Sommerfugl og frosk: to livssykluser",
+     "line": "KM13825",
+     "planDays": 1
     },
     {
      "point": "3:life-in-a-lake",
@@ -524,7 +634,8 @@
       "G3-224"
      ],
      "title": "Livet i tjernet",
-     "line": "KM13825"
+     "line": "KM13825",
+     "planDays": 2
     },
     {
      "point": "3:pond-dipping-field-sheet",
@@ -532,7 +643,8 @@
       "G3-226"
      ],
      "title": "Feltarbeid: Vi håver i tjernet",
-     "line": "KM13819 KM13817"
+     "line": "KM13817",
+     "planDays": 2
     },
     {
      "point": "3:life-by-the-sea",
@@ -540,20 +652,21 @@
       "G3-225"
      ],
      "title": "Livet i havet",
-     "line": "KM13825"
+     "line": "KM13825",
+     "planDays": 2
     }
    ]
   }
  ],
  "plans": {
   "3": [
-   "no3-nat-forsker",
    "no3-nat-hosting",
+   "no3-nat-forsker",
    "no3-nat-dyrevelferd",
    "no3-nat-kroppen",
-   "no3-nat-vann",
    "no3-nat-energi",
    "no3-nat-krefter",
+   "no3-nat-vann",
    "no3-nat-blande",
    "no3-nat-planter-vann"
   ]

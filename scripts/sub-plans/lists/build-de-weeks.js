@@ -115,15 +115,18 @@ const before = new Map(file.packs.filter((p) => p.position === 'week').map((p) =
 const problems = [];
 
 /** the assembler's way of handing out pages (scripts/sub-plans/assemble.js): core (or hard), then hard, then easy */
+let GRADE = '';
+const freeOf = (used) => (y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug);
+const NOT_EXIT = (list, ok) => require('../assemble.js').notExit('de', unitsFile.units, GRADE, list, ok, list.find(ok));   // never the exit sheet of a lesson of the class (fresh-copies.json `exit`)
 function takePages(used, type, level) {
   const pg = pages.get(type);
-  const pick = (r) => { const x = pg[r].find((y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
+  const pick = (r) => { const x = NOT_EXIT(pg[r], freeOf(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
-const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.core.some((y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug)); };
+const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && !!NOT_EXIT(pg.core, freeOf(used)); };
 
 const weekPacks = [], plan = [], report = {};
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
@@ -133,6 +136,7 @@ const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process
 const ORDER = [['1', 'math'], ['1', 'literacy'], ['2', 'math'], ['2', 'literacy'], ['3', 'math'], ['3', 'literacy'], ['1', 'sachunterricht'], ['2', 'sachunterricht'], ['3', 'sachunterricht'], ['K', 'vorschule']];
 const KLASSE = new Map();
 for (const [grade, subject] of ORDER) {
+  GRADE = grade;
   if (!KLASSE.has(grade)) {
     const used = new Set();
     for (const d of fixed.filter((x) => String(x.grade) === grade)) for (const b of d.blocks) takePages(used, b.type, b.level);

@@ -59,7 +59,7 @@ const THEMES = {
   shapes:                  {nPl:'Kreise, Quadrate und Dreiecke',            gen:'Formen',               h1:'Formen'},
   space:                   {nPl:'Raketen, Planeten und Sterne',             gen:'Weltraumsachen',       h1:'Weltraum'},
   thanksgivinng:           {nPl:'Truthähne, Kürbisse und Kuchen',           gen:'Erntedanksachen',      h1:'Erntedankfest'},
-  things_that_fly:         {nPl:'Drachen, Flugzeuge und Ballons',           gen:'Flugobjekte',          h1:'Dinge die fliegen'},
+  things_that_fly:         {nPl:'Drachen, Flugzeuge und Ballons',           gen:'Flugobjekte',          h1:'Dinge, die fliegen'},
   tools:                   {nPl:'Hämmer, Handsägen und Schraubenschlüssel', gen:'Werkzeuge',            h1:'Werkzeuge'},
   toys:                    {nPl:'Bälle, Puppen und Roboter',                gen:'Spielsachen',          h1:'Spielzeug'},
   tree:                    {nPl:'Eichen, Tannen und Birken',                gen:'Bäume',                h1:'Bäume'},

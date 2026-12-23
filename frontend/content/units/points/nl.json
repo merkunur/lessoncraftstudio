@@ -9668,21 +9668,21 @@
   },
   "K:read-picture-book#thema-gevoel": {
    "title": "Slaap jij al?",
-   "objective": "De kinderen leven mee met Lot, die voor het eerst ergens anders slaapt, en zorgen met zachte handen voor een beer of een vriendje.",
+   "objective": "De kinderen leven mee met Lot, die voor het eerst bij Fem slaapt: ze kijken zoals zij, fluisteren met haar mee en zorgen daarna voor een knuffel.",
    "note": {
-    "mistake": "Een kind dat zelf nog huilt bij het afscheid, stopt de beer soms heel streng in bed. Zo oefent het wat het zelf wil horen.",
+    "mistake": "Een kind dat zelf nog huilt bij het afscheid, stopt de beer soms heel streng in bed. Zo oefent het wat het zelf wil horen. Een ander kind wordt juist heel stil: ook dat is meeleven.",
     "words": "“Lot vroeg het heel zacht. Zou zij verdrietig zijn, of alleen een beetje bibberig? Wat zou jij haar geven?”",
     "watch": "Een eigen knuffel hoeft niemand uit te lenen. Aaien doen we alleen bij wie dat wil; ook een baby laat merken wanneer het genoeg is."
    },
-   "routine": "Leg een slaapzak neer en doe het licht wat lager. Lees hoe Lot niet kan slapen. Hoe zou zij zich voelen? Fem heeft een idee: Lot mag haar beer lenen. Geef daarna elk kind een knuffel die niet kan slapen. Wat helpt? Een dekentje, wiegen, over het hoofdje aaien, een liedje. Kijk rond wie er nog iets nodig heeft, ook onder de kinderen.",
+   "routine": "Leg een slaapzak neer en doe het licht wat lager. Lees langzaam en blijf bij elke bladzijde even hangen. Hoe zou Lot kijken, zo in het donker? Kijk eens zoals Lot. Fluister samen: “Slaap jij al?” Stop dan even: wat zou jij tegen haar zeggen? Lees verder: ze mag de beer van Fem lenen. Pfff, wie zucht er mee? Geef daarna elk kind een knuffel die niet kan slapen. Wat helpt? Een dekentje, wiegen, zacht aaien, een liedje.",
    "week": [
-    "Voorlezen bij een klein lampje, dicht tegen elkaar aan.",
+    "Voorlezen bij een klein lampje. Bij de maan fluistert iedereen mee met Lot.",
     "De beren kunnen niet slapen. Wie stopt ze in?",
-    "Wie wil, vertelt over logeren.",
+    "Speel het na met twee poppen: Lot ligt wakker. Wat doet Fem?",
     "Beer lenen: vandaag past iemand anders op jouw knuffel.",
-    "Teken wat jij meeneemt als je ergens gaat slapen."
+    "Teken iets waar Lot blij van wordt."
    ],
-   "check": "Voor wie zorgt een kind: voor de beer, voor een ander, voor zichzelf?"
+   "check": "Waaraan zie je dat een kind meeleeft met Lot: gezicht, stem of handen?"
   },
   "K:voice-that-fits#thema-gevoel": {
    "title": "Ik zeg het met mijn gezicht en mijn handen",
@@ -10028,21 +10028,21 @@
   },
   "P:dressing-order#thema-kleren": {
    "title": "Wat doe je het eerst aan?",
-   "objective": "De kinderen trekken zo veel mogelijk zelf hun kleren aan in een handige volgorde en vragen hulp bij rits en knoop.",
+   "objective": "De kinderen trekken zelf hun jas, sokken en schoenen uit en aan in een handige volgorde en vragen alleen hulp bij een rits of een knoop.",
    "note": {
     "mistake": "“Zelf doen!” gevolgd door een woedende rits. De wil is er eerder dan de vingers. Steek de rits er onderin alvast in en laat het omhoogtrekken aan het kind.",
-    "words": "“Je sokken en je broek heb je zelf gedaan. Zal ik de rits vasthouden en trek jij hem omhoog?”",
-    "watch": "Draag schoenen met klittenband als het kan. Stop koordjes van capuchons weg. Een kind met een motorische beperking oefent één stukje van de volgorde per week."
+    "words": "“Je schoenen en je jas heb je zelf aangedaan. Zal ik de rits vasthouden en trek jij hem omhoog?”",
+    "watch": "Schoenen met klittenband helpen. Stop koordjes van capuchons weg. Alleen buitenkleren, sokken en schoenen gaan uit in de groep. Een kind met een motorische beperking oefent één stukje van de volgorde per week."
    },
-   "routine": "Leg je jas op de grond, met de capuchon bij je voeten. Handen in de mouwen, zwaai over je hoofd: hij zit! Oefen dat in de kring, zonder haast. Speel daarna de verkeerde beer: laarzen aan en dan sokken. Wat gaat er mis? Kies op het blad steeds wat het eerst aangaat. Hang bij de deur een rijtje met plaatjes: broek, trui, jas, sjaal, schoenen.",
+   "routine": "Leg je jas op de grond, met de capuchon bij je voeten. Handen in de mouwen, zwaai over je hoofd: hij zit! Ieder kind oefent met zijn eigen jas, zonder haast. Zit de rits of een knoop vast? Dan vraag je hulp en doe je de rest weer zelf. Speel daarna de verkeerde beer: laarzen aan en dan pas sokken. Wat gaat er mis? Op het blad kiezen ze wat het eerst aangaat. Hang bij de deur plaatjes op rij: trui, schoenen, jas, sjaal.",
    "week": [
-    "De jaszwaai, op een liedje.",
+    "De jaszwaai op een liedje, ieder met zijn eigen jas.",
     "Beer kleedt zich verkeerd aan. Wie helpt?",
+    "Sokken en schoenen: zelf uit, naast elkaar zetten en zelf weer aan.",
     "Ritsenbord met grote ritsen, klittenband en knopen.",
-    "Vijf minuten eerder klaarmaken, zodat zelf doen ook echt kan.",
-    "Een grote helpt een kleine: jij houdt vast, ik trek."
+    "Vijf minuten eerder klaarmaken voor buiten, zodat iedereen het zelf kan doen."
    ],
-   "check": "Wat doet een kind zelf, en bij welk stukje roept het jou?"
+   "check": "Wat lukt een kind zelf met jas, sokken en schoenen, en waarvoor roept het jou?"
   },
   "K:pre-writing-strokes#thema-kleren": {
    "title": "De kledingwinkel overtrekken",
@@ -10460,21 +10460,21 @@
   },
   "P:carnival-mask-mirror#thema-carnaval": {
    "title": "Een masker met twee gelijke kanten",
-   "objective": "De kinderen vouwen en tekenen een masker waarvan de ene kant precies op de andere lijkt en onderzoeken wat een spiegel doet.",
+   "objective": "De kinderen onderzoeken met een spiegel hun eigen gezicht en allerlei dingen, en maken een masker met twee gelijke kanten.",
    "note": {
-    "mistake": "Kleuren kloppen vaak eerder dan plaatsen. Een blauw oor zit dan op de goede kant, maar een stuk te laag.",
-    "words": "“Leg je vinger op de groene vorm. Waar woont zijn tweelingbroer?”",
-    "watch": "Spiegels van kunststof zonder scherpe rand. De ogen van het masker snijdt een volwassene. Nabouwen lukt ook met blokken aan beide kanten van een touw. Driejarigen kleuren aan de witte kant vormen die er al getekend staan."
+    "mistake": "Veel kinderen kijken eerst achter de spiegel of daar iemand zit. Laat ze zoeken! Op het blad kloppen kleuren vaak eerder dan plaatsen: een blauw vierkant zit dan aan de goede kant, maar een stuk te laag.",
+    "words": "“Jij zwaait en hij zwaait terug! Wat gebeurt er als je dichterbij komt?” Bij het masker: “Leg je vinger op de groene vorm. Waar hoort zijn maatje?”",
+    "watch": "Neem spiegels van kunststof zonder scherpe rand. Wie niet graag naar zichzelf kijkt, begint met een blok of een pop. Een volwassene knipt het masker en de ogen uit. Driejarigen kleuren aan de witte kant vormen die er al getekend staan."
    },
-   "routine": "Zet een spiegeltje rechtop op de neus van een foto: een heel gezicht! Schuif maar. Dan verf op een halve kant van een vel, dichtvouwen, wrijven, open. Hoe kan dat? Zoek nog meer dingen met twee gelijke kanten: een blad, een vlinder, je eigen gezicht. Op het blad staat links van de stippellijn een half kattenmasker en rechts maakt het kind het af.",
+   "routine": "Geef elk tweetal een spiegel van kunststof. Steek je tong uit, knipoog, zwaai: wat doet je spiegelbeeld? Zet de spiegel dan rechtop naast een blok, een pop, een schoen. Nu zijn het er twee! Schuif hem over een foto van een gezicht: wanneer is het weer heel, en wanneer heeft het vier ogen? De kinderen halen zelf dingen en proberen het uit. Op het blad staat links een half masker; rechts maken zij het af.",
    "week": [
-    "Spiegeltje schuiven over plaatjes.",
-    "Vlekken vouwen: wat zie je erin?",
-    "Spiegel jezelf: wat doet de linkerhand van je spiegelbeeld?",
-    "Kattenmasker afmaken, eerst wijzen, dan tekenen.",
-    "Uitknippen met hulp, stokje eraan, miauw!"
+    "Gekke gezichten trekken: doet de spiegel alles na?",
+    "Spiegel naast een blok, een pop, een blad. Wat verandert er als je hem draait?",
+    "Vlekken vouwen met verf. Zet de spiegel op de vouw: klopt het?",
+    "Masker afmaken: eerst wijzen, dan kleuren of tekenen.",
+    "Een volwassene knipt, stokje eraan, miauw! Bekijk jezelf in de spiegel."
    ],
-   "check": "Kijkt een kind onder het tekenen heen en weer naar de andere kant?"
+   "check": "Wat probeert een kind uit met de spiegel: met zichzelf, met een ding, met schuiven?"
   },
   "K:pre-writing-strokes#thema-carnaval": {
    "title": "Feesthoedjes voor de optocht",
@@ -10568,21 +10568,21 @@
   },
   "K:me-and-a-friend#thema-zintuigen": {
    "title": "Net als jij, of anders?",
-   "objective": "De kinderen ontdekken wat zij met een ander kind gemeen hebben en wat er verschilt, van haar en ogen tot wat ze graag doen.",
+   "objective": "De kinderen kijken in de spiegel, vertellen hoe zij eruitzien en ontdekken wat er bij een ander hetzelfde is en wat anders.",
    "note": {
-    "mistake": "Vragen over huid, haar, een bril of een hulpmiddel komen gewoon hardop. Een kort, waar antwoord zonder gegiechel is het beste.",
-    "words": "“De een rent er meteen op af, de ander kijkt eerst even. Allebei handig! Wanneer doe jij het ene, en wanneer het andere?”",
-    "watch": "Vergelijk nooit wat iemand niet kan of hoe zwaar iemand is. Laat elk kind zelf kiezen wat het over zichzelf vertelt, en spreek met kinderen niet over een ander die er niet bij is."
+    "mistake": "Vragen over huid, haar, een bril of een hulpmiddel komen gewoon hardop. Een kort, waar antwoord zonder gegiechel is het beste: “Iedere huid heeft een eigen kleur, die van jou en die van mij.”",
+    "words": "“Jouw haar krult en dat van Sem is steil. En jullie hebben allebei bruine ogen! Wat zie je nog meer?” En later: “De een rent er meteen op af, de ander kijkt eerst even. Allebei goed!”",
+    "watch": "Vergelijk nooit huidskleur, hoe zwaar iemand is of wat iemand niet kan. Elk kind kiest zelf wat het vertelt; alleen meekijken mag ook. Zeg niet wat mooi is: noem wat je ziet. Spreek met kinderen niet over een ander die er niet bij is."
    },
-   "routine": "Zet twee kinderen die dat leuk vinden naast elkaar. Wat is hetzelfde? Allebei een neus, allebei gestreepte sokken. Wat is anders? Vraag het ze zelf. Speel dan: “Ga staan als jij ook …” van koude melk houdt, graag danst, graag in bad gaat. Iedereen staat steeds met een ander groepje. Op het blad staan getekende kinderen; kijk per rij naar één ding: haar, shirt of lengte.",
+   "routine": "Begin bij jezelf, met een spiegel: “Ik heb kort haar en bruine ogen.” Dan kijkt elk kind in de spiegel. Wat zie jij? Krullen of steil haar, groene of bruine ogen, een staart, sproetjes. Twee kinderen die dat willen, gaan naast elkaar zitten: wat hebben jullie allebei? Wat is anders? Speel ook: “Ga staan als jij ook …” graag danst of strepen op je sokken hebt. Op het blad staan getekende kinderen: kijk naar hun schoenen, haar of shirt.",
    "week": [
-    "Kijk in de ogen van je buur. Welke kleuren zie je?",
+    "Kijk in de spiegel. Welke kleur hebben je ogen?",
+    "Teken je eigen haar: krullen, golven of rechte strepen.",
     "Ga staan als jij ook … Bedenk zelf een zin.",
-    "Hard rennen of eerst rustig kijken: wat doe jij het liefst?",
-    "Teken jezelf naast een vriendje en vertel wat hetzelfde is.",
-    "Het blad: kleur twee rondjes groen of twee verschillend."
+    "Teken jezelf naast een vriendje en vertel wat hetzelfde is en wat anders.",
+    "Het blad: hetzelfde is twee keer groen, anders is groen en oranje."
    ],
-   "check": "Noemt een kind iets wat je ziet, of iets wat je van iemand moet weten?"
+   "check": "Welke woorden heeft een kind voor wat het ziet, bij zichzelf en bij een ander?"
   },
   "K:act-out-verbs#thema-zintuigen": {
    "title": "Jij bent mijn spiegel",
@@ -12368,21 +12368,21 @@
   },
   "K:plan-do-review#thema-groot": {
    "title": "Kiezen, doen, vertellen",
-   "objective": "De kinderen kiezen iets, beginnen er zelf mee en vertellen na afloop wat ze deden en met wie.",
+   "objective": "De kinderen kiezen iets, beginnen er uit zichzelf aan en vertellen na afloop wat ze deden en met wie.",
    "note": {
-    "mistake": "Driejarigen willen maar één hoek: de drukste. Laat ze ervaren dat hij vol is en bedenk samen wat dan.",
-    "words": "“Je zei dat je een kasteel ging bouwen en het werd een ziekenhuis. Dat kan! Hoe kwam dat?”",
-    "watch": "Zorg dat er genoeg plek is zodat niemand steeds als laatste hoeft te kiezen. Een kind dat niet kan kiezen, kiest eerst uit twee. Het terugkijken blijft kort: een zin of een tekening is genoeg."
+    "mistake": "Een kind dat blijft staan, heeft vaak wel een plan, maar weet niet wat het eerst moet doen. Driejarigen willen soms allemaal naar de drukste hoek: laat ze zien dat hij vol is en bedenk samen wat dan.",
+    "words": "“Je koos de tekentafel. Wat pak je het eerst?” Meer is vaak niet nodig. En na afloop: “Je ging een kasteel tekenen en het werd een ziekenhuis. Dat kan! Hoe kwam dat?”",
+    "watch": "Zet alles waar kinderen er zelf bij kunnen. Zorg dat er genoeg plek is, zodat niemand steeds als laatste hoeft te kiezen. Een kind dat niet kan kiezen, kiest eerst uit twee. Het terugkijken blijft kort: een zin of een tekening is genoeg."
    },
-   "routine": "Hang een plank op met plaatjes van de hoeken: huishoek, muziekhoek, leeshoek, tekentafel. Voor het spelen loopt elk kind erheen en legt zijn naam bij een hoek. “Ik kies …” en dan begint het, zonder te wachten. Na afloop komen jullie terug met de vraag: deed je wat je van plan was? Het blad heeft een rondje voor je plan, een groot vak voor je tekening en een rondje voor hoe het ging.",
+   "routine": "Hang een plank op met plaatjes van de hoeken: huishoek, muziekhoek, leeshoek, tekentafel. Elk kind legt zijn naam bij een hoek: “Ik kies …” Dan loopt het erheen, pakt wat het nodig heeft en begint. Jij zegt even niets en kijkt. Doe het ook met een klus die ze al kennen: planten water geven, kussens goed leggen. Kom daarna samen terug: deed je wat je van plan was? Op het blad kleuren ze hun plan en tekenen ze wat ze deden.",
    "week": [
-    "Kies met je naamkaart.",
-    "Zelf beginnen, ook met opruimen.",
-    "Vertel een ander kind wat je gaat maken.",
+    "Leg je naam bij een hoek en begin meteen.",
+    "Pak een plaatje met een klus die je al kent en begin: planten, kussens, kwasten.",
+    "Vertel een ander kind wat je gaat maken. Wat pak je het eerst?",
     "Terugkijken: wat werd er anders dan je dacht?",
     "Maak op het blad een plan voor de laatste dag."
    ],
-   "check": "Begint een kind zelf als het zijn plan kent?"
+   "check": "Begint een kind uit zichzelf, of wacht het op een seintje van jou?"
   },
   "K:pre-writing-strokes#thema-groot": {
    "title": "Een kaart om te versturen",

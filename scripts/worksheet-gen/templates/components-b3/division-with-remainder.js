@@ -149,6 +149,8 @@ function divisionLine({ template, n, d, locale, boxStyle = 'inline', remWord = '
     if (OTHER_OPS.has(t)) return `<span style="${hide}display:inline-flex">${opSpan(t, T.teal)}</span>`;
     return `<span style="${hide}display:inline-flex">${wordSpan(t)}</span>`;
   };
+  // (review 2026-12-23) a letter that stands directly before the remainder box (en « R ») keeps a small distance from it: it touched the box and read as one sign
+  const beforeR = (t, next) => (next === '{r}' && !/^\s+$/.test(t) && !/^\{/.test(t) ? '<span aria-hidden="true" style="display:inline-block;width:6px;flex:0 0 6px"></span>' : '');
   const rowsToks = [];
   if (lines === 2) {
     const eq = toks.indexOf('=');
@@ -158,7 +160,7 @@ function divisionLine({ template, n, d, locale, boxStyle = 'inline', remWord = '
     while (a.length && /^\s+$/.test(a[a.length - 1]) && a.length > 1 && a[a.length - 1] !== '=') a.pop();
     rowsToks.push(a, b);
   } else rowsToks.push(toks);
-  const rows = rowsToks.map((r) => `<div data-lcs-line style="display:flex;align-items:center;justify-content:center;height:${BOX_H}px;white-space:nowrap">${r.map(render).join('')}</div>`);
+  const rows = rowsToks.map((r) => `<div data-lcs-line style="display:flex;align-items:center;justify-content:center;height:${BOX_H}px;white-space:nowrap">${r.map((t, i) => render(t) + beforeR(t, r[i + 1])).join('')}</div>`);
   return `<div data-lcs-notation data-lcs-style="inline" data-lcs-lines="${lines}" data-lcs-template="${esc(template)}"${ghost ? ' data-lcs-ghost="1"' : ''} aria-label="${esc(template.replace('{n}', n).replace('{d}', d).replace('{q}', '_').replace('{r}', '_'))}" ` +
     `style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px${w ? `;width:${w}px` : ''}">${rows.join('')}</div>`;
 }

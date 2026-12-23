@@ -447,7 +447,7 @@ module.exports = {
         },
       },
     },
-    'K:healthy-food': sort('Lebensmittel danach, ob man sie oft oder lieber selten isst', ['Gesund', 'Ungesund'], 'Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?',
+    'K:healthy-food': sort('Lebensmittel danach, ob man sie oft oder lieber selten isst', ['Jeden Tag', 'Nur manchmal'], 'Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?',
       'Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag.'),
     '1:food-groups': {
       say: '„Lebensmittel gehören zu Gruppen. Verbindet jedes Lebensmittel mit seiner Lebensmittelgruppe.“',

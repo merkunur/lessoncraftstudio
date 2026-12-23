@@ -18942,6 +18942,40 @@
    ],
    "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "2:peoples-of-norway-research": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class finds out about the Sami people and one more people of Norway from a source, writes who made it, and says what is alike for the children in two sources. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-9, 2026-12-23"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD51",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class takes the reasons why the Sami have the status of an indigenous people from Sami sources, describes one side of life then and now and presents both with the source. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-9, 2026-12-23"
+  },
+  "3:meal-customs-research": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class compares a Norwegian, a Sami and another meal from three sources and agrees on two reasons why it is good to eat together. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-9, 2026-12-23"
   }
  }
 }

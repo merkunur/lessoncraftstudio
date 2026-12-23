@@ -12,7 +12,7 @@ const THEME_CONFIG = {
   sourceFolderName: 'Things That Fly',
   displayNames: {
     en: 'Things That Fly',
-    de: 'Dinge die fliegen',
+    de: 'Dinge, die fliegen',
     fr: 'Choses qui volent',
     es: 'Cosas que vuelan',
     it: 'Cose che volano',

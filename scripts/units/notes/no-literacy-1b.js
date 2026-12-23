@@ -36,7 +36,7 @@ module.exports = { loc: 'no', points: {
     objective: "Elevene hører begge konsonantene foran vokalen, velger riktig bokstavpar til bildet og leser og skriver ord som bra, stol og bror.",
     routine: "Dag 1: tre stoler foran tavla. Ett barn er t, ett er r, ett er e; når de reiser seg etter tur, sier klassen lyden. Ta bort r: hva blir det nå? Prøv det samme med stol, brev og smil. Dag 2: legg brikker, ikke bokstaver, for hver lyd i bro, sti og tre. Når alle ser at det ligger to brikker før vokalen, tar dere arket. Avslutt med å lete i klasserommet: hva begynner på st, tr eller br?",
     note: {
-      mistake: "Den andre konsonanten forsvinner på veien til papiret: stol blir «sol» eller «tol», og tre blir «te». Eleven hører den når du sier det sakte, men mister den når den skriver selv.",
+      mistake: "Den andre konsonanten forsvinner på veien til papiret: stol blir «sol» eller «tol», og tre blir «te». Eleven hører den når du sier det sakte, men mister den i sin egen skriving.",
       words: "Spør: «Hva gjør munnen før den åpner seg for e?» Skriver eleven «sol» for stol, leser du akkurat det som står: «Her står det sol. Hva mangler for at vi kan sitte på den?»",
       watch: "Skj, sj og kj hører ikke hjemme her, for der blir to eller tre bokstaver til én lyd. Dem skal ingen lese ennå. Mange sier bl og sl med tykk l, og det endrer ikke skrivemåten. På det lettere arket velger elevene mellom tr, br og st til bilder, og det er nok for den som nettopp har lært å trekke sammen tre lyder. La disse elevene lese ordet med en lang pause mellom konsonantene før farten øker.",
     },
@@ -47,7 +47,7 @@ module.exports = { loc: 'no', points: {
     routine: "Dag 1: lydhistorie. Fortell om ei ku som fikk en fjær på nesa. Hver gang elevene hører /k/, dulter de knyttnevene sammen, og på /f/ blåser de bort fjæra. Skriv så bokstavene i stort format. Dag 2: ordjakt i gangen med kort du har hengt opp: fin, sofa, mus, ku, film, bok. Parene leser seg fram fra kort til kort og krysser av på ei liste. Arket er siste stopp, med nok tid til å høre noen lese.",
     note: {
       mistake: "K blir uttalt «kå», og da blir kart til «kåart». U og o byttes om i bok og ku, fordi munnen er rund på begge.",
-      words: "Si: «K er et lite smell bak i halsen. Ingen stemme.» Når u og o blandes: «Si uuu, si ooo. Hvor er tunga? På /u/ er den lenger fram.» La eleven kjenne etter før den velger bokstav.",
+      words: "Si: «K er et lite smell bak i halsen. Ingen stemme.» Når u og o blandes: «Si uuu, si ooo. Hvor er tunga? På /u/ er den lenger fram.» La eleven kjenne etter først og så velge bokstav.",
       watch: "K-lyden er den vanlige, som i ku. Ord som kino og kylling sies annerledes, og dem lar dere ligge til 2. trinn; kommer de likevel opp i samtalen, er det bare å si at øret er skarpt. Stor og liten k ligner så mye at mange skriver K midt inne i ord. Nå kan klassen lese nesten alle småbøkene på steg 5: la dem velge bok selv i lesekvarten, og hør særlig på dem som var usikre ved lydboksene.",
     },
   },
@@ -58,7 +58,7 @@ module.exports = { loc: 'no', points: {
     note: {
       mistake: "Her og har blir lest likt, for de begynner og slutter på samme bokstav. Ikke skrives med én k. Mange tar t-en med når de leser det høyt.",
       words: "Si: «Hvilket ord er dette når du ser på bokstaven i midten: e eller a?» Om det: «t-en står der og sover.» Når ordet sitter: «Blunk, og så er det borte. Hva sto det?»",
-      watch: "Bokstavene p og h er ikke lært ennå; i på og har, her og har tar dere dem som en del av ordbildet, og de får sin egen økt litt senere. Uttalen av ikke er forskjellig i landet, «itte», «ikkje», «ittj»; skrivemåten på arket er bokmål. Sju ord er mange, og de fire første er viktigst. Kan en elev alle etter et par dager, skal den bruke dem i egne setninger, ikke få flere å pugge.",
+      watch: "Bokstavene p og h er ikke lært ennå; i på og har, her og har tar dere dem som en del av ordbildet, og de får sin egen økt litt senere. Uttalen av ikke er forskjellig i landet, «itte», «ikkje», «ittj»; skrivemåten på arket er bokmål. Sju ord er mange, og de fire første er viktigst. Kan en elev alle etter et par dager, er neste skritt å bruke dem i egne setninger, ikke å pugge flere.",
     },
   },
   'K:segment-phonemes#en-lyd-i-hver-rute': {

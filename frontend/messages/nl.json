@@ -2661,10 +2661,10 @@
   "standardsPage": {
     "meta": {
       "title": "Gratis {code} activiteiten & werkbladen in 11 talen",
-      "description": "Gratis interactieve activiteiten voor groep 1 tot en met 5 en printbare werkbladen aansluitend op SLO-kerndoelen {code} ({strand}). Beschikbaar in 11 talen."
+      "description": "Interactieve oefeningen en werkbladen bij de kerndoelen voor groep 1 tot en met 5: {strand}. De code {code} komt uit de Amerikaanse standaard Common Core."
     },
     "pageTitle": "{code} — Gratis activiteiten & werkbladen",
-    "intro": "Gratis activiteiten en werkbladen bij {code} voor {grade}, aansluitend op de SLO-kerndoelen en de leerlijn {strand}. In de browser speelbare interactieve oefeningen plus printbare pdf's, beschikbaar in alle 11 ondersteunde talen.",
+    "intro": "Oefeningen en werkbladen voor {grade}, passend bij de kerndoelen, onderdeel {strand}. De code {code} komt uit Common Core, de onderwijsstandaard van de Verenigde Staten. De interactieve oefeningen maak je in de browser, de werkbladen print je als pdf.",
     "activitiesHeading": "Interactieve activiteiten",
     "noActivitiesYet": "Er zijn nog geen activiteiten aansluitend op deze standaard gepubliceerd. Kom snel terug.",
     "relatedStandardsHeading": "Gerelateerde standaarden in {domain}",

@@ -4557,7 +4557,13 @@
    "by": "authored"
   },
   "K:make-a-list": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.2.2.g3",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:spoken-written-words": {
@@ -4612,13 +4618,17 @@
   "K:finish-the-rhyme": {
    "rows": [
     {
+     "id": "D.1.2.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "BG.6.6.3",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:one-rhyme-two-ways": {
    "rows": [
@@ -4644,7 +4654,13 @@
    "by": "authored"
   },
   "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.1.1.g2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:how-many-words": {
@@ -4834,7 +4850,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
@@ -4882,13 +4898,17 @@
   "K:feel-with-a-character": {
    "rows": [
     {
+     "id": "D.3.3.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "BG.6.4.2",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-who-where": {
    "rows": [
@@ -4948,7 +4968,13 @@
    "by": "authored"
   },
   "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SU.6.3.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:tale-characters": {
@@ -5013,7 +5039,13 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -5045,24 +5077,32 @@
   "K:opinions-i-hear": {
    "rows": [
     {
+     "id": "D.4.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "BG.4.3.2",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:look-back-on-a-talk": {
    "rows": [
+    {
+     "id": "D.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
     {
      "id": "BG.4.5.2",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5094,6 +5134,11 @@
   "K:why-we-talk": {
    "rows": [
     {
+     "id": "D.1.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "BG.1.6.3",
      "rel": "teaches",
      "grade": "P"
@@ -5104,8 +5149,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5158,13 +5202,17 @@
   "K:stay-on-topic": {
    "rows": [
     {
+     "id": "D.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "BG.4.5.2",
      "rel": "prepares",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5213,7 +5261,13 @@
    "by": "authored"
   },
   "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.1.1.g2",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:speak-clearly": {
@@ -5233,7 +5287,13 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.4.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -5607,7 +5667,13 @@
    "by": "authored"
   },
   "K:my-own-message": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.2.2.g9",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:what-to-share-online": {
@@ -15277,6 +15343,10 @@
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "authored"
   },
+  "2:peoples-of-norway-research": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for finding out about the peoples of a country from sources that they made themselves",
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16033,6 +16103,16 @@
     },
     {
      "id": "SU.1.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "D.3.3.k9",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -18047,6 +18127,10 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:meal-customs-research": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for meal customs of different cultures and the worth of eating together",
    "by": "authored"
   },
   "3:sleep-screens-play": {

@@ -83,7 +83,7 @@ module.exports = { loc: 'no', points: {
 '2:spoken-and-written-language': {
   title: `Slik sier vi det, slik skriver vi det`,
   objective: `Elevene oppdager hva som er ulikt når de snakker og når de skriver, og skriver en muntlig setning på bokmål.`,
-  routine: `Dag 1: vær lydskriver. En elev sier: «Jeg skal hjem og spise.» Du skriver på tavla akkurat det du hørte, uansett hvordan det ser ut. Så skriver klassen setningen under, slik den ville stått i en bok. Hva er likt? Hva forsvant? Dag 2: på arket sier Ada «Bore er runt», og elevene skriver det på vanlig måte. Er det slik dere sier det her? Lag klassens egne bobler, og skriv dem om. Til slutt finner hver elev ett ord den sier annerledes enn det skrives, og klassen lager en vegg av dem.`,
+  routine: `Dag 1: vær lydskriver. En elev sier: «Jeg skal hjem og spise.» Du skriver på tavla akkurat det du hørte, uansett hvordan det ser ut. Så skriver klassen setningen under, slik den ville stått i en bok. Hva er likt? Hva forsvant? Dag 2: på arket sier Ada «Bore er runt», og elevene skriver det på vanlig måte. Er det slik dere sier det her? Lag klassens egne bobler, og skriv dem om. Til slutt finner hver elev ett ord som sies annerledes enn det skrives, og klassen lager en vegg av dem.`,
   note: { mistake: `«Ada snakker feil.» Mange tror at det finnes en riktig måte å snakke på, og at det er slik det står i boka.`,
     words: `Si: «Ingen snakker som en bok. Ada snakker riktig, og du snakker riktig. Skriften er noe vi har blitt enige om, så alle kan lese den.»`,
     watch: `Talen på arket er vanlig på Østlandet. Bor dere et annet sted, bytter du boblene ut med det klassen selv sier, det blir bedre også. Hold det til norsk tale, men la elever med andre språk fortelle om det er stor forskjell på tale og skrift hos dem. Skriv aldri ned hva et barn sier for å le av det; la helst den voksne være eksemplet. På det lettere arket velger elevene mellom tre skrivemåter. Det vanskeligere er å skrive ned det en venn sier, og så skrive det om.` } },
@@ -98,7 +98,7 @@ module.exports = { loc: 'no', points: {
   title: `Les og lytt på nynorsk: Ein tur i fjøra`,
   objective: `Elevene lytter til og leser en kort tekst på nynorsk og viser at de har forstått den.`,
   routine: `Dag 1: les «Ein tur i fjøra» høyt to ganger mens elevene ser på bildene. Hva handlet den om? De fleste skjønner nesten alt! Finn så ordene som er annerledes, og heng dem parvis på veggen: eg – jeg, ikkje – ikke, seier – sier, heim – hjem. Hvem i klassen sier det som ligner? Dag 2: elevene leser teksten med lesemakkeren, svarer kort på fire spørsmål og skriver fire ord på bokmål. Avslutt med en bildebok på nynorsk. La dem velge mellom to, og les den ferdig før helga.`,
-  note: { mistake: `Eleven retter på teksten mens den leser: «jeg» for «eg». Eller den sier «Dette kan jeg ikke» før første linje er lest.`,
+  note: { mistake: `Eleven retter på teksten under lesingen: «jeg» for «eg». Eller eleven sier «Dette kan jeg ikke» før første linje er lest.`,
     words: `Si: «Les det som står. Hør hvordan det klinger.» «Hvilke ord kjente du igjen? Så mange!»`,
     watch: `Bokmål og nynorsk er to norske skriftspråk, og de er like mye verdt. Er dere en nynorskklasse, snur du det: svar på nynorsk, og bruk ordene andre veien. En som snakker en dialekt nær nynorsk, kan være den beste høytleseren du har. Det lettere arket har svarene som bilder, så det går fint for elever som ikke leser så mye ennå. I teksten får dyra bli igjen i fjæra; ta det med som regel når dere går dit selv. Fortsett med nynorsk én gang i måneden.` } },
 // 17. Oppskrift, invitasjon og brev
@@ -120,7 +120,7 @@ module.exports = { loc: 'no', points: {
   title: `Skriv en oppskrift: slik gjør du`,
   objective: `Elevene skriver en oppskrift med det man trenger, og steg i riktig rekkefølge.`,
   routine: `Dag 1: du er en robot som skal lage saft. «Ta glasset», sier klassen. Du tar det opp ned. «Hell!» Hva da? De må være nøyaktige. Skriv ordrene på tavla: hell, fyll, rør, smak. Dag 2: på arket er det fire bilder uten tekst. Elevene finner tittel, skriver hva man trenger, og så stegene med først og til slutt. En venn leser og sier om alt er med. Dag 3: skriv en oppskrift på noe dere kan, som å knyte sko, hoppe strikk eller tegne en katt. Prøv den på en som ikke kan det fra før.`,
-  note: { mistake: `«Så tar du … så tar du … så tar du.» Viktige ting mangler, fordi eleven kan det så godt selv at den ikke tenker på det.`,
+  note: { mistake: `«Så tar du … så tar du … så tar du.» Viktige ting mangler, fordi eleven kan det så godt at det virker selvsagt.`,
     words: `Si: «Hva gjør roboten nå?» «Ordet uten e til slutt: å røre, rør!»`,
     watch: `Formen rør, klipp og brett heter imperativ eller bydeform. Bruk gjerne navnet, men la elevene lære det gjennom roboten. Etter «Først:» med kolon kommer verbet rett på. Uten kolon blir det «Hell først saft i glasset». Begge er riktig. Det lettere arket velger mellom rull og ruller. Det vanskeligere er en egen oppskrift på fem steg. Skal noen skrive om mat, hold dere til kald mat, og spør om allergier før noen smaker.` } },
 '2:write-an-invitation': {

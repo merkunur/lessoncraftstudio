@@ -1,0 +1,1032 @@
+{
+ "$comment": "Rulings for the observations of the last year of barnehage, nature and society (batch no-units-world-k); laid over lists/no.json by build-checks.js.",
+ "drop": {
+  "nok-nat-host-ute": {
+   "K:our-tree-through-the-year": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:right-of-public-access": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:living-nonliving": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:seasons": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nok-nat-mat": {
+   "K:fruit-vegetable": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:fish-to-table": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:healthy-food": "[no-units-world-k] What a child eats at home is not asked of a child.",
+   "K:shared-meal": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nat-kroppen": {
+   "K:human-body": "[no-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:hygiene-habits": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:germs-spread-vaccines-help": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:tooth-brushing": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:sleep-play": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nok-nat-vinter": {
+   "K:day-night": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:flashlight-shadows": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:weather-temperature": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:weather-temperature#kaldt-varmt-eller-hett": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:snow-ice-melt": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nat-krefter": {
+   "K:push-strength": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:ramp-to-target": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nat-vann-og-bygg": {
+   "K:boat-test": "[no-units-world-k] The boats of the children give different results: nothing is keyed.",
+   "K:boat-compare": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:build-towers-bridges": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:build-instruments": "[no-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-nat-var": {
+   "K:plant-needs": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:seed-journal": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:animal-babies": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:animal-groups-homes": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:animal-groups-homes#hvor-bor-dyrene": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:caring-for-animals": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nok-nat-ta-vare": {
+   "K:natural-made": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:recycling": "[no-units-world-k] Waste sorting differs from kommune to kommune.",
+   "K:observe-rocks": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-sam-gruppa": {
+   "K:me-and-a-friend": "[no-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:take-turns-share": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:calm-down": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:making-a-new-friend": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:everyone-learns-their-way": "[no-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-sam-familie": {
+   "K:family": "[no-units-world-k] The next lesson hands out the same pages; its observation asks who lives together on the picture.",
+   "K:our-place-long-ago": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-sam-medvirkning": {
+   "K:fair-for-everyone": "[no-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:solve-it-in-six-steps": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:space-bubble": "[no-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:wants-needs": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nok-sam-hoytider": {
+   "K:big-questions": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:many-answers-to-big-questions": "[no-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-sam-mange-folk": {
+   "K:food-from-around-the-world": "[no-units-world-k] Several ways of eating are right.",
+   "K:national-minorities": "[no-units-world-k] The lesson is a conversation and a book: nobody is asked what belongs to a people."
+  },
+  "nok-sam-trygg": {
+   "K:road-safety": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:my-home-address": "[no-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:trusted-adults": "[no-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:bullying-say-stop-help-tell": "[no-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:screen-feels-bad-get-help": "[no-units-world-k] A private subject: it is talked about, never asked of a child for a record."
+  },
+  "nok-sam-stedet-vart": {
+   "K:birds-eye-view": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:neighborhood-map": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:transport-flying": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:pretend-bakery": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:constitution-day": "[no-units-world-k] Length: an observation has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nok-sam-skolestart": {
+   "K:school-way-practice": "[no-units-world-k] The parents go the way to school with the child; when a child may go alone is for them to say.",
+   "K:i-can": "[no-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:looking-forward-to-school": "[no-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:goodbye-kindergarten": "[no-units-world-k] Every answer of the child is right here: there is no key."
+  }
+ },
+ "instruction": {
+  "K-745": "Se hva vi fant på tur. Sett ring rundt bildet som passer.",
+  "K-963": "Hør på gåta. Sett ring rundt dyret.",
+  "K-964": "Se på maten. Sett ring rundt stedet der den vokser.",
+  "K-802": "Hør hva barnet blir dårlig av. Sett ring rundt det barnet ikke kan spise.",
+  "K-355": "Hør etter, og tenk deg om. Sett ring rundt det du merker det med.",
+  "K-687": "Se på barnet. Sett ring rundt det som hjelper.",
+  "K-471": "Hør godt etter. Sett ring rundt bildet som passer.",
+  "K-898": "Se på bildet. Sett ring rundt bildet som passer.",
+  "K-690": "Se på været. Sett ring rundt bildet som passer.",
+  "K-688": "Se hvor mye det blåser. Sett ring rundt bildet som passer.",
+  "K-694": "Hør, og se på bildet. Sett ring rundt bildet som passer.",
+  "K-897": "Tenk på magneten. Sett ring rundt bildet som passer.",
+  "K-896": "Hør hva vi vil finne ut. Sett ring rundt det vi bruker.",
+  "K-384": "Tenk på vannbaljen. Sett ring rundt bildet som passer.",
+  "K-748": "Hør hva vi skal gjøre. Sett ring rundt det vi bruker.",
+  "K-975": "Se på bildet. Sett ring rundt tegnet som passer.",
+  "K-691": "Se på dyret. Sett ring rundt det som dyret spiser.",
+  "K-972": "Hør hva vi skal gjøre. Sett ring rundt det vi bruker.",
+  "K-973": "Hør, og se på dyrene. Sett ring rundt bildet som passer.",
+  "K-976": "Se hva som er ødelagt. Sett ring rundt det vi trenger.",
+  "K-778": "Se hva som skjer på bildet. Sett ring rundt tommel opp eller ned.",
+  "K-335": "Hør hva som skjer. Sett ring rundt fjeset.",
+  "K-960": "Hør på regelen, og se på bildet. Sett ring rundt tommel opp eller ned.",
+  "K-709": "Hør og se. Sett ring rundt tommel opp eller ned.",
+  "K-714": "Hør på hele setningen. Sett ring rundt bildet som passer.",
+  "K-716": "Se på tingen. Sett ring: før eller nå?",
+  "K-966": "Tell stemmene. Sett ring rundt bildet som passer.",
+  "K-751": "Se på bildet. Sett ring: en rettighet eller et ønske?",
+  "K-965": "Hør navnet på festen. Sett ring rundt bildet som passer.",
+  "K-780": "Hør, og se på bygningene. Sett ring rundt bildet som passer.",
+  "K-786": "Se hva som har skjedd. Sett ring rundt det som hjelper.",
+  "K-978": "Hør hva familien pleier å gjøre. Sett ring rundt bildet som passer.",
+  "K-791": "Gjør rytmen sammen med den voksne. Sett ring rundt det som kommer nå.",
+  "K-803": "Se godt på bildet. Sett ring rundt bildet som passer.",
+  "K-804": "Se hvor barna er. Sett ring rundt tommel opp eller ned.",
+  "K-970": "Hør hva som har skjedd. Sett ring rundt bildet som passer.",
+  "K-213": "Hør på spørsmålet. Sett ring rundt bildet som passer.",
+  "K-777": "Se på bildet. Sett ring rundt stedet der det er mest av det.",
+  "K-980": "Hør og se. Sett ring: på land eller i havet?",
+  "K-559": "Hør hva vi gjør. Sett ring rundt stedet.",
+  "K-812": "Hør på spørsmålet. Sett ring rundt rommet.",
+  "K-725": "Hør på spørsmålet. Sett ring rundt den voksne."
+ },
+ "take": {
+  "K-745": 2,
+  "K-963": 2,
+  "K-964": 2,
+  "K-802": 2,
+  "K-355": 3,
+  "K-687": 2,
+  "K-471": 2,
+  "K-898": 2,
+  "K-690": 2,
+  "K-688": 2,
+  "K-694": 2,
+  "K-897": 2,
+  "K-896": 2,
+  "K-384": 2,
+  "K-748": 2,
+  "K-975": 2,
+  "K-691": 2,
+  "K-972": 2,
+  "K-973": 2,
+  "K-976": 2,
+  "K-778": 2,
+  "K-335": 2,
+  "K-960": 2,
+  "K-709": 2,
+  "K-714": 2,
+  "K-716": 2,
+  "K-966": 2,
+  "K-751": 2,
+  "K-965": 2,
+  "K-780": 2,
+  "K-786": 2,
+  "K-978": 2,
+  "K-791": 2,
+  "K-803": 2,
+  "K-804": 2,
+  "K-970": 2,
+  "K-213": 2,
+  "K-777": 2,
+  "K-980": 2,
+  "K-559": 2,
+  "K-812": 2,
+  "K-725": 2
+ },
+ "shapesOk": [
+  "K-745",
+  "K-963",
+  "K-964",
+  "K-802",
+  "K-355",
+  "K-687",
+  "K-471",
+  "K-898",
+  "K-690",
+  "K-688",
+  "K-694",
+  "K-897",
+  "K-896",
+  "K-384",
+  "K-748",
+  "K-975",
+  "K-691",
+  "K-972",
+  "K-973",
+  "K-976",
+  "K-778",
+  "K-335",
+  "K-960",
+  "K-709",
+  "K-714",
+  "K-716",
+  "K-966",
+  "K-751",
+  "K-965",
+  "K-780",
+  "K-786",
+  "K-978",
+  "K-791",
+  "K-803",
+  "K-804",
+  "K-970",
+  "K-213",
+  "K-777",
+  "K-980",
+  "K-559",
+  "K-812",
+  "K-725"
+ ],
+ "keyAttr": {
+  "K-745": "item",
+  "K-963": "item",
+  "K-964": "item",
+  "K-802": "item",
+  "K-355": "item",
+  "K-687": "item",
+  "K-471": "item",
+  "K-898": "item",
+  "K-690": "item",
+  "K-688": "item",
+  "K-694": "item",
+  "K-897": "item",
+  "K-896": "item",
+  "K-384": "item",
+  "K-748": "item",
+  "K-975": "item",
+  "K-691": "item",
+  "K-972": "item",
+  "K-973": "item",
+  "K-976": "item",
+  "K-778": "item",
+  "K-335": "item",
+  "K-960": "item",
+  "K-709": "item",
+  "K-714": "item",
+  "K-716": "item",
+  "K-966": "item",
+  "K-751": "item",
+  "K-965": "item",
+  "K-780": "item",
+  "K-786": "item",
+  "K-978": "item",
+  "K-791": "item",
+  "K-803": "item",
+  "K-804": "item",
+  "K-970": "item",
+  "K-213": "item",
+  "K-777": "item",
+  "K-980": "item",
+  "K-559": "item",
+  "K-812": "item",
+  "K-725": "item"
+ },
+ "pickCards": {
+  "nok-nat-host-ute|K-745": {
+   "A": [
+    "^(\\d+ )?Ei klase rognebær\\. Er det et blad, noe med frø i eller noe annet\\?.*→ noe med frø$",
+    "^(\\d+ )?Et lønneblad\\. Er det et blad, noe med frø i eller noe annet\\?.*→ blad$"
+   ],
+   "B": [
+    "^(\\d+ )?En dott mose\\. Er det et blad, noe med frø i eller noe annet\\?.*→ noe annet$",
+    "^(\\d+ )?En grankongle\\. Er det et blad, noe med frø i eller noe annet\\?.*→ noe med frø$"
+   ]
+  },
+  "nok-nat-host-ute|K-963": {
+   "A": [
+    "^(\\d+ )?Dette dyret sover hele vinteren, rullet sammen under en haug med løv\\. Hvilket dyr er det\\?.*→ et piggsvin$",
+    "^(\\d+ )?Dette dyret flyr til Afrika før vinteren kommer\\. Hvilket dyr er det\\?.*→ en svale$"
+   ],
+   "B": [
+    "^(\\d+ )?Dette dyret har gjemt nøtter og kongler\\. Det leter dem fram når det er sultent\\. Hvilket dyr er det\\?.*→ et ekorn$",
+    "^(\\d+ )?Dette dyret sover opp ned i en kjølig kjeller eller ei gruve\\. Hvilket dyr er det\\?.*→ en flaggermus$"
+   ]
+  },
+  "nok-nat-mat|K-964": {
+   "A": [
+    "^(\\d+ )?Ei gulrot\\. Hvor vokser gulrota\\?.*→ under jorda$",
+    "^(\\d+ )?Et eple\\. Hvor vokser eplet\\?.*→ på et tre$"
+   ],
+   "B": [
+    "^(\\d+ )?Ei pære\\. Hvor vokser pæra\\?.*→ på et tre$",
+    "^(\\d+ )?Erter\\. Hvor vokser ertene\\?.*→ på en lav plante$"
+   ]
+  },
+  "nok-nat-mat|K-802": {
+   "A": [
+    "^(\\d+ )?Noah blir dårlig av melk\\. Hva kan han ikke spise\\?.*→ ost$",
+    "^(\\d+ )?Awa blir dårlig av egg\\. Hva kan hun ikke spise\\?.*→ eggerøre$"
+   ],
+   "B": [
+    "^(\\d+ )?Lea blir dårlig av fisk\\. Hva kan hun ikke spise\\?.*→ fiskepinner$",
+    "^(\\d+ )?Noah blir dårlig av melk\\. Hva kan han ikke spise\\?.*→ yoghurt$"
+   ]
+  },
+  "nok-nat-kroppen|K-355": {
+   "A": [
+    "^(\\d+ )?Noen slår på tromma ute i gangen\\. Hva merker du det med\\?.*→ øret$",
+    "^(\\d+ )?Sitronen er sur\\. Hva merker du det med\\?.*→ tunga$",
+    "^(\\d+ )?Regnbuen har mange farger\\. Hva merker du det med\\?.*→ øyet$"
+   ],
+   "B": [
+    "^(\\d+ )?Du lukker øynene\\. Puta er myk\\. Hva merker du det med\\?.*→ hånden$",
+    "^(\\d+ )?Rosen lukter godt\\. Hva merker du det med\\?.*→ nesa$",
+    "^(\\d+ )?Kjøttmeisen synger i treet\\. Hva merker du det med\\?.*→ øret$"
+   ]
+  },
+  "nok-nat-kroppen|K-687": {
+   "A": [
+    "^(\\d+ )?Dette barnet er sultent\\. Hva hjelper\\?.*→ ei brødskive$",
+    "^(\\d+ )?Dette barnet fryser\\. Hva hjelper\\?.*→ ei vinterjakke$"
+   ],
+   "B": [
+    "^(\\d+ )?Dette barnet er trøtt og gjesper\\. Hva hjelper\\?.*→ ei seng$",
+    "^(\\d+ )?Dette barnet er vått etter regnet\\. Hva hjelper\\?.*→ et håndkle$"
+   ]
+  },
+  "nok-nat-kroppen|K-471": {
+   "A": [
+    "^(\\d+ )?«Jeg har nettopp lært å gå\\. Noen ganger ramler jeg\\.» Hvem sier det\\?.*→ et lite barn$",
+    "^(\\d+ )?«Jeg går på ungdomsskolen\\. Snart er jeg voksen\\.» Hvem sier det\\?.*→ en ungdom$"
+   ],
+   "B": [
+    "^(\\d+ )?«Snart begynner jeg på skolen\\. Jeg gleder meg!» Hvem sier det\\?.*→ et barn i barnehagen$",
+    "^(\\d+ )?«Jeg har levd lenge\\. Håret mitt har blitt grått\\.» Hvem sier det\\?.*→ et gammelt menneske$"
+   ]
+  },
+  "nok-nat-vinter|K-898": {
+   "A": [
+    "^(\\d+ )?Ei lommelykt som er på\\. Lager den lys selv\\?.*→ lager lys selv$",
+    "^(\\d+ )?Et speil\\. Lager det lys selv\\?.*→ lager ikke lys$"
+   ],
+   "B": [
+    "^(\\d+ )?En bamse\\. Lager den lys selv\\?.*→ lager ikke lys$",
+    "^(\\d+ )?Sola\\. Lager den lys selv\\?.*→ lager lys selv$"
+   ]
+  },
+  "nok-nat-vinter|K-690": {
+   "A": [
+    "^(\\d+ )?Hva blir hjemme når det er slik\\?.*→ en solhatt$",
+    "^(\\d+ )?Hva blir hjemme når det er slik\\?.*→ sandaler$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi skal bade med en voksen\\. Hva blir hjemme\\?.*→ votter$",
+    "^(\\d+ )?Hva blir hjemme når det er slik på stien\\?.*→ sandaler$"
+   ]
+  },
+  "nok-nat-vinter|K-688": {
+   "A": [
+    "^(\\d+ )?Se på flagget\\. Hvor mye blåser det\\?.*→ mye vind$",
+    "^(\\d+ )?Se på klærne på snora\\. Hvor mye blåser det\\?.*→ vindstille$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på klærne på snora\\. Hvor mye blåser det\\?.*→ litt vind$",
+    "^(\\d+ )?Se på vindpølsa\\. Hvor mye blåser det\\?.*→ mye vind$"
+   ]
+  },
+  "nok-nat-krefter|K-694": {
+   "A": [
+    "^(\\d+ )?Se på handlevogna\\. Dytter eller drar barnet\\?.*→ dytter$",
+    "^(\\d+ )?Se på akebrettet\\. Dytter eller drar barnet\\?.*→ drar$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på vogna\\. Dytter eller drar barnet\\?.*→ drar$",
+    "^(\\d+ )?Se på snøballen\\. Dytter eller drar barnet\\?.*→ dytter$"
+   ]
+  },
+  "nok-nat-krefter|K-897": {
+   "A": [
+    "^(\\d+ )?En jernspiker\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ henger fast$",
+    "^(\\d+ )?En trekloss\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ blir liggende$"
+   ],
+   "B": [
+    "^(\\d+ )?Et viskelær\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ blir liggende$",
+    "^(\\d+ )?En mutter av jern\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ henger fast$"
+   ]
+  },
+  "nok-nat-krefter|K-896": {
+   "A": [
+    "^(\\d+ )?Vi vil se prikkene på marihøna på nært hold\\. Hva bruker vi\\?.*→ en lupe$",
+    "^(\\d+ )?Vi vil vite hvor tung steinen er\\. Hva bruker vi\\?.*→ ei vekt$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi vil vite hvor mye sand det er i bøtta\\. Hva bruker vi\\?.*→ et målebeger$",
+    "^(\\d+ )?Vi vil se hvordan beina til mauren ser ut\\. Hva bruker vi\\?.*→ en lupe$"
+   ]
+  },
+  "nok-nat-vann-og-bygg|K-384": {
+   "A": [
+    "^(\\d+ )?Et eple\\. Flyter eller synker det\\?.*→ flyter$",
+    "^(\\d+ )?En stein\\. Flyter eller synker den\\?.*→ synker$"
+   ],
+   "B": [
+    "^(\\d+ )?En nøkkel av jern\\. Flyter eller synker den\\?.*→ synker$",
+    "^(\\d+ )?En kork\\. Flyter eller synker den\\?.*→ flyter$"
+   ]
+  },
+  "nok-nat-vann-og-bygg|K-748": {
+   "A": [
+    "^(\\d+ )?Vi skal låse døra\\. Hva bruker vi\\?.*→ en nøkkel$",
+    "^(\\d+ )?Plantene er tørste\\. Hva bruker vi\\?.*→ ei hagekanne$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi slår en spiker i ei fjøl sammen med en voksen\\. Hva bruker vi\\?.*→ en hammer$",
+    "^(\\d+ )?To papirbiter skal henge sammen\\. Hva bruker vi\\?.*→ lim$"
+   ]
+  },
+  "nok-nat-vann-og-bygg|K-975": {
+   "A": [
+    "^(\\d+ )?Et kjøleskap\\. Støpsel, batteri eller ingen strøm\\?.*→ støpsel$",
+    "^(\\d+ )?Ei lommelykt\\. Støpsel, batteri eller ingen strøm\\?.*→ batteri$"
+   ],
+   "B": [
+    "^(\\d+ )?Ei saks\\. Støpsel, batteri eller ingen strøm\\?.*→ ingen strøm$",
+    "^(\\d+ )?En støvsuger\\. Støpsel, batteri eller ingen strøm\\?.*→ støpsel$"
+   ]
+  },
+  "nok-nat-var|K-691": {
+   "A": [
+    "^(\\d+ )?Hva spiser oteren\\?.*→ en fisk$",
+    "^(\\d+ )?Hva spiser larven\\?.*→ et grønt blad$"
+   ],
+   "B": [
+    "^(\\d+ )?Hva spiser svarttrosten\\?.*→ en meitemark$",
+    "^(\\d+ )?Hva spiser marihøna\\?.*→ bladlus på en stilk$"
+   ]
+  },
+  "nok-nat-var|K-972": {
+   "A": [
+    "^(\\d+ )?Jorda er tørr\\. Hva bruker vi\\?.*→ ei hagekanne$",
+    "^(\\d+ )?Vi høster reddiker\\. Hva legger vi dem i\\?.*→ en kurv$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi graver et lite hull til en settepotet\\. Hva bruker vi\\?.*→ en plantespade$",
+    "^(\\d+ )?Vi samler sammen bladene som ligger på jorda\\. Hva bruker vi\\?.*→ ei rive$"
+   ]
+  },
+  "nok-nat-var|K-973": {
+   "A": [
+    "^(\\d+ )?Se på mauren\\. Hvor mange bein har den\\?.*→ seks bein$",
+    "^(\\d+ )?Se på meitemarken\\. Hvor mange bein har den\\?.*→ ingen bein$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på sneglen\\. Hvor mange bein har den\\?.*→ ingen bein$",
+    "^(\\d+ )?Se på skrukketrollet\\. Hvor mange bein har det\\?.*→ åtte eller flere$"
+   ]
+  },
+  "nok-nat-ta-vare|K-976": {
+   "A": [
+    "^(\\d+ )?Det er hull i sokken\\. Hva trenger vi\\?.*→ nål og tråd$",
+    "^(\\d+ )?Ballen er myk\\. Det er ikke hull i den\\. Hva trenger vi\\?.*→ ei pumpe$"
+   ],
+   "B": [
+    "^(\\d+ )?Ei side i boka er revet\\. Hva trenger vi\\?.*→ en teiprull$",
+    "^(\\d+ )?Hanken har falt av koppen\\. Hva trenger vi\\?.*→ lim$"
+   ]
+  },
+  "nok-nat-ta-vare|K-778": {
+   "A": [
+    "^(\\d+ )?Ingen er i rommet\\. Lampa lyser\\. Er det bra for jorda\\?.*→ tommel ned$",
+    "^(\\d+ )?Barna sorterer søpla\\. Er det bra for jorda\\?.*→ tommel opp$"
+   ],
+   "B": [
+    "^(\\d+ )?Barnet skrur igjen vannkrana\\. Er det bra for jorda\\?.*→ tommel opp$",
+    "^(\\d+ )?Barnet går fra den tomme kartongen på bakken\\. Er det bra for jorda\\?.*→ tommel ned$"
+   ]
+  },
+  "nok-sam-gruppa|K-335": {
+   "A": [
+    "^(\\d+ )?Tårnet ble ferdig, og Ali jubler\\. Hvilket fjes passer\\?.*→ glad$",
+    "^(\\d+ )?Det bråker i mørket, og Ida vil holde deg i hånden\\. Hvilket fjes passer\\?.*→ redd$"
+   ],
+   "B": [
+    "^(\\d+ )?Noen tok spaden, og Mia roper og tramper\\. Hvilket fjes passer\\?.*→ sint$",
+    "^(\\d+ )?Bestemor kommer, og Omar hopper opp og ned\\. Hvilket fjes passer\\?.*→ glad$"
+   ]
+  },
+  "nok-sam-gruppa|K-960": {
+   "A": [
+    "^(\\d+ )?Inne går vi rolig\\. Se på bildet\\. Gjør barna det\\?.*→ tommel opp$",
+    "^(\\d+ )?Vi rydder etter oss\\. Se på bildet\\. Gjør barna det\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi venter på tur i køen\\. Se på bildet\\. Gjør barna det\\?.*→ tommel ned$",
+    "^(\\d+ )?Vi rekker opp hånden i samlingen\\. Se på bildet\\. Gjør barna det\\?.*→ tommel opp$"
+   ]
+  },
+  "nok-sam-gruppa|K-709": {
+   "A": [
+    "^(\\d+ )?«Skal jeg hjelpe deg\\?» Er det snille ord\\?.*→ tommel opp$",
+    "^(\\d+ )?«Så dum du er\\.» Er det snille ord\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?«Tegningen din er stygg\\.» Er det snille ord\\?.*→ tommel ned$",
+    "^(\\d+ )?«Vil du leke med meg\\?» Er det snille ord\\?.*→ tommel opp$"
+   ]
+  },
+  "nok-sam-familie|K-714": {
+   "A": [
+    "^(\\d+ )?Her bor én voksen og tre barn\\. Hvilket bilde er det\\?.*→ én voksen og tre barn$",
+    "^(\\d+ )?Her bor to mammaer og ett barn\\. Hvilket bilde er det\\?.*→ to mammaer og ett barn$"
+   ],
+   "B": [
+    "^(\\d+ )?Her bor et barn med mormor og morfar\\. Hvilket bilde er det\\?.*→ mormor, morfar og et barn$",
+    "^(\\d+ )?Her bor to pappaer og to barn\\. Hvilket bilde er det\\?.*→ to pappaer og to barn$"
+   ]
+  },
+  "nok-sam-familie|K-716": {
+   "A": [
+    "^(\\d+ )?Noe vi lager lys med\\. Er det fra før i tida eller fra nå\\?.*→ før$",
+    "^(\\d+ )?Noe vi vasker klær med\\. Er det fra før i tida eller fra nå\\?.*→ nå$"
+   ],
+   "B": [
+    "^(\\d+ )?Noe vi ringer med\\. Er det fra før i tida eller fra nå\\?.*→ nå$",
+    "^(\\d+ )?Noe vi vasker klær med\\. Er det fra før i tida eller fra nå\\?.*→ før$"
+   ]
+  },
+  "nok-sam-medvirkning|K-966": {
+   "A": [
+    "^(\\d+ )?Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ huske$",
+    "^(\\d+ )?Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ pærer$"
+   ],
+   "B": [
+    "^(\\d+ )?Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ leke i sandkassa$",
+    "^(\\d+ )?Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ spille fotball$"
+   ]
+  },
+  "nok-sam-medvirkning|K-751": {
+   "A": [
+    "^(\\d+ )?Leke\\. En rettighet eller et ønske\\?.*→ en rettighet$",
+    "^(\\d+ )?En hundevalp\\. En rettighet eller et ønske\\?.*→ et ønske$"
+   ],
+   "B": [
+    "^(\\d+ )?En ny sykkel\\. En rettighet eller et ønske\\?.*→ et ønske$",
+    "^(\\d+ )?Ha et trygt sted å bo\\. En rettighet eller et ønske\\?.*→ en rettighet$"
+   ]
+  },
+  "nok-sam-hoytider|K-965": {
+   "A": [
+    "^(\\d+ )?Den 17\\. mai er barna ute og feirer hele dagen\\. Hvilket bilde passer\\?.*→ barn med is og flagg$",
+    "^(\\d+ )?Til hanukka tenner mange jøder ett lys mer for hver kveld\\. Hvilket bilde passer\\?.*→ en lysestake med mange lys$"
+   ],
+   "B": [
+    "^(\\d+ )?Til fastelavn ser mange barn helt annerledes ut\\. Hvilket bilde passer\\?.*→ barn som har kledd seg ut$",
+    "^(\\d+ )?Til divali lyser det i mørket foran husene\\. Hvilket bilde passer\\?.*→ små oljelamper$"
+   ]
+  },
+  "nok-sam-hoytider|K-780": {
+   "A": [
+    "^(\\d+ )?Dette er ei kirke\\. Finn det høye tårnet med ei klokke på\\. Hvilket bilde er det\\?.*→ ei kirke$",
+    "^(\\d+ )?Dette er en synagoge\\. Finn stjerna over døra\\. Hvilket bilde er det\\?.*→ en synagoge$"
+   ],
+   "B": [
+    "^(\\d+ )?Dette er en moské\\. Finn den runde kuppelen og det tynne tårnet\\. Hvilket bilde er det\\?.*→ en moské$",
+    "^(\\d+ )?Dette er et hindutempel\\. Finn de tre spisse tårnene\\. Hvilket bilde er det\\?.*→ et hindutempel$"
+   ]
+  },
+  "nok-sam-hoytider|K-786": {
+   "A": [
+    "^(\\d+ )?Barnet har falt og slått kneet\\. Hva hjelper\\?.*→ et plaster$",
+    "^(\\d+ )?Posene er tunge\\. Hva hjelper\\?.*→ bære sammen$"
+   ],
+   "B": [
+    "^(\\d+ )?Glasset har veltet\\. Hva hjelper\\?.*→ en klut$",
+    "^(\\d+ )?Barnet får ikke jakka på\\. Hva hjelper\\?.*→ hjelpe med ermet$"
+   ]
+  },
+  "nok-sam-mange-folk|K-978": {
+   "A": [
+    "^(\\d+ )?Vi lager røre sammen, og så lukter det godt\\. Hvilket bilde passer\\?.*→ steke vafler$",
+    "^(\\d+ )?Om vinteren suser vi nedover\\. Hvilket bilde passer\\?.*→ ake i bakken$"
+   ],
+   "B": [
+    "^(\\d+ )?På lørdager blir vi våte i håret\\. Hvilket bilde passer\\?.*→ svømme i svømmehallen$",
+    "^(\\d+ )?Om høsten blir vi blå på fingrene\\. Hvilket bilde passer\\?.*→ plukke bær$"
+   ]
+  },
+  "nok-sam-mange-folk|K-791": {
+   "A": [
+    "^(\\d+ )?Klapp, tramp, klapp, tramp\\. Hva kommer nå\\?.*→ klappe$",
+    "^(\\d+ )?Vink, tramp, vink, tramp, vink\\. Hva kommer nå\\?.*→ trampe$"
+   ],
+   "B": [
+    "^(\\d+ )?Vink, klapp, vink, klapp\\. Hva kommer nå\\?.*→ vinke$",
+    "^(\\d+ )?Tramp, klapp, tramp, klapp, tramp\\. Hva kommer nå\\?.*→ klappe$"
+   ]
+  },
+  "nok-sam-trygg|K-803": {
+   "A": [
+    "^(\\d+ )?Se på hodet til barnet som sykler\\. Er det trygt slik\\?.*→ tommel opp$",
+    "^(\\d+ )?Bilen kjører\\. Se på barnet\\. Er det trygt slik\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på hjelmen til barnet\\. Er det trygt slik\\?.*→ tommel ned$",
+    "^(\\d+ )?Se på hodet til barnet på sparkesykkelen\\. Er det trygt slik\\?.*→ tommel opp$"
+   ]
+  },
+  "nok-sam-trygg|K-804": {
+   "A": [
+    "^(\\d+ )?Se på barna som hopper paradis\\. Er dette et trygt sted å leke\\?.*→ tommel opp$",
+    "^(\\d+ )?Se på barnet på brygga\\. Er dette et trygt sted å leke\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på barna ved bilene\\. Er dette et trygt sted å leke\\?.*→ tommel ned$",
+    "^(\\d+ )?Se på barna i skogen\\. Er dette et trygt sted å leke\\?.*→ tommel opp$"
+   ]
+  },
+  "nok-sam-trygg|K-970": {
+   "A": [
+    "^(\\d+ )?Det brenner i et hus\\. Hvem trenger vi først\\?.*→ brannbilen$",
+    "^(\\d+ )?En voksen ligger på bakken og våkner ikke\\. Hvem trenger vi først\\?.*→ ambulansen$"
+   ],
+   "B": [
+    "^(\\d+ )?Et barn er borte i skogen\\. De voksne finner det ikke\\. Hvem trenger vi først\\?.*→ politibilen$",
+    "^(\\d+ )?Bestefar ligger på gulvet og våkner ikke\\. Hvem trenger vi først\\?.*→ ambulansen$"
+   ]
+  },
+  "nok-sam-stedet-vart|K-213": {
+   "A": [
+    "^(\\d+ )?Bakeren er på jobb\\. Hva lager bakeren\\?.*→ brød$",
+    "^(\\d+ )?Bonden er på jobb\\. Hva kjører bonden\\?.*→ en traktor$"
+   ],
+   "B": [
+    "^(\\d+ )?Snekkeren er på jobb\\. Hva bruker snekkeren\\?.*→ en hammer$",
+    "^(\\d+ )?Brannkonstabelen er på jobb\\. Hva kjører hun eller han\\?.*→ en brannbil$"
+   ]
+  },
+  "nok-sam-stedet-vart|K-777": {
+   "A": [
+    "^(\\d+ )?En T-bane\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest i byen$",
+    "^(\\d+ )?Ei ku på beite\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest på bygda$"
+   ],
+   "B": [
+    "^(\\d+ )?En kornåker\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest på bygda$",
+    "^(\\d+ )?En hund\\. Mest i byen, mest på bygda eller begge steder\\?.*→ begge steder$"
+   ]
+  },
+  "nok-sam-stedet-vart|K-980": {
+   "A": [
+    "^(\\d+ )?Se på spissen av nåla på kartet\\. Er den på land eller i havet\\?.*→ på land$",
+    "^(\\d+ )?Se på spissen av nåla på kartet\\. Er den på land eller i havet\\?.*→ i havet$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på spissen av nåla på kartet\\. Er den på land eller i havet\\?.*→ i havet$",
+    "^(\\d+ )?Se på spissen av nåla på kartet\\. Er den på land eller i havet\\?.*→ på land$"
+   ]
+  },
+  "nok-sam-skolestart|K-559": {
+   "A": [
+    "^(\\d+ )?Læreren viser oss bokstavene\\. Hvor er det\\?.*→ i skoletimen$",
+    "^(\\d+ )?Vi bygger med klosser til vi blir hentet\\. Hvor er det\\?.*→ på SFO$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi sier hei til hverandre\\. Hvor er det\\?.*→ begge steder$",
+    "^(\\d+ )?Vi sitter ved pulten og rekker opp hånden\\. Hvor er det\\?.*→ i skoletimen$"
+   ]
+  },
+  "nok-sam-skolestart|K-812": {
+   "A": [
+    "^(\\d+ )?Hvor henger du jakka\\?.*→ garderoben$",
+    "^(\\d+ )?Hvor låner du ei bok\\?.*→ biblioteket$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvor går du når du må tisse\\?.*→ toalettet$",
+    "^(\\d+ )?Hvor hopper og klatrer du inne\\?.*→ gymsalen$"
+   ]
+  },
+  "nok-sam-skolestart|K-725": {
+   "A": [
+    "^(\\d+ )?Hvem lærer deg bokstavene\\?.*→ læreren$",
+    "^(\\d+ )?Hvem er sammen med barna på SFO\\?.*→ en voksen på SFO$"
+   ],
+   "B": [
+    "^(\\d+ )?Hvem er leder for hele skolen og sitter på kontoret\\?.*→ rektoren$",
+    "^(\\d+ )?Hvem reparerer døra når den er i stykker\\?.*→ vaktmesteren$"
+   ]
+  },
+  "year-k-science-beginning|K-355": {
+   "A": [
+    "^(\\d+ )?Månen står høyt på himmelen\\. Hva merker du det med\\?.*→ øyet$",
+    "^(\\d+ )?Isen smaker jordbær\\. Hva merker du det med\\?.*→ tunga$"
+   ],
+   "B": [
+    "^(\\d+ )?Telefonen ringer på kjøkkenet\\. Hva merker du det med\\?.*→ øret$",
+    "^(\\d+ )?Du leter etter nøkkelen i sekken uten å se\\. Hva finner du den med\\?.*→ hånden$"
+   ]
+  },
+  "year-k-science-beginning|K-748": {
+   "A": [
+    "^(\\d+ )?Vi skal klippe ut en papirfisk\\. Hva bruker vi\\?.*→ ei saks$",
+    "^(\\d+ )?Det regner, og vi vil ikke bli våte på håret\\. Hva bruker vi\\?.*→ en paraply$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi leter etter noe i mørket\\. Hva bruker vi\\?.*→ ei lommelykt$",
+    "^(\\d+ )?En voksen skal hente noe høyt oppe\\. Hva bruker vi\\?.*→ en stige$"
+   ]
+  },
+  "year-k-science-beginning|K-690": {
+   "A": [
+    "^(\\d+ )?Slik er været\\. Hva tar du på overkroppen\\?.*→ en regnjakke$",
+    "^(\\d+ )?Det er mange minusgrader\\. Hva tar du på hodet\\?.*→ ei lue$"
+   ],
+   "B": [
+    "^(\\d+ )?Slik er været\\. Hva tar du på hendene\\?.*→ votter$",
+    "^(\\d+ )?Dypt vann på stien\\. Hva tar du på føttene\\?.*→ støvler$"
+   ]
+  },
+  "year-k-science-beginning|K-691": {
+   "A": [
+    "^(\\d+ )?Hva spiser kua\\?.*→ gras$",
+    "^(\\d+ )?Hva spiser ekornet\\?.*→ nøtter$"
+   ],
+   "B": [
+    "^(\\d+ )?Hva spiser sauen\\?.*→ gras$",
+    "^(\\d+ )?Hva spiser kaninen\\?.*→ et grønt blad$"
+   ]
+  },
+  "year-k-science-middle|K-963": {
+   "A": [
+    "^(\\d+ )?Dette store dyret spiser kvister og bark når bakken er dekket av snø\\. Hvilket dyr er det\\?.*→ en elg$",
+    "^(\\d+ )?Dette store dyret sover i hiet sitt nesten hele vinteren\\. Hvilket dyr er det\\?.*→ en bjørn$"
+   ],
+   "B": [
+    "^(\\d+ )?Dette dyret lytter etter mus under snøen\\. Hvilket dyr er det\\?.*→ en rev$",
+    "^(\\d+ )?Dette dyret ligger helt stille på bunnen av en dam til våren kommer\\. Hvilket dyr er det\\?.*→ en frosk$"
+   ]
+  },
+  "year-k-science-middle|K-964": {
+   "A": [
+    "^(\\d+ )?Ei rødbete\\. Hvor vokser rødbeta\\?.*→ under jorda$",
+    "^(\\d+ )?Moreller\\. Hvor vokser morellene\\?.*→ på et tre$"
+   ],
+   "B": [
+    "^(\\d+ )?Ei plomme\\. Hvor vokser plomma\\?.*→ på et tre$",
+    "^(\\d+ )?En reddik\\. Hvor vokser reddiken\\?.*→ under jorda$"
+   ]
+  },
+  "year-k-science-middle|K-471": {
+   "A": [
+    "^(\\d+ )?Alle bildene viser den samme\\. Hvilket bilde kommer først i livet\\?.*→ en baby$",
+    "^(\\d+ )?Hvem er eldst\\?.*→ et gammelt menneske$"
+   ],
+   "B": [
+    "^(\\d+ )?Alle bildene viser den samme\\. Hvilket bilde kommer sist i livet\\?.*→ et gammelt menneske$",
+    "^(\\d+ )?Hvem er yngst\\?.*→ en baby$"
+   ]
+  },
+  "year-k-science-middle|K-745": {
+   "A": [
+    "^(\\d+ )?Et eikeblad\\. Er det et blad, noe med frø i eller noe annet\\?.*→ blad$",
+    "^(\\d+ )?En pinne\\. Er det et blad, noe med frø i eller noe annet\\?.*→ noe annet$"
+   ],
+   "B": [
+    "^(\\d+ )?En furukongle\\. Er det et blad, noe med frø i eller noe annet\\?.*→ noe med frø$",
+    "^(\\d+ )?Et hasselblad\\. Er det et blad, noe med frø i eller noe annet\\?.*→ blad$"
+   ]
+  },
+  "year-k-science-middle|K-802": {
+   "A": [
+    "^(\\d+ )?Karim blir dårlig av nøtter\\. Hva kan han ikke spise\\?.*→ hasselnøtter$",
+    "^(\\d+ )?Awa blir dårlig av egg\\. Hva kan hun ikke spise\\?.*→ en omelett$"
+   ],
+   "B": [
+    "^(\\d+ )?Lea blir dårlig av fisk\\. Hva kan hun ikke spise\\?.*→ fiskekaker$",
+    "^(\\d+ )?Karim tåler ikke peanøtter\\. Hva kan han ikke ha på brødskiva\\?.*→ peanøttsmør$"
+   ]
+  },
+  "year-k-science-middle|K-687": {
+   "A": [
+    "^(\\d+ )?Dette barnet er tørst\\. Hva hjelper\\?.*→ et glass vann$",
+    "^(\\d+ )?Dette barnet har et sår på fingeren\\. Hva hjelper\\?.*→ et plaster$"
+   ],
+   "B": [
+    "^(\\d+ )?Barna har sittet stille og hørt på ei bok lenge\\. Hva trenger kroppen nå\\?.*→ å leke og røre seg$",
+    "^(\\d+ )?Dette barnet er skittent på hendene\\. Hva hjelper\\?.*→ såpe$"
+   ]
+  },
+  "year-k-science-end|K-694": {
+   "A": [
+    "^(\\d+ )?Se på den tunge eska\\. Dytter eller drar barnet\\?.*→ dytter$",
+    "^(\\d+ )?Du får gulrota opp av jorda\\. Dytter eller drar du\\?.*→ drar$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på tauet\\. Dytter eller drar barnet\\?.*→ drar$",
+    "^(\\d+ )?Se på barnevogna\\. Dytter eller drar den voksne\\?.*→ dytter$"
+   ]
+  },
+  "year-k-science-end|K-897": {
+   "A": [
+    "^(\\d+ )?En jernnøkkel\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ henger fast$",
+    "^(\\d+ )?Papir\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ blir liggende$"
+   ],
+   "B": [
+    "^(\\d+ )?En plastlinjal\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ blir liggende$",
+    "^(\\d+ )?En jernskrue\\. Vi holder magneten inntil\\. Hva skjer\\?.*→ henger fast$"
+   ]
+  },
+  "year-k-science-end|K-384": {
+   "A": [
+    "^(\\d+ )?En kongle\\. Flyter eller synker den\\?.*→ flyter$",
+    "^(\\d+ )?En skrue av jern\\. Flyter eller synker den\\?.*→ synker$"
+   ],
+   "B": [
+    "^(\\d+ )?En spiker av jern\\. Flyter eller synker den\\?.*→ synker$",
+    "^(\\d+ )?En pinne\\. Flyter eller synker den\\?.*→ flyter$"
+   ]
+  },
+  "year-k-science-end|K-975": {
+   "A": [
+    "^(\\d+ )?En fjernkontroll\\. Støpsel, batteri eller ingen strøm\\?.*→ batteri$",
+    "^(\\d+ )?Ei fløyte\\. Støpsel, batteri eller ingen strøm\\?.*→ ingen strøm$"
+   ],
+   "B": [
+    "^(\\d+ )?En visp\\. Støpsel, batteri eller ingen strøm\\?.*→ ingen strøm$",
+    "^(\\d+ )?En vaskemaskin\\. Støpsel, batteri eller ingen strøm\\?.*→ støpsel$"
+   ]
+  },
+  "year-k-science-end|K-973": {
+   "A": [
+    "^(\\d+ )?Jeg har åtte bein, og jeg spinner nett\\. Hvem er jeg\\?.*→ en edderkopp$",
+    "^(\\d+ )?Jeg har ingen bein, og jeg bærer huset mitt på ryggen\\. Hvem er jeg\\?.*→ en snegl med hus$"
+   ],
+   "B": [
+    "^(\\d+ )?Jeg har ingen bein, og jeg graver ganger i jorda\\. Hvem er jeg\\?.*→ en meitemark$",
+    "^(\\d+ )?Jeg har seks bein\\. Jeg er rød med svarte prikker\\. Hvem er jeg\\?.*→ ei marihøne$"
+   ]
+  },
+  "year-k-science-end|K-976": {
+   "A": [
+    "^(\\d+ )?Knappen har falt av jakka\\. Hva trenger vi\\?.*→ nål og tråd$",
+    "^(\\d+ )?Taket på fuglekassa har løsnet\\. Hva trenger vi\\?.*→ en hammer$"
+   ],
+   "B": [
+    "^(\\d+ )?Lommelykta lyser ikke lenger\\. Hva trenger vi\\?.*→ nye batterier$",
+    "^(\\d+ )?Hjulet på sykkelen er flatt\\. Hva trenger vi\\?.*→ ei pumpe$"
+   ]
+  },
+  "year-k-science-end|K-778": {
+   "A": [
+    "^(\\d+ )?Ute på lekeplassen: Barnet legger søppelet i søppelkassa\\. Er det bra for jorda\\?.*→ tommel opp$",
+    "^(\\d+ )?Ovnen er på, og vinduet står åpent lenge\\. Er det bra for jorda\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?Det er bare en liten ring på arket\\. Barnet kaster det\\. Er det bra for jorda\\?.*→ tommel ned$",
+    "^(\\d+ )?Alle går ut\\. Barnet trykker på lysbryteren\\. Er det bra for jorda\\?.*→ tommel opp$"
+   ]
+  },
+  "year-k-social-beginning|K-335": {
+   "A": [
+    "^(\\d+ )?Jonas får være med i leken, og han ler\\. Hvilket fjes passer\\?.*→ glad$",
+    "^(\\d+ )?En stor hund bjeffer, og Nora gjemmer seg\\. Hvilket fjes passer\\?.*→ redd$"
+   ],
+   "B": [
+    "^(\\d+ )?Isen falt i bakken, og Emil gråter\\. Hvilket fjes passer\\?.*→ lei seg$",
+    "^(\\d+ )?Noen velter tårnet, og Aisha roper: «Slutt!» Hvilket fjes passer\\?.*→ sint$"
+   ]
+  },
+  "year-k-social-beginning|K-960": {
+   "A": [
+    "^(\\d+ )?Vi rydder klossene\\. Se på bildet\\. Gjør barna det\\?.*→ tommel opp$",
+    "^(\\d+ )?Inne går vi rolig\\. Se på bildet\\. Gjør barna det\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi snakker én om gangen\\. Se på bildet\\. Gjør barna det\\?.*→ tommel ned$",
+    "^(\\d+ )?Vi lytter når en voksen leser\\. Se på bildet\\. Gjør barna det\\?.*→ tommel opp$"
+   ]
+  },
+  "year-k-social-beginning|K-709": {
+   "A": [
+    "^(\\d+ )?To barn\\. Se på hendene\\. Er det snille hender\\?.*→ tommel opp$",
+    "^(\\d+ )?To barn\\. Se på hendene\\. Er det snille hender\\?.*→ tommel ned$"
+   ],
+   "B": [
+    "^(\\d+ )?To barn og en bil\\. Se på hendene\\. Er det snille hender\\?.*→ tommel ned$",
+    "^(\\d+ )?Et barn og en hund\\. Se på hånden\\. Er det snille hender\\?.*→ tommel opp$"
+   ]
+  },
+  "year-k-social-beginning|K-213": {
+   "A": [
+    "^(\\d+ )?Katten er syk\\. Hvem hjelper den\\?.*→ veterinæren$",
+    "^(\\d+ )?Det brenner\\. Hvem slokker\\?.*→ brannkonstabelen$"
+   ],
+   "B": [
+    "^(\\d+ )?Håret er for langt\\. Hvem klipper det\\?.*→ frisøren$",
+    "^(\\d+ )?Bilen er i stykker\\. Hvem reparerer den\\?.*→ mekanikeren$"
+   ]
+  },
+  "year-k-social-middle|K-714": {
+   "A": [
+    "^(\\d+ )?Her bor mamma, pappa og tre barn\\. Hvilket bilde er det\\?.*→ mamma, pappa og tre barn$",
+    "^(\\d+ )?Her bor et barn med mormoren sin\\. Hvilket bilde er det\\?.*→ en mormor og et barn$"
+   ],
+   "B": [
+    "^(\\d+ )?Her bor bestemor sammen med familien\\. Hvilket bilde er det\\?.*→ bestemor, to voksne og to barn$",
+    "^(\\d+ )?Her bor mamma, pappa og ett barn\\. Hvilket bilde er det\\?.*→ mamma, pappa og ett barn$"
+   ]
+  },
+  "year-k-social-middle|K-716": {
+   "A": [
+    "^(\\d+ )?Noe vi skriver med\\. Er det fra før i tida eller fra nå\\?.*→ før$",
+    "^(\\d+ )?Her får vi vann\\. Er det fra før i tida eller fra nå\\?.*→ nå$"
+   ],
+   "B": [
+    "^(\\d+ )?Noe vi skriver med\\. Er det fra før i tida eller fra nå\\?.*→ nå$",
+    "^(\\d+ )?Her får vi vann\\. Er det fra før i tida eller fra nå\\?.*→ før$"
+   ]
+  },
+  "year-k-social-middle|K-966": {
+   "A": [
+    "^(\\d+ )?Barna stemte om frukten\\. Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ bananer$",
+    "^(\\d+ )?Barna stemte om hva de skulle gjøre på tirsdag\\. Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ skli$"
+   ],
+   "B": [
+    "^(\\d+ )?Barna stemte om hva de skulle gjøre på onsdag\\. Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ skli$",
+    "^(\\d+ )?Barna stemte om hva de skulle gjøre på torsdag\\. Tell de røde prikkene\\. Hva fikk flest stemmer\\?.*→ huske$"
+   ]
+  },
+  "year-k-social-middle|K-751": {
+   "A": [
+    "^(\\d+ )?Si hva jeg mener\\. En rettighet eller et ønske\\?.*→ en rettighet$",
+    "^(\\d+ )?Ei gullkrone\\. En rettighet eller et ønske\\?.*→ et ønske$"
+   ],
+   "B": [
+    "^(\\d+ )?En leketøysrobot\\. En rettighet eller et ønske\\?.*→ et ønske$",
+    "^(\\d+ )?Få nok mat\\. En rettighet eller et ønske\\?.*→ en rettighet$"
+   ]
+  },
+  "year-k-social-middle|K-965": {
+   "A": [
+    "^(\\d+ )?Til id kommer gjestene, og alle får noe søtt\\. Hvilket bilde passer\\?.*→ småkaker og te$",
+    "^(\\d+ )?Til jul tar mange noe grønt inn i stua og pynter det\\. Hvilket bilde passer\\?.*→ et juletre med lys$"
+   ],
+   "B": [
+    "^(\\d+ )?Til påske pynter mange med noe gult\\. Hvilket bilde passer\\?.*→ en gul kylling$",
+    "^(\\d+ )?Nouruz er nyttår om våren\\. Hjemme pynter de bordet\\. Hvilket bilde passer\\?.*→ et bord med spirer, egg og epler$"
+   ]
+  },
+  "year-k-social-middle|K-780": {
+   "A": [
+    "^(\\d+ )?Dette er ei kirke\\. Hva ser du på toppen eller over døra\\?.*→ en hane$",
+    "^(\\d+ )?Dette er en moské\\. Hva ser du på toppen eller over døra\\?.*→ en halvmåne$"
+   ],
+   "B": [
+    "^(\\d+ )?Dette er en synagoge\\. Hva ser du på toppen eller over døra\\?.*→ en stjerne$",
+    "^(\\d+ )?Dette er et hindutempel\\. Hva ser du på toppen eller over døra\\?.*→ et oransje flagg$"
+   ]
+  },
+  "year-k-social-end|K-803": {
+   "A": [
+    "^(\\d+ )?Det er mørkt\\. Se på klærne til barna\\. Er det trygt slik\\?.*→ tommel ned$",
+    "^(\\d+ )?Vi skal ut i båt\\. Hva trenger vi\\?.*→ en redningsvest$"
+   ],
+   "B": [
+    "^(\\d+ )?Se på barnet i bilen\\. Er det trygt slik\\?.*→ tommel opp$",
+    "^(\\d+ )?Vi skal kjøre på rulleskøyter\\. Hva trenger vi\\?.*→ hjelm og knebeskyttere$"
+   ]
+  },
+  "year-k-social-end|K-970": {
+   "A": [
+    "^(\\d+ )?Brannbilen kommer\\. Hvilket nummer hører til\\?.*→ telefonen med 110$",
+    "^(\\d+ )?Politibilen kommer\\. Hvilket nummer hører til\\?.*→ telefonen med 112$"
+   ],
+   "B": [
+    "^(\\d+ )?Ambulansen kommer\\. Hvilket nummer hører til\\?.*→ telefonen med 113$",
+    "^(\\d+ )?Når må vi ringe etter hjelp med én gang\\?.*→ en som har falt gjennom isen$"
+   ]
+  },
+  "year-k-social-end|K-777": {
+   "A": [
+    "^(\\d+ )?En saueflokk\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest på bygda$",
+    "^(\\d+ )?En trikk\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest i byen$"
+   ],
+   "B": [
+    "^(\\d+ )?Et parkeringshus\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest i byen$",
+    "^(\\d+ )?Høye fjell og store skoger\\. Mest i byen, mest på bygda eller begge steder\\?.*→ mest på bygda$"
+   ]
+  },
+  "year-k-social-end|K-980": {
+   "A": [
+    "^(\\d+ )?En hval\\. Bor den på land eller i havet\\?.*→ i havet$",
+    "^(\\d+ )?En hest\\. Bor den på land eller i havet\\?.*→ på land$"
+   ],
+   "B": [
+    "^(\\d+ )?En traktor\\. Hører den til på land eller i havet\\?.*→ på land$",
+    "^(\\d+ )?Ei sjøstjerne\\. Lever den på land eller i havet\\?.*→ i havet$"
+   ]
+  },
+  "year-k-social-end|K-559": {
+   "A": [
+    "^(\\d+ )?Læreren viser oss tallene\\. Hvor er det\\?.*→ i skoletimen$",
+    "^(\\d+ )?Vi vasker hendene\\. Hvor er det\\?.*→ begge steder$"
+   ],
+   "B": [
+    "^(\\d+ )?Vi rydder etter oss\\. Hvor er det\\?.*→ begge steder$",
+    "^(\\d+ )?Det ringer, og vi går inn til læreren\\. Hvor er det\\?.*→ i skoletimen$"
+   ]
+  },
+  "year-k-social-end|K-725": {
+   "A": [
+    "^(\\d+ )?En hammer og annet verktøy\\. Hvem på skolen bruker det på jobben\\?.*→ vaktmesteren$",
+    "^(\\d+ )?Hvem på skolen måler hvor høy du er\\?.*→ helsesykepleieren$"
+   ],
+   "B": [
+    "^(\\d+ )?En mopp\\. Hvem på skolen bruker den på jobben\\?.*→ renholderen$",
+    "^(\\d+ )?Bokstavkort\\. Hvem på skolen bruker dem på jobben\\?.*→ læreren$"
+   ]
+  }
+ },
+ "listenMark": "^(nok-(nat|sam)-|year-k-(science|social)-)",
+ "otherOrder": "^(nok-(nat|sam)-|year-k-(science|social)-)",
+ "otherKinds": "^(nok-(nat|sam)-|year-k-(science|social)-)"
+}

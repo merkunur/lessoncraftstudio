@@ -39,7 +39,7 @@ module.exports = { loc: 'no', points: {
   note: {
     mistake: "En rettighet er noe en får når en har vært flink. Eller den er det samme som en regel barn må følge.",
     words: "Si det rett ut, flere ganger: «Det er aldri barnets skyld.» Og: «Hjelper ikke den første voksne, går du til den neste.»",
-    watch: "Noen kan kjenne seg igjen. Hold dere til de oppdiktede barna, spør ingen, og finn et rolig øyeblikk med den som blir stille eller plutselig urolig. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen, har du selv plikt til å melde til barnevernstjenesten, også når du ellers har taushetsplikt; er barnet i fare nå, ringer du 112. Alarmtelefonen for barn og unge er åpen hele døgnet og koster ingenting å ringe.",
+    watch: "Noen kan kjenne seg igjen. Hold dere til de oppdiktede barna, spør ingen, og finn et rolig øyeblikk med den som blir stille eller plutselig urolig. Har du grunn til å tro at et barn blir eller vil bli mishandlet, eller at det er alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt, skal du selv melde til barnevernet uten ugrunnet opphold, også når du ellers har taushetsplikt. Du trenger ikke tillatelse fra rektor eller foreldrene. Er barnet i fare nå, ringer du 112. Alarmtelefonen for barn og unge er åpen hele døgnet og koster ingenting å ringe.",
   },
 },
 '2:who-does-what-in-town': {
@@ -158,7 +158,7 @@ module.exports = { loc: 'no', points: {
 '2:body-language-and-views': {
   title: "Mening med grunn: Vi hører på hverandre",
   objective: "Elevene sier hva de mener med en grunn, og viser at de har hørt på en som er uenig.",
-  routine: "Dag 1: «Bør klassen ha et kjæledyr?» Den som har ballen, snakker. Før neste elev sier sitt, gjentar den hva den forrige mente. Skriv alle grunnene på tavla uten å stryke noen. Dag 2: trekk et nytt spørsmål uten fasit, for eksempel om en kan være modig og redd samtidig. Arbeid to og to, og bytt side etter tre minutter. På arket finner elevene grunnen som passer, og skriver sin egen mening.",
+  routine: "Dag 1: «Bør klassen ha et kjæledyr?» Den som har ballen, snakker. Før neste elev sier sitt, gjentar eleven hva den forrige mente. Skriv alle grunnene på tavla uten å stryke noen. Dag 2: trekk et nytt spørsmål uten fasit, for eksempel om en kan være modig og redd samtidig. Arbeid to og to, og bytt side etter tre minutter. På arket finner elevene grunnen som passer, og skriver sin egen mening.",
   note: {
     mistake: "Grunnen er «fordi det er best» eller «fordi jeg mener det». Den som lytter, venter bare på sin tur.",
     words: "Gi dem en start: «Jeg hører at du mener … Jeg tenker noe annet, fordi …» Og: «Har noen skiftet mening?»",

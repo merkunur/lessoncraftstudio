@@ -11394,6 +11394,350 @@
    ],
    "why": "The child reads the portrait of a person of the kingdom, fills in the card, compares and asks a question.",
    "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.3-5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D2.Geo.8.3-5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:noun-four-forms": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:past-tense-endings": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:verb-table": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:e-or-ae": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the choice between e and æ, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:da-or-naar": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the choice between da and når, a point of Norwegian word use",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "L.4.2.c",
+     "rel": "prepares"
+    },
+    {
+     "id": "L.1.2.c",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child puts the comma before the word for but, joins sentences with it and puts missing commas in a text, also in lists. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "L.3.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "RL.2.4",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child says tongue twisters, solves riddles, explains a pun, writes words with the same first sound and makes a riddle and a tongue twister of its own. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "RL.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "RL.2.4",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child sings and reads the words of a folk song, finds rhyme, refrain and old words, writes new verses and invents a movement to it. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:read-nynorsk": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a text in nynorsk",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:nordic-neighbours": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the comparison of Norwegian, Swedish and Danish",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts foods into the five parts of the Dutch food wheel, fills a lunch box from the parts and finds what does not belong in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the year of a tulip bulb in order and names bulb, roots, stem, leaf and flower. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells what belongs to Sint-Maarten, Sinterklaas and Christmas, puts the three feasts in the order of the year and tells about one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:koningsdag": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the Dutch flag, says what belongs to the King’s birthday on 27 April and puts a morning at the free market in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child colours sea and land on a map of the Netherlands, puts a dot where it lives and finds the neighbours, the North Sea, Amsterdam and the islands.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:windmill-at-work": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the working of a windmill",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "2-PS1-2",
+     "rel": "teaches"
+    },
+    {
+     "id": "K-2-ETS1-3",
+     "rel": "teaches"
+    },
+    {
+     "id": "2-ESS2-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the layers of a dike, builds and tests three small dikes of sand, clay and both, writes what it thought and saw and explains why the Netherlands has dikes. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads signs for cyclists, names what makes a bicycle safe, puts the steps of turning left in order and checks a real bicycle.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells safe from unsafe near water, reads the flags on the beach, puts the steps of helping (call, reach out, 112) in order and writes rules for a day at the water.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "D2.His.2.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the things in a Dutch room of about 1900, pairs then with now, reads about two children of that time, compares and writes what it would miss.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names six landscapes of the Netherlands, matches descriptions, reads the landscapes on a map and describes one.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches pictures to Dutch feast days and days of remembrance, puts them in the order of the year, tells feast from remembrance and says why the day exists. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the Dutch days of remembrance and liberation",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from milk to cheese in order, uses the words for whey, rennet and curd, reads how long a cheese ripens and explains the steps. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes a question about a thing from nature, tries it out or asks someone, draws what it did and tells what it found out. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "4-LS1-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tastes samples, names the taste, says what it likes and compares with a friend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "D2.Civ.3.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what makes the school meal good for everyone and writes a rule for the meal. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps before cooking in order, tells clean from not clean and writes two things to do before cooking.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "teaches"
+    },
+    {
+     "id": "K-2-ETS1-1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches a problem to a thing that helps, draws and names an invention of its own, tells what it does and makes it better. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears about 1814 and the constitution, says what is true about 17 May and puts the day in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:symbols-of-norway": {
+   "rows": [
+    {
+     "id": "D2.Civ.5.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds and colours the flag of Norway, names the crown, the coat of arms and the parliament and hears that the people elect the parliament. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "D2.Civ.7.K-2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:how-the-world-began": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the answers of religions and of science to how the world began",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:noah-story": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Noah",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:lost-sheep": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the parable of the lost sheep",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:the-crying-camel": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Muhammad and the crying camel",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a story of the Buddha",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

@@ -6195,6 +6195,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no content of the Mexican programme for these grades asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no content of the Mexican programme for these grades asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6459,6 +6467,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "none": "no content of the Mexican programme for these grades asks for the comparison of Norwegian, Swedish and Danish",
+   "by": "authored"
+  },
   "3:short-talk": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6628,6 +6640,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no content of the Mexican programme for these grades asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -6654,6 +6670,14 @@
   },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no content of the Mexican programme for these grades asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no content of the Mexican programme for these grades asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -6814,6 +6838,25 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:da-or-naar": {
+   "none": "no content of the Mexican programme for these grades asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.8.G3.4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6928,6 +6971,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no content of the Mexican programme for these grades asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no content of the Mexican programme for these grades asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no content of the Mexican programme for these grades asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -6942,6 +6997,41 @@
   },
   "3:poem-rhyme-simile-repetition": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.19.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.19.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.19.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:elfchen": {
@@ -7652,6 +7742,26 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "F3.SPC.1.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7821,6 +7931,16 @@
   },
   "1:spring-flowers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:mushrooms-look-never-taste": {
@@ -8036,6 +8156,16 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "F3.SPC.5.G1.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:test-two-rafts": {
@@ -8369,6 +8499,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "none": "no content of the Mexican programme for these grades asks for the working of a windmill",
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "none": "no content of the Mexican programme for these grades asks for experiments with air",
    "by": "authored"
@@ -8459,6 +8593,10 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "none": "no content of the Mexican programme for these grades asks for the building and testing of a dike",
    "by": "authored"
   },
   "2:moving-picture-card": {
@@ -9588,6 +9726,16 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "F3.ENS.1.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -9660,6 +9808,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:why-17-may": {
+   "none": "no content of the Mexican programme for these grades asks for the national day of Norway and its reason",
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no content of the Mexican programme for these grades asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9711,6 +9867,10 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "none": "no content of the Mexican programme for these grades asks for the King’s birthday of the Netherlands",
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -9807,6 +9967,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "no content of the Mexican programme for these grades asks for the autumn and winter feasts of the Netherlands",
    "by": "authored"
   },
   "1:easter-story-and-customs": {
@@ -9964,6 +10128,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "no content of the Mexican programme for these grades asks for the answers of religions and of science to how the world began",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "none": "no content of the Mexican programme for these grades asks for the story of Noah",
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "none": "no content of the Mexican programme for these grades asks for the parable of the lost sheep",
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "none": "no content of the Mexican programme for these grades asks for the story of Muhammad and the crying camel",
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "no content of the Mexican programme for these grades asks for a story of the Buddha",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -9975,6 +10159,21 @@
      "id": "F4.ENS.1.G3.1",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "F4.ENS.6.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F3.SPC.3.G2.1",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -10161,6 +10360,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "none": "no content of the Mexican programme for these grades asks for the feast days and days of remembrance of the Netherlands",
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no content of the Mexican programme for these grades asks for the Dutch days of remembrance and liberation",
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10199,6 +10406,21 @@
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "F3.ENS.17.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.16.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:dig-layer-by-layer": {
@@ -10294,6 +10516,16 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "F3.SPC.2.G2.4",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:resource-to-product": {
@@ -10466,6 +10698,16 @@
    "rows": [
     {
      "id": "F4.ENS.2.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "F4.HC.11.G3.2",
      "rel": "prepares",
      "grade": "3"
     }
@@ -11215,6 +11457,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -11380,6 +11632,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "F3.ENS.12.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11422,7 +11684,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G2.3",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
    "rows": [
     {
      "id": "F3.HC.14.G2.3",
@@ -11602,6 +11884,21 @@
   },
   "2:stop-think-choose": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.14.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -12317,6 +12614,16 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "F3.ENS.14.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:my-coat-of-arms": {

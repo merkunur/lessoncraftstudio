@@ -5802,6 +5802,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6111,6 +6119,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the comparison of Norwegian, Swedish and Danish",
+   "by": "authored"
+  },
   "3:short-talk": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6269,6 +6281,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -6295,6 +6311,14 @@
   },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -6449,6 +6473,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:da-or-naar": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6557,6 +6595,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no goal of the Italian Indicazioni registered here asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -6571,6 +6621,31 @@
   },
   "3:poem-rhyme-simile-repetition": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.5.23",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
    "by": "authored"
   },
   "3:elfchen": {
@@ -7210,6 +7285,26 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7349,6 +7444,16 @@
   },
   "1:spring-flowers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:mushrooms-look-never-taste": {
@@ -7558,6 +7663,16 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "TEC.5.9",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
    "by": "authored"
   },
   "1:test-two-rafts": {
@@ -7885,6 +8000,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -8014,6 +8139,16 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:moving-picture-card": {
@@ -9213,6 +9348,10 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "none": "no goal of the Italian Indicazioni registered here asks for a first map of the Netherlands",
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "none": "a first map of Sweden: no goal of this curriculum for these grades asks for a map of another country",
    "by": "authored"
@@ -9286,6 +9425,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:why-17-may": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the national day of Norway and its reason",
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9336,6 +9483,10 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the King’s birthday of the Netherlands",
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -9427,6 +9578,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the autumn and winter feasts of the Netherlands",
    "by": "authored"
   },
   "1:easter-story-and-customs": {
@@ -9551,10 +9706,40 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
      "id": "GEO.5.1",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "GEO.5.6",
      "rel": "prepares",
      "grade": "4-5"
     }
@@ -9814,6 +9999,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the feast days and days of remembrance of the Netherlands",
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9852,6 +10051,16 @@
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:dig-layer-by-layer": {
@@ -9941,6 +10150,16 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:resource-to-product": {
@@ -10145,6 +10364,21 @@
     },
     {
      "id": "GEO.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "GEO.3.5",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -10900,6 +11134,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -11025,6 +11269,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the meal at school",
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11067,8 +11315,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
    "none": "Educazione stradale is not in the disciplines of this registry (educazione civica in Italy).",
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the first rules for riding a bicycle in traffic",
    "by": "authored"
   },
   "2:safe-by-bus": {
@@ -11235,6 +11497,10 @@
   },
   "2:stop-think-choose": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "none": "no goal of the Italian Indicazioni registered here asks for safety near water",
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -11927,6 +12193,10 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "none": "no goal of the Italian Indicazioni registered here asks for a talk about what is right to do",
    "by": "authored"
   },
   "2:my-coat-of-arms": {

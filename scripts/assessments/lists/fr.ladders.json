@@ -1,0 +1,37 @@
+{
+ "$comment": "Five placement checks of French and two checks of the hand in the grande section (batch fr-ladders, 2026-12-22). Laid over lists/fr.json by build-checks.js. listenMark: a card the adult reads carries a picture mark, so that a child finds it. keyNote: what counts as done where a child traces.",
+ "listenMark": "^placement-(letters-sounds|blending-decoding|sight-words)$",
+ "drop": {
+  "frk-lit-geste-graphisme": {
+   "1:sit-and-hold-the-pencil#je-m-installe-pour-ecrire": "[fr-ladders] How the child sits and holds the pencil is seen while it draws: it is the last part, the adult watches."
+  },
+  "frk-lit-ecrire-en-cursive": {
+   "K:pre-writing-strokes#boucles-et-spirales": "[fr-ladders] Length: a check of the grande section has 4 short parts; the small and the big loop are asked in the letters e and l.",
+   "K:cursive-letters#les-pointes-i-u-t": "[fr-ladders] Length: a check of the grande section has 4 short parts; this lesson is watched in class.",
+   "K:cursive-letters#les-ponts-m-n-p": "[fr-ladders] Length: a check of the grande section has 4 short parts; the m is written in the joined letters and in the word.",
+   "K:cursive-joins#mon-prenom-en-cursive": "[fr-ladders] The first name and a word are the last part: the child writes, the adult watches."
+  }
+ },
+ "keyNote": {
+  "K-422": "C’est réussi si l’enfant part de chaque point orange et va dans le sens de la flèche de ce corrigé : de haut en bas, ou de gauche à droite pour les traits couchés. Un trait qui tremble n’est pas une erreur.",
+  "K-244": "C’est réussi si l’enfant part du point orange, marque chaque pointe et continue jusqu’à l’étoile. Des montagnes inégales ne sont pas une erreur.",
+  "K-245": "C’est réussi si l’enfant part du point orange et avance vers l’étoile sans lever le crayon. Entre deux ponts, il s’arrête sur la ligne et repart.",
+  "K-116": "C’est réussi si trois lettres au moins partent du bon endroit et tournent dans le bon sens. Regardez la main : la lettre finie ne montre pas le sens.",
+  "K-117": "C’est réussi si les deux lettres sont attachées, dans le bon sens, au moins trois fois sur la ligne. Lever le crayon avant une lettre ronde est permis."
+ },
+ "checks": {
+  "placement-sight-words": {
+   "$why": "These lessons have no part in their unit check; the ladder has cards of its own for them (authored/fr-ladders.js).",
+   "drop": {
+    "fr1-lit-premiers-sons": {},
+    "fr2-lit-contes-fables-poesie": {}
+   }
+  },
+  "placement-sentence-writing": {
+   "$why": "The same: the sentence put back in order.",
+   "drop": {
+    "fr1-lit-lire-des-phrases": {}
+   }
+  }
+ }
+}

@@ -386,7 +386,7 @@
      "core": "phonological-awareness-k232",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it.\"",
-      "first": "Name all the pictures together, so that everyone uses the same words. Say the first picture on the left, then say it with each picture on the right: \"boat, frog… boat, goat.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs on the page for everyone are boat and goat, bed and sled, dog and frog, cat and hat, bee and tree.",
+      "first": "Name all the pictures together, so that everyone uses the same words. Say the first picture on the left, then say it with each picture on the right: \"bed, car… bed, sled.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs on the page for everyone are bed and sled, sock and clock, bag and flag, cat and hat, star and car.",
       "stuck": "Say the two words one after the other and stretch the ending: \"c-AT, h-AT.\" If the endings sound the same, they rhyme. If the child does not know what a picture is called, tell them."
      }
     },
@@ -2073,7 +2073,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415",
      "hard": "find-the-differences-hard-g1415-20",
      "easy": "find-the-differences-easy-g1415-2",
@@ -3269,7 +3269,7 @@
      "point": "2:read-and-answer",
      "type": "G2-270",
      "title": "Reading Comprehension: Story 3",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2270-12",
      "level": "hard",
      "easy": "reading-comprehension-g2270",
@@ -3453,7 +3453,7 @@
      "point": "2:read-and-answer",
      "type": "G2-254",
      "title": "Read and Answer",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2254-12",
      "level": "hard",
      "easy": "reading-comprehension-g2254",
@@ -3636,7 +3636,7 @@
      "point": "2:read-and-answer",
      "type": "G2-269",
      "title": "Reading Comprehension: Story 2",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2269-12",
      "level": "hard",
      "easy": "reading-comprehension-g2269",
@@ -3819,7 +3819,7 @@
      "point": "2:read-and-answer",
      "type": "G2-271",
      "title": "Reading Comprehension: The Tallest Sunflower",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2271-13",
      "level": "hard",
      "easy": "reading-comprehension-g2271",
@@ -4000,7 +4000,7 @@
      "point": "2:read-and-answer",
      "type": "G2-272",
      "title": "Reading Comprehension: Story 5",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2272-12",
      "level": "hard",
      "easy": "reading-comprehension-g2272",
@@ -4182,7 +4182,7 @@
      "point": "2:read-and-answer",
      "type": "G2-273",
      "title": "Reading Comprehension: Story 6",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2273-12",
      "level": "hard",
      "easy": "reading-comprehension-g2273",
@@ -4214,7 +4214,7 @@
      "point": "2:retell-with-starters",
      "type": "G2-378",
      "title": "Retell the Story with Starters",
-     "instruction": "Write what happens in each picture on its lines, starting with the word printed on the first line.",
+     "instruction": "Write what happens in each picture on its lines. The words in the box can help you.",
      "core": "story-sequencing-hard-g2378-12",
      "level": "hard",
      "easy": "story-sequencing-g2378",
@@ -5323,7 +5323,7 @@
      "point": "K:numeral-formation",
      "type": "K-237",
      "title": "Trace the Number 0",
-     "instruction": "Trace each number. Start at the orange dot and follow the arrows.",
+     "instruction": "Trace the number. Start at the orange dot and follow the arrows. Then write it yourself in the empty space.",
      "core": "number-tracing-k237-2-0",
      "hard": "number-tracing-hard-k237-47-1",
      "easy": "number-tracing-easy-k237-25-1",
@@ -5361,7 +5361,7 @@
      "easy": "rhyming-words-easy-k352-10-at",
      "script": {
       "say": "\"In each box there are two pictures. Say both names out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.\"",
-      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: cake and hand, boat and shirt, lock and sock, bag and duck, car and guitar, rug and brain, log and frog, hat and cat (the last animal is a cat). Do the first box together and circle the check mark or the X. For your own reference, these rhyme: lock and sock, car and guitar, log and frog, hat and cat; the other four do not.",
+      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: cake and hand, shirt and bag, lock and sock, rug and brain, car and guitar, cart and plate, log and frog, hat and cat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: lock and sock, car and guitar, log and frog, hat and cat; the other four do not.",
       "stuck": "Say the two words one after the other and stretch their endings. If the endings sound the same, they rhyme."
      }
     },
@@ -5543,7 +5543,7 @@
      "core": "phonological-awareness-k234",
      "script": {
       "say": "\"Words have beats, called syllables. Say the name of each picture and clap its beats. Draw a line to the box with that number: 1, 2, or 3.\"",
-      "first": "Clap a few children's names together. Name the pictures together: acorn, sun, apron, airplane, dog, ambulance, cat, banana, astronaut. Clap the first word together and draw its line. For your own reference: 1 beat: sun, dog, cat; 2 beats: acorn, apron, airplane; 3 beats: ambulance, banana, astronaut.",
+      "first": "Clap a few children's names together. Name the pictures together: banana, elephant, van, ant, coconut, lemon, taxi, mitten, pen. Clap the first word together and draw its line. For your own reference: 1 beat: van, ant, pen; 2 beats: lemon, taxi, mitten; 3 beats: banana, elephant, coconut.",
       "stuck": "Have the child put a hand under the chin and say the word at normal speed: the chin drops once for each syllable. If the child claps every sound, say the word together the way you would say it when talking."
      }
     },
@@ -5718,7 +5718,7 @@
      "core": "beginning-sounds-k228",
      "script": {
       "say": "\"At the bottom are three boxes, each with a letter. Say the name of each picture and listen for its first sound. Draw a line from the picture to the letter it begins with.\"",
-      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: star, cow, bus, cat, sun, banana, sock, ball, carrot. Do the first one together: \"star. What is the first sound?\" Draw a line to S. For your own reference: B: bus, banana, ball; C: cow, cat, carrot; S: star, sun, sock.",
+      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: bus, bee, cow, sun, bag, seal, cake, cup, sock. Do the first one together: \"bus. What is the first sound?\" Draw a line to B. For your own reference: B: bus, bee, bag; C: cow, cake, cup; S: sun, seal, sock.",
       "stuck": "Say the word and stretch the first sound. Then say the sound of each letter on the boxes and ask which one matches."
      }
     },
@@ -5795,7 +5795,7 @@
      "easy": "science-sort-easy-k204-2",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes for two kinds of animals. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. A rabbit can be a pet or wild; either box is right for it.",
+      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. Goldfish and hamsters are pets.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
     }
@@ -5883,7 +5883,7 @@
      "core": "picture-vocabulary-k225-2",
      "script": {
       "say": "\"Read each word. Then draw a line from the word to its picture.\"",
-      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: bus, can (a soup can), key, fig, fox, bun (the bread). Do the first word together and draw the line.",
+      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: bus, can (a soup can), key, ox (the animal with horns), fox, bun (the bread). Do the first word together and draw the line.",
       "stuck": "Have the child say the sound of each letter and then say the sounds faster. If that does not work, ask for the first sound only and look for the pictures that begin with it. Read the word for the child if they are still stuck."
      }
     },
@@ -5897,7 +5897,7 @@
      "core": "phonological-awareness-k227",
      "script": {
       "say": "\"Say the name of each picture and listen for the sound in the MIDDLE. Write the vowel you hear: a, e, i, o, or u.\"",
-      "first": "Write a, e, i, o, u on the board. Name the pictures together: bed, dog, fox, hen, cat, bus, fig, mug. Do the first one together: say \"b-e-d\" slowly and stretch the middle: \"beeed.\" Ask, \"Which vowel?\" Write e. For your own reference: bed e, dog o, fox o, hen e, cat a, bus u, fig i, mug u.",
+      "first": "Write a, e, i, o, u on the board. Name the pictures together: bus, bat, bed, cup, fox, fish, cap, lock. Do the first one together: say \"b-u-s\" slowly and stretch the middle: \"buuus.\" Ask, \"Which vowel?\" Write u. For your own reference: bus u, bat a, bed e, cup u, fox o, fish i, cap a, lock o.",
       "stuck": "Say the word slowly and hold the middle sound. Then say each vowel sound on the board and ask which one matches."
      }
     },
@@ -5923,7 +5923,7 @@
      "point": "K:one-more-one-less",
      "type": "K-443",
      "title": "One More, One Less",
-     "instruction": "Count the pictures. Look at the label: for “1 more” draw one in the empty box; for “1 less” cross one out. Write how many there are now.",
+     "instruction": "Count the pictures. Draw one more in the empty box. Write how many there are now.",
      "core": "counting-pictures-occupations-k443-2",
      "hard": "counting-pictures-hard-classroom-k443",
      "easy": "counting-pictures-easy-reptiles-and-amphibians-k443",
@@ -6257,7 +6257,7 @@
      "core": "phonological-awareness-k232-3",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it.\"",
-      "first": "Name all the pictures together, so that everyone uses the same words: on the left bed, bag, cat, dog, boat; on the right frog, goat, sled, hat, flag. Say the first picture on the left with each picture on the right: \"bed, frog… bed, sled.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are bed and sled, bag and flag, cat and hat, dog and frog, boat and goat.",
+      "first": "Name all the pictures together, so that everyone uses the same words: on the left bed, star, moon, cat, sock; on the right hat, spoon, clock, sled, car. Say the first picture on the left with each picture on the right: \"bed, hat… bed, sled.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are bed and sled, star and car, moon and spoon, cat and hat, sock and clock.",
       "stuck": "Say the two words one after the other and stretch the ending: \"c-AT, h-AT.\" If the endings sound the same, they rhyme. If the child does not know what a picture is called, tell them."
      }
     },
@@ -6315,7 +6315,7 @@
      "point": "K:mazes",
      "type": "K-405",
      "title": "Help the Pig Reach the Mud Puddle",
-     "instruction": "Help the hedgehog get to the apple tree. Draw a line along the way.",
+     "instruction": "Help the pig get to the mud puddle. Draw a line along the way.",
      "core": "maze-puzzles-k405-13",
      "hard": "maze-puzzles-hard-k405-25",
      "easy": "maze-puzzles-easy-k405-3",
@@ -6404,8 +6404,8 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Trace the Numbers 0 to 9",
-     "instruction": "Trace each number. Start at the orange dot and follow the arrows.",
+     "title": "Trace the Number 1",
+     "instruction": "Trace the number. Start at the orange dot and follow the arrows. Then write it yourself in the empty space.",
      "core": "number-tracing-k237-3-1",
      "hard": "number-tracing-hard-k237-48-2",
      "easy": "number-tracing-easy-k237-26-2",
@@ -6439,7 +6439,7 @@
      "core": "phonological-awareness-k233-2",
      "script": {
       "say": "\"Words have beats, like music. The beats are called syllables. Say the name of each picture, clap the beats, and write how many claps you made.\"",
-      "first": "Clap a few children's names together: \"Ma-ri-a, three claps.\" Name all the pictures together: domino, eraser, oval, ant, tomato, bat, baby, bed. The second picture is an eraser, not lipstick. Clap the first picture's word together and write the number on the board. For your own reference: domino 3, eraser 3, oval 2, ant 1, tomato 3, bat 1, baby 2, bed 1.",
+      "first": "Clap a few children's names together: \"Ma-ri-a, three claps.\" Name all the pictures together: fan, flamingo, banana, parrot, key, rabbit, skeleton, shovel. Clap the first picture's word together and write the number on the board. For your own reference: fan 1, flamingo 3, banana 3, parrot 2, key 1, rabbit 2, skeleton 3, shovel 2.",
       "stuck": "Have the child put a hand under the chin and say the word at normal speed: the chin drops once for each syllable. If the child claps every sound, say the word together the way you would say it when talking."
      }
     },
@@ -6604,7 +6604,7 @@
      "easy": "articles-easy-beach-bw-k306-2",
      "script": {
       "say": "\"Under each picture are two little words: a and an. Say the name of the picture with a in front of it, then with an. Circle the one that sounds right.\"",
-      "first": "Name the pictures together: donut, taco, egg, iron (the iron for clothes). Do the first one together: \"a donut, an donut. Which sounds right?\" Circle a. Tell the children that an goes in front of words that start with a, e, i, o, or u. For your own reference: a donut, a taco, an egg, an iron.",
+      "first": "Name the pictures together: croissant, pretzel, avocado (cut in half), apple. Do the first one together: \"a croissant, an croissant. Which sounds right?\" Circle a. Tell the children that an goes in front of words that start with a, e, i, o, or u. For your own reference: a croissant, a pretzel, an avocado, an apple.",
       "stuck": "Say both choices for the child, slowly, and let the child hear which one is easier to say. Ask, \"Does the word start with a, e, i, o, or u?\""
      }
     },
@@ -7146,7 +7146,7 @@
      "core": "picture-vocabulary-k225-4",
      "script": {
       "say": "\"Read each word. Then draw a line from the word to its picture.\"",
-      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: cap, fan, bee, hen, hot (the hot sun), jam. Do the first word together and draw the line.",
+      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: cap, fan, bee, hen, ox (the animal with horns), jam. Do the first word together and draw the line.",
       "stuck": "Have the child say the sound of each letter and then say the sounds faster. If that does not work, ask for the first sound only and look for the pictures that begin with it. Read the word for the child if they are still stuck."
      }
     },
@@ -7162,7 +7162,7 @@
      "easy": "rhyming-words-easy-k352-11-at",
      "script": {
       "say": "\"In each box there are two pictures. Say both names out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.\"",
-      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: hand and sand, balloon and raccoon, sheep and jeep, pan and chair, car and crane, hat and bat, letter (the envelope) and bread, shirt and map. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: hand and sand, balloon and raccoon, sheep and jeep, hat and bat; the other four do not.",
+      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: log and train, sweater and jar, hat and bat, balloon and spoon, clock and chair, ear and rose, ring and swing, heart and cart. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: hat and bat, balloon and spoon, ring and swing, heart and cart; the other four do not.",
       "stuck": "Say the two words one after the other and stretch their endings. If the endings sound the same, they rhyme."
      }
     },
@@ -7220,7 +7220,7 @@
      "point": "K:mazes",
      "type": "K-406",
      "title": "Help the Kitten Get to the Milk",
-     "instruction": "Help the puppy get to the ball. Draw a line along the wide road and stay between its edges.",
+     "instruction": "Help the kitten get to the milk. Draw a line along the wide road and stay between its edges.",
      "core": "maze-puzzles-k406-6",
      "hard": "maze-puzzles-hard-k406-11",
      "easy": "maze-puzzles-easy-k406-3",
@@ -7344,7 +7344,7 @@
      "core": "beginning-sounds-k228-2",
      "script": {
       "say": "\"At the bottom are three boxes, each with a letter. Say the name of each picture and listen for its first sound. Draw a line from the picture to the letter it begins with.\"",
-      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: cow, can (a soup can), sink, seal, salt (the salt shaker), bat, cat, bun, bus. Do the first one together: \"cow. What is the first sound?\" Draw a line to C. For your own reference: B: bat, bun, bus; C: cow, can, cat; S: sink, seal, salt.",
+      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: seal, bus, spoon, cup, sock, car, bun (the bread), cow, bat. Do the first one together: \"seal. What is the first sound?\" Draw a line to S. For your own reference: B: bus, bun, bat; C: cup, car, cow; S: seal, spoon, sock.",
       "stuck": "Say the word and stretch the first sound. Then say the sound of each letter on the boxes and ask which one matches."
      }
     },
@@ -7701,7 +7701,7 @@
      "core": "phonological-awareness-k232-5",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it.\"",
-      "first": "Name all the pictures together, so that everyone uses the same words: on the left sun, cat, boat, star, bed; on the right car, goat, bun (the bread), sled, hat. Say the first picture on the left with each picture on the right: \"sun, car… sun, bun.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are sun and bun, cat and hat, boat and goat, star and car, bed and sled.",
+      "first": "Name all the pictures together, so that everyone uses the same words: on the left bed, sock, cat, star, moon; on the right clock, spoon, sled, hat, car. Say the first picture on the left with each picture on the right: \"bed, clock… bed, sled.\" Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs are bed and sled, sock and clock, cat and hat, star and car, moon and spoon.",
       "stuck": "Say the two words one after the other and stretch the ending: \"c-AT, h-AT.\" If the endings sound the same, they rhyme. If the child does not know what a picture is called, tell them."
      }
     },
@@ -7885,7 +7885,7 @@
      "core": "word-building-k231-3",
      "script": {
       "say": "\"Next to each picture are the letters of its word, but they are mixed up. Say the word, listen to its sounds, and write the letters in the right order.\"",
-      "first": "Name all the pictures together: ham, jar, egg, hot (the hot sun), ant, jet. Do the first word on the board: say the word slowly and ask, \"What is the first sound? The next sound? The last sound?\" Write a letter for each sound and read the word together. \"Egg\" ends with two g's.",
+      "first": "Name all the pictures together: ham, jar, egg, arm, ant, jet. Do the first word on the board: say the word slowly and ask, \"What is the first sound? The next sound? The last sound?\" Write a letter for each sound and read the word together. \"Egg\" ends with two g's.",
       "stuck": "Have the child say the word slowly and hold up one finger for each sound. Ask which of the letters makes the first sound, and cross each letter out when it is used. Then have the child read the word they wrote."
      }
     },
@@ -8122,7 +8122,7 @@
      "point": "K:mazes",
      "type": "K-407",
      "title": "Paddle the Kayak to the Cabin",
-     "instruction": "Help the boat sail along the stream to the teddy bear on the dock. Draw a line through the water.",
+     "instruction": "Paddle the kayak along the water to the cabin. Draw a line through the water.",
      "core": "maze-puzzles-k407-6",
      "hard": "maze-puzzles-hard-k407-11",
      "easy": "maze-puzzles-easy-k407-3",
@@ -8144,7 +8144,7 @@
      "easy": "science-sort-easy-k204-3",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes for two kinds of animals. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. A rabbit can be a pet or wild; either box is right for it.",
+      "first": "Read the two boxes aloud, Pets and Wild Animals, and name every animal together. Do the first one together: ask, \"Can this animal live in a house with people, or does it live in the wild?\" Draw the line from the dot under it to its box. Goldfish and hamsters are pets.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
     }
@@ -8210,8 +8210,8 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Trace the Number 1",
-     "instruction": "Trace each number. Start at the orange dot and follow the arrows.",
+     "title": "Trace the Number 2",
+     "instruction": "Trace the number. Start at the orange dot and follow the arrows. Then write it yourself in the empty space.",
      "core": "number-tracing-k237-4-2",
      "hard": "number-tracing-hard-k237-49-3",
      "easy": "number-tracing-easy-k237-27-3",
@@ -8249,7 +8249,7 @@
      "easy": "rhyming-words-easy-k352-8-at",
      "script": {
       "say": "\"In each box there are two pictures. Say both names out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.\"",
-      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: bat and cat, moose and deer, cap and map, snail and nail, train and balloon, nest and swing, bed and rake, pear and chair. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: bat and cat, cap and map, snail and nail, pear and chair; the other four do not.",
+      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: elf and flag, bat and cat, nail and whale, ring and skirt, shoe and glue, bear and chair, sled and rose, lamp and rake. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: bat and cat, nail and whale, shoe and glue, bear and chair; the other four do not.",
       "stuck": "Say the two words one after the other and stretch their endings. If the endings sound the same, they rhyme."
      }
     },
@@ -8615,7 +8615,7 @@
      "core": "beginning-sounds-k228-4",
      "script": {
       "say": "\"At the bottom are three boxes, each with a letter. Say the name of each picture and listen for its first sound. Draw a line from the picture to the letter it begins with.\"",
-      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: seal, bag, sock, bee, cup, cake, car, bus, sink. Do the first one together: \"seal. What is the first sound?\" Draw a line to S. For your own reference: B: bag, bee, bus; C: cup, cake, car; S: seal, sock, sink.",
+      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: sun, cake, bus, car, cup, bag, bee, seal, spoon. Do the first one together: \"sun. What is the first sound?\" Draw a line to S. For your own reference: B: bus, bag, bee; C: cake, car, cup; S: sun, seal, spoon.",
       "stuck": "Say the word and stretch the first sound. Then say the sound of each letter on the boxes and ask which one matches."
      }
     },
@@ -8673,7 +8673,7 @@
      "point": "K:mazes",
      "type": "K-405",
      "title": "Help the Boy on the Bike Reach the Slide",
-     "instruction": "Help the hedgehog get to the apple tree. Draw a line along the way.",
+     "instruction": "Help the boy on the bike get to the slide. Draw a line along the way.",
      "core": "maze-puzzles-k405-14",
      "hard": "maze-puzzles-hard-k405-26",
      "easy": "maze-puzzles-easy-k405-4",
@@ -8695,7 +8695,7 @@
      "easy": "science-sort-easy-k208-2",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Day and Night. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Do we see this in the day or at night?\" Draw the line from the dot under the picture to its box. Some things can be seen in the day and at night, like the moon; let the child choose and say why.",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Do we see this in the day or at night?\" Draw the line from the dot under the picture to its box. Some things can be seen in the day and at night; let the child choose and say why.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
      }
     }
@@ -8980,7 +8980,7 @@
      "easy": "rhyming-words-easy-k352-9-at",
      "script": {
       "say": "\"In each box there are two pictures. Say both names out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.\"",
-      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: nest and vest, can and coat, lock and elf, glass and truck, jeep and sheep, bat and hat, map and cap, log and sled. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: nest and vest, jeep and sheep, bat and hat, map and cap; the other four do not.",
+      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name the pictures together, two by two: coat and goat, eye and swing, ear and egg, key and bee, flag and lock, nest and vest, nose and shirt, bat and hat. Do the first box together and circle the check mark or the X. For your own reference, these rhyme: coat and goat, key and bee, nest and vest, bat and hat; the other four do not.",
       "stuck": "Say the two words one after the other and stretch their endings. If the endings sound the same, they rhyme."
      }
     },
@@ -9163,7 +9163,7 @@
      "core": "beginning-sounds-k228-5",
      "script": {
       "say": "\"At the bottom are three boxes, each with a letter. Say the name of each picture and listen for its first sound. Draw a line from the picture to the letter it begins with.\"",
-      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: cake, cow, sink, bat, bee, bed, cat, sock, salt (the salt shaker). Do the first one together: \"cake. What is the first sound?\" Draw a line to C. For your own reference: B: bat, bee, bed; C: cake, cow, cat; S: sink, sock, salt.",
+      "first": "Read the letters on the boxes aloud, B, C, and S, and say their sounds. Name the pictures together: cow, sun, sock, bat, cake, cat, seal, bee, bed. Do the first one together: \"cow. What is the first sound?\" Draw a line to C. For your own reference: B: bat, bee, bed; C: cow, cake, cat; S: sun, sock, seal.",
       "stuck": "Say the word and stretch the first sound. Then say the sound of each letter on the boxes and ask which one matches."
      }
     },
@@ -9403,8 +9403,8 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Help the Puppy Get to the Ball",
-     "instruction": "Help the puppy get to the ball. Draw a line along the wide road and stay between its edges.",
+     "title": "Help the Penguin Get to the Snowman",
+     "instruction": "Help the penguin get to the snowman. Draw a line along the wide road and stay between its edges.",
      "core": "maze-puzzles-k406-7",
      "hard": "maze-puzzles-hard-k406-12",
      "easy": "maze-puzzles-easy-k406-4",
@@ -9678,7 +9678,7 @@
      "core": "picture-vocabulary-k225-2",
      "script": {
       "say": "\"Read each word. Then draw a line from the word to its picture.\"",
-      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: bus, can (a soup can), key, fig, fox, bun (the bread). Do the first word together and draw the line.",
+      "first": "Read the words on the page aloud and have the class read each one after you. Name the pictures together: bus, can (a soup can), key, ox (the animal with horns), fox, bun (the bread). Do the first word together and draw the line.",
       "stuck": "Have the child say the sound of each letter and then say the sounds faster. If that does not work, ask for the first sound only and look for the pictures that begin with it. Read the word for the child if they are still stuck."
      }
     },
@@ -9695,7 +9695,7 @@
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. On this page you find the picture that rhymes, then you write its word.\"",
       "first": "Name the pictures of each row together, so that everyone uses the same words (they are below). Do the first row together: say the first picture with each of the others and ask which one rhymes. Circle it and write its word on the line. Spelling it the way it sounds is fine.",
-      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are glass (grass, chair, rock), hat (mouse, van, cat), plate (sweater, gate, train), shelf (crane, drum, elf), shirt (skirt, cap, whale), cart (clock, heart, nail); the rhymes are grass, cat, gate, elf, skirt, heart."
+      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are shirt (drum, flag, skirt), frog (pool, dog, guitar), bat (clock, snail, cat), swing (ring, truck, vest), nose (rose, glass, moose), brain (balloon, bear, train); the rhymes are skirt, dog, cat, ring, rose, train."
      }
     },
     {
@@ -9752,7 +9752,7 @@
      "point": "1:mazes",
      "type": "G1-420",
      "title": "Help the Rabbit Find the Cabbage",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "instruction": "Look at the whole maze first. Then draw the rabbit's way to the cabbage.",
      "core": "maze-puzzles-g1420-6",
      "hard": "maze-puzzles-hard-g1420-11",
      "easy": "maze-puzzles-easy-g1420-3",
@@ -9768,7 +9768,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-11",
      "hard": "find-the-differences-hard-g1415-21",
      "easy": "find-the-differences-easy-g1415-3",
@@ -9863,7 +9863,7 @@
      "easy": "syllable-reading-easy-g1332-7",
      "script": {
       "say": "\"The carpet at the top has rows of words. Each row is a word family: the words end the same. Read every word out loud. Then find each picture's word on the carpet and color it.\"",
-      "first": "Read the carpet aloud together, one row at a time. Name the pictures together: log, fan, jug, cat, can, clock. Find the first picture's word together and color it.",
+      "first": "Read the carpet aloud together, one row at a time. Name the pictures together: dog, clock, rock, jug, cat, can. Find the first picture's word together and color it.",
       "stuck": "Have the child name the picture and say its first sound, then look for the word that begins with that letter. If two words begin the same way, have the child read both to the end."
      }
     },
@@ -10237,7 +10237,7 @@
      "core": "sound-boxes-toys-g1312-3",
      "script": {
       "say": "\"Say the word for each picture slowly, like a turtle. Write one sound in each box, starting on the left. If the word has fewer sounds than boxes, leave the last boxes empty.\"",
-      "first": "Name the pictures together: boat, swing, robot, scooter, rocket, train. Do \"boat\" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty.",
+      "first": "Name the pictures together: blocks, swing, cards, boat, rocket, shovel. Do \"boat\" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty.",
       "stuck": "Have the child say the word slowly and push a finger forward for each sound. Two letters that make one sound, such as sh, go in one box together. A child who fills every box, whether the word needs them all or not, is spelling letter by letter and not listening for sounds; say the word together again and tap one box for each sound."
      }
     },
@@ -10418,7 +10418,7 @@
      "core": "phonological-awareness-k234",
      "script": {
       "say": "\"Words have beats, called syllables. Say the name of each picture and clap its beats. Draw a line to the box with that number: 1, 2, or 3.\"",
-      "first": "Clap a few children's names together. Name the pictures together: acorn, sun, apron, airplane, dog, ambulance, cat, banana, astronaut. Clap the first word together and draw its line. For your own reference: 1 beat: sun, dog, cat; 2 beats: acorn, apron, airplane; 3 beats: ambulance, banana, astronaut.",
+      "first": "Clap a few children's names together. Name the pictures together: banana, elephant, van, ant, coconut, lemon, taxi, mitten, pen. Clap the first word together and draw its line. For your own reference: 1 beat: van, ant, pen; 2 beats: lemon, taxi, mitten; 3 beats: banana, elephant, coconut.",
       "stuck": "Have the child put a hand under the chin and say the word at normal speed: the chin drops once for each syllable. If the child claps every sound, say the word together the way you would say it when talking."
      }
     },
@@ -10658,7 +10658,7 @@
      "point": "1:mazes",
      "type": "G1-421",
      "title": "Help the Earthworm Reach the Leaf",
-     "instruction": "Help the ant go down and up through the tunnels to the raspberry. Draw a line along the way.",
+     "instruction": "Help the earthworm go down and up through the tunnels to the leaf. Draw a line along the way.",
      "core": "maze-puzzles-g1421-5",
      "hard": "maze-puzzles-hard-g1421-9",
      "easy": "maze-puzzles-easy-g1421-3",
@@ -10785,7 +10785,7 @@
      "easy": "digraphs-easy-g1380-9",
      "script": {
       "say": "\"Two letters can make one sound: sh, ch, and th. Say the name of each picture. Circle the letter team you hear in it.\"",
-      "first": "Write sh, ch, and th on the board and say each sound with the class. Name the pictures together: mushroom, shrimp, chair, chocolate, jellyfish, thumb, bench, feather. Do the first one together: \"mushroom: sh.\" Circle sh. For your own reference: sh: mushroom, shrimp, jellyfish; ch: chair, chocolate, bench; th: thumb, feather.",
+      "first": "Write sh, ch, and th on the board and say each sound with the class. Name the pictures together: shark, wreath, thermometer, jellyfish, cheese, tooth, chicken, chair. Do the first one together: \"shark: sh.\" Circle sh. For your own reference: sh: shark, jellyfish; ch: cheese, chicken, chair; th: wreath, thermometer, tooth.",
       "stuck": "Say the word slowly and stop at the letter team: \"mu-sh-room.\" Then say sh, ch, and th and ask which one it sounds like."
      }
     },
@@ -11232,7 +11232,7 @@
      "easy": "science-sort-easy-g1207-3",
      "script": {
       "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Fruits, Vegetables, Grains, and Protein. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit, a vegetable, a grain like bread or pasta, or a protein like eggs, meat, or fish?\" Draw the line from the dot under the picture to its box. A tomato can be called a fruit or a vegetable; either box is right for it.",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit, a vegetable, a grain like bread or pasta, or a protein like eggs, meat, or fish?\" Draw the line from the dot under the picture to its box. If a food fits two groups, either box is right when the child can say why.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     }
@@ -11337,7 +11337,7 @@
      "easy": "rhyming-words-easy-g1345-10-at",
      "script": {
       "say": "\"Say the name of each picture. Find the two words in the bank that rhyme with it and write them on its lines. Some words in the bank fit nowhere.\"",
-      "first": "Read the words in the bank aloud together and name the pictures: dog, car, hat, sock. Do the first picture together: \"dog… which words in the bank sound like dog at the end?\" Write them on its lines. For your own reference: dog: frog, log; car: guitar, star; hat: bat, cat; sock: lock, rock. Pool, sheep, nail, and plate fit nowhere.",
+      "first": "Read the words in the bank aloud together and name the pictures: balloon, bat, star, clock. Do the first picture together: \"balloon… which words in the bank sound like balloon at the end?\" Write them on its lines. For your own reference: balloon: spoon, raccoon; bat: cat, hat; star: jar, guitar; clock: lock, sock. Truck, ring, house, and rake fit nowhere.",
       "stuck": "Say the picture word and each word of the bank one after the other. If the endings sound the same, it rhymes."
      }
     },
@@ -11594,7 +11594,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-12",
      "hard": "find-the-differences-hard-g1415-22",
      "easy": "find-the-differences-easy-g1415-4",
@@ -11943,8 +11943,8 @@
      "minutes": 15,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Help the Orangutan Find the Banana Tree",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "title": "Help the Tortoise Find the Watermelon",
+     "instruction": "Look at the whole maze first. Then draw the tortoise's way to the watermelon.",
      "core": "maze-puzzles-g1420-8",
      "hard": "maze-puzzles-hard-g1420-12",
      "easy": "maze-puzzles-easy-g1420-4",
@@ -12238,7 +12238,7 @@
      "easy": "syllable-reading-easy-g1332-8",
      "script": {
       "say": "\"The carpet at the top has rows of words. Each row is a word family: the words end the same. Read every word out loud. Then find each picture's word on the carpet and color it.\"",
-      "first": "Read the carpet aloud together, one row at a time. Name the pictures together: bat, mug, jug, log, rock, van. Find the first picture's word together and color it.",
+      "first": "Read the carpet aloud together, one row at a time. Name the pictures together: rock, jug, bat, log, van, rug. Find the first picture's word together and color it.",
       "stuck": "Have the child name the picture and say its first sound, then look for the word that begins with that letter. If two words begin the same way, have the child read both to the end."
      }
     },
@@ -12624,7 +12624,7 @@
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. On this page you find the picture that rhymes, then you write its word.\"",
       "first": "Name the pictures of each row together, so that everyone uses the same words (they are below). Do the first row together: say the first picture with each of the others and ask which one rhymes. Circle it and write its word on the line. Spelling it the way it sounds is fine.",
-      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are hat (nail, cat, shelf), bear (car, pear, crane), boat (coat, plate, mouse), rake (lamp, cake, log), nose (rose, rock, star), shirt (guitar, pan, skirt); the rhymes are cat, pear, coat, cake, rose, skirt."
+      "stuck": "Say the first picture with each choice and stretch the endings. For your own reference, the rows are flag (guitar, bag, truck), house (stamp, mouse, glue), brain (train, plate, cart), cat (grass, bat, moose), clock (sock, elf, map), frog (vest, hand, log); the rhymes are bag, mouse, train, bat, sock, log."
      }
     },
     {
@@ -12681,7 +12681,7 @@
      "point": "K:mazes",
      "type": "K-405",
      "title": "Help the Pig Reach the Mud Puddle",
-     "instruction": "Help the hedgehog get to the apple tree. Draw a line along the way.",
+     "instruction": "Help the pig get to the mud puddle. Draw a line along the way.",
      "core": "maze-puzzles-k405-13",
      "hard": "maze-puzzles-hard-k405-25",
      "easy": "maze-puzzles-easy-k405-3",
@@ -12702,8 +12702,8 @@
      "hard": "science-sort-hard-g1202-7",
      "easy": "science-sort-easy-g1202-2",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it, and a crab lives in the water and on land, so Water and Land are both right for it, when the child can say why.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land and Water. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal live: on land or in the water?\" Draw the line from the dot under the picture to its box.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     }
@@ -12989,7 +12989,7 @@
      "core": "sound-boxes-camping-g1312-5",
      "script": {
       "say": "\"Say the word for each picture slowly, like a turtle. Write one sound in each box, starting on the left. If the word has fewer sounds than boxes, leave the last boxes empty.\"",
-      "first": "Name the pictures together: fish, fox, hat, vest, bear, raccoon. Do \"hat\" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty.",
+      "first": "Name the pictures together: hat, raccoon, boots, grill, bear, vest. Do \"hat\" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty.",
       "stuck": "Have the child say the word slowly and push a finger forward for each sound. Two letters that make one sound, such as sh, go in one box together. A child who fills every box, whether the word needs them all or not, is spelling letter by letter and not listening for sounds; say the word together again and tap one box for each sound."
      }
     },
@@ -13046,8 +13046,8 @@
      "minutes": 15,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Help the Tortoise Find the Watermelon",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "title": "Help the Seagull Find the Boat",
+     "instruction": "Look at the whole maze first. Then draw the seagull's way to the boat.",
      "core": "maze-puzzles-g1420-9",
      "hard": "maze-puzzles-hard-g1420-13",
      "easy": "maze-puzzles-easy-g1420-5",
@@ -13158,7 +13158,7 @@
      "easy": "syllable-reading-easy-g1333-8",
      "script": {
       "say": "\"Read every word on the carpet out loud. Say each picture word, find it on the carpet, and write the two letters it starts with on the line.\"",
-      "first": "Read the carpet aloud together. Name the pictures together: glass, brush, swing, stamp, truck, crib. Do the first one together: find \"glass\" and write gl on the line.",
+      "first": "Read the carpet aloud together. Name the pictures together: glass, sled, truck, swing, crib, brush. Do the first one together: find \"glass\" and write gl on the line.",
       "stuck": "Have the child name the picture and say its first sound, then look for the word that begins with that letter. If two words begin the same way, have the child read both to the end."
      }
     },
@@ -13430,7 +13430,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-13",
      "hard": "find-the-differences-hard-g1415-23",
      "easy": "find-the-differences-easy-g1415-5",
@@ -13598,7 +13598,7 @@
      "point": "K:mazes",
      "type": "K-406",
      "title": "Help the Kitten Get to the Milk",
-     "instruction": "Help the puppy get to the ball. Draw a line along the wide road and stay between its edges.",
+     "instruction": "Help the kitten get to the milk. Draw a line along the wide road and stay between its edges.",
      "core": "maze-puzzles-k406-6",
      "hard": "maze-puzzles-hard-k406-11",
      "easy": "maze-puzzles-easy-k406-3",
@@ -13968,7 +13968,7 @@
      "point": "1:mazes",
      "type": "G1-421",
      "title": "Help the Gerbil Reach the Blueberry",
-     "instruction": "Help the ant go down and up through the tunnels to the raspberry. Draw a line along the way.",
+     "instruction": "Help the gerbil go down and up through the tunnels to the blueberry. Draw a line along the way.",
      "core": "maze-puzzles-g1421-6",
      "hard": "maze-puzzles-hard-g1421-10",
      "easy": "maze-puzzles-easy-g1421-4",
@@ -14337,7 +14337,7 @@
      "point": "K:mazes",
      "type": "K-411",
      "title": "Count Along with the Elephant to the Watermelon",
-     "instruction": "Help the train get to the cabin. At every fork, go to the next number from 1 to 20.",
+     "instruction": "Help the elephant get to the watermelon. At every fork, go to the next number from 1 to 20.",
      "core": "maze-puzzles-k411-5",
      "hard": "maze-puzzles-hard-k411-9",
      "easy": "maze-puzzles-easy-k411-3",
@@ -14522,7 +14522,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Bee Pick Up Every Sunflower",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the bee get to the honey and pick up every sunflower, without using a path twice. Fill in a circle for each sunflower.",
      "core": "maze-puzzles-g1424-6",
      "hard": "maze-puzzles-hard-g1424-11",
      "easy": "maze-puzzles-easy-g1424-3",
@@ -14543,8 +14543,8 @@
      "hard": "science-sort-hard-g1202-8",
      "easy": "science-sort-easy-g1202-3",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it when the child can say why.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land and Water. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal live: on land or in the water?\" Draw the line from the dot under the picture to its box.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     }
@@ -14907,7 +14907,7 @@
      "point": "1:saving-goal",
      "type": "G1-668",
      "title": "Saving for a Goal",
-     "instruction": "Color one part of the jar for each week the child saves. Write how many weeks it takes. Circle why the child saved.",
+     "instruction": "Color one part of the jar for each week the child saves. Answer the two questions. Circle why the child saved.",
      "core": "money-g1668",
      "hard": "money-hard-g1668-11",
      "easy": "money-easy-g1668-6",
@@ -15076,7 +15076,7 @@
      "point": "1:mazes",
      "type": "G1-425",
      "title": "Bring the Fish to the Coral Safely",
-     "instruction": "Help the polar bear get to the igloo. Do not take a road with a walrus or a hole in the ice.",
+     "instruction": "Help the fish get to the coral. Do not take a road with a shark or a jellyfish.",
      "core": "maze-puzzles-g1425-6",
      "hard": "maze-puzzles-hard-g1425-11",
      "easy": "maze-puzzles-easy-g1425-3",
@@ -15692,7 +15692,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415",
      "hard": "find-the-differences-hard-g1415-20",
      "easy": "find-the-differences-easy-g1415-2",
@@ -16275,8 +16275,8 @@
      "hard": "science-sort-hard-g1202-7",
      "easy": "science-sort-easy-g1202-2",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it, and a crab lives in the water and on land, so Water and Land are both right for it, when the child can say why.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land and Water. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal live: on land or in the water?\" Draw the line from the dot under the picture to its box.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     },
@@ -16286,7 +16286,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Bee Pick Up Every Sunflower",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the bee get to the honey and pick up every sunflower, without using a path twice. Fill in a circle for each sunflower.",
      "core": "maze-puzzles-g1424-6",
      "hard": "maze-puzzles-hard-g1424-11",
      "easy": "maze-puzzles-easy-g1424-3",
@@ -16704,7 +16704,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-11",
      "hard": "find-the-differences-hard-g1415-21",
      "easy": "find-the-differences-easy-g1415-3",
@@ -17295,7 +17295,7 @@
      "point": "1:mazes",
      "type": "G1-420",
      "title": "Help the Rabbit Find the Cabbage",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "instruction": "Look at the whole maze first. Then draw the rabbit's way to the cabbage.",
      "core": "maze-puzzles-g1420-6",
      "hard": "maze-puzzles-hard-g1420-11",
      "easy": "maze-puzzles-easy-g1420-3",
@@ -17701,7 +17701,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Crab Pick Up Every Shell",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the crab get to the sandcastle and pick up every shell, without using a path twice. Fill in a circle for each shell.",
      "core": "maze-puzzles-g1424-7",
      "hard": "maze-puzzles-hard-g1424-12",
      "easy": "maze-puzzles-easy-g1424-4",
@@ -18122,7 +18122,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-12",
      "hard": "find-the-differences-hard-g1415-22",
      "easy": "find-the-differences-easy-g1415-4",
@@ -18307,7 +18307,7 @@
      "point": "1:mazes",
      "type": "G1-425",
      "title": "Bring the Fish to the Coral Safely",
-     "instruction": "Help the polar bear get to the igloo. Do not take a road with a walrus or a hole in the ice.",
+     "instruction": "Help the fish get to the coral. Do not take a road with a shark or a jellyfish.",
      "core": "maze-puzzles-g1425-6",
      "hard": "maze-puzzles-hard-g1425-11",
      "easy": "maze-puzzles-easy-g1425-3",
@@ -18641,7 +18641,7 @@
      "script": {
       "say": "\"A noun names a person, an animal, a place, or a thing. A verb is something you can do. An adjective tells what something is like. Read every word and write each one in the right bin.\"",
       "first": "Read all the words on the page aloud with the class. Do the first two words together: \"Is it a naming word, an action word, or a describing word?\" Write each in its bin.",
-      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are scale, mailbox, package, and envelope; the verbs sleep, hide, sing, and climb; the adjectives fast, cold, tall, and quiet."
+      "stuck": "Read the word to the child and try three test sentences aloud: \"I see a ___.\" (a noun), \"I can ___.\" (a verb), \"It is ___.\" (an adjective). The one that sounds right tells the bin. For your own reference, on this page the nouns are envelope, scale, package, and letter; the verbs hop, pull, climb, and dance; the adjectives heavy, brave, soft, and happy."
      }
     },
     {
@@ -18666,7 +18666,7 @@
      "point": "1:mental-math-to-100",
      "type": "G1-558",
      "title": "Add and Subtract Tens",
-     "instruction": "Add or take away tens in your head. Only the tens change. Write the answer in the box.",
+     "instruction": "Take away the tens in your head. Only the tens change. Write the answer in the box.",
      "core": "mental-math-g1558",
      "hard": "mental-math-hard-g1558-11",
      "easy": "mental-math-easy-g1558-6",
@@ -18714,7 +18714,7 @@
      "point": "1:mazes",
      "type": "G1-420",
      "title": "Help the Tortoise Find the Watermelon",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "instruction": "Look at the whole maze first. Then draw the tortoise's way to the watermelon.",
      "core": "maze-puzzles-g1420-8",
      "hard": "maze-puzzles-hard-g1420-12",
      "easy": "maze-puzzles-easy-g1420-4",
@@ -18836,7 +18836,7 @@
      "point": "2:digraphs",
      "type": "G2-372",
      "title": "Digraphs in Sentences: Circle and Count ng",
-     "instruction": "Read the sentences. Circle every sh. Write how many you found in each sentence in its box.",
+     "instruction": "Read the sentences. Circle every ng. Write how many you found in each sentence in its box.",
      "core": "digraphs-g2372-2",
      "easy": "digraphs-easy-g2372-10",
      "script": {
@@ -19106,8 +19106,8 @@
      "hard": "science-sort-hard-g1202-8",
      "easy": "science-sort-easy-g1202-3",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it when the child can say why.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land and Water. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal live: on land or in the water?\" Draw the line from the dot under the picture to its box.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     },
@@ -19523,7 +19523,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Lemur Pick Up Every Banana",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the lemur get to the palm tree and pick up every banana, without using a path twice. Fill in a circle for each banana.",
      "core": "maze-puzzles-g1424-8",
      "hard": "maze-puzzles-hard-g1424-13",
      "easy": "maze-puzzles-easy-g1424-5",
@@ -19930,7 +19930,7 @@
      "point": "1:mazes",
      "type": "G1-425",
      "title": "Bring the Butterfly to the Rose Safely",
-     "instruction": "Help the polar bear get to the igloo. Do not take a road with a walrus or a hole in the ice.",
+     "instruction": "Help the butterfly get to the rose. Do not take a road with a spider or a wasp.",
      "core": "maze-puzzles-g1425-7",
      "hard": "maze-puzzles-hard-g1425-12",
      "easy": "maze-puzzles-easy-g1425-4",
@@ -20350,7 +20350,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Foal Pick Up Every Apple",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the foal get to the apple tree and pick up every apple, without using a path twice. Fill in a circle for each apple.",
      "core": "maze-puzzles-g1424-9",
      "script": {
       "say": "\"Read the title with me. Help the animal reach its goal and pick up every one of its things on the way, without using a path twice. Fill in a circle for each one you pick up.\"",
@@ -20941,7 +20941,7 @@
      "point": "1:mazes",
      "type": "G1-420",
      "title": "Help the Seagull Find the Boat",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "instruction": "Look at the whole maze first. Then draw the seagull's way to the boat.",
      "core": "maze-puzzles-g1420-9",
      "hard": "maze-puzzles-hard-g1420-13",
      "easy": "maze-puzzles-easy-g1420-5",
@@ -21346,7 +21346,7 @@
      "point": "1:mazes",
      "type": "G1-425",
      "title": "Bring the Toy Car to the Garage Safely",
-     "instruction": "Help the polar bear get to the igloo. Do not take a road with a walrus or a hole in the ice.",
+     "instruction": "Help the toy car get to the garage. Do not take a road with a puddle or a rock pile.",
      "core": "maze-puzzles-g1425-8",
      "hard": "maze-puzzles-hard-g1425-13",
      "easy": "maze-puzzles-easy-g1425-5",
@@ -21655,7 +21655,7 @@
      "point": "2:read-and-answer",
      "type": "G2-269",
      "title": "Reading Comprehension: The Sandcastle",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2269-13",
      "level": "hard",
      "easy": "reading-comprehension-g2269-2",
@@ -22262,7 +22262,7 @@
      "point": "2:read-and-answer",
      "type": "G2-270",
      "title": "Reading Comprehension: A Card for Mom",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2270-13",
      "level": "hard",
      "easy": "reading-comprehension-g2270-2",
@@ -23072,7 +23072,7 @@
      "point": "2:read-and-answer",
      "type": "G2-271",
      "title": "Reading Comprehension: Scout Learns to Sit",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2271-14",
      "level": "hard",
      "easy": "reading-comprehension-g2271-2",
@@ -23366,7 +23366,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415",
      "hard": "find-the-differences-hard-g1415-20",
      "easy": "find-the-differences-easy-g1415-2",
@@ -24171,8 +24171,8 @@
      "hard": "science-sort-hard-g1202-7",
      "easy": "science-sort-easy-g1202-2",
      "script": {
-      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land, Water, and Air. Draw a line from each picture to the box where it belongs.\"",
-      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal spend most of its time: on land, in the water, or in the air?\" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it, and a crab lives in the water and on land, so Water and Land are both right for it, when the child can say why.",
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Land and Water. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this animal live: on land or in the water?\" Draw the line from the dot under the picture to its box.",
       "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
      }
     },
@@ -24400,7 +24400,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-11",
      "hard": "find-the-differences-hard-g1415-21",
      "easy": "find-the-differences-easy-g1415-3",
@@ -24899,7 +24899,7 @@
      "point": "2:read-and-answer",
      "type": "G2-272",
      "title": "Reading Comprehension: The Class Trip",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2272-13",
      "level": "hard",
      "easy": "reading-comprehension-g2272-2",
@@ -25508,7 +25508,7 @@
      "point": "2:read-and-answer",
      "type": "G2-273",
      "title": "Reading Comprehension: Breakfast for Mom",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2273-13",
      "level": "hard",
      "easy": "reading-comprehension-g2273-2",
@@ -25808,7 +25808,7 @@
      "point": "1:mazes",
      "type": "G1-420",
      "title": "Help the Rabbit Find the Cabbage",
-     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "instruction": "Look at the whole maze first. Then draw the rabbit's way to the cabbage.",
      "core": "maze-puzzles-g1420-6",
      "hard": "maze-puzzles-hard-g1420-11",
      "easy": "maze-puzzles-easy-g1420-3",
@@ -25913,7 +25913,7 @@
      "point": "2:read-and-answer",
      "type": "G2-254",
      "title": "Read and Answer",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2254-13",
      "level": "hard",
      "easy": "reading-comprehension-g2254-2",
@@ -26415,7 +26415,7 @@
      "point": "1:mazes",
      "type": "G1-421",
      "title": "Help the Earthworm Reach the Leaf",
-     "instruction": "Help the ant go down and up through the tunnels to the raspberry. Draw a line along the way.",
+     "instruction": "Help the earthworm go down and up through the tunnels to the leaf. Draw a line along the way.",
      "core": "maze-puzzles-g1421-5",
      "hard": "maze-puzzles-hard-g1421-9",
      "easy": "maze-puzzles-easy-g1421-3",
@@ -26523,7 +26523,7 @@
      "point": "2:read-and-answer",
      "type": "G2-269",
      "title": "Reading Comprehension: The Snowman",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2269-14",
      "level": "hard",
      "easy": "reading-comprehension-g2269-3",
@@ -26619,7 +26619,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-12",
      "hard": "find-the-differences-hard-g1415-22",
      "easy": "find-the-differences-easy-g1415-4",
@@ -27023,7 +27023,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Bee Pick Up Every Sunflower",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the bee get to the honey and pick up every sunflower, without using a path twice. Fill in a circle for each sunflower.",
      "core": "maze-puzzles-g1424-6",
      "hard": "maze-puzzles-hard-g1424-11",
      "easy": "maze-puzzles-easy-g1424-3",
@@ -27131,7 +27131,7 @@
      "point": "2:read-and-answer",
      "type": "G2-270",
      "title": "Reading Comprehension: Camping in the Backyard",
-     "instruction": "Read the story carefully. Then circle the best answer to each question.",
+     "instruction": "Read the story carefully. Circle the best answer to questions 1 and 2, then write your answer to question 3 on the lines.",
      "core": "reading-comprehension-hard-g2270-14",
      "level": "hard",
      "easy": "reading-comprehension-g2270-3",
@@ -27243,7 +27243,7 @@
      "point": "1:find-the-differences",
      "type": "G1-415",
      "title": "Mirror Pictures: Fold and Check",
-     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that still differ, check a box for each, then fold on the line to check.",
+     "instruction": "Picture 2 is flipped like a mirror; circle the 4 things or empty places that are still different, check a box for each, then fold on the line to check.",
      "core": "find-the-differences-g1415-13",
      "hard": "find-the-differences-hard-g1415-23",
      "easy": "find-the-differences-easy-g1415-5",
@@ -27444,7 +27444,7 @@
      "point": "1:mazes",
      "type": "G1-424",
      "title": "Help the Crab Pick Up Every Shell",
-     "instruction": "Help the rabbit get to the bucket and pick up every carrot, without using a path twice. Fill in a circle for each carrot.",
+     "instruction": "Help the crab get to the sandcastle and pick up every shell, without using a path twice. Fill in a circle for each shell.",
      "core": "maze-puzzles-g1424-7",
      "hard": "maze-puzzles-hard-g1424-12",
      "easy": "maze-puzzles-easy-g1424-4",
@@ -27848,8 +27848,8 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-425",
-     "title": "Bring the Polar Bear Home Safely",
-     "instruction": "Help the polar bear get to the igloo. Do not take a road with a walrus or a hole in the ice.",
+     "title": "Bring the Fish to the Coral Safely",
+     "instruction": "Help the fish get to the coral. Do not take a road with a shark or a jellyfish.",
      "core": "maze-puzzles-g1425-6",
      "hard": "maze-puzzles-hard-g1425-11",
      "easy": "maze-puzzles-easy-g1425-3",
@@ -27975,7 +27975,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-425",
      "title": "Trace and Color the Picture: In the Classroom",
-     "instruction": "Trace the whole picnic picture. Then color it in any colors you like.",
+     "instruction": "Trace the whole picture. Then color it in any colors you like.",
      "core": "picture-tracing-k425-9",
      "use": "class",
      "script": {
@@ -28270,7 +28270,7 @@
      "point": "K:many-kinds-of-families",
      "type": "K-714",
      "title": "Many Kinds of Families: First Set of Families",
-     "instruction": "Look at the families. Every one is a family. Draw everyone in your home in the big box. Your teacher writes the names you say.",
+     "instruction": "Look at the families. Every one is a family. Draw one person who cares for you in the big box. Your teacher writes the name you say.",
      "core": "family-easy-k714-3",
      "use": "show",
      "script": {
@@ -28300,7 +28300,7 @@
      "point": "K:story-sequencing",
      "type": "K-381",
      "title": "Story Sequencing Cut and Paste: First, Next, Last",
-     "instruction": "Cut out the pictures on each strip and glue them on the line with the same mark, in the empty frames above First, Next and Last.",
+     "instruction": "Cut out the pictures on the strip and glue them in the empty frames above First, Next and Last.",
      "core": "story-sequencing-easy-k381-11",
      "use": "show",
      "script": {
@@ -28349,8 +28349,8 @@
      "minutes": 20,
      "point": "K:pre-writing-strokes",
      "type": "K-432",
-     "title": "Tracing Pictures for Kids: Big, Middle and Small",
-     "instruction": "In every row, trace the big one, then the medium one, then the small one.",
+     "title": "Big, Medium, Small",
+     "instruction": "In every row, trace the big one, then the middle one, then the small one.",
      "core": "picture-tracing-easy-k432-3",
      "use": "class",
      "script": {
@@ -28445,7 +28445,7 @@
      "point": "K:mazes",
      "type": "K-405",
      "title": "Picture Maze: Help the Firefighter Reach the Fire Truck",
-     "instruction": "Help the hedgehog get to the apple tree. Draw a line along the way.",
+     "instruction": "Help the firefighter get to the fire truck. Draw a line along the way.",
      "core": "maze-puzzles-easy-k405-8",
      "use": "class",
      "script": {
@@ -28459,7 +28459,7 @@
      "minutes": 10,
      "point": "K:community-helpers",
      "type": "K-213",
-     "title": "Helpers and Tools: Teacher, Doctor, Builder, Gardener",
+     "title": "Community Helpers and Their Tools",
      "instruction": "Draw a line from each helper to the tool they use.",
      "core": "science-match-easy-k213-3",
      "use": "show",
@@ -28540,7 +28540,7 @@
      "point": "K:mazes",
      "type": "K-406",
      "title": "My First Maze: Help the Hen Get to the Corn",
-     "instruction": "Help the puppy get to the ball. Draw a line along the wide road and stay between its edges.",
+     "instruction": "Help the hen get to the corn. Draw a line along the wide road and stay between its edges.",
      "core": "maze-puzzles-easy-k406-5",
      "use": "class",
      "script": {
@@ -28635,7 +28635,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-423",
      "title": "Zigzag Picture Tracing: Autumn Leaves",
-     "instruction": "Trace the whole picture. Stop at every tip of the zigzags: the mountains, the trees, the tent and the lightning.",
+     "instruction": "Trace the whole picture. Stop at every tip of the zigzags.",
      "core": "picture-tracing-easy-k423-2",
      "use": "class",
      "script": {
@@ -28935,7 +28935,7 @@
      "point": "K:family-traditions",
      "type": "K-715",
      "title": "Family Traditions",
-     "instruction": "Draw a line from each thing to the family picture where it belongs. Each family picture gets one line.",
+     "instruction": "Draw a line from each thing to the family picture where it belongs.",
      "core": "family-easy-k715-3",
      "use": "show",
      "script": {
@@ -29109,8 +29109,8 @@
      "minutes": 20,
      "point": "K:pre-writing-strokes",
      "type": "K-424",
-     "title": "Tracing Pictures for Kids: Spirals and Loops",
-     "instruction": "Trace the spirals and loops: the snail, the lollipop, the bow, the pretzel and the pinwheel.",
+     "title": "Bakery Swirls",
+     "instruction": "Trace the spirals and loops round and round.",
      "core": "picture-tracing-easy-k424-2",
      "use": "class",
      "script": {
@@ -29205,7 +29205,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-418",
      "title": "Picture Tracing: Rocket to the Stars",
-     "instruction": "Trace every dashed line to finish the garden, from the sun and the cloud down to the path and the rabbit.",
+     "instruction": "Trace every dashed line to finish the picture.",
      "core": "picture-tracing-easy-k418-6",
      "use": "class",
      "script": {
@@ -29300,7 +29300,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-430",
      "title": "Shape Tracing: The Shape Snowman",
-     "instruction": "Trace every shape of the rocket and the sky. Then color every circle.",
+     "instruction": "Trace every shape of the picture. Then color every circle.",
      "core": "picture-tracing-easy-k430-6",
      "use": "class",
      "script": {
@@ -29314,7 +29314,7 @@
      "minutes": 10,
      "point": "K:hot-cold-places",
      "type": "K-724",
-     "title": "Hot and Cold Places: Ball, Sled, Swimsuit, Flip-Flops",
+     "title": "Hot Places, Cold Places",
      "instruction": "Draw a line from each thing to the place where people would use it.",
      "core": "science-sort-easy-k724-4",
      "use": "show",
@@ -29585,7 +29585,7 @@
      "point": "K:mazes",
      "type": "K-405",
      "title": "Picture Maze: Help the Mail Carrier Reach the Mailbox",
-     "instruction": "Help the hedgehog get to the apple tree. Draw a line along the way.",
+     "instruction": "Help the mail carrier get to the mailbox. Draw a line along the way.",
      "core": "maze-puzzles-k405-18",
      "use": "class",
      "script": {
@@ -29695,7 +29695,7 @@
      "point": "K:take-turns-share",
      "type": "K-713",
      "title": "Taking Turns and Sharing",
-     "instruction": "Look at each picture. Circle the friends who take turns, share or help. Cross out the pictures that are not kind.",
+     "instruction": "Look at each picture. Circle the friends who are kind. Cross out the pictures that are not kind.",
      "core": "feelings-easy-k713-7",
      "use": "show",
      "script": {
@@ -29775,7 +29775,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-425",
      "title": "Trace and Color the Picture: Bath Time",
-     "instruction": "Trace the whole picnic picture. Then color it in any colors you like.",
+     "instruction": "Trace the whole picture. Then color it in any colors you like.",
      "core": "picture-tracing-easy-k425-2",
      "use": "class",
      "script": {
@@ -29870,7 +29870,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-418",
      "title": "Picture Tracing: A Rainy Day",
-     "instruction": "Trace every dashed line to finish the garden, from the sun and the cloud down to the path and the rabbit.",
+     "instruction": "Trace every dashed line to finish the picture.",
      "core": "picture-tracing-easy-k418-5",
      "use": "class",
      "script": {
@@ -29965,7 +29965,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-420",
      "title": "Look, Then Trace: Balloon and Helicopter",
-     "instruction": "Look at the picture in the frame. Then trace the same animal next to it.",
+     "instruction": "Look at each picture in a frame. Then trace the same picture next to it.",
      "core": "picture-tracing-easy-k420-5",
      "use": "class",
      "script": {
@@ -30060,7 +30060,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-425",
      "title": "Trace and Color the Picture: The Flowerpot",
-     "instruction": "Trace the whole picnic picture. Then color it in any colors you like.",
+     "instruction": "Trace the whole picture. Then color it in any colors you like.",
      "core": "picture-tracing-easy-k425-4",
      "use": "class",
      "script": {
@@ -30155,7 +30155,7 @@
      "point": "K:mazes",
      "type": "K-406",
      "title": "My First Maze: Help the Ladybug Get to the Sunflower",
-     "instruction": "Help the puppy get to the ball. Draw a line along the wide road and stay between its edges.",
+     "instruction": "Help the ladybug get to the sunflower. Draw a line along the wide road and stay between its edges.",
      "core": "maze-puzzles-easy-k406-3",
      "use": "class",
      "script": {
@@ -30249,7 +30249,7 @@
      "minutes": 20,
      "point": "K:mazes",
      "type": "K-408",
-     "title": "Babies and Mothers Maze in the Meadow",
+     "title": "Help Each Baby Find Its Mother",
      "instruction": "Help each baby animal find its own mother. Draw a line from every baby to its mother.",
      "core": "maze-puzzles-easy-k408-2",
      "use": "class",
@@ -30320,7 +30320,7 @@
      "point": "K:one-more-one-less",
      "type": "K-443",
      "title": "One More, One Less",
-     "instruction": "Count the pictures. Look at the label: for “1 more” draw one in the empty box; for “1 less” cross one out. Write how many there are now.",
+     "instruction": "Count the pictures. Draw one more in the empty box. Write how many there are now.",
      "core": "counting-pictures-easy-reptiles-and-amphibians-k443",
      "use": "class",
      "script": {
@@ -30345,7 +30345,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-425",
      "title": "Trace and Color the Picture: At the Pond",
-     "instruction": "Trace the whole picnic picture. Then color it in any colors you like.",
+     "instruction": "Trace the whole picture. Then color it in any colors you like.",
      "core": "picture-tracing-easy-k425-5",
      "use": "class",
      "script": {
@@ -30360,7 +30360,7 @@
      "point": "K:animal-home",
      "type": "K-692",
      "title": "A Home for a Frog",
-     "instruction": "Cut out the pictures. Glue in only what a frog needs. Then draw the frog.",
+     "instruction": "Cut out the pictures and glue them in the frog’s home. Then draw the frog.",
      "core": "habitats-easy-k692-8",
      "use": "show",
      "script": {
@@ -30440,7 +30440,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-418",
      "title": "Picture Tracing: A Day at the Zoo",
-     "instruction": "Trace every dashed line to finish the garden, from the sun and the cloud down to the path and the rabbit.",
+     "instruction": "Trace every dashed line to finish the picture.",
      "core": "picture-tracing-k418-11",
      "use": "class",
      "script": {
@@ -30535,7 +30535,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-419",
      "title": "My First Tracing: The Turtle",
-     "instruction": "Start at the dot. Trace the big whale slowly, all the way around.",
+     "instruction": "Start at the dot. Trace the big picture slowly, all the way round.",
      "core": "picture-tracing-easy-k419-6",
      "use": "class",
      "script": {
@@ -30580,7 +30580,7 @@
      "point": "K:story-sequencing",
      "type": "K-381",
      "title": "Story Sequencing Cut and Paste: First, Next, Last",
-     "instruction": "Cut out the pictures on each strip and glue them on the line with the same mark, in the empty frames above First, Next and Last.",
+     "instruction": "Cut out the pictures on the strip and glue them in the empty frames above First, Next and Last.",
      "core": "story-sequencing-easy-k381-8",
      "use": "show",
      "script": {
@@ -30630,7 +30630,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-431",
      "title": "Summer Picture Tracing: Surf Morning",
-     "instruction": "Trace the waves from left to right. Then trace the boat and the beach.",
+     "instruction": "Trace the long lines of the sea from left to right. Then trace the rest of the picture.",
      "core": "picture-tracing-easy-k431-5",
      "use": "class",
      "script": {
@@ -30725,7 +30725,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-418",
      "title": "Picture Tracing: Camping by the Lake",
-     "instruction": "Trace every dashed line to finish the garden, from the sun and the cloud down to the path and the rabbit.",
+     "instruction": "Trace every dashed line to finish the picture.",
      "core": "picture-tracing-k418-9",
      "use": "class",
      "script": {

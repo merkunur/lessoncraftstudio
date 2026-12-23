@@ -66,6 +66,8 @@ function haut(t) {
   const m = t.gris ? (s) => gris(s) : tx, box = (cls, h) => `<div class="fl-box ${cls}">${h}</div>`;
   if (t.mot) return box('fl-mot', t.gris ? gris(t.mot) : esc(t.mot));
   if (t.cur) return box('" style="padding:0 14px', hand(t.cur, t.cur.length < 3 ? 38 : 30));
+  if (t.motTrou) return box('fl-mot', t.motTrou.map((x) => esc(x)).join(GAP()));   // (fr-ladders) un mot à trou sans image
+  if (t.phraseV) return box('fl-t', `${tx(t.phraseV[0])} ${GAP(90)}${tx(t.phraseV[1])}`);   // (fr-ladders) une virgule colle au mot qui manque
   if (t.txt) return box('fl-t', m(t.txt));
   if (t.dire) return box('fl-t', `${tx(t.dire[0])}\u00a0: «\u202f${tx(t.dire[1]).replace(/(\S+)$/, '<span style="white-space:nowrap">$1')} ${GAP()}</span>\u202f»`);
   if (t.phrase) return box('fl-t', `${tx(t.phrase[0])} ${GAP(90)} ${tx(t.phrase[1])}`);
@@ -309,7 +311,7 @@ Y('end', 'lire-des-phrases', '1:read-and-follow#vrai-ou-faux', 'G1-341', VRAIE, 
 Y('end', 'verbe-et-phrase', '1:to-be-and-to-have#etre-au-present', 'G1-062', ETRE, [trou('Ils', 'à la piscine.', 'est *sont ont'), trou('Ma sœur', 'contente.', 'a es *est')], [trou('Vous', 'en retard.', 'sommes *êtes avez'), trou('Tu', 'mon ami.', '*es est as')]);
 Y('end', 'ecrire-ses-textes', '1:revise-and-edit-checklist#je-relis-j-ameliore', 'G1-742', BIEN, [bien('Le chien court dans la neige.', 'm*p'), bien('Mon vélo est tout neuf.', '*mp')], [bien('La pluie tombe sur le jardin.', 'p*m'), bien('Papa prépare le repas.', '*pm')]);
 
-module.exports = { P, CSS, hand };
+module.exports = { P, CSS, hand, MK: { KIT, CSS, choix, dictee, tx, esc, nb } };   // (fr-ladders) MK : les mêmes cartes pour les positionnements
 
 /* node scripts/assessments/authored/fr-lit-1.js : deux cartes d'une partie n'ont jamais la bonne réponse à la même place */
 if (require.main === module) {

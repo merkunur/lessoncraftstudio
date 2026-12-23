@@ -110,7 +110,7 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
             <p className="un-hub-lead">{ui.hubWeeksLead}</p>
             {weekGrades.map((g) => (
               <details key={g.grade + ' ' + g.subject} className="sp-weeks-grade">
-                <summary>{fill(ui[`hubWeeksSummary_${g.grade}`] || ui.hubWeeksSummary, { grade: gradeLabel(g.grade), subject: ui[`hubWeeksSubject_${g.subject}`] ?? '', n: Math.max(...g.days.map((p) => p.week ?? 0)) })}</summary>
+                <summary>{fill(ui[`hubWeeksSummary_${g.grade}`] || ui.hubWeeksSummary, { grade: gradeLabel(g.grade), subject: ui[`hubWeeksSubject_${g.subject}_${g.grade}`] ?? ui[`hubWeeksSubject_${g.subject}`] ?? '', n: Math.max(...g.days.map((p) => p.week ?? 0)) })}</summary>
                 <ol className="sp-weeks-list">
                   {g.days.map((p) => <li key={p.id}><a href={`/${locale}/sub-plans/${p.slug}`}>{fill(ui[`hubWeekLink_${g.grade}`] || ui.hubWeekLink, { n: p.week ?? '' })}</a></li>)}
                 </ol>

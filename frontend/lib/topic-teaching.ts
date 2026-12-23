@@ -99,7 +99,7 @@ export async function teachingForTopic(locale: string, axis: string, axisKey: st
 
   if (axis === 'educational-level') {
     const g = mine.grades.find((x) => x.grade === GRADE_OF_LEVEL[axisKey]);
-    if (g && g.subjects.length) return { ...base, teachHref: levelSlug ? `/${locale}/teach/${levelSlug}` : null, kind: 'grade', look: lookFor(g.grade), subjects: g.subjects.map((s) => ({ ...s, label: unitUi[`subject_${s.subject}`] || s.subject })), subPlans: g.subPlans, checks: g.checks, hasStandards: mine.hasStandards, lessons: [], lessonsTotal: 0 };
+    if (g && g.subjects.length) return { ...base, teachHref: levelSlug ? `/${locale}/teach/${levelSlug}` : null, kind: 'grade', look: lookFor(g.grade), subjects: g.subjects.map((s) => ({ ...s, label: unitUi[`subject_${s.subject}_${g.grade}`] || unitUi[`subject_${s.subject}`] || s.subject })), subPlans: g.subPlans, checks: g.checks, hasStandards: mine.hasStandards, lessons: [], lessonsTotal: 0 };
   }
   // the numbers of the whole language for the two short forms
   const all = { subjects: [], subPlans: gate?.facts.subPlans ?? 0, checks: gate?.facts.checks ?? 0, hasStandards: mine.hasStandards };

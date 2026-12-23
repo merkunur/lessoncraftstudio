@@ -365,6 +365,44 @@
    "metaDescription": "Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun."
   },
   {
+   "id": "monde-gs",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2026-maternelle",
+   "partBy": "domain",
+   "partsTitle": "Temps, espace, vivant, objets et matière",
+   "subject": "science",
+   "grades": [
+    "K"
+   ],
+   "gradeLabel": "grande section",
+   "slug": "attendus-explorer-le-monde-grande-section",
+   "domainOf": {
+    "C1.6.2.M5.10": "Découvrir le monde de la matière et des objets",
+    "C1.6.2.M5.11": "Découvrir le monde de la matière et des objets"
+   },
+   "title": "Attendus de grande section pour explorer le monde : le programme et nos séances",
+   "metaTitle": "Attendus GS explorer le monde : programme et séances",
+   "metaDescription": "Les attendus de grande section dans le temps, l’espace, le vivant, les objets et la matière (programme de maternelle 2026), et nos séances pour chacun."
+  },
+  {
+   "id": "evar-gs",
+   "status": "live",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "partBy": "domain",
+   "partsTitle": "Se connaitre, rencontrer les autres, trouver sa place",
+   "subject": "social",
+   "grades": [
+    "K"
+   ],
+   "gradeLabel": "grande section",
+   "slug": "evar-grande-section",
+   "title": "EVAR en grande section : les objectifs du programme et nos séances",
+   "metaTitle": "EVAR en grande section : objectifs et séances",
+   "metaDescription": "L’éducation à la vie affective et relationnelle en grande section (programme 2025) : le corps, les émotions, les relations, l’égalité, et nos séances."
+  },
+  {
    "id": "francais-cp",
    "status": "live",
    "registry": "fr",

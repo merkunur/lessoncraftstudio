@@ -51,6 +51,8 @@ const SKIP_IN = (() => { const f = path.join(__dirname, 'skip-pages-lessons.json
 // lessons' copy only when the type has no other. A language is switched on when its spoken texts (scripts, byPage) have
 // been read against the new copies; the others keep their packs byte for byte.
 const FRESH = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).locales);
+const NEVER = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).never || []);   // (fr-units-world-k, 2026-12-22) never a copy of a lesson, not even when the type has no other; nor the page a lesson shows on the screen
+const screenOf = new Map(), SCREENS = (loc, units) => { if (!screenOf.has(loc)) screenOf.set(loc, new Set((units || []).flatMap((u) => (u.lessons || []).map((l) => (l.screen || {}).slug)).filter(Boolean))); return screenOf.get(loc); };
 const FRESH_YEARS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).years || []);   // one year of a language: "fr 2 literacy"
 // (nl-math-checks review, 2026-12-22) languages where a school year takes a copy no other school year of the language hands out, while
 // the type has one (fresh-copies.json acrossYears): the same children come back to the type a few weeks or a year later
@@ -58,6 +60,16 @@ const ACROSS = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).acros
 // what a page itself prints as its direction, where it is not the type's first page's (page-instructions.js): "help the pig to the mud"
 const PAGE_TITLES = readJson(path.join(__dirname, 'page-titles.json')).titles;   // (with PRINTED: a lesson of the times of year names its own page, not the type's first one)
 const PRINTED = (() => { const f = path.join(__dirname, 'page-instructions.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
+// (sub-directions, 2026-12-22) the languages whose page texts were all read again: a block is named by the title its own page prints, also
+// where the definitions still carry the title of the page the block had before, or an older title of the page
+const TITLE_READ = new Set(['no', 'sv', 'de', 'en']);
+// (fr-units-world-k, 2026-12-22) French: the plan names the page it meant; when another copy of the type is handed out, its own title is printed
+const TITLE_ROOT = (c) => c.replace(/-\d+$/, '');
+const printedTitle = (loc, core, own, s) => { const type = s.printTitle || s.title; if (loc === 'fr' && PAGE_TITLES[core]) return PAGE_TITLES[core]; if (loc === 'fr' && own && Object.keys(PAGE_TITLES).some((c) => c !== core && TITLE_ROOT(c) === TITLE_ROOT(core) && PAGE_TITLES[c] === own) && !/\{[A-Za-z_]+\}/.test(type)) return type; return TITLE_READ.has(loc) ? PAGE_TITLES[core] || (/\{[A-Za-z_]+\}/.test(type) ? own || type : type) : own || (PRINTED[loc] && (loc !== 'fr' || PRINTED.fr[core]) && PAGE_TITLES[core]) || type; };
+// a preschool day names its page with the words of the unit ("Farm Word Cards: Hen, Cow, Pig, Sheep"); when those words leave the page's
+// printed title out, the guest teacher could look for another page: the printed title then (word cards all print "Picture Word Cards")
+const plainWords = (x) => String(x || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const dayTitle = (loc, b, s) => { const own = b.title || s.printTitle || s.title; if (!TITLE_READ.has(loc) || b.type === 'K-324') return own; const print = printedTitle(loc, b.page, null, s); return plainWords(own).includes(plainWords(print)) ? own : print; };
 const lessonPages = (units) => { const out = new Set(); const add = (v) => { const x = v && (v.slug || v); if (typeof x === 'string') out.add(x); }; for (const u of units || []) for (const l of u.lessons || []) { for (const p of l.paper || []) for (const r of ['core', 'easy', 'hard']) add(p[r]); add(l.exit); } return out; };
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
 
@@ -126,7 +138,7 @@ function assemble(loc, opt = {}) {
           if (SKIP_PAGE.has(b.page)) bad(bw + ': the page ' + b.page + ' is on the list of pages no pack hands out');
           used.add(b.page);
           if (!['class', 'show'].includes(b.use)) bad(bw + ': a page is for every child (use "class") or for the guest teacher to show (use "show")');
-          Object.assign(block, { type: b.type, title: b.title || s.printTitle || s.title, instruction: s.instruction, core: b.page, use: b.use });
+          Object.assign(block, { type: b.type, title: dayTitle(loc, b, s), instruction: (PRINTED[loc] || {})[b.page] || s.instruction, core: b.page, use: b.use });
         } else {
           if (!b.title) bad(bw + ': a block without a page names what the guest teacher leads (title)');
           block.title = b.title;
@@ -164,7 +176,7 @@ function assemble(loc, opt = {}) {
       if (!b.title && /\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
       // (fr-units-1) pin: the block's page is one of a sound or a word taught by then (lists/<loc>-weeks-pools.js pg:)
       const pin = b.pin ? new RegExp(b.pin) : null;
-      const free = (y) => (!pin || pin.test(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
+      const free = (y) => (!pin || pin.test(y.slug)) && !(lessonCopies && NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) && (lessonCopies.has(y.slug) || SCREENS(loc, unitsFile.units).has(y.slug))) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
       const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? lessonCopies : null;
       const elsewhere = (y) => across && across.has(y.slug) && across.get(y.slug) !== String(d.grade);
       const pick = (r) => { const x = (inLessons && across && pg[r].find((y) => free(y) && !inLessons.has(y.slug) && !elsewhere(y))) || (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || (across && pg[r].find((y) => free(y) && !elsewhere(y))) || pg[r].find(free); if (x) { used.add(x.slug); if (across && !across.has(x.slug)) across.set(x.slug, String(d.grade)); } return x ? x.slug : null; };
@@ -177,7 +189,7 @@ function assemble(loc, opt = {}) {
       // script is shared with older lessons, a block that hands out fewer levels), over everything else
       const forPack = base && base.byPack && base.byPack[d.id];
       if (forPack) { Object.assign(sc, forPack); pagesScripted.add(b.point + ' #' + d.id); }
-      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: b.title || (PRINTED[loc] && (loc !== 'fr' || PRINTED.fr[core]) && PAGE_TITLES[core]) || s.printTitle || s.title, instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
+      const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: printedTitle(loc, core, b.title, s), instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
       if (up) block.level = 'hard';
       const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
       if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');
@@ -221,4 +233,4 @@ if (require.main === module) {
     console.log(loc + ': ' + file.packs.length + ' pack(s), ' + file.packs.reduce((n, p) => n + p.blocks.length, 0) + ' blocks → ' + path.relative(REPO, out));
   }
 }
-module.exports = { assemble, fileText, lessonPages };
+module.exports = { SCREENS, assemble, fileText, lessonPages };

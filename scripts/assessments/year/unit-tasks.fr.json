@@ -41,6 +41,37 @@
     ]
    ]
   },
+  "frk-lit-geste-graphisme": {
+   "of": "72878c4bed572e84",
+   "A": [
+    [
+     "cb04afdfef3cf966",
+     "095d233172c58d4d"
+    ],
+    [
+     "0be2117e037f210f",
+     "7213fb995ebe4724"
+    ],
+    [
+     "8c033e3a96162399",
+     "eceaf7267bf41042"
+    ]
+   ],
+   "B": [
+    [
+     "20400094e7769996",
+     "f919b80e036e0118"
+    ],
+    [
+     "83938c27bc1d07a1",
+     "ee681ec137fdbcc0"
+    ],
+    [
+     "4c91cddeb1f2d80d",
+     "141a2ea0ac281535"
+    ]
+   ]
+  },
   "frk-lit-syllabes": {
    "of": "31e65730015129b0",
    "A": [
@@ -207,6 +238,37 @@
     [
      "fcbadad687930b43",
      "94f1c4ee53e9289b"
+    ]
+   ]
+  },
+  "frk-lit-ecrire-en-cursive": {
+   "of": "3b2ea8f077ad4efb",
+   "A": [
+    [
+     "478dd68090fa905e",
+     "93aeed5975611c30"
+    ],
+    [
+     "b6724d990aa5684f",
+     "ae8a87861b30ee8e"
+    ],
+    [
+     "613478d6ebdcc2e1",
+     "b60035d66ae76e69"
+    ]
+   ],
+   "B": [
+    [
+     "fd8a494631fdd84a",
+     "ec1077c5045bed44"
+    ],
+    [
+     "a26715d901830a59",
+     "5856d3f0e5715523"
+    ],
+    [
+     "27eb78fa2fc7ce21",
+     "2bf6ac5eb5c7ceb3"
     ]
    ]
   },
@@ -3803,6 +3865,777 @@
     [
      "1a158a64750b8e82",
      "957961a150c539d7"
+    ]
+   ]
+  },
+  "frk-sci-mon-corps-bouge": {
+   "of": "2a3054ede614a40e",
+   "A": [
+    [
+     "e694e3790e7b0afe",
+     "67a29044fd1bd8c3"
+    ],
+    [
+     "e32eac2e92df43fc",
+     "821a904ed2c0a591"
+    ],
+    [
+     "688fe82ce437eed7",
+     "9e9e8234e722e8ce"
+    ],
+    [
+     "cf564489c9ce5ec2",
+     "a0731509a4c12816"
+    ]
+   ],
+   "B": [
+    [
+     "1c30d05d7e753c49",
+     "80b11bd703cd0a1e"
+    ],
+    [
+     "13a19c6405eba944",
+     "d5444e5439744587"
+    ],
+    [
+     "24066770c0c333a6",
+     "82ce4d6fe33d03ff"
+    ],
+    [
+     "bfd0fabd921b47a2",
+     "372634bb1e181e11"
+    ]
+   ]
+  },
+  "frk-sci-automne-petites-betes": {
+   "of": "cdd7cc4673a04178",
+   "A": [
+    [
+     "d567ffe7aa262817",
+     "19e2fa17cf4b74f0"
+    ],
+    [
+     "4cac62b235a3086a",
+     "f71555edfd09e197"
+    ],
+    [
+     "d25e3eb6193a6c46",
+     "9b189ed82a9c22bf"
+    ],
+    [
+     "5f02c50b4f485a06",
+     "c9f74493bb00c376"
+    ]
+   ],
+   "B": [
+    [
+     "dc663600d4128ef5",
+     "5f93fb707faecfcd"
+    ],
+    [
+     "fe8de88ce67d82b6",
+     "87756af22c222288"
+    ],
+    [
+     "2fed1483562d18da",
+     "b14cbd238efcc93e"
+    ],
+    [
+     "490372fa9a12cb9c",
+     "bc2c0e3c96ae9bd0"
+    ]
+   ]
+  },
+  "frk-sci-des-objets-pour-faire": {
+   "of": "fb752cf334e629f1",
+   "A": [
+    [
+     "e01b0512a2be7ed7",
+     "58a2634079a17c9e"
+    ],
+    [
+     "ecee2e2f94133271",
+     "856011f340f83015"
+    ],
+    [
+     "7f22f935c2419a9b",
+     "433a388951c31c9c"
+    ],
+    [
+     "7a5420166fada435",
+     "3c3fea6b31b1cf85"
+    ]
+   ],
+   "B": [
+    [
+     "359c860c4eb26d4c",
+     "66334e3e6f220376"
+    ],
+    [
+     "ab641516a3513c5e",
+     "83bb9e643e90e6a5"
+    ],
+    [
+     "5d7ef33a3e7de644",
+     "354b30e06ef0eee0"
+    ],
+    [
+     "2638b48b3b6eac85",
+     "791e57d7190bc0c0"
+    ]
+   ]
+  },
+  "frk-sci-hiver-eau-et-glace": {
+   "of": "cb54e54efa6e9d1d",
+   "A": [
+    [
+     "e1d92133fbabe05f",
+     "715fcea84f96e2d4"
+    ],
+    [
+     "0fa97309849c4332",
+     "ae64ce9156386a74"
+    ],
+    [
+     "b687692a28c92d3a",
+     "fafef26e6298f305"
+    ],
+    [
+     "c7451bb3811ac2ff",
+     "14ba527c22894bdf"
+    ]
+   ],
+   "B": [
+    [
+     "9ce8b5ec83edec2b",
+     "072956443df2c387"
+    ],
+    [
+     "be6c1776486bb450",
+     "a16f856876cd71ce"
+    ],
+    [
+     "7b9985ba90386f4c",
+     "8fe222884678e783"
+    ],
+    [
+     "e46d8479198e027b",
+     "5c5a4ed8ff71a54f"
+    ]
+   ]
+  },
+  "frk-sci-prendre-soin-de-moi": {
+   "of": "66701f0e16165a0c",
+   "A": [
+    [
+     "1ab79bfad7458657",
+     "4237e9226c000475"
+    ],
+    [
+     "1f3a9253ff798887",
+     "2b059068a3eaf651"
+    ],
+    [
+     "074f94df22bf55a3",
+     "c98fbf11b7721a71"
+    ],
+    [
+     "8c3221662546a146",
+     "a3da4f881dd31943"
+    ]
+   ],
+   "B": [
+    [
+     "0ecd209d84e0ac03",
+     "38378db8a306ef46"
+    ],
+    [
+     "14484ef8fa32b3c8",
+     "28b176b6c98e0bb1"
+    ],
+    [
+     "7adb1eff63677afc",
+     "2eb1a3d2a3471f39"
+    ],
+    [
+     "693820f8292092a1",
+     "8adc608bd0192970"
+    ]
+   ]
+  },
+  "frk-sci-air-ombre-aimants": {
+   "of": "dc72f882de63cb0d",
+   "A": [
+    [
+     "75f583020d1fe555",
+     "a02e589f76458564"
+    ],
+    [
+     "82903b66f1b00e66",
+     "6b77f1829d925d0e"
+    ],
+    [
+     "dd98aec2710a3e94",
+     "4938b0b20bea6d22"
+    ],
+    [
+     "beabae01043f2f94",
+     "cafd5d1d275ee1b0"
+    ]
+   ],
+   "B": [
+    [
+     "ee86d98cfb12a42a",
+     "d0e62852010b8989"
+    ],
+    [
+     "1af03238a3ba61d6",
+     "1ac2766555a675db"
+    ],
+    [
+     "705e928d2821b6c7",
+     "e1156cbe37014930"
+    ],
+    [
+     "74806f70c0918a70",
+     "c2d98b52008710ae"
+    ]
+   ]
+  },
+  "frk-sci-flotte-ou-coule": {
+   "of": "64339ca4aa83eeb5",
+   "A": [
+    [
+     "d173b6e5feac9716",
+     "509e8bef00659162"
+    ],
+    [
+     "6cf4ddad11d6d60c",
+     "2677f2bda33d6cd1"
+    ],
+    [
+     "5b999db3e2723ae5",
+     "fcef4c1c54cb7496"
+    ]
+   ],
+   "B": [
+    [
+     "79892c71af5f09cb",
+     "c68c83cf644aa4d4"
+    ],
+    [
+     "9f17832e539ecd2c",
+     "f713d0e7b62f13e5"
+    ],
+    [
+     "7af8621b48bf7142",
+     "286570d63cdaa194"
+    ]
+   ]
+  },
+  "frk-sci-attention-danger": {
+   "of": "8e163cd49fc1c353",
+   "A": [
+    [
+     "dcfb8a1e1e3af8c4",
+     "2a7beccda8c9e9ef"
+    ],
+    [
+     "2ab69976734ae491",
+     "4acad1cc4c62524a"
+    ],
+    [
+     "cf018da1bba3bce9",
+     "698c31357edf8f13"
+    ],
+    [
+     "eca863823ca3ce52",
+     "40b4f7a6ddf4f0b9"
+    ]
+   ],
+   "B": [
+    [
+     "4bd73d089e62fd4d",
+     "80a87891eb1dcbf5"
+    ],
+    [
+     "bdd78b3cf86e631a",
+     "9afc296759017e0c"
+    ],
+    [
+     "c8d0d9f30bfbbe75",
+     "f10548c2f27cd2c6"
+    ],
+    [
+     "4d18953e48cd653b",
+     "8be45f1b66536f68"
+    ]
+   ]
+  },
+  "frk-sci-jardin-de-la-classe": {
+   "of": "d3dc2dc0a8135f4f",
+   "A": [
+    [
+     "5eced3f76a362d6b",
+     "2b8d1ef34b9eb6a3"
+    ],
+    [
+     "29bf08a7c193c908",
+     "f3773f7ee07f19ec"
+    ],
+    [
+     "5c43f6ee5f18862d",
+     "d368c5bc90ca1d4d"
+    ]
+   ],
+   "B": [
+    [
+     "70f34614710769f6",
+     "746752b16bdd20d7"
+    ],
+    [
+     "4b3a03521d78bfc3",
+     "f234cf304a57a6b6"
+    ],
+    [
+     "fbaabc526ce57483",
+     "2e634891d755a85c"
+    ]
+   ]
+  },
+  "frk-sci-les-animaux": {
+   "of": "4597bfb46fe2afe2",
+   "A": [
+    [
+     "27b8bc37423f780f",
+     "28a0a4f88f83e739"
+    ],
+    [
+     "46fd53f0b47c8bcd",
+     "f99e2e0a8601a413"
+    ],
+    [
+     "897800e2c6bcfb32",
+     "4f5e2a864b2471e3"
+    ],
+    [
+     "4ef5183c53bc9461",
+     "40fce9e94d0e787f"
+    ]
+   ],
+   "B": [
+    [
+     "b2e7d43359015ce3",
+     "8d5cc2c371c22e63"
+    ],
+    [
+     "fac9ceeafda2cd4f",
+     "1923cf38138e0fce"
+    ],
+    [
+     "be89e0ddd8946c95",
+     "c15719fc3c196118"
+    ],
+    [
+     "c3b8a65376b9beae",
+     "d86972ca3029678e"
+    ]
+   ]
+  },
+  "frk-sci-proteger-la-nature": {
+   "of": "8554e0dc5a6bae2f",
+   "A": [
+    [
+     "6c40a087c55dcd85",
+     "653926ad5d89cde6"
+    ],
+    [
+     "d520b20513c15898",
+     "3ca5a04e7af40507"
+    ],
+    [
+     "3137cd969c2851fd",
+     "c38109467b0570d3"
+    ]
+   ],
+   "B": [
+    [
+     "8e4d6623665eda07",
+     "6ffc7a7e38f76d22"
+    ],
+    [
+     "3fd0fa73385214eb",
+     "5bbd19ff2360bdd1"
+    ],
+    [
+     "fc22ab2c1f124ee9",
+     "26f45aa8242f894c"
+    ]
+   ]
+  },
+  "frk-soc-vivre-ensemble-a-l-ecole": {
+   "of": "5c323873ed373921",
+   "A": [
+    [
+     "82a9f86e3951c614",
+     "fe5da4573a559227"
+    ],
+    [
+     "f7fb5f548727257a",
+     "65e47225d4a8ea2f"
+    ],
+    [
+     "32f7901a2cee371a",
+     "09e4f7e65e967b82"
+    ],
+    [
+     "dd4fad5dabd68651",
+     "f50acd70008b5321"
+    ]
+   ],
+   "B": [
+    [
+     "4929777aed0e13dd",
+     "96f8b2f319bb8b8e"
+    ],
+    [
+     "11ffecd4ffd843bb",
+     "35a37d482cccc7cc"
+    ],
+    [
+     "c8409287f3892dea",
+     "aa27f6eaf6af944c"
+    ],
+    [
+     "279d7e73e575788e",
+     "e4da66549bc53dff"
+    ]
+   ]
+  },
+  "frk-soc-le-jour-la-semaine": {
+   "of": "e9ee563c29502914",
+   "A": [
+    [
+     "df588736a6b56043",
+     "14e0c42d016e5ae6"
+    ],
+    [
+     "b2f360b63a30f4cc",
+     "650e5d7a49b1e27e"
+    ],
+    [
+     "eca83146f7dc930f",
+     "9ffc36f0855b8fcf"
+    ]
+   ],
+   "B": [
+    [
+     "93913fae4bb4d20d",
+     "822eebcf32a47c6e"
+    ],
+    [
+     "bcb4954eb0c15501",
+     "173fe0d3343fae5b"
+    ],
+    [
+     "7fd336ee80834590",
+     "5f2d43233b722375"
+    ]
+   ]
+  },
+  "frk-soc-mes-emotions-mes-amis": {
+   "of": "46ca268cec229d98",
+   "A": [
+    [
+     "24834bd8dff03e7a",
+     "813320c77f9e8dc4"
+    ],
+    [
+     "dbf15f9adba37104",
+     "cb7632eb14010fda"
+    ],
+    [
+     "d73551f274dc947d",
+     "e0d87e03d63396f1"
+    ],
+    [
+     "128a09d627742976",
+     "3c7c5a1d634a8002"
+    ]
+   ],
+   "B": [
+    [
+     "36aa5c9934f8dd2f",
+     "b34615eb285c6eba"
+    ],
+    [
+     "a7e86522ca4c17db",
+     "b7846559251ac171"
+    ],
+    [
+     "89ab6606623aa44d",
+     "e592d85f131231e8"
+    ],
+    [
+     "c9ae30a4bb880272",
+     "6ae09688573e8851"
+    ]
+   ]
+  },
+  "frk-soc-me-reperer-dans-l-ecole": {
+   "of": "5e8a5a82201de96c",
+   "A": [
+    [
+     "f6fcac51af2ef813",
+     "ec1d096763972e5d"
+    ],
+    [
+     "5b33206e7e5e54cb",
+     "c8b36fbe4a60eff4"
+    ],
+    [
+     "f37f44bdb4420580",
+     "e997ae941da01423"
+    ],
+    [
+     "b1d3a56d58b0a637",
+     "18cfd3664f040c0a"
+    ]
+   ],
+   "B": [
+    [
+     "c1eb47e8b0f1d1ac",
+     "33bc7f620f33ae7f"
+    ],
+    [
+     "edefd719b0bb1f2c",
+     "aa1a06331ee2c963"
+    ],
+    [
+     "e48204e673955cba",
+     "ee2e74af0ff7f480"
+    ],
+    [
+     "ee8fff3a907ad75d",
+     "0b67a3df75c3a816"
+    ]
+   ]
+  },
+  "frk-soc-l-annee-et-ses-saisons": {
+   "of": "1000eb72a7d961bf",
+   "A": [
+    [
+     "4b1e67c6c554f9fd",
+     "3ff0ae77774c38a6"
+    ],
+    [
+     "7298406d31056674",
+     "3ef856f8a5f06b4f"
+    ],
+    [
+     "216bb1eb2947ad9f",
+     "b7a2b45a6f904ad2"
+    ],
+    [
+     "6775abed86c071c9",
+     "9a088e6ef42c7ba7"
+    ]
+   ],
+   "B": [
+    [
+     "2d4a0485bd674a78",
+     "fe9832872cf6ffa4"
+    ],
+    [
+     "a9a916a98d5a3f6e",
+     "566cc08876755bea"
+    ],
+    [
+     "258cf70cc855b526",
+     "d0dc2e756a16e53a"
+    ],
+    [
+     "55a9e0327465cf06",
+     "facc483419a46f8b"
+    ]
+   ]
+  },
+  "frk-soc-avant-apres-longtemps": {
+   "of": "cffd2cee39af14eb",
+   "A": [
+    [
+     "3ceccab994d0ea4e",
+     "f6b3693ea64309d8"
+    ],
+    [
+     "737a7c3fa28200b6",
+     "7453ca7beff7f40f"
+    ],
+    [
+     "20daa4dc39518bf7",
+     "cda2eb1a327298bd"
+    ]
+   ],
+   "B": [
+    [
+     "9e5c49df271c3394",
+     "c5a40aeb4c8f640a"
+    ],
+    [
+     "9b22fe8ead2d43d0",
+     "c3fc203a3eb8d044"
+    ],
+    [
+     "5fda48fcc4af05e2",
+     "bfd02f0aea474680"
+    ]
+   ]
+  },
+  "frk-soc-familles-et-differences": {
+   "of": "c30b9de58de66ace",
+   "A": [
+    [
+     "623bcd90e131617c",
+     "8d11e7c053c1a2da"
+    ],
+    [
+     "868ddfb4d0855d5c",
+     "fa676fe519e9c124"
+    ],
+    [
+     "f3e22252b5eb9291",
+     "d65025d60eba0967"
+    ]
+   ],
+   "B": [
+    [
+     "a06b840213692e45",
+     "976d07bd36163397"
+    ],
+    [
+     "fc1b4300df65d189",
+     "a4470e838857ab2d"
+    ],
+    [
+     "b8aef33457b86226",
+     "9eece6d54a3fb54b"
+    ]
+   ]
+  },
+  "frk-soc-autour-de-l-ecole": {
+   "of": "c5b2591f548341a5",
+   "A": [
+    [
+     "37d581484908b889",
+     "f67e81089adfdd2b"
+    ],
+    [
+     "03c4117ee86983ec",
+     "22b2539750e28023"
+    ],
+    [
+     "e1a738cc2127da69",
+     "64a12cf117d1b846"
+    ],
+    [
+     "745475389c657426",
+     "699ae570157a833a"
+    ]
+   ],
+   "B": [
+    [
+     "b7d43bb580f46543",
+     "411d2120590298cc"
+    ],
+    [
+     "3945fdc86dd12fc1",
+     "f2939f81eb2d3b89"
+    ],
+    [
+     "f5156c21d6d85643",
+     "58440abc9c77802e"
+    ],
+    [
+     "6762ec494a524a22",
+     "6fb447ed4e7fda05"
+    ]
+   ]
+  },
+  "frk-soc-je-me-protege-je-coopere": {
+   "of": "0d038a849af6c26a",
+   "A": [
+    [
+     "baaf7047527ac0b3",
+     "a227f0ee291eb8b6"
+    ],
+    [
+     "3e56d9b6f4170c61",
+     "1fbeb71599e23c06"
+    ],
+    [
+     "7ba30bbe7dd520c4",
+     "11ce42ff88f23515"
+    ],
+    [
+     "0c64a4a10876a3f3",
+     "a96216b096c77a47"
+    ]
+   ],
+   "B": [
+    [
+     "d9438a10bf8ab2d6",
+     "2dfc8423006136c2"
+    ],
+    [
+     "eba30bcc87a836dd",
+     "968cba62d9fa18ad"
+    ],
+    [
+     "97a73f747417512f",
+     "04f76151f6bc84b7"
+    ],
+    [
+     "83a28c091836bc11",
+     "24ec5b8197ddfff8"
+    ]
+   ]
+  },
+  "frk-soc-la-terre-de-loin": {
+   "of": "58a8255e932f0409",
+   "A": [
+    [
+     "06d0b3e44e659465",
+     "5888fcec4ac9d709"
+    ],
+    [
+     "42076fefca4af0d3",
+     "0b806346596788c9"
+    ],
+    [
+     "d6748d3ddb67dc00",
+     "c68aa8fee0922d3c"
+    ],
+    [
+     "39b231edccc894c6",
+     "498e91a0c9405f45"
+    ]
+   ],
+   "B": [
+    [
+     "6ada96a5c4da46f6",
+     "3c3470ee5a9a29ea"
+    ],
+    [
+     "a3e65ea35a8aa333",
+     "6a1295dace4b099b"
+    ],
+    [
+     "5b97ad0bd0590fcd",
+     "bf08aecbddb6f4fe"
+    ],
+    [
+     "2b42dbb9f00085a9",
+     "d4c533240f600c98"
     ]
    ]
   },

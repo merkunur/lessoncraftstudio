@@ -6459,5 +6459,1450 @@
     "title": "Zelf rijmen: maak het versje af",
     "instruction": "Luister goed. Eén plaatje past wel, maar rijmt niet. Welk plaatje rijmt?",
     "printTitle": "Zelf rijmen: maak het versje af"
+  },
+  "G1-161": {
+    "title": "Blazen en fluiten: geluid met lucht",
+    "instruction": "Blazen, slaan of tokkelen? Kruis aan. Blaas over drie flessen en kruis aan.",
+    "printTitle": "Blazen en fluiten: geluid met lucht"
+  },
+  "G1-162": {
+    "title": "Het weer door het jaar",
+    "instruction": "Lees de tabel van het weer en kruis aan. Welk seizoen is het? Kruis aan.",
+    "printTitle": "Het weer door het jaar"
+  },
+  "G1-626": {
+    "title": "Geluid trilt: voel je het?",
+    "instruction": "Doe drie proefjes: trilt het? Zet een kruis. Is het waar? Kruis aan.",
+    "printTitle": "Geluid trilt: voel je het?"
+  },
+  "G1-627": {
+    "title": "Geluid laat dingen bewegen",
+    "instruction": "Schrijf 1, 2, 3, 4. Doe het proefje: zacht en hard. Zet een kruis."
+  },
+  "G1-628": {
+    "title": "De bekertelefoon",
+    "instruction": "Schrijf 1, 2, 3, 4. Test de telefoon. Kun je elkaar horen? Zet een kruis."
+  },
+  "G1-629": {
+    "title": "De kijkdoos: kun je iets zien zonder licht?",
+    "instruction": "Schrijf 1, 2, 3. Kijk in de doos en teken wat je ziet. Is het waar? Kruis aan.",
+    "printTitle": "De kijkdoos: kun je iets zien zonder licht?"
+  },
+  "G1-630": {
+    "title": "Gaat het licht erdoor?",
+    "instruction": "Veel licht, een beetje licht of geen licht? Denk eerst, test dan en kruis aan.",
+    "printTitle": "Gaat het licht erdoor?"
+  },
+  "G1-631": {
+    "title": "Een spiegel kaatst het licht terug",
+    "instruction": "Zie je jezelf erin? Kruis aan. Waar komt het licht? Kruis aan.",
+    "printTitle": "Een spiegel kaatst het licht terug"
+  },
+  "G1-633": {
+    "title": "Een bericht seinen met de zaklamp",
+    "instruction": "Lees de code. Welk bericht is het? Kruis aan. Schrijf een bericht in flitsen.",
+    "printTitle": "Een bericht seinen met de zaklamp"
+  },
+  "G1-634": {
+    "title": "Mijn schaduw door de dag",
+    "instruction": "Schrijf 1, 2, 3. Meet je schaduw drie keer. Is het waar? Kruis aan.",
+    "printTitle": "Mijn schaduw door de dag"
+  },
+  "G1-637": {
+    "title": "Hoelang is het licht?",
+    "instruction": "Kleur voor elk uur een vakje. Lees het diagram en kruis aan.",
+    "printTitle": "Hoelang is het licht?"
+  },
+  "G1-640": {
+    "title": "Lijkt het jong op zijn ouders?",
+    "instruction": "Welk jong hoort erbij? Trek een lijn. Wat is hetzelfde, wat is anders? Kruis aan.",
+    "printTitle": "Lijkt het jong op zijn ouders?"
+  },
+  "G1-642": {
+    "title": "Ik ontwerp een vlot",
+    "instruction": "Drijft het? Kruis aan. Teken je vlot, bouw het en tel de munten.",
+    "printTitle": "Ik ontwerp een vlot"
+  },
+  "G1-651": {
+    "title": "Nee zeggen, weglopen, vertellen",
+    "instruction": "Schrijf 1, 2, 3. Goed of slecht geheim? Kruis aan. Wat doe je?"
+  },
+  "G1-652": {
+    "title": "Een vriend helpen",
+    "instruction": "Wat zeg je om te helpen? Kruis aan. Helpt dit echt? Kruis aan."
+  },
+  "G1-653": {
+    "title": "Regels in het zwembad, de bieb en de bus",
+    "instruction": "Bij welke plek hoort de regel? Kruis aan. Waarom? Trek een lijn.",
+    "printTitle": "Regels in het zwembad, de bieb en de bus"
+  },
+  "G1-654": {
+    "title": "Helpen, eerlijk zijn, je houden aan een afspraak",
+    "instruction": "Wat laat het kind zien? Kruis aan. Wat doe jij? Kruis aan.",
+    "printTitle": "Helpen, eerlijk zijn, je houden aan een afspraak"
+  },
+  "G1-656": {
+    "title": "Speuren op een oude ansichtkaart",
+    "instruction": "Kijk goed naar de kaart. Klopt het? Kruis aan. Teken jezelf op dat strand.",
+    "printTitle": "Speuren op een oude ansichtkaart"
+  },
+  "G1-657": {
+    "title": "Toen oma zes was: luister en vertel",
+    "instruction": "Lees wat oma Riet vertelt. Kruis het goede antwoord aan. Klopt het? Kruis aan.",
+    "printTitle": "Toen oma zes was: luister en vertel"
+  },
+  "G1-658": {
+    "title": "Naar school en spelen, vroeger en nu",
+    "instruction": "Vroeger en nu: wat hoort bij elkaar? Trek een lijn. Lees en kruis aan.",
+    "printTitle": "Naar school en spelen, vroeger en nu"
+  },
+  "G1-660": {
+    "title": "Werk dat bij de plek past",
+    "instruction": "Wie werkt waar? Trek een lijn. Lees en kruis aan.",
+    "printTitle": "Werk dat bij de plek past"
+  },
+  "G1-661": {
+    "title": "Zorgen voor het park",
+    "instruction": "Mag dat in het park? Kruis aan. Waar hoort het afval? Kruis aan.",
+    "printTitle": "Zorgen voor het park"
+  },
+  "G1-666": {
+    "title": "Iets maken of iets doen voor een ander?",
+    "instruction": "Maken of doen? Kruis aan. Wie maakt of kweekt wat? Trek een lijn.",
+    "printTitle": "Iets maken of iets doen voor een ander?"
+  },
+  "G1-667": {
+    "title": "Werken voor geld, helpen als vrijwilliger",
+    "instruction": "Betaald werk of vrijwilliger? Lees en kruis aan. Klopt het? Kruis aan.",
+    "printTitle": "Werken voor geld, helpen als vrijwilliger"
+  },
+  "G1-669": {
+    "title": "Stemmen in de klas: tel de stemmen",
+    "instruction": "Tel de stemmen. Lees en kruis aan. Is het eerlijk? Kruis aan.",
+    "printTitle": "Stemmen in de klas: tel de stemmen"
+  },
+  "G1-751": {
+    "title": "Wat krijgen we van dieren? Melk, ei, wol, honing",
+    "instruction": "Wat krijgen we van het dier? Trek een lijn. Waar is het van gemaakt? Kruis aan.",
+    "printTitle": "Wat krijgen we van dieren? Melk, ei, wol, honing"
+  },
+  "G1-752": {
+    "title": "Tandenpoetsen: binnenkant, buitenkant, bovenkant",
+    "instruction": "Waar poetst de borstel? Schrijf op. Zet de stappen op volgorde.",
+    "printTitle": "Tandenpoetsen:|binnenkant, buitenkant, bovenkant"
+  },
+  "G1-753": {
+    "title": "Dieren in de winter: slapen, blijven of vertrekken",
+    "instruction": "Slaapt het dier, blijft het wakker of gaat het weg? Kruis aan.",
+    "printTitle": "Dieren in de winter: slapen, blijven of vertrekken"
+  },
+  "G1-754": {
+    "title": "De boom: wortels, stam, takken en kroon",
+    "instruction": "Schrijf de letter bij elk deel. Wat doet het deel? Trek een lijn.",
+    "printTitle": "De boom: wortels, stam, takken en kroon"
+  },
+  "G1-755": {
+    "title": "Mijn dag: ochtend, middag, avond",
+    "instruction": "Ochtend, middag of avond? Kruis aan. Schrijf 1, 2, 3, 4.",
+    "printTitle": "Mijn dag: ochtend, middag, avond"
+  },
+  "G1-757": {
+    "title": "Echt gebeurd of verzonnen?",
+    "instruction": "Kan dit echt? Kruis aan. Hoe weet je dat? Kruis aan.",
+    "printTitle": "Echt gebeurd of verzonnen?"
+  },
+  "G1-758": {
+    "title": "Val op in het donker",
+    "instruction": "Valt het op in het donker? Kruis aan. Kleur de lampen van de fiets.",
+    "printTitle": "Val op in het donker"
+  },
+  "G1-760": {
+    "title": "Proef met tuinkers: wat heeft een plant nodig?",
+    "instruction": "Wat krijgen de bakjes? Kruis aan. Doe de proef en teken na vijf dagen.",
+    "printTitle": "Proef met tuinkers: wat heeft een plant nodig?"
+  },
+  "G1-761": {
+    "title": "Zorgen voor een huisdier",
+    "instruction": "Elke dag of elke week? Kruis aan. Is het waar? Kruis aan.",
+    "printTitle": "Zorgen voor een huisdier"
+  },
+  "G1-763": {
+    "title": "Wat oogst je wanneer? De oogstkalender",
+    "instruction": "Kijk op de kalender en kruis aan. Klopt de zin met de kalender? Kruis aan.",
+    "printTitle": "Wat oogst je wanneer? De oogstkalender"
+  },
+  "G1-764": {
+    "title": "Eikel, kastanje, beukennootje: van welke boom?",
+    "instruction": "Trek een lijn van de vrucht naar het blad. Welke boom is het? Kruis aan.",
+    "printTitle": "Eikel, kastanje, beukennootje: van welke boom?"
+  },
+  "G1-765": {
+    "title": "Sneeuwklokje, krokus, narcis: voorjaarsbloemen",
+    "instruction": "Lees. Welke bloem is het? Trek een lijn. Wat doe je bij een bloem? Kruis aan.",
+    "printTitle": "Sneeuwklokje, krokus, narcis:|voorjaarsbloemen"
+  },
+  "G1-766": {
+    "title": "Feesten in de jaarkring",
+    "instruction": "Lees de kring. In welke maand is het feest? Kruis aan. Lees en kruis aan.",
+    "printTitle": "Feesten in de jaarkring"
+  },
+  "G1-767": {
+    "title": "Waar steek je veilig over?",
+    "instruction": "Waar steek je over? Kruis aan. Zet het oversteken op volgorde.",
+    "printTitle": "Waar steek je veilig over?"
+  },
+  "G1-768": {
+    "title": "Wat zegt de hond? Wat zegt de kat?",
+    "instruction": "Is het dier blij of wil het rust? Kruis aan. Lees dan twee vragen en kruis aan.",
+    "printTitle": "Wat zegt de hond? Wat zegt de kat?"
+  },
+  "G1-769": {
+    "title": "Paddenstoelen: kijken mag, eten niet",
+    "instruction": "Schrijf de letter bij elk deel. Is het waar? Kruis aan. Wat doe je? Kruis aan.",
+    "printTitle": "Paddenstoelen: kijken mag, eten niet"
+  },
+  "G1-770": {
+    "title": "Proefjes: ruiken, voelen, proeven, horen",
+    "instruction": "Welk zintuig gebruik je? Kruis aan. Doe drie proefjes en zet een kruis."
+  },
+  "G1-772": {
+    "title": "Sporen: wie liep hier?",
+    "instruction": "Wie liep hier? Trek een lijn. Lees en kruis aan.",
+    "printTitle": "Sporen: wie liep hier?"
+  },
+  "G1-773": {
+    "title": "De klassenvergadering: om de beurt praten",
+    "instruction": "Schrijf 1, 2, 3, 4: hoe gaat een vergadering? Wat zeg je? Kruis aan.",
+    "printTitle": "De klassenvergadering: om de beurt praten"
+  },
+  "G1-774": {
+    "title": "Vraag het aan opa, oma of de buurvrouw",
+    "instruction": "Wat zeg je? Kruis aan. Stel drie vragen, schrijf het antwoord op en teken.",
+    "printTitle": "Vraag het aan opa, oma of de buurvrouw"
+  },
+  "G1-776": {
+    "title": "Het kerstverhaal in de goede volgorde",
+    "instruction": "Wat gebeurt er eerst? Schrijf 1 tot en met 5. Lees en kruis aan.",
+    "printTitle": "Het kerstverhaal in de goede volgorde"
+  },
+  "G1-777": {
+    "title": "Mijn route naar school",
+    "instruction": "Kijk naar de kaart. Volg de weg en kruis aan. Teken jouw route.",
+    "printTitle": "Mijn route naar school"
+  },
+  "G1-778": {
+    "title": "Op pad in de buurt: de kijkkaart",
+    "instruction": "Welk teken hoort erbij? Trek een lijn. Tel buiten wat je ziet.",
+    "printTitle": "Op pad in de buurt: de kijkkaart"
+  },
+  "G1-802": {
+    "title": "Mijn levenslijn: van baby tot groep 3",
+    "instruction": "Schrijf 1 tot en met 4. Teken bij elk jaar iets op je levenslijn.",
+    "printTitle": "Mijn levenslijn: van baby tot groep 3"
+  },
+  "G1-833": {
+    "title": "Hoeveel suiker zit erin?",
+    "instruction": "Tel de suikerklontjes. Schrijf het getal. Lees en kruis aan. Teken wat jij dronk."
+  },
+  "G1-835": {
+    "title": "Boos of zenuwachtig: wat helpt mij?",
+    "instruction": "Hoe voel je je dan? Kruis aan. Wat helpt jou? Waar voel je het?",
+    "printTitle": "Boos of zenuwachtig: wat helpt mij?"
+  },
+  "G1-836": {
+    "title": "Vrienden maken en ruzie bijleggen",
+    "instruction": "Hoe los je een ruzie op? Schrijf 1, 2, 3, 4. Wat zeg je? Kruis aan.",
+    "printTitle": "Vrienden maken en ruzie bijleggen"
+  },
+  "G1-837": {
+    "title": "Van fouten kun je leren",
+    "instruction": "Wat zeg je tegen jezelf? Kruis aan. Wat doe je? Kruis aan.",
+    "printTitle": "Van fouten kun je leren"
+  },
+  "G1-838": {
+    "title": "Grapje, plagen of pesten?",
+    "instruction": "Lees. Is het plagen of pesten? Kruis aan. Wat doe je? Kruis aan.",
+    "printTitle": "Grapje, plagen of pesten?"
+  },
+  "G1-841": {
+    "title": "Medicijnen: alleen van een volwassene",
+    "instruction": "Wat betekent het teken? Trek een lijn. Mag je het zelf pakken? Kruis aan.",
+    "printTitle": "Medicijnen: alleen van een volwassene"
+  },
+  "G1-846": {
+    "title": "Overal nodig: eten, een huis, water",
+    "instruction": "Lees over drie kinderen. Wie is het? Kruis aan.",
+    "printTitle": "Overal nodig: eten, een huis, water"
+  },
+  "G1-852": {
+    "title": "Waar staat het in ons lokaal?",
+    "instruction": "Kijk naar de plaat. Links of rechts? Kruis aan. Klopt het? Kruis aan.",
+    "printTitle": "Waar staat het in ons lokaal?"
+  },
+  "G1-854": {
+    "title": "Duin, polder, rivier, heuvel",
+    "instruction": "Welk landschap is het? Schrijf de letter. Lees en kruis aan."
+  },
+  "G1-855": {
+    "title": "Hoeveel mensen maken één brood?",
+    "instruction": "Schrijf 1 tot en met 5. Wat gebeurt er met het graan? Kruis aan."
+  },
+  "G1-870": {
+    "title": "Lampen helpen ons: van kaars tot vuurtoren",
+    "instruction": "Waar helpt de lamp bij? Trek een lijn. Is het waar? Kruis aan.",
+    "printTitle": "Lampen helpen ons: van kaars tot vuurtoren"
+  },
+  "G1-874": {
+    "title": "Zand, klei en veen: bodemspeurders",
+    "instruction": "Lees en kruis aan: zand, klei of veen? Doe de rolproef en zet een kruis.",
+    "printTitle": "Zand, klei en veen: bodemspeurders"
+  },
+  "G1-877": {
+    "title": "Wie eet wat? Een voedselketen",
+    "instruction": "Zet de keten op volgorde: schrijf 1, 2, 3. Begin met de plant. Kruis aan.",
+    "printTitle": "Wie eet wat? Een voedselketen"
+  },
+  "G1-896": {
+    "title": "Iets naars op het scherm: wat doe je?",
+    "instruction": "Schrijf 1, 2, 3. Wat doe je? Kruis aan. Teken wie je erbij haalt.",
+    "printTitle": "Iets naars op het scherm: wat doe je?"
+  },
+  "G1-898": {
+    "title": "Sorteren: ruw of glad, zwaar of licht",
+    "instruction": "Ruw of glad? Kruis aan. Zwaar of licht? Denk na en kruis aan.",
+    "printTitle": "Sorteren: ruw of glad, zwaar of licht"
+  },
+  "G1-899": {
+    "title": "Van plas naar sloot, rivier en zee",
+    "instruction": "Van klein naar groot: schrijf 1, 2, 3, 4. Lees over het water en kruis aan.",
+    "printTitle": "Van plas naar sloot, rivier en zee"
+  },
+  "G1-900": {
+    "title": "Vogel, zoogdier, vis: hoe groeien ze op?",
+    "instruction": "Vogel, zoogdier of vis? Kruis aan. Hoe begint het leven? Trek een lijn.",
+    "printTitle": "Vogel, zoogdier, vis: hoe groeien ze op?"
+  },
+  "G1-950": {
+    "title": "Mijn noodkaart: het nummer van thuis en 112",
+    "instruction": "Bel je 112? Kruis aan. Wat zeg je aan de telefoon? Vul je kaart in.",
+    "printTitle": "Mijn noodkaart: het nummer van thuis en 112"
+  },
+  "G1-951": {
+    "title": "Naaldbomen: spar, den en lariks",
+    "instruction": "Kijk naar de naalden. Welke boom is het? Trek een lijn. Is het waar? Kruis aan.",
+    "printTitle": "Naaldbomen: spar, den en lariks"
+  },
+  "G1-952": {
+    "title": "Trekvogels en standvogels",
+    "instruction": "Trekvogel of standvogel? Kruis aan. Is het waar? Kruis aan.",
+    "printTitle": "Trekvogels en standvogels"
+  },
+  "G1-953": {
+    "title": "Mijn lijf is van mij",
+    "instruction": "Schrijf de letter. Welke delen zijn privé? Kruis aan. Wat is goed?",
+    "printTitle": "Mijn lijf is van mij"
+  },
+  "G1-955": {
+    "title": "Zaaien en planten: de stappen en het gereedschap",
+    "instruction": "Hoe zaai je? Schrijf 1 tot en met 5. Waarvoor is het? Trek een lijn.",
+    "printTitle": "Zaaien en planten: de stappen en het gereedschap"
+  },
+  "G1-957": {
+    "title": "Vogels tellen bij de voederplank",
+    "instruction": "Lees en trek een lijn. Tel de vogels. Tel ook buiten, tien minuten lang.",
+    "printTitle": "Vogels tellen bij de voederplank"
+  },
+  "G1-958": {
+    "title": "Boek, luisterverhaal, tablet: wat kies ik?",
+    "instruction": "Wat past erbij? Kruis aan. Is dat slim gebruik van een tablet? Kruis aan.",
+    "printTitle": "Boek, luisterverhaal, tablet: wat kies ik?"
+  },
+  "G1-959": {
+    "title": "Waar moet je zijn? Bieb, huisarts, gemeentehuis",
+    "instruction": "Waar ga je naartoe? Trek een lijn. Lees en kruis aan.",
+    "printTitle": "Waar moet je zijn? Bieb, huisarts, gemeentehuis"
+  },
+  "G1-969": {
+    "title": "Dit ben ik, wie ben jij?",
+    "instruction": "Vraag het aan je maatje. Schrijf het antwoord op. Wat is een goede vraag?",
+    "printTitle": "Dit ben ik, wie ben jij?"
+  },
+  "G2-859": {
+    "title": "Hard en zacht: pas op je oren",
+    "instruction": "Zacht of hard? Kruis aan. Wat doe je voor je oren? Lees en kruis aan.",
+    "printTitle": "Hard en zacht: pas op je oren"
+  },
+  "G2-884": {
+    "title": "Zuinig op je ogen en oren",
+    "instruction": "Is het goed voor je ogen en oren? Kruis aan. Wat doe je? Kruis aan.",
+    "printTitle": "Zuinig op je ogen en oren"
+  },
+  "G2-905": {
+    "title": "Op de markt: prijzen in euro’s",
+    "instruction": "Lees de prijzen. Kruis aan. Reken uit wat je samen betaalt.",
+    "printTitle": "Op de markt: prijzen in euro’s"
+  },
+  "G2-907": {
+    "title": "Het vrouwtje van Stavoren: een sage",
+    "instruction": "Schrijf 1 tot en met 5. Lees en kruis het goede antwoord aan.",
+    "printTitle": "Het vrouwtje van Stavoren: een sage"
+  },
+  "G2-909": {
+    "title": "Twee vlotten testen: hoeveel munten?",
+    "instruction": "Lees de tabel. Welk vlot is sterker? Is het een eerlijke test? Kruis aan.",
+    "printTitle": "Twee vlotten testen: hoeveel munten?"
+  },
+  "G2-910": {
+    "title": "Oud en nieuw bij twee families",
+    "instruction": "Lees over Sem en Meryem. Wie doet wat? Kruis aan. Is het veilig?",
+    "printTitle": "Oud en nieuw bij twee families"
+  },
+  "G2-914": {
+    "title": "Goed kiezen: wat hebben we nodig?",
+    "instruction": "Nodig of leuk om te hebben? Kruis aan. Wat koop je? Kruis aan.",
+    "printTitle": "Goed kiezen: wat hebben we nodig?"
+  },
+  "G2-915": {
+    "title": "Sparen voor iets groots",
+    "instruction": "Hoeveel euro na elke week? Schrijf op. Lees en kruis aan.",
+    "printTitle": "Sparen voor iets groots"
+  },
+  "K-712": {
+    "title": "Onze klassenregels",
+    "instruction": "Doet het kind het goed? Kruis aan. Kies de goede regel. Teken er een bij."
+  },
+  "K-724": {
+    "title": "Warme plek, koude plek",
+    "instruction": "Warme of koude plek? Kruis aan. Waarom is dat handig? Kruis aan."
+  },
+  "K-779": {
+    "title": "Lepel, stokjes of je hand: zo eet je",
+    "instruction": "Waarmee eet je dit handig? Kruis aan. Is dat aardig? Kruis aan.",
+    "printTitle": "Lepel, stokjes of je hand: zo eet je"
+  },
+  "G1-930": {
+    "title": "De Schijf van Vijf: wat hoort in welk vak?",
+    "instruction": "Schrijf het nummer van het vak. Vul je broodtrommel uit drie vakken.",
+    "printTitle": "De Schijf van Vijf: wat hoort in welk vak?"
+  },
+  "G1-931": {
+    "title": "Van bol tot tulp",
+    "instruction": "Wat komt eerst? Schrijf 1 tot en met 5. Schrijf de letter bij elk deel."
+  },
+  "G1-932": {
+    "title": "Sint-Maarten, Sinterklaas en Kerst",
+    "instruction": "Bij welk feest hoort het? Kruis aan. Welk feest komt eerst? Schrijf 1, 2, 3.",
+    "printTitle": "Sint-Maarten, Sinterklaas en Kerst"
+  },
+  "G1-933": {
+    "title": "Feesten naast elkaar: wat en wanneer?",
+    "instruction": "Lees over vier feesten. Welk feest is het? Is de datum elk jaar gelijk?",
+    "printTitle": "Feesten naast elkaar: wat en wanneer?"
+  },
+  "G1-934": {
+    "title": "Koningsdag: 27 april",
+    "instruction": "Kleur de vlag. Wat hoort bij Koningsdag? Kruis aan. Lees en kruis aan.",
+    "printTitle": "Koningsdag: 27 april"
+  },
+  "G1-935": {
+    "title": "Nederland op de kaart",
+    "instruction": "Zoek op de kaart. Schrijf het cijfer. Zet een stip. Lees en kruis aan.",
+    "printTitle": "Nederland op de kaart"
+  },
+  "G2-413": {
+    "title": "Mijn week: wat doe ik na school?",
+    "instruction": "Lees het schema. Beantwoord de vragen en vul jouw week in.",
+    "printTitle": "Mijn week: wat doe ik na school?"
+  },
+  "G2-414": {
+    "title": "Handig gebouwd: snavel, vacht, stekels",
+    "instruction": "Waarvoor is het deel handig? Kruis aan. Schrijf het woord op.",
+    "printTitle": "Handig gebouwd: snavel, vacht, stekels"
+  },
+  "G2-417": {
+    "title": "Ons jaar in groep 4: herinneringsboek",
+    "instruction": "Zet het jaar op volgorde. Schrijf op wat je kunt en wat je leuk vond.",
+    "printTitle": "Ons jaar in groep 4: herinneringsboek"
+  },
+  "G2-584": {
+    "title": "Hard of zacht, stijf of buigzaam?",
+    "instruction": "Hoe voelt het? Kruis aan. Waarom past dit materiaal erbij?",
+    "printTitle": "Hard of zacht, stijf of buigzaam?"
+  },
+  "G2-585": {
+    "title": "Het beste materiaal voor een paraplu",
+    "instruction": "Lees de testtabel. Welk materiaal wint? Kruis aan en leg uit.",
+    "printTitle": "Het beste materiaal voor een paraplu"
+  },
+  "G2-586": {
+    "title": "Uit elkaar halen en iets nieuws bouwen",
+    "instruction": "Tel de onderdelen en reken uit. Denk na en kruis aan.",
+    "printTitle": "Uit elkaar halen en iets nieuws bouwen"
+  },
+  "G2-589": {
+    "title": "Zoet of zout, ijs of water: water op aarde",
+    "instruction": "Volg het water van de Rijn. Zet op volgorde en kruis aan.",
+    "printTitle": "Zoet of zout, ijs of water: water op aarde"
+  },
+  "G2-590": {
+    "title": "Vang de globe: land of water?",
+    "instruction": "Tel de worpen en reken uit. Wat is een werelddeel en wat een land?",
+    "printTitle": "Vang de globe: land of water?"
+  },
+  "G2-595": {
+    "title": "Waar smelt ijs het snelst?",
+    "instruction": "Lees de tabel. Reken uit hoeveel minuten het langer duurt. Maak de zin af.",
+    "printTitle": "Waar smelt ijs het snelst?"
+  },
+  "G2-596": {
+    "title": "Smelten en weer hard worden",
+    "instruction": "Zet de stappen op volgorde. Vul de woorden smelt en stolt in.",
+    "printTitle": "Smelten en weer hard worden"
+  },
+  "G2-597": {
+    "title": "Kan het terug? Ei, brood, papier",
+    "instruction": "Kan het terug? Kruis aan. Zoek daarna hoe je het terug krijgt.",
+    "printTitle": "Kan het terug? Ei, brood, papier"
+  },
+  "G2-600": {
+    "title": "Zaden op reis: met wind, water en vacht",
+    "instruction": "Zoek bij elk zaad de reis. Is het waar? Kruis aan.",
+    "printTitle": "Zaden op reis: met wind, water en vacht"
+  },
+  "G2-601": {
+    "title": "Speel voor bij: bestuiven",
+    "instruction": "Zet op volgorde. Vul de woorden in. Waarom komt een bij op een bloem?",
+    "printTitle": "Speel voor bij: bestuiven"
+  },
+  "G2-602": {
+    "title": "Hoeveel soorten leven er op ons schoolplein?",
+    "instruction": "Vergelijk de twee plekken. Reken uit en kruis aan. Waardoor komt het verschil?",
+    "printTitle": "Hoeveel soorten leven er op ons schoolplein?"
+  },
+  "G2-605": {
+    "title": "Gezond: je lijf, je gevoel, je vrienden",
+    "instruction": "Zoek bij elk probleem iets wat helpt. Is het waar? Kruis aan.",
+    "printTitle": "Gezond: je lijf, je gevoel, je vrienden"
+  },
+  "G2-607": {
+    "title": "Maak een reclame die eerlijk is",
+    "instruction": "Feit of overdreven? Kruis aan. Maak de zin eerlijk.",
+    "printTitle": "Maak een reclame die eerlijk is"
+  },
+  "G2-608": {
+    "title": "Mijn gezonde doel en wie mij helpt",
+    "instruction": "Is het doel klein en duidelijk? Kruis aan. Maak een plan van drie stappen.",
+    "printTitle": "Mijn gezonde doel en wie mij helpt"
+  },
+  "G2-611": {
+    "title": "Stop, denk na, kies: helm en zwemvest",
+    "instruction": "Stop, denk na en kies. Is het een veilige keuze? Kruis aan.",
+    "printTitle": "Stop, denk na, kies: helm en zwemvest"
+  },
+  "G2-612": {
+    "title": "Zon, hitte en kou: zo bescherm je jezelf",
+    "instruction": "Wat kies je? Kruis aan. Zoek bij elk probleem een oplossing.",
+    "printTitle": "Zon, hitte en kou: zo bescherm je jezelf"
+  },
+  "G2-614": {
+    "title": "Mijn mening, jouw mening, onze afspraak",
+    "instruction": "Feit of mening? Kruis aan. Zoek bij elk probleem een afspraak.",
+    "printTitle": "Mijn mening, jouw mening, onze afspraak"
+  },
+  "G2-615": {
+    "title": "Regels en wetten in onze buurt",
+    "instruction": "Waarom is die regel er? Trek een lijn. Is het waar? Kruis aan.",
+    "printTitle": "Regels en wetten in onze buurt"
+  },
+  "G2-617": {
+    "title": "Wat doet de gemeente voor ons?",
+    "instruction": "Wat doe je dan? Trek een lijn. Wie beslist? Kruis aan.",
+    "printTitle": "Wat doet de gemeente voor ons?"
+  },
+  "G2-618": {
+    "title": "Zo verandert een plek",
+    "instruction": "Zet de platen op volgorde. Zoek bij elk probleem de oplossing.",
+    "printTitle": "Zo verandert een plek"
+  },
+  "G2-620": {
+    "title": "Lichtjes in het donker: Kerst, Chanoeka, Divali",
+    "instruction": "Lees de tabel. Wat hoort bij welk feest? Kruis aan.",
+    "printTitle": "Lichtjes in het donker: Kerst, Chanoeka, Divali"
+  },
+  "G2-621": {
+    "title": "Banaan, kaas, rijst: waar komt het vandaan?",
+    "instruction": "Uit welk land komt het? Trek een lijn. Zet de reis op volgorde.",
+    "printTitle": "Banaan, kaas, rijst: waar komt het vandaan?"
+  },
+  "G2-624": {
+    "title": "Twee verhalen over dezelfde dag",
+    "instruction": "Lees de twee verhalen. Wat is hetzelfde en wat is anders? Kruis aan.",
+    "printTitle": "Twee verhalen over dezelfde dag"
+  },
+  "G2-625": {
+    "title": "Vragen aan een oude foto",
+    "instruction": "Wat zie je en wat denk je? Kruis aan. Bedenk vragen bij de foto.",
+    "printTitle": "Vragen aan een oude foto"
+  },
+  "G2-627": {
+    "title": "Gereedschap of vaardigheid?",
+    "instruction": "Een ding of iets wat je kunt? Kruis aan. Wie heeft wat nodig?",
+    "printTitle": "Gereedschap of vaardigheid?"
+  },
+  "G2-676": {
+    "title": "Zakgeld: genoeg voor wat ik wil?",
+    "instruction": "Lees de prijzen. Reken uit hoeveel je tekortkomt of overhoudt.",
+    "printTitle": "Zakgeld: genoeg voor wat ik wil?"
+  },
+  "G2-677": {
+    "title": "Reclamedetective: wat willen ze van mij?",
+    "instruction": "Is het reclame? Kruis aan. Met welke truc wil de reclame je overhalen?",
+    "printTitle": "Reclamedetective: wat willen ze van mij?"
+  },
+  "G2-678": {
+    "title": "Ons lokaal op de plattegrond",
+    "instruction": "Lees de plattegrond. Schrijf het vak op. Wat zie je ernaast?",
+    "printTitle": "Ons lokaal op de plattegrond"
+  },
+  "G2-679": {
+    "title": "Stad of dorp: hoe wonen wij?",
+    "instruction": "Meer in de stad of meer in een dorp? Kruis aan. Wat past bij wie?",
+    "printTitle": "Stad of dorp: hoe wonen wij?"
+  },
+  "G2-680": {
+    "title": "Veilig met de bus",
+    "instruction": "Zet de stappen op volgorde. Wat doe je bij de halte en in de bus?",
+    "printTitle": "Veilig met de bus"
+  },
+  "G2-682": {
+    "title": "Lucht is niet niets",
+    "instruction": "Lees de proef, voorspel en kruis aan. Zet de stappen op volgorde.",
+    "printTitle": "Lucht is niet niets"
+  },
+  "G2-683": {
+    "title": "Onweer, hitte, gladheid en storm: wat doe je?",
+    "instruction": "Wat betekent de kleurcode? Trek een lijn. Wat is verstandig? Kruis aan.",
+    "printTitle": "Onweer, hitte, gladheid en storm: wat doe je?"
+  },
+  "G2-684": {
+    "title": "Vuur: handig en gevaarlijk",
+    "instruction": "Is dit veilig? Kruis aan. Waarvoor is de regel? Trek een lijn.",
+    "printTitle": "Vuur: handig en gevaarlijk"
+  },
+  "G2-685": {
+    "title": "Ontruimen: wat doen we op school?",
+    "instruction": "Wat doe je wel en wat doe je niet? Kruis aan. Zet op volgorde.",
+    "printTitle": "Ontruimen: wat doen we op school?"
+  },
+  "G2-686": {
+    "title": "112 bellen: waar, wat, wie?",
+    "instruction": "Wie komt er helpen? Trek een lijn. Zet het gesprek op volgorde.",
+    "printTitle": "112 bellen: waar, wat, wie?"
+  },
+  "G2-687": {
+    "title": "Beroepen in onze buurt",
+    "instruction": "Maken, telen of helpen? Kruis aan. Wat hoort bij welk beroep? Trek een lijn.",
+    "printTitle": "Beroepen in onze buurt"
+  },
+  "G2-689": {
+    "title": "Zo ontstaat een schaduw",
+    "instruction": "Wat laat licht door? Kruis aan. Kijk naar de proef en vul de woorden in.",
+    "printTitle": "Zo ontstaat een schaduw"
+  },
+  "G2-690": {
+    "title": "Water stroomt, druppelt en trekt in papier",
+    "instruction": "Zuigt het water op of niet? Kruis aan. Lees de tabel van de proef en reken uit.",
+    "printTitle": "Water stroomt, druppelt en trekt in papier"
+  },
+  "G2-691": {
+    "title": "Wat lost op in water?",
+    "instruction": "Wat zag groep 4 in het glas? Trek een lijn. Denk na en kruis aan.",
+    "printTitle": "Wat lost op in water?"
+  },
+  "G2-692": {
+    "title": "Pas op: gevaarlijke vloeistoffen",
+    "instruction": "Wat betekent het teken op de fles? Trek een lijn. Kies wat je doet.",
+    "printTitle": "Pas op: gevaarlijke vloeistoffen"
+  },
+  "G2-693": {
+    "title": "Een lunch zonder afval",
+    "instruction": "Vergelijk twee lunches. Tel het afval. In welke bak hoort het?"
+  },
+  "G2-694": {
+    "title": "Water en stroom besparen",
+    "instruction": "Zoek bij elke verspilling een oplossing. Reken uit hoeveel water je bespaart.",
+    "printTitle": "Water en stroom besparen"
+  },
+  "G2-696": {
+    "title": "Welke plant groeit hier? Berm en weiland",
+    "instruction": "Schrijf de naam bij elke plant. Lees het raadsel en kruis de plant aan.",
+    "printTitle": "Welke plant groeit hier? Berm en weiland"
+  },
+  "G2-697": {
+    "title": "Wie ben ik? Dieren in weiland en heg",
+    "instruction": "Lees het raadsel. Kruis het dier aan. Wat heeft het dier nodig? Trek een lijn.",
+    "printTitle": "Wie ben ik? Dieren in weiland en heg"
+  },
+  "G2-698": {
+    "title": "Wie eet wie? Van gras tot reiger",
+    "instruction": "Zet de ketens op volgorde. Wat gebeurt er als er één schakel weg is?",
+    "printTitle": "Wie eet wie? Van gras tot reiger"
+  },
+  "G2-699": {
+    "title": "Veilig werken met gereedschap",
+    "instruction": "Kies het gereedschap. Kruis aan wat veilig is en schrijf de naam op.",
+    "printTitle": "Veilig werken met gereedschap"
+  },
+  "G2-700": {
+    "title": "Een toren die blijft staan",
+    "instruction": "Lees de testtabel. Reken uit. Wat maakt een toren steviger?"
+  },
+  "G2-701": {
+    "title": "Een wagentje dat goed rolt",
+    "instruction": "Lees de rolproef. Reken uit en kies de beste verbetering."
+  },
+  "G2-702": {
+    "title": "Bouwen volgens een tekening",
+    "instruction": "Lees de tekening van voren. Reken uit en kruis aan.",
+    "printTitle": "Bouwen volgens een tekening"
+  },
+  "G2-742": {
+    "title": "Met de zoekkaart naar het bos",
+    "instruction": "Gebruik de zoekkaart. Volg de vragen en kruis aan wat je hebt gevonden.",
+    "printTitle": "Met de zoekkaart naar het bos"
+  },
+  "G2-743": {
+    "title": "Insect of niet? Tel de poten",
+    "instruction": "Schrijf op hoeveel poten het dier heeft. Is het een insect? Kruis aan.",
+    "printTitle": "Insect of niet? Tel de poten"
+  },
+  "G2-744": {
+    "title": "Waar blijft het water? Een meetdagboek",
+    "instruction": "Lees het dagboek en reken uit. Waar droogt water het snelst? Kruis aan.",
+    "printTitle": "Waar blijft het water? Een meetdagboek"
+  },
+  "G2-745": {
+    "title": "We filteren slootwater",
+    "instruction": "Wat houdt elke laag tegen? Trek een lijn. Kruis aan en maak de zin af."
+  },
+  "G2-746": {
+    "title": "Hefboom, wiel en helling",
+    "instruction": "Zoek de goede hulp bij elk karwei. Waar moet je duwen? Kruis aan.",
+    "printTitle": "Hefboom, wiel en helling"
+  },
+  "G2-747": {
+    "title": "Stemmen tellen: de meeste stemmen gelden",
+    "instruction": "Tel de stemmen en reken uit. Kruis aan wat eerlijk is.",
+    "printTitle": "Stemmen tellen: de meeste stemmen gelden"
+  },
+  "G2-748": {
+    "title": "Iedereen is evenveel waard",
+    "instruction": "Is het eerlijk? Kruis aan. Zoek bij elk probleem een oplossing.",
+    "printTitle": "Iedereen is evenveel waard"
+  },
+  "G2-750": {
+    "title": "De ark van Noach: een verhaal in vier platen",
+    "instruction": "Zet de platen op volgorde. Beantwoord de vragen bij het verhaal.",
+    "printTitle": "De ark van Noach: een verhaal in vier platen"
+  },
+  "G2-751": {
+    "title": "Kerk, moskee, synagoge, tempel: wat hoort waar?",
+    "instruction": "Welk gebouw past bij de zin? Trek een lijn. Is het waar? Kruis aan.",
+    "printTitle": "Kerk, moskee, synagoge, tempel: wat hoort waar?"
+  },
+  "G2-753": {
+    "title": "Natuur of door mensen gemaakt?",
+    "instruction": "Door mensen gemaakt of niet? Kruis aan. Waarvoor is het gemaakt?",
+    "printTitle": "Natuur of door mensen gemaakt?"
+  },
+  "G2-754": {
+    "title": "Van ruilen tot pinnen: geld door de tijd",
+    "instruction": "Zet op volgorde. Waarom is geld handig? Kruis aan en vul in.",
+    "printTitle": "Van ruilen tot pinnen: geld door de tijd"
+  },
+  "G2-757": {
+    "title": "Wie doet wat? Samen een buurtfeest",
+    "instruction": "Wie doet wat? Trek een lijn. Zet de voorbereiding op volgorde.",
+    "printTitle": "Wie doet wat? Samen een buurtfeest"
+  },
+  "G2-777": {
+    "title": "Zo leven kinderen op vier plekken",
+    "instruction": "Lees de tabel. Beantwoord de vragen en zoek wat hetzelfde is.",
+    "printTitle": "Zo leven kinderen op vier plekken"
+  },
+  "G2-800": {
+    "title": "Bacteriën, virussen en de prik",
+    "instruction": "Lees de tekst over de prik. Beantwoord de vragen.",
+    "printTitle": "Bacteriën, virussen en de prik"
+  },
+  "G2-802": {
+    "title": "Tekencheck: wat doe je met een teek?",
+    "instruction": "Zet de stappen op volgorde. Wat doe je wel en wat doe je niet?",
+    "printTitle": "Tekencheck: wat doe je met een teek?"
+  },
+  "G2-803": {
+    "title": "Wat geeft eten aan je lijf?",
+    "instruction": "Wat haalt je lijf eruit? Trek een lijn. Is het waar? Kruis aan.",
+    "printTitle": "Wat geeft eten aan je lijf?"
+  },
+  "G2-808": {
+    "title": "Ik denk, ik voel, ik wil graag",
+    "instruction": "Zoek het goede vervolg. Maak een ik-zin af."
+  },
+  "G2-809": {
+    "title": "Aan je gezicht te zien: gevoelens lezen",
+    "instruction": "Schrijf het gevoel op. Zoek bij elk verhaal het gevoel.",
+    "printTitle": "Aan je gezicht te zien: gevoelens lezen"
+  },
+  "G2-810": {
+    "title": "Een goede vriend en weer goedmaken",
+    "instruction": "Zet de stappen op volgorde. Hoe maak je het goed? Trek een lijn.",
+    "printTitle": "Een goede vriend en weer goedmaken"
+  },
+  "G2-811": {
+    "title": "Vriendelijk voor een ander en voor jezelf",
+    "instruction": "Zoek bij elke gedachte een vriendelijke zin voor jezelf. Kruis aan.",
+    "printTitle": "Vriendelijk voor een ander en voor jezelf"
+  },
+  "G2-812": {
+    "title": "Zo leer ik het best",
+    "instruction": "Wat helpt bij welk probleem? Trek een lijn. Wat doe je? Kruis aan.",
+    "printTitle": "Zo leer ik het best"
+  },
+  "G2-813": {
+    "title": "Ga nooit mee zonder het eerst te vragen",
+    "instruction": "Zet op volgorde wat je doet. Lees en kies wat je zegt.",
+    "printTitle": "Ga nooit mee zonder het eerst te vragen"
+  },
+  "G2-815": {
+    "title": "Mijn twee mensen om te vertrouwen",
+    "instruction": "Fijn of naar geheim? Kruis aan. Schrijf op wie je helpt."
+  },
+  "G2-816": {
+    "title": "Rare vraag op internet? Zeg het",
+    "instruction": "Lees de berichten. Wat doe je? Zet de stappen op volgorde.",
+    "printTitle": "Rare vraag op internet? Zeg het"
+  },
+  "G2-817": {
+    "title": "Klikken of hulp halen?",
+    "instruction": "Lees wat er gebeurt. Kun je het zelf oplossen of haal je hulp?",
+    "printTitle": "Klikken of hulp halen?"
+  },
+  "G2-830": {
+    "title": "Bellen, reizen, spelen: techniek toen en nu",
+    "instruction": "Wat gebruiken we nu? Trek een lijn. Wat is er veranderd? Kruis aan.",
+    "printTitle": "Bellen, reizen, spelen: techniek toen en nu"
+  },
+  "G2-833": {
+    "title": "Een kaart met legenda en een route",
+    "instruction": "In welk vak ligt het? Schrijf op. Volg de route: waar kom je uit?",
+    "printTitle": "Een kaart met legenda en een route"
+  },
+  "G2-835": {
+    "title": "Wie maakt het, wie gebruikt het?",
+    "instruction": "Van wie komt het? Trek een lijn. Denk na over kopen en maken.",
+    "printTitle": "Wie maakt het, wie gebruikt het?"
+  },
+  "G2-836": {
+    "title": "Verdienen, uitgeven, sparen",
+    "instruction": "Lees het kasboek. Reken uit wat er in de spaarpot zit."
+  },
+  "G2-857": {
+    "title": "Kieuwen, snavel en zwemvliezen: waarvoor?",
+    "instruction": "Waarmee ademt het dier? Kruis aan. Schrijf het woord op.",
+    "printTitle": "Kieuwen, snavel en zwemvliezen: waarvoor?"
+  },
+  "G2-860": {
+    "title": "Zon en maan van dichtbij",
+    "instruction": "Lees de tekst en beantwoord de vragen. Kruis aan.",
+    "printTitle": "Zon en maan van dichtbij"
+  },
+  "G2-885": {
+    "title": "Minder, nog een keer, opnieuw",
+    "instruction": "Zoek bij elk ding een goed plan. Kruis aan wat het beste is.",
+    "printTitle": "Minder, nog een keer, opnieuw"
+  },
+  "G2-900": {
+    "title": "Schone lucht: wat maakt de lucht vies?",
+    "instruction": "Zoek bij elk probleem een oplossing. Is het waar? Kruis aan.",
+    "printTitle": "Schone lucht: wat maakt de lucht vies?"
+  },
+  "G2-902": {
+    "title": "De thermometer aflezen: hoeveel graden?",
+    "instruction": "Lees de graden af. Welke kleren passen bij het weer? Trek een lijn.",
+    "printTitle": "De thermometer aflezen: hoeveel graden?"
+  },
+  "G2-903": {
+    "title": "Tuinkers in het licht en in het donker",
+    "instruction": "Wat moet hetzelfde blijven? Kruis aan. Lees de metingen en reken uit.",
+    "printTitle": "Tuinkers in het licht en in het donker"
+  },
+  "G2-904": {
+    "title": "Huisarts, tandarts of pleister?",
+    "instruction": "Lees wat er is. Kies: thuis verzorgen, huisarts of tandarts.",
+    "printTitle": "Huisarts, tandarts of pleister?"
+  },
+  "G2-906": {
+    "title": "Onze vrijmarkt: kopen en verkopen",
+    "instruction": "Lees de prijzen. Reken uit wat je betaalt en wat je overhoudt.",
+    "printTitle": "Onze vrijmarkt: kopen en verkopen"
+  },
+  "G2-911": {
+    "title": "Verleden, heden, toekomst",
+    "instruction": "Welke woorden horen bij vroeger, nu of later? Kruis aan en vul in."
+  },
+  "G2-912": {
+    "title": "Een tijdlijn lezen en maken",
+    "instruction": "Lees de tijdlijn en reken uit hoeveel jaar ertussen zit.",
+    "printTitle": "Een tijdlijn lezen en maken"
+  },
+  "G3-585": {
+    "title": "Wat trekt een magneet aan?",
+    "instruction": "Voorspel eerst en test daarna. Kruis aan en maak de regel af.",
+    "printTitle": "Wat trekt een magneet aan?"
+  },
+  "G2-115": {
+    "title": "De molen: wind die werkt",
+    "instruction": "Hoe gaat de kracht van de wind door de molen? Zet op volgorde. Trek een lijn.",
+    "printTitle": "De molen: wind die werkt"
+  },
+  "G2-116": {
+    "title": "Bouw een dijk: houd het land droog",
+    "instruction": "Zet de stappen van de proef op volgorde. Welk deel is het? Schrijf de letter.",
+    "printTitle": "Bouw een dijk: houd het land droog"
+  },
+  "G2-117": {
+    "title": "Op de fiets: fietspad, bel en hand uitsteken",
+    "instruction": "Wat betekent het bord? Trek een lijn. Hoe sla je af? Zet op volgorde.",
+    "printTitle": "Op de fiets: fietspad, bel en hand uitsteken"
+  },
+  "G2-118": {
+    "title": "Veilig in en bij het water",
+    "instruction": "Wat betekent de vlag? Hoe help je iemand in het water? Zet op volgorde.",
+    "printTitle": "Veilig in en bij het water"
+  },
+  "G2-119": {
+    "title": "Wonen rond 1900: bedstee, waterpomp en olielamp",
+    "instruction": "Lees over Jan en Neeltje. Is het waar? Zoek wat we nu gebruiken.",
+    "printTitle": "Wonen rond 1900: bedstee, waterpomp en olielamp"
+  },
+  "G2-120": {
+    "title": "Duinen, polder, heide, bos en heuvels",
+    "instruction": "Welke zin past bij het landschap? Trek een lijn. Schrijf de naam op.",
+    "printTitle": "Duinen, polder, heide, bos en heuvels"
+  },
+  "G2-121": {
+    "title": "Feest- en gedenkdagen in Nederland",
+    "instruction": "Zet de dagen op volgorde van het jaar. Waarom is die dag er? Trek een lijn.",
+    "printTitle": "Feest- en gedenkdagen in Nederland"
+  },
+  "G2-122": {
+    "title": "4 mei stil zijn, 5 mei vrijheid vieren",
+    "instruction": "Lees de tekst. Is het 4 mei of 5 mei? Kruis aan en beantwoord de vraag."
+  },
+  "G2-123": {
+    "title": "Van melk tot kaas",
+    "instruction": "Zet de platen op volgorde. Wat betekent het woord? Trek een lijn."
+  },
+  "G2-592": {
+    "title": "Water verandert het land: rivier, bocht en zand",
+    "instruction": "Lees over de bocht in de rivier. Schrijf de letter op.",
+    "printTitle": "Water verandert het land: rivier, bocht en zand"
+  },
+  "G3-201": {
+    "title": "Waaraan herinnert ons monument?",
+    "instruction": "Lees de tekst op de steen. Beantwoord de vragen."
+  },
+  "G3-202": {
+    "title": "De reis van een T-shirt",
+    "instruction": "Lees over de reis van een T-shirt. Zoek het op.",
+    "printTitle": "De reis van een T-shirt"
+  },
+  "G3-203": {
+    "title": "Tandwielen, hefbomen en de fiets",
+    "instruction": "Welke kant draait het tandwiel op? Bekijk en vul in.",
+    "printTitle": "Tandwielen, hefbomen en de fiets"
+  },
+  "G3-207": {
+    "title": "Feest op je bord: onderzoek en presentatie",
+    "instruction": "Maak een onderzoeksplan. Kies goede vragen en bronnen.",
+    "printTitle": "Feest op je bord: onderzoek en presentatie"
+  },
+  "G3-212": {
+    "title": "Als een zintuig minder werkt",
+    "instruction": "Zoek bij elk hulpmiddel de uitleg. Lees en kruis aan.",
+    "printTitle": "Als een zintuig minder werkt"
+  },
+  "G3-215": {
+    "title": "Skelet en spieren",
+    "instruction": "Bot, gewricht of spier? Kruis aan en lees over je arm.",
+    "printTitle": "Skelet en spieren"
+  },
+  "G3-216": {
+    "title": "Hart en hartslag: meten voor en na het springen",
+    "instruction": "Meet je hartslag drie keer. Vergelijk met de tabel van Noor.",
+    "printTitle": "Hart en hartslag: meten voor en na het springen"
+  },
+  "G3-217": {
+    "title": "De reis van je boterham",
+    "instruction": "Lees de tekst. Nummer de stappen en kruis aan.",
+    "printTitle": "De reis van je boterham"
+  },
+  "G3-218": {
+    "title": "Zwaartekracht: welke bal is het eerst beneden?",
+    "instruction": "Lees de proef met de twee ballen. Kruis aan wat klopt.",
+    "printTitle": "Zwaartekracht: welke bal is het eerst beneden?"
+  },
+  "G3-219": {
+    "title": "Hoe ver rolt het autootje? Een eerlijke proef",
+    "instruction": "Lees de metingen en reken. Wat is de conclusie?",
+    "printTitle": "Hoe ver rolt het autootje? Een eerlijke proef"
+  },
+  "G3-220": {
+    "title": "Mensen in de ruimte: een tijdlijn",
+    "instruction": "Lees de tijdlijn. Wie hoort bij welk jaar? Reken en kruis aan.",
+    "printTitle": "Mensen in de ruimte: een tijdlijn"
+  },
+  "G3-222": {
+    "title": "Wat werkt met een programma?",
+    "instruction": "Wat meet de sensor en wat doet het apparaat? Trek een lijn.",
+    "printTitle": "Wat werkt met een programma?"
+  },
+  "G3-223": {
+    "title": "Programmeer een verkeerslicht",
+    "instruction": "Lees het programma. Vul de opdrachten en tijden in.",
+    "printTitle": "Programmeer een verkeerslicht"
+  },
+  "G3-226": {
+    "title": "Slootjesonderzoek met het schepnet",
+    "instruction": "Gebruik de zoekkaart. Schrijf de naam van het diertje op.",
+    "printTitle": "Slootjesonderzoek met het schepnet"
+  },
+  "G3-232": {
+    "title": "Voor en na Christus: een heel lange tijdlijn",
+    "instruction": "Reken met jaren voor en na Christus. Zet op volgorde.",
+    "printTitle": "Voor en na Christus: een heel lange tijdlijn"
+  },
+  "G3-239": {
+    "title": "Waarom verhuizen mensen naar een ander land?",
+    "instruction": "Lees over vier mensen. Wat is hun reden?",
+    "printTitle": "Waarom verhuizen mensen naar een ander land?"
+  },
+  "G3-241": {
+    "title": "Nieuws lezen en schrijven: wie, wat, waar, wanneer, waarom?",
+    "instruction": "Lees het nieuws. Beantwoord de vijf W-vragen.",
+    "printTitle": "Nieuws lezen en schrijven: wie, wat, waar, wanneer, waarom?"
+  },
+  "G3-412": {
+    "title": "Vis, kikker, libel: hoe halen ze adem?",
+    "instruction": "Vis, kikker of libel? Kruis aan waar de zin bij hoort.",
+    "printTitle": "Vis, kikker, libel: hoe halen ze adem?"
+  },
+  "G3-415": {
+    "title": "Burgemeester, wethouders en gemeenteraad",
+    "instruction": "Lees de tekst. Wie beslist? Vul de tabel in.",
+    "printTitle": "Burgemeester, wethouders en gemeenteraad"
+  },
+  "G3-417": {
+    "title": "Museum en archief: bronnen bewaren",
+    "instruction": "Hoe bewaar je oude spullen goed? Trek een lijn en kruis aan.",
+    "printTitle": "Museum en archief: bronnen bewaren"
+  },
+  "G3-418": {
+    "title": "De ridder in de film: was het echt zo?",
+    "instruction": "Vergelijk de film met de bronnen. Wat klopt er niet?",
+    "printTitle": "De ridder in de film: was het echt zo?"
+  },
+  "G3-419": {
+    "title": "Het etiket lezen: suiker en allergenen",
+    "instruction": "Lees de ingrediënten. Voor wie is dit product niet geschikt?",
+    "printTitle": "Het etiket lezen: suiker en allergenen"
+  },
+  "G3-420": {
+    "title": "Balk, boog, hangbrug, ophaalbrug",
+    "instruction": "Lees hoe de bruggen werken. Trek een lijn naar de uitleg."
+  },
+  "G3-421": {
+    "title": "Papier wordt sterk: vouwen en rollen",
+    "instruction": "Voer de proef uit. Vul de tabel in en trek een conclusie.",
+    "printTitle": "Papier wordt sterk: vouwen en rollen"
+  },
+  "G3-422": {
+    "title": "Wip en balans: in evenwicht",
+    "instruction": "Reken met blokken en plaatsen. Is de wip in evenwicht?",
+    "printTitle": "Wip en balans: in evenwicht"
+  },
+  "G3-423": {
+    "title": "Wat heeft vuur nodig? De branddriehoek",
+    "instruction": "Lees over de drie kanten. Welke kant haal je weg?",
+    "printTitle": "Wat heeft vuur nodig? De branddriehoek"
+  },
+  "G3-424": {
+    "title": "Vuur doven: water, deksel of blusdeken?",
+    "instruction": "Welke manier past bij welk vuur? Trek een lijn en kruis aan.",
+    "printTitle": "Vuur doven: water, deksel of blusdeken?"
+  },
+  "G3-427": {
+    "title": "Van wever tot fabriek: zo ontstaat kleding",
+    "instruction": "Vergelijk de wever thuis met de fabriek. Kruis aan.",
+    "printTitle": "Van wever tot fabriek: zo ontstaat kleding"
+  },
+  "G3-428": {
+    "title": "Hoe werkt een fietsbel? En een zaklamp?",
+    "instruction": "Zet op volgorde wat er in de fietsbel gebeurt. Lees verder.",
+    "printTitle": "Hoe werkt een fietsbel? En een zaklamp?"
+  },
+  "G3-429": {
+    "title": "Beroepen zijn voor iedereen",
+    "instruction": "Lees over vier mensen. Wie doet welk werk?",
+    "printTitle": "Beroepen zijn voor iedereen"
+  },
+  "G3-430": {
+    "title": "Lopen, fietsen, bus, trein of auto?",
+    "instruction": "Lees de tabel. Vergelijk tijd, prijs en uitstoot.",
+    "printTitle": "Lopen, fietsen, bus, trein of auto?"
+  },
+  "G3-431": {
+    "title": "Uit de streek of van ver?",
+    "instruction": "Lees de seizoenstabel. Wat oogsten we wanneer?",
+    "printTitle": "Uit de streek of van ver?"
+  },
+  "G3-432": {
+    "title": "Kompas en zon: waar is het zuiden?",
+    "instruction": "Volg de route met windstreken. Waar kom je uit?",
+    "printTitle": "Kompas en zon: waar is het zuiden?"
+  },
+  "G3-583": {
+    "title": "Wrijving remt",
+    "instruction": "Maak je de wrijving groter of kleiner? Kruis aan en lees."
+  },
+  "G3-584": {
+    "title": "Trucs met een ballon: statische elektriciteit",
+    "instruction": "Voorspel, doe de proef en schrijf op wat je ziet.",
+    "printTitle": "Trucs met een ballon: statische elektriciteit"
+  },
+  "G3-594": {
+    "title": "Meelwormen kweken: een onderzoek",
+    "instruction": "Lees het logboek van de klas. Vul de tabel in.",
+    "printTitle": "Meelwormen kweken: een onderzoek"
+  },
+  "G3-595": {
+    "title": "Dat heeft hij van zijn ouders",
+    "instruction": "Vergelijk ouder en jong. Wat is hetzelfde, wat is anders?",
+    "printTitle": "Dat heeft hij van zijn ouders"
+  },
+  "G3-596": {
+    "title": "Geërfd of door de omgeving?",
+    "instruction": "Lees over twee zonnebloemen. Waardoor verschillen ze?",
+    "printTitle": "Geërfd of door de omgeving?"
+  },
+  "G3-598": {
+    "title": "Schutkleur: wie zie je niet?",
+    "instruction": "Schutkleur of juist opvallen? Kruis aan en trek de lijnen.",
+    "printTitle": "Schutkleur: wie zie je niet?"
+  },
+  "G3-600": {
+    "title": "Fossielen vertellen over vroeger",
+    "instruction": "Lees over de mosasaurus. Wat vertelt een fossiel? Kruis aan."
+  },
+  "G3-604": {
+    "title": "Slapen, scherm, bewegen: mijn dag in kleuren",
+    "instruction": "Lees de dagstrook en reken. Wat past bij goed slapen?",
+    "printTitle": "Slapen, scherm, bewegen: mijn dag in kleuren"
+  },
+  "G3-609": {
+    "title": "Grote gevoelens: naam geven en rustig worden",
+    "instruction": "Lees de thermometer. Vul het gevoel in en kies wat helpt.",
+    "printTitle": "Grote gevoelens: naam geven en rustig worden"
+  },
+  "G3-610": {
+    "title": "Een ruzie eerlijk oplossen",
+    "instruction": "Maak van een verwijt een ik-zin. Kies de beste oplossing."
+  },
+  "G3-612": {
+    "title": "Eerlijk, moedig, behulpzaam: wat past hier?",
+    "instruction": "Lees de woorden. Vul in wat bij de situatie past.",
+    "printTitle": "Eerlijk, moedig, behulpzaam: wat past hier?"
+  },
+  "G3-616": {
+    "title": "Vakken en letters: onze plaats op de kaart",
+    "instruction": "Zoek de vakken op de kaart. Schrijf op wat je vindt.",
+    "printTitle": "Vakken en letters: onze plaats op de kaart"
+  },
+  "G3-621": {
+    "title": "Belasting: wat betalen we samen?",
+    "instruction": "Lees de tekst. Reken met belasting op een kassabon.",
+    "printTitle": "Belasting: wat betalen we samen?"
+  },
+  "G3-623": {
+    "title": "Een probleem in de buurt: schrijf de wethouder",
+    "instruction": "Bedenk bij elk probleem een oplossing. Trek een lijn.",
+    "printTitle": "Een probleem in de buurt: schrijf de wethouder"
+  },
+  "G3-626": {
+    "title": "Leven rond 1900 en nu",
+    "instruction": "Zoek bij elk ding van vroeger het ding van nu. Lees en kruis aan.",
+    "printTitle": "Leven rond 1900 en nu"
+  },
+  "G3-708": {
+    "title": "Kinderen hebben rechten",
+    "instruction": "Lees de tekst. Is het een recht of een wens? Kruis aan."
+  },
+  "G3-709": {
+    "title": "Verkiezingen: zo kies je een leerlingenraad",
+    "instruction": "Lees de stemmen en tel ze. Wie zit er in de raad?",
+    "printTitle": "Verkiezingen: zo kies je een leerlingenraad"
+  },
+  "G3-710": {
+    "title": "Van Pasen tot Holi: welk feest hoort waarbij?",
+    "instruction": "Lees de tabel met feesten. Zoek overeenkomsten en verschillen.",
+    "printTitle": "Van Pasen tot Holi: welk feest hoort waarbij?"
+  },
+  "G3-712": {
+    "title": "De lagen van het bos",
+    "instruction": "In welke laag groeit de plant? Kruis aan. Trek daarna de lijnen.",
+    "printTitle": "De lagen van het bos"
+  },
+  "G3-713": {
+    "title": "Het voedselweb van het bos",
+    "instruction": "Lees het voedselweb. Volg de pijlen en kruis aan.",
+    "printTitle": "Het voedselweb van het bos"
+  },
+  "G3-714": {
+    "title": "Bos, weiland en vijver vergelijken",
+    "instruction": "Vergelijk bos, weiland en vijver. Vul de tabel in.",
+    "printTitle": "Bos, weiland en vijver vergelijken"
+  },
+  "G3-716": {
+    "title": "Van graan tot brood",
+    "instruction": "Lees over het brood. Nummer de stappen en kruis aan."
+  },
+  "G3-719": {
+    "title": "Smelten, stollen, verdampen, condenseren",
+    "instruction": "Smelten, stollen, verdampen of condenseren? Vul in."
+  },
+  "G3-720": {
+    "title": "De kringloop van het water",
+    "instruction": "Lees de tekst en vul de letters in. Zet daarna op volgorde.",
+    "printTitle": "De kringloop van het water"
+  },
+  "G3-721": {
+    "title": "Zuinig met drinkwater",
+    "instruction": "Lees de tabel en reken. Wat spaart het meeste water?",
+    "printTitle": "Zuinig met drinkwater"
+  },
+  "G3-722": {
+    "title": "Noordpool en zuidpool: trekken of afstoten?",
+    "instruction": "Voorspel wat de magneten doen. Is het waar? Kruis aan.",
+    "printTitle": "Noordpool en zuidpool: trekken of afstoten?"
+  },
+  "G3-723": {
+    "title": "Een stroomkring: brandt het lampje?",
+    "instruction": "Geleider of isolator? Kruis aan en zoek de fout in de kring.",
+    "printTitle": "Een stroomkring: brandt het lampje?"
+  },
+  "G3-724": {
+    "title": "Veilig met stroom",
+    "instruction": "Wat doe je? Lees elke situatie en kruis de beste keuze aan.",
+    "printTitle": "Veilig met stroom"
+  },
+  "G3-725": {
+    "title": "Stroom uit wind, zon en gas",
+    "instruction": "Raakt de bron op of niet? Kruis aan. Wat bespaart energie?",
+    "printTitle": "Stroom uit wind, zon en gas"
+  },
+  "G3-726": {
+    "title": "Het oog",
+    "instruction": "Wat doet elk deel? Trek een lijn. Doe de proef met licht.",
+    "printTitle": "Het oog"
+  },
+  "G3-728": {
+    "title": "Een fijn geheim of een naar geheim",
+    "instruction": "Lees de regels over je eigen lijf. Wat doe je? Kruis aan.",
+    "printTitle": "Een fijn geheim of een naar geheim"
+  },
+  "G3-729": {
+    "title": "Van model naar kaart: schaal en legenda",
+    "instruction": "Elk hokje is 1 meter. Lees de plattegrond en reken.",
+    "printTitle": "Van model naar kaart: schaal en legenda"
+  },
+  "G3-731": {
+    "title": "Is mijn fiets veilig?",
+    "instruction": "Waarvoor dient het? Trek een lijn. Wat moet er kapot vandaan?"
+  },
+  "G3-732": {
+    "title": "De dode hoek en andere gevaren",
+    "instruction": "Wat kan er gebeuren? Trek een lijn en kruis aan.",
+    "printTitle": "De dode hoek en andere gevaren"
+  },
+  "G3-733": {
+    "title": "Jaar, decennium, eeuw",
+    "instruction": "Reken met jaren en eeuwen. Zet de jaren op de tijdlijn."
+  },
+  "G3-734": {
+    "title": "Van jagers naar boeren",
+    "instruction": "Lees de tekst over de verandering. Vergelijk en kruis aan.",
+    "printTitle": "Van jagers naar boeren"
+  },
+  "G3-735": {
+    "title": "Sporen van vroeger in onze omgeving",
+    "instruction": "Lees de straatnamen. Wat was hier vroeger? Vul in.",
+    "printTitle": "Sporen van vroeger in onze omgeving"
+  },
+  "G3-736": {
+    "title": "Uitvindingen: van stoomtrein tot smartphone",
+    "instruction": "Lees de tijdlijn en reken met jaren. Zet op volgorde.",
+    "printTitle": "Uitvindingen: van stoomtrein tot smartphone"
+  },
+  "G3-789": {
+    "title": "Skatebaan of parkeerplaats? Ieder kijkt anders",
+    "instruction": "Lees vier meningen. Wat is belangrijk voor wie?",
+    "printTitle": "Skatebaan of parkeerplaats? Ieder kijkt anders"
+  },
+  "G3-798": {
+    "title": "Twee bronnen over de bevrijding",
+    "instruction": "Vergelijk de twee bronnen. Wat is hetzelfde, wat anders?",
+    "printTitle": "Twee bronnen over de bevrijding"
+  },
+  "G3-813": {
+    "title": "Echt luisteren: samenvatten en doorvragen",
+    "instruction": "Lees wat iemand vertelt. Kies de samenvatting die klopt.",
+    "printTitle": "Echt luisteren: samenvatten en doorvragen"
+  },
+  "G3-815": {
+    "title": "Grenzen aangeven en respecteren",
+    "instruction": "Kies de duidelijkste zin. Wat zie je aan iemands lijf?",
+    "printTitle": "Grenzen aangeven en respecteren"
+  },
+  "G3-861": {
+    "title": "Voor wie is deze bron gemaakt?",
+    "instruction": "Lees twee oude teksten. Wie schreef, voor wie en waarom?",
+    "printTitle": "Voor wie is deze bron gemaakt?"
+  },
+  "G3-863": {
+    "title": "Hoe ver werkt een magneet?",
+    "instruction": "Vergelijk drie magneten. Vul de tabel in en kruis aan.",
+    "printTitle": "Hoe ver werkt een magneet?"
+  },
+  "G3-864": {
+    "title": "Ons weerstation: tabel en staafgrafiek",
+    "instruction": "Lees de tabel van een week. Teken de staafgrafiek en reken.",
+    "printTitle": "Ons weerstation: tabel en staafgrafiek"
+  },
+  "G3-865": {
+    "title": "Woestijn, regenwoud, poolgebied: klimaten",
+    "instruction": "Lees de tabel. Welke plaats hoort bij welk klimaat?"
+  },
+  "G3-866": {
+    "title": "Waar wonen veel mensen? De Randstad en de rest",
+    "instruction": "Lees de kaart en de tabel. Vergelijk de provincies.",
+    "printTitle": "Waar wonen veel mensen? De Randstad en de rest"
+  },
+  "G3-867": {
+    "title": "De code op het ei: hoe leeft de kip?",
+    "instruction": "Lees de code op elk ei. Vul de tabel in.",
+    "printTitle": "De code op het ei: hoe leeft de kip?"
+  },
+  "G3-868": {
+    "title": "Weggooien is zonde: kijk, ruik, proef",
+    "instruction": "Lees over TGT en THT. Wat doe je met het eten?",
+    "printTitle": "Weggooien is zonde: kijk, ruik, proef"
+  },
+  "G3-876": {
+    "title": "Groepsdruk: durf nee te zeggen",
+    "instruction": "Lees wat de groep zegt. Kies het sterkste antwoord.",
+    "printTitle": "Groepsdruk: durf nee te zeggen"
+  },
+  "G3-877": {
+    "title": "Wat doet een vriendschap goed?",
+    "instruction": "Lees drie briefjes. Welk antwoord helpt de vriendschap?",
+    "printTitle": "Wat doet een vriendschap goed?"
+  },
+  "G3-882": {
+    "title": "Dat houd ik privé",
+    "instruction": "Lees de chat. Wat antwoord je? Kruis aan."
+  },
+  "G3-886": {
+    "title": "Wat hoort niet in de wc of de sloot?",
+    "instruction": "Lees de tekst. Waar breng je het afval heen? Kruis aan.",
+    "printTitle": "Wat hoort niet in de wc of de sloot?"
+  },
+  "G3-887": {
+    "title": "EHBO: schaafwond, brandwond, bloedneus",
+    "instruction": "Zet de stappen op volgorde. Wat doe je wel, wat niet?"
+  },
+  "G3-888": {
+    "title": "Stadsplattegrond, fietskaart, weerkaart: welke kaart?",
+    "instruction": "Lees de fietskaart. Schrijf de knooppunten op volgorde.",
+    "printTitle": "Stadsplattegrond, fietskaart, weerkaart: welke kaart?"
+  },
+  "G3-889": {
+    "title": "Waarvoor gebruik ik media?",
+    "instruction": "Informeren, vermaken of verkopen? Kruis aan."
+  },
+  "G3-898": {
+    "title": "Verenigingen en vrijwilligers",
+    "instruction": "Lees het rooster van de club. Reken en kruis aan.",
+    "printTitle": "Verenigingen en vrijwilligers"
+  },
+  "G3-901": {
+    "title": "Tweedehands, repareren of nieuw?",
+    "instruction": "Lees de prijzen. Reken en vergelijk.",
+    "printTitle": "Tweedehands, repareren of nieuw?"
+  },
+  "G3-902": {
+    "title": "Echt of bewerkt? Reclamefoto’s",
+    "instruction": "Vergelijk de twee foto’s. Wat is er veranderd?",
+    "printTitle": "Echt of bewerkt? Reclamefoto’s"
+  },
+  "G3-903": {
+    "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht",
+    "instruction": "Lees de tabel met weergegevens. Vergelijk de vier plaatsen.",
+    "printTitle": "Het weer in Den Helder, De Bilt, Eelde en Maastricht"
+  },
+  "G3-904": {
+    "title": "Een weerbericht lezen en gebruiken",
+    "instruction": "Lees het weerbericht van drie dagen. Kies de beste dag.",
+    "printTitle": "Een weerbericht lezen en gebruiken"
+  },
+  "G3-916": {
+    "title": "Een model van zon, aarde en maan",
+    "instruction": "Dag, maand of jaar? Kruis aan en bekijk de tekening.",
+    "printTitle": "Een model van zon, aarde en maan"
+  },
+  "G3-919": {
+    "title": "Vast, vloeibaar, gas",
+    "instruction": "Lees de kenmerken en sorteer de stoffen. Kruis aan.",
+    "printTitle": "Vast, vloeibaar, gas"
+  },
+  "G3-924": {
+    "title": "Winterslaap, trek of blijven",
+    "instruction": "Lees de tekst. Winterslaap, trek of blijven? Trek een lijn.",
+    "printTitle": "Winterslaap, trek of blijven"
+  },
+  "G3-927": {
+    "title": "De temperatuur door het jaar",
+    "instruction": "Lees de grafiek en reken. Welk seizoen hoort erbij?",
+    "printTitle": "De temperatuur door het jaar"
+  },
+  "G3-928": {
+    "title": "De wolf en de hond",
+    "instruction": "Lees de tekst over de wolf. Beantwoord de vragen.",
+    "printTitle": "De wolf en de hond"
+  },
+  "G3-929": {
+    "title": "Planten in en langs de sloot",
+    "instruction": "Aan de kant, op het water of onder water? Kruis aan.",
+    "printTitle": "Planten in en langs de sloot"
+  },
+  "G3-965": {
+    "title": "Wonen bij water, in de bergen, in de woestijn",
+    "instruction": "Lees over drie plekken. Vul de tabel in.",
+    "printTitle": "Wonen bij water, in de bergen, in de woestijn"
+  },
+  "G3-969": {
+    "title": "Pesten en online pesten: wat doe je?",
+    "instruction": "Lees de berichten uit de groepschat. Wat doe je? Kruis aan.",
+    "printTitle": "Pesten en online pesten: wat doe je?"
   }
 }

@@ -302,7 +302,7 @@ Every row marked existing or sibling is kept; NEEDS rows are added for the Nethe
 | 1 | 2:day-and-night | G2-368 | existing | Waarom is het dag en nacht? | KD46 |
 | 2 | 1:shadows-near-far | G2-689 | sibling (de sv) | Zo ontstaat een schaduw | KD42 |
 | 3 | 2:moon-phases | G2-367 | existing | Nieuwe maan, halve maan, volle maan | KD46 |
-| 4 | 2:sun-moon-telescopes | G2-860 | sibling (de en) | Zon en maan door de telescoop | KD46, KD53 |
+| 4 | 2:sun-moon-telescopes | G2-860 | sibling (de en) | Zon en maan van dichtbij | KD46, KD53 |
 | 5 | 3:what-magnets-pull | G3-585 | sibling (de en sv) | Wat trekt een magneet aan? | KD42 |
 
 #### 4. nl2-nt-warm-en-koud · «Warm en koud: smelten en stollen» · 4 lessen, 3 weken (jan)
@@ -353,7 +353,7 @@ Every row marked existing or sibling is kept; NEEDS rows are added for the Nethe
 | # | point | pages | kind | title | line |
 |---|---|---|---|---|---|
 | 1 | 2:materials | G2-348 | existing | Hout, metaal, glas, plastic: wat hoort er niet bij? | KD42, KD39 |
-| 2 | 2:describe-materials | G2-584 | sibling (de en) | Hard of zacht, stug of buigzaam? | KD42 |
+| 2 | 2:describe-materials | G2-584 | sibling (de en) | Hard of zacht, stijf of buigzaam? | KD42 |
 | 3 | 2:best-material | G2-585 | sibling (de en) | Het beste materiaal voor een paraplu | KD44, KD42, KD45 |
 | 4 | 2:take-apart-build | G2-586 | sibling (de en) | Uit elkaar halen en iets nieuws bouwen | KD45, KD39 |
 | 5 | 2:sink-float | G2-382, G2-383 | existing | Een klomp klei zinkt, een bootje van klei drijft | KD42, KD44 |
@@ -744,7 +744,7 @@ Everything a child reads, hears or sees is written new in Dutch: title, instruct
 | G2-683 | de | Staying Safe in Thunderstorms, Heat and Ice (German) | Onweer, hitte, gladheid en storm: wat doe je? | Words only; add code geel, oranje, rood of the Dutch weather warnings. |
 | G2-900 | de | Clean Air: What Makes Air Dirty? (German) | Schone lucht: wat maakt de lucht vies? | Words only; the fiets, bus and train as Dutch answers; ventilate the classroom. |
 | G2-689 | de sv | How a Shadow Forms (German) | Zo ontstaat een schaduw | Words only. |
-| G2-860 | de en | The Sun, the Moon, and Telescopes | Zon en maan door de telescoop | Add the Dutch fact: the first known patent request for a telescope came from Hans Lipperhey, lenzenslijper in Middelburg, 1608; never look at the sun. |
+| G2-860 | de en | The Sun, the Moon, and Telescopes | Zon en maan van dichtbij | Add the Dutch fact: the first known patent request for a telescope came from Hans Lipperhey, lenzenslijper in Middelburg, 1608; never look at the sun. |
 | G3-585 | de en sv | What Do Magnets Pull? | Wat trekt een magneet aan? | Paperclip, spijker, koperen muntje, aluminiumfolie, schaar; the "not every metal" idea. |
 | G2-595 | de en sv | Where Does Ice Melt Fastest? | Waar smelt ijs het snelst? | Words only; verwarming, vensterbank, koelkast. |
 | G2-596 | de en | Melt It, Freeze It Back | Smelten en weer hard worden | IJs, chocola, boter, kaarsvet (only the teacher); word stollen. |
@@ -765,7 +765,7 @@ Everything a child reads, hears or sees is written new in Dutch: title, instruct
 | G2-903 | de | A Cress Test: Plants Need Light and Water (German) | Tuinkers in het licht en in het donker | Words only; tuinkers. |
 | G2-601 | de en sv | Be a Pollinator | Speel voor bij: bestuiven | Words only; honingbij and hommel. |
 | G2-857 | en | Body Parts for Food, Water, and Air | Kieuwen, snuit, snavel: waarvoor is het? | Karper, eend, kikker, zeehond, ooievaar. |
-| G2-584 | de en | Describe Materials | Hard of zacht, stug of buigzaam? | Words only. |
+| G2-584 | de en | Describe Materials | Hard of zacht, stijf of buigzaam? | Words only. |
 | G2-585 | de en | Best Material for an Umbrella | Het beste materiaal voor een paraplu | Words only. |
 | G2-586 | de en | Take It Apart, Build Again | Uit elkaar halen en iets nieuws bouwen | Words only. |
 | G2-699 | de | Using Tools Safely (German) | Veilig werken met gereedschap | Zaag, hamer, schroevendraaier, nijptang, schuurpapier; words only. |

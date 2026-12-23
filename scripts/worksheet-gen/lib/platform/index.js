@@ -152,8 +152,8 @@ module.exports = {
   exists: (p) => fs.existsSync(p),
   fileHref: (p) => url.pathToFileURL(p).href,
   sha1Bytes: (s) => crypto.createHash('sha1').update(s).digest(),
-  // sv mango: the pages print the Swedish plural mangor, the vocabulary file (operator-locked) stores «Mangos» (2026-12-22)
-  vocab: () => { const v = require('../../../publish-cli/deck-rich-alt.js').loadVocab(); if (v.mango && v.mango.sv && v.mango.sv[1] === 'Mangos') v.mango.sv = ['Mango', 'Mangor', v.mango.sv[2]]; return v; },
+  // sv: the pages print the plural mangor and the school's word klot (Lgr22); the vocabulary file (operator-locked) stores «Mangos» and «Sfär» (2026-12-22)
+  vocab: () => { const v = require('../../../publish-cli/deck-rich-alt.js').loadVocab(); if (v.mango && v.mango.sv && v.mango.sv[1] === 'Mangos') v.mango.sv = ['Mango', 'Mangor', v.mango.sv[2]]; if (v.sphere && v.sphere.sv && v.sphere.sv[0] === 'Sfär') v.sphere.sv = ['Klot', 'Klot', 't']; return v; },
   requireData: (p) => require(p),
   slugify: (v) => require('../../../publish-cli/slug.js').slugify(v),
   miniCore(file, win) {

@@ -12875,6 +12875,316 @@
   "3:figures-of-the-kingdom": {
    "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:noun-four-forms": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:past-tense-endings": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:verb-table": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:e-or-ae": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:da-or-naar": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the choice between da and når, a point of Norwegian word use",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:comma-before-men": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the comma between two sentences joined by but",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "AI.3-6.T13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says tongue twisters, solves riddles, explains a pun, writes words with the same first sound and makes a riddle and a tongue twister of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "AI.3-6.S4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sings and reads the words of a folk song, finds rhyme, refrain and old words, writes new verses and invents a movement to it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:read-nynorsk": {
+   "none": "no goal of the Finnish syllabuses registered here asks for a text in nynorsk",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "AI.3-6.S4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares words in Norwegian, Swedish and Danish, finds false friends, puts sentences into Norwegian and explains why the three peoples understand each other. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts foods into the five parts of the Dutch food wheel, fills a lunch box from the parts and finds what does not belong in it.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the year of a tulip bulb in order and names bulb, roots, stem, leaf and flower.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the autumn and winter feasts of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:koningsdag": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the King’s birthday of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "YM.1-2.T13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours sea and land on a map of the Netherlands, puts a dot where it lives and finds the neighbours, the North Sea, Amsterdam and the islands. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "YM.1-2.T9",
+     "rel": "prepares"
+    },
+    {
+     "id": "YM.3-6.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a windmill, puts the way of the force from the sails to the stones in order, says which mill does what and why the cap is turned. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "YM.1-2.S4",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the layers of a dike, builds and tests three small dikes of sand, clay and both, writes what it thought and saw and explains why the Netherlands has dikes.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads signs for cyclists, names what makes a bicycle safe, puts the steps of turning left in order and checks a real bicycle.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells safe from unsafe near water, reads the flags on the beach, puts the steps of helping (call, reach out, 112) in order and writes rules for a day at the water.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:living-around-1900": {
+   "none": "no goal of the Finnish syllabuses registered here asks for a home of about 1900",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "prepares"
+    },
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names six landscapes of the Netherlands, matches descriptions, reads the landscapes on a map and describes one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-holidays": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the feast days and days of remembrance of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the Dutch days of remembrance and liberation",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the way from milk to cheese in order, uses the words for whey, rennet and curd, reads how long a cheese ripens and explains the steps.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "YM.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes a question about a thing from nature, tries it out or asks someone, draws what it did and tells what it found out.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "YM.1-2.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tastes samples, names the taste, says what it likes and compares with a friend.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what makes the school meal good for everyone and writes a rule for the meal. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps before cooking in order, tells clean from not clean and writes two things to do before cooking.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "YM.1-2.T9",
+     "rel": "prepares"
+    },
+    {
+     "id": "YM.1-2.S4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches a problem to a thing that helps, draws and names an invention of its own, tells what it does and makes it better. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:why-17-may": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the national day of Norway and its reason",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:symbols-of-norway": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the symbols of the Norwegian state",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "YM.1-2.T14",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:how-the-world-began": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:noah-story": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:lost-sheep": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:the-crying-camel": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

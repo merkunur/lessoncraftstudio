@@ -8466,6 +8466,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8972,6 +8980,16 @@
    ],
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "D.5.3.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -9265,6 +9283,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -9302,6 +9324,14 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -9527,6 +9557,20 @@
    "by": "authored"
   },
   "3:commas-in-lists": {
+   "rows": [
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:da-or-naar": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
    "rows": [
     {
      "id": "D.2.2.5",
@@ -9762,6 +9806,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -9786,6 +9842,26 @@
    "by": "authored"
   },
   "3:poem-rhyme-simile-repetition": {
+   "rows": [
+    {
+     "id": "D.5.5.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "D.5.4.6",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
    "rows": [
     {
      "id": "D.5.5.2",
@@ -10931,6 +11007,14 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "1:taste-tests": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for tasting and naming sweet, salt, sour and bitter",
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the way from an own question to a small try-out and a finding",
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11023,6 +11107,10 @@
   },
   "1:spring-flowers": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the year and the parts of a bulb plant",
    "by": "authored"
   },
   "1:mushrooms-look-never-taste": {
@@ -11177,6 +11265,10 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an invention of the child’s own",
    "by": "authored"
   },
   "1:test-two-rafts": {
@@ -11403,6 +11495,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the working of a windmill",
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for experiments with air",
    "by": "authored"
@@ -11475,6 +11571,10 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the building and testing of a dike",
    "by": "authored"
   },
   "2:moving-picture-card": {
@@ -12693,6 +12793,10 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a first map of the Netherlands",
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
@@ -12743,6 +12847,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:why-17-may": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the national day of Norway and its reason",
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12783,6 +12895,10 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the King’s birthday of the Netherlands",
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -12862,6 +12978,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the autumn and winter feasts of the Netherlands",
    "by": "authored"
   },
   "1:easter-story-and-customs": {
@@ -12986,6 +13106,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the answers of religions and of science to how the world began",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story of Noah",
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the parable of the lost sheep",
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story of Muhammad and the crying camel",
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a story of the Buddha",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -12999,6 +13139,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the landscapes of the Netherlands",
    "by": "authored"
   },
   "2:my-mental-map": {
@@ -13176,6 +13320,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the feast days and days of remembrance of the Netherlands",
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Dutch days of remembrance and liberation",
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13214,6 +13366,10 @@
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a home of about 1900",
    "by": "authored"
   },
   "2:dig-layer-by-layer": {
@@ -13297,6 +13453,10 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the making of cheese",
    "by": "authored"
   },
   "2:resource-to-product": {
@@ -13461,6 +13621,10 @@
   },
   "3:compare-two-neighbourhoods": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for comparing two neighbourhoods",
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for reading a landscape of work",
    "by": "authored"
   },
   "3:changing-laws": {
@@ -14443,6 +14607,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the parts of the Dutch food wheel",
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the rhythm of activity and rest over a day",
    "by": "authored"
@@ -14565,6 +14733,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the meal at school",
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14601,8 +14773,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for hygiene in the kitchen",
+   "by": "authored"
+  },
   "2:road-signs": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the first rules for riding a bicycle in traffic",
    "by": "authored"
   },
   "2:safe-by-bus": {
@@ -14746,6 +14926,10 @@
   },
   "2:stop-think-choose": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for safety near water",
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -15658,6 +15842,16 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "D.1.3.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
   },
   "2:my-coat-of-arms": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for showing the own strengths and tastes",

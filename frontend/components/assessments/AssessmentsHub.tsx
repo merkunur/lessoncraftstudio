@@ -31,7 +31,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
   const placement = await listedPlacement(locale);
   const gradeLabel = (g: string) => ui[`gradeName_${g}`] ?? (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const checkName = (u: Unit) => fill(ui[`hubCheckName_${u.grade}`] ?? ui.hubCheckName, { unit: u.title });
-  const subjectLabel = (s: string) => unitUi?.[`subject_${s}`] || s;
+  const subjectLabel = (s: string, g = '') => unitUi?.[`subject_${s}_${g}`] || unitUi?.[`subject_${s}`] || s;
   const url = canonicalUrl(localePath(locale, 'assessments'));
   const tasksOf = (c: UnitCheck) => c.parts.reduce((n, p) => n + p.tasks, 0);
   const tasks = (n: number) => (n === 1 ? ui.taskOne : fill(ui.taskMany, { n }));
@@ -100,7 +100,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
             <p className="un-hub-lead">{ui.yearHubLead}</p>
             <ul className="un-hub-year">
               {yearPages.map((p) => (
-                <li key={p.slug}><a href={`/${locale}/assessments/${p.slug}`}>{fill(ui[`yearHubLink_${p.grade}`] ?? ui.yearHubLink, { grade: ui[`yearGrade_${p.grade}`], subject: ui[`yearSubject_${p.subject}`] })}</a></li>
+                <li key={p.slug}><a href={`/${locale}/assessments/${p.slug}`}>{fill(ui[`yearHubLink_${p.grade}_${p.subject}`] ?? ui[`yearHubLink_${p.grade}`] ?? ui.yearHubLink, { grade: ui[`yearGrade_${p.grade}`], subject: ui[`yearSubject_${p.subject}`] })}</a></li>
               ))}
             </ul>
           </section>
@@ -121,7 +121,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
             <h2 id={`grade-${g.grade.toLowerCase()}-title`} className="un-hub-grade-title">{gradeLabel(g.grade)}</h2>
             {g.subjects.map((s) => (
               <div key={s.subject} className="un-hub-subject">
-                <h3 className="un-hub-subject-title">{subjectLabel(s.subject)}</h3>
+                <h3 className="un-hub-subject-title">{subjectLabel(s.subject, g.grade)}</h3>
                 <ol className="un-hub-units">
                   {s.rows.map(({ check, unit }) => (
                     <li key={unit.id} className="un-hub-unit">

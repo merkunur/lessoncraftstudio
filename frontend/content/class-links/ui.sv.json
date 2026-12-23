@@ -16,7 +16,7 @@
   "colSee": "Det du ser",
   "deckName": "Interaktiva arbetsblad",
   "deckSee": "Hur många svar varje barn hade rätt första gången det kontrollerade, och vilka. Om ett barn rättade och kontrollerade igen ser du hur många gånger.",
-  "deckNote": "Sidor utan något att rätta, till exempel labyrinter, visar ”Har försökt” och sedan ”Klar”, aldrig en siffra.",
+  "deckNote": "Sidor utan något att rätta, till exempel labyrinter, visar ”Försökt” och sedan ”Klar”, aldrig en siffra.",
   "ladderName": "Nivåset",
   "ladderSee": "Den nivå varje barn nådde. Efter varje sida väljer setet nästa sida, lättare eller svårare, med samma regel som det utskrivna klassarket. För varje nivå: klarade det, övar fortfarande eller hade svårt.",
   "makerName": "Arbetsblad du själv gjort med generatorerna",

@@ -195,8 +195,10 @@ const thumb = (up, px) => ICON.thumb(up ? 'hoch' : 'runter', px);
 const face = (glad, px) => img(glad ? 'emotions/happy' : 'emotions/sad', px, 'data-svk-again="1"');
 
 /* ---------------------------------------------------------------- the teacher's page */
+/** the heading of the answer part (2026-12-22, sv-defects-2): « Facit » is said of right answers only; an open result is « Så kan det bli » (with an example) or « Att tänka på » or « Se efter » */
+const svarsdel = (label, text) => { const m = label === 'Facit' && typeof text === 'string' && /^(Så kan det bli|Att tänka på|Se efter): /.exec(text); return m ? { label: m[1], text: text.slice(m[0].length, m[0].length + 1).toUpperCase() + text.slice(m[0].length + 1) } : { label, text }; };
 function teacher(title, parts) {
-  const body = parts.filter((x) => x && x.text).map((x) => `<div data-svk-part="1"><div style="font-family:'Baloo 2',cursive;font-weight:700;font-size:17px;line-height:22px;color:${T.teal}" data-vk-adultlabel="1">${esc(x.label)}</div>` +
+  const body = parts.filter((x) => x && x.text).map((x) => ({ ...x, ...svarsdel(x.label, x.text) })).map((x) => `<div data-svk-part="1"><div style="font-family:'Baloo 2',cursive;font-weight:700;font-size:17px;line-height:22px;color:${T.teal}" data-vk-adultlabel="1">${esc(x.label)}</div>` +
     `<div data-vk-adult="1"${x.aloud ? ' data-vk-readaloud="1"' : ''} style="font-family:'Nunito',sans-serif;font-weight:${x.aloud ? 600 : 700};font-size:${x.small ? 15 : 16}px;line-height:${x.small ? 20 : 23}px;color:${x.aloud ? T.ink : '#5E574D'};white-space:pre-line">${x.groups ? x.groups.map((g) => `<span style="display:block;font-weight:800">${esc(g[0])}\n</span>` + g[1].map((s) => `<span style="display:block;padding-left:26px">${esc(s)}\n</span>`).join('')).join('') : esc(x.text)}</div></div>`).join('');
   return { title: 'Till läraren: ' + (title.length <= 28 ? title.replace(/ /g, NB) : bind(title)), bodyHtml: `<div data-vk-adultpage="1" style="display:flex;flex-direction:column;gap:10px;width:${W}px;padding-top:6px">${body}</div>` };
 }

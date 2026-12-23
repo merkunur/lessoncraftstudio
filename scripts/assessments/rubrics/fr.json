@@ -1047,5 +1047,320 @@
     }
    }
   ]
+ },
+ "placement-sentence-writing": {
+  "type": "G2-278",
+  "level": 2,
+  "taskA": "phrases:chat",
+  "taskB": "phrases:tortue",
+  "lines": 4,
+  "grade": "2",
+  "instruction": "Regarde l’image. Écris deux ou trois phrases.",
+  "teacherNote": "C’est l’exercice d’écriture du positionnement. Donnez-le à tous les élèves, même à ceux qui se sont arrêtés tôt : ce n’est pas une étape de la suite. Lisez la consigne à voix haute, puis laissez l’élève écrire seul. Un élève de CP peut dire sa phrase avant de l’écrire. S’il ne sait pas écrire un mot, il l’écrit comme il l’entend. Ces points servent seulement à choisir la séquence d’écriture.",
+  "points": [
+   {
+    "id": "phrases-qui-se-suivent",
+    "name": "Écrire des phrases qui se suivent",
+    "kind": "content",
+    "label": "Idées",
+    "notYet": {
+     "shows": "L’élève écrit des mots isolés, ou rien qui parle de l’image.",
+     "example": "« chat orange »"
+    },
+    "nearly": {
+     "shows": "Une phrase dit quelque chose de l’image, ou plusieurs phrases répètent la même idée.",
+     "example": "« Le chat est assis. Le chat est assis là. »"
+    },
+    "secure": {
+     "shows": "Deux ou trois phrases parlent du même animal, et chacune ajoute une idée.",
+     "example": "« Le chat attend. Il a faim, mais son bol est vide. »"
+    },
+    "next": {
+     "notYet": "Séquence « Écrire ses premiers textes » (CP), leçon 1, « J’écris une phrase pour l’image ».",
+     "nearly": "Séquence « Écrire ses premiers textes » (CP), leçon 6, « Mon histoire en trois images ».",
+     "secure": "Séquence « Écrire à partir d’images » (CE1), leçon 3, « D’abord, ensuite, puis, enfin ». Un élève de CE2 qui a 2 points partout commence par « Écrire un récit »."
+    }
+   },
+   {
+    "id": "phrase-complete",
+    "name": "Construire une phrase entière",
+    "kind": "conventions",
+    "label": "Phrase",
+    "notYet": {
+     "shows": "Il manque le verbe ou de qui l’on parle, et les mots sont souvent collés.",
+     "example": "« lechat sur tapi »"
+    },
+    "nearly": {
+     "shows": "Une phrase est entière, une autre est inachevée ou des mots sont encore collés.",
+     "example": "« Le chat dort. Il et danla cuisine. »"
+    },
+    "secure": {
+     "shows": "Chaque phrase est entière et tous les mots sont séparés.",
+     "example": "« Le chat dort dans la cuisine. »"
+    },
+    "next": {
+     "notYet": "Séquence « Écrire en cursive et copier » (CP), leçon 5, « Un espace entre les mots ».",
+     "nearly": "Séquence « Lire et construire des phrases » (CP), leçon 6, « Je remets la phrase dans l’ordre ».",
+     "secure": "Séquence « Écrire à partir d’images » (CE1), leçon 4, « Et, mais, parce que : je relie deux idées »."
+    }
+   },
+   {
+    "id": "majuscule-point",
+    "name": "Mettre la majuscule et le point",
+    "kind": "conventions",
+    "label": "Ponctuation",
+    "notYet": {
+     "shows": "On ne voit pas où une phrase commence et où elle finit.",
+     "example": "« le chat dort il est content »"
+    },
+    "nearly": {
+     "shows": "Il y a des majuscules et des points, mais pas à chaque phrase.",
+     "example": "« Le chat dort. il est content »"
+    },
+    "secure": {
+     "shows": "Chaque phrase a sa majuscule et son point.",
+     "example": "« Le chat dort. Il est content. »"
+    },
+    "next": {
+     "notYet": "Séquence « Encore des sons : c, qu, g, è, oi, eu, z » (CP), leçon 9, « Point, point d’interrogation, point d’exclamation ».",
+     "nearly": "Séquence « La phrase : ponctuation, types et formes » (CE1), leçon 1, « Où commence la phrase ? Où finit-elle ? ».",
+     "secure": "L’élève relit seul un texte à lui et vérifie ses signes."
+    }
+   }
+  ]
+ },
+ "frk-lit-geste-graphisme": {
+  "type": "G1-964",
+  "level": 2,
+  "taskA": "dessin:pluie",
+  "taskB": "dessin:douche",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Installe-toi bien. Dessine sur une grande feuille, puis montre ton dessin.",
+  "childNote": "Tu dessines sur une grande feuille, avec un crayon de couleur.",
+  "teacherNote": "Observez trois ou quatre enfants à la fois, pendant l’accueil ou un atelier. Donnez une grande feuille et un crayon, posés au milieu de la table : c’est l’enfant qui choisit sa main et qui tourne sa feuille. Dites les trois choses à dessiner l’une après l’autre, sans rien montrer. Regardez la main et le trajet du crayon, pas la beauté du dessin. Finissez par un mot précis : « Tu es parti du haut, et ton trait descend jusqu’en bas. »",
+  "ui": {
+   "observeLine": "Partie {part} : je m’installe et je dessine. L’enfant trace, l’enseignant regarde la main. Ce qu’il observe est décrit dans les pages de l’enseignant.",
+   "obsScoreTitle": "Ce que vous regardez pendant que l’enfant trace",
+   "tpWrTasks": "Bilan A : « {a} » · Bilan B : « {b} »",
+   "tpHow1": "Donnez le bilan A avant la séquence et le bilan B après, à trois ou quatre enfants assis près de vous. Faites une partie à la fois, en deux ou trois moments courts.",
+   "tpHow2": "Lisez la consigne, montrez le point orange, puis regardez la main. Ne tracez rien devant l’enfant : c’est son geste que vous voulez voir.",
+   "tpHow3Plain": "Dites à l’enfant ce qu’il sait faire maintenant. Il ne reçoit ni points, ni résultat à comparer.",
+   "tpHow3Observe": "Dans la dernière partie, l’enfant trace pendant que vous observez. Sur votre grille, cochez « pas encore », « presque » ou « acquis ».",
+   "tpObsLead": "Ici, l’enfant trace et vous observez. À chaque ligne, cochez la description qui correspond à ce que vous voyez. Procédez de la même façon avant et après la séquence.",
+   "tpObsGridKey": "Ce que vous observez : {list}. Dans ces colonnes, notez − pour « pas encore », ~ pour « presque », + pour « acquis ».",
+   "tpObsPart": "Je m’installe et je dessine"
+  },
+  "points": [
+   {
+    "id": "installation",
+    "name": "S’installer pour tracer",
+    "kind": "content",
+    "label": "Posture",
+    "notYet": {
+     "shows": "L’enfant est debout, à genoux ou couché sur la table, et sa feuille glisse.",
+     "example": "L’autre main reste sous la table."
+    },
+    "nearly": {
+     "shows": "Il s’assoit bien quand on le lui rappelle, puis il se couche sur sa feuille.",
+     "example": "Il tient sa feuille au début seulement."
+    },
+    "secure": {
+     "shows": "Il est assis, les pieds posés, et l’autre main tient la feuille, un peu penchée.",
+     "example": "Un gaucher penche sa feuille dans l’autre sens : c’est juste."
+    },
+    "next": {
+     "notYet": "Reprenez la leçon 1, « Je m’installe pour écrire », avec un appui sous les pieds et la feuille fixée.",
+     "nearly": "Avant chaque atelier, l’enfant dit lui-même : « Mes pieds, mon dos, ma feuille, mon crayon. »",
+     "secure": "Il aide un camarade à s’installer."
+    }
+   },
+   {
+    "id": "tenue-du-crayon",
+    "name": "Tenir son crayon",
+    "kind": "conventions",
+    "label": "Tenue du crayon",
+    "notYet": {
+     "shows": "Le crayon est pris à pleine main, ou l’enfant change de main.",
+     "example": "C’est tout le bras qui bouge."
+    },
+    "nearly": {
+     "shows": "Les doigts tiennent le crayon, mais ils serrent très fort ou glissent sur la mine.",
+     "example": "La mine casse, les doigts sont tout blancs."
+    },
+    "secure": {
+     "shows": "Le pouce et l’index pincent le crayon, posé sur le majeur, et la main est souple.",
+     "example": "Le bord de la main repose sur la feuille."
+    },
+    "next": {
+     "notYet": "Pinces à linge, pâte à modeler, gommettes à décoller ; puis des craies très courtes, que l’on ne peut tenir qu’avec les doigts.",
+     "nearly": "Leçon 1 : l’enfant colorie très clair, puis très foncé, et sent la différence.",
+     "secure": "Changez d’outil : feutre fin, pinceau, craie."
+    }
+   },
+   {
+    "id": "depart-et-sens",
+    "name": "Partir du bon côté",
+    "kind": "content",
+    "label": "Sens du tracé",
+    "notYet": {
+     "shows": "Les traits partent de n’importe où ; le chemin va de droite à gauche.",
+     "example": "La pluie ou l’eau monte du bas de la feuille."
+    },
+    "nearly": {
+     "shows": "Le sens est bon pour un des tracés, pas encore pour les autres.",
+     "example": "La pluie descend, mais les vagues partent de la droite."
+    },
+    "secure": {
+     "shows": "La pluie ou l’eau descend ; le chemin ou la route, les vagues ou les montagnes vont de gauche à droite.",
+     "example": "Chaque trait de pluie part du haut."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Verticales, horizontales, obliques » : tracez en grand dans l’air, l’adulte tournant le dos aux enfants, puis au tableau.",
+     "nearly": "Posez un point orange au départ, comme dans la leçon 3, « Lignes brisées : les montagnes en zigzag ».",
+     "secure": "L’enfant montre le départ à un camarade."
+    }
+   },
+   {
+    "id": "ligne-continue",
+    "name": "Tracer sans lever le crayon",
+    "kind": "content",
+    "label": "Enchaînement",
+    "notYet": {
+     "shows": "La ligne est faite de petits morceaux posés les uns à côté des autres.",
+     "example": "Les vagues sont des petits ronds séparés."
+    },
+    "nearly": {
+     "shows": "La ligne continue un moment, puis le crayon se lève.",
+     "example": "Après trois montagnes, l’enfant relève la main et repart plus loin."
+    },
+    "secure": {
+     "shows": "La ligne va d’un bord à l’autre et l’enfant s’arrête où il veut.",
+     "example": "Il traverse toute la feuille d’un seul trait."
+    },
+    "next": {
+     "notYet": "Leçon 4, « Vagues et ponts, de gauche à droite » : suivez d’abord un grand chemin avec une petite voiture ou avec le doigt dans le sable.",
+     "nearly": "Des vagues plus courtes, en disant le geste : « ça monte, ça descend ».",
+     "secure": "Passez à la leçon 1 d’« Écrire en cursive », « Boucles et spirales »."
+    }
+   }
+  ]
+ },
+ "frk-lit-ecrire-en-cursive": {
+  "type": "K-117",
+  "level": 2,
+  "taskA": "cursive:lama",
+  "taskB": "cursive:dame",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Regarde ton prénom, puis écris-le en cursive. Écris ensuite le mot.",
+  "childNote": "Prends ton temps. Tu peux dire le geste tout bas.",
+  "teacherNote": "Observez trois ou quatre enfants à la fois. Donnez à chacun le modèle de son prénom en cursive, écrit devant lui ; la majuscule peut rester une capitale d’imprimerie. Lisez le mot à voix haute. Placez-vous à côté de l’enfant qui écrit : une lettre peut paraître juste et avoir été tracée à l’envers. Pour un gaucher, gardez le modèle visible au-dessus de sa ligne. Finissez par un mot précis : « Ton l monte bien plus haut que ton a. »",
+  "ui": {
+   "observeLine": "Partie {part} : mon prénom et un mot en cursive. L’enfant écrit, l’enseignant regarde le geste. Ce qu’il observe est décrit dans les pages de l’enseignant.",
+   "obsScoreTitle": "Ce que vous regardez pendant que l’enfant écrit",
+   "tpWrTasks": "Bilan A : « {a} » · Bilan B : « {b} »",
+   "tpHow1": "Donnez le bilan A à la fin de la séquence, quand vous avez montré toutes ces lettres, et le bilan B quelques semaines plus tard. Ne le donnez pas avant : l’enfant tracerait des lettres qu’il ne connaît pas. Regardez alors plutôt sa posture, sa tenue du crayon et ses vagues (bilan du « Geste d’écriture »).",
+   "tpHow2": "Asseyez trois ou quatre enfants près de vous, une partie à la fois. Montrez le point de départ, puis regardez la main. N’écrivez rien devant l’enfant : c’est son geste que vous voulez voir.",
+   "tpHow3Plain": "Dites à l’enfant ce qu’il sait faire maintenant. Il ne reçoit pas de points.",
+   "tpHow3Observe": "Dans la dernière partie, l’enfant écrit ; vous cochez « pas encore », « presque » ou « acquis ».",
+   "tpObsLead": "Ici, l’enfant écrit et vous observez. À chaque ligne, cochez la description qui correspond à ce que vous voyez. Procédez de la même façon au bilan A et au bilan B.",
+   "tpObsGridKey": "Ce que vous observez : {list}. Dans ces colonnes, notez − pour « pas encore », ~ pour « presque », + pour « acquis ».",
+   "tpObsPart": "Mon prénom et un mot en cursive"
+  },
+  "points": [
+   {
+    "id": "installation-et-tenue",
+    "name": "S’installer et tenir son crayon",
+    "kind": "conventions",
+    "label": "Posture",
+    "notYet": {
+     "shows": "L’enfant se couche sur la table, ou il serre son crayon à pleine main.",
+     "example": "Il appuie si fort que la feuille se déchire."
+    },
+    "nearly": {
+     "shows": "Il s’installe bien au début, puis il oublie sa feuille ou serre les doigts.",
+     "example": "À la fin du mot, son nez touche presque la feuille."
+    },
+    "secure": {
+     "shows": "Il est assis droit, l’autre main tient la feuille, et la main avance avec le mot.",
+     "example": "Il redresse lui-même sa feuille avant de commencer."
+    },
+    "next": {
+     "notYet": "Reprenez « Je m’installe pour écrire » (séquence « Le geste d’écriture », leçon 1).",
+     "nearly": "Écrivez moins longtemps : une ligne, puis une pause pour secouer les mains.",
+     "secure": "L’enfant s’installe seul au coin écriture."
+    }
+   },
+   {
+    "id": "sens-des-lettres",
+    "name": "Tracer les lettres dans le bon sens",
+    "kind": "content",
+    "label": "Sens du tracé",
+    "notYet": {
+     "shows": "Les ronds tournent à l’envers, ou la lettre part du bas à droite.",
+     "example": "Le a est un rond, avec un bâton ajouté à côté."
+    },
+    "nearly": {
+     "shows": "Le sens est bon pour les boucles, pas encore pour les lettres rondes.",
+     "example": "Le l est juste, le a tourne à l’envers."
+    },
+    "secure": {
+     "shows": "Les boucles montent puis redescendent ; les ronds partent d’en haut et tournent vers la gauche.",
+     "example": "Dans le a, l’enfant ferme le rond, puis redescend contre lui."
+    },
+    "next": {
+     "notYet": "Leçon 4, « Les lettres rondes : c, a, o, d » : en grand au tableau, puis dans la semoule, en disant « je tourne vers la gauche ».",
+     "nearly": "Leçon 4 : repassez trois c avant d’écrire un a.",
+     "secure": "Leçon 5, « Les lettres à ponts : m, n, p »."
+    }
+   },
+   {
+    "id": "enchainement",
+    "name": "Attacher les lettres",
+    "kind": "content",
+    "label": "Enchaînement",
+    "notYet": {
+     "shows": "Les lettres sont posées une par une, avec un espace entre elles.",
+     "example": "L’enfant lève le crayon après chaque lettre."
+    },
+    "nearly": {
+     "shows": "Deux lettres sont attachées, puis le crayon se lève.",
+     "example": "« la » est attaché, le reste du mot est à part."
+    },
+    "secure": {
+     "shows": "Le mot avance d’un même geste. Lever le crayon avant une lettre ronde est permis.",
+     "example": "Si le prénom a un i ou un t, le point et la barre sont mis à la fin."
+    },
+    "next": {
+     "notYet": "Leçon 6, « J’attache deux lettres : ma, il, ou, lu ».",
+     "nearly": "Leçon 6 : d’abord deux lettres, puis trois, sans se presser.",
+     "secure": "Leçon 7 : l’enfant écrit un petit mot qu’il a choisi."
+    }
+   },
+   {
+    "id": "hauteur",
+    "name": "Garder la bonne hauteur",
+    "kind": "conventions",
+    "label": "Taille des lettres",
+    "notYet": {
+     "shows": "Toutes les lettres ont la même taille, ou elles flottent loin de la ligne.",
+     "example": "Le l ou le d est aussi petit que le a."
+    },
+    "nearly": {
+     "shows": "La grande lettre monte plus haut, mais les petites lettres dépassent la ligne ou changent de taille.",
+     "example": "Le mot grandit en avançant."
+    },
+    "secure": {
+     "shows": "Les petites lettres tiennent entre les deux lignes, le l ou le d monte bien au-dessus.",
+     "example": "Dans « lama » le l, dans « dame » le d dépasse nettement les autres lettres."
+    },
+    "next": {
+     "notYet": "Leçon 2, « Les lettres à boucles : e, l » : la petite et la grande boucle, l’une après l’autre.",
+     "nearly": "Coloriez la bande entre les deux lignes : c’est la maison des petites lettres.",
+     "secure": "Essayez deux lignes un peu plus serrées."
+    }
+   }
+  ]
  }
 }

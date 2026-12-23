@@ -138,13 +138,13 @@
     },
     "fence": {
       "sentences": [
-        "Staketet är helt vitt.",
-        "Någon har målat två brädor.",
-        "Någon har målat fyra brädor.",
-        "Någon har målat hela staketet."
+        "Staketet är helt grått.",
+        "Två brädor är färdiga.",
+        "Fyra brädor är färdiga.",
+        "Hela staketet är färdigt."
       ],
       "stateWords": [
-        "helt vitt",
+        "helt grått",
         "två brädor",
         "fyra brädor",
         "hela staketet"

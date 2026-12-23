@@ -620,8 +620,8 @@
     ],
     "chipW": 60,
     "frame": {
-      "sg": "Voici {subj}. C'est ___ {thing}.",
-      "pl": "Voici {subj}. C'est ___ {thing}."
+      "sg": "Voici {subj}. C’est ___ {thing}.",
+      "pl": "Voici {subj}. C’est ___ {thing}."
     },
     "artTable": null,
     "things": [
@@ -789,7 +789,7 @@
   "strings": {
     "base": {
       "title": "Les pronoms personnels sujets",
-      "instruction": "Regarde la personne et lis le prénom. Entoure le mot que l'on emploie à la place du prénom."
+      "instruction": "Regarde la personne et lis le prénom. Entoure le mot que l’on emploie à la place du prénom."
     },
     "replace": {
       "title": "Remplace le prénom par un pronom",
@@ -798,15 +798,15 @@
     },
     "anaphora": {
       "title": "De qui parle-t-on ? Les pronoms dans les phrases",
-      "instruction": "Lis les phrases. Trace un trait de chaque mot encadré jusqu'au prénom qu'il remplace."
+      "instruction": "Lis les phrases. Trace un trait de chaque mot encadré jusqu’au prénom qu’il remplace."
     },
     "possessive": {
       "title": "Son, sa ou leur ?",
-      "instruction": "Entoure le bon mot. Son ou sa s'accorde avec l'objet, pas avec la personne. Leur s'emploie pour plusieurs personnes."
+      "instruction": "Entoure le bon mot. Son ou sa s’accorde avec l’objet, pas avec la personne. Leur s’emploie pour plusieurs personnes."
     },
     "sort": {
       "title": "Classe les prénoms : il, elle, ils ou elles",
-      "instruction": "Lis chaque carte prénom. Écris le prénom sous le mot que l'on emploie pour cette personne."
+      "instruction": "Lis chaque carte prénom. Écris le prénom sous le mot que l’on emploie pour cette personne."
     },
     "rewrite": {
       "title": "Récris la phrase avec un pronom",

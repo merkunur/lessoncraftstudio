@@ -5665,9 +5665,9 @@
   ],
   "prefixItems": [
    {
-    "base": "nöjd",
+    "base": "trygg",
     "prefix": "o",
-    "expected": "onöjd"
+    "expected": "otrygg"
    },
    {
     "base": "vanlig",
@@ -5700,9 +5700,9 @@
     "expected": "olydig"
    },
    {
-    "base": "tålig",
+    "base": "viktig",
     "prefix": "o",
-    "expected": "otålig"
+    "expected": "oviktig"
    },
    {
     "base": "tydlig",

@@ -744,6 +744,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-406",
+     "title": "Aide le chaton à rejoindre le lait",
      "spare": true,
      "together": "« Un éléphant qui se balançait » : un doigt se balance, puis deux, puis trois, au rythme de la comptine, jusqu'à cinq éléphants. À la fin, la toile casse : toutes les mains tombent doucement sur les genoux. On écoute le silence."
     }
@@ -831,7 +832,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Aide le chaton à rejoindre le lait",
+     "title": "Aide le manchot à rejoindre le bonhomme de neige",
      "spare": true,
      "together": "L'album des nombres : prenez un livre à compter de la classe, ou n'importe quel album aux images riches. À chaque page, les élèves comptent une seule chose avec les yeux, sans parler, puis montrent leurs doigts. On finit l'histoire pour le plaisir."
     }
@@ -919,7 +920,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Aide le manchot à rejoindre le bonhomme de neige",
+     "title": "Aide le poussin à rejoindre l'œuf",
      "spare": true,
      "together": "Dix respirations : la main ouverte devant soi, on suit le contour de ses doigts avec l'index de l'autre main. On inspire en montant, on souffle en descendant. Cinq doigts, puis l'autre main. La dernière fois, les yeux fermés ou baissés."
     }
@@ -3448,6 +3449,7 @@
      "minutes": 10,
      "point": "K:before-after-back",
      "type": "K-022",
+     "title": "Coincé au milieu",
      "spare": true,
      "together": "Le petit pas : dites « 9 + 5 ». La classe passe par dix : 9 et 1, 10, et encore 4, 14. Un élève raconte son chemin au tableau. Continuez sur l'ardoise avec 8 + 4, 9 + 7 et 8 + 6."
     },
@@ -3626,6 +3628,7 @@
      "minutes": 10,
      "point": "K:before-after-back",
      "type": "K-022",
+     "title": "Coincé au milieu",
      "spare": true,
      "together": "Midi ou minuit ? Dites « huit heures » et demandez ce que chacun fait à huit heures du matin, puis à huit heures du soir. Dessinez une horloge, placez les aiguilles pour trois heures, puis pour sept heures. Un élève en choisit une autre."
     },
@@ -4731,7 +4734,8 @@
      "key": "math",
      "minutes": 15,
      "point": "3:compare-fractions",
-     "type": "G3-319"
+     "type": "G3-319",
+     "title": "Laquelle est plus grande ?"
     },
     {
      "key": "problems",
@@ -4775,7 +4779,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:2d-attributes",
-     "type": "G2-241"
+     "type": "G2-241",
+     "title": "Trieur de formes"
     },
     {
      "key": "numbers",
@@ -4863,7 +4868,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:2d-attributes",
-     "type": "G2-241"
+     "type": "G2-241",
+     "title": "Trieur de formes"
     },
     {
      "key": "numbers",
@@ -5043,7 +5049,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "2:2d-attributes",
-     "type": "G2-241"
+     "type": "G2-241",
+     "title": "Trieur de formes"
     },
     {
      "key": "closing",
@@ -5080,7 +5087,8 @@
      "key": "math",
      "minutes": 15,
      "point": "2:bar-graphs",
-     "type": "G2-239"
+     "type": "G2-239",
+     "title": "Des bâtons au graphique"
     },
     {
      "key": "numbers",
@@ -5210,13 +5218,15 @@
      "key": "math",
      "minutes": 15,
      "point": "2:bar-graphs",
-     "type": "G2-239"
+     "type": "G2-239",
+     "title": "Des bâtons au graphique"
     },
     {
      "key": "numbers",
      "minutes": 10,
      "point": "2:2d-attributes",
-     "type": "G2-241"
+     "type": "G2-241",
+     "title": "Trieur de formes"
     },
     {
      "key": "closing",
@@ -5346,7 +5356,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "3:compare-fractions",
-     "type": "G3-319"
+     "type": "G3-319",
+     "title": "Laquelle est plus grande ?"
     },
     {
      "key": "closing",
@@ -5523,7 +5534,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "3:compare-fractions",
-     "type": "G3-319"
+     "type": "G3-319",
+     "title": "Laquelle est plus grande ?"
     },
     {
      "key": "closing",
@@ -5830,7 +5842,8 @@
      "key": "numbers",
      "minutes": 10,
      "point": "3:compare-fractions",
-     "type": "G3-319"
+     "type": "G3-319",
+     "title": "Laquelle est plus grande ?"
     },
     {
      "key": "closing",
@@ -6001,13 +6014,15 @@
      "key": "math",
      "minutes": 15,
      "point": "3:division-sharing",
-     "type": "G3-309"
+     "type": "G3-309",
+     "title": "Diviser le tas"
     },
     {
      "key": "numbers",
      "minutes": 10,
      "point": "3:compare-fractions",
-     "type": "G3-319"
+     "type": "G3-319",
+     "title": "Laquelle est plus grande ?"
     },
     {
      "key": "closing",
@@ -6700,6 +6715,7 @@
      "minutes": 10,
      "point": "3:arithmetic-patterns",
      "type": "G3-329",
+     "title": "Grands bonds de comptage",
      "spare": true,
      "together": "Le tour de la classe : la longueur du tableau, celle d'une table, la hauteur de la porte. Chacun estime en centimètres ou en mètres, puis deux élèves mesurent un seul de ces objets. Comment ferait-on pour tout le tour du tableau ?"
     },
@@ -6788,6 +6804,7 @@
      "minutes": 10,
      "point": "3:arithmetic-patterns",
      "type": "G3-329",
+     "title": "Grands bonds de comptage",
      "spare": true,
      "together": "Combien de minutes ? « La récréation commence à 10 h 15 et dure un quart d'heure. » Quand finit-elle ? Inventez trois situations de la journée. La classe répond sur l'ardoise et l'un des élèves dessine l'horloge de l'arrivée."
     },
@@ -8730,8 +8747,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:feelings",
-     "type": "K-331"
+     "point": "K:teach-a-game",
+     "type": "K-086"
     },
     {
      "key": "logic",
@@ -8742,8 +8759,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:fruit-vegetable",
-     "type": "K-202",
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
      "spare": true,
      "together": "Chantez « Frère Jacques » une fois à voix normale, une fois tout bas, une dernière fois rien qu'avec les lèvres. Un élève la connaît dans une autre langue ? On l'écoute. Restez ensuite dix secondes sans un bruit."
     }
@@ -8785,8 +8802,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-groups-homes",
-     "type": "K-209",
+     "point": "P:my-coat-hook",
+     "type": "K-149",
      "spare": true,
      "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre."
     }
@@ -8830,8 +8847,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:fruit-vegetable",
-     "type": "K-202",
+     "point": "P:boot-pairs",
+     "type": "K-989",
      "spare": true,
      "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas."
     }
@@ -8873,8 +8890,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-groups-homes",
-     "type": "K-209",
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
      "spare": true,
      "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse."
     }
@@ -8960,8 +8977,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-210",
+     "point": "P:my-coat-hook",
+     "type": "K-149",
      "spare": true,
      "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit."
     }
@@ -9004,8 +9021,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213",
+     "point": "P:boot-pairs",
+     "type": "K-989",
      "spare": true,
      "together": "La fleur et la bougie : on respire une fleur par le nez, puis on souffle sur une flamme pour la faire danser sans l'éteindre. Cinq fois. Les yeux fermés ou baissés, on écoute ensuite dehors. Trois élèves disent ce qu'ils ont entendu."
     }
@@ -9047,8 +9064,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-groups-homes",
-     "type": "K-204",
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
      "spare": true,
      "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un."
     }
@@ -9134,8 +9151,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-210",
+     "point": "P:boot-pairs",
+     "type": "K-989",
      "spare": true,
      "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un."
     }
@@ -9177,8 +9194,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-babies",
-     "type": "K-205",
+     "point": "K:day-night",
+     "type": "K-208",
      "spare": true,
      "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée."
     }
@@ -9221,8 +9238,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213",
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Le matin à la ferme",
      "spare": true,
      "together": "Le message : une phrase de cinq mots fait le tour du banc, de bouche à oreille. Le dernier la dit tout haut. A-t-elle changé en route ? On en rit, puis on recommence dans l'autre sens."
     }
@@ -9244,8 +9262,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-244",
+     "point": "K:category-sort",
+     "type": "K-235",
      "spare": true,
      "together": "La couverture : montrez un album de la classe sans l'ouvrir. Qui voit-on ? Que pourrait-il arriver ? Écoutez trois idées, puis lisez jusqu'au premier problème. Qui avait trouvé ? Gardez la suite pour un autre moment de la journée."
     },
@@ -9287,28 +9305,29 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:category-sort",
-     "type": "K-235",
+     "point": "K:count-syllables",
+     "type": "K-233",
      "spare": true,
      "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?"
     },
     {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "K:same-or-different-words",
-     "type": "K-914"
-    },
-    {
      "key": "reading",
-     "minutes": 10,
+     "minutes": 15,
      "point": "K:story-sequencing",
      "type": "K-379"
     },
     {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912"
+    },
+    {
      "key": "closing",
      "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-206",
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Les bateaux du port",
      "spare": true,
      "together": "« Aujourd'hui, j'ai aimé… » Commencez vous-même, puis trois ou quatre élèves finissent la phrase. Les autres lèvent la main s'ils ont aimé cela aussi. Celui qui ne parle pas montre l'objet, la fiche ou le coin."
     }
@@ -9330,8 +9349,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-233",
+     "point": "K:category-sort",
+     "type": "K-235",
      "spare": true,
      "together": "La couverture : montrez un album de la classe sans l'ouvrir. Qui voit-on ? Que pourrait-il arriver ? Écoutez trois idées, puis lisez jusqu'au premier problème. Qui avait trouvé ? Gardez la suite pour un autre moment de la journée."
     },
@@ -9350,8 +9369,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:animal-babies",
-     "type": "K-205",
+     "point": "P:lantern-patterns",
+     "type": "K-986",
      "spare": true,
      "together": "Le message : une phrase de cinq mots fait le tour du banc, de bouche à oreille. Le dernier la dit tout haut. A-t-elle changé en route ? On en rit, puis on recommence dans l'autre sens."
     }
@@ -9394,8 +9413,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:community-helpers",
-     "type": "K-213",
+     "point": "P:tree-coming-down",
+     "type": "K-144",
      "spare": true,
      "together": "Le dessin dans le dos : par deux, l'un trace du doigt un rond, une croix ou une vague dans le dos de l'autre, qui devine. On change après trois dessins. Celui qui n'en a pas envie trace dans sa propre main."
     }
@@ -9437,8 +9456,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:day-night",
-     "type": "K-208",
+     "point": "P:bird-table-count",
+     "type": "K-150",
      "spare": true,
      "together": "« Aujourd'hui, j'ai aimé… » Commencez vous-même, puis trois ou quatre élèves finissent la phrase. Les autres lèvent la main s'ils ont aimé cela aussi. Celui qui ne parle pas montre l'objet, la fiche ou le coin."
     }
@@ -9610,8 +9629,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "K-418",
-     "title": "Le matin à la ferme",
+     "type": "K-422",
      "spare": true,
      "together": "« Promenons-nous dans les bois » : vous êtes le loup et vous vous habillez très lentement, les chaussettes, la chemise, les bottes. À la fin, le loup a sommeil : il bâille, s'assoit, et toute la classe s'endort avec lui."
     }
@@ -9913,9 +9931,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-418",
-     "title": "Les bateaux du port",
+     "point": "K:community-helpers",
+     "type": "K-213",
      "spare": true,
      "together": "« Sur le pont d'Avignon » : les musiciens font comme ça, les jardiniers font comme ça ; les élèves inventent les gestes sans quitter leur place. Le dernier métier est celui de veilleur de nuit : on marche sur la pointe des pieds et l'on s'assoit."
     }
@@ -10176,8 +10193,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-422",
+     "point": "K:animal-babies",
+     "type": "K-205",
      "spare": true,
      "together": "Merci : chacun pense à quelqu'un qui l'a aidé aujourd'hui et le lui dit : « Merci de m'avoir prêté la colle. » Commencez par la classe : « Merci de m'avoir montré où sont les crayons. »"
     }
@@ -13647,6 +13664,3452 @@
      "title": "Qu'est-ce qui complète ?",
      "spare": true,
      "together": "Le vers qui revient : choisissez ensemble une phrase courte, « Et le vent tourne encore. » Cinq élèves disent chacun une phrase ; entre deux phrases, la classe répond avec le vers choisi, de plus en plus doucement."
+    }
+   ]
+  },
+  {
+   "id": "scgs-early",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, début d'année",
+   "metaTitle": "Remplacement GS, explorer le monde : début d'année",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en début d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:fire-brigade-kit",
+     "type": "K-994",
+     "spare": true,
+     "together": "« Tête, épaules, genoux et pieds » : chantez en touchant chaque partie. Au deuxième tour, on ne dit plus « tête », on la touche en silence ; au troisième, on tait aussi les épaules. Finissez sans une parole, rien qu'avec les gestes."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Ma main de près : chacun regarde l'intérieur de sa main comme s'il ne l'avait jamais vue. Les lignes, les plis, les ongles, une petite marque. Dessinez au tableau une main vide : trois élèves disent ce qu'il faut y ajouter."
+    }
+   ]
+  },
+  {
+   "id": "scgs-middle",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, milieu d'année",
+   "metaTitle": "Remplacement GS, explorer le monde : milieu d'année",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en milieu d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "spare": true,
+     "together": "Ce qui a disparu : posez cinq objets de la classe sur un tissu. La classe les nomme et les regarde bien. Les yeux se ferment, vous en retirez un. Lequel manque ? À quoi servait-il ? Un élève prend ensuite votre place."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:what-things-are-for",
+     "type": "K-748"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:garden-minibeasts",
+     "type": "K-973"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:snow-tracks",
+     "type": "K-990",
+     "spare": true,
+     "together": "Le son qui s'éteint : faites tinter un triangle ou un verre avec une cuillère. Chacun lève un doigt quand il n'entend plus rien. Tout le monde l'a-t-il perdu au même moment ? Recommencez deux fois, les yeux fermés."
+    }
+   ]
+  },
+  {
+   "id": "scgs-late",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, fin d'année",
+   "metaTitle": "Remplacement GS, explorer le monde : fin d'année",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en fin d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:safe-at-the-water",
+     "type": "K-159",
+     "spare": true,
+     "together": "Une minute aux aguets : la fenêtre ouverte, les yeux fermés, chacun lève un doigt pour chaque bruit différent. On compte ensuite les doigts et l'on nomme : un oiseau, un moteur, le vent. Qu'est-ce qui est vivant dans tout cela ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:emergency-112",
+     "type": "K-970"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
+     "spare": true,
+     "together": "Le ballon se dégonfle : debout, les bras en rond, on se remplit d'air par le nez. Puis l'air sort tout doucement, pffff, les bras descendent, les genoux plient, et l'on se retrouve assis. Recommencez deux fois, chaque fois plus lentement."
+    }
+   ]
+  },
+  {
+   "id": "hggs-early",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, début d'année",
+   "metaTitle": "Remplacement GS, vivre ensemble : début d'année",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en début d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:my-coat-hook",
+     "type": "K-149",
+     "spare": true,
+     "together": "« Le facteur n'est pas passé » : assis en rond, on chante. Un élève marche derrière les autres et pose un foulard dans un dos. Celui qui le trouve se lève et le suit jusqu'à la place vide. Ceux qui ont déjà couru aident à chanter."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:how-many-are-we",
+     "type": "K-157",
+     "spare": true,
+     "together": "La nuit tombe : le soleil descend, les oiseaux se taisent, une lumière s'éteint, puis une autre. Dites-le presque à voix basse. Les élèves posent la tête sur leurs bras. Quand le jour se lève, on s'étire et l'on se dit bonjour."
+    }
+   ]
+  },
+  {
+   "id": "hggs-middle",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, milieu d'année",
+   "metaTitle": "Remplacement GS, vivre ensemble : milieu d'année",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en milieu d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Un, deux, trois, soleil : un meneur, face au mur, compte et se retourne. Celui qui bouge repart du début, et il le fait sans discuter. Après deux tours, demandez : « Qu'est-ce qui rend le jeu agréable pour tout le monde ? »"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:making-a-new-friend",
+     "type": "K-807"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:my-day",
+     "type": "K-886"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:bird-table-count",
+     "type": "K-150",
+     "spare": true,
+     "together": "Les mois s'éloignent : récitez les mois ensemble, à voix normale, puis plus bas à chaque nom. Décembre ne s'entend plus, on le lit sur les lèvres. Restez un instant dans le silence, puis dites-vous « Bonne année » en chuchotant."
+    }
+   ]
+  },
+  {
+   "id": "hggs-late",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, fin d'année",
+   "metaTitle": "Remplacement GS, vivre ensemble : fin d'année",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en fin d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Bonjour en combien de langues ? Chacun donne un bonjour qu'il connaît, à la maison, en voyage ou dans une chanson. La classe le répète trois fois avec soin. Comptez-les sur les doigts. Personne n'est obligé d'en donner un."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "spare": true,
+     "together": "Demain : chacun pense à une chose qui l'attend demain, une grande ou une toute petite. Quatre élèves la disent en commençant par « Demain, je… ». Les autres la gardent dans leur tête ou la dessinent du doigt sur la table."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-1",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 1",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 1",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 1 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:fire-brigade-kit",
+     "type": "K-994",
+     "spare": true,
+     "together": "Jacques a dit, avec le corps : « Jacques a dit : touchez vos genoux. » Continuez avec les coudes, les talons, le menton, les sourcils. Sans « Jacques a dit », personne ne bouge. Celui qui se trompe reste dans le jeu. Un élève devient Jacques."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:animal-home",
+     "type": "K-692"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:boot-pairs",
+     "type": "K-989"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aide la souris à rejoindre la citrouille",
+     "spare": true,
+     "together": "Le ballon se dégonfle : debout, les bras en rond, on se remplit d'air par le nez. Puis l'air sort tout doucement, pffff, les bras descendent, les genoux plient, et l'on se retrouve assis. Recommencez deux fois, chaque fois plus lentement."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-2",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 2",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 2",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 2 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398",
+     "spare": true,
+     "together": "Le robot rouillé : essayez de vous asseoir, puis de boire, les bras et les jambes tout raides. « Qu'est-ce qui m'arrive ? » La classe vous met de l'huile là où il faut, au coude, au genou, au poignet, et tout se plie de nouveau."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:how-many-are-we",
+     "type": "K-157"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Dessiner un chien avec des formes simples",
+     "spare": true,
+     "together": "Les dix bougies : les dix doigts sont levés, ce sont des bougies. On souffle sur chacune, sans se presser, et le doigt se couche. Quand la dernière est éteinte, les mains se posent sur les genoux et l'on écoute le silence."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-3",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 3",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 3",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 3 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Le sculpteur : vous êtes en pâte à modeler. Un élève dit comment vous placer, sans vous toucher : « Lève le bras gauche. Plie le genou. » La classe reconnaît la statue : un coureur, un dormeur, un musicien. Recommencez par deux."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:joints-where-i-bend",
+     "type": "K-001"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "L'heure de dormir",
+     "spare": true,
+     "together": "Le son qui s'éteint : faites tinter un triangle ou un verre avec une cuillère. Chacun lève un doigt quand il n'entend plus rien. Tout le monde l'a-t-il perdu au même moment ? Recommencez deux fois, les yeux fermés."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-4",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 4",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 4",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 4 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "spare": true,
+     "together": "Le sac mystère : cachez dans un sac une brosse, une éponge et une cuillère. Un élève glisse la main et décrit : c'est dur, c'est doux, c'est froid ? La classe cherche le nom. Quelle partie du corps a servi, puisque les yeux ne voyaient rien ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-home",
+     "type": "K-692"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Dessiner un raton laveur avec des formes simples",
+     "spare": true,
+     "together": "Ma main de près : chacun regarde l'intérieur de sa main comme s'il ne l'avait jamais vue. Les lignes, les plis, les ongles, une petite marque. Dessinez au tableau une main vide : trois élèves disent ce qu'il faut y ajouter."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-5",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 5",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 5",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 5 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:fire-brigade-kit",
+     "type": "K-994",
+     "spare": true,
+     "together": "La fenêtre : tout le monde regarde dehors, une minute, sans parler. De retour sur les bancs, chacun donne une seule chose qu'il a vue : un nuage, un oiseau, une feuille qui tombe. Retournez vérifier ensemble. Qu'est-ce que personne n'avait dit ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:joints-where-i-bend",
+     "type": "K-001"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "Le coin des animaux",
+     "spare": true,
+     "together": "Une seule image : prenez un documentaire de la classe et ouvrez-le à la page d'un animal ou d'une plante. On regarde trente secondes sans parler. Puis chacun dit un détail. Lisez ensuite la légende : qu'apprend-on de plus ?"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-6",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 6",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 6",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 6 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "La soupe et la salade de fruits : vous cuisinez à voix haute. « Dans ma soupe, je mets un poireau, une carotte, une banane… » La classe proteste et range la banane dans la salade de fruits. Un élève prend la louche et invente la suite."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Dessiner un poisson avec des formes simples",
+     "spare": true,
+     "together": "La feuille d'automne : la main est une feuille, tout en haut de l'arbre. Elle se détache, tourne, descend et se pose sur le genou sans faire de bruit. Trois feuilles tombent ainsi. À la troisième, on ferme les yeux."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-7",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 7",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 7",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 7 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "spare": true,
+     "together": "Une année d'arbre : debout, les élèves sont des marronniers. C'est l'été, les branches sont pleines de feuilles. L'automne souffle, elles tombent une à une. L'hiver, plus rien ne bouge. Au printemps, les doigts s'ouvrent : ce sont les bourgeons."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "spare": true,
+     "together": "Une seule image : prenez un documentaire de la classe et ouvrez-le à la page d'un animal ou d'une plante. On regarde trente secondes sans parler. Puis chacun dit un détail. Lisez ensuite la légende : qu'apprend-on de plus ?"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-8",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 8",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 8",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 8 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:fire-brigade-kit",
+     "type": "K-994",
+     "spare": true,
+     "together": "Sous la terre ou dans l'arbre ? « Carotte » : tout le monde s'accroupit. « Pomme » : les bras montent vers la branche. « Tomate » : les mains à la taille, elle pousse sur sa plante. Continuez avec « cerise », « radis », « poivron », « pomme de terre »."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-home",
+     "type": "K-692"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Dessiner un champignon avec des formes simples",
+     "spare": true,
+     "together": "L'escargot : deux doigts montent le long du bras, à toute petite vitesse. Au bruit d'un pas, l'escargot rentre dans sa coquille, le poing se ferme. On attend. Il ressort quand tout est calme. Va-t-il arriver jusqu'à l'épaule ?"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-9",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 9",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 9",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 9 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Combien de pattes ? Annoncez une petite bête, la classe montre ses pattes avec les doigts : « la coccinelle », six ; « l'araignée », huit ; « l'escargot », deux poings fermés, il n'en a pas. Finissez en marchant à six pattes, par groupes de trois."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:garden-minibeasts",
+     "type": "K-973"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:joints-where-i-bend",
+     "type": "K-001"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "spare": true,
+     "together": "La feuille d'automne : la main est une feuille, tout en haut de l'arbre. Elle se détache, tourne, descend et se pose sur le genou sans faire de bruit. Trois feuilles tombent ainsi. À la troisième, on ferme les yeux."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-10",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 10",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 10",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 10 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "spare": true,
+     "together": "L'hiver approche : le hérisson se roule en boule, l'hirondelle s'envole, l'écureuil cherche ses noisettes. Donnez les trois gestes, puis dites les noms dans le désordre, de plus en plus vite. Un élève annonce à son tour."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:harvest-festival",
+     "type": "K-964"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": ".",
+     "title": "Dessiner un hippopotame avec des formes simples",
+     "spare": true,
+     "together": "Le hérisson dort : chacun se met en boule. Vous passez et vous dites tout bas un prénom. L'élève se réveille, range une chose et revient s'asseoir. Quand tous les hérissons sont réveillés, la salle est en ordre."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-11",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 11",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 11",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 11 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Ce n'est pas fait pour ça ! Peignez-vous avec une règle, arrosez une plante avec l'agrafeuse, écrivez avec une cuillère. La classe vous arrête, montre le vrai geste et finit la phrase : « Ça sert à… » Un élève choisit un objet et se trompe exprès."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:what-things-are-for",
+     "type": "K-748"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385",
+     "spare": true,
+     "together": "L'escargot : deux doigts montent le long du bras, à toute petite vitesse. Au bruit d'un pas, l'escargot rentre dans sa coquille, le poing se ferme. On attend. Il ressort quand tout est calme. Va-t-il arriver jusqu'à l'épaule ?"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-12",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 12",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 12",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 12 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": ".",
+     "title": "Jeu des 5 différences : Chien au jardin",
+     "spare": true,
+     "together": "Tiendra, tiendra pas : montez une tour de cubes en posant les plus gros en haut. Avant chaque cube, la classe lève ou baisse le pouce. La tour tombe ? « Que faut-il changer ? » Reconstruisez avec leurs conseils et comptez les étages."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Repasse, puis dessine un lapin tout seul",
+     "spare": true,
+     "together": "La machine ralentit : chacun est une pièce de la machine, avec un petit bruit et un petit geste. Elle marche, puis elle ralentit, ralentit encore, et s'arrête. On garde la dernière position, le temps de trois respirations."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-13",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 13",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 13",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 13 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "L'orchestre sans instruments : on frappe dans les mains, on claque la langue, on souffle entre ses doigts, on frotte ses paumes. Le chef montre qui joue. Son bras levé demande un son fort, son bras baissé, un son léger ; le poing fermé arrête tout."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:what-things-are-for",
+     "type": "K-748"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:garden-minibeasts",
+     "type": "K-973"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "Le récif",
+     "spare": true,
+     "together": "Le hérisson dort : chacun se met en boule. Vous passez et vous dites tout bas un prénom. L'élève se réveille, range une chose et revient s'asseoir. Quand tous les hérissons sont réveillés, la salle est en ordre."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-14",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 14",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 14",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 14 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": ".",
+     "title": "Jeu des 5 différences : Cygne sur la mare",
+     "spare": true,
+     "together": "Dites-moi le chemin : votre chaise est ici, la porte est là-bas. Vous faites exactement ce que la classe dit : « Avance de trois pas. Tourne. » Tourner de quel côté ? Jusqu'où ? Tant que l'ordre n'est pas complet, vous tournez sur place."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:harvest-festival",
+     "type": "K-964"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:our-tree-through-the-year",
+     "type": "K-962"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Repasse, puis dessine toi-même un tambour",
+     "spare": true,
+     "together": "La lampe éteinte : prévenez la classe, puis éteignez la lumière. Que voit-on encore ? Qu'entend-on que l'on n'entendait pas ? On chuchote sa réponse. Rallumez et demandez : « Qui a besoin d'électricité, ici ? »"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-15",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 15",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 15",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 15 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Avec ou sans prise ? Nommez l'aspirateur, le livre, la lampe de poche, le réfrigérateur, les ciseaux. Un bras levé : il faut une prise. Le poing fermé : il faut une pile. Les bras croisés : ni prise ni pile. Rappelez-le : la prise, on n'y met jamais les doigts."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:electricity-detectives",
+     "type": "K-975"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "spare": true,
+     "together": "La neige sans bruit : les doigts sont des flocons. Ils se posent sur la tête, sur les épaules, sur les genoux, sur le sol. Quand tout est blanc, plus personne n'ose bouger. On écoute la neige : elle ne fait aucun bruit."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-16",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 16",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 16",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 16 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": ".",
+     "title": "Jeu des 5 différences : Loutre à la mare",
+     "spare": true,
+     "together": "La valise d'hiver : vous partez à la neige et vous montrez, de vos mains, ce que vous sortez du sac : des tongs, une moufle, un maillot de bain, une écharpe. La classe garde ou rend chaque vêtement et dit pourquoi. Qu'avez-vous oublié ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Repasse, puis dessine toi-même un pélican",
+     "spare": true,
+     "together": "La lampe éteinte : prévenez la classe, puis éteignez la lumière. Que voit-on encore ? Qu'entend-on que l'on n'entendait pas ? On chuchote sa réponse. Rallumez et demandez : « Qui a besoin d'électricité, ici ? »"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-17",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 17",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 17",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 17 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Il gèle, il fait doux : les élèves sont l'eau d'une flaque et ondulent sans bruit. « Il gèle ! » Plus un geste, tout est dur. « Le soleil revient » : la glace fond très lentement, jusqu'au sol. Un élève devient la météo."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:electricity-detectives",
+     "type": "K-975"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "À l'aéroport",
+     "spare": true,
+     "together": "La tasse de chocolat : les mains tiennent une tasse imaginaire. On sent l'odeur par le nez, on souffle dessus pour la refroidir. Cinq fois, sans se presser. Puis on pose la tasse et l'on s'étire."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-18",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 18",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 18",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 18 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": ".",
+     "title": "Jeu des 5 différences : Pélican sur la plage",
+     "spare": true,
+     "together": "Disparu ou pas ? « Je verse du sucre dans l'eau et je remue » : on ne le voit plus, les élèves se cachent derrière leurs mains. « Je verse du sable » : on le voit encore, ils restent là, bras croisés. Continuez avec le sel et les petits cailloux."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animals-prepare-for-winter",
+     "type": "K-963"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Repasse, puis dessine toi- même un tyrannosaure",
+     "spare": true,
+     "together": "La neige sans bruit : les doigts sont des flocons. Ils se posent sur la tête, sur les épaules, sur les genoux, sur le sol. Quand tout est blanc, plus personne n'ose bouger. On écoute la neige : elle ne fait aucun bruit."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-19",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 19",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 19",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 19 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Mains propres, sans eau : la classe fait tous les gestes avec vous, mouiller, savonner dessus, dessous, entre les doigts, autour des pouces, rincer, sécher. Frottez en comptant lentement jusqu'à trente. Quel endroit oublie-t-on souvent ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:water-liquid-or-solid",
+     "type": "K-041"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Le chantier",
+     "spare": true,
+     "together": "Le chat s'étire : il ouvre une patte, puis l'autre, il allonge le dos, il bâille. Il se met en rond et ronronne si bas qu'il faut tendre l'oreille. On reste ainsi jusqu'à ce que vous disiez le nom du chat à réveiller."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-20",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 20",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 20",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 20 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-395",
+     "pin": ".",
+     "title": "Jeu des 5 différences : Leçon de géographie",
+     "spare": true,
+     "together": "Qu'y a-t-il dans mon goûter ? « C'est blanc, cela se mange à la cuillère, on le fait avec du lait. » La classe attend le dernier indice pour répondre. Continuez avec l'orange, le pain, l'œuf dur. Un élève pense à un aliment et donne ses indices."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:germ-busters",
+     "type": "K-711"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:harvest-festival",
+     "type": "K-964"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Repasse, puis dessine toi- même un champignon",
+     "spare": true,
+     "together": "La tasse de chocolat : les mains tiennent une tasse imaginaire. On sent l'odeur par le nez, on souffle dessus pour la refroidir. Cinq fois, sans se presser. Puis on pose la tasse et l'on s'étire."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-21",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 21",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 21",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 21 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377",
+     "spare": true,
+     "together": "Le cœur au travail : dansez tous ensemble pendant trente secondes, puis posez la main sur la poitrine. Que sent-on ? Asseyez-vous, respirez lentement dix fois, reposez la main. Qu'est-ce qui a changé ? La classe cherche ses mots."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:tooth-brushing",
+     "type": "K-968"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:electricity-detectives",
+     "type": "K-975"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "spare": true,
+     "together": "Le vent tombe : la classe souffle comme le vent, et votre main dit combien. En haut, c'est la tempête ; à mi-hauteur, la brise ; tout en bas, plus rien. Finissez par une feuille de papier posée sur la main : elle ne doit pas trembler."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-22",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 22",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 22",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 22 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "k397(-11|-12|-13)?$",
+     "title": "Cherche les 3 grandes différences : Ours au bord de la rivière",
+     "spare": true,
+     "together": "Souffler dessus : posez sur une table une feuille de papier, un crayon et un cube. Avant d'essayer, chacun dit ce qu'il pense : qui va partir, qui va rouler, qui ne bougera pas ? Un élève souffle. S'était-on trompé ? Tant mieux, on a appris."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:shared-meal",
+     "type": "K-969"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Termine le dessin : un cheval à compléter",
+     "spare": true,
+     "together": "Les nuages : regardez le ciel par la fenêtre. À quoi ressemble ce nuage ? Un mouton, un bateau, rien du tout ? Toutes les réponses vont. Avance-t-il ? Choisissez-en un et suivez-le jusqu'au bord de la fenêtre."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-23",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 23",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 23",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 23 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-750",
+     "spare": true,
+     "together": "À travers : sans se lever, on cherche des yeux une chose à travers laquelle on voit, la vitre, des lunettes, une bouteille d'eau. Puis une chose qui cache tout, la porte, un livre. Et le rideau ? Un élève va regarder à travers et raconte."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:sleep-play",
+     "type": "K-706"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:water-liquid-or-solid",
+     "type": "K-041"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Qu'y a-t⁠ -⁠il sur la table de fête ?",
+     "spare": true,
+     "together": "Le vent tombe : la classe souffle comme le vent, et votre main dit combien. En haut, c'est la tempête ; à mi-hauteur, la brise ; tout en bas, plus rien. Finissez par une feuille de papier posée sur la main : elle ne doit pas trembler."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-24",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 24",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 24",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 24 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Je suis un aimant : la classe est debout face à vous. « Un trombone ! » : tout le monde fait un pas vers vous. « Une gomme ! » : personne ne bouge. Continuez avec une vis en fer, un bouchon, une feuille de papier, un clou. Un élève fait l'aimant."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:flashlight-shadows",
+     "type": "K-967"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:germ-busters",
+     "type": "K-711"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Termine le dessin : un dinosaure à compléter",
+     "spare": true,
+     "together": "Dos à dos : par deux, assis dos contre dos, on respire sans parler. Sent-on l'autre respirer ? Celui qui préfère s'adosse au mur. Après une minute, on se dit merci d'un signe de la main."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-25",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 25",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 25",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 25 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-750",
+     "spare": true,
+     "together": "À la surface ou au fond ? La classe fait les vagues avec les bras. Vous y jetez, par la pensée, un caillou : tout le monde s'accroupit au fond. Un bouchon : on se redresse et l'on se balance à la surface. Continuez avec une bille en verre, une branche, une pièce."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "P:safe-at-the-water",
+     "type": "K-159"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Qu'a pêché le bateau ?",
+     "spare": true,
+     "together": "Les nuages : regardez le ciel par la fenêtre. À quoi ressemble ce nuage ? Un mouton, un bateau, rien du tout ? Toutes les réponses vont. Avance-t-il ? Choisissez-en un et suivez-le jusqu'au bord de la fenêtre."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-26",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 26",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 26",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 26 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "La barque : un tapis de la classe flotte au milieu de la mer. Combien d'élèves peuvent y monter sans que personne ait un pied dans l'eau ? Essayez à trois, à cinq, à sept. On se serre, on se tient. Que faire pour en accueillir un de plus ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:tooth-brushing",
+     "type": "K-968"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:water-liquid-or-solid",
+     "type": "K-041"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Dos à dos : par deux, assis dos contre dos, on respire sans parler. Sent-on l'autre respirer ? Celui qui préfère s'adosse au mur. Après une minute, on se dit merci d'un signe de la main."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-27",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 27",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 27",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 27 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-750",
+     "spare": true,
+     "together": "La pente du feutre : appuyez un grand livre sur une trousse et lâchez un feutre en haut. Jusqu'où roule-t-il ? Marquez l'endroit. Si le livre est plus penché, ira-t-il plus loin ? Chacun donne son avis, puis on essaie deux fois."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:sleep-play",
+     "type": "K-706"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Termine le dessin : un rhinocéros à compléter",
+     "spare": true,
+     "together": "Le chat s'étire : il ouvre une patte, puis l'autre, il allonge le dos, il bâille. Il se met en rond et ronronne si bas qu'il faut tendre l'oreille. On reste ainsi jusqu'à ce que vous disiez le nom du chat à réveiller."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-28",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 28",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 28",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 28 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "Aïe ! Racontez une promenade dans la maison et au jardin : le couteau, le four allumé, le rosier, la casserole d'eau bouillante. La classe annonce chaque fois : « Ça coupe ! », « Ça brûle ! », « Ça pique ! » Puis elle dit ce qu'il faut faire : appeler un adulte."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:sharp-and-dangerous-things",
+     "type": "K-902"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shared-meal",
+     "type": "K-969"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "spare": true,
+     "together": "La pluie sur la graine : deux doigts tapotent la table, puis cinq, puis les deux mains. L'averse diminue, deux doigts, un seul, plus rien. Le soleil revient : le visage se lève, les yeux fermés, bien au chaud."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-29",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 29",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 29",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 29 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "J'ai trouvé quelque chose : dans un tiroir, un bonbon bizarre ; sous l'évier, un bidon ; sur l'étagère, un livre ; par terre, une pile. À chaque trouvaille, la classe répond : « Je peux ! » ou bien « Je n'y touche pas, j'appelle un adulte ! »"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:keep-away-from-harmful-things",
+     "type": "K-806"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:flashlight-shadows",
+     "type": "K-967"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Termine le dessin : un hippocampe à compléter",
+     "spare": true,
+     "together": "La machine ralentit : chacun est une pièce de la machine, avec un petit bruit et un petit geste. Elle marche, puis elle ralentit, ralentit encore, et s'arrête. On garde la dernière position, le temps de trois respirations."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-30",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 30",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 30",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 30 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-750",
+     "spare": true,
+     "together": "Allô, les secours ? Avec un téléphone imaginaire, un élève appelle le 112, et c'est vous qui répondez : « Que se passe-t-il ? Où es-tu ? Comment t'appelles-tu ? » La classe l'aide à répondre. On ne raccroche que lorsque l'adulte au bout du fil le dit."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:emergency-112",
+     "type": "K-970"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:germ-busters",
+     "type": "K-711"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "title": "Qui se cache dans le parc ?",
+     "spare": true,
+     "together": "Le livre des bêtes : chaque table reçoit un livre du coin sciences ou de la bibliothèque. On tourne les pages ensemble, en chuchotant. Chaque table montre ensuite une seule image à la classe et dit pourquoi elle l'a choisie."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-31",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 31",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 31",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 31 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369",
+     "spare": true,
+     "together": "La graine : en boule par terre, on attend. La pluie tombe, un pied s'enfonce, c'est la racine. La tige monte, les bras s'ouvrent, ce sont les feuilles, et le visage est la fleur. « Voilà dix jours qu'il n'a pas plu… » Que se passe-t-il ? Qui vient arroser ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:keep-away-from-harmful-things",
+     "type": "K-806"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "La pluie sur la graine : deux doigts tapotent la table, puis cinq, puis les deux mains. L'averse diminue, deux doigts, un seul, plus rien. Le soleil revient : le visage se lève, les yeux fermés, bien au chaud."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-32",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 32",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 32",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 32 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331",
+     "spare": true,
+     "together": "Oui ou non ? Pensez à un animal, le canard, par exemple. La classe pose des questions auxquelles on répond par oui ou par non : « A-t-il des poils ? Sait-il nager ? » Comptez les questions. Un élève vient vous dire son animal à l'oreille et répond."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:emergency-112",
+     "type": "K-970"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": ".",
+     "title": "Termine le dessin : un crabe à compléter",
+     "spare": true,
+     "together": "Les animaux rentrent à la ferme : la vache à l'étable, le mouton à la bergerie, la poule au poulailler. Chacun dit son cri, une dernière fois, de plus en plus bas. Le fermier ferme la porte. On n'entend plus que la paille."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-33",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 33",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 33",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 33 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:safe-at-the-water",
+     "type": "K-159",
+     "spare": true,
+     "together": "J'ai perdu mon petit ! Vous êtes la jument : « Où est mon poulain ? » Un élève répond et vient près de vous. La poule cherche son poussin, la brebis son agneau, la chatte son chaton. Et comment s'appelle le petit de la grenouille ? Le têtard."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:caterpillar-to-butterfly",
+     "type": "K-996"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-433",
+     "title": "Qui se cache parmi les palmiers ?",
+     "spare": true,
+     "together": "Le livre des bêtes : chaque table reçoit un livre du coin sciences ou de la bibliothèque. On tourne les pages ensemble, en chuchotant. Chaque table montre ensuite une seule image à la classe et dit pourquoi elle l'a choisie."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-34",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 34",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 34",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 34 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Le restaurant des animaux : vous êtes le serveur. Un élève s'assoit et commande sans dire qui il est : « De l'herbe bien fraîche, s'il vous plaît » ou « Une souris, comme cette nuit ». La classe devine qui est à table, puis un autre client arrive."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:kita-garden",
+     "type": "K-972"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:tooth-brushing",
+     "type": "K-968"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331",
+     "spare": true,
+     "together": "Cinq choses à leur place : sans un mot, chacun ramasse ou range cinq choses, un bouchon, un livre, une chaise. On se rassoit et l'on regarde la salle. Qu'est-ce qui est plus agréable qu'avant ?"
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-35",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 35",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 35",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 35 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:safe-at-the-water",
+     "type": "K-159",
+     "spare": true,
+     "together": "Où cela va-t-il ? Montrez une feuille de brouillon, un pot de yaourt vide, un trognon de pomme. La classe vous apprend le tri de son école, bac par bac : les règles changent d'une commune à l'autre. Et ce qui peut encore servir, où le garde-t-on ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:animal-food",
+     "type": "K-691"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "Les animaux rentrent à la ferme : la vache à l'étable, le mouton à la bergerie, la poule au poulailler. Chacun dit son cri, une dernière fois, de plus en plus bas. Le fermier ferme la porte. On n'entend plus que la paille."
+    }
+   ]
+  },
+  {
+   "id": "scgs-semaine-36",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-semaine-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, semaine 36",
+   "metaTitle": "Remplacement GS, explorer le monde : semaine 36",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, semaine 36 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331",
+     "spare": true,
+     "together": "Le bureau des réparations : « Mon livre est déchiré. Mon manteau a perdu un bouton. Le pneu de mon vélo est à plat. » Pour chaque malheur, la classe dit ce qu'il faut et mime la réparation. Et si l'on ne sait pas faire, à qui demander ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:caring-for-animals",
+     "type": "K-971"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:sleep-play",
+     "type": "K-706"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "spare": true,
+     "together": "Cinq choses à leur place : sans un mot, chacun ramasse ou range cinq choses, un bouchon, un livre, une chaise. On se rassoit et l'on regarde la salle. Qu'est-ce qui est plus agréable qu'avant ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-1",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 1",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 1",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 1 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:my-coat-hook",
+     "type": "K-149",
+     "spare": true,
+     "together": "Bonjour sans parler : chacun invente une façon de dire bonjour sans la voix, un signe, un sourire, un petit pas de danse. La classe la refait ensemble. Commencez vous-même : c'est votre premier jour ici, et vous ne connaissez personne."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:teach-a-game",
+     "type": "K-086"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:how-many-are-we",
+     "type": "K-157"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Le message des mains : en cercle, on se donne la main. Vous serrez la main de votre voisin, il serre la suivante, et le message fait le tour sans un bruit. Est-il revenu ? On essaie dans l'autre sens. Celui qui préfère regarder dit quand il revient."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-2",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 2",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 2",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 2 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Où suis-je dans l'école ? Mimez : vous glissez, vous courez, c'est la cour ; vous vous essuyez la bouche, c'est la cantine ; vous accrochez un manteau, c'est le couloir. Un élève choisit un lieu et mime. Puis demandez : « Et chez vous, où est la sieste ? »"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aide le chameau à rejoindre le palmier",
+     "spare": true,
+     "together": "Chacun annonce son rangement : avant de se lever, chaque élève dit ce qu'il va ranger : « Moi, je m'occupe des feutres. » Il le fait, puis il se rassoit. Un élève fait le tour et vérifie : que reste-t-il à faire ensemble ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-3",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 3",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 3",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 3 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:boot-pairs",
+     "type": "K-989",
+     "spare": true,
+     "together": "À qui demander ? « J'ai renversé de l'eau. Je me suis écorché le genou. Je cherche un livre sur les loups. » La classe vous dit à qui s'adresser dans cette école, et comment cette personne s'appelle. Vous venez d'arriver : vous avez besoin d'eux."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-helpers",
+     "type": "K-961"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:teach-a-game",
+     "type": "K-086"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Un mot pour l'absent : que voulez-vous raconter à votre maîtresse ou à votre maître ? La classe choisit une seule nouvelle. Écrivez-la, relisez-la à voix haute, et un élève la pose sur le bureau avec un petit dessin."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-4",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 4",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 4",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 4 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": ".",
+     "title": "Repasse, puis dessine toi- même une coupe glacée",
+     "spare": true,
+     "together": "La balle attend son tour : assis en cercle, jambes écartées, on fait rouler une balle vers un camarade qui ne l'a pas encore eue, en disant son prénom. Quand elle revient au départ, tout le monde a joué. Et si l'on en faisait rouler deux ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:places-on-the-school-map",
+     "type": "K-981"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aide le phoque à rejoindre le trou dans la glace",
+     "spare": true,
+     "together": "Le message des mains : en cercle, on se donne la main. Vous serrez la main de votre voisin, il serre la suivante, et le message fait le tour sans un bruit. Est-il revenu ? On essaie dans l'autre sens. Celui qui préfère regarder dit quand il revient."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-5",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 5",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 5",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 5 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:my-coat-hook",
+     "type": "K-149",
+     "spare": true,
+     "together": "La chanson choisie : deux élèves proposent chacun une chanson. On vote à main levée, une seule fois par personne, et la classe compte les voix avec vous. On chante celle qui a gagné. L'autre sera chantée plus tard dans la journée : tenez parole."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-helpers",
+     "type": "K-961"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-423",
+     "title": "La grotte des chauves-souris",
+     "spare": true,
+     "together": "La nuit tombe : le soleil descend, les oiseaux se taisent, une lumière s'éteint, puis une autre. Dites-le presque à voix basse. Les élèves posent la tête sur leurs bras. Quand le jour se lève, on s'étire et l'on se dit bonjour."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-6",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 6",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 6",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 6 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Le soleil se lève, le soleil se couche : vos bras font le soleil. En haut, les élèves font ce que l'on fait le jour ; en bas, ce que l'on fait la nuit. Descendez les bras très lentement : que fait-on le soir ? Un élève devient le soleil."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:take-turns-share",
+     "type": "K-713"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Aide le facteur à rejoindre la boîte aux lettres",
+     "spare": true,
+     "together": "Un mot pour l'absent : que voulez-vous raconter à votre maîtresse ou à votre maître ? La classe choisit une seule nouvelle. Écrivez-la, relisez-la à voix haute, et un élève la pose sur le bureau avec un petit dessin."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-7",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 7",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 7",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 7 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:be-seen",
+     "type": "K-997",
+     "spare": true,
+     "together": "Hier est derrière : on montre derrière soi et l'on dit « Hier, j'ai mangé de la soupe » ; on montre ses pieds, « Aujourd'hui, je suis à l'école » ; on montre devant, « Demain, je mettrai mes bottes ». Chacun choisit un endroit et dit sa phrase."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:children-conference",
+     "type": "K-966"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:my-day",
+     "type": "K-886"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Demain : chacun pense à une chose qui l'attend demain, une grande ou une toute petite. Quatre élèves la disent en commençant par « Demain, je… ». Les autres la gardent dans leur tête ou la dessinent du doigt sur la table."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-8",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 8",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 8",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 8 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Les jours de la semaine se rangent : sept élèves reçoivent chacun un jour, à l'oreille. Sans aide, ils se mettent en file, de lundi à dimanche. La classe vérifie en récitant. Cachez-en un derrière vous : lequel manque ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:yesterday-today-tomorrow",
+     "type": "K-072"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:teach-a-game",
+     "type": "K-086"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:lantern-patterns",
+     "type": "K-986",
+     "spare": true,
+     "together": "Le visage de maintenant : on se cache derrière ses mains, on respire, et l'on ouvre les mains sur le visage que l'on a vraiment en ce moment. On regarde les autres sans rien dire. Aucun visage n'est à corriger."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-9",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 9",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 9",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 9 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": ".",
+     "title": "Dessine un poisson et écris le mot",
+     "spare": true,
+     "together": "Mon temps du moment : avec les mains, chacun montre le temps qu'il fait en lui, grand soleil, nuage, pluie, orage. Vous aussi. On regarde, on n'explique pas. Celui qui en a envie dit un mot de plus ; les autres écoutent."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:say-the-date",
+     "type": "K-073"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-423",
+     "title": "La rivière aux crocodiles",
+     "spare": true,
+     "together": "La main qui respire : un doigt suit le contour de l'autre main. Il monte, on inspire ; il descend, on souffle. Cinq doigts, cinq respirations. On change de main. Dites-leur qu'on peut le faire partout, même dans la cour."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-10",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 10",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 10",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 10 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "La tortue : tout le monde avance à quatre pattes, sans se presser. « Trop de bruit ! » La tortue rentre la tête sous sa carapace, respire trois fois et ressort quand elle est prête. Demandez : « Et nous, où est notre carapace quand il y a trop de bruit ? »"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:making-a-new-friend",
+     "type": "K-807"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:bird-table-count",
+     "type": "K-150",
+     "spare": true,
+     "together": "Le visage de maintenant : on se cache derrière ses mains, on respire, et l'on ouvre les mains sur le visage que l'on a vraiment en ce moment. On regarde les autres sans rien dire. Aucun visage n'est à corriger."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-11",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 11",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 11",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 11 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": ".",
+     "title": "Dessine une chèvre et écris le mot",
+     "spare": true,
+     "together": "J'aime ta façon de… : dites à un élève « J'aime ta façon d'écouter les histoires ». Il se tourne vers son voisin et continue. On parle de ce que l'autre fait, pas de ses habits. À la fin, on se demande : est-ce facile à dire ? Et à entendre ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:feelings-and-what-helps",
+     "type": "K-872"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:places-on-the-school-map",
+     "type": "K-981"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Aide la tortue à nager jusqu'à la grenouille",
+     "spare": true,
+     "together": "Les yeux voyagent : la tête ne bouge pas, seuls les yeux se déplacent. Que voit-on à gauche ? À droite ? Tout en haut ? Puis on ferme les yeux et l'on répond de mémoire : « Qu'y a-t-il à droite de la porte ? »"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-12",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 12",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 12",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 12 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Gauche, droite : mettez-vous dos à la classe, votre main gauche est alors du même côté que la leur. « Main gauche sur le genou. Main droite en l'air. Main gauche sur l'oreille gauche. » Retournez-vous : que se passe-t-il ? Laissez-les chercher."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:making-a-new-friend",
+     "type": "K-807"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:school-helpers",
+     "type": "K-961"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:lantern-patterns",
+     "type": "K-986",
+     "spare": true,
+     "together": "Le chemin dans la tête : les yeux fermés, on part de la porte de l'école et l'on marche jusqu'à la classe. Par où passe-t-on ? Que voit-on sur le mur ? Où tourne-t-on ? Un élève raconte, les autres disent ce qu'il a oublié."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-13",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 13",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 13",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 13 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": ".",
+     "title": "Dessine une vache et écris le mot",
+     "spare": true,
+     "together": "Vu par une mouche : dessinez au tableau un rond avec une petite anse. Qu'est-ce que c'est, pour une mouche au plafond ? Une tasse. Continuez avec une chaise, un livre, un chapeau. On vérifie en se mettant debout, juste au-dessus de l'objet."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:birds-eye-view",
+     "type": "K-794"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:take-turns-share",
+     "type": "K-713"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-423",
+     "title": "La vallée des dinosaures",
+     "spare": true,
+     "together": "Les yeux voyagent : la tête ne bouge pas, seuls les yeux se déplacent. Que voit-on à gauche ? À droite ? Tout en haut ? Puis on ferme les yeux et l'on répond de mémoire : « Qu'y a-t-il à droite de la porte ? »"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-14",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 14",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 14",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 14 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Le trésor : un élève ferme les yeux, un autre cache un cube. La classe guide le chercheur : « Avance. Encore. À gauche. Derrière la chaise. » Interdit de dire « là-bas » ou « par ici ». Le chercheur cache ensuite le cube pour un camarade."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:my-left-my-right",
+     "type": "K-089"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Conduis le bateau jusqu'à la maison",
+     "spare": true,
+     "together": "Le chemin dans la tête : les yeux fermés, on part de la porte de l'école et l'on marche jusqu'à la classe. Par où passe-t-on ? Que voit-on sur le mur ? Où tourne-t-on ? Un élève raconte, les autres disent ce qu'il a oublié."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-15",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 15",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 15",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 15 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:snow-tracks",
+     "type": "K-990",
+     "spare": true,
+     "together": "Le parcours imaginaire : sans quitter leur place, les élèves enjambent la rivière, passent sous la branche, rampent dans le tunnel, tournent autour du rocher. Racontez-le une fois. Au deuxième passage, vous ne dites plus rien : la classe se souvient."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:birds-eye-view",
+     "type": "K-794"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:my-day",
+     "type": "K-886"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "L'arc-en-ciel : sans se lever, on cherche des yeux une chose rouge, puis une orange, une jaune, une verte, une bleue, une violette. On la montre du doigt, sans parler. Laquelle a été la plus difficile à trouver ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-16",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 16",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 16",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 16 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": ".",
+     "title": "Dessine un crabe et écris le mot",
+     "spare": true,
+     "together": "Les quatre coins de l'année : chaque coin de la salle est une saison. « On ramasse des marrons. On se baigne dans la mer. Les cerisiers sont tout en fleurs. » On rejoint le bon coin en marchant. Et maintenant, où devrions-nous être ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-322"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:yesterday-today-tomorrow",
+     "type": "K-072"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Résous le labyrinthe, puis colorie le désert",
+     "spare": true,
+     "together": "La main qui respire : un doigt suit le contour de l'autre main. Il monte, on inspire ; il descend, on souffle. Cinq doigts, cinq respirations. On change de main. Dites-leur qu'on peut le faire partout, même dans la cour."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-17",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 17",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 17",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 17 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Le bulletin météo : un élève va à la fenêtre, regarde le ciel et les manteaux des passants, puis présente le temps comme à la télévision. La classe mime chaque mot : le vent, la pluie, le brouillard. Que prévoit-il pour demain ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:gym-course-on-paper",
+     "type": "K-090"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244",
+     "spare": true,
+     "together": "Les mois s'éloignent : récitez les mois ensemble, à voix normale, puis plus bas à chaque nom. Décembre ne s'entend plus, on le lit sur les lèvres. Restez un instant dans le silence, puis dites-vous « Bonne année » en chuchotant."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-18",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 18",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 18",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 18 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:snow-tracks",
+     "type": "K-990",
+     "spare": true,
+     "together": "Le train des mois : récitez les mois, lentement, en avançant d'un pas à chaque mois. Ceux qui connaissent le mois de leur anniversaire lèvent la main quand il passe. Faites un deuxième voyage en partant du mois où nous sommes."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "K-322"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Résous le labyrinthe, puis colorie le jardin",
+     "spare": true,
+     "together": "L'arc-en-ciel : sans se lever, on cherche des yeux une chose rouge, puis une orange, une jaune, une verte, une bleue, une violette. On la montre du doigt, sans parler. Laquelle a été la plus difficile à trouver ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-19",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 19",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 19",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 19 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": ".",
+     "title": "Dessine une grenouille et écris le mot",
+     "spare": true,
+     "together": "Tu te souviens ? Depuis la rentrée, que s'est-il passé dans cette classe ? Trois élèves donnent chacun un souvenir et se placent dans l'ordre, du plus ancien au plus récent. La classe discute : était-ce avant ou après la galette ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:months-and-birthdays",
+     "type": "K-091"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:say-the-date",
+     "type": "K-073"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "spare": true,
+     "together": "Une minute dans la tête : assis, les yeux fermés, chacun lève la main quand il pense qu'une minute est passée. Vous regardez la montre et vous dites, à la fin, qui était tout près. Une minute, est-ce long ? Cela dépend de quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-20",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 20",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 20",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 20 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:snow-tracks",
+     "type": "K-990",
+     "spare": true,
+     "together": "Que vient-il de se passer ? Entrez en vous secouant, un parapluie fermé à la main ; asseyez-vous, tout essoufflé ; regardez une assiette vide en souriant. À chaque fois, la classe raconte ce qui était déjà fait avant. Un élève mime une autre fin."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-year-frieze",
+     "type": "K-092"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Compte avec le scooter jusqu'à la maison",
+     "spare": true,
+     "together": "Quand j'étais petit : racontez en trois phrases un souvenir de vos cinq ans, votre cour, votre goûter, un jeu. La classe pose deux questions. Proposez ensuite aux élèves d'en demander un, eux aussi, à une personne plus âgée."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-21",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 21",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 21",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 21 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": ".",
+     "title": "Dessine une plante et écris le mot",
+     "spare": true,
+     "together": "Du temps de l'arrière-grand-mère : pas de lave-linge, pas de lampe électrique, pas de téléphone dans la poche. Mimez : frotter le linge, allumer une bougie, écrire une lettre. La classe trouve, puis dit comment on fait aujourd'hui."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:already-done-when",
+     "type": "K-093"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:places-on-the-school-map",
+     "type": "K-981"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "spare": true,
+     "together": "Une minute dans la tête : assis, les yeux fermés, chacun lève la main quand il pense qu'une minute est passée. Vous regardez la montre et vous dites, à la fin, qui était tout près. Une minute, est-ce long ? Cela dépend de quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-22",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 22",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 22",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 22 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:carnival-mask-mirror",
+     "type": "K-992",
+     "spare": true,
+     "together": "La photo de la famille ours : quatre élèves inventent une famille d'ours et prennent la pose. Une mamie et son petit ? Deux papas et des jumeaux ? Ils la présentent, la classe fait « clic ». Un autre groupe en invente une toute différente."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:take-turns-share",
+     "type": "K-713"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "De a à z, emmène le perroquet jusqu'au raisin",
+     "spare": true,
+     "together": "Pareil ! Par deux, on se chuchote des choses jusqu'à en trouver une que l'on a en commun : la même couleur préférée, la même dent qui bouge. Deux ou trois paires la montrent à la classe par un geste. Qui devine ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-23",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 23",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 23",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 23 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner un chat étape par étape",
+     "spare": true,
+     "together": "Debout, ceux qui… aiment la soupe, ont peur de l'orage, savent siffler, ont dormi avec un doudou. On regarde qui est debout, on se rassoit. Cherchez ensemble une phrase pour laquelle toute la classe se lèvera, puis une autre pour la moitié de la classe."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:me-and-a-friend",
+     "type": "K-887"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:my-left-my-right",
+     "type": "K-089"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245",
+     "spare": true,
+     "together": "Quand j'étais petit : racontez en trois phrases un souvenir de vos cinq ans, votre cour, votre goûter, un jeu. La classe pose deux questions. Proposez ensuite aux élèves d'en demander un, eux aussi, à une personne plus âgée."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-24",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 24",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 24",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 24 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:carnival-mask-mirror",
+     "type": "K-992",
+     "spare": true,
+     "together": "Sans la voix : faites passer trois messages rien qu'avec les mains et le visage : « Viens », « J'ai soif », « Merci ». La classe les dit. Un élève en invente un quatrième. Certaines personnes parlent toute la journée avec les mains : c'est la langue des signes."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:things-for-everyone",
+     "type": "K-103"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:yesterday-today-tomorrow",
+     "type": "K-072"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "De a à z, emmène le taureau jusqu'au navet",
+     "spare": true,
+     "together": "Le quartier s'endort : le boulanger baisse son rideau, le dernier bus rentre, la bibliothèque éteint ses lampes. À chaque lieu, un groupe s'endort. Le dernier à veiller est le boulanger, encore lui : il se lève quand les autres dorment."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-25",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 25",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 25",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 25 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
+     "spare": true,
+     "together": "Les courses : « Il me faut du pain. Mon colis doit partir. J'ai mal à la gorge. Je voudrais emprunter un livre. » La classe annonce où vous allez, la boulangerie, la poste… et vous y marchez sur place. Quel lieu y a-t-il tout près de cette école ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "spare": true,
+     "together": "Pareil ! Par deux, on se chuchote des choses jusqu'à en trouver une que l'on a en commun : la même couleur préférée, la même dent qui bouge. Deux ou trois paires la montrent à la classe par un geste. Qui devine ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-26",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 26",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 26",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 26 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner une tortue étape par étape",
+     "spare": true,
+     "together": "Mon métier en trois gestes : pétrissez, enfournez, vendez : vous êtes boulangère. La classe devine, puis pose une question à la boulangère. Un élève choisit à son tour un métier. Une femme, un homme peuvent-ils faire tous les métiers ? Oui."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:everyone-learns-their-way",
+     "type": "K-852"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "De A à Z, emmène l'hélicoptère jusqu'à la montagne",
+     "spare": true,
+     "together": "Plus facile pour quelqu'un : pensez à la personne qui nettoie la classe le soir. Que pouvons-nous faire pour l'aider ? Ramasser les papiers, monter les chaises… La classe choisit deux choses et les fait, sans bruit."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-27",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 27",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 27",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 27 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
+     "spare": true,
+     "together": "Au bord du trottoir : tracez une rue avec deux rubans. Vous êtes l'adulte qui donne la main. On s'arrête, on regarde à gauche, à droite, encore à gauche, on écoute, on traverse en marchant. Trompez-vous exprès une fois : la classe vous retient."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "spare": true,
+     "together": "Le quartier s'endort : le boulanger baisse son rideau, le dernier bus rentre, la bibliothèque éteint ses lampes. À chaque lieu, un groupe s'endort. Le dernier à veiller est le boulanger, encore lui : il se lève quand les autres dorment."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-28",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 28",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 28",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 28 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner un manchot étape par étape",
+     "spare": true,
+     "together": "Ma bulle : bras écartés, chacun tourne lentement, c'est la taille de sa bulle. On se promène ensuite sans toucher celle des autres. Devant un camarade, on demande : « Je peux entrer ? » S'il dit non, on répond « D'accord » et l'on repart."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:school-way-practice",
+     "type": "K-977"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "De A à Z, emmène le vélo jusqu'à l'aire de jeux",
+     "spare": true,
+     "together": "Une minute dans sa bulle : chacun choisit un endroit où personne ne le touche, assis ou couché. Rien à faire, rien à dire. Un son très léger annonce la fin. Qui a trouvé cela agréable ? Qui préférait être près d'un camarade ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-29",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 29",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 29",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 29 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
+     "spare": true,
+     "together": "La phrase qui protège : debout, la main tendue devant soi, on regarde l'autre et l'on dit, d'une voix ferme, sans crier : « Stop, je n'aime pas ça. » Essayez trop bas, puis en hurlant, puis juste comme il faut. Et si l'autre continue ? On va chercher un adulte."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:safety-gear",
+     "type": "K-803"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:say-the-date",
+     "type": "K-073"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246",
+     "spare": true,
+     "together": "Plus facile pour quelqu'un : pensez à la personne qui nettoie la classe le soir. Que pouvons-nous faire pour l'aider ? Ramasser les papiers, monter les chaises… La classe choisit deux choses et les fait, sans bruit."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-30",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 30",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 30",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 30 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner un canard étape par étape",
+     "spare": true,
+     "together": "Un feutre pour deux : deux élèves veulent le même feutre rouge. La classe propose des idées, au moins trois. Les deux élèves en choisissent une et l'essaient pour de vrai. Sont-ils contents tous les deux ? Sinon, on essaie la suivante."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:solve-a-toy-problem",
+     "type": "K-873"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:months-and-birthdays",
+     "type": "K-091"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "De A à Z, emmène la baleine jusqu'à l'huître",
+     "spare": true,
+     "together": "Le cadeau invisible : on fait du geste un cadeau à son voisin, un gros ballon, une fleur, un bateau. Il l'ouvre, dit merci, et devine ce que c'est. S'il se trompe, le cadeau est encore meilleur. Puis on change les rôles."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-31",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 31",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 31",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 31 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Le coussin voyageur : en cercle, on fait passer un coussin sans qu'il touche le sol, puis sans les mains, avec les coudes. Le record compte pour toute la classe, pas pour un seul enfant. Qu'est-ce qui a aidé ? S'attendre, se regarder, prévenir."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:helping-others",
+     "type": "K-786"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:school-year-frieze",
+     "type": "K-092"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-427",
+     "spare": true,
+     "together": "Une minute dans sa bulle : chacun choisit un endroit où personne ne le touche, assis ou couché. Rien à faire, rien à dire. Un son très léger annonce la fin. Qui a trouvé cela agréable ? Qui préférait être près d'un camarade ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-32",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 32",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 32",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 32 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:easter-egg-patterns",
+     "type": "K-995",
+     "spare": true,
+     "together": "La question du jour : « Peut-on être ami avec quelqu'un qui n'est pas d'accord avec nous ? » Ceux qui pensent oui se placent d'un côté, non de l'autre, au milieu si cela dépend. Deux élèves expliquent. On a le droit de changer de place."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:solve-a-toy-problem",
+     "type": "K-873"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner un cheval étape par étape",
+     "spare": true,
+     "together": "Au bord de la mer : la vague arrive, on inspire et les mains montent. Elle se retire, on souffle et les mains redescendent. Six vagues, de plus en plus petites. La mer est plate. Que voit chacun, derrière ses yeux fermés ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-33",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 33",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 33",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 33 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Terre ! Mer ! Une ligne au sol : d'un côté la terre, de l'autre la mer. « Une baleine » : on saute dans la mer. « Une vache » : on revient sur terre. Continuez avec « une forêt », « un requin », « une montagne ». Et « une île » ? Laissez-les discuter."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:helping-others",
+     "type": "K-786"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-427",
+     "title": "Les raies dans la mer",
+     "spare": true,
+     "together": "Le cadeau invisible : on fait du geste un cadeau à son voisin, un gros ballon, une fleur, un bateau. Il l'ouvre, dit merci, et devine ce que c'est. S'il se trompe, le cadeau est encore meilleur. Puis on change les rôles."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-34",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 34",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 34",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 34 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:heavy-light",
+     "type": "K-038",
+     "spare": true,
+     "together": "Les yeux fermés, on voyage : « J'entends des vagues, l'air sent le sel. » Où sommes-nous ? Continuez avec les klaxons et les grands immeubles, les cloches des vaches et la neige, le tracteur et le champ de blé. Un élève emmène la classe ailleurs."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:land-and-water",
+     "type": "K-980"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:my-left-my-right",
+     "type": "K-089"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner un tambour étape par étape",
+     "spare": true,
+     "together": "La photo de la classe : tout le monde se place, les petits devant, les bras le long du corps, et ne bouge plus pendant dix secondes. « Clic ! » Il n'y a pas d'appareil : chacun garde la photo dans sa tête et dit qui était à côté de lui."
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-35",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 35",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 35",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 35 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295",
+     "spare": true,
+     "together": "Qui habite là ? Marchez comme un ours blanc sur la glace, comme un dromadaire dans le sable, comme un singe de branche en branche. La classe dit où l'on est : la banquise, le désert, la forêt tropicale. Fait-il chaud ou froid ? On s'évente ou l'on grelotte."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:what-is-this-place-like",
+     "type": "K-982"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:me-and-a-friend",
+     "type": "K-887"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-427",
+     "title": "Les coccinelles sur la feuille",
+     "spare": true,
+     "together": "Au bord de la mer : la vague arrive, on inspire et les mains montent. Elle se retire, on souffle et les mains redescendent. Six vagues, de plus en plus petites. La mer est plate. Que voit chacun, derrière ses yeux fermés ?"
+    }
+   ]
+  },
+  {
+   "id": "hggs-semaine-36",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-semaine-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, semaine 36",
+   "metaTitle": "Remplacement GS, vivre ensemble : semaine 36",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, semaine 36 : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:heavy-light",
+     "type": "K-038",
+     "spare": true,
+     "together": "Tous en voyage : « Le train ! » On roule en file. « Le voilier ! » On se balance. « L'avion ! » On ouvre les bras. Sur terre, sur l'eau, dans l'air : annoncez seulement où l'on voyage, et chacun choisit son moyen de transport."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:hot-cold-places",
+     "type": "K-724"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": ".",
+     "title": "Apprendre à dessiner un pélican étape par étape",
+     "spare": true,
+     "together": "La photo de la classe : tout le monde se place, les petits devant, les bras le long du corps, et ne bouge plus pendant dix secondes. « Clic ! » Il n'y a pas d'appareil : chacun garde la photo dans sa tête et dit qui était à côté de lui."
     }
    ]
   }

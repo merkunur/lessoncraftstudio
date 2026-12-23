@@ -286,7 +286,7 @@ Every row marked existing or sibling is kept; NEEDS rows are added for the Nethe
 | 2 | 2:reading-feelings-clues | G2-809 | sibling (de en) | Aan je gezicht te zien: gevoelens lezen | KD34 |
 | 3 | 2:good-friends-fix-a-friendship | G2-810 | sibling (de en) | Een goede vriend en weer goedmaken | KD37, KD34 |
 | 4 | 2:reporting-or-tattling | G2-817 | sibling (de en) | Klikken of hulp halen? | KD37, KD35 |
-| 5 | 2:strangers-and-unsafe-situations | G2-813 | sibling (de en) | Ga nooit mee zonder het te zeggen | KD35, KD34 |
+| 5 | 2:strangers-and-unsafe-situations | G2-813 | sibling (de en) | Ga nooit mee zonder het eerst te vragen | KD35, KD34 |
 | 6 | 2:online-safety-requests | G2-816 | sibling (de en) | Rare vraag op internet? Zeg het | KD35 |
 | 7 | 2:my-two-trusted-adults | G2-815 | sibling (de en) | Mijn twee mensen om te vertrouwen | KD34, KD35 |
 
@@ -874,7 +874,7 @@ Everything a child reads, hears or sees is written new in Dutch: title, instruct
 | G2-809 | de en | Reading Feelings: Face, Body and Words | Aan je gezicht te zien: gevoelens lezen | Words only. |
 | G2-810 | de en | Good Friends and Fixing a Friendship | Een goede vriend en weer goedmaken | Words only. |
 | G2-817 | de en | Bullying: Its Harm, and Reporting or Tattling | Klikken of hulp halen? | The Dutch word pair klikken – hulp halen; words only. |
-| G2-813 | de en | Strangers and Unsafe Situations | Ga nooit mee zonder het te zeggen | The Dutch rule: never go along with anybody, known or not, without telling at home first; no frightening stranger picture. |
+| G2-813 | de en | Strangers and Unsafe Situations | Ga nooit mee zonder het eerst te vragen | The Dutch rule: never go along with anybody, known or not, without telling at home first; no frightening stranger picture. |
 | G2-816 | de en | Online Safety: Unsafe Requests and Asking an Adult | Rare vraag op internet? Zeg het | Words only; no app names. |
 | G2-815 | de en | My Safety Plan: Two Trusted Adults | Mijn twee mensen om te vertrouwen | Add the Kindertelefoon, 0800-0432, free. |
 | G2-751 | sv | Symbols and Places of the Religions (Swedish) | Kerk, moskee, synagoge, tempel: wat hoort waar? | Add hindoeïsme and boeddhisme beside the three religions, as Dutch schools do, and "geen geloof" as an equal answer in the talk. |

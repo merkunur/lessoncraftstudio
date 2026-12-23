@@ -102,7 +102,7 @@
   },
   "K-029": {
     "title": "Gör en bra gissning",
-    "instruction": "Räkna inte — gissa! Ringa in den bästa gissningen, kolla sen."
+    "instruction": "Räkna inte – gissa! Ringa in den bästa gissningen och räkna sedan."
   },
   "K-030": {
     "title": "Första, andra, tredje",
@@ -820,7 +820,7 @@
   },
   "G3-348": {
     "title": "Stort bildsudoku",
-    "instruction": "I varje rad, varje kolumn och varje ruta ska alla sex bilderna finnas. Fyll i de tomma rutorna."
+    "instruction": "I varje rad, varje kolumn och varje fält med tjock ram ska alla sex bilderna finnas. Fyll i de tomma rutorna."
   },
   "G3-349": {
     "title": "Magiska kvadrater",
@@ -1692,7 +1692,7 @@
   },
   "G1-283": {
     "title": "Ordna orden utan ledtrådar",
-    "instruction": "Ingen stor bokstav och ingen punkt. Hitta den enda ordföljd som fungerar och skriv meningen på raden."
+    "instruction": "Ingen stor bokstav och ingen punkt. Lägg orden så att det blir en mening och skriv den på raden."
   },
   "G2-281": {
     "title": "Punkt eller frågetecken?",
@@ -1920,7 +1920,7 @@
   },
   "K-316": {
     "title": "Singular och plural: skriv ordet för en",
-    "instruction": "Skriv ordet för en utan streckat ord."
+    "instruction": "Bilden till vänster visar en. Skriv ordet för en på raden."
   },
   "G2-313": {
     "title": "Talpyramider med tvåsiffriga svar",

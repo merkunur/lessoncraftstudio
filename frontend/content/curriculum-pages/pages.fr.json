@@ -3587,7 +3587,7 @@
     "taught": 37,
     "near": 0,
     "open": 0,
-    "lessons": 71,
+    "lessons": 75,
     "parts": 8,
     "partsTaught": 8
    },
@@ -3633,6 +3633,43 @@
           {
            "n": 6,
            "title": "Marcher, ramper, bondir : je mime les verbes"
+          }
+         ]
+        },
+        {
+         "unit": "animaux-petits-besoins-elevage-grande-section",
+         "unitTitle": "Les animaux : leur corps, leurs petits, leurs besoins",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "À la maison, à la ferme, dans la nature"
+          },
+          {
+           "n": 6,
+           "title": "Le nid, le terrier, la ruche"
+          }
+         ]
+        },
+        {
+         "unit": "familles-ressemblances-differences-grande-section",
+         "unitTitle": "Ma famille, toi et moi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les membres de la famille"
+          }
+         ]
+        },
+        {
+         "unit": "terre-mer-montagne-planisphere-grande-section",
+         "unitTitle": "La Terre : mers, montagnes, pays chauds, pays froids",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Voyager sur terre, sur l’eau, dans l’air"
           }
          ]
         }
@@ -4201,6 +4238,879 @@
           {
            "n": 10,
            "title": "Je lis les mots longs syllabe par syllabe"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monde-gs",
+   "slug": "attendus-explorer-le-monde-grande-section",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2026-maternelle",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’enseignement de l’école maternelle (cycle 1)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2026",
+   "officialDocument": "https://www.education.gouv.fr/bo/2026/Hebdo19/MENE2608627A",
+   "grade": "K",
+   "gradeLabel": "grande section",
+   "subject": "science",
+   "title": "Attendus de grande section pour explorer le monde : le programme et nos séances",
+   "metaTitle": "Attendus GS explorer le monde : programme et séances",
+   "metaDescription": "Les attendus de grande section dans le temps, l’espace, le vivant, les objets et la matière (programme de maternelle 2026), et nos séances pour chacun.",
+   "counts": {
+    "objectives": 47,
+    "taught": 46,
+    "near": 0,
+    "open": 0,
+    "lessons": 67,
+    "parts": 11,
+    "partsTaught": 11
+   },
+   "groups": [
+    {
+     "title": "Temps, espace, vivant, objets et matière",
+     "items": [
+      {
+       "code": "",
+       "title": "Se repérer dans le temps",
+       "key": "part-se-reperer-dans-le-temps",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "hiver-eau-glace-dissoudre-grande-section",
+         "unitTitle": "L’hiver : l’eau, la neige et la glace",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vêtements d’été, vêtements d’hiver"
+          }
+         ]
+        },
+        {
+         "unit": "jour-nuit-jours-semaine-date-grande-section",
+         "unitTitle": "Ma journée, ma semaine, la date",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hier, aujourd’hui, demain"
+          },
+          {
+           "n": 5,
+           "title": "La date : le jour, le nombre, le mois"
+          }
+         ]
+        },
+        {
+         "unit": "mois-saisons-frise-annee-grande-section",
+         "unitTitle": "Les saisons, les mois, la frise de l’année",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les quatre saisons"
+          },
+          {
+           "n": 2,
+           "title": "La roue des saisons"
+          },
+          {
+           "n": 4,
+           "title": "Les mois et les anniversaires de la classe"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "S’approprier la notion de chronologie",
+       "key": "part-s-approprier-la-notion-de-chronologie",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "ecouter-et-comprendre-une-histoire-grande-section",
+         "unitTitle": "Écouter et comprendre une histoire",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Je remets l’histoire dans l’ordre"
+          },
+          {
+           "n": 6,
+           "title": "D’abord, ensuite, enfin"
+          }
+         ]
+        },
+        {
+         "unit": "dire-decrire-raconter-grande-section",
+         "unitTitle": "Dire, décrire, raconter : construire ses phrases",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Je raconte ce que j’ai vécu : où, quand, quoi"
+          }
+         ]
+        },
+        {
+         "unit": "dictee-a-l-adulte-et-premiers-ecrits-grande-section",
+         "unitTitle": "De la dictée à l’adulte aux premiers mots écrits",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Mon dessin et ma phrase : j’ai vu, j’ai fait"
+          }
+         ]
+        },
+        {
+         "unit": "objets-outils-recettes-montages-grande-section",
+         "unitTitle": "Des objets pour faire : outils, montages, recettes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Les sablés : la recette dans l’ordre"
+          }
+         ]
+        },
+        {
+         "unit": "jardin-semer-arroser-observer-grande-section",
+         "unitTitle": "Le jardin de la classe : semer, arroser, observer",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mon carnet de la graine de haricot"
+          },
+          {
+           "n": 4,
+           "title": "Au jardin : de quoi as-tu besoin, à qui le tour ?"
+          }
+         ]
+        },
+        {
+         "unit": "mois-saisons-frise-annee-grande-section",
+         "unitTitle": "Les saisons, les mois, la frise de l’année",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "La frise de notre année : rentrée, galette, carnaval, fête"
+          }
+         ]
+        },
+        {
+         "unit": "avant-apres-durees-sablier-grande-section",
+         "unitTitle": "Avant, après, longtemps",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Avant de partir, il avait déjà…"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Construire la notion de durée",
+       "key": "part-construire-la-notion-de-duree",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "avant-apres-durees-sablier-grande-section",
+         "unitTitle": "Avant, après, longtemps",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Long ou court ? Avec le sablier"
+          },
+          {
+           "n": 4,
+           "title": "Autrefois et aujourd’hui"
+          },
+          {
+           "n": 5,
+           "title": "Il y a très, très longtemps : dinosaure, château, grand-mère, moi"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Faire l’expérience de l’espace",
+       "key": "part-faire-l-experience-de-l-espace",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "dictee-a-l-adulte-et-premiers-ecrits-grande-section",
+         "unitTitle": "De la dictée à l’adulte aux premiers mots écrits",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Je copie un mot en capitales"
+          }
+         ]
+        },
+        {
+         "unit": "la-suite-des-nombres-et-le-rang-grande-section",
+         "unitTitle": "La suite des nombres : comptine, bande numérique et rang",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Premier, deuxième, troisième"
+          },
+          {
+           "n": 11,
+           "title": "Trouver le rang"
+          }
+         ]
+        },
+        {
+         "unit": "solides-et-assemblages-grande-section",
+         "unitTitle": "Solides, assemblages et premiers traits à la règle",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Tangram : deux et trois pièces"
+          },
+          {
+           "n": 5,
+           "title": "Tangram : sept pièces"
+          }
+         ]
+        },
+        {
+         "unit": "lire-et-construire-des-phrases-cp",
+         "unitTitle": "Lire et construire des phrases",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le mot du jour : je lis et j’écris un petit mot fréquent"
+          }
+         ]
+        },
+        {
+         "unit": "se-reperer-classe-plan-parcours-grande-section",
+         "unitTitle": "Se repérer dans la classe et dans l’école",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ma gauche, ma droite"
+          },
+          {
+           "n": 6,
+           "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte"
+          }
+         ]
+        },
+        {
+         "unit": "autour-ecole-rue-quartier-metiers-grande-section",
+         "unitTitle": "Autour de l’école : la rue, le quartier, le village",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Maison, immeuble, ferme : où habite-t-on ?"
+          }
+         ]
+        },
+        {
+         "unit": "terre-mer-montagne-planisphere-grande-section",
+         "unitTitle": "La Terre : mers, montagnes, pays chauds, pays froids",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "La terre et la mer sur le globe et le planisphère"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Représenter l’espace",
+       "key": "part-representer-l-espace",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "se-reperer-classe-plan-parcours-grande-section",
+         "unitTitle": "Se repérer dans la classe et dans l’école",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vu de côté, vu de dessus"
+          },
+          {
+           "n": 3,
+           "title": "De la maquette au plan : la chambre vue de dessus"
+          },
+          {
+           "n": 4,
+           "title": "Une carte au trésor pour un camarade"
+          },
+          {
+           "n": 5,
+           "title": "Le parcours fléché"
+          },
+          {
+           "n": 6,
+           "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte"
+          }
+         ]
+        },
+        {
+         "unit": "autour-ecole-rue-quartier-metiers-grande-section",
+         "unitTitle": "Autour de l’école : la rue, le quartier, le village",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le plan du quartier"
+          }
+         ]
+        },
+        {
+         "unit": "terre-mer-montagne-planisphere-grande-section",
+         "unitTitle": "La Terre : mers, montagnes, pays chauds, pays froids",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Près et loin : dessiner un paysage"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir l’environnement proche",
+       "key": "part-decouvrir-l-environnement-proche",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "autour-ecole-rue-quartier-metiers-grande-section",
+         "unitTitle": "Autour de l’école : la rue, le quartier, le village",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le plan du quartier"
+          },
+          {
+           "n": 2,
+           "title": "Maison, immeuble, ferme : où habite-t-on ?"
+          }
+         ]
+        },
+        {
+         "unit": "terre-mer-montagne-planisphere-grande-section",
+         "unitTitle": "La Terre : mers, montagnes, pays chauds, pays froids",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mer, montagne, campagne, ville"
+          },
+          {
+           "n": 3,
+           "title": "Régions chaudes, régions froides"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir les animaux et les végétaux",
+       "key": "part-decouvrir-les-animaux-et-les-vegetaux",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "automne-feuilles-fruits-petites-betes-grande-section",
+         "unitTitle": "L’automne : feuilles, fruits et petites bêtes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Les petites bêtes : combien de pattes ?"
+          }
+         ]
+        },
+        {
+         "unit": "jardin-semer-arroser-observer-grande-section",
+         "unitTitle": "Le jardin de la classe : semer, arroser, observer",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mon carnet de la graine de haricot"
+          },
+          {
+           "n": 2,
+           "title": "De quoi une plante a-t-elle besoin ?"
+          },
+          {
+           "n": 3,
+           "title": "Racine, tige, feuille, fleur"
+          }
+         ]
+        },
+        {
+         "unit": "animaux-petits-besoins-elevage-grande-section",
+         "unitTitle": "Les animaux : leur corps, leurs petits, leurs besoins",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Poils, plumes ou écailles ?"
+          },
+          {
+           "n": 4,
+           "title": "De l’œuf au papillon"
+          },
+          {
+           "n": 7,
+           "title": "Je prends soin de l’élevage de la classe"
+          }
+         ]
+        },
+        {
+         "unit": "proteger-nature-tri-reparer-grande-section",
+         "unitTitle": "Prendre soin de la nature, près de l’école",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Un abri pour les petites bêtes de la cour"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir le corps humain et la santé",
+       "key": "part-decouvrir-le-corps-humain-et-la-sante",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "mon-corps-articulations-mouvement-grande-section",
+         "unitTitle": "Mon corps bouge : articulations et mouvement",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville"
+          },
+          {
+           "n": 4,
+           "title": "Le pantin articulé : je cours, je saute, je m’assois"
+          },
+          {
+           "n": 6,
+           "title": "De bébé à six ans : comme j’ai grandi !"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir les objets et les matériaux",
+       "key": "part-decouvrir-les-objets-et-les-materiaux",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "objets-outils-recettes-montages-grande-section",
+         "unitTitle": "Des objets pour faire : outils, montages, recettes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?"
+          },
+          {
+           "n": 2,
+           "title": "Tours et ponts : que ça tienne debout !"
+          },
+          {
+           "n": 3,
+           "title": "Suivre une fiche technique : le moulin à vent"
+          },
+          {
+           "n": 4,
+           "title": "Les sablés : la recette dans l’ordre"
+          },
+          {
+           "n": 6,
+           "title": "Je donne les consignes, mon camarade les suit"
+          },
+          {
+           "n": 7,
+           "title": "Les détectives de l’électricité"
+          }
+         ]
+        },
+        {
+         "unit": "hiver-eau-glace-dissoudre-grande-section",
+         "unitTitle": "L’hiver : l’eau, la neige et la glace",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Protéger un glaçon du soleil"
+          }
+         ]
+        },
+        {
+         "unit": "air-lumiere-ombres-aimants-grande-section",
+         "unitTitle": "L’air, les ombres et les aimants",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Imperméable ou non ? Un manteau de pluie pour l’ours"
+          }
+         ]
+        },
+        {
+         "unit": "flotte-coule-construire-bateau-grande-section",
+         "unitTitle": "Flotte ou coule ? Construire un bateau",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Tout en bois, tout en métal : même matière, même résultat"
+          },
+          {
+           "n": 3,
+           "title": "Je dessine mon bateau avant de le construire"
+          }
+         ]
+        },
+        {
+         "unit": "dangers-maison-ecole-dehors-grande-section",
+         "unitTitle": "Attention, danger ! À la maison et dehors",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ça pique, ça coupe, ça brûle : j’appelle un adulte"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir les états de la matière et les mélanges",
+       "key": "part-decouvrir-les-etats-de-la-matiere-et-les-melanges",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "hiver-eau-glace-dissoudre-grande-section",
+         "unitTitle": "L’hiver : l’eau, la neige et la glace",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "L’eau autour de moi : liquide ou solide ?"
+          },
+          {
+           "n": 4,
+           "title": "Sucre, sel, sable, riz : qu’est-ce qui se dissout ?"
+          }
+         ]
+        },
+        {
+         "unit": "air-lumiere-ombres-aimants-grande-section",
+         "unitTitle": "L’air, les ombres et les aimants",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Le vent, c’est de l’air qui bouge"
+          },
+          {
+           "n": 2,
+           "title": "L’air est là : le sac, la paille, le ballon"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Découvrir le monde de la matière et des objets",
+       "key": "part-decouvrir-le-monde-de-la-matiere-et-des-objets",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "dangers-maison-ecole-dehors-grande-section",
+         "unitTitle": "Attention, danger ! À la maison et dehors",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Produits ménagers, médicaments : je n’y touche pas"
+          },
+          {
+           "n": 3,
+           "title": "Un endroit sûr pour jouer"
+          },
+          {
+           "n": 4,
+           "title": "J’appelle les secours : le 15, le 18, le 112"
+          }
+         ]
+        },
+        {
+         "unit": "proteger-nature-tri-reparer-grande-section",
+         "unitTitle": "Prendre soin de la nature, près de l’école",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Les bons gestes : l’eau, la lumière, les déchets"
+          }
+         ]
+        },
+        {
+         "unit": "autour-ecole-rue-quartier-metiers-grande-section",
+         "unitTitle": "Autour de l’école : la rue, le quartier, le village",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Je traverse la rue avec un adulte"
+          },
+          {
+           "n": 5,
+           "title": "Sur le chemin de l’école : où traverser ?"
+          },
+          {
+           "n": 6,
+           "title": "Casque, ceinture, rehausseur"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evar-gs",
+   "slug": "evar-grande-section",
+   "status": "live",
+   "mode": "parts",
+   "partBy": "domain",
+   "registry": "fr",
+   "framework": "programme-2025-evar",
+   "frameworkShort": "Programmes",
+   "frameworkTitle": "Programme d’éducation à la vie affective et relationnelle, école maternelle et cycle 2 (CP, CE1, CE2)",
+   "publisher": "Ministère de l’Éducation nationale (Bulletin officiel de l’éducation nationale)",
+   "year": "2025",
+   "officialDocument": "https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503064A",
+   "grade": "K",
+   "gradeLabel": "grande section",
+   "subject": "social",
+   "title": "EVAR en grande section : les objectifs du programme et nos séances",
+   "metaTitle": "EVAR en grande section : objectifs et séances",
+   "metaDescription": "L’éducation à la vie affective et relationnelle en grande section (programme 2025) : le corps, les émotions, les relations, l’égalité, et nos séances.",
+   "counts": {
+    "objectives": 9,
+    "taught": 8,
+    "near": 0,
+    "open": 0,
+    "lessons": 11,
+    "parts": 3,
+    "partsTaught": 3
+   },
+   "groups": [
+    {
+     "title": "Se connaitre, rencontrer les autres, trouver sa place",
+     "items": [
+      {
+       "code": "",
+       "title": "Se connaître, vivre et grandir avec son corps",
+       "key": "part-se-connaitre-vivre-et-grandir-avec-son-corps",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "emotions-amitie-mots-gentils-grande-section",
+         "unitTitle": "Mes émotions, mes amis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Joie, colère, peur, tristesse : je nomme mes émotions"
+          },
+          {
+           "n": 2,
+           "title": "Nous ne ressentons pas tous la même chose"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Rencontrer les autres et construire des relations, s’y épanouir",
+       "key": "part-rencontrer-les-autres-et-construire-des-relations-s-y-epanouir",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "emotions-amitie-mots-gentils-grande-section",
+         "unitTitle": "Mes émotions, mes amis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Aller vers l’autre : « Tu veux jouer ? »"
+          },
+          {
+           "n": 5,
+           "title": "C’est quoi, un ami ? L’amitié, l’amour"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Trouver sa place dans la société, y être libre et responsable",
+       "key": "part-trouver-sa-place-dans-la-societe-y-etre-libre-et-responsable",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "emotions-amitie-mots-gentils-grande-section",
+         "unitTitle": "Mes émotions, mes amis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Les mots qui font du bien, les mots qui blessent"
+          }
+         ]
+        },
+        {
+         "unit": "familles-ressemblances-differences-grande-section",
+         "unitTitle": "Ma famille, toi et moi",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Filles et garçons : ce qui est pareil, ce qui est différent"
+          },
+          {
+           "n": 5,
+           "title": "Chacun sa façon d’apprendre"
+          }
+         ]
+        },
+        {
+         "unit": "dire-non-cooperer-adultes-confiance-grande-section",
+         "unitTitle": "Dire non, coopérer, demander de l’aide",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ma bulle : je demande avant"
+          },
+          {
+           "n": 2,
+           "title": "Je dis stop, j’aide, j’en parle"
+          },
+          {
+           "n": 4,
+           "title": "Un jouet pour deux : trouver une solution"
+          },
+          {
+           "n": 5,
+           "title": "Aider les autres : qui a besoin de quoi ?"
           }
          ]
         }

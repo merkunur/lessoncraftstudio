@@ -659,7 +659,7 @@ const SENTENCES = {
       {
         "id": "s1",
         "kind": "simple",
-        "text": "Les {noun} sont sur la table.",
+        "text": "Les {noun} sont sur la page.",
         "noun": "pl",
         "uses": [
           "unscramble",
@@ -709,7 +709,7 @@ const SENTENCES = {
       {
         "id": "s6",
         "kind": "simple",
-        "text": "Il y a quatre {noun} dans la boîte.",
+        "text": "Il y a quatre {noun} sur le dessin.",
         "noun": "pl",
         "uses": [
           "fix"
@@ -729,6 +729,7 @@ const SENTENCES = {
         "id": "s8",
         "kind": "simple",
         "text": "{name} et moi aimons les {noun}.",
+        "fixText": "{name} et moi voyons les {noun}.",
         "noun": "pl",
         "uses": [
           "fix"
@@ -778,6 +779,7 @@ const SENTENCES = {
         "id": "s13",
         "kind": "simple",
         "text": "Mes {noun} sont magnifiques.",
+        "fixText": "Je dessine des {noun} dans mon cahier.",
         "noun": "pl",
         "uses": [
           "unscramble",
@@ -798,6 +800,7 @@ const SENTENCES = {
         "id": "s15",
         "kind": "simple",
         "text": "{name} adore les {noun}.",
+        "fixText": "{name} montre les {noun} du doigt.",
         "noun": "pl",
         "uses": [
           "unscramble",

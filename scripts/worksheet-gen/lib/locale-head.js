@@ -79,7 +79,9 @@ function localeHead(o) {
   // page name (behind its colon, comma or first question mark); the class stays
   const cuts = []; for (let i = T.length - 1; i > 12; i--) if (/[:,?!(]/.test(T[i]) || (T[i] === '–')) { const c = cutAt(T, i); if (only(o.locale, c)) cuts.push(c); }
   const tries = [[T, long], [T, brief], ...(sheet ? [[T, sheet]] : []), ...cuts.flatMap((c) => [[c, brief], ...(sheet ? [[c, sheet]] : [])])];
-  const title = tries.map(([t, x]) => join([t, theme, grade, x])).find((t) => len(t) <= 70) || join([T, theme, grade, brief]);
+  // (2026-12-22, G2-250 fr) the easy and the hard ladder of a page can carry the same sheet numbers as the middle one: the level stays while the title is at most 80
+  const all70 = tries.map(([t, x]) => join([t, theme, grade, x])); const withLevel = join([T, theme, grade, brief]);
+  const title = (m && len(withLevel) <= 80 ? all70.slice(0, 2).find((t) => len(t) <= 70) || withLevel : all70.find((t) => len(t) <= 70)) || withLevel;
   const inside = list([theme ? W.theme + (W.keep.test(theme) ? theme : lc(theme)) : '', long]);
   const lead = T.replace(/(?<![.!?…])\.$/, '') + (inside ? ' (' + inside + ').' : /[.!?…]$/.test(T) ? '' : '.');
   const who = ' ' + W.who(o.grade) + '.';

@@ -758,7 +758,7 @@
     {
       "id": "ort",
       "rime": "-ort",
-      "sound": "ʊʈ",
+      "sound": "ɔʈ",
       "cap": 8,
       "members": [
         {
@@ -773,11 +773,11 @@
           "picOpened": true
         },
         {
-          "vocabKey": "gate",
-          "word": "port",
+          "vocabKey": "deer",
+          "word": "hjort",
           "pic": {
-            "theme": "around the house",
-            "noun": "gate"
+            "theme": "camping",
+            "noun": "deer"
           },
           "sameSpelling": true,
           "productive": true,
@@ -785,8 +785,8 @@
         }
       ],
       "extra": [
-        "bort",
-        "sort"
+        "sort",
+        "sport"
       ],
       "nearMiss": [
         {
@@ -795,15 +795,6 @@
           "pic": {
             "theme": "around the house",
             "noun": "cup"
-          },
-          "picOpened": true
-        },
-        {
-          "vocabKey": "bag",
-          "word": "pose",
-          "pic": {
-            "theme": "At the Supermarket",
-            "noun": "bag"
           },
           "picOpened": true
         }
@@ -1045,8 +1036,7 @@
         }
       ],
       "extra": [
-        "post",
-        "frost"
+        "most"
       ],
       "nearMiss": [
         {

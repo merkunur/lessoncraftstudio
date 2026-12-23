@@ -194,6 +194,11 @@
      "first": "Läs uppgiften överst på bladet högt. Visa var man börjar och var målet är. Säg: ”Titta först hela vägen med fingret. Kör ni fast, går ni tillbaka till det senaste vägskälet.” Börja den första biten av vägen tillsammans.",
      "stuck": "Barnet följer vägen med fingret, utan penna, och provar baklänges från målet om det kör fast. Det är bra att sudda och försöka igen."
     }
+   },
+   "byPage": {
+    "labyrintpyssel-g1423-7": {
+     "say": "”Följ varje snöre från ett barn eller en leksak till dess drake eller ballong. Skriv numret i rutan ovanför.”"
+    }
    }
   },
   "1:measure-length-units": {
@@ -414,7 +419,7 @@
   },
   "2:2d-attributes": {
    "say": "”Räkna sidorna på varje figur och dra ett streck till talet som visar hur många sidor den har.”",
-   "first": "Rita en triangel, en rektangel och en sexhörning på tavlan och räkna sidorna tillsammans. Sätt ett litet streck på varje sida medan ni räknar. Gör den första figuren på bladet tillsammans.",
+   "first": "Rita en triangel, en rektangel och en figur med fler sidor på tavlan och räkna sidorna tillsammans. Sätt ett litet streck på varje sida medan ni räknar. Gör den första figuren på bladet tillsammans.",
    "stuck": "Barnet sätter en prick på en sida och räknar runt hela figuren tills det kommer tillbaka till pricken."
   },
   "2:add-sub-within-100-practice": {
@@ -2077,8 +2082,8 @@
    "byType": {
     "G1-202@w": {
      "say": "”Var lever djuren? Titta på platserna på bladet och dra ett streck från varje djur till rätt plats.”",
-     "first": "Läs platserna på bladet högt. Fråga: ”Vilka djur har fenor? Vilka har vingar?” Kroppen visar ofta var djuret lever. Gör det första djuret tillsammans.",
-     "stuck": "Fråga: ”Har det ben, fenor eller vingar? Var får det sin mat?”"
+     "first": "Läs platserna på bladet högt. Fråga: ”Vilka djur har fenor? Vilka har ben?” Kroppen visar ofta var djuret lever. Gör det första djuret tillsammans.",
+     "stuck": "Fråga: ”Har det ben eller fenor? Var får det sin mat?”"
     },
     "G1-407@w": {
      "say": "”Alla djur behöver mat och ett hem. Titta på varje djur. Ringa in maten det äter och hemmet det bor i.”",
@@ -2416,7 +2421,7 @@
   },
   "K:food-allergies-keep-friends-safe": {
    "say": "”En del barn blir sjuka av viss mat. Det kallas allergi, och det är ingens fel. Lyssna på vad barnet inte tål och ringa in de två sakerna som det inte får äta.”",
-   "first": "Förklara det röda strecket på bladet: den maten tål barnet inte. Säg vad bilderna i den första raden heter. Fråga: ”I vilka två finns det ägg?” Läs raden högt och gör den ihop. Fråga aldrig vem i klassen som har en allergi. Berättar ett barn själv är det bra. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
+   "first": "Förklara det röda strecket på bladet: den maten tål barnet inte. Säg vad bilderna i den första raden heter. Läs raden högt och fråga: ”I vilka två finns det som barnet inte tål?” Gör den ihop. Fråga aldrig vem i klassen som har en allergi. Berättar ett barn själv är det bra. Det andra bladet är till dig: där står det du läser högt, och facit. Dela bara ut det första.",
    "stuck": "Säg vad maten är gjord av; det står på lärarbladet. Fråga sedan: ”Finns det i den här?”"
   },
   "K:germs-spread-vaccines-help": {

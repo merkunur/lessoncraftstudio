@@ -10143,6 +10143,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "rows": [
     {
@@ -10843,6 +10851,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the comparison of Norwegian, Swedish and Danish",
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -11333,6 +11345,10 @@
    ],
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -11370,6 +11386,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -11800,6 +11824,20 @@
    ],
    "by": "authored"
   },
+  "3:da-or-naar": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "ELAR.3.11.D.x",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12166,6 +12204,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -12216,6 +12266,36 @@
      "id": "ELAR.2.10.F",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "ELAR.3.3.D",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.9.B",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "ELAR.3.9.B",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.12.A",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -13693,6 +13773,36 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "SCI.1.1.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.1.F",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.3.B",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "rows": [
     {
@@ -13921,6 +14031,21 @@
      "id": "SCI.3.12.A",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "SCI.2.13.A",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.K.13.A",
+     "rel": "extends",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -14407,6 +14532,21 @@
     {
      "id": "SCI.1.1.A",
      "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "SCI.1.1.B",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.1.G",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -15230,6 +15370,21 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "SCI.2.5.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.13.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -15454,6 +15609,26 @@
     {
      "id": "SCI.2.5.F",
      "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "SCI.2.2.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.1.B",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.5.A",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -18001,6 +18176,21 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "SS.1.4.B",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "SS.2.4.A",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -18135,6 +18325,20 @@
    ],
    "by": "authored"
   },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "rows": [
     {
@@ -18264,6 +18468,16 @@
     {
      "id": "SS.1.14.A",
      "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "prepares",
      "grade": "1"
     }
    ],
@@ -18468,6 +18682,21 @@
      "id": "SS.K.11.A",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "SS.1.14.A",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -18903,6 +19132,50 @@
    ],
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the answers of religions and of science to how the world began",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "rows": [
+    {
+     "id": "SS.1.16.D",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "rows": [
+    {
+     "id": "SS.1.16.D",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "SS.1.16.D",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "SS.1.16.D",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -18919,6 +19192,16 @@
      "id": "SS.3.4.A",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "SS.2.4.A",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -19362,6 +19645,36 @@
    ],
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "SS.2.12.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.12.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "SS.2.1.A",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.12.A",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "rows": [
     {
@@ -19458,6 +19771,16 @@
     },
     {
      "id": "SS.2.16.E",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "SS.2.13.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -19745,6 +20068,16 @@
     },
     {
      "id": "SS.2.7.B",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "SS.2.7.C",
      "rel": "teaches",
      "grade": "2"
     }
@@ -20130,6 +20463,21 @@
    "rows": [
     {
      "id": "SS.3.3.B",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "SS.3.3.B",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.11.A",
      "rel": "prepares",
      "grade": "3"
     }
@@ -21573,6 +21921,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "HE.1.6.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -21959,6 +22317,16 @@
    ],
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "SS.1.10.A",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "rows": [
     {
@@ -22068,6 +22436,21 @@
    ],
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "HE.1.2.B",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.2.C",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
    "rows": [
     {
@@ -22078,6 +22461,21 @@
     {
      "id": "SS.1.10.B",
      "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "HE.2.9",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.1.9.B",
+     "rel": "extends",
      "grade": "1"
     }
    ],
@@ -22466,6 +22864,21 @@
      "id": "HE.3.2.C",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "HE.2.9",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.1.9.A",
+     "rel": "extends",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -23838,6 +24251,16 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "SS.1.12.A",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:my-coat-of-arms": {

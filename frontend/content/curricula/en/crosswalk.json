@@ -8020,6 +8020,14 @@
    ],
    "by": "review"
   },
+  "3:e-or-ae": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "review"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "review"
+  },
   "3:proofread-and-publish": {
    "rows": [
     {
@@ -8475,6 +8483,10 @@
    "none": "the point names no standard of these documents (\"DE:compare-languages\")",
    "by": "code"
   },
+  "3:nordic-neighbours": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the comparison of Norwegian, Swedish and Danish",
+   "by": "review"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -8769,6 +8781,10 @@
    ],
    "by": "code"
   },
+  "3:noun-four-forms": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "review"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "review"
@@ -8802,6 +8818,14 @@
     }
    ],
    "by": "code"
+  },
+  "3:past-tense-endings": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "review"
+  },
+  "3:verb-table": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
+   "by": "review"
   },
   "3:past-tense-te-de": {
    "none": "a point of Dutch spelling: the past tense of regular verbs is written with te or de",
@@ -9089,6 +9113,25 @@
    "none": "the point names no standard of these documents (\"READINESS:commas-in-lists\")",
    "by": "code"
   },
+  "3:da-or-naar": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the choice between da and når, a point of Norwegian word use",
+   "by": "review"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "L.4.2.c",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "L.1.2.c",
+     "rel": "extends",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "3:commas-in-addresses": {
    "rows": [
     {
@@ -9273,6 +9316,18 @@
    "none": "the point names no standard of these documents (\"DE DE.3.1.2.3\")",
    "by": "code"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the two written forms of Norwegian",
+   "by": "review"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the two written forms of Norwegian",
+   "by": "review"
+  },
+  "3:read-nynorsk": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a text in nynorsk",
+   "by": "review"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "review"
@@ -9305,6 +9360,36 @@
   "3:poem-rhyme-simile-repetition": {
    "none": "the point names no standard of these documents (\"READINESS:poem-rhyme-simile-repetition\")",
    "by": "code"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "L.3.4",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "RL.2.4",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "RL.3.5",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "RL.2.4",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "3:elfchen": {
    "rows": [
@@ -10354,6 +10439,26 @@
    ],
    "by": "review"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "4-LS1-2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "1:safe-sound-tests": {
    "none": "NGSS sets no performance expectation for classroom safety; safe practice is part of every investigation of its science practices.",
    "by": "review"
@@ -10494,6 +10599,16 @@
   "1:spring-flowers": {
    "none": "the point names no standard of these documents (\"READINESS:spring-flowers\")",
    "by": "code"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "1:mushrooms-look-never-taste": {
    "none": "the point names no standard of these documents (\"READINESS:mushrooms-look-never-taste\")",
@@ -10776,6 +10891,21 @@
     }
    ],
    "by": "code"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K-2-ETS1-1",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "1:test-two-rafts": {
    "rows": [
@@ -11286,6 +11416,10 @@
    "none": "the point names no standard of these documents (\"READINESS:air-takes-space\")",
    "by": "code"
   },
+  "2:windmill-at-work": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the working of a windmill",
+   "by": "review"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -11416,6 +11550,26 @@
   "2:simple-machines": {
    "none": "the point names no standard of these documents (\"READINESS:simple-machines\")",
    "by": "code"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "2-PS1-2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "K-2-ETS1-3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "2-ESS2-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:moving-picture-card": {
    "rows": [
@@ -13046,6 +13200,16 @@
    ],
    "by": "review"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -13160,6 +13324,26 @@
    ],
    "by": "review"
   },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:symbols-of-norway": {
+   "rows": [
+    {
+     "id": "D2.Civ.5.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:christmas-story": {
    "none": "the point names no standard of these documents (\"READINESS:christmas-story\")",
    "by": "code"
@@ -13220,6 +13404,16 @@
     {
      "id": "D2.Geo.6.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:koningsdag": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -13350,6 +13544,16 @@
   "1:festivals-of-the-year": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-year\")",
    "by": "code"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "1:easter-story-and-customs": {
    "none": "no goal of the documents registered here names religions or festivals",
@@ -13596,10 +13800,45 @@
    ],
    "by": "review"
   },
+  "1:how-the-world-began": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the answers of religions and of science to how the world began",
+   "by": "review"
+  },
+  "1:noah-story": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Noah",
+   "by": "review"
+  },
+  "1:lost-sheep": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the parable of the lost sheep",
+   "by": "review"
+  },
+  "1:the-crying-camel": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of Muhammad and the crying camel",
+   "by": "review"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a story of the Buddha",
+   "by": "review"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
      "id": "D2.Geo.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.3.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -13974,6 +14213,20 @@
    ],
    "by": "review"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the Dutch days of remembrance and liberation",
+   "by": "review"
+  },
   "2:why-we-celebrate": {
    "rows": [
     {
@@ -14049,6 +14302,16 @@
    "rows": [
     {
      "id": "D2.His.12.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "D2.His.2.K-2",
      "rel": "teaches",
      "grade": "K-2"
     }
@@ -14212,6 +14475,16 @@
   },
   "2:producers-consumers": {
    "none": "C3 K-2 economics names goods, services, income and prices but not producers and consumers.",
+   "by": "review"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
    "by": "review"
   },
   "2:resource-to-product": {
@@ -14508,6 +14781,21 @@
    "rows": [
     {
      "id": "D2.Geo.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "D2.Geo.1.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Geo.8.3-5",
      "rel": "prepares",
      "grade": "3-5"
     }
@@ -15803,6 +16091,16 @@
    ],
    "by": "review"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "prepares",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -16047,6 +16345,16 @@
    "none": "the point names no standard of these documents (\"READINESS:plate-model-lunch\")",
    "by": "code"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "D2.Civ.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:whole-body-listening": {
    "rows": [
     {
@@ -16136,6 +16444,16 @@
    ],
    "by": "review"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:road-signs": {
    "rows": [
     {
@@ -16147,6 +16465,16 @@
      "id": "D2.Civ.3.K-2",
      "rel": "prepares",
      "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
     }
    ],
    "by": "review"
@@ -16410,6 +16738,21 @@
    "rows": [
     {
      "id": "NHES.5.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.3.2.2",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -17663,6 +18006,16 @@
   "K:kita-group-rules": {
    "none": "the point names no standard of these documents (\"READINESS:kita-group-rules\")",
    "by": "code"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "D2.Civ.7.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "2:my-coat-of-arms": {
    "rows": [

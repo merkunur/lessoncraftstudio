@@ -27,7 +27,7 @@ export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale
   ]);
   const gradeLabel = LEVEL_KEY[plan.grade] ? tLevel(LEVEL_KEY[plan.grade]) : plan.grade;
   const gate = await getTeacherGate(locale);
-  const subjectLabel = ui[`subject_${plan.subject}`] || plan.subject;
+  const subjectLabel = ui[`subject_${plan.subject}_${plan.grade}`] || ui[`subject_${plan.subject}`] || plan.subject;
   const url = canonicalUrl(localePath(locale, 'units', plan.slug));
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);
   const weekText = (r: { from: number; to: number }) => (r.from === r.to ? fill(ui.planWeekOne, { n: r.from }) : fill(ui.planWeeksRange, { from: r.from, to: r.to }));

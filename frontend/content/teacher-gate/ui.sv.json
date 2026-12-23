@@ -12,9 +12,9 @@
  "planPrice": "{price} per år eller {monthly} per månad.",
  "planGives": "Det här får du med abonnemanget:",
  "gives_downloads": "Alla arbetsblad och facit, utan månadsgräns för nedladdningar",
- "gives_units": "Hela arbetsområdet i en fil och lärarhandledningen, för alla {n} arbetsområden",
+ "gives_units": "Alla {n} arbetsområden, vart och ett i en fil med lärarhandledning",
  "gives_plans": "{n} planeringar att skriva ut, med arbetsområdena i ordning",
- "gives_subPlans": "Vikariens sidor till alla {n} vikarieplaneringar",
+ "gives_subPlans": "Vikariens sidor till alla {n} vikarielektioner",
  "gives_checks": "Facit och lärarsidor till {n} kunskapskollar",
  "seePlan": "Se abonnemanget {plan}",
  "signIn": "Har du redan abonnemanget? Logga in",
@@ -28,7 +28,7 @@
  "pricing_checks": "{n} kunskapskollar att göra före och efter ett arbetsområde, med facit och lärarsidor",
  "pricingSee": "Titta närmare:",
  "link_units": "Lektionsplaneringar i arbetsområden",
- "link_subPlans": "Vikarieplaneringar",
+ "link_subPlans": "Vikarielektioner",
  "link_checks": "Kunskapskollar",
  "pricingHero": "Med abonnemanget {plan} blir arbetsbladen dessutom färdiga arbetsområden med lektionerna i ordning och kunskapskollar med facit."
 }

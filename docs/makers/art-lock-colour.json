@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 765,
+ "count": 777,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -169,6 +169,17 @@
   "flowers/orchid": "6b4bf86297d5ce185c6ad4ec1cbb6030b1aede12",
   "flowers/violet": "3f01e1749614c6064d44f6bd7591a0caed05ccc0",
   "forest creatures/snail": "b2d92eaa14fc0ae97f4ce8f862805129c63b043b",
+  "fr-images/chameau": "125b2f1dac93a9913c3da1b35d041c90a807bddf",
+  "fr-images/chameau-trait": "1a73e7e7ebb913ac093e3a3d74815692805da2a4",
+  "fr-images/cone": "54555eb59b2228b01dfcb2e4a8f0897ffc66ce87",
+  "fr-images/corbeau": "3e1c69f7cd0addcdf06d44b49c306b4cab740562",
+  "fr-images/crepe": "7052b6c9fb590402920f66a521c4a361d52adf92",
+  "fr-images/crepe-repliee": "ba7e5d28269824223281eb560e976a89c7e7da75",
+  "fr-images/cube": "a3fb20ca6ab822357471bc59cfb0e7e3ac684657",
+  "fr-images/drapeau": "8ebaab844330c78eca0455845402710625c807e3",
+  "fr-images/myrtille": "8c5018bebc98e4f7d8b494baa06d166b59f34b41",
+  "fr-images/pasteque": "a2e80c9a77c4e794356b5beb6d64d2fffcc7e6d6",
+  "fr-images/sel": "73ed1d92538292e4d5cf319e01f02d2703340b5e",
   "fruits/blueberry": "adb9f9f9e3ead8fdc8fd40ed5fa0f0c6d039a8b6",
   "fruits/cherry": "908aef64ed20ef77c7f8794a7235c4041d679e49",
   "fruits/fig": "defb32331328db644ee139771682f592e096250f",
@@ -710,6 +721,7 @@
   "summer/shorts": "de85955f030dacd69ca606f8d299c9c6296c98f3",
   "summer/spade": "fdc85e5554286be41345f3ded71c724fe549b3e8",
   "summer/swimming": "181c1830c5d2b581b99aa86fab7e2d71e4009bed",
+  "sv-images/flagga": "a6244432d48218bf84e8a98c528d81afda9d1d2a",
   "thanksgivinng/apple": "d1de9868bbcc82967df385927390ffc29261badd",
   "thanksgivinng/cranberry": "0fcda94392dfcc6a4fdad60ea6248a93006cda8d",
   "thanksgivinng/harvest": "30c70e175dcbcd5d94c9a070137d17e012ae67b2",
@@ -1765,6 +1777,83 @@
    "vocabKey": "snail",
    "row": "#276 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "fr-images/chameau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/chameau-trait": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: a black crow, a crepe with a side turned over",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/cone": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/corbeau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: a black crow, a crepe with a side turned over",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/crepe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/crepe-repliee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: a black crow, a crepe with a side turned over",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/cube": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/drapeau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: French flag, true cone, cube with equal edges, thin crepe, two-humped camel (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/myrtille": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French symmetry pages: half watermelon and blueberry whose two halves mirror (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/pasteque": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French symmetry pages: half watermelon and blueberry whose two halves mirror (lib/colour-art.js LOC_PICTURES)",
+   "accepted": "2026-12-22"
+  },
+  "fr-images/sel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "French pages: a black crow, a crepe with a side turned over",
+   "accepted": "2026-12-22"
   },
   "fruits/blueberry": {
    "kind": "redraw",
@@ -5486,6 +5575,13 @@
    "vocabKey": "swimming",
    "row": "#7 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "sv-images/flagga": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "sv-defects-2 (2026-12-22): the Swedish flag in place of the flag of the United States on Swedish pages",
+   "accepted": "2026-12-22"
   },
   "thanksgivinng/apple": {
    "kind": "redraw",

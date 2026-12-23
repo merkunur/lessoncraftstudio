@@ -9444,6 +9444,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no content of the Swedish syllabuses registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no content of the Swedish syllabuses registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9901,6 +9909,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "SV.4-6.4.4",
+     "rel": "prepares",
+     "grade": "4-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -10186,6 +10204,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no content of the Swedish syllabuses registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -10212,6 +10234,14 @@
   },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no content of the Swedish syllabuses registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no content of the Swedish syllabuses registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -10439,6 +10469,20 @@
    "by": "authored"
   },
   "3:commas-in-lists": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:da-or-naar": {
+   "none": "no content of the Swedish syllabuses registered here asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
    "rows": [
     {
      "id": "SV.1-3.1.6",
@@ -10676,6 +10720,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no content of the Swedish syllabuses registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no content of the Swedish syllabuses registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no content of the Swedish syllabuses registered here asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -10689,6 +10745,26 @@
    "by": "authored"
   },
   "3:poem-rhyme-simile-repetition": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
    "rows": [
     {
      "id": "SV.1-3.3.1",
@@ -12720,6 +12796,26 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12903,6 +12999,16 @@
      "rel": "teaches",
      "grade": "1-3"
     },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
     {
      "id": "NO.1-3.1.1",
      "rel": "teaches",
@@ -13301,6 +13407,21 @@
     },
     {
      "id": "TK.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "TK.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.3.1",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -13841,6 +13962,21 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "TK.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -14043,6 +14179,21 @@
     {
      "id": "TK.1-3.2.1",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.2.3",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -16610,6 +16761,21 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -16727,6 +16893,26 @@
     {
      "id": "SO.1-3.3.1",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -16874,6 +17060,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "none": "no content of the Swedish syllabuses registered here asks for the King’s birthday of the Netherlands",
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -17031,6 +17221,16 @@
     },
     {
      "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -17266,6 +17466,50 @@
    ],
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "the Swedish goal for classes 1 to 3 names stories of Christianity, Islam and Judaism; Buddhism comes in class 4 to 6, whose plan for religion is not registered here",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -17276,6 +17520,21 @@
     {
      "id": "IDH.1-3.2.1",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -17683,6 +17942,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17729,6 +18008,26 @@
     {
      "id": "SO.1-3.2.2",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -17889,6 +18188,16 @@
     },
     {
      "id": "SO.1-3.2.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -18242,6 +18551,16 @@
    "rows": [
     {
      "id": "SO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.5",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -19867,6 +20186,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -20133,6 +20462,16 @@
    ],
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -20175,7 +20514,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
    "rows": [
     {
      "id": "SO.1-3.1.5",
@@ -20477,6 +20836,16 @@
   },
   "2:stop-think-choose": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "IDH.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -21890,6 +22259,16 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
   },
   "2:my-coat-of-arms": {
    "rows": [

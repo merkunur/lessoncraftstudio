@@ -17,7 +17,8 @@ const T = path.join(REPO, 'out', 'sub-plans', 'thumbs');
 const TEXT = process.argv.includes('--text');
 const MANIFEST = process.argv.includes('--manifest');
 const LOC = ((process.argv.find((a) => a.startsWith('--loc=')) || '--loc=en').split('=')[1]);
-const plan = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', LOC === 'en' ? 'weeks-plan.json' : 'weeks-plan-' + LOC + '.json'), 'utf8'));
+// --packs: every page of the language's finished packs (packs.<loc>.json), the days without a week and the preschool days too (2026-12-22)
+const plan = process.argv.includes('--packs') ? JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + LOC + '.json'), 'utf8')).packs.flatMap((p) => p.blocks.filter((b) => b.core)) : JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', LOC === 'en' ? 'weeks-plan.json' : 'weeks-plan-' + LOC + '.json'), 'utf8'));
 const textName = require('./text-file.js');
 const slugs = [...new Set(plan.map((b) => b.core))];
 for (const d of ['pages', 'text']) fs.mkdirSync(path.join(T, d), { recursive: true });

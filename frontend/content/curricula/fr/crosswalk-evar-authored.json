@@ -101,9 +101,14 @@
     {
      "id": "EV.CE2.2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "EV.M5.3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "The child asks before a hug, says yes or no, thank you, and stops when a friend says stop: agreeing, refusing and respecting a refusal; consent is not defined."
+   "why": "The child asks before a hug, says yes or no, thank you, and stops when a friend says stop: agreeing, refusing and respecting a refusal; consent is not defined. EV.M5.3.2 teaches: K-710 and the routine: asks before touching, says yes or no and respects the answer.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "3:boundaries": {
    "rows": [
@@ -186,9 +191,14 @@
     {
      "id": "EV.CP.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.3.2",
+     "rel": "prepares"
     }
    ],
-   "why": "The child draws himself or herself, tells what he or she is like and finds what is the same and what is different with a friend."
+   "why": "The child draws himself or herself, tells what he or she is like and finds what is the same and what is different with a friend. EV.M5.3.2 prepares: K-887: says what is the same and what is different without saying who is better.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:all-about-me-personal": {
    "rows": [
@@ -298,18 +308,28 @@
     {
      "id": "EV.CE2.1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares"
     }
    ],
-   "why": "The child tries out ways to calm down (breathe, count, squeeze and let go); naming the feeling is not part of it."
+   "why": "The child tries out ways to calm down (breathe, count, squeeze and let go); naming the feeling is not part of it. EV.M5.1.3 prepares: K-708: says « je suis en colère parce que… et je voudrais… ».",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:five-senses": {
    "rows": [
     {
      "id": "EV.M4.2.6",
      "rel": "prepares"
+    },
+    {
+     "id": "EV.M5.1.2",
+     "rel": "prepares"
     }
    ],
-   "why": "The child tells which sense is used for each experience, a first attention to what one senses."
+   "why": "The child tells which sense is used for each experience, a first attention to what one senses. EV.M5.1.2 prepares: The routine: smells, tastes and touches, and hears that a friend does not feel the same.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "2:reading-feelings-clues": {
    "rows": [
@@ -426,14 +446,27 @@
     },
     {
      "id": "EV.M4.2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EV.CE2.2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares"
     }
    ],
-   "why": "The grown-ups who could help are found and the child draws his or her own trusted grown-up and where to find that person."
+   "why": "The grown-ups who could help are found and the child draws his or her own trusted grown-up and where to find that person. EV.M4.2.2 teaches: K-707: says what a trusted adult does: he listens, believes and helps. EV.M4.2.4 teaches: The routine and the note: even an adult one loves may not touch the private parts or hurt. EV.M4.2.5 teaches: K-707 and the routine: tells a surprise from a secret that frightens and must be told. EV.M5.1.3 prepares: The routine: practises how to begin: « J'ai quelque chose à te dire. »",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "2:my-two-trusted-adults": {
    "rows": [
@@ -538,9 +571,14 @@
     {
      "id": "EV.M3.2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "EV.M5.3.3",
+     "rel": "teaches"
     }
    ],
-   "why": "If it happens the child says stop and tells; if he or she sees it, a grown-up is fetched: help for oneself and for others."
+   "why": "If it happens the child says stop and tells; if he or she sees it, a grown-up is fetched: help for oneself and for others. EV.M5.3.3 teaches: K-808 and the routine: stays beside the child who is being teased, says stop and fetches an adult.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "2:reporting-or-tattling": {
    "rows": [
@@ -715,10 +753,15 @@
     },
     {
      "id": "EV.M5.3.3",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Two friends want one toy; a fair way is chosen over grabbing and yelling and acted out with a partner."
+   "why": "Two friends want one toy; a fair way is chosen over grabbing and yelling and acted out with a partner. EV.M5.1.3 teaches: K-873 and the routine: says « Moi, je voudrais… et toi ? », says again what the other one asked for. EV.M5.3.3 teaches: K-873: looks for a solution that suits both children.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "3:active-listening": {
    "rows": [
@@ -773,14 +816,15 @@
    "rows": [
     {
      "id": "EV.M5.3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "EV.M5.3.3",
      "rel": "prepares"
     }
    ],
-   "why": "A kind act is told from an unkind one; what the act does to the other child is seen in the picture but not asked."
+   "why": "A kind act is told from an unkind one; what the act does to the other child is seen in the picture but not asked. EV.M5.3.2 teaches: K-709 and the routine: says what a sentence does to the other child and chooses words that do good.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "2:respectful-words-kindness": {
    "rows": [
@@ -1034,9 +1078,18 @@
     {
      "id": "EV.M3.3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M4.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone."
+   "why": "The child judges sentences such as \"only boys may …\" as fair or unfair and says that toys, clothes and games are for everyone. EV.M5.3.1 teaches: K-103 and the routine: hears the exact words for the bodies of girls and boys and says what is the same and what is different. EV.M4.3.1 teaches: K-103: toys, colours and trades are for all.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "1:everyone-can": {
    "rows": [

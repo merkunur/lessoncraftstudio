@@ -12919,6 +12919,200 @@
   "3:figures-of-the-kingdom": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:work-landscapes": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for reading a landscape of work",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:noun-four-forms": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:past-tense-endings": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:verb-table": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:e-or-ae": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the choice between e and æ, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:da-or-naar": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the choice between da and når, a point of Norwegian word use",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the comma before the word for but, joins sentences with it and puts missing commas in a text, also in lists.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "D.5.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says tongue twisters, solves riddles, explains a pun, writes words with the same first sound and makes a riddle and a tongue twister of its own.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "D.5.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sings and reads the words of a folk song, finds rhyme, refrain and old words, writes new verses and invents a movement to it.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-words": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:read-nynorsk": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a text in nynorsk",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "D.5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares words in Norwegian, Swedish and Danish, finds false friends, puts sentences into Norwegian and explains why the three peoples understand each other.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:schijf-van-vijf": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the parts of the Dutch food wheel",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:from-bulb-to-tulip": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the year and the parts of a bulb plant",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the autumn and winter feasts of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:koningsdag": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the King’s birthday of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:nederland-on-the-map": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a first map of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:windmill-at-work": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the working of a windmill",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:build-a-dike": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the building and testing of a dike",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:cycling-first-rules": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the first rules for riding a bicycle in traffic",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:safe-near-water": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for safety near water",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:living-around-1900": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a home of about 1900",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-landscapes": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the landscapes of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-holidays": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the feast days and days of remembrance of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Dutch days of remembrance and liberation",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:from-milk-to-cheese": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the making of cheese",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:i-wonder-i-find-out": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the way from an own question to a small try-out and a finding",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:taste-tests": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for tasting and naming sweet, salt, sour and bitter",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:school-meal": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the meal at school",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:clean-kitchen": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for hygiene in the kitchen",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:my-invention": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an invention of the child’s own",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:why-17-may": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the national day of Norway and its reason",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:symbols-of-norway": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the symbols of the Norwegian state",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "D.1.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:how-the-world-began": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the answers of religions and of science to how the world began",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:noah-story": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story of Noah",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:lost-sheep": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the parable of the lost sheep",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:the-crying-camel": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story of Muhammad and the crying camel",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a story of the Buddha",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

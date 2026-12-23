@@ -1,0 +1,163 @@
+'use strict';
+// Teacher texts of the French grande section, explorer le monde (le vivant, la matière, les objets), units 4 to 7 (2026-12-22, batch
+// fr-units-world-k): title, objective, the two sessions of the lesson (« Séance 1 … Séance 2 … ») and the note.
+module.exports = { loc: 'fr', points: {
+// 4. L'hiver : l'eau, la neige et la glace
+'K:seasons#s-habiller-en-hiver': {
+  title: `Vêtements d'été, vêtements d'hiver`,
+  objective: `Les élèves choisissent des vêtements selon la saison et expliquent leur choix par le temps qu'il fait.`,
+  routine: `Séance 1 : course de valises au coin poupées. Une équipe part à la neige, une autre à la plage ; il y a des intrus à renvoyer. Au vestiaire, on nomme ce que l'on enfile vraiment, dans l'ordre : le pantalon avant les bottes, les gants en dernier. Séance 2 : sur la fiche, chaque vêtement va avec l'été ou l'hiver. L'autre page montre des images d'une même saison et une qui n'a rien à y faire : on la barre, mais seulement après avoir dit pourquoi.`,
+  note: { mistake: `Le maillot de bain va en hiver « parce que je vais à la piscine ». Son expérience est vraie, et l'image parle d'autre chose.`,
+    words: `« Oui, à la piscine il fait chaud toute l'année. Et dehors, dans la neige ? » « Le pull garde ta chaleur, il n'en fabrique pas. »`,
+    watch: `Profitez du vestiaire pour travailler la fermeture éclair, les moufles et le bonnet : c'est le meilleur exercice du mois. Aucun commentaire sur un manteau trop fin ou usé ; parlez-en discrètement à la famille ou à la coopérative. Sous les tropiques, remplacez la saison froide par la saison des pluies.` } },
+'K:snow-ice-melt#ou-la-glace-fond-elle': {
+  title: `Où la glace fond-elle le plus vite ?`,
+  objective: `Les élèves prévoient où un glaçon fondra le plus vite, font l'essai et racontent comment la glace devient de l'eau.`,
+  routine: `Séance 1 : un glaçon pour chacun, au creux de la main ou dans une soucoupe. Que lui arrive-t-il ? On mime : tout dur, puis plus petit, puis une flaque. Quatre places sont choisies dans l'école : l'ombre, la fenêtre au soleil, près du radiateur, le réfrigérateur de la cantine. Séance 2 : quatre glaçons jumeaux partent ensemble. Avant, chacun colorie ce qu'il pense ; une demi-heure plus tard, on va voir et on colorie ce que l'on voit. En haut de la fiche, les images de la fonte attendent leur numéro.`,
+  note: { mistake: `« Il a disparu. » Ou bien il change son pari après coup pour avoir gagné.`,
+    words: `« Où est passé le glaçon ? Touche l'assiette. » « Ton idée d'avant reste sur la feuille : c'est ce que tu pensais, et elle est précieuse. »`,
+    watch: `Les résultats dépendent du jour : sans soleil, la fenêtre peut perdre contre le radiateur. Ne corrigez donc pas ce tableau, lisez-le ensemble. Glaçons de même taille, départ au même moment : faites trouver pourquoi par les enfants. Un radiateur brûlant : c'est vous qui posez la soucoupe. S'il gèle dehors, laissez aussi un gobelet d'eau la nuit.` } },
+'K:water-liquid-or-solid#eau-liquide-ou-glace': {
+  title: `L'eau autour de moi : liquide ou solide ?`,
+  objective: `Les élèves reconnaissent l'eau liquide et l'eau solide autour d'eux et emploient ces deux mots.`,
+  routine: `Séance 1 : dans un bac, de l'eau, des glaçons, un peu de givre gratté au congélateur. On verse, on serre, on essaie de faire un tas. L'une s'échappe, l'autre garde sa forme. Vous donnez alors les mots : liquide, solide. Une petite figurine a été prise dans la glace la veille ; comment la délivrer sans marteau ? Séance 2 : la chasse à l'eau dans l'école et dehors : robinet, flaque, buée, arrosoir. Puis la fiche, image par image : si je la touche, est-ce que ça coule ?`,
+  note: { mistake: `La neige n'est « pas de l'eau », elle est blanche et molle. Solide lui semble vouloir dire « costaud ».`,
+    words: `« Ramasse la neige et attends un peu : qu'as-tu dans la main ? » « Solide : ça garde sa forme quand je le pose. »`,
+    watch: `La neige et le givre sont de minuscules morceaux de glace, dites-le tel quel. Pour la figurine, laissez venir les idées : souffler, mettre au soleil, dans l'eau tiède. Rappelez qu'on ne marche jamais sur un étang gelé. Si la buée est proposée, bravo : ce sont des gouttes très fines.` } },
+'K:what-dissolves#sucre-sel-sable': {
+  title: `Sucre, sel, sable, riz : qu'est-ce qui se dissout ?`,
+  objective: `Les élèves mélangent des solides à l'eau et distinguent ceux qui se dissolvent de ceux qui restent visibles.`,
+  routine: `Séance 1 : on regarde à la loupe le sucre, le sel, le sable et le riz, du bout du doigt. Se ressemblent-ils ? Une cuillère de sucre dans l'eau, vingt tours, et… plus rien. Où est-il passé ? Notez les hypothèses. Séance 2 : par quatre, quatre verres d'eau tiède remplis au même trait. Avant chaque cuillère, on annonce ; on compte les tours à voix haute ; on regarde par-dessous. La fiche reçoit un rond colorié après l'essai, jamais avant.`,
+  note: { mistake: `« Le sucre a fondu » ou « il n'y en a plus ». Le premier mot est celui de la maison, le second est faux : il est toujours là.`,
+    words: `« On dit : il se dissout. On ne le voit plus, mais il est dans l'eau. » « Le riz, tu le vois encore : il ne se dissout pas. »`,
+    watch: `On ne goûte jamais une expérience, même au sucre ; pour prouver qu'il est resté, laissez une soucoupe d'eau sucrée ou salée sécher près du radiateur et revenez dans quelques jours. Même eau, même cuillère, mêmes tours : ce sont eux qui surveillent. Si du sel reste au fond, c'est qu'il y en avait trop ou qu'on a arrêté trop tôt.` } },
+'K:make-shade#proteger-le-glacon': {
+  title: `Protéger un glaçon du soleil`,
+  objective: `Les élèves imaginent un abri pour un glaçon, l'essaient à côté d'un glaçon sans abri et comparent.`,
+  routine: `Séance 1 : un message du bonhomme de neige : « Au secours, le soleil revient ! » De quoi fabriquer un abri ? Tissu, carton, aluminium, bois passent de main en main. Chaque équipe dessine le sien et dit pourquoi il protégera. Séance 2 : tous les glaçons au soleil en même temps, un sous chaque abri et un tout nu, pour comparer. On colorie la prévision, on joue dehors une demi-heure, on revient regarder. Quel abri referait-on, avec quoi en plus ?`,
+  note: { mistake: `La couverture « va réchauffer le glaçon », donc on la lui refuse. Il pense que le tissu fabrique du chaud.`,
+    words: `« Le manteau garde le chaud dedans… et si dedans c'est froid ? Essayons. »`,
+    watch: `Aucun gagnant annoncé d'avance : l'épaisseur, le vent et le soleil décident, et le résultat de votre classe est le bon. Choisissez un jour clair de janvier, sinon une lampe fait l'affaire, tenue par vous. Une équipe déçue montre ce qu'elle changerait. Gardez les croquis : ils préparent le plan du bateau.` } },
+// 5. Prendre soin de moi
+'K:hygiene-habits#je-me-lave-les-mains': {
+  title: `Je me lave les mains : les gestes dans l'ordre`,
+  objective: `Les élèves se lavent les mains avec les bons gestes, dans l'ordre, et savent à quoi sert chaque objet de toilette.`,
+  routine: `Séance 1 : un peu d'huile et de paillettes sur les mains : ce sont les microbes. À l'eau seule, ils restent ; avec le savon et trente secondes, ils s'en vont. On frotte la paume, le dos, entre les doigts, les pouces. Quelle chanson dure assez longtemps ? Séance 2 : les gestes sont mimés en désordre, on se remet en file dans le bon ordre, puis on écrit les nombres sur la fiche. L'autre page demande ce que chaque enfant utilise : le savon, la brosse à dents, le peigne, le lit…`,
+  note: { mistake: `Trois secondes sous le robinet et l'on s'essuie sur le pull. Dans l'ordre des images, il rince avant de savonner.`,
+    words: `« Montre-moi tes pouces : ils ont été frottés ? » « On ferme le robinet pendant qu'on savonne, l'eau attend. »`,
+    watch: `Affichez au lavabo les photos de leurs propres mains à chaque étape. Si une peau est fragile, montrez l'essai dans une assiette d'eau : des paillettes dessus, puis un doigt savonneux. La fiche se corrige devant le lavabo, en vrai. Les gestes de toilette se font seul autant que possible, et la porte des toilettes se ferme : dites-le ici, simplement.` } },
+'K:germ-busters#stop-aux-microbes': {
+  title: `Stop aux microbes : tousser dans son coude`,
+  objective: `Les élèves connaissent les gestes qui arrêtent les microbes et les moments où il faut se laver les mains.`,
+  routine: `Séance 1 : un vaporisateur d'eau éternue sur une feuille de papier foncé : regardez toutes ces gouttes ! Et si je mets mon coude devant ? On essaie, on compare les deux feuilles. Chacun s'entraîne : coude, mouchoir, poubelle, mains. Séance 2 : jeu du feu vert. Vous dites un moment de la journée, on frotte ses mains en l'air s'il faut les laver. Sur la fiche, trois moments seulement sont à entourer, et l'on se met d'accord avant de prendre le crayon.`,
+  note: { mistake: `Il tousse dans sa main, bien poliment, puis prend le crayon du voisin. Pour les moments, il entoure tout, par prudence.`,
+    words: `« Ta main va tout toucher, ton coude ne touche presque rien. » « Propres à regarder, ça ne veut pas dire sans microbes. »`,
+    watch: `Personne n'est « sale » ni coupable d'être malade : rassurez l'enfant qui revient d'une absence. On ne partage ni gourde ni brosse. Beaucoup de microbes sont utiles, il suffit de le dire en une phrase. Avancez cette séance à novembre si les rhumes commencent tôt dans votre secteur et invitez l'infirmière scolaire si elle passe à l'école.` } },
+'K:tooth-brushing#les-dents-matin-et-soir': {
+  title: `Je me brosse les dents, matin et soir`,
+  objective: `Les élèves ordonnent les gestes du brossage et savent qu'il se fait matin et soir, pendant deux minutes.`,
+  routine: `Séance 1 : une grande mâchoire en boîte à œufs blanche, une brosse à ongles, un peu de peinture brune entre les dents. Comment faire partir ce qui est collé ? Devant, derrière, dessus : on trouve les trois côtés. Deux minutes au sablier, c'est long ! Séance 2 : chacun mime sur soi, sans eau, pendant une chanson de deux minutes. On numérote les gestes de la fiche. Le tableau du bas voyage à la maison avec un mot : le soleil pour le matin, la lune pour le soir.`,
+  note: { mistake: `Il ne brosse que les dents de devant, celles du sourire. L'image « admirer son sourire » passe souvent en premier.`,
+    words: `« Et tout au fond, là où l'on mâche ? » « Un petit pois de dentifrice suffit, puis on crache. »`,
+    watch: `À cet âge, un adulte repasse la brosse : c'est normal, écrivez-le aux familles. Aucun tableau n'est comparé ni affiché, certains enfants n'ont pas leur brosse chaque soir ; un nécessaire à l'école règle bien des choses. La dent qui bouge fait la fierté de janvier : elle tombera et une autre poussera. Le programme de prévention M'T dents commence à trois ans.` } },
+'K:foods-that-help-me-grow#gouter-de-tout': {
+  title: `Goûter de tout pour bien grandir`,
+  objective: `Les élèves rangent des aliments par familles, goûtent ce qu'ils veulent et disent ce qu'ils en pensent.`,
+  routine: `Séance 1 : le menu de la cantine est arrivé avec trois paniers : fruits et légumes ; pain, riz, pâtes ; lait et ce que l'on en fait. On y pose les images du jour. Un panier est vide ? Que pourrait-on ajouter au goûter ? Séance 2 : table de dégustation : le même légume cru et râpé, puis cuit. On regarde, on sent, on goûte si on veut, et l'on cherche mieux que « beurk » : croquant, doux, amer, fondant. La fiche des familles clôt l'atelier.`,
+  note: { mistake: `« C'est mauvais pour la santé », répété de la maison. Il classe aussi par goût : à gauche ce que j'aime, à droite le reste.`,
+    words: `« Tu n'aimes pas encore. » « Est-ce que ça craque ? Est-ce que ça pique la langue ? »`,
+    watch: `Aucun aliment n'est interdit ni bon ni mauvais ; on ne parle ni de poids ni du goûter du voisin. Allergies, régimes et habitudes de la famille se respectent sans explication devant le groupe. Un enfant qui a seulement senti a participé. Les familles peuvent envoyer un mot sur leur plat préféré, à lire au regroupement.` } },
+'K:shared-meal#je-mets-la-table': {
+  title: `Je mets la table pour le goûter`,
+  objective: `Les élèves mettent la table pour le bon nombre de personnes et partagent un goûter dans le calme.`,
+  routine: `Séance 1 : c'est le temps des crêpes, ou de la galette si vous avancez la séance en janvier. À la dînette, six ours attendent : il faut un verre pour chacun, ni plus ni moins. On distribue d'abord un par un, puis on essaie de prendre juste ce qu'il faut du premier coup. Séance 2 : pour de vrai cette fois. Chaque table a ses responsables : compter, porter, servir l'eau, débarrasser. Avant ou après, au calme, la fiche : quel plateau convient ? On relie du doigt chaque enfant à son verre.`,
+  note: { mistake: `Il prend une poignée de verres et recommence trois fois le trajet. D'autres choisissent le plateau le plus plein.`,
+    words: `« Compte les enfants d'abord, garde ce nombre dans ta tête, puis va chercher. » « Il en reste un ? Qu'est-ce que ça veut dire ? »`,
+    watch: `Pour une galette, ne cachez pas de fève dans les parts : une grosse fève en carton attend sous une serviette. Coupez les parts vous-même. Pâte feuilletée et frangipane contiennent blé, œuf, lait, amandes : prévoyez une part sûre pour chacun. Une famille qui ne fête pas l'Épiphanie partage un goûter, tout simplement. La moitié vide d'une assiette n'a pas à se finir.` } },
+'K:sleep-play#dormir-jouer-se-reposer': {
+  title: `Dormir, jouer, se reposer`,
+  objective: `Les élèves distinguent les moments où le corps bouge et ceux où il se repose, et disent ce qui aide à dormir.`,
+  routine: `Séance 1 : une minute de course sur place, la main sur le cœur : il tape ! Puis on s'allonge, on souffle comme sur une bougie que l'on ne veut pas éteindre. Et maintenant ? Le corps a raconté deux choses différentes. Séance 2 : la marmotte de la classe n'arrive pas à s'endormir. Que lui conseiller, une histoire, la télé, une grosse bagarre d'oreillers ? On joue le coucher de la marmotte, puis on colorie la fiche : bouger ou se reposer.`,
+  note: { mistake: `Écouter une histoire « bouge », parce que l'histoire est pleine d'action. Il pense au héros et pas à son corps.`,
+    words: `« Et toi, pendant que tu écoutes, tes jambes courent ? » « Le sommeil fait grandir : ton corps travaille quand tu dors. »`,
+    watch: `Les soirées ne se ressemblent pas, travail de nuit, chambre partagée : on ne questionne pas un enfant sur l'heure de son coucher. L'enfant fatigué a droit au coin calme, même en grande section. Aux familles, un mot utile : éteindre les écrans une heure avant. Gardez le souffle de la bougie, il resservira pour les colères.` } },
+// 6. L'air, les ombres et les aimants
+'K:wind-watch#le-vent-c-est-de-l-air': {
+  title: `Le vent, c'est de l'air qui bouge`,
+  objective: `Les élèves observent ce que fait le vent, disent s'il souffle peu ou beaucoup et le relient à l'air qui bouge.`,
+  routine: `Séance 1 : un ruban sur un bâton et l'on sort. Pend-il, danse-t-il, part-il tout droit ? On cherche un coin sans vent, puis un courant d'air. Dedans, un carton agité fait voler des plumes : nous avons fabriqué du vent. Séance 2 : course de papillons en papier de soie poussés à l'éventail. Devant la fiche, l'enfant regarde seulement comment pend ou vole la chose, puis colorie : pas de vent, un peu, beaucoup.`,
+  note: { mistake: `« Ce sont les arbres qui font le vent en remuant. » Une idée logique, que beaucoup de petits ont eue.`,
+    words: `« Et là, dans la classe, il n'y a pas d'arbre : qui a poussé la plume ? » « Tu ne vois pas l'air. Tu vois ce qu'il fait. »`,
+    watch: `Choisissez un jour de mars venteux, pas un jour d'alerte ; ne restez jamais sous les grands arbres. La fiche difficile contient un tableau pour cinq jours : la classe peut le remplir en commun, avec ou sans le mercredi. Ressortez les moulins de décembre, ils ont maintenant une explication.` } },
+'K:air-is-there#l-air-est-la': {
+  title: `L'air est là : le sac, la paille, le ballon`,
+  objective: `Les élèves attrapent de l'air, le sentent sur leur main et constatent qu'il prend de la place.`,
+  routine: `Séance 1 : « Ce sac est vide ? » On l'ouvre, on marche, on le ferme vite : le voilà dodu. On appuie dessus. Une éponge pressée sous l'eau, une paille où l'on souffle : des bulles montent. Où était l'air ? Séance 2 : trois expériences que vous menez : le ballon lâché, le moulin qui court, le papier collé au fond du verre que l'on plonge tout droit. Avant chacune, on parie ; après, on entoure sur la fiche ce qui s'est vraiment passé.`,
+  note: { mistake: `Pour lui, vide veut dire rien, donc le verre est « rempli d'eau » dès qu'on le plonge. Le papier sec le laisse incrédule.`,
+    words: `« Le papier est sec. Qu'est-ce qui a empêché l'eau d'entrer ? » « Penche le verre : regarde, l'air s'en va en bulles. »`,
+    watch: `Un sac ne se met jamais sur la tête ni devant la bouche, et il retourne dans votre armoire. C'est vous qui gonflez le ballon et ramassez les morceaux. Avec la paille, on souffle, on n'aspire pas : chacun la sienne. Répétez l'expérience du verre avant la classe, elle échoue si l'on penche.` } },
+'K:flashlight-shadows#jeux-d-ombres': {
+  title: `Jeux d'ombres avec une lampe de poche`,
+  objective: `Les élèves produisent des ombres, les font grandir ou changer de côté et disent où est la lampe.`,
+  routine: `Séance 1 : volets fermés, un drap, une lampe. La main devient un chien, puis un géant. Comment as-tu fait pour qu'il grossisse ? Dans la cour, au soleil, on essaie d'échapper à son ombre et de marcher sur celle d'un copain. Séance 2 : l'ours en peluche pose sur la table et la lampe tourne autour de lui. Où part l'ombre ? Toujours à l'opposé. Sur la fiche, le doigt suit la lumière, traverse l'ours, et l'on juge si l'ombre est bien placée.`,
+  note: { mistake: `Il dessine des yeux et des vêtements à l'ombre, ou la pose du côté de la lampe, comme un reflet.`,
+    words: `« L'ours arrête la lumière. Derrière lui, il fait plus sombre : c'est ça, l'ombre. »`,
+    watch: `Jamais la lampe dans les yeux, jamais le regard vers le soleil. Pour l'enfant qui a peur du noir, laissez la porte entrouverte et donnez-lui la lampe : celui qui éclaire n'a plus peur. Deux enfants par lampe, sinon personne n'essaie. Les silhouettes des contes entendus cette année font un joli théâtre pour l'autre classe.` } },
+'K:see-through-or-not#transparent-ou-opaque': {
+  title: `Je vois à travers ? Transparent ou opaque`,
+  objective: `Les élèves essaient de voir à travers des matières et emploient les mots transparent et opaque.`,
+  routine: `Séance 1 : l'image d'un chat est collée au mur, on tend devant elle un livre, un film alimentaire, une assiette, du papier calque. Je le vois, je ne le vois plus… et là, je le vois un peu flou. Les enfants inventent leurs mots, vous donnez les vôtres. Séance 2 : la boîte à trésors est à trier, d'abord en devinant, puis en regardant à travers. La fiche garde le résultat. Pour finir, trois fenêtres de cabane à choisir : laquelle laisse voir dehors, laquelle cache ?`,
+  note: { mistake: `Transparent devient « blanc » ou « propre ». Le verre d'eau colorée lui paraît opaque, à cause de la couleur.`,
+    words: `« Mets-le devant tes yeux et dis-moi ce que tu vois derrière. » « Rouge et transparent, les deux à la fois : c'est possible. »`,
+    watch: `Les objets en verre restent dans vos mains. Films et sachets : jamais sur le visage, vous les reprenez à la fin. Certaines choses laissent passer la lumière et brouillent l'image : acceptez « un peu », le mot translucide peut attendre. Reliez à la séance des ombres : un objet opaque en fait une bien noire.` } },
+'K:magnets-push-and-pull#attire-par-l-aimant': {
+  title: `Attiré par l'aimant ou non ?`,
+  objective: `Les élèves prévoient puis vérifient ce qu'un aimant attire et découvrent que c'est le fer ou l'acier.`,
+  routine: `Séance 1 : pêche miraculeuse. Au bout de la canne, un gros aimant ; dans le bassin, des poissons en carton, certains portent un trombone. Pourquoi celui-là ne mord-il jamais ? On retourne les poissons et l'on comprend. Séance 2 : une boîte d'objets de la classe. Avant : ce que je pense, à gauche ; l'aimant essaie ; ce que je vois, à droite. À la fin, deux tas. Qu'ont-ils tous en commun, ceux qui collent ?`,
+  note: { mistake: `« Il attire tout ce qui brille » ou « tout le métal ». La cuillère en aluminium et le papier doré le contredisent.`,
+    words: `« Tu avais dit oui, et l'aimant dit non. Alors, qu'est-ce que tu penses maintenant ? »`,
+    watch: `Un seul gros aimant par groupe, compté à la fin : deux petits aimants avalés blessent gravement, aucun n'entre dans la classe. Clous, vis et aiguilles passent par vous. L'aimant reste loin des écrans et des cartes. Changer d'avis entre les deux colonnes est la réussite de cette fiche, dites-le tout haut.` } },
+'K:keeps-water-out#un-manteau-pour-l-ours': {
+  title: `Imperméable ou non ? Un manteau de pluie pour l'ours`,
+  objective: `Les élèves testent des matières avec quelques gouttes d'eau et choisissent celle qui garde au sec.`,
+  routine: `Séance 1 : l'ours rentre trempé de la cour. Quel tissu l'aurait protégé ? Sur des petits carrés, trois gouttes à la pipette, toujours trois. Ici elles roulent, là elles disparaissent, et la table est mouillée dessous. Séance 2 : même essai avec les matières de la fiche, on colorie après avoir touché l'envers. Puis les couturiers habillent l'ours avec la gagnante, un élastique, une pince ; une averse d'arrosoir dira si le manteau tient.`,
+  note: { mistake: `Épais voudrait dire imperméable : la serviette de bain protégerait mieux que le sachet. L'essai les étonne.`,
+    words: `« Où est partie la goutte ? Passe ton doigt dessous. » « Imperméable : l'eau ne traverse pas. »`,
+    watch: `Trois gouttes et non un verre : si l'un inonde son carré, on ne peut plus comparer, et ce sont les enfants qui le disent le mieux. Aucun sachet sur la tête, même celle de l'ours. Un tissu de parapluie usé fait une excellente matière. Gardez les échantillons, collés avec leur goutte dessinée : c'est l'affiche de la classe.` } },
+// 7. Flotte ou coule ?
+'K:sink-float#je-teste-dans-l-eau': {
+  title: `Je teste : ce qui flotte, ce qui coule`,
+  objective: `Les élèves prévoient si un objet flottera ou coulera, l'essaient dans l'eau et dessinent ce qu'ils ont vu.`,
+  routine: `Séance 1 : le bac à eau et une caisse d'objets de la classe : balle, clé, cube, caillou, bouchon, gomme. On les fait d'abord jouer librement, puis on parie d'un geste, main plate ou main qui descend, et l'on pose l'objet, sans le lancer. Séance 2 : chacun choisit quatre objets et recommence sérieusement. Sur la fiche, il dessine en haut de l'eau ceux qui flottent, tout au fond ceux qui coulent. On compare : a-t-on tous vu la même chose pour la gomme ?`,
+  note: { mistake: `« Les gros coulent, les petits flottent. » Et si la réponse déplaît, il appuie sur l'objet pour qu'il coule.`,
+    words: `« La clé est toute petite. La bûche est énorme. Alors ? » « Lâche-le et regarde ce qu'il fait tout seul. »`,
+    watch: `Un adulte debout près du bac, sans exception ; tabliers et serpillière. Un objet qui flotte puis se remplit et coule est un cadeau : on raconte ce qui s'est passé. Les dessins diffèrent d'un enfant à l'autre, il n'y a donc pas de corrigé. Retirez les objets qui rouillent avant le week-end.` } },
+'K:one-material-sinks-or-floats#tout-en-bois-tout-en-metal': {
+  title: `Tout en bois, tout en métal : même matière, même résultat`,
+  objective: `Les élèves remarquent que des objets pleins d'une même matière se comportent pareil : le bois flotte, le métal coule.`,
+  routine: `Séance 1 : les objets sont rangés par matière, sans eau : tout en bois ici, tout en métal là. On frappe, on soupèse, on renifle. Une règle, un cube, une bûchette : que feront-ils ? Un seul est essayé, on parie sur les autres. Séance 2 : la petite vis et la grosse bille d'acier, la planchette et la longue baguette. On colorie la fiche après chaque essai, puis on relit la colonne entière. Quelqu'un voit-il une règle ? Il la dicte, vous l'affichez.`,
+  note: { mistake: `La vis « est trop petite pour couler ». Pour la longue planche, il revient à l'idée du poids.`,
+    words: `« De quoi est-elle faite ? Et l'autre, qui a coulé tout à l'heure, était en quoi ? »`,
+    watch: `N'essayez que des objets pleins. Si un enfant demande « et les bateaux, ils sont en fer ? », réjouissez-vous et répondez : « C'est notre prochaine énigme. » Quelques bois exotiques très lourds coulent ; triez votre caisse avant. Un adulte reste au bac, les vis passent par lui.` } },
+'K:boat-plan#je-dessine-mon-bateau': {
+  title: `Je dessine mon bateau avant de le construire`,
+  objective: `Les élèves dessinent le plan d'un bateau, choisissent les matières qui conviennent et le construisent d'après leur plan.`,
+  routine: `Séance 1 : le petit ours doit traverser le lac sans se mouiller. Qu'est-ce qu'un bateau, à quoi reconnaît-on un fond, un bord, une voile ? On regarde deux photos, on dessine son projet, puis on fait ses courses : barquettes, bouchons, tissu, bâtonnets, un peu d'essuie-tout pour voir qui se laisse tenter. Séance 2 : chantier. Le plan est posé debout à côté du constructeur. Mise à l'eau. L'ours est-il sec ? Sinon, on change une chose et on la dessine.`,
+  note: { mistake: `Le dessin montre un paquebot avec dix fenêtres, et rien pour savoir comment le construire. Le fond est en carton, « c'est solide ».`,
+    words: `« Avec quoi vas-tu faire cette partie ? Montre-la-moi sur la table. » « Qu'est-ce que tes essais dans l'eau t'ont appris ? »`,
+    watch: `Le bateau qui prend l'eau a autant de valeur que l'autre, si son auteur explique pourquoi. Vous coupez ce qui est dur. Laissez les plans modifiés au crayon rouge : c'est là qu'on voit l'enfant réfléchir. Celui qui ne dessine pas encore dit son plan, vous écrivez les mots sur les traits.` } },
+'K:boat-compare#le-bateau-qui-porte-le-plus': {
+  title: `Quel bateau porte le plus de billes ?`,
+  objective: `Les élèves chargent plusieurs bateaux, comptent les billes et comparent lequel en porte le plus ou le moins.`,
+  routine: `Séance 1 : deux feuilles d'aluminium de la même taille. Celle-ci, vous la chiffonnez en boule serrée : elle coule. Celle-là devient une barque : elle flotte ! Chacun plie la sienne. Séance 2 : grand concours, deux équipes au bac. Une bille à la fois, doucement, on compte ensemble jusqu'au naufrage ; la dernière ne compte pas. Un cube par bille s'empile à côté du bateau. Sur la fiche, écoutez jusqu'au bout : on demande tantôt le plus, tantôt le moins.`,
+  note: { mistake: `Toutes les billes du même côté, et le bateau se renverse à trois. Sur la fiche, il entoure toujours le plus grand nombre.`,
+    words: `« Où pourrais-tu poser la prochaine pour qu'il reste bien droit ? » « J'ai dit le moins. Lequel a la plus petite tour ? »`,
+    watch: `Les résultats varient d'un essai à l'autre, et c'est l'occasion de recommencer trois fois. Les billes se comptent à la fin, aucune en poche ni en bouche ; de gros jetons font aussi l'affaire. Regardez qui relie la forme au résultat : les bords hauts, le fond large. Un élève qui dit seulement « le mien est plus beau » a besoin de la tour de cubes.` } },
+'K:ramp-to-target#la-balle-et-la-pente': {
+  title: `La balle et la pente : atteindre la cible`,
+  objective: `Les élèves changent la hauteur d'une pente pour que la balle atteigne une cible et racontent ce qu'ils ont changé.`,
+  routine: `Séance 1 : planches et gros livres en salle de motricité. Que se passe-t-il si je lâche la balle ici ? Et avec un livre de plus ? Chaque groupe bâtit sa piste ; seule règle, on lâche, on ne pousse pas. Séance 2 : cinq bandes de ruban au sol. La fiche demande d'abord une prévision, en gris, puis ce qui est arrivé, en rouge, pour la pente basse, moyenne, haute. Dernier défi : faire tomber le gobelet, ni trop court ni trop loin.`,
+  note: { mistake: `Il pousse la balle pour l'aider. Puis il change en même temps la hauteur, la balle et le tapis, et ne sait plus ce qui a servi.`,
+    words: `« Tu as changé quoi ? Rien que ça ? Alors c'est ça qui compte. » « Trop loin : plus haut ou plus bas, la pente ? »`,
+    watch: `La balle ne s'arrête jamais deux fois au même endroit : trois lancers par pente, et l'on garde celui du milieu. Il n'y a pas de bonne réponse à cocher. La cible est toujours dos à un mur, pas face à un camarade. Les mots « plus haut, plus loin, plus vite » valent plus que les ronds de la feuille.` } },
+} };

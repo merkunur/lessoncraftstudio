@@ -24,7 +24,7 @@ module.exports = {
   points: {
     '2:2d-attributes': {
       say: '”Räkna sidorna på varje figur och dra ett streck till talet som visar hur många sidor den har.”',
-      first: 'Rita en triangel, en rektangel och en sexhörning på tavlan och räkna sidorna tillsammans. Sätt ett litet streck på varje sida medan ni räknar. Gör den första figuren på bladet tillsammans.',
+      first: 'Rita en triangel, en rektangel och en figur med fler sidor på tavlan och räkna sidorna tillsammans. Sätt ett litet streck på varje sida medan ni räknar. Gör den första figuren på bladet tillsammans.',
       stuck: 'Barnet sätter en prick på en sida och räknar runt hela figuren tills det kommer tillbaka till pricken.',
     },
     '2:add-sub-within-100-practice': {

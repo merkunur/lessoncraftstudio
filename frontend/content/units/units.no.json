@@ -6852,6 +6852,12 @@
        "framework": "LK20",
        "code": null,
        "title": "Kompetansemål etter 2. trinn"
+      },
+      {
+       "rel": "prepares",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 2. trinn"
       }
      ],
      "paper": [
@@ -12444,6 +12450,12 @@
        "framework": "LK20",
        "code": null,
        "title": "Kompetansemål etter 2. trinn"
+      },
+      {
+       "rel": "prepares",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 2. trinn"
       }
      ],
      "paper": [
@@ -13424,12 +13436,6 @@
      "title": "Forfatter og illustratør: hvem har laget boka?",
      "objective": "Elevene finner tittel, forfatter og illustratør på en bok og vet hva de to gjør.",
      "standards": [
-      {
-       "rel": "teaches",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
-      },
       {
        "rel": "prepares",
        "framework": "LK20",

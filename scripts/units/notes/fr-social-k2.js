@@ -1,0 +1,156 @@
+'use strict';
+// Teacher texts of the French grande section, le temps, l'espace, vivre ensemble, units 4 to 7 (2026-12-22, batch fr-units-world-k):
+// title, objective, the two sessions of the lesson (« Séance 1 … Séance 2 … ») and the note.
+module.exports = { loc: 'fr', points: {
+// 4. Se repérer dans la classe et dans l'école
+'K:my-left-my-right#ma-gauche-ma-droite': {
+  title: `Ma gauche, ma droite`,
+  objective: `Les élèves distinguent leur main gauche et leur main droite et disent ce qui est de chaque côté d'eux.`,
+  routine: `Séance 1 : une gommette rouge à la main gauche, une bleue à la droite, et l'on danse : je secoue la gauche, je tourne vers la droite. En file, tout le monde dans le même sens, le guide annonce les virages. Séance 2 : un enfant s'assoit le dos tourné au groupe, on pose un ballon à côté de lui. De quel côté ? Chacun lève le bras du même côté que lui, puis répond. La fiche montre aussi un enfant de dos : on se met derrière lui, on montre, on colorie.`,
+  note: { mistake: `Il regarde quelqu'un en face et lève la main opposée. Ce n'est pas une confusion, c'est un miroir.`,
+    words: `« Mets-toi derrière lui, dans le même sens. Où est ta main rouge ? »`,
+    watch: `Quand vous montrez un geste, tournez le dos aux enfants, sinon votre droite devient leur gauche. À cinq ans, sa propre gauche suffit ; celle d'une personne en face peut attendre le CP. Gaucher ou droitier, dites que les deux sont très bien, et montrez la bonne paire de ciseaux. La gommette, ou un bracelet de laine, peut rester au poignet une semaine, puis on essaie sans.` } },
+'K:birds-eye-view#vu-de-cote-vu-de-dessus': {
+  title: `Vu de côté, vu de dessus`,
+  objective: `Les élèves reconnaissent un même objet vu de côté et vu de dessus et expliquent ce qui a changé.`,
+  routine: `Séance 1 : une tasse, un cône, un petit camion posés par terre. On les dessine accroupi, puis debout, les yeux juste au-dessus. Où est passée l'anse ? Les photos des deux points de vue sont mélangées, on refait les paires. Séance 2 : loto muet : vous montrez la vue de dessus, qui va chercher l'objet ? Quelques traces dans la peinture ou la pâte à modeler aident à comprendre. Ensuite on relie sur la fiche, l'œil d'abord dans la bonne position.`,
+  note: { mistake: `Vue de dessus, la table garde ses quatre pieds, bien visibles : il dessine ce qu'il sait et non ce qu'il voit.`,
+    words: `« Lève-toi et regarde droit en bas. Est-ce que tu vois encore les pieds ? »`,
+    watch: `On monte sur le banc à côté de vous, pas sur la table. La photo prise par les enfants convainc mieux que l'explication : prêtez l'appareil de l'école. Le vocabulaire se fixe par deux : dessus, dessous, de côté, de face. Celui qui hésite prend l'objet en main et le tourne vers lui.` } },
+'K:birds-eye-view#le-plan-de-la-chambre': {
+  title: `De la maquette au plan : la chambre vue de dessus`,
+  objective: `Les élèves fabriquent la maquette d'une chambre, la regardent de dessus et retrouvent un endroit sur son plan.`,
+  routine: `Séance 1 : une boîte à chaussures devient une chambre : boîte d'allumettes vide pour le lit, bouchon pour le tabouret. On pose la boîte au sol, on se met debout, on regarde droit dessus. Vous fixez une feuille transparente par-dessus et l'on trace le tour de chaque meuble : le plan est né. Séance 2 : le doudou miniature est caché dans la maquette, une croix sur le plan dit où. On échange les rôles. Sur la fiche, vous dites l'endroit, l'enfant choisit le plan où la croix est bien placée.`,
+  note: { mistake: `Il choisit le premier plan venu, car les trois se ressemblent : même chambre, même lit. Seule la croix a bougé.`,
+    words: `« Trouve d'abord la chaise sur le plan. Et maintenant, dans quel dessin la croix est-elle dessus ? »`,
+    watch: `Une maquette pour quatre suffit, prête avant la séance. Chaque enfant ne dort pas dans sa propre chambre : parlez de celle du doudou. Tournez la boîte d'un quart de tour quand le groupe est à l'aise, tout recommence. Les mots à recueillir : contre, à côté, sous, dans, au milieu.` } },
+'K:treasure-map-for-a-friend#la-carte-au-tresor': {
+  title: `Une carte au trésor pour un camarade`,
+  objective: `Les élèves lisent une carte simple, suivent un trajet et dessinent une carte pour qu'un camarade trouve un trésor.`,
+  routine: `Séance 1 : une lettre du pirate et une carte de la cour : quatre repères, des pas, une croix. On la tourne dans le bon sens, on va d'un repère à l'autre. Le coffre est là ! Séance 2 : chacun son trésor maintenant. On cache un caillou doré, on dessine deux repères et la croix, on tend la carte à un camarade. S'il trouve, la carte est bonne ; sinon, que manque-t-il ? Au calme, la fiche fait suivre trois chemins du doigt.`,
+  note: { mistake: `La carte est un beau dessin de la cour avec le soleil, et la croix n'est près de rien. Ou les pas passent au travers du toboggan.`,
+    words: `« Si je ne savais rien, où irais-je avec ta carte ? » « Qu'est-ce qui est tout près de ton trésor ? »`,
+    watch: `Limitez la zone et gardez tout le monde en vue. Trois ou quatre repères fixes : l'arbre, le banc, le bac à sable ; pas le ballon, qui roule. Le jour de pluie, la salle de motricité fait une île. Une carte ratée se répare en ajoutant un repère, le messager revient alors plein d'espoir. Ni bonbons ni petits jouets à avaler dans le coffre.` } },
+'K:arrow-code-paths#le-parcours-flechu': {
+  title: `Le parcours fléché`,
+  objective: `Les élèves codent un déplacement avec des flèches et suivent les flèches d'un autre, case après case.`,
+  routine: `Séance 1 : un quadrillage à la craie. L'abeille est un enfant à antennes, la fleur un cerceau. Le groupe pose des flèches en carton, l'abeille obéit sans discuter : même droit dans le mur ! On retire la flèche fautive et l'on reprend. Séance 2 : la même chose sur table, avec un jeton. On dessine une flèche par case sur la fiche, on vérifie, et l'on compare avec son voisin : son chemin est autre et il arrive aussi.`,
+  note: { mistake: `Il compte la case de départ, et l'abeille s'arrête un pas trop tôt. Pour tourner, il change le sens du jeton au lieu de changer de flèche.`,
+    words: `« L'abeille est déjà là. Ton premier pas, c'est quelle case ? »`,
+    watch: `Plusieurs chemins sont justes : dites-le avant. Sur la fiche, le nombre de cases est donné ; sur le quadrillage de craie, applaudissez aussi un chemin plus long s'il arrive. Un robot de sol, si l'école en a un, prend le relais dans un coin de la classe. Quand un enfant commence à prévoir les quatre flèches sans bouger son jeton, il sait déjà programmer. Pour qui s'y perd, deux pas suffisent aujourd'hui.` } },
+'K:gym-course-on-paper#le-parcours-de-motricite': {
+  title: `Notre parcours de motricité : je le fais, je le dessine, je le raconte`,
+  objective: `Les élèves font un parcours, le racontent dans l'ordre avec les mots de l'espace et le représentent sur un plan.`,
+  routine: `Séance 1 : tunnel, plots, tapis, cerceaux. Chacun passe deux fois, la seconde en disant ce qu'il fait : je passe sous, je tourne autour, je saute dans. Un camarade écoute avec une image et lève la main si l'ordre change. Séance 2 : de retour en classe, on le refait sur papier : cinq images à numéroter pendant que vous lisez le parcours de la fiche. Puis chacun dessine le nôtre, un drapeau vert au départ, un rouge à l'arrivée.`,
+  note: { mistake: `« Après j'ai fait ça, après j'ai fait ça. » Les gestes y sont, les mots manquent. Sur le dessin, tout est rangé en ligne au bas de la feuille.`,
+    words: `« Le tunnel, tu es passé dessus, dessous ou dedans ? » « D'abord… ensuite… et pour finir ? »`,
+    watch: `Un adulte à l'endroit le plus haut, tapis en place. Montrez le plan, puis allez refaire le parcours avec la feuille en main : c'est là que le papier prend son sens. Un enfant qui ne peut pas sauter roule, contourne, ou dirige la visite. Notez les prépositions que chacun emploie, elles comptent plus que le beau dessin.` } },
+// 5. Les saisons, les mois, la frise de l'année
+'K:seasons#les-quatre-saisons': {
+  title: `Les quatre saisons`,
+  objective: `Les élèves nomment les quatre saisons et relient à chacune ce que l'on voit, porte ou fait.`,
+  routine: `Séance 1 : quatre tables, quatre nappes : blanche, verte, jaune, orange. Une malle d'objets circule, bogue, moufle, maillot, tulipe en papier, et l'on dresse la table de chaque saison. Quelle est celle d'aujourd'hui ? On regarde par la fenêtre. Séance 2 : le métier de détective : trois images, une seule saison à trouver. Sur la première fiche, on relie chaque image à sa saison ; sur la seconde, on regarde trois images et l'on entoure le signe de leur saison. Chanter « Au printemps » ou un autre air connu ferme la séance.`,
+  note: { mistake: `La saison devient une fête : l'hiver s'appelle Noël. La glace à l'italienne n'est possible qu'en été, dit-il, et il en a mangé hier.`,
+    words: `« Qu'est-ce qui a changé dans l'arbre depuis la rentrée ? » « Souvent en été, pas seulement. »`,
+    watch: `Acceptez l'argument étayé : la pluie tombe en toutes saisons. À La Réunion ou en Guyane, parlez de saison sèche et de saison des pluies, et comparez avec les images. L'enfant arrivé d'un autre pays raconte son hiver, même s'il y fait chaud. La saison change vers le 21 du mois, le 22 ou le 23 en septembre : cherchez la date au calendrier avec eux.` } },
+'K:seasons#la-roue-des-saisons': {
+  title: `La roue des saisons`,
+  objective: `Les élèves placent les saisons dans l'ordre sur une roue et disent laquelle vient avant et après.`,
+  routine: `Séance 1 : quatre grands cerceaux en rond, un par saison ; on tourne au son du tambourin. Stop : où es-tu, où étais-tu, où vas-tu ? Personne ne trouve la dernière saison, puisqu'il n'y en a pas. Séance 2 : la roue de la fiche a déjà l'hiver ; on ajoute les trois autres signes dans le sens des flèches. L'autre feuille montre quatre fois le même arbre nu : à chacun d'y mettre la neige, les fleurs, les feuilles, les couleurs. On accroche les arbres en ronde.`,
+  note: { mistake: `Le printemps se retrouve juste avant l'hiver, car il a suivi les images du bas de la page et non la flèche.`,
+    words: `« Pose ton doigt sur l'hiver et suis la flèche. La neige fond : qu'est-ce qui commence ? »`,
+    watch: `Nous sommes en janvier et nous parlons de juin : ressortez les photos de l'arbre de la cour. Deux feuilles en une fois, c'est trop ; gardez l'arbre pour l'après-midi ou le lendemain, avec de la peinture au doigt pour les feuilles. L'été vert et le printemps fleuri se ressemblent selon la région, demandez à l'enfant ce qu'il a voulu montrer.` } },
+'K:weather-temperature#la-meteo-de-la-classe': {
+  title: `La météo de la classe`,
+  objective: `Les élèves observent le temps chaque jour, le notent avec un symbole et disent s'il fait froid, doux ou chaud.`,
+  routine: `Séance 1 : l'équipe météo sort une minute : le visage levé, une main nue. Que sentez-vous ? De retour, elle présente le bulletin dans un cadre de télévision en carton. On choisit les symboles ensemble. Séance 2 : un grand thermomètre dans l'eau froide puis tiède : le rouge descend et monte. La fiche aux thermomètres donne la clé, froid, doux, chaud, et l'on entoure le vêtement qui convient. La fiche de la semaine se remplit petit à petit, un dessin par jour, pendant toute la semaine.`,
+  note: { mistake: `« Il fait soleil, donc il fait chaud. » En janvier, ce soleil-là gèle les doigts. Il confond ce qu'il voit et ce qu'il sent.`,
+    words: `« Tes yeux disent soleil. Et tes joues, elles disent quoi ? »`,
+    watch: `La page va du lundi au dimanche : lundi, on se rappelle ensemble samedi et dimanche ; mercredi se remplit jeudi si l'école est fermée. Un trou n'est pas grave, on y laisse un point d'interrogation. Thermomètre à alcool, tenu par vous. Au bout d'un mois, comptez les soleils et les nuages, voilà votre premier graphique.` } },
+'K:months-and-birthdays#les-mois-et-les-anniversaires': {
+  title: `Les mois et les anniversaires de la classe`,
+  objective: `Les élèves disent les mois de l'année, trouvent celui de leur anniversaire et le placent parmi les autres.`,
+  routine: `Séance 1 : douze cartons en cercle dans la salle, un par mois. Chacun va s'asseoir près du sien : janvier est désert, mai déborde ! On compte, on chante les mois en marchant de l'un à l'autre. Séance 2 : le train s'assemble : un wagon par mois, une photo par anniversaire. Où accrocher celui de Léa ? Sur la fiche, des wagons sont vides : on dit la comptine en montrant, on s'arrête, et l'on écrit le numéro du mois qui manque.`,
+  note: { mistake: `Novembre et décembre passent toujours, le milieu disparaît : après avril, il saute à juillet. « Mon mois, c'est samedi. »`,
+    words: `« Samedi, c'est un jour. Le mois est plus long : il contient beaucoup de samedis. »`,
+    watch: `Vérifiez les dates dans votre registre avant la séance, certains ne connaissent pas la leur. Quelques familles ne fêtent pas les anniversaires : l'enfant a son wagon et l'on demande à la famille ce qui lui convient. Ceux de l'été ont leur jour de fête en juin. Vous lisez le nom des mois ; un petit dessin sur chaque wagon le rappelle à celui qui ne lit pas.` } },
+'K:school-year-frieze#la-frise-de-notre-annee': {
+  title: `La frise de notre année : rentrée, galette, carnaval, fête`,
+  objective: `Les élèves placent dans l'ordre les moments vécus depuis la rentrée et racontent ce qui s'est passé avant et après.`,
+  routine: `Séance 1 : les photos de l'automne sortent d'une enveloppe. Laquelle est la plus ancienne ? On discute sur des preuves : ici, on est en short ; là, l'arbre n'a plus de feuilles. Elles montent au mur, le long d'un ruban qui va jusqu'en juillet. Les places vides nous attendent. Séance 2 : la fiche raconte l'année d'une autre classe, de la rentrée à la fête. On numérote, puis on compare avec notre ruban : qu'est-ce qu'eux ont fait et pas nous ?`,
+  note: { mistake: `Le plus beau souvenir passe devant. « La galette, c'était hier », dit celui qui s'en souvient très bien.`,
+    words: `« C'était avant ou après les vacances de Noël ? Regarde ta coiffure sur la photo ! »`,
+    watch: `La frise vit : cinq minutes à chaque évènement jusqu'en juillet, y compris les petits riens, la première dent tombée, la neige. Le carnaval change de date chaque année avec Pâques, et la fiche ne montre que l'année d'une classe. Un élève arrivé en janvier ajoute sa photo d'avant. Ne gardez que les images autorisées par les familles.` } },
+// 6. Avant, après, longtemps
+'K:story-sequencing#l-histoire-dans-l-ordre': {
+  title: `L'histoire dans l'ordre`,
+  objective: `Les élèves remettent les images d'une histoire dans l'ordre et la racontent avec d'abord, ensuite, enfin.`,
+  routine: `Séance 1 : trois enfants jouent une scène courte : je verse, je bois, je lave le verre. Le public ferme les yeux, l'ordre change. Qu'est-ce qui cloche ? On rejoue l'impossible, on rit, on répare. Puis chacun tire quatre photos de la semaine et les range avec un voisin. Séance 2 : première feuille, on observe les images et on les numérote ; seconde feuille, un autre jour, on découpe, on essaie, on déplace, et l'on ne colle qu'après avoir raconté.`,
+  note: { mistake: `Il colle tout de suite, dans l'ordre où les images tombent. Et son récit suit les images, « là, là et là », sans lien.`,
+    words: `« Raconte-moi avant de coller. » « Pourquoi celle-ci ne peut-elle pas venir en premier ? »`,
+    watch: `Un autre ordre bien expliqué peut être juste : écoutez d'abord. La colle sort de l'armoire en dernier. Si le découpage prend toute la force d'un enfant, donnez-lui les images découpées, l'histoire est l'essentiel. La classe a travaillé d'autres suites d'images avec les albums de l'automne ; celles-ci sont nouvelles.` } },
+'K:already-done-when#ce-qui-etait-deja-fait': {
+  title: `Avant de partir, il avait déjà…`,
+  objective: `Les élèves cherchent ce qui a forcément eu lieu avant une scène et le disent : « Avant, il avait mis ses chaussures. »`,
+  routine: `Séance 1 : vous entrez, bottes mouillées et parapluie fermé. Que m'est-il arrivé avant ? La classe remonte le temps : vous étiez sortie, il avait plu, vous aviez ouvert votre parapluie. Une miette, un lit défait, un gâteau entamé font d'autres enquêtes. Séance 2 : deux histoires à l'envers sur la fiche : la dernière image est là, il faut trouver les trois qui la précèdent. On les numérote et l'on raconte en commençant par la fin.`,
+  note: { mistake: `« Avant, il met ses chaussures. » Le moment est juste, le verbe reste au présent. D'autres racontent la suite, ce sera après.`,
+    words: `Reprenez sans insister : « Oui ! Avant de partir, il avait mis ses chaussures. »`,
+    watch: `Le plus-que-parfait s'entend bien avant de se dire : lisez les contes au passé, il y revient à chaque page. Ne corrigez pas la forme, redites-la. À l'accueil, une question par jour suffit : « Qu'avais-tu déjà fait quand tu es arrivé ? » Les parents seront étonnés de la réponse. Une réponse inventée mais possible est une bonne réponse.` } },
+'K:how-long-does-it-take#avec-le-sablier': {
+  title: `Long ou court ? Avec le sablier`,
+  objective: `Les élèves prévoient la durée d'une action, la comparent au sablier et organisent un rangement dans un temps donné.`,
+  routine: `Séance 1 : une minute de sable, yeux ouverts, sans parler. C'est long ! Une minute de danse : déjà ? Et le manteau, avant ou après la fin du sable ? On parie, on essaie. Séance 2 : par deux, un sablier : l'un agit, l'autre surveille, puis on échange. La fiche note ce que l'on pensait et ce qui est arrivé. Dernier défi, tous ensemble : quand le sable sera tombé, le coin construction sera rangé. Par quoi commencer ?`,
+  note: { mistake: `Il court pour gagner, bâcle, et triomphe. Ou il choisit « long » quand la chose l'ennuie et « court » quand elle lui plaît.`,
+    words: `« Le sable tombe toujours pareil. C'est toi qui as changé. » « On ne fait pas la course : on mesure. »`,
+    watch: `Chacun a son résultat, il n'y a donc rien à corriger. Le sablier ne sert jamais à presser celui qui s'habille lentement. Laissez-le au coin des ateliers : « tu as deux sabliers pour finir » apprend à s'organiser, et c'est écrit au programme. Pour un enfant que l'attente angoisse, le sable visible rassure plus que « bientôt ».` } },
+'K:long-ago-today#autrefois-aujourd-hui': {
+  title: `Autrefois et aujourd'hui`,
+  objective: `Les élèves comparent des objets d'autrefois et d'aujourd'hui et disent à quoi ils servaient.`,
+  routine: `Séance 1 : un moulin à café, une lampe à pétrole, un fer lourd, prêtés par une famille ou le musée du coin. À quoi cela servait-il, avec quoi le fait-on maintenant ? On tourne la manivelle, on écoute, on sent le café. Séance 2 : une grand-mère, un voisin, une gardienne vient répondre à trois questions préparées par la classe : à quoi jouiez-vous, comment veniez-vous à l'école ? Sur la fiche, chaque objet va dans son temps.`,
+  note: { mistake: `Autrefois, pour lui, tout était cassé ou en noir et blanc. « Toi aussi, tu avais des dinosaures, maîtresse ? »`,
+    words: `« Quand ma grand-mère était petite, il n'y avait pas de tablette. Que faisait-elle le soir ? »`,
+    watch: `Certains objets ont encore leur place : un puits, une charrette, un train à vapeur se voient ailleurs ou en fête ; ils sont d'autrefois parce que l'on s'en servait tous les jours. N'exigez pas de grand-parent, on peut inviter quelqu'un du quartier. Un souvenir venu d'un autre pays enrichit la table. Les objets fragiles se regardent avec vous.` } },
+'K:very-long-ago#il-y-a-tres-longtemps': {
+  title: `Il y a très, très longtemps : dinosaure, château, grand-mère, moi`,
+  objective: `Les élèves rangent des images du passé le plus lointain à aujourd'hui et comprennent que le monde existait avant eux.`,
+  routine: `Séance 1 : une très longue corde dans la cour. Tout près de nous, aujourd'hui. Deux pas : grand-mère petite. Vingt pas : les chevaliers. Et les dinosaures ? On marche, on marche, la corde n'y suffit pas : il faudrait traverser la ville. Séance 2 : les images sont redistribuées dans la classe, chacun va se placer. Un chevalier pouvait-il voir un dinosaure ? Et grand-mère, un chevalier ? La fiche se numérote en partant du plus loin.`,
+  note: { mistake: `Les dinosaures vivaient « quand mamie était petite ». Vieux et très, très vieux sont encore un seul mot.`,
+    words: `« Est-ce que mamie a pu leur donner à manger ? Alors, qui était là d'abord ? »`,
+    watch: `Aucun nombre d'années : dites « bien avant », la corde fait le reste. Une question sur la mort ou l'arrière-grand-père peut surgir, répondez en une phrase simple et vraie. Croyances et récits des familles se racontent à la maison ; en classe, on parle de ce que les fossiles ont montré. Un album sur les grottes prolonge bien la frise.` } },
+// 7. Ma famille, toi et moi
+'K:family#les-membres-de-la-famille': {
+  title: `Les membres de la famille`,
+  objective: `Les élèves comprennent et emploient les mots de la famille : frère, sœur, tante, oncle, cousin, grand-parent.`,
+  routine: `Séance 1 : une famille d'ours en figurines se présente. Voici la grande sœur, et le frère de papa ours : comment l'appelle-t-on ? On les fait asseoir à table, puis chacun formule une devinette : « C'est la maman de ma maman. » Séance 2 : sur la fiche, vous lisez chaque mot et son numéro, l'enfant cherche la personne sur le dessin et écrit le nombre. Pour finir, mamie, nonna, jida, oma : comment dit-on chez toi ?`,
+  note: { mistake: `« Ma sœur, c'est un bébé. » L'âge et le lien se mélangent, et l'oncle ne peut pas être un enfant de quelqu'un.`,
+    words: `« Papa aussi a été petit. Il avait une sœur : pour toi, c'est ta tante. »`,
+    watch: `Travaillez sur la famille du dessin ou des ours, jamais sur un arbre généalogique à remplir : adoption, deuil, séparation ou placement le rendraient cruel. « Beau-père », « demi-sœur », « tata » qui n'est pas une tante : tous les mots de leur maison sont justes. En mai et en juin, si l'école prépare un cadeau de fête des mères ou des pères, dites « pour quelqu'un que j'aime ».` } },
+'K:many-kinds-of-families#toutes-sortes-de-familles': {
+  title: `Toutes sortes de familles`,
+  objective: `Les élèves constatent que les familles sont différentes et disent ce qu'elles ont en commun : on y prend soin les uns des autres.`,
+  routine: `Séance 1 : un album qui montre plusieurs familles, lu deux fois. Combien sont-ils ? Que font-ils ensemble ? Avec des figurines, on compose des familles, grande, petite, avec une mamie, deux papas, une maman seule. Laquelle est une vraie ? Toutes. Séance 2 : j'écoute bien et je trouve l'image : il faut regarder combien d'adultes, combien d'enfants. Sur une feuille libre, qui veut dessine des personnes qu'il aime, et ne les nomme que s'il en a envie.`,
+  note: { mistake: `« Il manque le papa. » Il compare avec la sienne et croit l'image incomplète.`,
+    words: `« Dans cette famille-là, ils sont deux. Personne ne manque sur le dessin. »`,
+    watch: `Ne demandez à aucun enfant de décrire sa famille, et n'exposez pas ceux qui sont seuls de leur cas. Deux maisons, un deuil, un parent loin, une famille d'accueil : préparez votre phrase. Les moqueries s'arrêtent net, sans discours. Les familles ont été informées de cette partie du programme ; une question d'un parent mérite un rendez-vous, pas une réponse au portail.` } },
+'K:me-and-a-friend#toi-et-moi': {
+  title: `Toi et moi : pareils et différents`,
+  objective: `Les élèves observent ce qui est pareil et ce qui est différent entre deux personnes, sans dire qui est mieux.`,
+  routine: `Séance 1 : dos à dos par deux, on se retourne : qu'avons-nous de pareil ? Deux yeux, des chaussures, un prénom qui finit en a. Et de différent ? On peint ensuite sa main à côté de celle de l'autre : pas une couleur identique, et pourtant deux mains. Séance 2 : vous dites ce qu'il faut regarder, une seule chose, et l'on entoure le signe. Puis l'interview : aimes-tu le fromage, as-tu peur du noir ? Sur combien de points sommes-nous pareils ?`,
+  note: { mistake: `« Différent » lui semble une critique. Ou il regarde tout le personnage quand on ne parlait que des cheveux.`,
+    words: `« Je te demande seulement les mains. » « Différent, ça veut dire pas pareil. Ça ne veut pas dire moins bien. »`,
+    watch: `Mélangez vous-même les peintures et cherchez avec chacun sa vraie couleur, marron, rosé, doré, sans « couleur chair ». Peau, cheveux, lunettes, fauteuil : des mots simples, le même ton pour tous. Arrêtez les classements, le plus grand, la plus belle. L'enfant qui n'a pas d'ami dans la classe est placé par vous avec un camarade doux.` } },
+'K:things-for-everyone#filles-et-garcons': {
+  title: `Filles et garçons : ce qui est pareil, ce qui est différent`,
+  objective: `Les élèves disent ce qui est pareil et différent entre filles et garçons et savent que jeux et métiers sont pour tous.`,
+  routine: `Séance 1 : une pile de jouets, de couleurs, de métiers en images et deux chaises pour dire si c'est pour tous. La grue ? La poupée ? À la fin, une chaise est vide et l'autre déborde. Des photos le prouvent : un homme maître d'école, une femme pompière. Séance 2 : avec les mots justes, vous dites ce qui distingue les corps : le garçon a un pénis et des testicules, la fille a une vulve ; ce sont des parties intimes. Tout le reste, respirer, courir, pleurer, est pareil. La fiche pose six phrases : vrai ou faux ?`,
+  note: { mistake: `« Le rose, c'est pour les filles. » Il l'a entendu souvent. Et l'on rit quand les mots du corps sont dits.`,
+    words: `« Ce sont des mots comme coude ou genou, on les dit normalement. » « Montre-moi où c'est écrit que le camion est pour lui. »`,
+    watch: `Les familles sont prévenues avant cette séance, comme le prévoit le programme ; faites-la à deux adultes si vous le pouvez. Pas d'image du corps, les mots suffisent. Une question précise reçoit une réponse courte et vraie, une question trop intime : « Tu peux en parler avec quelqu'un en qui tu as confiance. » Ce qu'un enfant vous confierait et qui inquiète va tout de suite à la direction, puis au 119.` } },
+'K:everyone-learns-their-way#chacun-sa-facon': {
+  title: `Chacun sa façon d'apprendre`,
+  objective: `Les élèves comprennent que chacun apprend à sa manière et connaissent des aides : lunettes, casque, images, rampe.`,
+  routine: `Séance 1 : quatre essais : écouter une histoire avec un casque sur les oreilles, enfiler des perles avec des gants, suivre une consigne en images, dire son prénom en signes. Qu'est-ce qui aidait, qu'est-ce qui gênait ? Séance 2 : « J'apprends mieux quand… » Chacun termine la phrase, vous la notez sous son portrait. La fiche dit des choses vraies et des choses fausses : on écoute, on se met d'accord, on entoure le pouce.`,
+  note: { mistake: `« Il est petit, il ne sait pas parler », dit-il du camarade qui signe ou qui arrive d'un autre pays.`,
+    words: `« Il parle une autre langue que toi. Que pourrais-tu lui montrer avec les mains ? » « Le casque l'aide, comme mes lunettes m'aident. »`,
+    watch: `Ne parlez de la différence d'un élève de votre classe qu'avec son accord et celui de sa famille. On demande avant de pousser un fauteuil. Dites « il se déplace en fauteuil », et non « le pauvre ». Les aides restent disponibles pour tous : bien des enfants sans difficulté choisissent le coin silencieux, et l'aide n'a plus rien d'extraordinaire.` } },
+} };

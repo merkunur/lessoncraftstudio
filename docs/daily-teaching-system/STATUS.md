@@ -72,11 +72,11 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 57, math 44, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 105 of 203 units, 766 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 551 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 86 of 105 | ❌ |
-| Checks of the year | math 12, literacy 9 | ✅ |
+| Units (live, by subject) | literacy 57, math 44, thinking 4, theme 36 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 141 of 203 units, 985 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 704 of 1031 objectives taught or ruled out in 10 frameworks; no units: programme-2026-histoire-geographie-cycle2, programme-2020-questionner-le-monde, programme-2024-emc-cycle2, programme-2025-evar, programme-2026-sciences-technologie-cycle2 | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 103 of 105 | ❌ |
+| Checks of the year | math 12, literacy 12 | ✅ |
 | Placement checks | 4 | ✅ |
 | Sub plans (Vertretung etc.) | math 156, literacy 156 | ✅ |
 | Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
@@ -87,18 +87,18 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Norwegian (no)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | math 38, literacy 14, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 56 of 203 units, 376 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 101/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 49 of 210 objectives taught or ruled out in 7 frameworks; no units: lk20-naturfag, lk20-samfunnsfag, lk20-mat-og-helse, lk20-krle | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 54 of 56 | ❌ |
-| Checks of the year | math 12, literacy 3 | ✅ |
-| Placement checks | 5 | ✅ |
-| Sub plans (Vertretung etc.) | math 157, literacy 41 | ✅ |
+| Units (live, by subject) | math 38, literacy 31, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 73 of 203 units, 480 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 205/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 51 of 210 objectives taught or ruled out in 7 frameworks; no units: lk20-naturfag, lk20-samfunnsfag, lk20-mat-og-helse, lk20-krle | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 73 of 73 | ✅ |
+| Checks of the year | math 12, literacy 6 | ✅ |
+| Placement checks | 9 | ✅ |
+| Sub plans (Vertretung etc.) | math 157, literacy 82 | ✅ |
 | Checklist / curriculum pages | 3 live; owed by the taught subjects: none | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 8 gaps: check 2, placement 4, subday 2. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |

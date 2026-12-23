@@ -99,6 +99,7 @@ const EXAMPLES = {
   'K:beginning-sounds': { 'salt shaker': '"salt (the salt shaker)": what the salt picture shows', soup: '"can (a soup can)": what the can picture shows' },
   'K:cvc-build': { bread: '"bun (the bread)": what the bun picture shows', sun: '"hot (the hot sun)": what the hot picture shows' },
   'K:rhyme': { cat: '"cat, hat" and "cat, dog", the pairs said aloud to show a rhyme', hat: 'the pair "cat, hat"', dog: 'the pair "cat, dog"', bread: '"bun (the bread)": what the bun picture shows', envelope: '"letter (the envelope)": what the letter picture shows' },
+  '1:rhyming': { cat: '"like cat and hat", the pair said aloud to show a rhyme', hat: 'the pair "cat and hat"' },
   'K:word-picture-match': { bread: '"bun (the bread)": what the bun picture shows', soup: '"can (a soup can)": what the can picture shows', sun: '"hot (the hot sun)": what the hot picture shows', cow: '"ox (it looks like a cow)": what the ox picture shows' },
   'K:fruit-vegetable': { kitchen: '"a vegetable in the kitchen"' },
   'K:seasons': { beach: '"to the beach or in the snow?", the question about clothes' },

@@ -1,0 +1,105 @@
+{
+ "id": "wave-pwc-sv",
+ "_note": "2026-12-22 sv-defects-2 review: pinned re-generation of the live K-350 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-350"
+ ],
+ "levels": {
+  "K-350": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "colors",
+     "unit": "en"
+    },
+    {
+     "copy": 2,
+     "theme": "toys bw 2",
+     "unit": "en"
+    },
+    {
+     "copy": 3,
+     "theme": "furniture",
+     "unit": "en"
+    },
+    {
+     "copy": 4,
+     "theme": "vehicles bw 3",
+     "unit": "en"
+    },
+    {
+     "copy": 5,
+     "theme": "ocean life",
+     "unit": "en"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "animals bw 3",
+     "unit": "en"
+    },
+    {
+     "copy": 3,
+     "theme": "shapes",
+     "unit": "en"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom bw",
+     "unit": "en"
+    },
+    {
+     "copy": 5,
+     "theme": "weather",
+     "unit": "en"
+    },
+    {
+     "copy": 6,
+     "theme": "farm bw",
+     "unit": "en"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "vegetables",
+     "unit": "en"
+    },
+    {
+     "copy": 2,
+     "theme": "dessert bw",
+     "unit": "en"
+    },
+    {
+     "copy": 3,
+     "theme": "body parts",
+     "unit": "en"
+    },
+    {
+     "copy": 4,
+     "theme": "home and nature bw",
+     "unit": "en"
+    },
+    {
+     "copy": 5,
+     "theme": "breakfast",
+     "unit": "en"
+    }
+   ]
+  }
+ }
+}

@@ -172,9 +172,19 @@ const otherKinds = (loc, id) => {
   if (!OTHER[loc]) { const dir = path.join(__dirname, 'lists'); OTHER[loc] = fs.readdirSync(dir).filter((f) => f === loc + '.json' || (f.startsWith(loc + '.') && f.endsWith('.json'))).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).otherKinds).filter(Boolean).map((x) => new RegExp(x)); }
   return OTHER[loc].some((x) => x.test(String(id)));
 };
+// (fr-units-world-k, 2026-12-23) list kindSets { "<sign>": <places> }: a part that sorts into three places or more: its forms ask other places on
+// purpose, and together they ask every place (or as many as the part has boxes); here the place is taken off the kind
+const SETS = {};
+const kindSets = (loc) => { if (!SETS[loc]) { const dir = path.join(__dirname, 'lists'); SETS[loc] = Object.assign({}, ...fs.readdirSync(dir).filter((f) => f === loc + '.json' || (f.startsWith(loc + '.') && f.endsWith('.json'))).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).kindSets || {})); } return SETS[loc]; };
+const placeOf = (loc, k) => { const m = /·([\p{L}\d]+)-(\d+)/u.exec(String(k)); return m && kindSets(loc)[m[1]] ? m : null; };
+function placesFail(loc, id, w, i, A, B, fail) {
+  const ka = (A.kinds || [])[i] || [], kb = (B.kinds || [])[i] || [], ms = ka.concat(kb).map((k) => placeOf(loc, k)); if (!otherKinds(loc, id) || !ms.length || ms.some((m) => !m)) return;
+  const n = kindSets(loc)[ms[0][1]], asked = new Set(ms.map((m) => m[2])).size;
+  if (asked < Math.min(n, ms.length)) fail(w + ': its two forms ask only ' + asked + ' of the ' + n + ' places it sorts into');
+}
 const turned = (loc, type, ka, kb, ma, mb, id) => {
   if (id && kb.length === ka.length && otherKinds(loc, id)) {
-    const bare = (k) => String(k).replace(/ \d$/, ''), rest = kb.map((k, i) => [k, mb[i]]), out = [];
+    const bare = (k) => { const m = placeOf(loc, k); return (m ? String(k).replace(m[0], '') : String(k)).replace(/ \d$/, ''); }, rest = kb.map((k, i) => [k, mb[i]]), out = [];
     for (let j = 0; j < ka.length; j++) { const i = rest.findIndex(([k, m]) => bare(k) === bare(ka[j]) && Math.abs(ma[j] - m) <= Math.max(2, Math.round(ma[j] * 0.2))); if (i < 0) return; out.push([ka[j], rest.splice(i, 1)[0][1]]); }
     out.forEach(([k, m], i) => { kb[i] = k; mb[i] = m; }); return;
   }
@@ -252,7 +262,7 @@ function placementFails(loc, L, fail) {
       if (i && G.indexOf(q.grade) < G.indexOf(c.steps[i - 1].grade)) fail('T16', w + ' step ' + q.step + ': grade ' + q.grade + ' after grade ' + c.steps[i - 1].grade + ' (the steps stand in grade order)');
       if (seenLesson.has(q.unit + '|' + q.lesson)) fail('T16', w + ' step ' + q.step + ': lesson ' + q.lesson + ' of ' + q.unit + ' is a step twice'); seenLesson.add(q.unit + '|' + q.lesson);
       const u = L.units.find((x) => x.id === q.unit), l = u && u.lessons.find((x) => x.n === q.lesson);
-      if (!u || u.status !== 'live' || !l || (l.id || l.point) !== q.key || l.title !== q.title || u.slug !== q.unitSlug || String(u.grade) !== q.grade) fail('T16', w + ' step ' + q.step + ': its "start at" is not lesson ' + q.lesson + ' "' + q.title + '" of the live unit ' + q.unit + ' (rebuild the check)');
+      if (!u || (c.status === 'live' && u.status !== 'live') /* as T11: a pilot check may start at a pilot unit */ || !l || (l.id || l.point) !== q.key || l.title !== q.title || u.slug !== q.unitSlug || String(u.grade) !== q.grade) fail('T16', w + ' step ' + q.step + ': its "start at" is not lesson ' + q.lesson + ' "' + q.title + '" of the live unit ' + q.unit + ' (rebuild the check)');
       // (fix round 2026-11-23) a step whose start-at is another lesson: a lesson of a live unit, as the unit names it, of the step's grade or below
       if (q.startAt) { const su = L.units.find((x) => x.id === q.startAt.unit), sl = su && su.lessons.find((x) => x.n === q.startAt.lesson);
         if (!su || su.status !== 'live' || !sl || (sl.id || sl.point) !== q.startAt.key || sl.title !== q.startAt.title || su.slug !== q.startAt.unitSlug || String(su.grade) !== q.startAt.grade || G.indexOf(q.startAt.grade) > G.indexOf(q.grade)) fail('T16', w + ' step ' + q.step + ': its own start-at is not lesson ' + q.startAt.lesson + ' "' + q.startAt.title + '" of the live unit ' + q.startAt.unit + ' (of its grade or below)'); }
@@ -331,6 +341,7 @@ function yearFails(loc, L, fail) {
       // T9: card by card the same kind at about the same size; no shared total in a part
       const ka = c.forms.A.kinds[i] || [], kb = c.forms.B.kinds[i] || [], ma = c.forms.A.sizes[i] || [], mb = c.forms.B.sizes[i] || [];
       if (ka.length !== p.tasks || kb.length !== p.tasks) fail('T11', w + ' part ' + p.part + ': the kinds of its tasks are not recorded');
+      placesFail(loc, c.id, w + ' part ' + p.part, i, c.forms.A, c.forms.B, (m) => fail('T11', m));
       turned(loc, p.type, ka, kb, ma, mb, c.id);
       ka.forEach((k, j) => { if (k !== kb[j]) fail('T11', w + ' part ' + p.part + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); if (Math.abs(ma[j] - mb[j]) > Math.max(2, Math.round(ma[j] * 0.2))) fail('T11', w + ' part ' + p.part + ' box ' + (j + 1) + ': sizes ' + ma[j] + ' and ' + mb[j] + ' are not the same level'); });
       for (const m of [ma, mb]) { const pos = m.filter((x) => x > 0); if (new Set(pos).size !== pos.length) fail('T11', w + ' part ' + p.part + ': two boxes share a total'); }
@@ -509,6 +520,7 @@ function run(d) {
       c.parts.forEach((p, i) => {
         const ka = (c.forms.A.kinds || [])[i] || [], kb = (c.forms.B.kinds || [])[i] || [], ma = (c.forms.A.sizes || [])[i] || [], mb = (c.forms.B.sizes || [])[i] || [];
         if (ka.length !== p.tasks || kb.length !== p.tasks) { fail('T9', w + ' part ' + p.part + ': the kinds of its tasks are not recorded'); return; }
+        placesFail(loc, c.unit, w + ' part ' + p.part, i, c.forms.A, c.forms.B, (m) => fail('T9', m));
         turned(loc, p.type, ka, kb, ma, mb, c.unit);
         ka.forEach((k, j) => { if (k !== kb[j]) fail('T9', w + ' part ' + p.part + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); if (Math.abs(ma[j] - mb[j]) > Math.max(2, Math.round(ma[j] * 0.2))) fail('T9', w + ' part ' + p.part + ' box ' + (j + 1) + ': sizes ' + ma[j] + ' and ' + mb[j] + ' are not the same level'); });
         for (const m of [ma, mb]) { const pos = m.filter((x) => x > 0); if (new Set(pos).size !== pos.length) fail('T9', w + ' part ' + p.part + ': two boxes share a total'); }
@@ -556,6 +568,8 @@ const POISONS = wordPoisons.concat([
   ['the honest sentence taken out', 'T6', (d) => { d.en.ui.sectionHonest = 'This is a classroom check of this unit\'s lessons.'; }],
   ['the answer in the same place in every form', 'T7', (d) => { for (const c of d.en.checks) { c.forms.A.pos = c.parts.map(() => [1]); c.forms.B.pos = c.parts.map(() => [1]); } }],
   ['form B of a check with its kinds in another order (list otherKinds) asks a kind form A does not', 'T9', (d) => { const c = d.no && d.no.checks.find((x) => x.unit === 'no1-nor-rim-stavelser'); if (c) c.forms.B.kinds[1][0] += 'x'; else d.en.checks[0].forms.B.kinds[0][0] += ' x'; }],
+  ['fr: a part whose two forms have the same two answers of three', 'T9', (d) => { const c = d.fr && d.fr.checks.find((x) => x.unit === 'frk-sci-automne-petites-betes'); const i = c ? c.parts.findIndex((p) => p.type === 'K-964') : -1; if (i >= 0) c.forms.B.kinds[i] = c.forms.A.kinds[i].slice().reverse(); else d.en.checks[0].forms.B.kinds[0][0] += ' x'; }],
+  ['fr: a part of a check of the year that never asks one of its three places', 'T11', (d) => { const c = d.fr && d.fr.year.find((x) => x.id === 'year-k-science-end'); const i = c ? c.parts.findIndex((p) => p.type === 'K-964') : -1; if (i >= 0) c.forms.B.kinds[i] = c.forms.A.kinds[i].slice().reverse(); else yc(d, 'end').forms.B.kinds[0][0] += ' x'; }],
   ['form B asks another kind of task', 'T9', (d) => { d.en.checks[0].forms.B.kinds[0][0] += ' x'; }],
   ['form B at another level', 'T9', (d) => { const c = d.en.checks.find((x) => x.forms.A.sizes.some((m) => m[0] > 0)); const i = c.forms.A.sizes.findIndex((m) => m[0] > 0); c.forms.B.sizes[i][0] = c.forms.A.sizes[i][0] * 3 + 5; }],
   ['two boxes of a part with one total', 'T9', (d) => { const c = d.en.checks.find((x) => x.parts.some((p) => p.tasks > 1)); const i = c.parts.findIndex((p) => p.tasks > 1); c.forms.A.sizes[i] = c.forms.A.sizes[i].map(() => 7); }],

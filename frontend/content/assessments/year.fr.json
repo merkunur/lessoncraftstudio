@@ -14996,6 +14996,3172 @@
      ]
     }
    }
+  },
+  {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluations-sciences-grande-section",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "frk-sci-mon-corps-bouge",
+     "unitSlug": "mon-corps-articulations-mouvement-grande-section",
+     "lesson": 6,
+     "key": "1:my-timeline#de-bebe-a-six-ans",
+     "title": "De bébé à six ans : comme j’ai grandi !",
+     "type": "G1-756",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "frk-sci-automne-petites-betes",
+     "unitSlug": "automne-feuilles-fruits-petites-betes-grande-section",
+     "lesson": 4,
+     "key": "K:harvest-festival#ou-ca-pousse",
+     "title": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre",
+     "type": "K-964",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "frk-sci-des-objets-pour-faire",
+     "unitSlug": "objets-outils-recettes-montages-grande-section",
+     "lesson": 2,
+     "key": "K:build-towers-bridges#tours-et-ponts",
+     "title": "Tours et ponts : que ça tienne debout !",
+     "type": "K-749",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "frk-sci-hiver-eau-et-glace",
+     "unitSlug": "hiver-eau-glace-dissoudre-grande-section",
+     "lesson": 3,
+     "key": "K:water-liquid-or-solid#eau-liquide-ou-glace",
+     "title": "L’eau autour de moi : liquide ou solide ?",
+     "type": "K-041",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "unitSlug": "hygiene-sommeil-repas-grande-section",
+     "lesson": 4,
+     "key": "K:foods-that-help-me-grow#gouter-de-tout",
+     "title": "Goûter de tout pour bien grandir",
+     "type": "K-853",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "frk-sci-air-ombre-aimants",
+     "unitSlug": "air-lumiere-ombres-aimants-grande-section",
+     "lesson": 3,
+     "key": "K:flashlight-shadows#jeux-d-ombres",
+     "title": "Jeux d’ombres avec une lampe de poche",
+     "type": "K-967",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "frk-sci-flotte-ou-coule",
+     "unitSlug": "flotte-coule-construire-bateau-grande-section",
+     "lesson": 1,
+     "key": "K:sink-float#je-teste-dans-l-eau",
+     "title": "Je teste : ce qui flotte, ce qui coule",
+     "type": "K-384",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "frk-sci-attention-danger",
+     "unitSlug": "dangers-maison-ecole-dehors-grande-section",
+     "lesson": 1,
+     "key": "K:sharp-and-dangerous-things#ca-pique-ca-coupe-ca-brule",
+     "title": "Ça pique, ça coupe, ça brûle : j’appelle un adulte",
+     "type": "K-902",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "frk-sci-jardin-de-la-classe",
+     "unitSlug": "jardin-semer-arroser-observer-grande-section",
+     "lesson": 2,
+     "key": "K:plant-needs#de-quoi-la-plante-a-besoin",
+     "title": "De quoi une plante a-t-elle besoin ?",
+     "type": "K-376",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "frk-sci-les-animaux",
+     "unitSlug": "animaux-petits-besoins-elevage-grande-section",
+     "lesson": 1,
+     "key": "1:animal-classes-coverings#poils-plumes-ecailles",
+     "title": "Poils, plumes ou écailles ?",
+     "type": "G1-205",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
+     "unit": "frk-sci-proteger-la-nature",
+     "unitSlug": "proteger-nature-tri-reparer-grande-section",
+     "lesson": 2,
+     "key": "K:recycling#le-tri-des-dechets",
+     "title": "Le tri des déchets : dans quelle poubelle ?",
+     "type": "K-366",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "764eae9942676687",
+       "e6d24aad2318b2f9"
+      ],
+      [
+       "75660de79b550dd2",
+       "02a7eedee650aa91"
+      ],
+      [
+       "e8a8a47ec9e35a38",
+       "fc5e53a8dab60620"
+      ],
+      [
+       "c7f722124cad8b8a",
+       "ccade63ce159e38f"
+      ],
+      [
+       "129b195c9d85b33c",
+       "033ab6b7aa8b2e79"
+      ],
+      [
+       "d9131dab44364d77",
+       "ad09d606af9d7adb"
+      ],
+      [
+       "f2b7214b9cfe54b9",
+       "ea8d92a96dc88cc8"
+      ],
+      [
+       "d7bb426dff78e41a",
+       "9c6c7f3c0180828b"
+      ],
+      [
+       "45126da7d5786e74",
+       "3c2bfec5dd458955"
+      ],
+      [
+       "eded41e71a2b36bc",
+       "39638c2c85cd9b81"
+      ],
+      [
+       "3ba5a024daefb9e8",
+       "45fb4ec59fe6cf18"
+      ]
+     ],
+     "tasks": [
+      [
+       "ed965bc91307e7a7",
+       "fc7b7fc49bc5e322"
+      ],
+      [
+       "aa221c4d77c2496c",
+       "5402ce26e35be1d7"
+      ],
+      [
+       "c6e1676c6df366a0",
+       "b2c03fdd8ee35047"
+      ],
+      [
+       "d585d105599352c3",
+       "aa9ed724b446bd83"
+      ],
+      [
+       "d150929a1b8d14dc",
+       "e48ab9f4b961b3f3"
+      ],
+      [
+       "8ce17d0aed6bfb59",
+       "ada21cc70b81d6a2"
+      ],
+      [
+       "03967e4da4715e20",
+       "4cb82a767c22ee3c"
+      ],
+      [
+       "c1bee9fa2b439de4",
+       "f12714d4f55403c6"
+      ],
+      [
+       "885cc91739d8c735",
+       "8581d078b6d6b232"
+      ],
+      [
+       "f3714e55bd098f1f",
+       "dd79af2e20909e43"
+      ],
+      [
+       "47d4d96b52d6b4bb",
+       "c60ec521d779ead7"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:297f1b4fd344340f",
+        "tk:775577cb651cbc4c"
+       ],
+       [
+        "wa:ddb1746d8a6e2b1f",
+        "tk:d4e1127525d9e6c4"
+       ]
+      ],
+      [
+       [
+        "wa:6fdd52d4d2c974de",
+        "tk:f3a41332d1a2485b",
+        "pa:cd73652aad89da50"
+       ],
+       [
+        "wa:f820b5be75e623db",
+        "tk:af2261ba78710dd9",
+        "pa:01cd019f4bb10296"
+       ]
+      ],
+      [
+       [
+        "wa:874795f93e197a6b",
+        "tk:c6cd2449ea909074"
+       ],
+       [
+        "wa:203cd259bd579875",
+        "tk:d3bca4db299f84bb"
+       ]
+      ],
+      [
+       [
+        "wa:fccabb86fa15bd2d",
+        "tk:59c5a5a3ce52f8e4",
+        "pa:b98091632d033532"
+       ],
+       [
+        "wa:6b2df6ff235b85e2",
+        "tk:8a34b5a276c68cff"
+       ]
+      ],
+      [
+       [
+        "wa:e22cd985ed04c435",
+        "tk:956ee4f1a8277638"
+       ],
+       [
+        "wa:082559eeafeef0b4",
+        "tk:74b6f403422043fa",
+        "pa:4534c93a8abc642c"
+       ]
+      ],
+      [
+       [
+        "wa:5980e5f16a0eab76",
+        "tk:cba9f66c6aea2eec"
+       ],
+       [
+        "wa:cfb53ef61f7452b2",
+        "tk:d93868091d88d474"
+       ]
+      ],
+      [
+       [
+        "wa:fcdaefa1d746969c",
+        "tk:cd7e2a60930c908d"
+       ],
+       [
+        "wa:9468c961acaf9368",
+        "tk:46dd5c5285265b3a"
+       ]
+      ],
+      [
+       [
+        "wa:fe07d1a084415552",
+        "tk:b517651ace948c09"
+       ],
+       [
+        "wa:871a68437cc9bed6",
+        "tk:fb3d2b08ea810576"
+       ]
+      ],
+      [
+       [
+        "wa:fc4eaf141c18e146",
+        "tk:1d4d86753ff7ea12"
+       ],
+       [
+        "wa:16cf2cef957f58a1",
+        "tk:2d12fb84af6e9f07"
+       ]
+      ],
+      [
+       [
+        "wa:bfe40925b95083bc",
+        "tk:983326d840fdfe47",
+        "pa:8b89a483d1f2b7e0",
+        "pf:21d22de890649db6"
+       ],
+       [
+        "wa:c5e7595ea829ef51",
+        "tk:3da2bae59bf744ee",
+        "pa:03ffb51e313dcadb",
+        "pf:da8319cb8e990d93"
+       ]
+      ],
+      [
+       [
+        "wa:05c49e3e9bd2076a",
+        "tk:5283cf96d1e57212"
+       ],
+       [
+        "wa:d456d663326c7371",
+        "tk:8b676090f6e21d8a",
+        "pa:6de90b7ebf282ffc"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pousse-1",
+       "choose 1 ·pousse-2"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·eau-1",
+       "choose 1 ·eau-0"
+      ],
+      [
+       "choose 1 ·aliments-1",
+       "choose 1 ·aliments-0"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·bac-1",
+       "choose 1 ·bac-0"
+      ],
+      [
+       "choose 1 ·danger-0",
+       "choose 1 ·danger-2"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·poubelles-0",
+       "choose 1 ·poubelles-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "247c5742f3d32f56",
+       "7510d6120b8c5d23"
+      ],
+      [
+       "3f01bf3fa6316f3d",
+       "baa04bb15184c6dc"
+      ],
+      [
+       "4a1d0822be6f43c7",
+       "4278d031e40a7eb5"
+      ],
+      [
+       "8ba718a7ae0a59b6",
+       "fca211bf570c0181"
+      ],
+      [
+       "9382d7ffe8f00e34",
+       "55b29a804ea2f36a"
+      ],
+      [
+       "a8503cce3add8bd3",
+       "7367717aa7bd70fb"
+      ],
+      [
+       "0da79a419e1abc7a",
+       "c499ae714484cffa"
+      ],
+      [
+       "f198b352d052f7dc",
+       "ea60f224e6fa9215"
+      ],
+      [
+       "83243615853b8d5b",
+       "61b73def76d17aac"
+      ],
+      [
+       "5e5e8d96401d75f4",
+       "a2ed132ff01bfc19"
+      ],
+      [
+       "c45bfc1c9d1145ad",
+       "c9419f14d2fdf93b"
+      ]
+     ],
+     "tasks": [
+      [
+       "75103cdfd2899613",
+       "be3c99298b6b9d66"
+      ],
+      [
+       "1f28c1c8493f2517",
+       "58b2dad95180521f"
+      ],
+      [
+       "4c2f369b5d0ee6a8",
+       "95e1d0512249248c"
+      ],
+      [
+       "432d259d2b7b94fd",
+       "b7767b9b7d2a0000"
+      ],
+      [
+       "2774e978467fb23e",
+       "b8c9f0def7958b75"
+      ],
+      [
+       "487fafc0e4d19a56",
+       "877592bab6907025"
+      ],
+      [
+       "de2505e31edc954f",
+       "404050903d2c4e75"
+      ],
+      [
+       "913aa565ba2d951e",
+       "1c743d5e00d1fef2"
+      ],
+      [
+       "55ff0dfe177592e8",
+       "578fa55fa049ea94"
+      ],
+      [
+       "bbff965bd3f94224",
+       "1bfc37d24935e3e0"
+      ],
+      [
+       "eb23524f0bab491d",
+       "eed3f9908508ed3a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:4412ec4c9f325b1f",
+        "tk:e3a6f9af6dbe53df"
+       ],
+       [
+        "wa:d8ecf8140bbabdbf",
+        "tk:1c3c1b8b5e73b38e"
+       ]
+      ],
+      [
+       [
+        "wa:99d94c8ceb1c7f91",
+        "tk:b249111e2e8d2578",
+        "pa:af2acb270d505f5b"
+       ],
+       [
+        "wa:860f44aa54b2c13f",
+        "tk:f502201e6d1e6272",
+        "pa:1e6f640861265d76"
+       ]
+      ],
+      [
+       [
+        "wa:46f4c6714e419b3c",
+        "tk:c509ca68ddc2efa1"
+       ],
+       [
+        "wa:e060623f9693ce8e",
+        "tk:0a2ad0eb9ffd93c3"
+       ]
+      ],
+      [
+       [
+        "wa:c0242ecccdad7cd1",
+        "tk:5f48fd6b3c105165",
+        "pa:9b7183d80b43aa89"
+       ],
+       [
+        "wa:79705d9dbb286a6e",
+        "tk:d90810d42e9c81ae"
+       ]
+      ],
+      [
+       [
+        "wa:3f823b517e8735c6",
+        "tk:fa828cc70555b31f",
+        "pa:e7e340757088eb09"
+       ],
+       [
+        "wa:fdb0bb79a6aa5da4",
+        "tk:787ac07ed366125a",
+        "pa:616f825e1df7fe0c"
+       ]
+      ],
+      [
+       [
+        "wa:510d4e1ea7c73ab0",
+        "tk:215508e5c389d99d"
+       ],
+       [
+        "wa:634f2d298bbccf4f",
+        "tk:6349bbd40d711fa4"
+       ]
+      ],
+      [
+       [
+        "wa:45477d6e01c854d6",
+        "tk:08423b58d9407e7a"
+       ],
+       [
+        "wa:a6133ceba44c4517",
+        "tk:269641ebda22f0af",
+        "pa:3f3454011690a75f"
+       ]
+      ],
+      [
+       [
+        "wa:71f36639baddbc87",
+        "tk:8be50108b9fcd987",
+        "pa:d4c1bfb3ef14d58c"
+       ],
+       [
+        "wa:15ebe92e3b453a90",
+        "tk:16ac5e85a633568f"
+       ]
+      ],
+      [
+       [
+        "wa:18b99cb8bfa8736d",
+        "tk:df3f7c8f114882ee"
+       ],
+       [
+        "wa:ee8c168c459641cc",
+        "tk:7d97bbc82d36162d"
+       ]
+      ],
+      [
+       [
+        "wa:ad31c0e9ef235751",
+        "tk:3dd077776e7c9b08",
+        "pa:067e01342353eafa",
+        "pf:83defd81cbe1285f"
+       ],
+       [
+        "wa:3c7ffa109b572ab5",
+        "tk:278ae9329895a9ca",
+        "pa:f953befd738133f0",
+        "pf:0322b98662631ca8"
+       ]
+      ],
+      [
+       [
+        "wa:2e580a0477d1d419",
+        "tk:f7a056c44248054a"
+       ],
+       [
+        "wa:55b5bb28a508a346",
+        "tk:8f188ba52c54f88a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pousse-0",
+       "choose 1 ·pousse-1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·eau-0",
+       "choose 1 ·eau-1"
+      ],
+      [
+       "choose 1 ·aliments-2",
+       "choose 1 ·aliments-1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·bac-0",
+       "choose 1 ·bac-1"
+      ],
+      [
+       "choose 1 ·danger-1",
+       "choose 1 ·danger-0"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·poubelles-2",
+       "choose 1 ·poubelles-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluations-sciences-grande-section",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "frk-sci-mon-corps-bouge",
+     "unitSlug": "mon-corps-articulations-mouvement-grande-section",
+     "lesson": 3,
+     "key": "K:joints-where-i-bend#ou-mon-corps-se-plie",
+     "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+     "type": "K-001",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "frk-sci-automne-petites-betes",
+     "unitSlug": "automne-feuilles-fruits-petites-betes-grande-section",
+     "lesson": 1,
+     "key": "K:autumn-finds-sort#promenade-d-automne",
+     "title": "Promenade d’automne : feuille, graine ou fruit ?",
+     "type": "K-745",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "frk-sci-des-objets-pour-faire",
+     "unitSlug": "objets-outils-recettes-montages-grande-section",
+     "lesson": 7,
+     "key": "K:electricity-detectives#les-detectives-de-l-electricite",
+     "title": "Les détectives de l’électricité",
+     "type": "K-975",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "frk-sci-hiver-eau-et-glace",
+     "unitSlug": "hiver-eau-glace-dissoudre-grande-section",
+     "lesson": 1,
+     "key": "K:seasons#s-habiller-en-hiver",
+     "title": "Vêtements d’été, vêtements d’hiver",
+     "type": "K-207",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "unitSlug": "hygiene-sommeil-repas-grande-section",
+     "lesson": 1,
+     "key": "K:hygiene-habits#je-me-lave-les-mains",
+     "title": "Je me lave les mains : les gestes dans l’ordre",
+     "type": "K-382",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "unitSlug": "hygiene-sommeil-repas-grande-section",
+     "lesson": 2,
+     "key": "K:germ-busters#stop-aux-microbes",
+     "title": "Stop aux microbes : tousser dans son coude",
+     "type": "K-711",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "03847542a63a79d7",
+       "010893b72a8ef7dc"
+      ],
+      [
+       "60eae2d4140bbfac",
+       "e9ae582b721ae8c6"
+      ],
+      [
+       "0f72f036b20b7501",
+       "08e8432f83caf66a"
+      ],
+      [
+       "deb50a8e8a80533b",
+       "15b3537bbcb8d425"
+      ],
+      [
+       "a545a85edff6cffa",
+       "65c357fa90aab0ef"
+      ],
+      [
+       "df1e0e9c4ca734f2",
+       "059d9e582396d135"
+      ]
+     ],
+     "tasks": [
+      [
+       "f516871b6d13f8c8",
+       "4862b51af57060a0"
+      ],
+      [
+       "4aade588ed3dafea",
+       "1dc63baf965735ea"
+      ],
+      [
+       "3ceb972595f57d30",
+       "68109f4309a69d50"
+      ],
+      [
+       "31e6dec82eeb99fa",
+       "06e285712ef2ac7b"
+      ],
+      [
+       "59714486b0dd8a95",
+       "ffb5eefd6d4613fe"
+      ],
+      [
+       "53f200d70df70daa",
+       "5afab75a83eb6f5f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:dd1ae3c36fc8cb80",
+        "tk:e6c495beaa81f3b7"
+       ],
+       [
+        "wa:323bd34676c6f778",
+        "tk:9aad9192173434d2"
+       ]
+      ],
+      [
+       [
+        "wa:392c91ef880f50ff",
+        "tk:d11b6dd463cfd0da"
+       ],
+       [
+        "wa:8bc5fe88cd9cdb5c",
+        "tk:f92f0052e369f87b",
+        "pa:9babcefba14ca1b5"
+       ]
+      ],
+      [
+       [
+        "wa:6a2b23c762075277",
+        "tk:15dd28554e923581"
+       ],
+       [
+        "wa:f45da8ec2dd7f02a",
+        "tk:2be1c6e7505941d3"
+       ]
+      ],
+      [
+       [
+        "wa:a3141774159f0dbd",
+        "tk:e12467414d0591b1",
+        "sa:c65e7b319421f031",
+        "pa:392ec0af2596a3d3",
+        "pf:9227466a10588e93"
+       ],
+       [
+        "wa:0170fecb4f4094c1",
+        "tk:2f0d30034e405fc5",
+        "pa:af97285c2840731f",
+        "pf:34509b9eeacec8e8"
+       ]
+      ],
+      [
+       [
+        "wa:700b2f0f1034a33a",
+        "tk:7f35227fe9043470"
+       ],
+       [
+        "wa:2c17de9b24d7ee24",
+        "tk:9a4693bf88ec4068"
+       ]
+      ],
+      [
+       [
+        "wa:0b29a6179645990d",
+        "tk:5e1d7c2ce312ecab"
+       ],
+       [
+        "wa:65555a9ccc208618",
+        "tk:c514b1e334a62762"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·plie-1",
+       "choose 1 ·plie-0"
+      ],
+      [
+       "choose 1 ·recolte-0",
+       "choose 1 ·recolte-1"
+      ],
+      [
+       "choose 1 ·courant-0",
+       "choose 1 ·courant-2"
+      ],
+      [
+       "choose 1 ·ete",
+       "choose 1 ·hiver"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "2e5a5620c8bca204",
+       "8f35c8436f79b2fe"
+      ],
+      [
+       "3c17dd9ff35fd44f",
+       "b62d8af39203a3c8"
+      ],
+      [
+       "ad811f2f614cf2c3",
+       "1c627e6962d21afb"
+      ],
+      [
+       "562f7b1ecb5a96d8",
+       "69c1633876cfc8d7"
+      ],
+      [
+       "83c4eb8541e14d17",
+       "9b928175e6865b03"
+      ],
+      [
+       "26d09cc4795e6b2d",
+       "58753334a929a63f"
+      ]
+     ],
+     "tasks": [
+      [
+       "957e6bb3c59a872c",
+       "20d91c5f86daefb0"
+      ],
+      [
+       "558df27e910765ba",
+       "40ab011773f39842"
+      ],
+      [
+       "4100e7efa23e7be4",
+       "95f612c9ce4547e8"
+      ],
+      [
+       "c5de9821f3cdc340",
+       "54789b7d045f7ea2"
+      ],
+      [
+       "13ed8e6a770af490",
+       "82f7b140f79ba960"
+      ],
+      [
+       "2aa8335599c00813",
+       "5f5026d468b00c70"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:7c9acf702b86a098",
+        "tk:7a884662cd2000b2"
+       ],
+       [
+        "wa:611ca56a602eb9c6",
+        "tk:eadfbfe0f5a7a3ff"
+       ]
+      ],
+      [
+       [
+        "wa:54964c6f909fe224",
+        "tk:1db0b9ca35a178bf"
+       ],
+       [
+        "wa:f84d3de3425d71ef",
+        "tk:3d40bfe1c7684cb8"
+       ]
+      ],
+      [
+       [
+        "wa:446c1b2c3a56bf68",
+        "tk:61bed97b85689404",
+        "pa:5865ed0f9852325e"
+       ],
+       [
+        "wa:f959fedcfdbfc7b0",
+        "tk:12d3718675f9ab19"
+       ]
+      ],
+      [
+       [
+        "wa:16b9a15f9d15366f",
+        "tk:a0ed8490b2e4e5f7",
+        "pa:df5552e80b1fc62b",
+        "pf:66e79540da4099ec"
+       ],
+       [
+        "wa:791fa929628ef28f",
+        "tk:81838ab6c021f643",
+        "sa:c82f6eb98a49aad7",
+        "pa:0f3535333520b334",
+        "pf:f4029985182cee11"
+       ]
+      ],
+      [
+       [
+        "wa:11e0e9aacd4fedc7",
+        "tk:457a2f710498f1e4"
+       ],
+       [
+        "wa:510ea7d5ccf46118",
+        "tk:f477419f19db80a6"
+       ]
+      ],
+      [
+       [
+        "wa:1ea404eaf9b84b3e",
+        "tk:84d75ee205e23adc"
+       ],
+       [
+        "wa:18f8aaf1e299607f",
+        "tk:83290e42391fec47"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·plie-0",
+       "choose 1 ·plie-1"
+      ],
+      [
+       "choose 1 ·recolte-2",
+       "choose 1 ·recolte-0"
+      ],
+      [
+       "choose 1 ·courant-1",
+       "choose 1 ·courant-0"
+      ],
+      [
+       "choose 1 ·hiver",
+       "choose 1 ·ete"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluations-sciences-grande-section",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "frk-sci-mon-corps-bouge",
+     "unitSlug": "mon-corps-articulations-mouvement-grande-section",
+     "lesson": 4,
+     "key": "K:body-in-motion#le-pantin-qui-bouge",
+     "title": "Le pantin articulé : je cours, je saute, je m’assois",
+     "type": "K-003",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "frk-sci-mon-corps-bouge",
+     "unitSlug": "mon-corps-articulations-mouvement-grande-section",
+     "lesson": 5,
+     "key": "K:five-senses#mes-cinq-sens",
+     "title": "Mes cinq sens",
+     "type": "K-355",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "frk-sci-automne-petites-betes",
+     "unitSlug": "automne-feuilles-fruits-petites-betes-grande-section",
+     "lesson": 5,
+     "key": "K:garden-minibeasts#petites-betes-combien-de-pattes",
+     "title": "Les petites bêtes : combien de pattes ?",
+     "type": "K-973",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "frk-sci-des-objets-pour-faire",
+     "unitSlug": "objets-outils-recettes-montages-grande-section",
+     "lesson": 1,
+     "key": "K:what-things-are-for#a-quoi-sert-cet-objet",
+     "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?",
+     "type": "K-748",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7f11d2328cf9a302",
+       "68a7ab7f95fceebf"
+      ],
+      [
+       "c79cc065078391d6",
+       "d913bc1357f2c03e"
+      ],
+      [
+       "f7bf4051e7952cfb",
+       "a931dd02f2cfe4a2"
+      ],
+      [
+       "3a5eb206512ca6cd",
+       "7cf6342b66e83a4a"
+      ]
+     ],
+     "tasks": [
+      [
+       "97de5747ee74ef42",
+       "8fdbbca9268a8131"
+      ],
+      [
+       "6968bf77e319d4cf",
+       "b409b2261dfe32ba"
+      ],
+      [
+       "84875112409992bb",
+       "3842b0b795522f15"
+      ],
+      [
+       "6a057d69471957e0",
+       "741b6cc1193f35d0"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:4e87cf82043770fd",
+        "tk:558034caf956441e",
+        "sa:0527043c39dc41af"
+       ],
+       [
+        "wa:9eedc8d753070b05",
+        "tk:40c0a79dfd4d1aea",
+        "sa:fbbc844fcbe55eb6"
+       ]
+      ],
+      [
+       [
+        "wa:7c5b437eb570f4ff",
+        "tk:f81d7d6d29bca8fd",
+        "pa:1871bed45d577f1b"
+       ],
+       [
+        "wa:280189a204e8e167",
+        "tk:4315caf6fd7530bb",
+        "pa:bcb12f5f33366402"
+       ]
+      ],
+      [
+       [
+        "wa:c8a06b20a75cabc7",
+        "tk:53bd1aaf2c6dde73",
+        "pa:20f153223751310b",
+        "pf:53f8c201c7bc446d"
+       ],
+       [
+        "wa:ecdcc86ed46bb51f",
+        "tk:75b080c5201b32cf",
+        "sa:2774cd0e645f333d",
+        "pa:e0ab40fb31309bac"
+       ]
+      ],
+      [
+       [
+        "wa:25bc7944f1a2b1f6",
+        "tk:53457581c8b3f546",
+        "pa:15e43815cc403656",
+        "pf:f54a9e6fe1b551be"
+       ],
+       [
+        "wa:eac0b169cdf5dcd6",
+        "tk:ee58a48a86bd9b8f",
+        "pa:6873b79124962a8c",
+        "pf:1d2469dcc37ae90b"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·sens-1",
+       "choose 1 ·sens-4"
+      ],
+      [
+       "choose 1 ·six",
+       "choose 1 ·autre"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "be71c02df9fe36ff",
+       "c05155585bd7db3d"
+      ],
+      [
+       "aa83c511484c8c4e",
+       "71f87e0bb31291b5"
+      ],
+      [
+       "fd5e37502d4e7468",
+       "a38615a6ca2b6bf7"
+      ],
+      [
+       "2a5d6d1e8ef6aae4",
+       "82b6a501c285fab1"
+      ]
+     ],
+     "tasks": [
+      [
+       "e8c543ee48661bad",
+       "33e0997b8569ed67"
+      ],
+      [
+       "57526c5c6a93f2a2",
+       "b257043c16a92365"
+      ],
+      [
+       "6f1480e66a5d4161",
+       "a88accd91ca2e490"
+      ],
+      [
+       "0d6ef06f8a8b25e6",
+       "275084b2b2c5c29c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:9f9a25cda76528a9",
+        "tk:d12eefc88e798e03",
+        "sa:46ed18597db76b29"
+       ],
+       [
+        "wa:3a2a7ab874902ef3",
+        "tk:bff49c1022f44323",
+        "sa:701a06aa67c6b74c"
+       ]
+      ],
+      [
+       [
+        "wa:d3cba626409cfa12",
+        "tk:9bfd153e996751d3",
+        "pa:f875951bae293a3e"
+       ],
+       [
+        "wa:58a5dcba85af6d9d",
+        "tk:dd8360391ad01f8c"
+       ]
+      ],
+      [
+       [
+        "wa:10ec92f28c3a3fca",
+        "tk:d749f4d0b09ff5ba",
+        "sa:19dcdc541cf8c11b",
+        "pa:87debed1b96cf4a9"
+       ],
+       [
+        "wa:a7623c86ffdfa387",
+        "tk:309fda86361a7f37",
+        "pa:870ecb9d377be612",
+        "pf:c9635cfb03cba8e2"
+       ]
+      ],
+      [
+       [
+        "wa:1af8524ac8f9ef35",
+        "tk:7b531a203ac77211",
+        "pa:d89d37e7afdc24a6",
+        "pf:ba3db4fce3dc4ee0"
+       ],
+       [
+        "wa:e8d5444d8f6b5512",
+        "tk:32bca28ae0c3dbf4",
+        "pa:6d8806fc8abcfa94",
+        "pf:0386cec4cd6928a9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·sens-0",
+       "choose 1 ·sens-2"
+      ],
+      [
+       "choose 1 ·autre",
+       "choose 1 ·six"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluations-histoire-geographie-emc-grande-section",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "unitSlug": "rentree-vivre-ensemble-ecole-grande-section",
+     "lesson": 1,
+     "key": "K:class-rules#nos-regles-de-vie",
+     "title": "Nos règles de vie",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "unitSlug": "emotions-amitie-mots-gentils-grande-section",
+     "lesson": 2,
+     "key": "K:feelings-and-what-helps#nous-ne-ressentons-pas-pareil",
+     "title": "Nous ne ressentons pas tous la même chose",
+     "type": "K-872",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "unitSlug": "se-reperer-classe-plan-parcours-grande-section",
+     "lesson": 1,
+     "key": "K:my-left-my-right#ma-gauche-ma-droite",
+     "title": "Ma gauche, ma droite",
+     "type": "K-089",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "frk-soc-l-annee-et-ses-saisons",
+     "unitSlug": "mois-saisons-frise-annee-grande-section",
+     "lesson": 1,
+     "key": "K:seasons#les-quatre-saisons",
+     "title": "Les quatre saisons",
+     "type": "K-322",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "frk-soc-l-annee-et-ses-saisons",
+     "unitSlug": "mois-saisons-frise-annee-grande-section",
+     "lesson": 2,
+     "key": "K:seasons#la-roue-des-saisons",
+     "title": "La roue des saisons",
+     "type": "K-339",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "frk-soc-avant-apres-longtemps",
+     "unitSlug": "avant-apres-durees-sablier-grande-section",
+     "lesson": 2,
+     "key": "K:already-done-when#ce-qui-etait-deja-fait",
+     "title": "Avant de partir, il avait déjà…",
+     "type": "K-093",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "frk-soc-familles-et-differences",
+     "unitSlug": "familles-ressemblances-differences-grande-section",
+     "lesson": 3,
+     "key": "K:me-and-a-friend#toi-et-moi",
+     "title": "Toi et moi : pareils et différents",
+     "type": "K-887",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "frk-soc-autour-de-l-ecole",
+     "unitSlug": "autour-ecole-rue-quartier-metiers-grande-section",
+     "lesson": 1,
+     "key": "K:neighborhood-map#le-plan-du-quartier",
+     "title": "Le plan du quartier",
+     "type": "K-723",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "frk-soc-je-me-protege-je-coopere",
+     "unitSlug": "dire-non-cooperer-adultes-confiance-grande-section",
+     "lesson": 1,
+     "key": "K:space-bubble#ma-bulle",
+     "title": "Ma bulle : je demande avant",
+     "type": "K-710",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "frk-soc-la-terre-de-loin",
+     "unitSlug": "terre-mer-montagne-planisphere-grande-section",
+     "lesson": 1,
+     "key": "K:land-and-water#la-terre-et-la-mer",
+     "title": "La terre et la mer sur le globe et le planisphère",
+     "type": "K-980",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "df70c733f47cf2a4",
+       "3437e885ee6ec577"
+      ],
+      [
+       "54083de8496a785f",
+       "cd06317fa7366328"
+      ],
+      [
+       "811ce642aa1af6b4",
+       "692014ad8c66bf16"
+      ],
+      [
+       "79b2209519d09730",
+       "a9cf7536bfe988ab"
+      ],
+      [
+       "6d86ead17033b28f",
+       "27cc0557fea463a5"
+      ],
+      [
+       "0ebbcc5b338a60fc",
+       "760f064bf67cc85b"
+      ],
+      [
+       "08313552e6a50d21",
+       "222a2aca34ea5e4a"
+      ],
+      [
+       "2a371d6408f1d623",
+       "8ee76c657166daa2"
+      ],
+      [
+       "c43ee74c2cc970ea",
+       "15be8ef594f5edb1"
+      ],
+      [
+       "940628f6bcd9689a",
+       "df6c16ea49cbd7e8"
+      ]
+     ],
+     "tasks": [
+      [
+       "8c5769f5eb3a12fb",
+       "b07b64b85659e288"
+      ],
+      [
+       "f1228e21178928f4",
+       "07f09b0bcc9cb59b"
+      ],
+      [
+       "3f2564fe7115de39",
+       "8d342d33db69b71f"
+      ],
+      [
+       "f0aad6d233cf1118",
+       "0ec37161305bde22"
+      ],
+      [
+       "92708829b37d1143",
+       "5e1c0c58e066b4cd"
+      ],
+      [
+       "c22de6982976117b",
+       "33c885febd2a8d8c"
+      ],
+      [
+       "e72123f8ea612724",
+       "a27bc3f5810df492"
+      ],
+      [
+       "1f2f1a7a670188ab",
+       "1a0190c5e979786f"
+      ],
+      [
+       "2d6065e3c3245b6e",
+       "2407595352afc6b4"
+      ],
+      [
+       "a5e11edb7ecf1a67",
+       "74a60ddf797c25e0"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:2a97f9e6622e577b",
+        "tk:e5038f40c8a94847"
+       ],
+       [
+        "wa:2b337240053d8ba2",
+        "tk:7a058fec754483c1"
+       ]
+      ],
+      [
+       [
+        "wa:d814bc466a4460b9",
+        "tk:a4aa5f4ff682b529"
+       ],
+       [
+        "wa:ef5318968ac5b368",
+        "tk:30fe4a95b5b5a0d1"
+       ]
+      ],
+      [
+       [
+        "wa:86bcb7d41672f13c",
+        "tk:569225eec107e01c"
+       ],
+       [
+        "wa:ef8cd5f4b1d264a3",
+        "tk:8a989d745121f6d2"
+       ]
+      ],
+      [
+       [
+        "wa:ee8ffd93cce2f467",
+        "tk:c2adeab4409e8370"
+       ],
+       [
+        "wa:f4c82a20f8d7355e",
+        "tk:0228e5f5733d6691"
+       ]
+      ],
+      [
+       [
+        "wa:7bdba0471e1de89b",
+        "tk:83a77989aa214d3c"
+       ],
+       [
+        "wa:2424719fb53cf73e",
+        "tk:f15f3683d1bc0cff"
+       ]
+      ],
+      [
+       [
+        "wa:e4332f94a3139f23",
+        "tk:d2b9b9837ea2892e",
+        "sa:88e9d6541614daf3"
+       ],
+       [
+        "wa:201d5481518387cb",
+        "tk:18110385cba5aa86",
+        "sa:373fcf6c4ab0abf0"
+       ]
+      ],
+      [
+       [
+        "wa:6d2058ff4a662eac",
+        "tk:a694b8bdf734482c"
+       ],
+       [
+        "wa:1a1e60b2a0c5b971",
+        "tk:893537dad121748c"
+       ]
+      ],
+      [
+       [
+        "wa:023db5e8c4f7e0b6",
+        "tk:edd1d1127faf83ae"
+       ],
+       [
+        "wa:dbb8d80678eeb539",
+        "tk:e03df521a555332c"
+       ]
+      ],
+      [
+       [
+        "wa:79da26375aea0448",
+        "tk:eafdaae9e47e60ae"
+       ],
+       [
+        "wa:d5efdea6f06d5190",
+        "tk:0908598be090a12b"
+       ]
+      ],
+      [
+       [
+        "wa:0a513a45cc01060f",
+        "tk:f18a3a62ca382c7a"
+       ],
+       [
+        "wa:7b3a130e97cc9ebb",
+        "tk:d8d9fce31eefdc84",
+        "pa:650c98a910edf346"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·gd-0",
+       "choose 1 ·gd-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pareil-0",
+       "choose 1 ·pareil-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·terremer-0",
+       "choose 1 ·terremer-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "f483c1b024502a22",
+       "ae7907bbe2c52abb"
+      ],
+      [
+       "3fb7b37fd41b39d4",
+       "2777641b064151af"
+      ],
+      [
+       "af5debcf0f25b3ba",
+       "8125ebdcbf7ab451"
+      ],
+      [
+       "562721463478d550",
+       "f00d5ad7c3f2591c"
+      ],
+      [
+       "50e4e1fbbee6b916",
+       "96ba2716d1d335d7"
+      ],
+      [
+       "8b92f2e90c621c63",
+       "143324f7cbaf9e87"
+      ],
+      [
+       "1d9f1303bd37309d",
+       "a0d032c6753f6355"
+      ],
+      [
+       "86cde5042574f16b",
+       "7740e274a4ceef31"
+      ],
+      [
+       "9033957cb2268754",
+       "65ad75dee458c224"
+      ],
+      [
+       "f1f64befa37069a3",
+       "2805c87f21c9347b"
+      ]
+     ],
+     "tasks": [
+      [
+       "9a477d9f825d14fd",
+       "0385f381398a9072"
+      ],
+      [
+       "0fb1bc508f426500",
+       "d4bd04906a6c4302"
+      ],
+      [
+       "1ee521e9971f0244",
+       "fa1737e41a76357e"
+      ],
+      [
+       "fd20632607ae8aa7",
+       "24796355bad50930"
+      ],
+      [
+       "c7233ffcd0d27126",
+       "ad5cf556f1bd73d2"
+      ],
+      [
+       "f9a98b49aa7d0437",
+       "0311a74b9652752f"
+      ],
+      [
+       "6002b6382096f6de",
+       "2a344bf46f811f26"
+      ],
+      [
+       "c5d6c1de02ba2436",
+       "08d70133faa05cfc"
+      ],
+      [
+       "d017215628fcf06b",
+       "aa37bd9ff10ec7a0"
+      ],
+      [
+       "f2d779589ff76b78",
+       "95a2628a70b47063"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:b04d1918a3bed9b6",
+        "tk:3470f8d71e002c46"
+       ],
+       [
+        "wa:438f63ea955ac94b",
+        "tk:2b3a106a13982988"
+       ]
+      ],
+      [
+       [
+        "wa:2fed54e00ad17c96",
+        "tk:d291994dc5fdc8c9"
+       ],
+       [
+        "wa:e2777c96c63b0bda",
+        "tk:01b7911d82f507da"
+       ]
+      ],
+      [
+       [
+        "wa:51502d570be34d71",
+        "tk:8dd101bae010aaa1"
+       ],
+       [
+        "wa:f4b33a410ed5e54c",
+        "tk:5c522651a238a159"
+       ]
+      ],
+      [
+       [
+        "wa:c7f5336386b988cb",
+        "tk:f9baa7462bcd2ff3"
+       ],
+       [
+        "wa:3d7087aee3f48f3b",
+        "tk:718d3aba4c823fd6"
+       ]
+      ],
+      [
+       [
+        "wa:644e5baddbd0eeaa",
+        "tk:0280efed901e4d78"
+       ],
+       [
+        "wa:8f7a80eab71cd6ab",
+        "tk:5bcbba013fc4270e"
+       ]
+      ],
+      [
+       [
+        "wa:d5405338ebdca525",
+        "tk:b4a9265dad136537"
+       ],
+       [
+        "wa:6f0c36cf4c42a3d4",
+        "tk:c711c54fc3334b2c",
+        "sa:aa82e3788064a35e"
+       ]
+      ],
+      [
+       [
+        "wa:5426aba721a2bd28",
+        "tk:5dd5849d89dac30c"
+       ],
+       [
+        "wa:34861e70bbd1033e",
+        "tk:af851d10e533fe05"
+       ]
+      ],
+      [
+       [
+        "wa:28b6cd4b6d682698",
+        "tk:d52b24ee4f0ce86c"
+       ],
+       [
+        "wa:0204684e1e903e48",
+        "tk:dbc50c7200b6de45"
+       ]
+      ],
+      [
+       [
+        "wa:c23815bf09f696b6",
+        "tk:fcb53031fc836bfb"
+       ],
+       [
+        "wa:0d0dfb3727feb6f1",
+        "tk:e12b73d7af20e8fe"
+       ]
+      ],
+      [
+       [
+        "wa:df34741e71c4f18b",
+        "tk:a9953b2b9bddcf20",
+        "pa:be615b3a3a92547f"
+       ],
+       [
+        "wa:55c79a5b1743ba29",
+        "tk:781140d92e8bfbb0",
+        "pa:7c80e81ba8f6cfbd"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·gd-1",
+       "choose 1 ·gd-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pareil-1",
+       "choose 1 ·pareil-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·terremer-1",
+       "choose 1 ·terremer-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluations-histoire-geographie-emc-grande-section",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "unitSlug": "rentree-vivre-ensemble-ecole-grande-section",
+     "lesson": 2,
+     "key": "K:school-helpers#qui-travaille-a-l-ecole",
+     "title": "Qui travaille à l’école ?",
+     "type": "K-961",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "unitSlug": "rentree-vivre-ensemble-ecole-grande-section",
+     "lesson": 3,
+     "key": "K:places-on-the-school-map#les-lieux-de-l-ecole",
+     "title": "Les lieux de l’école : qu’y fait-on ?",
+     "type": "K-981",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "frk-soc-le-jour-la-semaine",
+     "unitSlug": "jour-nuit-jours-semaine-date-grande-section",
+     "lesson": 4,
+     "key": "K:yesterday-today-tomorrow#hier-aujourd-hui-demain",
+     "title": "Hier, aujourd’hui, demain",
+     "type": "K-072",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "unitSlug": "emotions-amitie-mots-gentils-grande-section",
+     "lesson": 3,
+     "key": "K:calm-down#retrouver-mon-calme",
+     "title": "Retrouver mon calme et demander de l’aide",
+     "type": "K-708",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "unitSlug": "se-reperer-classe-plan-parcours-grande-section",
+     "lesson": 3,
+     "key": "K:birds-eye-view#le-plan-de-la-chambre",
+     "title": "De la maquette au plan : la chambre vue de dessus",
+     "type": "K-794",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "unitSlug": "se-reperer-classe-plan-parcours-grande-section",
+     "lesson": 5,
+     "key": "K:arrow-code-paths#le-parcours-flechu",
+     "title": "Le parcours fléché",
+     "type": "K-958",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "3c426caae4804731",
+       "31e5f9507dc0d846"
+      ],
+      [
+       "a91405b988e173eb",
+       "9ad1402613428cbe"
+      ],
+      [
+       "d5e2dab5de45cef1",
+       "c6d43640fcaa9ef7"
+      ],
+      [
+       "ecd5589fa3939ba4",
+       "74933c3aead36b4c"
+      ],
+      [
+       "a480410186b3ba83",
+       "4435e7ac4323fdd4"
+      ],
+      [
+       "d347bdfe836089eb",
+       "cb7c01401a778058"
+      ]
+     ],
+     "tasks": [
+      [
+       "327c10e463bfa5b4",
+       "33e3daa27f9e7486"
+      ],
+      [
+       "13657caaeb992d43",
+       "9cf0c7c6ed210422"
+      ],
+      [
+       "656d110d99a09232",
+       "5af61ce5046cde02"
+      ],
+      [
+       "980c76629671f76b",
+       "97d7963152b13291"
+      ],
+      [
+       "21baced51598fb65",
+       "17bbca29e641646c"
+      ],
+      [
+       "2d6452ce2cb85de2",
+       "17b8a520e5ffe432"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:4171e3631f68bfee",
+        "tk:5b58b2a137cb2cb1"
+       ],
+       [
+        "wa:b937f9df6ad6bdd3",
+        "tk:99b91a5832c079ab"
+       ]
+      ],
+      [
+       [
+        "wa:7ef398a3ddce3adf",
+        "tk:080350e86dc829af"
+       ],
+       [
+        "wa:c89cd41d9f18ee57",
+        "tk:d85503516981cba9"
+       ]
+      ],
+      [
+       [
+        "wa:143fc5904930d03d",
+        "tk:de4bf9b5b4b0c118"
+       ],
+       [
+        "wa:f8405eb05e636fee",
+        "tk:0211e13fdce90ac2"
+       ]
+      ],
+      [
+       [
+        "wa:c7e830f13ffcdc17",
+        "tk:547a93d7d3b71e32"
+       ],
+       [
+        "wa:32cda8747def6cb1",
+        "tk:e804f2ac36392d0d"
+       ]
+      ],
+      [
+       [
+        "wa:7dc4ade8a8d71176",
+        "tk:31689cb58f0734a7",
+        "sa:84178be924dbeb60"
+       ],
+       [
+        "wa:8e0e0172dc7e54ed",
+        "tk:12bd7d111b6ba161",
+        "sa:5261048b5dbd849e"
+       ]
+      ],
+      [
+       [
+        "wa:666a0dc5b5c88f38",
+        "tk:5196537e42721319",
+        "sa:710facd003975354"
+       ],
+       [
+        "wa:7321cbb2d65aa6e9",
+        "tk:8b0af97004419a54",
+        "sa:ebe34800a485f067"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "88d77071ecdaf564",
+       "0ac47f9d56ec674b"
+      ],
+      [
+       "417dd9417e03df09",
+       "246c9da9553a86f2"
+      ],
+      [
+       "c06f990242857e19",
+       "03e6191f8ef3bcaa"
+      ],
+      [
+       "7e4a5305ac584949",
+       "b0ef3f1cb2407e9e"
+      ],
+      [
+       "0774adcd70de2295",
+       "10907aa96e20f068"
+      ],
+      [
+       "c3ddaf9729b0b47a",
+       "33d4cc92355e3544"
+      ]
+     ],
+     "tasks": [
+      [
+       "8c8ff448604bf731",
+       "d92c92808202b138"
+      ],
+      [
+       "8bdd04c5091adc21",
+       "f42c8b63e80ab253"
+      ],
+      [
+       "bb6161c3a35d5469",
+       "0862e54afadee38b"
+      ],
+      [
+       "8bc8362aea51d350",
+       "c1c8dd90db3d60fd"
+      ],
+      [
+       "b61731819ab56dc6",
+       "0068420a46f32f2a"
+      ],
+      [
+       "3a2e105ca541edbe",
+       "adfe76d8bff8d0af"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:d63a21a5b7ca3cc2",
+        "tk:c1765fe1eaa11358"
+       ],
+       [
+        "wa:d99d45bea0dfee39",
+        "tk:8c6bc0d61f45d39d"
+       ]
+      ],
+      [
+       [
+        "wa:ed32fde09be9e15a",
+        "tk:afe5fbe377adc721"
+       ],
+       [
+        "wa:3330c519a2c1c7eb",
+        "tk:46a438ed09ea7ce4"
+       ]
+      ],
+      [
+       [
+        "wa:4a4975856e776448",
+        "tk:b08e650f6c9cd7bb"
+       ],
+       [
+        "wa:e60e82431a1e673c",
+        "tk:269f1c294baaef0d"
+       ]
+      ],
+      [
+       [
+        "wa:59c59d6008d1a05b",
+        "tk:2797678dd4f5ee4b"
+       ],
+       [
+        "wa:64fad90449294e31",
+        "tk:5c3b1ccb60deb28b"
+       ]
+      ],
+      [
+       [
+        "wa:4f03add362523e39",
+        "tk:a40948bcb0669e9a",
+        "sa:338193b577ebcbff"
+       ],
+       [
+        "wa:690cf5cf77c5a04a",
+        "tk:0e6e2f7d424cb8ac",
+        "sa:12e71f23453b32e8"
+       ]
+      ],
+      [
+       [
+        "wa:70aa97f6977b7258",
+        "tk:806fd44c30915ed1",
+        "sa:ff07bf8a6ff865e0"
+       ],
+       [
+        "wa:7654899cd27bd2c7",
+        "tk:1b68b26f093fa047",
+        "sa:637d0a0590d7d4b1"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluations-histoire-geographie-emc-grande-section",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "unitSlug": "rentree-vivre-ensemble-ecole-grande-section",
+     "lesson": 4,
+     "key": "K:take-turns-share#chacun-son-tour",
+     "title": "Chacun son tour, on partage",
+     "type": "K-713",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "frk-soc-le-jour-la-semaine",
+     "unitSlug": "jour-nuit-jours-semaine-date-grande-section",
+     "lesson": 1,
+     "key": "K:day-night#le-jour-et-la-nuit",
+     "title": "Le jour et la nuit",
+     "type": "K-208",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "frk-soc-le-jour-la-semaine",
+     "unitSlug": "jour-nuit-jours-semaine-date-grande-section",
+     "lesson": 2,
+     "key": "K:my-day#ma-journee",
+     "title": "Ma journée, du matin au soir",
+     "type": "K-886",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3da90db8bfaa7b6b",
+       "7165254e6cae551a"
+      ],
+      [
+       "00283eee13ba97cc",
+       "aa5a9dc2f88f8c23"
+      ],
+      [
+       "205758b22ddbe805",
+       "a51ae458cdbcea1b"
+      ]
+     ],
+     "tasks": [
+      [
+       "8b61d9b044405cdf",
+       "aad6fbfbb73b1a9a"
+      ],
+      [
+       "7d0f89ae40b9f9cf",
+       "e1a30d10bfe76755"
+      ],
+      [
+       "031146c89fc12876",
+       "3a1ca4d03724d65b"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:82c145ce4e52e308",
+        "tk:449ea08e96f06cad"
+       ],
+       [
+        "wa:4e42f642e4d296bc",
+        "tk:db9ce271e1a339b0"
+       ]
+      ],
+      [
+       [
+        "wa:108634f0ef8d2b9c",
+        "tk:73f842b53685cfb2"
+       ],
+       [
+        "wa:a2bc67e096eca645",
+        "tk:d4d2cb706943b11a"
+       ]
+      ],
+      [
+       [
+        "wa:89606a709b89d16b",
+        "tk:fe460a76ec75ee13"
+       ],
+       [
+        "wa:e67954172cd6fa6d",
+        "tk:e2f699a6e8520e78"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·journuit-0",
+       "choose 1 ·journuit-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8862eea6745176fc",
+       "388c02b82a9efb9e"
+      ],
+      [
+       "a12ef36f267c10d6",
+       "ef5e1334b8b1abf0"
+      ],
+      [
+       "3b906914d19cc66c",
+       "ec48814a98cb61a9"
+      ]
+     ],
+     "tasks": [
+      [
+       "d69280477a3fc166",
+       "9de0dbdef2d04730"
+      ],
+      [
+       "fe7d3bd57e3bbdd2",
+       "e2e4271a70ef5f54"
+      ],
+      [
+       "9ab24fa30e0c23d3",
+       "4ea3f2666ff3a8c1"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:81fed67118326b84",
+        "tk:2ecbf607e973f9a3"
+       ],
+       [
+        "wa:3c1f0a545b10fabe",
+        "tk:e9e2c7aecd4df9e1"
+       ]
+      ],
+      [
+       [
+        "wa:db38fb6f4826192b",
+        "tk:792703b83f67b112"
+       ],
+       [
+        "wa:e07273fddf00a26e",
+        "tk:61c285ee2151d1b1"
+       ]
+      ],
+      [
+       [
+        "tk:c33716a29ce91f89"
+       ],
+       [
+        "wa:e279549531040481",
+        "tk:8baf084b6cbe2f71"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·journuit-1",
+       "choose 1 ·journuit-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

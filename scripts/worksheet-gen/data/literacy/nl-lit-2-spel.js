@@ -157,6 +157,12 @@ module.exports = {
     langer: ['hond', 'paard', 'eend', 'bed', 'hand', 'web', 'krab', 'brood', 'rond', 'land', 'mond', 'vriend'],
     weet: ['pauw', 'trein', 'ijs', 'touw', 'geit', 'saus', 'bijna', 'altijd', 'blauw', 'klein', 'goud', 'meisje'],
   },
+  /* G2-920 sorts whole words, without a red letter: here a word may stand in one box only. "luister": every sound is written as it is heard,
+     so no d, t, b or p at the end and no m, n, l or r before a last k, f or m (melk, wolf, arm); "weet": nothing but the au, ou, ei or ij is hard */
+  sorteer: {
+    luister: ['slim', 'klok', 'strik', 'spin', 'bril', 'stoel', 'bloem', 'been', 'maan', 'broek', 'kam', 'plek'],
+    weet: ['pauw', 'trein', 'ijs', 'touw', 'saus', 'blauw', 'klein', 'meisje', 'vrouw', 'gauw', 'fijn', 'plein'],
+  },
   /* the letters the child must think about in each word above (shown in colour) */
   punt: { ramen: 'a', sokken: 'kk', bomen: 'o', katten: 'tt', water: 'a', appel: 'pp', muren: 'u', zitten: 'tt', lopen: 'o', emmer: 'mm', kamer: 'a', bussen: 'ss', hond: '$d', paard: '$d', eend: '$d', bed: '$d', hand: '$d', web: '$b', krab: '$b', brood: '$d', rond: '$d', land: '$d', mond: '$d', vriend: '$d', pauw: 'au', trein: 'ei', ijs: 'ij', touw: 'ou', geit: 'ei', saus: 'au', bijna: 'ij', altijd: 'ij', blauw: 'au', klein: 'ei', goud: 'ou', meisje: 'ei' },
   /* weetwoorden to learn: [goed, fout, fout] */

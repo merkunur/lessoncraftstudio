@@ -200,7 +200,8 @@ const TEXT = {
       const what = letters ? (sk.skill.includes(' och ') ? 'de nya bokstäverna ' : 'den nya bokstaven ') + sk.skill : sk.skill;
       const hearts = st.heart.length ? (st.heart.length === 1 ? ` och hjärtordet ${st.heart[0]}` : ` och hjärtorden ${ochList(st.heart)}`) : '';
       const heads = [`Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}${hearts}.`, `Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}.`];
-      const tails = ['Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.', 'För förskoleklass och åk 1.'];
+      const who = !st.grades ? 'förskoleklass och åk 1' : st.grades[0] === st.grades[1] ? `åk ${st.grades[0]}` : `åk ${st.grades[0]} och ${st.grades[1]}`;   // steg 10 to 15 are åk 2
+      const tails = [`Varje bok viks av ett papper och har frågor till texten. För ${who}.`, `För ${who}.`];
       return heads.flatMap((h) => tails.map((t) => `${h} ${t}`)).find((x) => x.length <= 160) || `${heads[1]} ${tails[1]}`;
     },
     noteLine: /^Nytt i den här boken: .*?\.(?=\s|$)/,
@@ -210,7 +211,7 @@ const TEXT = {
     levelDescription: (level) => `Småböcker med bilder på nivå ${level} att skriva ut: ${LEVEL_ABOUT_SV[level]}. Lättlästa texter för ${arskursSv(level)}.`,
     notLetter: /[^a-zåäöé' ]+/g,
     index: {
-      metaTitle: 'Småböcker att skriva ut för förskoleklass och åk 1',
+      metaTitle: 'Småböcker att skriva ut för förskoleklass till åk 3',
       metaDescription: 'Ljudenliga småböcker steg för steg och småböcker med bilder från nivå A och uppåt. Skriv ut, vik ihop och läs, med frågor att prata om till varje bok.',
     },
   },

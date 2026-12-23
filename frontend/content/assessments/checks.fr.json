@@ -194,6 +194,190 @@
    }
   },
   {
+   "unit": "frk-lit-geste-graphisme",
+   "slug": "geste-d-ecriture-et-graphisme-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Verticales, horizontales, obliques",
+     "type": "K-422",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Lignes brisées : les montagnes en zigzag",
+     "type": "K-244",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Vagues et ponts, de gauche à droite",
+     "type": "K-245",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f350a85de3ae6a13",
+       "bde67fb47b3da7cc"
+      ],
+      [
+       "44c445cfc038ea6d",
+       "9952872ea3a167b9"
+      ],
+      [
+       "6d3461b3d9da57b1",
+       "8ef3b4495c15ff88"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eb0a0d84539b1d04",
+       "12b71b4ad4f26d34"
+      ],
+      [
+       "2be01fbad28fcc4b",
+       "a8c6261408e1ef70"
+      ],
+      [
+       "5cac06bf4755e3ce",
+       "a16ce039f89da8fa"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-964",
+    "level": 2,
+    "taskA": "dessin:pluie",
+    "taskB": "dessin:douche",
+    "points": [
+     {
+      "id": "installation",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tenue-du-crayon",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "depart-et-sens",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ligne-continue",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Partie {part} : je m’installe et je dessine. L’enfant trace, l’enseignant regarde la main. Ce qu’il observe est décrit dans les pages de l’enseignant."
+    }
+   }
+  },
+  {
    "unit": "frk-lit-syllabes",
    "slug": "jouer-avec-les-syllabes-grande-section",
    "status": "live",
@@ -1028,6 +1212,193 @@
        0
       ]
      ]
+    }
+   }
+  },
+  {
+   "unit": "frk-lit-ecrire-en-cursive",
+   "slug": "ecriture-cursive-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Les lettres à boucles : e, l",
+     "type": "K-116",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Les lettres rondes : c, a, o, d",
+     "type": "K-116",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "J’attache deux lettres : ma, il, ou, lu",
+     "type": "K-117",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "2fb172240329a24e",
+       "39b74c3e3625b0de"
+      ],
+      [
+       "99e283da1e009a72",
+       "1951078948a4f29a"
+      ],
+      [
+       "0924f5589a15d5c9",
+       "55ba87210d31c22b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7f5cb0bf4d408491",
+       "54c9d1c8271e4876"
+      ],
+      [
+       "945241c40928a3cf",
+       "510136315b4893ba"
+      ],
+      [
+       "9ffc44bf7e0392aa",
+       "2d1a0b7ebf2c8433"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ],
+      [
+       "own · 1",
+       "own · 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-117",
+    "level": 2,
+    "taskA": "cursive:lama",
+    "taskB": "cursive:dame",
+    "points": [
+     {
+      "id": "installation-et-tenue",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "sens-des-lettres",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "enchainement",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hauteur",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Partie {part} : mon prénom et un mot en cursive. L’enfant écrit, l’enseignant regarde le geste. Ce qu’il observe est décrit dans les pages de l’enseignant."
     }
    }
   },
@@ -19151,6 +19522,3778 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-mon-corps-bouge",
+   "slug": "mon-corps-articulations-mouvement-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+     "type": "K-001",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Le pantin articulé : je cours, je saute, je m’assois",
+     "type": "K-003",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Mes cinq sens",
+     "type": "K-355",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "De bébé à six ans : comme j’ai grandi !",
+     "type": "G1-756",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "7fcac1351a23e856",
+       "f9965a3efa99a771"
+      ],
+      [
+       "1b271372ca00d6d1",
+       "53fc725c40940cac"
+      ],
+      [
+       "24df12882891467b",
+       "b6416bd8dd9ef244"
+      ],
+      [
+       "8267421c231404b5",
+       "e96e2efbbaafd6c7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·plie-1",
+       "choose 1 ·plie-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·sens-0",
+       "choose 1 ·sens-3"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "dd8904b886aa5038",
+       "482a63faf1f40fb8"
+      ],
+      [
+       "aaefe50f5868664a",
+       "2f8adf8c50fe9355"
+      ],
+      [
+       "41199d860d6ddb74",
+       "8fdee693a439f1f7"
+      ],
+      [
+       "49af7fc18cc1d145",
+       "73a5b617b597c934"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·plie-0",
+       "choose 1 ·plie-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·sens-1",
+       "choose 1 ·sens-2"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-automne-petites-betes",
+   "slug": "automne-feuilles-fruits-petites-betes-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Promenade d’automne : feuille, graine ou fruit ?",
+     "type": "K-745",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre",
+     "type": "K-964",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Les petites bêtes : combien de pattes ?",
+     "type": "K-973",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Les animaux se préparent pour l’hiver",
+     "type": "K-963",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2bbc350803b88872",
+       "2ae041cc0e9d6bdb"
+      ],
+      [
+       "2943aa762470bbb1",
+       "b59ba1e254c083f0"
+      ],
+      [
+       "be015e4fe70a8d8c",
+       "0f2999d6023fcde0"
+      ],
+      [
+       "f020d9150d438c56",
+       "7ad7c31497cdff15"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·recolte-2",
+       "choose 1 ·recolte-0"
+      ],
+      [
+       "choose 1 ·pousse-1",
+       "choose 1 ·pousse-2"
+      ],
+      [
+       "choose 1 ·six",
+       "choose 1 ·autre"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "240d0d699a9a0854",
+       "bfd917e830e51d94"
+      ],
+      [
+       "69431bbbf7f2aa1c",
+       "b23d4f71ae7f57ed"
+      ],
+      [
+       "3f0789798582b637",
+       "86e0b7b90247720f"
+      ],
+      [
+       "2ad560e6676230f5",
+       "38d51cc53d6c90b7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·recolte-1",
+       "choose 1 ·recolte-2"
+      ],
+      [
+       "choose 1 ·pousse-0",
+       "choose 1 ·pousse-1"
+      ],
+      [
+       "choose 1 ·autre",
+       "choose 1 ·six"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-des-objets-pour-faire",
+   "slug": "objets-outils-recettes-montages-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?",
+     "type": "K-748",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tours et ponts : que ça tienne debout !",
+     "type": "K-749",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Les sablés : la recette dans l’ordre",
+     "type": "K-987",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Les détectives de l’électricité",
+     "type": "K-975",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7f26198edf04d2bc",
+       "e0aaae53246ba678"
+      ],
+      [
+       "53245f6a85c04f61",
+       "9216cc5f25545653"
+      ],
+      [
+       "8a28d09803b4b1d4",
+       "e29921548a9b39d3"
+      ],
+      [
+       "05477744486b0262",
+       "5f9e217f14487649"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·courant-0",
+       "choose 1 ·courant-2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "caf97ecfbee8e799",
+       "756acfa21b0a256a"
+      ],
+      [
+       "f0a819de72204018",
+       "9ab3bc24ab03383c"
+      ],
+      [
+       "0969c99e6d45efd1",
+       "1a9f7373fcd699c3"
+      ],
+      [
+       "616b3ff294b21e22",
+       "8e6490bc87423f21"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·courant-1",
+       "choose 1 ·courant-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-hiver-eau-et-glace",
+   "slug": "hiver-eau-glace-dissoudre-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vêtements d’été, vêtements d’hiver",
+     "type": "K-207",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Où la glace fond-elle le plus vite ?",
+     "type": "K-747",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "L’eau autour de moi : liquide ou solide ?",
+     "type": "K-041",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sucre, sel, sable, riz : qu’est-ce qui se dissout ?",
+     "type": "K-045",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0737498e7f11ce55",
+       "ea7bd6143b9d5303"
+      ],
+      [
+       "16349d7d5c25c387",
+       "0b9a86e38c795078"
+      ],
+      [
+       "a6271421bfa45775",
+       "6f92e1d625109df8"
+      ],
+      [
+       "cc77d9059c701b99",
+       "8c24392acee43858"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·hiver",
+       "choose 1 ·ete"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·eau-0",
+       "choose 1 ·eau-1"
+      ],
+      [
+       "choose 1 ·dissout-1",
+       "choose 1 ·dissout-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "99a0330ae56e891b",
+       "aa8c2c475f0c70db"
+      ],
+      [
+       "b666abe928eb04b9",
+       "72111669b73247c7"
+      ],
+      [
+       "5581cfd7ec5290db",
+       "10abbe8c2a6e2af7"
+      ],
+      [
+       "84ce167207a30009",
+       "8fa4f1e973152e34"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·ete",
+       "choose 1 ·hiver"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·eau-1",
+       "choose 1 ·eau-0"
+      ],
+      [
+       "choose 1 ·dissout-0",
+       "choose 1 ·dissout-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-prendre-soin-de-moi",
+   "slug": "hygiene-sommeil-repas-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Je me lave les mains : les gestes dans l’ordre",
+     "type": "K-382",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Stop aux microbes : tousser dans son coude",
+     "type": "K-711",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Goûter de tout pour bien grandir",
+     "type": "K-853",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Dormir, jouer, se reposer",
+     "type": "K-706",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c7bca1ef0884e96e",
+       "b42f92d8eb217ab6"
+      ],
+      [
+       "97d62f0889b1e2a5",
+       "ef019d5f40904310"
+      ],
+      [
+       "6422326caa5cc5ca",
+       "cb789203e6d38f66"
+      ],
+      [
+       "2be99d6940244e2e",
+       "ef3dbe01c342091f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·aliments-2",
+       "choose 1 ·aliments-1"
+      ],
+      [
+       "choose 1 ·coeur-0",
+       "choose 1 ·coeur-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2b3f91b65b830a3b",
+       "7aeb817c900e00a1"
+      ],
+      [
+       "97b38316664946ca",
+       "afba885ebdf0c092"
+      ],
+      [
+       "b7fb80b248291dc4",
+       "8cb989fb0abcd168"
+      ],
+      [
+       "b2ef7dec60ea40a8",
+       "dd0243053fc9f489"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·aliments-0",
+       "choose 1 ·aliments-2"
+      ],
+      [
+       "choose 1 ·coeur-1",
+       "choose 1 ·coeur-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-air-ombre-aimants",
+   "slug": "air-lumiere-ombres-aimants-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "L’air est là : le sac, la paille, le ballon",
+     "type": "K-051",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Jeux d’ombres avec une lampe de poche",
+     "type": "K-967",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Je vois à travers ? Transparent ou opaque",
+     "type": "K-054",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Attiré par l’aimant ou non ?",
+     "type": "K-897",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "68b679405032ab0c",
+       "679d997b4c874d1e"
+      ],
+      [
+       "52f76b97ad057402",
+       "19d308d005e09069"
+      ],
+      [
+       "7be4a221dd94a548",
+       "b4835a3bc32c8ff1"
+      ],
+      [
+       "f63a01cfecc04da5",
+       "3ec0235747acfda5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·travers-1",
+       "choose 1 ·travers-0"
+      ],
+      [
+       "choose 1 ·aimant-0",
+       "choose 1 ·aimant-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5833f011e6f71d71",
+       "7fc73c946200a46c"
+      ],
+      [
+       "5bff80b281b62dc7",
+       "ee94e48f5e74d494"
+      ],
+      [
+       "d80d23545a4dfa70",
+       "465eaa7afec09e54"
+      ],
+      [
+       "4455fabcf7721380",
+       "55f8dc1597366790"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·travers-0",
+       "choose 1 ·travers-1"
+      ],
+      [
+       "choose 1 ·aimant-1",
+       "choose 1 ·aimant-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-flotte-ou-coule",
+   "slug": "flotte-coule-construire-bateau-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Je teste : ce qui flotte, ce qui coule",
+     "type": "K-384",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tout en bois, tout en métal : même matière, même résultat",
+     "type": "K-056",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Quel bateau porte le plus de billes ?",
+     "type": "K-974",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5551707d7a568d42",
+       "109fa8cf0aba7a9e"
+      ],
+      [
+       "2aca6cb3f22de739",
+       "a98871ff359028ff"
+      ],
+      [
+       "d3e4f45711b09ca8",
+       "44bc3aae758cb41d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·bac-0",
+       "choose 1 ·bac-1"
+      ],
+      [
+       "choose 1 ·bac-0",
+       "choose 1 ·bac-1"
+      ],
+      [
+       "choose 1 ·plus",
+       "choose 1 ·moins"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "edcab46ea80cabe7",
+       "5579a77d743e43b0"
+      ],
+      [
+       "ad37892abeb31b4f",
+       "326d40f990759881"
+      ],
+      [
+       "b7ab9106e8af45bb",
+       "397ca40b4a917bcb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·bac-1",
+       "choose 1 ·bac-0"
+      ],
+      [
+       "choose 1 ·bac-1",
+       "choose 1 ·bac-0"
+      ],
+      [
+       "choose 1 ·moins",
+       "choose 1 ·plus"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-attention-danger",
+   "slug": "dangers-maison-ecole-dehors-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ça pique, ça coupe, ça brûle : j’appelle un adulte",
+     "type": "K-902",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Produits ménagers, médicaments : je n’y touche pas",
+     "type": "K-806",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Un endroit sûr pour jouer",
+     "type": "K-804",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "J’appelle les secours : le 15, le 18, le 112",
+     "type": "K-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "73cadfc3a8261fc3",
+       "33a9884380bc93af"
+      ],
+      [
+       "c5b0b371f7c5cb10",
+       "f4cc9ab44ae5a1d3"
+      ],
+      [
+       "7f7c8aa7d0b7cc00",
+       "a827dddd423d32ec"
+      ],
+      [
+       "62d76a0c3727c160",
+       "f04ba6fbb3e618f6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·danger-1",
+       "choose 1 ·danger-2"
+      ],
+      [
+       "choose 1 ·toucher-0",
+       "choose 1 ·toucher-1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·secours-0",
+       "choose 1 ·secours-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c64fd6aa6860a24b",
+       "a9c9c28a48755ee7"
+      ],
+      [
+       "010f0b6011c73e67",
+       "255fb61dada1c827"
+      ],
+      [
+       "25eedee6ae7e0e08",
+       "2199ab8c6ea40485"
+      ],
+      [
+       "179494097998aaf7",
+       "10cd1bf93ef322d3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·danger-0",
+       "choose 1 ·danger-1"
+      ],
+      [
+       "choose 1 ·toucher-1",
+       "choose 1 ·toucher-0"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·secours-1",
+       "choose 1 ·secours-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-jardin-de-la-classe",
+   "slug": "jardin-semer-arroser-observer-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "De quoi une plante a-t-elle besoin ?",
+     "type": "K-376",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Racine, tige, feuille, fleur",
+     "type": "G1-376",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Au jardin : de quoi as-tu besoin, à qui le tour ?",
+     "type": "K-972",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "fedb85c57289123b",
+       "430b4d3f341aa4d1"
+      ],
+      [
+       "7d77e5e3274a9369",
+       "429af48cc19420a4"
+      ],
+      [
+       "c3a870159669fb44",
+       "1f497679454cc564"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "f0da5b4e13ea7691",
+       "5c45533a59e7fd0a"
+      ],
+      [
+       "1fe0bbbc7a593e8b",
+       "ce6774a3c864ce73"
+      ],
+      [
+       "afeea64e865972f2",
+       "724542a1a0d073c9"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-les-animaux",
+   "slug": "animaux-petits-besoins-elevage-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Poils, plumes ou écailles ?",
+     "type": "G1-205",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "De l’œuf au papillon",
+     "type": "K-996",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Que mangent les animaux ?",
+     "type": "K-691",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Je prends soin de l’élevage de la classe",
+     "type": "K-971",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "66b740ab276d221c",
+       "d2f30eb8037c55ea"
+      ],
+      [
+       "036975f132dd9223",
+       "6c6ceb72e032c251"
+      ],
+      [
+       "3fef7ba2b17208f1",
+       "273956b0667e4f78"
+      ],
+      [
+       "adb7d69d7e591448",
+       "838cd5e484e53cab"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "74837f679d98458f",
+       "eec67898c419b01e"
+      ],
+      [
+       "96e239512f83caba",
+       "ccaf9265e4db7cd0"
+      ],
+      [
+       "5e0d6b83a4fa39c2",
+       "4046a6f2aee16223"
+      ],
+      [
+       "e50ede438192de49",
+       "6555c05ff6dc7c05"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-sci-proteger-la-nature",
+   "slug": "proteger-nature-tri-reparer-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Le tri des déchets : dans quelle poubelle ?",
+     "type": "K-366",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Les bons gestes : l’eau, la lumière, les déchets",
+     "type": "K-778",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Réparer au lieu de jeter",
+     "type": "K-976",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b27b5b5cb133b9f4",
+       "dd2410220a5eac73"
+      ],
+      [
+       "5e1b97b29cbcd4b3",
+       "bbe44ad19613cc3b"
+      ],
+      [
+       "40881802974317cf",
+       "52945e7a8fe476fd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·poubelles-0",
+       "choose 1 ·poubelles-1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8ce23262d4e0ce49",
+       "7468b3225a8f9df7"
+      ],
+      [
+       "fb61f6d3067ec292",
+       "ec49878aa2648dd5"
+      ],
+      [
+       "f2069696992f24ef",
+       "d779f41507cf4559"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·poubelles-2",
+       "choose 1 ·poubelles-0"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+   "slug": "rentree-vivre-ensemble-ecole-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nos règles de vie",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Qui travaille à l’école ?",
+     "type": "K-961",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Les lieux de l’école : qu’y fait-on ?",
+     "type": "K-981",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Chacun son tour, on partage",
+     "type": "K-713",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "92db8dca59b88197",
+       "b10b2926b3891cdc"
+      ],
+      [
+       "f1b910b78d9f1d41",
+       "f9037e129b9ccd3a"
+      ],
+      [
+       "cc5bd353a4de5ffd",
+       "f27923f4747c7319"
+      ],
+      [
+       "00b7386e5018865e",
+       "c17742bdb76e0eb8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c43387953ddd3604",
+       "3984608b9582a71d"
+      ],
+      [
+       "5c31fae6c67b791f",
+       "6b21ac826e362868"
+      ],
+      [
+       "eeefa26d805a4b95",
+       "624bc48d3e0691ff"
+      ],
+      [
+       "1ad43517e1d34747",
+       "e290bbb9a8996808"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-le-jour-la-semaine",
+   "slug": "jour-nuit-jours-semaine-date-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le jour et la nuit",
+     "type": "K-208",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ma journée, du matin au soir",
+     "type": "K-886",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hier, aujourd’hui, demain",
+     "type": "K-072",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6c389ba0432ef4d5",
+       "b2c5ca4b5d5b1e3f"
+      ],
+      [
+       "338af78ef3d875bc",
+       "c115c806059df460"
+      ],
+      [
+       "2394468459e7fc64",
+       "6420eb6b409319dd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·journuit-0",
+       "choose 1 ·journuit-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a61b1af06fd8218f",
+       "0ca0b2014da01e54"
+      ],
+      [
+       "1d858312486a636c",
+       "5f493d30314eb10b"
+      ],
+      [
+       "2e8bba01a2588424",
+       "1272e63e44f735d2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·journuit-1",
+       "choose 1 ·journuit-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-mes-emotions-mes-amis",
+   "slug": "emotions-amitie-mots-gentils-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Nous ne ressentons pas tous la même chose",
+     "type": "K-872",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Retrouver mon calme et demander de l’aide",
+     "type": "K-708",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Aller vers l’autre : « Tu veux jouer ? »",
+     "type": "K-807",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Les mots qui font du bien, les mots qui blessent",
+     "type": "K-709",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "389a32e80a70ed8e",
+       "7d4da38103c7b72f"
+      ],
+      [
+       "66be6213cf02c50e",
+       "32112ecded9479c9"
+      ],
+      [
+       "42ccdf8087693aab",
+       "1b332d86146fe113"
+      ],
+      [
+       "88811bd626270634",
+       "2e17e3280ca3c35f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·coeurs-1",
+       "choose 1 ·coeurs-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a16157f6a57b8250",
+       "cfadf44b0d1f700f"
+      ],
+      [
+       "cbf03fb5b8a18d92",
+       "f53f89ec40897689"
+      ],
+      [
+       "e3734ce4ccb718e2",
+       "cad5a0aada051411"
+      ],
+      [
+       "69723be15b320da4",
+       "68b40b5a54ddbe93"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·coeurs-0",
+       "choose 1 ·coeurs-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-me-reperer-dans-l-ecole",
+   "slug": "se-reperer-classe-plan-parcours-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ma gauche, ma droite",
+     "type": "K-089",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "De la maquette au plan : la chambre vue de dessus",
+     "type": "K-794",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Le parcours fléché",
+     "type": "K-958",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte",
+     "type": "K-090",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9cf489f95e07ccde",
+       "b8309d6e475e496c"
+      ],
+      [
+       "9fcc3108be4263e4",
+       "3139429a0a9f1165"
+      ],
+      [
+       "fe5c01497e5824f5",
+       "3e70ef8c21710065"
+      ],
+      [
+       "9d20996ef3082cb4",
+       "b26dd7dbc1d29e77"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·gd-0",
+       "choose 1 ·gd-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8f37733dea25caa5",
+       "680d7f4e6871a548"
+      ],
+      [
+       "286ce2501fb07d64",
+       "eb6d5157710d7c77"
+      ],
+      [
+       "9ee538aed879886b",
+       "95780dbf7094d003"
+      ],
+      [
+       "53f45dc7ca7ff160",
+       "4d6749a08f55b813"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·gd-1",
+       "choose 1 ·gd-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-l-annee-et-ses-saisons",
+   "slug": "mois-saisons-frise-annee-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Les quatre saisons",
+     "type": "K-322",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "La roue des saisons",
+     "type": "K-339",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "La météo de la classe",
+     "type": "K-364",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "La frise de notre année : rentrée, galette, carnaval, fête",
+     "type": "K-092",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "767d8ae234223be5",
+       "385a0d6ab6dc7112"
+      ],
+      [
+       "eb446a78927b3474",
+       "915cc6ae1c3b42b1"
+      ],
+      [
+       "c7f1f4c6c607e203",
+       "7d0940495f7de47a"
+      ],
+      [
+       "64577eee62744c6c",
+       "7272d0e989b2ae63"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "65ce0179903487b1",
+       "d50a1c432e02ee5f"
+      ],
+      [
+       "db909b06597e0697",
+       "27947cea81f3d301"
+      ],
+      [
+       "b820d9b015f5211b",
+       "5aa86a95ae7448ea"
+      ],
+      [
+       "b2f06b4fd662aae7",
+       "0affc3de9ec02b3b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-avant-apres-longtemps",
+   "slug": "avant-apres-durees-sablier-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Avant de partir, il avait déjà…",
+     "type": "K-093",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Autrefois et aujourd’hui",
+     "type": "K-716",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Il y a très, très longtemps : dinosaure, château, grand-mère, moi",
+     "type": "K-095",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5b9a2ccfaf95e394",
+       "c280722d77921b8a"
+      ],
+      [
+       "8d96113e9f6f868b",
+       "b0fe5a4dbe340bed"
+      ],
+      [
+       "754ba10b37489a0a",
+       "71dae9a584510127"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·temps-0",
+       "choose 1 ·temps-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2782231397ab24d7",
+       "14b92108f69dda62"
+      ],
+      [
+       "a6ee7ef036593b37",
+       "eb7e4cc1700b64e9"
+      ],
+      [
+       "9dbf78fbe71e4e34",
+       "b618502d269842f2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·temps-1",
+       "choose 1 ·temps-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-familles-et-differences",
+   "slug": "familles-ressemblances-differences-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Toi et moi : pareils et différents",
+     "type": "K-887",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Filles et garçons : ce qui est pareil, ce qui est différent",
+     "type": "K-103",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Chacun sa façon d’apprendre",
+     "type": "K-852",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a71192af326bf1bd",
+       "02b715d96d4e015e"
+      ],
+      [
+       "e64702dfc2f9e318",
+       "e850f786a7a170c3"
+      ],
+      [
+       "3cf133691a40ed9f",
+       "20d380a5958deefc"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pareil-1",
+       "choose 1 ·pareil-0"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a473dca4684dabb0",
+       "4f62fd27aaff493c"
+      ],
+      [
+       "190ae13f66a17833",
+       "559313a97465a0d7"
+      ],
+      [
+       "efc6442107d4784b",
+       "2d37391561b21786"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pareil-0",
+       "choose 1 ·pareil-1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-autour-de-l-ecole",
+   "slug": "autour-ecole-rue-quartier-metiers-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Le plan du quartier",
+     "type": "K-723",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Maison, immeuble, ferme : où habite-t-on ?",
+     "type": "K-292",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Sur le chemin de l’école : où traverser ?",
+     "type": "K-977",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Casque, ceinture, rehausseur",
+     "type": "K-803",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "03070465b5cfc59c",
+       "0b465c094cae909f"
+      ],
+      [
+       "70a16aaded4e355c",
+       "2fb203541d9cd488"
+      ],
+      [
+       "8fd12658ad7e924c",
+       "c3804de49982b1ab"
+      ],
+      [
+       "ab050efdcdc4ecbf",
+       "c5756876e68e551b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "95bf7653cf17b9b4",
+       "53fa2ce4a5e74d05"
+      ],
+      [
+       "63cd9e5791503e05",
+       "cf9ffa32a5a54a8e"
+      ],
+      [
+       "d26eb723f47c4392",
+       "c3a0cb4b178a451b"
+      ],
+      [
+       "31a40a3b6362b7bb",
+       "a81c4cd8ef6a0b8c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-je-me-protege-je-coopere",
+   "slug": "dire-non-cooperer-adultes-confiance-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ma bulle : je demande avant",
+     "type": "K-710",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Je dis stop, j’aide, j’en parle",
+     "type": "K-808",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Un jouet pour deux : trouver une solution",
+     "type": "K-873",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Aider les autres : qui a besoin de quoi ?",
+     "type": "K-786",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f39a94f08830faec",
+       "131029f1f81ce90e"
+      ],
+      [
+       "2a3c66278e8597f0",
+       "55196f8f45d1c324"
+      ],
+      [
+       "1b7ad714398f1f4e",
+       "5a45fb8d234ed868"
+      ],
+      [
+       "ab29eeefe96615d9",
+       "c3aeee11012af94c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "62d5c6b4013b49eb",
+       "99e7990900ce465e"
+      ],
+      [
+       "08a9437fc1920d4f",
+       "00fa71ec593e72b6"
+      ],
+      [
+       "e918febcf5d17455",
+       "a051dc9a301cfc47"
+      ],
+      [
+       "d7fd48e77c9bbf75",
+       "a05f8cb66fe35eb3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-1",
+       "choose 1 ·pouce-0"
+      ],
+      [
+       "choose 1 ·pouce-0",
+       "choose 1 ·pouce-1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "frk-soc-la-terre-de-loin",
+   "slug": "terre-mer-montagne-planisphere-grande-section",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "La terre et la mer sur le globe et le planisphère",
+     "type": "K-980",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mer, montagne, campagne, ville",
+     "type": "K-982",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Régions chaudes, régions froides",
+     "type": "K-724",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Voyager sur terre, sur l’eau, dans l’air",
+     "type": "K-210",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1ba9b261fde43e93",
+       "f2b88f38d75d4746"
+      ],
+      [
+       "b3bfa92f34ba09a9",
+       "5766f2bef5167369"
+      ],
+      [
+       "face467eb3c9cabb",
+       "a31793fb93a2e098"
+      ],
+      [
+       "fa5808b4fbf37c19",
+       "4659fc1f27630a17"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·terremer-0",
+       "choose 1 ·terremer-1"
+      ],
+      [
+       "choose 1 ·paysage-3",
+       "choose 1 ·paysage-1"
+      ],
+      [
+       "choose 1 ·regions-0",
+       "choose 1 ·regions-2"
+      ],
+      [
+       "choose 1 ·transports-0",
+       "choose 1 ·transports-1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3a2b0961e68d0020",
+       "a373dc604fa4db7a"
+      ],
+      [
+       "1e3ff105ed14a713",
+       "87c99c4860d8fdf8"
+      ],
+      [
+       "dbea7183aec427ee",
+       "f390d9a9c75512fa"
+      ],
+      [
+       "19d6813661a36038",
+       "3216847ee6b965fe"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·terremer-1",
+       "choose 1 ·terremer-0"
+      ],
+      [
+       "choose 1 ·paysage-2",
+       "choose 1 ·paysage-0"
+      ],
+      [
+       "choose 1 ·regions-1",
+       "choose 1 ·regions-0"
+      ],
+      [
+       "choose 1 ·transports-2",
+       "choose 1 ·transports-0"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
       [
        0,
        0

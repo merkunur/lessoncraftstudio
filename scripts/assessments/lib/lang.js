@@ -70,7 +70,7 @@ const LANG = {
     entryGrades: [],
     notStandardized: L('pas un test standardisé'),
     standardized: /standardisé\p{L}*|étalonné\p{L}*/giu,
-    yearSlug: { grade: { K: 'grande-section', 1: 'cp', 2: 'ce1', 3: 'ce2' }, subject: { math: 'maths', literacy: 'francais', science: 'sciences', social: 'histoire-geographie-emc' }, of: (g, s) => 'evaluations-' + s + '-' + g },
+    yearSlug: { grade: { K: 'grande-section', 1: 'cp', 2: 'ce1', 3: 'ce2' }, subject: { math: 'maths', literacy: 'francais', science: 'sciences', social: 'histoire-geographie-emc' }, of: (g, s) => 'evaluations-' + ((g === 'grande-section' && { sciences: 'explorer-le-monde', 'histoire-geographie-emc': 'temps-espace-vivre-ensemble' }[s]) || s) + '-' + g },
     placementSlug: {
       'counting-number-sense': 'evaluation-de-positionnement-nombres',
       'addition-subtraction-facts': 'evaluation-de-positionnement-additions-soustractions',

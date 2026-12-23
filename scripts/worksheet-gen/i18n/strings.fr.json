@@ -8542,5 +8542,10 @@
   "G3-149": {
     "title": "Un portrait d’histoire : {L}",
     "instruction": "Lis le portrait et remplis la fiche."
+  },
+  "G3-150": {
+    "title": "Travailler en France : {L}",
+    "instruction": "Colorie le croquis et complète le texte.",
+    "printTitle": "Travailler en France : {L}"
   }
 }

@@ -7610,6 +7610,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8229,6 +8237,16 @@
    ],
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "D3/4.4.2.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -8604,6 +8622,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -8641,6 +8663,14 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -8923,6 +8953,14 @@
    "none": "No Bavarian line in PART 2 names the comma or enumerations.",
    "by": "authored"
   },
+  "3:da-or-naar": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the comma between two sentences joined by but",
+   "by": "authored"
+  },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9179,6 +9217,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -9212,6 +9262,36 @@
     {
      "id": "D3/4.2.4.5",
      "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "D3/4.4.1.1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "D3/4.2.4.7",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "D3/4.2.4.7",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "D3/4.2.4.8",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],
@@ -10140,6 +10220,26 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10324,6 +10424,21 @@
     {
      "id": "HSU1/2.3.1.5",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.i2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -10612,6 +10727,16 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:test-two-rafts": {
@@ -11024,6 +11149,16 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -11202,6 +11337,21 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.6.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:moving-picture-card": {
@@ -12826,6 +12976,16 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -12947,6 +13107,20 @@
    ],
    "by": "authored"
   },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13045,6 +13219,16 @@
     {
      "id": "HSU1/2.1.1.5",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -13205,6 +13389,16 @@
    "by": "authored"
   },
   "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
    "rows": [
     {
      "id": "HSU1/2.4.1.3",
@@ -13422,6 +13616,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -13434,6 +13648,16 @@
      "rel": "teaches",
      "grade": "3-4"
     },
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
     {
      "id": "HSU3/4.5.1.2",
      "rel": "prepares",
@@ -13765,6 +13989,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.4.1.i3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.3.2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13839,6 +14088,21 @@
     {
      "id": "HSU1/2.4.2.2",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.4.2.i2",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -13969,6 +14233,21 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.7",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.3.1.7",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:resource-to-product": {
@@ -14321,6 +14600,21 @@
     },
     {
      "id": "HSU3/4.5.2.1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.1.3",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.5.2.3",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -15434,6 +15728,21 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.2.1.i3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -15604,6 +15913,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15662,6 +15981,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
    "rows": [
     {
@@ -15676,6 +16005,21 @@
     },
     {
      "id": "HSU3/4.5.3.5",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU3/4.5.3.4",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -15973,6 +16317,16 @@
   },
   "2:stop-think-choose": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.5",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -16909,6 +17263,16 @@
    "rows": [
     {
      "id": "HSU1/2.1.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.1.2",
      "rel": "prepares",
      "grade": "1-2"
     }

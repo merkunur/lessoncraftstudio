@@ -1079,6 +1079,42 @@
     }
    ],
    "why": "The child explains liberty, equality and fraternity, finds the missing one in a scene and mends the situation."
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads signs for cyclists, names what makes a bicycle safe, puts the steps of turning left in order and checks a real bicycle. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells safe from unsafe near water, reads the flags on the beach, puts the steps of helping (call, reach out, 112) in order and writes rules for a day at the water."
+  },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what makes the school meal good for everyone and writes a rule for the meal. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

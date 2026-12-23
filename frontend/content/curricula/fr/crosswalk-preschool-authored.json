@@ -27,10 +27,11 @@
     },
     {
      "id": "C1.0.8",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Telling the picture that keeps a class rule and what the rule is good for is learning the rules of the class; the rules are given, not worked out together."
+   "why": "Telling the picture that keeps a class rule and what the rule is good for is learning the rules of the class; the rules are given, not worked out together. C1.0.8 teaches: K-712 and the routine: the class looks for the rules it needs after its first days and says what each one is for.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:places-on-the-school-map": {
    "rows": [
@@ -114,7 +115,7 @@
    "rows": [
     {
      "id": "C1.0.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "C1.0.8",
@@ -125,7 +126,8 @@
      "rel": "prepares"
     }
    ],
-   "why": "Putting things back and carrying scissors with the points down is a first task shared in the group, a class rule and a first precaution with a sharp tool."
+   "why": "Putting things back and carrying scissors with the points down is a first task shared in the group, a class rule and a first precaution with a sharp tool. C1.0.4 teaches: K-871 and the routine: takes a job in the class for the week and puts the material back for the others.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:plan-do-review": {
    "rows": [
@@ -149,9 +151,14 @@
     {
      "id": "C1.0.5",
      "rel": "teaches"
+    },
+    {
+     "id": "C1.0.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Each child shares a thought on a big question and listens to those of the others: points of view are set side by side."
+   "why": "Each child shares a thought on a big question and listens to those of the others: points of view are set side by side. C1.0.6 teaches: K-785 and the routine: speaks with the talking stick, answers the group, gives a reason.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:many-answers-to-big-questions": {
    "rows": [
@@ -474,9 +481,14 @@
     {
      "id": "C1.5.1.M5.8",
      "rel": "prepares"
+    },
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
     }
    ],
-   "why": "The pictures of a simple story are put in order and told: the course of events of a story is understood and given back."
+   "why": "The pictures of a simple story are put in order and told: the course of events of a story is understood and given back. C1.5.1.M5.7 teaches: K-379, K-381: puts the steps of a scene or a process in order and tells it.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:retell-beginning-middle-end": {
    "rows": [
@@ -681,10 +693,11 @@
     },
     {
      "id": "C1.6.2.M5.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The steps of the baking the group did are put in order; mixing the dough and following the recipe happen in the kitchen, not on the page."
+   "why": "The steps of the baking the group did are put in order; mixing the dough and following the recipe happen in the kitchen, not on the page. C1.6.2.M5.4 teaches: K-987 and the routine: bakes after a recipe in pictures, step by step, then puts the steps in order.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:kita-garden": {
    "rows": [
@@ -767,10 +780,15 @@
     },
     {
      "id": "C1.6.2.M5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.2.M5.1",
      "rel": "prepares"
     }
    ],
-   "why": "A tower and a bridge between two towers are built and drawn: building with solid pieces, freely and to a condition; balance is met, no need is answered."
+   "why": "A tower and a bridge between two towers are built and drawn: building with solid pieces, freely and to a condition; balance is met, no need is answered. C1.6.2.M5.2 teaches: K-749 and the routine: builds a bridge a toy car can pass under, finds why it falls, widens the foot or moves the piers. C1.5.2.M5.1 prepares: K-749: chooses exactly the blocks of a building and builds it again.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:compose-shapes": {
    "rows": [
@@ -931,10 +949,11 @@
     },
     {
      "id": "C1.5.2.M5.13",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Things are matched to their view from above and paper shapes are laid on a big plan: the first step to representing a space."
+   "why": "Things are matched to their view from above and paper shapes are laid on a big plan: the first step to representing a space. C1.5.2.M5.13 teaches: K-794 and the routine: traces the plan of a model bedroom and finds or marks a place on it.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:treasure-map-for-a-friend": {
    "rows": [
@@ -961,14 +980,15 @@
     },
     {
      "id": "C1.5.2.M5.9",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "C1.5.2.M4.11",
      "rel": "prepares"
     }
    ],
-   "why": "School, park, fire station and shop are found on the picture map of a neighborhood and a way is drawn along the streets: near places, their use and a path on a plan."
+   "why": "School, park, fire station and shop are found on the picture map of a neighborhood and a way is drawn along the streets: near places, their use and a path on a plan. C1.5.2.M5.9 teaches: K-723 level 3 and the routine: builds the street with boxes, then draws the neighbourhood of the school with the places seen.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:town-and-country": {
    "rows": [
@@ -1009,18 +1029,28 @@
     {
      "id": "C1.5.2.M4.12",
      "rel": "prepares"
-    }
-   ],
-   "why": "How people dress and live in a hot and in a cold place opens the view to less familiar spaces."
-  },
-  "K:land-and-water": {
-   "rows": [
+    },
+    {
+     "id": "C1.5.2.M5.15",
+     "rel": "teaches"
+    },
     {
      "id": "C1.5.2.M5.6",
      "rel": "prepares"
     }
    ],
-   "why": "Land and water are told apart on the globe; no continent or country is named and no planisphere is read."
+   "why": "How people dress and live in a hot and in a cold place opens the view to less familiar spaces. C1.5.2.M5.15 teaches: K-724 and the routine: tells sea ice, desert and rain forest and says who lives there. C1.5.2.M5.6 prepares: The routine: touches the two cold ends and the hot middle of the globe.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Land and water are told apart on the globe; no continent or country is named and no planisphere is read. C1.5.2.M5.6 teaches: K-980 and the routine: finds the ocean, Africa, America, the ice of the pole and France on the planisphere of the class.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:community-helpers": {
    "rows": [
@@ -1074,9 +1104,14 @@
     {
      "id": "C1.6.1.M4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "C1.6.1.M5.2",
+     "rel": "prepares"
     }
    ],
-   "why": "Each grown animal is matched to its young; male and female are not told apart, and the stages between are not shown."
+   "why": "Each grown animal is matched to its young; male and female are not told apart, and the stages between are not shown. C1.6.1.M5.2 prepares: K-205: links five animals to their young and names them.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:caring-for-animals": {
    "rows": [
@@ -1094,10 +1129,11 @@
     },
     {
      "id": "C1.6.1.M5.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Small animals and pets are treated gently, put back where found and given water and food: care, needs and respect for life."
+   "why": "Small animals and pets are treated gently, put back where found and given water and food: care, needs and respect for life. C1.6.1.M5.3 teaches: K-971 and the routine: lists what the snails need, fits out their box after the list and gives them the care of the day.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:five-senses": {
    "rows": [
@@ -1286,10 +1322,11 @@
     },
     {
      "id": "C1.6.2.M5.10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Everyday acts that help the earth are told from those that harm it: respectful gestures are recognised, the common action is left to the class."
+   "why": "Everyday acts that help the earth are told from those that harm it: respectful gestures are recognised, the common action is left to the class. C1.6.2.M5.10 teaches: K-778 and the routine: the class chooses one gesture for the week and each child does it without being reminded.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:observe-rocks": {
    "rows": [
@@ -1309,9 +1346,14 @@
     {
      "id": "C1.6.2.M3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
     }
    ],
-   "why": "Things of iron, wood, plastic, rubber and cloth are tested with a magnet: materials are told apart by one of their properties."
+   "why": "Things of iron, wood, plastic, rubber and cloth are tested with a magnet: materials are told apart by one of their properties. C1.6.2.M5.2 prepares: The routine: finds what the magnet attracts and uses it (the magnetism the goal asks to use in an object).",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:natural-made": {
    "rows": [
@@ -1334,10 +1376,11 @@
     },
     {
      "id": "C1.6.2.M5.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Everyday objects are named and joined to what they do (scissors cut, a spade digs); the part that does it is only looked for on the harder page."
+   "why": "Everyday objects are named and joined to what they do (scissors cut, a spade digs); the part that does it is only looked for on the harder page. C1.6.2.M5.1 teaches: K-748 and the routine: finds the part that moves (wheel, hinge, spring) and says what it lets the object do.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "P:fire-brigade-kit": {
    "rows": [
@@ -1490,14 +1533,15 @@
    "rows": [
     {
      "id": "C1.6.2.M5.6",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "C1.6.2.M5.10",
      "rel": "prepares"
     }
    ],
-   "why": "What needs electricity is found, with how to save it and stay safe near a socket."
+   "why": "What needs electricity is found, with how to save it and stay safe near a socket. C1.6.2.M5.6 teaches: K-975 and the routine: tells plug, battery or none and says the rules that keep him safe.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:boat-problem": {
    "rows": [
@@ -1525,10 +1569,11 @@
    "rows": [
     {
      "id": "C1.6.2.M5.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The boat that must keep the bear dry is drawn before it is built."
+   "why": "The boat that must keep the bear dry is drawn before it is built. C1.6.2.M5.2 teaches: K-699 and the routine: draws, builds and changes a boat that must keep the bear dry, after what his tests in water showed.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:boat-test": {
    "rows": [
@@ -1578,10 +1623,11 @@
     },
     {
      "id": "C1.6.2.M5.11",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Pills, smoke and medicine are left alone and an adult is told: risks at home, known by the thing."
+   "why": "Pills, smoke and medicine are left alone and an adult is told: risks at home, known by the thing. C1.6.2.M5.11 teaches: K-806 and the routine: finds the products and medicines of a room that he does not touch and tells an adult.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:road-safety": {
    "rows": [
@@ -1614,10 +1660,11 @@
    "rows": [
     {
      "id": "C1.6.2.M5.11",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The helmet or the seat belt is matched to the ride: protection against one risk of every day."
+   "why": "The helmet or the seat belt is matched to the ride: protection against one risk of every day. C1.6.2.M5.11 teaches: K-803 and the routine: says when a helmet, a belt or a booster seat is needed and checks that it is well put on.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "P:be-seen": {
    "rows": [
@@ -1983,9 +2030,14 @@
     {
      "id": "C1.5.1.M5.12",
      "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.11",
+     "rel": "teaches"
     }
    ],
-   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page."
+   "why": "The child says which of two things takes longer and measures time with claps in a steady beat and with a sand timer. A goal marked as prepared comes later or asks for more than this page. C1.5.1.M5.11 teaches: The routine of the lesson: the group tidies a corner in the time of the sand timer and decides where to begin.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   },
   "K:what-is-in-the-wrong-place": {
    "rows": [
@@ -2268,6 +2320,46 @@
     }
    ],
    "why": "The child colours and decorates the open letters of a word so that one sees what it means, and at last the own name."
+  },
+  "1:plant-parts": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "C1.6.1.M5.1 teaches: G1-376 level 1 and the routine: finds root, stem, leaf and flower on a real plant, then on the drawing.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
+  },
+  "1:animal-classes-coverings": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "C1.6.1.M5.1 teaches: G1-205 level 1 and the routine: tells hair, feathers and scales apart and sorts six animals by them.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "C1.6.1.M5.1 prepares: K-202 and the routine: feels, names and describes fruits and vegetables.",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "C1.6.2.M5.2 prepares: The routine: makes shadows with what lets no light through (the opacity the goal asks to use in an object).",
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
   }
  }
 }

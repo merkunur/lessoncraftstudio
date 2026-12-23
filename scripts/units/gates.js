@@ -20,7 +20,9 @@
  *   P4  scripts    a sub pack has at least 5 blocks with reading, writing and math; every block's script has what to
  *                  say (in quotation marks), how to start together and what to do when a child is stuck; a week day's
  *                  script names only things its page shows (scripts/sub-plans/picture-words.js: a picture word of the library
- *                  must be a picture of the page or a word it prints, or an example of the point's rule)
+ *                  must be a picture of the page or a word it prints, or an example of the point's rule); the direction a
+ *                  block quotes is printed on its page (2026-12-22: the proofs of scripts/sub-plans/page-directions.js, in
+ *                  the languages that file holds) and no title, direction or script holds an unfilled {…}
  *   P5  tier truth no visible string says the material is free (the plan's name comes from the pricing catalogue)
  *   P6  strings    every language's ui file holds exactly the keys of the English one
  *   P8  review     a sub pack takes nothing the plans of its grade teach after the pack's time of year (start: the first
@@ -88,7 +90,10 @@ const QUOTED = /["“„«»”][^"“”„«»]{3,}["”“»«]/;
 
 const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape } = require('../sub-plans/position.js');
 const { mismatches: pictureMismatches, LANG: PICTURE_LANG } = require('../sub-plans/picture-words.js');
+const { proofOf } = require('../sub-plans/page-directions.js');
 const SUB_DIR = path.join(REPO, 'scripts', 'sub-plans');
+// (fr-units-world-k, 2026-12-22) the years whose substitute lessons never hand out a copy the class gets in a lesson (fresh-copies.json never: "fr K science")
+const NO_LESSON_COPY = new Set(readJson(path.join(SUB_DIR, 'fresh-copies.json')).never || []);
 const PACE = require('./pacing.js');
 // the week count a description names in words (the three languages that have units), for P9
 const WEEK_WORDS = { en: ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'], de: ['', 'eine', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn'], sv: ['', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'],
@@ -104,6 +109,8 @@ function load() {
   // the week days (Part 5.4): the worksheet family of each type, and what each English page shows
   d.subFamily = (readJson(path.join(SUB_DIR, 'type-families.json')) || { types: {} }).types;
   d.subPages = (readJson(path.join(SUB_DIR, 'page-pictures.json')) || { pages: {} }).pages;
+  // the pages whose printed text was seen to hold the direction their pack quotes, by language (page-directions.js)
+  d.subProofs = Object.fromEntries(Object.entries(readJson(path.join(SUB_DIR, 'page-directions.json')) || {}).filter(([l]) => l !== '$comment').map(([l, x]) => [l, new Set(x.split(' '))]));
   for (const l of LOCALES) {
     const units = readJson(path.join(C, 'units', 'units.' + l + '.json'));
     const packs = readJson(path.join(C, 'sub-plans', 'packs.' + l + '.json'));
@@ -261,7 +268,8 @@ function run(d) {
     // sub packs: a day of review takes nothing the plans of its grade teach after the pack's time of year (P8), and a
     // grade's packs share no page (a teacher who is out twice gets a second day, not the same pages)
     const weeks = planWeeks({ units: L.units, plans: L.plans });
-    const typeOf = new Map();
+    const typeOf = new Map(), handed = new Map();
+    if ([...NO_LESSON_COPY].some((x) => x.startsWith(l + ' '))) for (const u of L.units) for (const x of u.lessons || []) for (const slug of [...(x.paper || []).flatMap((y) => [y.core, y.easy, y.hard]), (x.exit || {}).slug, (x.screen || {}).slug]) if (slug && !handed.has(u.grade + ' ' + slug)) handed.set(u.grade + ' ' + slug, u.id + ' lesson ' + x.n);
     for (const p of L.packs) {
       const w = l + ' pack ' + p.id;
       // a preschool theme day (2026-12-14) reviews its own theme unit: its points and its pages
@@ -275,6 +283,7 @@ function run(d) {
         if (p.position === 'theme' && b.core && !unitPages.has(b.core)) fail('P8', w + ' block ' + b.key + ': the page ' + b.core + ' is not a page of the theme unit ' + p.unit);
         for (const slug of [b.core, b.easy, b.hard].filter(Boolean)) {
           const k = p.grade + ' ' + slug;
+          if (NO_LESSON_COPY.has(l + ' ' + p.grade + ' ' + p.subject) && handed.has(k)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is the copy the class gets in ' + handed.get(k));
           if (holidayPage(l, slug) && !(p.position === 'theme' && unitPages.has(slug))) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' belongs to a holiday');
           if (SKIP_PAGE.has(slug)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is on the list of pages no pack hands out (scripts/sub-plans/skip-pages.json)');
           if (typeOf.has(k)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is also in pack ' + typeOf.get(k) + ' of the same grade'); else typeOf.set(k, p.id);
@@ -305,6 +314,8 @@ function run(d) {
         if (!s.say || !QUOTED.test(s.say)) fail('P4', bw + ': the script does not give what to say (nothing in quotation marks)');
         if (!s.first || s.first.length < 40) fail('P4', bw + ': the script does not say how to start together');
         if (!s.stuck || s.stuck.length < 40) fail('P4', bw + ': the script does not say what to do when a child is stuck');
+        for (const t of [b.title, b.instruction, b.together, s.say, s.first, s.stuck]) if (/[{}]/.test(t || '')) fail('P4', bw + ': an unfilled place in "' + t.slice(0, 80) + '"');
+        if (b.core && d.subProofs[l] && !d.subProofs[l].has(proofOf(l, b.core, b.instruction))) fail('P4', bw + ': the page ' + b.core + ' was not seen to print "' + String(b.instruction).slice(0, 80) + '" (scripts/sub-plans/page-directions.js --loc=' + l + ' says how to put it right)');
         for (const t of [s.say, s.first, s.stuck]) if (t && FREE[l].test(t)) fail('P5', bw + ': "' + t.slice(0, 60) + '" says free');
         if (L.uiS && !L.uiS['block_' + b.key]) fail('P6', bw + ': the ui file has no name for this kind of block');
       }
@@ -349,7 +360,7 @@ function run(d) {
       if (name === 'sub-plans/ui' && l !== 'en' && L.packs.some((x) => x.week)) for (const k of Object.keys((d.loc.sv && d.loc.sv.uiS) || {})) if ((/^(week[A-Z]|hubWeek(?!sSubject))/.test(k) || (ui.binderBtn && /^binder[A-Z]/.test(k))) && !ui[k]) fail('P6', l + ' sub-plans/ui: no "' + k + '", which its week lessons show');
       if (name === 'units/ui') for (const [k, needed] of Object.entries(NEEDED_KEYS)) if (needed(L.plans || []) && !ui[k]) fail('P6', l + ' units/ui: its plans need "' + k + '"');
       for (const [k, v] of Object.entries(ui)) { if (typeof v !== 'string' || !v.trim()) fail('P6', l + ' ' + name + ': "' + k + '" is empty'); else if (FREE[l].test(v)) fail('P5', l + ' ' + name + ': "' + k + '" says free'); }
-      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && /_P$/.test(k) && o[k.slice(0, -2)]) && !(name === 'units/ui' && k === 'guideChecklistCols') && !(name === 'units/ui' && k === 'unitEnd_K' && l === 'fr') && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && (l === 'de' || l === 'sv' || l === 'nl' || l === 'no' || l === 'fr') && o[k.slice(0, -2)]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
+      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && /_P$/.test(k) && o[k.slice(0, -2)]) && !(name === 'units/ui' && k === 'guideChecklistCols') && !(name === 'units/ui' && k === 'unitEnd_K' && (l === 'fr' || l === 'nl')) && !(name === 'units/ui' && l === 'fr' && /^subject_(science|social)_K$/.test(k)) && !(name === 'units/ui' && k === 'planHonest_K' && l === 'nl') &&!(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && (l === 'de' || l === 'sv' || l === 'nl' || l === 'no' || l === 'fr') && o[k.slice(0, -2)]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
     }
   }
   return fails;
@@ -363,7 +374,7 @@ const WORD_LESSON = {
   nl: { say: '„Kijk naar je blad: dit is de eerste regel.”', first: 'Maak de eerste regel samen op het bord en laat de kinderen daarna zelf verdergaan.', stuck: 'Laat de eerste regel nog een keer zien en maak de volgende samen met het kind.', picture: ' Wijs de walrus aan.', all: ' De antwoorden van het blad voor iedereen: 3 en 4.', free: ' Het blad is gratis.', year: ' voor het hele schooljaar', weeks: ' in 19 weken' },
   no: { say: '«Se på arket ditt: Her er den første linja.»', first: 'Gjør den første linja på tavla sammen med klassen, og la elevene fortsette på egen hånd.', stuck: 'Vis den første linja en gang til, og gjør den neste sammen med eleven.', picture: ' Pek på hvalrossen, en hvalross.', all: ' Svarene på arket for alle: 3 og 4.', free: ' Arket er gratis.', year: ' for hele skoleåret', weeks: ' over 19 uker' },
 };
-const lend = (d, l) => { const p = clone(d.loc.sv.packs.filter((x) => x.week).find((x) => x.blocks.every((b) => !((d.subPages[b.core] || { pictures: ['walrus'] }).pictures.includes('walrus'))))); const W = WORD_LESSON[l]; p.id = 'lent-' + l; for (const b of p.blocks) b.script = { say: W.say, first: W.first, stuck: W.stuck }; d.loc[l].packs = [p]; return p; };
+const lend = (d, l) => { const p = clone(d.loc.sv.packs.filter((x) => x.week).find((x) => x.blocks.every((b) => !((d.subPages[b.core] || { pictures: ['walrus'] }).pictures.includes('walrus'))))); const W = WORD_LESSON[l]; p.id = 'lent-' + l; for (const b of p.blocks) b.script = { say: W.say, first: W.first, stuck: W.stuck }; if (d.subProofs[l]) for (const b of p.blocks) d.subProofs[l].add(proofOf(l, b.core, b.instruction)); d.loc[l].packs = [p]; return p; };
 const WORD_LOCS = Object.keys(WORD_LESSON);
 const WORD_CLEAN = WORD_LOCS.map((l) => [l + ': a clean lesson of its own words', (d) => { lend(d, l); }, (f) => new RegExp('^P[456]  ' + l + ' (pack lent-|sub-plans/ui)').test(f)]);
 const WORD_POISONS = WORD_LOCS.flatMap((l) => [
@@ -423,6 +434,8 @@ const POISONS = [
   ['a year plan that claims a full year in its description', 'P7', (d) => { d.loc.en.plans[0].metaDescription = d.loc.en.plans[0].metaDescription.replace(/\.$/, ', for a full year.'); }],   /* 2026-12-09: the descriptions no longer say "(not a full year)" (SEO pass of 2026-12-08), so the old replace bit nothing */
   ['a year plan row that is not what its unit says', 'P7', (d) => { d.loc.en.plans[0].units[0].lessons[0] += ' again'; }],
   ['a pack that reviews what its grade teaches later in the year', 'P8', (d) => { const p = d.loc.en.packs.find((x) => x.grade === 'K' && x.position === 'early'); p.blocks[0].point = 'K:combine-groups'; }],
+  ['fr: a substitute lesson with the copy of a lesson', 'P8', (d) => { const p = d.loc.fr.packs.find((x) => x.id === 'scgs-semaine-18'), u = d.loc.fr.units.find((x) => x.id === 'frk-soc-vivre-ensemble-a-l-ecole'); p.blocks[0].core = u.lessons[0].paper[0].core; }, /is the copy the class gets in/],
+  ['fr: a substitute lesson with the copy a lesson shows on the screen', 'P8', (d) => { const p = d.loc.fr.packs.find((x) => x.id === 'hggs-semaine-24'), x = d.loc.fr.units.filter((y) => y.grade === 'K').flatMap((y) => y.lessons).find((y) => y.screen && y.screen.kind === 'page'); p.blocks[0].core = x.screen.slug; }, /is the copy the class gets in/],
   ['a holiday page in a pack', 'P8', (d) => { d.loc.en.packs[0].blocks[0].core = 'word-problems-easy-christmas-g1213'; }],
   ['a week day that reviews what its grade teaches after its week', 'P8', (d) => { const p = d.loc.en.packs.find((x) => x.grade === 'K' && x.week === 1); p.blocks[0].point = 'K:combine-groups'; }],
   ['a point in two neighbouring week days of a grade', 'P8', (d) => { const a = d.loc.en.packs.find((x) => x.grade === '1' && x.week === 1), b = d.loc.en.packs.find((x) => x.grade === '1' && x.week === 2); b.blocks[0].point = a.blocks[0].point; }],
@@ -460,6 +473,10 @@ const POISONS = [
   ['a preschool theme day with a page of another theme', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.position === 'theme'); ps[1].blocks.find((b) => b.key === 'table').core = ps[0].blocks.find((b) => b.key === 'table').core; }],
   ['a version whose minutes do not add up', 'P4', (d) => { d.loc.en.packs.find((x) => x.versions).versions[0].minutes += 5; }],
   ['a version with blocks out of the order of the day', 'P4', (d) => { const v = d.loc.en.packs.find((x) => x.versions).versions[0]; v.blocks = v.blocks.slice().reverse(); }],
+  ['a direction that is not on the page', 'P4  sv', (d) => { const p = d.loc.sv.packs.find((x) => x.blocks.some((b) => b.core && /^Hjälp /.test(b.instruction))); const b = p.blocks.find((x) => x.core && /^Hjälp /.test(x.instruction)); b.instruction = 'Hjälp igelkotten till äppelträdet. Rita en linje längs vägen.'; }],
+  ['another page under the direction of a block', 'P4  en', (d) => { const b = d.loc.en.packs.find((x) => x.week).blocks.find((x) => x.core); b.core += '-2'; }],
+  ['a direction with an unfilled place', 'P4  de', (d) => { const b = d.loc.de.packs.find((x) => x.week).blocks.find((x) => x.core); b.instruction = b.instruction + ' {UNIT}'; }],
+  ['a title with an unfilled place in a language without proofs', 'P4  nl', (d) => { d.loc.nl.packs[0].blocks[0].title += ' {LAST}'; }],
   ...WORD_POISONS,
 ];
 
@@ -474,10 +491,10 @@ if (process.argv.includes('--poison')) {
     const f = run(d).find(bites);
     if (f) { bad++; console.log('FAIL  ' + name + ' does not pass: ' + f); }
   }
-  for (const [name, gate, spoil] of POISONS.filter(([n]) => n.startsWith(ONLY))) {
+  for (const [name, gate, spoil, says] of POISONS.filter(([n]) => n.startsWith(ONLY))) {
     const d = load();
     spoil(d);
-    const hit = run(d).some((f) => f.startsWith(gate));
+    const hit = run(d).some((f) => f.startsWith(gate) && (!(says instanceof RegExp) || says.test(f)));
     if (!hit) { bad++; console.log('FAIL  poison not caught by ' + gate + ': ' + name); }
   }
   console.log(bad ? bad + ' poison problem(s)' : 'all ' + POISONS.length + ' poisons caught, the real files pass');

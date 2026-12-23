@@ -19170,6 +19170,48 @@
    "prerequisites": []
   },
   {
+   "id": "3:e-or-ae",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Foundational Skills",
+   "sourceStrand": "Foundational Skills",
+   "skill": "Choose e or æ in common Norwegian words: er, her, der, være, lære",
+   "code": "READINESS:e-or-ae",
+   "types": [
+    "G3-153"
+   ],
+   "families": [
+    "spelling-rules"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 487,
+   "prerequisites": []
+  },
+  {
+   "id": "3:double-consonant-before-ending",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Foundational Skills",
+   "sourceStrand": "Foundational Skills",
+   "skill": "Leave out one of two like consonants when another consonant follows in an ending: gammel, gamle; kalle, kalte",
+   "code": "READINESS:double-consonant-before-ending",
+   "types": [
+    "G3-154"
+   ],
+   "families": [
+    "spelling-rules"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 488,
+   "prerequisites": []
+  },
+  {
    "id": "3:proofread-and-publish",
    "grade": "3",
    "subject": "literacy",
@@ -19186,7 +19228,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 487,
+   "order": 489,
    "prerequisites": []
   },
   {
@@ -19206,7 +19248,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 488,
+   "order": 490,
    "prerequisites": []
   },
   {
@@ -19226,7 +19268,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 489,
+   "order": 491,
    "prerequisites": []
   },
   {
@@ -19247,7 +19289,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 490,
+   "order": 492,
    "prerequisites": []
   },
   {
@@ -19267,7 +19309,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 491,
+   "order": 493,
    "prerequisites": []
   },
   {
@@ -19287,7 +19329,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 492,
+   "order": 494,
    "prerequisites": []
   },
   {
@@ -19307,7 +19349,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 493,
+   "order": 495,
    "prerequisites": []
   },
   {
@@ -19330,7 +19372,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 494,
+   "order": 496,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -19352,7 +19394,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 495,
+   "order": 497,
    "prerequisites": []
   },
   {
@@ -19372,7 +19414,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 496,
+   "order": 498,
    "prerequisites": []
   },
   {
@@ -19397,7 +19439,7 @@
     311
    ],
    "verdict": "partial",
-   "order": 497,
+   "order": 499,
    "prerequisites": [
     "2:synonyms",
     "1:shades-of-meaning"
@@ -19420,7 +19462,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 498,
+   "order": 500,
    "prerequisites": []
   },
   {
@@ -19441,7 +19483,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 499,
+   "order": 501,
    "prerequisites": []
   },
   {
@@ -19461,7 +19503,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 500,
+   "order": 502,
    "prerequisites": []
   },
   {
@@ -19481,7 +19523,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 501,
+   "order": 503,
    "prerequisites": []
   },
   {
@@ -19505,7 +19547,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 502,
+   "order": 504,
    "prerequisites": [
     "2:root-words"
    ]
@@ -19530,7 +19572,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 503,
+   "order": 505,
    "prerequisites": [
     "3:person-words",
     "2:verb-forms"
@@ -19553,7 +19595,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 504,
+   "order": 506,
    "prerequisites": []
   },
   {
@@ -19573,7 +19615,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 505,
+   "order": 507,
    "prerequisites": []
   },
   {
@@ -19593,7 +19635,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 506,
+   "order": 508,
    "prerequisites": []
   },
   {
@@ -19613,7 +19655,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 507,
+   "order": 509,
    "prerequisites": []
   },
   {
@@ -19635,7 +19677,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 508,
+   "order": 510,
    "prerequisites": []
   },
   {
@@ -19655,7 +19697,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 509,
+   "order": 511,
    "prerequisites": []
   },
   {
@@ -19679,7 +19721,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 510,
+   "order": 512,
    "prerequisites": []
   },
   {
@@ -19699,7 +19741,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 511,
+   "order": 513,
    "prerequisites": []
   },
   {
@@ -19719,7 +19761,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 512,
+   "order": 514,
    "prerequisites": []
   },
   {
@@ -19739,7 +19781,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 513,
+   "order": 515,
    "prerequisites": []
   },
   {
@@ -19761,7 +19803,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 514,
+   "order": 516,
    "prerequisites": []
   },
   {
@@ -19781,7 +19823,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 515,
+   "order": 517,
    "prerequisites": []
   },
   {
@@ -19801,7 +19843,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 516,
+   "order": 518,
    "prerequisites": []
   },
   {
@@ -19821,7 +19863,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 517,
+   "order": 519,
    "prerequisites": []
   },
   {
@@ -19841,7 +19883,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 518,
+   "order": 520,
    "prerequisites": []
   },
   {
@@ -19861,7 +19903,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 519,
+   "order": 521,
    "prerequisites": []
   },
   {
@@ -19884,7 +19926,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 520,
+   "order": 522,
    "prerequisites": []
   },
   {
@@ -19905,7 +19947,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 521,
+   "order": 523,
    "prerequisites": []
   },
   {
@@ -19925,7 +19967,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 522,
+   "order": 524,
    "prerequisites": []
   },
   {
@@ -19945,7 +19987,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 523,
+   "order": 525,
    "prerequisites": []
   },
   {
@@ -19965,7 +20007,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 524,
+   "order": 526,
    "prerequisites": []
   },
   {
@@ -19989,7 +20031,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 525,
+   "order": 527,
    "prerequisites": []
   },
   {
@@ -20009,7 +20051,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 526,
+   "order": 528,
    "prerequisites": []
   },
   {
@@ -20030,7 +20072,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 527,
+   "order": 529,
    "prerequisites": []
   },
   {
@@ -20051,7 +20093,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 528,
+   "order": 530,
    "prerequisites": []
   },
   {
@@ -20071,7 +20113,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 529,
+   "order": 531,
    "prerequisites": []
   },
   {
@@ -20091,7 +20133,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 530,
+   "order": 532,
    "prerequisites": []
   },
   {
@@ -20113,7 +20155,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 531,
+   "order": 533,
    "prerequisites": []
   },
   {
@@ -20135,7 +20177,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 532,
+   "order": 534,
    "prerequisites": []
   },
   {
@@ -20155,7 +20197,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 533,
+   "order": 535,
    "prerequisites": []
   },
   {
@@ -20177,7 +20219,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 534,
+   "order": 536,
    "prerequisites": []
   },
   {
@@ -20197,7 +20239,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 535,
+   "order": 537,
    "prerequisites": []
   },
   {
@@ -20217,7 +20259,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 536,
+   "order": 538,
    "prerequisites": []
   },
   {
@@ -20237,7 +20279,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 537,
+   "order": 539,
    "prerequisites": []
   },
   {
@@ -20258,7 +20300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 538,
+   "order": 540,
    "prerequisites": []
   },
   {
@@ -20280,7 +20322,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 539,
+   "order": 541,
    "prerequisites": []
   },
   {
@@ -20302,7 +20344,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 540,
+   "order": 542,
    "prerequisites": []
   },
   {
@@ -20323,7 +20365,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 541,
+   "order": 543,
    "prerequisites": []
   },
   {
@@ -20344,7 +20386,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 542,
+   "order": 544,
    "prerequisites": []
   },
   {
@@ -20365,7 +20407,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 543,
+   "order": 545,
    "prerequisites": []
   },
   {
@@ -20385,7 +20427,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 544,
+   "order": 546,
    "prerequisites": []
   },
   {
@@ -20405,7 +20447,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 545,
+   "order": 547,
+   "prerequisites": []
+  },
+  {
+   "id": "3:nordic-neighbours",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Compare Norwegian, Swedish and Danish words and spot false friends",
+   "code": "READINESS:nordic-neighbours",
+   "types": [
+    "G3-162"
+   ],
+   "families": [
+    "matching"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 548,
    "prerequisites": []
   },
   {
@@ -20429,7 +20491,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 546,
+   "order": 549,
    "prerequisites": []
   },
   {
@@ -20449,7 +20511,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 547,
+   "order": 550,
    "prerequisites": []
   },
   {
@@ -20473,7 +20535,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 548,
+   "order": 551,
    "prerequisites": []
   },
   {
@@ -20493,7 +20555,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 549,
+   "order": 552,
    "prerequisites": []
   },
   {
@@ -20513,7 +20575,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 550,
+   "order": 553,
    "prerequisites": []
   },
   {
@@ -20533,7 +20595,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 551,
+   "order": 554,
    "prerequisites": []
   },
   {
@@ -20553,7 +20615,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 552,
+   "order": 555,
    "prerequisites": []
   },
   {
@@ -20574,7 +20636,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 553,
+   "order": 556,
    "prerequisites": []
   },
   {
@@ -20596,7 +20658,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 554,
+   "order": 557,
    "prerequisites": []
   },
   {
@@ -20616,7 +20678,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 555,
+   "order": 558,
    "prerequisites": []
   },
   {
@@ -20636,7 +20698,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 556,
+   "order": 559,
    "prerequisites": []
   },
   {
@@ -20656,7 +20718,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 557,
+   "order": 560,
    "prerequisites": []
   },
   {
@@ -20678,7 +20740,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 558,
+   "order": 561,
    "prerequisites": []
   },
   {
@@ -20700,7 +20762,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 559,
+   "order": 562,
    "prerequisites": []
   },
   {
@@ -20720,7 +20782,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 560,
+   "order": 563,
    "prerequisites": []
   },
   {
@@ -20740,7 +20802,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 561,
+   "order": 564,
    "prerequisites": []
   },
   {
@@ -20760,7 +20822,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 562,
+   "order": 565,
    "prerequisites": []
   },
   {
@@ -20783,7 +20845,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 563,
+   "order": 566,
    "prerequisites": []
   },
   {
@@ -20807,7 +20869,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 564,
+   "order": 567,
    "prerequisites": []
   },
   {
@@ -20827,7 +20889,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 565,
+   "order": 568,
    "prerequisites": []
   },
   {
@@ -20848,7 +20910,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 566,
+   "order": 569,
    "prerequisites": []
   },
   {
@@ -20868,7 +20930,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 567,
+   "order": 570,
    "prerequisites": []
   },
   {
@@ -20888,7 +20950,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 568,
+   "order": 571,
    "prerequisites": []
   },
   {
@@ -20908,7 +20970,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 569,
+   "order": 572,
    "prerequisites": []
   },
   {
@@ -20928,7 +20990,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 570,
+   "order": 573,
    "prerequisites": []
   },
   {
@@ -20948,7 +21010,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 571,
+   "order": 574,
    "prerequisites": []
   },
   {
@@ -20968,7 +21030,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 572,
+   "order": 575,
    "prerequisites": []
   },
   {
@@ -20988,7 +21050,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 573,
+   "order": 576,
    "prerequisites": []
   },
   {
@@ -21008,7 +21070,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 574,
+   "order": 577,
    "prerequisites": []
   },
   {
@@ -21028,7 +21090,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 575,
+   "order": 578,
    "prerequisites": []
   },
   {
@@ -21051,7 +21113,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 576,
+   "order": 579,
    "prerequisites": []
   },
   {
@@ -21072,7 +21134,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 577,
+   "order": 580,
    "prerequisites": []
   },
   {
@@ -21094,7 +21156,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 578,
+   "order": 581,
    "prerequisites": []
   },
   {
@@ -21116,7 +21178,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 579,
+   "order": 582,
    "prerequisites": []
   },
   {
@@ -21140,7 +21202,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 580,
+   "order": 583,
    "prerequisites": []
   },
   {
@@ -21160,7 +21222,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 581,
+   "order": 584,
    "prerequisites": []
   },
   {
@@ -21181,7 +21243,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 582,
+   "order": 585,
    "prerequisites": []
   },
   {
@@ -21203,7 +21265,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 583,
+   "order": 586,
+   "prerequisites": []
+  },
+  {
+   "id": "3:noun-four-forms",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Use the four forms of a Norwegian noun: en bil, bilen, biler, bilene",
+   "code": "READINESS:noun-four-forms",
+   "types": [
+    "G3-151"
+   ],
+   "families": [
+    "singular-plural"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 587,
    "prerequisites": []
   },
   {
@@ -21224,7 +21306,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 584,
+   "order": 588,
    "prerequisites": []
   },
   {
@@ -21245,7 +21327,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 585,
+   "order": 589,
    "prerequisites": []
   },
   {
@@ -21266,7 +21348,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 586,
+   "order": 590,
    "prerequisites": []
   },
   {
@@ -21287,7 +21369,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 587,
+   "order": 591,
    "prerequisites": []
   },
   {
@@ -21308,7 +21390,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 588,
+   "order": 592,
    "prerequisites": []
   },
   {
@@ -21329,7 +21411,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 589,
+   "order": 593,
    "prerequisites": []
   },
   {
@@ -21353,7 +21435,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 590,
+   "order": 594,
+   "prerequisites": []
+  },
+  {
+   "id": "3:past-tense-endings",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Write regular Norwegian verbs in the past tense with -et, -te, -de or -dde",
+   "code": "READINESS:past-tense-endings",
+   "types": [
+    "G3-152"
+   ],
+   "families": [
+    "verb-forms"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 595,
+   "prerequisites": []
+  },
+  {
+   "id": "3:verb-table",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Give the four forms of common Norwegian verbs: å lese, leser, leste, har lest",
+   "code": "READINESS:verb-table",
+   "types": [
+    "G3-163"
+   ],
+   "families": [
+    "verb-forms"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 596,
    "prerequisites": []
   },
   {
@@ -21374,7 +21496,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 591,
+   "order": 597,
    "prerequisites": []
   },
   {
@@ -21394,7 +21516,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 592,
+   "order": 598,
    "prerequisites": []
   },
   {
@@ -21414,7 +21536,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 593,
+   "order": 599,
    "prerequisites": []
   },
   {
@@ -21434,7 +21556,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 594,
+   "order": 600,
    "prerequisites": []
   },
   {
@@ -21454,7 +21576,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 595,
+   "order": 601,
    "prerequisites": []
   },
   {
@@ -21474,7 +21596,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 596,
+   "order": 602,
    "prerequisites": []
   },
   {
@@ -21495,7 +21617,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 597,
+   "order": 603,
    "prerequisites": []
   },
   {
@@ -21515,7 +21637,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 598,
+   "order": 604,
    "prerequisites": []
   },
   {
@@ -21535,7 +21657,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 599,
+   "order": 605,
    "prerequisites": []
   },
   {
@@ -21558,7 +21680,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 600,
+   "order": 606,
    "prerequisites": []
   },
   {
@@ -21578,7 +21700,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 601,
+   "order": 607,
    "prerequisites": []
   },
   {
@@ -21603,7 +21725,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 602,
+   "order": 608,
    "prerequisites": []
   },
   {
@@ -21627,7 +21749,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 603,
+   "order": 609,
    "prerequisites": []
   },
   {
@@ -21649,7 +21771,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 604,
+   "order": 610,
    "prerequisites": []
   },
   {
@@ -21669,7 +21791,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 605,
+   "order": 611,
    "prerequisites": []
   },
   {
@@ -21691,7 +21813,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 606,
+   "order": 612,
    "prerequisites": []
   },
   {
@@ -21711,7 +21833,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 607,
+   "order": 613,
    "prerequisites": []
   },
   {
@@ -21733,7 +21855,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 608,
+   "order": 614,
    "prerequisites": []
   },
   {
@@ -21756,7 +21878,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 609,
+   "order": 615,
    "prerequisites": []
   },
   {
@@ -21776,7 +21898,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 610,
+   "order": 616,
    "prerequisites": []
   },
   {
@@ -21797,7 +21919,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 611,
+   "order": 617,
    "prerequisites": []
   },
   {
@@ -21817,7 +21939,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 612,
+   "order": 618,
    "prerequisites": []
   },
   {
@@ -21837,7 +21959,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 613,
+   "order": 619,
    "prerequisites": []
   },
   {
@@ -21857,7 +21979,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 614,
+   "order": 620,
    "prerequisites": []
   },
   {
@@ -21879,7 +22001,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 615,
+   "order": 621,
    "prerequisites": []
   },
   {
@@ -21900,7 +22022,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 616,
+   "order": 622,
    "prerequisites": []
   },
   {
@@ -21920,7 +22042,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 617,
+   "order": 623,
    "prerequisites": []
   },
   {
@@ -21940,7 +22062,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 618,
+   "order": 624,
    "prerequisites": []
   },
   {
@@ -21961,7 +22083,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 619,
+   "order": 625,
    "prerequisites": []
   },
   {
@@ -21981,7 +22103,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 620,
+   "order": 626,
    "prerequisites": []
   },
   {
@@ -22001,7 +22123,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 621,
+   "order": 627,
    "prerequisites": []
   },
   {
@@ -22021,7 +22143,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 622,
+   "order": 628,
    "prerequisites": []
   },
   {
@@ -22042,7 +22164,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 623,
+   "order": 629,
    "prerequisites": []
   },
   {
@@ -22062,7 +22184,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 624,
+   "order": 630,
    "prerequisites": []
   },
   {
@@ -22083,7 +22205,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 625,
+   "order": 631,
    "prerequisites": []
   },
   {
@@ -22103,7 +22225,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 626,
+   "order": 632,
    "prerequisites": []
   },
   {
@@ -22123,7 +22245,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 627,
+   "order": 633,
    "prerequisites": []
   },
   {
@@ -22144,7 +22266,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 628,
+   "order": 634,
+   "prerequisites": []
+  },
+  {
+   "id": "3:da-or-naar",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Choose da for something that happened once and når for habits and the future",
+   "code": "READINESS:da-or-naar",
+   "types": [
+    "G3-155"
+   ],
+   "families": [
+    "cloze"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 635,
+   "prerequisites": []
+  },
+  {
+   "id": "3:comma-before-men",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Put a comma before men when it joins two sentences",
+   "code": "READINESS:comma-before-men",
+   "types": [
+    "G3-156"
+   ],
+   "families": [
+    "capitals-punctuation"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 636,
    "prerequisites": []
   },
   {
@@ -22164,7 +22326,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 629,
+   "order": 637,
    "prerequisites": []
   },
   {
@@ -22184,7 +22346,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 630,
+   "order": 638,
    "prerequisites": []
   },
   {
@@ -22208,7 +22370,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 631,
+   "order": 639,
    "prerequisites": []
   },
   {
@@ -22228,7 +22390,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 632,
+   "order": 640,
    "prerequisites": []
   },
   {
@@ -22248,7 +22410,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 633,
+   "order": 641,
    "prerequisites": []
   },
   {
@@ -22268,7 +22430,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 634,
+   "order": 642,
    "prerequisites": []
   },
   {
@@ -22288,7 +22450,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 635,
+   "order": 643,
    "prerequisites": []
   },
   {
@@ -22313,7 +22475,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 636,
+   "order": 644,
    "prerequisites": []
   },
   {
@@ -22338,7 +22500,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 637,
+   "order": 645,
    "prerequisites": []
   },
   {
@@ -22358,7 +22520,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 638,
+   "order": 646,
    "prerequisites": []
   },
   {
@@ -22378,7 +22540,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 639,
+   "order": 647,
    "prerequisites": []
   },
   {
@@ -22398,7 +22560,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 640,
+   "order": 648,
    "prerequisites": []
   },
   {
@@ -22418,7 +22580,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 641,
+   "order": 649,
    "prerequisites": []
   },
   {
@@ -22441,7 +22603,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 642,
+   "order": 650,
    "prerequisites": []
   },
   {
@@ -22458,7 +22620,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 643,
+   "order": 651,
    "prerequisites": []
   },
   {
@@ -22483,7 +22645,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 644,
+   "order": 652,
    "prerequisites": []
   },
   {
@@ -22505,7 +22667,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 645,
+   "order": 653,
    "prerequisites": []
   },
   {
@@ -22525,7 +22687,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 646,
+   "order": 654,
    "prerequisites": []
   },
   {
@@ -22545,7 +22707,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 647,
+   "order": 655,
    "prerequisites": []
   },
   {
@@ -22569,7 +22731,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 648,
+   "order": 656,
    "prerequisites": []
   },
   {
@@ -22592,7 +22754,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 649,
+   "order": 657,
    "prerequisites": []
   },
   {
@@ -22612,7 +22774,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 650,
+   "order": 658,
    "prerequisites": []
   },
   {
@@ -22632,7 +22794,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 651,
+   "order": 659,
    "prerequisites": []
   },
   {
@@ -22652,7 +22814,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 652,
+   "order": 660,
    "prerequisites": []
   },
   {
@@ -22672,7 +22834,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 653,
+   "order": 661,
    "prerequisites": []
   },
   {
@@ -22695,7 +22857,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 654,
+   "order": 662,
    "prerequisites": []
   },
   {
@@ -22715,7 +22877,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 655,
+   "order": 663,
+   "prerequisites": []
+  },
+  {
+   "id": "3:bokmaal-nynorsk-words",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Match common words in bokmål and nynorsk and see how alike they are",
+   "code": "READINESS:bokmaal-nynorsk-words",
+   "types": [
+    "G3-159"
+   ],
+   "families": [
+    "matching"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 664,
+   "prerequisites": []
+  },
+  {
+   "id": "3:bokmaal-nynorsk-sentences",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Compare the same sentence in bokmål and nynorsk and write simple sentences in nynorsk with a word list",
+   "code": "READINESS:bokmaal-nynorsk-sentences",
+   "types": [
+    "G3-160"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 665,
+   "prerequisites": []
+  },
+  {
+   "id": "3:read-nynorsk",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Read a short text in nynorsk and show understanding",
+   "code": "READINESS:read-nynorsk",
+   "types": [
+    "G3-161"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 666,
    "prerequisites": []
   },
   {
@@ -22736,7 +22958,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 656,
+   "order": 667,
    "prerequisites": []
   },
   {
@@ -22758,7 +22980,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 657,
+   "order": 668,
    "prerequisites": []
   },
   {
@@ -22778,7 +23000,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 658,
+   "order": 669,
    "prerequisites": []
   },
   {
@@ -22799,7 +23021,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 659,
+   "order": 670,
+   "prerequisites": []
+  },
+  {
+   "id": "3:wordplay",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Play with alliteration, riddles and words with two meanings and explain the joke",
+   "code": "READINESS:wordplay",
+   "types": [
+    "G3-157"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 671,
+   "prerequisites": []
+  },
+  {
+   "id": "3:song-lyrics",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Read a traditional song as a poem: rhyme, refrain and old words",
+   "code": "READINESS:song-lyrics",
+   "types": [
+    "G3-158"
+   ],
+   "families": [
+    "rhyming-words"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 672,
    "prerequisites": []
   },
   {
@@ -22819,7 +23081,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 660,
+   "order": 673,
    "prerequisites": []
   },
   {
@@ -22839,7 +23101,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 661,
+   "order": 674,
    "prerequisites": []
   },
   {
@@ -22860,7 +23122,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 662,
+   "order": 675,
    "prerequisites": []
   },
   {
@@ -22880,7 +23142,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 663,
+   "order": 676,
    "prerequisites": []
   },
   {
@@ -22900,7 +23162,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 664,
+   "order": 677,
    "prerequisites": []
   },
   {
@@ -22920,7 +23182,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 665,
+   "order": 678,
    "prerequisites": []
   },
   {
@@ -22940,7 +23202,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 666,
+   "order": 679,
    "prerequisites": []
   },
   {
@@ -22962,7 +23224,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 667,
+   "order": 680,
    "prerequisites": []
   },
   {
@@ -22983,7 +23245,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 668,
+   "order": 681,
    "prerequisites": []
   },
   {
@@ -23003,7 +23265,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 669,
+   "order": 682,
    "prerequisites": []
   },
   {
@@ -23026,7 +23288,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 670,
+   "order": 683,
    "prerequisites": []
   },
   {
@@ -23046,7 +23308,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 671,
+   "order": 684,
    "prerequisites": []
   },
   {
@@ -23066,7 +23328,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 672,
+   "order": 685,
    "prerequisites": []
   },
   {
@@ -23088,7 +23350,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 673,
+   "order": 686,
    "prerequisites": []
   },
   {
@@ -23108,7 +23370,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 674,
+   "order": 687,
    "prerequisites": []
   },
   {
@@ -23131,7 +23393,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 675,
+   "order": 688,
    "prerequisites": []
   },
   {
@@ -23151,7 +23413,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 676,
+   "order": 689,
    "prerequisites": []
   },
   {
@@ -23172,7 +23434,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 677,
+   "order": 690,
    "prerequisites": []
   },
   {
@@ -23196,7 +23458,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 678,
+   "order": 691,
    "prerequisites": []
   },
   {
@@ -24936,6 +25198,46 @@
    "prerequisites": []
   },
   {
+   "id": "1:taste-tests",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Taste small samples, name the taste and find that people like different things.",
+   "code": "READINESS:taste-tests",
+   "types": [
+    "G1-972"
+   ],
+   "families": [
+    "five-senses"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 83,
+   "prerequisites": []
+  },
+  {
+   "id": "1:i-wonder-i-find-out",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Ask a question about something from nature, find out and tell how.",
+   "code": "READINESS:i-wonder-i-find-out",
+   "types": [
+    "G1-971"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 84,
+   "prerequisites": []
+  },
+  {
    "id": "1:safe-sound-tests",
    "grade": "1",
    "subject": "science",
@@ -24952,7 +25254,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -24974,7 +25276,7 @@
     219
    ],
    "verdict": "gap",
-   "order": 84,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -24994,7 +25296,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -25014,7 +25316,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 88,
    "prerequisites": []
   },
   {
@@ -25037,7 +25339,7 @@
     239
    ],
    "verdict": "gap",
-   "order": 87,
+   "order": 89,
    "prerequisites": []
   },
   {
@@ -25058,7 +25360,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -25078,7 +25380,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 91,
    "prerequisites": []
   },
   {
@@ -25098,7 +25400,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -25120,7 +25422,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 93,
    "prerequisites": []
   },
   {
@@ -25148,7 +25450,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 92,
+   "order": 94,
    "prerequisites": []
   },
   {
@@ -25168,7 +25470,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -25190,7 +25492,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 94,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -25210,7 +25512,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -25231,7 +25533,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -25252,7 +25554,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 99,
    "prerequisites": []
   },
   {
@@ -25273,7 +25575,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -25294,7 +25596,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -25315,7 +25617,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 102,
+   "prerequisites": []
+  },
+  {
+   "id": "1:from-bulb-to-tulip",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell how a tulip grows from a bulb through the year.",
+   "code": "READINESS:from-bulb-to-tulip",
+   "types": [
+    "G1-931"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 103,
    "prerequisites": []
   },
   {
@@ -25336,7 +25658,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 104,
    "prerequisites": []
   },
   {
@@ -25357,7 +25679,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -25377,7 +25699,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -25399,7 +25721,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -25419,7 +25741,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -25447,7 +25769,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 106,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -25467,7 +25789,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 107,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -25487,7 +25809,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -25507,7 +25829,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -25527,7 +25849,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 113,
    "prerequisites": []
   },
   {
@@ -25550,7 +25872,7 @@
     263
    ],
    "verdict": "gap",
-   "order": 111,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -25575,7 +25897,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 112,
+   "order": 115,
    "prerequisites": []
   },
   {
@@ -25595,7 +25917,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -25615,7 +25937,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -25635,7 +25957,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 115,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -25656,7 +25978,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -25676,7 +25998,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 117,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -25696,7 +26018,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -25716,7 +26038,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 119,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -25736,7 +26058,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -25756,7 +26078,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -25778,7 +26100,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -25798,7 +26120,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 123,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -25818,7 +26140,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 124,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -25839,7 +26161,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 125,
+   "order": 128,
    "prerequisites": []
   },
   {
@@ -25860,7 +26182,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 126,
+   "order": 129,
    "prerequisites": []
   },
   {
@@ -25880,7 +26202,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 130,
    "prerequisites": []
   },
   {
@@ -25900,7 +26222,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 128,
+   "order": 131,
    "prerequisites": []
   },
   {
@@ -25921,7 +26243,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 129,
+   "order": 132,
    "prerequisites": []
   },
   {
@@ -25941,7 +26263,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 133,
    "prerequisites": []
   },
   {
@@ -25962,7 +26284,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 131,
+   "order": 134,
    "prerequisites": []
   },
   {
@@ -25983,7 +26305,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 132,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -26003,7 +26325,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 133,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -26023,7 +26345,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 134,
+   "order": 137,
+   "prerequisites": []
+  },
+  {
+   "id": "1:my-invention",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Choose a small everyday problem, draw an invention and explain how it helps.",
+   "code": "READINESS:my-invention",
+   "types": [
+    "G1-975"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -26044,7 +26386,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 135,
+   "order": 139,
    "prerequisites": []
   },
   {
@@ -26064,7 +26406,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 136,
+   "order": 140,
    "prerequisites": []
   },
   {
@@ -26087,7 +26429,7 @@
     265
    ],
    "verdict": "gap",
-   "order": 137,
+   "order": 141,
    "prerequisites": []
   },
   {
@@ -26107,7 +26449,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 138,
+   "order": 142,
    "prerequisites": []
   },
   {
@@ -26127,7 +26469,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 139,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -26147,7 +26489,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 140,
+   "order": 144,
    "prerequisites": []
   },
   {
@@ -26167,7 +26509,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 141,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -26187,7 +26529,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 146,
    "prerequisites": []
   },
   {
@@ -26207,7 +26549,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 143,
+   "order": 147,
    "prerequisites": []
   },
   {
@@ -26230,7 +26572,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 144,
+   "order": 148,
    "prerequisites": []
   },
   {
@@ -26250,7 +26592,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 145,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -26270,7 +26612,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 150,
    "prerequisites": []
   },
   {
@@ -26290,7 +26632,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 147,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -26310,7 +26652,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 148,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -26330,7 +26672,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 149,
+   "order": 153,
    "prerequisites": []
   },
   {
@@ -26350,7 +26692,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 150,
+   "order": 154,
    "prerequisites": []
   },
   {
@@ -26370,7 +26712,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 151,
+   "order": 155,
    "prerequisites": []
   },
   {
@@ -26390,7 +26732,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 152,
+   "order": 156,
    "prerequisites": []
   },
   {
@@ -26410,7 +26752,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 153,
+   "order": 157,
    "prerequisites": []
   },
   {
@@ -26433,7 +26775,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 154,
+   "order": 158,
    "prerequisites": []
   },
   {
@@ -26454,7 +26796,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 155,
+   "order": 159,
    "prerequisites": []
   },
   {
@@ -26474,7 +26816,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 156,
+   "order": 160,
    "prerequisites": []
   },
   {
@@ -26494,7 +26836,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 157,
+   "order": 161,
    "prerequisites": []
   },
   {
@@ -26515,7 +26857,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 158,
+   "order": 162,
    "prerequisites": []
   },
   {
@@ -26537,7 +26879,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 159,
+   "order": 163,
    "prerequisites": []
   },
   {
@@ -26564,7 +26906,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 160,
+   "order": 164,
    "prerequisites": []
   },
   {
@@ -26585,7 +26927,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 161,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -26605,7 +26947,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 162,
+   "order": 166,
    "prerequisites": []
   },
   {
@@ -26625,7 +26967,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 163,
+   "order": 167,
    "prerequisites": []
   },
   {
@@ -26645,7 +26987,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 164,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -26665,7 +27007,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 165,
+   "order": 169,
    "prerequisites": []
   },
   {
@@ -26685,7 +27027,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 166,
+   "order": 170,
    "prerequisites": []
   },
   {
@@ -26705,7 +27047,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 167,
+   "order": 171,
    "prerequisites": []
   },
   {
@@ -26725,7 +27067,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 168,
+   "order": 172,
    "prerequisites": []
   },
   {
@@ -26745,7 +27087,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 169,
+   "order": 173,
    "prerequisites": []
   },
   {
@@ -26765,7 +27107,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 170,
+   "order": 174,
    "prerequisites": []
   },
   {
@@ -26785,7 +27127,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 171,
+   "order": 175,
    "prerequisites": []
   },
   {
@@ -26805,7 +27147,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 172,
+   "order": 176,
    "prerequisites": []
   },
   {
@@ -26825,7 +27167,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 173,
+   "order": 177,
    "prerequisites": []
   },
   {
@@ -26845,7 +27187,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 174,
+   "order": 178,
    "prerequisites": []
   },
   {
@@ -26865,7 +27207,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 175,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -26885,7 +27227,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 176,
+   "order": 180,
    "prerequisites": []
   },
   {
@@ -26905,7 +27247,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 177,
+   "order": 181,
    "prerequisites": []
   },
   {
@@ -26926,7 +27268,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 178,
+   "order": 182,
    "prerequisites": []
   },
   {
@@ -26946,7 +27288,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -26966,7 +27308,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 180,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -26986,7 +27328,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 181,
+   "order": 185,
    "prerequisites": []
   },
   {
@@ -27006,7 +27348,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 182,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -27026,7 +27368,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 183,
+   "order": 187,
    "prerequisites": []
   },
   {
@@ -27046,7 +27388,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 184,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -27066,7 +27408,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 189,
    "prerequisites": []
   },
   {
@@ -27086,7 +27428,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 190,
    "prerequisites": []
   },
   {
@@ -27107,7 +27449,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 187,
+   "order": 191,
+   "prerequisites": []
+  },
+  {
+   "id": "2:windmill-at-work",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Explain how the wind makes a Dutch windmill work, from the sails to the millstones, the water wheel or the saw",
+   "code": "READINESS:windmill-at-work",
+   "types": [
+    "G2-115"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 192,
    "prerequisites": []
   },
   {
@@ -27127,7 +27489,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 193,
    "prerequisites": []
   },
   {
@@ -27147,7 +27509,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 194,
    "prerequisites": []
   },
   {
@@ -27168,7 +27530,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 190,
+   "order": 195,
    "prerequisites": []
   },
   {
@@ -27189,7 +27551,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 196,
    "prerequisites": []
   },
   {
@@ -27209,7 +27571,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 192,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -27229,7 +27591,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 193,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -27249,7 +27611,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 194,
+   "order": 199,
    "prerequisites": []
   },
   {
@@ -27269,7 +27631,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 195,
+   "order": 200,
    "prerequisites": []
   },
   {
@@ -27289,7 +27651,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 196,
+   "order": 201,
    "prerequisites": []
   },
   {
@@ -27310,7 +27672,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 197,
+   "order": 202,
    "prerequisites": []
   },
   {
@@ -27331,7 +27693,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 198,
+   "order": 203,
    "prerequisites": []
   },
   {
@@ -27352,7 +27714,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 199,
+   "order": 204,
    "prerequisites": []
   },
   {
@@ -27372,7 +27734,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 200,
+   "order": 205,
    "prerequisites": []
   },
   {
@@ -27392,7 +27754,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 201,
+   "order": 206,
    "prerequisites": []
   },
   {
@@ -27413,7 +27775,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 202,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -27433,7 +27795,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 203,
+   "order": 208,
    "prerequisites": []
   },
   {
@@ -27453,7 +27815,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 204,
+   "order": 209,
+   "prerequisites": []
+  },
+  {
+   "id": "2:build-a-dike",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Build and test a model dike and explain why the Netherlands needs dikes",
+   "code": "READINESS:build-a-dike",
+   "types": [
+    "G2-116"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 210,
    "prerequisites": []
   },
   {
@@ -27473,7 +27855,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 205,
+   "order": 211,
    "prerequisites": []
   },
   {
@@ -27494,7 +27876,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 206,
+   "order": 212,
    "prerequisites": []
   },
   {
@@ -27514,7 +27896,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 207,
+   "order": 213,
    "prerequisites": []
   },
   {
@@ -27537,7 +27919,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 208,
+   "order": 214,
    "prerequisites": []
   },
   {
@@ -27557,7 +27939,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 209,
+   "order": 215,
    "prerequisites": []
   },
   {
@@ -27577,7 +27959,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 210,
+   "order": 216,
    "prerequisites": []
   },
   {
@@ -27598,7 +27980,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 211,
+   "order": 217,
    "prerequisites": []
   },
   {
@@ -27618,7 +28000,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 212,
+   "order": 218,
    "prerequisites": []
   },
   {
@@ -27639,7 +28021,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 213,
+   "order": 219,
    "prerequisites": []
   },
   {
@@ -27660,7 +28042,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 220,
    "prerequisites": []
   },
   {
@@ -27682,7 +28064,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 215,
+   "order": 221,
    "prerequisites": []
   },
   {
@@ -27705,7 +28087,7 @@
     265
    ],
    "verdict": "gap",
-   "order": 216,
+   "order": 222,
    "prerequisites": []
   },
   {
@@ -27725,7 +28107,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 217,
+   "order": 223,
    "prerequisites": []
   },
   {
@@ -27746,7 +28128,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 218,
+   "order": 224,
    "prerequisites": []
   },
   {
@@ -27766,7 +28148,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 219,
+   "order": 225,
    "prerequisites": []
   },
   {
@@ -27787,7 +28169,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 220,
+   "order": 226,
    "prerequisites": []
   },
   {
@@ -27807,7 +28189,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 221,
+   "order": 227,
    "prerequisites": []
   },
   {
@@ -27829,7 +28211,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 222,
+   "order": 228,
    "prerequisites": []
   },
   {
@@ -27849,7 +28231,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 223,
+   "order": 229,
    "prerequisites": []
   },
   {
@@ -27871,7 +28253,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 224,
+   "order": 230,
    "prerequisites": []
   },
   {
@@ -27891,7 +28273,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 225,
+   "order": 231,
    "prerequisites": []
   },
   {
@@ -27911,7 +28293,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 226,
+   "order": 232,
    "prerequisites": []
   },
   {
@@ -27931,7 +28313,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 227,
+   "order": 233,
    "prerequisites": []
   },
   {
@@ -27951,7 +28333,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 228,
+   "order": 234,
    "prerequisites": []
   },
   {
@@ -27971,7 +28353,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 229,
+   "order": 235,
    "prerequisites": []
   },
   {
@@ -27992,7 +28374,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 230,
+   "order": 236,
    "prerequisites": []
   },
   {
@@ -28013,7 +28395,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 231,
+   "order": 237,
    "prerequisites": []
   },
   {
@@ -28034,7 +28416,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 232,
+   "order": 238,
    "prerequisites": []
   },
   {
@@ -28054,7 +28436,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 233,
+   "order": 239,
    "prerequisites": []
   },
   {
@@ -28074,7 +28456,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 234,
+   "order": 240,
    "prerequisites": []
   },
   {
@@ -28094,7 +28476,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 235,
+   "order": 241,
    "prerequisites": []
   },
   {
@@ -28114,7 +28496,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 236,
+   "order": 242,
    "prerequisites": []
   },
   {
@@ -28135,7 +28517,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 237,
+   "order": 243,
    "prerequisites": []
   },
   {
@@ -28156,7 +28538,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 238,
+   "order": 244,
    "prerequisites": []
   },
   {
@@ -28177,7 +28559,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 239,
+   "order": 245,
    "prerequisites": []
   },
   {
@@ -28198,7 +28580,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 240,
+   "order": 246,
    "prerequisites": []
   },
   {
@@ -28219,7 +28601,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 241,
+   "order": 247,
    "prerequisites": []
   },
   {
@@ -28240,7 +28622,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 242,
+   "order": 248,
    "prerequisites": []
   },
   {
@@ -28260,7 +28642,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 243,
+   "order": 249,
    "prerequisites": []
   },
   {
@@ -28281,7 +28663,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 244,
+   "order": 250,
    "prerequisites": []
   },
   {
@@ -28301,7 +28683,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 245,
+   "order": 251,
    "prerequisites": []
   },
   {
@@ -28322,7 +28704,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 246,
+   "order": 252,
    "prerequisites": []
   },
   {
@@ -28344,7 +28726,7 @@
     315
    ],
    "verdict": "gap",
-   "order": 247,
+   "order": 253,
    "prerequisites": []
   },
   {
@@ -28366,7 +28748,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 248,
+   "order": 254,
    "prerequisites": []
   },
   {
@@ -28386,7 +28768,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 249,
+   "order": 255,
    "prerequisites": []
   },
   {
@@ -28407,7 +28789,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 250,
+   "order": 256,
    "prerequisites": []
   },
   {
@@ -28428,7 +28810,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 251,
+   "order": 257,
    "prerequisites": []
   },
   {
@@ -28450,7 +28832,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 252,
+   "order": 258,
    "prerequisites": []
   },
   {
@@ -28472,7 +28854,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 253,
+   "order": 259,
    "prerequisites": []
   },
   {
@@ -28492,7 +28874,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 254,
+   "order": 260,
    "prerequisites": []
   },
   {
@@ -28512,7 +28894,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 255,
+   "order": 261,
    "prerequisites": []
   },
   {
@@ -28532,7 +28914,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 256,
+   "order": 262,
    "prerequisites": []
   },
   {
@@ -28553,7 +28935,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 257,
+   "order": 263,
    "prerequisites": []
   },
   {
@@ -28574,7 +28956,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 258,
+   "order": 264,
    "prerequisites": []
   },
   {
@@ -28594,7 +28976,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 259,
+   "order": 265,
    "prerequisites": []
   },
   {
@@ -28615,7 +28997,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 260,
+   "order": 266,
    "prerequisites": []
   },
   {
@@ -28635,7 +29017,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 261,
+   "order": 267,
    "prerequisites": []
   },
   {
@@ -28655,7 +29037,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 262,
+   "order": 268,
    "prerequisites": []
   },
   {
@@ -28675,7 +29057,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 263,
+   "order": 269,
    "prerequisites": []
   },
   {
@@ -28696,7 +29078,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 264,
+   "order": 270,
    "prerequisites": []
   },
   {
@@ -28717,7 +29099,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 265,
+   "order": 271,
    "prerequisites": []
   },
   {
@@ -28738,7 +29120,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 266,
+   "order": 272,
    "prerequisites": []
   },
   {
@@ -28759,7 +29141,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 267,
+   "order": 273,
    "prerequisites": []
   },
   {
@@ -28779,7 +29161,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 268,
+   "order": 274,
    "prerequisites": []
   },
   {
@@ -28799,7 +29181,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 269,
+   "order": 275,
    "prerequisites": []
   },
   {
@@ -28819,7 +29201,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 270,
+   "order": 276,
    "prerequisites": []
   },
   {
@@ -28839,7 +29221,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 271,
+   "order": 277,
    "prerequisites": []
   },
   {
@@ -28859,7 +29241,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 272,
+   "order": 278,
    "prerequisites": []
   },
   {
@@ -28880,7 +29262,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 273,
+   "order": 279,
    "prerequisites": []
   },
   {
@@ -28900,7 +29282,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 274,
+   "order": 280,
    "prerequisites": []
   },
   {
@@ -28920,7 +29302,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 275,
+   "order": 281,
    "prerequisites": []
   },
   {
@@ -28940,7 +29322,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 276,
+   "order": 282,
    "prerequisites": []
   },
   {
@@ -28960,7 +29342,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 277,
+   "order": 283,
    "prerequisites": []
   },
   {
@@ -28980,7 +29362,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 278,
+   "order": 284,
    "prerequisites": []
   },
   {
@@ -29000,7 +29382,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 279,
+   "order": 285,
    "prerequisites": []
   },
   {
@@ -29021,7 +29403,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 280,
+   "order": 286,
    "prerequisites": []
   },
   {
@@ -29041,7 +29423,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 281,
+   "order": 287,
    "prerequisites": []
   },
   {
@@ -29061,7 +29443,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 282,
+   "order": 288,
    "prerequisites": []
   },
   {
@@ -29081,7 +29463,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 283,
+   "order": 289,
    "prerequisites": []
   },
   {
@@ -29102,7 +29484,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 284,
+   "order": 290,
    "prerequisites": []
   },
   {
@@ -29123,7 +29505,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 285,
+   "order": 291,
    "prerequisites": []
   },
   {
@@ -29144,7 +29526,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 286,
+   "order": 292,
    "prerequisites": []
   },
   {
@@ -29164,7 +29546,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 287,
+   "order": 293,
    "prerequisites": []
   },
   {
@@ -29184,7 +29566,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 288,
+   "order": 294,
    "prerequisites": []
   },
   {
@@ -29204,7 +29586,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 289,
+   "order": 295,
    "prerequisites": []
   },
   {
@@ -29225,7 +29607,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 290,
+   "order": 296,
    "prerequisites": []
   },
   {
@@ -29245,7 +29627,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 291,
+   "order": 297,
    "prerequisites": []
   },
   {
@@ -29265,7 +29647,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 292,
+   "order": 298,
    "prerequisites": []
   },
   {
@@ -29285,7 +29667,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 293,
+   "order": 299,
    "prerequisites": []
   },
   {
@@ -29305,7 +29687,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 294,
+   "order": 300,
    "prerequisites": []
   },
   {
@@ -29327,7 +29709,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 295,
+   "order": 301,
    "prerequisites": []
   },
   {
@@ -29347,7 +29729,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 296,
+   "order": 302,
    "prerequisites": []
   },
   {
@@ -29367,7 +29749,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 297,
+   "order": 303,
    "prerequisites": []
   },
   {
@@ -29387,7 +29769,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 298,
+   "order": 304,
    "prerequisites": []
   },
   {
@@ -29407,7 +29789,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 299,
+   "order": 305,
    "prerequisites": []
   },
   {
@@ -29428,7 +29810,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 300,
+   "order": 306,
    "prerequisites": []
   },
   {
@@ -29449,7 +29831,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 301,
+   "order": 307,
    "prerequisites": []
   },
   {
@@ -29470,7 +29852,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 302,
+   "order": 308,
    "prerequisites": []
   },
   {
@@ -29490,7 +29872,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 303,
+   "order": 309,
    "prerequisites": []
   },
   {
@@ -29511,7 +29893,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 304,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -29531,7 +29913,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 305,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -29551,7 +29933,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 306,
+   "order": 312,
    "prerequisites": []
   },
   {
@@ -29571,7 +29953,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 307,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -29591,7 +29973,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 314,
    "prerequisites": []
   },
   {
@@ -29612,7 +29994,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -29633,7 +30015,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 310,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -29653,7 +30035,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 311,
+   "order": 317,
    "prerequisites": []
   },
   {
@@ -29673,7 +30055,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 312,
+   "order": 318,
    "prerequisites": []
   },
   {
@@ -29693,7 +30075,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 313,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -29713,7 +30095,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 314,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -29733,7 +30115,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 315,
+   "order": 321,
    "prerequisites": []
   },
   {
@@ -29753,7 +30135,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 316,
+   "order": 322,
    "prerequisites": []
   },
   {
@@ -29773,7 +30155,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 317,
+   "order": 323,
    "prerequisites": []
   },
   {
@@ -29794,7 +30176,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 318,
+   "order": 324,
    "prerequisites": []
   },
   {
@@ -29815,7 +30197,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 319,
+   "order": 325,
    "prerequisites": []
   },
   {
@@ -29835,7 +30217,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 320,
+   "order": 326,
    "prerequisites": []
   },
   {
@@ -29856,7 +30238,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 321,
+   "order": 327,
    "prerequisites": []
   },
   {
@@ -29878,7 +30260,7 @@
     314
    ],
    "verdict": "gap",
-   "order": 322,
+   "order": 328,
    "prerequisites": []
   },
   {
@@ -29898,7 +30280,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 323,
+   "order": 329,
    "prerequisites": []
   },
   {
@@ -29918,7 +30300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 324,
+   "order": 330,
    "prerequisites": []
   },
   {
@@ -29938,7 +30320,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 325,
+   "order": 331,
    "prerequisites": []
   },
   {
@@ -29958,7 +30340,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 326,
+   "order": 332,
    "prerequisites": []
   },
   {
@@ -29978,7 +30360,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 327,
+   "order": 333,
    "prerequisites": []
   },
   {
@@ -29998,7 +30380,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 328,
+   "order": 334,
    "prerequisites": []
   },
   {
@@ -30018,7 +30400,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 329,
+   "order": 335,
    "prerequisites": []
   },
   {
@@ -30035,7 +30417,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 330,
+   "order": 336,
    "prerequisites": []
   },
   {
@@ -30055,7 +30437,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 331,
+   "order": 337,
    "prerequisites": []
   },
   {
@@ -31294,6 +31676,26 @@
    "prerequisites": []
   },
   {
+   "id": "1:nederland-on-the-map",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find the Netherlands, the sea, the neighbouring countries and one’s own place on a map.",
+   "code": "READINESS:nederland-on-the-map",
+   "types": [
+    "G1-935"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 61,
+   "prerequisites": []
+  },
+  {
    "id": "1:sweden-first-map",
    "grade": "1",
    "subject": "social",
@@ -31310,7 +31712,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 61,
+   "order": 62,
    "prerequisites": []
   },
   {
@@ -31330,7 +31732,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 62,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -31350,7 +31752,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 64,
    "prerequisites": []
   },
   {
@@ -31370,7 +31772,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -31390,7 +31792,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -31410,7 +31812,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 66,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -31430,7 +31832,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 67,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -31450,7 +31852,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -31471,7 +31873,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 69,
+   "order": 70,
    "prerequisites": []
   },
   {
@@ -31491,7 +31893,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -31513,7 +31915,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 72,
+   "prerequisites": []
+  },
+  {
+   "id": "1:why-17-may",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell why Norway celebrates 17 May and put the day in order.",
+   "code": "READINESS:why-17-may",
+   "types": [
+    "G1-976"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 73,
+   "prerequisites": []
+  },
+  {
+   "id": "1:symbols-of-norway",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find the Norwegian flag and know the king and the coat of arms as symbols.",
+   "code": "READINESS:symbols-of-norway",
+   "types": [
+    "G1-977"
+   ],
+   "families": [
+    "sorting-categories"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -31533,7 +31975,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -31553,7 +31995,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -31573,7 +32015,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 74,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -31593,7 +32035,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -31613,7 +32055,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -31633,7 +32075,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 80,
    "prerequisites": []
   },
   {
@@ -31653,7 +32095,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 78,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -31676,7 +32118,7 @@
     237
    ],
    "verdict": "gap",
-   "order": 79,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -31697,7 +32139,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 80,
+   "order": 83,
+   "prerequisites": []
+  },
+  {
+   "id": "1:koningsdag",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell why the Netherlands celebrates on 27 April and what belongs to the day.",
+   "code": "READINESS:koningsdag",
+   "types": [
+    "G1-934"
+   ],
+   "families": [
+    "sorting-categories"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 84,
    "prerequisites": []
   },
   {
@@ -31717,7 +32179,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 81,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -31737,7 +32199,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 82,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -31757,7 +32219,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -31778,7 +32240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 88,
    "prerequisites": []
   },
   {
@@ -31798,7 +32260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 89,
    "prerequisites": []
   },
   {
@@ -31818,7 +32280,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -31838,7 +32300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 91,
    "prerequisites": []
   },
   {
@@ -31858,7 +32320,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -31878,7 +32340,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 93,
    "prerequisites": []
   },
   {
@@ -31898,7 +32360,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 94,
    "prerequisites": []
   },
   {
@@ -31918,7 +32380,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -31940,7 +32402,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -31960,7 +32422,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -31971,16 +32433,38 @@
    "skill": "Put the festivals of the school year in their order through the year and tell how a family celebrates one",
    "code": "READINESS:festivals-of-the-year",
    "types": [
-    "G1-766"
+    "G1-766",
+    "G1-933"
    ],
    "families": [
-    "calendar"
+    "calendar",
+    "reading-comprehension"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 98,
+   "prerequisites": []
+  },
+  {
+   "id": "1:sint-maarten-sinterklaas-kerst",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell what belongs to Sint-Maarten, Sinterklaas and Christmas in the Netherlands.",
+   "code": "READINESS:sint-maarten-sinterklaas-kerst",
+   "types": [
+    "G1-932"
+   ],
+   "families": [
+    "sorting-categories"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 99,
    "prerequisites": []
   },
   {
@@ -32000,7 +32484,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -32020,7 +32504,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -32040,7 +32524,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -32062,7 +32546,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 103,
    "prerequisites": []
   },
   {
@@ -32084,7 +32568,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 104,
    "prerequisites": []
   },
   {
@@ -32104,7 +32588,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -32124,7 +32608,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -32144,7 +32628,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -32164,7 +32648,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -32184,7 +32668,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -32204,7 +32688,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -32224,7 +32708,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 106,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -32244,7 +32728,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 107,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -32266,7 +32750,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 113,
    "prerequisites": []
   },
   {
@@ -32288,7 +32772,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -32299,7 +32783,8 @@
    "skill": "Think about a question without one right answer, give a reason and listen to others",
    "code": "READINESS:philosophical-circle",
    "types": [
-    "G1-020"
+    "G1-020",
+    "G1-978"
    ],
    "families": [
     "feelings"
@@ -32308,7 +32793,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 115,
    "prerequisites": []
   },
   {
@@ -32329,7 +32814,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 111,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -32350,7 +32835,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 112,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -32371,7 +32856,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -32391,7 +32876,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -32411,7 +32896,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 115,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -32431,7 +32916,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -32451,7 +32936,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 117,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -32471,7 +32956,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -32491,7 +32976,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 119,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -32511,7 +32996,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -32531,7 +33016,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -32551,7 +33036,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -32571,7 +33056,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 123,
+   "order": 128,
+   "prerequisites": []
+  },
+  {
+   "id": "1:how-the-world-began",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Listen to four answers to how the world began and wonder with others.",
+   "code": "READINESS:how-the-world-began",
+   "types": [
+    "G1-980"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 129,
+   "prerequisites": []
+  },
+  {
+   "id": "1:noah-story",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Retell the story of Noah in order and say what the rainbow means in it.",
+   "code": "READINESS:noah-story",
+   "types": [
+    "G1-981"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 130,
+   "prerequisites": []
+  },
+  {
+   "id": "1:lost-sheep",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Retell the parable of the lost sheep and say what it tells.",
+   "code": "READINESS:lost-sheep",
+   "types": [
+    "G1-982"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 131,
+   "prerequisites": []
+  },
+  {
+   "id": "1:the-crying-camel",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Retell an Islamic story about being good to animals.",
+   "code": "READINESS:the-crying-camel",
+   "types": [
+    "G1-983"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 132,
+   "prerequisites": []
+  },
+  {
+   "id": "1:siddhartha-and-the-swan",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Retell the Buddhist story of the swan and give a reason for what is right.",
+   "code": "READINESS:siddhartha-and-the-swan",
+   "types": [
+    "G1-984"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 133,
    "prerequisites": []
   },
   {
@@ -32595,7 +33180,27 @@
     286
    ],
    "verdict": "gap",
-   "order": 124,
+   "order": 134,
+   "prerequisites": []
+  },
+  {
+   "id": "2:dutch-landscapes",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Recognize six Dutch landscapes and place them on a map",
+   "code": "READINESS:dutch-landscapes",
+   "types": [
+    "G2-120"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -32615,7 +33220,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 125,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -32635,7 +33240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 126,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -32655,7 +33260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -32676,7 +33281,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 128,
+   "order": 139,
    "prerequisites": []
   },
   {
@@ -32696,7 +33301,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 129,
+   "order": 140,
    "prerequisites": []
   },
   {
@@ -32716,7 +33321,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 141,
    "prerequisites": []
   },
   {
@@ -32736,7 +33341,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 131,
+   "order": 142,
    "prerequisites": []
   },
   {
@@ -32756,7 +33361,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 132,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -32776,7 +33381,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 133,
+   "order": 144,
    "prerequisites": []
   },
   {
@@ -32798,7 +33403,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 134,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -32818,7 +33423,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 135,
+   "order": 146,
    "prerequisites": []
   },
   {
@@ -32838,7 +33443,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 136,
+   "order": 147,
    "prerequisites": []
   },
   {
@@ -32860,7 +33465,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 137,
+   "order": 148,
    "prerequisites": []
   },
   {
@@ -32880,7 +33485,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 138,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -32900,7 +33505,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 139,
+   "order": 150,
    "prerequisites": []
   },
   {
@@ -32920,7 +33525,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 140,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -32940,7 +33545,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 141,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -32960,7 +33565,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 153,
    "prerequisites": []
   },
   {
@@ -32980,7 +33585,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 143,
+   "order": 154,
    "prerequisites": []
   },
   {
@@ -33000,7 +33605,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 144,
+   "order": 155,
    "prerequisites": []
   },
   {
@@ -33020,7 +33625,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 145,
+   "order": 156,
    "prerequisites": []
   },
   {
@@ -33040,7 +33645,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 157,
    "prerequisites": []
   },
   {
@@ -33060,7 +33665,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 147,
+   "order": 158,
    "prerequisites": []
   },
   {
@@ -33080,7 +33685,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 148,
+   "order": 159,
    "prerequisites": []
   },
   {
@@ -33100,7 +33705,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 149,
+   "order": 160,
    "prerequisites": []
   },
   {
@@ -33120,7 +33725,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 150,
+   "order": 161,
    "prerequisites": []
   },
   {
@@ -33140,7 +33745,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 151,
+   "order": 162,
    "prerequisites": []
   },
   {
@@ -33160,7 +33765,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 152,
+   "order": 163,
    "prerequisites": []
   },
   {
@@ -33181,7 +33786,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 153,
+   "order": 164,
    "prerequisites": []
   },
   {
@@ -33202,7 +33807,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 154,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -33222,7 +33827,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 155,
+   "order": 166,
    "prerequisites": []
   },
   {
@@ -33242,7 +33847,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 156,
+   "order": 167,
    "prerequisites": []
   },
   {
@@ -33262,7 +33867,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 157,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -33282,7 +33887,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 158,
+   "order": 169,
    "prerequisites": []
   },
   {
@@ -33302,7 +33907,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 159,
+   "order": 170,
    "prerequisites": []
   },
   {
@@ -33322,7 +33927,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 160,
+   "order": 171,
    "prerequisites": []
   },
   {
@@ -33344,7 +33949,7 @@
     237
    ],
    "verdict": "gap",
-   "order": 161,
+   "order": 172,
    "prerequisites": []
   },
   {
@@ -33364,7 +33969,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 162,
+   "order": 173,
+   "prerequisites": []
+  },
+  {
+   "id": "2:dutch-holidays",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put feast and remembrance days in the Netherlands in the order of the year and tell what each is for",
+   "code": "READINESS:dutch-holidays",
+   "types": [
+    "G2-121"
+   ],
+   "families": [
+    "calendar"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 174,
+   "prerequisites": []
+  },
+  {
+   "id": "2:remembrance-and-liberation",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell in simple words why people are silent on 4 May and celebrate freedom on 5 May",
+   "code": "READINESS:remembrance-and-liberation",
+   "types": [
+    "G2-122"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 175,
    "prerequisites": []
   },
   {
@@ -33384,7 +34029,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 163,
+   "order": 176,
    "prerequisites": []
   },
   {
@@ -33404,7 +34049,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 164,
+   "order": 177,
    "prerequisites": []
   },
   {
@@ -33424,7 +34069,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 165,
+   "order": 178,
    "prerequisites": []
   },
   {
@@ -33444,7 +34089,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 166,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -33464,7 +34109,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 167,
+   "order": 180,
    "prerequisites": []
   },
   {
@@ -33484,7 +34129,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 168,
+   "order": 181,
    "prerequisites": []
   },
   {
@@ -33504,7 +34149,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 169,
+   "order": 182,
    "prerequisites": []
   },
   {
@@ -33524,7 +34169,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 170,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -33544,7 +34189,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 171,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -33564,7 +34209,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 172,
+   "order": 185,
+   "prerequisites": []
+  },
+  {
+   "id": "2:living-around-1900",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare a Dutch home around 1900 with a home today",
+   "code": "READINESS:living-around-1900",
+   "types": [
+    "G2-119"
+   ],
+   "families": [
+    "matching"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -33584,7 +34249,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 173,
+   "order": 187,
    "prerequisites": []
   },
   {
@@ -33604,7 +34269,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 174,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -33624,7 +34289,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 175,
+   "order": 189,
    "prerequisites": []
   },
   {
@@ -33644,7 +34309,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 176,
+   "order": 190,
    "prerequisites": []
   },
   {
@@ -33664,7 +34329,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 177,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -33684,7 +34349,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 178,
+   "order": 192,
    "prerequisites": []
   },
   {
@@ -33704,7 +34369,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 193,
    "prerequisites": []
   },
   {
@@ -33724,7 +34389,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 180,
+   "order": 194,
    "prerequisites": []
   },
   {
@@ -33744,7 +34409,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 181,
+   "order": 195,
    "prerequisites": []
   },
   {
@@ -33764,7 +34429,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 182,
+   "order": 196,
    "prerequisites": []
   },
   {
@@ -33784,7 +34449,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 183,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -33804,7 +34469,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 184,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -33824,7 +34489,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 199,
    "prerequisites": []
   },
   {
@@ -33844,7 +34509,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 200,
    "prerequisites": []
   },
   {
@@ -33864,7 +34529,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 187,
+   "order": 201,
    "prerequisites": []
   },
   {
@@ -33885,7 +34550,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 202,
    "prerequisites": []
   },
   {
@@ -33905,7 +34570,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 203,
    "prerequisites": []
   },
   {
@@ -33925,7 +34590,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 190,
+   "order": 204,
+   "prerequisites": []
+  },
+  {
+   "id": "2:from-milk-to-cheese",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the steps from milk to cheese in order and explain rind, whey and ripening",
+   "code": "READINESS:from-milk-to-cheese",
+   "types": [
+    "G2-123"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 205,
    "prerequisites": []
   },
   {
@@ -33945,7 +34630,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 206,
    "prerequisites": []
   },
   {
@@ -33965,7 +34650,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 192,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -33985,7 +34670,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 193,
+   "order": 208,
    "prerequisites": []
   },
   {
@@ -34005,7 +34690,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 194,
+   "order": 209,
    "prerequisites": []
   },
   {
@@ -34025,7 +34710,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 195,
+   "order": 210,
    "prerequisites": []
   },
   {
@@ -34045,7 +34730,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 196,
+   "order": 211,
    "prerequisites": []
   },
   {
@@ -34065,7 +34750,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 197,
+   "order": 212,
    "prerequisites": []
   },
   {
@@ -34085,7 +34770,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 198,
+   "order": 213,
    "prerequisites": []
   },
   {
@@ -34105,7 +34790,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 199,
+   "order": 214,
    "prerequisites": []
   },
   {
@@ -34125,7 +34810,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 200,
+   "order": 215,
    "prerequisites": []
   },
   {
@@ -34145,7 +34830,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 201,
+   "order": 216,
    "prerequisites": []
   },
   {
@@ -34165,7 +34850,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 202,
+   "order": 217,
    "prerequisites": []
   },
   {
@@ -34187,7 +34872,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 203,
+   "order": 218,
    "prerequisites": []
   },
   {
@@ -34207,7 +34892,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 204,
+   "order": 219,
    "prerequisites": []
   },
   {
@@ -34228,7 +34913,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 205,
+   "order": 220,
    "prerequisites": []
   },
   {
@@ -34248,7 +34933,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 206,
+   "order": 221,
    "prerequisites": []
   },
   {
@@ -34268,7 +34953,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 207,
+   "order": 222,
    "prerequisites": []
   },
   {
@@ -34288,7 +34973,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 208,
+   "order": 223,
    "prerequisites": []
   },
   {
@@ -34308,7 +34993,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 209,
+   "order": 224,
    "prerequisites": []
   },
   {
@@ -34328,7 +35013,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 210,
+   "order": 225,
    "prerequisites": []
   },
   {
@@ -34351,7 +35036,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 211,
+   "order": 226,
    "prerequisites": []
   },
   {
@@ -34371,7 +35056,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 212,
+   "order": 227,
    "prerequisites": []
   },
   {
@@ -34391,7 +35076,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 213,
+   "order": 228,
    "prerequisites": []
   },
   {
@@ -34411,7 +35096,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 229,
    "prerequisites": []
   },
   {
@@ -34431,7 +35116,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 215,
+   "order": 230,
    "prerequisites": []
   },
   {
@@ -34451,7 +35136,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 216,
+   "order": 231,
    "prerequisites": []
   },
   {
@@ -34471,7 +35156,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 217,
+   "order": 232,
    "prerequisites": []
   },
   {
@@ -34491,7 +35176,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 218,
+   "order": 233,
    "prerequisites": []
   },
   {
@@ -34511,7 +35196,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 219,
+   "order": 234,
    "prerequisites": []
   },
   {
@@ -34531,7 +35216,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 220,
+   "order": 235,
    "prerequisites": []
   },
   {
@@ -34551,7 +35236,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 221,
+   "order": 236,
    "prerequisites": []
   },
   {
@@ -34571,7 +35256,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 222,
+   "order": 237,
    "prerequisites": []
   },
   {
@@ -34591,7 +35276,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 223,
+   "order": 238,
    "prerequisites": []
   },
   {
@@ -34611,7 +35296,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 224,
+   "order": 239,
    "prerequisites": []
   },
   {
@@ -34631,7 +35316,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 225,
+   "order": 240,
    "prerequisites": []
   },
   {
@@ -34651,7 +35336,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 226,
+   "order": 241,
    "prerequisites": []
   },
   {
@@ -34671,7 +35356,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 227,
+   "order": 242,
    "prerequisites": []
   },
   {
@@ -34691,7 +35376,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 228,
+   "order": 243,
+   "prerequisites": []
+  },
+  {
+   "id": "3:work-landscapes",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a view of a place where people work: what is made, sold or offered there",
+   "code": "READINESS:work-landscapes",
+   "types": [
+    "G3-150"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 244,
    "prerequisites": []
   },
   {
@@ -34711,7 +35416,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 229,
+   "order": 245,
    "prerequisites": []
   },
   {
@@ -34733,7 +35438,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 230,
+   "order": 246,
    "prerequisites": []
   },
   {
@@ -34753,7 +35458,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 231,
+   "order": 247,
    "prerequisites": []
   },
   {
@@ -34773,7 +35478,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 232,
+   "order": 248,
    "prerequisites": []
   },
   {
@@ -34793,7 +35498,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 233,
+   "order": 249,
    "prerequisites": []
   },
   {
@@ -34813,7 +35518,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 234,
+   "order": 250,
    "prerequisites": []
   },
   {
@@ -34834,7 +35539,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 235,
+   "order": 251,
    "prerequisites": []
   },
   {
@@ -34854,7 +35559,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 236,
+   "order": 252,
    "prerequisites": []
   },
   {
@@ -34874,7 +35579,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 237,
+   "order": 253,
    "prerequisites": []
   },
   {
@@ -34894,7 +35599,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 238,
+   "order": 254,
    "prerequisites": []
   },
   {
@@ -34914,7 +35619,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 239,
+   "order": 255,
    "prerequisites": []
   },
   {
@@ -34934,7 +35639,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 240,
+   "order": 256,
    "prerequisites": []
   },
   {
@@ -34955,7 +35660,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 241,
+   "order": 257,
    "prerequisites": []
   },
   {
@@ -34975,7 +35680,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 242,
+   "order": 258,
    "prerequisites": []
   },
   {
@@ -34995,7 +35700,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 243,
+   "order": 259,
    "prerequisites": []
   },
   {
@@ -35015,7 +35720,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 244,
+   "order": 260,
    "prerequisites": []
   },
   {
@@ -35035,7 +35740,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 245,
+   "order": 261,
    "prerequisites": []
   },
   {
@@ -35055,7 +35760,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 246,
+   "order": 262,
    "prerequisites": []
   },
   {
@@ -35075,7 +35780,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 247,
+   "order": 263,
    "prerequisites": []
   },
   {
@@ -35095,7 +35800,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 248,
+   "order": 264,
    "prerequisites": []
   },
   {
@@ -35115,7 +35820,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 249,
+   "order": 265,
    "prerequisites": []
   },
   {
@@ -35135,7 +35840,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 250,
+   "order": 266,
    "prerequisites": []
   },
   {
@@ -35155,7 +35860,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 251,
+   "order": 267,
    "prerequisites": []
   },
   {
@@ -35175,7 +35880,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 252,
+   "order": 268,
    "prerequisites": []
   },
   {
@@ -35195,7 +35900,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 253,
+   "order": 269,
    "prerequisites": []
   },
   {
@@ -35215,7 +35920,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 254,
+   "order": 270,
    "prerequisites": []
   },
   {
@@ -35235,7 +35940,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 255,
+   "order": 271,
    "prerequisites": []
   },
   {
@@ -35255,7 +35960,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 256,
+   "order": 272,
    "prerequisites": []
   },
   {
@@ -35275,7 +35980,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 257,
+   "order": 273,
    "prerequisites": []
   },
   {
@@ -35295,7 +36000,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 258,
+   "order": 274,
    "prerequisites": []
   },
   {
@@ -35315,7 +36020,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 259,
+   "order": 275,
    "prerequisites": []
   },
   {
@@ -35335,7 +36040,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 260,
+   "order": 276,
    "prerequisites": []
   },
   {
@@ -35355,7 +36060,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 261,
+   "order": 277,
    "prerequisites": []
   },
   {
@@ -35375,7 +36080,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 262,
+   "order": 278,
    "prerequisites": []
   },
   {
@@ -35395,7 +36100,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 263,
+   "order": 279,
    "prerequisites": []
   },
   {
@@ -35415,7 +36120,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 264,
+   "order": 280,
    "prerequisites": []
   },
   {
@@ -35435,7 +36140,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 265,
+   "order": 281,
    "prerequisites": []
   },
   {
@@ -35455,7 +36160,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 266,
+   "order": 282,
    "prerequisites": []
   },
   {
@@ -35475,7 +36180,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 267,
+   "order": 283,
    "prerequisites": []
   },
   {
@@ -35495,7 +36200,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 268,
+   "order": 284,
    "prerequisites": []
   },
   {
@@ -35516,7 +36221,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 269,
+   "order": 285,
    "prerequisites": []
   },
   {
@@ -35536,7 +36241,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 270,
+   "order": 286,
    "prerequisites": []
   },
   {
@@ -35556,7 +36261,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 271,
+   "order": 287,
    "prerequisites": []
   },
   {
@@ -35576,7 +36281,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 272,
+   "order": 288,
    "prerequisites": []
   },
   {
@@ -35596,7 +36301,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 273,
+   "order": 289,
    "prerequisites": []
   },
   {
@@ -35616,7 +36321,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 274,
+   "order": 290,
    "prerequisites": []
   },
   {
@@ -35636,7 +36341,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 275,
+   "order": 291,
    "prerequisites": []
   },
   {
@@ -35656,7 +36361,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 276,
+   "order": 292,
    "prerequisites": []
   },
   {
@@ -35676,7 +36381,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 277,
+   "order": 293,
    "prerequisites": []
   },
   {
@@ -35696,7 +36401,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 278,
+   "order": 294,
    "prerequisites": []
   },
   {
@@ -35716,7 +36421,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 279,
+   "order": 295,
    "prerequisites": []
   },
   {
@@ -35736,7 +36441,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 280,
+   "order": 296,
    "prerequisites": []
   },
   {
@@ -35756,7 +36461,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 281,
+   "order": 297,
    "prerequisites": []
   },
   {
@@ -35776,7 +36481,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 282,
+   "order": 298,
    "prerequisites": []
   },
   {
@@ -35796,7 +36501,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 283,
+   "order": 299,
    "prerequisites": []
   },
   {
@@ -35816,7 +36521,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 284,
+   "order": 300,
    "prerequisites": []
   },
   {
@@ -35836,7 +36541,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 285,
+   "order": 301,
    "prerequisites": []
   },
   {
@@ -35856,7 +36561,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 286,
+   "order": 302,
    "prerequisites": []
   },
   {
@@ -35876,7 +36581,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 287,
+   "order": 303,
    "prerequisites": []
   },
   {
@@ -35896,7 +36601,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 288,
+   "order": 304,
    "prerequisites": []
   },
   {
@@ -35916,7 +36621,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 289,
+   "order": 305,
    "prerequisites": []
   },
   {
@@ -35936,7 +36641,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 290,
+   "order": 306,
    "prerequisites": []
   },
   {
@@ -35956,7 +36661,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 291,
+   "order": 307,
    "prerequisites": []
   },
   {
@@ -35976,7 +36681,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 292,
+   "order": 308,
    "prerequisites": []
   },
   {
@@ -35996,7 +36701,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 293,
+   "order": 309,
    "prerequisites": []
   },
   {
@@ -36016,7 +36721,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 294,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -36036,7 +36741,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 295,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -36056,7 +36761,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 296,
+   "order": 312,
    "prerequisites": []
   },
   {
@@ -36076,7 +36781,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 297,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -36096,7 +36801,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 298,
+   "order": 314,
    "prerequisites": []
   },
   {
@@ -36116,7 +36821,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 299,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -36136,7 +36841,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 300,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -36156,7 +36861,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 301,
+   "order": 317,
    "prerequisites": []
   },
   {
@@ -36176,7 +36881,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 302,
+   "order": 318,
    "prerequisites": []
   },
   {
@@ -36196,7 +36901,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 303,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -36216,7 +36921,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 304,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -36236,7 +36941,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 305,
+   "order": 321,
    "prerequisites": []
   },
   {
@@ -36256,7 +36961,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 306,
+   "order": 322,
    "prerequisites": []
   },
   {
@@ -36276,7 +36981,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 307,
+   "order": 323,
    "prerequisites": []
   },
   {
@@ -36296,7 +37001,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 324,
    "prerequisites": []
   },
   {
@@ -36316,7 +37021,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 325,
    "prerequisites": []
   },
   {
@@ -36336,7 +37041,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 310,
+   "order": 326,
    "prerequisites": []
   },
   {
@@ -36356,7 +37061,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 311,
+   "order": 327,
    "prerequisites": []
   },
   {
@@ -36376,7 +37081,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 312,
+   "order": 328,
    "prerequisites": []
   },
   {
@@ -36396,7 +37101,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 313,
+   "order": 329,
    "prerequisites": []
   },
   {
@@ -36416,7 +37121,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 314,
+   "order": 330,
    "prerequisites": []
   },
   {
@@ -36436,7 +37141,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 315,
+   "order": 331,
    "prerequisites": []
   },
   {
@@ -36456,7 +37161,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 316,
+   "order": 332,
    "prerequisites": []
   },
   {
@@ -36476,7 +37181,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 317,
+   "order": 333,
    "prerequisites": []
   },
   {
@@ -36496,7 +37201,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 318,
+   "order": 334,
    "prerequisites": []
   },
   {
@@ -36518,7 +37223,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 319,
+   "order": 335,
    "prerequisites": []
   },
   {
@@ -36538,7 +37243,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 320,
+   "order": 336,
    "prerequisites": []
   },
   {
@@ -36558,7 +37263,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 321,
+   "order": 337,
    "prerequisites": []
   },
   {
@@ -36578,7 +37283,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 322,
+   "order": 338,
    "prerequisites": []
   },
   {
@@ -37447,6 +38152,26 @@
    "prerequisites": []
   },
   {
+   "id": "1:schijf-van-vijf",
+   "grade": "1",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Sort food and drink into the five parts of the Dutch food guide.",
+   "code": "READINESS:schijf-van-vijf",
+   "types": [
+    "G1-930"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 43,
+   "prerequisites": []
+  },
+  {
    "id": "1:daily-rhythm",
    "grade": "1",
    "subject": "health",
@@ -37463,7 +38188,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -37483,7 +38208,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -37503,7 +38228,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -37523,7 +38248,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -37543,7 +38268,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -37563,7 +38288,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -37585,7 +38310,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -37605,7 +38330,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 50,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -37625,7 +38350,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -37645,7 +38370,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 52,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -37665,7 +38390,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 54,
    "prerequisites": []
   },
   {
@@ -37685,7 +38410,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -37705,7 +38430,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 56,
    "prerequisites": []
   },
   {
@@ -37726,7 +38451,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 57,
    "prerequisites": []
   },
   {
@@ -37746,7 +38471,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 58,
    "prerequisites": []
   },
   {
@@ -37767,7 +38492,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 59,
    "prerequisites": []
   },
   {
@@ -37787,7 +38512,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 60,
    "prerequisites": []
   },
   {
@@ -37808,7 +38533,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -37828,7 +38553,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 61,
+   "order": 62,
    "prerequisites": []
   },
   {
@@ -37848,7 +38573,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 62,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -37868,7 +38593,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 64,
    "prerequisites": []
   },
   {
@@ -37888,7 +38613,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -37908,7 +38633,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -37928,7 +38653,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 66,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -37948,7 +38673,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 67,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -37969,7 +38694,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -37990,7 +38715,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 69,
+   "order": 70,
+   "prerequisites": []
+  },
+  {
+   "id": "1:school-meal",
+   "grade": "1",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Say what makes a school meal a good time for everyone.",
+   "code": "READINESS:school-meal",
+   "types": [
+    "G1-973"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -38010,7 +38755,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -38031,7 +38776,7 @@
     221
    ],
    "verdict": "gap",
-   "order": 71,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -38051,7 +38796,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -38071,7 +38816,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -38092,7 +38837,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 74,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -38112,7 +38857,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -38133,7 +38878,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -38153,7 +38898,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -38173,7 +38918,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 78,
+   "order": 80,
+   "prerequisites": []
+  },
+  {
+   "id": "1:clean-kitchen",
+   "grade": "1",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Put the steps before cooking in order and find what is not clean.",
+   "code": "READINESS:clean-kitchen",
+   "types": [
+    "G1-974"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -38196,7 +38961,27 @@
     223
    ],
    "verdict": "gap",
-   "order": 79,
+   "order": 82,
+   "prerequisites": []
+  },
+  {
+   "id": "2:cycling-first-rules",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Know the first rules for cycling in the Netherlands: signs, a safe bicycle, looking back and signalling",
+   "code": "READINESS:cycling-first-rules",
+   "types": [
+    "G2-117"
+   ],
+   "families": [
+    "road-safety"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 83,
    "prerequisites": []
   },
   {
@@ -38217,7 +39002,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 80,
+   "order": 84,
    "prerequisites": []
   },
   {
@@ -38238,7 +39023,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 81,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -38259,7 +39044,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 82,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -38280,7 +39065,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -38301,7 +39086,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 88,
    "prerequisites": []
   },
   {
@@ -38322,7 +39107,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 89,
    "prerequisites": []
   },
   {
@@ -38342,7 +39127,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -38363,7 +39148,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 91,
    "prerequisites": []
   },
   {
@@ -38386,7 +39171,7 @@
     220
    ],
    "verdict": "gap",
-   "order": 88,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -38406,7 +39191,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 93,
    "prerequisites": []
   },
   {
@@ -38426,7 +39211,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 94,
    "prerequisites": []
   },
   {
@@ -38446,7 +39231,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -38466,7 +39251,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -38486,7 +39271,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -38506,7 +39291,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -38526,7 +39311,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 99,
    "prerequisites": []
   },
   {
@@ -38546,7 +39331,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -38566,7 +39351,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -38586,7 +39371,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -38606,7 +39391,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 103,
    "prerequisites": []
   },
   {
@@ -38626,7 +39411,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 104,
    "prerequisites": []
   },
   {
@@ -38646,7 +39431,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -38666,7 +39451,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -38686,7 +39471,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -38708,7 +39493,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -38728,7 +39513,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -38748,7 +39533,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 106,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -38768,7 +39553,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 107,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -38788,7 +39573,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -38808,7 +39593,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 113,
+   "prerequisites": []
+  },
+  {
+   "id": "2:safe-near-water",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Know how to stay safe near water, what beach flags mean and how to help without going in",
+   "code": "READINESS:safe-near-water",
+   "types": [
+    "G2-118"
+   ],
+   "families": [
+    "sorting-categories"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -38828,7 +39633,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 115,
    "prerequisites": []
   },
   {
@@ -38848,7 +39653,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 111,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -38868,7 +39673,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 112,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -38888,7 +39693,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -38908,7 +39713,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -38928,7 +39733,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 115,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -38948,7 +39753,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -38968,7 +39773,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 117,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -38988,7 +39793,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -39008,7 +39813,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 119,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -39028,7 +39833,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -39048,7 +39853,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -39068,7 +39873,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -39088,7 +39893,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 123,
+   "order": 128,
    "prerequisites": []
   },
   {
@@ -39108,7 +39913,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 124,
+   "order": 129,
    "prerequisites": []
   },
   {
@@ -39128,7 +39933,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 125,
+   "order": 130,
    "prerequisites": []
   },
   {
@@ -39148,7 +39953,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 126,
+   "order": 131,
    "prerequisites": []
   },
   {
@@ -39168,7 +39973,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 132,
    "prerequisites": []
   },
   {
@@ -39188,7 +39993,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 128,
+   "order": 133,
    "prerequisites": []
   },
   {
@@ -39209,7 +40014,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 129,
+   "order": 134,
    "prerequisites": []
   },
   {
@@ -39230,7 +40035,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -39251,7 +40056,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 131,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -39272,7 +40077,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 132,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -39295,7 +40100,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 133,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -39316,7 +40121,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 134,
+   "order": 139,
    "prerequisites": []
   },
   {
@@ -39336,7 +40141,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 135,
+   "order": 140,
    "prerequisites": []
   },
   {
@@ -39356,7 +40161,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 136,
+   "order": 141,
    "prerequisites": []
   },
   {
@@ -39376,7 +40181,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 137,
+   "order": 142,
    "prerequisites": []
   },
   {
@@ -39398,7 +40203,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 138,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -39419,7 +40224,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 139,
+   "order": 144,
    "prerequisites": []
   },
   {
@@ -39440,7 +40245,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 140,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -39461,7 +40266,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 141,
+   "order": 146,
    "prerequisites": []
   },
   {
@@ -39481,7 +40286,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 147,
    "prerequisites": []
   },
   {
@@ -39501,7 +40306,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 143,
+   "order": 148,
    "prerequisites": []
   },
   {
@@ -39521,7 +40326,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 144,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -39541,7 +40346,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 145,
+   "order": 150,
    "prerequisites": []
   },
   {
@@ -39561,7 +40366,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -39581,7 +40386,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 147,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -39601,7 +40406,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 148,
+   "order": 153,
    "prerequisites": []
   },
   {
@@ -39622,7 +40427,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 149,
+   "order": 154,
    "prerequisites": []
   },
   {
@@ -39643,7 +40448,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 150,
+   "order": 155,
    "prerequisites": []
   },
   {
@@ -39663,7 +40468,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 151,
+   "order": 156,
    "prerequisites": []
   },
   {
@@ -39683,7 +40488,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 152,
+   "order": 157,
    "prerequisites": []
   },
   {
@@ -39703,7 +40508,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 153,
+   "order": 158,
    "prerequisites": []
   },
   {
@@ -39723,7 +40528,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 154,
+   "order": 159,
    "prerequisites": []
   },
   {
@@ -39743,7 +40548,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 155,
+   "order": 160,
    "prerequisites": []
   },
   {
@@ -39763,7 +40568,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 156,
+   "order": 161,
    "prerequisites": []
   },
   {
@@ -39783,7 +40588,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 157,
+   "order": 162,
    "prerequisites": []
   },
   {
@@ -39803,7 +40608,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 158,
+   "order": 163,
    "prerequisites": []
   },
   {
@@ -39823,7 +40628,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 159,
+   "order": 164,
    "prerequisites": []
   },
   {
@@ -39843,7 +40648,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 160,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -39863,7 +40668,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 161,
+   "order": 166,
    "prerequisites": []
   },
   {
@@ -39883,7 +40688,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 162,
+   "order": 167,
    "prerequisites": []
   },
   {
@@ -39903,7 +40708,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 163,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -39923,7 +40728,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 164,
+   "order": 169,
    "prerequisites": []
   },
   {
@@ -39943,7 +40748,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 165,
+   "order": 170,
    "prerequisites": []
   },
   {
@@ -39963,7 +40768,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 166,
+   "order": 171,
    "prerequisites": []
   },
   {
@@ -39983,7 +40788,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 167,
+   "order": 172,
    "prerequisites": []
   },
   {
@@ -40003,7 +40808,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 168,
+   "order": 173,
    "prerequisites": []
   },
   {
@@ -40023,7 +40828,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 169,
+   "order": 174,
    "prerequisites": []
   },
   {
@@ -40043,7 +40848,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 170,
+   "order": 175,
    "prerequisites": []
   },
   {
@@ -40063,7 +40868,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 171,
+   "order": 176,
    "prerequisites": []
   },
   {
@@ -40083,7 +40888,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 172,
+   "order": 177,
    "prerequisites": []
   },
   {
@@ -40103,7 +40908,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 173,
+   "order": 178,
    "prerequisites": []
   },
   {
@@ -40123,7 +40928,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 174,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -40143,7 +40948,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 175,
+   "order": 180,
    "prerequisites": []
   },
   {
@@ -40163,7 +40968,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 176,
+   "order": 181,
    "prerequisites": []
   },
   {
@@ -40183,7 +40988,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 177,
+   "order": 182,
    "prerequisites": []
   },
   {
@@ -40203,7 +41008,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 178,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -40223,7 +41028,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -40243,7 +41048,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 180,
+   "order": 185,
    "prerequisites": []
   },
   {
@@ -40263,7 +41068,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 181,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -40283,7 +41088,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 182,
+   "order": 187,
    "prerequisites": []
   },
   {
@@ -40303,7 +41108,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 183,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -40323,7 +41128,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 184,
+   "order": 189,
    "prerequisites": []
   },
   {
@@ -40343,7 +41148,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 190,
    "prerequisites": []
   },
   {
@@ -40363,7 +41168,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -40383,7 +41188,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 187,
+   "order": 192,
    "prerequisites": []
   },
   {
@@ -40403,7 +41208,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 193,
    "prerequisites": []
   },
   {
@@ -40423,7 +41228,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 194,
    "prerequisites": []
   },
   {
@@ -40443,7 +41248,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 190,
+   "order": 195,
    "prerequisites": []
   },
   {
@@ -40463,7 +41268,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 196,
    "prerequisites": []
   },
   {
@@ -40483,7 +41288,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 192,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -40503,7 +41308,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 193,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -40523,7 +41328,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 194,
+   "order": 199,
    "prerequisites": []
   },
   {
@@ -41625,6 +42430,26 @@
    "prerequisites": []
   },
   {
+   "id": "1:what-is-right",
+   "grade": "1",
+   "subject": "sel",
+   "strand": "Social-Emotional Learning",
+   "skill": "Think about what is right to do and find an ending that is good for others.",
+   "code": "READINESS:what-is-right",
+   "types": [
+    "G1-979"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 10,
+   "prerequisites": []
+  },
+  {
    "id": "2:my-coat-of-arms",
    "grade": "2",
    "subject": "sel",
@@ -41641,7 +42466,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 10,
+   "order": 11,
    "prerequisites": []
   },
   {
@@ -41661,7 +42486,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 11,
+   "order": 12,
    "prerequisites": []
   }
  ]

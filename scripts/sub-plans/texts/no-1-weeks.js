@@ -109,6 +109,14 @@ module.exports = {
           'La barnet holde opp så mange fingre som det ser bilder. De fingrene som er bøyd ned, viser hvor mange som mangler til ti.'),
       },
     },
+    // the b, d, p page (sub-directions 2026-12-22): it shows pictures and words, no letter to look for in rows
+    'K:letter-identification': {
+      byPage: {
+        'bokstavkjennskap-g1726-3': T('«I dag øver vi på b, d og p. De er lette å blande. Si navnet på hvert bilde. Begynner ordet med b, d eller p? Sett ring rundt bokstaven. Finn så ordet som passer til bildet, og les og skriv ordene nederst.»',
+          'Skriv b, d og p på tavla, og se på hjelpen øverst på arket sammen: Ved b kommer streken først og så magen, ved d kommer magen først og så streken, og ved p går streken ned. Si navnet på bildene i oppgave 1 sammen, og ta det første.',
+          'Barnet sier ordet langsomt og kjenner etter i munnen: Ved b og p er leppene lukket først, ved d er tunga bak tennene. Så sammenligner det med de tre bokstavene øverst på arket.'),
+      },
+    },
     '1:mazes': {
       ...T('«Se på hele labyrinten først. Finn veien fra start til mål med fingeren. Så tegner du streken.»',
         'Les oppgaven høyt, og pek sammen på start og mål. La alle lete med fingeren i et minutt. Spør: «Hvor måtte du velge?»',

@@ -1,19 +1,19 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-22, the Swedish year live) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-22 night, French maths + themes and Norwegian 2. trinn live) — replace this section at the end of every step; never stack notes
 
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (12 render places). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 13 (LOG 2026-12-22 (11)): SWEDISH COMPLETE (only its defect batch and page texts left), French GS/CP/CE1 language, Norwegian maths checks and 1. trinn norsk live.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   **State after round 14 (LOG 2026-12-22 (12)): SWEDISH COMPLETE (only its defect batch and page texts left); French language, maths and theme years live (open: world units); Norwegian maths, norsk 1. and 2. trinn live; Dutch language years built, being placed one after the other.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
    (read it first, also its sections "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
    - **Readers: COMPLETE, 300 live in each of sv, fr, no, nl.** Publishing recipe (also for Finnish): `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
      the trial is clean; in place: `updman.js` + `pub-upd-own.sh`; `wait-idle.sh` before every queue) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`
      → `build-hubs.js <live> --locale=` → `gate-hubs.js --live= --locale=` → deploy. To do then: `stage-p/progress/publish-todo.md`.
    - **Pages ONLINE:** sv complete (förskola to åk 3); fr GS to CE2 language, maths gaps, GS + CP world (yqa, yqb), theme year (yqn); nl groep 2 to 5 taal, groep 2 maths; no 1. and 2. trinn (yka, ykc).
-     In work: fr world CE1/CE2 (yqc, yqd), no K and 3 (ykb, ykd), nl + no first-grade world (yqf, yqj). Next: nl + no world (yqe-yql), no maths gaps, preschool themes in nl, no.
+     In work: no 3. trinn norsk (ykd), nl + no world pages (yqe-yql, briefs `stage-p/briefs/W-*.md`), corrected older pages (`D-no-defects.md`, `D-nl-defects.md`). Next: no maths gaps, preschool themes in nl, no.
    - **Curriculum rows of old points** (LOG 2026-12-22 (4)): `stage-p/crosswalk-3/`; and 69 new points wait for their place in order.json (then build-points.js).
-   - **Units:** sv ONLINE, last lessons + open goals: sv-units-last (almost closed). fr GS, CP, CE1 online, CE2 and the 36-week maths years in the next French release, theme year ready to place; nl groep 3 waits for the maths checks, groep 4 in its fix round, groep 2 in work, groep 5 next; no 1. trinn online, 2. in work. Then world units fr, nl, no.
+   - **Units:** sv ONLINE, last lessons + open goals: sv-units-last (almost closed). fr language, maths, themes online, world GS + CP in work, CE1 + CE2 next (their pages are live); nl taal groep 3 → 4 → 2 → 5 are placed one after the other, then ONE Dutch release; no norsk 1. + 2. trinn online, K and 3. next. Then world units nl, no.
    - **Checks:** fr, nl, no maths checks, sub days, checklists, interface texts in their last fix rounds (`progress/<l>-math-checks.md`). OWED on the server: `progress/publish-todo.md` (Swedish teacher files + screen forms).
    - **Then:** units with notes and guides, checks, sub lessons, checklist pages per subject (HOWTO.md), native review of `stage-p/platform/STRINGS.{fr,nl,no}.md`, preschool themes ×4, defects per language, the one maker release, the Finnish prompt.
    - A commit during parallel work: a clean worktree with only the finished files (`stage-p/publish/wt-files.sh` is the example), gates there, commit, `git reset --mixed <sha>` in the main folder, push. The copy needs

@@ -1,0 +1,68 @@
+{
+ "id": "wave-art-sv",
+ "_note": "2026-12-22 sv-defects-2 review: pinned re-generation of the live K-288 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-288"
+ ],
+ "levels": {
+  "K-288": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "classroom"
+    },
+    {
+     "copy": 2,
+     "theme": "valentine bw"
+    },
+    {
+     "copy": 3,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 4,
+     "theme": "beach bw"
+    },
+    {
+     "copy": 5,
+     "theme": "shapes"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "fruits bw"
+    },
+    {
+     "copy": 3,
+     "theme": "spring"
+    },
+    {
+     "copy": 4,
+     "theme": "home and nature bw"
+    },
+    {
+     "copy": 5,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 6,
+     "theme": "home bw"
+    }
+   ]
+  }
+ }
+}

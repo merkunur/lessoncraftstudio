@@ -197,5 +197,7 @@
   "planPdfColDone_P": "Fait",
   "planAllUnits_P": "Tous les thèmes et toutes les séquences",
   "hubPlanLink_P": "Tous les thèmes semaine par semaine : {title}",
-  "hubUnitLessons_P": "Activités : {list}"
+  "hubUnitLessons_P": "Activités : {list}",
+  "subject_science_K": "Explorer le monde",
+  "subject_social_K": "Temps, espace et vivre ensemble"
 }

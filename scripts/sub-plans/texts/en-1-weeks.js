@@ -138,7 +138,7 @@ module.exports = {
         },
       },
       byPage: {
-        'digraphs-g1380': { first: 'Write sh, ch, and th on the board and say each sound with the class. Name the pictures together: mushroom, shrimp, chair, chocolate, jellyfish, thumb, bench, feather. Do the first one together: "mushroom: sh." Circle sh. For your own reference: sh: mushroom, shrimp, jellyfish; ch: chair, chocolate, bench; th: thumb, feather.' },
+        'digraphs-g1380': { first: 'Write sh, ch, and th on the board and say each sound with the class. Name the pictures together: shark, wreath, thermometer, jellyfish, cheese, tooth, chicken, chair. Do the first one together: "shark: sh." Circle sh. For your own reference: sh: shark, jellyfish; ch: cheese, chicken, chair; th: wreath, thermometer, tooth.' },
         'digraphs-g1392': { first: 'Write sh, ch, and th on the board and say each sound with the class. Name the pictures together: bench, thermometer, chocolate, thumb, shoe, chair, jellyfish, wreath. Do the first one together: "ben…ch." Write ch in the dashed space. For your own reference: ch, th, ch, th, sh, ch, sh, th.' },
       },
     },
@@ -170,15 +170,9 @@ module.exports = {
     '1:food-groups': (() => {
       const NOTE = 'If a food fits two groups, either box is right when the child can say why.';
       const s = sortScript('Fruits, Vegetables, Grains, and Protein', 'ask, "Is this a fruit, a vegetable, a grain like bread or pasta, or a protein like eggs, meat, or fish?"', NOTE);
-      // the page that shows a tomato
-      s.byPage = { 'science-sort-g1207-2': { first: s.first.replace(NOTE, 'A tomato can be called a fruit or a vegetable; either box is right for it.') } };
       return s;
     })(),
-    '1:habitats-needs': Object.assign(sortScript('Land, Water, and Air', 'ask, "Where does this animal spend most of its time: on land, in the water, or in the air?"', 'An animal that flies lives on land too, so Air and Land are both right for it when the child can say why.'), {
-      byPage: {
-        // the page with a crab (review of Part 5.4)
-        'science-sort-g1202': { first: 'Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, "Where does this animal spend most of its time: on land, in the water, or in the air?" Draw the line from the dot under the picture to its box. An animal that flies lives on land too, so Air and Land are both right for it, and a crab lives in the water and on land, so Water and Land are both right for it, when the child can say why.' },
-      },
+    '1:habitats-needs': Object.assign(sortScript('Land and Water', 'ask, "Where does this animal live: on land or in the water?"'), {
       byType: {
         'G1-206': sortScript('Plant Eaters and Meat Eaters', 'ask, "What does this animal eat: plants or other animals?"'),
       },
@@ -397,9 +391,9 @@ module.exports = {
       },
       byPage: {
         'sound-boxes-things-that-fly-g1312-2': { first: 'Name the pictures together: swan, jet, rocket, duck, seagull, balloon. Do "jet" on the board: say j-e-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty. Some sounds take two letters, like ck in duck.' },
-        'sound-boxes-toys-g1312-3': { first: 'Name the pictures together: boat, swing, robot, scooter, rocket, train. Do "boat" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty.' },
+        'sound-boxes-toys-g1312-3': { first: 'Name the pictures together: blocks, swing, cards, boat, rocket, shovel. Do "boat" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty.' },
         'sound-boxes-beach-g1312-4': { first: 'Name the pictures together: fish, chair, sailboat, seagull, hat, bucket. Do "fish" on the board: say f-i-sh, one finger for each sound, and write one sound in each box: sh is one sound. Leave the boxes you do not need empty.' },
-        'sound-boxes-camping-g1312-5': { first: 'Name the pictures together: fish, fox, hat, vest, bear, raccoon. Do "hat" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty.' },
+        'sound-boxes-camping-g1312-5': { first: 'Name the pictures together: hat, raccoon, boots, grill, bear, vest. Do "hat" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty.' },
       },
     },
     '1:pronouns': {
@@ -419,13 +413,13 @@ module.exports = {
         'G1-343@w': { first: 'Name the big pictures and the small pictures in the bank together, so that everyone uses the same words (they are below). Take the first small picture: say it with each big picture and ask which one rhymes. Write its word on a line under that big picture.' },
         'G1-345': {
           say: '"Say the name of each picture. Find the two words in the bank that rhyme with it and write them on its lines. Some words in the bank fit nowhere."',
-          first: 'Read the words in the bank aloud together and name the pictures: dog, car, hat, sock. Do the first picture together: "dog… which words in the bank sound like dog at the end?" Write them on its lines. For your own reference: dog: frog, log; car: guitar, star; hat: bat, cat; sock: lock, rock. Pool, sheep, nail, and plate fit nowhere.',
+          first: 'Read the words in the bank aloud together and name the pictures: balloon, bat, star, clock. Do the first picture together: "balloon… which words in the bank sound like balloon at the end?" Write them on its lines. For your own reference: balloon: spoon, raccoon; bat: cat, hat; star: jar, guitar; clock: lock, sock. Truck, ring, house, and rake fit nowhere.',
           stuck: 'Say the picture word and each word of the bank one after the other. If the endings sound the same, it rhymes.',
         },
       },
       byPage: {
-        'rhyming-words-g1309-2-at': { stuck: 'Say the first picture with each choice and stretch the endings. For your own reference, the rows are glass (grass, chair, rock), hat (mouse, van, cat), plate (sweater, gate, train), shelf (crane, drum, elf), shirt (skirt, cap, whale), cart (clock, heart, nail); the rhymes are grass, cat, gate, elf, skirt, heart.' },
-        'rhyming-words-g1309-3-at': { stuck: 'Say the first picture with each choice and stretch the endings. For your own reference, the rows are hat (nail, cat, shelf), bear (car, pear, crane), boat (coat, plate, mouse), rake (lamp, cake, log), nose (rose, rock, star), shirt (guitar, pan, skirt); the rhymes are cat, pear, coat, cake, rose, skirt.' },
+        'rhyming-words-g1309-2-at': { stuck: 'Say the first picture with each choice and stretch the endings. For your own reference, the rows are shirt (drum, flag, skirt), frog (pool, dog, guitar), bat (clock, snail, cat), swing (ring, truck, vest), nose (rose, glass, moose), brain (balloon, bear, train); the rhymes are skirt, dog, cat, ring, rose, train.' },
+        'rhyming-words-g1309-3-at': { stuck: 'Say the first picture with each choice and stretch the endings. For your own reference, the rows are flag (guitar, bag, truck), house (stamp, mouse, glue), brain (train, plate, cart), cat (grass, bat, moose), clock (sock, elf, map), frog (vest, hand, log); the rhymes are bag, mouse, train, bat, sock, log.' },
         'rhyming-words-g1343-2-at': { stuck: 'Say the small picture with each big picture and stretch the endings. For your own reference, the rhyming families are hat, bat, cat; balloon, spoon, raccoon; jar, star, guitar.' },
         'rhyming-words-g1343-3-at': { stuck: 'Say the small picture with each big picture and stretch the endings. For your own reference, the rhyming families are pie, tie, eye; bear, pear, chair; bat, hat, cat.' },
       },
@@ -497,10 +491,10 @@ module.exports = {
         'G1-333': { say: '"Read every word on the carpet out loud. Say each picture word, find it on the carpet, and write the two letters it starts with on the line."', first: 'Read the carpet aloud together. Name the first picture, find its word, and write its first two letters on the line together: they are a blend, two sounds you hear together.' },
       },
       byPage: {
-        'syllable-reading-g1332': { first: 'Read the carpet aloud together, one row at a time. Name the pictures together: log, fan, jug, cat, can, clock. Find the first picture\'s word together and color it.' },
-        'syllable-reading-g1332-2': { first: 'Read the carpet aloud together, one row at a time. Name the pictures together: bat, mug, jug, log, rock, van. Find the first picture\'s word together and color it.' },
+        'syllable-reading-g1332': { first: 'Read the carpet aloud together, one row at a time. Name the pictures together: dog, clock, rock, jug, cat, can. Find the first picture\'s word together and color it.' },
+        'syllable-reading-g1332-2': { first: 'Read the carpet aloud together, one row at a time. Name the pictures together: rock, jug, bat, log, van, rug. Find the first picture\'s word together and color it.' },
         'syllable-reading-g1333': { first: 'Read the carpet aloud together. Name the pictures together: truck, drum, clock, swan, flag, frog. Do the first one together: find "truck" and write tr on the line.' },
-        'syllable-reading-g1333-4-l2': { first: 'Read the carpet aloud together. Name the pictures together: glass, brush, swing, stamp, truck, crib. Do the first one together: find "glass" and write gl on the line.' },
+        'syllable-reading-g1333-4-l2': { first: 'Read the carpet aloud together. Name the pictures together: glass, sled, truck, swing, crib, brush. Do the first one together: find "glass" and write gl on the line.' },
       },
     },
     '1:word-problems': {

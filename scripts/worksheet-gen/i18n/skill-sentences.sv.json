@@ -56,8 +56,8 @@
     "short": "Tränar formernas namn och hur de ser ut."
   },
   "measurement": {
-    "full": "Att mäta med linjal och enhetskuber och jämföra längder bygger praktiskt mätsinne steg för steg.",
-    "short": "Tränar på att mäta och jämföra längd."
+    "full": "Att mäta och jämföra längd, vikt och volym bygger ett praktiskt mätsinne steg för steg.",
+    "short": "Tränar på att mäta och jämföra."
   },
   "visual-logic": {
     "full": "Pussel med bilder i stället för siffror tränar logiskt tänkande. Varje pussel har exakt en rätt lösning.",
@@ -152,8 +152,8 @@
     "short": "Tränar talens uppdelning upp till 10."
   },
   "mental-math": {
-    "full": "Att räkna addition och subtraktion upp till 20 i huvudet ger den säkerhet som de skriftliga metoderna sedan vilar på.",
-    "short": "Tränar huvudräkning med tal upp till 20."
+    "full": "Att räkna addition och subtraktion i huvudet ger den säkerhet som de skriftliga metoderna sedan vilar på.",
+    "short": "Tränar huvudräkning."
   },
   "fact-families": {
     "full": "Att skriva alla fyra uppgifter ur samma taltrio visar hur addition och subtraktion hänger ihop och tar ut varandra.",
@@ -377,7 +377,7 @@
   },
   "rounding": {
     "full": "Avrundning för åk 3: avrunda tal uppåt eller nedåt till närmaste tiotal och hundratal, göra överslag till en summa och hitta talen som blir 50.",
-    "short": "Avrunda tal till närmaste tiotal"
+    "short": "Avrunda tal till närmaste tiotal eller hundratal"
   },
   "2d-shapes": {
     "full": "Geometriska former: känna igen och namnge cirkel, kvadrat, triangel och rektangel, också vridna, hitta former omkring oss, skriva namnen och rita formerna.",

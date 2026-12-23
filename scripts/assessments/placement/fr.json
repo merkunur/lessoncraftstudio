@@ -329,6 +329,588 @@
      "grade": "3"
     }
    ]
+  },
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "evaluation-de-positionnement-lettres-et-sons",
+   "grades": [
+    "K",
+    "1"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "frk-lit-alphabet-trois-ecritures",
+     "lesson": "K:letter-identification#retrouver-une-lettre",
+     "n": 1,
+     "title": "Je retrouve une lettre parmi les autres",
+     "type": "K-229",
+     "grade": "K"
+    },
+    {
+     "unit": "frk-lit-alphabet-trois-ecritures",
+     "lesson": "K:letter-case#capitales-et-minuscules",
+     "n": 2,
+     "title": "Capitales et minuscules vont ensemble",
+     "type": "K-222",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:letter-case#trois-ecritures",
+       "n": 3,
+       "title": "Un mot, trois écritures : capitales, scripte, cursive",
+       "type": "K-115"
+      }
+     ]
+    },
+    {
+     "unit": "frk-lit-entendre-les-sons",
+     "lesson": "K:beginning-sounds#le-meme-premier-son",
+     "n": 1,
+     "title": "Ça commence pareil : le même premier son",
+     "type": "K-535",
+     "grade": "K"
+    },
+    {
+     "unit": "fr1-lit-premiers-sons",
+     "lesson": "1:letter-sound-intro#son-v-j",
+     "n": 7,
+     "title": "Les sons « v » et « j » : vélo, joue",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-ch-ou",
+       "n": 6,
+       "title": "Les sons « ch » et « ou » : chou, roue",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "fr1-lit-premiers-sons",
+      "unitSlug": "premiers-sons-et-syllabes-cp",
+      "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+      "lesson": "1:letter-sound-intro#son-a-i-o",
+      "n": 1,
+      "title": "Les sons « a », « i », « o »",
+      "grade": "1",
+      "reason": "The step asks sounds of the whole unit (m, f, ou, ch, v, j): a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "lesson": "1:letter-sound-intro#son-an",
+     "n": 6,
+     "title": "Le son « an » : an, am",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-on",
+       "n": 4,
+       "title": "Le son « on » : on, om",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+      "unitSlug": "sons-n-p-t-d-b-on-an-cp",
+      "unitTitle": "De nouveaux sons : n, p, t, d, b, on, an",
+      "lesson": "1:letter-sound-intro#son-n-p",
+      "n": 1,
+      "title": "Les sons « n » et « p »",
+      "grade": "1",
+      "reason": "The step asks sounds of the whole unit (d, b, on, an): a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "lesson": "1:letter-sound-intro#son-eu",
+     "n": 5,
+     "title": "Le son « eu » : eu, œu",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-b-ou-d",
+       "n": 6,
+       "title": "b ou d ? Je ne les confonds plus",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+      "unitSlug": "sons-c-qu-g-oi-eu-z-cp",
+      "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+      "lesson": "1:letter-sound-intro#son-k",
+      "n": 1,
+      "title": "Le son « k » : c, k, qu",
+      "grade": "1",
+      "reason": "The step asks sounds of the whole unit (c, g, oi, eu): a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "lesson": "1:letter-sound-intro#son-ai-ei",
+     "n": 5,
+     "title": "Le son « è » : ai, ei ; la lettre h",
+     "type": "G1-052",
+     "grade": "1",
+     "startAt": {
+      "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+      "unitSlug": "sons-in-ain-au-eau-en-ai-cp",
+      "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+      "lesson": "1:letter-sound-intro#son-in",
+      "n": 1,
+      "title": "Le son « in » : in, im ; un",
+      "grade": "1",
+      "reason": "The step asks sounds of the whole unit (in, ai, eau): a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+     "lesson": "1:letter-sound-intro#son-ail-eil-euil",
+     "n": 4,
+     "title": "soleil, travail, feuille : ail, eil, euil, ouil",
+     "type": "G1-052",
+     "grade": "1",
+     "startAt": {
+      "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+      "unitSlug": "sons-er-gn-ill-ail-ien-ph-cp",
+      "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+      "lesson": "1:letter-sound-intro#son-gn",
+      "n": 2,
+      "title": "Le son « gn »",
+      "grade": "1",
+      "reason": "The step asks gn, ill, eille and ouille: a child who misses two begins at gn, the first of them."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "evaluation-de-positionnement-dechiffrage",
+   "grades": [
+    "K",
+    "1",
+    "3"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "frk-lit-entendre-les-sons",
+     "lesson": "K:push-the-sounds#fusionner-avec-des-jetons",
+     "n": 6,
+     "title": "Je colle les sons : ch… a, chat !",
+     "type": "K-916",
+     "grade": "K"
+    },
+    {
+     "unit": "fr1-lit-premiers-sons",
+     "lesson": "1:letter-sound-intro#son-v-j",
+     "n": 7,
+     "title": "Les sons « v » et « j » : vélo, joue",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-ch-ou",
+       "n": 6,
+       "title": "Les sons « ch » et « ou » : chou, roue",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "fr1-lit-premiers-sons",
+      "unitSlug": "premiers-sons-et-syllabes-cp",
+      "unitTitle": "Les premiers sons : a, i, o, u, é, l, r, s, m, f, e, ch, ou, v, j",
+      "lesson": "1:letter-sound-intro#son-a-i-o",
+      "n": 1,
+      "title": "Les sons « a », « i », « o »",
+      "grade": "1",
+      "reason": "The step reads syllables made of the sounds of the whole unit: a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "lesson": "1:letter-sound-intro#son-an",
+     "n": 6,
+     "title": "Le son « an » : an, am",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-on",
+       "n": 4,
+       "title": "Le son « on » : on, om",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+      "unitSlug": "sons-n-p-t-d-b-on-an-cp",
+      "unitTitle": "De nouveaux sons : n, p, t, d, b, on, an",
+      "lesson": "1:letter-sound-intro#son-n-p",
+      "n": 1,
+      "title": "Les sons « n » et « p »",
+      "grade": "1",
+      "reason": "The step reads words made of the sounds of the whole unit: a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "lesson": "1:letter-sound-intro#son-eu",
+     "n": 5,
+     "title": "Le son « eu » : eu, œu",
+     "type": "G1-052",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#son-b-ou-d",
+       "n": 6,
+       "title": "b ou d ? Je ne les confonds plus",
+       "type": "G1-051"
+      }
+     ],
+     "startAt": {
+      "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+      "unitSlug": "sons-c-qu-g-oi-eu-z-cp",
+      "unitTitle": "Encore des sons : c, qu, g, è, oi, eu, z",
+      "lesson": "1:letter-sound-intro#son-k",
+      "n": 1,
+      "title": "Le son « k » : c, k, qu",
+      "grade": "1",
+      "reason": "The step reads words made of the sounds of the whole unit: a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "lesson": "1:word-families-syllable-reading#syllabes-a-deux-consonnes",
+     "n": 10,
+     "title": "bra, cra, dra : deux consonnes qui se suivent",
+     "type": "G1-331",
+     "grade": "1",
+     "startAt": {
+      "unit": "fr1-lit-sons-in-au-en-ai-c-g-doux",
+      "unitSlug": "sons-in-ain-au-eau-en-ai-cp",
+      "unitTitle": "Un son, plusieurs écritures : in, ain, au, eau, en, ai, ç, ge",
+      "lesson": "1:letter-sound-intro#son-in",
+      "n": 1,
+      "title": "Le son « in » : in, im ; un",
+      "grade": "1",
+      "reason": "The words of the step hold two consonants in a row, ein and the soft c and g: a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+     "lesson": "1:syllables-split#mots-longs",
+     "n": 10,
+     "title": "Je lis les mots longs syllabe par syllabe",
+     "type": "G1-326",
+     "grade": "1",
+     "startAt": {
+      "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+      "unitSlug": "sons-er-gn-ill-ail-ien-ph-cp",
+      "unitTitle": "Les derniers sons : er, gn, ill, ail, ien, oin, ph, tion",
+      "lesson": "1:letter-sound-intro#son-er-ez-et",
+      "n": 1,
+      "title": "er, ez, et à la fin des mots",
+      "grade": "1",
+      "reason": "The long words of the step hold er, ille, ouille and ail: a child who misses two begins the unit."
+     }
+    },
+    {
+     "unit": "fr1-lit-lire-des-phrases",
+     "lesson": "1:read-and-follow#vrai-ou-faux",
+     "n": 4,
+     "title": "Vrai ou faux ? Je relis pour vérifier",
+     "type": "G1-341",
+     "grade": "1",
+     "startAt": {
+      "unit": "fr1-lit-lire-des-phrases",
+      "unitSlug": "lire-et-construire-des-phrases-cp",
+      "unitTitle": "Lire et construire des phrases",
+      "lesson": "1:read-and-follow#lis-et-colorie",
+      "n": 3,
+      "title": "Je lis la phrase et je fais ce qu’elle dit",
+      "grade": "1",
+      "reason": "The step reads whole sentences for their meaning, which starts in lesson 3 of the unit."
+     }
+    },
+    {
+     "unit": "fr3-lit-lire-vite-et-avec-expression",
+     "lesson": "2:spell-by-syllables#mots-longs",
+     "n": 1,
+     "title": "Je lis sans hésiter les mots longs",
+     "type": "G2-873",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "evaluation-de-positionnement-mots-outils",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fr1-lit-premiers-sons",
+     "lesson": "K:sight-words-reading#premiers-mots-outils",
+     "n": 9,
+     "title": "Mes premiers mots-outils dans des phrases",
+     "type": "G1-052",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-sons-n-p-t-d-b-on-an",
+     "lesson": "K:sight-words-reading#des-mots-outils-dans-un-texte",
+     "n": 7,
+     "title": "Le mot du jour : des mots-outils dans un petit texte",
+     "type": "G1-052",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-lire-des-phrases",
+     "lesson": "1:cloze#phrases-a-trous",
+     "n": 5,
+     "title": "Le mot qui manque",
+     "type": "G1-350",
+     "grade": "1"
+    },
+    {
+     "unit": "fr2-lit-contes-fables-poesie",
+     "lesson": "1:flash-words#mots-eclair",
+     "n": 4,
+     "title": "Mots éclair : je lis d’un coup d’œil",
+     "type": "G1-967",
+     "grade": "2"
+    },
+    {
+     "unit": "fr3-lit-copier-et-presenter",
+     "lesson": "3:frequent-words-by-heart#mots-invariables",
+     "n": 4,
+     "title": "Toujours, beaucoup, parce que : les mots invariables",
+     "type": "G3-436",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "evaluation-de-positionnement-orthographe",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fr1-lit-premiers-sons",
+     "lesson": "1:dictation#dictee-de-syllabes",
+     "n": 10,
+     "title": "Dictée de syllabes et de petits mots",
+     "type": "G1-053",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "lesson": "1:silent-final-letters#lettres-finales-muettes",
+     "n": 8,
+     "title": "chat, chaton : la lettre que je n’entends pas",
+     "type": "G1-058",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-nom-determinant-accords",
+     "lesson": "1:agreement-chain#la-chaine-d-accords",
+     "n": 6,
+     "title": "La chaîne d’accords : un petit chat, les petits chats",
+     "type": "G1-057",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-sons-er-gn-ill-ail-ien",
+     "lesson": "1:dictation#dictee-de-mots",
+     "n": 12,
+     "title": "Écrire des mots sous la dictée",
+     "type": "G1-053",
+     "grade": "1"
+    },
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lesson": "2:spelling-rules#m-devant-m-b-p",
+     "n": 5,
+     "title": "m devant m, b, p",
+     "type": "G2-315",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#s-ou-ss",
+       "n": 6,
+       "title": "Poison ou poisson : s ou ss ?",
+       "type": "G2-326"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-reviser-les-sons",
+     "lesson": "2:spelling-rules#c-cedille-g-ge-gu",
+     "n": 7,
+     "title": "c ou ç, g, ge ou gu ?",
+     "type": "G2-052",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#s-ou-ss",
+       "n": 6,
+       "title": "Poison ou poisson : s ou ss ?",
+       "type": "G2-326"
+      }
+     ]
+    },
+    {
+     "unit": "fr2-lit-accords-groupe-nominal",
+     "lesson": "2:noun-group-agreement#la-chaine-d-accords",
+     "n": 5,
+     "title": "La chaîne d’accords complète",
+     "type": "G2-057",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:noun-group-agreement#le-feminin",
+       "n": 1,
+       "title": "Un cousin blond, une cousine blonde : le féminin",
+       "type": "G2-057"
+      }
+     ],
+     "startAt": {
+      "unit": "fr2-lit-accords-groupe-nominal",
+      "unitSlug": "accords-dans-le-groupe-nominal-ce1",
+      "unitTitle": "Le groupe nominal et ses accords",
+      "lesson": "2:noun-group-agreement#le-pluriel",
+      "n": 2,
+      "title": "La petite poule, les petites poules : le pluriel",
+      "grade": "2",
+      "reason": "The step writes a group in the plural, which lesson 2 of the unit teaches first."
+     }
+    },
+    {
+     "unit": "fr3-lit-classes-de-mots-et-accords",
+     "lesson": "3:plural-nouns#des-journaux-des-bijoux",
+     "n": 3,
+     "title": "Un journal, des journaux ; un bijou, des bijoux",
+     "type": "G3-057",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:plural-nouns#les-feminins-difficiles",
+       "n": 4,
+       "title": "heureux, heureuse ; vif, vive : les féminins difficiles",
+       "type": "G3-057"
+      }
+     ]
+    },
+    {
+     "unit": "fr3-lit-accord-sujet-verbe-homophones",
+     "lesson": "3:homophones#son-sont-on-ont",
+     "n": 4,
+     "title": "son ou sont, on ou ont",
+     "type": "G3-062",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:homophones#a-a-et-est",
+       "n": 3,
+       "title": "a ou à, et ou est : le mot témoin décide",
+       "type": "G3-062"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "evaluation-de-positionnement-ecrire-des-phrases",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fr1-lit-cursive-et-copie",
+     "lesson": "K:spaces-between-words#l-espace-entre-les-mots",
+     "n": 5,
+     "title": "Un espace entre les mots",
+     "type": "G1-730",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-sons-c-g-e-oi-eu-z",
+     "lesson": "2:sentence-types#point-question-exclamation",
+     "n": 9,
+     "title": "Point, point d’interrogation, point d’exclamation",
+     "type": "G2-638",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-lire-des-phrases",
+     "lesson": "1:unscramble-sentence#phrases-melangees",
+     "n": 6,
+     "title": "Je remets la phrase dans l’ordre",
+     "type": "G1-282",
+     "grade": "1"
+    },
+    {
+     "unit": "fr1-lit-ecrire-ses-textes",
+     "lesson": "1:revise-and-edit-checklist#je-relis-j-ameliore",
+     "n": 7,
+     "title": "Je relis, je corrige, j’améliore",
+     "type": "G1-742",
+     "grade": "1"
+    },
+    {
+     "unit": "fr2-lit-phrase-et-ponctuation",
+     "lesson": "2:sentence-boundaries#majuscule-et-point",
+     "n": 1,
+     "title": "Où commence la phrase ? Où finit-elle ?",
+     "type": "G2-274",
+     "grade": "2"
+    },
+    {
+     "unit": "fr2-lit-ecrire-a-partir-d-images",
+     "lesson": "1:joining-words#et-mais-parce-que",
+     "n": 4,
+     "title": "Et, mais, parce que : je relie deux idées",
+     "type": "G1-594",
+     "grade": "2"
+    },
+    {
+     "unit": "fr3-lit-ecrire-un-recit",
+     "lesson": "3:time-words-in-stories#soudain-puis-enfin",
+     "n": 5,
+     "title": "Soudain, pendant ce temps, enfin : relier ses phrases",
+     "type": "G3-977",
+     "grade": "3"
+    }
+   ],
+   "writing": "placement-sentence-writing"
   }
  ],
  "rulings": {}

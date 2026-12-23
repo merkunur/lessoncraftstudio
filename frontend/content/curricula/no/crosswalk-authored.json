@@ -15879,6 +15879,416 @@
   "2:liberty-equality-fraternity": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:noun-four-forms": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes the four forms of Norwegian nouns, finds nouns in a text and names their form.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:past-tense-endings": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses and writes the four past endings of Norwegian verbs, sorts verbs by ending, moves a text to yesterday and explains the ending.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:verb-table": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child fills in Norwegian verb tables with four forms, uses the right form in sentences and corrects wrong ones.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:e-or-ae": {
+   "rows": [
+    {
+     "id": "KM14146",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child chooses the letter e or æ for the same sound, fills sentences and corrects five words in a note. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:double-consonant-before-ending": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14146",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child writes verbs whose double consonant becomes single before an ending, corrects six words and writes a small story with such words. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:da-or-naar": {
+   "rows": [
+    {
+     "id": "KM14162",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14159",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses and writes da or når, explains the choice, corrects sentences and tells of an own experience. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "KM14157",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the comma before the word for but, joins sentences with it and puts missing commas in a text, also in lists.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "KM14162",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14148",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child says tongue twisters, solves riddles, explains a pun, writes words with the same first sound and makes a riddle and a tongue twister of its own. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "KM14153",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14158",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sings and reads the words of a folk song, finds rhyme, refrain and old words, writes new verses and invents a movement to it.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-words": {
+   "rows": [
+    {
+     "id": "KM14161",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14165",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches words in the two written forms of Norwegian, says how alike they are, uses the rule hv becomes kv and writes a sentence in nynorsk. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "rows": [
+    {
+     "id": "KM14161",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and counts the words that differ between a sentence in bokmål and in nynorsk and rewrites sentences both ways with a word list.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:read-nynorsk": {
+   "rows": [
+    {
+     "id": "KM14153",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14164",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14161",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a story in nynorsk, answers questions about it and retells it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "KM14168",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares words in Norwegian, Swedish and Danish, finds false friends, puts sentences into Norwegian and explains why the three peoples understand each other.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "KM13623",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts foods into the five parts of the Dutch food wheel, fills a lunch box from the parts and finds what does not belong in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "KM13811",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the year of a tulip bulb in order and names bulb, roots, stem, leaf and flower. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:koningsdag": {
+   "none": "no Norwegian competence goal registered here asks for the King’s birthday of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours sea and land on a map of the Netherlands, puts a dot where it lives and finds the neighbours, the North Sea, Amsterdam and the islands. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "KM13820",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a windmill, puts the way of the force from the sails to the stones in order, says which mill does what and why the cap is turned. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "KM13809",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13807",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the layers of a dike, builds and tests three small dikes of sand, clay and both, writes what it thought and saw and explains why the Netherlands has dikes. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:cycling-first-rules": {
+   "none": "traffic belongs to physical education in the Norwegian plan, a subject this registry does not hold",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:safe-near-water": {
+   "none": "swimming and safety near water belong to physical education in the Norwegian plan, a subject this registry does not hold",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the things in a Dutch room of about 1900, pairs then with now, reads about two children of that time, compares and writes what it would miss. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names six landscapes of the Netherlands, matches descriptions, reads the landscapes on a map and describes one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-holidays": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no Norwegian competence goal registered here asks for the Dutch days of remembrance and liberation",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "KM13617",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the way from milk to cheese in order, uses the words for whey, rennet and curd, reads how long a cheese ripens and explains the steps.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "KM13806",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13807",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13816",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child writes a question about a thing from nature, tries it out or asks someone, draws what it did and tells what it found out. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "KM13622",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13813",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tastes samples, names the taste, says what it likes and compares with a friend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "KM13620",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13619",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13624",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what makes the school meal good for everyone and writes a rule for the meal. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "KM13616",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the steps before cooking in order, tells clean from not clean and writes two things to do before cooking.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "KM13808",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13821",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches a problem to a thing that helps, draws and names an invention of its own, tells what it does and makes it better. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears about 1814 and the constitution, says what is true about 17 May and puts the day in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:symbols-of-norway": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14678",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds and colours the flag of Norway, names the crown, the coat of arms and the parliament and hears that the people elect the parliament. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "KM14722",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:how-the-world-began": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:noah-story": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:lost-sheep": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "KM13826",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the story of Muhammad and the camel in order, says what is true in it and how it is good to an animal itself. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

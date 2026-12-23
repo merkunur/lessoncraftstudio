@@ -61,7 +61,8 @@ const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' 
 // and the pages one school year's lessons of one subject do not hand out (skip-pages-lessons.json, as assemble.js)
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
 let SCOPE = '';
-const free = (used) => (y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
+const { SCREENS } = require('../assemble.js');
+const free = (used) => (y) => !((FRESH.never || []).includes(loc + ' ' + SCOPE) && (LESSON_COPIES.has(y.slug) || SCREENS(loc, unitsFile.units).has(y.slug))) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 // (fr-units-2, 2026-12-22) the planner hands out the copy assemble.js will: no copy of a lesson, where fresh-copies.json says so
 const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
 const ACROSS = (FRESH.acrossYears || []).includes(loc) ? new Map() : null;
@@ -145,7 +146,7 @@ for (const [what, grade, subject] of ORDER) {
         if (today.has(e.point) || prev.has(e.point)) continue;
         if (e.once && entryUses.get(e)) continue;
         const ktu = kindTypeUses.get(e.kind + ' ' + e.type) || 0;
-        if (e.kind === 'closing' && ktu >= CAP_CLOSING) continue;
+        if (e.kind === 'closing' && ktu >= ((cfg.capClosing && cfg.capClosing(grade, subject, e)) || CAP_CLOSING)) continue;   // (fr-units-world-k, 2026-12-22) capClosing: a spare sheet with a new drawing every time may come back more often
         // (no, 2026-12-22) cfg.typeCap: a worksheet type at most this many times a school year, so a class does not hear the same speech week after week
         // (nl-units-1, 2026-12-22) typeCap and preferFresh may be a function of the subject: the rulings of one subject's review do not move another's weeks
         if (perSubject(cfg.typeCap) && (typeUses.get(e.type) || 0) >= perSubject(cfg.typeCap)) continue;

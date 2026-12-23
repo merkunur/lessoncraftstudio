@@ -36,7 +36,7 @@ function html(plan, dense) {
   // a preschool theme plan takes the texts written for preschool where the language has them (`<key>_P`)
   ui = plan.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll;
   const grade = messages.seo.educational_level[LEVEL_KEY[plan.grade]] || plan.grade;
-  const subject = ui['subject_' + plan.subject] || plan.subject;
+  const subject = ui['subject_' + plan.subject + '_' + plan.grade] || ui['subject_' + plan.subject] || plan.subject;
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);
   const weekText = (r) => (r.from === r.to ? fill(ui.planWeekOne, { n: r.from }) : fill(ui.planWeeksRange, { from: r.from, to: r.to }));
   // a preschool theme plan (Stage D-4) runs through the months of the school year: each week says its month
@@ -62,7 +62,7 @@ function html(plan, dense) {
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, subject, ui.planEyebrow].join(' · ')) + '</p><h1>' + esc(plan.title) + '</h1>'
-    + '<p class="lead">' + esc(fill(theme && ui.themePlanLead ? ui.themePlanLead : plan.free ? ui.planLeadYear : ui.planLead, { units: plan.units.length, lessons, weeks: plan.free ? plan.weeks - plan.free.length : plan.weeks, free: (plan.free || []).length })) + ' ' + esc(theme && ui.themePlanHonest ? ui.themePlanHonest : plan.free ? ui.planHonestYear : ui.planHonest) + '</p></header>'
+    + '<p class="lead">' + esc(fill(theme && ui.themePlanLead ? ui.themePlanLead : plan.free ? ui.planLeadYear : ui.planLead, { units: plan.units.length, lessons, weeks: plan.free ? plan.weeks - plan.free.length : plan.weeks, free: (plan.free || []).length })) + ' ' + esc(theme && ui.themePlanHonest ? ui.themePlanHonest : plan.free ? ui.planHonestYear : (String(plan.grade) === 'K' && ui.planHonest_K) || ui.planHonest) + '</p></header>'
     + '<table class="' + [theme ? 'theme' : dense ? 'dense' : '', dense > 1 ? 'denser' : ''].filter(Boolean).join(' ') + '"><thead><tr><th>' + esc(ui.planColWeeks) + '</th><th>' + esc(ui.planColUnit) + ' · ' + esc(ui.planColLessons) + '</th>' + (withStandards ? '<th>' + esc([ui.planColStandards, plan.framework].filter(Boolean).join(', ')) + '</th>' : '') + '<th>' + esc(ui.planPdfColDates) + '</th><th>' + esc(ui.planPdfColDone) + '</th></tr></thead><tbody>' + rows + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + plan.slug) + '</p></body></html>';
 }

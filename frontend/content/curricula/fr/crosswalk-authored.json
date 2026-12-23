@@ -12614,8 +12614,14 @@
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "K:big-questions": {
-   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22",
+   "rows": [
+    {
+     "id": "ML.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "ML.M5.10 prepares: K-785 and the routine: takes part in a conversation of the group and answers what a friend has said."
   },
   "K:helping-others": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
@@ -17678,9 +17684,277 @@
    "why": "The child reads the portrait of a person of the kingdom, fills in the card, compares and asks a question. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "HG.CE2.G3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.G3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:the-three-words-together": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:noun-four-forms": {
+   "none": "no goal of the French programmes registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:past-tense-endings": {
+   "none": "no goal of the French programmes registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:verb-table": {
+   "none": "no goal of the French programmes registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:e-or-ae": {
+   "none": "no goal of the French programmes registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no goal of the French programmes registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:da-or-naar": {
+   "none": "no goal of the French programmes registered here asks for the choice between da and når, a point of Norwegian word use",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:comma-before-men": {
+   "none": "no goal of the French programmes registered here asks for the comma between two sentences joined by but",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "F.CE2.37",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says tongue twisters, solves riddles, explains a pun, writes words with the same first sound and makes a riddle and a tongue twister of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "F.CE2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sings and reads the words of a folk song, finds rhyme, refrain and old words, writes new verses and invents a movement to it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no goal of the French programmes registered here asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no goal of the French programmes registered here asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:read-nynorsk": {
+   "none": "no goal of the French programmes registered here asks for a text in nynorsk",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:nordic-neighbours": {
+   "none": "no goal of the French programmes registered here asks for the comparison of Norwegian, Swedish and Danish",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "QM.2.C16",
+     "rel": "prepares"
+    },
+    {
+     "id": "ST.CP.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts foods into the five parts of the Dutch food wheel, fills a lunch box from the parts and finds what does not belong in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "QM.2.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CE2.V2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the year of a tulip bulb in order and names bulb, roots, stem, leaf and flower. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "no goal of the French programmes registered here asks for the autumn and winter feasts of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:koningsdag": {
+   "none": "no goal of the French programmes registered here asks for the King’s birthday of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:nederland-on-the-map": {
+   "none": "no goal of the French programmes registered here asks for a first map of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "ST.CE1.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.3.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a windmill, puts the way of the force from the sails to the stones in order, says which mill does what and why the cap is turned. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "QM.1.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the layers of a dike, builds and tests three small dikes of sand, clay and both, writes what it thought and saw and explains why the Netherlands has dikes.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:cycling-first-rules": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:safe-near-water": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the things in a Dutch room of about 1900, pairs then with now, reads about two children of that time, compares and writes what it would miss. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE1.G2.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names six landscapes of the Netherlands, matches descriptions, reads the landscapes on a map and describes one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-holidays": {
+   "none": "no goal of the French programmes registered here asks for the feast days and days of remembrance of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no goal of the French programmes registered here asks for the Dutch days of remembrance and liberation",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "QM.2.C16",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from milk to cheese in order, uses the words for whey, rennet and curd, reads how long a cheese ripens and explains the steps. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:i-wonder-i-find-out": {
+   "none": "no goal of the French programmes registered here asks for the way from an own question to a small try-out and a finding",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:taste-tests": {
+   "none": "no goal of the French programmes registered here asks for tasting and naming sweet, salt, sour and bitter",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:school-meal": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "ST.CP.S5",
+     "rel": "prepares"
+    },
+    {
+     "id": "QM.2.C15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps before cooking in order, tells clean from not clean and writes two things to do before cooking. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "ST.CP.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches a problem to a thing that helps, draws and names an invention of its own, tells what it does and makes it better. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:why-17-may": {
+   "none": "no goal of the French programmes registered here asks for the national day of Norway and its reason",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:symbols-of-norway": {
+   "none": "no goal of the French programmes registered here asks for the symbols of the Norwegian state",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:what-is-right": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:how-the-world-began": {
+   "none": "no goal of the French programmes registered here asks for the answers of religions and of science to how the world began",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:noah-story": {
+   "none": "no goal of the French programmes registered here asks for the story of Noah",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:lost-sheep": {
+   "none": "no goal of the French programmes registered here asks for the parable of the lost sheep",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:the-crying-camel": {
+   "none": "no goal of the French programmes registered here asks for the story of Muhammad and the crying camel",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "no goal of the French programmes registered here asks for a story of the Buddha",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

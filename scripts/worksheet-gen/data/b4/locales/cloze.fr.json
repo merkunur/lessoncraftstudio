@@ -324,7 +324,7 @@
       "id": "cows-barn",
       "noun": "cow",
       "form": "pl",
-      "text": "Trois {gap} dorment dans l'étable.",
+      "text": "Trois {gap} dorment dans l’étable.",
       "clones": 3,
       "fits": [
         "cow",
@@ -464,7 +464,7 @@
       },
       "picOpened": true,
       "signedExclusive": true,
-      "exclusiveWhy": "le seul fruit jaune et acide du pool fr : la banane est jaune mais sucrée et le citron vert n'est pas jaune"
+      "exclusiveWhy": "le seul fruit jaune et acide du pool fr : la banane est jaune mais sucrée et le citron vert n’est pas jaune"
     },
     {
       "id": "bats-cave",
@@ -640,8 +640,8 @@
         "sg"
       ],
       "text": [
-        "Au zoo, un {gap} lance de l'eau.",
-        "La {gap} mange les feuilles d'un arbre.",
+        "Au zoo, un {gap} lance de l’eau.",
+        "La {gap} mange les feuilles d’un arbre.",
         "Le {gap} saute de branche en branche."
       ],
       "fits": [
@@ -686,7 +686,7 @@
       ],
       "text": [
         "Un {gap} se pose sur la piste.",
-        "La {gap} décolle vers l'espace.",
+        "La {gap} décolle vers l’espace.",
         "Une {gap} vole de fleur en fleur."
       ],
       "fits": [
@@ -776,7 +776,7 @@
       ],
       "text": [
         "La nuit, un {gap} hulule dans le chêne.",
-        "Le {gap} s'approche du poulailler.",
+        "Le {gap} s’approche du poulailler.",
         "Le {gap} grignote une carotte."
       ],
       "fits": [
@@ -811,22 +811,22 @@
   "strings": {
     "base": {
       "title": "Phrases à trous",
-      "instruction": "Regarde l'image. Cherche dans la liste le mot qui complète la phrase et écris-le dans la case."
+      "instruction": "Regarde l’image. Cherche dans la liste le mot qui complète la phrase et écris-le dans la case."
     },
     "letters": {
       "title": "Écris le mot qui manque dans la phrase",
-      "instruction": "Regarde l'image. Écris le mot qui manque, une lettre par case."
+      "instruction": "Regarde l’image. Écris le mot qui manque, une lettre par case."
     },
     "choice": {
       "title": "Entoure le mot qui complète la phrase",
-      "instruction": "Regarde l'image et lis la phrase. Entoure le mot qui convient, puis écris-le dans la case."
+      "instruction": "Regarde l’image et lis la phrase. Entoure le mot qui convient, puis écris-le dans la case."
     },
     "plural": {
       "title": "Complète les phrases au pluriel",
       "instruction": "Regarde les images : il y en a plusieurs. Écris dans la case le mot au pluriel."
     },
     "story": {
-      "title": "Texte à trous : complète l'histoire",
+      "title": "Texte à trous : complète l’histoire",
       "instruction": "Lis tout le texte. Les trois images montrent les mots qui manquent. Écris chacun à sa place."
     },
     "match": {

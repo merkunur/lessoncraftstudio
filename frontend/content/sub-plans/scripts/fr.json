@@ -1361,6 +1361,33 @@
      "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
+    },
+    "K-423": {
+     "say": "« Ce dessin est plein de zigzags. Repassez-le en vous arrêtant à chaque pointe : on s'arrête, on tourne, on repart. »",
+     "first": "Tracez un grand zigzag au tableau en disant « monte, stop, descends, stop ». La classe le fait dans l'air avec le doigt. Montrez où se trouve le premier zigzag de la page.",
+     "stuck": "L'enfant repasse le zigzag avec le doigt et tape une fois sur la table à chaque pointe. Il prend ensuite le crayon."
+    },
+    "K-427": {
+     "say": "« Repassez tous les animaux en pointillés. Comptez-les ensuite et écrivez dans la case combien il y en a. »",
+     "first": "Dites le nom des animaux en pointillés. Montrez la case vide : elle attend un nombre, à la fin. Repassez le premier avec le doigt, tous ensemble.",
+     "stuck": "L'enfant met un petit point sur chaque animal en le comptant à voix haute. S'il hésite pour écrire le nombre, il le cherche sur la bande numérique de la classe."
+    },
+    "K-431": {
+     "say": "« Repassez d'abord les grandes lignes de la mer, de gauche à droite, sans vous arrêter. Repassez ensuite le reste du dessin. »",
+     "first": "Dessinez dans l'air, avec tout le bras, une longue ligne qui monte et qui descend, de gauche à droite : d'abord calme, puis agitée. Cherchez ensemble la première grande ligne de la page et suivez-la du doigt.",
+     "stuck": "L'enfant regarde où la ligne s'arrête avant de commencer, puis y va d'un seul trait. S'il lève le crayon, il repart de l'endroit où il s'est arrêté."
+    }
+   },
+   "byPage": {
+    "dessins-a-repasser-k425-7": {
+     "say": "« Repassez tout le dessin, un morceau après l'autre. Coloriez-le ensuite avec les couleurs que vous voulez. »",
+     "first": "Dites ensemble tout ce que l'on reconnaît déjà dans les pointillés. Repassez la première forme avec le doigt, puis au crayon.",
+     "stuck": "L'enfant choisit trois choses, les repasse et les colorie. Il revient aux autres s'il reste du temps."
+    },
+    "dessins-a-repasser-k425-8": {
+     "say": "« Repassez tout le dessin, un morceau après l'autre. Coloriez-le ensuite avec les couleurs que vous voulez. »",
+     "first": "Dites ensemble tout ce que l'on reconnaît déjà dans les pointillés. Repassez la première forme avec le doigt, puis au crayon.",
+     "stuck": "L'enfant choisit trois choses, les repasse et les colorie. Il revient aux autres s'il reste du temps."
     }
    }
   },
@@ -2247,6 +2274,11 @@
      "say": "« Quand a-t-on besoin de cela : en été ou en hiver ? Reliez chaque image à la bonne saison. »",
      "first": "Lisez les mots des boîtes. Demandez comment les élèves sont habillés aujourd’hui et pourquoi. Placez la première image ensemble.",
      "stuck": "Demandez à l’élève : « Quand tu mets cela, est-ce que tu as chaud ou froid dehors ? »"
+    },
+    "K-322": {
+     "say": "« Il y a quatre saisons : le printemps, l'été, l'automne, l'hiver. Regardez chaque image : à quelle saison la voit-on ? Reliez-la à sa saison. »",
+     "first": "Dites les quatre saisons ensemble et lisez les quatre étiquettes en montrant leur place. Quelle saison est-ce aujourd'hui ? Nommez les images, puis placez la première ensemble.",
+     "stuck": "Demandez : « Dehors, fait-il chaud ou froid ? Comment sont les arbres ? » L'enfant choisit d'abord entre deux saisons."
     }
    }
   },
@@ -3664,6 +3696,476 @@
      "say": "« Dans le tableau, c veut dire centaines, d dizaines, u unités. Comptez une sorte de blocs à la fois et écrivez un seul chiffre par case. »",
      "first": "Tracez au tableau trois colonnes, c, d et u. Dessinez deux plaques et trois barres, mais aucun petit cube. « Que met-on dans la colonne des unités ? » Zéro. Faites le premier exercice ensemble.",
      "stuck": "L'élève cache avec sa main les blocs qu'il ne compte pas encore. Demandez-lui ensuite de lire tout le nombre à voix basse."
+    }
+   }
+  },
+  "K:joints-where-i-bend": {
+   "say": "« Notre corps se plie à certains endroits. Je dis un endroit et une couleur : vous le pliez sur vous, vous le cherchez sur le dessin, puis vous coloriez son rond. »",
+   "first": "Debout, tout le monde plie et tend le coude, le genou, le poignet. Revenez à la fiche et donnez une seule consigne : une partie du corps, une couleur. Attendez que chacun ait colorié avant de dire la suivante.",
+   "stuck": "L'enfant pose sa main sur la partie de son propre corps, puis sur le dessin, au même endroit. Tenez le bon crayon devant lui : il n'a plus qu'à chercher le rond."
+  },
+  "K:five-senses": {
+   "say": "« On regarde avec les yeux, on écoute avec les oreilles, on sent avec le nez, on goûte avec la langue, on touche avec la peau. Reliez chaque image à la partie du corps qui sert à la percevoir. »",
+   "first": "Fermez les yeux ensemble et écoutez la classe dix secondes : qu'a-t-on entendu, et avec quoi ? Nommez ensuite les images de la fiche. Pour la première, les enfants montrent sur eux la partie du corps avant de tracer.",
+   "stuck": "Proposez deux choix seulement : « Tu l'entends ou tu la sens ? » Une chose se perçoit souvent de plusieurs façons ; si l'enfant l'explique bien, écoutez-le et demandez laquelle vient en premier."
+  },
+  "1:my-timeline": {
+   "say": "« C'est toujours le même enfant, d'abord bébé, puis de plus en plus grand. Trouvez l'image où il est le plus petit et écrivez 1. Continuez jusqu'à celle où il est le plus grand. »",
+   "first": "Demandez à la classe ce que l'on savait faire à un an, puis à trois ans. Laissez quelques enfants raconter, sans insister : tout le monde n'a pas envie de parler de quand il était bébé. Cherchez ensemble la première image.",
+   "stuck": "L'enfant compare deux images à la fois : « Sur laquelle est-il le plus grand ? » Une bande numérique à côté de la fiche montre comment s'écrivent les nombres."
+  },
+  "K:living-nonliving": {
+   "say": "« Un être vivant naît, se nourrit et grandit. Un objet ne fait rien de tout cela. Regardez chaque image et reliez-la au bon groupe. »",
+   "first": "Cherchez dans la classe quelque chose de vivant et quelque chose qui ne l'est pas. Demandez comment on le sait. Lisez ensuite les noms des deux groupes et montrez-les, avant le premier trait.",
+   "stuck": "Reposez toujours les deux mêmes questions : « Est-ce que cela mange ou boit ? Est-ce que cela grandit ? » Un objet qui roule bouge, mais il n'est pas vivant pour autant ; une plante vit, même si elle ne marche pas."
+  },
+  "K:animal-home": {
+   "say": "« Nous voilà au bord de la mare. Certaines choses vont avec la mare, d'autres n'ont rien à y faire. Entourez les trois choses que l'on trouve à la mare. »",
+   "first": "Qui a déjà vu une mare ou un étang ? Laissez raconter ce qu'il y avait dans l'eau et autour. Nommez toutes les images de la page ; à chacune, les enfants lèvent la main s'ils la garderaient.",
+   "stuck": "L'enfant barre d'abord du doigt ce qui ne peut pas y être. Il compte ensuite ce qu'il a entouré : il en faut trois."
+  },
+  "K:autumn-finds-sort": {
+   "say": "« Voici ce que des enfants ont rapporté de leur promenade. Est-ce une feuille, une graine ou un fruit, ou bien autre chose ? Coloriez le rond de la bonne colonne. »",
+   "first": "Montrez les trois signes en haut des colonnes. Si la classe a une table des trouvailles, prenez un objet et demandez où il irait. Lisez ensuite la phrase de chaque ligne ; un seul rond par ligne.",
+   "stuck": "« Est-ce plat et mince, comme une feuille ? Un nouvel arbre peut-il en sortir ? » Si c'est deux fois non, il reste la troisième colonne. L'enfant suit la ligne avec une règle."
+  },
+  "K:our-tree-through-the-year": {
+   "say": "« C'est le même arbre, à quatre moments de l'année. L'automne porte déjà le numéro 1. Quelle saison vient après ? Écrivez 2, 3 et 4. »",
+   "first": "Regardez par la fenêtre : à quoi ressemble un arbre aujourd'hui ? Dites les quatre saisons ensemble, en commençant par l'automne, la saison de la rentrée. Montrez l'image qui porte le 1.",
+   "stuck": "Faites dire ce qui arrive aux feuilles : elles tombent, il n'y en a plus, elles repoussent, elles sont grandes et vertes. L'enfant pose le doigt sur l'image à chaque étape, puis il écrit."
+  },
+  "K:harvest-festival": {
+   "say": "« Certains légumes poussent sous la terre. D'autres se cueillent sur une petite plante du potager. Et certains fruits, sur un arbre. Où poussent ceux de la page ? Coloriez le rond. »",
+   "first": "Jouez-le avec le corps : on s'accroupit pour « sous la terre », on se penche pour « sur la plante », on tend les bras pour « sur l'arbre ». Nommez les images une à une et laissez faire le geste avant de colorier.",
+   "stuck": "Demandez comment on le ramasse : en creusant, en se baissant, en levant les bras ? Certains enfants ne connaissent un légume que coupé et cuit : dites-leur son nom et décrivez-le."
+  },
+  "K:garden-minibeasts": {
+   "say": "« Combien de pattes ont ces petites bêtes ? Zéro, six, ou huit et plus ? Comptez bien, puis coloriez le rond. »",
+   "first": "Montrez avec vos mains : trois doigts d'un côté, trois de l'autre, cela fait six. Lisez le haut des trois colonnes. Nommez la petite bête de la première ligne ; les enfants comptent en silence, puis montrent le nombre sur leurs doigts.",
+   "stuck": "L'enfant compte les pattes d'un seul côté, en les touchant avec la pointe du crayon, puis de l'autre. S'il n'en trouve aucune, c'est une réponse aussi."
+  },
+  "P:birds-that-leave": {
+   "say": "« Quand l'hiver arrive, certains oiseaux partent vers des pays plus chauds. D'autres restent ici. Reliez chaque oiseau à la bonne image. »",
+   "first": "Demandez quels oiseaux on voit autour de l'école. Nommez ensuite ceux de la fiche : beaucoup d'enfants entendent ces noms pour la première fois, répétez-les ensemble.",
+   "stuck": "Donnez l'information quand l'enfant ne la connaît pas : « Celui-ci mange des insectes, et en hiver il n'y en a presque plus. Que va-t-il faire ? » L'important est de raisonner, pas de deviner."
+  },
+  "1:animal-classes-coverings": {
+   "say": "« Des poils, des plumes, des écailles : le corps des animaux n'est pas couvert de la même façon. Reliez chaque animal à ce qui recouvre son corps. »",
+   "first": "Touchez vos cheveux, puis un tissu à longs poils. Demandez qui a déjà caressé un animal et ce que sa main a senti. Nommez les images de droite, puis les animaux, avant de tracer le premier trait.",
+   "stuck": "« Si tu le caressais, que sentirais-tu sous ta main ? » L'enfant pose un doigt sur l'animal et un doigt sur la réponse, puis il relie les deux."
+  },
+  "P:caterpillar-to-butterfly": {
+   "say": "« Un œuf, une chenille, une chrysalide, un papillon : c'est toujours le même animal. Écrivez de 1 à 4 dans l'ordre. Ensuite, écoutez mes questions. »",
+   "first": "Mimez-le ensemble : en boule comme un œuf, on rampe comme la chenille, on ne bouge plus, on ouvre les ailes. Les enfants numérotent. Lisez ensuite chaque question et les trois réponses, en levant un, deux, trois doigts.",
+   "stuck": "Refaites le mime avec l'enfant et arrêtez-vous à chaque étape : « Où es-tu, là ? Montre l'image. » Pour les questions, redites seulement deux réponses."
+  },
+  "K:kita-garden": {
+   "say": "« Dans ce jardin, chaque enfant arrose un jour de la semaine. Le tableau dit qui, et quand. Je vous donne un jour : cherchez qui arrose. »",
+   "first": "Récitez les jours d'école en les montrant sur le tableau. Posez une question d'essai qui n'est pas sur la page. Lisez ensuite la première question : on cherche le jour, puis on descend avec le doigt.",
+   "stuck": "L'enfant garde un doigt sur le jour et fait glisser l'autre juste dessous. Il retrouve ensuite le même visage sur la ligne et l'entoure."
+  },
+  "P:mushroom-show-an-adult": {
+   "say": "« Que fait-on quand on trouve un champignon ? On regarde, on ne touche pas, on le montre à un adulte. À chaque ligne, entourez ce qu'il faut faire. »",
+   "first": "Racontez la sortie de la classe : au pied d'un tronc, un enfant voit un beau champignon rouge. Que fait-il ? Faites dire la règle et le geste, mains derrière le dos. Décrivez chaque image avant de laisser entourer.",
+   "stuck": "Redites la règle en trois temps : je regarde, je ne touche pas, j'appelle. L'enfant cherche l'image qui montre l'un de ces trois gestes."
+  },
+  "K:natural-made": {
+   "say": "« Certaines choses viennent de la nature. D'autres ont été fabriquées par quelqu'un. Regardez chaque image et reliez-la au bon groupe. »",
+   "first": "Posez sur la table un caillou et une gomme. « Qui a fait celui-ci ? Et celui-là ? » Lisez les noms des deux groupes en montrant leur place, puis nommez les images.",
+   "stuck": "Demandez : « Peut-on le trouver dehors, sans que personne l'ait fait ? » Une table en bois est fabriquée, même si le bois vient d'un arbre : l'enfant qui le remarque a très bien vu."
+  },
+  "K:what-things-are-for": {
+   "say": "« Certains objets ont une partie qui tourne, qui s'ouvre ou qui se plie. D'autres sont d'un seul bloc. Est-ce que quelque chose bouge ? Coloriez le bon rond. »",
+   "first": "Sortez une paire de ciseaux de la classe et une règle. Les enfants cherchent ce qui bouge et le montrent. Nommez ensuite les objets de la fiche ; pour chacun, on dit aussi à quoi il sert.",
+   "stuck": "L'enfant fait semblant de s'en servir : sa main lui dit si quelque chose tourne ou s'ouvre. Si l'objet est dans la classe, donnez-le-lui."
+  },
+  "K:electricity-detectives": {
+   "say": "« Pour marcher, certains objets se branchent à une prise, d'autres ont une pile, et d'autres n'ont besoin de rien. Coloriez le rond qui convient. »",
+   "first": "Rappelez d'abord la règle : on ne touche ni aux prises ni aux piles, on regarde. Cherchez des yeux, dans la classe, un objet qui se branche. Montrez les trois signes en haut des colonnes et nommez la première image.",
+   "stuck": "« Y a-t-il un fil qui va jusqu'au mur ? Peut-on l'emporter partout alors qu'il s'allume ? » Deux questions suffisent. Si l'enfant possède un modèle différent chez lui, écoutez-le et regardez ensemble celui de l'image."
+  },
+  "K:water-liquid-or-solid": {
+   "say": "« L'eau qui coule est liquide. L'eau qui a gelé est dure : elle est solide. Sur la page, il n'y a que de l'eau. Laquelle coule, laquelle est dure ? Coloriez le rond. »",
+   "first": "Faites passer un peu d'eau sur vos doigts au coin lavabo : elle coule. Demandez ce que cette eau deviendrait dehors, une nuit de grand froid. Montrez les deux signes et nommez l'image de la première ligne.",
+   "stuck": "« Si tu poses ton doigt dessus, est-il mouillé tout de suite ou sens-tu quelque chose de dur et de froid ? » La neige est faite de petits cristaux de glace : dites-le si l'enfant hésite."
+  },
+  "K:flashlight-shadows": {
+   "say": "« La lampe éclaire d'un côté. L'ombre se fait toujours de l'autre côté. Est-elle au bon endroit sur l'image ? Pouce levé ou pouce baissé ? »",
+   "first": "Si vous avez une lampe de poche, éclairez une peluche et laissez la classe chercher l'ombre. Sans lampe, prenez l'image : montrez d'abord la lampe, puis faites glisser le doigt jusqu'à l'objet et plus loin encore.",
+   "stuck": "L'enfant tend le bras comme un rayon de lumière, de la lampe vers l'objet. Là où sa main arrive, derrière l'objet, l'ombre doit être."
+  },
+  "K:hygiene-habits": {
+   "say": "« Chaque enfant prend soin de lui. De quel objet a-t-il besoin ? Reliez l'enfant à l'objet qu'il utilise. »",
+   "first": "Mimez un geste sans parler : se peigner, se moucher. La classe devine et nomme l'objet. Décrivez ensuite ce que fait chaque enfant de la fiche.",
+   "stuck": "L'enfant refait le geste de l'image avec ses mains vides. « Qu'est-ce qu'il te manque dans la main ? » Il cherche l'objet, puis il relie."
+  },
+  "K:germ-busters": {
+   "say": "« Les microbes sont trop petits pour qu'on les voie. L'eau et le savon les emportent. À quels moments faut-il vraiment se laver les mains ? Entourez-en trois. »",
+   "first": "Frottez-vous les mains à sec, tous ensemble : le dessus, entre les doigts, les pouces. Dites ce qui se passe sur chaque image. Après chacune, les enfants montrent leurs mains s'ils iraient les laver.",
+   "stuck": "« Qu'est-ce que ses mains viennent de toucher ? Que vont-elles toucher après ? » L'enfant compte ce qu'il a entouré et s'arrête à trois."
+  },
+  "K:tooth-brushing": {
+   "say": "« Que fait-on d'abord pour se brosser les dents ? Et ensuite ? Écrivez 1, 2, 3, 4 sous les images. Le tableau du bas, vous le remplirez à la maison. »",
+   "first": "Mimez le brossage, sans se presser, du premier au dernier geste. Les enfants numérotent. Montrez alors le tableau : le soleil pour le matin, la lune pour le soir ; on n'y colorie rien aujourd'hui.",
+   "stuck": "Cachez les images avec la main et n'en laissez voir que deux : « Laquelle vient avant ? » Ne demandez pas qui se brosse les dents chez lui ; certaines familles en parleront avec la maîtresse ou le maître."
+  },
+  "K:shared-meal": {
+   "say": "« Il faut une assiette ou un verre pour chaque enfant : pas un de moins, pas un de trop. Comptez les enfants, puis entourez le plateau qui convient. »",
+   "first": "Appelez trois enfants et distribuez-leur quatre gobelets : que se passe-t-il ? Rejouez-le avec deux gobelets. Lisez ensuite la première ligne et comptez les enfants assis.",
+   "stuck": "L'enfant pose un jeton sur chaque enfant de l'image, puis déplace les jetons sur le plateau. S'il reste un jeton ou un verre, ce n'est pas celui-là."
+  },
+  "K:sleep-play": {
+   "say": "« Quand on court, le cœur bat vite. Quand on se repose, il ralentit. Sur chaque image, le corps bouge-t-il ou se repose-t-il ? Coloriez le rond. »",
+   "first": "Sautez sur place dix fois, la main sur le cœur. Asseyez-vous et attendez un peu : qu'est-ce qui a changé ? Décrivez l'image de la première ligne et laissez les enfants la mimer.",
+   "stuck": "L'enfant prend la position de l'image. « Ton corps travaille-t-il, ou est-il tranquille ? » Il montre le signe, puis il colorie."
+  },
+  "K:sharp-and-dangerous-things": {
+   "say": "« Certaines choses peuvent faire mal : elles piquent, elles coupent ou elles brûlent. Je vous dis leur nom ; vous coloriez le rond du bon danger. »",
+   "first": "Faites répéter la phrase qui protège : « Je n'y touche pas, j'appelle un adulte. » Montrez les trois signes, puis nommez les images l'une après l'autre. La phrase revient à chaque ligne.",
+   "stuck": "« Que sentirait ta main si elle le touchait ? » Laissez l'enfant répondre avec ses mots, puis montrez-lui les trois signes. Si quelqu'un raconte un accident, écoutez et rassurez."
+  },
+  "K:keep-away-from-harmful-things": {
+   "say": "« Imaginez que vous entrez dans cette pièce. Il y a des choses que l'on peut prendre et des choses auxquelles on ne touche jamais seul. Entourez tout ce que l'on ne touche pas. »",
+   "first": "Nommez toutes les images d'abord. Prévenez les enfants : une jolie couleur ou une bonne odeur ne veut pas dire que c'est bon. Cherchez ensemble la première chose à entourer. Il y en a quatre.",
+   "stuck": "« Un adulte te laisserait-il jouer avec ? » L'enfant qui hésite dit la règle : « Je ne sais pas ce que c'est, alors je demande. »"
+  },
+  "K:emergency-112": {
+   "say": "« En cas d'urgence, on peut appeler le 112. Coloriez les touches : un, un, deux. Ensuite, écoutez mes questions et entourez le numéro de la bonne réponse. »",
+   "first": "Dites que l'on n'appelle jamais pour jouer. Tapez ensemble sur la table, avec un doigt : « un, un, deux ». Les enfants colorient, puis vous lisez chaque question et ses trois réponses, un doigt pour chacune.",
+   "stuck": "Écrivez 1 1 2 en grand au tableau ; l'enfant compare chaque chiffre avec les touches. Pour les questions, relisez les trois réponses plus lentement et laissez-le montrer son choix avec les doigts."
+  },
+  "P:safe-at-the-water": {
+   "say": "« Près de l'eau, il y a toujours un adulte avec nous, tout près, et il nous regarde. À chaque ligne, un enfant est prêt et l'autre non. Entourez celui qui est prêt. »",
+   "first": "Demandez qui s'est déjà baigné, et avec quel adulte. Que faut-il avant d'entrer dans l'eau ? Décrivez les images de la première ligne sans donner la réponse.",
+   "stuck": "Cherchez l'adulte sur l'image : « Est-il là ? Regarde-t-il l'enfant ? » Regardez ensuite ce que l'enfant porte."
+  },
+  "P:fire-brigade-kit": {
+   "say": "« Les pompiers doivent partir vite. Que prennent-ils ? Entourez les trois choses dont ils se servent. »",
+   "first": "Demandez à la classe ce que font les pompiers : ils éteignent le feu, et ils aident aussi les gens malades ou blessés. Nommez toutes les images avant de faire entourer.",
+   "stuck": "Prenez les images une par une : « Est-ce utile près d'un feu ? » L'enfant compte à la fin : il en faut trois."
+  },
+  "P:be-seen": {
+   "say": "« Le soir, les conducteurs nous voient mal. Certaines choses brillent dès qu'une lumière les éclaire. Entourez-en trois. »",
+   "first": "Cherchez au vestiaire, sur les vêtements et les affaires, une bande grise ou un petit rond qui brille. Nommez les images de la page et demandez laquelle on verrait de loin, dès qu'une lumière l'éclaire.",
+   "stuck": "Rappelez que « clair » et « qui brille quand on l'éclaire » ne veulent pas dire la même chose. L'enfant cherche les bandes et les pastilles faites exprès pour cela."
+  },
+  "K:good-for-tomorrow": {
+   "say": "« À gauche, il y a un petit problème. À droite, il y a des solutions. Reliez chaque problème à ce que l'on peut faire. »",
+   "first": "Montrez une feuille dont une face est encore blanche : la jette-t-on ? Laissez proposer. Décrivez ensuite les problèmes, puis les solutions, et cherchez ensemble celle du premier.",
+   "stuck": "« Qu'est-ce qui est gaspillé ou abîmé sur cette image ? » Quand l'enfant l'a dit, lisez-lui deux solutions et laissez-le choisir."
+  },
+  "K:class-rules": {
+   "say": "« À gauche, vous voyez ce qui se passe. À droite, ce sont des règles de vie. Quelle règle aide ? Reliez. »",
+   "first": "Demandez aux enfants de vous apprendre deux règles de leur classe : ils les connaissent mieux que vous. Racontez la première situation de la fiche, puis décrivez les règles dessinées à droite.",
+   "stuck": "« Que voudrais-tu dire à cet enfant pour que tout aille mieux ? » Écoutez sa phrase et cherchez avec lui le dessin qui la montre."
+  },
+  "K:put-materials-back": {
+   "say": "« Chaque chose a sa place dans la classe. Reliez chaque objet à l'endroit où on le range. »",
+   "first": "Demandez à un enfant d'aller montrer où l'on range les feutres ici. Nommez les objets de gauche et les places de droite. Le dessin peut être différent de votre classe : on cherche la place de l'image.",
+   "stuck": "L'enfant se lève et va voir la place dans la classe, puis il revient la chercher sur la fiche. Un seul trait part de chaque objet."
+  },
+  "K:take-turns-share": {
+   "say": "« Un enfant joue. Les autres attendent en file. Écoutez bien : je demande qui passera juste après, en dernier, ou juste avant quelqu'un. Entourez la bonne tête. »",
+   "first": "Faites une vraie file de quatre enfants devant le tableau. « Qui passe le premier ? Qui passe juste après ? » Regardez ensuite l'image : où commence la file ?",
+   "stuck": "Le doigt part de l'enfant qui joue et avance d'une tête à la fois. « Après » veut dire que l'on avance, « avant » que l'on recule d'un pas."
+  },
+  "K:making-a-new-friend": {
+   "say": "« Comment fait-on pour entrer dans un jeu ? Je raconte ce qui se passe. Si c'est une bonne façon de jouer avec les autres, entourez le pouce levé ; sinon, le pouce baissé. »",
+   "first": "Jouez-le avec un enfant : vous arrivez près de lui et vous demandez poliment si vous pouvez jouer. Il a le droit de dire oui, ou « pas maintenant ». Lisez ensuite la première ligne.",
+   "stuck": "« Comment se sent l'autre enfant, à ce moment-là ? » Si le pouce est baissé, cherchez ensemble ce que l'on pourrait dire à la place."
+  },
+  "K:feelings-and-what-helps": {
+   "say": "« La même chose arrive à deux enfants, mais ils ne ressentent pas la même chose. Écoutez ce que fait chacun, puis entourez son visage. »",
+   "first": "Demandez qui aime les chatouilles et qui ne les aime pas : dans la même classe, les réponses changent. Nommez les visages de la première ligne et lisez la situation en jouant la voix.",
+   "stuck": "L'enfant prend la même tête que l'enfant de l'histoire, puis cherche le visage qui lui ressemble. Toutes les émotions sont permises ; personne n'a à raconter la sienne."
+  },
+  "K:calm-down": {
+   "say": "« Quand on est très en colère, on peut souffler, s'éloigner un peu, demander de l'aide. Regardez les images et cherchez ce qui aide à se calmer. »",
+   "first": "Soufflez ensemble comme sur une bougie, trois fois, sans vous presser. Demandez ce qui les aide, eux. Lisez ensuite la consigne de la fiche et la première ligne.",
+   "stuck": "« Est-ce que cela fait mal à quelqu'un ? Est-ce que la colère devient plus petite ? » Si c'est non puis oui, c'est une bonne idée."
+  },
+  "K:kind-words": {
+   "say": "« Certains mots font du bien, d'autres font mal. Je raconte ce qui arrive, puis je dis trois phrases. Entourez le numéro de celle qui fait du bien. »",
+   "first": "Dites bonjour à la classe d'une voix fâchée, puis d'une voix chaleureuse : que préfèrent-ils ? Lisez la première situation, puis les trois phrases, un doigt levé pour chacune.",
+   "stuck": "Redites les phrases en regardant l'enfant : « Laquelle aimerais-tu entendre ? » Il montre un, deux ou trois doigts, puis il cherche le même numéro."
+  },
+  "K:solve-a-toy-problem": {
+   "say": "« Deux enfants veulent le même jouet. Ils ont trouvé une solution. Remettez les images dans l'ordre, de 1 à 4. Ensuite, dites avec le pouce si l'idée est bonne. »",
+   "first": "Tirez doucement sur un foulard avec un enfant, puis arrêtez-vous tous les deux : que pourrait-on faire ? Racontez les images sans donner l'ordre. Quand elles sont numérotées, lisez les phrases.",
+   "stuck": "« Où commence la dispute ? Où est-ce que tout le monde est content ? » L'enfant place d'abord la première et la dernière image, puis les deux du milieu."
+  },
+  "K:helping-others": {
+   "say": "« À gauche, quelqu'un a besoin d'aide. À droite, vous voyez ce qui peut l'aider. Reliez les deux. »",
+   "first": "Demandez qui a déjà aidé quelqu'un aujourd'hui. Racontez la première image de gauche et laissez la classe dire ce qu'elle ferait, avant de regarder les dessins de droite.",
+   "stuck": "« De quoi a-t-il envie, là, tout de suite ? » Rappelez que, pour une blessure, le premier geste est toujours de prévenir un adulte."
+  },
+  "K:me-and-a-friend": {
+   "say": "« Nous sommes pareils et nous sommes différents. Regardez les deux enfants. Attention : je vous dis ce qu'il faut regarder, et seulement cela. Entourez le bon signe. »",
+   "first": "Demandez à deux enfants volontaires leur couleur préférée : pareil ou différent ? Montrez les deux signes : pareil, différent. Lisez ensuite la première question.",
+   "stuck": "Cachez le reste de l'image avec la main et ne laissez voir que ce qu'il faut comparer. L'enfant dit « pareil » ou « différent » avant de chercher le signe.",
+   "byType": {
+    "K-750": {
+     "say": "« Vous travaillez à deux, chacun avec sa couleur. Je nomme une image. Si vous l'aimez, coloriez votre rond. Si vous ne l'aimez pas, laissez-le blanc. »",
+     "first": "Formez des équipes de deux et donnez deux couleurs différentes. Chacun montre son rond. Nommez la première image ; les deux enfants se disent ce qu'ils aiment, puis ils colorient.",
+     "stuck": "Il n'y a pas de mauvaise réponse. À celui qui copie son voisin, demandez : « Et toi, tu en voudrais ? » À la fin, l'équipe cherche une chose que les deux aiment."
+    }
+   }
+  },
+  "K:everyone-learns-their-way": {
+   "say": "« Chacun apprend à sa façon, et certains ont besoin d'une aide. Je lis une phrase. Est-ce vrai ? Entourez le pouce levé. Est-ce faux ? Entourez le pouce baissé. »",
+   "first": "Demandez ce que l'on met pour mieux voir : des lunettes. Dites que c'est une aide, comme un appareil pour entendre ou un fauteuil pour se déplacer. Lisez la première phrase deux fois.",
+   "stuck": "Redites la phrase avec d'autres mots, sans changer le sens. Ne prenez aucun enfant de la classe comme exemple."
+  },
+  "K:wants-needs": {
+   "say": "« Ce qu'il nous faut pour vivre et rester en bonne santé, c'est un besoin. Ce qui ferait plaisir, mais dont on peut se passer, c'est une envie. Reliez chaque image au bon groupe. »",
+   "first": "Demandez ce que l'on emporterait pour vivre longtemps loin de tout, et ce qu'on laisserait. Montrez les deux groupes et lisez leur nom, puis nommez les images.",
+   "stuck": "« Que se passe-t-il si on ne l'a pas pendant longtemps : tombe-t-on malade, ou est-on seulement déçu ? » Si l'enfant défend une autre idée, écoutez ses raisons."
+  },
+  "K:children-conference": {
+   "say": "« Les enfants ont voté. Chaque bulletin est une voix. Barrez un bulletin, coloriez un rond, et ainsi de suite. À la fin, entourez le choix qui gagne. »",
+   "first": "Votez pour de vrai, à main levée : quelle chanson pour finir la matinée ? Un trait au tableau par voix. Reprenez la même méthode sur la fiche avec le premier bulletin.",
+   "stuck": "Un camarade barre et dit le choix, l'autre colorie le rond. Pour trouver le gagnant, on cherche la colonne la plus haute."
+  },
+  "K:teach-a-game": {
+   "say": "« Pour jouer, il faut du matériel. Que faut-il pour chaque jeu ? Reliez le jeu à ce qui sert à jouer. »",
+   "first": "Demandez aux enfants de vous expliquer un jeu de leur cour : combien de joueurs, avec quoi, que fait-on ? Nommez ensuite les jeux de la fiche, puis le matériel.",
+   "stuck": "« Mime le jeu : que tiens-tu dans tes mains ? » Si un jeu est inconnu, un camarade l'explique en deux phrases.",
+   "byPage": {
+    "lecture-de-consignes-k086-2": {
+     "say": "« Promenons-nous dans les bois ! Je suis le loup et je m'habille. Chaque fois que je dis un habit, cherchez-le et coloriez son rond. »",
+     "first": "Nommez les habits de la page. Chantez ensemble « Loup, y es-tu ? », puis annoncez le premier habit. Les paroles du loup sont sur la page de l'enseignant. Attendez que chacun ait colorié avant de reprendre la chanson.",
+     "stuck": "L'enfant montre le même habit sur lui, puis sur la page. Quand tous les ronds sont pleins, le loup est prêt. Un enfant peut être le loup s'il en a envie."
+    },
+    "lecture-de-consignes-k086-4": {
+     "say": "« Promenons-nous dans les bois ! Je suis le loup et je m'habille. Chaque fois que je dis un habit, cherchez-le et coloriez son rond. »",
+     "first": "Nommez les habits de la page. Chantez ensemble « Loup, y es-tu ? », puis annoncez le premier habit. Les paroles du loup sont sur la page de l'enseignant. Attendez que chacun ait colorié avant de reprendre la chanson.",
+     "stuck": "L'enfant montre le même habit sur lui, puis sur la page. Quand tous les ronds sont pleins, le loup est prêt. Un enfant peut être le loup s'il en a envie."
+    }
+   }
+  },
+  "K:school-helpers": {
+   "say": "« Beaucoup de personnes travaillent pour nous à l'école. De quoi ont-elles besoin pour travailler ? Reliez chaque personne à son matériel. »",
+   "first": "Demandez qui les enfants ont croisé ce matin et ce que cette personne faisait. Présentez les personnes de gauche par leur travail, puis nommez les objets de droite.",
+   "stuck": "« Que tient-elle dans les mains quand elle travaille ? » L'enfant mime le geste, puis cherche l'objet."
+  },
+  "K:places-on-the-school-map": {
+   "say": "« Dans une école, chaque lieu sert à quelque chose. Regardez ce que fait l'enfant et reliez-le au lieu où cela se passe. »",
+   "first": "Demandez où l'on va pour courir, pour lire, pour manger. Les noms changent d'une école à l'autre : reprenez ceux des enfants. Décrivez ensuite la première image et les lieux de droite.",
+   "stuck": "« Ici, chez vous, où ferait-on cela ? » L'enfant y pense, montre la direction avec le bras, puis cherche ce lieu à droite."
+  },
+  "K:birds-eye-view": {
+   "say": "« Vu de tout en haut, un objet ne ressemble plus à ce que l'on connaît. Reliez chaque objet vu de côté au même objet vu de dessus. »",
+   "first": "Posez un gobelet sur le sol. Les enfants, assis, le regardent de côté, puis ils se lèvent et le regardent juste d'en haut : qu'est-ce qui a changé ? Nommez les objets de la fiche.",
+   "stuck": "Donnez un vrai objet et laissez l'enfant tourner autour, puis se pencher dessus. « De là-haut, est-ce un rond, un carré, une longue bande ? »",
+   "byType": {
+    "K-794": {
+     "say": "« Voici une chambre vue de dessus. Je vous dis où est le doudou. Sur les trois plans, seule la croix change de place. Entourez le plan où elle est au bon endroit. »",
+     "first": "Montrez le plan en haut : quel meuble reconnaît-on, vu d'en haut ? Trouvez ensemble le lit et l'armoire. Lisez la première phrase et laissez chercher le meuble avant de regarder les croix.",
+     "stuck": "L'enfant pose le doigt sur le meuble dont vous parlez, dans le premier plan, puis au même endroit dans les deux autres. Où la croix touche-t-elle son doigt ?"
+    }
+   }
+  },
+  "K:treasure-map-for-a-friend": {
+   "say": "« Un trésor est caché dans la cour. Partez du portail et suivez les pas avec le doigt. Où vous conduisent-ils ? Entourez l'endroit. »",
+   "first": "Faites traverser la classe à un enfant en lui donnant trois repères : la porte, la table, la fenêtre. Montrez le portail sur la carte ; on ne prend le crayon qu'après avoir suivi tout le chemin.",
+   "stuck": "L'enfant dit à voix haute devant quoi il passe. S'il saute un morceau, il repart du portail : le doigt ne quitte pas les pas."
+  },
+  "K:my-left-my-right": {
+   "say": "« L'enfant du dessin nous tourne le dos : sa main droite est du même côté que la nôtre. L'objet est-il à sa gauche ou à sa droite ? Coloriez le rond. »",
+   "first": "Tournez le dos à la classe et levez la main droite ; tous lèvent la même. Recommencez avec la gauche. Montrez les deux signes en haut des colonnes, puis nommez l'objet de la première ligne.",
+   "stuck": "Mettez un petit repère, une gommette ou un trait de feutre, sur la main droite de l'enfant. Il tend le bras du côté de l'objet et regarde s'il voit son repère."
+  },
+  "K:gym-course-on-paper": {
+   "say": "« Des enfants ont fait un parcours. Je vous le raconte. Écoutez dans quel ordre ils passent, puis écrivez 1, 2, 3, 4, 5 sous les images. »",
+   "first": "Lisez une première fois pendant que les enfants suivent le plan du doigt, du drapeau vert au drapeau rouge. Relisez en vous arrêtant après chaque obstacle pour laisser écrire.",
+   "stuck": "Reprenez une seule phrase : « D'abord… » L'enfant mime le geste, trouve l'image et écrit. Continuez ainsi, un obstacle à la fois."
+  },
+  "K:neighborhood-map": {
+   "say": "« Voici le plan d'un quartier. Je pose une question avec “en face”, “entre” ou “au bout”. Cherchez sur le plan, puis entourez l'image. »",
+   "first": "Placez trois enfants côte à côte : qui est entre les deux autres ? Faites-en venir un en face. Regardez ensuite le plan et nommez chaque bâtiment avant la première question.",
+   "stuck": "L'enfant met un doigt sur le bâtiment nommé dans la question. « En face », le doigt traverse la rue ; « entre », il cherche ce qu'il y a au milieu de deux doigts."
+  },
+  "K:school-way-practice": {
+   "say": "« Pour traverser, on fait toujours les mêmes gestes, avec un adulte. Remettez-les dans l'ordre, de 1 à 4. Puis écoutez les questions et entourez le bon numéro. »",
+   "first": "Imaginez une rue entre deux rangées de chaises et traversez-la ensemble : on s'arrête, on regarde, on attend, on traverse en marchant. Les enfants numérotent, puis vous lisez les questions.",
+   "stuck": "Repassez la rue imaginaire avec l'enfant et arrêtez-vous à chaque geste : « Montre-moi celui-ci. » Pour les questions, répétez les réponses avec un doigt pour chacune."
+  },
+  "K:safety-gear": {
+   "say": "« Un casque, une ceinture, un rehausseur : cela nous protège seulement si on les met bien. Est-ce la bonne façon ? Pouce levé ou pouce baissé ? »",
+   "first": "Mimez-le : on pose le casque bien droit, on attache la boucle, clic. Décrivez la première image sans dire si elle est bonne.",
+   "stuck": "« Est-ce que c'est attaché ? Est-ce que c'est à la bonne place ? » Il faut deux fois oui pour lever le pouce."
+  },
+  "K:my-day": {
+   "say": "« Voici la journée d'un enfant, mais les images sont mélangées. Par quoi commence-t-elle ? Écrivez de 1 à 6, du matin au soir. »",
+   "first": "Racontez votre matin en trois phrases, avec « d'abord », « ensuite », « après ». Nommez les six images sans donner l'ordre. Les enfants montrent celle où la journée commence.",
+   "stuck": "L'enfant cherche d'abord la première et la dernière image de la journée. Pour les autres, il en compare deux : « Laquelle se passe avant ? »"
+  },
+  "K:yesterday-today-tomorrow": {
+   "say": "« La case orange, c'est aujourd'hui. La case d'avant, c'est hier ; la case d'après, c'est demain. Écoutez la question et entourez l'image du bon jour. »",
+   "first": "Dites quel jour nous sommes, quel jour c'était hier, quel jour ce sera demain. Montrez la case orange de la semaine dessinée. Attention : sur la fiche, ce n'est peut-être pas le même jour qu'en vrai.",
+   "stuck": "L'enfant pose le doigt sur la case orange. Pour « hier », il recule d'une case ; pour « demain », il avance. Il dit la phrase entière avant d'entourer."
+  },
+  "K:say-the-date": {
+   "say": "« Quand on dit la date, on dit le jour, puis le nombre, puis le mois. Écoutez et écrivez 1, 2, 3 sous les étiquettes, dans l'ordre où vous les entendez. »",
+   "first": "Lisez la date du jour affichée dans la classe et touchez chaque morceau. Sur la fiche, l'étiquette verte est toujours le nom du jour. Dites la première date et répétez-la.",
+   "stuck": "Séparez la date en trois et faites une pause : l'enfant montre une étiquette à chaque morceau. Celle où l'on voit des chiffres est le nombre."
+  },
+  "K:months-and-birthdays": {
+   "say": "« Voici le train de l'année. Un wagon par mois, et le train commence en janvier. Un wagon est vide : quel mois y manque ? Écrivez son numéro. »",
+   "first": "Récitez les douze mois en frappant dans les mains. Montrez le wagon orange : c'est septembre, le mois de la rentrée. Lisez les étiquettes proposées.",
+   "stuck": "Dites la comptine des mois pendant que l'enfant touche un wagon à la fois. Arrêtez-vous avant le wagon vide : « Et maintenant ? »"
+  },
+  "K:school-year-frieze": {
+   "say": "« Une année d'école est pleine de moments. On commence par la rentrée. Remettez les six images dans l'ordre, de 1 à 6. »",
+   "first": "Regardez la frise de la classe, s'il y en a une : qu'a-t-on déjà vécu ? Que reste-t-il à vivre ? Nommez les images et écrivez ensemble le 1 sous la rentrée.",
+   "stuck": "Aidez avec le temps qu'il fait : « Les feuilles tombaient-elles ? Faisait-il froid ? » Toutes les familles ne fêtent pas les mêmes choses : ici, on raconte l'année de l'école."
+  },
+  "K:already-done-when": {
+   "say": "« Nous connaissons la fin de l'histoire : c'est l'image orange. Que s'est-il passé avant ? Écrivez 1, 2 et 3. »",
+   "first": "« Vous voilà assis. Qu'aviez-vous déjà fait avant cela ? » Laissez répondre. Lisez la fin de la première histoire et cherchez par quoi elle a commencé. Deux histoires, l'une après l'autre.",
+   "stuck": "L'enfant raconte l'histoire à l'envers : « Avant cela, il avait déjà… » Il peut aussi chercher seulement la toute première image, puis placer les deux autres."
+  },
+  "K:long-ago-today": {
+   "say": "« Autrefois, on ne vivait pas avec les mêmes objets. Est-ce un objet d'autrefois ou d'aujourd'hui ? Coloriez le bon rond. »",
+   "first": "Demandez comment on s'éclairait quand il n'y avait pas d'électricité. Montrez les deux signes. Nommez chaque objet et dites en une phrase à quoi il sert, car certains sont inconnus des enfants.",
+   "stuck": "« En as-tu déjà vu un dans la rue ou dans un magasin ? » Si c'est seulement dans un vieux livre ou dans une histoire, on pense à autrefois. Un enfant peut en avoir vu un vrai : qu'il raconte."
+  },
+  "K:land-and-water": {
+   "say": "« Un planisphère, c'est toute la Terre mise à plat. Le bleu, c'est la mer. Chaque épingle est-elle sur la terre ou dans la mer ? Coloriez le rond. »",
+   "first": "Si la classe a un globe, faites-le tourner : où y a-t-il du bleu ? Cherchez ensemble la première épingle sur le planisphère de la fiche, puis les deux signes en haut des colonnes.",
+   "stuck": "L'enfant pose le doigt sur la pointe de l'épingle : quelle couleur y a-t-il juste dessous ?"
+  },
+  "K:what-is-this-place-like": {
+   "say": "« La mer, la montagne, la campagne, la ville : ces quatre paysages ne se ressemblent pas. Où voit-on ce que je nomme ? Coloriez le rond. »",
+   "first": "Demandez aux enfants de fermer les yeux et d'imaginer un endroit loin d'ici : qu'entend-on, que sent-on ? Regardez les quatre paysages en haut de la page et nommez-les avant la première ligne.",
+   "stuck": "« Qu'est-ce qu'il y a autour ? De l'eau, des champs, des immeubles, des sommets ? » On cherche l'endroit où on le voit d'habitude ; écoutez l'enfant qui l'a vu ailleurs."
+  },
+  "K:hot-cold-places": {
+   "say": "« Il y a des régions très froides et des régions très chaudes. Sur la banquise, dans le désert, dans la forêt tropicale : où trouve-t-on cela ? Coloriez le rond. »",
+   "first": "Décrivez les trois paysages : une mer gelée, un endroit où il ne pleut presque jamais, une forêt chaude où il pleut souvent. Les enfants font semblant de grelotter ou de s'éventer. Nommez la première image.",
+   "stuck": "« Fait-il très froid chez lui ? » Si la réponse est non : « Y a-t-il beaucoup d'arbres, ou presque pas d'eau ? » Deux questions mènent au bon paysage."
+  },
+  "K:road-safety": {
+   "say": "« Un feu nous dit s'il faut s'arrêter ou si l'on peut passer. Regardez quelle lampe est allumée et entourez ce qu'il faut faire. »",
+   "first": "Jouez au feu : vous montrez un crayon rouge, tout le monde s'arrête ; un crayon vert, on marche sur place. Montrez ensuite la lampe allumée du premier feu.",
+   "stuck": "L'enfant dit la couleur de la lampe allumée, puis fait le geste avec la main : stop, ou j'avance. Même quand c'est vert, on regarde des deux côtés et on donne la main à un adulte.",
+   "byType": {
+    "K-373": {
+     "say": "« Sur chaque feu, une lampe brille : elle est entourée de rayons. Trouvez-la et coloriez-la de sa couleur. Les autres lampes restent blanches. »",
+     "first": "Rappelez la place des couleurs : le rouge en haut, l'orange au milieu, le vert en bas. Pour les piétons, le bonhomme debout est rouge, celui qui marche est vert. Cherchez ensemble la lampe qui brille sur le premier feu.",
+     "stuck": "L'enfant pose le doigt sur les rayons et dit : « En haut ? Au milieu ? En bas ? » Il prend ensuite le bon crayon. Demandez-lui ce que l'on fait quand cette lampe est allumée."
+    }
+   }
+  },
+  "P:my-coat-hook": {
+   "say": "« Dans le couloir, chaque enfant a son image. Cherchez le portemanteau qui porte la même et reliez. »",
+   "first": "Demandez à deux enfants quelle est leur image ou leur étiquette au vestiaire. Nommez les images de gauche, puis suivez du doigt la première jusqu'à sa jumelle.",
+   "stuck": "L'enfant nomme son image et la cherche à voix haute parmi les autres : « Est-ce celle-ci ? » Il relie dès qu'il l'a trouvée."
+  },
+  "P:how-many-are-we": {
+   "say": "« Combien d'enfants sont là ce matin ? Comptez-les sur l'image. Pour chacun, coloriez un bonhomme. »",
+   "first": "Comptez les enfants d'une table en posant la main sur chaque chaise. Faites de même sur l'image : un enfant, un bonhomme.",
+   "stuck": "L'enfant fait un petit point sur chaque enfant déjà compté. S'il s'embrouille, il avance en deux temps : un point, un bonhomme colorié, et on recommence."
+  },
+  "P:boot-pairs": {
+   "say": "« Des paires se sont mélangées. Les couleurs se ressemblent : regardez aussi le dessin. Reliez ce qui va ensemble. »",
+   "first": "Mélangez au milieu du groupe deux ou trois paires prises au coin d'habillage et cherchez ce qui va ensemble. Montrez la première de la fiche : quelle couleur, quel dessin ?",
+   "stuck": "« Trouve d'abord toutes celles qui ont cette couleur. Laquelle a aussi le même dessin ? » On vérifie deux choses avant de relier."
+  },
+  "P:harvest-table-count": {
+   "say": "« La table est couverte de récoltes. Comptez chaque sorte. Pour chacune, coloriez autant de ronds. »",
+   "first": "Nommez tout ce qu'il y a sur la table. Choisissez une sorte et comptez-la ensemble, le doigt sur chaque image, puis coloriez le même nombre de ronds.",
+   "stuck": "Une sorte à la fois, avec un crayon de sa couleur : l'enfant marque chaque image comptée et colorie aussitôt un rond."
+  },
+  "P:lantern-patterns": {
+   "say": "« Les lanternes se suivent toujours dans le même ordre. Dites les couleurs à voix haute, puis continuez la guirlande. »",
+   "first": "Chantez la première guirlande en disant les couleurs, avec un claquement de doigts à chaque lanterne. Arrêtez-vous à la première qui est blanche : laquelle vient ?",
+   "stuck": "L'enfant redit les couleurs depuis le début, sans s'arrêter, et sa voix lui donne la suivante. Il colorie une lanterne, puis il recommence."
+  },
+  "P:tree-coming-down": {
+   "say": "« On range le sapin de la classe. Les décorations déjà rangées, barrez-les. Combien en reste-t-il ? »",
+   "first": "Posez cinq cubes, retirez-en deux et cachez-les : combien en reste-t-il ? Faites la première ligne de la même façon : on barre, puis on compte ce qui n'est pas barré.",
+   "stuck": "Cachez avec la main ce qui est barré : l'enfant ne compte que le reste, le doigt sur chaque décoration."
+  },
+  "P:bird-table-count": {
+   "say": "« Les oiseaux sont venus à la mangeoire. Comptez-les. Où y en a-t-il le plus ? Entourez. »",
+   "first": "Demandez pourquoi l'on nourrit les oiseaux en hiver. Comptez ensemble ceux de la première mangeoire, puis ceux de l'autre, et comparez les deux nombres sur vos doigts.",
+   "stuck": "L'enfant relie du doigt un oiseau d'ici à un oiseau de là-bas. Là où il en reste, il y en a le plus."
+  },
+  "P:snow-tracks": {
+   "say": "« Quelqu'un est passé dans la neige et a laissé ses traces. Qui était-ce ? Reliez chaque trace à celui qui l'a faite. »",
+   "first": "Tout le monde lève un pied et regarde dessous : quel dessin laisserait cette semelle ? Observez les traces de la fiche et décrivez leur forme avant de nommer les images d'en face.",
+   "stuck": "« Est-ce une roue, une patte, une semelle ? Combien de doigts vois-tu ? » L'enfant choisit entre deux réponses que vous lui montrez."
+  },
+  "P:carnival-mask-mirror": {
+   "say": "« Un masque est pareil des deux côtés, comme dans un miroir. Un côté est décoré. Dessinez les mêmes formes de l'autre côté. »",
+   "first": "Mettez vos mains de chaque côté du visage : les deux font la même chose. Montrez la ligne du milieu, puis la forme qui en est la plus proche ; c'est par elle que l'on commence.",
+   "stuck": "L'enfant pose un doigt de chaque main, à la même distance de la ligne. Il dessine une forme, compare, puis passe à la suivante."
+  },
+  "P:easter-egg-patterns": {
+   "say": "« Les rayures de l'œuf se suivent toujours dans le même ordre. Dites les couleurs, puis continuez. Sur le dernier œuf, inventez les vôtres. »",
+   "first": "Lisez les rayures du premier œuf de bas en haut, en disant les couleurs. Laissez la classe annoncer la prochaine. Le dernier œuf est vide : chacun y fait ce qu'il veut, pourvu que cela se répète.",
+   "stuck": "Préparez les crayons de l'œuf, alignés dans l'ordre des rayures. L'enfant prend le premier, puis le suivant, et recommence au début de la rangée."
+  },
+  "P:flower-wreath-pattern": {
+   "say": "« Les fleurs de la couronne tournent toujours dans le même ordre. Suivez-les du doigt et dessinez celles qui manquent. »",
+   "first": "Faites le tour de la couronne avec le doigt, tous dans le même sens, en nommant les fleurs. Arrêtez-vous au premier vide : qu'attend-on ici ?",
+   "stuck": "L'enfant dit le petit morceau qui se répète, deux ou trois fois de suite. Il regarde ce qu'il y a juste avant le vide, puis il dessine."
+  },
+  "K:what-is-missing": {
+   "say": "« Il y avait des jouets. Quelqu'un en a pris un. Regardez bien les deux images : lequel a disparu ? Entourez-le. »",
+   "first": "Jouez au jeu de Kim avec quatre objets du bureau : les enfants ferment les yeux, vous en cachez un. Passez ensuite à la fiche et nommez les jouets de la première image.",
+   "stuck": "L'enfant touche un jouet en haut et cherche le même en bas. S'il y est, il passe au suivant. Celui qu'il ne trouve pas est la réponse."
+  },
+  "K:animals-prepare-for-winter": {
+   "say": "« L'hiver arrive. Certains animaux dorment, d'autres partent vers des pays plus chauds, d'autres restent ici et cherchent à manger. Que fait celui-ci ? Coloriez le rond. »",
+   "first": "Mimez les trois signes du haut : on dort, on s'envole, on marche dans la neige. Nommez ensuite l'animal de la première ligne. Chacun fait le geste qu'il choisit, on compare, puis on colorie.",
+   "stuck": "L'enfant ne connaît peut-être pas l'animal : dites-lui son nom et ce qu'il mange. « En hiver, en trouve-t-il encore ici ? » Il répond avec le geste, puis il colorie."
+  },
+  "K:animal-food": {
+   "say": "« Que mange cet animal : des plantes, d'autres animaux, ou les deux ? Regardez les trois colonnes, puis coloriez le rond. »",
+   "first": "Nommez les aliments du haut des colonnes, puis les animaux un par un. Demandez qui a déjà nourri une bête, et avec quoi. Faites la première ligne ensemble.",
+   "stuck": "Racontez son repas de la journée, sans dire la colonne : « Le matin, il cherche… » S'il mange de tout, montrez la dernière colonne et demandez si elle dit bien cela."
+  },
+  "K:caring-for-animals": {
+   "say": "« Ces animaux vivent dans une classe. C'est nous qui nous en occupons. Regardez l'animal, puis les trois images : de quoi a-t-il besoin ? Entourez. »",
+   "first": "Demandez de quoi un animal a besoin chaque jour : à manger, de l'eau fraîche, une maison propre. Nommez les images de la première ligne et cherchez ensemble ce qui lui est utile.",
+   "stuck": "L'enfant essaie chaque image à voix haute : « Je lui donne… Est-ce que cela l'aide ? » Une réponse à laquelle vous ne pensiez pas se discute : demandez-lui pourquoi."
+  },
+  "K:things-for-everyone": {
+   "say": "« Je lis une phrase. Est-ce vrai ? Si oui, entourez le pouce levé. Si non, entourez le pouce baissé. »",
+   "first": "Demandez ce que chacun aime faire à la récréation et comptez les mains levées pour chaque jeu : ce ne sont pas toujours les mêmes. Lisez ensuite la phrase de la première ligne, deux fois. Les phrases sont sur la page de l'enseignant.",
+   "stuck": "Pensez ensemble à quelqu'un que l'enfant connaît : « Connais-tu une fille, un garçon qui fait cela ? » Un seul exemple suffit souvent pour répondre."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "say": "« Voici deux ronds. Pour l'instant, ce ne sont que des ronds. Que peuvent-ils devenir ? Une chose à vous, que personne n'a encore eue. Dessinez. »",
+   "first": "Tracez un rond au tableau et demandez quatre idées, sans en dessiner une seule. Laissez ensuite une minute pour tourner la feuille dans tous les sens avant de prendre le crayon.",
+   "stuck": "« Tourne ta feuille. Est-ce que cela roule ? Est-ce que cela se mange ? » Posez la question et attendez. Quand un dessin est fini, l'enfant vous dit ce que c'est et vous l'écrivez dessous."
+  },
+  "K:how-to-draw": {
+   "say": "« Aujourd'hui, vous apprenez à dessiner, un trait après l'autre. Regardez une étape, faites-la, puis passez à la suivante. »",
+   "first": "Nommez l'image finie. Suivez les étapes du doigt, dans l'ordre des numéros, en disant les formes : un rond, un trait, un autre rond. Tracez la première en l'air, tous ensemble.",
+   "stuck": "Cachez les étapes suivantes avec une feuille : l'enfant n'en voit qu'une. Son dessin n'a pas besoin de ressembler au modèle ; il doit lui plaire.",
+   "byType": {
+    "K-401": {
+     "say": "« Ce dessin est fait de formes que vous connaissez. Repassez d'abord les formes en pointillés, puis ajoutez les nouveaux traits de chaque étape. »",
+     "first": "Cherchez les formes ensemble : où y a-t-il un rond, où y a-t-il un ovale ? Repassez la première avec le doigt avant de prendre le crayon.",
+     "stuck": "L'enfant fait une seule étape, puis compare avec l'image. Un trait à côté n'est pas grave : on continue, on ne gomme pas."
+    },
+    "K-402": {
+     "say": "« Repassez d'abord le dessin gris avec votre crayon. Votre main apprend le chemin. Dessinez-le ensuite tout seuls dans le cadre vide. »",
+     "first": "Repassez le contour avec le doigt, sans le lever si c'est possible. Demandez par où l'on commence. Le cadre vide attend : on n'y va qu'après avoir tout repassé.",
+     "stuck": "Placez un petit point dans le cadre vide, à l'endroit où le dessin commence. L'enfant regarde le modèle gris, trace un trait, regarde encore."
+    },
+    "K-403": {
+     "say": "« Le premier dessin est complet. Sur le deuxième, il manque des traits. Trouvez-les et dessinez-les. Dans le cadre du bas, dessinez-le tout seuls. »",
+     "first": "Comparez les deux dessins de haut en bas : la tête, le corps, les pattes ou les roues. Dès que quelqu'un voit un trait manquant, il le montre sans parler.",
+     "stuck": "L'enfant met un doigt sur le dessin complet et un doigt au même endroit sur l'autre. « Y a-t-il la même chose ici ? » Il ajoute un seul trait à la fois."
+    },
+    "K-404": {
+     "say": "« Suivez les étapes pour faire le dessin. Repassez ensuite le mot écrit dessous, puis essayez de l'écrire encore une fois. »",
+     "first": "Dites le nom du dessin et montrez le mot. Faites la première étape avec le doigt. On dessine d'abord ; le mot vient à la fin.",
+     "stuck": "Si la main se fatigue, l'enfant repasse le mot et s'arrête là. Tenez la feuille ou fixez-la pour qu'elle ne glisse pas."
     }
    }
   }

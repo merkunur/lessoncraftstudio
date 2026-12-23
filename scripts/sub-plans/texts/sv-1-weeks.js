@@ -167,6 +167,8 @@ module.exports = {
         'G1-423': maze('”Följ varje snöre från ett djur till dess drake eller ballong. Skriv djurets nummer i rutan ovanför.”', 'Visa på bladet var snörena börjar. Följ det första snöret med fingret tillsammans, hela vägen, och skriv numret i rutan.', 'Barnet följer snöret med fingret och släpper det inte där snörena korsar varandra. Det kan sätta små prickar längs snöret medan det följer det.'),
         'G1-425': maze('”Hjälp figuren fram till målet. Läs uppgiften: den säger vilka vägar ni inte får ta. Ta ingen väg där det finns något farligt.”'),
       },
+      // children and toys hold the strings here, no animals (sub-directions 2026-12-22)
+      byPage: { 'labyrintpyssel-g1423-7': { say: '”Följ varje snöre från ett barn eller en leksak till dess drake eller ballong. Skriv numret i rutan ovanför.”' } },
     },
     '1:measure-length-units': {
       say: '”Varje sak ligger på en rad rutor. Räkna hur många rutor lång den är och skriv talet.”',

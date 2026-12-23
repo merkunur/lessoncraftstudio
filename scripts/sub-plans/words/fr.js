@@ -29,6 +29,9 @@ module.exports = {
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
   homographs: new Set(['jumelle', 'jumelles', 'vers', 'lit', 'prise', 'prises', 'debout', 'danse', 'course', 'chaud', 'froid']),
   examples: {
+    // (fr-units-world-k, 2026-12-22) the verb « se branche », and the shape named while drawing
+    'K:electricity-detectives': { branche: 'the verb se brancher, no picture' },
+    'K:how-to-draw': { ovale: 'a shape named while drawing' },
     '2:equal-shares-shapes': { 'gâteau': 'said to compare shares: would everybody get the same?' },
     // français, CP (fr-units-1, 2026-12-22): words said or written on the board as examples of the point's rule
     '1:clues-and-smart-guesses': { parapluie: 'the example clue, said to the class' },

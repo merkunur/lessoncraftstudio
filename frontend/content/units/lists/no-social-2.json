@@ -334,7 +334,7 @@
      "line": "KM14719 KM14718"
     },
     {
-     "point": "2:norway-nordic-map",
+     "point": "2:nordic-neighbours",
      "needs": "no-social-27",
      "title": "Norge og Norden på kartet",
      "line": "KM14718"
@@ -503,7 +503,7 @@
      "line": "KM14598 KM14597 KM14587"
     },
     {
-     "point": "2:easter-story",
+     "point": "1:easter-story-and-customs",
      "needs": "no-social-33",
      "title": "Påskefortellingen",
      "line": "KM14597 KM14587"

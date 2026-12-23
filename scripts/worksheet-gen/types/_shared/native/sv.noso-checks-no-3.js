@@ -18,13 +18,13 @@ module.exports = batch('no-3', false, {
     Q('Varför kan du böja ryggen?', 'ryggraden är många små ben', ['ryggraden är ett långt ben', 'ryggen har inga ben']),
     Q('Var sitter bäckenet?', 'vid höfterna', ['mellan axlarna', 'i foten']),
     Y('En vuxen människa har ungefär 20 ben i kroppen.', false),
-    Y('Musklerna sitter fast i skelettet och kan röra benen.', true),
+    Y('Musklerna sitter fast i skelettet och rör benen.', true),
   ], more: [
     Q('Vad heter kroppens längsta ben?', 'lårbenet', ['nyckelbenet', 'revbenet']),
     Q('Vad heter stället där två ben möts?', 'en led', ['en sena', 'en ådra']),
     Q('Varför behöver vi ett skelett?', 'det håller oss upprätta', ['det smälter maten vi äter', 'det pumpar runt blodet']),
     Y('En muskel kan bara dra, inte knuffa.', true),
-    Y('Ett brutet ben kan växa ihop igen.', true),
+    Y('Ett brutet ben växer ihop igen.', true),
     Y('Skelettet är gjort av muskler.', false),
   ] },
   'G3-216': { items: [
@@ -59,7 +59,7 @@ module.exports = batch('no-3', false, {
     Q('Vad är bra att göra före läggdags?', 'lägga undan skärmen', ['titta på skärmen i sängen', 'dricka läsk']),
     Q('Kim står ensam på rasten. Vad kan du göra?', 'fråga om Kim vill vara med', ['låtsas att jag inte ser']),
     Q('Ungefär hur länge behöver du sova på natten?', 'tio timmar', ['fyra timmar', 'sexton timmar']),
-    Y('Vänner kan hjälpa oss att må bra.', true),
+    Y('Vänner hjälper oss att må bra.', true),
     Y('Kroppen mår bra av att röra sig varje dag.', true),
     Y('Det räcker att borsta tänderna en gång i veckan.', false),
   ] },
@@ -73,14 +73,14 @@ module.exports = batch('no-3', false, {
     Q('Var kan en människa hoppa högst?', 'på månen', ['på jorden']),
     Q('Varför släpper vi bollarna tre gånger?', 'för att bli säkrare på svaret', ['för att de ska bli lättare', 'för att golvet ska hålla']),
     Y('Tyngdkraften drar också i en lätt fjäder.', true),
-    Y('Tyngdkraften finns bara utomhus.', false),
+    Y('Tyngdkraften finns utomhus men inte inomhus.', false),
     Y('Ett papper väger lika mycket när det är hopknycklat.', true),
   ], more: [
     Q('Du kastar en boll rakt upp. Vad händer sedan?', 'den vänder och faller ner', ['den fortsätter uppåt för alltid', 'den blir hängande i luften']),
     Q('Varför faller en fallskärm långsamt?', 'luften bromsar den', ['den väger ingenting', 'tyngdkraften är avstängd']),
     Q('Du jämför hur två bollar faller. Vad måste vara lika?', 'höjden du släpper dem från', ['färgen på de båda bollarna']),
     Y('Tyngdkraften gör att regnet faller ner.', true),
-    Y('Tyngdkraften drar stenar uppåt.', false),
+    Y('Tyngdkraften kan dra stenar uppåt.', false),
     Y('Månens tyngdkraft är svagare än jordens.', true),
   ] },
   'G3-422': { items: [
@@ -92,8 +92,8 @@ module.exports = batch('no-3', false, {
     Q('Varför håller lindansaren ut armarna?', 'för att hålla balansen', ['för att det ska synas bättre', 'för att hålla värmen']),
     Q('Du går på ett rep som ligger på golvet. När är det lättast att hålla balansen?', 'med armarna utåt', ['med armarna intill kroppen']),
     Y('En kloss långt ut kan väga jämnt med två klossar närmare mitten.', true),
-    Y('En tung ryggsäck kan göra det svårare att hålla balansen.', true),
-    Y('Gungbrädan väger jämnt bara om alla klossar står på samma sida.', false),
+    Y('En tung ryggsäck gör det svårare att hålla balansen.', true),
+    Y('Alla klossar måste stå på samma sida för att gungbrädan ska väga jämnt.', false),
   ] },
   'G3-583': { items: [
     Q('Var glider klossen kortast?', 'på sandpapper', ['på en bänkskiva', 'på ett papper']),
@@ -117,7 +117,7 @@ module.exports = batch('no-3', false, {
     Q('Bilen rullade 66 cm med en bok och 126 cm med två. Vad är en bra gissning för tre böcker?', 'längre än 126 cm', ['kortare än 66 cm']),
     Y('Vi ska använda samma bil till alla ramper.', true),
     Y('Testet är rättvist även om bilen rullar på mattan ibland och på golvet ibland.', false),
-    Y('Om vi ändrar två saker på en gång vet vi inte vilken som gjorde skillnad.', true),
+    Y('Vi ändrar bara en sak i taget. Då vet vi vad som gjorde skillnad.', true),
   ], write: [{ id: 'underlag', prompt: 'Rullar bilen lika långt på golvet som på en matta? Gör ett rättvist test och berätta.' }, { id: 'hojd', prompt: 'Rullar bilen längre om rampen är högre? Gör ett rättvist test och berätta.' }] },
   /* ------------------------------------------------ Rymden */
   'G2-368': { items: [
@@ -203,7 +203,7 @@ module.exports = batch('no-3', false, {
     Q('Ditt program gör fel. Vad är bäst att göra?', 'leta upp steget och ändra det', ['köra samma program en gång till', 'byta namn på programmet']),
     Q('Du ska gå över gatan vid ett trafikljus. När går du?', 'när gubben är grön och bilarna står still', ['när gubben är röd men jag inte ser någon bil', 'när bilarna har grönt']),
     Y('En robot gör exakt det som programmet säger.', true),
-    Y('Stegens ordning spelar ingen roll i ett program.', false),
+    Y('I ett program får stegen komma i vilken ordning som helst.', false),
   ] },
   'G3-724': { items: [
     Q('Sladden till lampan är trasig. Vad gör du?', 'säger till en vuxen', ['lagar den med tejp', 'använder den ändå'], 'sym:n3-sladd'),
@@ -228,7 +228,7 @@ module.exports = batch('no-3', false, {
     Q('Det sitter droppar under plastfolien. Varifrån kommer de?', 'från vattnet i skålen', ['från molnen på himlen', 'från plasten']),
     Y('Samma vatten går runt om och om igen.', true),
     Y('Snö är en sorts nederbörd.', true),
-    Y('Vatten avdunstar bara när det kokar.', false),
+    Y('Vatten måste koka för att avdunsta.', false),
   ] },
   'G3-224': { items: [
     P('Vilket djur går på vattenytan?', ['art:skraddare=skräddare', 'art:abborre=abborre', 'art:nattslandelarv=nattsländelarv']),
@@ -250,7 +250,7 @@ module.exports = batch('no-3', false, {
     Q('Vad är mat för sjöstjärnan?', 'blåmusslor', ['måsar', 'stenar']),
     Q('Vad är mat för blåmusslan?', 'växtplankton', ['krabbor och fiskar', 'måsar'], 'art:blamussla'),
     Q('Var är vattnet saltast?', 'på västkusten', ['i Östersjön', 'i en insjö']),
-    Y('Små djur kan gömma sig i blåstången.', true, 'art:blastang'),
+    Y('Små djur gömmer sig i blåstången.', true, 'art:blastang'),
     Y('Blåmusslan är en alg.', false, 'art:blamussla'),
     Y('Krabban har ett hårt skal som skyddar den.', true, 'art:strandkrabba'),
   ] },

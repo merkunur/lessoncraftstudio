@@ -416,8 +416,8 @@
       "instruction": "Lis la réponse. Regarde les mots en couleur. Écris sur la ligne la question qui a pour réponse ces mots."
     },
     "ask": {
-      "title": "Pose des questions sur l'image : pourquoi et comment",
-      "instruction": "Regarde l'image. Termine chaque question en partant du mot déjà écrit sur la ligne.",
+      "title": "Pose des questions sur l’image : pourquoi et comment",
+      "instruction": "Regarde l’image. Termine chaque question en partant du mot déjà écrit sur la ligne.",
       "pictureWord": "image"
     }
   },

@@ -14,8 +14,8 @@ export default function UnitCheckSection({ locale, check, ui, planName }: { loca
   const file = (name: string) => teacherFileHref(locale, `checks/${check.unit}/${name}`);
   return (
     <section className="un-check" id="unit-check" aria-labelledby="un-check-title">
-      <h2 id="un-check-title">{ui.sectionTitle}</h2>
-      <p className="un-check-lead">{ui.sectionLead}</p>
+      <h2 id="un-check-title">{ui[`sectionTitle_${check.unit}`] ?? ui.sectionTitle}</h2>
+      <p className="un-check-lead">{ui[`sectionLead_${check.unit}`] ?? ui.sectionLead}</p>
       <ul className="un-check-parts">
         {check.parts.map((p) => (
           <li key={p.part}>

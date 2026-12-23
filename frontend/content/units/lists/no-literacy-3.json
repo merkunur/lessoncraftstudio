@@ -1,5 +1,5 @@
 {
- "$comment": "3. trinn, Norsk: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Norwegian page yet waits for the sibling (sibling list there).",
+ "$comment": "3. trinn, Norsk: the Norwegian year authored 2026-12-21 from the Swedish, German and English pages. See docs/daily-teaching-system/year/YEAR-ADAPT.no.literacy.md. Every lesson names its pages since 2026-12-22 (batch no-lit-3). Left out: the lesson \"Tromsø, Romsa, Tromssa: steder med flere navn\" (no-literacy-28, 3:place-names-in-three-languages): a page with Sami names waits until a Sami reader has read it; its goals KM14165 and KM14168 stand on G3-262, G3-986 and G3-162. The lesson on G3-398 uses levels 1 and 2 only (level 3 does not exist in Norwegian). Notes on the older pages: stage-p/progress/for-units-no.md.",
  "units": [
   {
    "id": "no3-nor-lese",
@@ -16,7 +16,7 @@
      "types": [
       "G3-676"
      ],
-     "title": "Velg en bok som passer for deg",
+     "title": "Velg bok: hva passer for deg?",
      "line": "KM14166"
     },
     {
@@ -32,7 +32,7 @@
      "types": [
       "G3-737"
      ],
-     "title": "Les med flyt og innlevelse",
+     "title": "Les høyt med flyt og innlevelse",
      "line": "KM14164 KM14158"
     },
     {
@@ -40,7 +40,7 @@
      "types": [
       "G3-738"
      ],
-     "title": "Svaret står i teksten eller mellom linjene",
+     "title": "Svaret i teksten eller mellom linjene",
      "line": "KM14164"
     },
     {
@@ -92,7 +92,7 @@
      "types": [
       "G3-670"
      ],
-     "title": "Før jeg leser: hva vet jeg fra før?",
+     "title": "Før jeg leser: Hva vet jeg fra før?",
      "line": "KM14164"
     },
     {
@@ -132,7 +132,7 @@
      "types": [
       "G3-501"
      ],
-     "title": "Årsak og virkning i en faktatekst",
+     "title": "Hvorfor? Årsak og virkning i en faktatekst",
      "line": "KM14164"
     },
     {
@@ -222,8 +222,10 @@
     },
     {
      "point": "3:noun-four-forms",
-     "needs": "no-literacy-16",
-     "title": "En bil, bilen, biler, bilene: substantivets fire former",
+     "types": [
+      "G3-151"
+     ],
+     "title": "Substantivets fire former: en bil, bilen, biler, bilene",
      "line": "KM14159"
     },
     {
@@ -232,7 +234,7 @@
       "G3-533",
       "G3-532"
      ],
-     "title": "Bok – bøker, mann – menn: egne flertallsformer",
+     "title": "Gutt – gutter, far – fedre: substantiv i flertall",
      "line": "KM14159"
     },
     {
@@ -248,7 +250,7 @@
      "types": [
       "G3-657"
      ],
-     "title": "Mer spennende, mest spennende",
+     "title": "Gradbøying: sammenlign med adjektiv",
      "line": "KM14159"
     },
     {
@@ -256,7 +258,7 @@
      "types": [
       "G3-984"
      ],
-     "title": "Viktig og vennlig: adjektiv på -ig og -lig",
+     "title": "Viktig og nydelig: adjektiv som slutter på ig og lig",
      "line": "KM14159"
     },
     {
@@ -284,7 +286,7 @@
      "types": [
       "G3-744"
      ],
-     "title": "En innledning som fenger",
+     "title": "En begynnelse som vekker nysgjerrighet",
      "line": "KM14162"
     },
     {
@@ -292,7 +294,7 @@
      "types": [
       "G3-745"
      ],
-     "title": "Hvor er vi? Beskriv med sansene",
+     "title": "Beskriv stedet med sansene",
      "line": "KM14162"
     },
     {
@@ -308,7 +310,7 @@
      "types": [
       "G3-746"
      ],
-     "title": "Bindeord som driver fortellingen videre",
+     "title": "Først, plutselig, til slutt: tidsord i en fortelling",
      "line": "KM14162"
     },
     {
@@ -316,7 +318,7 @@
      "types": [
       "G3-004"
      ],
-     "title": "Del teksten i avsnitt",
+     "title": "Del teksten inn i avsnitt",
      "line": "KM14162 KM14159"
     },
     {
@@ -324,7 +326,7 @@
      "types": [
       "G3-837"
      ],
-     "title": "En slutt som binder sammen",
+     "title": "En slutt som løser problemet",
      "line": "KM14162"
     },
     {
@@ -332,7 +334,7 @@
      "types": [
       "G3-749"
      ],
-     "title": "Gjør teksten bedre: legg til, stryk og bytt ut",
+     "title": "Gjør teksten bedre: legg til, stryk og bytt",
      "line": "KM14162 KM14159"
     },
     {
@@ -341,7 +343,7 @@
      "types": [
       "G3-750"
      ],
-     "title": "To stjerner og et ønske: tilbakemelding",
+     "title": "To stjerner og et ønske: gi respons på en tekst",
      "line": "KM14167"
     }
    ]
@@ -378,15 +380,16 @@
     },
     {
      "point": "3:past-tense-endings",
-     "needs": "no-literacy-17",
+     "types": [
+      "G3-152"
+     ],
      "title": "Hoppet, leste, levde, bodde: fire endelser i preteritum",
      "line": "KM14159"
     },
     {
-     "point": "2:verb-forms",
-     "id": "verbtabellen-a-lese-leser-leste-har",
+     "point": "3:verb-table",
      "types": [
-      "G2-485"
+      "G3-163"
      ],
      "title": "Verbtabellen: å lese, leser, leste, har lest",
      "line": "KM14159"
@@ -433,7 +436,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Eventyr og sagn 3. trinn: Norske folkeeventyr | Opplegg",
-   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med folkeeventyr, sagn, norrøne myter, eventyr fra andre land og fra Sápmi, dikt og barnebokforfattere.",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med folkeeventyr, sagn, norrøne myter, eventyr fra andre land, dikt og barnebokforfattere.",
    "weeks": 3,
    "points": [
     {
@@ -441,7 +444,7 @@
      "types": [
       "G3-751"
      ],
-     "title": "Slik kjenner du igjen et folkeeventyr",
+     "title": "Kjennetegn på folkeeventyr",
      "line": "KM14153"
     },
     {
@@ -457,7 +460,7 @@
      "types": [
       "G3-752"
      ],
-     "title": "Eventyr fra flere land og fra Sápmi",
+     "title": "Eventyr fra flere land",
      "line": "KM14153"
     },
     {
@@ -465,7 +468,7 @@
      "types": [
       "G3-753"
      ],
-     "title": "Skriv ditt eget eventyr",
+     "title": "Skriv et eget eventyr",
      "line": "KM14162 KM14158"
     },
     {
@@ -489,7 +492,7 @@
      "types": [
       "G3-756"
      ],
-     "title": "Skriv et dikt",
+     "title": "Skriv et eget dikt",
      "line": "KM14158 KM14162"
     },
     {
@@ -497,7 +500,7 @@
      "types": [
       "G3-757"
      ],
-     "title": "Barnebokforfattere: Thorbjørn Egner og Anne-Cath. Vestly",
+     "title": "Thorbjørn Egner og Anne-Cath. Vestly",
      "line": "KM14153 KM14166"
     }
    ]
@@ -530,15 +533,19 @@
     },
     {
      "point": "3:e-or-ae",
-     "needs": "no-literacy-18",
-     "title": "Er, her og være: e eller æ?",
+     "types": [
+      "G3-153"
+     ],
+     "title": "E eller æ? Ord med æ-lyd",
      "line": "KM14159 KM14156"
     },
     {
      "point": "3:double-consonant-before-ending",
-     "needs": "no-literacy-19",
-     "title": "Kalle og kalte, gammel og gamle: når den doble forsvinner",
-     "line": "KM14159 KM14146"
+     "types": [
+      "G3-154"
+     ],
+     "title": "Kalle og kalte: når dobbel konsonant blir enkel",
+     "line": "KM14159 KM14156"
     },
     {
      "point": "3:spell-common-words",
@@ -550,7 +557,9 @@
     },
     {
      "point": "3:da-or-naar",
-     "needs": "no-literacy-20",
+     "types": [
+      "G3-155"
+     ],
      "title": "Da eller når?",
      "line": "KM14159"
     },
@@ -559,7 +568,7 @@
      "types": [
       "G3-441"
      ],
-     "title": "Skolesekk og årstid: sammensatte ord med e og s",
+     "title": "Melkeglass og gårdsplass: sammensatte ord med e og s",
      "line": "KM14159 KM14156"
     },
     {
@@ -600,7 +609,9 @@
     },
     {
      "point": "3:comma-before-men",
-     "needs": "no-literacy-21",
+     "types": [
+      "G3-156"
+     ],
      "title": "Komma foran men",
      "line": "KM14157"
     },
@@ -653,7 +664,7 @@
      "types": [
       "G3-761"
      ],
-     "title": "Innholdsfortegnelse og register",
+     "title": "Innholdsfortegnelse og register i ei faktabok",
      "line": "KM14164"
     },
     {
@@ -777,7 +788,7 @@
      "types": [
       "G3-778"
      ],
-     "title": "Samme setning på ulike måter",
+     "title": "Tonefall og kroppsspråk: si det på flere måter",
      "line": "KM14160"
     }
    ]
@@ -839,13 +850,15 @@
      "types": [
       "G3-970"
      ],
-     "title": "Ordtak og uttrykk: hva betyr de egentlig?",
+     "title": "Faste uttrykk: hva mener vi egentlig?",
      "line": "KM14162 KM14168"
     },
     {
      "point": "3:wordplay",
-     "needs": "no-literacy-22",
-     "title": "Ibsens ripsbusker: bokstavrim, vitser og gåter",
+     "types": [
+      "G3-157"
+     ],
+     "title": "Tungekrøll, gåter og bokstavrim",
      "line": "KM14162"
     }
    ]
@@ -865,7 +878,7 @@
      "types": [
       "G3-758"
      ],
-     "title": "Tegneserier og bildebøker: ord og bilde sammen",
+     "title": "Tegneserier: ord og bilde sammen",
      "line": "KM14155 KM14153"
     },
     {
@@ -903,7 +916,9 @@
     },
     {
      "point": "3:song-lyrics",
-     "needs": "no-literacy-23",
+     "types": [
+      "G3-158"
+     ],
      "title": "Kjerringa med staven: en sangtekst er også et dikt",
      "line": "KM14153 KM14158"
     },
@@ -948,7 +963,7 @@
      "types": [
       "G3-780"
      ],
-     "title": "Tips om en bok: bokanmeldelse",
+     "title": "Boktips: skriv en bokanmeldelse",
      "line": "KM14162 KM14163 KM14166"
     },
     {
@@ -994,24 +1009,30 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Bokmål og nynorsk 3. trinn: Språk i Norge | Opplegg",
-   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med bokmål og nynorsk side om side, dialekter i nærmiljøet, svensk og dansk, mange språk i klassen og samiske stedsnavn.",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med bokmål og nynorsk side om side, dialekter i nærmiljøet, svensk og dansk og mange språk i klassen.",
    "weeks": 3,
    "points": [
     {
      "point": "3:bokmaal-nynorsk-words",
-     "needs": "no-literacy-24",
+     "types": [
+      "G3-159"
+     ],
      "title": "Jeg og eg, hva og kva: bokmål og nynorsk",
      "line": "KM14161 KM14168"
     },
     {
      "point": "3:bokmaal-nynorsk-sentences",
-     "needs": "no-literacy-25",
+     "types": [
+      "G3-160"
+     ],
      "title": "Samme setning på bokmål og nynorsk",
      "line": "KM14161"
     },
     {
      "point": "3:read-nynorsk",
-     "needs": "no-literacy-26",
+     "types": [
+      "G3-161"
+     ],
      "title": "Les ein tekst på nynorsk",
      "line": "KM14153 KM14164"
     },
@@ -1033,15 +1054,11 @@
     },
     {
      "point": "3:nordic-neighbours",
-     "needs": "no-literacy-27",
+     "types": [
+      "G3-162"
+     ],
      "title": "Norsk, svensk og dansk: forstår vi hverandre?",
      "line": "KM14168"
-    },
-    {
-     "point": "3:place-names-in-three-languages",
-     "needs": "no-literacy-28",
-     "title": "Tromsø, Romsa, Tromssa: steder med flere navn",
-     "line": "KM14165 KM14168"
     }
    ]
   }

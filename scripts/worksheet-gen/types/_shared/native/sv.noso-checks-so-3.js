@@ -25,7 +25,7 @@ module.exports = batch('so-3', false, {
     Q('Vad gjorde de första människorna i Norden kläder av?', 'djurskinn', ['plast', 'tidningspapper']),
     Y('Stenålderns människor kunde göra upp eld.', true),
     Y('De första människorna levde i Sverige.', false),
-    Y('Flinta är en sten som kan bli mycket vass.', true),
+    Y('Flinta är en sten som får vassa kanter när man slår på den.', true),
   ] },
   'G3-231': { items: [
     Q('Vad täckte Norden under istiden?', 'tjock is', ['djup skog', 'varm sand']),
@@ -49,7 +49,7 @@ module.exports = batch('so-3', false, {
     Q('Vad var en slipad yxa på stenåldern gjord av?', 'sten', ['järn', 'plast']),
     P('Vad bodde stenålderns bönder i?', ['art:langhaus=(långhus)', 'camping/tent=(tält)', 'miscellaneous/house=(villa)']),
     Y('En del bönder på stenåldern jagade och fiskade också.', true),
-    Y('Alla människor blev bönder på en enda dag.', false),
+    Y('Människorna blev bönder på en dag.', false),
   ] },
   'G3-232': { items: [
     Q('Vad är äldst?', 'år 4000 före Kristus', ['år 1700 före Kristus', 'år 800 efter Kristus']),
@@ -73,7 +73,7 @@ module.exports = batch('so-3', false, {
     Q('Vad visar hällristningen?', 'en bonde som plöjer', ['en jägare med två hundar', 'en man som fiskar'], 'sym:n3-rist-bonde'),
     Q('Hur gjordes en hällristning?', 'man högg in bilden i berget', ['man målade bilden på ett stort papper']),
     Q('Vad kunde ett skepp på en hällristning visa?', 'att man reste över havet', ['att man aldrig lämnade sin gård', 'att man bodde på en ö']),
-    Y('Brons kan man smälta och gjuta i en form.', true),
+    Y('Brons smälter man och gjuter i en form.', true),
     Y('Bronsåldern kom efter vikingatiden.', false),
   ], more: [
     Q('Vad gjorde man av brons?', 'svärd och smycken', ['tält och kläder', 'mjöl och bröd']),
@@ -141,7 +141,7 @@ module.exports = batch('so-3', false, {
     Q('Vem har ansvar för sjukvården där du bor?', 'regionen', ['skolan', 'affären']),
     Q('Vad gör räddningstjänsten mer än att släcka bränder?', 'hjälper till vid trafikolyckor', ['delar ut brev och paket till alla hushåll']),
     Y('Skolan är gratis för alla barn i Sverige.', true),
-    Y('Man måste betala polisen innan de hjälper till.', false),
+    Y('Polisen vill ha betalt innan de hjälper till.', false),
     Y('Vuxna betalar skatt på sin lön.', true),
   ] },
   'G2-686': { items: [
@@ -189,7 +189,7 @@ module.exports = batch('so-3', false, {
     Q('Vilken mening är en åsikt?', 'Hundar är de bästa djuren.', ['Hunden har fyra ben och en svans.', 'Hunden är ett däggdjur.']),
     Q('Vilken mening är ett faktum?', 'Ugglan är en fågel.', ['Ugglor är det finaste som finns.', 'Ugglan är söt.']),
     Y('Reklam vill få dig att köpa något.', true),
-    Y('Den som skriver flest utropstecken har alltid rätt.', false),
+    Y('Den som skriver flest utropstecken har rätt.', false),
     Y('En okänd person på nätet kan ha fel.', true),
   ] },
   /* ------------------------------------------------ Världen och flytten */
@@ -264,7 +264,7 @@ module.exports = batch('so-3', false, {
     Q('Vad betyder det att mat är i säsong?', 'den skördas just nu', ['den ligger i frysen hela året', 'den är på rea']),
     Y('Det går åt vatten och energi för att odla och laga mat.', true),
     Y('Mat som slängs är bra för miljön.', false),
-    Y('Resterna i kylskåpet kan bli en ny måltid.', true),
+    Y('Av resterna i kylskåpet lagar man en ny måltid.', true),
   ] },
   'G3-731': { items: [
     P('Vem har hjälmen på rätt sätt?', ['sym:n3-hjalm-ratt=(rakt på huvudet)', 'sym:n3-hjalm-fel=(långt bak på huvudet)']),
@@ -286,7 +286,7 @@ module.exports = batch('so-3', false, {
     Q('Varför prickar ni av varje dag?', 'för att se om ni följer planen', ['för att bli klara med mattelektionen']),
     Q('En sak i planen glöms alltid bort. Vad gör ni?', 'ändrar planen tillsammans', ['slutar med hela planen', 'skäller på någon']),
     Q('Tio förslag är för många. Hur väljer ni?', 'röstar fram några få', ['gör inget alls', 'låter en elev välja allt']),
-    Y('Små saker som många gör varje dag kan märkas.', true),
+    Y('Små saker som många gör varje dag märks.', true),
     Y('En plan fungerar bäst när ingen har ansvar.', false),
     Y('Ni har följt er miljöplan i två veckor. Då är det bra att titta på vad som fungerade.', true),
   ] },

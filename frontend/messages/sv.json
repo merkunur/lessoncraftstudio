@@ -45,9 +45,9 @@
   },
   "homepage": {
     "meta": {
-      "title": "Gratis arbetsblad, generator och lektionsplaneringar F-3",
-      "description": "Gratis utskrivbara arbetsblad och interaktiva övningar för förskoleklass och årskurs 1-3. Anpassat till Lgr22. Elva språk.",
-      "ogTitle": "LessonCraftStudio — Arbetsblad, arbetsbladsgeneratorer och lektionsplaneringar för F-3",
+      "title": "Gratis arbetsblad och lektionsplaneringar F–3 – gör egna blad",
+      "description": "Gratis utskrivbara arbetsblad och interaktiva övningar för förskoleklass och årskurs 1–3. Anpassat till Lgr22. Elva språk.",
+      "ogTitle": "LessonCraftStudio — Arbetsblad, arbetsbladsgeneratorer och lektionsplaneringar för F–3",
       "ogDescription": "Fonologisk medvetenhet, matematik, ordförråd. Utskrivbara arbetsblad och interaktiva övningar. För tvåspråkiga och internationella klassrum.",
       "ogAlt": "LessonCraftStudio — utskrivbara arbetsblad och interaktiva övningar för F-3 på 11 språk"
     },
@@ -2666,13 +2666,13 @@
     "pageTitle": "{code} — Gratis aktiviteter & arbetsblad",
     "intro": "Gratis Lgr22 {code}-aktiviteter och arbetsblad för {grade}, anpassade till området {strand}. Interaktiva övningar som kan spelas i webbläsaren plus utskrivbara PDF:er, tillgängliga på alla 11 språk som stöds.",
     "activitiesHeading": "Interaktiva aktiviteter",
-    "noActivitiesYet": "Inga aktiviteter anpassade till denna standard har publicerats ännu. Kom tillbaka snart.",
-    "relatedStandardsHeading": "Relaterade standarder i {domain}",
-    "relatedCodeLinkAriaLabel": "Visa aktiviteter anpassade till standard {code}",
-    "gradeLabel": "Klass",
+    "noActivitiesYet": "Det finns inga aktiviteter till det här området ännu.",
+    "relatedStandardsHeading": "Andra delar av {domain}",
+    "relatedCodeLinkAriaLabel": "Visa aktiviteter till {code}",
+    "gradeLabel": "Årskurs",
     "tryItLink": "Prova",
-    "standardsBreadcrumb": "Standarder",
-    "worksheetsHeading": "Arbetsblad för denna standard"
+    "standardsBreadcrumb": "Läroplanen",
+    "worksheetsHeading": "Arbetsblad till det här området"
   },
   "aboutPage": {
     "meta": {
@@ -2925,7 +2925,7 @@
       "blurb": "Ett gratiskonto räcker för att komma igång: arbeta på skärmen 10 gånger per dag och ladda ner 1 PDF-fil per månad. Inget betalkort behövs.",
       "item1": "Över 45 000 utskrivbara arbetsblad, många med facit",
       "item2": "Interaktiva arbetsblad, aktiviteter och verktyg på skärmen: 10 gånger per dag",
-      "item3": "200+ läroplansanknutna aktiviteter från förskoleklass till årskurs 2",
+      "item3": "200+ läroplansanknutna aktiviteter från förskoleklass till årskurs 3",
       "item4": "Alla {count} arbetsbladsgeneratorer — 1 gratis PDF-nedladdning i månaden med ett gratiskonto",
       "item5": "Bädda in arbetsblad på klassbloggen eller skolans webbplats",
       "item6": "Allt på 11 språk"
@@ -2990,13 +2990,13 @@
       "scope": "Från förskolan till trean, på ditt språk.",
       "pillar1Count": "40 000+",
       "pillar1Label": "utskrivbara arbetsblad",
-      "pillar1Gloss": "I nivåset: en färdighet på tre nivåer, med klassöversikt. Skriv ut som PDF eller spela online.",
+      "pillar1Gloss": "I nivåset: en färdighet på tre nivåer, med klassöversikt. Skriv ut som PDF eller gör på skärmen.",
       "pillar2Label": "Arbetsblads­generatorer",
-      "pillar2Gloss": "Välj bilder och ord, gör ditt eget – att skriva ut eller spela.",
+      "pillar2Gloss": "Välj bilder och ord, gör ditt eget – att skriva ut eller göra på skärmen.",
       "pillar3Label": "Klassrumsverktyg",
       "pillar3Gloss": "En hel hylla för tavlan: klocka, tallinje, våg och många fler.",
-      "pillar4Label": "Spelklara aktiviteter",
-      "pillar4Gloss": "Barnet spelar, aktiviteten rättar."
+      "pillar4Label": "Aktiviteter på skärm",
+      "pillar4Gloss": "Barnet svarar, aktiviteten rättar."
     },
     "ticks": {
       "teach": "Undervisa",
@@ -3007,7 +3007,7 @@
     },
     "teach": {
       "heading": "Börja där varje lektion börjar: framme vid tavlan",
-      "body": "Klassrumsverktyg att visa på tavlan och undervisa från. Materialet sköter rättandet: vågen tippar, så ingen behöver säga fel.",
+      "body": "Klassrumsverktyg att visa på tavlan och undervisa med. Materialet sköter rättandet: vågen tippar, så ingen behöver säga att det blev fel.",
       "caption": "Verktyg för varje kunskapsområde · prova med ett gratiskonto · ingen tidtagning, inga poäng, inga tävlingsmoment",
       "seeAll": "Se alla verktyg",
       "liveTag": "Live",
@@ -3034,7 +3034,7 @@
       "body": "Arbetsbladsgeneratorer från förskoleklass till åk 3, från att räkna till att skriva. Välj ett arbetsblad, ändra det med några klick, så är det klart innan det ringer in.",
       "caption": "Ditt språk, dina bilder",
       "forkLabel": "Ett bygge, två resultat",
-      "forkPlay": "Spelas i webbläsaren",
+      "forkPlay": "Görs i webbläsaren",
       "forkPrint": "Skrivs ut med facit",
       "cta": "Se alla arbetsbladsgeneratorer",
       "makerAlt": "Ett räkneblad från arbetsbladsgeneratorerna",
@@ -3043,7 +3043,7 @@
       "point1": "Matte, läsning och skrivning",
       "point1Body": "Tal, läsning, skrivning, pussel och mer, från att räkna till att skriva.",
       "point2": "Ditt språk, dina bilder",
-      "point2Body": "Sidan skriver om sig själv på ditt språk, med bilder från ett mycket stort bibliotek.",
+      "point2Body": "Byt språk så följer ord och instruktioner med. Bilderna väljer du ur ett mycket stort bibliotek.",
       "point3": "Papper eller skärm",
       "point3Body": "Skriv ut en tydlig pdf, med facit när sidan har svar, eller skicka skärmversionen till eleverna.",
       "point4": "Sparat och delat med ett klick",
@@ -3091,7 +3091,7 @@
       "teacherPrice": "{price} $ per år",
       "teacherMonthly": "eller {monthly} $/månad",
       "teacher1": "Obegränsat spelande och nedladdningar: varje nivå i varje set, varje klassöversikt",
-      "teacher2": "Verktygens hela djup — skriv ut, spara, hela repertoaren",
+      "teacher2": "Verktygen med allt innehåll: skriv ut, spara och välj bland alla uppgifter",
       "teacher3": "Samlingar och en arbetsyta för allt du undervisar med",
       "teacher4": "Dela länkar och QR-koder till klassen",
       "teacherCta": "Se Lärarplanen",
@@ -3115,7 +3115,7 @@
     "set": {
       "roomHeading": "Arbetsblad som finns i nivåer",
       "roomBody": "Ett nivåset är en färdighet på tre nivåer: en lättare sida, sidan på årskursens nivå och en svårare sida, med flera sidor på varje nivå. Skriv ut PDF:en, i många set med facit, eller öppna den på skärmen – många sidor rättar sig själva.",
-      "eyebrow": "Ett nivåset, upphängt i sin helhet",
+      "eyebrow": "Ett helt nivåset, upphängt på väggen",
       "caption": "Tre nivåer av en färdighet, och klassöversikten som visar vilket barn som får vilken sida.",
       "sheetLabel": "Klassöversikt",
       "planTag": "Varje nivå, varje sida: Lärarplanen",

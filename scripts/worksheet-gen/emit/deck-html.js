@@ -189,7 +189,7 @@ function buildDeckHtml(o) {
   // Swedish, French, Dutch and Norwegian compose their own title and description (lib/sv-head.js, lib/locale-head.js); a book and a type with its own title rule keep theirs
   const composer = spec.noWorksheetWord ? null : locale === 'sv' ? svHead.svHead : locHead.LOCALES.includes(locale) ? locHead.localeHead : null;
   const own = composer
-    ? composer({ locale, title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN,
+    ? composer({ locale, type: spec.id, title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN,
       instruction: strings.instruction, full: (manifest.indexable === false && skill.levelSetFull) || skill.full, short: (manifest.indexable === false && skill.levelSetShort) || skill.short, own: !!(spec.skillSentence && spec.skillSentence[locale]), keyed: !!o.keyed })
     : null;
   const seoFor = (mode, wWord, omitWorksheetWord) => seoHead.buildSeoHead({

@@ -201,8 +201,8 @@ module.exports = {
       sc('small', 'adj', ['petit', 'minuscule', 'microscopique']),
       sc('ugly', 'adj', ['laid', 'affreux', 'horrible']),
     ],
-    go: ['trotter', 'sautiller', 'boiter', 'patauger', 'galoper', 'se dandiner'],
-    look: ['dévisager', 'voir', 'apercevoir', 'remarquer', 'inspecter', 'surveiller', 'fixer', 'loucher'],
+    go: ['trotter', 'sautiller', 'boiter', 'patauger', 'galoper', 'défiler'],
+    look: ['voir', 'surveiller', 'fixer', 'loucher'],
   },
 
   it: {

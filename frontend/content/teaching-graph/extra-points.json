@@ -11514,6 +11514,13 @@
    "skill": "Read a portrait of a historical figure and keep the main facts in a file"
   },
   {
+   "tp": "3:work-landscapes",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:work-landscapes",
+   "skill": "Read a view of a place where people work: what is made, sold or offered there"
+  },
+  {
    "tp": "K:one-rhyme-two-ways",
    "grade": "K",
    "strand": "Foundational Skills",
@@ -11526,6 +11533,286 @@
    "strand": "Speaking and Listening",
    "code": "READINESS:ways-of-speaking",
    "skill": "Notice that people speak the same language in different ways and that every way is a good one"
+  },
+  {
+   "tp": "3:noun-four-forms",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:noun-four-forms",
+   "skill": "Use the four forms of a Norwegian noun: en bil, bilen, biler, bilene"
+  },
+  {
+   "tp": "3:past-tense-endings",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:past-tense-endings",
+   "skill": "Write regular Norwegian verbs in the past tense with -et, -te, -de or -dde"
+  },
+  {
+   "tp": "3:e-or-ae",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:e-or-ae",
+   "skill": "Choose e or æ in common Norwegian words: er, her, der, være, lære"
+  },
+  {
+   "tp": "3:double-consonant-before-ending",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:double-consonant-before-ending",
+   "skill": "Leave out one of two like consonants when another consonant follows in an ending: gammel, gamle; kalle, kalte"
+  },
+  {
+   "tp": "3:da-or-naar",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:da-or-naar",
+   "skill": "Choose da for something that happened once and når for habits and the future"
+  },
+  {
+   "tp": "3:comma-before-men",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:comma-before-men",
+   "skill": "Put a comma before men when it joins two sentences"
+  },
+  {
+   "tp": "3:wordplay",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:wordplay",
+   "skill": "Play with alliteration, riddles and words with two meanings and explain the joke"
+  },
+  {
+   "tp": "3:song-lyrics",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:song-lyrics",
+   "skill": "Read a traditional song as a poem: rhyme, refrain and old words"
+  },
+  {
+   "tp": "3:bokmaal-nynorsk-words",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:bokmaal-nynorsk-words",
+   "skill": "Match common words in bokmål and nynorsk and see how alike they are"
+  },
+  {
+   "tp": "3:bokmaal-nynorsk-sentences",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:bokmaal-nynorsk-sentences",
+   "skill": "Compare the same sentence in bokmål and nynorsk and write simple sentences in nynorsk with a word list"
+  },
+  {
+   "tp": "3:read-nynorsk",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:read-nynorsk",
+   "skill": "Read a short text in nynorsk and show understanding"
+  },
+  {
+   "tp": "3:nordic-neighbours",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:nordic-neighbours",
+   "skill": "Compare Norwegian, Swedish and Danish words and spot false friends"
+  },
+  {
+   "tp": "3:verb-table",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:verb-table",
+   "skill": "Give the four forms of common Norwegian verbs: å lese, leser, leste, har lest"
+  },
+  {
+   "tp": "1:schijf-van-vijf",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:schijf-van-vijf",
+   "skill": "Sort food and drink into the five parts of the Dutch food guide."
+  },
+  {
+   "tp": "1:from-bulb-to-tulip",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:from-bulb-to-tulip",
+   "skill": "Tell how a tulip grows from a bulb through the year."
+  },
+  {
+   "tp": "1:sint-maarten-sinterklaas-kerst",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:sint-maarten-sinterklaas-kerst",
+   "skill": "Tell what belongs to Sint-Maarten, Sinterklaas and Christmas in the Netherlands."
+  },
+  {
+   "tp": "1:koningsdag",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:koningsdag",
+   "skill": "Tell why the Netherlands celebrates on 27 April and what belongs to the day."
+  },
+  {
+   "tp": "1:nederland-on-the-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:nederland-on-the-map",
+   "skill": "Find the Netherlands, the sea, the neighbouring countries and one’s own place on a map."
+  },
+  {
+   "tp": "1:i-wonder-i-find-out",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:i-wonder-i-find-out",
+   "skill": "Ask a question about something from nature, find out and tell how."
+  },
+  {
+   "tp": "1:taste-tests",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:taste-tests",
+   "skill": "Taste small samples, name the taste and find that people like different things."
+  },
+  {
+   "tp": "1:school-meal",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:school-meal",
+   "skill": "Say what makes a school meal a good time for everyone."
+  },
+  {
+   "tp": "1:clean-kitchen",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:clean-kitchen",
+   "skill": "Put the steps before cooking in order and find what is not clean."
+  },
+  {
+   "tp": "1:my-invention",
+   "grade": "1",
+   "strand": "Science",
+   "code": "READINESS:my-invention",
+   "skill": "Choose a small everyday problem, draw an invention and explain how it helps."
+  },
+  {
+   "tp": "1:why-17-may",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:why-17-may",
+   "skill": "Tell why Norway celebrates 17 May and put the day in order."
+  },
+  {
+   "tp": "1:symbols-of-norway",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:symbols-of-norway",
+   "skill": "Find the Norwegian flag and know the king and the coat of arms as symbols."
+  },
+  {
+   "tp": "1:what-is-right",
+   "grade": "1",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:what-is-right",
+   "skill": "Think about what is right to do and find an ending that is good for others."
+  },
+  {
+   "tp": "1:how-the-world-began",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:how-the-world-began",
+   "skill": "Listen to four answers to how the world began and wonder with others."
+  },
+  {
+   "tp": "1:noah-story",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:noah-story",
+   "skill": "Retell the story of Noah in order and say what the rainbow means in it."
+  },
+  {
+   "tp": "1:lost-sheep",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:lost-sheep",
+   "skill": "Retell the parable of the lost sheep and say what it tells."
+  },
+  {
+   "tp": "1:the-crying-camel",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:the-crying-camel",
+   "skill": "Retell an Islamic story about being good to animals."
+  },
+  {
+   "tp": "1:siddhartha-and-the-swan",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:siddhartha-and-the-swan",
+   "skill": "Retell the Buddhist story of the swan and give a reason for what is right."
+  },
+  {
+   "tp": "2:windmill-at-work",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:windmill-at-work",
+   "skill": "Explain how the wind makes a Dutch windmill work, from the sails to the millstones, the water wheel or the saw"
+  },
+  {
+   "tp": "2:build-a-dike",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:build-a-dike",
+   "skill": "Build and test a model dike and explain why the Netherlands needs dikes"
+  },
+  {
+   "tp": "2:cycling-first-rules",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:cycling-first-rules",
+   "skill": "Know the first rules for cycling in the Netherlands: signs, a safe bicycle, looking back and signalling"
+  },
+  {
+   "tp": "2:safe-near-water",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:safe-near-water",
+   "skill": "Know how to stay safe near water, what beach flags mean and how to help without going in"
+  },
+  {
+   "tp": "2:living-around-1900",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:living-around-1900",
+   "skill": "Compare a Dutch home around 1900 with a home today"
+  },
+  {
+   "tp": "2:dutch-landscapes",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:dutch-landscapes",
+   "skill": "Recognize six Dutch landscapes and place them on a map"
+  },
+  {
+   "tp": "2:dutch-holidays",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:dutch-holidays",
+   "skill": "Put feast and remembrance days in the Netherlands in the order of the year and tell what each is for"
+  },
+  {
+   "tp": "2:remembrance-and-liberation",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:remembrance-and-liberation",
+   "skill": "Tell in simple words why people are silent on 4 May and celebrate freedom on 5 May"
+  },
+  {
+   "tp": "2:from-milk-to-cheese",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:from-milk-to-cheese",
+   "skill": "Put the steps from milk to cheese in order and explain rind, whey and ripening"
   }
  ]
 }

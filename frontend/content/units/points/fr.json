@@ -11328,6 +11328,1166 @@
     "Poster les cartes, ou les donner de la main à la main."
    ],
    "check": "Savent-ils à qui ils écrivent et ce qu’ils veulent lui dire ?"
+  },
+  "K:human-body#les-parties-de-mon-corps": {
+   "title": "Les parties de mon corps",
+   "objective": "Les élèves montrent et nomment les grandes parties du corps, sur eux puis sur un dessin.",
+   "note": {
+    "mistake": "« Le bras » s'arrête au coude ou commence à la main. Beaucoup disent aussi « ma jambe » pour tout, du pied à la cuisse.",
+    "words": "« Suis ton bras avec l'autre main : il part d'où ? Il va jusqu'où ? » « Le pied est au bout de la jambe. »",
+    "watch": "Demandez qui veut s'allonger, ne désignez personne : tout le monde n'aime pas être mesuré. Comptez 10 à 15 minutes au regroupement, 15 à 20 minutes par groupe de six à l'atelier ; la fiche vient toujours après le jeu. Notez les mots absents : épaule, cheville et poignet manquent souvent en septembre, les séances suivantes les ramènent."
+   },
+   "routine": "Séance 1 : « Jean Petit qui danse » ouvre le regroupement : du doigt, de la main, du bras, du pied il danse. Puis un enfant s'allonge sur une grande feuille et vous tracez son contour. Le bonhomme géant monte au mur ; où est l'épaule, où finit le bras ? Séance 2 : vous lisez la légende de la fiche ligne par ligne, chacun touche la partie sur lui, puis la colorie. Un groupe à l'aise reçoit l'autre fiche : vous avez découpé les quatre étiquettes (bras, pied, oreille, épaule), vous les lisez, il les colle au bon endroit."
+  },
+  "K:human-body#il-manque-une-partie": {
+   "title": "Il manque une partie ! Le bonhomme à compléter",
+   "objective": "Les élèves remarquent ce qui manque à un personnage, nomment la partie et la dessinent à sa place.",
+   "note": {
+    "mistake": "Il entoure la première image de la colonne sans regarder le personnage, ou il ajoute le bras à la tête, comme sur ses propres dessins.",
+    "words": "« Compare avec ton corps. Il a une main ici, et de l'autre côté ? » « Deux yeux, deux genoux… et le nez ? »",
+    "watch": "Un enfant de la classe ou de sa famille peut avoir un corps différent, une prothèse, un bras plus court. Dites alors « sur ce dessin, il manque », jamais « il faut deux bras ». Gardez le bonhomme dessiné ce jour-là : refait en janvier et en juin, il montre mieux que tout ce qui a grandi."
+   },
+   "routine": "Séance 1 : au tableau, vous dessinez un bonhomme sans rien dire et vous oubliez un bras. « Il est fini ! » La classe proteste et doit nommer l'oubli. On recommence sans oreille, sans pied, puis un élève devient le farceur. Séance 2 : en atelier, chacun modèle un bonhomme en pâte à modeler, le voisin contrôle. Sur la première fiche, on entoure l'image de ce qui manque à chaque personnage, puis on le dessine. La seconde pose une autre question : de quoi avons-nous deux ? On touche avant d'entourer."
+  },
+  "K:joints-where-i-bend#ou-mon-corps-se-plie": {
+   "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+   "objective": "Les élèves trouvent où leur corps se plie, nomment les articulations et les repèrent sur un dessin.",
+   "note": {
+    "mistake": "Coude et genou s'échangent, poignet et cheville encore plus. Certains colorient le milieu du bras : ils montrent le bras, pas la pliure.",
+    "words": "« Plie, tends, plie. Mets ton doigt là où ça casse la ligne. » « Dans le bras c'est le coude, dans la jambe c'est le genou. »",
+    "watch": "Doigts, orteils et dos se plient aussi : l'élève qui le dit a raison. Le bon indice de réussite n'est pas la fiche mais la consigne « plie la cheville » exécutée sans regarder les autres. Un enfant qui se déplace en fauteuil guide le groupe et choisit l'articulation suivante."
+   },
+   "routine": "Séance 1 : en salle de motricité, on marche comme un robot aux jambes raides, puis un génie déverrouille les genoux. Et les coudes ? Et le cou ? Essayez de boire à un gobelet vide sans plier le bras : impossible ! Chaque endroit délivré reçoit son nom et une gommette. Séance 2 : vous dites une couleur et une articulation ; on la plie, on la cherche sur le personnage, on colorie son rond. Pour finir, « Jacques a dit : plie le poignet ! » avec les mots de la fiche."
+  },
+  "K:body-in-motion#le-pantin-qui-bouge": {
+   "title": "Le pantin articulé : je cours, je saute, je m'assois",
+   "objective": "Les élèves fabriquent un pantin articulé, lui font prendre une pose et se dessinent en mouvement.",
+   "note": {
+    "mistake": "L'avant-bras est fixé à l'épaule et la jambe pend à l'envers. Dans le dessin, le coureur reste debout, bras et jambes tout droits.",
+    "words": "« Fais-le toi-même et arrête-toi : ton genou est plié ou tendu ? Montre-le sur le pantin. »",
+    "watch": "Les attaches parisiennes piquent : elles restent de votre côté de la table. Trois ou quatre enfants à la fois, les autres jouent aux statues avec l'ATSEM ou dessinent. Le facile a quatre membres d'un seul morceau. Le vrai signe de progrès se voit sur le dessin : un coude ou un genou plié."
+   },
+   "routine": "Séance 1 : par deux, l'un est le modèle, l'autre le sculpteur : il plie les bras et les jambes de son camarade, doucement, après avoir demandé. « Statue ! » Quelle pose est-ce, courir ou sauter ? Séance 2 : on découpe les morceaux du pantin collés sur du papier épais et l'on assemble les ronds de la même couleur ; vous percez et vous posez les attaches avec l'enfant. Le pantin s'assoit, lève les bras. Chacun choisit sa pose préférée et se dessine en train de la faire."
+  },
+  "K:five-senses#mes-cinq-sens": {
+   "title": "Mes cinq sens",
+   "objective": "Les élèves explorent un objet avec chaque sens et disent quelle partie du corps ils ont utilisée.",
+   "note": {
+    "mistake": "Tout va à l'œil : il voit la rose, il voit le piano. Il n'a pas tort, il ne s'est pas demandé ce que l'œil ne peut pas dire.",
+    "words": "« Ferme les yeux : le piano est là, comment le sais-tu ? » « Et le parfum de la rose, qui l'attrape ? »",
+    "watch": "Vérifiez les allergies alimentaires avant de goûter, et ne faites jamais sentir un flacon de produit ménager. On sent avec la main qui ramène l'air vers le nez. L'enfant qui voit ou entend mal connaît souvent mieux que les autres le travail des mains : donnez-lui la parole. La fiche facile a moins d'images."
+   },
+   "routine": "Séance 1 : cinq coins à visiter en petits groupes : une boîte à toucher sans regarder, des pots à sentir (menthe, vanille, savon), des clés et un grelot derrière un écran, une loupe sur une coquille, du pain et une pomme à goûter. À chaque coin, une seule question : qu'est-ce qui t'a aidé, l'œil, le nez, l'oreille, la langue, la main ? Séance 2 : on relie sur la fiche. Le caillou, on le voit aussi, mais il faut le toucher pour savoir s'il est dur : chaque image va au sens qui en dit le plus."
+  },
+  "1:my-timeline#de-bebe-a-six-ans": {
+   "title": "De bébé à six ans : comme j'ai grandi !",
+   "objective": "Les élèves rangent les étapes de la vie d'un enfant jusqu'à six ans et disent ce qu'ils savent faire de plus.",
+   "note": {
+    "mistake": "Il met « à quatre pattes » après « debout » parce que l'image lui plaît. D'autres croient que l'enfant de la petite section est quelqu'un d'autre.",
+    "words": "« C'est toujours elle, seulement plus grande. Avant de marcher, comment avançait-elle ? »",
+    "watch": "Ne demandez pas de photo de bébé à toute la classe : certains enfants n'en ont pas, d'autres sont arrivés dans leur famille plus tard. On parle de l'enfant de la fiche, et de soi si on veut. Aucune comparaison d'âge : marcher à dix mois ou à dix-huit, c'est grandir. Une toise au mur, relue en juin, dit le reste."
+   },
+   "routine": "Séance 1 : sur la table, un body de naissance, un hochet, un petit chausson, un manteau de grande section. À qui était-ce ? L'ordre se construit en posant les objets l'un après l'autre, et chacun complète : « En petite section, je ne savais pas… maintenant je sais… » Séance 2 : on raconte les images de la fiche, le même enfant du berceau à la grande section, puis on écrit les nombres. La dernière case attend l'avenir : que sauras-tu faire au CP ?"
+  },
+  "K:autumn-finds-sort#promenade-d-automne": {
+   "title": "Promenade d'automne : feuille, graine ou fruit ?",
+   "objective": "Les élèves ramassent, observent et trient les trouvailles d'automne : feuille, graine ou fruit, autre chose.",
+   "note": {
+    "mistake": "Le marron devient « un caillou », la graine ailée de l'érable « une feuille ». Il regarde la forme et ne cherche pas d'où l'objet vient.",
+    "words": "« Est-ce qu'un arbre peut pousser de là-dedans ? » « Regarde l'hélice : où se cache la graine ? »",
+    "watch": "Rien à la bouche : ni marron, ni baie, ni champignon ; mains lavées au retour. Préparez l'autorisation de sortie et les accompagnateurs. Selon votre région, les feuilles tombent en octobre ou en novembre : avancez ou retardez cette séquence de deux semaines, ou descendez au square du quartier. Le tri par couleur était bon aussi, seulement ce n'était pas la question."
+   },
+   "routine": "Séance 1 : dehors, un petit sac par deux et une règle : seulement ce qui est déjà tombé. De retour, on vide tout sur un drap. Comment ranger ? Laissez d'abord leurs idées : par couleur, par taille, « ce qui pique ». Séance 2 : trois assiettes maintenant, une pour les feuilles, une pour les graines et les fruits, une pour le reste. Une plume, un caillou, un champignon vont dans la troisième. La fiche garde ce tri : vous lisez la phrase de la ligne, l'enfant colorie un rond et dit sa raison."
+  },
+  "K:our-tree-through-the-year#l-arbre-de-la-cour": {
+   "title": "L'arbre de la cour, une saison après l'autre",
+   "objective": "Les élèves observent un même arbre au fil de l'année et rangent ses quatre visages dans l'ordre.",
+   "note": {
+    "mistake": "« En hiver, l'arbre est mort. » C'est ce que l'on voit, pas ce qui est. Beaucoup commencent aussi l'année au printemps, comme dans les livres.",
+    "words": "« Va toucher le bout d'une branche : ce petit grain fermé, c'est le bourgeon du printemps prochain. »",
+    "watch": "Un sapin ou un chêne vert garde ses feuilles : choisissez un arbre qui les perd, et parlez de l'autre une prochaine fois. Pas d'arbre dans la cour ? Celui de la rue convient, vu de la grille. Inscrivez les trois autres visites dans votre cahier-journal dès maintenant, ce sont elles qui font la leçon."
+   },
+   "routine": "Séance 1 : la classe adopte un arbre. On en fait le tour, on frotte une craie grasse sur une feuille posée contre l'écorce, on se couche dessous pour regarder en l'air. Une photo est prise du même endroit ; il y en aura une autre en janvier, en avril, en juin. Séance 2 : comment sera-t-il à Noël ? Chacun parie, vous notez les paris. Sur la fiche, l'automne porte déjà le 1 et l'on écrit 2, 3, 4. Après l'été, quoi donc ? L'automne encore : on trace la flèche qui revient."
+  },
+  "K:fruit-vegetable#fruits-et-legumes-du-marche": {
+   "title": "Fruits et légumes du marché",
+   "objective": "Les élèves nomment des fruits et des légumes, les rangent en deux familles et disent comment on les mange.",
+   "note": {
+    "mistake": "« Les fruits sont rouges, les légumes sont verts. » L'orange et la carotte, de la même couleur, font tomber cette règle.",
+    "words": "« Au goûter ou avec le plat ? Cru ou cuit ? » Pour la tomate : « Celui qui étudie les plantes dit un fruit, le cuisinier dit un légume. Les deux ont raison. »",
+    "watch": "Demandez aux familles les allergies avant de goûter, coupez les grains de raisin et les tomates cerises dans la longueur, ne forcez personne. Les marchés du monde apportent gombo, manioc ou plantain : l'enfant qui les connaît présente et vous apprenez avec les autres. Le mot juste compte plus que la case."
+   },
+   "routine": "Séance 1 : un panier arrive, couvert d'un torchon. On glisse la main : c'est rond, ça a une queue, c'est froid. Le fruit sort, on le nomme. Avec le vrai marché ou le coin marchande, on installe deux étals. Séance 2 : une dégustation toute simple, pomme en fines lamelles et carotte râpée, puis on relie chaque aliment de la fiche à son étal. Les six images ne posent pas de piège ; gardez la tomate pour la discussion."
+  },
+  "K:harvest-festival#ou-ca-pousse": {
+   "title": "Où ça pousse ? Sous la terre, sur la plante, sur l'arbre",
+   "objective": "Les élèves disent où pousse un aliment : sous la terre, sur une petite plante du potager, sur un arbre.",
+   "note": {
+    "mistake": "La pomme de terre pousse « sur un arbre à pommes », la fraise aussi. Il se fie au nom ou à ce qu'il voit au magasin.",
+    "words": "« Si tu voulais la cueillir, tu te baisserais, tu creuserais ou tu prendrais l'échelle ? »",
+    "watch": "Le concombre et les petits pois surprennent les enfants des villes, c'est normal : montrez une photo du plant. Un jardin partagé, un papi ou une voisine qui jardine vaut toutes les images. Se tromper dit seulement que l'on n'a pas encore vu la plante ; notez plutôt qui réutilise « sous la terre » la semaine suivante."
+   },
+   "routine": "Séance 1 : une botte de carottes avec ses fanes est plantée dans un bac de sable, seules les feuilles dépassent. Qui tire ? Surprise. On y cache ensuite un radis, une pomme de terre, un oignon. Au mur, une grande affiche en trois étages attend des images de catalogue. Séance 2 : le jeu des corps : accroupi pour ce qui pousse dessous, debout mains sur les hanches pour la petite plante, bras levés pour l'arbre. Vous nommez l'image de la ligne, on prend la position, puis on colorie."
+  },
+  "K:garden-minibeasts#petites-betes-combien-de-pattes": {
+   "title": "Les petites bêtes : combien de pattes ?",
+   "objective": "Les élèves observent des petites bêtes, comptent leurs pattes et les classent : aucune, six, huit ou plus.",
+   "note": {
+    "mistake": "Il compte les antennes avec les pattes et trouve huit au papillon. L'araignée est appelée insecte, comme tout ce qui est petit.",
+    "words": "« Les pattes touchent le sol. Et ça, sur la tête ? Ce sont des antennes. » « Six pattes : c'est un insecte. »",
+    "watch": "On ne tire pas, on n'écrase pas, on remet la pierre comme elle était, et l'on se lave les mains. Un enfant qui a peur regarde la photo ou tient la loupe à distance ; ne riez pas de lui. Demandez aux familles une éventuelle allergie aux piqûres. Le cloporte, avec ses quatorze pattes, est un cousin du crabe."
+   },
+   "routine": "Séance 1 : on soulève une pierre, une bûche, un tas de feuilles : cloportes, vers, escargots. Chaque groupe en regarde un à la loupe dans une boîte transparente percée, dix minutes, puis le rend au même endroit. On dessine ce que l'on a vu, pas ce que l'on croit savoir. Séance 2 : autour des dessins et de quelques photos agrandies, on compte les pattes, deux doigts posés de chaque côté. Sur la fiche, vous nommez l'animal, l'enfant compte et colorie un rond."
+  },
+  "K:animals-prepare-for-winter#se-preparer-pour-l-hiver": {
+   "title": "Les animaux se préparent pour l'hiver",
+   "objective": "Les élèves disent comment un animal passe l'hiver : il dort, il part ou il reste actif, et pourquoi.",
+   "note": {
+    "mistake": "Tous les animaux « dorment tout l'hiver ». Ou bien l'escargot part en voyage comme l'hirondelle, parce que les deux disparaissent.",
+    "words": "« Que mange l'hirondelle ? Et en décembre, où sont les moucherons ? » « Le renard, l'as-tu vu dans la neige sur les images ? »",
+    "watch": "L'écureuil roux de chez nous n'hiberne pas, il se repose et ressort manger : réglez cette question avec un album. Dites que l'oiseau part parce qu'il ne trouve plus à manger, pas parce qu'il est frileux. En outre-mer, l'hiver n'a pas ce visage : partez d'une saison de votre île et des animaux qui y changent leurs habitudes."
+   },
+   "routine": "Séance 1 : dehors il fait froid, les insectes manquent. Que feriez-vous ? Vous racontez l'histoire de trois voisins : le hérisson gonfle ses réserves et s'endort sous les feuilles, l'hirondelle s'envole vers l'Afrique, le renard change de pelage et continue de chasser. Trois coins de la salle, et au signal chacun devient l'un d'eux. Séance 2 : devant la fiche, on propose, on argumente, puis on colorie. Dehors, un tas de feuilles laissé dans un angle de la cour servira de lit au hérisson du quartier."
+  },
+  "K:what-things-are-for#a-quoi-sert-cet-objet": {
+   "title": "À quoi sert cet objet ? Qu'est-ce qui bouge ?",
+   "objective": "Les élèves disent à quoi sert un objet, trouvent la partie qui bouge et expliquent ce qu'elle permet.",
+   "note": {
+    "mistake": "« La fourchette bouge » parce que sa main la déplace. Il confond l'objet que l'on remue et la pièce qui bouge dans l'objet.",
+    "words": "« Pose-le sur la table. Est-ce qu'un morceau peut bouger tout seul, pendant que le reste ne bouge pas ? »",
+    "watch": "Vous gardez en main ce qui coupe ; les autres objets passent de l'un à l'autre. Cherchez la solution derrière la pièce : la roue pour rouler, la charnière pour ouvrir, le ressort pour serrer. L'enfant qui explique « ça tourne pour que… » a compris l'essentiel, même sans le mot charnière."
+   },
+   "routine": "Séance 1 : la boîte mystère contient un ouvre-boîte, une pince à linge, un fouet, un cadenas, une râpe. On les manipule un par un, sous vos yeux. Qu'est-ce qui tourne, s'ouvre, pince ? Et si cette partie était bloquée ? On mime l'usage, les autres devinent. Séance 2 : deux tapis, « une partie bouge » et « rien ne bouge » ; la fourchette, les ciseaux, le livre trouvent leur place. Même question sur la fiche : l'enfant pose d'abord le doigt sur ce qui bouge, puis colorie."
+  },
+  "K:build-towers-bridges#tours-et-ponts": {
+   "title": "Tours et ponts : que ça tienne debout !",
+   "objective": "Les élèves construisent une tour ou un pont qui tient, cherchent pourquoi ça tombe et recommencent autrement.",
+   "note": {
+    "mistake": "La plus grosse pièce finit tout en haut. Quand la tour tombe, l'enfant refait la même, un peu plus vite.",
+    "words": "« Où est-ce que ça a commencé à pencher ? Change une seule chose, puis essaie. » « Et si le pied était plus large ? »",
+    "watch": "Pour les prévisions, pouce levé ou baissé, c'est l'essai qui répond, pas vous. Tour à hauteur d'épaules, pas plus. Un enfant démolit celle du voisin ? La règle se décide avant : on ne touche qu'à la sienne. Notez les mots gagnés : pilier, large, stable, en équilibre."
+   },
+   "routine": "Séance 1 : un ruban bleu est la rivière, et la petite voiture doit passer dessous par la route. À chaque équipe sa planche et ses blocs. Ça s'écroule ? On regarde où, on élargit le pied, on rapproche les piliers. Photo quand ça tient. Séance 2 : visite des chantiers, chaque équipe explique ce qui a aidé. Ensuite la fiche : quelle boîte contient exactement les blocs de la construction ? On la choisit, on prend les mêmes blocs et l'on vérifie en construisant."
+  },
+  "K:follow-a-build-sheet#le-moulin-a-vent": {
+   "title": "Suivre une fiche technique : le moulin à vent",
+   "objective": "Les élèves suivent une fiche en images, étape après étape, et fabriquent un moulin qui tourne.",
+   "note": {
+    "mistake": "Les ciseaux filent jusqu'au centre et le carré se défait en quatre. D'autres ramènent toutes les pointes au lieu d'une sur deux.",
+    "words": "« Stop : regarde l'image trois. La tienne est pareille ? » « On coupe jusqu'au petit point, pas plus loin. »",
+    "watch": "Marquez d'un gros point l'endroit où les ciseaux s'arrêtent. Le moulin refuse de tourner ? L'attache est trop serrée ou la perle manque : laissez l'enfant chercher une minute. Le lien avec l'air reviendra à la fin de l'hiver, gardez quelques moulins. Lire une fiche d'images, c'est déjà lire un mode d'emploi."
+   },
+   "routine": "Séance 1 : un moulin fini tourne sur votre bureau. Comment est-il fait ? On le regarde sous toutes ses faces, puis on ouvre la fiche technique : de quoi a-t-on besoin, que montre la première image ? Chacun redit les six étapes, le doigt dessus. Séance 2 : par groupes de quatre, on fabrique : une étape faite, une case cochée. Vous percez le centre et vous enfoncez l'attache. Et maintenant, dehors ! On souffle, on court, on le plante dans la jardinière."
+  },
+  "P:baking-steps#les-sables-dans-l-ordre": {
+   "title": "Les sablés : la recette dans l'ordre",
+   "objective": "Les élèves suivent une recette, en racontent les étapes avec « d'abord, ensuite, puis, enfin » et les ordonnent.",
+   "note": {
+    "mistake": "Il commence par « on mange », ce qui l'intéresse le plus, ou il numérote les cases dans l'ordre de la page.",
+    "words": "« Peut-on découper une pâte que l'on n'a pas encore étalée ? Alors, qu'est-ce qui vient avant ? »",
+    "watch": "On ne goûte pas la pâte crue : l'œuf et la farine doivent cuire. Relevez les allergies (blé, œuf, lait) et préparez une recette dont tout le monde pourra manger. En décembre, les bredele d'Alsace ou un gâteau d'une autre famille conviennent aussi bien. Sans four à l'école, une salade de fruits donne la même suite d'images à prendre vous-même."
+   },
+   "routine": "Séance 1 : mains lavées, tabliers, une recette affichée en images. Un groupe verse et mélange, un autre étale, un troisième découpe les formes. L'adulte met au four et surveille. Pendant la cuisson, l'odeur arrive : que se passe-t-il là-dedans ? Séance 2 : on se raconte la recette avec les photos de la veille en désordre sur le banc. Puis chacun numérote les six images de la fiche et redit l'histoire à un camarade. S'il reste des sablés, on les emballe pour l'autre classe."
+  },
+  "K:build-instruments#fabriquer-un-instrument": {
+   "title": "Fabriquer un instrument de musique",
+   "objective": "Les élèves choisissent les matériaux d'un instrument, le fabriquent et comparent les bruits obtenus.",
+   "note": {
+    "mistake": "Il remplit la bouteille jusqu'en haut : plus rien ne bouge, plus de bruit. Le choix se fait aussi à la couleur, jamais à l'essai.",
+    "words": "« Écoute avant de choisir. Pourquoi le coton ne fait-il pas de bruit ? » « Enlève la moitié du riz : que remarques-tu ? »",
+    "watch": "Les graines restent dans des bouteilles collées à la colle forte par vous ; aucune ne traîne au sol. Avec un ballon, pensez au latex et aux morceaux que l'on avale. Prévoyez un signe pour le silence, il servira toute la séance. Les casques anti-bruit sont permis à qui les demande."
+   },
+   "routine": "Séance 1 : bouteilles fermées, une avec du coton, une avec du riz, une vide. Laquelle chante ? On secoue l'une après l'autre, yeux fermés. Et un élastique tendu sur une boîte sans couvercle, si on le pince ? Trois familles de gestes apparaissent : frapper, pincer, souffler. Séance 2 : à votre table, chacun choisit et remplit à la cuillère avec un entonnoir ; on visse, on essaie, on enlève ou on ajoute, et vous collez le bouchon à la fin. On entoure sur la fiche ce qu'il fallait pour chaque instrument, on dessine le sien, puis l'orchestre accompagne une chanson connue : doucement, fort, silence."
+  },
+  "K:give-the-steps#je-donne-les-consignes": {
+   "title": "Je donne les consignes, mon camarade les suit",
+   "objective": "Les élèves disent une suite de consignes précises pour qu'un camarade construise la même chose sans la voir.",
+   "note": {
+    "mistake": "« Tu mets ça là. » Il montre du doigt derrière le livre et croit que l'autre voit ce qu'il voit.",
+    "words": "« Il ne te voit pas. Dis-lui la forme, la couleur, puis l'endroit. » « Tu as dit à côté : à gauche ou à droite ? »",
+    "watch": "Une différence à la fin n'est pas une faute, c'est la recherche du mot manquant. Mettez un parleur sûr avec un enfant qui débute en français : il écoute, construit et répète. Le modèle à trois formes suffit à beaucoup. Ce que vous notez : qui parle dans l'ordre, une seule chose à la fois."
+   },
+   "routine": "Séance 1 : vous êtes le robot, la classe vous explique comment mettre un manteau. « Mets le bras ! » Vous mettez le bras… sur la tête. Rires, puis réparation : dans quoi, où, quand ? Séance 2 : deux enfants, un livre ouvert debout entre eux. L'un regarde le modèle et parle, l'autre a les formes et construit. On enlève le livre : pareil ou pas ? Quel mot a manqué ? On échange les rôles. Ceux qui ont fini inventent un modèle."
+  },
+  "K:electricity-detectives#les-detectives-de-l-electricite": {
+   "title": "Les détectives de l'électricité",
+   "objective": "Les élèves reconnaissent les objets électriques, prise ou pile, et connaissent les gestes sûrs et économes.",
+   "note": {
+    "mistake": "La télécommande n'a pas de fil, donc « elle n'est pas électrique ». Le vélo « marche tout seul », donc il l'est.",
+    "words": "« Qu'est-ce qui le fait marcher : un fil, une pile cachée ou toi ? »",
+    "watch": "La règle se dit souvent et sans histoire effrayante : jamais de doigt ni d'objet dans une prise, jamais les mains mouillées, et un fil abîmé se montre à un adulte. Les piles boutons avalées sont une urgence : aucune à portée. Un jeu lumineux de la maison peut contredire l'image : demandez alors à l'enfant ce qu'il a chez lui et donnez-lui raison."
+   },
+   "routine": "Séance 1 : loupe en carton pendue au cou, les mains derrière le dos, les détectives cherchent dans l'école ce qui marche à l'électricité. On regarde, on ne touche pas ; vous collez une étoile. De retour : et si le courant s'arrêtait, que ferait-on encore ? Séance 2 : devant une lampe de poche, on découvre la pile qui se cache. Sur la fiche, prise, pile, ou ni l'un ni l'autre. Chaque semaine, deux gardiens de la lumière éteignent quand la classe sort."
+  },
+  "K:seasons#s-habiller-en-hiver": {
+   "title": "Vêtements d'été, vêtements d'hiver",
+   "objective": "Les élèves choisissent des vêtements selon la saison et expliquent leur choix par le temps qu'il fait.",
+   "note": {
+    "mistake": "Le maillot de bain va en hiver « parce que je vais à la piscine ». Son expérience est vraie, et l'image parle d'autre chose.",
+    "words": "« Oui, à la piscine il fait chaud toute l'année. Et dehors, dans la neige ? » « Le pull garde ta chaleur, il n'en fabrique pas. »",
+    "watch": "Profitez du vestiaire pour travailler la fermeture éclair, les moufles et le bonnet : c'est le meilleur exercice du mois. Aucun commentaire sur un manteau trop fin ou usé ; parlez-en discrètement à la famille ou à la coopérative. Sous les tropiques, remplacez la saison froide par la saison des pluies."
+   },
+   "routine": "Séance 1 : course de valises au coin poupées. Une équipe part à la neige, une autre à la plage ; il y a des intrus à renvoyer. Au vestiaire, on nomme ce que l'on enfile vraiment, dans l'ordre : le pantalon avant les bottes, les gants en dernier. Séance 2 : sur la fiche, chaque vêtement va avec l'été ou l'hiver. L'autre page montre des images d'une même saison et une qui n'a rien à y faire : on la barre, mais seulement après avoir dit pourquoi."
+  },
+  "K:snow-ice-melt#ou-la-glace-fond-elle": {
+   "title": "Où la glace fond-elle le plus vite ?",
+   "objective": "Les élèves prévoient où un glaçon fondra le plus vite, font l'essai et racontent comment la glace devient de l'eau.",
+   "note": {
+    "mistake": "« Il a disparu. » Ou bien il change son pari après coup pour avoir gagné.",
+    "words": "« Où est passé le glaçon ? Touche l'assiette. » « Ton idée d'avant reste sur la feuille : c'est ce que tu pensais, et elle est précieuse. »",
+    "watch": "Les résultats dépendent du jour : sans soleil, la fenêtre peut perdre contre le radiateur. Ne corrigez donc pas ce tableau, lisez-le ensemble. Glaçons de même taille, départ au même moment : faites trouver pourquoi par les enfants. Un radiateur brûlant : c'est vous qui posez la soucoupe. S'il gèle dehors, laissez aussi un gobelet d'eau la nuit."
+   },
+   "routine": "Séance 1 : un glaçon pour chacun, au creux de la main ou dans une soucoupe. Que lui arrive-t-il ? On mime : tout dur, puis plus petit, puis une flaque. Quatre places sont choisies dans l'école : l'ombre, la fenêtre au soleil, près du radiateur, le réfrigérateur de la cantine. Séance 2 : quatre glaçons jumeaux partent ensemble. Avant, chacun colorie ce qu'il pense ; une demi-heure plus tard, on va voir et on colorie ce que l'on voit. En haut de la fiche, les images de la fonte attendent leur numéro."
+  },
+  "K:water-liquid-or-solid#eau-liquide-ou-glace": {
+   "title": "L'eau autour de moi : liquide ou solide ?",
+   "objective": "Les élèves reconnaissent l'eau liquide et l'eau solide autour d'eux et emploient ces deux mots.",
+   "note": {
+    "mistake": "La neige n'est « pas de l'eau », elle est blanche et molle. Solide lui semble vouloir dire « costaud ».",
+    "words": "« Ramasse la neige et attends un peu : qu'as-tu dans la main ? » « Solide : ça garde sa forme quand je le pose. »",
+    "watch": "La neige et le givre sont de minuscules morceaux de glace, dites-le tel quel. Pour la figurine, laissez venir les idées : souffler, mettre au soleil, dans l'eau tiède. Rappelez qu'on ne marche jamais sur un étang gelé. Si la buée est proposée, bravo : ce sont des gouttes très fines."
+   },
+   "routine": "Séance 1 : dans un bac, de l'eau, des glaçons, un peu de givre gratté au congélateur. On verse, on serre, on essaie de faire un tas. L'une s'échappe, l'autre garde sa forme. Vous donnez alors les mots : liquide, solide. Une petite figurine a été prise dans la glace la veille ; comment la délivrer sans marteau ? Séance 2 : la chasse à l'eau dans l'école et dehors : robinet, flaque, buée, arrosoir. Puis la fiche, image par image : si je la touche, est-ce que ça coule ?"
+  },
+  "K:what-dissolves#sucre-sel-sable": {
+   "title": "Sucre, sel, sable, riz : qu'est-ce qui se dissout ?",
+   "objective": "Les élèves mélangent des solides à l'eau et distinguent ceux qui se dissolvent de ceux qui restent visibles.",
+   "note": {
+    "mistake": "« Le sucre a fondu » ou « il n'y en a plus ». Le premier mot est celui de la maison, le second est faux : il est toujours là.",
+    "words": "« On dit : il se dissout. On ne le voit plus, mais il est dans l'eau. » « Le riz, tu le vois encore : il ne se dissout pas. »",
+    "watch": "On ne goûte jamais une expérience, même au sucre ; pour prouver qu'il est resté, laissez une soucoupe d'eau sucrée ou salée sécher près du radiateur et revenez dans quelques jours. Même eau, même cuillère, mêmes tours : ce sont eux qui surveillent. Si du sel reste au fond, c'est qu'il y en avait trop ou qu'on a arrêté trop tôt."
+   },
+   "routine": "Séance 1 : on regarde à la loupe le sucre, le sel, le sable et le riz, du bout du doigt. Se ressemblent-ils ? Une cuillère de sucre dans l'eau, vingt tours, et… plus rien. Où est-il passé ? Notez les hypothèses. Séance 2 : par quatre, quatre verres d'eau tiède remplis au même trait. Avant chaque cuillère, on annonce ; on compte les tours à voix haute ; on regarde par-dessous. La fiche reçoit un rond colorié après l'essai, jamais avant."
+  },
+  "K:make-shade#proteger-le-glacon": {
+   "title": "Protéger un glaçon du soleil",
+   "objective": "Les élèves imaginent un abri pour un glaçon, l'essaient à côté d'un glaçon sans abri et comparent.",
+   "note": {
+    "mistake": "La couverture « va réchauffer le glaçon », donc on la lui refuse. Il pense que le tissu fabrique du chaud.",
+    "words": "« Le manteau garde le chaud dedans… et si dedans c'est froid ? Essayons. »",
+    "watch": "Aucun gagnant annoncé d'avance : l'épaisseur, le vent et le soleil décident, et le résultat de votre classe est le bon. Choisissez un jour clair de janvier, sinon une lampe fait l'affaire, tenue par vous. Une équipe déçue montre ce qu'elle changerait. Gardez les croquis : ils préparent le plan du bateau."
+   },
+   "routine": "Séance 1 : un message du bonhomme de neige : « Au secours, le soleil revient ! » De quoi fabriquer un abri ? Tissu, carton, aluminium, bois passent de main en main. Chaque équipe dessine le sien et dit pourquoi il protégera. Séance 2 : tous les glaçons au soleil en même temps, un sous chaque abri et un tout nu, pour comparer. On colorie la prévision, on joue dehors une demi-heure, on revient regarder. Quel abri referait-on, avec quoi en plus ?"
+  },
+  "K:hygiene-habits#je-me-lave-les-mains": {
+   "title": "Je me lave les mains : les gestes dans l'ordre",
+   "objective": "Les élèves se lavent les mains avec les bons gestes, dans l'ordre, et savent à quoi sert chaque objet de toilette.",
+   "note": {
+    "mistake": "Trois secondes sous le robinet et l'on s'essuie sur le pull. Dans l'ordre des images, il rince avant de savonner.",
+    "words": "« Montre-moi tes pouces : ils ont été frottés ? » « On ferme le robinet pendant qu'on savonne, l'eau attend. »",
+    "watch": "Affichez au lavabo les photos de leurs propres mains à chaque étape. Si une peau est fragile, montrez l'essai dans une assiette d'eau : des paillettes dessus, puis un doigt savonneux. La fiche se corrige devant le lavabo, en vrai. Les gestes de toilette se font seul autant que possible, et la porte des toilettes se ferme : dites-le ici, simplement."
+   },
+   "routine": "Séance 1 : un peu d'huile et de paillettes sur les mains : ce sont les microbes. À l'eau seule, ils restent ; avec le savon et trente secondes, ils s'en vont. On frotte la paume, le dos, entre les doigts, les pouces. Quelle chanson dure assez longtemps ? Séance 2 : les gestes sont mimés en désordre, on se remet en file dans le bon ordre, puis on écrit les nombres sur la fiche. L'autre page demande ce que chaque enfant utilise : le savon, la brosse à dents, le peigne, le lit…"
+  },
+  "K:germ-busters#stop-aux-microbes": {
+   "title": "Stop aux microbes : tousser dans son coude",
+   "objective": "Les élèves connaissent les gestes qui arrêtent les microbes et les moments où il faut se laver les mains.",
+   "note": {
+    "mistake": "Il tousse dans sa main, bien poliment, puis prend le crayon du voisin. Pour les moments, il entoure tout, par prudence.",
+    "words": "« Ta main va tout toucher, ton coude ne touche presque rien. » « Propres à regarder, ça ne veut pas dire sans microbes. »",
+    "watch": "Personne n'est « sale » ni coupable d'être malade : rassurez l'enfant qui revient d'une absence. On ne partage ni gourde ni brosse. Beaucoup de microbes sont utiles, il suffit de le dire en une phrase. Avancez cette séance à novembre si les rhumes commencent tôt dans votre secteur et invitez l'infirmière scolaire si elle passe à l'école."
+   },
+   "routine": "Séance 1 : un vaporisateur d'eau éternue sur une feuille de papier foncé : regardez toutes ces gouttes ! Et si je mets mon coude devant ? On essaie, on compare les deux feuilles. Chacun s'entraîne : coude, mouchoir, poubelle, mains. Séance 2 : jeu du feu vert. Vous dites un moment de la journée, on frotte ses mains en l'air s'il faut les laver. Sur la fiche, trois moments seulement sont à entourer, et l'on se met d'accord avant de prendre le crayon."
+  },
+  "K:tooth-brushing#les-dents-matin-et-soir": {
+   "title": "Je me brosse les dents, matin et soir",
+   "objective": "Les élèves ordonnent les gestes du brossage et savent qu'il se fait matin et soir, pendant deux minutes.",
+   "note": {
+    "mistake": "Il ne brosse que les dents de devant, celles du sourire. L'image « admirer son sourire » passe souvent en premier.",
+    "words": "« Et tout au fond, là où l'on mâche ? » « Un petit pois de dentifrice suffit, puis on crache. »",
+    "watch": "À cet âge, un adulte repasse la brosse : c'est normal, écrivez-le aux familles. Aucun tableau n'est comparé ni affiché, certains enfants n'ont pas leur brosse chaque soir ; un nécessaire à l'école règle bien des choses. La dent qui bouge fait la fierté de janvier : elle tombera et une autre poussera. Le programme de prévention M'T dents commence à trois ans."
+   },
+   "routine": "Séance 1 : une grande mâchoire en boîte à œufs blanche, une brosse à ongles, un peu de peinture brune entre les dents. Comment faire partir ce qui est collé ? Devant, derrière, dessus : on trouve les trois côtés. Deux minutes au sablier, c'est long ! Séance 2 : chacun mime sur soi, sans eau, pendant une chanson de deux minutes. On numérote les gestes de la fiche. Le tableau du bas voyage à la maison avec un mot : le soleil pour le matin, la lune pour le soir."
+  },
+  "K:foods-that-help-me-grow#gouter-de-tout": {
+   "title": "Goûter de tout pour bien grandir",
+   "objective": "Les élèves rangent des aliments par familles, goûtent ce qu'ils veulent et disent ce qu'ils en pensent.",
+   "note": {
+    "mistake": "« C'est mauvais pour la santé », répété de la maison. Il classe aussi par goût : à gauche ce que j'aime, à droite le reste.",
+    "words": "« Tu n'aimes pas encore. » « Est-ce que ça craque ? Est-ce que ça pique la langue ? »",
+    "watch": "Aucun aliment n'est interdit ni bon ni mauvais ; on ne parle ni de poids ni du goûter du voisin. Allergies, régimes et habitudes de la famille se respectent sans explication devant le groupe. Un enfant qui a seulement senti a participé. Les familles peuvent envoyer un mot sur leur plat préféré, à lire au regroupement."
+   },
+   "routine": "Séance 1 : le menu de la cantine est arrivé avec trois paniers : fruits et légumes ; pain, riz, pâtes ; lait et ce que l'on en fait. On y pose les images du jour. Un panier est vide ? Que pourrait-on ajouter au goûter ? Séance 2 : table de dégustation : le même légume cru et râpé, puis cuit. On regarde, on sent, on goûte si on veut, et l'on cherche mieux que « beurk » : croquant, doux, amer, fondant. La fiche des familles clôt l'atelier."
+  },
+  "K:shared-meal#je-mets-la-table": {
+   "title": "Je mets la table pour le goûter",
+   "objective": "Les élèves mettent la table pour le bon nombre de personnes et partagent un goûter dans le calme.",
+   "note": {
+    "mistake": "Il prend une poignée de verres et recommence trois fois le trajet. D'autres choisissent le plateau le plus plein.",
+    "words": "« Compte les enfants d'abord, garde ce nombre dans ta tête, puis va chercher. » « Il en reste un ? Qu'est-ce que ça veut dire ? »",
+    "watch": "Pour une galette, ne cachez pas de fève dans les parts : une grosse fève en carton attend sous une serviette. Coupez les parts vous-même. Pâte feuilletée et frangipane contiennent blé, œuf, lait, amandes : prévoyez une part sûre pour chacun. Une famille qui ne fête pas l'Épiphanie partage un goûter, tout simplement. La moitié vide d'une assiette n'a pas à se finir."
+   },
+   "routine": "Séance 1 : c'est le temps des crêpes, ou de la galette si vous avancez la séance en janvier. À la dînette, six ours attendent : il faut un verre pour chacun, ni plus ni moins. On distribue d'abord un par un, puis on essaie de prendre juste ce qu'il faut du premier coup. Séance 2 : pour de vrai cette fois. Chaque table a ses responsables : compter, porter, servir l'eau, débarrasser. Avant ou après, au calme, la fiche : quel plateau convient ? On relie du doigt chaque enfant à son verre."
+  },
+  "K:sleep-play#dormir-jouer-se-reposer": {
+   "title": "Dormir, jouer, se reposer",
+   "objective": "Les élèves distinguent les moments où le corps bouge et ceux où il se repose, et disent ce qui aide à dormir.",
+   "note": {
+    "mistake": "Écouter une histoire « bouge », parce que l'histoire est pleine d'action. Il pense au héros et pas à son corps.",
+    "words": "« Et toi, pendant que tu écoutes, tes jambes courent ? » « Le sommeil fait grandir : ton corps travaille quand tu dors. »",
+    "watch": "Les soirées ne se ressemblent pas, travail de nuit, chambre partagée : on ne questionne pas un enfant sur l'heure de son coucher. L'enfant fatigué a droit au coin calme, même en grande section. Aux familles, un mot utile : éteindre les écrans une heure avant. Gardez le souffle de la bougie, il resservira pour les colères."
+   },
+   "routine": "Séance 1 : une minute de course sur place, la main sur le cœur : il tape ! Puis on s'allonge, on souffle comme sur une bougie que l'on ne veut pas éteindre. Et maintenant ? Le corps a raconté deux choses différentes. Séance 2 : la marmotte de la classe n'arrive pas à s'endormir. Que lui conseiller, une histoire, la télé, une grosse bagarre d'oreillers ? On joue le coucher de la marmotte, puis on colorie la fiche : bouger ou se reposer."
+  },
+  "K:wind-watch#le-vent-c-est-de-l-air": {
+   "title": "Le vent, c'est de l'air qui bouge",
+   "objective": "Les élèves observent ce que fait le vent, disent s'il souffle peu ou beaucoup et le relient à l'air qui bouge.",
+   "note": {
+    "mistake": "« Ce sont les arbres qui font le vent en remuant. » Une idée logique, que beaucoup de petits ont eue.",
+    "words": "« Et là, dans la classe, il n'y a pas d'arbre : qui a poussé la plume ? » « Tu ne vois pas l'air. Tu vois ce qu'il fait. »",
+    "watch": "Choisissez un jour de mars venteux, pas un jour d'alerte ; ne restez jamais sous les grands arbres. La fiche difficile contient un tableau pour cinq jours : la classe peut le remplir en commun, avec ou sans le mercredi. Ressortez les moulins de décembre, ils ont maintenant une explication."
+   },
+   "routine": "Séance 1 : un ruban sur un bâton et l'on sort. Pend-il, danse-t-il, part-il tout droit ? On cherche un coin sans vent, puis un courant d'air. Dedans, un carton agité fait voler des plumes : nous avons fabriqué du vent. Séance 2 : course de papillons en papier de soie poussés à l'éventail. Devant la fiche, l'enfant regarde seulement comment pend ou vole la chose, puis colorie : pas de vent, un peu, beaucoup."
+  },
+  "K:air-is-there#l-air-est-la": {
+   "title": "L'air est là : le sac, la paille, le ballon",
+   "objective": "Les élèves attrapent de l'air, le sentent sur leur main et constatent qu'il prend de la place.",
+   "note": {
+    "mistake": "Pour lui, vide veut dire rien, donc le verre est « rempli d'eau » dès qu'on le plonge. Le papier sec le laisse incrédule.",
+    "words": "« Le papier est sec. Qu'est-ce qui a empêché l'eau d'entrer ? » « Penche le verre : regarde, l'air s'en va en bulles. »",
+    "watch": "Un sac ne se met jamais sur la tête ni devant la bouche, et il retourne dans votre armoire. C'est vous qui gonflez le ballon et ramassez les morceaux. Avec la paille, on souffle, on n'aspire pas : chacun la sienne. Répétez l'expérience du verre avant la classe, elle échoue si l'on penche."
+   },
+   "routine": "Séance 1 : « Ce sac est vide ? » On l'ouvre, on marche, on le ferme vite : le voilà dodu. On appuie dessus. Une éponge pressée sous l'eau, une paille où l'on souffle : des bulles montent. Où était l'air ? Séance 2 : trois expériences que vous menez : le ballon lâché, le moulin qui court, le papier collé au fond du verre que l'on plonge tout droit. Avant chacune, on parie ; après, on entoure sur la fiche ce qui s'est vraiment passé."
+  },
+  "K:flashlight-shadows#jeux-d-ombres": {
+   "title": "Jeux d'ombres avec une lampe de poche",
+   "objective": "Les élèves produisent des ombres, les font grandir ou changer de côté et disent où est la lampe.",
+   "note": {
+    "mistake": "Il dessine des yeux et des vêtements à l'ombre, ou la pose du côté de la lampe, comme un reflet.",
+    "words": "« L'ours arrête la lumière. Derrière lui, il fait plus sombre : c'est ça, l'ombre. »",
+    "watch": "Jamais la lampe dans les yeux, jamais le regard vers le soleil. Pour l'enfant qui a peur du noir, laissez la porte entrouverte et donnez-lui la lampe : celui qui éclaire n'a plus peur. Deux enfants par lampe, sinon personne n'essaie. Les silhouettes des contes entendus cette année font un joli théâtre pour l'autre classe."
+   },
+   "routine": "Séance 1 : volets fermés, un drap, une lampe. La main devient un chien, puis un géant. Comment as-tu fait pour qu'il grossisse ? Dans la cour, au soleil, on essaie d'échapper à son ombre et de marcher sur celle d'un copain. Séance 2 : l'ours en peluche pose sur la table et la lampe tourne autour de lui. Où part l'ombre ? Toujours à l'opposé. Sur la fiche, le doigt suit la lumière, traverse l'ours, et l'on juge si l'ombre est bien placée."
+  },
+  "K:see-through-or-not#transparent-ou-opaque": {
+   "title": "Je vois à travers ? Transparent ou opaque",
+   "objective": "Les élèves essaient de voir à travers des matières et emploient les mots transparent et opaque.",
+   "note": {
+    "mistake": "Transparent devient « blanc » ou « propre ». Le verre d'eau colorée lui paraît opaque, à cause de la couleur.",
+    "words": "« Mets-le devant tes yeux et dis-moi ce que tu vois derrière. » « Rouge et transparent, les deux à la fois : c'est possible. »",
+    "watch": "Les objets en verre restent dans vos mains. Films et sachets : jamais sur le visage, vous les reprenez à la fin. Certaines choses laissent passer la lumière et brouillent l'image : acceptez « un peu », le mot translucide peut attendre. Reliez à la séance des ombres : un objet opaque en fait une bien noire."
+   },
+   "routine": "Séance 1 : l'image d'un chat est collée au mur, on tend devant elle un livre, un film alimentaire, une assiette, du papier calque. Je le vois, je ne le vois plus… et là, je le vois un peu flou. Les enfants inventent leurs mots, vous donnez les vôtres. Séance 2 : la boîte à trésors est à trier, d'abord en devinant, puis en regardant à travers. La fiche garde le résultat. Pour finir, trois fenêtres de cabane à choisir : laquelle laisse voir dehors, laquelle cache ?"
+  },
+  "K:magnets-push-and-pull#attire-par-l-aimant": {
+   "title": "Attiré par l'aimant ou non ?",
+   "objective": "Les élèves prévoient puis vérifient ce qu'un aimant attire et découvrent que c'est le fer ou l'acier.",
+   "note": {
+    "mistake": "« Il attire tout ce qui brille » ou « tout le métal ». La cuillère en aluminium et le papier doré le contredisent.",
+    "words": "« Tu avais dit oui, et l'aimant dit non. Alors, qu'est-ce que tu penses maintenant ? »",
+    "watch": "Un seul gros aimant par groupe, compté à la fin : deux petits aimants avalés blessent gravement, aucun n'entre dans la classe. Clous, vis et aiguilles passent par vous. L'aimant reste loin des écrans et des cartes. Changer d'avis entre les deux colonnes est la réussite de cette fiche, dites-le tout haut."
+   },
+   "routine": "Séance 1 : pêche miraculeuse. Au bout de la canne, un gros aimant ; dans le bassin, des poissons en carton, certains portent un trombone. Pourquoi celui-là ne mord-il jamais ? On retourne les poissons et l'on comprend. Séance 2 : une boîte d'objets de la classe. Avant : ce que je pense, à gauche ; l'aimant essaie ; ce que je vois, à droite. À la fin, deux tas. Qu'ont-ils tous en commun, ceux qui collent ?"
+  },
+  "K:keeps-water-out#un-manteau-pour-l-ours": {
+   "title": "Imperméable ou non ? Un manteau de pluie pour l'ours",
+   "objective": "Les élèves testent des matières avec quelques gouttes d'eau et choisissent celle qui garde au sec.",
+   "note": {
+    "mistake": "Épais voudrait dire imperméable : la serviette de bain protégerait mieux que le sachet. L'essai les étonne.",
+    "words": "« Où est partie la goutte ? Passe ton doigt dessous. » « Imperméable : l'eau ne traverse pas. »",
+    "watch": "Trois gouttes et non un verre : si l'un inonde son carré, on ne peut plus comparer, et ce sont les enfants qui le disent le mieux. Aucun sachet sur la tête, même celle de l'ours. Un tissu de parapluie usé fait une excellente matière. Gardez les échantillons, collés avec leur goutte dessinée : c'est l'affiche de la classe."
+   },
+   "routine": "Séance 1 : l'ours rentre trempé de la cour. Quel tissu l'aurait protégé ? Sur des petits carrés, trois gouttes à la pipette, toujours trois. Ici elles roulent, là elles disparaissent, et la table est mouillée dessous. Séance 2 : même essai avec les matières de la fiche, on colorie après avoir touché l'envers. Puis les couturiers habillent l'ours avec la gagnante, un élastique, une pince ; une averse d'arrosoir dira si le manteau tient."
+  },
+  "K:sink-float#je-teste-dans-l-eau": {
+   "title": "Je teste : ce qui flotte, ce qui coule",
+   "objective": "Les élèves prévoient si un objet flottera ou coulera, l'essaient dans l'eau et dessinent ce qu'ils ont vu.",
+   "note": {
+    "mistake": "« Les gros coulent, les petits flottent. » Et si la réponse déplaît, il appuie sur l'objet pour qu'il coule.",
+    "words": "« La clé est toute petite. La bûche est énorme. Alors ? » « Lâche-le et regarde ce qu'il fait tout seul. »",
+    "watch": "Un adulte debout près du bac, sans exception ; tabliers et serpillière. Un objet qui flotte puis se remplit et coule est un cadeau : on raconte ce qui s'est passé. Les dessins diffèrent d'un enfant à l'autre, il n'y a donc pas de corrigé. Retirez les objets qui rouillent avant le week-end."
+   },
+   "routine": "Séance 1 : le bac à eau et une caisse d'objets de la classe : balle, clé, cube, caillou, bouchon, gomme. On les fait d'abord jouer librement, puis on parie d'un geste, main plate ou main qui descend, et l'on pose l'objet, sans le lancer. Séance 2 : chacun choisit quatre objets et recommence sérieusement. Sur la fiche, il dessine en haut de l'eau ceux qui flottent, tout au fond ceux qui coulent. On compare : a-t-on tous vu la même chose pour la gomme ?"
+  },
+  "K:one-material-sinks-or-floats#tout-en-bois-tout-en-metal": {
+   "title": "Tout en bois, tout en métal : même matière, même résultat",
+   "objective": "Les élèves remarquent que des objets pleins d'une même matière se comportent pareil : le bois flotte, le métal coule.",
+   "note": {
+    "mistake": "La vis « est trop petite pour couler ». Pour la longue planche, il revient à l'idée du poids.",
+    "words": "« De quoi est-elle faite ? Et l'autre, qui a coulé tout à l'heure, était en quoi ? »",
+    "watch": "N'essayez que des objets pleins. Si un enfant demande « et les bateaux, ils sont en fer ? », réjouissez-vous et répondez : « C'est notre prochaine énigme. » Quelques bois exotiques très lourds coulent ; triez votre caisse avant. Un adulte reste au bac, les vis passent par lui."
+   },
+   "routine": "Séance 1 : les objets sont rangés par matière, sans eau : tout en bois ici, tout en métal là. On frappe, on soupèse, on renifle. Une règle, un cube, une bûchette : que feront-ils ? Un seul est essayé, on parie sur les autres. Séance 2 : la petite vis et la grosse bille d'acier, la planchette et la longue baguette. On colorie la fiche après chaque essai, puis on relit la colonne entière. Quelqu'un voit-il une règle ? Il la dicte, vous l'affichez."
+  },
+  "K:boat-plan#je-dessine-mon-bateau": {
+   "title": "Je dessine mon bateau avant de le construire",
+   "objective": "Les élèves dessinent le plan d'un bateau, choisissent les matières qui conviennent et le construisent d'après leur plan.",
+   "note": {
+    "mistake": "Le dessin montre un paquebot avec dix fenêtres, et rien pour savoir comment le construire. Le fond est en carton, « c'est solide ».",
+    "words": "« Avec quoi vas-tu faire cette partie ? Montre-la-moi sur la table. » « Qu'est-ce que tes essais dans l'eau t'ont appris ? »",
+    "watch": "Le bateau qui prend l'eau a autant de valeur que l'autre, si son auteur explique pourquoi. Vous coupez ce qui est dur. Laissez les plans modifiés au crayon rouge : c'est là qu'on voit l'enfant réfléchir. Celui qui ne dessine pas encore dit son plan, vous écrivez les mots sur les traits."
+   },
+   "routine": "Séance 1 : le petit ours doit traverser le lac sans se mouiller. Qu'est-ce qu'un bateau, à quoi reconnaît-on un fond, un bord, une voile ? On regarde deux photos, on dessine son projet, puis on fait ses courses : barquettes, bouchons, tissu, bâtonnets, un peu d'essuie-tout pour voir qui se laisse tenter. Séance 2 : chantier. Le plan est posé debout à côté du constructeur. Mise à l'eau. L'ours est-il sec ? Sinon, on change une chose et on la dessine."
+  },
+  "K:boat-compare#le-bateau-qui-porte-le-plus": {
+   "title": "Quel bateau porte le plus de billes ?",
+   "objective": "Les élèves chargent plusieurs bateaux, comptent les billes et comparent lequel en porte le plus ou le moins.",
+   "note": {
+    "mistake": "Toutes les billes du même côté, et le bateau se renverse à trois. Sur la fiche, il entoure toujours le plus grand nombre.",
+    "words": "« Où pourrais-tu poser la prochaine pour qu'il reste bien droit ? » « J'ai dit le moins. Lequel a la plus petite tour ? »",
+    "watch": "Les résultats varient d'un essai à l'autre, et c'est l'occasion de recommencer trois fois. Les billes se comptent à la fin, aucune en poche ni en bouche ; de gros jetons font aussi l'affaire. Regardez qui relie la forme au résultat : les bords hauts, le fond large. Un élève qui dit seulement « le mien est plus beau » a besoin de la tour de cubes."
+   },
+   "routine": "Séance 1 : deux feuilles d'aluminium de la même taille. Celle-ci, vous la chiffonnez en boule serrée : elle coule. Celle-là devient une barque : elle flotte ! Chacun plie la sienne. Séance 2 : grand concours, deux équipes au bac. Une bille à la fois, doucement, on compte ensemble jusqu'au naufrage ; la dernière ne compte pas. Un cube par bille s'empile à côté du bateau. Sur la fiche, écoutez jusqu'au bout : on demande tantôt le plus, tantôt le moins."
+  },
+  "K:ramp-to-target#la-balle-et-la-pente": {
+   "title": "La balle et la pente : atteindre la cible",
+   "objective": "Les élèves changent la hauteur d'une pente pour que la balle atteigne une cible et racontent ce qu'ils ont changé.",
+   "note": {
+    "mistake": "Il pousse la balle pour l'aider. Puis il change en même temps la hauteur, la balle et le tapis, et ne sait plus ce qui a servi.",
+    "words": "« Tu as changé quoi ? Rien que ça ? Alors c'est ça qui compte. » « Trop loin : plus haut ou plus bas, la pente ? »",
+    "watch": "La balle ne s'arrête jamais deux fois au même endroit : trois lancers par pente, et l'on garde celui du milieu. Il n'y a pas de bonne réponse à cocher. La cible est toujours dos à un mur, pas face à un camarade. Les mots « plus haut, plus loin, plus vite » valent plus que les ronds de la feuille."
+   },
+   "routine": "Séance 1 : planches et gros livres en salle de motricité. Que se passe-t-il si je lâche la balle ici ? Et avec un livre de plus ? Chaque groupe bâtit sa piste ; seule règle, on lâche, on ne pousse pas. Séance 2 : cinq bandes de ruban au sol. La fiche demande d'abord une prévision, en gris, puis ce qui est arrivé, en rouge, pour la pente basse, moyenne, haute. Dernier défi : faire tomber le gobelet, ni trop court ni trop loin."
+  },
+  "K:seed-journal#mon-carnet-de-la-graine": {
+   "title": "Mon carnet de la graine de haricot",
+   "objective": "Les élèves sèment un haricot, le dessinent à quatre dates et racontent ce qui a changé.",
+   "note": {
+    "mistake": "Dès le troisième jour, il dessine une fleur et un soleil. Il fait le haricot des livres, pas le sien.",
+    "words": "« Pose ton crayon et regarde d'abord. Est-ce qu'il y a une tige ? Alors, on la dessinera quand elle sera là. »",
+    "watch": "Semez toujours cinq graines de secours. Quand une graine moisit ou ne lève pas, son carnet le raconte, et l'enfant en adopte une autre. Faites tomber vos dates sur des jours de classe, un week-end rallonge l'attente. Haricots secs jamais en bouche, ni dans le nez ou l'oreille. Une fois les vraies feuilles sorties, repiquez en pot : le coton ne nourrit pas longtemps."
+   },
+   "routine": "Séance 1 : dans la main, un haricot, un caillou et un bouton. Lequel est vivant ? Comment le savoir ? On sème : un verre transparent, du coton mouillé, la graine contre la paroi, un prénom. Premier dessin, daté avec vous. Séance 2 : trois ou quatre jours plus tard, puis encore deux fois, on revient à son verre avant de revenir à sa fiche. Est-il plus grand ou pareil ? On ajoute un trait sur la bande de papier collée au verre, on dessine, on raconte à son voisin."
+  },
+  "K:plant-needs#de-quoi-la-plante-a-besoin": {
+   "title": "De quoi une plante a-t-elle besoin ?",
+   "objective": "Les élèves comparent des semis traités différemment et nomment ce dont une plante a besoin pour pousser.",
+   "note": {
+    "mistake": "« Elle a besoin d'un pot » ou « d'un arrosoir ». Il nomme l'objet du jardinier et non ce que la plante prend.",
+    "words": "« Dans la forêt, qui lui donne son pot ? Qu'est-ce qu'elle a quand même ? » « L'arrosoir apporte quoi ? »",
+    "watch": "Avant de sacrifier un pot, dites que c'est pour savoir, et gardez les autres. Ne concluez pas trop vite que la graine a besoin de lumière : pour germer, elle s'en passe souvent ; c'est la plante levée qui la réclame. Trop d'eau tue plus de semis que l'oubli : montrez le doigt dans la terre, humide ou sèche."
+   },
+   "routine": "Séance 1 : quatre pots de lentilles ou de blé déjà levés. Que se passera-t-il si l'un n'a pas d'eau, si l'autre va dans le placard ? La classe décide des quatre places et dessine une étiquette sans mots : goutte barrée, soleil barré. Séance 2 : une semaine après, on les aligne. Celui du placard est long, pâle et couché ; celui sans eau, sec. Sur la fiche, à chaque ligne, on entoure la plante qui a les deux choses qu'il lui faut, et l'on arrose tout de suite les survivants."
+  },
+  "1:plant-parts#racine-tige-feuille-fleur": {
+   "title": "Racine, tige, feuille, fleur",
+   "objective": "Les élèves montrent et nomment la racine, la tige, la feuille et la fleur sur une vraie plante puis sur un dessin.",
+   "note": {
+    "mistake": "La racine « n'existe pas », puisqu'on ne l'avait jamais vue. Tige et feuille se mélangent quand tout est vert.",
+    "words": "« Par où l'eau entre-t-elle dans la plante ? Suis le chemin avec ton doigt. »",
+    "watch": "Lire les étiquettes est votre travail, choisir l'endroit est le sien. L'initiale peut aider celui qui la connaît, sans en faire une épreuve. Remettez la plante en terre à la fin, sous leurs yeux. Le pissenlit laisse des taches brunes et une sève collante ; le muguet, lui, est toxique : ni dans les mains, ni dans l'eau du goûter."
+   },
+   "routine": "Séance 1 : on dépote délicatement une primevère ou un pissenlit de la pelouse et on secoue la terre au-dessus d'un plateau. Que cachait-elle ? Du doigt, on remonte du bas vers le haut, et chaque morceau reçoit son nom. En salle de motricité : pieds racines, corps tige, mains feuilles, tête fleur. Séance 2 : vous avez découpé les quatre étiquettes de la fiche. Vous lisez le mot, l'enfant le cherche d'abord sur la plante du plateau, suit le trait jusqu'au numéro et colle l'étiquette à côté du même numéro."
+  },
+  "K:kita-garden#semer-arroser-recolter": {
+   "title": "Au jardin : de quoi as-tu besoin, à qui le tour ?",
+   "objective": "Les élèves mènent une culture de radis du semis à la récolte et lisent le tableau de qui arrose.",
+   "note": {
+    "mistake": "Tout le paquet dans le même trou, puis un litre d'eau par-dessus. Sur le tableau, l'œil saute à la photo du meilleur ami.",
+    "words": "« Chaque radis a besoin de sa place. » « Trouve d'abord le jour. Ensuite seulement, descends. »",
+    "watch": "Organisez les vacances et les longs week-ends de mai avant de semer. Faites votre tableau avec les jours de votre école, mercredi compris ou non. Lavez les mains au retour, les radis avant de les croquer, en rondelles fines. Un peu de compost, un peu de patience : la récolte de quatre radis tordus est une fête."
+   },
+   "routine": "Séance 1 : dehors ou dans une jardinière, on trace un sillon avec le manche d'un râteau, on dépose une graine par largeur de doigt, on referme, on arrose en pluie. Qui s'en occupera demain, et lundi ? Un tableau de photos répond. Séance 2 : c'est mardi, qui arrose ? On cherche le jour, le doigt descend, et l'on trouve le camarade. La fiche fait la même chose avec d'autres prénoms. Trois à cinq semaines plus tard, tout le monde sera là pour tirer."
+  },
+  "K:sharp-and-dangerous-things#ca-pique-ca-coupe-ca-brule": {
+   "title": "Ça pique, ça coupe, ça brûle : j'appelle un adulte",
+   "objective": "Les élèves reconnaissent ce qui pique, coupe ou brûle et savent dire « Je n'y touche pas, j'appelle un adulte ».",
+   "note": {
+    "mistake": "« Moi, je sais faire, papa me laisse. » Ou bien tout devient dangereux, même la cuillère.",
+    "words": "« Avec lui à côté, oui. Et quand il n'est pas là ? » « Tes ciseaux à bouts ronds sont pour toi. Ceux-là sont pour moi. »",
+    "watch": "N'apportez ni bougie allumée ni couteau, l'image suffit. Pour une brûlure : eau tempérée tout de suite, dix à quinze minutes, et un adulte ; si elle est grave, le 15. Un enfant qui vient dire qu'il s'est fait mal n'est jamais grondé. Une guêpe peut piquer ici, une ortie là : demandez-leur les dangers de leur jardin."
+   },
+   "routine": "Séance 1 : la marionnette revient avec un pansement. Que lui est-il arrivé ? Chacun raconte s'il veut une petite blessure à lui. Trois affiches au mur : une épine, une lame, une flamme. On y place des images, rien d'autre. Séance 2 : la cuisine de la dînette cache cinq images collées. On cherche, on s'arrête à un pas, on dit la phrase à voix haute. La fiche vient après, un seul rond par ligne, et l'on répète encore la phrase."
+  },
+  "K:keep-away-from-harmful-things#produits-et-medicaments": {
+   "title": "Produits ménagers, médicaments : je n'y touche pas",
+   "objective": "Les élèves reconnaissent les produits et médicaments auxquels on ne touche pas et savent prévenir un adulte.",
+   "note": {
+    "mistake": "La capsule de lessive est prise pour un bonbon. Le sirop, « c'est bon, j'en ai déjà eu », il ne le range pas avec les dangers.",
+    "words": "« C'est un médicament : bon quand un adulte te le donne, dangereux quand tu le prends seul. »",
+    "watch": "Aucun vrai produit en classe, pas même vide. Si un enfant avale un produit, on ne le fait ni boire ni vomir ; un adulte appelle aussitôt le 15, le 112 ou le centre antipoison. Fermez d'abord votre propre placard et celui des toilettes. Un enfant qui prend un traitement à l'école n'est pas montré du doigt : son médicament est à lui, donné par une grande personne."
+   },
+   "routine": "Séance 1 : deux photos côte à côte, un jus de pomme et un produit jaune. Peut-on voir la différence ? Non, même les grands se trompent. La règle devient claire : je ne sais pas ce que c'est, je n'y touche pas, je le dis. On la joue avec une boîte de cubes et un flacon de sirop dessiné sur du papier. Séance 2 : le tapis est une salle de bains en images. On marche entre elles, mains dans le dos, en montrant du menton ce qu'on laisse. Puis la fiche : quatre choses à entourer, les jolies couleurs comprises."
+  },
+  "K:safe-places-to-play#un-endroit-sur-pour-jouer": {
+   "title": "Un endroit sûr pour jouer",
+   "objective": "Les élèves jugent si un endroit est sûr pour jouer et disent ce qui le rend dangereux.",
+   "note": {
+    "mistake": "« C'est sûr, il y a un ballon. » Il juge le jeu, amusant, et ne regarde pas le lieu.",
+    "words": "« Cache le ballon avec ta main. Qu'est-ce qu'il y a autour ? » « Que faudrait-il changer pour pouvoir jouer là ? »",
+    "watch": "Avant l'été, insistez sur l'eau : jamais seul, même là où l'on a pied, même quand on sait nager, un adulte tout près et qui regarde. Certains jouent dehors sans adulte dans leur village : on ne juge pas la famille, on parle de ce qu'il faut voir. Montrez où jouer, la liste des bons endroits est aussi longue que l'autre."
+   },
+   "routine": "Séance 1 : promenade autour de l'école, plan simplifié en main. À chaque arrêt : pourrait-on jouer au ballon ici ? Où sont les voitures, l'eau, les travaux, où sont les grandes personnes ? On colle un pouce levé ou baissé. Séance 2 : avec les petites voitures et les figurines, chaque table invente un lieu, le voisin l'inspecte. Sur la fiche, on observe l'image avant que vous lisiez la phrase, puis on entoure le pouce et l'on donne sa raison."
+  },
+  "K:emergency-112#j-appelle-les-secours": {
+   "title": "J'appelle les secours : le 15, le 18, le 112",
+   "objective": "Les élèves savent quand appeler les secours, composent le 112 sur un faux téléphone et disent ce qui se passe.",
+   "note": {
+    "mistake": "Il tape 12, un seul 1. Au téléphone, il hoche la tête, et la personne au bout du fil ne l'entend pas.",
+    "words": "« Elle ne te voit pas : dis-lui avec des mots. » « On prévient d'abord l'adulte le plus proche. Si tu es seul, tu appelles. »",
+    "watch": "Entraînez-vous sur des téléphones éteints ou faux, rappelez qu'on n'appelle jamais pour jouer. Le 114 répond par message aux personnes sourdes ou malentendantes. Certains enfants ont vécu un appel pour de vrai : ils parlent s'ils veulent, et vous restez près d'eux. Apprendre son adresse prend des semaines, demandez aux familles de vous aider."
+   },
+   "routine": "Séance 1 : écorchure au genou, crayon cassé, une personne qui ne se réveille pas : adulte de la classe ou secours ? On se déplace vers l'un ou l'autre. Vous présentez les numéros : le 15 pour le Samu, le 18 pour les pompiers, le 112 partout en Europe. Séance 2 : téléphones en carton. « Un, un, deux, et la touche verte. » Vous êtes la voix : « Que se passe-t-il ? Où es-tu ? » L'enfant répond, écoute, et ne raccroche pas le premier. Sur la fiche, il colorie les touches."
+  },
+  "1:animal-classes-coverings#poils-plumes-ecailles": {
+   "title": "Poils, plumes ou écailles ?",
+   "objective": "Les élèves décrivent ce qui recouvre le corps d'un animal et classent des animaux selon poils, plumes ou écailles.",
+   "note": {
+    "mistake": "Le canard va avec les poissons, « il nage ». Il pense à l'endroit où l'animal vit, pas à ce qui le couvre.",
+    "words": "« Si tu le caressais, que sentirait ta main ? » « À quoi ses plumes lui servent-elles, à ton avis ? »",
+    "watch": "La grenouille et l'escargot n'ont ni poils ni plumes ni écailles : si quelqu'un les propose, ouvrez une quatrième boîte, « autre chose ». Prenez des plumes du commerce, pas celles de la cour. La fiche plus riche est celle du CP, réservez-la à ceux qui la demandent. Les mots mammifère et oiseau peuvent s'entendre, sans être exigés."
+   },
+   "routine": "Séance 1 : trois sacs à toucher : un morceau de fausse fourrure, des plumes propres, une peau d'écailles faite de paillettes cousues. À quel animal cela fait-il penser ? On cherche ses mots : doux, lisse, ça gratte. Séance 2 : loto des photos agrandies, où l'on ne voit qu'un bout de peau. Qui est-ce ? La fiche présente six animaux, et chacun rejoint sa famille. Pour finir, un animal inventé est dessiné, la tête de l'un, l'habit d'un autre."
+  },
+  "K:animal-groups-homes#maison-ferme-nature": {
+   "title": "À la maison, à la ferme, dans la nature",
+   "objective": "Les élèves nomment des animaux et disent où ils vivent : avec nous à la maison, à la ferme ou dans la nature.",
+   "note": {
+    "mistake": "Le lapin est mis partout, et il a raison trois fois. Le lion habite « au zoo ».",
+    "words": "« Au zoo, on le garde. Mais d'où vient-il ? » « Oui, il y a des lapins de maison, de ferme et de garenne. Celui de l'image, regarde bien où il est. »",
+    "watch": "Un chat peut vivre à la ferme : accueillez l'argument et choisissez ensemble la place la plus fréquente. Dans bien des familles, il n'y a pas d'animal ; la question « que faut-il pour en avoir un ? » vaut mieux que « lequel as-tu ? ». Sortie possible en mai dans une ferme pédagogique : mains lavées avant le pique-nique."
+   },
+   "routine": "Séance 1 : cerceaux au sol : une maison, une ferme, une forêt. Une figurine se présente en criant : « Bêêê, où est-ce que j'habite ? » On la conduit et l'on dit qui s'occupe d'elle. Personne ? Alors elle est dans la nature. Séance 2 : le jeu du portrait, sans dire le nom. Les fiches ensuite : la première oppose les animaux de la maison et ceux de la nature, la seconde ceux de la ferme et ceux de la nature. Une par jour suffit largement."
+  },
+  "K:animal-babies#les-petits-des-animaux": {
+   "title": "Les animaux et leurs petits",
+   "objective": "Les élèves associent un animal à son petit et apprennent les mots poulain, veau, agneau et poussin.",
+   "note": {
+    "mistake": "« Un petit cheval, un bébé vache. » Il se fait très bien comprendre : le mot exact est un cadeau, pas une correction.",
+    "words": "« Oui, le bébé de la vache. Il porte un nom à lui : le veau. »",
+    "watch": "Dites aussi « ses parents » : le père existe, et un petit peut être élevé par d'autres. Le poussin et le têtard ne ressemblent pas à l'adulte, voilà de quoi discuter. Un album sur l'éclosion ou un livre sur la naissance répond aux questions « par où il sort ? » avec des mots simples et vrais. Deux nouveaux noms par jour, pas huit."
+   },
+   "routine": "Séance 1 : « Cherche ta famille ! » La moitié de la classe porte l'image d'un adulte, l'autre celle d'un petit. On se cherche au cri, puis l'on se présente : « Je suis la vache, voici mon veau. » Séance 2 : mémory des familles, le nom doit être dit pour garder la paire. Sur la fiche, on relie. Qui est né d'un œuf ? Qui a tété ? Une chanson de basse-cour fait revenir les mots rares toute la semaine."
+  },
+  "P:caterpillar-to-butterfly#de-l-oeuf-au-papillon": {
+   "title": "De l'œuf au papillon",
+   "objective": "Les élèves racontent dans l'ordre la vie d'un papillon : l'œuf, la chenille, la chrysalide, le papillon.",
+   "note": {
+    "mistake": "La chenille « meurt » dans sa chrysalide, et le papillon est quelqu'un d'autre. Ou l'histoire s'arrête net au papillon.",
+    "words": "« C'est toujours elle, elle a changé d'habit et de corps. » « Et qui va pondre les prochains œufs ? »",
+    "watch": "L'élevage demande deux à cinq semaines : commandez les chenilles pour le retour des vacances de printemps, espèces d'ici seulement, et relâchez-les un jour doux. Une chrysalide tombée se recouche sur du papier, sans la toucher davantage. Les poils des chenilles processionnaires sont urticants : on ne ramasse aucune chenille dehors."
+   },
+   "routine": "Séance 1 : si vous avez un élevage de chenilles, on mesure la plus grosse avec un brin de laine. Sinon, un film d'une minute, passé deux fois, la seconde sans le son : ce sont eux qui commentent. On joue ensuite la vie entière : roulé en œuf, rampant, emballé dans un foulard, ailes ouvertes. Séance 2 : on range les images, puis on écoute les questions, trois réponses, une par doigt. Que boit-il ? Où pond-elle ? Et après le papillon ?"
+  },
+  "K:animal-food#que-mangent-ils": {
+   "title": "Que mangent les animaux ?",
+   "objective": "Les élèves disent ce que mange un animal : des plantes, d'autres animaux ou les deux.",
+   "note": {
+    "mistake": "L'ours ne mange que du miel et la souris que du fromage, à cause des dessins animés. L'araignée n'a pas de réponse : elle est « trop petite ».",
+    "words": "« C'est l'ours des histoires. Le vrai ours cherche des baies, des racines, des poissons aussi. » « Une mouche, c'est un animal ? »",
+    "watch": "Le loup qui mange l'agneau peut peiner : dites que chaque animal doit se nourrir, sans méchant. Les enfants végétariens ont ici une bonne raison de parler de leur assiette. Pas de pain aux canards du parc, il les rend malades. La page difficile fait une petite chaîne : graine, souris, hibou ; elle plaît à ceux qui aiment les énigmes."
+   },
+   "routine": "Séance 1 : le restaurant des animaux ouvre. Le serveur présente trois plats : herbe et graines, viande et poisson, un peu de tout. Le mouton commande, puis l'araignée, puis l'ours. Que répond la cuisine ? Séance 2 : photos de dents et de becs : longues et pointues, larges et plates, bec crochu. Que peut-on manger avec cela ? Puis la fiche, animal par animal, un rond par ligne, et l'on défend son choix."
+  },
+  "K:animal-groups-homes#nid-terrier-ruche": {
+   "title": "Le nid, le terrier, la ruche",
+   "objective": "Les élèves associent un animal à son abri et emploient les mots nid, terrier, ruche, toile et fourmilière.",
+   "note": {
+    "mistake": "L'oiseau « habite » toute l'année dans son nid, et l'abeille y va aussi, puisqu'elle vole.",
+    "words": "« Le nid est un berceau : l'oiseau s'en sert pour ses petits. » « Qui creuse ? Qui tisse ? Qui bâtit ? »",
+    "watch": "On ne décroche jamais un nid et on ne s'approche pas de celui qui est occupé : l'oiseau l'abandonnerait. Un nid ramassé se touche avec des gants, par vous. Le castor et sa hutte sont peut-être inconnus : une photo d'abord. Le verbe est la vraie conquête du jour : creuser, tisser, bâtir."
+   },
+   "routine": "Séance 1 : un vieux nid tombé, présenté dans une boîte fermée : de quoi est-il fait ? Par trois, on essaie d'en construire un avec des brindilles, de la laine, de la mousse, d'une seule main, comme un bec. Tiendra-t-il un œuf en pâte à modeler ? Séance 2 : la salle de motricité devient paysage : tunnels, coussins, cordes ; au signal chacun rejoint sa maison. On termine par la fiche, où chaque animal retrouve la sienne."
+  },
+  "K:caring-for-animals#l-elevage-de-la-classe": {
+   "title": "Je prends soin de l'élevage de la classe",
+   "objective": "Les élèves disent de quoi l'animal de la classe a besoin et assurent les soins à tour de rôle.",
+   "note": {
+    "mistake": "Il apporte ce qu'il aime, lui : un bonbon, une couverture, des caresses. L'escargot rentré dans sa coquille est « mort » ou « boude ».",
+    "words": "« Il ne parle pas. Comment savoir ce qu'il lui faut ? Regarde où il va. » « On le laisse, il se repose. »",
+    "watch": "Mains lavées après chaque soin. Les escargots repartent là où vous les avez pris, avant les grandes vacances ; les phasmes, venus de loin, ne sont jamais lâchés dehors. Vérifiez les allergies avant un animal à poils et lisez le règlement de votre école. Pas d'élevage possible ? La plante de la classe ou une mangeoire d'hiver donnent les mêmes tours de garde."
+   },
+   "routine": "Séance 1 : des escargots s'installent pour quinze jours. De quoi auront-ils besoin ? On liste sous dictée : à manger, de l'eau, un abri, du calme, et du calcaire pour la coquille. La boîte est aménagée d'après cette liste. Séance 2 : visite des soigneurs du jour : que manque-t-il ce matin ? On vaporise, on nettoie, on observe le chemin de bave sur la vitre. La fiche pose les mêmes questions, y compris pour les phasmes."
+  },
+  "P:forest-bingo#le-bingo-de-la-nature": {
+   "title": "Le bingo de la nature",
+   "objective": "Les élèves cherchent des éléments de la nature près de l'école, les observent sans abîmer et les nomment.",
+   "note": {
+    "mistake": "Il court d'une image à l'autre et colorie avant d'avoir vu, pour gagner. Le nuage lui échappe : il ne cherche qu'à ses pieds.",
+    "words": "« Montre-la à ton camarade, et dis-lui comment elle est. Après, tu colories. »",
+    "watch": "Aucune grille n'est fausse, tout dépend du lieu et du mois. On regarde, on ne cueille pas, on reste là où l'on vous voit ; tiques après l'herbe haute, prévenez les familles. En ville, faites votre propre grille avec les herbes du trottoir, le merle, la mousse du mur. Un enfant en fauteuil part devant, sur le chemin, en éclaireur."
+   },
+   "routine": "Séance 1 : avant de sortir, on nomme les neuf images, on parie sur celles que l'on verra. Puis dehors, par deux, une fiche sur un carton et un crayon attaché. Trois ronds sur une ligne : bingo ! Et on continue, pour le plaisir. Séance 2 : même terrain, sans fiche cette fois, avec des indices que vous dites : quelque chose de doux, quelque chose de percé. Chacun rapporte une découverte dans sa tête et la dessine en rentrant."
+  },
+  "K:recycling#le-tri-des-dechets": {
+   "title": "Le tri des déchets : dans quelle poubelle ?",
+   "objective": "Les élèves trient des déchets propres selon la matière et la poubelle de leur commune.",
+   "note": {
+    "mistake": "Le pot en verre va avec les emballages, le verre à boire cassé avec les pots. La couleur de la poubelle lui sert de réponse.",
+    "words": "« C'est fait en quoi ? Touche, tape dessus. » « Celui-là, même les grands hésitent. On regarde l'affiche de la mairie. »",
+    "watch": "Les couleurs et les consignes changent d'une commune à l'autre : si votre affiche contredit la fiche, c'est l'affiche qui a raison, et vous le dites. Pas de verre ni de boîte de conserve ouverte entre leurs mains. Le meilleur déchet est celui que l'on n'a pas fait : la gourde, la boîte à goûter, la feuille retournée."
+   },
+   "routine": "Séance 1 : les déchets d'une matinée, propres, sont versés sur une bâche. Que de choses ! On les range d'abord comme on veut, puis selon les poubelles de la ville, dont vous montrez la photo. Le trognon, où ira-t-il ? Séance 2 : relais dans la cour : je cours, je pose, le groupe lève le pouce. Vous nommez ensuite les images de la fiche, l'une après l'autre, et l'on entoure la bonne poubelle. Deux gardiens du tri prennent leur service pour la semaine."
+  },
+  "K:good-for-tomorrow#bon-pour-la-planete": {
+   "title": "Les bons gestes : l'eau, la lumière, les déchets",
+   "objective": "Les élèves trouvent un bon geste pour l'eau, la lumière ou les déchets et le font sans qu'on le leur rappelle.",
+   "note": {
+    "mistake": "« Il faut sauver les ours blancs. » C'est grand et lointain, et le robinet coule toujours derrière lui.",
+    "words": "« Et toi, aujourd'hui, ici, que peux-tu faire ? » « Tu l'as fait tout seul, personne ne te l'avait dit. »",
+    "watch": "Pas de peur ni de reproche : un enfant de cinq ans ne répare pas le climat, et il ne surveille pas ses parents. Un seul geste à la fois tient plus longtemps que dix. Vous l'oubliez aussi ? Qu'ils vous le disent. Notez qui agit sans rappel : c'est ce que demande le programme."
+   },
+   "routine": "Séance 1 : enquête dans l'école : un robinet qui goutte, une lampe dans une pièce vide, un papier à moitié blanc. On photographie, on revient, et devant chaque photo : que peut-on faire, nous ? Séance 2 : on relie sur la fiche un problème et sa solution. Puis on vote un geste pour la semaine. Une grande goutte de papier est coloriée chaque soir où il a été fait sans rappel, et vendredi on en parle."
+  },
+  "K:repair-not-throw-away#reparer-au-lieu-de-jeter": {
+   "title": "Réparer au lieu de jeter",
+   "objective": "Les élèves cherchent comment réparer un objet abîmé et décident ce que l'on répare et ce que l'on donne.",
+   "note": {
+    "mistake": "« C'est vieux, il faut en acheter un autre. » Et la chaise qui bouge, il la donnerait volontiers.",
+    "words": "« Est-ce que tu aimerais recevoir une chaise qui bouge ? » « Vieux et cassé, c'est la même chose ? »",
+    "watch": "Aiguille, marteau et colle forte se manient avec vous. Porter les vêtements d'un cousin est normal, dites-le d'une voix naturelle : certains n'ont que ceux-là. Un parent ou une voisine qui répare des vélos est l'invité rêvé de cette semaine. Les livres soignés retournent en rayon avec un petit pansement dessiné, et on les tourne avec plus de soin."
+   },
+   "routine": "Séance 1 : l'hôpital des livres ouvre. Une page déchirée, une boîte de jeu fendue, un doudou sans bouton : diagnostic, outil, soin. L'un tient, l'autre colle ; vous recousez devant eux. Séance 2 : un carton arrive, plein de vêtements et de livres devenus trop petits. Abîmé ou en bon état ? À réparer ou à donner, et à qui ? On colorie la fiche avec les mêmes questions. Une boîte « à réparer » reste ouverte dans la classe."
+  },
+  "K:home-for-minibeasts#un-abri-pour-les-petites-betes": {
+   "title": "Un abri pour les petites bêtes de la cour",
+   "objective": "Les élèves installent un abri pour les petites bêtes avec des matériaux naturels et notent qui vient y vivre.",
+   "note": {
+    "mistake": "Il veut attraper des fourmis pour les mettre dedans. Puis il est déçu : le lendemain, personne n'a emménagé.",
+    "words": "« On prépare la maison, elles choisiront. » « Rien aujourd'hui : on le note aussi, c'est une observation. »",
+    "watch": "L'abri restera l'été : prévenez la mairie ou la gardienne, et confiez-en le soin aux futurs grands. Vous coupez les tiges. Les abeilles solitaires sont paisibles, mais les doigts restent dehors. Un simple tas de bois dans un coin non tondu fait autant de bien, et c'est encore plus facile. Une photo en septembre au CP, si vous le pouvez, bouclera l'histoire."
+   },
+   "routine": "Séance 1 : qui habite la cour, et qu'est-ce qui lui manque ? On se souvient des bêtes de l'automne. Récolte de feuilles sèches, d'écorces, de pommes de pin, de brindilles ; le plastique est refusé à l'entrée. Séance 2 : on remplit la caissette étage après étage, en suivant la fiche, et vous l'accrochez à l'abri de la pluie, tournée vers le soleil du matin. Une feuille au mur attend les visiteurs : une fois par semaine, on regarde, sans toucher, et l'on dessine."
+  },
+  "K:class-rules#nos-regles-de-vie": {
+   "title": "Nos règles de vie",
+   "objective": "Les élèves cherchent ensemble les règles dont la classe a besoin et disent à quoi chacune sert.",
+   "note": {
+    "mistake": "« Il ne faut pas taper, pas courir, pas crier, pas… » La liste des interdits est inépuisable et ne dit jamais quoi faire.",
+    "words": "« Alors, qu'est-ce qu'on fait à la place ? » « Cette règle, elle protège qui ? »",
+    "watch": "Quatre règles tenues valent mieux que dix affichées. Revenez-y après les vacances d'automne : laquelle ne sert plus, laquelle manque ? Elles valent aussi pour vous, et les élèves aiment le vérifier. Pour les photos, l'autorisation des familles et l'appareil de l'école. Au regroupement, 10 à 15 minutes ; en atelier, 15 à 20 minutes à six."
+   },
+   "routine": "Séance 1 : après trois jours de classe, qu'est-ce qui s'est bien passé, qu'est-ce qui a gêné ? Les doudous disparus, les feutres secs, le bruit : à chaque souci, une idée de règle, dite avec « on » et non avec « il ne faut pas ». Vous en gardez quatre. Séance 2 : par équipes, on joue chaque règle devant l'appareil photo, et l'affiche se fait avec leurs corps. Puis la fiche raconte quatre petits problèmes : quelle règle aide ici ? On trace le trait en expliquant."
+  },
+  "K:school-helpers#qui-travaille-a-l-ecole": {
+   "title": "Qui travaille à l'école ?",
+   "objective": "Les élèves nomment les personnes qui travaillent à l'école, disent ce qu'elles font et à qui demander.",
+   "note": {
+    "mistake": "Tout le monde s'appelle « maîtresse ». Il court vers vous pour tout, même quand la personne qui peut aider est à côté.",
+    "words": "« Comment s'appelle-t-elle ? Va lui dire bonjour par son nom. »",
+    "watch": "Mettez au mur les vrais visages, avec leur accord, et rayez de la fiche les métiers que votre école n'a pas. Une directrice, un ATSEM, une gardienne : variez. Un élève arrivé sans parler français peut porter le message écrit à la bonne personne, c'est déjà communiquer. Refaites le tour quand quelqu'un change en cours d'année."
+   },
+   "routine": "Séance 1 : on part en visite avec trois questions préparées : comment vous appelez-vous, que faites-vous, de quoi vous servez-vous ? L'ATSEM, la cuisinière, la directrice ou le directeur répondent, vous notez, un enfant dit merci. Séance 2 : les photos des adultes s'alignent au tableau. « J'ai renversé mon eau », « j'ai mal au ventre », « le ballon est sur le toit » : vers qui vais-je ? Sur la fiche, chaque personne retrouve ce dont elle a besoin pour travailler."
+  },
+  "K:places-on-the-school-map#les-lieux-de-l-ecole": {
+   "title": "Les lieux de l'école : qu'y fait-on ?",
+   "objective": "Les élèves se rendent dans les lieux de l'école, les nomment et disent ce que l'on y fait et ses règles.",
+   "note": {
+    "mistake": "La salle porte le nom de la personne, « chez Martine », ou celui du jour, « la salle du mardi ».",
+    "words": "« Et si un nouveau arrivait demain, comment lui expliquerais-tu où c'est ? »",
+    "watch": "Vos messagers sont suivis des yeux par un adulte, toujours. Employez partout les mêmes mots : à côté de, au bout du couloir, en face, à l'étage. Certaines écoles n'ont pas de dortoir en grande section ou partagent une salle : adaptez les photos. Celui qui a encore peur des toilettes communes y va d'abord avec vous, sans public."
+   },
+   "routine": "Séance 1 : le petit train visite l'école. À chaque porte : qui vient là, qu'y fait-on, court-on ou marche-t-on ? Une photo est prise à chaque arrêt, avec un objet qui trahit le lieu. Séance 2 : jeu des messagers : deux enfants partent chercher un livre à la bibliothèque, un cerceau à la salle de motricité, et racontent leur chemin. Ensuite seulement la fiche : que fait Awa, où est-elle ? On relie l'enfant et la salle."
+  },
+  "K:take-turns-share#chacun-son-tour": {
+   "title": "Chacun son tour, on partage",
+   "objective": "Les élèves attendent leur tour, disent qui passe avant, après et en dernier, et proposent un partage juste.",
+   "note": {
+    "mistake": "« C'est à moi, je l'ai vu en premier. » Sur la fiche, il commence la file par le bout, et le dernier devient le premier.",
+    "words": "« Où est le toboggan ? La file commence là. » « Tu attends encore deux enfants, compte-les. »",
+    "watch": "Attendre est long à cinq ans : donnez une fin visible, sablier ou chanson, et une occupation. Partager n'est pas donner : on a le droit de finir son jeu, puis on passe. Si le même enfant cède toujours, c'est lui qu'il faut aider. Notez les phrases neuves : « Tu me le prêtes après ? »"
+   },
+   "routine": "Séance 1 : un seul tricycle rouge, huit candidats. Comment faire ? Ils proposent : le plus rapide, le plus gentil, une liste, un minuteur. On essaie deux solutions dans la cour et l'on se demande laquelle était juste pour tous. Séance 2 : la file d'attente en chair et en os. Qui passera juste après Malo ? Et le dernier ? On tourne, on recommence avec des figurines, puis la fiche montre trois files à suivre du doigt."
+  },
+  "K:put-materials-back#je-range-je-prends-soin": {
+   "title": "Je range et je prends soin du matériel",
+   "objective": "Les élèves rangent chaque chose à sa place, soignent le matériel et prennent une responsabilité dans la classe.",
+   "note": {
+    "mistake": "Tout ce qui traîne finit dans le même bac, et c'est rangé. Ou bien : « Ce n'est pas moi qui l'ai sorti. »",
+    "words": "« Quelqu'un en aura besoin demain matin. Où va-t-il le chercher ? » « On range à nous tous ce que nous avons sorti à nous tous. »",
+    "watch": "Une musique de deux minutes marche mieux que dix rappels. Les responsabilités changent chaque semaine, sur un tableau que les enfants lisent seuls, et elles tournent sans distinction de fille ou de garçon. Félicitez le geste précis, « tu as refermé la colle », plutôt que l'enfant sage. Moins de matériel sorti, moins de désordre."
+   },
+   "routine": "Séance 1 : ce matin tout a changé de place, les ciseaux dans les livres et la colle au milieu des perles ! Qui peut travailler ainsi ? On répare en équipes, une photo de l'étagère bien rangée sert de modèle. Un feutre resté ouvert toute la nuit est montré : il n'écrit plus. Séance 2 : chacun choisit un bac et dessine son étiquette pour que même un petit comprenne. La fiche relie quatre objets à leur place, puis on vérifie dans la vraie classe."
+  },
+  "K:children-conference#on-vote": {
+   "title": "On choisit ensemble : le vote de la classe",
+   "objective": "Les élèves proposent, écoutent les avis, votent une fois chacun et acceptent le choix du plus grand nombre.",
+   "note": {
+    "mistake": "Il vote comme son meilleur ami, ou deux fois, ou change d'avis quand il voit la grande tour.",
+    "words": "« C'est ton avis à toi. Personne ne regarde. » « Ton livre n'a pas gagné aujourd'hui. Ton idée reste bonne. »",
+    "watch": "On ne vote pas sur tout : ni pour savoir qui est gentil, ni pour les règles de sécurité, ni contre quelqu'un. Choisissez de vraies questions dont le résultat se voit le jour même. Une fois par mois suffit : le menu du goûter, le nom du poisson, le jeu de vendredi. C'est leur première leçon de démocratie, elle mérite un vrai paravent."
+   },
+   "routine": "Séance 1 : trois albums, une seule histoire avant la sortie. Chacun défend son livre en une phrase. Puis le vote : on passe derrière le paravent et l'on dépose son jeton, un seul. On dépouille à voix haute, un cube sur la tour à chaque voix. Séance 2 : ceux dont le livre a perdu racontent ce que cela fait ; et que peut-on leur promettre ? La fiche reprend un vote, bulletin après bulletin, et il s'agit de trouver le choix de la classe."
+  },
+  "K:day-night#le-jour-et-la-nuit": {
+   "title": "Le jour et la nuit",
+   "objective": "Les élèves associent des images au jour ou à la nuit et disent à quoi ils les reconnaissent.",
+   "note": {
+    "mistake": "La nuit, c'est « quand je dors », et la sieste devient la nuit. Pour l'arc-en-ciel, il hésite : il n'y a pas de soleil sur l'image.",
+    "words": "« Pour voir l'arc-en-ciel, il faut du soleil et de la pluie. Alors, le jour ou la nuit ? »",
+    "watch": "La lune se montre parfois en plein jour, dans la cour, à l'heure de l'accueil : sortez la voir, c'est la meilleure des surprises. La comète est rare et mérite une phrase. Des parents travaillent de nuit : parlez-en comme d'un métier. Pourquoi il fait nuit, la question viendra ; un globe et une lampe répondent, sans explication savante."
+   },
+   "routine": "Séance 1 : on ferme les rideaux, on éteint : voilà la nuit. Qui se réveille ? La chouette, la chauve-souris, le boulanger. On rouvre : l'oiseau, le facteur. Au signal lumineux, chacun joue celui du jour ou celui de la nuit. Séance 2 : une grande feuille pliée, bleu clair d'un côté, bleu nuit de l'autre ; on y colle des silhouettes. La fiche présente six images : on dit d'abord ce que c'est, puis on relie au jour ou à la nuit."
+  },
+  "K:my-day#ma-journee": {
+   "title": "Ma journée, du matin au soir",
+   "objective": "Les élèves rangent les moments d'une journée dans l'ordre et les racontent avec avant, après, ensuite.",
+   "note": {
+    "mistake": "Il commence par le moment qu'il préfère, le goûter. Les deux repas se ressemblent et changent de place.",
+    "words": "« Karim est-il déjà allé à l'école, à ce moment-là ? » « Avant le déjeuner, il y a eu quoi ? »",
+    "watch": "La garderie du matin, le car, deux maisons : les journées ne se ressemblent pas, et la fiche ne montre que celle de Karim. Laissez la corde au mur toute l'année et faites déplacer la pince par l'enfant qui demande sans cesse « c'est quand, maman ? » ; dites « quand on vient te chercher ». Notez l'usage de « ensuite » et de « avant »."
+   },
+   "routine": "Séance 1 : la journée de classe est accrochée en photos sur une corde à linge. Le vent est passé, tout est mélangé ! On la remonte. Une pince rouge avance de moment en moment jusqu'au soir : qu'avons-nous déjà fait, que nous reste-t-il ? Séance 2 : Karim a aussi sa journée, sur la fiche. On la mime, on la raconte, puis on écrit les nombres de 1 à 6. Et le mercredi, et le dimanche, est-ce la même ?"
+  },
+  "K:days-of-week#les-sept-jours": {
+   "title": "Les sept jours de la semaine",
+   "objective": "Les élèves disent les sept jours dans l'ordre et savent lequel vient avant ou après un autre.",
+   "note": {
+    "mistake": "La comptine est parfaite, mais « avant mercredi » le fait repartir de lundi à chaque fois. C'est le chemin normal.",
+    "words": "« Repars de lundi, tout bas, et arrête-toi juste avant. » « Lundi est toujours le 1 sur cette page. »",
+    "watch": "Aucun enfant ne lit seul le nom des jours à l'automne : vous lisez, il se souvient de la place. Une couleur fixe par jour, la même au calendrier de la classe et ici, aide ceux qui débutent en français. La fiche plus difficile n'est pas pour cette période, gardez-la pour le printemps. Demandez les jours dans une autre langue de la classe : l'ordre est le même."
+   },
+   "routine": "Séance 1 : sept enfants, sept chasubles ou colliers de couleur, une ronde. Chacun est un jour et se nomme quand on lui touche l'épaule. Qui vient après jeudi ? Et après dimanche ? La ronde répond : elle ne s'arrête pas. On ajoute une comptine des jours, frappée dans les mains. Séance 2 : une semaine de sept perles : une couleur pour les jours d'école, une autre pour les jours à la maison. Sur la fiche, vous lisez les étiquettes, trois numéros sont donnés, il reste à trouver les autres."
+  },
+  "K:yesterday-today-tomorrow#hier-aujourd-hui-demain": {
+   "title": "Hier, aujourd'hui, demain",
+   "objective": "Les élèves situent un évènement hier, aujourd'hui ou demain et le racontent au passé, au présent ou au futur.",
+   "note": {
+    "mistake": "« Hier, je vais aller à la piscine. » Le mot et le verbe ne sont pas d'accord. Hier veut dire tout le passé, même les vacances.",
+    "words": "« C'est déjà fait ou pas encore ? Alors : hier, je suis allé… ; demain, j'irai… »",
+    "watch": "Redites la phrase juste sans faire répéter : l'oreille travaille. Sur cette fiche on a classe le mercredi ; si votre école est fermée ce jour-là, dites que c'est l'école d'Awa. Le lundi, hier était dimanche : belle occasion, à ne pas transformer en compte rendu obligatoire du week-end. Les trois boîtes peuvent rester un mois."
+   },
+   "routine": "Séance 1 : trois boîtes sur le tapis : hier, aujourd'hui, demain. Dans la première, une photo de la veille ; dans la deuxième, l'objet du jour ; dans la dernière, ce qui se prépare. On ouvre et l'on dit une phrase entière. Le lendemain, tout glisse d'une boîte. Séance 2 : la semaine de la fiche se lit case après case ; celle du bord orange, c'est aujourd'hui. On recule d'un pas pour hier, on avance pour demain, avec un jeton d'abord."
+  },
+  "K:say-the-date#la-date-du-jour": {
+   "title": "La date : le jour, le nombre, le mois",
+   "objective": "Les élèves disent la date en trois morceaux, le jour, le nombre, le mois, et retrouvent celle d'aujourd'hui.",
+   "note": {
+    "mistake": "« C'est mardi octobre treize. » Tous les morceaux y sont. Ou bien le nombre reste celui d'hier, personne n'a tourné la page.",
+    "words": "« Écoute-moi le dire : mardi… treize… octobre. Quel mot est venu au milieu ? »",
+    "watch": "Le rituel lasse vite s'il dure : trois minutes, un seul enfant, et les autres vérifient. Gardez une bande des jours déjà passés, elle rend visible le nombre qui grandit, et tout repart à un au changement de mois. Au-delà de seize, les noms des nombres sont difficiles : soufflez. L'enfant qui connaît sa date de naissance l'offre au groupe."
+   },
+   "routine": "Séance 1 : l'enfant de service compose la date avec trois étiquettes. « Nous sommes mardi. » Il manque quelque chose ? « Mardi treize. » Encore ! « Mardi treize octobre. » On cherche ce qui a changé depuis hier et ce qui n'a pas bougé. Séance 2 : les étiquettes dansent, trois enfants en portent une chacun et se placent dans l'ordre où vous dites la date. La fiche demande le même travail : écouter, puis écrire 1, 2, 3."
+  },
+  "K:feelings#je-nomme-mes-emotions": {
+   "title": "Joie, colère, peur, tristesse : je nomme mes émotions",
+   "objective": "Les élèves reconnaissent une émotion sur un visage, la nomment et disent comment ils se sentent.",
+   "note": {
+    "mistake": "Peur et surprise se confondent, les deux ouvrent grand la bouche. « Bien » et « pas bien » sont ses deux seuls mots.",
+    "words": "« Regarde les sourcils. » « Pas bien comment ? Comme quand on a perdu quelque chose, ou comme quand on veut crier ? »",
+    "watch": "C'est l'adulte qui lit : les mots de la fiche ne sont pas à déchiffrer. Toutes les émotions sont permises, personne n'est obligé d'être content. Un enfant qui choisit « triste » plusieurs jours de suite a besoin d'un moment avec vous, pas d'une question devant le groupe. Le 20 novembre, journée des droits de l'enfant, rappelle que chacun a le droit d'être écouté."
+   },
+   "routine": "Séance 1 : quatre petites histoires, et à chacune la classe fait la tête du personnage. Dans le miroir, que font tes sourcils, ta bouche ? Où la sens-tu : dans le ventre, les poings, les joues ? Séance 2 : vous lisez le mot de la ligne, l'enfant cherche le visage. Sur la seconde page, il entoure comment il se sent aujourd'hui et se dessine, s'il le veut bien. Un panneau à pinces, près de l'entrée, continuera chaque matin."
+  },
+  "K:feelings-and-what-helps#nous-ne-ressentons-pas-pareil": {
+   "title": "Nous ne ressentons pas tous la même chose",
+   "objective": "Les élèves constatent que le même évènement ne fait pas le même effet à chacun et cherchent ce qui aide.",
+   "note": {
+    "mistake": "« Mais non, il n'y a pas de quoi pleurer ! » Il pense que l'autre se trompe, puisque lui ne sent rien de pareil.",
+    "words": "« Toi, ça te fait rire. Lui, ça lui fait peur. Vous avez raison tous les deux. »",
+    "watch": "Interdisez les « bébé » dès le premier. Pour ce jeu, chacun peut rester au milieu ou garder sa réponse. Sur la fiche, ce sont des enfants inventés, ce qui permet de parler sans se raconter. Ce que vous cherchez à entendre d'ici Noël : « Et toi, ça te fait quoi ? »"
+   },
+   "routine": "Séance 1 : « Un gros chien arrive. » Ceux qui se réjouissent vont vers le soleil, ceux qui ont peur vers le nuage. Oh, nous ne sommes pas au même endroit ! Et l'orage, et les épinards, et monter sur scène ? Séance 2 : sur la fiche, la même tour de cubes tombe pour Jeanne et pour Noé. Vous lisez les deux phrases, on joue les deux, on entoure un visage pour chacun. Que pourrait-on proposer à l'une, à l'autre ?"
+  },
+  "K:calm-down#retrouver-mon-calme": {
+   "title": "Retrouver mon calme et demander de l'aide",
+   "objective": "Les élèves s'entraînent à retrouver leur calme en quatre étapes et à dire ce dont ils ont besoin.",
+   "note": {
+    "mistake": "Il souffle très fort et très vite, et sa tête tourne. Pour dire ce qui ne va pas, il accuse : « C'est sa faute ! »",
+    "words": "« Commence par je : je suis en colère parce que… et je voudrais… »",
+    "watch": "On n'apprend rien au milieu d'une colère : entraînez-vous un jour calme, plusieurs fois. Le coin calme n'est jamais une punition, on y va et l'on en revient quand on veut. Un enfant qui frappe est arrêté tout de suite, puis écouté. « Je voudrais… » est la phrase de l'année, dites-la vous-même : « Je voudrais un peu de silence, ma voix fatigue. »"
+   },
+   "routine": "Séance 1 : une bouteille d'eau pailletée, secouée : voilà la tête quand la colère monte. On la pose, on attend, tout retombe. Et nous, que fait-on en attendant ? On essaie : souffler la bougie, serrer un coussin, compter ses doigts, aller au coin calme. Séance 2 : quatre images à ranger : ça monte, je m'arrête, je respire, je dis ce qui ne va pas. On suit ensuite la main de la fiche avec le doigt et l'on respire, tous ensemble, trois fois."
+  },
+  "K:making-a-new-friend#aller-vers-l-autre": {
+   "title": "Aller vers l'autre : « Tu veux jouer ? »",
+   "objective": "Les élèves osent entrer dans un jeu, invitent un camarade et acceptent un oui comme un non.",
+   "note": {
+    "mistake": "Il tourne autour du groupe sans rien dire, puis donne un coup de pied dans le château pour qu'on le regarde.",
+    "words": "« Regarde d'abord à quoi ils jouent. Ensuite : je peux être le boulanger ? » « Il a dit non ? À qui d'autre peux-tu demander ? »",
+    "watch": "Un non poli se respecte ; un non répété à la même personne se travaille avec le groupe. Observez une récréation, sans intervenir, et notez qui reste seul par choix et qui le subit. Un banc de l'amitié dans la cour aide si les grands savent à quoi il sert. Un jeu sans paroles, ballon ou corde, ouvre la porte à l'élève qui arrive d'ailleurs."
+   },
+   "routine": "Séance 1 : la marionnette veut jouer avec les autres et s'y prend de travers : elle arrache le ballon, elle pleure dans un coin. Comment l'aider ? On lui souffle des phrases et on les essaie sur elle. Séance 2 : dans la salle, « bonjour, je m'appelle, tu veux… » : à chaque arrêt de la musique, un nouveau partenaire et un petit jeu de mains. La fiche montre quatre scènes : bonne façon ou pas ? Pour un pouce baissé, on rejoue autrement."
+  },
+  "K:friendship-and-other-feelings#c-est-quoi-un-ami": {
+   "title": "C'est quoi, un ami ? L'amitié, l'amour",
+   "objective": "Les élèves distinguent l'amitié, l'amour de la famille et l'amour entre adultes, et disent ce que fait un ami.",
+   "note": {
+    "mistake": "« Tu n'es plus mon ami ! » pour un crayon refusé. Ou bien : « Ils jouent ensemble, donc ils sont amoureux. »",
+    "words": "« On peut se fâcher et rester amis. » « Être amoureux, c'est encore un autre sentiment. Eux, ils jouent ensemble : ils sont amis. »",
+    "watch": "Personne n'est obligé de dire qui est son ami : ceux qui n'en ont pas encore en souffriraient en silence. On ne se moque d'aucune amitié entre fille et garçon. Les adultes de l'histoire se tiennent la main, un point c'est tout ; dans certaines familles ce sont deux mamans ou deux papas. Prévenez les familles que cette séance fait partie du programme d'éducation à la vie affective et relationnelle."
+   },
+   "routine": "Séance 1 : « Un ami, c'est quelqu'un qui… » La phrase fait le tour du cercle et vous écrivez tout, dans leurs mots. Peut-on avoir un ami plus âgé ? Un ami qu'on ne voit plus ? Séance 2 : vous lisez deux fois une petite histoire sans montrer d'image. Est-ce de l'amitié, l'amour d'une grand-mère, des amoureux, la tendresse pour un chat ? On entoure, et l'on retrouve les mots qui nous ont mis sur la piste."
+  },
+  "K:kind-words#les-mots-qui-font-du-bien": {
+   "title": "Les mots qui font du bien, les mots qui blessent",
+   "objective": "Les élèves reconnaissent l'effet d'une phrase sur l'autre et choisissent des mots qui font du bien.",
+   "note": {
+    "mistake": "« C'était pour rire. » Il n'avait pas vu le visage de l'autre. Certains croient aussi qu'un mot gentil doit être un mensonge.",
+    "words": "« Regarde-le : est-ce qu'il rit, lui ? » « Tu peux dire non gentiment, et c'est vrai quand même. »",
+    "watch": "Ne citez jamais un incident de la semaine avec des prénoms. S'excuser ne se commande pas : proposez de réparer, un dessin, une place à côté de soi. Écoutez-vous aussi, les adultes de l'école donnent le ton. Une boîte aux mots doux relevée le vendredi fonctionne si chacun en reçoit un, veillez-y."
+   },
+   "routine": "Séance 1 : un cœur en papier circule. À chaque mot qui pique, prononcé par la marionnette, on le plie. Puis on dit des mots doux et l'on déplie. Regardez : il reste des plis. Que peut-on faire quand un mot est parti ? Séance 2 : vous lisez une situation et trois phrases, une par doigt. Laquelle voudrais-tu recevoir ? On la redit avec le bon ton. Chacun dessine ensuite un mot doux, à offrir à qui il veut, ou à garder."
+  },
+  "K:my-left-my-right#ma-gauche-ma-droite": {
+   "title": "Ma gauche, ma droite",
+   "objective": "Les élèves distinguent leur main gauche et leur main droite et disent ce qui est de chaque côté d'eux.",
+   "note": {
+    "mistake": "Il regarde quelqu'un en face et lève la main opposée. Ce n'est pas une confusion, c'est un miroir.",
+    "words": "« Mets-toi derrière lui, dans le même sens. Où est ta main rouge ? »",
+    "watch": "Quand vous montrez un geste, tournez le dos aux enfants, sinon votre droite devient leur gauche. À cinq ans, sa propre gauche suffit ; celle d'une personne en face peut attendre le CP. Gaucher ou droitier, dites que les deux sont très bien, et montrez la bonne paire de ciseaux. La gommette, ou un bracelet de laine, peut rester au poignet une semaine, puis on essaie sans."
+   },
+   "routine": "Séance 1 : une gommette rouge à la main gauche, une bleue à la droite, et l'on danse : je secoue la gauche, je tourne vers la droite. En file, tout le monde dans le même sens, le guide annonce les virages. Séance 2 : un enfant s'assoit le dos tourné au groupe, on pose un ballon à côté de lui. De quel côté ? Chacun lève le bras du même côté que lui, puis répond. La fiche montre aussi un enfant de dos : on se met derrière lui, on montre, on colorie."
+  },
+  "K:birds-eye-view#vu-de-cote-vu-de-dessus": {
+   "title": "Vu de côté, vu de dessus",
+   "objective": "Les élèves reconnaissent un même objet vu de côté et vu de dessus et expliquent ce qui a changé.",
+   "note": {
+    "mistake": "Vue de dessus, la table garde ses quatre pieds, bien visibles : il dessine ce qu'il sait et non ce qu'il voit.",
+    "words": "« Lève-toi et regarde droit en bas. Est-ce que tu vois encore les pieds ? »",
+    "watch": "On monte sur le banc à côté de vous, pas sur la table. La photo prise par les enfants convainc mieux que l'explication : prêtez l'appareil de l'école. Le vocabulaire se fixe par deux : dessus, dessous, de côté, de face. Celui qui hésite prend l'objet en main et le tourne vers lui."
+   },
+   "routine": "Séance 1 : une tasse, un cône, un petit camion posés par terre. On les dessine accroupi, puis debout, les yeux juste au-dessus. Où est passée l'anse ? Les photos des deux points de vue sont mélangées, on refait les paires. Séance 2 : loto muet : vous montrez la vue de dessus, qui va chercher l'objet ? Quelques traces dans la peinture ou la pâte à modeler aident à comprendre. Ensuite on relie sur la fiche, l'œil d'abord dans la bonne position."
+  },
+  "K:birds-eye-view#le-plan-de-la-chambre": {
+   "title": "De la maquette au plan : la chambre vue de dessus",
+   "objective": "Les élèves fabriquent la maquette d'une chambre, la regardent de dessus et retrouvent un endroit sur son plan.",
+   "note": {
+    "mistake": "Il choisit le premier plan venu, car les trois se ressemblent : même chambre, même lit. Seule la croix a bougé.",
+    "words": "« Trouve d'abord la chaise sur le plan. Et maintenant, dans quel dessin la croix est-elle dessus ? »",
+    "watch": "Une maquette pour quatre suffit, prête avant la séance. Chaque enfant ne dort pas dans sa propre chambre : parlez de celle du doudou. Tournez la boîte d'un quart de tour quand le groupe est à l'aise, tout recommence. Les mots à recueillir : contre, à côté, sous, dans, au milieu."
+   },
+   "routine": "Séance 1 : une boîte à chaussures devient une chambre : boîte d'allumettes vide pour le lit, bouchon pour le tabouret. On pose la boîte au sol, on se met debout, on regarde droit dessus. Vous fixez une feuille transparente par-dessus et l'on trace le tour de chaque meuble : le plan est né. Séance 2 : le doudou miniature est caché dans la maquette, une croix sur le plan dit où. On échange les rôles. Sur la fiche, vous dites l'endroit, l'enfant choisit le plan où la croix est bien placée."
+  },
+  "K:treasure-map-for-a-friend#la-carte-au-tresor": {
+   "title": "Une carte au trésor pour un camarade",
+   "objective": "Les élèves lisent une carte simple, suivent un trajet et dessinent une carte pour qu'un camarade trouve un trésor.",
+   "note": {
+    "mistake": "La carte est un beau dessin de la cour avec le soleil, et la croix n'est près de rien. Ou les pas passent au travers du toboggan.",
+    "words": "« Si je ne savais rien, où irais-je avec ta carte ? » « Qu'est-ce qui est tout près de ton trésor ? »",
+    "watch": "Limitez la zone et gardez tout le monde en vue. Trois ou quatre repères fixes : l'arbre, le banc, le bac à sable ; pas le ballon, qui roule. Le jour de pluie, la salle de motricité fait une île. Une carte ratée se répare en ajoutant un repère, le messager revient alors plein d'espoir. Ni bonbons ni petits jouets à avaler dans le coffre."
+   },
+   "routine": "Séance 1 : une lettre du pirate et une carte de la cour : quatre repères, des pas, une croix. On la tourne dans le bon sens, on va d'un repère à l'autre. Le coffre est là ! Séance 2 : chacun son trésor maintenant. On cache un caillou doré, on dessine deux repères et la croix, on tend la carte à un camarade. S'il trouve, la carte est bonne ; sinon, que manque-t-il ? Au calme, la fiche fait suivre trois chemins du doigt."
+  },
+  "K:arrow-code-paths#le-parcours-flechu": {
+   "title": "Le parcours fléché",
+   "objective": "Les élèves codent un déplacement avec des flèches et suivent les flèches d'un autre, case après case.",
+   "note": {
+    "mistake": "Il compte la case de départ, et l'abeille s'arrête un pas trop tôt. Pour tourner, il change le sens du jeton au lieu de changer de flèche.",
+    "words": "« L'abeille est déjà là. Ton premier pas, c'est quelle case ? »",
+    "watch": "Plusieurs chemins sont justes : dites-le avant. Sur la fiche, le nombre de cases est donné ; sur le quadrillage de craie, applaudissez aussi un chemin plus long s'il arrive. Un robot de sol, si l'école en a un, prend le relais dans un coin de la classe. Quand un enfant commence à prévoir les quatre flèches sans bouger son jeton, il sait déjà programmer. Pour qui s'y perd, deux pas suffisent aujourd'hui."
+   },
+   "routine": "Séance 1 : un quadrillage à la craie. L'abeille est un enfant à antennes, la fleur un cerceau. Le groupe pose des flèches en carton, l'abeille obéit sans discuter : même droit dans le mur ! On retire la flèche fautive et l'on reprend. Séance 2 : la même chose sur table, avec un jeton. On dessine une flèche par case sur la fiche, on vérifie, et l'on compare avec son voisin : son chemin est autre et il arrive aussi."
+  },
+  "K:gym-course-on-paper#le-parcours-de-motricite": {
+   "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte",
+   "objective": "Les élèves font un parcours, le racontent dans l'ordre avec les mots de l'espace et le représentent sur un plan.",
+   "note": {
+    "mistake": "« Après j'ai fait ça, après j'ai fait ça. » Les gestes y sont, les mots manquent. Sur le dessin, tout est rangé en ligne au bas de la feuille.",
+    "words": "« Le tunnel, tu es passé dessus, dessous ou dedans ? » « D'abord… ensuite… et pour finir ? »",
+    "watch": "Un adulte à l'endroit le plus haut, tapis en place. Montrez le plan, puis allez refaire le parcours avec la feuille en main : c'est là que le papier prend son sens. Un enfant qui ne peut pas sauter roule, contourne, ou dirige la visite. Notez les prépositions que chacun emploie, elles comptent plus que le beau dessin."
+   },
+   "routine": "Séance 1 : tunnel, plots, tapis, cerceaux. Chacun passe deux fois, la seconde en disant ce qu'il fait : je passe sous, je tourne autour, je saute dans. Un camarade écoute avec une image et lève la main si l'ordre change. Séance 2 : de retour en classe, on le refait sur papier : cinq images à numéroter pendant que vous lisez le parcours de la fiche. Puis chacun dessine le nôtre, un drapeau vert au départ, un rouge à l'arrivée."
+  },
+  "K:seasons#les-quatre-saisons": {
+   "title": "Les quatre saisons",
+   "objective": "Les élèves nomment les quatre saisons et relient à chacune ce que l'on voit, porte ou fait.",
+   "note": {
+    "mistake": "La saison devient une fête : l'hiver s'appelle Noël. La glace à l'italienne n'est possible qu'en été, dit-il, et il en a mangé hier.",
+    "words": "« Qu'est-ce qui a changé dans l'arbre depuis la rentrée ? » « Souvent en été, pas seulement. »",
+    "watch": "Acceptez l'argument étayé : la pluie tombe en toutes saisons. À La Réunion ou en Guyane, parlez de saison sèche et de saison des pluies, et comparez avec les images. L'enfant arrivé d'un autre pays raconte son hiver, même s'il y fait chaud. La saison change vers le 21 du mois, le 22 ou le 23 en septembre : cherchez la date au calendrier avec eux."
+   },
+   "routine": "Séance 1 : quatre tables, quatre nappes : blanche, verte, jaune, orange. Une malle d'objets circule, bogue, moufle, maillot, tulipe en papier, et l'on dresse la table de chaque saison. Quelle est celle d'aujourd'hui ? On regarde par la fenêtre. Séance 2 : le métier de détective : trois images, une seule saison à trouver. Sur la première fiche, on relie chaque image à sa saison ; sur la seconde, on regarde trois images et l'on entoure le signe de leur saison. Chanter « Au printemps » ou un autre air connu ferme la séance."
+  },
+  "K:seasons#la-roue-des-saisons": {
+   "title": "La roue des saisons",
+   "objective": "Les élèves placent les saisons dans l'ordre sur une roue et disent laquelle vient avant et après.",
+   "note": {
+    "mistake": "Le printemps se retrouve juste avant l'hiver, car il a suivi les images du bas de la page et non la flèche.",
+    "words": "« Pose ton doigt sur l'hiver et suis la flèche. La neige fond : qu'est-ce qui commence ? »",
+    "watch": "Nous sommes en janvier et nous parlons de juin : ressortez les photos de l'arbre de la cour. Deux feuilles en une fois, c'est trop ; gardez l'arbre pour l'après-midi ou le lendemain, avec de la peinture au doigt pour les feuilles. L'été vert et le printemps fleuri se ressemblent selon la région, demandez à l'enfant ce qu'il a voulu montrer."
+   },
+   "routine": "Séance 1 : quatre grands cerceaux en rond, un par saison ; on tourne au son du tambourin. Stop : où es-tu, où étais-tu, où vas-tu ? Personne ne trouve la dernière saison, puisqu'il n'y en a pas. Séance 2 : la roue de la fiche a déjà l'hiver ; on ajoute les trois autres signes dans le sens des flèches. L'autre feuille montre quatre fois le même arbre nu : à chacun d'y mettre la neige, les fleurs, les feuilles, les couleurs. On accroche les arbres en ronde."
+  },
+  "K:weather-temperature#la-meteo-de-la-classe": {
+   "title": "La météo de la classe",
+   "objective": "Les élèves observent le temps chaque jour, le notent avec un symbole et disent s'il fait froid, doux ou chaud.",
+   "note": {
+    "mistake": "« Il fait soleil, donc il fait chaud. » En janvier, ce soleil-là gèle les doigts. Il confond ce qu'il voit et ce qu'il sent.",
+    "words": "« Tes yeux disent soleil. Et tes joues, elles disent quoi ? »",
+    "watch": "La page va du lundi au dimanche : lundi, on se rappelle ensemble samedi et dimanche ; mercredi se remplit jeudi si l'école est fermée. Un trou n'est pas grave, on y laisse un point d'interrogation. Thermomètre à alcool, tenu par vous. Au bout d'un mois, comptez les soleils et les nuages, voilà votre premier graphique."
+   },
+   "routine": "Séance 1 : l'équipe météo sort une minute : le visage levé, une main nue. Que sentez-vous ? De retour, elle présente le bulletin dans un cadre de télévision en carton. On choisit les symboles ensemble. Séance 2 : un grand thermomètre dans l'eau froide puis tiède : le rouge descend et monte. La fiche aux thermomètres donne la clé, froid, doux, chaud, et l'on entoure le vêtement qui convient. La fiche de la semaine se remplit petit à petit, un dessin par jour, pendant toute la semaine."
+  },
+  "K:months-and-birthdays#les-mois-et-les-anniversaires": {
+   "title": "Les mois et les anniversaires de la classe",
+   "objective": "Les élèves disent les mois de l'année, trouvent celui de leur anniversaire et le placent parmi les autres.",
+   "note": {
+    "mistake": "Novembre et décembre passent toujours, le milieu disparaît : après avril, il saute à juillet. « Mon mois, c'est samedi. »",
+    "words": "« Samedi, c'est un jour. Le mois est plus long : il contient beaucoup de samedis. »",
+    "watch": "Vérifiez les dates dans votre registre avant la séance, certains ne connaissent pas la leur. Quelques familles ne fêtent pas les anniversaires : l'enfant a son wagon et l'on demande à la famille ce qui lui convient. Ceux de l'été ont leur jour de fête en juin. Vous lisez le nom des mois ; un petit dessin sur chaque wagon le rappelle à celui qui ne lit pas."
+   },
+   "routine": "Séance 1 : douze cartons en cercle dans la salle, un par mois. Chacun va s'asseoir près du sien : janvier est désert, mai déborde ! On compte, on chante les mois en marchant de l'un à l'autre. Séance 2 : le train s'assemble : un wagon par mois, une photo par anniversaire. Où accrocher celui de Léa ? Sur la fiche, des wagons sont vides : on dit la comptine en montrant, on s'arrête, et l'on écrit le numéro du mois qui manque."
+  },
+  "K:school-year-frieze#la-frise-de-notre-annee": {
+   "title": "La frise de notre année : rentrée, galette, carnaval, fête",
+   "objective": "Les élèves placent dans l'ordre les moments vécus depuis la rentrée et racontent ce qui s'est passé avant et après.",
+   "note": {
+    "mistake": "Le plus beau souvenir passe devant. « La galette, c'était hier », dit celui qui s'en souvient très bien.",
+    "words": "« C'était avant ou après les vacances de Noël ? Regarde ta coiffure sur la photo ! »",
+    "watch": "La frise vit : cinq minutes à chaque évènement jusqu'en juillet, y compris les petits riens, la première dent tombée, la neige. Le carnaval change de date chaque année avec Pâques, et la fiche ne montre que l'année d'une classe. Un élève arrivé en janvier ajoute sa photo d'avant. Ne gardez que les images autorisées par les familles."
+   },
+   "routine": "Séance 1 : les photos de l'automne sortent d'une enveloppe. Laquelle est la plus ancienne ? On discute sur des preuves : ici, on est en short ; là, l'arbre n'a plus de feuilles. Elles montent au mur, le long d'un ruban qui va jusqu'en juillet. Les places vides nous attendent. Séance 2 : la fiche raconte l'année d'une autre classe, de la rentrée à la fête. On numérote, puis on compare avec notre ruban : qu'est-ce qu'eux ont fait et pas nous ?"
+  },
+  "K:story-sequencing#l-histoire-dans-l-ordre": {
+   "title": "L'histoire dans l'ordre",
+   "objective": "Les élèves remettent les images d'une histoire dans l'ordre et la racontent avec d'abord, ensuite, enfin.",
+   "note": {
+    "mistake": "Il colle tout de suite, dans l'ordre où les images tombent. Et son récit suit les images, « là, là et là », sans lien.",
+    "words": "« Raconte-moi avant de coller. » « Pourquoi celle-ci ne peut-elle pas venir en premier ? »",
+    "watch": "Un autre ordre bien expliqué peut être juste : écoutez d'abord. La colle sort de l'armoire en dernier. Si le découpage prend toute la force d'un enfant, donnez-lui les images découpées, l'histoire est l'essentiel. La classe a travaillé d'autres suites d'images avec les albums de l'automne ; celles-ci sont nouvelles."
+   },
+   "routine": "Séance 1 : trois enfants jouent une scène courte : je verse, je bois, je lave le verre. Le public ferme les yeux, l'ordre change. Qu'est-ce qui cloche ? On rejoue l'impossible, on rit, on répare. Puis chacun tire quatre photos de la semaine et les range avec un voisin. Séance 2 : première feuille, on observe les images et on les numérote ; seconde feuille, un autre jour, on découpe, on essaie, on déplace, et l'on ne colle qu'après avoir raconté."
+  },
+  "K:already-done-when#ce-qui-etait-deja-fait": {
+   "title": "Avant de partir, il avait déjà…",
+   "objective": "Les élèves cherchent ce qui a forcément eu lieu avant une scène et le disent : « Avant, il avait mis ses chaussures. »",
+   "note": {
+    "mistake": "« Avant, il met ses chaussures. » Le moment est juste, le verbe reste au présent. D'autres racontent la suite, ce sera après.",
+    "words": "Reprenez sans insister : « Oui ! Avant de partir, il avait mis ses chaussures. »",
+    "watch": "Le plus-que-parfait s'entend bien avant de se dire : lisez les contes au passé, il y revient à chaque page. Ne corrigez pas la forme, redites-la. À l'accueil, une question par jour suffit : « Qu'avais-tu déjà fait quand tu es arrivé ? » Les parents seront étonnés de la réponse. Une réponse inventée mais possible est une bonne réponse."
+   },
+   "routine": "Séance 1 : vous entrez, bottes mouillées et parapluie fermé. Que m'est-il arrivé avant ? La classe remonte le temps : vous étiez sortie, il avait plu, vous aviez ouvert votre parapluie. Une miette, un lit défait, un gâteau entamé font d'autres enquêtes. Séance 2 : deux histoires à l'envers sur la fiche : la dernière image est là, il faut trouver les trois qui la précèdent. On les numérote et l'on raconte en commençant par la fin."
+  },
+  "K:how-long-does-it-take#avec-le-sablier": {
+   "title": "Long ou court ? Avec le sablier",
+   "objective": "Les élèves prévoient la durée d'une action, la comparent au sablier et organisent un rangement dans un temps donné.",
+   "note": {
+    "mistake": "Il court pour gagner, bâcle, et triomphe. Ou il choisit « long » quand la chose l'ennuie et « court » quand elle lui plaît.",
+    "words": "« Le sable tombe toujours pareil. C'est toi qui as changé. » « On ne fait pas la course : on mesure. »",
+    "watch": "Chacun a son résultat, il n'y a donc rien à corriger. Le sablier ne sert jamais à presser celui qui s'habille lentement. Laissez-le au coin des ateliers : « tu as deux sabliers pour finir » apprend à s'organiser, et c'est écrit au programme. Pour un enfant que l'attente angoisse, le sable visible rassure plus que « bientôt »."
+   },
+   "routine": "Séance 1 : une minute de sable, yeux ouverts, sans parler. C'est long ! Une minute de danse : déjà ? Et le manteau, avant ou après la fin du sable ? On parie, on essaie. Séance 2 : par deux, un sablier : l'un agit, l'autre surveille, puis on échange. La fiche note ce que l'on pensait et ce qui est arrivé. Dernier défi, tous ensemble : quand le sable sera tombé, le coin construction sera rangé. Par quoi commencer ?"
+  },
+  "K:long-ago-today#autrefois-aujourd-hui": {
+   "title": "Autrefois et aujourd'hui",
+   "objective": "Les élèves comparent des objets d'autrefois et d'aujourd'hui et disent à quoi ils servaient.",
+   "note": {
+    "mistake": "Autrefois, pour lui, tout était cassé ou en noir et blanc. « Toi aussi, tu avais des dinosaures, maîtresse ? »",
+    "words": "« Quand ma grand-mère était petite, il n'y avait pas de tablette. Que faisait-elle le soir ? »",
+    "watch": "Certains objets ont encore leur place : un puits, une charrette, un train à vapeur se voient ailleurs ou en fête ; ils sont d'autrefois parce que l'on s'en servait tous les jours. N'exigez pas de grand-parent, on peut inviter quelqu'un du quartier. Un souvenir venu d'un autre pays enrichit la table. Les objets fragiles se regardent avec vous."
+   },
+   "routine": "Séance 1 : un moulin à café, une lampe à pétrole, un fer lourd, prêtés par une famille ou le musée du coin. À quoi cela servait-il, avec quoi le fait-on maintenant ? On tourne la manivelle, on écoute, on sent le café. Séance 2 : une grand-mère, un voisin, une gardienne vient répondre à trois questions préparées par la classe : à quoi jouiez-vous, comment veniez-vous à l'école ? Sur la fiche, chaque objet va dans son temps."
+  },
+  "K:very-long-ago#il-y-a-tres-longtemps": {
+   "title": "Il y a très, très longtemps : dinosaure, château, grand-mère, moi",
+   "objective": "Les élèves rangent des images du passé le plus lointain à aujourd'hui et comprennent que le monde existait avant eux.",
+   "note": {
+    "mistake": "Les dinosaures vivaient « quand mamie était petite ». Vieux et très, très vieux sont encore un seul mot.",
+    "words": "« Est-ce que mamie a pu leur donner à manger ? Alors, qui était là d'abord ? »",
+    "watch": "Aucun nombre d'années : dites « bien avant », la corde fait le reste. Une question sur la mort ou l'arrière-grand-père peut surgir, répondez en une phrase simple et vraie. Croyances et récits des familles se racontent à la maison ; en classe, on parle de ce que les fossiles ont montré. Un album sur les grottes prolonge bien la frise."
+   },
+   "routine": "Séance 1 : une très longue corde dans la cour. Tout près de nous, aujourd'hui. Deux pas : grand-mère petite. Vingt pas : les chevaliers. Et les dinosaures ? On marche, on marche, la corde n'y suffit pas : il faudrait traverser la ville. Séance 2 : les images sont redistribuées dans la classe, chacun va se placer. Un chevalier pouvait-il voir un dinosaure ? Et grand-mère, un chevalier ? La fiche se numérote en partant du plus loin."
+  },
+  "K:family#les-membres-de-la-famille": {
+   "title": "Les membres de la famille",
+   "objective": "Les élèves comprennent et emploient les mots de la famille : frère, sœur, tante, oncle, cousin, grand-parent.",
+   "note": {
+    "mistake": "« Ma sœur, c'est un bébé. » L'âge et le lien se mélangent, et l'oncle ne peut pas être un enfant de quelqu'un.",
+    "words": "« Papa aussi a été petit. Il avait une sœur : pour toi, c'est ta tante. »",
+    "watch": "Travaillez sur la famille du dessin ou des ours, jamais sur un arbre généalogique à remplir : adoption, deuil, séparation ou placement le rendraient cruel. « Beau-père », « demi-sœur », « tata » qui n'est pas une tante : tous les mots de leur maison sont justes. En mai et en juin, si l'école prépare un cadeau de fête des mères ou des pères, dites « pour quelqu'un que j'aime »."
+   },
+   "routine": "Séance 1 : une famille d'ours en figurines se présente. Voici la grande sœur, et le frère de papa ours : comment l'appelle-t-on ? On les fait asseoir à table, puis chacun formule une devinette : « C'est la maman de ma maman. » Séance 2 : sur la fiche, vous lisez chaque mot et son numéro, l'enfant cherche la personne sur le dessin et écrit le nombre. Pour finir, mamie, nonna, jida, oma : comment dit-on chez toi ?"
+  },
+  "K:many-kinds-of-families#toutes-sortes-de-familles": {
+   "title": "Toutes sortes de familles",
+   "objective": "Les élèves constatent que les familles sont différentes et disent ce qu'elles ont en commun : on y prend soin les uns des autres.",
+   "note": {
+    "mistake": "« Il manque le papa. » Il compare avec la sienne et croit l'image incomplète.",
+    "words": "« Dans cette famille-là, ils sont deux. Personne ne manque sur le dessin. »",
+    "watch": "Ne demandez à aucun enfant de décrire sa famille, et n'exposez pas ceux qui sont seuls de leur cas. Deux maisons, un deuil, un parent loin, une famille d'accueil : préparez votre phrase. Les moqueries s'arrêtent net, sans discours. Les familles ont été informées de cette partie du programme ; une question d'un parent mérite un rendez-vous, pas une réponse au portail."
+   },
+   "routine": "Séance 1 : un album qui montre plusieurs familles, lu deux fois. Combien sont-ils ? Que font-ils ensemble ? Avec des figurines, on compose des familles, grande, petite, avec une mamie, deux papas, une maman seule. Laquelle est une vraie ? Toutes. Séance 2 : j'écoute bien et je trouve l'image : il faut regarder combien d'adultes, combien d'enfants. Sur une feuille libre, qui veut dessine des personnes qu'il aime, et ne les nomme que s'il en a envie."
+  },
+  "K:me-and-a-friend#toi-et-moi": {
+   "title": "Toi et moi : pareils et différents",
+   "objective": "Les élèves observent ce qui est pareil et ce qui est différent entre deux personnes, sans dire qui est mieux.",
+   "note": {
+    "mistake": "« Différent » lui semble une critique. Ou il regarde tout le personnage quand on ne parlait que des cheveux.",
+    "words": "« Je te demande seulement les mains. » « Différent, ça veut dire pas pareil. Ça ne veut pas dire moins bien. »",
+    "watch": "Mélangez vous-même les peintures et cherchez avec chacun sa vraie couleur, marron, rosé, doré, sans « couleur chair ». Peau, cheveux, lunettes, fauteuil : des mots simples, le même ton pour tous. Arrêtez les classements, le plus grand, la plus belle. L'enfant qui n'a pas d'ami dans la classe est placé par vous avec un camarade doux."
+   },
+   "routine": "Séance 1 : dos à dos par deux, on se retourne : qu'avons-nous de pareil ? Deux yeux, des chaussures, un prénom qui finit en a. Et de différent ? On peint ensuite sa main à côté de celle de l'autre : pas une couleur identique, et pourtant deux mains. Séance 2 : vous dites ce qu'il faut regarder, une seule chose, et l'on entoure le signe. Puis l'interview : aimes-tu le fromage, as-tu peur du noir ? Sur combien de points sommes-nous pareils ?"
+  },
+  "K:things-for-everyone#filles-et-garcons": {
+   "title": "Filles et garçons : ce qui est pareil, ce qui est différent",
+   "objective": "Les élèves disent ce qui est pareil et différent entre filles et garçons et savent que jeux et métiers sont pour tous.",
+   "note": {
+    "mistake": "« Le rose, c'est pour les filles. » Il l'a entendu souvent. Et l'on rit quand les mots du corps sont dits.",
+    "words": "« Ce sont des mots comme coude ou genou, on les dit normalement. » « Montre-moi où c'est écrit que le camion est pour lui. »",
+    "watch": "Les familles sont prévenues avant cette séance, comme le prévoit le programme ; faites-la à deux adultes si vous le pouvez. Pas d'image du corps, les mots suffisent. Une question précise reçoit une réponse courte et vraie, une question trop intime : « Tu peux en parler avec quelqu'un en qui tu as confiance. » Ce qu'un enfant vous confierait et qui inquiète va tout de suite à la direction, puis au 119."
+   },
+   "routine": "Séance 1 : une pile de jouets, de couleurs, de métiers en images et deux chaises pour dire si c'est pour tous. La grue ? La poupée ? À la fin, une chaise est vide et l'autre déborde. Des photos le prouvent : un homme maître d'école, une femme pompière. Séance 2 : avec les mots justes, vous dites ce qui distingue les corps : le garçon a un pénis et des testicules, la fille a une vulve ; ce sont des parties intimes. Tout le reste, respirer, courir, pleurer, est pareil. La fiche pose six phrases : vrai ou faux ?"
+  },
+  "K:everyone-learns-their-way#chacun-sa-facon": {
+   "title": "Chacun sa façon d'apprendre",
+   "objective": "Les élèves comprennent que chacun apprend à sa manière et connaissent des aides : lunettes, casque, images, rampe.",
+   "note": {
+    "mistake": "« Il est petit, il ne sait pas parler », dit-il du camarade qui signe ou qui arrive d'un autre pays.",
+    "words": "« Il parle une autre langue que toi. Que pourrais-tu lui montrer avec les mains ? » « Le casque l'aide, comme mes lunettes m'aident. »",
+    "watch": "Ne parlez de la différence d'un élève de votre classe qu'avec son accord et celui de sa famille. On demande avant de pousser un fauteuil. Dites « il se déplace en fauteuil », et non « le pauvre ». Les aides restent disponibles pour tous : bien des enfants sans difficulté choisissent le coin silencieux, et l'aide n'a plus rien d'extraordinaire."
+   },
+   "routine": "Séance 1 : quatre essais : écouter une histoire avec un casque sur les oreilles, enfiler des perles avec des gants, suivre une consigne en images, dire son prénom en signes. Qu'est-ce qui aidait, qu'est-ce qui gênait ? Séance 2 : « J'apprends mieux quand… » Chacun termine la phrase, vous la notez sous son portrait. La fiche dit des choses vraies et des choses fausses : on écoute, on se met d'accord, on entoure le pouce."
+  },
+  "K:neighborhood-map#le-plan-du-quartier": {
+   "title": "Le plan du quartier",
+   "objective": "Les élèves reconnaissent les lieux proches de l'école, les situent sur un plan et dessinent leur quartier.",
+   "note": {
+    "mistake": "« En face » devient « à côté », et le bout de la rue est « là-bas ». Le cube est posé sur le plus joli bâtiment.",
+    "words": "« Qu'est-ce que tu vois si tu regardes droit devant la porte de l'école ? C'est cela, en face. »",
+    "watch": "Comptez vos accompagnateurs selon votre règlement, et repérez le trajet la veille. Au village, le plan montre l'église, la salle des fêtes, l'abribus, et c'est tout aussi riche. Un dessin de quartier avec trois lieux bien placés est un excellent plan. Demandez à chacun un lieu qu'il aime et non son adresse."
+   },
+   "routine": "Séance 1 : sortie, un plan géant plié sous le bras. À chaque arrêt, on le déplie par terre et l'on pose un cube là où nous sommes. La boulangerie, la mairie, l'arrêt du car : à quoi cela sert-il ? Séance 2 : la rue est reconstruite avec des boîtes sur un drap. « Va en face de la pharmacie. Passe entre l'école et le parc. » La fiche reprend ces trois mots. Chacun dessine ensuite le quartier de l'école avec les lieux qu'il a vus."
+  },
+  "K:homes-near-school#maison-immeuble-ferme": {
+   "title": "Maison, immeuble, ferme : où habite-t-on ?",
+   "objective": "Les élèves observent les habitations près de l'école et relient une habitation à son paysage.",
+   "note": {
+    "mistake": "Il dessine la maison des livres, un carré, un triangle, une cheminée, alors qu'il a un immeuble devant lui.",
+    "words": "« Compte les fenêtres du bas jusqu'en haut. » « Pour que la neige glisse, il faudrait un toit comment ? »",
+    "watch": "Personne ne raconte son logement sur commande : hôtel, caravane, hébergement, chambre partagée, vous ne savez pas tout. Parlez de ce que l'on a vu en marchant. Pas de photo de fenêtre ouverte ni de nom sur une boîte aux lettres. Étage, façade, tuile, volet, immeuble : cinq mots, affichés en photos, à faire revenir toute la semaine."
+   },
+   "routine": "Séance 1 : on part photographier les façades : combien d'étages, quel toit, combien de sonnettes, un balcon, des volets ? On dessine la plus drôle, depuis la cour ou dans un endroit fermé aux voitures. Séance 2 : les photos se trient : haute ou basse, collée aux autres ou seule. Puis on voyage plus loin : le phare, le chalet, la tour. Pourquoi ce grand toit à la montagne ? On relie, et les blocs du coin construction font le reste."
+  },
+  "K:community-helpers#les-metiers-et-leurs-outils": {
+   "title": "Les métiers et leurs outils",
+   "objective": "Les élèves associent un métier à son outil et expliquent ce que la personne fait avec.",
+   "note": {
+    "mistake": "L'outil devient le métier : « il est marteau ». Ou un seul outil par personne : le médecin n'aurait que la seringue.",
+    "words": "« Que fait-elle avec ? Pour qui ? » « Et si elle n'avait pas cet outil, comment ferait-elle ? »",
+    "watch": "Dites « elle ou il est… » et montrez une conductrice de tracteur, un infirmier. La seringue inquiète certains : elle sert à soigner, passez à la suivante. N'interrogez pas sur le travail des parents, tous n'en ont pas ; invitez plutôt les commerçants. Le métier rêvé de chacun a sa place sur l'affiche, licorne comprise."
+   },
+   "routine": "Séance 1 : une valise d'outils, un par un : le fouet, le stéthoscope de la dînette, la truelle, la sacoche. Qui l'a oubliée ? On mime le geste et l'on cherche qui, dans le quartier, fait ce travail. Séance 2 : la boulangère, le facteur, une infirmière, un parent vient dix minutes avec son outil préféré. Nos questions sont prêtes. La fiche réunit cinq métiers et leurs outils : on relie, puis on raconte la journée de l'un d'eux."
+  },
+  "K:road-safety#je-traverse-avec-un-adulte": {
+   "title": "Je traverse la rue avec un adulte",
+   "objective": "Les élèves connaissent les étapes pour traverser, la main dans celle d'un adulte, et le sens des feux.",
+   "note": {
+    "mistake": "Vert : il part, sans un regard. La règle apprise par cœur a remplacé les yeux.",
+    "words": "« Le vert dit : tu peux regarder si c'est libre. » « Ta main d'abord, tes pieds ensuite. »",
+    "watch": "Un enfant de cet âge juge mal la vitesse et l'origine d'un bruit : il traverse toujours avec un adulte, et vous l'écrivez aux familles. Faites les deux feuilles à deux moments différents. La gendarmerie ou la police municipale prête parfois une piste. Gilets jaunes pour les sorties ; les adultes marchent du côté de la chaussée."
+   },
+   "routine": "Séance 1 : une rue au ruban dans la salle, un passage piéton, des enfants-voitures avec un volant de carton. On s'arrête, on donne la main, on regarde des deux côtés, on attend que la voiture soit arrêtée. À chaque passage, le chœur annonce l'étape. Séance 2 : la vraie rue, par petits groupes. Le bonhomme est rouge, il devient vert : et si une voiture arrive quand même ? De retour, on range les étapes, et l'autre feuille fait réviser les feux."
+  },
+  "K:school-way-practice#sur-le-chemin-de-l-ecole": {
+   "title": "Sur le chemin de l'école : où traverser ?",
+   "objective": "Les élèves repèrent les endroits sûrs et les endroits dangereux d'un trajet et disent où traverser.",
+   "note": {
+    "mistake": "Entre deux voitures garées, il se croit bien caché, donc en sécurité. Il ne pense pas que le conducteur ne le voit pas.",
+    "words": "« Accroupis-toi : est-ce que je te vois encore ? Le conducteur non plus. »",
+    "watch": "Marchez côté maisons, les adultes côté chaussée. Certains arrivent en car, en voiture, à vélo : trouvez le danger de chacun, comme descendre du côté du trottoir. Envoyez les photos des pièges aux familles, elles les regarderont autrement. À la campagne sans trottoir, on marche en file sur la gauche avec l'adulte devant et un gilet."
+   },
+   "routine": "Séance 1 : promenade des yeux : on longe la rue de l'école en cherchant les pièges : la sortie de garage, le camion qui cache, le trottoir trop étroit. À chaque piège, stop : que fait-on ? Vous photographiez. Séance 2 : jeu du trottoir avec les petites voitures : le ballon roule, un chien tire, un ami appelle d'en face. On joue la bonne réaction, puis on range les images de la fiche et l'on écoute les questions, trois réponses, un doigt pour chacune."
+  },
+  "K:safety-gear#casque-ceinture-rehausseur": {
+   "title": "Casque, ceinture, rehausseur",
+   "objective": "Les élèves savent quand il faut un casque, une ceinture ou un rehausseur et vérifient s'ils sont bien mis.",
+   "note": {
+    "mistake": "Le casque est posé en arrière, comme une casquette, et la sangle pend. Pour deux minutes de voiture, la ceinture « n'est pas la peine ».",
+    "words": "« Secoue la tête. Il bouge ? Alors il ne te protège pas encore. »",
+    "watch": "Le casque est obligatoire à vélo pour les moins de douze ans, conducteurs et passagers. Pas d'échange de casque s'il y a des poux, mettez une charlotte. Une famille qui n'a pas de rehausseur ou de casque n'est pas montrée du doigt : la mairie ou une association peut en prêter. Journée du vélo en mai ou en juin : profitez-en."
+   },
+   "routine": "Séance 1 : un œuf dur dans une petite boîte rembourrée, un autre sans rien, et l'on laisse tomber : pourquoi le premier est-il entier ? Chacun essaie ensuite un casque : deux doigts au-dessus des sourcils, la sangle fermée, il ne bouge pas quand je dis non. Séance 2 : quatre chaises font une voiture. Qui s'assoit où, qui a besoin du rehausseur, quand démarre-t-on ? Les images de la fiche se jugent pouce levé, pouce baissé."
+  },
+  "K:space-bubble#ma-bulle": {
+   "title": "Ma bulle : je demande avant",
+   "objective": "Les élèves demandent avant de toucher quelqu'un, disent oui ou non, et respectent la réponse de l'autre.",
+   "note": {
+    "mistake": "« Mais je l'aime bien ! » Son câlin est tendre, et l'autre n'en voulait pas. Il prend le non pour une fâcherie.",
+    "words": "« Elle a dit non au câlin, pas à toi. » « Tu as le droit de changer d'avis, même après avoir dit oui. »",
+    "watch": "Aucun enfant n'est obligé d'embrasser, pas même un adulte de sa famille, et vous l'expliquez aux parents avec douceur. Commencez par vous : demandez avant d'aider à remonter une fermeture. Dites clairement que ce n'est jamais la faute de l'enfant. Une confidence qui inquiète : écoutez sans questionner, prévenez la direction, appelez le 119."
+   },
+   "routine": "Séance 1 : chacun dans son cerceau, qui est sa bulle. On se promène avec, sans la cogner. « Est-ce que je peux entrer ? » Oui, non, pas maintenant : la réponse peut changer. Que disent un visage qui recule, des épaules serrées ? Séance 2 : le bonjour à la carte : un signe, un sourire, le poing contre le poing, un câlin si les deux veulent. On choisit à la porte, puis on relie sur la fiche ce que l'on voit et ce que cela veut dire."
+  },
+  "K:bullying-say-stop-help-tell#je-dis-stop": {
+   "title": "Je dis stop, j'aide, j'en parle",
+   "objective": "Les élèves s'entraînent à dire stop, à rester près de celui que l'on embête et à en parler à un adulte.",
+   "note": {
+    "mistake": "« C'est rapporter. » Ou il règle l'affaire lui-même, à coups de pied, pour défendre son copain.",
+    "words": "« Rapporter, c'est pour faire punir. Prévenir, c'est pour protéger. » « Tu peux arrêter la bagarre avec tes mots et tes jambes : viens me chercher. »",
+    "watch": "Aucun prénom de la classe, aucun rôle de victime confié à un enfant qui l'est déjà. Une dispute d'un jour n'est pas du harcèlement ; ce qui se répète sur le même enfant se traite avec la direction. Vous avez promis d'agir : faites-le le jour même. Aux familles : le 3018 pour le harcèlement, le 119 pour un enfant en danger."
+   },
+   "routine": "Séance 1 : on cherche son grand « stop » : les pieds au sol, la main devant, une voix qui n'est ni un cri ni un murmure. Deux marionnettes se moquent de la troisième. Que pourrait faire celle qui regarde ? Séance 2 : la scène de la fiche se joue à quatre, dans l'ordre : stop, je reste avec toi, on va le dire, l'adulte s'en occupe. On échange les rôles, sauf celui du moqueur, tenu par la marionnette. Puis on numérote."
+  },
+  "K:trusted-adults#mes-adultes-de-confiance": {
+   "title": "Mes adultes de confiance",
+   "objective": "Les élèves disent ce qu'est un adulte de confiance, en trouvent un ou deux et savent quel secret se raconte.",
+   "note": {
+    "mistake": "Il dessine son meilleur copain, ou un visage par doigt pour remplir. Un secret, « il ne faut jamais le dire ».",
+    "words": "« Un copain peut t'accompagner. Mais il nous faut une grande personne. » « Un secret qui fait peur, ce n'est pas un secret : on en parle. »",
+    "watch": "Dites la règle qui protège : même un adulte que l'on aime n'a pas le droit de toucher les parties intimes ni de faire mal ; pour soigner ou aider à se laver, il dit avant ce qu'il fait, et ce n'est jamais un secret. Ne suggérez aucun nom et n'affichez pas les mains. Si un enfant ne trouve personne, parlez-en à la direction. En cas de confidence : je te crois, tu as bien fait de me le dire ; puis la direction et le 119, joignable jour et nuit."
+   },
+   "routine": "Séance 1 : un adulte de confiance, que fait-il ? Il m'écoute, il me croit, il m'aide. Deux boîtes : la surprise, qui fait plaisir et que l'on dira bientôt ; le secret lourd, qui fait mal au ventre et se raconte tout de suite. On place des petites histoires dans l'une ou l'autre. Séance 2 : sur la main de la fiche, un visage au bout de quelques doigts. Et si le premier n'écoute pas ? Je vais voir le suivant. On s'entraîne à commencer : « J'ai quelque chose à te dire. »"
+  },
+  "K:solve-a-toy-problem#un-jouet-pour-deux": {
+   "title": "Un jouet pour deux : trouver une solution",
+   "objective": "Les élèves s'arrêtent, s'écoutent et cherchent une solution qui convient aux deux : « Moi, je voudrais… et toi ? »",
+   "note": {
+    "mistake": "La solution est toujours « il me le donne ». Ou l'enfant raisonnable cède, encore, et l'affaire paraît réglée.",
+    "words": "« C'est une solution pour toi. Et pour lui ? » « Dis-moi ce qu'il voudrait, lui. »",
+    "watch": "N'intervenez pas trop vite dans les vraies disputes : approchez, comptez jusqu'à dix, renvoyez vers l'affiche. S'il y a des coups, vous séparez d'abord. Une solution trouvée seuls et un peu bancale tient mieux que la vôtre, toute juste. Écoutez qui dit « je voudrais » au lieu de « tu m'as » : le progrès est là."
+   },
+   "routine": "Séance 1 : deux adultes tirent sur le même livre, sous les yeux ravis de la classe. Que devrions-nous faire ? On liste sur une affiche, en dessins : chacun son tour, ensemble, un autre jouet, demander. On rejoue avec chaque idée. Séance 2 : la chaise de la bouche et la chaise de l'oreille : celui qui est sur la première parle, l'autre redit ce qu'il a entendu, puis on échange. Les images de la fiche montrent le même chemin, on les met dans l'ordre."
+  },
+  "K:helping-others#aider-les-autres": {
+   "title": "Aider les autres : qui a besoin de quoi ?",
+   "objective": "Les élèves remarquent qu'une personne a besoin d'aide, lui demandent ce qu'elle veut et trouvent une aide qui convient.",
+   "note": {
+    "mistake": "Il fait à la place : il boutonne le manteau de l'autre, qui voulait essayer. Ou il console de loin, sans oser.",
+    "words": "« Demande-lui d'abord. » « Aider, c'est parfois attendre à côté. »",
+    "watch": "Quand c'est grave, aider, c'est appeler un adulte. Pour le goûter partagé de la fiche, rappelez que l'on demande toujours au maître ou à la maîtresse, à cause des allergies. Vérifiez que l'enfant qui a besoin d'aide en donne aussi : il arrose, il montre, il porte. Pour la fête des mères ou des pères, un service rendu à quelqu'un que l'on aime est le plus joli des cadeaux."
+   },
+   "routine": "Séance 1 : un tapis à transporter plein de balles, trop lourd pour un seul. À deux ? À six ? On y arrive quand tout le monde lève au même moment. Puis on raconte un jour où quelqu'un nous a aidés. Séance 2 : les images de gauche ont un souci, celles de droite une aide : on relie et l'on dit la phrase qui va avant, « Tu veux que je… ? » Pour la suite de la semaine, chacun tire au sort un camarade à qui rendre un petit service : c'est une surprise."
+  },
+  "K:big-questions#l-atelier-philo": {
+   "title": "L'atelier philo : grandir, c'est quoi ?",
+   "objective": "Les élèves disent leur avis sur une grande question, donnent une raison, écoutent et peuvent changer d'idée.",
+   "note": {
+    "mistake": "Il raconte son week-end, ou répète le dernier qui a parlé. C'est une première façon d'entrer dans la conversation.",
+    "words": "« Tu penses comme lui. Et ta raison à toi ? » « Est-ce toujours vrai, ou seulement quelquefois ? »",
+    "watch": "Vous ne donnez pas votre réponse, et rien n'est faux ici sauf se moquer. Huit à douze enfants à la fois, les autres en ateliers. Celui qui se tait a le droit de penser : demandez-lui plus tard, au creux de l'oreille. Notez leurs phrases telles quelles, elles seront précieuses à relire le dernier jour, juste avant le CP."
+   },
+   "routine": "Séance 1 : une bougie électrique s'allume, et l'atelier commence. « Peut-on être petit et fort ? » D'abord le silence, puis le bâton de parole. On ne répond pas à vous mais au groupe : « je suis d'accord avec Lina parce que… ». Dix minutes, on éteint. Séance 2 : une autre question de la fiche. On entoure son idée avant, on discute, et l'on entoure de nouveau après, avec une autre couleur. Qui a changé d'avis ? Pourquoi ?"
+  },
+  "K:land-and-water#la-terre-et-la-mer": {
+   "title": "La terre et la mer sur le globe et le planisphère",
+   "objective": "Les élèves distinguent la terre et la mer sur un globe et un planisphère et y retrouvent quelques lieux.",
+   "note": {
+    "mistake": "Le bleu est « le ciel ». Il croit aussi que le planisphère montre une autre Terre que le globe.",
+    "words": "« Retrouve le même morceau sur les deux. » « Peut-on y marcher ou faut-il un bateau ? »",
+    "watch": "Gardez le planisphère au mur jusqu'aux vacances : une ficelle relie la classe à chaque lieu cité dans un livre. Les pays des familles s'y placent si elles le souhaitent, sans demander à quiconque « d'où il vient ». Vocabulaire du jour : océan, continent, île. Aucun nom à retenir par cœur, sauf celui où nous sommes."
+   },
+   "routine": "Séance 1 : le globe voyage de genou en genou, on le fait tourner, on l'arrête du doigt : mer ou terre ? On note : la mer gagne presque toujours. Où est la France ? Un point rouge. Et le pays d'où vient ta carte postale ? Séance 2 : une orange épluchée d'un seul tenant, sa peau aplatie : voilà comment la boule devient une carte. Sur le planisphère, on montre l'océan, l'Afrique, l'Amérique, la glace du pôle, puis on colorie la fiche selon les épingles."
+  },
+  "K:what-is-this-place-like#mer-montagne-campagne-ville": {
+   "title": "Mer, montagne, campagne, ville",
+   "objective": "Les élèves reconnaissent quatre paysages, les décrivent et disent ce que l'on y voit d'habitude.",
+   "note": {
+    "mistake": "La montagne est toujours sous la neige, et « à la campagne il n'y a rien ». Les vaches sont refusées en montagne.",
+    "words": "« Souvent, on la voit où ? » « Il y en a aussi là, tu as raison. Laquelle des quatre va le mieux avec cette image-là ? »",
+    "watch": "Beaucoup n'ont jamais vu la mer : ne demandez pas « où pars-tu en vacances ? », proposez de voyager en images. Une ville au bord de la mer, un village de montagne : deux réponses peuvent se défendre, écoutez-les. Correspondre avec une classe d'un autre paysage donne un vrai courrier à ouvrir, une photo suffit."
+   },
+   "routine": "Séance 1 : quatre bandes-son : vagues, clochettes, tracteur, klaxons. Où sommes-nous ? On écoute, on ferme les yeux, on dit ce que l'on imagine, puis les grandes photos se découvrent. Et ici, près de l'école, c'est plutôt quoi ? Séance 2 : un photographe a mélangé ses cartes postales. Chacun en prend une et la décrit pour que le groupe devine : en haut, en bas, au loin. La fiche fait le tri, image après image."
+  },
+  "K:hot-cold-places#pays-chauds-pays-froids": {
+   "title": "Régions chaudes, régions froides",
+   "objective": "Les élèves comparent des régions chaudes et froides et situent la banquise, le désert et la forêt tropicale.",
+   "note": {
+    "mistake": "Le manchot et l'ours blanc jouent ensemble : tous les dessins animés l'ont dit. Le désert, « il n'y a rien dedans ».",
+    "words": "« L'ours blanc vit tout en haut du globe, le manchot tout en bas. Ils ne se sont jamais rencontrés. »",
+    "watch": "Attention aux images figées : l'Afrique a des villes, des neiges et des forêts, et l'on vit partout avec un téléphone et une école. Montrez une photo d'enfants d'aujourd'hui pour chaque région. Celui qui connaît un pays chaud peut en parler, il n'est pas chargé de le représenter. Le sable se touche avec les mains sèches, pas dans les yeux."
+   },
+   "routine": "Séance 1 : une boîte avec du sable tiède, une autre avec des glaçons, une serre avec une plante mouillée. Qui pourrait vivre là ? Les animaux en figurine choisissent leur boîte et l'on explique : sa fourrure, ses grandes oreilles. Sur le globe, on touche les deux bouts, tout froids, et le milieu, tout chaud. Séance 2 : la valise de l'explorateur, une par région : qu'emporter ? Puis la fiche : banquise, désert ou forêt tropicale."
+  },
+  "K:transport-flying#sur-terre-sur-l-eau-dans-l-air": {
+   "title": "Voyager sur terre, sur l'eau, dans l'air",
+   "objective": "Les élèves nomment des moyens de transport et les classent : sur terre, sur l'eau, dans l'air.",
+   "note": {
+    "mistake": "Le ferry « roule sur l'eau », l'avion est « sur terre » puisqu'il y était garé. Tout ce qui flotte est « un bateau ».",
+    "words": "« Où est-il quand il voyage ? » « C'est un bateau, oui. Celui avec une voile, comment s'appelle-t-il ? »",
+    "watch": "L'hydravion et le tunnel sous la Manche font de beaux débats, préparez une photo. Prendre l'avion n'est pas donné à tout le monde : on parle des transports, pas des voyages de chacun. Demandez aussi lesquels ne font ni fumée ni bruit ; la trottinette et le voilier marquent des points. La fiche difficile a plus d'images, pas d'autres règles."
+   },
+   "routine": "Séance 1 : la salle a trois zones : la route, la rivière, le ciel. Je dis « péniche », et tout le monde rame ; « hélicoptère », les bras tournent. Qui trouve un mot que personne n'a dit ? Tramway, voilier, téléphérique, fusée. Séance 2 : la carte postale doit arriver très loin, de l'autre côté de la mer. Par où passera-t-elle ? On invente son voyage, puis les images de la fiche rejoignent leur groupe."
+  },
+  "K:near-and-far-in-a-picture#pres-et-loin": {
+   "title": "Près et loin : dessiner un paysage",
+   "objective": "Les élèves remarquent que ce qui est loin paraît plus petit et dessinent un paysage avec devant, au milieu, au loin.",
+   "note": {
+    "mistake": "Tout est posé sur la ligne du bas, à la même taille. C'est ainsi que l'on dessine à cinq ans, et ce n'est pas une erreur à barrer.",
+    "words": "« Lequel pourrais-tu toucher ? Lequel est de l'autre côté du champ ? » « Et si tu le mettais plus haut, et plus petit ? »",
+    "watch": "Montrez la règle des grands peintres sans l'imposer, deux ou trois enfants s'en empareront, les autres plus tard. La lune paraît petite et elle est immense, dites-le à celui qui s'interroge. Exposez les paysages pour la fête de l'école avec leur titre dicté. Une vitre, un feutre effaçable, et l'on décalque le vrai paysage de la fenêtre : tout s'éclaire."
+   },
+   "routine": "Séance 1 : dans la cour, un camarade s'éloigne. Entre le pouce et l'index, on le pince : il est devenu minuscule ! A-t-il rapetissé ? Il revient vérifier. Un tableau de paysage ensuite, celui d'un musée de votre région : où sont les grandes choses, où sont les petites ? Séance 2 : trois bandes de papier déchiré collées l'une derrière l'autre, l'herbe, le champ, les collines. On y pose les mêmes arbres en trois tailles. La fiche demande où chacun se trouve."
   }
  }
 }

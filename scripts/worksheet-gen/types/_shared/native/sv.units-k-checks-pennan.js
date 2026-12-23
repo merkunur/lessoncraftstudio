@@ -52,7 +52,7 @@ module.exports = batch('units-k-pennan', 'f', {
     Y('Den här linjen är rak.', false, L.vag),
     Y('Det här strecket går åt sidan.', true, L.sida),
     Y('Ett kryss har två streck.', true, L.kryss),
-    Y('En stege kan man rita med raka streck.', true, 'tools/ladder'),
+    Y('En stege ritar man med raka streck.', true, 'tools/ladder'),
     Y('En boll kan man rita med bara raka streck.', false, 'toys/ball'),
   ] },
   'K-423': { items: [

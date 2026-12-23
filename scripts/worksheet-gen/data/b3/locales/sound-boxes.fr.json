@@ -106,6 +106,8 @@
     "soda",
     "spoon",
     "subway",
+    "taxi",
+    "blender",
     "telephone",
     "television",
     "toothpaste",
@@ -164,7 +166,8 @@
       ],
       [
         "n",
-        "ard"
+        "a",
+        "rd"
       ]
     ],
     "elephant": [
@@ -187,7 +190,8 @@
       ],
       [
         "n",
-        "ard"
+        "a",
+        "rd"
       ]
     ],
     "fish": [
@@ -1709,7 +1713,8 @@
       ],
       [
         "z",
-        "ard"
+        "a",
+        "rd"
       ]
     ],
     "mouse": [

@@ -13,7 +13,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('Vad hjälper gräsanden att simma?', 'simhud mellan tårna', ['vassa klor på alla tår', 'långa öron']),
     Y('Ekorrens vassa klor hjälper den att klättra.', true),
     Y('Älgens långa ben är bra i djup snö.', true),
-    Y('Alla djur har likadana fötter.', false),
+    Y('En anka och en katt har likadana fötter.', false),
     Y('Mullvaden bor högt uppe i ett träd.', false),
   ] },
   'G2-016': { items: [
@@ -34,7 +34,7 @@ module.exports = batch('units-noso-2b', false, {
     Y('Man kan se att ett djur har varit här utan att se djuret.', true),
     Y('Harens spillning är små runda kulor.', true),
     Y('Man tar i spillning med bara händerna.', false),
-    Y('Bara stora djur lämnar spår.', false),
+    Y('Små djur kan inte lämna spår.', false),
   ] },
   /* ------------------------------------------------ Vatten och luft */
   'G2-596': { items: [
@@ -42,9 +42,9 @@ module.exports = batch('units-noso-2b', false, {
     Q('Vad blir is när den smälter?', 'vatten', ['ånga', 'snö']),
     Q('Vad blir inte som förut igen?', 'ett stekt ägg', ['smält smör', 'smält is']),
     Q('Vad behövs för att smör ska smälta?', 'värme', ['mörker', 'kyla']),
-    Y('Vatten kan bli is, och is kan bli vatten igen.', true),
+    Y('Vatten blir is, och is blir vatten igen.', true),
     Y('Smält choklad är fortfarande choklad.', true),
-    Y('Bränd ved blir ved igen när den svalnar.', false),
+    Y('Bränd ved kan bli ved igen när den svalnar.', false),
     Y('Is smälter fortare i frysen.', false),
   ] },
   'G2-902': { items: [
@@ -74,7 +74,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('En kompis håller i snöret mitt på. Vad händer med ljudet?', 'Det stoppas.', ['Det blir starkare.', 'Det låter som förut.']),
     Q('Ni vill veta vilket snöre som är bäst. Vad byter ni?', 'bara snöret', ['både snöret och muggarna', 'alla saker']),
     Y('Ljud är något som vibrerar.', true),
-    Y('Ljud kan gå genom ett snöre.', true),
+    Y('Ljud går genom ett spänt snöre.', true),
     Y('Mugg-telefonen behöver ett batteri.', false),
     Y('Ett slappt snöre leder ljudet bäst.', false),
   ] },
@@ -86,7 +86,7 @@ module.exports = batch('units-noso-2b', false, {
     Y('Hörselkåpor skyddar öronen.', true),
     Y('Den som arbetar i högt ljud behöver skydda öronen.', true),
     Y('En viskning är starkare än ett rop.', false),
-    Y('Öronen behöver aldrig vila.', false),
+    Y('Öronen mår bra av hög musik hela dagen.', false),
   ] },
   'G1-161': { items: [
     Q('Du blåser över en flaska. Vad är det som låter?', 'luften som vibrerar', ['glaset i flaskan', 'etiketten']),
@@ -96,7 +96,7 @@ module.exports = batch('units-noso-2b', false, {
     Y('En ljus ton är hög, en mörk ton är låg.', true),
     Y('Ett grässtrå mellan tummarna kan låta.', true),
     Y('Ett kort sugrör ger en mörkare ton än ett långt.', false),
-    Y('Man blåser i en trumma.', false),
+    Y('Man kan spela på en trumma genom att blåsa i den.', false),
   ] },
   /* ------------------------------------------------ Magneter och mekanismer */
   'G2-020': { items: [
@@ -125,7 +125,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('Hur ser krassen ut som har stått i mörker?', 'blek och gul', ['mörkgrön', 'röd och tjock']),
     Q('Ni vill veta om krassen behöver ljus. Vad ska vara olika?', 'bara ljuset', ['både ljuset och vattnet', 'krukans storlek']),
     Q('Hur vet ni hur mycket krassen har växt?', 'Vi mäter den.', ['Vi räknar dagarna.', 'Vi väger krukan.']),
-    Y('Utan vatten vissnar krassen.', true),
+    Y('Krassen och allt annat levande behöver vatten.', true),
     Y('Man gissar innan man ser resultatet.', true),
     Y('Växter mår bäst i ett mörkt skåp.', false),
     Y('I ett rättvist försök ändrar man allt på en gång.', false),
@@ -166,10 +166,10 @@ module.exports = batch('units-noso-2b', false, {
     Q('Två förslag är kvar. Hur kan klassen bestämma?', 'rösta', ['bråka', 'låta den starkaste bestämma']),
     Q('Någon tycker annorlunda än du. Vad gör du?', 'lyssnar färdigt', ['avbryter genast', 'går ut ur rummet']),
     Q('Vem gäller klassens överenskommelse för?', 'alla i klassen', ['bara de yngsta', 'bara läraren']),
-    Y('Man kan ändra sig när man har hört ett bra skäl.', true),
+    Y('Man får ändra sig när man har hört ett bra skäl.', true),
     Y('En överenskommelse är något man har kommit överens om.', true),
-    Y('Den som pratar högst har alltid rätt.', false),
-    Y('Bara den som vann omröstningen måste följa beslutet.', false),
+    Y('Den som pratar högst har rätt.', false),
+    Y('De som förlorade omröstningen behöver inte följa beslutet.', false),
   ] },
   'G2-615': { items: [
     Q('Vem bestämmer lagarna i Sverige?', 'riksdagen', ['rektorn', 'polisen']),
@@ -178,7 +178,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('Varför finns lagen om bälte?', 'för att skydda oss', ['för att bilen ska bli snygg', 'för att köra fort']),
     Y('En lag gäller alla i landet.', true),
     Y('I Sverige är det förbjudet att slå barn.', true),
-    Y('En skolregel gäller i alla länder.', false),
+    Y('En skolregel gäller i hela världen.', false),
     Y('Vuxna behöver inte följa lagen.', false),
   ] },
   /* ------------------------------------------------ Sverige på kartan */
@@ -188,7 +188,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('Vad heter en lång rygg av sand och grus?', 'ås', ['sjö', 'vik']),
     Q('Du ritar sandmodellen rakt uppifrån. Vad har du gjort?', 'en karta', ['ett foto', 'en ny modell']),
     Y('En ö har vatten runt om sig.', true),
-    Y('En modell av ett landskap är mindre än det riktiga landskapet.', true),
+    Y('En modell av ett landskap är alltid mindre än landskapet.', true),
     Y('Ett fjäll är platt som ett golv.', false),
     Y('I modellen är sjön lika stor som i verkligheten.', false),
   ] },
@@ -221,7 +221,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('Vad kallas Abraham i Koranen?', 'Ibrahim', ['Ismail', 'Gabriel']),
     Y('Judar, kristna och muslimer berättar alla om Abraham.', true),
     Y('Sara och Abraham är gamla när Isak föds i berättelsen.', true),
-    Y('Bara kristna känner till Abraham.', false),
+    Y('Judar känner inte till Abraham.', false),
     Y('Abraham finns bara i en enda bok.', false),
   ] },
   'G2-031': { items: [
@@ -241,7 +241,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('En kompis tappar sina böcker. Vad gör du om du följer regeln?', 'hjälper till', ['skrattar', 'låtsas inte se det']),
     Y('Också människor utan religion kan leva efter regeln.', true),
     Y('Orden är olika, men tanken är nästan samma.', true),
-    Y('Regeln gäller bara mot bästa kompisen.', false),
+    Y('Den gyllene regeln gäller mot bästa kompisen men inte mot andra.', false),
     Y('Regeln säger att man ska ge igen.', false),
   ] },
   /* ------------------------------------------------ Hemortens historia */
@@ -251,9 +251,9 @@ module.exports = batch('units-noso-2b', false, {
     Q('Vilket ord passar? ”I går … jag boll.”', 'spelade', ['spelar', 'ska spela']),
     Q('Vilket ord passar? ”Just nu … hon.”', 'läser', ['läste', 'har läst']),
     Y('Det förflutna är det som redan har hänt.', true),
-    Y('Framtiden är det som inte har hänt än.', true),
+    Y('Framtiden är allt som inte har hänt än.', true),
     Y('I går kommer efter i morgon.', false),
-    Y('Vi vet redan allt som ska hända i framtiden.', false),
+    Y('Vi kan veta precis vad som ska hända om hundra år.', false),
   ] },
   'G2-033': { items: [
     Q('Vad skrev många barn på för hundra år sedan?', 'en griffeltavla', ['en stor surfplatta', 'en whiteboard']),
@@ -270,10 +270,10 @@ module.exports = batch('units-noso-2b', false, {
     Q('Hur skickade man hälsningar innan det fanns telefon?', 'med brev', ['med sms', 'med mejl']),
     Q('Vad är likadant med en gammal och en ny telefon?', 'Man pratar med någon.', ['Man tar bilder med den.', 'Den ryms i fickan.']),
     Q('Vad kan en ny telefon som en gammal med sladd inte kan?', 'ta bilder', ['ringa', 'låta']),
-    Y('Ny teknik kan göra något lättare.', true),
+    Y('Ny teknik gör ofta något lättare.', true),
     Y('En del gamla leksaker används fortfarande.', true),
     Y('Mobiltelefonen kom före brevet.', false),
-    Y('Allt gammalt är sämre än allt nytt.', false),
+    Y('Är en sak gammal, så är den sämre än en ny.', false),
   ] },
   'G2-912': { items: [
     Q('Vilket år är tidigast?', 'år 1920', ['år 1975', 'år 2010']),
@@ -293,7 +293,7 @@ module.exports = batch('units-noso-2b', false, {
     Q('Du har 50 kronor. Vad räcker pengarna till?', 'en bok för 45 kronor', ['ett spel för 80 kronor', 'en keps för 60 kronor']),
     Y('Växel är pengarna man får tillbaka.', true),
     Y('Att spara är att vänta med att använda pengarna.', true),
-    Y('Om man har 50 kronor räcker det till något för 70 kronor.', false),
+    Y('Med 50 kronor kan man köpa något för 70 kronor.', false),
     Y('Man får mer växel ju dyrare saken är.', false),
   ] },
   'G2-835': { items: [
@@ -304,7 +304,7 @@ module.exports = batch('units-noso-2b', false, {
     Y('Samma person kan vara både producent och konsument.', true),
     Y('Bagaren är producent när hon bakar brödet.', true),
     Y('Den som äter brödet är producent.', false),
-    Y('En vara är alltid gjord i butiken.', false),
+    Y('Kaffet i butiken har vuxit i Sverige.', false),
   ] },
   'G2-677': { items: [
     Q('Vad är reklam?', '”Köp två, betala för en!”', ['”Här är nödutgången.”', '”Tåget går klockan tio.”']),
@@ -312,8 +312,8 @@ module.exports = batch('units-noso-2b', false, {
     Q('Någon får pengar för att visa ett spel i en film. Vad är det?', 'reklam', ['en nyhet', 'en saga']),
     Q('Vilken mening är sann och går att kontrollera?', '”Bollen är blå.”', ['”Bollen är bäst i hela världen!”', '”Alla älskar bollen!”']),
     Y('Man kan fråga sig: Vem har gjort det här, och varför?', true),
-    Y('Det ska gå att se att något är reklam.', true),
-    Y('Allt som reklamen lovar är sant.', false),
+    Y('Det måste gå att se att något är reklam.', true),
+    Y('Säger reklamen det, så är det sant.', false),
     Y('En skylt med ”Utgång” är reklam.', false),
   ] },
   'G2-906': { items: [
@@ -323,8 +323,8 @@ module.exports = batch('units-noso-2b', false, {
     Q('Klassen är oense om vad pengarna ska gå till. Vad gör ni?', 'röstar', ['delar upp oss i två lag och tävlar', 'bråkar']),
     Y('En prislapp visar vad saken kostar.', true),
     Y('En sak som någon har tröttnat på kan bli till glädje för en annan.', true),
-    Y('Man slänger allt som inte blir sålt i naturen.', false),
-    Y('Den som säljer behöver aldrig räkna.', false),
+    Y('Det som inte blir sålt lämnar man i naturen.', false),
+    Y('Den som säljer får gissa hur mycket växel kunden ska ha.', false),
   ] },
   /* ------------------------------------------------ Allemansrätten och landskapet */
   'G2-035': { items: [

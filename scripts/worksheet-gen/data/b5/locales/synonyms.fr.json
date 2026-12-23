@@ -812,8 +812,8 @@
         "marcher",
         "courir",
         "ramper",
-        "flâner",
-        "errer",
+        "avancer",
+        "grimper",
         "trottiner",
         "foncer",
         "se promener"
@@ -824,12 +824,12 @@
       "words": [
         "observer",
         "contempler",
-        "épier",
+        "repérer",
         "admirer",
-        "scruter",
-        "guetter",
+        "distinguer",
         "examiner",
-        "lorgner"
+        "apercevoir",
+        "remarquer"
       ]
     }
   },

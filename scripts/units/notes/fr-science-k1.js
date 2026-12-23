@@ -1,0 +1,141 @@
+'use strict';
+// Teacher texts of the French grande section, explorer le monde (le vivant, la matière, les objets), units 1 to 3 (2026-12-22, batch
+// fr-units-world-k): title, objective, the two sessions of the lesson (« Séance 1 … Séance 2 … ») and the note.
+module.exports = { loc: 'fr', points: {
+// 1. Mon corps bouge
+'K:human-body#les-parties-de-mon-corps': {
+  title: `Les parties de mon corps`,
+  objective: `Les élèves montrent et nomment les grandes parties du corps, sur eux puis sur un dessin.`,
+  routine: `Séance 1 : « Jean Petit qui danse » ouvre le regroupement : du doigt, de la main, du bras, du pied il danse. Puis un enfant s'allonge sur une grande feuille et vous tracez son contour. Le bonhomme géant monte au mur ; où est l'épaule, où finit le bras ? Séance 2 : vous lisez la légende de la fiche ligne par ligne, chacun touche la partie sur lui, puis la colorie. Un groupe à l'aise reçoit l'autre fiche : vous avez découpé les quatre étiquettes (bras, pied, oreille, épaule), vous les lisez, il les colle au bon endroit.`,
+  note: { mistake: `« Le bras » s'arrête au coude ou commence à la main. Beaucoup disent aussi « ma jambe » pour tout, du pied à la cuisse.`,
+    words: `« Suis ton bras avec l'autre main : il part d'où ? Il va jusqu'où ? » « Le pied est au bout de la jambe. »`,
+    watch: `Demandez qui veut s'allonger, ne désignez personne : tout le monde n'aime pas être mesuré. Comptez 10 à 15 minutes au regroupement, 15 à 20 minutes par groupe de six à l'atelier ; la fiche vient toujours après le jeu. Notez les mots absents : épaule, cheville et poignet manquent souvent en septembre, les séances suivantes les ramènent.` } },
+'K:human-body#il-manque-une-partie': {
+  title: `Il manque une partie ! Le bonhomme à compléter`,
+  objective: `Les élèves remarquent ce qui manque à un personnage, nomment la partie et la dessinent à sa place.`,
+  routine: `Séance 1 : au tableau, vous dessinez un bonhomme sans rien dire et vous oubliez un bras. « Il est fini ! » La classe proteste et doit nommer l'oubli. On recommence sans oreille, sans pied, puis un élève devient le farceur. Séance 2 : en atelier, chacun modèle un bonhomme en pâte à modeler, le voisin contrôle. Sur la première fiche, on entoure l'image de ce qui manque à chaque personnage, puis on le dessine. La seconde pose une autre question : de quoi avons-nous deux ? On touche avant d'entourer.`,
+  note: { mistake: `Il entoure la première image de la colonne sans regarder le personnage, ou il ajoute le bras à la tête, comme sur ses propres dessins.`,
+    words: `« Compare avec ton corps. Il a une main ici, et de l'autre côté ? » « Deux yeux, deux genoux… et le nez ? »`,
+    watch: `Un enfant de la classe ou de sa famille peut avoir un corps différent, une prothèse, un bras plus court. Dites alors « sur ce dessin, il manque », jamais « il faut deux bras ». Gardez le bonhomme dessiné ce jour-là : refait en janvier et en juin, il montre mieux que tout ce qui a grandi.` } },
+'K:joints-where-i-bend#ou-mon-corps-se-plie': {
+  title: `Où mon corps se plie : cou, coude, poignet, genou, cheville`,
+  objective: `Les élèves trouvent où leur corps se plie, nomment les articulations et les repèrent sur un dessin.`,
+  routine: `Séance 1 : en salle de motricité, on marche comme un robot aux jambes raides, puis un génie déverrouille les genoux. Et les coudes ? Et le cou ? Essayez de boire à un gobelet vide sans plier le bras : impossible ! Chaque endroit délivré reçoit son nom et une gommette. Séance 2 : vous dites une couleur et une articulation ; on la plie, on la cherche sur le personnage, on colorie son rond. Pour finir, « Jacques a dit : plie le poignet ! » avec les mots de la fiche.`,
+  note: { mistake: `Coude et genou s'échangent, poignet et cheville encore plus. Certains colorient le milieu du bras : ils montrent le bras, pas la pliure.`,
+    words: `« Plie, tends, plie. Mets ton doigt là où ça casse la ligne. » « Dans le bras c'est le coude, dans la jambe c'est le genou. »`,
+    watch: `Doigts, orteils et dos se plient aussi : l'élève qui le dit a raison. Le bon indice de réussite n'est pas la fiche mais la consigne « plie la cheville » exécutée sans regarder les autres. Un enfant qui se déplace en fauteuil guide le groupe et choisit l'articulation suivante.` } },
+'K:body-in-motion#le-pantin-qui-bouge': {
+  title: `Le pantin articulé : je cours, je saute, je m'assois`,
+  objective: `Les élèves fabriquent un pantin articulé, lui font prendre une pose et se dessinent en mouvement.`,
+  routine: `Séance 1 : par deux, l'un est le modèle, l'autre le sculpteur : il plie les bras et les jambes de son camarade, doucement, après avoir demandé. « Statue ! » Quelle pose est-ce, courir ou sauter ? Séance 2 : on découpe les morceaux du pantin collés sur du papier épais et l'on assemble les ronds de la même couleur ; vous percez et vous posez les attaches avec l'enfant. Le pantin s'assoit, lève les bras. Chacun choisit sa pose préférée et se dessine en train de la faire.`,
+  note: { mistake: `L'avant-bras est fixé à l'épaule et la jambe pend à l'envers. Dans le dessin, le coureur reste debout, bras et jambes tout droits.`,
+    words: `« Fais-le toi-même et arrête-toi : ton genou est plié ou tendu ? Montre-le sur le pantin. »`,
+    watch: `Les attaches parisiennes piquent : elles restent de votre côté de la table. Trois ou quatre enfants à la fois, les autres jouent aux statues avec l'ATSEM ou dessinent. Le facile a quatre membres d'un seul morceau. Le vrai signe de progrès se voit sur le dessin : un coude ou un genou plié.` } },
+'K:five-senses#mes-cinq-sens': {
+  title: `Mes cinq sens`,
+  objective: `Les élèves explorent un objet avec chaque sens et disent quelle partie du corps ils ont utilisée.`,
+  routine: `Séance 1 : cinq coins à visiter en petits groupes : une boîte à toucher sans regarder, des pots à sentir (menthe, vanille, savon), des clés et un grelot derrière un écran, une loupe sur une coquille, du pain et une pomme à goûter. À chaque coin, une seule question : qu'est-ce qui t'a aidé, l'œil, le nez, l'oreille, la langue, la main ? Séance 2 : on relie sur la fiche. Le caillou, on le voit aussi, mais il faut le toucher pour savoir s'il est dur : chaque image va au sens qui en dit le plus.`,
+  note: { mistake: `Tout va à l'œil : il voit la rose, il voit le piano. Il n'a pas tort, il ne s'est pas demandé ce que l'œil ne peut pas dire.`,
+    words: `« Ferme les yeux : le piano est là, comment le sais-tu ? » « Et le parfum de la rose, qui l'attrape ? »`,
+    watch: `Vérifiez les allergies alimentaires avant de goûter, et ne faites jamais sentir un flacon de produit ménager. On sent avec la main qui ramène l'air vers le nez. L'enfant qui voit ou entend mal connaît souvent mieux que les autres le travail des mains : donnez-lui la parole. La fiche facile a moins d'images.` } },
+'1:my-timeline#de-bebe-a-six-ans': {
+  title: `De bébé à six ans : comme j'ai grandi !`,
+  objective: `Les élèves rangent les étapes de la vie d'un enfant jusqu'à six ans et disent ce qu'ils savent faire de plus.`,
+  routine: `Séance 1 : sur la table, un body de naissance, un hochet, un petit chausson, un manteau de grande section. À qui était-ce ? L'ordre se construit en posant les objets l'un après l'autre, et chacun complète : « En petite section, je ne savais pas… maintenant je sais… » Séance 2 : on raconte les images de la fiche, le même enfant du berceau à la grande section, puis on écrit les nombres. La dernière case attend l'avenir : que sauras-tu faire au CP ?`,
+  note: { mistake: `Il met « à quatre pattes » après « debout » parce que l'image lui plaît. D'autres croient que l'enfant de la petite section est quelqu'un d'autre.`,
+    words: `« C'est toujours elle, seulement plus grande. Avant de marcher, comment avançait-elle ? »`,
+    watch: `Ne demandez pas de photo de bébé à toute la classe : certains enfants n'en ont pas, d'autres sont arrivés dans leur famille plus tard. On parle de l'enfant de la fiche, et de soi si on veut. Aucune comparaison d'âge : marcher à dix mois ou à dix-huit, c'est grandir. Une toise au mur, relue en juin, dit le reste.` } },
+// 2. L'automne
+'K:autumn-finds-sort#promenade-d-automne': {
+  title: `Promenade d'automne : feuille, graine ou fruit ?`,
+  objective: `Les élèves ramassent, observent et trient les trouvailles d'automne : feuille, graine ou fruit, autre chose.`,
+  routine: `Séance 1 : dehors, un petit sac par deux et une règle : seulement ce qui est déjà tombé. De retour, on vide tout sur un drap. Comment ranger ? Laissez d'abord leurs idées : par couleur, par taille, « ce qui pique ». Séance 2 : trois assiettes maintenant, une pour les feuilles, une pour les graines et les fruits, une pour le reste. Une plume, un caillou, un champignon vont dans la troisième. La fiche garde ce tri : vous lisez la phrase de la ligne, l'enfant colorie un rond et dit sa raison.`,
+  note: { mistake: `Le marron devient « un caillou », la graine ailée de l'érable « une feuille ». Il regarde la forme et ne cherche pas d'où l'objet vient.`,
+    words: `« Est-ce qu'un arbre peut pousser de là-dedans ? » « Regarde l'hélice : où se cache la graine ? »`,
+    watch: `Rien à la bouche : ni marron, ni baie, ni champignon ; mains lavées au retour. Préparez l'autorisation de sortie et les accompagnateurs. Selon votre région, les feuilles tombent en octobre ou en novembre : avancez ou retardez cette séquence de deux semaines, ou descendez au square du quartier. Le tri par couleur était bon aussi, seulement ce n'était pas la question.` } },
+'K:our-tree-through-the-year#l-arbre-de-la-cour': {
+  title: `L'arbre de la cour, une saison après l'autre`,
+  objective: `Les élèves observent un même arbre au fil de l'année et rangent ses quatre visages dans l'ordre.`,
+  routine: `Séance 1 : la classe adopte un arbre. On en fait le tour, on frotte une craie grasse sur une feuille posée contre l'écorce, on se couche dessous pour regarder en l'air. Une photo est prise du même endroit ; il y en aura une autre en janvier, en avril, en juin. Séance 2 : comment sera-t-il à Noël ? Chacun parie, vous notez les paris. Sur la fiche, l'automne porte déjà le 1 et l'on écrit 2, 3, 4. Après l'été, quoi donc ? L'automne encore : on trace la flèche qui revient.`,
+  note: { mistake: `« En hiver, l'arbre est mort. » C'est ce que l'on voit, pas ce qui est. Beaucoup commencent aussi l'année au printemps, comme dans les livres.`,
+    words: `« Va toucher le bout d'une branche : ce petit grain fermé, c'est le bourgeon du printemps prochain. »`,
+    watch: `Un sapin ou un chêne vert garde ses feuilles : choisissez un arbre qui les perd, et parlez de l'autre une prochaine fois. Pas d'arbre dans la cour ? Celui de la rue convient, vu de la grille. Inscrivez les trois autres visites dans votre cahier-journal dès maintenant, ce sont elles qui font la leçon.` } },
+'K:fruit-vegetable#fruits-et-legumes-du-marche': {
+  title: `Fruits et légumes du marché`,
+  objective: `Les élèves nomment des fruits et des légumes, les rangent en deux familles et disent comment on les mange.`,
+  routine: `Séance 1 : un panier arrive, couvert d'un torchon. On glisse la main : c'est rond, ça a une queue, c'est froid. Le fruit sort, on le nomme. Avec le vrai marché ou le coin marchande, on installe deux étals. Séance 2 : une dégustation toute simple, pomme en fines lamelles et carotte râpée, puis on relie chaque aliment de la fiche à son étal. Les six images ne posent pas de piège ; gardez la tomate pour la discussion.`,
+  note: { mistake: `« Les fruits sont rouges, les légumes sont verts. » L'orange et la carotte, de la même couleur, font tomber cette règle.`,
+    words: `« Au goûter ou avec le plat ? Cru ou cuit ? » Pour la tomate : « Celui qui étudie les plantes dit un fruit, le cuisinier dit un légume. Les deux ont raison. »`,
+    watch: `Demandez aux familles les allergies avant de goûter, coupez les grains de raisin et les tomates cerises dans la longueur, ne forcez personne. Les marchés du monde apportent gombo, manioc ou plantain : l'enfant qui les connaît présente et vous apprenez avec les autres. Le mot juste compte plus que la case.` } },
+'K:harvest-festival#ou-ca-pousse': {
+  title: `Où ça pousse ? Sous la terre, sur la plante, sur l'arbre`,
+  objective: `Les élèves disent où pousse un aliment : sous la terre, sur une petite plante du potager, sur un arbre.`,
+  routine: `Séance 1 : une botte de carottes avec ses fanes est plantée dans un bac de sable, seules les feuilles dépassent. Qui tire ? Surprise. On y cache ensuite un radis, une pomme de terre, un oignon. Au mur, une grande affiche en trois étages attend des images de catalogue. Séance 2 : le jeu des corps : accroupi pour ce qui pousse dessous, debout mains sur les hanches pour la petite plante, bras levés pour l'arbre. Vous nommez l'image de la ligne, on prend la position, puis on colorie.`,
+  note: { mistake: `La pomme de terre pousse « sur un arbre à pommes », la fraise aussi. Il se fie au nom ou à ce qu'il voit au magasin.`,
+    words: `« Si tu voulais la cueillir, tu te baisserais, tu creuserais ou tu prendrais l'échelle ? »`,
+    watch: `Le concombre et les petits pois surprennent les enfants des villes, c'est normal : montrez une photo du plant. Un jardin partagé, un papi ou une voisine qui jardine vaut toutes les images. Se tromper dit seulement que l'on n'a pas encore vu la plante ; notez plutôt qui réutilise « sous la terre » la semaine suivante.` } },
+'K:garden-minibeasts#petites-betes-combien-de-pattes': {
+  title: `Les petites bêtes : combien de pattes ?`,
+  objective: `Les élèves observent des petites bêtes, comptent leurs pattes et les classent : aucune, six, huit ou plus.`,
+  routine: `Séance 1 : on soulève une pierre, une bûche, un tas de feuilles : cloportes, vers, escargots. Chaque groupe en regarde un à la loupe dans une boîte transparente percée, dix minutes, puis le rend au même endroit. On dessine ce que l'on a vu, pas ce que l'on croit savoir. Séance 2 : autour des dessins et de quelques photos agrandies, on compte les pattes, deux doigts posés de chaque côté. Sur la fiche, vous nommez l'animal, l'enfant compte et colorie un rond.`,
+  note: { mistake: `Il compte les antennes avec les pattes et trouve huit au papillon. L'araignée est appelée insecte, comme tout ce qui est petit.`,
+    words: `« Les pattes touchent le sol. Et ça, sur la tête ? Ce sont des antennes. » « Six pattes : c'est un insecte. »`,
+    watch: `On ne tire pas, on n'écrase pas, on remet la pierre comme elle était, et l'on se lave les mains. Un enfant qui a peur regarde la photo ou tient la loupe à distance ; ne riez pas de lui. Demandez aux familles une éventuelle allergie aux piqûres. Le cloporte, avec ses quatorze pattes, est un cousin du crabe.` } },
+'K:animals-prepare-for-winter#se-preparer-pour-l-hiver': {
+  title: `Les animaux se préparent pour l'hiver`,
+  objective: `Les élèves disent comment un animal passe l'hiver : il dort, il part ou il reste actif, et pourquoi.`,
+  routine: `Séance 1 : dehors il fait froid, les insectes manquent. Que feriez-vous ? Vous racontez l'histoire de trois voisins : le hérisson gonfle ses réserves et s'endort sous les feuilles, l'hirondelle s'envole vers l'Afrique, le renard change de pelage et continue de chasser. Trois coins de la salle, et au signal chacun devient l'un d'eux. Séance 2 : devant la fiche, on propose, on argumente, puis on colorie. Dehors, un tas de feuilles laissé dans un angle de la cour servira de lit au hérisson du quartier.`,
+  note: { mistake: `Tous les animaux « dorment tout l'hiver ». Ou bien l'escargot part en voyage comme l'hirondelle, parce que les deux disparaissent.`,
+    words: `« Que mange l'hirondelle ? Et en décembre, où sont les moucherons ? » « Le renard, l'as-tu vu dans la neige sur les images ? »`,
+    watch: `L'écureuil roux de chez nous n'hiberne pas, il se repose et ressort manger : réglez cette question avec un album. Dites que l'oiseau part parce qu'il ne trouve plus à manger, pas parce qu'il est frileux. En outre-mer, l'hiver n'a pas ce visage : partez d'une saison de votre île et des animaux qui y changent leurs habitudes.` } },
+// 3. Des objets pour faire
+'K:what-things-are-for#a-quoi-sert-cet-objet': {
+  title: `À quoi sert cet objet ? Qu'est-ce qui bouge ?`,
+  objective: `Les élèves disent à quoi sert un objet, trouvent la partie qui bouge et expliquent ce qu'elle permet.`,
+  routine: `Séance 1 : la boîte mystère contient un ouvre-boîte, une pince à linge, un fouet, un cadenas, une râpe. On les manipule un par un, sous vos yeux. Qu'est-ce qui tourne, s'ouvre, pince ? Et si cette partie était bloquée ? On mime l'usage, les autres devinent. Séance 2 : deux tapis, « une partie bouge » et « rien ne bouge » ; la fourchette, les ciseaux, le livre trouvent leur place. Même question sur la fiche : l'enfant pose d'abord le doigt sur ce qui bouge, puis colorie.`,
+  note: { mistake: `« La fourchette bouge » parce que sa main la déplace. Il confond l'objet que l'on remue et la pièce qui bouge dans l'objet.`,
+    words: `« Pose-le sur la table. Est-ce qu'un morceau peut bouger tout seul, pendant que le reste ne bouge pas ? »`,
+    watch: `Vous gardez en main ce qui coupe ; les autres objets passent de l'un à l'autre. Cherchez la solution derrière la pièce : la roue pour rouler, la charnière pour ouvrir, le ressort pour serrer. L'enfant qui explique « ça tourne pour que… » a compris l'essentiel, même sans le mot charnière.` } },
+'K:build-towers-bridges#tours-et-ponts': {
+  title: `Tours et ponts : que ça tienne debout !`,
+  objective: `Les élèves construisent une tour ou un pont qui tient, cherchent pourquoi ça tombe et recommencent autrement.`,
+  routine: `Séance 1 : un ruban bleu est la rivière, et la petite voiture doit passer dessous par la route. À chaque équipe sa planche et ses blocs. Ça s'écroule ? On regarde où, on élargit le pied, on rapproche les piliers. Photo quand ça tient. Séance 2 : visite des chantiers, chaque équipe explique ce qui a aidé. Ensuite la fiche : quelle boîte contient exactement les blocs de la construction ? On la choisit, on prend les mêmes blocs et l'on vérifie en construisant.`,
+  note: { mistake: `La plus grosse pièce finit tout en haut. Quand la tour tombe, l'enfant refait la même, un peu plus vite.`,
+    words: `« Où est-ce que ça a commencé à pencher ? Change une seule chose, puis essaie. » « Et si le pied était plus large ? »`,
+    watch: `Pour les prévisions, pouce levé ou baissé, c'est l'essai qui répond, pas vous. Tour à hauteur d'épaules, pas plus. Un enfant démolit celle du voisin ? La règle se décide avant : on ne touche qu'à la sienne. Notez les mots gagnés : pilier, large, stable, en équilibre.` } },
+'K:follow-a-build-sheet#le-moulin-a-vent': {
+  title: `Suivre une fiche technique : le moulin à vent`,
+  objective: `Les élèves suivent une fiche en images, étape après étape, et fabriquent un moulin qui tourne.`,
+  routine: `Séance 1 : un moulin fini tourne sur votre bureau. Comment est-il fait ? On le regarde sous toutes ses faces, puis on ouvre la fiche technique : de quoi a-t-on besoin, que montre la première image ? Chacun redit les six étapes, le doigt dessus. Séance 2 : par groupes de quatre, on fabrique : une étape faite, une case cochée. Vous percez le centre et vous enfoncez l'attache. Et maintenant, dehors ! On souffle, on court, on le plante dans la jardinière.`,
+  note: { mistake: `Les ciseaux filent jusqu'au centre et le carré se défait en quatre. D'autres ramènent toutes les pointes au lieu d'une sur deux.`,
+    words: `« Stop : regarde l'image trois. La tienne est pareille ? » « On coupe jusqu'au petit point, pas plus loin. »`,
+    watch: `Marquez d'un gros point l'endroit où les ciseaux s'arrêtent. Le moulin refuse de tourner ? L'attache est trop serrée ou la perle manque : laissez l'enfant chercher une minute. Le lien avec l'air reviendra à la fin de l'hiver, gardez quelques moulins. Lire une fiche d'images, c'est déjà lire un mode d'emploi.` } },
+'P:baking-steps#les-sables-dans-l-ordre': {
+  title: `Les sablés : la recette dans l'ordre`,
+  objective: `Les élèves suivent une recette, en racontent les étapes avec « d'abord, ensuite, puis, enfin » et les ordonnent.`,
+  routine: `Séance 1 : mains lavées, tabliers, une recette affichée en images. Un groupe verse et mélange, un autre étale, un troisième découpe les formes. L'adulte met au four et surveille. Pendant la cuisson, l'odeur arrive : que se passe-t-il là-dedans ? Séance 2 : on se raconte la recette avec les photos de la veille en désordre sur le banc. Puis chacun numérote les six images de la fiche et redit l'histoire à un camarade. S'il reste des sablés, on les emballe pour l'autre classe.`,
+  note: { mistake: `Il commence par « on mange », ce qui l'intéresse le plus, ou il numérote les cases dans l'ordre de la page.`,
+    words: `« Peut-on découper une pâte que l'on n'a pas encore étalée ? Alors, qu'est-ce qui vient avant ? »`,
+    watch: `On ne goûte pas la pâte crue : l'œuf et la farine doivent cuire. Relevez les allergies (blé, œuf, lait) et préparez une recette dont tout le monde pourra manger. En décembre, les bredele d'Alsace ou un gâteau d'une autre famille conviennent aussi bien. Sans four à l'école, une salade de fruits donne la même suite d'images à prendre vous-même.` } },
+'K:build-instruments#fabriquer-un-instrument': {
+  title: `Fabriquer un instrument de musique`,
+  objective: `Les élèves choisissent les matériaux d'un instrument, le fabriquent et comparent les bruits obtenus.`,
+  routine: `Séance 1 : bouteilles fermées, une avec du coton, une avec du riz, une vide. Laquelle chante ? On secoue l'une après l'autre, yeux fermés. Et un élastique tendu sur une boîte sans couvercle, si on le pince ? Trois familles de gestes apparaissent : frapper, pincer, souffler. Séance 2 : à votre table, chacun choisit et remplit à la cuillère avec un entonnoir ; on visse, on essaie, on enlève ou on ajoute, et vous collez le bouchon à la fin. On entoure sur la fiche ce qu'il fallait pour chaque instrument, on dessine le sien, puis l'orchestre accompagne une chanson connue : doucement, fort, silence.`,
+  note: { mistake: `Il remplit la bouteille jusqu'en haut : plus rien ne bouge, plus de bruit. Le choix se fait aussi à la couleur, jamais à l'essai.`,
+    words: `« Écoute avant de choisir. Pourquoi le coton ne fait-il pas de bruit ? » « Enlève la moitié du riz : que remarques-tu ? »`,
+    watch: `Les graines restent dans des bouteilles collées à la colle forte par vous ; aucune ne traîne au sol. Avec un ballon, pensez au latex et aux morceaux que l'on avale. Prévoyez un signe pour le silence, il servira toute la séance. Les casques anti-bruit sont permis à qui les demande.` } },
+'K:give-the-steps#je-donne-les-consignes': {
+  title: `Je donne les consignes, mon camarade les suit`,
+  objective: `Les élèves disent une suite de consignes précises pour qu'un camarade construise la même chose sans la voir.`,
+  routine: `Séance 1 : vous êtes le robot, la classe vous explique comment mettre un manteau. « Mets le bras ! » Vous mettez le bras… sur la tête. Rires, puis réparation : dans quoi, où, quand ? Séance 2 : deux enfants, un livre ouvert debout entre eux. L'un regarde le modèle et parle, l'autre a les formes et construit. On enlève le livre : pareil ou pas ? Quel mot a manqué ? On échange les rôles. Ceux qui ont fini inventent un modèle.`,
+  note: { mistake: `« Tu mets ça là. » Il montre du doigt derrière le livre et croit que l'autre voit ce qu'il voit.`,
+    words: `« Il ne te voit pas. Dis-lui la forme, la couleur, puis l'endroit. » « Tu as dit à côté : à gauche ou à droite ? »`,
+    watch: `Une différence à la fin n'est pas une faute, c'est la recherche du mot manquant. Mettez un parleur sûr avec un enfant qui débute en français : il écoute, construit et répète. Le modèle à trois formes suffit à beaucoup. Ce que vous notez : qui parle dans l'ordre, une seule chose à la fois.` } },
+'K:electricity-detectives#les-detectives-de-l-electricite': {
+  title: `Les détectives de l'électricité`,
+  objective: `Les élèves reconnaissent les objets électriques, prise ou pile, et connaissent les gestes sûrs et économes.`,
+  routine: `Séance 1 : loupe en carton pendue au cou, les mains derrière le dos, les détectives cherchent dans l'école ce qui marche à l'électricité. On regarde, on ne touche pas ; vous collez une étoile. De retour : et si le courant s'arrêtait, que ferait-on encore ? Séance 2 : devant une lampe de poche, on découvre la pile qui se cache. Sur la fiche, prise, pile, ou ni l'un ni l'autre. Chaque semaine, deux gardiens de la lumière éteignent quand la classe sort.`,
+  note: { mistake: `La télécommande n'a pas de fil, donc « elle n'est pas électrique ». Le vélo « marche tout seul », donc il l'est.`,
+    words: `« Qu'est-ce qui le fait marcher : un fil, une pile cachée ou toi ? »`,
+    watch: `La règle se dit souvent et sans histoire effrayante : jamais de doigt ni d'objet dans une prise, jamais les mains mouillées, et un fil abîmé se montre à un adulte. Les piles boutons avalées sont une urgence : aucune à portée. Un jeu lumineux de la maison peut contredire l'image : demandez alors à l'enfant ce qu'il a chez lui et donnez-lui raison.` } },
+} };

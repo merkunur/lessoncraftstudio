@@ -344,4 +344,5 @@ Object.assign(P, require('./fr-lit-1.js').P);   // (fr-units-1) le français du 
 Object.assign(P, require('./fr-lit-2.js').P);   // (fr-units-2) le début du CE1, en français
 Object.assign(P, require('./fr-lit-3.js').P);   // (fr-units-3) le français du CE2 : la forme B dans un autre ordre
 Object.assign(P, require('./fr-math-gaps.js').P);   // (fr-math-gaps) les leçons de maths ajoutées, la monnaie du CP en euros entiers
+Object.assign(P, require('./fr-ladders.js').P);   // (fr-ladders) les cinq positionnements de français, les deux bilans du geste d'écriture (GS)
 module.exports = { P, LOC: 'fr' };

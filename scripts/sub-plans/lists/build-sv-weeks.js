@@ -166,15 +166,20 @@ const planOf = (grade, subject) => (['science', 'social'].includes(subject) ? un
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f).sv || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
 let SCOPE = '';
 const free = (used) => (y) => !used.has(y.slug) && !holidayPage('sv', y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
-function takePages(used, type, level, spare) {
-  const pg = pages.get(type);
-  const pick = (r) => { const x = pg[r].find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
+// (2026-12-22) a lesson hands out a copy no lesson of the units hands out, as assemble.js does (fresh-copies.json). A page of ONE letter
+// or numeral is no copy of another one: it stays the one the class has met, and the block is pinned to it (`pin`).
+const LESSON_COPIES = readJson(path.join(__dirname, '..', 'fresh-copies.json')).locales.includes('sv') ? require('../assemble.js').lessonPages(readJson(path.join(REPO, 'frontend', 'content', 'units', 'units.sv.json')).units) : null;
+const ONE_SIGN = new Set(['K-237', 'K-238']);
+function takePages(used, type, level, spare, pin) {
+  const pg = pages.get(type), re = pin ? new RegExp(pin) : null, ok = (y) => (!re || re.test(y.slug)) && free(used)(y);
+  const pick = (r) => { const x = (LESSON_COPIES && !ONE_SIGN.has(type) && pg[r].find((y) => ok(y) && !LESSON_COPIES.has(y.slug))) || pg[r].find(ok); if (x) used.add(x.slug); return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
   if (spare) return { core, hard: null, easy: null };
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
+const pinOf = (type, pg) => (LESSON_COPIES && ONE_SIGN.has(type) ? { pin: '^(' + [pg.core, pg.hard, pg.easy].filter(Boolean).join('|') + ')$' } : {});
 const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.core.some(free(used)); };
 
 const out = [], plan = [], report = {};
@@ -229,8 +234,9 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
     for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {
       if (grade === 'K') ringForm(d, subject, { early: 1, middle: Math.round(planOf(grade, subject).weeks / 2), late: planOf(grade, subject).weeks }[d.position] || 1);
       for (const b of d.blocks) {
-        const pg = takePages(used, b.type, b.level, b.spare);
+        const pg = takePages(used, b.type, b.level, b.spare, b.pin);
         if (!pg) { problems.push(d.id + ' ' + b.key + ': no page of ' + b.type + ' is left'); continue; }
+        Object.assign(b, pinOf(b.type, pg)); if (b.title && PAGE_TITLES[pg.core]) b.title = PAGE_TITLES[pg.core];
         kindTypeUses.set(b.key + ' ' + b.type, (kindTypeUses.get(b.key + ' ' + b.type) || 0) + 1);
         TYPES_TAKEN.add(b.type); POINTS_TAKEN.add(b.point);
         plan.push({ grade, subject, id: d.id, position: d.position, key: b.key, minutes: b.minutes, point: b.point, type: b.type, ...pg });
@@ -308,7 +314,7 @@ for (const [what, grade, subject, toWeek, fromWeek = 1] of ORDER) {
       today.add(e.point); todayTypes.push(e.type); todayKinds.add(key); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
       kindTypeUses.set(key + ' ' + e.type, (kindTypeUses.get(key + ' ' + e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
-      blocks.push({ key, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}), ...(spare ? { spare: true } : {}) });
+      blocks.push({ key, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}), ...(spare ? { spare: true } : {}), ...pinOf(e.type, pg) });
       plan.push({ grade, subject, id, week: w, key, minutes, point: e.point, type: e.type, ...pg });
       R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
     }

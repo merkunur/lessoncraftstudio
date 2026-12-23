@@ -1,0 +1,30 @@
+{
+ "id": "wave-b2var-sv",
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [
+  "animals",
+  "vehicles",
+  "toys",
+  "fruits",
+  "animals bw",
+  "fruits bw",
+  "farm animals bw",
+  "toys bw"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G1-283",
+  "K-316"
+ ],
+ "themeOverrides": {
+  "G1-283": "animals",
+  "K-316": "animals"
+ },
+ "_note": "2026-12-22 sv-defects-2 review: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

@@ -19,7 +19,10 @@
       "packaging": false,
       "family": "paper",
       "picOpened": true,
-      "note": "a lined sheet with a clip; pale in mono (never with letter on one page, never next to package)"
+      "note": "a lined sheet with a clip; pale in mono (never with letter on one page, never next to package)",
+      "retiredIn": [
+        "G1-364:fr"
+      ]
     },
     {
       "id": "notebook",
@@ -164,6 +167,9 @@
       "packaging": true,
       "family": "honey",
       "picOpened": true,
+      "retiredIn": [
+        "G1-364:fr"
+      ],
       "note": "a honey jar with a wooden lid"
     },
     {

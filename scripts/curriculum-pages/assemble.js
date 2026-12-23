@@ -167,7 +167,10 @@ function assemble(loc, opts = {}) {
     // is a time, not a part), or a numbered goal, whose members are its own components
     const ascii = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae');
     const made = (n) => {
-      if (d.partBy === 'domain' && n.domain) { const [a, b] = n.domain.split(' › '); return { id: ascii(a + (b ? '-' + b : '')), kind: 'subarea', f: n.f, text: b || a, group: b ? a : null }; }
+      // `domainOf` (fr-units-world-k): an objective the document prints under a heading about something else (safety under « états de la matière ») stands under its part’s own title
+      if (d.partBy === 'domain' && (n.domain || (d.domainOf || {})[n.id])) { const [a, b] = ((d.domainOf || {})[n.id] || n.domain).split(' › '); return { id: ascii(a + (b ? '-' + b : '')), kind: 'subarea', f: n.f, text: b || a, group: b ? a : null }; }
+      // (fr-units-world-k, 2026-12-22) objectives that stand under no competence of their own (French programme 2026, « Se repérer dans le temps ») take the name of their part
+      if (d.partBy === 'domain') { const h = headOf(n); return h ? { id: ascii(h.text), kind: 'subarea', f: n.f, text: h.text, group: null } : null; }
       if (d.partBy === 'label') { let g = n; while (!g.label && up(g)) g = up(g); if (!g.label) return null; const name = (d.names || {})[g.id]; if (!name) { bad(where + ': no short name (names) for ' + g.id); return null; } return { id: g.id, kind: 'numbered', f: g.f, label: g.label[0].toUpperCase() + g.label.slice(1), text: name, group: g.domain ? g.domain[0].toUpperCase() + g.domain.slice(1) : null, own: g }; }
       return null;
     };

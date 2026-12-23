@@ -181,7 +181,8 @@
       "points": [
         "K:count-syllables",
         "1:syllables-split",
-        "1:word-families-syllable-reading"
+        "1:word-families-syllable-reading",
+        "2:end-of-the-sound-group"
       ]
     },
     "estimation-jar": {
@@ -222,7 +223,8 @@
     "dictation-desk": {
       "points": [
         "1:spell-picture-words",
-        "1:digraphs"
+        "1:digraphs",
+        "2:dictation-sound-groups"
       ]
     },
     "home-language-bridge": {

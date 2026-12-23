@@ -12614,6 +12614,282 @@
    ],
    "why": "The child reads the portrait of a person of the kingdom, fills in the card, compares and asks a question. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:work-landscapes": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for reading a landscape of work",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:noun-four-forms": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:past-tense-endings": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:verb-table": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:e-or-ae": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the choice between e and æ, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:da-or-naar": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the choice between da and når, a point of Norwegian word use",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:comma-before-men": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the comma between two sentences joined by but",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:wordplay": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for tongue twisters, riddles and puns",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sings and reads the words of a folk song, finds rhyme, refrain and old words, writes new verses and invents a movement to it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the two written forms of Norwegian",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:read-nynorsk": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for a text in nynorsk",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:nordic-neighbours": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the comparison of Norwegian, Swedish and Danish",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts foods into the five parts of the Dutch food wheel, fills a lunch box from the parts and finds what does not belong in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the year of a tulip bulb in order and names bulb, roots, stem, leaf and flower. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the autumn and winter feasts of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:koningsdag": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the King’s birthday of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:nederland-on-the-map": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for a first map of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a windmill, puts the way of the force from the sails to the stones in order, says which mill does what and why the cap is turned. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the layers of a dike, builds and tests three small dikes of sand, clay and both, writes what it thought and saw and explains why the Netherlands has dikes. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "FAE.3.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads signs for cyclists, names what makes a bicycle safe, puts the steps of turning left in order and checks a real bicycle.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "FAE.3.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells safe from unsafe near water, reads the flags on the beach, puts the steps of helping (call, reach out, 112) in order and writes rules for a day at the water. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the things in a Dutch room of about 1900, pairs then with now, reads about two children of that time, compares and writes what it would miss.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names six landscapes of the Netherlands, matches descriptions, reads the landscapes on a map and describes one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:dutch-holidays": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the feast days and days of remembrance of the Netherlands",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "HIS.4.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears or reads a short text about the war, tells 4 May from 5 May, says why people are silent, puts the evening in order and writes what freedom is to it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from milk to cheese in order, uses the words for whey, rennet and curd, reads how long a cheese ripens and explains the steps. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child writes a question about a thing from nature, tries it out or asks someone, draws what it did and tells what it found out.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tastes samples, names the taste, says what it likes and compares with a friend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what makes the school meal good for everyone and writes a rule for the meal. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the steps before cooking in order, tells clean from not clean and writes two things to do before cooking. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:my-invention": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for an invention of the child’s own",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:why-17-may": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the national day of Norway and its reason",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:symbols-of-norway": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the symbols of the Norwegian state",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:how-the-world-began": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:noah-story": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:lost-sheep": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:the-crying-camel": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

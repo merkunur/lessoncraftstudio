@@ -28,6 +28,10 @@ const POSITIONS = {
 const oralGs = (S, G) => S.id === 'fr' && G.id === 'gs';
 // maths, GS to CE2: a counting game, two sheets, a quiet moment (fr-math-gaps, 2026-12-22)
 const twoMath = (S) => S.id === 'ma';
+// the grande section names its fields with the words of the programme de maternelle (fr-units-world-k, 2026-12-22)
+const MAT = { sc: { word: 'explorer le monde', short: 'explorer le monde', slug: 'explorer-le-monde', full: 'pour explorer le monde' }, hg: { word: 'temps, espace et vivre ensemble', short: 'vivre ensemble', slug: 'temps-espace-vivre-ensemble', full: 'sur le temps, l\'espace et le vivre ensemble' } };
+const mat = (S, G) => (G.id === 'gs' && MAT[S.id]) || null;
+const matTitle = (S, G, tail) => 'Séance de remplacement en grande section : ' + mat(S, G).word + ', ' + tail;
 const twoCe2 = (S, G) => S.id === 'fr' && G.word === 'CE2';   // as the CE1: two sheets, a word game before, a quiet moment after (fr-units-3, 2026-12-22)
 const twoCe1 = (S, G) => S.id === 'fr' && G.word === 'CE1';   // two sheets, a word game before, a quiet moment after (fr-units-2, 2026-12-22)
 // the CP, français: two sheets and two spare ones, the rest is said and played (fr-units-1, 2026-12-22)
@@ -36,22 +40,23 @@ const fit = (...texts) => texts.find((t) => t.length <= 160) || texts[texts.leng
 module.exports = {
   locale: 'fr', SUBJECTS, GRADES, POSITIONS,
   weekSlug: 'semaine',
+  capClosing: (g, s, e) => (g === 'K' && /science|social/.test(s) && /how-to-draw|mazes|turn-a-shape|dot-to-dot/.test(e.point) ? 5 : 0),   // (fr-units-world-k)
   preferFresh: 150, // a type with a page of its own left comes first (fr-math-gaps, 2026-12-22)
   schoolWeeks: 36, // the French school year (calendrier scolaire); a plan may run longer
-  slug: (S, G) => 'seance-de-remplacement-' + S.slug + '-' + G.slug,
+  slug: (S, G) => 'seance-de-remplacement-' + (mat(S, G) || S).slug + '-' + G.slug,
   week: (S, G, w, n, blocks) => ({
-    title: 'Séance de remplacement en ' + S.word + ', ' + G.word + ' : semaine ' + w,
-    metaTitle: 'Séance de remplacement ' + S.short + ' ' + G.short + ' : semaine ' + w,
-    metaDescription: (blocks || []).some((b) => b.workshop) ? 'Séance de remplacement en maths pour ' + G.forIt + ', semaine ' + w + ' : un jeu de nombres, un atelier sans fiche, une fiche, un retour au calme. 45 minutes.' : twoMath(S) ? fit('Séance de remplacement en mathématiques pour ' + G.forIt + ', semaine ' + w + ' : un jeu de calcul, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.', 'Séance de remplacement en maths pour ' + G.forIt + ', semaine ' + w + ' : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.') : twoCe2(S, G) ? 'Séance de remplacement en français pour le CE2, semaine ' + w + ' : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.' : twoCe1(S, G) ? 'Séance de remplacement en français pour le CE1, semaine ' + w + ' : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.' : oralGs(S, G) ? 'Séance de remplacement en français pour la grande section, semaine ' + w + ' : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.' : oralCp(S, G) ? 'Séance de remplacement en français pour le CP, semaine ' + w + ' : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.' : fit(...[', sans notion nouvelle.', '.'].map((end) => 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ', semaine ' + w + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes' + end)),
+    title: mat(S, G) ? matTitle(S, G, 'semaine ' + w) : 'Séance de remplacement en ' + S.word + ', ' + G.word + ' : semaine ' + w,
+    metaTitle: mat(S, G) ? 'Remplacement GS, ' + mat(S, G).short + ' : semaine ' + w : 'Séance de remplacement ' + S.short + ' ' + G.short + ' : semaine ' + w,
+    metaDescription: mat(S, G) ? 'Séance de remplacement ' + mat(S, G).full + ' en grande section, semaine ' + w + ' : un jeu, deux fiches, un retour au calme. 45 minutes.' : (blocks || []).some((b) => b.workshop) ? 'Séance de remplacement en maths pour ' + G.forIt + ', semaine ' + w + ' : un jeu de nombres, un atelier sans fiche, une fiche, un retour au calme. 45 minutes.' : twoMath(S) ? fit('Séance de remplacement en mathématiques pour ' + G.forIt + ', semaine ' + w + ' : un jeu de calcul, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.', 'Séance de remplacement en maths pour ' + G.forIt + ', semaine ' + w + ' : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.') : twoCe2(S, G) ? 'Séance de remplacement en français pour le CE2, semaine ' + w + ' : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.' : twoCe1(S, G) ? 'Séance de remplacement en français pour le CE1, semaine ' + w + ' : un jeu de mots, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.' : oralGs(S, G) ? 'Séance de remplacement en français pour la grande section, semaine ' + w + ' : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.' : oralCp(S, G) ? 'Séance de remplacement en français pour le CP, semaine ' + w + ' : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.' : fit(...[', sans notion nouvelle.', '.'].map((end) => 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ', semaine ' + w + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes' + end)),
   }),
   fixed: (S, G, P, n) => ({
-    title: 'Séance de remplacement en ' + S.word + ', ' + G.word + ' : ' + P.word,
-    metaTitle: 'Séance de remplacement ' + S.short + ' ' + G.short + ' : ' + P.word,
-    metaDescription: twoMath(S) ? fit('Séance de remplacement en mathématiques pour ' + G.forIt + ' ' + P.meta + ' : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.') : twoCe2(S, G) ? 'Séance de remplacement en français pour le CE2 ' + P.meta + ' : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.' : twoCe1(S, G) ? 'Séance de remplacement en français pour le CE1 ' + P.meta + ' : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.' : oralGs(S, G) ? 'Séance de remplacement en français pour la grande section ' + P.meta + ' : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.' : oralCp(S, G) ? 'Séance de remplacement en français pour le CP ' + P.meta + ' : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.' : 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ' ' + P.meta + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes.',
+    title: mat(S, G) ? matTitle(S, G, P.word) : 'Séance de remplacement en ' + S.word + ', ' + G.word + ' : ' + P.word,
+    metaTitle: mat(S, G) ? 'Remplacement GS, ' + mat(S, G).short + ' : ' + P.word : 'Séance de remplacement ' + S.short + ' ' + G.short + ' : ' + P.word,
+    metaDescription: mat(S, G) ? 'Séance de remplacement ' + mat(S, G).full + ' en grande section, ' + P.meta + ' : un jeu, deux fiches, un retour au calme. 45 minutes.' : twoMath(S) ? fit('Séance de remplacement en mathématiques pour ' + G.forIt + ' ' + P.meta + ' : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.') : twoCe2(S, G) ? 'Séance de remplacement en français pour le CE2 ' + P.meta + ' : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.' : twoCe1(S, G) ? 'Séance de remplacement en français pour le CE1 ' + P.meta + ' : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.' : oralGs(S, G) ? 'Séance de remplacement en français pour la grande section ' + P.meta + ' : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.' : oralCp(S, G) ? 'Séance de remplacement en français pour le CP ' + P.meta + ' : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.' : 'Séance de remplacement en ' + S.word + ' pour ' + G.forIt + ' ' + P.meta + ' : ' + n + ' fiches de révision et le déroulé pour le remplaçant. 45 minutes.',
   }),
   SLOTS: require('./_lesson-slots.js'),
   // the moments without a sheet: the grande section, français (fr-units-k, 2026-12-22)
-  oral: (...a) => require('./fr-rings.js')(...a) || require('./fr-rings-2.js')(...a) || require('./fr-rings-3.js')(...a) || require('./fr-rings-math.js')(...a),
+  oral: (...a) => require('./fr-rings.js')(...a) || require('./fr-rings-2.js')(...a) || require('./fr-rings-3.js')(...a) || require('./fr-rings-math.js')(...a) || require('./fr-rings-world-k.js')(...a),
   // the main workshop without a sheet of four weeks of the grande section, maths (REVIEW-3, 2026-12-22)
   workshop: (...a) => require('./fr-rings-math.js').workshop(...a),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
@@ -60,13 +65,23 @@ module.exports = {
     ...['K', '1', '2', '3'].map((g) => ['fixed', g, 'math']), ...['K', '1', '2', '3'].map((g) => ['weeks', g, 'math']),
     // français: after the maths lessons, which keep their pages (fr-units-1, 2026-12-22)
     ...['1', 'K', '2', '3'].flatMap((g) => [['fixed', g, 'literacy'], ['weeks', g, 'literacy']]),
+    // explorer le monde, vivre ensemble: at the end, so the lessons before keep their pages (fr-units-world-k, 2026-12-22)
+    ...['fixed', 'weeks'].flatMap((x) => [[x, 'K', 'science'], [x, 'K', 'social']]),
   ],
   EXCLUDED: { ...require('./_lesson-excluded.js') },
   // LESSONS[school year][subject][early|middle|late] = [[kind, minutes, teaching point, worksheet type] × 4]; the first block
   // opens the lesson, the last one closes it, 35 to 45 minutes. Every block is review (scripts/sub-plans/position.js). Model:
   // LESSONS in lists/build-sv-defs.js
   LESSONS: {
-    K: { math: {
+    K: { science: {
+      early: [["morning",10,"P:fire-brigade-kit","K-994"], ["science",15,"K:five-senses","K-355"], ["logic",10,"K:natural-made","K-214"], ["closing",10,"K:turn-a-shape-into-a-picture","K-770"]],
+      middle: [["morning",10,"K:what-is-missing","K-768"], ["science",15,"K:what-things-are-for","K-748"], ["logic",10,"K:garden-minibeasts","K-973"], ["closing",10,"P:snow-tracks","K-990"]],
+      late: [["morning",10,"P:safe-at-the-water","K-159"], ["science",15,"K:emergency-112","K-970"], ["logic",10,"K:animal-groups-homes","K-209"], ["closing",10,"P:flower-wreath-pattern","K-147"]],
+    }, social: {
+      early: [["morning",10,"P:my-coat-hook","K-149"], ["social",15,"K:class-rules","K-712"], ["logic",10,"K:put-materials-back","K-871"], ["closing",10,"P:how-many-are-we","K-157"]],
+      middle: [["morning",10,"K:dot-to-dot-sequence","K-285"], ["social",15,"K:making-a-new-friend","K-807"], ["logic",10,"K:my-day","K-886"], ["closing",10,"P:bird-table-count","K-150"]],
+      late: [["morning",10,"K:spot-the-difference","K-399"], ["social",15,"K:neighborhood-map","K-723"], ["logic",10,"K:road-safety","K-369"], ["closing",10,"K:mazes","K-406"]],
+    }, math: {
       early: [['morning', 10, 'K:same-different-visual', 'K-039'], ['math', 15, 'K:count-how-many', 'K-027'], ['numbers', 10, 'K:shape-naming', 'K-368'], ['closing', 10, 'K:mazes', 'K-405']],
       middle: [['morning', 10, 'K:numeral-formation', 'K-237'], ['math', 15, 'K:number-bonds-k', 'K-274'], ['numbers', 10, 'K:compare-groups', 'K-606'], ['closing', 10, 'K:mazes', 'K-413']],
       late: [['morning', 10, 'K:dot-to-dot-sequence', 'K-294'], ['math', 15, 'K:count-on', 'K-444'], ['numbers', 10, 'K:count-sides', 'K-075'], ['closing', 10, 'K:patterns', 'K-049']],

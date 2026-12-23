@@ -323,4 +323,4 @@ const winkel = {
   },
 };
 
-module.exports = { PAGES: { 'K-133': kleed, 'K-134': glas, 'K-135': wegen, 'K-136': uren, 'K-137': kalender, 'K-138': hoelang, 'K-139': winkel }, scene, fitScene, kleedOp, inhoud, VAT, GEW, WAAR, thumb, tel, plek, yn };
+module.exports = { PAGES: { 'K-133': kleed, 'K-134': glas, 'K-135': wegen, 'K-136': uren, 'K-137': kalender, 'K-138': hoelang, 'K-139': winkel }, scene, fitScene, klaps, kleedOp, inhoud, VAT, GEW, WAAR, thumb, tel, plek, yn };

@@ -152,7 +152,8 @@ for (const [pathId, list] of Object.entries(STEPS)) {
   const steps = [];
   for (const [unitId, n, opt] of list) {
     const u = units.get(unitId), l = u && u.lessons.find((x) => x.n === n), c = checks.find((x) => x.unit === unitId);
-    const part = c && c.parts.find((x) => x.lesson === n);
+    // (nl, 2026-12-22) opt.authored: the cards of this step are written by hand (authored/<loc>.js, key "check|unit|lesson"), so its lesson needs no part in the unit check
+    const part = (c && c.parts.find((x) => x.lesson === n)) || (l && c && opt && opt.authored && opt.type ? { type: opt.type } : null);
     if (!l || !part) { problems.push(pathId + ': ' + unitId + ' lesson ' + n + ' has no part in its unit check'); continue; }
     // (G1 2026-12-14) opt.type: the step takes another worksheet its lesson hands out (the harder Einmaleins row)
     if (opt && opt.type && !(l.paper || []).some((x) => x.type === opt.type)) { problems.push(pathId + ': ' + unitId + ' lesson ' + n + ' hands out no ' + opt.type); continue; }

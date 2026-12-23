@@ -769,6 +769,102 @@
     }
    ],
    "why": "The child judges whether scenes respect that everyone is free to believe or not and explains sentences of the French school charter. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells what belongs to Sint-Maarten, Sinterklaas and Christmas, puts the three feasts in the order of the year and tells about one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches pictures to Dutch feast days and days of remembrance, puts them in the order of the year, tells feast from remembrance and says why the day exists. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses what to do in small everyday dilemmas, draws an ending and gives a reason with because. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14597",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14590",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears four answers to how the world began (science, Jews and Christians, Muslims, Hindus), matches them to pictures and draws or asks something of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:noah-story": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the story of Noah in order, says what the rainbow promises and writes a promise. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:lost-sheep": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the parable of the lost sheep in order, answers questions about it and tells of something it lost itself."
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the story of Muhammad and the camel in order, says what is true in it and how it is good to an animal itself. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the story of Siddhartha and the swan in order and says who should get the swan and why. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

@@ -88,7 +88,7 @@ const docOf = (title, body) => '<!doctype html><html lang="' + loc + '"><head><m
 function html(unit) {
   textsFor(unit);
   const grade = messages.seo.educational_level[LEVEL_KEY[unit.grade]] || unit.grade;
-  const subject = ui['subject_' + unit.subject] || unit.subject;
+  const subject = ui['subject_' + unit.subject + '_' + unit.grade] || ui['subject_' + unit.subject] || unit.subject;
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
   // (a framework without codes, such as the German Bildungsstandards, is named by the heading the objective stands under)
   const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches').map((s) => (s.code ? [s.framework, s.code].join(' ') : (s.title || s.framework))).filter(Boolean))];

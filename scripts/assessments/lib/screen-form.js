@@ -132,10 +132,23 @@ const SCREEN_READ = `window.__scRead = function (paperParts, keys) {
   return { css, sections: out };
 };`;
 
+/**
+ * (2026-12-23) a redrawn or new drawing (the overlay) has its own address, makers-assets/overlay-512/<sha1 of the 512 render, 12>/<theme>/<file>
+ * (the address the makers use, image-cache/resolve.js overlayPath): under the library's address the site has the OLD drawing or none
+ * (22 pictures were missing in the French and Norwegian screen forms). screen-pictures.js sends the files.
+ */
+function overlayUrl(rest) {
+  const f = require('path').join(__dirname, '..', '..', 'worksheet-gen', 'cache', 'overlay', 'themes-512', decodeURIComponent(rest));
+  const fs = require('fs');
+  if (!fs.existsSync(f)) throw new Error('screen form: no 512 render of the drawing ' + decodeURIComponent(rest));
+  return '/makers-assets/overlay-512/' + require('crypto').createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 12) + '/' + rest;
+}
+
 /** the PC's picture and font files → the addresses the site serves them at (the makers' assets; lib/platform/browser.js) */
 function webUrls(s) {
   return String(s)
-    .replace(/file:\/\/\/[^"')\s]*?\/scripts\/worksheet-gen\/cache\/(?:overlay\/)?(?:themes-512|themes)\/([^"')\s]+)/g, (m, rest) => '/makers-assets/themes-512/' + rest)
+    .replace(/file:\/\/\/[^"')\s]*?\/scripts\/worksheet-gen\/cache\/overlay\/(?:themes-512|themes)\/([^"')\s]+)/g, (m, rest) => overlayUrl(rest))
+    .replace(/file:\/\/\/[^"')\s]*?\/scripts\/worksheet-gen\/cache\/(?:themes-512|themes)\/([^"')\s]+)/g, (m, rest) => '/makers-assets/themes-512/' + rest)
     .replace(/file:\/\/\/[^"')\s]*?\/scripts\/worksheet-gen\/assets\/fonts\/([^"')\s]+)/g, (m, f) => '/makers-assets/fonts/' + f);
 }
 

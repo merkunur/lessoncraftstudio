@@ -59,10 +59,50 @@
   ]
  },
  "nl": {
+  "2 literacy": [
+   { "slug": "synoniemen-g1395", "why": "a copy the lessons of groep 3 hand out" },
+   { "slug": "alfabetische-volgorde-dieren-g1245", "why": "a copy the lessons of groep 3 hand out" },
+   { "slug": "sorteren-g1608", "why": "a copy the lessons of groep 3 hand out" },
+   { "slug": "lettergrepen-verdelen-rond-het-huis-g1328-2", "why": "a copy the lessons of groep 4 hand out" },
+   { "slug": "woordsoorten-speelgoed-g1293", "why": "a copy the lessons of groep 4 hand out" },
+   { "slug": "verschillen-zoeken-g2388", "why": "a copy a unit of groep 4 hands out" },
+   { "slug": "leren-tekenen-g1416-9", "why": "Santa Claus does not belong to every week of the year" }
+  ],
   "1 literacy": [
    { "slug": "hakken-en-plakken-beroepen-k329-3", "why": "the page is in the list of decks but its files answer 404 on the live site (2026-12-22)" },
    { "slug": "husselzinnen-speelgoed-zw-g1282-2", "why": "a toy tank as the first sentence; the other copies fit a guest teacher's lesson better" },
-   { "slug": "fonologisch-bewustzijn-g1882", "why": "the same ten words as fonologisch-bewustzijn-g1882-5" }
+   { "slug": "fonologisch-bewustzijn-g1882", "why": "the same ten words as fonologisch-bewustzijn-g1882-5" },
+   { "slug": "doolhofpuzzels-g1420", "why": "a copy the lessons of this class hand out" },
+   { "slug": "letterkennis-k222-5", "why": "a copy the lessons of this class hand out" },
+   { "slug": "letterkennis-k223", "why": "a copy the lessons of this class hand out" }
+  ],
+  "K math": [
+   { "slug": "positiewoorden-speelgoed-k067", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tellen-met-plaatjes-dieren-k059", "why": "a copy the lessons of this class hand out" },
+   { "slug": "positiewoorden-dieren-k064", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tienraam-fruit-k004", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tellen-met-plaatjes-dieren-k011", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tellen-met-plaatjes-dieren-k007", "why": "a copy the lessons of this class hand out" },
+   { "slug": "meten-dieren-k038", "why": "a copy the lessons of this class hand out" },
+   { "slug": "groepen-vergelijken-speelgoed-k010", "why": "a copy the lessons of this class hand out" },
+   { "slug": "visueel-koppelen-speelgoed-k058", "why": "a copy the lessons of this class hand out" },
+   { "slug": "groottes-vergelijken-fruit-k035", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tellen-met-plaatjes-dieren-k060", "why": "a copy the lessons of this class hand out" },
+   { "slug": "positiewoorden-fruit-k066", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tellen-met-plaatjes-dieren-k002", "why": "a copy the lessons of this class hand out" },
+   { "slug": "vlakke-figuren-k371", "why": "a copy the lessons of this class hand out" },
+   { "slug": "meetkunde-k075", "why": "a copy the lessons of this class hand out" },
+   { "slug": "groottes-vergelijken-speelgoed-k037", "why": "a copy the lessons of this class hand out" },
+   { "slug": "patronen-dieren-k052", "why": "a copy the lessons of this class hand out" },
+   { "slug": "visuele-waarneming-dieren-k039", "why": "a copy the lessons of this class hand out" },
+   { "slug": "tellen-met-plaatjes-k070", "why": "a copy the lessons of this class hand out" },
+   { "slug": "honderdveld-fruit-k019", "why": "a copy the lessons of this class hand out" },
+   { "slug": "patronen-dieren-k050", "why": "a copy the lessons of this class hand out" },
+   { "slug": "kleuren-op-code-k266", "why": "a copy the lessons of this class hand out" },
+   { "slug": "patronen-dieren-g1155", "why": "a copy the lessons of this class hand out" }
+  ],
+  "3 math": [
+   { "slug": "afronden-op-tientallen-g3389", "why": "a copy the lessons of this class hand out" }
   ]
  }
 }

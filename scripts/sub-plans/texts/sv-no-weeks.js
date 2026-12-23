@@ -266,8 +266,8 @@ put('1:habitats-needs', 'G1-206',
   'Fråga: ”Jagar det andra djur, eller går det och betar?”');
 put('1:habitats-needs', 'G1-202',
   '”Var lever djuren? Titta på platserna på bladet och dra ett streck från varje djur till rätt plats.”',
-  'Läs platserna på bladet högt. Fråga: ”Vilka djur har fenor? Vilka har vingar?” Kroppen visar ofta var djuret lever. Gör det första djuret tillsammans.',
-  'Fråga: ”Har det ben, fenor eller vingar? Var får det sin mat?”');
+  'Läs platserna på bladet högt. Fråga: ”Vilka djur har fenor? Vilka har ben?” Kroppen visar ofta var djuret lever. Gör det första djuret tillsammans.',
+  'Fråga: ”Har det ben eller fenor? Var får det sin mat?”');
 put('1:habitats-needs', 'G1-407',
   '”Alla djur behöver mat och ett hem. Titta på varje djur. Ringa in maten det äter och hemmet det bor i.”',
   'Fråga: ”Vad behöver ett djur för att leva?” Samla svaren på tavlan. Gör det första djuret på bladet ihop: först maten, sedan hemmet.',
@@ -552,7 +552,7 @@ put('K:shared-meal', 'K-969',
   'Fråga: ”Vad behöver man ha i handen innan man kan ta maten?” Till den dukade platsen: barnet lägger händerna på bordet som gaffel och kniv och jämför med bilden.', 'läsa');
 put('K:food-allergies-keep-friends-safe', 'K-802',
   '”En del barn blir sjuka av viss mat. Det kallas allergi, och det är ingens fel. Lyssna på vad barnet inte tål och ringa in de två sakerna som det inte får äta.”',
-  'Förklara det röda strecket på bladet: den maten tål barnet inte. Säg vad bilderna i den första raden heter. Fråga: ”I vilka två finns det ägg?” Läs raden högt och gör den ihop. Fråga aldrig vem i klassen som har en allergi. Berättar ett barn själv är det bra.',
+  'Förklara det röda strecket på bladet: den maten tål barnet inte. Säg vad bilderna i den första raden heter. Läs raden högt och fråga: ”I vilka två finns det som barnet inte tål?” Gör den ihop. Fråga aldrig vem i klassen som har en allergi. Berättar ett barn själv är det bra.',
   'Säg vad maten är gjord av; det står på lärarbladet. Fråga sedan: ”Finns det i den här?”', 'läsa');
 put('K:germs-spread-vaccines-help', 'K-901',
   '”När man är förkyld kan kompisarna bli förkylda också. Titta på bilden och lyssna. Skyddar det kompisarna? Ringa in tummen upp eller tummen ner.”',

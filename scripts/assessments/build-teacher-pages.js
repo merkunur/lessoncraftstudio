@@ -34,7 +34,7 @@ const uiK = Object.assign({}, ui); for (const k of Object.keys(ui)) if (/_K$/.te
 // (fr-units-1, 2026-12-22) … and one for a subject (<key>_literacy: other words and sentences, no numbers), or for a grade's subject (<key>_1_literacy)
 const over = (base, tail) => { const ks = Object.keys(ui).filter((k) => k.endsWith(tail) && ui[k.slice(0, -tail.length)] != null); return ks.length ? Object.assign({}, base, Object.fromEntries(ks.map((k) => [k.slice(0, -tail.length), ui[k]]))) : base; };
 const UIS = new Map();
-const uiOf = (c) => { if (c.year && c.year.time === 'placement') return ui;
+const uiOf = (c) => { if (c.year && c.year.time === 'placement') return over(over(ui, '_placement_' + c.subject), '_placement_' + c.year.path);   // (fr-ladders) a placement check's own words
   const g = String(c.grade), id = g + '|' + c.subject; if (UIS.has(id)) return UIS.get(id);
   let u = c.subject ? over(ui, '_' + c.subject) : ui; if (g === 'K') u = u === ui ? uiK : over(u, '_K'); if (c.subject) u = over(u, '_' + g + '_' + c.subject);
   UIS.set(id, u); return u; };
@@ -64,7 +64,7 @@ function readAloud(c) {
   const ui = uiOf(c);
   // (sv-units-k review, 2026-12-22) cards with a picture mark: what the adult says before each card, the mark beside it
   if (ui.markSay && c.sections.some((s) => (s.marksA || []).some(Boolean))) {
-    const said = (s, m, t) => (m || []).map((id, i) => (id ? '<p class="read say">' + MARKS.svg(id, 22) + '<span>' + esc(fill(ui.markSay, { mark: ui['mark_' + id], text: t[i] })) + '</span></p>' : '')).join('');
+    const said = (s, m, t) => (m || []).map((id, i) => (id ? '<p class="read say">' + MARKS.svg(id, 22) + '<span>' + esc(fill(ui.markSay, { mark: ui['mark_' + id], text: t[i] }).replace(loc === 'nl' ? 'Luister: Luister:' : '\0', 'Luister:')) + '</span></p>' : '')).join('');
     const rows = c.sections.filter((s) => (s.marksA || []).some(Boolean)).map((s) => '<tr><td class="p">' + s.part + '</td><td>' + said(s, s.marksA, s.saysA) + '</td><td>' + said(s, s.marksB, s.saysB) + '</td></tr>').join('');
     return '<style>.say{display:flex;gap:2mm;align-items:flex-start}.say svg{flex:0 0 auto}</style><section class="reads-page"><h2>' + esc(ui.markTitle) + '</h2><p class="lead">' + esc(ui.markLead) + '</p><table class="score reads"><thead><tr><th>'
       + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpReadA) + '</th><th>' + esc(ui.tpReadB) + '</th></tr></thead><tbody>' + rows + '</tbody></table></section>';
@@ -98,15 +98,15 @@ const inQ = (t) => (ui.tpWrTasks.includes('„{a}') ? String(t).replace(/„([^�
 // (F-5 review) an observation part may name its own heads (rubric ui: a reading-aloud part is "Lesen", not "Sprechen und Zuhören")
 const wui = (W, k) => (W && W.observe && ((W.ui || {})[OBS[k]] || ui[OBS[k]])) || ui[k];
 const pointRef = (i) => fill(ui.tpWrPointRef, { n: i + 1 });
-function writingRows(W) {
-  return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(wui(W, 'tpWrPart')) + '</b></td><td>' + esc(fill(ui.tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</td><td class="n">' + W.max + '</td></tr>'
-    + W.points.map((p, i) => '<tr class="wp"><td></td><td><b>' + esc(pointRef(i)) + '</b> ' + esc(p.name) + '</td><td>' + esc(kindOf(p)) + '</td><td class="n">' + p.max + '</td></tr>').join('');
+function writingRows(W, own) {   // own: the wording of the grade's subject (nl-units-k: ‘Kijkmoment A’, not ‘Toets A’)
+  return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(wui(W, 'tpWrPart')) + '</b></td><td>' + esc(fill((W.ui || {}).tpWrTasks || (own || ui).tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</td><td class="n">' + (W.noFigures ? '' : W.max) + '</td></tr>'
+    + W.points.map((p, i) => '<tr class="wp"><td></td><td><b>' + esc(pointRef(i)) + '</b> ' + esc(p.name) + '</td><td>' + esc(kindOf(p)) + '</td><td class="n">' + (W.noFigures ? '' : p.max) + '</td></tr>').join('');
 }
 const uiAll = ui;
 function rubricSection(W, R, ui = uiAll) {
   const LV = [['notYet', 'wrNotYet', 0], ['nearly', 'wrNearly', 1], ['secure', 'wrSecure', 2]];
-  const point = (p, i) => '<div class="wpoint"><h3><span class="ref">' + esc(pointRef(i)) + '</span> ' + esc(p.name) + ' <small>' + esc(kindOf(p)) + ' · /2</small></h3>'
-    + '<table class="rub"><thead><tr><th></th>' + LV.map(([, k, v]) => '<th>' + esc(ui[k]) + ' · ' + v + '</th>').join('') + '</tr></thead><tbody>'
+  const point = (p, i) => '<div class="wpoint"><h3><span class="ref">' + esc(pointRef(i)) + '</span> ' + esc(p.name) + ' <small>' + esc(kindOf(p)) + (W.noFigures ? '' : ' · /2') + '</small></h3>'
+    + '<table class="rub"><thead><tr><th></th>' + LV.map(([, k, v]) => '<th>' + esc(ui[k]) + (W.noFigures ? '' : ' · ' + v) + '</th>').join('') + '</tr></thead><tbody>'
     + '<tr><th>' + esc((W.observe && ui.tpObsShows) || ui.tpWrShows) + '</th>' + LV.map(([l]) => '<td>' + esc(p[l].shows) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrExample) + '</th>' + LV.map(([l]) => '<td class="ex">' + esc(p[l].example) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrNext) + '</th>' + LV.map(([l]) => '<td>' + esc(p.next[l]) + '</td>').join('') + '</tr>'
@@ -123,15 +123,16 @@ function html(c) {
   if (W && !R) throw new Error(c.unit + ': the check has a writing part and rubrics/' + loc + '.json has no entry for it');
   if (W && W.observe && String(c.grade) === 'K' && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, ui.tpObsGridKey ? { tpObsGridKey: ui.tpObsGridKey } : {}, R.ui);   // (förskoleklass texts, `_K`)
   if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
+  if (W && W.observe && ui.obsNoFigures) W.noFigures = true;   // (fr-ladders) ui.obsNoFigures: what the adult sees of a child of five is a word, never 0, 1, 2
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
   // (nl-math-checks 2026-12-22) a part that asks of several lessons names each of them
   const alsoOf = (s) => (s.also || []).map((x) => '<br><b>' + esc(fill(ui.lessonRef, { n: x.lesson })) + '</b> ' + esc(x.title)).join('');
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + alsoOf(s) + '</td><td>' + esc(/\{[A-Za-z_]+\}/.test(s.typeTitle) ? ((lessonOf(s.lesson).paper || []).find((x) => x.type === s.type) || {}).title || s.lessonTitle : s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
-    + (W ? writingRows(W) : '') + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';
+    + (W ? writingRows(W, loc === 'nl' ? ui : null) : '') + (ui.tpNoTotal ? '' : '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>');   // (nl-units-k) tpNoTotal: a look at a child of five has no sum
   // the class record: one pair of narrow columns (A, B) per part, then the totals
-  const head = '<tr><th class="name" rowspan="2">' + esc(ui.tpColName) + '</th>' + c.sections.map((s) => '<th colspan="2">' + s.part + '<small> /' + s.cards + '</small></th>').join('') + (W ? W.points.map((p, i) => '<th colspan="2" class="w">' + esc(pointRef(i)) + '<small> /' + p.max + '</small></th>').join('') : '') + '<th colspan="2">' + esc(ui.tpTotal) + '<small> /' + total + '</small></th></tr>'
-    + '<tr>' + c.sections.map(() => '<th class="ab">A</th><th class="ab">B</th>').join('') + (W ? W.points.map(() => '<th class="ab">A</th><th class="ab">B</th>').join('') : '') + '<th class="ab">A</th><th class="ab">B</th></tr>';
-  const line = '<tr><td class="name"></td>' + c.sections.map(() => '<td></td><td class="b"></td>').join('') + (W ? W.points.map(() => '<td></td><td class="b"></td>').join('') : '') + '<td></td><td class="b"></td></tr>';
+  const head = '<tr><th class="name" rowspan="2">' + esc(ui.tpColName) + '</th>' + c.sections.map((s) => '<th colspan="2">' + s.part + '<small> /' + s.cards + '</small></th>').join('') + (W ? W.points.map((p, i) => '<th colspan="2" class="w">' + esc(pointRef(i)) + (W.noFigures ? '' : '<small> /' + p.max + '</small>') + '</th>').join('') : '') + (ui.tpNoTotal ? '' : '<th colspan="2">' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>'
+    + '<tr>' + c.sections.map(() => '<th class="ab">A</th><th class="ab">B</th>').join('') + (W ? W.points.map(() => '<th class="ab">A</th><th class="ab">B</th>').join('') : '') + (ui.tpNoTotal ? '' : '<th class="ab">A</th><th class="ab">B</th>') + '</tr>';
+  const line = '<tr><td class="name"></td>' + c.sections.map(() => '<td></td><td class="b"></td>').join('') + (W ? W.points.map(() => '<td></td><td class="b"></td>').join('') : '') + (ui.tpNoTotal ? '' : '<td></td><td class="b"></td>') + '</tr>';
   const next = c.sections.map((s) => {
     const l = lessonOf(s.lesson);
     let p = (l.paper || []).find((x) => x.type === s.type) || (l.paper || [])[0];
@@ -147,7 +148,7 @@ function html(c) {
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc(ui.tpEyebrow) + '</p><h1>' + esc(fill(ui.tpTitle, { unit: c.title })) + '</h1></header>'
-    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + (W ? [ui.tpHow1, ui.tpHow2, ui.tpHow3Plain, wui(W, 'tpHow3Writing')] : [ui.tpHow1, ui.tpHow2, ui.tpHow3]).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpHonest) + '</p></section>'
+    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + (W ? [(W.ui || {}).tpHow1 || ui.tpHow1, (W.ui || {}).tpHow2 || ui.tpHow2, (W.ui || {}).tpHow3Plain || ui.tpHow3Plain, wui(W, 'tpHow3Writing')] : [ui.tpHow1, ui.tpHow2, ui.tpHow3]).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpHonest) + '</p></section>'
     + '<section><h2>' + esc(ui.tpScoreTitle) + '</h2><table class="score"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpColLesson) + '</th><th>' + esc(ui.tpColFrom) + '</th><th class="n">' + esc(ui.tpColPoints) + '</th></tr></thead><tbody>' + score + '</tbody></table>' + left + '</section>'
     + readAloud(c)
     + (W ? rubricSection(W, R, ui) : '')
@@ -229,7 +230,19 @@ tr.sum { break-before: avoid; page-break-before: avoid; }
     fs.mkdirSync(dir, { recursive: true });
     const file = path.join(dir, 'teacher-pages.pdf');
     const buf = await page.pdf({ path: file, format: PAPER, printBackground: true, preferCSSPageSize: true });
-    const pages = (Buffer.from(buf).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+    let pages = (Buffer.from(buf).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+    // (nl, 2026-12-22) a check of six parts whose last line falls on a page of its own (a check that has to have three pages): once more with the rows a little closer
+    if (pages === 4 && !PLACEMENT && !YEAR && !c.writing && !c.sections.some((x) => (ui.markSay && (x.marksA || []).some(Boolean)) || (x.readsA || []).length || (x.readsB || []).length)) {
+      await page.addStyleTag({ content: '.score td { padding-top: 1.9mm; padding-bottom: 1.9mm; } .how li { margin-top: 0.8mm; }' });
+      const again = await page.pdf({ path: file, format: PAPER, printBackground: true, preferCSSPageSize: true });
+      pages = (Buffer.from(again).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+    }
+    // (nl-units-k, 2026-12-23) the kijkmomenten of groep 2 taal have five pages; one line alone on a sixth: the first page a little closer
+    if (pages === 6 && /^nlk-taal-/.test(c.unit)) {
+      await page.addStyleTag({ content: '.how li { margin-top: 0.4mm; } .honest { margin-top: 2mm; padding: 2mm 4mm; } .left { margin-top: 1mm; }' });
+      const again = await page.pdf({ path: file, format: PAPER, printBackground: true, preferCSSPageSize: true });
+      pages = (Buffer.from(again).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+    }
     // how to use + points · what next · class record (Wave 4: and one or two pages of How to score the writing)
     // a check with read-aloud parts adds its texts on a page or two of their own (Kindergarten stories, 2026-11-19)
     const reads = c.sections.some((x) => (x.readsA || []).length || (x.readsB || []).length);

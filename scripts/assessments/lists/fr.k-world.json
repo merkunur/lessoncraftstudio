@@ -1,0 +1,650 @@
+{
+ "$comment": "What the readers of the checks ruled for the grande section, « Explorer le monde » and « Vivre ensemble » (batch fr-units-world-k, 2026-12-22). Laid over lists/fr.json by build-checks.js.",
+ "drop": {
+  "frk-sci-mon-corps-bouge": {
+   "K:human-body#les-parties-de-mon-corps": "[fr-units-world-k] The child points on its own body and names: the adult listens.",
+   "K:human-body#il-manque-une-partie": "[fr-units-world-k] The missing part is drawn: the drawing is kept in the carnet de suivi."
+  },
+  "frk-sci-automne-petites-betes": {
+   "K:our-tree-through-the-year#l-arbre-de-la-cour": "[fr-units-world-k] The tree of the school yard is watched all year: the drawings tell more than a card.",
+   "K:fruit-vegetable#fruits-et-legumes-du-marche": "[fr-units-world-k] A tomato is a fruit for the botanist and a vegetable for the cook: the cards ask instead where things grow."
+  },
+  "frk-sci-des-objets-pour-faire": {
+   "K:follow-a-build-sheet#le-moulin-a-vent": "[fr-units-world-k] The windmill turns or it does not: seen while the child builds.",
+   "K:build-instruments#fabriquer-un-instrument": "[fr-units-world-k] The instrument is built and played.",
+   "K:give-the-steps#je-donne-les-consignes": "[fr-units-world-k] Giving instructions is heard, not circled."
+  },
+  "frk-sci-hiver-eau-et-glace": {
+   "K:make-shade#proteger-le-glacon": "[fr-units-world-k] The result differs from room to room: no key."
+  },
+  "frk-sci-prendre-soin-de-moi": {
+   "K:tooth-brushing#les-dents-matin-et-soir": "[fr-units-world-k] The movement of the brush is seen in the lesson; how often is a matter of the family too.",
+   "K:shared-meal#je-mets-la-table": "[fr-units-world-k] Laying a table for the right number is seen at the table."
+  },
+  "frk-sci-air-ombre-aimants": {
+   "K:wind-watch#le-vent-c-est-de-l-air": "[fr-units-world-k] What the wind moves depends on the wind of the day: no key.",
+   "K:keeps-water-out#un-manteau-pour-l-ours": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class."
+  },
+  "frk-sci-flotte-ou-coule": {
+   "K:boat-plan#je-dessine-mon-bateau": "[fr-units-world-k] A plan of the child's own: every honest plan is right.",
+   "K:ramp-to-target#la-balle-et-la-pente": "[fr-units-world-k] The result differs from ramp to ramp: no key."
+  },
+  "frk-sci-attention-danger": {},
+  "frk-sci-jardin-de-la-classe": {
+   "K:seed-journal#mon-carnet-de-la-graine": "[fr-units-world-k] The notebook holds the child's own drawings of its own plant."
+  },
+  "frk-sci-les-animaux": {
+   "K:animal-groups-homes#maison-ferme-nature": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class.",
+   "K:animal-babies#les-petits-des-animaux": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class.",
+   "K:animal-groups-homes#nid-terrier-ruche": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class."
+  },
+  "frk-sci-proteger-la-nature": {
+   "P:forest-bingo#le-bingo-de-la-nature": "[fr-units-world-k] What is found outside differs from day to day: no key.",
+   "K:home-for-minibeasts#un-abri-pour-les-petites-betes": "[fr-units-world-k] The shelter is built and watched for weeks."
+  },
+  "frk-soc-vivre-ensemble-a-l-ecole": {
+   "K:put-materials-back#je-range-je-prends-soin": "[fr-units-world-k] Seen every day when the class tidies up.",
+   "K:children-conference#on-vote": "[fr-units-world-k] Counting votes is seen in the class council; every vote is right."
+  },
+  "frk-soc-le-jour-la-semaine": {
+   "K:days-of-week#les-sept-jours": "[fr-units-world-k] The names of the days are said and sung; the check asks what comes before and after.",
+   "K:say-the-date#la-date-du-jour": "[fr-units-world-k] The date is said at the regroupement: the adult listens."
+  },
+  "frk-soc-mes-emotions-mes-amis": {
+   "K:feelings#je-nomme-mes-emotions": "[fr-units-world-k] What the child feels itself has no key; the check asks about children in little stories.",
+   "K:friendship-and-other-feelings#c-est-quoi-un-ami": "[fr-units-world-k] Every honest answer about a friend is right."
+  },
+  "frk-soc-me-reperer-dans-l-ecole": {
+   "K:birds-eye-view#vu-de-cote-vu-de-dessus": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class.",
+   "K:treasure-map-for-a-friend#la-carte-au-tresor": "[fr-units-world-k] The way is walked: seen in the lesson."
+  },
+  "frk-soc-l-annee-et-ses-saisons": {
+   "K:months-and-birthdays#les-mois-et-les-anniversaires": "[fr-units-world-k] The birthdays of this class: there is no key for them."
+  },
+  "frk-soc-avant-apres-longtemps": {
+   "K:story-sequencing#l-histoire-dans-l-ordre": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class.",
+   "K:how-long-does-it-take#avec-le-sablier": "[fr-units-world-k] The result differs from child to child: no key."
+  },
+  "frk-soc-familles-et-differences": {
+   "K:family#les-membres-de-la-famille": "[fr-units-world-k] Every family is made differently: no child is asked to find its own on a card.",
+   "K:many-kinds-of-families#toutes-sortes-de-familles": "[fr-units-world-k] Every family is right: nothing to mark."
+  },
+  "frk-soc-autour-de-l-ecole": {
+   "K:community-helpers#les-metiers-et-leurs-outils": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class.",
+   "K:road-safety#je-traverse-avec-un-adulte": "[fr-units-world-k] Crossing is seen at the kerb, hand in hand with an adult."
+  },
+  "frk-soc-je-me-protege-je-coopere": {
+   "K:trusted-adults#mes-adultes-de-confiance": "[fr-units-world-k] The child's own people: there is no key, and the sheet is not collected for marking.",
+   "K:big-questions#l-atelier-philo": "[fr-units-world-k] Questions with no right answer."
+  },
+  "frk-soc-la-terre-de-loin": {
+   "K:near-and-far-in-a-picture#pres-et-loin": "[fr-units-world-k] Length: a check of the grande section has 4 short parts; this lesson is not among the 4 that show most, it is watched in class."
+  }
+ },
+ "instruction": {
+  "K-001": "Regarde l'enfant. Entoure le dessin : plié ou tendu.",
+  "K-003": "Écoute la question. Entoure la bonne image.",
+  "K-355": "Écoute la question. Avec quoi le sais-tu ? Entoure.",
+  "G1-756": "Regarde bien les trois images. Écoute la question et entoure.",
+  "K-745": "Regarde l'image. Entoure le tas où tu la ranges.",
+  "K-964": "Regarde l'image. Entoure l'endroit où cela pousse.",
+  "K-973": "Écoute la question. Entoure la bonne image.",
+  "K-963": "Écoute la question. Entoure la bonne image.",
+  "K-748": "Écoute ce que l'enfant veut faire. Entoure l'objet qu'il lui faut.",
+  "K-749": "Regarde la construction. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-987": "Nous faisons des sablés. Écoute la question et entoure.",
+  "K-975": "Regarde l'objet. Entoure la prise, la pile, ou le dessin qui dit : ni prise ni pile.",
+  "K-207": "Écoute le temps qu'il fait. Entoure ce que tu mets.",
+  "K-747": "Regarde les deux images. Entoure l'endroit où le glaçon fond le plus vite.",
+  "K-041": "Regarde l'eau de l'image. Entoure : liquide ou solide.",
+  "K-045": "Regarde ce que l'on verse dans l'eau. Entoure le verre qui montre la fin.",
+  "K-382": "Écoute bien. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-711": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-853": "Regarde l'aliment. Entoure la famille où tu le ranges.",
+  "K-706": "Regarde l'image. Le corps bouge ou se repose ? Entoure.",
+  "K-051": "Écoute la question. Entoure la bonne image.",
+  "K-967": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-054": "Regarde l'objet. Entoure ce que l'on voit derrière.",
+  "K-897": "Regarde l'objet. Entoure ce que fait l'aimant.",
+  "K-384": "Regarde l'objet. Flotte-t-il ou coule-t-il ? Entoure.",
+  "K-056": "Regarde bien de quoi l'objet est fait. Flotte-t-il ou coule-t-il ? Entoure.",
+  "K-974": "Compte les billes de chaque bateau. Écoute la question et entoure.",
+  "K-902": "Regarde l'image. Entoure le dessin du danger.",
+  "K-806": "Regarde l'image. Entoure la main : je peux, ou je laisse et j'appelle un adulte.",
+  "K-804": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-970": "Écoute ce qui est arrivé. Entoure le téléphone des secours, ou l'adulte.",
+  "K-376": "Écoute bien. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "G1-376": "Regarde la partie en couleurs. Écoute la question et entoure la bonne plante.",
+  "K-972": "Écoute ce qui se passe au jardin. Entoure ce qu'il te faut.",
+  "G1-205": "Écoute la question. Entoure le bon animal.",
+  "K-996": "Écoute la question. Entoure la bonne image.",
+  "K-691": "Regarde l'animal. Entoure ce qu'il mange.",
+  "K-971": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-366": "Regarde ce que l'on jette. Entoure la bonne poubelle.",
+  "K-778": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-976": "Regarde ce qui est abîmé. Entoure ce qu'il faut pour le réparer.",
+  "K-712": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-961": "Écoute la question. Entoure la bonne personne.",
+  "K-981": "Écoute la question. Entoure le bon endroit de l'école.",
+  "K-713": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-208": "Regarde l'image. Entoure le soleil pour le jour, la lune pour la nuit.",
+  "K-886": "Pense à la journée de l'enfant. Écoute la question et entoure.",
+  "K-072": "Écoute bien. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-872": "Écoute l'histoire. Entoure le visage de l'enfant.",
+  "K-708": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-807": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-709": "Écoute les mots. Entoure le cœur content ou le cœur triste.",
+  "K-089": "Mets-toi comme l'enfant de l'image. Entoure le côté : à gauche ou à droite.",
+  "K-794": "Regarde l'objet. Comment le voit-on de dessus ? Entoure.",
+  "K-958": "Suis le chemin avec le doigt, case par case. Entoure les bonnes flèches.",
+  "K-090": "Écoute bien. Entoure l'enfant dont on parle.",
+  "K-322": "Écoute bien. Entoure la bonne saison.",
+  "K-339": "Pense à la roue des saisons. Écoute la question et entoure.",
+  "K-364": "Écoute bien. Entoure le temps qu'il fait.",
+  "K-092": "Pense à la frise de notre année. Écoute la question et entoure.",
+  "K-093": "Écoute la question. Entoure la bonne image.",
+  "K-716": "Regarde l'objet. Entoure : autrefois ou aujourd'hui.",
+  "K-095": "Pense à notre longue frise. Écoute la question et entoure.",
+  "K-887": "Regarde les deux enfants et écoute. Entoure : pareil ou différent.",
+  "K-103": "Écoute bien. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-852": "Écoute ce que fait l'enfant. Entoure l'objet qui l'aide.",
+  "K-723": "Écoute la question. Entoure le bon endroit du quartier.",
+  "K-292": "Écoute la question. Entoure la bonne maison.",
+  "K-977": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-803": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-710": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-808": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-873": "Regarde l'image et écoute. Entoure le pouce levé pour oui, le pouce baissé pour non.",
+  "K-786": "Écoute ce qui arrive. Entoure ce qui peut aider.",
+  "K-980": "Regarde l'image. Entoure : sur la terre ou dans la mer.",
+  "K-982": "Écoute les indices. Entoure le bon paysage.",
+  "K-724": "Regarde l'image. Entoure la région où on le trouve.",
+  "K-210": "Regarde l'image. Entoure : sur terre, sur l'eau ou dans l'air."
+ },
+ "shapesOk": [
+  "K-001",
+  "K-355",
+  "K-745",
+  "K-964",
+  "K-749",
+  "K-975",
+  "K-041",
+  "K-045",
+  "K-382",
+  "K-711",
+  "K-853",
+  "K-706",
+  "K-967",
+  "K-054",
+  "K-897",
+  "K-384",
+  "K-056",
+  "K-902",
+  "K-806",
+  "K-804",
+  "K-970",
+  "G1-376",
+  "K-376",
+  "K-971",
+  "K-778",
+  "K-366",
+  "K-712",
+  "K-713",
+  "K-208",
+  "K-072",
+  "K-708",
+  "K-807",
+  "K-709",
+  "K-089",
+  "K-339",
+  "K-364",
+  "K-716",
+  "K-887",
+  "K-103",
+  "K-977",
+  "K-803",
+  "K-710",
+  "K-808",
+  "K-873",
+  "K-980",
+  "K-724",
+  "K-210"
+ ],
+ "kindAttr": {
+  "K-001": "part",
+  "K-355": "part",
+  "K-745": "part",
+  "K-964": "part",
+  "K-973": "part",
+  "K-749": "part",
+  "K-975": "part",
+  "K-207": "part",
+  "K-041": "part",
+  "K-045": "part",
+  "K-382": "part",
+  "K-711": "part",
+  "K-853": "part",
+  "K-706": "part",
+  "K-967": "part",
+  "K-054": "part",
+  "K-897": "part",
+  "K-384": "part",
+  "K-056": "part",
+  "K-974": "part",
+  "K-902": "part",
+  "K-806": "part",
+  "K-804": "part",
+  "K-970": "part",
+  "K-376": "part",
+  "K-971": "part",
+  "K-778": "part",
+  "K-366": "part",
+  "K-712": "part",
+  "K-713": "part",
+  "K-208": "part",
+  "K-072": "part",
+  "K-708": "part",
+  "K-807": "part",
+  "K-709": "part",
+  "K-089": "part",
+  "K-716": "part",
+  "K-887": "part",
+  "K-103": "part",
+  "K-977": "part",
+  "K-803": "part",
+  "K-710": "part",
+  "K-808": "part",
+  "K-873": "part",
+  "K-980": "part",
+  "K-982": "part",
+  "K-724": "part",
+  "K-210": "part"
+ },
+ "mixKinds": [
+  "K-001",
+  "K-355",
+  "K-745",
+  "K-964",
+  "K-973",
+  "K-749",
+  "K-975",
+  "K-207",
+  "K-041",
+  "K-045",
+  "K-382",
+  "K-711",
+  "K-853",
+  "K-706",
+  "K-967",
+  "K-054",
+  "K-897",
+  "K-384",
+  "K-056",
+  "K-974",
+  "K-902",
+  "K-806",
+  "K-804",
+  "K-970",
+  "K-376",
+  "K-971",
+  "K-778",
+  "K-366",
+  "K-712",
+  "K-713",
+  "K-208",
+  "K-072",
+  "K-708",
+  "K-807",
+  "K-709",
+  "K-089",
+  "K-716",
+  "K-887",
+  "K-103",
+  "K-977",
+  "K-803",
+  "K-710",
+  "K-808",
+  "K-873",
+  "K-980",
+  "K-982",
+  "K-724",
+  "K-210"
+ ],
+ "kindSets": {
+  "sens": 5,
+  "recolte": 3,
+  "pousse": 3,
+  "courant": 3,
+  "aliments": 3,
+  "danger": 3,
+  "poubelles": 3,
+  "regions": 3,
+  "transports": 3,
+  "paysage": 4
+ },
+ "pickCards": {
+  "frk-sci-des-objets-pour-faire|K-987": {
+   "A": [
+    "La pâte est mélangée",
+    "étoiles sont découpées"
+   ],
+   "B": [
+    "cuits et refroidis",
+    "avant de toucher"
+   ]
+  },
+  "frk-sci-des-objets-pour-faire|K-748": {
+   "A": [
+    "Inès veut entrer",
+    "bat les œufs"
+   ],
+   "B": [
+    "combien la table est longue",
+    "miettes par terre"
+   ]
+  },
+  "frk-sci-automne-petites-betes|K-973": {
+   "A": [
+    "bourdon$",
+    "creuse des galeries"
+   ],
+   "B": [
+    "quatorze pattes",
+    "un papillon$"
+   ]
+  },
+  "year-k-science-beginning|K-973": {
+   "A": [
+    "une abeille$",
+    "huit pattes"
+   ],
+   "B": [
+    "porte ma maison",
+    "une coccinelle$"
+   ]
+  },
+  "frk-sci-hiver-eau-et-glace|K-207": {
+   "A": [
+    "Nous marchons dans la neige",
+    "C’est l’été"
+   ],
+   "B": [
+    "Il fait très chaud",
+    "autour de ton cou"
+   ]
+  },
+  "year-k-science-middle|K-207": {
+   "A": [
+    "plein soleil",
+    "Il gèle"
+   ],
+   "B": [
+    "Il neige",
+    "Nous allons nager"
+   ]
+  },
+  "frk-sci-flotte-ou-coule|K-974": {
+   "A": [
+    "le plus.*aluminium avec 4 billes$",
+    "le moins.*barquette avec 6 billes$"
+   ],
+   "B": [
+    "le moins.*bois avec 4 billes$",
+    "le plus.*aluminium avec 6 billes$"
+   ]
+  },
+  "frk-soc-le-jour-la-semaine|K-072": {
+   "A": [
+    "Juste après mercredi vient jeudi",
+    "mardi. Demain, ce sera dimanche"
+   ],
+   "B": [
+    "Juste après jeudi vient samedi",
+    "Hier, c’était mercredi. Aujourd’hui, c’est jeudi"
+   ]
+  },
+  "frk-soc-l-annee-et-ses-saisons|K-339": {
+   "A": [
+    "juste avant l’été",
+    "juste après l’automne"
+   ],
+   "B": [
+    "juste après l’été",
+    "juste après l’hiver"
+   ]
+  },
+  "year-k-social-end|K-339": {
+   "A": [
+    "juste avant l’hiver",
+    "juste avant l’automne"
+   ],
+   "B": [
+    "juste après le printemps",
+    "juste avant le printemps"
+   ]
+  },
+  "year-k-social-end|K-887": {
+   "A": [
+    "Regarde leurs cheveux.* → pareil$",
+    "Regarde leur taille.* → différent$"
+   ],
+   "B": [
+    "Regarde leurs jouets.* → différent$",
+    "Regarde leurs tee-shirts.* → pareil$"
+   ]
+  },
+  "year-k-social-end|K-980": {
+   "A": [
+    "Une maison",
+    "baleine"
+   ],
+   "B": [
+    "pieuvre",
+    "Un train"
+   ]
+  },
+  "frk-soc-la-terre-de-loin|K-982": {
+   "A": [
+    "Le métro",
+    "à skis"
+   ],
+   "B": [
+    "Le tracteur",
+    "grandes vagues"
+   ]
+  }
+ },
+ "keyAttr": {
+  "G1-756": "tache",
+  "K-973": "tache",
+  "K-967": "tache",
+  "K-974": "tache",
+  "G1-205": "tache",
+  "K-958": "tache",
+  "K-095": "tache",
+  "K-887": "tache",
+  "K-003": "tache",
+  "K-339": "tache",
+  "K-092": "tache",
+  "K-090": "tache",
+  "K-322": "tache"
+ },
+ "take": {
+  "K-355": 2,
+  "G1-756": 2,
+  "K-987": 2,
+  "K-961": 2,
+  "K-981": 2,
+  "K-886": 2,
+  "K-090": 2,
+  "K-322": 2,
+  "K-092": 2,
+  "K-093": 2,
+  "K-095": 2,
+  "K-982": 2
+ },
+ "turnB": [
+  "K-001",
+  "K-003",
+  "K-355",
+  "G1-756",
+  "K-745",
+  "K-964",
+  "K-973",
+  "K-963",
+  "K-748",
+  "K-749",
+  "K-987",
+  "K-975",
+  "K-207",
+  "K-747",
+  "K-041",
+  "K-045",
+  "K-382",
+  "K-711",
+  "K-853",
+  "K-706",
+  "K-051",
+  "K-967",
+  "K-054",
+  "K-897",
+  "K-384",
+  "K-056",
+  "K-974",
+  "K-902",
+  "K-806",
+  "K-804",
+  "K-970",
+  "G1-376",
+  "K-376",
+  "K-972",
+  "G1-205",
+  "K-691",
+  "K-996",
+  "K-971",
+  "K-778",
+  "K-976",
+  "K-366",
+  "K-712",
+  "K-961",
+  "K-981",
+  "K-713",
+  "K-208",
+  "K-886",
+  "K-072",
+  "K-872",
+  "K-708",
+  "K-807",
+  "K-709",
+  "K-089",
+  "K-794",
+  "K-090",
+  "K-958",
+  "K-322",
+  "K-339",
+  "K-364",
+  "K-092",
+  "K-093",
+  "K-716",
+  "K-095",
+  "K-887",
+  "K-852",
+  "K-103",
+  "K-723",
+  "K-292",
+  "K-977",
+  "K-803",
+  "K-710",
+  "K-808",
+  "K-873",
+  "K-786",
+  "K-980",
+  "K-982",
+  "K-724",
+  "K-210"
+ ],
+ "turnPos": [
+  "K-001",
+  "K-003",
+  "K-355",
+  "G1-756",
+  "K-745",
+  "K-964",
+  "K-973",
+  "K-963",
+  "K-748",
+  "K-749",
+  "K-987",
+  "K-975",
+  "K-207",
+  "K-747",
+  "K-041",
+  "K-045",
+  "K-382",
+  "K-711",
+  "K-853",
+  "K-706",
+  "K-051",
+  "K-967",
+  "K-054",
+  "K-897",
+  "K-384",
+  "K-056",
+  "K-974",
+  "K-902",
+  "K-806",
+  "K-804",
+  "K-970",
+  "G1-376",
+  "K-376",
+  "K-972",
+  "G1-205",
+  "K-691",
+  "K-996",
+  "K-971",
+  "K-778",
+  "K-976",
+  "K-366",
+  "K-712",
+  "K-961",
+  "K-981",
+  "K-713",
+  "K-208",
+  "K-886",
+  "K-072",
+  "K-872",
+  "K-708",
+  "K-807",
+  "K-709",
+  "K-089",
+  "K-794",
+  "K-090",
+  "K-958",
+  "K-322",
+  "K-339",
+  "K-364",
+  "K-092",
+  "K-093",
+  "K-716",
+  "K-095",
+  "K-887",
+  "K-852",
+  "K-103",
+  "K-723",
+  "K-292",
+  "K-977",
+  "K-803",
+  "K-710",
+  "K-808",
+  "K-873",
+  "K-786",
+  "K-980",
+  "K-982",
+  "K-724",
+  "K-210"
+ ],
+ "listenMark": "^(frk-(sci|soc)-|year-k-(science|social))",
+ "otherOrder": "^(frk-(sci|soc)-|year-k-(science|social))",
+ "otherKinds": "^(frk-(sci|soc)-|year-k-(science|social))",
+ "balancePages": "^(frk-(sci|soc)-|year-k-(science|social))"
+}

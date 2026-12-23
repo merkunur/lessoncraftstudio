@@ -129,8 +129,9 @@ const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : 
 const { frSpaces } = require('../daily/fr-spaces.js');
 const tie = (s) => frSpaces(loc, s.replace(/(\d)\u2013(\d)/g, '$1\u2013\u2060$2'));
 /** the title on the paper; a check of the year has its own form of words where the language gives one; «åk 1» stays on one line (Swedish) */
+let CHECK_SUBJ = '';   // (nl-units-k) a subject of the year before school may have its own words: <key>_K_<subject>
 let CHECK_K = false;   // (no, 2026-12-22) the year before school: its own words on the sheet too (<key>_K), where a language gives them
-const formTitleOf = (unit, form) => fill((PLACEMENT && ui.placeFormTitle) || (YEAR && ui.yearFormTitle) || (CHECK_K && ui.formTitle_K) || ui.formTitle, { unit: (baseRules.sheetTitle || {})[unit] || unit /* (nl-units-2) a long unit title may stand shorter on the paper: list sheetTitle, title → title */, form }).replace(/(^|\s)åk (\d)/g, '$1åk\u00a0$2').replace(/\b([Gg]roep) (\d)/g, '$1\u00a0$2').replace(/\b(d|ei|au) of (t|ij|ou)\b/g, '$1\u00a0of\u00a0$2');
+const formTitleOf = (unit, form) => fill((PLACEMENT && ui.placeFormTitle) || (YEAR && ui.yearFormTitle) || (CHECK_K && (ui['formTitle_K_' + CHECK_SUBJ] || ui.formTitle_K)) || ui.formTitle, { unit: (baseRules.sheetTitle || {})[unit] || unit /* (nl-units-2) a long unit title may stand shorter on the paper: list sheetTitle, title → title */, form }).replace(/(^|\s)åk (\d)/g, '$1åk\u00a0$2').replace(/\b([Gg]roep) (\d)/g, '$1\u00a0$2').replace(/\b(d|ei|au) of (t|ij|ou)\b/g, '$1\u00a0of\u00a0$2');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 // the worksheet types by id, and their printed strings in the language
@@ -230,18 +231,21 @@ const writingHtml = (s, n, key) => {
   const pm = /^(.+?)\. (Facts|Notes|Stichwörter|Notizen|Text): (.*)$/.exec(t.prompt);
   const words = pm ? `<b style="font-family:'Baloo 2',cursive;font-size:1.15em;color:#146B5E">${esc(pm[1])}</b><br><b>${esc(pm[2])}:</b> ${esc(pm[3])}` : (t.promptHtml || esc(t.prompt));   // (fr-units-1) promptHtml: a model in the cursive hand; linesHtml: the writing lines of the language (Seyès)
   const task = `<div class="tc-wtask" data-tc-task="${esc(t.id)}">${picture}<span>${words}</span></div>`;
-  const lv = (k, v) => `<th class="lv">${esc(ui[k])} ${v}</th>`;
+  const NOFIG = R.observe && CHECK_K && ui['obsNoFigures_K_' + CHECK_SUBJ];   // (fr-ladders) a child of five: words to tick, no 0, 1, 2
+  const lv = (k, v) => `<th class="lv">${esc((CHECK_K && ui[k + '_K_' + CHECK_SUBJ]) || ui[k])}${NOFIG ? '' : ' ' + v}</th>`;
   // (Stage F-5, 2026-12-08) an OBSERVATION part (the rubric's observe: the child speaks, the teacher scores while listening):
   // the child's form prints the task and the rubric's line for the child, no writing lines; the key the same table
   const kindOf = (p) => p.label || ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent'];
   const body = key
     ? `<p class="tc-wkeyhead">${esc((R.observe && ((R.ui || {}).obsScoreTitle || ui.obsScoreTitle)) || ui.wrScoreTitle)}</p><table><thead><tr><th>${esc(ui.wrColPoint)}</th>${lv('wrNotYet', 0)}${lv('wrNearly', 1)}${lv('wrSecure', 2)}</tr></thead><tbody>`
-      + R.points.map((p) => `<tr data-tc-point="${esc(p.id)}"><td>${esc(p.name)} <small>${esc(kindOf(p))}</small></td><td class="lv"><span>0</span></td><td class="lv"><span>1</span></td><td class="lv"><span>2</span></td></tr>`).join('')
-      + `</tbody></table><p class="tc-wnote">${esc(ui.wrFullGuide)}</p>`
+      + R.points.map((p) => `<tr data-tc-point="${esc(p.id)}"><td>${esc(p.name)} <small>${esc(kindOf(p))}</small></td>${[0, 1, 2].map((v) => `<td class="lv"><span>${NOFIG ? '' : v}</span></td>`).join('')}</tr>`).join('')
+      + `</tbody></table><p class="tc-wnote">${esc((CHECK_K && ui['wrFullGuide_K_' + CHECK_SUBJ]) || ui.wrFullGuide)}</p>`
     : R.observe ? `<p class="tc-wnote" style="color:#46625b;font-size:15px">${esc(R.childNote || '')}</p>`
     : (g === 'K' ? '<div class="tc-wdraw"></div>' : '') + (t.linesHtml || Array.from({ length: R.lines }, rowOf).join(''));
   return `<section class="tc-section" data-tc-part="${n}" data-tc-writing="1"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(frSpaces(loc, s.instruction))}</span></p>${css}${task}${body}</section>`;
 };
+/** (fr-ladders) the words the adult says for a step of a placement check (data-fp-names): printed on the teacher pages */
+const fpNames = (a, b) => { const of = (s) => s.cards.map((c) => (/data-fp-names="([^"{]*)"/.exec(c.html) || [])[1]).filter(Boolean).map((t) => t.replace(/&#39;/g, '’').replace(/&amp;/g, '&')); const A = of(a), B = of(b); return A.length && B.length ? { namesA: A, namesB: B } : {}; };
 /** (Wave 4) the writing part of a unit for both forms: the task each form asks (the type's checkWrite at the rubric's
  *  level); a rubric that names a type without checkWrite, a task the type does not hold, or one task for both forms stops
  *  the build */
@@ -591,7 +595,21 @@ function chooseA(plan, usedA, soloA) {
 /** for each card of A a card of the SAME KIND (the unknown in the same place, the same sign) and of the same size,
  *  that is no fact of form A or of form B so far, shares no total and no larger number with the part's other cards,
  *  and whose right option, if it is a choice, does not sit where A has it when the pool offers that */
+// (fr-units-world-k, 2026-12-23) list kindSets { "<sign>": <places> }: a part that sorts into three places or more (kindAttr
+// "<sign>-<place>"). Form B asks first the places form A does not ask, so that the two forms together ask all of them and never
+// have the same two answers turned round.
 function chooseB(plan, cardsA, usedA, usedB, soloB) {
+  const place = (c) => /·([\p{L}\d]+)-(\d+)/u.exec(String(c.kind)), sign = cardsA.length >= 2 && place(cardsA[0]) && (baseRules.kindSets || {})[place(cardsA[0])[1]];
+  if (!sign || plan.kindsB) return chooseBPlain(plan, cardsA, usedA, usedB, soloB);
+  const has = [...new Set(cardsA.map((c) => c.kind))], open = [...new Set(plan.b.cards.map((c) => c.kind))].filter((k) => !has.includes(k)).sort((x, y) => plan.b.cards.filter((c) => c.kind === y).length - plan.b.cards.filter((c) => c.kind === x).length || (x < y ? -1 : 1));
+  const n = cardsA.length, tries = [], sets = (l, k) => (k === 0 ? [[]] : l.flatMap((x, i) => sets(l.slice(i + 1), k - 1).map((r) => [x].concat(r))));
+  for (const o of sets(open, Math.min(open.length, n))) for (const h of sets(has, n - o.length)) tries.push(o.concat(h));
+  let best = [];
+  for (const t of tries) { plan.kindsB = t; const got = chooseBPlain(plan, cardsA, usedA, usedB, soloB); if (got.length > best.length) best = got; if (best.length === n) break; }
+  delete plan.kindsB;
+  return best;
+}
+function chooseBPlain(plan, cardsA, usedA, usedB, soloB) {
   STRICT_LEAD = true;
   const strict = chooseBOnce(plan, cardsA, usedA, usedB, soloB);
   if (strict.length >= cardsA.length) return strict;
@@ -617,7 +635,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     const rest = (x) => { const n = printed(x).split(',').map(Number); return n.length >= 2 && n[1] ? [n[0], n[0] % n[1]] : [NaN, NaN]; };
     // a type without numbers whose forms must be alike (lists: sameLook): the card with about as much drawing
     const looks = (x) => (plan.sameLook ? Math.abs(drawn(x) - drawn(ca)) : 0) + Math.abs((x.len || 0) - (ca.len || 0));
-    const ok = plan.b.cards.filter((c) => c.kind === ca.kind && !(plan.distinctAnswers && clash(c, out)) && !c.inOrder && !c.twins && !(c.ask && askedA.has(c.ask) && !plan.askAgain) && !(shapes(c) && shownA.has(shapes(c)) && !plan.shapesOk) && !(solo(c) && soloB.has(solo(c))) && !(printed(c) && out.concat(cardsA).some((x) => printed(x) === printed(c))) && !shown(c, PICS_B, out, plan.small) && !(plan.disjoint && out.some((x) => wordsOf(x).some((w) => wordsOf(c).includes(w)))) && !(plan.sameGiven && (c.given || []).join() !== (ca.given || []).join()) && !(plan.sameAnswer && c.ans !== ca.ans) && !(plan.otherTask && cardsA.some((x) => x.kind === c.kind && x.ans === c.ans)) && !(plan.sameAnswerSet && (String(c.ans).split('|').sort().join('|') !== String(ca.ans).split('|').sort().join('|') || c.ans === ca.ans)) && near(c, ca) && wide(c) === wide(ca) && !plan.avoid.includes(c.mag)
+    const ok = plan.b.cards.filter((c) => c.kind === (plan.kindsB ? plan.kindsB[out.length] : ca.kind) && !(plan.distinctAnswers && clash(c, out)) && !c.inOrder && !c.twins && !(c.ask && askedA.has(c.ask) && !plan.askAgain) && !(shapes(c) && shownA.has(shapes(c)) && !plan.shapesOk) && !(solo(c) && soloB.has(solo(c))) && !(printed(c) && out.concat(cardsA).some((x) => printed(x) === printed(c))) && !shown(c, PICS_B, out, plan.small) && !(plan.disjoint && out.some((x) => wordsOf(x).some((w) => wordsOf(c).includes(w)))) && !(plan.sameGiven && (c.given || []).join() !== (ca.given || []).join()) && !(plan.sameAnswer && c.ans !== ca.ans) && !(plan.otherTask && cardsA.some((x) => x.kind === c.kind && x.ans === c.ans)) && !(plan.sameAnswerSet && (String(c.ans).split('|').sort().join('|') !== String(ca.ans).split('|').sort().join('|') || c.ans === ca.ans)) && near(c, ca) && wide(c) === wide(ca) && !plan.avoid.includes(c.mag)
       && !(fact(c) && (usedA.has(fact(c)) || usedB.has(fact(c)))) && !(leadFact(c) && (usedB.has(leadFact(c)) || (STRICT_LEAD && usedA.has(leadFact(c))))) && !(c.fact2 && (usedB.has(c.fact2) || cardsA.some((x) => x.fact2 === c.fact2))) && !cardsA.some((x) => x.key === c.key)
       // (review sv.review-2) a figure of form A's box does not stand in form B's box; a word of as many sounds as form A's
       && !(plan.otherDrawings && drawingsOf(c).some((d) => cardsA.some((x) => drawingsOf(x).includes(d)))) && !(plan.sameSize && c.mag !== ca.mag) && !(plan.otherFirst && (c.given || [])[0] === (ca.given || [])[0])
@@ -678,7 +696,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     };
     // (a part's alternates: the other parts of its unit's check, best first, tried in its place when it gives no part)
     const lessons = c.parts.map((p, i) => Object.assign(copy(p, i + 1), { alts: (p.alts || []).map((a) => copy(Object.assign({ unit: p.unit }, a), i + 1)) }));
-    const title = PLACEMENT ? fill(ui.placeCheckTitle, { path: ui['placePath_' + c.path] }) : fill((String(c.grade) === 'K' && ui.yearCheckTitle_K) || ui.yearCheckTitle, { grade: ui['yearGrade_' + c.grade], subject: ui['yearSubject_' + c.subject], time: ui['yearTime_' + c.time + '_' + c.grade] || ui['yearTime_' + c.time] });
+    const title = PLACEMENT ? fill(ui['placeCheckTitle_' + c.path] || ui.placeCheckTitle, { path: ui['placePath_' + c.path] }) : fill((String(c.grade) === 'K' && (ui['yearCheckTitle_K_' + c.subject] || ui.yearCheckTitle_K)) || ui.yearCheckTitle, { grade: ui['yearGrade_' + c.grade], subject: ui['yearSubject_' + c.subject], time: ui['yearTime_' + c.time + '_' + c.grade] || ui['yearTime_' + c.time] });
     return { id: c.id, slug: c.slug, title, grade: c.grade, subject: c.subject, status: 'live', year: c, lessons };
   };
   const units = YEAR ? blueprint.checks.filter((c) => (!only || c.id === only) && (!subject || c.subject === subject) && (!grades || grades.includes(String(c.grade)))).map(yearUnit)
@@ -740,6 +758,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       const types = pb.parts.map((p) => p.type);
       return new Set(types).size === types.length ? types.indexOf(type) : i;
     };
+    // (fr-units-world-k) list pickCards { "<check id>|<type>": { A: [patterns], B: [patterns] } } over "text → answer": the cards a review names
+    const named = (plan, form, pool) => { const p = (baseRules.pickCards || {})[u.id + '|' + plan.type]; if (!p) return null; const no = [], got = matching(pool, p[form], no); if (!got.length) throw new Error(u.id + ' ' + plan.type + ' ' + form + ': ' + no.join('; ')); return got; };
     const forced = (plan, form, i, pool) => {
       if (!PUB) return null;
       // (a unit check) the committed part of the same lesson: a lesson that builds no part today must not shift the rest
@@ -765,7 +785,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     ITEMS_A = new Set(); ITEMS_B = new Set();          // (second fix round) the items each form asks
     // (Swedish NO and SO, 2026-12-22) the check at the start of åk 2 asks åk 1 lessons, whose parts the teacher reads aloud
     const heard = YEAR && ui['pageInstructionReaders_' + u.subject] && u.lessons.every((l) => /^[K1]$/.test(String(l.unitGrade)));
-    PAGE_INSTR = (!heard && /^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || ((CHECK_K = !PLACEMENT && String(u.grade) === 'K') && ui.pageInstruction_K) || ui.pageInstruction;
+    CHECK_SUBJ = u.subject; PAGE_INSTR = (!heard && /^[23]$/.test(String(u.grade)) && (ui['pageInstructionReaders_' + u.subject] || ui.pageInstructionReaders)) || ((CHECK_K = !PLACEMENT && String(u.grade) === 'K') && (ui['pageInstruction_K_' + u.subject] || ui.pageInstruction_K)) || ui.pageInstruction;
     soloA = new Set(); soloB = new Set();                // the single numbers a form has asked (9 pictures: once in a form)
     const took = new Set();                              // (a check of the year: the lessons its parts are cut from)
     for (const l0 of u.lessons) {
@@ -796,7 +816,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       // (no-units-1, 2026-12-22: and for ONE check of the year or placement check, lists/<loc>.json → checks: { "<check id>": { … } }: the check of August asks the first sound by ear)
       for (const extra of [YEAR && baseRules.year, PLACEMENT && baseRules.placement, YEAR && (baseRules.checks || {})[u.id]]) if (extra) { const own = rules; rules = { ...own }; for (const [kind, v] of Object.entries(extra)) if (!kind.startsWith('$')) rules[kind] = Array.isArray(v) ? [...(own[kind] || []), ...v] : (v && typeof v === 'object') ? { ...(own[kind] || {}), ...v } : v; }
       // a ruling names a lesson by its key (its id, or its teaching point): the number of a lesson moves when lessons are added
-      const dropWhy = (rules.drop[l.unitId || u.id] || {})[l.id || l.point];
+      // (nl, 2026-12-22) a step of a placement check whose cards are written by hand for this very check stands, also where the unit check leaves its lesson out
+      const dropWhy = PLACEMENT && AUTHORED && AUTHORED.P[u.id + '|' + l.unitId + '|' + (l.id || l.point)] ? null : (rules.drop[l.unitId || u.id] || {})[l.id || l.point];
       if (dropWhy) { if (l === l0) { dropped = true; if (has('debug')) console.log('      lesson ' + l.n + ' is left out by a ruling: ' + dropWhy); } continue; }
       // (a check of the year: first clear of the boxes of the unit checks and of the earlier checks of the year, then, when that
       // leaves the lesson without a part, clear of the unit checks' boxes only. A unit check: one pass, as before)
@@ -805,6 +826,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       YEAR_EXCLUDE = excl;
       for (const p of l.paper || []) {
         if (l.onlyType && p.type !== l.onlyType) continue;   // (a lesson of a check of the year: the type its unit check takes)
+        // (nl-math-checks) --screen, a placement check: only a worksheet the printed form has a step of
+        if (SCREEN && PLACEMENT && PUB && Array.isArray(PUB.steps || PUB.parts) && !(PUB.steps || PUB.parts).some((x) => x.type === p.type)) continue;
         const file = typeFiles.get(p.type);
         if (!file || !strings[p.type]) continue;
         const own = AUTHORED ? AUTHORED.kit.partOf(AUTHORED.P, u.id, l.unitId || u.id, l.id || l.point, p.type) : null;
@@ -976,8 +999,9 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         { const all = a.cards.concat(b.cards); if (all.length) for (const w of new Set(wordsOf(all[0]))) if (all.every((c) => wordsOf(c).includes(w))) plan.common.add(w); }
         // (Stage C-2) a part of a check of the year names its source unit and lesson; its key note is its source unit's
         if (YEAR) Object.assign(plan, { unitId: l.unitId, unitTitle: l.unitTitle, unitSlug: l.unitSlug, srcN: l.srcN, lessonKey: l.id || l.point, startAt: l.startAt || null, keyNote: (rules.keyNoteYear || {})[p.type] || (rules.keyNote || {})[p.type] || null });
-        const forcedA = own ? plan.a.cards.slice() : forced(plan, 'A', plans.length, plan.a.cards);
-        plan.forcedB = own ? plan.b.cards.slice() : forcedA ? forced(plan, 'B', plans.length, plan.b.cards) : null;
+        // (nl-math-checks) --screen: a part whose cards are picked by a pattern takes the printed ones too (forced() is null without --screen)
+        const forcedA = own ? (own.pickA && forced(plan, 'A', plans.length, plan.a.cards)) || plan.a.cards.slice() : forced(plan, 'A', plans.length, plan.a.cards) || named(plan, 'A', plan.a.cards);
+        plan.forcedB = own ? (own.pickA && forced(plan, 'B', plans.length, plan.b.cards)) || plan.b.cards.slice() : forcedA ? forced(plan, 'B', plans.length, plan.b.cards) || named(plan, 'B', plan.b.cards) : null;
         const cardsA = forcedA || chooseA(plan, usedA, soloA);
         if (!plan.forcedB && (!cardsA.length || chooseB(plan, cardsA, new Set([...usedA, ...cardsA.flatMap(facts)]), usedB, soloB).length < cardsA.length)) { why.push(p.type + ': the two forms cannot both be filled (the same kind and size, no task twice)'); continue; }
         for (const c of cardsA) { for (const k of itemKeys(c, p.type)) ITEMS_A.add(k); for (const k of facts(c)) usedA.add(k); if (solo(c)) soloA.add(solo(c)); for (const p of picsOf(c)) PICS_A.add(p); if (textId(c)) TEXTS_A.add(textId(c)); if (plan.disjointForm) for (const w of wordsOf(c)) WORDS_A.add(w); }
@@ -1228,7 +1252,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       fs.rmSync(dir, { recursive: true, force: true });
       continue;
     }
-    const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}), ...((s.marks || []).some(Boolean) ? { marksA: s.marks, marksB: sections.B[i].marks, saysA: s.cards.map((c) => MARKS.saysOf(c.html, readsOf(c))), saysB: sections.B[i].cards.map((c) => MARKS.saysOf(c.html, readsOf(c))) } : {}), ...(s.also ? { also: s.also } : {}) })), notCovered: YEAR ? left : left.filter((n) => !sections.A.some((s) => (s.also || []).some((x) => x.lesson === n))), forms: {} };
+    const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}), ...((s.marks || []).some(Boolean) ? { marksA: s.marks, marksB: sections.B[i].marks, saysA: s.cards.map((c) => MARKS.saysOf(c.html, readsOf(c))), saysB: sections.B[i].cards.map((c) => MARKS.saysOf(c.html, readsOf(c))) } : {}), ...(s.also ? { also: s.also } : {}), ...(PLACEMENT && ui.tpPlaceNamesTitle ? fpNames(s, sections.B[i]) : {}) })), notCovered: YEAR ? left : left.filter((n) => !sections.A.some((s) => (s.also || []).some((x) => x.lesson === n))), forms: {} };
     for (const form of ['A', 'B']) {
       const title = tie(formTitleOf(u.title, form));
       for (const kind of ['check', 'key']) {

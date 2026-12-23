@@ -8152,6 +8152,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8709,6 +8717,16 @@
    ],
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "D.4.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -9040,6 +9058,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -9072,6 +9094,14 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -9302,6 +9332,20 @@
    "by": "authored"
   },
   "3:commas-in-lists": {
+   "rows": [
+    {
+     "id": "D.2.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:da-or-naar": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
    "rows": [
     {
      "id": "D.2.3.k1",
@@ -9542,6 +9586,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -9561,6 +9617,31 @@
    "by": "authored"
   },
   "3:poem-rhyme-simile-repetition": {
+   "rows": [
+    {
+     "id": "D.3.4.g1",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.4.2.g5",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "D.4.2.g5",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
    "rows": [
     {
      "id": "D.3.4.g1",
@@ -11051,6 +11132,26 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "SU.2.2.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11212,6 +11313,16 @@
   },
   "1:spring-flowers": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:mushrooms-look-never-taste": {
@@ -11428,6 +11539,16 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:test-two-rafts": {
@@ -11762,6 +11883,21 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "SU.5.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.3.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -11937,6 +12073,21 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.5.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:moving-picture-card": {
@@ -13641,6 +13792,16 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -13721,6 +13882,20 @@
    ],
    "by": "authored"
   },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13795,6 +13970,16 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "rows": [
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -13904,6 +14089,21 @@
   },
   "1:festivals-of-the-year": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:easter-story-and-customs": {
@@ -14074,11 +14274,41 @@
    ],
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
      "id": "SU.4.1.k1",
      "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],
@@ -14329,6 +14559,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14379,6 +14634,16 @@
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "SU.6.2.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:dig-layer-by-layer": {
@@ -14502,6 +14767,16 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "SU.5.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:resource-to-product": {
@@ -14760,6 +15035,21 @@
    "rows": [
     {
      "id": "SU.4.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "SU.4.2.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.5.3.k2",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -15993,6 +16283,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -16153,6 +16453,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "SU.1.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16201,12 +16511,37 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
    "rows": [
     {
      "id": "SU.4.3.s2",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "SU.4.3.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.4.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -16425,6 +16760,10 @@
   },
   "2:stop-think-choose": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for safety near water",
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -17364,6 +17703,16 @@
      "id": "BG.6.4.3",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
     }
    ],
    "by": "authored"

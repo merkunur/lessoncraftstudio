@@ -6023,7 +6023,7 @@
   },
   "G3-671": {
     "title": "Mens jeg leser: finn nøkkelordene",
-    "instruction": "Les for å finne et svar, og ring rundt nøkkelordene."
+    "instruction": "Les for å finne et svar, og sett ring rundt nøkkelordene."
   },
   "G3-672": {
     "title": "Hva handler avsnittet om?",
@@ -6049,6 +6049,10 @@
     "title": "En håndskrift andre kan lese",
     "instruction": "Skriv av verset, og se nøye på skriften din."
   },
+  "G3-151": {
+    "title": "Substantivets fire former: en bil, bilen, biler, bilene",
+    "instruction": "Skriv de fire formene på riktig plass."
+  },
   "G3-533": {
     "title": "Far – fedre: ord som bytter vokal i flertall",
     "instruction": "Finn riktig flertall, og sett ring."
@@ -6073,6 +6077,10 @@
     "title": "Jakt på ordklasser i en tekst",
     "instruction": "Er ordet substantiv, verb eller adjektiv?"
   },
+  "G3-152": {
+    "title": "Hoppet, leste, levde, bodde: fire endelser i preteritum",
+    "instruction": "Hvilken ending har verbet? Sett ring."
+  },
   "G3-742": {
     "title": "Skal og vil: det som ikke har hendt ennå",
     "instruction": "Hender det før, nå eller senere?"
@@ -6087,15 +6095,27 @@
   },
   "G3-759": {
     "title": "Og eller å?",
-    "instruction": "Prøv med «skal», og sett ring rundt og eller å."
+    "instruction": "Skal det stå og eller å? Sett ring."
   },
   "G3-771": {
     "title": "Hjul eller jul? Ord som høres like ut",
     "instruction": "Les forklaringene, og finn ordet som passer."
   },
+  "G3-153": {
+    "title": "E eller æ? Ord med æ-lyd",
+    "instruction": "Hvilken bokstav mangler? Sett ring."
+  },
+  "G3-154": {
+    "title": "Kalle og kalte: når dobbel konsonant blir enkel",
+    "instruction": "Finn ordet som er skrevet riktig."
+  },
   "G3-770": {
     "title": "Vanlige ord: skriv dem riktig",
     "instruction": "Se på ordet, dekk det til, skriv det og sjekk."
+  },
+  "G3-155": {
+    "title": "Da eller når?",
+    "instruction": "Hendte det én gang eller hver gang? Sett ring."
   },
   "G3-441": {
     "title": "Melkeglass og gårdsplass: sammensatte ord med e og s",
@@ -6113,6 +6133,10 @@
     "title": "Komma når vi ramser opp",
     "instruction": "Sett inn komma, og tell hvor mange det ble."
   },
+  "G3-156": {
+    "title": "Komma foran men",
+    "instruction": "Finn «men», og sett komma på riktig plass."
+  },
   "G3-747": {
     "title": "Replikker: når personene snakker",
     "instruction": "Skriv to replikker med anførselstegn."
@@ -6123,7 +6147,7 @@
   },
   "G3-971": {
     "title": "Fordi, men, derfor: bind setningene sammen",
-    "instruction": "Hvilket ord binder setningen sammen? Sett ring."
+    "instruction": "Finn ordet som binder, og sett komma foran men."
   },
   "G3-760": {
     "title": "Les og forstå en faktatekst",
@@ -6203,7 +6227,7 @@
   },
   "G3-746": {
     "title": "Først, plutselig, til slutt: tidsord i en fortelling",
-    "instruction": "Hvilket tidsord passer? Sett ring."
+    "instruction": "Hvilket tidsord passer best? Sett ring."
   },
   "G3-004": {
     "title": "Del teksten inn i avsnitt",
@@ -6257,6 +6281,10 @@
     "title": "Faste uttrykk: hva mener vi egentlig?",
     "instruction": "Hva betyr uttrykket? Sett ring."
   },
+  "G3-157": {
+    "title": "Tungekrøll, gåter og bokstavrim",
+    "instruction": "Les tungekrøllen, og finn svaret på gåtene."
+  },
   "G3-758": {
     "title": "Tegneserier: ord og bilde sammen",
     "instruction": "Snakker, tenker eller lyd? Finn lydordene."
@@ -6276,6 +6304,10 @@
   "G3-689": {
     "title": "Vi leser og spiller et lite skuespill",
     "instruction": "Les stykket, og fordel rollene."
+  },
+  "G3-158": {
+    "title": "Kjerringa med staven: en sangtekst er også et dikt",
+    "instruction": "Finn rimord, og fyll ut nye vers."
   },
   "G3-687": {
     "title": "Les favorittstykket ditt høyt",
@@ -6309,13 +6341,33 @@
     "title": "Meldinger uten ansikt: hvordan blir de forstått?",
     "instruction": "Hvilken melding er tydeligst?"
   },
+  "G3-159": {
+    "title": "Jeg og eg, hva og kva: bokmål og nynorsk",
+    "instruction": "Finn det nynorske ordet."
+  },
+  "G3-160": {
+    "title": "Samme setning på bokmål og nynorsk",
+    "instruction": "Finn ordet som er forskjellig."
+  },
+  "G3-161": {
+    "title": "Les ein tekst på nynorsk",
+    "instruction": "Les teksten, og finn rett svar."
+  },
   "G3-262": {
     "title": "Dialekter i Norge og hos oss",
     "instruction": "Finn ordet på bokmål. Stemmer det?"
   },
   "G3-986": {
     "title": "Ett ord på mange språk",
-    "instruction": "Hvilke språk har ord som ligner på norsk?"
+    "instruction": "Hvilke språk har ord som begynner som det norske?"
+  },
+  "G3-162": {
+    "title": "Norsk, svensk og dansk: forstår vi hverandre?",
+    "instruction": "Hvilket ord er mest ulikt? Hva betyr det?"
+  },
+  "G3-163": {
+    "title": "Verbtabellen: å lese, leser, leste, har lest",
+    "instruction": "Skriv de fire formene på riktig plass."
   },
   "G1-161": {
     "title": "Lyd fra luft: blåse, plystre og pipe",
@@ -6323,9 +6375,9 @@
     "printTitle": "Lyd fra luft: blåse, plystre og pipe"
   },
   "G1-162": {
-    "title": "Været gjennom året: snø, sol og regn",
+    "title": "Været gjennom året: snø, vind og sol",
     "instruction": "Hvilket vær passer? Trekk strek. Les av gradene og kryss av.",
-    "printTitle": "Været gjennom året: snø, sol og regn"
+    "printTitle": "Været gjennom året: snø, vind og sol"
   },
   "G1-626": {
     "title": "Lydstasjoner: kjenn at det dirrer",
@@ -6347,7 +6399,7 @@
   },
   "G1-637": {
     "title": "Hvor lang er dagen? Oslo og Tromsø",
-    "instruction": "Les tallene og fargelegg de lyse timene. Kryss av.",
+    "instruction": "Les tallene og fargelegg timene med sol. Kryss av.",
     "printTitle": "Hvor lang er dagen? Oslo og Tromsø"
   },
   "G1-640": {
@@ -6375,7 +6427,7 @@
     "instruction": "Se på postkortet. Finn stedet, året og hvem som skrev. Kryss av."
   },
   "G1-657": {
-    "title": "Vi intervjuer noen eldre",
+    "title": "Vi intervjuer en eldre person",
     "instruction": "Får du vite noe om livet før? Kryss av. Velg et spørsmål. Tegn svaret."
   },
   "G1-658": {
@@ -6383,9 +6435,9 @@
     "instruction": "Før eller nå? Kryss av. Hva har vi i stedet nå? Trekk strek."
   },
   "G1-661": {
-    "title": "Vi tar vare på stedet vårt: rusken",
+    "title": "Vi tar vare på stedet vårt: ryddedugnad",
     "instruction": "Finn sju ting som må ryddes. Tar vi vare på stedet? Kryss av. Tegn.",
-    "printTitle": "Vi tar vare på stedet vårt: rusken"
+    "printTitle": "Vi tar vare på stedet vårt: ryddedugnad"
   },
   "G1-751": {
     "title": "Hva får vi fra dyrene?",
@@ -6403,7 +6455,7 @@
   },
   "G1-756": {
     "title": "Tidslinja mi: fra baby til skolebarn",
-    "instruction": "Hva skjer først? Skriv 1 til 5. Tegn på tidslinja di.",
+    "instruction": "Hva skjer først i livet til Nora? Skriv 1 til 5. Tegn på tidslinja di.",
     "printTitle": "Tidslinja mi: fra baby til skolebarn"
   },
   "G1-758": {
@@ -6417,7 +6469,7 @@
   },
   "G1-764": {
     "title": "Hvilket tre er det? Blader, frø og kongler",
-    "instruction": "Trekk strek fra frøet til bladet. Hvilket tre er det? Kryss av.",
+    "instruction": "Hva hører til samme tre? Trekk strek. Hvilket tre er det? Kryss av.",
     "printTitle": "Hvilket tre er det? Blader, frø og kongler"
   },
   "G1-765": {
@@ -6425,7 +6477,7 @@
     "instruction": "Hvordan ser den ut? Trekk strek. Er det et vårtegn? Kryss av."
   },
   "G1-766": {
-    "title": "Høytidene på årshjulet",
+    "title": "Høytider gjennom året",
     "instruction": "Hvem feirer, og hva? Trekk strek. Er det en religiøs høytid? Kryss av."
   },
   "G1-767": {
@@ -6456,9 +6508,9 @@
     "printTitle": "Klassemøte: forslag og avstemning"
   },
   "G1-774": {
-    "title": "Spør en i familien: Hvilke språk snakker vi?",
-    "instruction": "Når sier vi det? Trekk strek. Spør en hjemme. Kryss av og skriv.",
-    "printTitle": "Spør en i familien: Hvilke språk snakker vi?"
+    "title": "Spør noen i familien: Hvilke språk snakker vi?",
+    "instruction": "Når sier vi det? Trekk strek. Spør noen hjemme. Kryss av og skriv.",
+    "printTitle": "Spør noen i familien: Hvilke språk snakker vi?"
   },
   "G1-775": {
     "title": "Advent, lucia og jul",
@@ -6476,11 +6528,11 @@
   },
   "G1-778": {
     "title": "Oppdagelsestur i nærmiljøet",
-    "instruction": "Hva ser dere? Kryss av. Naturen eller mennesker? Kryss av. Tegn."
+    "instruction": "Hva ser dere? Kryss av. Natur eller laget av mennesker? Kryss av. Tegn."
   },
   "G1-834": {
     "title": "Matallergi: vi tar hensyn til hverandre",
-    "instruction": "Hva kan barnet ikke spise? Kryss av. Hva gjør du? Kryss av.",
+    "instruction": "Hva må barnet ikke spise eller drikke? Kryss av. Hva gjør du? Kryss av.",
     "printTitle": "Matallergi: vi tar hensyn til hverandre"
   },
   "G1-835": {
@@ -6534,7 +6586,7 @@
   },
   "G1-955": {
     "title": "Så og plante: hva gjør vi først?",
-    "instruction": "Hva gjør vi først? Skriv 1 til 4. Hva bruker vi redskapet til? Trekk strek.",
+    "instruction": "Hva gjør vi først? Skriv 1 til 4. Hva bruker vi tingen til? Trekk strek.",
     "printTitle": "Så og plante: hva gjør vi først?"
   },
   "G1-957": {
@@ -6548,7 +6600,7 @@
   },
   "G1-959": {
     "title": "Steder der vi bor",
-    "instruction": "Hva gjør vi der? Trekk strek. Hvor skal barnet? Kryss av."
+    "instruction": "Hva gjør vi der? Trekk strek. Hvor skal de? Kryss av."
   },
   "G1-969": {
     "title": "Følelsene mine: glad, sint, redd og lei seg",
@@ -6557,7 +6609,7 @@
   },
   "G2-595": {
     "title": "Hvor smelter isbiten raskest?",
-    "instruction": "Smelter isen her? Kryss av. Mål tida og skriv den. Kryss av."
+    "instruction": "Smelter isen her? Kryss av. Mål tida og skriv. Hvordan ser isen ut? Kryss av."
   },
   "G2-687": {
     "title": "Yrker der vi bor",
@@ -6569,11 +6621,403 @@
   },
   "G2-910": {
     "title": "To familier feirer: id og jul",
-    "instruction": "Id, jul eller begge? Kryss av. Hva er likt? Tegn.",
+    "instruction": "Yusuf, Emma eller begge? Kryss av. Hva er likt? Tegn.",
     "printTitle": "To familier feirer: id og jul"
   },
   "K-712": {
     "title": "Klassereglene våre",
     "instruction": "Er det en god regel? Kryss av. Hvorfor har vi regelen? Kryss av."
+  },
+  "G1-971": {
+    "title": "Jeg undrer meg, jeg prøver, jeg forteller",
+    "instruction": "Prøve eller spørre? Kryss av. Finn en ting. Velg et spørsmål om den. Tegn."
+  },
+  "G1-972": {
+    "title": "Søtt, salt, surt eller bittert? Smaksprøver",
+    "instruction": "Smak på bitene. Hva smaker det? Likte du det? Kryss av."
+  },
+  "G1-973": {
+    "title": "Skolemåltidet vårt",
+    "instruction": "Blir måltidet godt for alle? Kryss av. Hvorfor? Kryss av."
+  },
+  "G1-974": {
+    "title": "Rent kjøkken: før vi lager mat",
+    "instruction": "Hør teksten. Skriv 1 til 5. Er det rent? Kryss av.",
+    "printTitle": "Rent kjøkken: før vi lager mat"
+  },
+  "G1-975": {
+    "title": "Min oppfinnelse",
+    "instruction": "Hva hjelper? Trekk strek. Tegn en oppfinnelse. Skriv hva den heter."
+  },
+  "G1-976": {
+    "title": "17. mai: Hva er det vi feirer?",
+    "instruction": "Hør teksten. Sant eller usant? Kryss av. Hør om dagen til Emma. Skriv 1 til 4.",
+    "printTitle": "17. mai: Hva er det vi feirer?"
+  },
+  "G1-977": {
+    "title": "Flagget, kongen og riksvåpenet",
+    "instruction": "Hvilket flagg er norsk? Kryss av. Fargelegg. Trekk strek."
+  },
+  "G1-978": {
+    "title": "Samtalesirkelen: Hva er en venn?",
+    "instruction": "Er du enig? Sett ring før og etter samtalen. Kryss av. Tegn en god venn.",
+    "printTitle": "Samtalesirkelen: Hva er en venn?"
+  },
+  "G1-979": {
+    "title": "Hva er rett å gjøre?",
+    "instruction": "Hør historiene. Hva kan du gjøre? Kryss av. Tegn en slutt."
+  },
+  "G1-980": {
+    "title": "Hvordan ble verden til? Mange svar",
+    "instruction": "Hør fire svar. Hvilket bilde passer? Trekk strek. Tegn det du tenker.",
+    "printTitle": "Hvordan ble verden til? Mange svar"
+  },
+  "G1-981": {
+    "title": "Noa og arken: hva skjer først?",
+    "instruction": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av.",
+    "printTitle": "Noa og arken: hva skjer først?"
+  },
+  "G1-982": {
+    "title": "Sauen som ble borte",
+    "instruction": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av."
+  },
+  "G1-983": {
+    "title": "Muhammad og kamelen som gråt",
+    "instruction": "Hør fortellingen. Hva kommer først? Skriv 1, 2 og 3. Kryss av."
+  },
+  "G1-984": {
+    "title": "Siddhartha og svanen",
+    "instruction": "Hør fortellingen. Hva kommer først i fortellingen? Skriv 1 til 4. Kryss av."
+  },
+  "G1-024": {
+    "title": "Påskefortellingen",
+    "instruction": "Hvilken dag er det? Trekk strek. Høytid eller ferie? Kryss av."
+  },
+  "G1-025": {
+    "title": "Moses og pesach",
+    "instruction": "Les om Moses. Skriv 1 til 5. Hva er på bordet? Trekk strek."
+  },
+  "G1-899": {
+    "title": "Fra vannpytt til hav",
+    "instruction": "Følg vannet. Skriv bokstaven. Hva er det? Kryss av."
+  },
+  "G1-951": {
+    "title": "Gran, furu og einer",
+    "instruction": "Les kjennetegnet. Er det gran, furu eller einer? Kryss av."
+  },
+  "G2-028": {
+    "title": "Norge og Norden på kartet",
+    "instruction": "Skriv bokstaven til hvert land. Hvem er nabo med Norge? Kryss av."
+  },
+  "G2-032": {
+    "title": "Den gylne regel",
+    "instruction": "Les regelen fra ulike religioner. Kryss av. Hva vil du selv? Skriv."
+  },
+  "G2-123": {
+    "title": "Fra ku til melk, ost og brunost",
+    "instruction": "Sett setningene i rekkefølge. Er det laget av melk? Kryss av."
+  },
+  "G2-413": {
+    "title": "Fritida mi: Hva gjør jeg i løpet av uka?",
+    "instruction": "Les ukeplanen. Kryss av og skriv dagen. Lag din egen plan."
+  },
+  "G2-584": {
+    "title": "Vi beskriver materialer",
+    "instruction": "Hva er det laget av? Trekk strek. Hvilket ord passer? Kryss av."
+  },
+  "G2-585": {
+    "title": "Hvilket stoff holder deg tørr?",
+    "instruction": "Les testen til 2B og regn ut. Tenk etter og kryss av."
+  },
+  "G2-586": {
+    "title": "Ta fra hverandre og bygg nytt",
+    "instruction": "Hva gjør delen? Trekk strek. Tenk etter og kryss av."
+  },
+  "G2-588": {
+    "title": "Landskapet som modell",
+    "instruction": "Skriv bokstaven til hvert sted. Hva kan du bygge det av? Trekk strek."
+  },
+  "G2-596": {
+    "title": "Smelte og fryse tilbake",
+    "instruction": "Kan det gå tilbake til slik det var? Kryss av. Tenk etter og kryss av."
+  },
+  "G2-600": {
+    "title": "Frø på reise",
+    "instruction": "Hvordan reiser frøet? Trekk strek. Tenk etter og kryss av."
+  },
+  "G2-601": {
+    "title": "Humla og blomsten: pollinering",
+    "instruction": "Hva skjer? Sett setningene i rekkefølge. Sant eller usant? Kryss av.",
+    "printTitle": "Humla og blomsten: pollinering"
+  },
+  "G2-602": {
+    "title": "Hvor mange arter finner vi ved skolen?",
+    "instruction": "Les tabellen og regn ut. Tell i din egen rute ute."
+  },
+  "G2-611": {
+    "title": "Stopp, tenk, velg",
+    "instruction": "Hva kan skje? Trekk strek. Hva velger du? Kryss av."
+  },
+  "G2-614": {
+    "title": "Min mening, din mening: klasseavtalen",
+    "instruction": "Er det en mening? Kryss av. Hvilke regler passer i avtalen? Kryss av.",
+    "printTitle": "Min mening, din mening: klasseavtalen"
+  },
+  "G2-615": {
+    "title": "Lover vi alle følger",
+    "instruction": "Er det en lov eller en regel i klassen? Kryss av. Hvorfor? Trekk strek."
+  },
+  "G2-618": {
+    "title": "Stedet forandrer seg",
+    "instruction": "Sammenlign bildene. Hva er likt, hva er nytt? Kryss av."
+  },
+  "G2-620": {
+    "title": "Lys i mørket: fester med lys",
+    "instruction": "Les om festene. Hvilken fest er det? Skriv og kryss av.",
+    "printTitle": "Lys i mørket: fester med lys"
+  },
+  "G2-625": {
+    "title": "Spørsmål til et gammelt bilde",
+    "instruction": "Se på bildet. Ser du det, eller tror du det? Kryss av. Skriv."
+  },
+  "G2-676": {
+    "title": "Ukepengene: Har jeg nok?",
+    "instruction": "Har du nok? Hvor mye får du igjen? Regn ut. Kryss av."
+  },
+  "G2-677": {
+    "title": "Reklamedetektiven",
+    "instruction": "Fakta eller ord som lokker? Kryss av. Hva er trikset? Trekk strek."
+  },
+  "G2-680": {
+    "title": "Trygt med buss",
+    "instruction": "Er det trygt? Kryss av. Hva gjør du? Kryss av."
+  },
+  "G2-682": {
+    "title": "Luft er ikke ingenting",
+    "instruction": "Sett forsøket i rekkefølge. Tenk etter og kryss av."
+  },
+  "G2-684": {
+    "title": "Ild: nyttig og farlig",
+    "instruction": "Er ilden nyttig eller farlig? Kryss av. Hva er riktig? Kryss av."
+  },
+  "G2-685": {
+    "title": "Brannøvelse på skolen",
+    "instruction": "Alarmen går! Sett i rekkefølge. Hva betyr skiltet? Trekk strek."
+  },
+  "G2-686": {
+    "title": "110, 112 eller 113? Når du ringer",
+    "instruction": "Hvilket nummer ringer du? Kryss av. Hva sier du først? Skriv 1 til 4.",
+    "printTitle": "110, 112 eller 113? Når du ringer"
+  },
+  "G2-691": {
+    "title": "Hva løser seg i vann?",
+    "instruction": "Hva så 2A i glasset? Trekk strek. Tenk etter og kryss av."
+  },
+  "G2-693": {
+    "title": "Mindre søppel i matpausen",
+    "instruction": "Les tabellen og regn ut. Hva kan vi gjøre? Kryss av."
+  },
+  "G2-694": {
+    "title": "Spare strøm og vann",
+    "instruction": "Fra foss til lampe: Skriv 1 til 6. Sparer det strøm eller vann? Kryss av."
+  },
+  "G2-695": {
+    "title": "Skolegården: Bruke den og ta vare på den",
+    "instruction": "Tell i skolegården. Hva hjelper? Trekk strek. Kryss av.",
+    "printTitle": "Skolegården: Bruke den og ta vare på den"
+  },
+  "G2-696": {
+    "title": "Planter i enga",
+    "instruction": "Se på plantene. Hvilken plante er det? Les og kryss av."
+  },
+  "G2-698": {
+    "title": "Hvem spiser hvem? Næringskjeder i skogen",
+    "instruction": "Les næringskjeden. Skriv ordene. Spiser det planter eller dyr? Kryss av.",
+    "printTitle": "Hvem spiser hvem? Næringskjeder i skogen"
+  },
+  "G2-699": {
+    "title": "Trygg med verktøy",
+    "instruction": "Hvilket verktøy trenger du? Kryss av. Er det trygt? Kryss av."
+  },
+  "G2-700": {
+    "title": "Tårnet som blir stående",
+    "instruction": "Les målene og regn ut. Hva gjør tårnet stødig? Kryss av."
+  },
+  "G2-701": {
+    "title": "Vi bygger en bil som ruller",
+    "instruction": "Les testen og regn ut. Hvorfor ruller bilen dårlig? Kryss av."
+  },
+  "G2-742": {
+    "title": "Feltarbeid: Artsjakt i skogen",
+    "instruction": "Bruk bildenøkkelen ute. Kryss av det dere finner. Hva er det? Kryss av.",
+    "printTitle": "Feltarbeid: Artsjakt i skogen"
+  },
+  "G2-743": {
+    "title": "Småkryp i graset: håv og lupe",
+    "instruction": "Er det et insekt? Kryss av. Hvem er det? Trekk strek.",
+    "printTitle": "Småkryp i graset: håv og lupe"
+  },
+  "G2-744": {
+    "title": "Hvor blir vannet av?",
+    "instruction": "Les måledagboka og regn ut. Tenk etter og kryss av."
+  },
+  "G2-745": {
+    "title": "Vi renser vann",
+    "instruction": "Skriv bokstaven. Sant eller usant? Kryss av. Tenk etter og kryss av."
+  },
+  "G2-746": {
+    "title": "Enkle maskiner: vektstang, hjul og skråplan",
+    "instruction": "Hvilken enkel maskin er det? Kryss av. Hva er lettest? Kryss av.",
+    "printTitle": "Enkle maskiner: vektstang, hjul og skråplan"
+  },
+  "G2-747": {
+    "title": "Vi stemmer. Og de andre?",
+    "instruction": "Se på stemmene og regn ut. Er avstemningen rettferdig? Kryss av."
+  },
+  "G2-748": {
+    "title": "Alle er like mye verdt",
+    "instruction": "Er det rettferdig? Kryss av. Hva kan klassen gjøre? Trekk strek."
+  },
+  "G2-750": {
+    "title": "Fortellinger fra Bibelen",
+    "instruction": "Om samaritanen: Skriv 1 til 5. Kryss av. Skriv om en som hjalp deg."
+  },
+  "G2-751": {
+    "title": "Kristendom, jødedom og islam: bygg, bok og tegn",
+    "instruction": "Skriv ordene som mangler. Er det likt for alle tre? Kryss av."
+  },
+  "G2-752": {
+    "title": "Kirka på stedet vårt",
+    "instruction": "Skriv bokstaven til hver ting. Hva brukes det til? Trekk strek."
+  },
+  "G2-753": {
+    "title": "Naturlandskap og kulturlandskap",
+    "instruction": "Hva har menneskene gjort her? Sammenlign og kryss av."
+  },
+  "G2-754": {
+    "title": "Penger før og nå: fra bytte til mobil",
+    "instruction": "Sett i rekkefølge. Hva passer sammen? Trekk strek. Kryss av.",
+    "printTitle": "Penger før og nå: fra bytte til mobil"
+  },
+  "G2-757": {
+    "title": "Korpsets loppemarked: Hvem gjør hva?",
+    "instruction": "Hvem gjør hva? Trekk strek. Les planen og kryss av.",
+    "printTitle": "Korpsets loppemarked: Hvem gjør hva?"
+  },
+  "G2-777": {
+    "title": "Å vokse opp på ulike steder i verden",
+    "instruction": "Les om barna. Finn landene på en globus. Kryss av. Skriv om deg selv."
+  },
+  "G2-800": {
+    "title": "Smitte og vaksiner",
+    "instruction": "Hvordan smitter det? Trekk strek. Hva gjør en vaksine? Kryss av."
+  },
+  "G2-808": {
+    "title": "Jeg-budskap: Si hva du trenger",
+    "instruction": "Er det et jeg-budskap? Kryss av. Hva passer best å si? Kryss av.",
+    "printTitle": "Jeg-budskap: Si hva du trenger"
+  },
+  "G2-809": {
+    "title": "Hvordan har den andre det?",
+    "instruction": "Hvilken følelse er det? Kryss av. Hva er snilt å gjøre? Kryss av."
+  },
+  "G2-810": {
+    "title": "En god venn, og bli venner igjen",
+    "instruction": "Er det en god venn? Kryss av. Hva sier du? Kryss av."
+  },
+  "G2-815": {
+    "title": "To voksne jeg kan snakke med",
+    "instruction": "Hva sier du? Kryss av. Hvem kan du snakke med? Skriv."
+  },
+  "G2-816": {
+    "title": "Nettvett: Hva svarer jeg?",
+    "instruction": "Hva svarer du? Kryss av. Du får en ekkel melding: Skriv 1 til 4."
+  },
+  "G2-817": {
+    "title": "Sladre eller si fra?",
+    "instruction": "Er det å si fra eller å sladre? Kryss av. Hva kan du gjøre? Kryss av."
+  },
+  "G2-830": {
+    "title": "Teknologi før og nå",
+    "instruction": "Hva gjør det samme? Trekk strek. Tenk etter og kryss av."
+  },
+  "G2-833": {
+    "title": "En rute på kartet",
+    "instruction": "Finn rutene og skriv. Hvor kommer du? Kryss av. Skriv veien."
+  },
+  "G2-835": {
+    "title": "Lage, selge og kjøpe",
+    "instruction": "Skriv 1 til 5. Regn ut hva kundene skal betale. Kryss av."
+  },
+  "G2-884": {
+    "title": "Ta vare på sansene",
+    "instruction": "Er det bra for sansene? Kryss av. Hva gjør du? Kryss av."
+  },
+  "G2-885": {
+    "title": "Bruke mindre, bruke om igjen, sortere",
+    "instruction": "Bruke mindre, bruke om igjen eller sortere? Kryss av. Regn ut panten."
+  },
+  "G2-900": {
+    "title": "Ren luft: Hva gjør lufta skitten?",
+    "instruction": "Gjør det lufta skitten? Kryss av. Hva hjelper? Trekk strek. Kryss av.",
+    "printTitle": "Ren luft: Hva gjør lufta skitten?"
+  },
+  "G2-902": {
+    "title": "Vi leser av termometeret",
+    "instruction": "Skriv hvor mange grader det er. Pluss eller minus? Kryss av."
+  },
+  "G2-903": {
+    "title": "Karseforsøket: Trenger planter lys og vann?",
+    "instruction": "Se på de tre skålene. Hva fikk de? Trekk strek. Kryss av."
+  },
+  "G2-904": {
+    "title": "Lege, legevakt, tannlege eller helsesykepleier?",
+    "instruction": "Les hva som har skjedd. Hvem hjelper? Kryss av. Skriv om deg selv."
+  },
+  "G2-906": {
+    "title": "Byttedag og loppemarked i klassen",
+    "instruction": "Sett i rekkefølge. Er byttet greit for begge? Kryss av. Hva sier du? Skriv."
+  },
+  "G2-911": {
+    "title": "Fortid, nåtid og framtid",
+    "instruction": "Fortid, nåtid eller framtid? Kryss av. Hvilket ord mangler? Skriv."
+  },
+  "G2-912": {
+    "title": "Vi lager en tidslinje",
+    "instruction": "Les tidslinja. Kryss av og regn ut. Lag din egen."
+  },
+  "G2-979": {
+    "title": "Mening med grunn: Vi hører på hverandre",
+    "instruction": "Hvilken grunn passer? Trekk strek. Hører de etter? Kryss av. Skriv.",
+    "printTitle": "Mening med grunn: Vi hører på hverandre"
+  },
+  "G3-026": {
+    "title": "Mørketid og midnattssol",
+    "instruction": "Les stripene for Tromsø og Kristiansand. Sant eller usant? Kryss av."
+  },
+  "G3-040": {
+    "title": "De fem nasjonale minoritetene",
+    "instruction": "Les om de fem folkene. Hvem er det? Kryss av. Hva har de felles?"
+  },
+  "G3-712": {
+    "title": "Skogens etasjer",
+    "instruction": "Skriv bokstaven til hvert lag. Hva hjelper dyret? Trekk strek."
+  },
+  "G3-716": {
+    "title": "Fra korn til brød",
+    "instruction": "Sett setningene i rekkefølge. Hvem gjør hva? Trekk strek."
+  },
+  "G3-718": {
+    "title": "Hva er i sesong? Norsk mat gjennom året",
+    "instruction": "Når er maten i sesong i Norge? Kryss av. Les om butikken og kryss av.",
+    "printTitle": "Hva er i sesong? Norsk mat gjennom året"
+  },
+  "G3-719": {
+    "title": "Is, vann og vanndamp",
+    "instruction": "Is, vann eller vanndamp? Kryss av. Hva skjer? Trekk strek."
+  },
+  "G3-736": {
+    "title": "Oppfinnelser som forandret hverdagen",
+    "instruction": "Se på årstallene. Skriv 1 til 4. Hva hjelper det oss med? Trekk strek."
   }
 }

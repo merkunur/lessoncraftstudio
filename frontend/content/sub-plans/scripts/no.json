@@ -1343,6 +1343,13 @@
      "first": "Skriv bokstaven på tavla, og la klassen si lyden. Se på den første raden sammen. Noen bokstaver ligner; pek på hva som er forskjellig.",
      "stuck": "Barnet sporer bokstaven øverst med fingeren og tar så én rad om gangen. Dekk til resten med et ark."
     }
+   },
+   "byPage": {
+    "bokstavkjennskap-g1726-3": {
+     "say": "«I dag øver vi på b, d og p. De er lette å blande. Si navnet på hvert bilde. Begynner ordet med b, d eller p? Sett ring rundt bokstaven. Finn så ordet som passer til bildet, og les og skriv ordene nederst.»",
+     "first": "Skriv b, d og p på tavla, og se på hjelpen øverst på arket sammen: Ved b kommer streken først og så magen, ved d kommer magen først og så streken, og ved p går streken ned. Si navnet på bildene i oppgave 1 sammen, og ta det første.",
+     "stuck": "Barnet sier ordet langsomt og kjenner etter i munnen: Ved b og p er leppene lukket først, ved d er tunga bak tennene. Så sammenligner det med de tre bokstavene øverst på arket."
+    }
    }
   },
   "K:letter-case": {
@@ -1708,6 +1715,14 @@
      "say": "«Dette er en bikake full av bokstaver. Start ved pila, på a. Finn b i en rute som ligger inntil, og fortsett gjennom hele alfabetet.»",
      "first": "Si alfabetet høyt sammen én gang, helt til å. Finn starten på arket, og pek på de tre første bokstavene før noen fargelegger.",
      "stuck": "Eleven skriver alfabetet på baksiden og krysser ut hver bokstav når den er funnet. Går veien i stå, visker eleven ut den siste ruta og ser etter en annen nabo."
+    }
+   },
+   "byPage": {
+    "labyrintoppgaver-g1426-4": {
+     "say": "«Her hopper dere over isflak i alfabetisk rekkefølge. Start ved pila, på a. Finn b i en rute som ligger inntil, og fortsett gjennom hele alfabetet.»"
+    },
+    "labyrintoppgaver-g1426-5": {
+     "say": "«Her hopper dere over godteruter i alfabetisk rekkefølge. Start ved pila, på a. Finn b i en rute som ligger inntil, og fortsett gjennom hele alfabetet.»"
     }
    }
   },

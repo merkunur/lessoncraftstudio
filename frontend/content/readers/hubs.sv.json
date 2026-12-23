@@ -2,7 +2,7 @@
  "locale": "sv",
  "minBooks": 3,
  "index": {
-  "metaTitle": "Småböcker att skriva ut för förskoleklass och åk 1",
+  "metaTitle": "Småböcker att skriva ut för förskoleklass till åk 3",
   "metaDescription": "Ljudenliga småböcker steg för steg och småböcker med bilder från nivå A och uppåt. Skriv ut, vik ihop och läs, med frågor att prata om till varje bok."
  },
  "sets": [
@@ -1326,7 +1326,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 10: korta vokaler",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 10: korta vokaler. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 10: korta vokaler. Varje bok viks av ett papper och har frågor till texten. För åk 2.",
    "books": [
     {
      "id": "min-van",
@@ -1643,7 +1643,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker, steg 11: dubbelteckning och ck",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 11: dubbelteckning och ck. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 11: dubbelteckning och ck. Varje bok viks av ett papper och har frågor till texten. För åk 2.",
    "books": [
     {
      "id": "misse-vill-ha-mat",
@@ -1994,7 +1994,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 12: ng-ljudet",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 12: ng-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 12: ng-ljudet. Varje bok viks av ett papper och har frågor till texten. För åk 2.",
    "books": [
     {
      "id": "gunga",
@@ -2362,7 +2362,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker, steg 13: mjuka vokaler och sj-ljudet",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 13: mjuka vokaler och sj-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 13: mjuka vokaler och sj-ljudet. Varje bok viks av ett papper och har frågor till texten. För åk 2.",
    "books": [
     {
      "id": "elias-pa-skidor",
@@ -2734,7 +2734,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 14: tj-ljudet",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 14: tj-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 14: tj-ljudet. Varje bok viks av ett papper och har frågor till texten. För åk 2.",
    "books": [
     {
      "id": "tjugo-kottbullar",
@@ -3126,7 +3126,7 @@
     }
    ],
    "metaTitle": "Ljudenliga småböcker att skriva ut, steg 15: j-ljudet",
-   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 15: j-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 15: j-ljudet. Varje bok viks av ett papper och har frågor till texten. För åk 2.",
    "books": [
     {
      "id": "geten-pa-berget",

@@ -24,7 +24,7 @@ module.exports = batch('no-1', true, {
     Q('När är dagarna längst och ljusast?', 'på sommaren', ['på vintern', 'på hösten']),
     P('Vad hör till hösten?', ['vegetables/pumpkin=pumpa', 'winter/icicle=istapp', 'art:krokus=krokus']),
     P('Vad har du på dig en kall vinterdag?', ['winter/mittens=vantar', 'summer/shorts=shorts', 'summer/sandals=sandaler']),
-    Y('På vintern kan sjön frysa till is.', true),
+    Y('När det är riktigt kallt fryser sjön till is.', true),
     Y('Björken har gröna löv hela vintern.', false),
   ] },
   'G1-754': { items: [
@@ -78,7 +78,7 @@ module.exports = batch('no-1', true, {
     P('Vilket djur flyttar söderut till vintern?', ['birds 2/goose=gås', 'art:meise=blåmes', 'art:hare=hare']),
     P('Vilket djur är vaket hela vintern?', ['forest creatures/fox=räv', 'forest creatures/hedgehog=igelkott', 'forest creatures/bat=fladdermus']),
     P('Vilket djur sover det mesta av vintern?', ['forest creatures/badger=grävling', 'art:ekorre=ekorre', 'zoo animals/moose=älg']),
-    Y('Alla fåglar flyttar söderut på hösten.', false),
+    Y('Talgoxen flyttar söderut på hösten.', false),
     Y('Räven är vaken på vintern.', true, 'forest creatures/fox'),
   ], more: [
     Q('Vad gör björnen på vintern?', 'den sover i sitt ide', ['den flyttar söderut', 'den badar i sjön'], 'camping/bear'),
@@ -117,13 +117,13 @@ module.exports = batch('no-1', true, {
     P('Vad hör du musiken med?', ['body parts/ear=öra', 'body parts/nose=näsa', 'body parts/eye=öga']),
     Q('Hur läser man punktskrift?', 'med fingrarna', ['genom att lyssna', 'med näsan']),
     Y('Vi har fem sinnen.', true),
-    Y('Man hör med näsan.', false, 'body parts/nose'),
+    Y('Man kan höra med näsan.', false, 'body parts/nose'),
   ], more: [
     Q('Du håller i en isbit. Vilket sinne säger att den är kall?', 'känseln', ['hörseln', 'smaken'], 'winter/ice'),
     Q('Vad smakar du på glassen med?', 'tungan', ['öronen', 'ögonen'], 'summer/ice_cream'),
     P('Vad ser du med?', ['body parts/eye=öga', 'body parts/ear=öra', 'body parts/hand=hand']),
-    Y('Huden kan känna om något är varmt.', true),
-    Y('Man ser med öronen.', false, 'body parts/ear'),
+    Y('Med huden känner vi om något är varmt.', true),
+    Y('Man kan se med öronen.', false, 'body parts/ear'),
   ] },
   'G1-770': { items: [
     Q('Du blundar och får känna på en kotte. Hur känns den?', 'sträv och ojämn', ['mjuk och slät', 'blöt och kall'], 'camping/pinecone'),
@@ -145,8 +145,8 @@ module.exports = batch('no-1', true, {
     Q('När ska du alltid tvätta händerna?', 'innan du äter', ['innan du sover middag', 'innan du läser']),
     Q('Vad tar bort bakterierna bäst?', 'vatten och tvål', ['bara vatten', 'en torr handduk']),
     Q('Du ska nysa. Vart nyser du?', 'i armvecket', ['i handen', 'mot en kompis']),
-    Y('Man tvättar också mellan fingrarna.', true, 'body parts/hand'),
-    Y('Bakterier kan flytta från en hand till en annan.', true),
+    Y('Man tvättar alla fingrarna, också mellan dem.', true, 'body parts/hand'),
+    Y('Bakterier följer med från en hand till en annan.', true),
     Y('Efter toaletten behöver man inte tvätta händerna.', false, 'around the house/toilet'),
   ] },
   'G1-771': { items: [
@@ -158,7 +158,7 @@ module.exports = batch('no-1', true, {
     P('Vad är bra att dricka till lunchen?', ['At the Supermarket/water=vatten', 'At the Supermarket/soda=läsk']),
     Q('Hur många delar har tallriken i tallriksmodellen?', 'tre delar', ['en del', 'tio delar']),
     Q('Ungefär hur länge behöver du sova på natten?', '9 till 11 timmar', ['2 till 3 timmar', '20 timmar'], 'furniture/bed'),
-    Y('Lunchen måste ha kött för att vara bra.', false),
+    Y('En lunch utan kött är en dålig lunch.', false),
     Y('När du springer slår hjärtat fortare.', true, 'activities/running'),
   ] },
   /* ------------------------------------------------ Is, snö och vatten */
@@ -171,13 +171,13 @@ module.exports = batch('no-1', true, {
     Q('Vad blir snögubben när det blir varmt?', 'vatten', ['hård is', 'sand'], 'winter/snowman'),
     Q('Muggen med vatten har stått i frysen. Hur högt når isen nu?', 'högre än förut', ['lägre än förut']),
     Y('Is, vatten och ånga är samma ämne.', true),
-    Y('Ånga från kokande vatten kan bränna dig.', true, 'art:anga'),
+    Y('Man bränner sig på ångan från kokande vatten.', true, 'art:anga'),
     Y('En vattenpöl är vatten i fast form.', false, 'weather/puddle'),
   ], more: [
     P('Vilken bild visar vatten som är fruset?', ['winter/snowman=(snögubbe)', 'around the house/faucet=(vatten ur kranen)', 'weather/puddle=(vattenpöl)']),
     Q('Du lägger en isbit i solen. Vad händer?', 'den smälter', ['den blir större', 'den blir till sten']),
     Q('När fryser vattnet i vattenpölen?', 'när det är minusgrader', ['när det är tio grader varmt', 'när solen är som varmast']),
-    Y('Vatten kan frysa till is.', true),
+    Y('Vatten fryser till is när det är minusgrader.', true),
     Y('Is är varmare än ånga.', false),
   ] },
   'G2-595': { items: [
@@ -189,7 +189,7 @@ module.exports = batch('no-1', true, {
     P('Var håller sig isbiten längst?', ['around the house/refrigerator=i kylen', 'sym:fonster=i solen vid fönstret']),
     P('Vad behöver vi för att veta när tio minuter har gått?', ['around the house/clock=klocka', 'classroom/ruler=linjal', 'classroom/scissors=sax']),
     Y('Ju varmare plats, desto fortare smälter isen.', true),
-    Y('Gissningen måste vara rätt, annars är försöket fel.', false),
+    Y('Om gissningen är fel har försöket misslyckats.', false),
     Y('Den ena isbiten är stor och den andra liten. Det är en rättvis jämförelse.', false),
   ] },
   'G1-772': { items: [
@@ -202,7 +202,7 @@ module.exports = batch('no-1', true, {
     Q('Var är det lättast att se djurens spår?', 'i nysnö', ['på asfalt', 'på en sten']),
     Q('Spåret slutar vid ett träd. Vilket djur kan det vara?', 'en ekorre', ['ett rådjur', 'en hare']),
     Y('Haren sätter baktassarna framför framtassarna när den hoppar.', true, 'art:hare'),
-    Y('Alla djur gör likadana spår.', false),
+    Y('En hare och en räv gör likadana spår.', false),
   ] },
   'G1-204': { items: [
     P('Vad flyter i vatten?', ['camping/log=stock', 'camping/rock=sten', 'around the house/key=nyckel']),
@@ -212,7 +212,7 @@ module.exports = batch('no-1', true, {
     P('Vad flyter i vatten?', ['vegetables/pumpkin=pumpa', 'tools/hammer=hammare', 'around the house/fork=gaffel']),
     Q('En klump modellera sjunker. Hur får du den att flyta?', 'du formar en båt', ['du gör en större klump', 'du gör en rund boll']),
     Q('Den stora pumpan flyter och den lilla nyckeln sjunker. Vad visar det?', 'stora saker kan flyta', ['alla små saker flyter', 'alla stora saker sjunker']),
-    Y('En stor sak sjunker alltid.', false),
+    Y('En sak sjunker för att den är stor.', false),
     Y('Ett löv flyter på vattnet.', true, 'miscellaneous/leaf'),
     Y('En vuxen är alltid med när vi arbetar vid vatten.', true),
   ], write: [{ id: 'kork', prompt: 'Flyter eller sjunker en kork och ett mynt? Gissa, pröva och berätta.' }, { id: 'sten', prompt: 'Flyter eller sjunker en sten och en träkloss? Gissa, pröva och berätta.' }] },
@@ -234,7 +234,7 @@ module.exports = batch('no-1', true, {
     Q('Vad gör en uppfinnare?', 'löser problem på nya sätt', ['säljer saker som är gamla']),
     Y('En sax har två blad.', true, 'classroom/scissors'),
     Y('Klockan är till för att visa hur varmt det är.', false, 'around the house/clock'),
-    Y('Du kan rita din uppfinning innan du bygger den.', true),
+    Y('Det är bra att rita sin uppfinning innan man bygger den.', true),
   ] },
   'G1-364': { items: [
     Q('Vad är skruven gjord av?', 'metall', ['papper', 'glas'], 'tools/bolt'),
@@ -257,7 +257,7 @@ module.exports = batch('no-1', true, {
     P('Vilken cykel har en motor som hjälper till?', ['art:e-bike=(elcykel)', 'art:hochrad=(höghjuling)']),
     Q('Varför kunde man inte ta med sig den gamla telefonen ut?', 'den satt fast i väggen', ['den var för liten', 'den var gjord av glas'], 'art:telefon-vev'),
     Y('En telefon med nummerskiva får plats i fickan.', false),
-    Y('Förr i tiden hade alla mobiltelefon.', false, 'sym:mobil'),
+    Y('För hundra år sedan ringde man med mobiltelefon.', false, 'sym:mobil'),
     Y('Höghjulingen har två lika stora hjul.', false, 'art:hochrad'),
   ] },
   'G2-700': { items: [
@@ -270,7 +270,7 @@ module.exports = batch('no-1', true, {
     Y('En skiss är en ritning som visar hur det ska bli.', true),
     Y('Ett vikt papper är starkare än ett platt.', true),
     Y('Ett torn blir stadigare om det är smalast längst ner.', false),
-    Y('Man får bara försöka en gång.', false),
+    Y('Man måste lyckas på första försöket.', false),
   ] },
   /* ------------------------------------------------ Våren i naturen */
   'G1-765': { items: [
@@ -300,7 +300,7 @@ module.exports = batch('no-1', true, {
     Q('Var sitter roten på en maskros?', 'nere i jorden', ['högst upp', 'mitt på stjälken'], 'flowers/dandelion'),
     Q('En vit blomma står i blått vatten. Vad händer?', 'blomman blir blå', ['vattnet blir vitt', 'blomman blir röd']),
     Q('Vilken väg går vattnet i växten?', 'från roten upp genom stjälken', ['från blomman ner i jorden']),
-    Y('Alla växter ser likadana ut.', false),
+    Y('Maskrosor och granar ser likadana ut.', false),
     Y('Roten håller fast växten i jorden.', true),
     Y('Stjälken sitter under jorden och suger vatten.', false),
   ] },
@@ -313,7 +313,7 @@ module.exports = batch('no-1', true, {
     Q('Fröet ligger i jorden. Vad behöver det mer för att gro?', 'vatten och värme', ['socker och salt', 'mörker och kyla']),
     P('Vad mäter vi plantan med?', ['classroom/ruler=linjal', 'around the house/clock=klocka', 'around the house/spoon=sked']),
     Y('Råa bönor kan man äta direkt ur påsen.', false),
-    Y('Fröet blir en planta, och plantan kan få nya frön.', true),
+    Y('Fröet blir en planta, och plantan får nya frön.', true),
     Y('En planta växer klart på en dag.', false),
   ] },
   'K-205': { items: [

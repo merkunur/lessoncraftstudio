@@ -75,7 +75,7 @@ export default async function PlacementPage({ locale, ui, check, units }: { loca
         </header>
 
         <section className="un-check" id="steps" aria-labelledby="steps-title">
-          <h2 id="steps-title">{fill(ui.placeCheckTitle, { path })}</h2>
+          <h2 id="steps-title">{fill(ui[`placeCheckTitle_${check.path}`] ?? ui.placeCheckTitle, { path })}</h2>
           <p className="un-check-lead"><b>{ui.placeStop}</b>{check.steps.some((s) => s.tasks === 1) && ui.placeStopOne ? <> {ui.placeStopOne}</> : null}</p>
           <ol className="un-check-parts un-place-steps">
             {check.steps.map((s) => {

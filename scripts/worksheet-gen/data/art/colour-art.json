@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 786,
+ "count": 798,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -7870,6 +7870,446 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "fr-images/chameau": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "chameau@3x.webp",
+   "page": true,
+   "svgSha1": "125b2f1dac93a9913c3da1b35d041c90a807bddf",
+   "render": {
+    "512": "e0f3b02bae75bfbc5ae7a99d64247127bedf566c",
+    "3x": "baf582fc542d396891a9ace0ca7f66b3a3270cb5"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.8834635416666666,
+     0.061848958333333336
+    ],
+    "masks": {
+     "a": "0000000c00000f00003e00007e0000fe30607e38f00e78f00e7df80f7ff807fffe07fffe03fffe01fffa00fffb00fffe00f03c01f03c01e03c00e03c00e03800f03800e038000000",
+     "i": "0e00001e00003e00007e0000fe3060fe78f00e78f80e7df80e7ff80ffffc0ffffe07fffd07fffd03fffd01fffd01fffd01ffbc01f03c01e01c01e01c01e03c01e03c01f03c01f03c"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.062,
+     "w": 0.952,
+     "h": 0.883,
+     "foot": 0.596
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/chameau-trait": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "chameau-trait@3x.webp",
+   "page": true,
+   "svgSha1": "1a73e7e7ebb913ac093e3a3d74815692805da2a4",
+   "render": {
+    "512": "3bb3b01fbc9467b9cee6597983cd4681337670ed",
+    "3x": "6d1f2b25b0f8910da6d4b2de70c628d6a416af75"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.890625,
+     0.057942708333333336
+    ],
+    "masks": {
+     "a": "0000000600001f80007f8000ff0000ff0c207f1ef07f1ff80fbff80ffffc07fffc07fffe03fffe01ffff00fffa00f3f800f0f800f0f801f0d801e0d801e0d803f1f800f03c000000",
+     "i": "0e80003f8000ff8000ff0000ff0c20ff1e70ff1ff81fbff80fbffc0ffffe0ffffe07fffa03ffff01ffff00fffb00f7f800f0f800f0fc01f0fc01f0dc01e0d801e0d803f1fc03f1fc"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.058,
+     "w": 0.952,
+     "h": 0.891,
+     "foot": 0.583
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/cone": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "cone@3x.webp",
+   "page": true,
+   "svgSha1": "54555eb59b2228b01dfcb2e4a8f0897ffc66ce87",
+   "render": {
+    "512": "5e92ee724881d3fa3fbaa0c952e4346f4df77465",
+    "3x": "29723e18e72ce525f390a3185c3c7784e617775c"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.869140625,
+     0.06510416666666667,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000001800001800003c00003c00007e00007e0000ff0001ff8001ff8003ffc003ffc007ffe007ffe00ffff00ffff01ffff81ffff83ffffc7ffffe3ffffc3ffffc0ffff000ff00",
+     "i": "001800001800003c00003c00007e0000ff0000ff0001ff8001ff8003ffc007ffe007ffe00ffff00ffff01ffff83ffffc3ffffc7ffffe7ffffeffffffffffff7ffffe3ffffc07ffe0"
+    },
+    "ink": {
+     "l": 0.065,
+     "t": 0.028,
+     "w": 0.869,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/corbeau": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "corbeau@3x.webp",
+   "page": true,
+   "svgSha1": "3e1c69f7cd0addcdf06d44b49c306b4cab740562",
+   "render": {
+    "512": "347da27409fe7d979079cedf53c8f63bb2c245d5",
+    "3x": "6a53ef631ee727227cf97b6137552a9941f01917"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.712890625,
+     0.14713541666666666
+    ],
+    "masks": {
+     "a": "00000000000000000003800007c0007fe0007fe00007f80007fe0007ff0007ff8007ffc003ffe003fff001fffc00fffe007e3e002804002800007c00000000000000000000000000",
+     "i": "07800007c0007fe000ffe0007fe00007f80007fc0007ff0007ff8007ff8007ffc007ffe007ffe003fff003fff801fffe01ffff00ffff003c1f002804002800002800007c00005800"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.147,
+     "w": 0.952,
+     "h": 0.713,
+     "foot": 0.492
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/crepe": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "crepe@3x.webp",
+   "page": true,
+   "svgSha1": "7052b6c9fb590402920f66a521c4a361d52adf92",
+   "render": {
+    "512": "01ebb97ebbb1c611ecb8d51c81195aae67aed6a2",
+    "3x": "54f4380e4af77a072584c33add31b00b3dbecacf"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.5735677083333334,
+     0.21744791666666666
+    ],
+    "masks": {
+     "a": "000000000000000000000000000000000800001c0001ff800ffff01ffff87ffffe7ffffeffffffffffff7ffffe7ffffe3ffffc0ffff003ffc0000000000000000000000000000000",
+     "i": "000800001800003c00007e0003ffc00ffff01ffff83ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffffffffffffffff7ffffe3ffffc1ffff80ffff007ffe001ff80"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.217,
+     "w": 0.952,
+     "h": 0.574,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/crepe-repliee": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "crepe-repliee@3x.webp",
+   "page": true,
+   "svgSha1": "ba7e5d28269824223281eb560e976a89c7e7da75",
+   "render": {
+    "512": "8f55aaf11aa54fcb054ff909f741bdea9325607e",
+    "3x": "b9f25eec3388997b0ede368b849bbedca013ff17"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.6354166666666666,
+     0.185546875
+    ],
+    "masks": {
+     "a": "000000000000000000000000007e0003ffc00ffff03ffffc3ffffc7ffffe7ffffeffffffffffffffffff7ffffe7ffffe3ffffc1ffff807ffe000ff00000000000000000000000000",
+     "i": "00ff0003ffc00ffff01ffff83ffffc3ffffc7ffffefffffefffffffffffffffffffffffffffffffffffffffffffffffffffffe7ffffe7ffffe3ffffc1ffff80ffff003ffc000ff00"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.186,
+     "w": 0.952,
+     "h": 0.635,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/cube": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "cube@3x.webp",
+   "page": true,
+   "svgSha1": "a3fb20ca6ab822357471bc59cfb0e7e3ac684657",
+   "render": {
+    "512": "3eed57b8783476945c79f0f33b4c117312c4694f",
+    "3x": "13fc700bbb54ec7aee7afdeec8f19a35b40101e7"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "01fffe03ffff07ffff0fffff1fffff3fffff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffcfffff8fffff0ffffe0ffffc07fff80",
+     "i": "03ffff07ffff0fffff1fffff3fffff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffcfffff8fffff0ffffe0ffffc0"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.027,
+     "w": 0.951,
+     "h": 0.952,
+     "foot": 0.378
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/drapeau": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "drapeau@3x.webp",
+   "page": true,
+   "svgSha1": "8ebaab844330c78eca0455845402710625c807e3",
+   "render": {
+    "512": "0743dfa34a183ae664f274d6c77f576f79921bf7",
+    "3x": "8610dd0dc95ff00eafe4dd60c56b69f0539b30d1"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7233072916666666,
+     0.13802083333333334,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "0000001801c01c1ff81ffff81ffff81ffff81ffff81ffff81ffff81ffff81ffff81ffff81ffc18188000180000180000180000180000180000180000180000180000180000000000",
+     "i": "c00000c00ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc03c10000c00000c00000c00000c00000c00000c00000c00000c00000c00000c00000"
+    },
+    "ink": {
+     "l": 0.138,
+     "t": 0.027,
+     "w": 0.723,
+     "h": 0.952,
+     "foot": 0.169
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/myrtille": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "myrtille@3x.webp",
+   "page": true,
+   "svgSha1": "8c5018bebc98e4f7d8b494baa06d166b59f34b41",
+   "render": {
+    "512": "54ffa3895de5f21ed7b58bbe8ac36092fcded50d",
+    "3x": "bb52b06a3a8d10ded4474a784f8de2a937f8d10c"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.0234375,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00180001ff8007ffe00ffff01ffff83ffffc3ffffc7ffffe7ffffe7ffffeffffffffffffffffffffffff7ffffe7ffffe7ffffe3ffffc3ffffc1ffff80ffff007ffe001ff80003c00",
+     "i": "00ff0003ffc00ffff01ffff83ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe3ffffc3ffffc1ffff80ffff003ffc000ff00"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.028,
+     "w": 0.951,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/pasteque": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pasteque@3x.webp",
+   "page": true,
+   "svgSha1": "a2e80c9a77c4e794356b5beb6d64d2fffcc7e6d6",
+   "render": {
+    "512": "a476048294ccbe5279262334d5baa82c1d96b99a",
+    "3x": "758bf7bef6b5c0929ba64bf9d99d68ab37c5d233"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.4602864583333333,
+     0.2734375
+    ],
+    "masks": {
+     "a": "0000000000000000000000000000000000007ffffeffffff7ffffe7ffffe7ffffe3ffffc3ffffc1ffff80ffff007ffe001ff80007e00000000000000000000000000000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe7ffffe7ffffe7ffffe3ffffc3ffffc1ffff81ffff80ffff00ffff007ffe007ffe003ffc001ff80007e00"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.273,
+     "w": 0.952,
+     "h": 0.46,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
+  },
+  "fr-images/sel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "sel@3x.webp",
+   "page": true,
+   "svgSha1": "73ed1d92538292e4d5cf319e01f02d2703340b5e",
+   "render": {
+    "512": "d2ba590ba17dbe37cab23e782960365dde496cfc",
+    "3x": "d082ef3f00d2df0a4af5719d82a55f6498040225"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.4876302083333333,
+     0.255859375,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00180000ff0001ff0001ff8001ff8001ff8001ff8003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc001ff8001ff8000ff00",
+     "i": "07ffe01ffff81ffff81ffff81ffff83ffffcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe3ffffc"
+    },
+    "ink": {
+     "l": 0.256,
+     "t": 0.028,
+     "w": 0.488,
+     "h": 0.951,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
   },
   "fruits/blueberry": {
    "kind": "redraw",
@@ -30338,6 +30778,46 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "sv-images/flagga": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "flagga@3x.webp",
+   "page": true,
+   "svgSha1": "a6244432d48218bf84e8a98c528d81afda9d1d2a",
+   "render": {
+    "512": "3007f6e4583dd2034abdbbd57fe4fbffed03297c",
+    "3x": "1b79eeab9121fef3ed171664c2af9e0496079fb1"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.90234375,
+     0.048828125,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "0800000800000ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0ffffe0800000800000800000800000800000800000800000800007f00003e0000",
+     "i": "1800001800001fffff1fffff1fffff1fffff1fffff1fffff1fffff1fffff1fffff1fffff1fffff1fffff100000100000100000100000100000100000100000100000fe0000ff0000"
+    },
+    "ink": {
+     "l": 0.049,
+     "t": 0.027,
+     "w": 0.902,
+     "h": 0.952,
+     "foot": 0.191
+    }
+   },
+   "review": {},
+   "since": "2026-12-22"
   },
   "thanksgivinng/apple": {
    "kind": "redraw",

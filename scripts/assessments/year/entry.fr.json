@@ -27,6 +27,20 @@
     "K:category-sort#ranger-par-categorie",
     "K:opposites#les-contraires",
     "K:act-out-verbs#mimer-les-verbes"
+   ],
+   "science": [
+    "K:five-senses#mes-cinq-sens",
+    "K:body-in-motion#le-pantin-qui-bouge",
+    "K:fruit-vegetable#fruits-et-legumes-du-marche",
+    "K:garden-minibeasts#petites-betes-combien-de-pattes",
+    "K:what-things-are-for#a-quoi-sert-cet-objet"
+   ],
+   "social": [
+    "K:put-materials-back#je-range-je-prends-soin",
+    "K:take-turns-share#chacun-son-tour",
+    "K:day-night#le-jour-et-la-nuit",
+    "K:my-day#ma-journee",
+    "K:feelings#je-nomme-mes-emotions"
    ]
   }
  }

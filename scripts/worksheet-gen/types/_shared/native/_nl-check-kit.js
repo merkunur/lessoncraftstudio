@@ -46,7 +46,7 @@ function card(rng, it, say) {
     : it.opts ? rng.shuffle(it.opts.map((o, i) => ({ html: o.pic ? KIT.picImg(...o.pic) : o.html, choice: o.choice, ok: i === 0 })))
     : it.order ? it.order.map((t) => ({ text: t, ok: t === it.right })) : KIT.mix(rng, { text: it.right }, it.wrong.map((text) => ({ text })));
   const col = !it.pics && !it.opts && opts.some((o) => o.text.length > 18);
-  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q"${say === 'f' ? ' style="align-items:center;gap:8px"' : ''}>${say === 'f' ? '<span class="ns-mark">' + EAR + '</span>' : say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-nc-item="${hash(keyOf(it))}"${it.kind ? ` data-lcs-nckind="${it.kind}"` : ''}`);
+  return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="nc-s">${KIT.esc(it.s)}</div>` : ''}<div class="nc-q"${say === 'f' ? ' style="align-items:center;gap:8px"' : ''}>${say === 'f' ? '<span class="ns-mark">' + EAR + '</span>' : say ? EAR : ''}<span>${KIT.esc(it.q)}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics || it.opts ? ' nc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `style="padding:4px 4px;align-items:stretch;gap:8px" data-nc-item="${hash(keyOf(it))}"${it.kind ? ` data-lcs-nckind="${it.kind}"` : ''}`);
 }
 function batch(defs) {
   const out = {};

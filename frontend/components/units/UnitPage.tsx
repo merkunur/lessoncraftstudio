@@ -261,7 +261,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
   const planName = tTier('name');
   const gate = await getTeacherGate(locale);          // the panel that explains the plan when a Teacher-only file is asked for (Part 11.2)
   const gradeLabel = LEVEL_KEY[unit.grade] ? tLevel(LEVEL_KEY[unit.grade]) : unit.grade;
-  const subjectLabel = ui[`subject_${unit.subject}`] || unit.subject;
+  const subjectLabel = ui[`subject_${unit.subject}_${unit.grade}`] || ui[`subject_${unit.subject}`] || unit.subject;
   const url = canonicalUrl(localePath(locale, 'units', unit.slug));
   // a preschool theme (Stage D-4) has no unit check: its teacher keeps an observation checklist during the week
   const theme = unit.subject === THEME_SUBJECT;

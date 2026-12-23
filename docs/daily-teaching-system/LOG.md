@@ -3043,3 +3043,22 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - A live check right after a deploy reads old copies of the hubs (28 false failures): ask the server itself (127.0.0.1:3000) before looking for a fault.
 - In-place renewals: read visibility per page from the database first (`stage-p/publish/vis.sh <slugs> <loc>`), put it into the list as `indexable`; `guessfix-regen.js` then splits the ZIPs into visible and hidden pages. fr: 2,087 pages (280 visible).
 - Reviewed and in their fix round: fr CE2 world (yqd), no 2. trinn norsk units, no preschool language pages (ykb). New: nl groep 5 taal units, nl groep 3 and no 1. trinn world pages.
+
+## 2026-12-22 (12) — PARALLEL ROUND 14 (French maths + theme years, Norwegian language year of 2. trinn live)
+
+- Readers: 300 live in sv, fr, no, nl (nothing open). Release 97c843b60: French maths GS to CE2 in 36 weeks with every check live, 36 PS/MS themes (219 activities) with their year plan, CE2 checks; Norwegian norsk 2. trinn (17 units, 104 lessons, 19 checks, 41 substitute lessons), maths 3. trinn in 38 weeks. French coverage 0 gaps in language, maths, themes.
+- Pages published: yqc (fr CE1 monde, 1,530); then ykb (no preschool language, 1,045), yqd (fr CE2 monde, 1,725).
+- **False content, corrected the same day:** Norwegian warning signs were yellow (yellow is only for road works): white with a red border, numbers 142/140/132/144; 24 live pages renewed.
+- **Printed directions in substitute lessons:** `page-instructions.js` had only been run for Dutch, so lessons of other languages quoted the direction of another sheet (French: 124 packs corrected). Order after adding substitute lessons: fetch-pages --text, page-titles, page-instructions --loc=<l>, assemble (batch sub-directions does no, sv, de, en).
+- Page runs read the folder agents write in: one half-saved file stopped three of them. Give `genwave.sh` / `guessfix-regen.js` the native files of the running batches (`WSG_SKIP_NATIVE=no.world-2,…`); a native file stays empty until all it requires exists.
+- `after.sh` waits for a render place: never let a deploy wait for it, only for "QUEUE DONE".
+- In their fix rounds: nl groep 3 world (yqf), no 1. trinn world (yqj), no 3. trinn norsk (ykd), nl groep 2 taal units. New: no 2. trinn world (yqk). Briefs ready for the rest: `stage-p/briefs/W-*.md` (world pages), `D-no-defects.md`, `D-nl-defects.md`.
+
+## 2026-12-23 (1) — PARALLEL ROUND 15 (Swedish corrections, French grande section world year + language ladders, 7,170 new pages)
+
+- Readers: 300 live in sv, fr, no, nl (nothing open). Pages published: yqd (fr CE2 monde, 1,725), ykd (no norsk 3. trinn, 1,440), yqj (no 1. trinn world, 1,080), yqf (nl groep 3 world, 1,410), yqg (nl groep 4 world, 1,515).
+- Renewed in place: 2,087 French, 566 Swedish, 24 Norwegian pages; new titles and descriptions for 20,115 Swedish pages (`scripts/publish-cli/fix-deck-heads.js`, no page rebuilt).
+- Live with this release: French GS « Explorer le monde » + « vivre ensemble » (21 units, 78 substitute lessons, 21 + 6 checks), 5 French language placement checks + 2 GS observations; Swedish checks and substitute lessons corrected (51 review findings, signal words even); guest-teacher directions of no, sv, de, en are the sentence of the sheet itself (`page-directions.js`, gate P4).
+- **On-screen checks showed old drawings:** 580 of 1,760 forms named the library's address for a picture that had been redrawn; 22 pictures were missing in fr and no (added at once). Now every form uses the drawing's own address (`screen-form.js` overlayUrl); `scripts/assessments/screen-pictures.js --write --pack=<folder>` corrects built forms and packs the files for makers-assets.
+- New faults for every page builder (BUILD-PAGES.md, 12-23): the right option was the longest in 48 % of the choices; level 3 = level 2 word for word; school rules ≠ preschool rules.
+- 52 new goals have rows in all 15 registries (`crosswalk-new-6.js`). 15 library pictures that children misread are redrawn (art-4).

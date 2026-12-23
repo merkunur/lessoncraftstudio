@@ -658,6 +658,14 @@ module.exports = {
       say: '„Im Internet schützen wir uns. Kreuzt an, was ihr im Internet verraten dürft und was geheim bleibt. Kreuzt dann an, was richtig ist, wenn euch jemand im Netz beleidigt.“',
       first: 'Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Zeile gemeinsam. Sagen Sie deutlich: Wer im Netz beleidigt wird, erzählt es einem Erwachsenen.',
       stuck: 'Das Kind fragt: „Könnte jemand, den ich nicht kenne, mich damit finden oder etwas Schlechtes damit machen?“ Dann bleibt es geheim.',
+      // G3-882 has cards to circle and tasks with one best answer (sub-directions 2026-12-22)
+      byType: {
+        'G3-882': {
+          say: '„Im Internet schützen wir uns. Kreist bei jeder Karte ein, ob ihr das im Internet sagen dürft oder für euch behaltet. Lest dann jede Aufgabe und kreuzt die beste Antwort an.“',
+          first: 'Lesen Sie den Kasten oben vor. Fragen Sie: „Was weiß ein Fremder über euch, wenn ihr eure Adresse sagt?“ Lösen Sie die erste Karte gemeinsam. Sagen Sie deutlich: Kommt euch im Netz etwas komisch oder gemein vor, erzählt es einem Erwachsenen.',
+          stuck: 'Das Kind fragt: „Könnte jemand, den ich nicht kenne, mich damit finden oder etwas Schlechtes damit machen?“ Dann behält es das für sich. Bei den Aufgaben unten streicht es zuerst die Antworten durch, die gefährlich oder gemein sind.',
+        },
+      },
     },
     '3:sleep-screens-play': {
       say: '„Schlafen, Bildschirmzeit und Bewegung: Wie sieht ein normaler Schultag bei euch aus? Malt jede halbe Stunde in der Farbe aus der Legende an. Zählt dann eure Stunden Schlaf und eure Minuten Bewegung.“',

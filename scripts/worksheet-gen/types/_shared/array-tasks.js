@@ -143,6 +143,7 @@ function makeArrayType(cfg) {
       const nounPool = this.themeAxis.applicable ? labelSafeNouns(theme) : null;
       const nouns = nounPool ? pictureSlot.pictures(ctx, onePerPicture(rng.sample(nounPool, d.cards), nounPool, theme, locale), nounPool, theme) : null;
       const cards = [];
+      const dims = [];   // the arrays of a count-array page
       const used = new Set();
       for (let i = 0; i < d.cards; i++) {
         let stage;
@@ -154,6 +155,7 @@ function makeArrayType(cfg) {
           const px = Math.min(44, Math.floor(250 / c), Math.floor(150 / r));
           stage = `<div class="ws-card-stage" style="gap:26px;justify-content:space-between;padding:6px 16px">` +
             iconArrayHtml(theme, nouns[i].noun, r, c, px) + answerBox({ w: 80, h: 56, answer: r * c }) + `</div>`;
+          dims.push({ i, r, px });
           qa.push({ visual: iconArrayHtml(theme, nouns[i].noun, r, c, px), eq: QBOX, q: `${r}*${c}`, a: r * c, d: [r * c + c, r * c - c, r + c, r * c + 1] });
         } else if (mode === 'domino-add' || mode === 'dice-add') {
           let a, b, g = 0;
@@ -332,6 +334,8 @@ function makeArrayType(cfg) {
       }
       const cols = ['domino-add', 'dice-add'].includes(mode) ? 1 : (['rep-add', 'groups-mult', 'group-rings', 'share-bins'].includes(mode) ? 2 : 1);
       // published pages keep meta {} (as shipped); a Level Set page names its facts. _ans (not meta) feeds the screen / key.
+      // sv (2026-12-22): four cards of four or five rows ran over the footer; the pictures of the tall arrays get smaller, only on such a page
+      if (locale === 'sv' && cols === 1 && dims.reduce((n, x) => n + x.r * x.px + 5 * (x.r - 1) + 38, 0) > 765) dims.forEach(({ i, r, px }) => { const q = Math.min(px, Math.floor((153 - 5 * (r - 1)) / r)); cards[i] = cards[i].split(`width:${px}px;height:${px}px`).join(`width:${q}px;height:${q}px`); });
       return { bodyHtml: cardGrid({ cards, cols, rows: Math.ceil(d.cards / cols) }), meta: published ? {} : { facts: qa.map((x) => x.q) }, _ans: qa };
     },
 

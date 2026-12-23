@@ -9897,6 +9897,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10434,6 +10442,16 @@
    ],
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "K7.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -10745,6 +10763,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "rows": [
     {
@@ -10838,6 +10860,14 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -11123,6 +11153,20 @@
    ],
    "by": "authored"
   },
+  "3:da-or-naar": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11383,6 +11427,18 @@
    ],
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no Dutch core goal or preschool goal registered here asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "rows": [
     {
@@ -11417,6 +11473,36 @@
     {
      "id": "K3.B",
      "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "K9.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K3.B",
+     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -13244,6 +13330,36 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "KD42",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD40",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13436,6 +13552,21 @@
    "rows": [
     {
      "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD41",
      "rel": "teaches",
      "grade": "1-8"
     }
@@ -13791,6 +13922,16 @@
     },
     {
      "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "KD45",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -14320,6 +14461,26 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "KD44",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD48",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -14524,6 +14685,26 @@
     },
     {
      "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "KD48",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD42",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD45",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -17015,6 +17196,21 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -17144,6 +17340,14 @@
    ],
    "by": "authored"
   },
+  "1:why-17-may": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the national day of Norway and its reason",
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "rows": [
     {
@@ -17257,6 +17461,21 @@
     },
     {
      "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "rows": [
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -17442,6 +17661,26 @@
     {
      "id": "KD38",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD51",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -17713,6 +17952,66 @@
    ],
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -17723,6 +18022,26 @@
     {
      "id": "K14.A",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD48",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -18123,6 +18442,51 @@
    ],
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD51",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "rows": [
+    {
+     "id": "KD53",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD52",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18164,6 +18528,26 @@
     {
      "id": "KD51",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "KD51",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD52",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -18336,6 +18720,26 @@
     },
     {
      "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "KD44",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -18697,6 +19101,16 @@
    "by": "authored"
   },
   "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
    "rows": [
     {
      "id": "KD47",
@@ -20331,6 +20745,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -20618,6 +21042,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -20671,7 +21110,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
    "rows": [
     {
      "id": "KD35",
@@ -20958,6 +21417,21 @@
    "by": "authored"
   },
   "2:stop-think-choose": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:safe-near-water": {
    "rows": [
     {
      "id": "KD35",
@@ -22409,6 +22883,16 @@
      "id": "JK.K.SEO.6.1",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
     }
    ],
    "by": "authored"

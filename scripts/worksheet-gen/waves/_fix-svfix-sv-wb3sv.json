@@ -1,0 +1,25 @@
+{
+ "id": "wave-b3-sv",
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [
+  "animals",
+  "forest creatures",
+  "pets"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-320",
+  "G2-315"
+ ],
+ "themeOverrides": {
+  "K-320": "animals"
+ },
+ "_refused": {},
+ "_note": "2026-12-22 sv-defects-2: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

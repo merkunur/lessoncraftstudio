@@ -404,4 +404,4 @@ const dagritme = {
   },
 };
 
-module.exports = { PAGES: { 'K-820': getal, 'K-955': omons, 'K-956': meten, 'K-180': lijf, 'K-727': inh, 'K-849': munten, 'K-958': route, 'K-823': diagram, 'K-886': dagritme } };
+module.exports = { PAGES: { 'K-820': getal, 'K-955': omons, 'K-956': meten, 'K-180': lijf, 'K-727': inh, 'K-849': munten, 'K-958': route, 'K-823': diagram, 'K-886': dagritme }, lucht, meetrij };

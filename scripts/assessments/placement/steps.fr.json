@@ -107,5 +107,259 @@
    "fr3-tables-multiplication",
    "3:times-tables#tables-multiplication-5"
   ]
+ ],
+ "letters-sounds": [
+  [
+   "frk-lit-alphabet-trois-ecritures",
+   "K:letter-identification#retrouver-une-lettre"
+  ],
+  [
+   "frk-lit-alphabet-trois-ecritures",
+   "K:letter-case#capitales-et-minuscules"
+  ],
+  [
+   "frk-lit-entendre-les-sons",
+   "K:beginning-sounds#le-meme-premier-son"
+  ],
+  [
+   "fr1-lit-premiers-sons",
+   "1:letter-sound-intro#son-v-j",
+   {
+    "startAt": [
+     "fr1-lit-premiers-sons",
+     "1:letter-sound-intro#son-a-i-o"
+    ],
+    "reason": "The step asks sounds of the whole unit (m, f, ou, ch, v, j): a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-n-p-t-d-b-on-an",
+   "1:letter-sound-intro#son-an",
+   {
+    "startAt": [
+     "fr1-lit-sons-n-p-t-d-b-on-an",
+     "1:letter-sound-intro#son-n-p"
+    ],
+    "reason": "The step asks sounds of the whole unit (d, b, on, an): a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-c-g-e-oi-eu-z",
+   "1:letter-sound-intro#son-eu",
+   {
+    "startAt": [
+     "fr1-lit-sons-c-g-e-oi-eu-z",
+     "1:letter-sound-intro#son-k"
+    ],
+    "reason": "The step asks sounds of the whole unit (c, g, oi, eu): a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-in-au-en-ai-c-g-doux",
+   "1:letter-sound-intro#son-ai-ei",
+   {
+    "startAt": [
+     "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "1:letter-sound-intro#son-in"
+    ],
+    "reason": "The step asks sounds of the whole unit (in, ai, eau): a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-er-gn-ill-ail-ien",
+   "1:letter-sound-intro#son-ail-eil-euil",
+   {
+    "startAt": [
+     "fr1-lit-sons-er-gn-ill-ail-ien",
+     "1:letter-sound-intro#son-gn"
+    ],
+    "reason": "The step asks gn, ill, eille and ouille: a child who misses two begins at gn, the first of them."
+   }
+  ]
+ ],
+ "blending-decoding": [
+  [
+   "frk-lit-entendre-les-sons",
+   "K:push-the-sounds#fusionner-avec-des-jetons"
+  ],
+  [
+   "fr1-lit-premiers-sons",
+   "1:letter-sound-intro#son-v-j",
+   {
+    "startAt": [
+     "fr1-lit-premiers-sons",
+     "1:letter-sound-intro#son-a-i-o"
+    ],
+    "reason": "The step reads syllables made of the sounds of the whole unit: a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-n-p-t-d-b-on-an",
+   "1:letter-sound-intro#son-an",
+   {
+    "startAt": [
+     "fr1-lit-sons-n-p-t-d-b-on-an",
+     "1:letter-sound-intro#son-n-p"
+    ],
+    "reason": "The step reads words made of the sounds of the whole unit: a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-c-g-e-oi-eu-z",
+   "1:letter-sound-intro#son-eu",
+   {
+    "startAt": [
+     "fr1-lit-sons-c-g-e-oi-eu-z",
+     "1:letter-sound-intro#son-k"
+    ],
+    "reason": "The step reads words made of the sounds of the whole unit: a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-in-au-en-ai-c-g-doux",
+   "1:word-families-syllable-reading#syllabes-a-deux-consonnes",
+   {
+    "startAt": [
+     "fr1-lit-sons-in-au-en-ai-c-g-doux",
+     "1:letter-sound-intro#son-in"
+    ],
+    "reason": "The words of the step hold two consonants in a row, ein and the soft c and g: a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-sons-er-gn-ill-ail-ien",
+   "1:syllables-split#mots-longs",
+   {
+    "startAt": [
+     "fr1-lit-sons-er-gn-ill-ail-ien",
+     "1:letter-sound-intro#son-er-ez-et"
+    ],
+    "reason": "The long words of the step hold er, ille, ouille and ail: a child who misses two begins the unit."
+   }
+  ],
+  [
+   "fr1-lit-lire-des-phrases",
+   "1:read-and-follow#vrai-ou-faux",
+   {
+    "startAt": [
+     "fr1-lit-lire-des-phrases",
+     "1:read-and-follow#lis-et-colorie"
+    ],
+    "reason": "The step reads whole sentences for their meaning, which starts in lesson 3 of the unit."
+   }
+  ],
+  [
+   "fr3-lit-lire-vite-et-avec-expression",
+   "2:spell-by-syllables#mots-longs"
+  ]
+ ],
+ "sight-words": [
+  [
+   "fr1-lit-premiers-sons",
+   "K:sight-words-reading#premiers-mots-outils",
+   {
+    "authored": true,
+    "type": "G1-052"
+   }
+  ],
+  [
+   "fr1-lit-sons-n-p-t-d-b-on-an",
+   "K:sight-words-reading#des-mots-outils-dans-un-texte"
+  ],
+  [
+   "fr1-lit-lire-des-phrases",
+   "1:cloze#phrases-a-trous"
+  ],
+  [
+   "fr2-lit-contes-fables-poesie",
+   "1:flash-words#mots-eclair",
+   {
+    "authored": true,
+    "type": "G1-967"
+   }
+  ],
+  [
+   "fr3-lit-copier-et-presenter",
+   "3:frequent-words-by-heart#mots-invariables"
+  ]
+ ],
+ "spelling-patterns": [
+  [
+   "fr1-lit-premiers-sons",
+   "1:dictation#dictee-de-syllabes"
+  ],
+  [
+   "fr1-lit-sons-c-g-e-oi-eu-z",
+   "1:silent-final-letters#lettres-finales-muettes"
+  ],
+  [
+   "fr1-lit-nom-determinant-accords",
+   "1:agreement-chain#la-chaine-d-accords"
+  ],
+  [
+   "fr1-lit-sons-er-gn-ill-ail-ien",
+   "1:dictation#dictee-de-mots"
+  ],
+  [
+   "fr2-lit-reviser-les-sons",
+   "2:spelling-rules#m-devant-m-b-p"
+  ],
+  [
+   "fr2-lit-reviser-les-sons",
+   "2:spelling-rules#c-cedille-g-ge-gu"
+  ],
+  [
+   "fr2-lit-accords-groupe-nominal",
+   "2:noun-group-agreement#la-chaine-d-accords",
+   {
+    "startAt": [
+     "fr2-lit-accords-groupe-nominal",
+     "2:noun-group-agreement#le-pluriel"
+    ],
+    "reason": "The step writes a group in the plural, which lesson 2 of the unit teaches first."
+   }
+  ],
+  [
+   "fr3-lit-classes-de-mots-et-accords",
+   "3:plural-nouns#des-journaux-des-bijoux"
+  ],
+  [
+   "fr3-lit-accord-sujet-verbe-homophones",
+   "3:homophones#son-sont-on-ont"
+  ]
+ ],
+ "sentence-writing": [
+  [
+   "fr1-lit-cursive-et-copie",
+   "K:spaces-between-words#l-espace-entre-les-mots"
+  ],
+  [
+   "fr1-lit-sons-c-g-e-oi-eu-z",
+   "2:sentence-types#point-question-exclamation"
+  ],
+  [
+   "fr1-lit-lire-des-phrases",
+   "1:unscramble-sentence#phrases-melangees",
+   {
+    "authored": true,
+    "type": "G1-282"
+   }
+  ],
+  [
+   "fr1-lit-ecrire-ses-textes",
+   "1:revise-and-edit-checklist#je-relis-j-ameliore"
+  ],
+  [
+   "fr2-lit-phrase-et-ponctuation",
+   "2:sentence-boundaries#majuscule-et-point"
+  ],
+  [
+   "fr2-lit-ecrire-a-partir-d-images",
+   "1:joining-words#et-mais-parce-que"
+  ],
+  [
+   "fr3-lit-ecrire-un-recit",
+   "3:time-words-in-stories#soudain-puis-enfin"
+  ]
  ]
 }

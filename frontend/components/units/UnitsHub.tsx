@@ -31,7 +31,7 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
   // the reader hubs of the language (Part 8.2), once it has some
   const [rdHubs, rdUi] = await Promise.all([getReaderHubs(locale), getReaderUi(locale)]);
   const readers = rdHubs && rdUi?.unitsHubLink ? fillHub(rdUi.unitsHubLink, rdHubs, rdUi) : null;
-  const subjectLabel = (s: string) => ui[`subject_${s}`] || s;
+  const subjectLabel = (s: string, g = '') => ui[`subject_${s}_${g}`] || ui[`subject_${s}`] || s;
   const url = canonicalUrl(localePath(locale, 'units'));
 
   // grade → subject → units in teaching order
@@ -98,7 +98,7 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
             <h2 id={`grade-${g.grade.toLowerCase()}-title`} className="un-hub-grade-title">{gradeLabel(g.grade)}</h2>
             {g.subjects.map((s) => (
               <div key={s.subject} className="un-hub-subject">
-                <h3 className="un-hub-subject-title">{subjectLabel(s.subject)}</h3>
+                <h3 className="un-hub-subject-title">{subjectLabel(s.subject, g.grade)}</h3>
                 {s.plans.map((plan) => (
                   <p key={plan.id} className="un-hub-plan"><a href={`/${locale}/units/${plan.slug}`}>{fill((plan.choice && (ui['hubChoicePlanLink_' + plan.grade] || ui.hubChoicePlanLink)) || ui['hubPlanLink_' + plan.grade] || ui.hubPlanLink, { title: plan.title })}</a></p>
                 ))}

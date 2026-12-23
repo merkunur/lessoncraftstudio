@@ -1035,6 +1035,897 @@
    "firstWeeks": 12
   },
   {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "evaluations-explorer-le-monde-grande-section",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "1:my-timeline#de-bebe-a-six-ans",
+     "n": 6,
+     "title": "De bébé à six ans : comme j’ai grandi !",
+     "type": "G1-756",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "K:joints-where-i-bend#ou-mon-corps-se-plie",
+       "n": 3,
+       "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+       "type": "K-001"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-automne-petites-betes",
+     "lesson": "K:harvest-festival#ou-ca-pousse",
+     "n": 4,
+     "title": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre",
+     "type": "K-964",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "K:autumn-finds-sort#promenade-d-automne",
+       "n": 1,
+       "title": "Promenade d’automne : feuille, graine ou fruit ?",
+       "type": "K-745"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-des-objets-pour-faire",
+     "lesson": "K:build-towers-bridges#tours-et-ponts",
+     "n": 2,
+     "title": "Tours et ponts : que ça tienne debout !",
+     "type": "K-749",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "K:electricity-detectives#les-detectives-de-l-electricite",
+       "n": 7,
+       "title": "Les détectives de l’électricité",
+       "type": "K-975"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-hiver-eau-et-glace",
+     "lesson": "K:water-liquid-or-solid#eau-liquide-ou-glace",
+     "n": 3,
+     "title": "L’eau autour de moi : liquide ou solide ?",
+     "type": "K-041",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "K:seasons#s-habiller-en-hiver",
+       "n": 1,
+       "title": "Vêtements d’été, vêtements d’hiver",
+       "type": "K-207"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "lesson": "K:foods-that-help-me-grow#gouter-de-tout",
+     "n": 4,
+     "title": "Goûter de tout pour bien grandir",
+     "type": "K-853",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "K:germ-busters#stop-aux-microbes",
+       "n": 2,
+       "title": "Stop aux microbes : tousser dans son coude",
+       "type": "K-711"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-air-ombre-aimants",
+     "lesson": "K:air-is-there#l-air-est-la",
+     "n": 2,
+     "title": "L’air est là : le sac, la paille, le ballon",
+     "type": "K-051",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:flashlight-shadows#jeux-d-ombres",
+       "n": 3,
+       "title": "Jeux d’ombres avec une lampe de poche",
+       "type": "K-967"
+      },
+      {
+       "lesson": "K:see-through-or-not#transparent-ou-opaque",
+       "n": 4,
+       "title": "Je vois à travers ? Transparent ou opaque",
+       "type": "K-054"
+      },
+      {
+       "lesson": "K:magnets-push-and-pull#attire-par-l-aimant",
+       "n": 5,
+       "title": "Attiré par l’aimant ou non ?",
+       "type": "K-897"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-flotte-ou-coule",
+     "lesson": "K:sink-float#je-teste-dans-l-eau",
+     "n": 1,
+     "title": "Je teste : ce qui flotte, ce qui coule",
+     "type": "K-384",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:one-material-sinks-or-floats#tout-en-bois-tout-en-metal",
+       "n": 2,
+       "title": "Tout en bois, tout en métal : même matière, même résultat",
+       "type": "K-056"
+      },
+      {
+       "lesson": "K:boat-compare#le-bateau-qui-porte-le-plus",
+       "n": 4,
+       "title": "Quel bateau porte le plus de billes ?",
+       "type": "K-974"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-attention-danger",
+     "lesson": "K:sharp-and-dangerous-things#ca-pique-ca-coupe-ca-brule",
+     "n": 1,
+     "title": "Ça pique, ça coupe, ça brûle : j’appelle un adulte",
+     "type": "K-902",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:keep-away-from-harmful-things#produits-et-medicaments",
+       "n": 2,
+       "title": "Produits ménagers, médicaments : je n’y touche pas",
+       "type": "K-806"
+      },
+      {
+       "lesson": "K:safe-places-to-play#un-endroit-sur-pour-jouer",
+       "n": 3,
+       "title": "Un endroit sûr pour jouer",
+       "type": "K-804"
+      },
+      {
+       "lesson": "K:emergency-112#j-appelle-les-secours",
+       "n": 4,
+       "title": "J’appelle les secours : le 15, le 18, le 112",
+       "type": "K-970"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-jardin-de-la-classe",
+     "lesson": "K:plant-needs#de-quoi-la-plante-a-besoin",
+     "n": 2,
+     "title": "De quoi une plante a-t-elle besoin ?",
+     "type": "K-376",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:plant-parts#racine-tige-feuille-fleur",
+       "n": 3,
+       "title": "Racine, tige, feuille, fleur",
+       "type": "G1-376"
+      },
+      {
+       "lesson": "K:kita-garden#semer-arroser-recolter",
+       "n": 4,
+       "title": "Au jardin : de quoi as-tu besoin, à qui le tour ?",
+       "type": "K-972"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-les-animaux",
+     "lesson": "1:animal-classes-coverings#poils-plumes-ecailles",
+     "n": 1,
+     "title": "Poils, plumes ou écailles ?",
+     "type": "G1-205",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "P:caterpillar-to-butterfly#de-l-oeuf-au-papillon",
+       "n": 4,
+       "title": "De l’œuf au papillon",
+       "type": "K-996"
+      },
+      {
+       "lesson": "K:animal-food#que-mangent-ils",
+       "n": 5,
+       "title": "Que mangent les animaux ?",
+       "type": "K-691"
+      },
+      {
+       "lesson": "K:caring-for-animals#l-elevage-de-la-classe",
+       "n": 7,
+       "title": "Je prends soin de l’élevage de la classe",
+       "type": "K-971"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-proteger-la-nature",
+     "lesson": "K:recycling#le-tri-des-dechets",
+     "n": 2,
+     "title": "Le tri des déchets : dans quelle poubelle ?",
+     "type": "K-366",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:good-for-tomorrow#bon-pour-la-planete",
+       "n": 3,
+       "title": "Les bons gestes : l’eau, la lumière, les déchets",
+       "type": "K-778"
+      },
+      {
+       "lesson": "K:repair-not-throw-away#reparer-au-lieu-de-jeter",
+       "n": 4,
+       "title": "Réparer au lieu de jeter",
+       "type": "K-976"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "evaluations-explorer-le-monde-grande-section",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "K:joints-where-i-bend#ou-mon-corps-se-plie",
+     "n": 3,
+     "title": "Où mon corps se plie : cou, coude, poignet, genou, cheville",
+     "type": "K-001",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:body-in-motion#le-pantin-qui-bouge",
+       "n": 4,
+       "title": "Le pantin articulé : je cours, je saute, je m’assois",
+       "type": "K-003"
+      },
+      {
+       "lesson": "K:five-senses#mes-cinq-sens",
+       "n": 5,
+       "title": "Mes cinq sens",
+       "type": "K-355"
+      },
+      {
+       "lesson": "1:my-timeline#de-bebe-a-six-ans",
+       "n": 6,
+       "title": "De bébé à six ans : comme j’ai grandi !",
+       "type": "G1-756"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-automne-petites-betes",
+     "lesson": "K:autumn-finds-sort#promenade-d-automne",
+     "n": 1,
+     "title": "Promenade d’automne : feuille, graine ou fruit ?",
+     "type": "K-745",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:harvest-festival#ou-ca-pousse",
+       "n": 4,
+       "title": "Où ça pousse ? Sous la terre, sur la plante, sur l’arbre",
+       "type": "K-964"
+      },
+      {
+       "lesson": "K:garden-minibeasts#petites-betes-combien-de-pattes",
+       "n": 5,
+       "title": "Les petites bêtes : combien de pattes ?",
+       "type": "K-973"
+      },
+      {
+       "lesson": "K:animals-prepare-for-winter#se-preparer-pour-l-hiver",
+       "n": 6,
+       "title": "Les animaux se préparent pour l’hiver",
+       "type": "K-963"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-des-objets-pour-faire",
+     "lesson": "K:electricity-detectives#les-detectives-de-l-electricite",
+     "n": 7,
+     "title": "Les détectives de l’électricité",
+     "type": "K-975",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "P:baking-steps#les-sables-dans-l-ordre",
+       "n": 4,
+       "title": "Les sablés : la recette dans l’ordre",
+       "type": "K-987"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-hiver-eau-et-glace",
+     "lesson": "K:seasons#s-habiller-en-hiver",
+     "n": 1,
+     "title": "Vêtements d’été, vêtements d’hiver",
+     "type": "K-207",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:snow-ice-melt#ou-la-glace-fond-elle",
+       "n": 2,
+       "title": "Où la glace fond-elle le plus vite ?",
+       "type": "K-747"
+      },
+      {
+       "lesson": "K:water-liquid-or-solid#eau-liquide-ou-glace",
+       "n": 3,
+       "title": "L’eau autour de moi : liquide ou solide ?",
+       "type": "K-041"
+      },
+      {
+       "lesson": "K:what-dissolves#sucre-sel-sable",
+       "n": 4,
+       "title": "Sucre, sel, sable, riz : qu’est-ce qui se dissout ?",
+       "type": "K-045"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "lesson": "K:hygiene-habits#je-me-lave-les-mains",
+     "n": 1,
+     "title": "Je me lave les mains : les gestes dans l’ordre",
+     "type": "K-382",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:foods-that-help-me-grow#gouter-de-tout",
+       "n": 4,
+       "title": "Goûter de tout pour bien grandir",
+       "type": "K-853"
+      },
+      {
+       "lesson": "K:sleep-play#dormir-jouer-se-reposer",
+       "n": 6,
+       "title": "Dormir, jouer, se reposer",
+       "type": "K-706"
+      }
+     ]
+    },
+    {
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "lesson": "K:germ-busters#stop-aux-microbes",
+     "n": 2,
+     "title": "Stop aux microbes : tousser dans son coude",
+     "type": "K-711",
+     "rank": null,
+     "ruled": "Stopping the germs is learnt just before the middle of the year, when colds are in the class."
+    }
+   ],
+   "taughtBy": {
+    "half": 77.5,
+    "of": 155,
+    "units": [
+     {
+      "unit": "frk-sci-mon-corps-bouge",
+      "lastDay": 15
+     },
+     {
+      "unit": "frk-sci-automne-petites-betes",
+      "lastDay": 30
+     },
+     {
+      "unit": "frk-sci-des-objets-pour-faire",
+      "lastDay": 47
+     },
+     {
+      "unit": "frk-sci-hiver-eau-et-glace",
+      "lastDay": 60
+     },
+     {
+      "unit": "frk-sci-prendre-soin-de-moi",
+      "lastDay": 75
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "K:body-in-motion#le-pantin-qui-bouge",
+     "reason": "The poses are asked at the start of the year."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "evaluations-explorer-le-monde-grande-section",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "K:body-in-motion#le-pantin-qui-bouge",
+     "n": 4,
+     "title": "Le pantin articulé : je cours, je saute, je m’assois",
+     "type": "K-003",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "K:five-senses#mes-cinq-sens",
+     "n": 5,
+     "title": "Mes cinq sens",
+     "type": "K-355",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-sci-automne-petites-betes",
+     "lesson": "K:garden-minibeasts#petites-betes-combien-de-pattes",
+     "n": 5,
+     "title": "Les petites bêtes : combien de pattes ?",
+     "type": "K-973",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-sci-des-objets-pour-faire",
+     "lesson": "K:what-things-are-for#a-quoi-sert-cet-objet",
+     "n": 1,
+     "title": "À quoi sert cet objet ? Qu’est-ce qui bouge ?",
+     "type": "K-748",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "evaluations-temps-espace-vivre-ensemble-grande-section",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:class-rules#nos-regles-de-vie",
+     "n": 1,
+     "title": "Nos règles de vie",
+     "type": "K-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:school-helpers#qui-travaille-a-l-ecole",
+       "n": 2,
+       "title": "Qui travaille à l’école ?",
+       "type": "K-961"
+      },
+      {
+       "lesson": "K:places-on-the-school-map#les-lieux-de-l-ecole",
+       "n": 3,
+       "title": "Les lieux de l’école : qu’y fait-on ?",
+       "type": "K-981"
+      },
+      {
+       "lesson": "K:take-turns-share#chacun-son-tour",
+       "n": 4,
+       "title": "Chacun son tour, on partage",
+       "type": "K-713"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "lesson": "K:feelings-and-what-helps#nous-ne-ressentons-pas-pareil",
+     "n": 2,
+     "title": "Nous ne ressentons pas tous la même chose",
+     "type": "K-872",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:calm-down#retrouver-mon-calme",
+       "n": 3,
+       "title": "Retrouver mon calme et demander de l’aide",
+       "type": "K-708"
+      },
+      {
+       "lesson": "K:making-a-new-friend#aller-vers-l-autre",
+       "n": 4,
+       "title": "Aller vers l’autre : « Tu veux jouer ? »",
+       "type": "K-807"
+      },
+      {
+       "lesson": "K:kind-words#les-mots-qui-font-du-bien",
+       "n": 6,
+       "title": "Les mots qui font du bien, les mots qui blessent",
+       "type": "K-709"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "lesson": "K:my-left-my-right#ma-gauche-ma-droite",
+     "n": 1,
+     "title": "Ma gauche, ma droite",
+     "type": "K-089",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:birds-eye-view#le-plan-de-la-chambre",
+       "n": 3,
+       "title": "De la maquette au plan : la chambre vue de dessus",
+       "type": "K-794"
+      },
+      {
+       "lesson": "K:arrow-code-paths#le-parcours-flechu",
+       "n": 5,
+       "title": "Le parcours fléché",
+       "type": "K-958"
+      },
+      {
+       "lesson": "K:gym-course-on-paper#le-parcours-de-motricite",
+       "n": 6,
+       "title": "Notre parcours de motricité : je le fais, je le dessine, je le raconte",
+       "type": "K-090"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-l-annee-et-ses-saisons",
+     "lesson": "K:seasons#les-quatre-saisons",
+     "n": 1,
+     "title": "Les quatre saisons",
+     "type": "K-322",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:weather-temperature#la-meteo-de-la-classe",
+       "n": 3,
+       "title": "La météo de la classe",
+       "type": "K-364"
+      },
+      {
+       "lesson": "K:school-year-frieze#la-frise-de-notre-annee",
+       "n": 5,
+       "title": "La frise de notre année : rentrée, galette, carnaval, fête",
+       "type": "K-092"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-l-annee-et-ses-saisons",
+     "lesson": "K:seasons#la-roue-des-saisons",
+     "n": 2,
+     "title": "La roue des saisons",
+     "type": "K-339",
+     "rank": null,
+     "ruled": "The order of the seasons is a goal of the end of GS."
+    },
+    {
+     "unit": "frk-soc-avant-apres-longtemps",
+     "lesson": "K:already-done-when#ce-qui-etait-deja-fait",
+     "n": 2,
+     "title": "Avant de partir, il avait déjà…",
+     "type": "K-093",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:long-ago-today#autrefois-aujourd-hui",
+       "n": 4,
+       "title": "Autrefois et aujourd’hui",
+       "type": "K-716"
+      },
+      {
+       "lesson": "K:very-long-ago#il-y-a-tres-longtemps",
+       "n": 5,
+       "title": "Il y a très, très longtemps : dinosaure, château, grand-mère, moi",
+       "type": "K-095"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-familles-et-differences",
+     "lesson": "K:me-and-a-friend#toi-et-moi",
+     "n": 3,
+     "title": "Toi et moi : pareils et différents",
+     "type": "K-887",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:things-for-everyone#filles-et-garcons",
+       "n": 4,
+       "title": "Filles et garçons : ce qui est pareil, ce qui est différent",
+       "type": "K-103"
+      },
+      {
+       "lesson": "K:everyone-learns-their-way#chacun-sa-facon",
+       "n": 5,
+       "title": "Chacun sa façon d’apprendre",
+       "type": "K-852"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-autour-de-l-ecole",
+     "lesson": "K:neighborhood-map#le-plan-du-quartier",
+     "n": 1,
+     "title": "Le plan du quartier",
+     "type": "K-723",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:homes-near-school#maison-immeuble-ferme",
+       "n": 2,
+       "title": "Maison, immeuble, ferme : où habite-t-on ?",
+       "type": "K-292"
+      },
+      {
+       "lesson": "K:school-way-practice#sur-le-chemin-de-l-ecole",
+       "n": 5,
+       "title": "Sur le chemin de l’école : où traverser ?",
+       "type": "K-977"
+      },
+      {
+       "lesson": "K:safety-gear#casque-ceinture-rehausseur",
+       "n": 6,
+       "title": "Casque, ceinture, rehausseur",
+       "type": "K-803"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-je-me-protege-je-coopere",
+     "lesson": "K:space-bubble#ma-bulle",
+     "n": 1,
+     "title": "Ma bulle : je demande avant",
+     "type": "K-710",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:bullying-say-stop-help-tell#je-dis-stop",
+       "n": 2,
+       "title": "Je dis stop, j’aide, j’en parle",
+       "type": "K-808"
+      },
+      {
+       "lesson": "K:solve-a-toy-problem#un-jouet-pour-deux",
+       "n": 4,
+       "title": "Un jouet pour deux : trouver une solution",
+       "type": "K-873"
+      },
+      {
+       "lesson": "K:helping-others#aider-les-autres",
+       "n": 5,
+       "title": "Aider les autres : qui a besoin de quoi ?",
+       "type": "K-786"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-la-terre-de-loin",
+     "lesson": "K:land-and-water#la-terre-et-la-mer",
+     "n": 1,
+     "title": "La terre et la mer sur le globe et le planisphère",
+     "type": "K-980",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:what-is-this-place-like#mer-montagne-campagne-ville",
+       "n": 2,
+       "title": "Mer, montagne, campagne, ville",
+       "type": "K-982"
+      },
+      {
+       "lesson": "K:hot-cold-places#pays-chauds-pays-froids",
+       "n": 3,
+       "title": "Régions chaudes, régions froides",
+       "type": "K-724"
+      },
+      {
+       "lesson": "K:transport-flying#sur-terre-sur-l-eau-dans-l-air",
+       "n": 4,
+       "title": "Voyager sur terre, sur l’eau, dans l’air",
+       "type": "K-210"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:day-night#le-jour-et-la-nuit",
+     "reason": "Day and night are asked at the start of the year; at the end the seasons and the order of events show the sense of time."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "evaluations-temps-espace-vivre-ensemble-grande-section",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:school-helpers#qui-travaille-a-l-ecole",
+     "n": 2,
+     "title": "Qui travaille à l’école ?",
+     "type": "K-961",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:class-rules#nos-regles-de-vie",
+       "n": 1,
+       "title": "Nos règles de vie",
+       "type": "K-712"
+      },
+      {
+       "lesson": "K:take-turns-share#chacun-son-tour",
+       "n": 4,
+       "title": "Chacun son tour, on partage",
+       "type": "K-713"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:places-on-the-school-map#les-lieux-de-l-ecole",
+     "n": 3,
+     "title": "Les lieux de l’école : qu’y fait-on ?",
+     "type": "K-981",
+     "rank": null,
+     "ruled": "The rooms of the school and what is done there: known by every child after some months."
+    },
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:yesterday-today-tomorrow#hier-aujourd-hui-demain",
+     "n": 4,
+     "title": "Hier, aujourd’hui, demain",
+     "type": "K-072",
+     "rank": null,
+     "placed": "Yesterday, today, tomorrow: said every morning since September."
+    },
+    {
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "lesson": "K:calm-down#retrouver-mon-calme",
+     "n": 3,
+     "title": "Retrouver mon calme et demander de l’aide",
+     "type": "K-708",
+     "rank": null,
+     "ruled": "What helps to calm down: worked on since the autumn."
+    },
+    {
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "lesson": "K:birds-eye-view#le-plan-de-la-chambre",
+     "n": 3,
+     "title": "De la maquette au plan : la chambre vue de dessus",
+     "type": "K-794",
+     "rank": null,
+     "placed": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year.",
+     "alts": [
+      {
+       "lesson": "K:my-left-my-right#ma-gauche-ma-droite",
+       "n": 1,
+       "title": "Ma gauche, ma droite",
+       "type": "K-089"
+      }
+     ]
+    },
+    {
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "lesson": "K:arrow-code-paths#le-parcours-flechu",
+     "n": 5,
+     "title": "Le parcours fléché",
+     "type": "K-958",
+     "rank": null,
+     "ruled": "Following a path on a grid is learnt in the weeks before."
+    }
+   ],
+   "taughtBy": {
+    "half": 70,
+    "of": 140,
+    "units": [
+     {
+      "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+      "lastDay": 15
+     },
+     {
+      "unit": "frk-soc-le-jour-la-semaine",
+      "lastDay": 28
+     },
+     {
+      "unit": "frk-soc-mes-emotions-mes-amis",
+      "lastDay": 43
+     },
+     {
+      "unit": "frk-soc-me-reperer-dans-l-ecole",
+      "lastDay": 58
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:my-day#ma-journee",
+     "reason": "The moments of the day are asked at the start of the year."
+    },
+    {
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "lesson": "K:feelings-and-what-helps#nous-ne-ressentons-pas-pareil",
+     "reason": "Naming the feeling is asked at the end of the year; the middle asks what helps to calm down."
+    },
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:class-rules#nos-regles-de-vie",
+     "reason": "The rules are asked at the end of the year."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "evaluations-temps-espace-vivre-ensemble-grande-section",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:take-turns-share#chacun-son-tour",
+     "n": 4,
+     "title": "Chacun son tour, on partage",
+     "type": "K-713",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:day-night#le-jour-et-la-nuit",
+     "n": 1,
+     "title": "Le jour et la nuit",
+     "type": "K-208",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:my-day#ma-journee",
+     "n": 2,
+     "title": "Ma journée, du matin au soir",
+     "type": "K-886",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -5220,6 +6111,145 @@
       "2:noun-group-agreement#le-feminin"
      ],
      "reason": "The whole chain of agreement was the goal of the end of CE1."
+    }
+   ]
+  },
+  "year-k-science-end": {
+   "place": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lessons": [
+      "1:my-timeline#de-bebe-a-six-ans",
+      "K:joints-where-i-bend#ou-mon-corps-se-plie"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    },
+    {
+     "unit": "frk-sci-automne-petites-betes",
+     "lessons": [
+      "K:harvest-festival#ou-ca-pousse",
+      "K:autumn-finds-sort#promenade-d-automne"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    },
+    {
+     "unit": "frk-sci-des-objets-pour-faire",
+     "lessons": [
+      "K:build-towers-bridges#tours-et-ponts",
+      "K:electricity-detectives#les-detectives-de-l-electricite"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    },
+    {
+     "unit": "frk-sci-hiver-eau-et-glace",
+     "lessons": [
+      "K:water-liquid-or-solid#eau-liquide-ou-glace",
+      "K:seasons#s-habiller-en-hiver"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    },
+    {
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "lessons": [
+      "K:foods-that-help-me-grow#gouter-de-tout",
+      "K:germ-busters#stop-aux-microbes"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    }
+   ]
+  },
+  "year-k-science-middle": {
+   "drop": [
+    {
+     "unit": "frk-sci-mon-corps-bouge",
+     "lesson": "K:body-in-motion#le-pantin-qui-bouge",
+     "reason": "The poses are asked at the start of the year."
+    }
+   ],
+   "add": [
+    {
+     "unit": "frk-sci-prendre-soin-de-moi",
+     "lesson": "K:germ-busters#stop-aux-microbes",
+     "reason": "Stopping the germs is learnt just before the middle of the year, when colds are in the class."
+    }
+   ],
+   "place": [
+    {
+     "unit": "frk-sci-des-objets-pour-faire",
+     "lessons": [
+      "K:electricity-detectives#les-detectives-de-l-electricite",
+      "P:baking-steps#les-sables-dans-l-ordre"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
+    }
+   ]
+  },
+  "year-k-social-end": {
+   "drop": [
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:day-night#le-jour-et-la-nuit",
+     "reason": "Day and night are asked at the start of the year; at the end the seasons and the order of events show the sense of time."
+    }
+   ],
+   "add": [
+    {
+     "unit": "frk-soc-l-annee-et-ses-saisons",
+     "lesson": "K:seasons#la-roue-des-saisons",
+     "reason": "The order of the seasons is a goal of the end of GS."
+    }
+   ]
+  },
+  "year-k-social-middle": {
+   "drop": [
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lesson": "K:my-day#ma-journee",
+     "reason": "The moments of the day are asked at the start of the year."
+    },
+    {
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "lesson": "K:feelings-and-what-helps#nous-ne-ressentons-pas-pareil",
+     "reason": "Naming the feeling is asked at the end of the year; the middle asks what helps to calm down."
+    },
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:class-rules#nos-regles-de-vie",
+     "reason": "The rules are asked at the end of the year."
+    }
+   ],
+   "add": [
+    {
+     "unit": "frk-soc-vivre-ensemble-a-l-ecole",
+     "lesson": "K:places-on-the-school-map#les-lieux-de-l-ecole",
+     "reason": "The rooms of the school and what is done there: known by every child after some months."
+    },
+    {
+     "unit": "frk-soc-mes-emotions-mes-amis",
+     "lesson": "K:calm-down#retrouver-mon-calme",
+     "reason": "What helps to calm down: worked on since the autumn."
+    },
+    {
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "lesson": "K:arrow-code-paths#le-parcours-flechu",
+     "reason": "Following a path on a grid is learnt in the weeks before."
+    }
+   ],
+   "place": [
+    {
+     "unit": "frk-soc-le-jour-la-semaine",
+     "lessons": [
+      "K:yesterday-today-tomorrow#hier-aujourd-hui-demain"
+     ],
+     "reason": "Yesterday, today, tomorrow: said every morning since September."
+    },
+    {
+     "unit": "frk-soc-me-reperer-dans-l-ecole",
+     "lessons": [
+      "K:birds-eye-view#le-plan-de-la-chambre",
+      "K:my-left-my-right#ma-gauche-ma-droite"
+     ],
+     "reason": "A child who does the three checks of the year never meets the same pictures twice: this lesson is asked here, its neighbour in another check of the year."
     }
    ]
   }

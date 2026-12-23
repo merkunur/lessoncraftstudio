@@ -6,6 +6,9 @@
  * --text) and written to scripts/sub-plans/page-titles.json, which lists/build-en-weeks.js reads to give such a block
  * its `title` (so the day at a glance and the guest teacher pages name the page the class holds).
  *
+ * --packs (sub-directions, 2026-12-22): the pages of the language's finished packs instead of its week plan, so the days without a week
+ * and the preschool days are in; run page-instructions.js first (a direction printed between the title and the name line is no title).
+ *
  *   node scripts/sub-plans/page-titles.js [--loc=de]   (--loc=de|sv|fr|nl|no: the pages of that language's week lessons,
  *                                                     out/sub-plans/weeks-plan-de.json; the other language's titles are kept)
  */
@@ -16,7 +19,9 @@ const REPO = path.join(__dirname, '..', '..');
 const T = path.join(REPO, 'out', 'sub-plans', 'thumbs', 'text');
 const LOC = ((process.argv.find((a) => a.startsWith('--loc=')) || '--loc=en').split('=')[1]);
 const planOf = (l) => { const f = path.join(REPO, 'out', 'sub-plans', l === 'en' ? 'weeks-plan.json' : 'weeks-plan-' + l + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : []; };
-const plan = planOf(LOC);
+const PACKS = process.argv.includes('--packs');
+const plan = PACKS ? JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + LOC + '.json'), 'utf8')).packs.flatMap((p) => p.blocks.filter((b) => b.core)) : planOf(LOC);
+const OWN = PACKS ? (JSON.parse(fs.readFileSync(path.join(__dirname, 'page-instructions.json'), 'utf8'))[LOC] || {}) : {};
 const strings = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.' + LOC + '.json'), 'utf8'));
 const OUT = path.join(__dirname, 'page-titles.json');
 const have = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).titles : {};
@@ -32,7 +37,7 @@ for (const b of plan) {
   const own = s.printTitle || s.title;
   let printed = fs.readFileSync(f, 'utf8').split(/Name:|Namn:|Prénom:|Prénom :|Naam:|Navn:/)[0].replace(/\s+/g, ' ').trim();
   // a page that prints its directions above the name line: the title is what comes before them (and no task number)
-  const dir = (s.instruction || '').replace(/\s+/g, ' ').trim();
+  const dir = (OWN[b.core] || s.instruction || '').replace(/\s+/g, ' ').trim();
   if (dir && printed.includes(dir)) printed = printed.split(dir)[0].trim();
   // a task number printed right after the title is not part of it
   if (!printed || letters(printed) === letters(own) || letters(printed.replace(/(\s+\d+)+$/, '')) === letters(own)) continue;

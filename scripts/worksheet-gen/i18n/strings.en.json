@@ -13594,6 +13594,10 @@
     "title": "Kings and Queens of Medieval France (French)",
     "instruction": "Fill in the file of the figure."
   },
+  "G3-150": {
+    "title": "Work Landscapes: Reading a View (French)",
+    "instruction": "Colour the sketch with the key and complete the text."
+  },
   "K-855": {
     "title": "One Rhyme, Two Ways (Norwegian)",
     "instruction": "Listen to a word in two ways. Same or different? Colour the ring."
@@ -13605,5 +13609,173 @@
   "K-857": {
     "title": "Secret Message: Pictures Become Letters (Norwegian)",
     "instruction": "Solve the code. Write the letters. Which three words are they?"
+  },
+  "G3-151": {
+    "title": "The Four Forms of Norwegian Nouns",
+    "instruction": "Write the four forms in the right place."
+  },
+  "G3-152": {
+    "title": "Four Norwegian Past Tense Endings",
+    "instruction": "Which ending does the verb have?"
+  },
+  "G3-153": {
+    "title": "Norwegian Spelling: e or æ before r",
+    "instruction": "Which letter is missing? Circle it."
+  },
+  "G3-154": {
+    "title": "When a Double Consonant Becomes Single",
+    "instruction": "Find the word that is spelled right."
+  },
+  "G3-155": {
+    "title": "Da or når: Two Norwegian Words for “When”",
+    "instruction": "Did it happen once or every time? Circle."
+  },
+  "G3-156": {
+    "title": "A Comma Before “men” (but)",
+    "instruction": "Find «men» and put the comma in the right place."
+  },
+  "G3-157": {
+    "title": "Norwegian Word Play: Tongue Twisters and Riddles",
+    "instruction": "Say the tongue twister and answer the riddles."
+  },
+  "G3-158": {
+    "title": "A Traditional Norwegian Song as a Poem",
+    "instruction": "Find rhyming words and finish new verses."
+  },
+  "G3-159": {
+    "title": "Norwegian Bokmål and Nynorsk: Word Pairs",
+    "instruction": "Find the Nynorsk word."
+  },
+  "G3-160": {
+    "title": "The Same Sentence in Bokmål and Nynorsk",
+    "instruction": "Find the word that is different."
+  },
+  "G3-161": {
+    "title": "Reading a Short Text in Nynorsk",
+    "instruction": "Read the text and find the right answer."
+  },
+  "G3-162": {
+    "title": "Norwegian, Swedish and Danish Words",
+    "instruction": "Which word is the odd one out? What does it mean?"
+  },
+  "G3-163": {
+    "title": "Norwegian Verb Table: Four Forms",
+    "instruction": "Write the four forms in the right place."
+  },
+  "G1-930": {
+    "title": "The Dutch Wheel of Five: Sort Food and Drink (Dutch)",
+    "instruction": "Write the number of the part at each food. Fill the lunch box."
+  },
+  "G1-931": {
+    "title": "From Bulb to Tulip: How a Tulip Grows (Dutch)",
+    "instruction": "What comes first? Write 1 to 5. Write the letter of each part."
+  },
+  "G1-932": {
+    "title": "Sint-Maarten, Sinterklaas and Christmas (Dutch)",
+    "instruction": "Which feast does it belong to? Tick. Write 1, 2, 3: which feast comes first?"
+  },
+  "G1-933": {
+    "title": "Feasts Side by Side: What and When? (Dutch)",
+    "instruction": "Read about four feasts. Which feast is it? Tick. The same date every year? Tick."
+  },
+  "G1-934": {
+    "title": "Koningsdag: King’s Day in the Netherlands (Dutch)",
+    "instruction": "Colour the flag. What belongs to it? Tick. Read and tick."
+  },
+  "G1-935": {
+    "title": "The Netherlands on the Map (Dutch)",
+    "instruction": "Read the map. Write the number of the sea and the neighbours. Tick."
+  },
+  "G1-971": {
+    "title": "I Wonder, I Try, I Tell (Norwegian)",
+    "instruction": "Try it or ask? Check the box. Find a thing. Choose a question about it. Draw."
+  },
+  "G1-972": {
+    "title": "Sweet, Salty, Sour or Bitter? Taste Tests (Norwegian)",
+    "instruction": "Taste. Check the taste and a face."
+  },
+  "G1-973": {
+    "title": "Our School Meal (Norwegian)",
+    "instruction": "Is it a good meal together? Why? Check the box."
+  },
+  "G1-974": {
+    "title": "A Clean Kitchen: Before We Cook (Norwegian)",
+    "instruction": "Listen. Write 1 to 5. Is it clean? Check the box."
+  },
+  "G1-975": {
+    "title": "My Invention (Norwegian)",
+    "instruction": "Which thing helps? Draw a line. Draw, name it and add two arrows."
+  },
+  "G1-976": {
+    "title": "17 May: What Are We Celebrating? (Norwegian)",
+    "instruction": "Listen. True or not true? Listen to Emma's day. Number four pictures."
+  },
+  "G1-977": {
+    "title": "The Flag, the King and the Coat of Arms (Norwegian)",
+    "instruction": "Which flag is Norwegian? Color it. Draw lines to the words."
+  },
+  "G1-978": {
+    "title": "Philosophy Circle: What Is a Friend? (Norwegian)",
+    "instruction": "Do you agree? Mark a face before and after the talk."
+  },
+  "G1-979": {
+    "title": "What Is the Right Thing to Do? (Norwegian)",
+    "instruction": "Listen. Check what you could do. Draw one ending."
+  },
+  "G1-980": {
+    "title": "How Did the World Begin? Many Answers (Norwegian)",
+    "instruction": "Listen to four children. Draw a line to the picture. Draw."
+  },
+  "G1-981": {
+    "title": "Noah and the Ark: Tell It in Order (Norwegian)",
+    "instruction": "Listen. Number four pictures. Check the right answer."
+  },
+  "G1-982": {
+    "title": "The Sheep That Was Lost (Norwegian)",
+    "instruction": "Listen. Number four pictures. Check the right answer."
+  },
+  "G1-983": {
+    "title": "Muhammad and the Camel That Cried (Norwegian)",
+    "instruction": "Listen. Number three pictures. True or not true?"
+  },
+  "G1-984": {
+    "title": "Siddhartha and the Swan (Norwegian)",
+    "instruction": "Listen. Number four pictures. Check the right answer."
+  },
+  "G2-115": {
+    "title": "The windmill: wind at work (Dutch)",
+    "instruction": "Put the steps in order. Which mill does this? Draw a line."
+  },
+  "G2-116": {
+    "title": "Build a dike: keep the land dry (Dutch)",
+    "instruction": "Put the steps of the test in order. Which part is it? Write the letter."
+  },
+  "G2-117": {
+    "title": "By bike: cycle path, bell and signal (Dutch)",
+    "instruction": "What does the sign mean? Put turning left in order."
+  },
+  "G2-118": {
+    "title": "Safe in and near the water (Dutch)",
+    "instruction": "What does the flag mean? What do you do first?"
+  },
+  "G2-119": {
+    "title": "A home around 1900: box bed, pump and oil lamp (Dutch)",
+    "instruction": "Read about Jan and Neeltje. True or false? Then and now."
+  },
+  "G2-120": {
+    "title": "Dunes, polder, heath, woods and hills (Dutch)",
+    "instruction": "Which sentence fits the landscape? Write the names."
+  },
+  "G2-121": {
+    "title": "Feast and remembrance days in the Netherlands (Dutch)",
+    "instruction": "Put the days in order. Why do we have this day?"
+  },
+  "G2-122": {
+    "title": "Silent on 4 May, celebrating freedom on 5 May (Dutch)",
+    "instruction": "Read the text. 4 May or 5 May? Tick and answer."
+  },
+  "G2-123": {
+    "title": "From milk to cheese (Dutch)",
+    "instruction": "Put the steps in order. Match and answer."
   }
 }

@@ -736,10 +736,7 @@
   "G2-735": "Voici un morceau de plan pour une histoire. Entoure la réponse.",
   "G2-670": "Lis la phrase. Quelle erreur faut-il corriger ? Entoure."
  },
- "noCheck": {
-  "frk-lit-geste-graphisme": "[fr-units-k] What this unit teaches is a gesture: posture, grip, the direction of the stroke. It is seen while the child draws, not on the finished sheet; the unit text says what to watch and to write in the carnet de suivi.",
-  "frk-lit-ecrire-en-cursive": "[fr-units-k] The course of each cursive letter is seen only while the hand writes it; a finished letter can look right and be drawn the wrong way round. The unit text says what to watch, letter by letter."
- },
+ "noCheck": {},
  "dropType": {
   "G1-477": "[fr-math-checks] A page of clocks and words joined by lines: the cutter takes rows apart that belong together, so a clock can stand beside words that do not name it.",
   "G1-140": "[fr-math-checks] The cutter makes one card of one object; the child can only number three objects that stand together.",

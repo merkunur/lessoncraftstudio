@@ -62,7 +62,8 @@
      "point": "K:numeral-formation",
      "type": "K-237",
      "spare": true,
-     "together": "Raketen: sitt på huk och räkna ner från 10 till 1 tillsammans, res er lite för varje tal och hoppa på ”noll”. Gör om viskande. Låt sedan ett barn räkna ner medan de andra är raketer."
+     "together": "Raketen: sitt på huk och räkna ner från 10 till 1 tillsammans, res er lite för varje tal och hoppa på ”noll”. Gör om viskande. Låt sedan ett barn räkna ner medan de andra är raketer.",
+     "pin": "^(spara-siffror-k237)$"
     },
     {
      "key": "math",
@@ -389,7 +390,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:letter-formation",
-     "type": "K-238"
+     "type": "K-238",
+     "pin": "^(spara-bokstaver-k238|spara-bokstaver-svar-k238-60-a|spara-bokstaver-latt-k238-31-a)$"
     },
     {
      "key": "phonics",
@@ -868,7 +870,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp grisen till lerpölen",
+     "title": "Hjälp kamelen till palmen",
      "spare": true,
      "together": "Göm en krita någonstans i rummet där alla kan se den. ”Den ligger bredvid något rött.” Barnen pekar och säger var den är: på, under, bredvid eller bakom. Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag."
     }
@@ -957,7 +959,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp pojken på cykeln till rutschkanan",
+     "title": "Hjälp sälen till vaken i isen",
      "spare": true,
      "together": "Säg en kort mening: ”Vi går ut.” Barnen sätter upp ett finger för varje ord. Låt ett barn säga en egen mening som alla räknar orden i. Tacka klassen, och låt barnen vinka hej då till den som sitter bredvid."
     }
@@ -1046,7 +1048,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Hjälp kattungen till mjölken",
+     "title": "Hjälp pingvinen till snögubben",
      "spare": true,
      "together": "Hoppa meningen: ett hopp för varje ord. ”Jag har en hund.” (Fyra hopp.) Låt ett barn säga nästa. Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -1136,7 +1138,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Hjälp pingvinen till snögubben",
+     "title": "Hjälp leksaksdinosaurien till tårtan",
      "spare": true,
      "together": "Klappa ditt eget namn. Låt tre barn klappa sina namn och säga hur många klappar det blev. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -1564,6 +1566,7 @@
      "point": "K:letter-formation",
      "type": "K-238",
      "spare": true,
+     "pin": "^(spara-bokstaver-k238)$",
      "together": "Rulla en boll eller en garnboll till någon i ringen och säg: ”Hej! Jag heter ___.” Den som får bollen säger sitt namn och rullar vidare till någon som inte har haft den. Så lär du dig namnen. Den som inte vill säga något rullar bara vidare."
     },
     {
@@ -1835,6 +1838,7 @@
      "type": "K-238",
      "title": "Spåra bokstaven I i",
      "spare": true,
+     "pin": "^(spara-bokstaver-k238-10-i)$",
      "together": "Första ljudet: ”Jag ser något som börjar på sss.” (Till exempel stol, sax eller sko.) Dra ut ljudet, säg inte bokstavens namn. Låt barnen gissa. Fortsätt med mmm och lll."
     },
     {
@@ -2149,6 +2153,7 @@
      "type": "K-238",
      "title": "Spåra bokstaven J j",
      "spare": true,
+     "pin": "^(spara-bokstaver-k238-11-j)$",
      "together": "Viskleken: viska ett ord till barnet bredvid dig. Det viskar vidare, och så går ordet runt i ringen. Vad blev det till slut? Skratta tillsammans om ordet har blivit ett annat, och låt sedan ett barn välja nästa ord."
     },
     {
@@ -2258,6 +2263,7 @@
      "minutes": 5,
      "point": "K:pre-writing-strokes",
      "type": "K-428",
+     "title": "Klädaffären",
      "spare": true,
      "together": "Visa framsidan på en bok i klassrummet. ”Vad tror ni att den handlar om?” Låt tre barn gissa. Lägg den där klassens lärare ser den. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
     }
@@ -2346,7 +2352,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Hink och spade",
+     "title": "Finn tre fel: Tennis i parken",
      "spare": true,
      "together": "”Jag ser något i rummet som är runt.” Barnen letar med ögonen och pekar. Låt den som hittar det säga nästa ledtråd. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
@@ -2550,6 +2556,7 @@
      "type": "K-237",
      "title": "Spåra siffran 0",
      "spare": true,
+     "pin": "^(spara-siffror-k237-2-0)$",
      "together": "Fingerlek: ”Visa tre fingrar. Visa tre på ett annat sätt. Visa fem med två händer.” Titta på varandras händer: hur många olika sätt finns det? Fortsätt med fyra och sex."
     },
     {
@@ -2639,6 +2646,7 @@
      "type": "K-237",
      "title": "Spåra siffran 1",
      "spare": true,
+     "pin": "^(spara-siffror-k237-3-1)$",
      "together": "Gör som jag säger: ”Lägg handen på huvudet. Under hakan. Bakom ryggen. Bredvid foten. Mellan knäna.” Börja långsamt och öka takten. Låt sedan två eller tre barn säga var händerna ska vara."
     },
     {
@@ -2728,6 +2736,7 @@
      "type": "K-237",
      "title": "Spåra siffran 2",
      "spare": true,
+     "pin": "^(spara-siffror-k237-4-2)$",
      "together": "Låt fem barn hämta var sin sak som får ligga i handen. Lägg sakerna på en rad i ringen och jämför dem två och två: ”Vilken är längre? Vilken är kortare?” Flytta dem tills de ligger från den kortaste till den längsta. Byt saker och gör om."
     },
     {
@@ -2817,6 +2826,7 @@
      "type": "K-237",
      "title": "Spåra siffran 3",
      "spare": true,
+     "pin": "^(spara-siffror-k237-5-3)$",
      "together": "Gör ett mönster med kroppen: klapp, knä, klapp, knä. Barnen kommer in när de hör hur det går. Byt till klapp, klapp, stamp. Låt några barn hitta på var sitt mönster som alla gör."
     },
     {
@@ -2906,6 +2916,7 @@
      "type": "K-237",
      "title": "Spåra siffran 4",
      "spare": true,
+     "pin": "^(spara-siffror-k237-6-4)$",
      "together": "Kims lek: lägg fem saker från klassrummet på golvet, till exempel en sax, en bok, en krita, en kloss och ett suddgummi. Säg vad de heter tillsammans. Alla blundar, du tar bort en sak. ”Vad är borta?” Den som vill får gömma nästa sak. Lägg till en sjätte sak när det går lätt."
     },
     {
@@ -2995,6 +3006,7 @@
      "type": "K-237",
      "title": "Spåra siffran 5",
      "spare": true,
+     "pin": "^(spara-siffror-k237-7-5)$",
      "together": "Kön: låt fem barn ställa sig på rad. ”Vem är första i kön? Vem är tredje? Vem är sist?” Vänd kön åt andra hållet och fråga igen. Byt till fem nya barn. Den som inte vill stå framme får svara."
     },
     {
@@ -3085,6 +3097,7 @@
      "type": "K-237",
      "title": "Spåra siffran 6",
      "spare": true,
+     "pin": "^(spara-siffror-k237-8-6)$",
      "together": "Göm fingrarna: visa fem fingrar. Göm några bakom ryggen och visa resten. ”Hur många är gömda?” Barnen svarar med sina egna fingrar. Låt dem sedan göra likadant två och två."
     },
     {
@@ -3175,6 +3188,7 @@
      "type": "K-237",
      "title": "Spåra siffran 7",
      "spare": true,
+     "pin": "^(spara-siffror-k237-9-7)$",
      "together": "Hoppa talet: håll upp så många fingrar du vill, högst tio. Barnen räknar tyst och hoppar sedan lika många gånger på stället. Låt ett barn i taget visa fingrarna."
     },
     {
@@ -3264,6 +3278,7 @@
      "type": "K-237",
      "title": "Spåra siffran 8",
      "spare": true,
+     "pin": "^(spara-siffror-k237-10-8)$",
      "together": "Gör som jag säger: ”Lägg handen på huvudet. Under hakan. Bakom ryggen. Bredvid foten. Mellan knäna.” Börja långsamt och öka takten. Låt sedan två eller tre barn säga var händerna ska vara."
     },
     {
@@ -3353,6 +3368,7 @@
      "type": "K-237",
      "title": "Spåra siffran 9",
      "spare": true,
+     "pin": "^(spara-siffror-k237-11-9)$",
      "together": "Låt fem barn hämta var sin sak som får ligga i handen. Lägg sakerna på en rad i ringen och jämför dem två och två: ”Vilken är längre? Vilken är kortare?” Flytta dem tills de ligger från den kortaste till den längsta. Byt saker och gör om."
     },
     {
@@ -3529,7 +3545,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "K:numeral-formation",
-     "type": "K-237"
+     "type": "K-237",
+     "pin": "^(spara-siffror-k237|spara-siffror-svar-k237-46-0|spara-siffror-latt-k237-24-0)$"
     },
     {
      "key": "math",
@@ -3648,7 +3665,8 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 0"
+     "title": "Spåra siffran 0",
+     "pin": "^(spara-siffror-k237-2-0|spara-siffror-svar-k237-47-1|spara-siffror-latt-k237-25-1)$"
     },
     {
      "key": "math",
@@ -3744,7 +3762,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjälp tomten att hitta släden"
     }
    ]
   },
@@ -3766,7 +3785,8 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 1"
+     "title": "Spåra siffran 1",
+     "pin": "^(spara-siffror-k237-3-1|spara-siffror-svar-k237-48-2|spara-siffror-latt-k237-26-2)$"
     },
     {
      "key": "math",
@@ -3885,7 +3905,8 @@
      "minutes": 10,
      "point": "K:numeral-formation",
      "type": "K-237",
-     "title": "Spåra siffran 2"
+     "title": "Spåra siffran 2",
+     "pin": "^(spara-siffror-k237-4-2|spara-siffror-svar-k237-49-3|spara-siffror-latt-k237-27-3)$"
     },
     {
      "key": "math",
@@ -4099,7 +4120,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjälp kaninen att hitta kålhuvudet"
+     "title": "Hjälp sköldpaddan att hitta vattenmelonen"
     }
    ]
   },
@@ -4451,7 +4472,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjälp tomten att hitta släden"
+     "title": "Hjälp måsen att hitta båten"
     }
    ]
   },
@@ -4686,7 +4707,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422"
+     "type": "G1-422",
+     "title": "Kortaste vägen till paketet"
     }
    ]
   },
@@ -4805,7 +4827,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-422",
-     "title": "Kortaste vägen till pojken"
+     "title": "Kortaste vägen till mekanikern"
     }
    ]
   },
@@ -4866,7 +4888,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven I i"
+     "title": "Spåra bokstaven I i",
+     "pin": "^(spara-bokstaver-k238-10-i|spara-bokstaver-svar-k238-61-b|spara-bokstaver-latt-k238-32-b)$"
     },
     {
      "key": "phonics",
@@ -4884,7 +4907,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-405"
+     "type": "K-405",
+     "title": "Hjälp pojken på cykeln till rutschkanan"
     }
    ]
   },
@@ -5101,7 +5125,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven J j"
+     "title": "Spåra bokstaven J j",
+     "pin": "^(spara-bokstaver-k238-11-j|spara-bokstaver-svar-k238-62-c|spara-bokstaver-latt-k238-33-c)$"
     },
     {
      "key": "phonics",
@@ -5159,7 +5184,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp grisen till lerpölen"
+     "title": "Hjälp kamelen till palmen"
     }
    ]
   },
@@ -5299,7 +5324,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven K k"
+     "title": "Spåra bokstaven K k",
+     "pin": "^(spara-bokstaver-k238-12-k|spara-bokstaver-svar-k238-63-d|spara-bokstaver-latt-k238-34-d)$"
     },
     {
      "key": "writing",
@@ -5357,7 +5383,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp pojken på cykeln till rutschkanan"
+     "title": "Hjälp sälen till vaken i isen"
     }
    ]
   },
@@ -5457,7 +5483,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven L l"
+     "title": "Spåra bokstaven L l",
+     "pin": "^(spara-bokstaver-k238-13-l|spara-bokstaver-svar-k238-64-e|spara-bokstaver-latt-k238-35-e)$"
     },
     {
      "key": "phonics",
@@ -5554,7 +5581,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-406"
+     "type": "K-406",
+     "title": "Hjälp kattungen till mjölken"
     }
    ]
   },
@@ -5576,7 +5604,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven M m"
+     "title": "Spåra bokstaven M m",
+     "pin": "^(spara-bokstaver-k238-14-m|spara-bokstaver-svar-k238-65-f|spara-bokstaver-latt-k238-36-f)$"
     },
     {
      "key": "reading",
@@ -5634,7 +5663,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-424",
-     "title": "Hjälp biet att samla alla solrosor"
+     "title": "Hjälp krabban att samla alla snäckor"
     }
    ]
   },
@@ -5674,7 +5703,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Hjälp kattungen till mjölken"
+     "title": "Hjälp pingvinen till snögubben"
     }
    ]
   },
@@ -5696,7 +5725,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven N n"
+     "title": "Spåra bokstaven N n",
+     "pin": "^(spara-bokstaver-k238-15-n|spara-bokstaver-svar-k238-66-g|spara-bokstaver-latt-k238-37-g)$"
     },
     {
      "key": "reading",
@@ -5715,7 +5745,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-424",
-     "title": "Hjälp krabban att samla alla snäckor"
+     "title": "Hjälp lemuren att samla alla bananer"
     }
    ]
   },
@@ -5755,7 +5785,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Hjälp pingvinen till snögubben"
+     "title": "Hjälp leksaksdinosaurien till tårtan"
     }
    ]
   },
@@ -5777,7 +5807,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven O o"
+     "title": "Spåra bokstaven O o",
+     "pin": "^(spara-bokstaver-k238-16-o|spara-bokstaver-svar-k238-67-h|spara-bokstaver-latt-k238-38-h)$"
     },
     {
      "key": "writing",
@@ -5856,7 +5887,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven P p"
+     "title": "Spåra bokstaven P p",
+     "pin": "^(spara-bokstaver-k238-17-p|spara-bokstaver-svar-k238-68-i|spara-bokstaver-latt-k238-39-i)$"
     },
     {
      "key": "phonics",
@@ -5936,7 +5968,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven Q q"
+     "title": "Spåra bokstaven Q q",
+     "pin": "^(spara-bokstaver-k238-18-q|spara-bokstaver-svar-k238-69-j|spara-bokstaver-latt-k238-40-j)$"
     },
     {
      "key": "phonics",
@@ -6034,7 +6067,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjälp kaninen att hitta kålhuvudet"
+     "title": "Hjälp sköldpaddan att hitta vattenmelonen"
     }
    ]
   },
@@ -6308,7 +6341,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjälp tomten att hitta släden"
+     "title": "Hjälp måsen att hitta båten"
     }
    ]
   },
@@ -6661,7 +6694,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "type": "G2-393",
+     "title": "Räkna på vägen till vetet"
     }
    ]
   },
@@ -6898,7 +6932,7 @@
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
      "type": "G2-393",
-     "title": "Räkna på vägen till vetet"
+     "title": "Räkna på vägen till ryggsäcken"
     }
    ]
   },
@@ -6976,7 +7010,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422"
+     "type": "G1-422",
+     "title": "Kortaste vägen till paketet"
     }
    ]
   },
@@ -7015,8 +7050,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393",
-     "title": "Räkna på vägen till ryggsäcken"
+     "type": "G2-393"
     }
    ]
   },
@@ -7096,7 +7130,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-422",
-     "title": "Kortaste vägen till pojken"
+     "title": "Kortaste vägen till mekanikern"
     }
    ]
   },
@@ -7175,8 +7209,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-422",
-     "title": "Kortaste vägen till paketet"
+     "type": "G1-422"
     }
    ]
   },
@@ -7254,7 +7287,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-424"
+     "type": "G1-424",
+     "title": "Hjälp biet att samla alla solrosor"
     }
    ]
   },
@@ -7372,7 +7406,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-424",
-     "title": "Hjälp biet att samla alla solrosor"
+     "title": "Hjälp krabban att samla alla snäckor"
     }
    ]
   },
@@ -7491,7 +7525,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-424",
-     "title": "Hjälp krabban att samla alla snäckor"
+     "title": "Hjälp lemuren att samla alla bananer"
     }
    ]
   },
@@ -7923,7 +7957,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Vems drake eller ballong?"
     }
    ]
   },
@@ -8395,7 +8430,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjälp tomten att hitta släden"
     }
    ]
   },
@@ -8513,7 +8549,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjälp kaninen att hitta kålhuvudet"
+     "title": "Hjälp sköldpaddan att hitta vattenmelonen"
     }
    ]
   },
@@ -8553,7 +8589,7 @@
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
      "type": "G2-393",
-     "title": "Räkna på vägen till vetet"
+     "title": "Räkna på vägen till ryggsäcken"
     }
    ]
   },
@@ -8829,7 +8865,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-422",
-     "title": "Kortaste vägen till pojken"
+     "title": "Kortaste vägen till mekanikern"
     }
    ]
   },
@@ -8908,7 +8944,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Vems drake eller ballong?"
     }
    ]
   },
@@ -9067,7 +9104,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-424"
+     "type": "G1-424",
+     "title": "Hjälp biet att samla alla solrosor"
     }
    ]
   },
@@ -9147,7 +9185,7 @@
      "minutes": 10,
      "point": "1:mazes",
      "type": "G1-424",
-     "title": "Hjälp biet att samla alla solrosor"
+     "title": "Hjälp krabban att samla alla snäckor"
     }
    ]
   },
@@ -11212,7 +11250,7 @@
      "minutes": 15,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Igelkott i trädgården"
+     "title": "Måla efter nummer: Groda vid dammen"
     },
     {
      "key": "closing",
@@ -11347,7 +11385,7 @@
      "minutes": 15,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Nyckelpiga i trädgården"
+     "title": "Måla efter nummer: Flamingo vid dammen"
     },
     {
      "key": "closing",
@@ -11490,7 +11528,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Groda vid dammen",
+     "title": "Måla efter nummer: Gås vid dammen",
      "spare": true,
      "together": "Säg först: ”Nu släcker jag en liten stund, bara tills vi har räknat till tio.” Låt den som vill sitta bredvid dig. Räkna och viska: ”Vad hör man på natten?” Tänd och fråga: ”Vad hör man på dagen?” Låt två barn svara på varje fråga. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -11573,7 +11611,7 @@
      "minutes": 15,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Flamingo vid dammen"
+     "title": "Måla efter nummer: Utter vid dammen"
     },
     {
      "key": "closing",
@@ -11670,7 +11708,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Gås vid dammen",
+     "title": "Måla efter nummer: Alligator vid dammen",
      "spare": true,
      "together": "Säg först: ”Nu släcker jag en liten stund, bara tills vi har räknat till tio.” Låt den som vill sitta bredvid dig. Räkna och fråga: ”Vad ser vi sämre nu?” Tänd igen. Fråga: ”Vad kan lysa när det är mörkt?” Låt tre barn svara. (Till exempel en lampa, ett ljus eller en ficklampa.) Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
     }
@@ -11978,7 +12016,7 @@
      "minutes": 15,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp musen till pumpan"
+     "title": "Hjälp brevbäraren till brevlådan"
     },
     {
      "key": "closing",
@@ -12023,7 +12061,7 @@
      "minutes": 15,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Utter vid dammen"
+     "title": "Måla efter nummer: Pelikan vid dammen"
     },
     {
      "key": "closing",
@@ -12112,7 +12150,7 @@
      "minutes": 15,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Alligator vid dammen"
+     "title": "Måla efter nummer: Uggla i skogen"
     },
     {
      "key": "closing",
@@ -12157,14 +12195,14 @@
      "minutes": 15,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp kamelen till palmen"
+     "title": "Hjälp måsen till fisken"
     },
     {
      "key": "closing",
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en katt steg för steg",
+     "title": "Hur man ritar en pingvin steg för steg",
      "spare": true,
      "together": "Laga i luften tillsammans: sy en knapp, tejpa ett papper, pumpa en boll. Fråga: ”Varför är det bra att laga?” Låt två barn svara. (Saken räcker längre, och det blir mindre skräp.) Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag."
     }
@@ -12248,7 +12286,7 @@
      "minutes": 15,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Kalkon på gården"
+     "title": "Finn tre fel: Björn vid ån"
     },
     {
      "key": "closing",
@@ -12434,7 +12472,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Tennis i parken",
+     "title": "Finn tre fel: Husbil vid sjön",
      "spare": true,
      "together": "Säg ”min tur” och peka på dig själv, sedan ”din tur” och peka på ett barn. Barnet säger likadant och skickar vidare. Låt sex barn vara med. Avsluta med en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för i dag."
     }
@@ -12564,7 +12602,7 @@
      "minutes": 15,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp sälen till vaken i isen"
+     "title": "Hjälp bonden till traktorn"
     },
     {
      "key": "closing",
@@ -12799,7 +12837,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Björn vid ån",
+     "title": "Finn tre fel: Snögubbe i snön",
      "spare": true,
      "together": "Läs en av frågorna på bladet en gång till. Låt tre barn säga vad de tänker. Säg efter varje svar: ”Tack, det var en tanke.” Säg till sist: ”Till en stor fråga finns många svar.” Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
@@ -12935,7 +12973,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Husbil vid sjön",
+     "title": "Finn tre fel: Hamster i sovrummet",
      "spare": true,
      "together": "Fråga: ”Hur vet vi vilken bok som vann?” Låt ett barn visa på tavlan. Fråga sedan: ”Vad kan man säga till den som röstade på en annan bok?” Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -13019,8 +13057,7 @@
      "key": "logic",
      "minutes": 15,
      "point": "K:mazes",
-     "type": "K-406",
-     "title": "Hjälp kycklingen till ägget"
+     "type": "K-406"
     },
     {
      "key": "closing",
@@ -13247,7 +13284,7 @@
      "minutes": 15,
      "point": "K:mazes",
      "type": "K-406",
-     "title": "Hjälp leksaksdinosaurien till tårtan"
+     "title": "Hjälp kycklingen till ägget"
     },
     {
      "key": "closing",
@@ -13428,7 +13465,7 @@
      "minutes": 15,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp brevbäraren till brevlådan"
+     "title": "Hjälp roboten till glassen"
     },
     {
      "key": "closing",
@@ -13524,7 +13561,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-403",
-     "title": "Rita färdigt hästen",
+     "title": "Gör färdigt teckningen av en dinosaurie",
      "spare": true,
      "together": "Blunda och gå en runda i skolan i tanken. Säg: ”Vi går ut ur klassrummet och till matsalen. Vad går vi förbi?” Låt tre barn svara. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
     }
@@ -13569,7 +13606,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Snögubbe i snön",
+     "title": "Finn tre fel: Badstund",
      "spare": true,
      "together": "Säg en sak i taget: ”vatten, glass, ett varmt hem, en ny leksak, mat”. Behöver alla människor den sträcker barnen upp båda händerna, annars en hand. Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -13946,7 +13983,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-403",
-     "title": "Rita färdigt hästen",
+     "title": "Gör färdigt teckningen av en dinosaurie",
      "spare": true,
      "together": "Säg: ”Vi ska slänga ett papper. Var lägger vi det här i klassrummet?” Låt ett barn visa. Låt sedan två barn säga vad en gammal kartong kan bli i stället. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
@@ -14153,7 +14190,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Igelkott i trädgården",
+     "title": "Måla efter nummer: Groda vid dammen",
      "spare": true,
      "together": "Säg en vana i taget: ”sova på natten, nysa i handen, röra på sig, tvätta händerna”. Är den bra för kroppen visar barnen tummen upp, annars tummen ner. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -14446,7 +14483,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Hink och spade",
+     "title": "Finn tre fel: Tennis i parken",
      "spare": true,
      "together": "Var tysta i en halv minut och räkna ljuden ni hör. Låt tre barn säga var sitt ljud. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -14572,7 +14609,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Nyckelpiga i trädgården",
+     "title": "Måla efter nummer: Flamingo vid dammen",
      "spare": true,
      "together": "Fråga: ”En tidning kan bli något nytt. Vad?” Låt tre barn gissa. (Till exempel en ny tidning, en kartong eller toalettpapper.) Tacka klassen, och låt barnen vinka hej då till den som sitter bredvid."
     }
@@ -14614,7 +14651,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en katt steg för steg",
+     "title": "Hur man ritar en pingvin steg för steg",
      "spare": true,
      "together": "Säg ett sinne och låt klassen svara med kroppsdelen: ”syn” (ögonen), ”hörsel” (öronen), ”lukt” (näsan), ”smak” (tungan), ”känsel” (huden). Säg dem en gång till i en annan ordning. Räkna ner tillsammans från fem till noll, och viska den sista siffran. Tacka för i dag."
     }
@@ -14697,6 +14734,7 @@
      "minutes": 5,
      "point": "1:mazes",
      "type": "G1-423",
+     "title": "Vems drake eller ballong?",
      "spare": true,
      "together": "Väx tillsammans: börja som ett frö på huk. Säg: ”Nu kommer regnet, nu kommer solen.” Barnen reser sig sakta och sträcker ut armarna som blad. Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
     }
@@ -14738,7 +14776,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Kalkon på gården",
+     "title": "Finn tre fel: Björn vid ån",
      "spare": true,
      "together": "Gör en tallrik av armarna. Säg delarna tillsammans: ”grönsaker, potatis eller pasta, och fisk, kött eller bönor”. Fråga: ”Vilken del ska vara minst?” (Fisk, kött eller bönor.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -15026,14 +15064,14 @@
      "minutes": 15,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Groda vid dammen"
+     "title": "Måla efter nummer: Gås vid dammen"
     },
     {
      "key": "closing",
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Tennis i parken",
+     "title": "Finn tre fel: Husbil vid sjön",
      "spare": true,
      "together": "Fråga: ”Det finns en gunga och två barn som vill gunga. Hur gör de?” Låt tre barn ge var sitt förslag. Säg att alla tre går att prova på rasten. Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
     }
@@ -15236,7 +15274,7 @@
      "minutes": 15,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en sköldpadda steg för steg"
+     "title": "Hur man ritar en anka steg för steg"
     },
     {
      "key": "closing",
@@ -15487,7 +15525,7 @@
      "minutes": 15,
      "point": "K:how-to-draw",
      "type": "K-403",
-     "title": "Gör färdigt teckningen av en dinosaurie"
+     "title": "Gör färdigt teckningen av en noshörning"
     },
     {
      "key": "closing",
@@ -15579,7 +15617,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en pingvin steg för steg",
+     "title": "Hur man ritar en häst steg för steg",
      "spare": true,
      "together": "Fråga: ”Var är det bäst att gå över gatan?” Låt tre barn svara. (På ett övergångsställe eller där man ser långt åt båda hållen.) Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -15699,7 +15737,7 @@
      "minutes": 15,
      "point": "K:how-to-draw",
      "type": "K-403",
-     "title": "Gör färdigt teckningen av en noshörning"
+     "title": "Gör färdigt teckningen av en sjöhäst"
     },
     {
      "key": "closing",
@@ -16041,7 +16079,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en anka steg för steg",
+     "title": "Hur man ritar en trumma steg för steg",
      "spare": true,
      "together": "Fråga: ”Var på kroppen ska reflexen hänga så att bilarna ser den?” (Lågt, på båda sidorna.) Låt barnen peka på sig själva. Fråga: ”Vad vill ni berätta för er lärare om i dag?” Låt två barn svara, och tacka för hjälpen."
     }
@@ -16208,7 +16246,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Flamingo vid dammen",
+     "title": "Måla efter nummer: Utter vid dammen",
      "spare": true,
      "together": "Säg en ålder i taget: ”åtta år, trettiofem år, sjuttio år”. Klassen svarar barn, förälder eller mor- och farförälder. Säg att det finns undantag: någon kan vara ung mormor. Klappa takten till ”Tack för i dag” tillsammans, först starkt och sedan tyst."
     }
@@ -16251,7 +16289,6 @@
      "minutes": 5,
      "point": "1:mazes",
      "type": "G1-423",
-     "title": "Vems drake eller ballong?",
      "spare": true,
      "together": "Säg en färg i taget: vid rött står alla stilla, vid grönt går de på stället. Säg till sist grönt och fråga: ”Vad gör man innan man går, fast det är grönt?” (Ser sig om åt båda hållen.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -16294,7 +16331,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Hink och spade",
+     "title": "Finn tre fel: Tennis i parken",
      "spare": true,
      "together": "Fråga: ”Varför är en gryta av metall och inte av papper?” Låt tre barn svara. (Metall tål värme.) Låt klassen hitta på en sak av helt fel material och skratta åt den. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -16418,6 +16455,7 @@
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
+     "title": "Finn tio fel: I skogen",
      "spare": true,
      "together": "Låt tre barn ställa sig i rad som en näringskedja: blåbär, skogssork och räv. Fråga: ”Vad händer med räven om det inte finns några blåbär?” (Sorkarna blir färre, och då får räven mindre mat.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -16459,6 +16497,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-405",
+     "title": "Hjälp pojken på cykeln till rutschkanan",
      "spare": true,
      "together": "Säg ett djur i taget och låt klassen svara var det bor: ”abborre” (i sjön), ”älg” (i skogen), ”mask” (i jorden). Låt två barn säga var sitt djur. Tacka klassen för att de visade dig hur de arbetar."
     }
@@ -16542,7 +16581,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Igelkott i trädgården",
+     "title": "Måla efter nummer: Groda vid dammen",
      "spare": true,
      "together": "Säg en kroppsdel i taget: ”simhud, tjock päls, vassa klor, lång näbb”. Klassen svarar vad djuret kan göra tack vare den. (Simma, hålla värmen, klättra eller gräva, nå mat som sitter djupt.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -16584,7 +16623,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en katt steg för steg",
+     "title": "Hur man ritar en pingvin steg för steg",
      "spare": true,
      "together": "Säg en vana i taget: ”sova på natten, nysa i handen, röra på sig, tvätta händerna”. Är den bra för kroppen visar barnen tummen upp, annars tummen ner. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -16749,7 +16788,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en björn och skriv om den",
+     "title": "Rita en struts och skriv några meningar om teckningen",
      "spare": true,
      "together": "Säg tre grönsaker och låt klassen fylla på tills ni har tio. Räkna på fingrarna. Tacka klassen för att de visade dig hur de arbetar."
     }
@@ -17123,7 +17162,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-403",
-     "title": "Rita färdigt hästen",
+     "title": "Gör färdigt teckningen av en dinosaurie",
      "spare": true,
      "together": "Låt barnen hålla upp händerna som två magneter: en nordända och en sydända dras ihop, två nordändar glider isär. Säg ”nord och syd” och ”nord och nord” några gånger. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -17206,7 +17245,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita ett bi och skriv några meningar om teckningen",
+     "title": "Rita en häst och skriv några meningar om teckningen",
      "spare": true,
      "together": "Säg ett material i taget. Klassen har fem sekunder att peka på något i rummet som är gjort av det: trä, metall, plast, glas. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -17374,7 +17413,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en sköldpadda steg för steg",
+     "title": "Hur man ritar en anka steg för steg",
      "spare": true,
      "together": "Var tysta i en halv minut och räkna ljuden ni hör. Låt tre barn säga var sitt ljud. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen."
     }
@@ -17458,7 +17497,6 @@
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Finn tio fel: I parken",
      "spare": true,
      "together": "Tvätta händerna i luften tillsammans i tjugo sekunder: handflatorna, ovansidan, mellan fingrarna och tummarna. Fråga: ”När behöver man tvätta händerna?” Låt tre barn svara. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -17543,7 +17581,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Nyckelpiga i trädgården",
+     "title": "Måla efter nummer: Flamingo vid dammen",
      "spare": true,
      "together": "Fråga: ”En tidning kan bli något nytt. Vad?” Låt tre barn gissa. (Till exempel en ny tidning, en kartong eller toalettpapper.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
@@ -17585,7 +17623,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Kalkon på gården",
+     "title": "Finn tre fel: Björn vid ån",
      "spare": true,
      "together": "Säg två ord från bladet. Klassen svarar vilken kroppsdel som sitter högst upp. Gör tre par, till exempel knä och axel. Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -17870,7 +17908,7 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en fjäril ur minnet"
+     "title": "Rita ett sandslott ur minnet"
     },
     {
      "key": "closing",
@@ -18169,7 +18207,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-403",
-     "title": "Gör färdigt teckningen av en dinosaurie",
+     "title": "Gör färdigt teckningen av en noshörning",
      "spare": true,
      "together": "Fråga: ”Vad är likt mellan kyrkan, moskén och synagogan?” Låt tre barn svara. (Till exempel att människor samlas, ber och lyssnar där.) Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -18211,7 +18249,7 @@
      "minutes": 5,
      "point": "K:colour-by-number",
      "type": "K-393",
-     "title": "Måla efter nummer: Groda vid dammen",
+     "title": "Måla efter nummer: Gås vid dammen",
      "spare": true,
      "together": "Låt tre barn berätta en av berättelserna på bladet tillsammans, med en mening var: vad hände först, sedan och sist? Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
@@ -18253,7 +18291,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita ett sandslott ur minnet",
+     "title": "Rita en anka ur minnet",
      "spare": true,
      "together": "Säg en plats i taget: ”kyrka, moské, synagoga”. Klassen svarar med religionen. (Kristendom, islam, judendom.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -18336,7 +18374,7 @@
      "minutes": 5,
      "point": "K:spot-the-difference",
      "type": "K-397",
-     "title": "Finn tre fel: Tennis i parken",
+     "title": "Finn tre fel: Husbil vid sjön",
      "spare": true,
      "together": "Fråga: ”Tio röstade på brännboll och åtta på kurragömma. Vad gäller?” (Brännboll.) ”Och vad kan man göra för de åtta?” Låt två barn svara. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen."
     }
@@ -18420,7 +18458,6 @@
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Finn tio fel: I skogen",
      "spare": true,
      "together": "Sitt som i skolan förr i en halv minut: rak rygg, händerna på bordet och helt tyst. Slappna av och fråga: ”Vad är bättre i dag?” Låt tre barn svara. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -18503,7 +18540,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp grisen till lerpölen",
+     "title": "Hjälp kamelen till palmen",
      "spare": true,
      "together": "Titta ut genom fönstret. Fråga: ”Vad där ute är gammalt? Vad är nytt? Hur vet ni det?” Låt tre barn svara. Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
@@ -18545,7 +18582,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en pingvin steg för steg",
+     "title": "Hur man ritar en häst steg för steg",
      "spare": true,
      "together": "Fråga: ”Om du fick ställa en enda fråga till någon på bilden, vilken skulle det vara?” Låt fyra barn säga sin fråga. Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -18712,7 +18749,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en anka ur minnet",
+     "title": "Rita en ekorre ur minnet",
      "spare": true,
      "together": "Fråga: ”Någon sparar till en boll för 100 kronor och lägger undan 20 kronor i veckan. När är det klart?” (Efter fem veckor.) Låt klassen räkna högt på fingrarna. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -18961,7 +18998,7 @@
      "minutes": 5,
      "point": "K:mazes",
      "type": "K-405",
-     "title": "Hjälp pojken på cykeln till rutschkanan",
+     "title": "Hjälp sälen till vaken i isen",
      "spare": true,
      "together": "Tryck knytnäven sakta fram över bordet som en inlandsis. Fråga: ”Vad lämnade isen efter sig?” Låt tre barn svara. (Till exempel flyttblock, rundslipade hällar och åsar av grus.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -19120,7 +19157,7 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en björn och skriv om den"
+     "title": "Rita en struts och skriv några meningar om teckningen"
     },
     {
      "key": "closing",
@@ -19327,7 +19364,7 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita ett bi och skriv några meningar om teckningen"
+     "title": "Rita en häst och skriv några meningar om teckningen"
     },
     {
      "key": "closing",
@@ -19375,6 +19412,7 @@
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
+     "title": "Finn tio fel: I skogen",
      "spare": true,
      "together": "Vifta med ett papper framför ansiktet. Fråga: ”Var fanns luften innan jag viftade?” (Runt omkring oss hela tiden.) Låt ett barn förklara varför ett tomt glas inte är riktigt tomt. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -19416,7 +19454,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en struts och skriv några meningar om teckningen",
+     "title": "Rita en manet och skriv några meningar om teckningen",
      "spare": true,
      "together": "Fråga: ”Vilken enkel mekanism har ni använt i dag?” Låt tre barn svara. (Till exempel ett dörrhandtag, som är en hävstång, eller en ramp.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
@@ -19535,7 +19573,7 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en häst och skriv några meningar om teckningen"
+     "title": "Rita en noshörning och skriv några meningar om teckningen"
     },
     {
      "key": "closing",
@@ -19659,7 +19697,7 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en fjäril ur minnet"
+     "title": "Rita ett sandslott ur minnet"
     },
     {
      "key": "closing",
@@ -19707,7 +19745,6 @@
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Finn tio fel: I parken",
      "spare": true,
      "together": "Fråga: ”Vad är klockan här när barnen på andra sidan jorden sover?” Låt två barn svara. (Det är dag hos oss.) Fråga: ”Är det solen som rör sig?” (Nej, det är jorden som snurrar.) Låt barnen tacka den som sitter bredvid för sällskapet. Tacka själv klassen för lektionen."
     }
@@ -19749,7 +19786,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita ett sandslott ur minnet",
+     "title": "Rita en anka ur minnet",
      "spare": true,
      "together": "Fråga: ”Varför är det bra att tugga ordentligt?” Låt tre barn svara. (Maten blir till små bitar, och då är det lättare för magsäcken och tarmarna.) Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -19874,7 +19911,6 @@
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
-     "title": "Finn tio fel: I skogen",
      "spare": true,
      "together": "Säg en del i taget: ”tangentbord, skärm, mus, högtalare, minne”. Klassen svarar ”in”, ”ut” eller ”lagrar”. (In, ut, in, ut, lagrar.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -20039,7 +20075,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en anka ur minnet",
+     "title": "Rita en ekorre ur minnet",
      "spare": true,
      "together": "Var din robot en minut: klassen ger dig ett steg i taget för att gå till dörren, till exempel ”två steg fram” och ”vrid höger”. Gör precis det de säger. Blir det fel säger ni ”bugg” och rättar steget. Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -20321,13 +20357,14 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en ekorre ur minnet"
+     "title": "Rita en flodhäst ur minnet"
     },
     {
      "key": "closing",
      "minutes": 5,
      "point": "2:find-differences",
      "type": "G2-388",
+     "title": "Finn tio fel: I parken",
      "spare": true,
      "together": "Låt klassen visa utan ord vad de första människorna gjorde: samla bär, göra upp eld, slå en flisa av en sten. Klassen gissar. Fråga: ”Vilken uppgift var knepigast i dag, och hur löste ni den?” Låt ett barn svara, och tacka klassen."
     }
@@ -20410,7 +20447,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en flodhäst ur minnet",
+     "title": "Rita en båt ur minnet",
      "spare": true,
      "together": "Fråga: ”Skulle ni helst vara jägare eller bonde på stenåldern?” Låt dem visa med en hand eller två händer. Låt två barn säga varför. Låt klassen ge varandra en tyst applåd: händerna i luften och vinka med fingrarna. Tacka för lektionen."
     }
@@ -20536,7 +20573,6 @@
      "minutes": 5,
      "point": "3:latin-square-sudoku",
      "type": "G3-348",
-     "title": "Stor bildsudoku",
      "spare": true,
      "together": "Låt fyra barn ställa sig som en tidslinje: stenåldern, bronsåldern, järnåldern och i dag. Klassen kontrollerar ordningen. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -20695,7 +20731,7 @@
      "minutes": 15,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en båt ur minnet"
+     "title": "Rita en fjäril ur minnet"
     },
     {
      "key": "closing",
@@ -20743,7 +20779,6 @@
      "minutes": 5,
      "point": "3:latin-square-sudoku",
      "type": "G3-348",
-     "title": "Stor bildsudoku",
      "spare": true,
      "together": "Fråga: ”Vad har ni lärt er om Sápmi som ni kan berätta för någon annan i dag?” Låt tre barn svara. Fråga inte vem i klassen som är same. Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -20827,7 +20862,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en manet och skriv några meningar om teckningen",
+     "title": "Rita en björn och skriv om den",
      "spare": true,
      "together": "Säg en ledtråd i taget: ”Han har en hammare.” (Tor.) ”Han kastar blixtar från berget Olympos.” (Zeus.) Låt ett barn göra nästa ledtråd. Fråga: ”Vad ska jag skriva till er lärare om lektionen?” Skriv ner ett av förslagen, och tacka klassen."
     }
@@ -21323,7 +21358,7 @@
      "minutes": 5,
      "point": "2:drawing",
      "type": "G2-390",
-     "title": "Rita en noshörning och skriv några meningar om teckningen",
+     "title": "Rita ett bi och skriv några meningar om teckningen",
      "spare": true,
      "together": "Fråga: ”Var i Sverige bor flest människor, i söder eller i norr?” (I söder.) ”Varför, tror ni?” Låt tre barn svara. (Till exempel jordbruk, klimat och arbete i städerna.) Säg en sak som klassen gjorde bra i dag, och tacka för lektionen."
     }
@@ -21365,7 +21400,7 @@
      "minutes": 5,
      "point": "1:mazes",
      "type": "G1-420",
-     "title": "Hjälp tomten att hitta släden",
+     "title": "Hjälp måsen att hitta båten",
      "spare": true,
      "together": "Fråga: ”Vilken väg har mjölken på lunchbordet tagit?” Låt fyra barn säga var sitt steg: kon, tankbilen, mejeriet, affären. Fråga: ”Vad kom du ihåg i dag som du nästan hade glömt?” Låt två barn svara; ingen måste. Tacka klassen."
     }
@@ -21667,7 +21702,7 @@
      "minutes": 5,
      "point": "K:how-to-draw",
      "type": "K-396",
-     "title": "Hur man ritar en sköldpadda steg för steg",
+     "title": "Hur man ritar en anka steg för steg",
      "spare": true,
      "together": "Fråga: ”Vad kan vi göra i dag som är bra för naturen?” Välj en sak som går att göra genast, till exempel att släcka lampan när ni går ut. Låt ett barn göra det när lektionen är slut. Tacka barnen för att de visade dig hur de arbetar i sin klass."
     }
@@ -21777,7 +21812,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven R r"
+     "title": "Spåra bokstaven R r",
+     "pin": "^(spara-bokstaver-k238-19-r|spara-bokstaver-svar-k238-70-k|spara-bokstaver-latt-k238-41-k)$"
     },
     {
      "key": "phonics",
@@ -21857,7 +21893,8 @@
      "minutes": 10,
      "point": "K:letter-formation",
      "type": "K-238",
-     "title": "Spåra bokstaven A a"
+     "title": "Spåra bokstaven A a",
+     "pin": "^(spara-bokstaver-k238-2-a|spara-bokstaver-svar-k238-71-l|spara-bokstaver-latt-k238-42-l)$"
     },
     {
      "key": "reading",
@@ -21915,7 +21952,7 @@
      "minutes": 10,
      "point": "2:drawing",
      "type": "G2-391",
-     "title": "Rita en ekorre ur minnet"
+     "title": "Rita en flodhäst ur minnet"
     }
    ]
   },

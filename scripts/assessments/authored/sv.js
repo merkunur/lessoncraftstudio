@@ -193,16 +193,16 @@ P[Y('literacy-beginning', S + 'spraklekar', 'K:beginning-sounds')] = { type: 'K-
   B: [sound(A + 'donkey', 'Åsna', [['EEL', 'ål'], ['pets/mouse', 'mus'], ['vehicles/car', 'bil']], 0), sound('At the Supermarket/cheese', 'Ost', [['farm animals/cow', 'ko'], [A + 'cat', 'katt'], ['reptiles and Amphibians/cobra', 'orm']], 2), sound('accessories/ring', 'Ring', [['weather/sun', 'sol'], [A + 'fox', 'räv'], ['furniture/bed', 'säng']], 1)] };
 pin(Y('literacy-end', S + 'hoglasning-boksamtal', 'K:story-who-where'), ['Kaninen', 'Björnen ville'], ['Igelkotten', 'Haren hittade'], { type: 'K-742' });
 pin(S + 'hoglasning-boksamtal|K:story-who-where', ['Vad hade räven bakat', 'Hur var vädret'], ['Var var de', 'Ekorren skulle'], { type: 'K-742' });
-pin('sv-f-no-mat-och-halsa|K:shared-meal', ['soppa med', 'vattnet ur'], ['Vi kan prata lugnt', 'lämna disken på golvet'], { type: 'K-969' });
-pin('sv-f-no-kroppen-och-vintern|K:healthy-food', ['Vad äter vi med', 'Man måste alltid ta'], ['Gaffeln brukar', 'Vad lägger vi maten på'], { type: 'K-969' });
+pin('sv-f-no-mat-och-halsa|K:shared-meal', ['soppa med', 'vattnet ur'], ['Vi pratar lugnt', 'lämna disken på golvet'], { type: 'K-969' });
+pin('sv-f-no-kroppen-och-vintern|K:healthy-food', ['Vad äter vi med', 'Man ska ta mer mat'], ['Gaffeln brukar', 'Vad lägger vi maten på'], { type: 'K-969' });
 
 const NAT = 'sv-f-no-naturen-runt-oss', MAT = 'sv-f-no-mat-och-halsa';
 pin(Y('science-beginning', NAT, 'K:living-nonliving'), ['inte lever.*sten', 'Fågeln lever'], ['Leksaksbilen lever', 'Vad växer och blir större'], { type: 'K-201' });
 pin(Y('science-middle', NAT, 'K:fruit-vegetable'), ['grönsak.*morot', 'Päronet är en grönsak'], ['ska bort.*broccoli', 'visar en frukt.*→ .*päron'], { type: 'K-202' });
 pin(Y('science-middle', MAT, 'K:shared-meal'), ['Vi skrapar', 'knuffas i kön'], ['Vi tar lagom', 'mjölk ur'], { type: 'K-969' });
-pin(Y('social-end', 'sv-f-so-trygg-ute-och-hemma', 'K:road-safety#trafikljuset-rod-gul-gron'), ['du får gå', 'röda lampan sitter'], ['bilarna ska stå stilla', 'lyser gult'], { type: 'K-373' });
+pin(Y('social-end', 'sv-f-so-trygg-ute-och-hemma', 'K:road-safety#trafikljuset-rod-gul-gron'), ['du får gå', 'sitter den röda lampan'], ['bilarna ska stå stilla', 'lyser gult'], { type: 'K-373' });
 pin(Y('social-end', 'sv-f-so-nara-och-langt-borta', 'K:sami-national-day'), ['Vilken färg finns inte', 'har egna språk'], ['flagga har en ring', 'Den blå delen'], { type: 'K-104' });
-pin('sv-f-so-trygg-ute-och-hemma|K:road-safety#trafikljuset-rod-gul-gron', ['bilarna får köra', 'där det finns ett trafikljus'], ['Jag tittar åt båda', 'du ska vänta'], { type: 'K-373' });
+pin('sv-f-so-trygg-ute-och-hemma|K:road-safety#trafikljuset-rod-gul-gron', ['bilarna får köra', 'där det finns ett trafikljus'], ['Jag måste titta åt båda', 'du ska vänta'], { type: 'K-373' });
 pin(Y('science-end', 'sv-f-no-sma-forskare', 'K:scientist-tools'), ['Vad visar vilken sak', 'Ett måttband'], ['Hur mycket vatten', 'En linjal visar'], { type: 'K-896' });
 
 // ================================================================================ placement

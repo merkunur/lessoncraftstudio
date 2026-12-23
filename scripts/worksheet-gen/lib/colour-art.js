@@ -93,9 +93,9 @@ const overlayKeys = () => Object.keys(entries());
 const _ctx = [];
 const ctxNow = () => (_ctx.length ? _ctx[_ctx.length - 1] : null);
 /** runs fn while a page of typeId builds in loc (a promise keeps the context until it settles) */
-function withPage(typeId, loc, fn) {
+function withPage(typeId, loc, fn, theme) {
   if (!on()) return fn();
-  const c = { type: typeId, loc: String(loc || 'en').slice(0, 2), roles: rolesOfType(typeId) };
+  const c = { type: typeId, loc: String(loc || 'en').slice(0, 2), roles: rolesOfType(typeId), theme: String(theme || '').toLowerCase().replace(/_/g, ' ') };
   _ctx.push(c);
   let r;
   const pop = () => { const i = _ctx.lastIndexOf(c); if (i >= 0) _ctx.splice(i, 1); };
@@ -110,7 +110,7 @@ function wrap(spec) {
   const build0 = spec.build;
   const colourArtBuild = function colourArtBuild(params, ctx) {
     const id = (this && this.id) || spec.id;
-    return withPage(id, (params && params.locale) || 'en', () => build0.call(this, params, ctx));
+    return withPage(id, (params && params.locale) || 'en', () => build0.call(this, params, ctx), params && params.theme);
   };
   colourArtBuild.__colourArt = true;
   if (build0.askGuard) colourArtBuild.askGuard = build0.askGuard;   // (scripts/makers/build-bundles.js reads it)
@@ -205,9 +205,69 @@ function pageArtUri(theme, noun, full) {
   return platform.fileHref(f);
 }
 
+/**
+ * (2026-12-22, fr-defects) A LANGUAGE'S OWN PICTURE in place of a library picture that does not show that language's word: the
+ * library flag is the flag of the United States, its cone is cut off and its cube is a box, its pancake is no crêpe, and its
+ * camel has one hump (in French a dromadaire, never a chameau). Only pages of the language take it, inside withPage(); the draw
+ * of a page stays the same, the picture alone changes. "<theme>/<noun>" (lower case) → a page drawing or a library picture.
+ * Node only: a maker keeps the library picture until its next release.
+ */
+const NO_WORD_TYPES = ['G1-143', 'G1-142', 'G2-209', 'G2-210', 'G2-211', 'G2-212', 'G2-213', 'G2-216', 'G2-217', 'G2-235', 'G2-236', 'G2-238', 'G2-239', 'G2-248', 'G2-276', 'G2-291', 'G2-293',
+  'G2-295', 'G3-301', 'G3-302', 'G3-309', 'G3-311', 'G3-312', 'G3-314', 'G3-320', 'G3-333', 'G3-377', 'K-027', 'K-044', 'K-069', 'K-236', 'K-320'];
+const LOC_PICTURES = {
+  fr: {
+    // (native review, 2026-12-22) a page of the theme « 4 juillet » shows the statue of Liberty and the eagle: there the American flag is right
+    '4th of july/flag': { to: 'fr-images/drapeau', notTheme: '4th of july' }, 'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube',
+    // the crêpe reads as a crêpe beside its word; a page of counting, measuring or prices keeps the library picture
+    'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
+    // filed as crows: an alpine chough with a red beak, a blackbird
+    'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau',
+    'at the supermarket/salt': 'fr-images/sel',   // the salt cellar of the library carries the English word SALT
+    'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau',
+    'animals/jaguar': 'zoo animals/jaguar',   // the picture in animals has plain spots, a cheetah's; the redrawn one has rosettes
+    'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
+    'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
+    // only where the picture is asked for its mirror line: the library slice has more seeds on one side, the blueberry one leaf
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
+  // (2026-12-22, sv-defects-2) Swedish: a cone with a point, a true cube, a jaguar with rosettes; the Swedish flag; the hooded crow of Sweden; one
+  // thin folded pancake; a camel with two humps (pages say « har två pucklar på ryggen »; one hump is a dromedar)
+  sv: {
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    '4th of july/flag': { to: 'sv-images/flagga', notTheme: '4th of july' }, 'birds 2/crow': 'sachunterricht/krake', 'miscellaneous/crow': 'sachunterricht/krake',
+    'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
+    'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau', 'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
+    'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
+};
+/** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */
+function localPicture(theme, noun) {
+  const c = ctxNow();
+  if (!c || !LOC_PICTURES[c.loc] || platform.kind !== 'node') return null;
+  const row = LOC_PICTURES[c.loc][(String(theme) + '/' + String(noun)).toLowerCase()];
+  const to = !row || typeof row === 'string' ? row
+    : (row.types && !row.types.includes(c.type)) || (row.notTypes && row.notTypes.includes(c.type)) || (row.notTheme && row.notTheme === c.theme) ? null : row.to;
+  if (!to) return null;
+  const j = to.indexOf('/'), e = entry(to.slice(0, j), to.slice(j + 1));
+  return { theme: to.slice(0, j), noun: to.slice(j + 1), page: !!(e && e.page), file: e ? e.file : null };
+}
+
+/** { <locale>: { <library noun>: [file stems a page of the language may show for it] } }: a verify() that compares a picture's file
+ *  with the stamped noun reads this table (passed into the page), so a language's own picture is no fault */
+function localFileStems() {
+  const out = {};
+  for (const [loc, rows] of Object.entries(LOC_PICTURES)) for (const [k, row] of Object.entries(rows)) {
+    const noun = k.slice(k.indexOf('/') + 1), to = typeof row === 'string' ? row : row.to;
+    const l = (out[loc] = out[loc] || {});
+    (l[noun] = l[noun] || []).push(to.slice(to.indexOf('/') + 1));
+  }
+  return out;
+}
+
 /** the measured extent / masks / ink box of an overlay drawing (what tools/build-art-extents, build-picture-masks and
  *  hm-ink-boxes would measure on the overlay render), or null */
-const derived = (theme, noun) => { const e = entry(theme, noun); return (e && e.derived) || null; };
+const derived = (theme, noun) => { const lp = localPicture(theme, noun), e = lp ? entry(lp.theme, lp.noun) : entry(theme, noun); return (e && e.derived) || null; };
 
 /** the drawings read and passed in loc for role (for lib/converge.js): ["theme/noun" lower case] */
 function readKeys(loc, role) {
@@ -226,5 +286,5 @@ function reset() { _data = undefined; _lc = null; _anyReview = false; _byVk = nu
 module.exports = {
   FILE, OVERLAY, PRINTED, rolesOfType, wordWhy, WORD_GROUPS, B2_PICTURE_FAULTS,
   data, entries, entry, on, reviewed, overlayKeys, withPage, wrap, ctxNow, ctxKey,
-  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, derived, readKeys, reset,
+  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, localPicture, localFileStems, derived, readKeys, reset,
 };

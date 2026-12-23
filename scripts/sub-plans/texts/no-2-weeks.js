@@ -192,6 +192,13 @@ module.exports = {
           'La eleven bestemme hva som skal stå etter kolon: 15 eller 45. Ved kvart på er den korte viseren nesten framme ved neste time: Kvart på tre er 2:45.'),
       },
     },
+    // the ice floe and the candy page (sub-directions 2026-12-22): the script of the type speaks of a honeycomb
+    '1:alphabetical-order': {
+      byPage: {
+        'labyrintoppgaver-g1426-4': { say: '«Her hopper dere over isflak i alfabetisk rekkefølge. Start ved pila, på a. Finn b i en rute som ligger inntil, og fortsett gjennom hele alfabetet.»' },
+        'labyrintoppgaver-g1426-5': { say: '«Her hopper dere over godteruter i alfabetisk rekkefølge. Start ved pila, på a. Finn b i en rute som ligger inntil, og fortsett gjennom hele alfabetet.»' },
+      },
+    },
     '2:scaled-pictograph': T('«Nederst på diagrammet står det at hvert bilde betyr 2. Tell bildene i hver rad med to om gangen, og skriv hvor mange det er.»',
       'Tegn tre sirkler på rad på tavla, og skriv «én sirkel = 2» under. «To, fire, seks: Tre sirkler betyr seks.» Les så forklaringen under diagrammet, og ta den øverste raden.',
       'Skriv 2 under hvert bilde i raden, og legg sammen: 2 + 2 + 2. Får eleven bare antallet bilder, pek på forklaringen en gang til.'),

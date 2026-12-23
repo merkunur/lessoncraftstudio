@@ -256,4 +256,4 @@ const dagplan = {
   },
 };
 
-module.exports = { PAGES: { 'K-140': kasten, 'K-106': bouwkaart, 'K-107': vouwen, 'K-108': spiegelen, 'K-109': passen, 'K-110': dagplan }, DOEN, DO, hoek };
+module.exports = { PAGES: { 'K-140': kasten, 'K-106': bouwkaart, 'K-107': vouwen, 'K-108': spiegelen, 'K-109': passen, 'K-110': dagplan }, FIG, DOEN, DO, hoek };

@@ -32,7 +32,7 @@ module.exports = batch('units-last-3b', false, {
     Q('I vilken ordning kom de i mål?', 'Lea, Kim, Sam', ['Sam, Kim, Lea', 'Kim, Lea, Sam'], null, 'Lea, Kim och Sam sprang i kapp. Kim kom varken först eller sist. Sam kom efter Kim.'),
     Q('Vilken ledtråd ska du använda först?', 'Moa har den röda jackan.', ['Leo har inte den gröna jackan.', 'Någon har en blå jacka.']),
     Q('Ali har hunden. Vad vet du då om de andra?', 'Ingen av dem har hunden.', ['Alla av dem har en katt.', 'En av dem har också hunden.'], null, 'Ali, Ida och Tim har var sitt djur. Alla djur är olika.'),
-    Y('Ett kryss i tabellen kan visa att något inte stämmer.', true),
+    Y('Ett kryss i tabellen visar att något inte stämmer.', true),
     Y('En ledtråd som inte hjälper nu kan hjälpa senare.', true),
     Y('Två barn kan få samma sak om alla ska ha olika.', false),
     Y('Man ska gissa när man har läst första ledtråden.', false),

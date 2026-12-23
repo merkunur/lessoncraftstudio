@@ -128,7 +128,7 @@ module.exports = {
     },
     'K:rhyme': {
       say: '"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it."',
-      first: 'Name all the pictures together, so that everyone uses the same words. Say the first picture on the left, then say it with each picture on the right: "boat, frog… boat, goat." Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs on the page for everyone are boat and goat, bed and sled, dog and frog, cat and hat, bee and tree.',
+      first: 'Name all the pictures together, so that everyone uses the same words. Say the first picture on the left, then say it with each picture on the right: "bed, car… bed, sled." Ask which pair sounds the same at the end. Draw that line together. For your own reference, the pairs on the page for everyone are bed and sled, sock and clock, bag and flag, cat and hat, star and car.',
       stuck: 'Say the two words one after the other and stretch the ending: "c-AT, h-AT." If the endings sound the same, they rhyme. If the child does not know what a picture is called, tell them.',
     },
     'K:count-how-many': {

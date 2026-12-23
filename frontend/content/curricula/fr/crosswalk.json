@@ -1120,6 +1120,11 @@
      "id": "C1.5.1.M5.12",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "C1.5.1.M5.11",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -6012,6 +6017,11 @@
     {
      "id": "C1.5.1.M5.8",
      "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -11049,6 +11059,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "none": "no goal of the French programmes registered here asks for the choice between e and æ, a point of Norwegian spelling",
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "none": "no goal of the French programmes registered here asks for the double consonant that becomes single before -te or -t, a point of Norwegian spelling",
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11600,6 +11618,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "none": "no goal of the French programmes registered here asks for the comparison of Norwegian, Swedish and Danish",
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -11865,6 +11887,10 @@
    ],
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "none": "no goal of the French programmes registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -11907,6 +11933,14 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "none": "no goal of the French programmes registered here asks for the past endings -et, -te, -de and -dde, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "none": "no goal of the French programmes registered here asks for the table of the four forms of a Norwegian verb, a point of Norwegian grammar",
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -12177,6 +12211,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:da-or-naar": {
+   "none": "no goal of the French programmes registered here asks for the choice between da and når, a point of Norwegian word use",
+   "by": "authored"
+  },
+  "3:comma-before-men": {
+   "none": "no goal of the French programmes registered here asks for the comma between two sentences joined by but",
+   "by": "authored"
+  },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12402,6 +12444,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "none": "no goal of the French programmes registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "none": "no goal of the French programmes registered here asks for the two written forms of Norwegian",
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "none": "no goal of the French programmes registered here asks for a text in nynorsk",
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -12425,6 +12479,26 @@
     {
      "id": "F.CE2.8",
      "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "F.CE2.37",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "F.CE2.8",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -12610,6 +12684,11 @@
      "id": "EV.M4.2.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "EV.M5.1.2",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -12620,8 +12699,15 @@
    "by": "authored"
   },
   "K:flashlight-shadows": {
-   "none": "no goal of the cycle 2 programmes registered here names light or shadow; the preschool goal on opacity stands in a file of its own",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "no goal of the cycle 2 programmes registered here names light or shadow; the preschool goal on opacity stands in a file of its own"
   },
   "K:see-through-or-not": {
    "rows": [
@@ -12726,6 +12812,11 @@
      "id": "QM.2.C16",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares",
+     "grade": "K"
     },
     {
      "id": "ST.CP.S1",
@@ -13172,7 +13263,7 @@
     },
     {
      "id": "C1.6.1.M5.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -13362,7 +13453,7 @@
     },
     {
      "id": "C1.6.2.M5.10",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -13435,7 +13526,7 @@
     },
     {
      "id": "C1.6.2.M5.6",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -13504,6 +13595,11 @@
      "id": "C1.6.2.M3.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -13597,6 +13693,11 @@
      "grade": "P"
     },
     {
+     "id": "C1.6.1.M5.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
      "id": "EV.M4.1.2",
      "rel": "teaches",
      "grade": "P",
@@ -13624,7 +13725,7 @@
     },
     {
      "id": "C1.6.2.M5.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -13705,6 +13806,11 @@
     },
     {
      "id": "C1.6.2.M5.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.1",
      "rel": "prepares",
      "grade": "K"
     },
@@ -13790,7 +13896,7 @@
     },
     {
      "id": "C1.6.2.M5.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -13905,7 +14011,7 @@
     },
     {
      "id": "C1.6.2.M5.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -14065,6 +14171,14 @@
    ],
    "by": "authored",
    "noneSchool": "No objective of PART 2 names the senses (the 2020 cycle 2 programme leaves them to the maternelle)."
+  },
+  "1:taste-tests": {
+   "none": "no goal of the French programmes registered here asks for tasting and naming sweet, salt, sour and bitter",
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "none": "no goal of the French programmes registered here asks for the way from an own question to a small try-out and a finding",
+   "by": "authored"
   },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
@@ -14270,6 +14384,11 @@
      "id": "QM.2.C5",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -14359,6 +14478,26 @@
      "id": "ST.CP.V2",
      "rel": "teaches",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "QM.2.C3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "QM.2.C2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CE2.V2",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -14557,6 +14696,11 @@
      "id": "QM.2.A1",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "teaches",
+     "grade": "K"
     },
     {
      "id": "ST.CP.V2",
@@ -14775,6 +14919,16 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "ST.CP.O2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:test-two-rafts": {
@@ -15412,6 +15566,21 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "ST.CE1.O1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "QM.3.C1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -15671,6 +15840,16 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "QM.1.C3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:moving-picture-card": {
@@ -16998,7 +17177,7 @@
     },
     {
      "id": "C1.5.2.M5.13",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -17105,7 +17284,7 @@
     },
     {
      "id": "C1.5.2.M5.6",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -17165,7 +17344,7 @@
     },
     {
      "id": "C1.5.2.M5.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -17234,6 +17413,11 @@
      "id": "EV.CP.3.3",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "EV.M5.3.2",
+     "rel": "prepares",
+     "grade": "K"
     },
     {
      "id": "C1.0.9",
@@ -17492,7 +17676,7 @@
     },
     {
      "id": "C1.0.8",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -17561,6 +17745,16 @@
      "id": "EV.M3.3.1",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "EV.M5.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "EV.M4.3.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -17621,7 +17815,17 @@
   "K:big-questions": {
    "rows": [
     {
+     "id": "ML.M5.10",
+     "rel": "prepares",
+     "grade": "M5"
+    },
+    {
      "id": "C1.0.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "C1.0.6",
      "rel": "teaches",
      "grade": "P"
     },
@@ -17632,8 +17836,7 @@
      "theme": true
     }
    ],
-   "by": "authored",
-   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+   "by": "authored"
   },
   "K:many-answers-to-big-questions": {
    "rows": [
@@ -17767,6 +17970,16 @@
      "id": "C1.5.2.M4.12",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "C1.5.2.M5.15",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.2.M5.6",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -17918,6 +18131,10 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "none": "no goal of the French programmes registered here asks for a first map of the Netherlands",
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "none": "a first map of Sweden: no goal of this curriculum for these grades asks for a map of another country",
    "by": "authored"
@@ -18054,6 +18271,14 @@
    ],
    "by": "authored"
   },
+  "1:why-17-may": {
+   "none": "no goal of the French programmes registered here asks for the national day of Norway and its reason",
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "none": "no goal of the French programmes registered here asks for the symbols of the Norwegian state",
+   "by": "authored"
+  },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18133,6 +18358,10 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "none": "no goal of the French programmes registered here asks for the King’s birthday of the Netherlands",
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -18309,6 +18538,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "none": "no goal of the French programmes registered here asks for the autumn and winter feasts of the Netherlands",
    "by": "authored"
   },
   "1:easter-story-and-customs": {
@@ -18488,6 +18721,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:how-the-world-began": {
+   "none": "no goal of the French programmes registered here asks for the answers of religions and of science to how the world began",
+   "by": "authored"
+  },
+  "1:noah-story": {
+   "none": "no goal of the French programmes registered here asks for the story of Noah",
+   "by": "authored"
+  },
+  "1:lost-sheep": {
+   "none": "no goal of the French programmes registered here asks for the parable of the lost sheep",
+   "by": "authored"
+  },
+  "1:the-crying-camel": {
+   "none": "no goal of the French programmes registered here asks for the story of Muhammad and the crying camel",
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "none": "no goal of the French programmes registered here asks for a story of the Buddha",
+   "by": "authored"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -18497,6 +18750,21 @@
     },
     {
      "id": "HG.CE1.G2.7",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.9",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.G2.6",
      "rel": "prepares",
      "grade": "2"
     }
@@ -18819,6 +19087,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:dutch-holidays": {
+   "none": "no goal of the French programmes registered here asks for the feast days and days of remembrance of the Netherlands",
+   "by": "authored"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no goal of the French programmes registered here asks for the Dutch days of remembrance and liberation",
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18871,6 +19147,21 @@
     {
      "id": "HG.CE1.H3.4",
      "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -19016,6 +19307,16 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "QM.2.C16",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:resource-to-product": {
@@ -19277,6 +19578,21 @@
     {
      "id": "HG.CE2.G2.2",
      "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
+   "rows": [
+    {
+     "id": "HG.CE2.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HG.CE2.G3.2",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -20135,7 +20451,7 @@
    "rows": [
     {
      "id": "C1.6.2.M5.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -20348,13 +20664,28 @@
     },
     {
      "id": "EV.M4.2.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "EV.CE2.2.4",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "EV.M4.2.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EV.M4.2.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares",
+     "grade": "K"
     },
     {
      "id": "EV.M4.2.1",
@@ -20496,7 +20827,7 @@
     },
     {
      "id": "C1.6.2.M5.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -20668,6 +20999,11 @@
      "id": "EV.CE2.1.2",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -20682,7 +21018,7 @@
     },
     {
      "id": "EV.M5.3.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -20791,6 +21127,11 @@
      "grade": "3"
     },
     {
+     "id": "EV.M5.3.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "EV.M3.1.2",
      "rel": "teaches",
      "grade": "P",
@@ -20821,6 +21162,11 @@
      "id": "EV.M3.2.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "EV.M5.3.3",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -20971,6 +21317,21 @@
      "id": "ST.CE1.S6",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "QM.2.C16",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ST.CP.S1",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -21343,6 +21704,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -21427,6 +21799,21 @@
    ],
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "ST.CP.S5",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "QM.2.C15",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
    "rows": [
     {
@@ -21437,6 +21824,17 @@
    ],
    "by": "authored",
    "noneSchool": "No objective of PART 2 is about road signs or road safety."
+  },
+  "2:cycling-first-rules": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "2:safe-by-bus": {
    "none": "no goal of the programmes in this file names road safety; the goal on dangers stands in a file of its own",
@@ -21697,6 +22095,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "2:safe-near-water": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "2:medicines-and-saying-no": {
    "none": "not yet read against this curriculum",
@@ -23086,7 +23495,7 @@
    "rows": [
     {
      "id": "C1.0.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -23323,7 +23732,12 @@
     },
     {
      "id": "EV.M5.3.3",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "EV.M5.1.3",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -23345,6 +23759,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "EMC.CE1.2.3",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "2:my-coat-of-arms": {
    "rows": [

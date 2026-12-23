@@ -354,7 +354,7 @@ module.exports = {
       art: {
         page: 'maze-puzzles-k406',
         say: '"Help the puppy get to the ball. Draw a line along the road. Stay between the edges."',
-        first: 'Show the maze: the puppy at the left, the soccer ball at the right, and a wide road between them, with a tree, a butterfly, a kitten, a bird and a tulip beside it. Say, "Start where the puppy is, at the arrow." Trace the road with your finger first; then they draw the line and color the picture.',
+        first: 'Show the maze: the puppy at the left, the red ball at the right, and a wide road between them, with a tree, a butterfly, a kitten, a bird and a tulip beside it. Say, "Start where the puppy is, at the arrow." Trace the road with your finger first; then they draw the line and color the picture.',
         stuck: 'Say, "Keep your line in the middle of the road." If the line stops at a dead end, help the child go back and try the other way.',
       },
       calm: {

@@ -9184,6 +9184,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:e-or-ae": {
+   "rows": [
+    {
+     "id": "KM14146",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:double-consonant-before-ending": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14146",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:proofread-and-publish": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9662,6 +9687,16 @@
    ],
    "by": "authored"
   },
+  "3:nordic-neighbours": {
+   "rows": [
+    {
+     "id": "KM14168",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:short-talk": {
    "rows": [
     {
@@ -9952,6 +9987,16 @@
    ],
    "by": "authored"
   },
+  "3:noun-four-forms": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:diminutives-etje-pje-kje": {
    "none": "a point of Dutch spelling: the diminutives with etje, pje and kje",
    "by": "authored"
@@ -9978,6 +10023,26 @@
   },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:past-tense-endings": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:verb-table": {
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:past-tense-te-de": {
@@ -10215,6 +10280,31 @@
    "by": "authored"
   },
   "3:commas-in-lists": {
+   "rows": [
+    {
+     "id": "KM14157",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:da-or-naar": {
+   "rows": [
+    {
+     "id": "KM14162",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14159",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:comma-before-men": {
    "rows": [
     {
      "id": "KM14157",
@@ -10473,6 +10563,51 @@
    ],
    "by": "authored"
   },
+  "3:bokmaal-nynorsk-words": {
+   "rows": [
+    {
+     "id": "KM14161",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14165",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:bokmaal-nynorsk-sentences": {
+   "rows": [
+    {
+     "id": "KM14161",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-nynorsk": {
+   "rows": [
+    {
+     "id": "KM14153",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14164",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14161",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:old-and-new-words": {
    "none": "about words of the Dutch language that went out of use or are new; no other language is met",
    "by": "authored"
@@ -10495,6 +10630,36 @@
     {
      "id": "KM14158",
      "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wordplay": {
+   "rows": [
+    {
+     "id": "KM14162",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14148",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:song-lyrics": {
+   "rows": [
+    {
+     "id": "KM14153",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14158",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -12180,6 +12345,41 @@
    ],
    "by": "authored"
   },
+  "1:taste-tests": {
+   "rows": [
+    {
+     "id": "KM13622",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM13813",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:i-wonder-i-find-out": {
+   "rows": [
+    {
+     "id": "KM13806",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13807",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13816",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:safe-sound-tests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12371,6 +12571,16 @@
     },
     {
      "id": "KM13810",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:from-bulb-to-tulip": {
+   "rows": [
+    {
+     "id": "KM13811",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -12678,6 +12888,21 @@
      "id": "KM13808",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:my-invention": {
+   "rows": [
+    {
+     "id": "KM13808",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13821",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -13127,6 +13352,16 @@
    ],
    "by": "authored"
   },
+  "2:windmill-at-work": {
+   "rows": [
+    {
+     "id": "KM13820",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:pour-and-squeeze-air": {
    "rows": [
     {
@@ -13345,6 +13580,21 @@
     },
     {
      "id": "KM13809",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:build-a-dike": {
+   "rows": [
+    {
+     "id": "KM13809",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13807",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -15754,6 +16004,16 @@
    ],
    "by": "authored"
   },
+  "1:nederland-on-the-map": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:sweden-first-map": {
    "rows": [
     {
@@ -15834,6 +16094,31 @@
      "id": "KM14719",
      "rel": "prepares",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:why-17-may": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:symbols-of-norway": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14678",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -15945,6 +16230,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:koningsdag": {
+   "none": "no Norwegian competence goal registered here asks for the King’s birthday of the Netherlands",
    "by": "authored"
   },
   "1:how-families-meet-needs": {
@@ -16099,6 +16388,17 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in the plan for KRLE, whose rows are in a file of their own (crosswalk-krle-authored.json)"
+  },
+  "1:sint-maarten-sinterklaas-kerst": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:easter-story-and-customs": {
    "rows": [
@@ -16334,6 +16634,90 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14597",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14590",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:noah-story": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:lost-sheep": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "KM13826",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14598",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14591",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14591",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -16341,6 +16725,16 @@
      "rel": "teaches",
      "grade": "1-2"
     },
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dutch-landscapes": {
+   "rows": [
     {
      "id": "KM14672",
      "rel": "prepares",
@@ -16712,6 +17106,21 @@
    "by": "authored",
    "noneSchool": "its goals stand in the plan for KRLE, whose rows are in a file of their own (crosswalk-krle-authored.json)"
   },
+  "2:dutch-holidays": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "2:remembrance-and-liberation": {
+   "none": "no Norwegian competence goal registered here asks for the Dutch days of remembrance and liberation",
+   "by": "authored"
+  },
   "2:why-we-celebrate": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16771,6 +17180,16 @@
      "id": "KM14720",
      "rel": "prepares",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:living-around-1900": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -16917,6 +17336,16 @@
      "id": "KM14680",
      "rel": "prepares",
      "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:from-milk-to-cheese": {
+   "rows": [
+    {
+     "id": "KM13617",
+     "rel": "teaches",
+     "grade": "1-4"
     }
    ],
    "by": "authored"
@@ -17223,6 +17652,16 @@
    "by": "authored"
   },
   "3:compare-two-neighbourhoods": {
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:work-landscapes": {
    "rows": [
     {
      "id": "KM14672",
@@ -18785,6 +19224,16 @@
    ],
    "by": "authored"
   },
+  "1:schijf-van-vijf": {
+   "rows": [
+    {
+     "id": "KM13623",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:daily-rhythm": {
    "rows": [
     {
@@ -19007,6 +19456,26 @@
    ],
    "by": "authored"
   },
+  "1:school-meal": {
+   "rows": [
+    {
+     "id": "KM13620",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM13619",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM13624",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19071,8 +19540,22 @@
    ],
    "by": "authored"
   },
+  "1:clean-kitchen": {
+   "rows": [
+    {
+     "id": "KM13616",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:road-signs": {
    "none": "Traffic belongs to kroppsøving in the Norwegian plan, a subject this registry does not hold.",
+   "by": "authored"
+  },
+  "2:cycling-first-rules": {
+   "none": "traffic belongs to physical education in the Norwegian plan, a subject this registry does not hold",
    "by": "authored"
   },
   "2:safe-by-bus": {
@@ -19296,6 +19779,10 @@
   },
   "2:stop-think-choose": {
    "none": "no aim for these grades names safety in play and leisure, such as helmet and life jacket",
+   "by": "authored"
+  },
+  "2:safe-near-water": {
+   "none": "swimming and safety near water belong to physical education in the Norwegian plan, a subject this registry does not hold",
    "by": "authored"
   },
   "2:medicines-and-saying-no": {
@@ -20512,6 +20999,26 @@
      "id": "RP.1.2.2",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "KM14722",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14591",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14592",
+     "rel": "prepares",
+     "grade": "1-4"
     }
    ],
    "by": "authored"

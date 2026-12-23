@@ -11256,6 +11256,16 @@
    ],
    "by": "code"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:plants-for-habitats": {
    "rows": [
     {
@@ -11332,6 +11342,16 @@
   "2:thermometer-celsius": {
    "none": "the point names no standard of these documents (\"DE:thermometer-celsius\")",
    "by": "code"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "K-ESS2-1",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "2:ice-melt-fastest": {
    "rows": [
@@ -12573,6 +12593,25 @@
   },
   "3:where-scientists-learn": {
    "none": "NGSS treats science as a human endeavor in its connections, with no performance expectation about named scientists or inventions.",
+   "by": "review"
+  },
+  "3:ways-to-learn-well": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for comparing ways of learning",
+   "by": "review"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "3-5-ETS1-2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3-5-ETS1-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "review"
   },
   "K:birds-eye-view": {
@@ -13980,6 +14019,21 @@
    ],
    "by": "review"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "D2.Geo.5.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "K-ESS3-3",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "2:disaster-ready": {
    "rows": [
     {
@@ -13995,6 +14049,26 @@
     {
      "id": "D2.Geo.11.K-2",
      "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Eco.15.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.11.K-2",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -14044,6 +14118,16 @@
   },
   "2:moses-and-pesach": {
    "none": "no goal of the documents registered here names religions or festivals",
+   "by": "review"
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
    "by": "review"
   },
   "2:places-and-ways-of-life": {
@@ -14170,6 +14254,16 @@
    "by": "code"
   },
   "2:technology-then-now": {
+   "rows": [
+    {
+     "id": "D2.His.2.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:home-in-the-1960s": {
    "rows": [
     {
      "id": "D2.His.2.K-2",
@@ -14348,9 +14442,29 @@
    ],
    "by": "review"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "D2.His.10.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:equal-worth": {
    "none": "the point names no standard of these documents (\"READINESS:equal-worth\")",
    "by": "code"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
   },
   "2:freedom-of-conscience": {
    "rows": [
@@ -14509,6 +14623,10 @@
    "none": "the point names no standard of these documents (\"READINESS:religions-symbols-places\")",
    "by": "code"
   },
+  "2:temples-hindu-buddhist": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the temples of Hindus and Buddhists",
+   "by": "review"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -14532,6 +14650,16 @@
   "2:local-church-long-ago": {
    "none": "the point names no standard of these documents (\"READINESS:local-church-long-ago\")",
    "by": "code"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "4.OA.C.5",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "2:who-does-what-in-town": {
    "rows": [
@@ -14747,6 +14875,26 @@
    "none": "the point names no standard of these documents (\"DE:map-types\")",
    "by": "code"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -14761,6 +14909,16 @@
    "rows": [
     {
      "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.3-5",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -15097,6 +15255,21 @@
    "none": "the point names no standard of these documents (\"DE:mayor-and-council\")",
    "by": "code"
   },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "D2.Civ.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Civ.5.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -15183,6 +15356,31 @@
   "3:first-humans": {
    "none": "the point names no standard of these documents (\"READINESS:first-humans\")",
    "by": "code"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.16.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:first-farmers": {
    "rows": [
@@ -15356,6 +15554,36 @@
    ],
    "by": "review"
   },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "D2.Civ.5.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "the point names no standard of these documents (\"READINESS:bronze-age-rock-carvings\")",
    "by": "code"
@@ -15469,6 +15697,21 @@
   "3:childrens-rights": {
    "none": "the point names no standard of these documents (\"READINESS:childrens-rights\")",
    "by": "code"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Civ.14.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:human-rights-why": {
    "none": "no goal of the documents registered here for these grades names human rights",
@@ -16552,6 +16795,16 @@
    ],
    "by": "review"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:protect-five-senses": {
    "rows": [
     {
@@ -16593,6 +16846,16 @@
      "id": "NHES.1.2.4",
      "rel": "teaches",
      "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "RI.2.3",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "review"

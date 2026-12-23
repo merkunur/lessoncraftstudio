@@ -1,0 +1,5391 @@
+{
+ "$comment": "The blueprint of the checks of the year (nl). DRAFTED by scripts/assessments/year/draft.js from the plans (units.nl.json) and the live unit checks (checks.nl.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.",
+ "locale": "nl",
+ "rules": {
+  "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
+  "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of K:position-words, K:count-how-many, K:subitize, K:compare-size-extremes, K:compare-groups, K:shape-naming at level 1"
+ },
+ "checks": [
+  {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "toets-rekenen-groep-2",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "nlk-tellen-tot-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tellen en het getal kiezen",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize",
+       "n": 3,
+       "title": "Hoeveel zie je snel?",
+       "type": "K-018"
+      },
+      {
+       "lesson": "K:count-how-many#tellen-tot-10-2",
+       "n": 4,
+       "title": "Tellen en het getal schrijven, ook in het tienraam",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 5,
+       "title": "Precies zoveel: kleuren en het tienraam vullen",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-meer-minder-evenveel",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Paren maken: meer, minder of evenveel",
+     "type": "K-641",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#meer-minder-evenveel",
+       "n": 2,
+       "title": "Welke groep heeft meer? En minder?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:conservation",
+       "n": 3,
+       "title": "Evenveel, ook als ze anders liggen",
+       "type": "K-445"
+      },
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 5,
+       "title": "Eén meer, één minder",
+       "type": "K-443"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-vormen",
+     "lesson": "K:count-sides",
+     "n": 3,
+     "title": "Zijden tellen en sorteren",
+     "type": "K-075",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "2:solids-in-real-life",
+       "n": 4,
+       "title": "Ruimtelijke figuren om je heen",
+       "type": "K-644"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-op-volgorde",
+     "lesson": "K:before-after-back",
+     "n": 3,
+     "title": "Ervoor, erna en ertussen",
+     "type": "K-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 2,
+       "title": "Ontbrekende getallen tot 10",
+       "type": "K-019"
+      },
+      {
+       "lesson": "K:before-after-back#op-volgorde-2",
+       "n": 4,
+       "title": "Terugtellen vanaf 10",
+       "type": "K-023"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 7,
+       "title": "Eerste, tweede, derde",
+       "type": "K-030"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-patronen",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Wat komt erna in de reeks?",
+     "type": "K-046",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:patterns#patronen",
+       "n": 2,
+       "title": "ABC- en AABB-reeksen",
+       "type": "K-047"
+      },
+      {
+       "lesson": "K:patterns#patronen-2",
+       "n": 3,
+       "title": "Groot-klein en omhoog-omlaag",
+       "type": "K-050"
+      },
+      {
+       "lesson": "1:patterns-missing",
+       "n": 4,
+       "title": "Er ontbreken er twee",
+       "type": "G1-155"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-sorteren-turven-tijd",
+     "lesson": "1:sort-three-groups",
+     "n": 2,
+     "title": "Sorteren in drie groepen",
+     "type": "G1-160",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:tally-marks",
+       "n": 5,
+       "title": "Turfjes zetten en lezen",
+       "type": "K-014"
+      },
+      {
+       "lesson": "K:classify-count-kinds",
+       "n": 1,
+       "title": "Tel elke soort",
+       "type": "K-013"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-tijd",
+     "lesson": "K:tell-full-hours",
+     "n": 5,
+     "title": "Hoe laat is het? Hele uren",
+     "type": "K-136",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nlk-meten",
+     "lesson": "K:weigh-with-a-balance",
+     "n": 6,
+     "title": "Wegen met een balans",
+     "type": "K-135",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nlk-tellen-tot-20",
+     "lesson": "K:count-how-many#tellen-tot-20",
+     "n": 3,
+     "title": "Tellen en schrijven: 11 tot en met 20",
+     "type": "K-640",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:teen-numbers",
+       "n": 1,
+       "title": "Tien en nog wat: tellen tot 20",
+       "type": "K-627"
+      },
+      {
+       "lesson": "K:count-forward-missing#tellen-tot-20",
+       "n": 4,
+       "title": "Ontbrekende getallen tot 20",
+       "type": "K-020"
+      },
+      {
+       "lesson": "K:count-on",
+       "n": 6,
+       "title": "Doortellen vanaf de doos",
+       "type": "K-444"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nlk-erbij-en-eraf",
+     "lesson": "K:take-away",
+     "reason": "Five sheets are too many for groep 2 (review 2026-12-22); this unit is asked by its own check."
+    },
+    {
+     "unit": "nlk-splitsen",
+     "lesson": "K:number-bonds-k",
+     "reason": "Five sheets are too many for groep 2 (review 2026-12-22); this unit is asked by its own check."
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "reason": "Four sheets at most in groep 2; the children write figures in most of the other parts."
+    },
+    {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "reason": "Ten parts at most in groep 2; the checks of the beginning and the middle of the year ask this unit, time and measuring take its place."
+    },
+    {
+     "unit": "nlk-groot-en-klein",
+     "lesson": "K:compare-size-extremes",
+     "reason": "Ten parts at most in groep 2; the checks of the beginning and the middle of the year ask this unit, time and measuring take its place."
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "toets-rekenen-groep-2",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:position-words#plaats-en-richting",
+       "n": 2,
+       "title": "Links en rechts van de lijn",
+       "type": "K-065"
+      },
+      {
+       "lesson": "K:position-words#plaats-en-richting-2",
+       "n": 3,
+       "title": "Boven, midden en onder",
+       "type": "K-066"
+      },
+      {
+       "lesson": "K:scene-search",
+       "n": 5,
+       "title": "Zoek ze allemaal",
+       "type": "K-059"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-tellen-tot-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tellen en het getal kiezen",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize",
+       "n": 3,
+       "title": "Hoeveel zie je snel?",
+       "type": "K-018"
+      },
+      {
+       "lesson": "K:count-how-many#tellen-tot-10-2",
+       "n": 4,
+       "title": "Tellen en het getal schrijven, ook in het tienraam",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 5,
+       "title": "Precies zoveel: kleuren en het tienraam vullen",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-groot-en-klein",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Grootste, hoogste en langste",
+     "type": "K-032",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:order-by-size",
+       "n": 2,
+       "title": "Op volgorde: van klein naar groot en van laag naar hoog",
+       "type": "K-033"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 4,
+       "title": "Zwaar of licht?",
+       "type": "K-038"
+      },
+      {
+       "lesson": "1:measure-length-units",
+       "n": 5,
+       "title": "Hokje voor hokje meten",
+       "type": "G1-139"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-meer-minder-evenveel",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Paren maken: meer, minder of evenveel",
+     "type": "K-641",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#meer-minder-evenveel",
+       "n": 2,
+       "title": "Welke groep heeft meer? En minder?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:conservation",
+       "n": 3,
+       "title": "Evenveel, ook als ze anders liggen",
+       "type": "K-445"
+      },
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 5,
+       "title": "Eén meer, één minder",
+       "type": "K-443"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-vormen",
+     "lesson": "K:compose-shapes#welk-stuk-past",
+     "n": 7,
+     "title": "Welk stuk past?",
+     "type": "K-109",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-sides",
+       "n": 3,
+       "title": "Zijden tellen en sorteren",
+       "type": "K-075"
+      },
+      {
+       "lesson": "2:solids-in-real-life",
+       "n": 4,
+       "title": "Ruimtelijke figuren om je heen",
+       "type": "K-644"
+      },
+      {
+       "lesson": "K:mirror-image",
+       "n": 9,
+       "title": "Spiegeltje, spiegeltje",
+       "type": "K-063"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "n": 1,
+     "title": "Cijfers schrijven: 0 tot 4",
+     "type": "K-251",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numeral-formation#cijfers-2",
+       "n": 2,
+       "title": "Cijfers schrijven: 5 tot 9",
+       "type": "K-237"
+      },
+      {
+       "lesson": "K:numeral-formation",
+       "n": 3,
+       "title": "Tellen en getallen natrekken tot 10",
+       "type": "K-467"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 17,
+    "of": 34,
+    "units": [
+     {
+      "unit": "nlk-plaats-en-richting",
+      "lastDay": 4
+     },
+     {
+      "unit": "nlk-tellen-tot-10",
+      "lastDay": 7
+     },
+     {
+      "unit": "nlk-groot-en-klein",
+      "lastDay": 9
+     },
+     {
+      "unit": "nlk-meer-minder-evenveel",
+      "lastDay": 11
+     },
+     {
+      "unit": "nlk-vormen",
+      "lastDay": 15
+     },
+     {
+      "unit": "nlk-cijfers",
+      "lastDay": 17
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "toets-rekenen-groep-2",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-tellen-tot-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tellen en het getal kiezen",
+     "type": "K-002",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-tellen-tot-10",
+     "lesson": "K:subitize",
+     "n": 3,
+     "title": "Hoeveel zie je snel?",
+     "type": "K-018",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-groot-en-klein",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Grootste, hoogste en langste",
+     "type": "K-032",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-meer-minder-evenveel",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Paren maken: meer, minder of evenveel",
+     "type": "K-641",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "toets-taal-en-lezen-groep-2",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lesson": "K:rhyme#rijmt-het-of-niet",
+     "n": 4,
+     "title": "Rijmt het of niet?",
+     "type": "K-352",
+     "rank": null,
+     "placed": "Rhyme is what a child of groep 2 should hear without help in June."
+    },
+    {
+     "unit": "nlk-taal-woorden-sorteren",
+     "lesson": "K:two-meanings#een-woord-twee-plaatjes",
+     "n": 5,
+     "title": "Eén woord, twee plaatjes",
+     "type": "K-909",
+     "rank": null,
+     "placed": "One word for two things asks more than putting a word in a group, which the middle of the year asks."
+    },
+    {
+     "unit": "nlk-taal-briefjes-en-lijstjes",
+     "lesson": "K:make-a-list#ik-maak-een-lijstje",
+     "n": 2,
+     "title": "Ik maak een lijstje",
+     "type": "K-189",
+     "rank": null,
+     "placed": "The signs around us are asked in the middle of the year; in June the child knows what a list is for."
+    },
+    {
+     "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+     "lesson": "K:count-syllables#sorteren-een-twee-of-drie-klappen",
+     "n": 5,
+     "title": "Sorteren: één, twee of drie klappen",
+     "type": "K-234",
+     "rank": null,
+     "placed": "Counting the claps is the step after hearing which word is long."
+    },
+    {
+     "unit": "nlk-taal-verhalen-en-poppenkast",
+     "lesson": "K:problem-and-solution#wat-is-het-probleem-en-hoe-loopt",
+     "n": 5,
+     "title": "Wat is het probleem en hoe loopt het af?",
+     "type": "K-942",
+     "rank": null,
+     "placed": "What goes wrong and what helps shows whether the child follows a story.",
+     "level": 3
+    },
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lesson": "K:push-the-sounds#klanken-plakken-met-blokjes",
+     "n": 7,
+     "title": "Klanken plakken met blokjes",
+     "type": "K-916",
+     "rank": null,
+     "placed": "Putting three sounds together is the step groep 3 begins with."
+    },
+    {
+     "unit": "nlk-taal-letters-ontdekken",
+     "lesson": "K:letter-identification#zoek-de-letter",
+     "n": 2,
+     "title": "Zoek de letter",
+     "type": "K-229",
+     "rank": null,
+     "placed": "Seeing the same letter again; no child has to know a number of letters in June."
+    },
+    {
+     "unit": "nlk-taal-precies-zeggen",
+     "lesson": "K:say-it-right#zeg-het-goed-een-ei-twee-eieren",
+     "n": 3,
+     "title": "Zeg het goed: één ei, twee eieren",
+     "type": "K-875",
+     "rank": null,
+     "placed": "One or more, heard in the word itself."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lesson": "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-eerste-schrijfpatronen",
+     "lesson": "K:pre-writing-strokes#omlaag-opzij-en-schuin-rechte-lijnen",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    },
+    {
+     "unit": "nlk-taal-rondjes-en-lussen",
+     "lesson": "K:pre-writing-strokes#rondje-vierkant-en-driehoek-natrekken",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    },
+    {
+     "unit": "nlk-taal-prentenboeken",
+     "lesson": "K:new-word-in-a-story#een-nieuw-woord-uit-het-prentenboek",
+     "reason": "How a child looks at a book is seen in the book corner, not on a sheet."
+    },
+    {
+     "unit": "nlk-taal-vertellen",
+     "lesson": "K:describe-and-say-more#kijk-eens-wat-ik-heb-laten-zien",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-in-gesprek",
+     "lesson": "K:voice-that-fits#zachte-stem-harde-stem",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-weetjes-en-media",
+     "lesson": "K:class-research-plan#wij-zoeken-het-uit-vragen-kijken-vinden",
+     "reason": "A moment to look at one child of groep 2 has six to eight very short parts; this subject is asked in the moment of its own unit."
+    },
+    {
+     "unit": "nlk-taal-klaar-voor-groep-3",
+     "lesson": "K:choose-a-book-and-read#zelf-een-boek-kiezen-en-alleen-lezen",
+     "reason": "How a child looks at a book is seen in the book corner, not on a sheet."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "toets-taal-en-lezen-groep-2",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lesson": "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+     "n": 6,
+     "title": "Luister naar de uitleg: wat heb je nodig?",
+     "type": "K-185",
+     "rank": null,
+     "placed": "Listening to an explanation is asked of the child every day."
+    },
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lesson": "K:rhyme#rijmt-het-of-niet",
+     "n": 4,
+     "title": "Rijmt het of niet?",
+     "type": "K-352",
+     "rank": null,
+     "placed": "Rhyme comes back at the end: the teacher sees what grew."
+    },
+    {
+     "unit": "nlk-taal-prentenboeken",
+     "lesson": "K:new-word-in-a-story#een-nieuw-woord-uit-het-prentenboek",
+     "n": 6,
+     "title": "Een nieuw woord uit het prentenboek",
+     "type": "K-926",
+     "rank": null,
+     "placed": "A new word that is explained: what the child brings to every story.",
+     "level": 3
+    },
+    {
+     "unit": "nlk-taal-woorden-sorteren",
+     "lesson": "K:category-sort#wat-hoort-bij-elkaar-dieren-fruit-en",
+     "n": 1,
+     "title": "Wat hoort bij elkaar? Dieren, fruit en voertuigen",
+     "type": "K-235",
+     "rank": null,
+     "placed": "Words in a group; one word for two things comes at the end of the year."
+    },
+    {
+     "unit": "nlk-taal-briefjes-en-lijstjes",
+     "lesson": "K:print-around-us#overal-staat-iets-letters-en-tekens-om",
+     "n": 1,
+     "title": "Overal staat iets: letters en tekens om ons heen",
+     "type": "K-905",
+     "rank": null,
+     "placed": "Knowing what a sign tells you."
+    },
+    {
+     "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+     "lesson": "K:long-and-short-words#lange-en-korte-woorden",
+     "n": 2,
+     "title": "Lange en korte woorden",
+     "type": "K-904",
+     "rank": null,
+     "placed": "Hearing which word is long comes before counting the claps."
+    }
+   ],
+   "taughtBy": {
+    "half": 128,
+    "of": 256,
+    "units": [
+     {
+      "unit": "nlk-taal-ik-en-mijn-groep",
+      "lastDay": 17
+     },
+     {
+      "unit": "nlk-taal-eerste-schrijfpatronen",
+      "lastDay": 28
+     },
+     {
+      "unit": "nlk-taal-luisteren-en-rijmen",
+      "lastDay": 47
+     },
+     {
+      "unit": "nlk-taal-prentenboeken",
+      "lastDay": 66
+     },
+     {
+      "unit": "nlk-taal-woorden-sorteren",
+      "lastDay": 85
+     },
+     {
+      "unit": "nlk-taal-rondjes-en-lussen",
+      "lastDay": 96
+     },
+     {
+      "unit": "nlk-taal-briefjes-en-lijstjes",
+      "lastDay": 111
+     },
+     {
+      "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+      "lastDay": 126
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nlk-taal-eerste-schrijfpatronen",
+     "lesson": "K:pre-writing-strokes#omlaag-opzij-en-schuin-rechte-lijnen",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    },
+    {
+     "unit": "nlk-taal-rondjes-en-lussen",
+     "lesson": "K:pre-writing-strokes#rondje-vierkant-en-driehoek-natrekken",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "toets-taal-en-lezen-groep-2",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lesson": "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+     "n": 6,
+     "title": "Luister naar de uitleg: wat heb je nodig?",
+     "type": "K-185",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lesson": "K:listening-to-noises#wat-hoor-je-geluiden-herkennen",
+     "n": 1,
+     "title": "Wat hoor je? Geluiden herkennen",
+     "type": "K-903",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lesson": "K:same-or-different-words#hetzelfde-of-anders-woorden-precies-horen",
+     "n": 2,
+     "title": "Hetzelfde of anders? Woorden precies horen",
+     "type": "K-914",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-taal-woorden-sorteren",
+     "lesson": "K:category-sort#wat-hoort-bij-elkaar-dieren-fruit-en",
+     "n": 1,
+     "title": "Wat hoort bij elkaar? Dieren, fruit en voertuigen",
+     "type": "K-235",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "toets-rekenen-groep-3",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "nl1-getallen-tot-20",
+     "lesson": "1:number-words",
+     "n": 7,
+     "title": "Getallen in woorden tot 20",
+     "type": "G1-223",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones",
+       "n": 2,
+       "title": "Van 11 tot 19: één tiental en eenheden",
+       "type": "G1-564"
+      },
+      {
+       "lesson": "1:number-line-placement#getallen-tot-20",
+       "n": 3,
+       "title": "De getallenlijn tot 20",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-optellen-aftrekken-tot-10",
+     "lesson": "1:missing-number-equations",
+     "n": 6,
+     "title": "Stipsommen tot 10",
+     "type": "G1-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Plaatjes en domino’s optellen",
+       "type": "G1-110"
+      },
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Doorstrepen en aftrekken",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:write-the-equation",
+       "n": 4,
+       "title": "Schrijf de som bij de plaatjes",
+       "type": "G1-444"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-splitsen-tot-10",
+     "lesson": "1:fact-families",
+     "n": 5,
+     "title": "Rekenhuisjes tot 10",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#splitsen-tot-10",
+       "n": 1,
+       "title": "Splitsen tot 10",
+       "type": "K-243"
+      },
+      {
+       "lesson": "1:make-10#splitsen-tot-10",
+       "n": 4,
+       "title": "Maak er 10 van: verliefde harten",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-verdubbelen-en-halveren",
+     "lesson": "1:near-doubles",
+     "n": 4,
+     "title": "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij",
+     "type": "G1-449",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:doubles-halves",
+       "n": 1,
+       "title": "Verdubbelen en halveren met plaatjes",
+       "type": "G1-270"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-tellen-tot-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 6,
+     "title": "Eén meer, één minder",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:skip-counting",
+       "n": 7,
+       "title": "Tellen met sprongen van 10",
+       "type": "G1-123"
+      },
+      {
+       "lesson": "1:hundreds-chart#tellen-tot-100",
+       "n": 3,
+       "title": "Het honderdveld",
+       "type": "G1-129"
+      },
+      {
+       "lesson": "1:tens-and-ones#tellen-tot-100-2",
+       "n": 10,
+       "title": "Tientallen en eenheden",
+       "type": "G1-120"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-rekenen-tot-20",
+     "lesson": "1:fluency-within-20#rekenen-tot-20-3",
+     "n": 7,
+     "title": "Plus- en minsommen tot 20 uit het hoofd",
+     "type": "G1-216",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#rekenen-tot-20-2",
+       "n": 2,
+       "title": "Aftrekken over het tiental",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-verhaaltjessommen-tot-20",
+     "lesson": "1:word-problems#verhaaltjessommen-tot-20-2",
+     "n": 2,
+     "title": "Verhaaltjessommen: welk deel ontbreekt?",
+     "type": "G1-567",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:word-problems#verhaaltjessommen-tot-20-5",
+       "n": 5,
+       "title": "Verhaaltjessommen: vergelijken",
+       "type": "G1-511"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-klok-kalender-geld",
+     "lesson": "1:time-set-hands",
+     "n": 2,
+     "title": "Wijzers tekenen: hele en halve uren",
+     "type": "G1-233",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:time-read",
+       "n": 1,
+       "title": "Klokkijken: hele en halve uren",
+       "type": "G1-148"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-vormen-meten-grafieken",
+     "lesson": "1:shape-attributes#vormen-meten-grafieken",
+     "n": 2,
+     "title": "Raadsels over vlakke figuren",
+     "type": "G1-383",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:shape-attributes",
+       "n": 1,
+       "title": "Vlakke figuren herkennen en benoemen",
+       "type": "G1-381"
+      },
+      {
+       "lesson": "1:measure-length-units#vormen-meten-grafieken-2",
+       "n": 5,
+       "title": "Goed meten: zonder gaten en zonder overlap",
+       "type": "G1-574"
+      },
+      {
+       "lesson": "1:bar-graphs",
+       "n": 7,
+       "title": "De staafgrafiek lezen en maken",
+       "type": "G1-143"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "toets-rekenen-groep-3",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "nl1-getallen-tot-20",
+     "lesson": "1:tens-and-ones",
+     "n": 2,
+     "title": "Van 11 tot 19: één tiental en eenheden",
+     "type": "G1-564",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:number-line-placement#getallen-tot-20",
+       "n": 3,
+       "title": "De getallenlijn tot 20",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-getallen-tot-20",
+     "lesson": "1:number-words",
+     "n": 7,
+     "title": "Getallen in woorden tot 20",
+     "type": "G1-223",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:number-line-placement#getallen-tot-20",
+       "n": 3,
+       "title": "De getallenlijn tot 20",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-optellen-aftrekken-tot-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Plaatjes en domino’s optellen",
+     "type": "G1-110",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Doorstrepen en aftrekken",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:write-the-equation",
+       "n": 4,
+       "title": "Schrijf de som bij de plaatjes",
+       "type": "G1-444"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-optellen-aftrekken-tot-10",
+     "lesson": "1:missing-number-equations",
+     "n": 6,
+     "title": "Stipsommen tot 10",
+     "type": "G1-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Doorstrepen en aftrekken",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:write-the-equation",
+       "n": 4,
+       "title": "Schrijf de som bij de plaatjes",
+       "type": "G1-444"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-splitsen-tot-10",
+     "lesson": "1:fact-families",
+     "n": 5,
+     "title": "Rekenhuisjes tot 10",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#splitsen-tot-10",
+       "n": 1,
+       "title": "Splitsen tot 10",
+       "type": "K-243"
+      },
+      {
+       "lesson": "1:make-10#splitsen-tot-10",
+       "n": 4,
+       "title": "Maak er 10 van: verliefde harten",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-verdubbelen-en-halveren",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Verdubbelen en halveren met plaatjes",
+     "type": "G1-270",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#verdubbelen-en-halveren-2",
+       "n": 3,
+       "title": "Verdubbelen en halveren tot 20",
+       "type": "G1-296"
+      },
+      {
+       "lesson": "1:near-doubles",
+       "n": 4,
+       "title": "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij",
+       "type": "G1-449"
+      },
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 5,
+       "title": "Even of oneven?",
+       "type": "G1-370"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 17,
+    "of": 34,
+    "units": [
+     {
+      "unit": "nl1-getallen-tot-20",
+      "lastDay": 5
+     },
+     {
+      "unit": "nl1-optellen-aftrekken-tot-10",
+      "lastDay": 10
+     },
+     {
+      "unit": "nl1-splitsen-tot-10",
+      "lastDay": 14
+     },
+     {
+      "unit": "nl1-verdubbelen-en-halveren",
+      "lastDay": 17
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "toets-rekenen-groep-3",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Op, onder, naast, binnen en buiten",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:position-words#plaats-en-richting",
+       "n": 2,
+       "title": "Links en rechts van de lijn",
+       "type": "K-065"
+      },
+      {
+       "lesson": "K:position-words#plaats-en-richting-2",
+       "n": 3,
+       "title": "Boven, midden en onder",
+       "type": "K-066"
+      },
+      {
+       "lesson": "K:scene-search",
+       "n": 5,
+       "title": "Zoek ze allemaal",
+       "type": "K-059"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-tellen-tot-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Tellen en het getal kiezen",
+     "type": "K-002",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize",
+       "n": 3,
+       "title": "Hoeveel zie je snel?",
+       "type": "K-018"
+      },
+      {
+       "lesson": "K:count-how-many#tellen-tot-10-2",
+       "n": 4,
+       "title": "Tellen en het getal schrijven, ook in het tienraam",
+       "type": "K-006"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 5,
+       "title": "Precies zoveel: kleuren en het tienraam vullen",
+       "type": "K-011"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-groot-en-klein",
+     "lesson": "K:compare-size-extremes",
+     "n": 1,
+     "title": "Grootste, hoogste en langste",
+     "type": "K-032",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:order-by-size",
+       "n": 2,
+       "title": "Op volgorde: van klein naar groot en van laag naar hoog",
+       "type": "K-033"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 4,
+       "title": "Zwaar of licht?",
+       "type": "K-038"
+      },
+      {
+       "lesson": "1:measure-length-units",
+       "n": 5,
+       "title": "Hokje voor hokje meten",
+       "type": "G1-139"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-meer-minder-evenveel",
+     "lesson": "K:compare-groups",
+     "n": 1,
+     "title": "Paren maken: meer, minder of evenveel",
+     "type": "K-641",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:compare-groups#meer-minder-evenveel",
+       "n": 2,
+       "title": "Welke groep heeft meer? En minder?",
+       "type": "K-008"
+      },
+      {
+       "lesson": "K:conservation",
+       "n": 3,
+       "title": "Evenveel, ook als ze anders liggen",
+       "type": "K-445"
+      },
+      {
+       "lesson": "K:one-more-one-less",
+       "n": 5,
+       "title": "Eén meer, één minder",
+       "type": "K-443"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-vormen",
+     "lesson": "K:compose-shapes#welk-stuk-past",
+     "n": 7,
+     "title": "Welk stuk past?",
+     "type": "K-109",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-sides",
+       "n": 3,
+       "title": "Zijden tellen en sorteren",
+       "type": "K-075"
+      },
+      {
+       "lesson": "2:solids-in-real-life",
+       "n": 4,
+       "title": "Ruimtelijke figuren om je heen",
+       "type": "K-644"
+      },
+      {
+       "lesson": "K:mirror-image",
+       "n": 9,
+       "title": "Spiegeltje, spiegeltje",
+       "type": "K-063"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "n": 1,
+     "title": "Cijfers schrijven: 0 tot 4",
+     "type": "K-251",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:numeral-formation#cijfers-2",
+       "n": 2,
+       "title": "Cijfers schrijven: 5 tot 9",
+       "type": "K-237"
+      },
+      {
+       "lesson": "K:numeral-formation",
+       "n": 3,
+       "title": "Tellen en getallen natrekken tot 10",
+       "type": "K-467"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-op-volgorde",
+     "lesson": "K:before-after-back",
+     "n": 3,
+     "title": "Ervoor, erna en ertussen",
+     "type": "K-021",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-forward-missing",
+       "n": 2,
+       "title": "Ontbrekende getallen tot 10",
+       "type": "K-019"
+      },
+      {
+       "lesson": "K:before-after-back#op-volgorde-2",
+       "n": 4,
+       "title": "Terugtellen vanaf 10",
+       "type": "K-023"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 7,
+       "title": "Eerste, tweede, derde",
+       "type": "K-030"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-patronen",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Wat komt erna in de reeks?",
+     "type": "K-046",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:patterns#patronen",
+       "n": 2,
+       "title": "ABC- en AABB-reeksen",
+       "type": "K-047"
+      },
+      {
+       "lesson": "K:patterns#patronen-2",
+       "n": 3,
+       "title": "Groot-klein en omhoog-omlaag",
+       "type": "K-050"
+      },
+      {
+       "lesson": "1:patterns-missing",
+       "n": 4,
+       "title": "Er ontbreken er twee",
+       "type": "G1-155"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "nlk-sorteren-turven-tijd",
+     "lesson": "1:sort-three-groups",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-tijd",
+     "lesson": "K:how-long-does-it-take",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-erbij-en-eraf",
+     "lesson": "K:take-away",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-meten",
+     "lesson": "K:weigh-with-a-balance",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-tellen-tot-20",
+     "lesson": "K:count-how-many#tellen-tot-20",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-splitsen",
+     "lesson": "K:number-bonds-k",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "toets-taal-en-lezen-groep-3",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "nl1-taal-woorden-opschrijven",
+     "lesson": "1:spell-picture-words#zelf-schrijven-zonder-woordbank",
+     "n": 5,
+     "title": "Zelf schrijven zonder woordenlijst",
+     "type": "G1-260",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-medeklinkers-bij-elkaar",
+     "lesson": "1:blends-start#twee-medeklinkers-vooraan-stoel-krab-vlag",
+     "n": 1,
+     "title": "Twee medeklinkers vooraan: stoel, krab, vlag",
+     "type": "G1-493",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:blends-end#twee-medeklinkers-achteraan-kast-tent-lamp",
+       "n": 2,
+       "title": "Twee medeklinkers achteraan: kast, tent, lamp",
+       "type": "G1-591"
+      },
+      {
+       "lesson": "1:ng-and-nk#ring-of-bank-woorden-met-ng-en",
+       "n": 6,
+       "title": "Ring of bank? Woorden met ng en nk",
+       "type": "G1-166"
+      },
+      {
+       "lesson": "1:final-d-words#hond-en-paard-je-hoort-t-je",
+       "n": 8,
+       "title": "Hond en paard: je hoort t, je ziet d",
+       "type": "G1-172"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-haai-beer-leeuw",
+     "lesson": "1:aai-ooi-oei#haai-kooi-en-boei",
+     "n": 1,
+     "title": "Haai, hooi en boei",
+     "type": "G1-167",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:eer-oor-eur#beer-oor-en-deur",
+       "n": 2,
+       "title": "Beer, oor en deur",
+       "type": "G1-168"
+      },
+      {
+       "lesson": "1:eeuw-ieuw-uw#leeuw-nieuw-en-duw",
+       "n": 3,
+       "title": "Leeuw, nieuw en duw",
+       "type": "G1-169"
+      },
+      {
+       "lesson": "1:flash-words#flitswoorden-vlot-lezen-en-terugvinden",
+       "n": 5,
+       "title": "Flitswoorden: vlot lezen en terugvinden",
+       "type": "G1-967"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-verhalen-lezen",
+     "lesson": "1:story-key-details#zoek-het-antwoord-in-het-verhaal",
+     "n": 2,
+     "title": "Zoek het antwoord in het verhaal",
+     "type": "G1-579",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:characters-setting-events#wie-waar-en-wat-gebeurt-er",
+       "n": 3,
+       "title": "Wie, waar en wat gebeurt er?",
+       "type": "G1-580"
+      },
+      {
+       "lesson": "1:story-sequencing#wat-gebeurt-er-daarna",
+       "n": 4,
+       "title": "Wat gebeurt er daarna?",
+       "type": "G1-400"
+      },
+      {
+       "lesson": "1:story-sequencing#begin-midden-en-eind-van-een-verhaal",
+       "n": 5,
+       "title": "Begin, midden en eind van een verhaal",
+       "type": "G1-401"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-twee-lettergrepen",
+     "lesson": "1:two-syllable-words-soft-e#bakker-moeder-en-water-zo-lees-je",
+     "n": 6,
+     "title": "Bakker, moeder en water: zo lees je lange woorden",
+     "type": "G1-170",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-zinnen-lezen",
+     "lesson": "1:question-words#wie-wat-of-waar",
+     "n": 5,
+     "title": "Wie, wat of waar?",
+     "type": "G1-353",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:read-and-follow#lees-en-kleur-lees-en-omcirkel",
+       "n": 1,
+       "title": "Lees en kleur, lees en omcirkel",
+       "type": "G1-338"
+      },
+      {
+       "lesson": "1:cloze#welk-woord-past-in-de-zin",
+       "n": 2,
+       "title": "Welk woord past in de zin?",
+       "type": "G1-350"
+      },
+      {
+       "lesson": "1:read-and-follow#waar-of-niet-waar-lees-en-controleer",
+       "n": 3,
+       "title": "Waar of niet waar? Lees en controleer",
+       "type": "G1-341"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-woorden-en-betekenis",
+     "lesson": "1:articles#de-of-het-sorteer-de-woorden",
+     "n": 1,
+     "title": "De of het? Sorteer de woorden",
+     "type": "G1-292",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:singular-plural#een-en-meer-enkelvoud-en-meervoud",
+       "n": 2,
+       "title": "Eén en meer: enkelvoud en meervoud",
+       "type": "K-287"
+      },
+      {
+       "lesson": "1:opposites#tegenstellingen-groot-en-klein",
+       "n": 3,
+       "title": "Tegenstellingen: groot en klein",
+       "type": "G1-307"
+      },
+      {
+       "lesson": "1:words-by-category#een-merel-is-een-vogel-die-zingt",
+       "n": 5,
+       "title": "Een merel is een vogel die zingt",
+       "type": "G1-608"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-weetjes-lezen",
+     "lesson": "1:info-text-key-details#zoek-het-antwoord-in-de-weetjestekst",
+     "n": 2,
+     "title": "Zoek het antwoord in de weetjestekst",
+     "type": "G1-575",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-zelf-schrijven",
+     "lesson": "1:revise-and-edit-checklist#lees-je-tekst-na-en-maak-hem",
+     "n": 6,
+     "title": "Lees je tekst na en maak hem beter",
+     "type": "G1-742",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nl1-taal-eerste-letters",
+     "lesson": "1:phoneme-boxes#hakken-een-vakje-per-klank",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-nieuwe-letters",
+     "lesson": "1:letter-sound-intro#de-letters-ee-en-b",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-letters-tot-de-kerst",
+     "lesson": "1:letter-sound-intro#de-letters-o-en-l",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-laatste-letters",
+     "lesson": "K:cvc-build#woorden-bouwen-met-letters",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-hoofdletters-en-alfabet",
+     "lesson": "K:letter-case#grote-en-kleine-letter-bij-elkaar",
+     "reason": "The part on checking a sentence (zelf-schrijven) asks the capital letter and the full stop."
+    },
+    {
+     "unit": "nl1-taal-start",
+     "lesson": "1:first-middle-last-sound#eerste-middelste-en-laatste-klank",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-letters-schrijven",
+     "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-luisteren-en-vertellen",
+     "lesson": "1:recite-poem#een-versje-uit-je-hoofd",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "toets-taal-en-lezen-groep-3",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "nl1-taal-eerste-letters",
+     "lesson": "1:letter-sound-intro#de-letters-i-en-k",
+     "n": 1,
+     "title": "De letters i en k",
+     "type": "G1-681",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#de-letters-s-en-v",
+       "n": 4,
+       "title": "De letters s en v",
+       "type": "G1-684"
+      },
+      {
+       "lesson": "1:letter-sound-intro#de-letters-e-en-r",
+       "n": 6,
+       "title": "De letters e en r",
+       "type": "G1-686"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-eerste-letters",
+     "lesson": "1:phoneme-boxes#hakken-een-vakje-per-klank",
+     "n": 3,
+     "title": "Hakken: één vakje per klank",
+     "type": "G1-312",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#de-letters-s-en-v",
+       "n": 4,
+       "title": "De letters s en v",
+       "type": "G1-684"
+      },
+      {
+       "lesson": "1:letter-sound-intro#de-letters-e-en-r",
+       "n": 6,
+       "title": "De letters e en r",
+       "type": "G1-686"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-nieuwe-letters",
+     "lesson": "1:letter-sound-intro#de-letters-ee-en-b",
+     "n": 5,
+     "title": "De letters ee en b",
+     "type": "G1-691",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#de-letters-oo-en-n",
+       "n": 1,
+       "title": "De letters oo en n",
+       "type": "G1-688"
+      },
+      {
+       "lesson": "1:phoneme-boxes#hakken-en-plakken-nog-een-keer",
+       "n": 4,
+       "title": "Hakken en plakken: nog een keer met vakjes",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:letter-sound-intro#de-letters-oe-en-a",
+       "n": 6,
+       "title": "De letters oe en a",
+       "type": "G1-693"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-taal-letters-tot-de-kerst",
+     "lesson": "1:word-families-syllable-reading#mkm-woorden-lezen-in-rijtjes",
+     "n": 5,
+     "title": "Mkm-woorden lezen in rijtjes",
+     "type": "G1-330",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-laatste-letters",
+     "lesson": "1:long-or-short-vowel#korte-of-lange-klank-man-of-maan",
+     "n": 6,
+     "title": "Korte of lange klank: man of maan?",
+     "type": "G1-495",
+     "rank": null,
+     "placed": "Short or long is what children of groep 3 mix up most in January."
+    },
+    {
+     "unit": "nl1-taal-woorden-opschrijven",
+     "lesson": "1:spell-picture-words#schrijf-het-woord-elke-klank-een-hokje",
+     "n": 1,
+     "title": "Schrijf het woord: elke klank een hokje",
+     "type": "G1-301",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-change-take-away-a-sound#verander-een-klank-van-kat-naar-kar",
+       "n": 3,
+       "title": "Verander één klank: van kat naar kar",
+       "type": "G1-882"
+      },
+      {
+       "lesson": "1:sound-dictation#klankdictee-luister-hak-en-schrijf",
+       "n": 4,
+       "title": "Klankdictee: luister, hak en schrijf",
+       "type": "G1-163"
+      },
+      {
+       "lesson": "1:spell-picture-words#zelf-schrijven-zonder-woordbank",
+       "n": 5,
+       "title": "Zelf schrijven zonder woordenlijst",
+       "type": "G1-260"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 130.5,
+    "of": 261,
+    "units": [
+     {
+      "unit": "nl1-taal-start",
+      "lastDay": 11
+     },
+     {
+      "unit": "nl1-taal-eerste-letters",
+      "lastDay": 26
+     },
+     {
+      "unit": "nl1-taal-nieuwe-letters",
+      "lastDay": 42
+     },
+     {
+      "unit": "nl1-taal-letters-schrijven",
+      "lastDay": 53
+     },
+     {
+      "unit": "nl1-taal-letters-tot-de-kerst",
+      "lastDay": 71
+     },
+     {
+      "unit": "nl1-taal-luisteren-en-vertellen",
+      "lastDay": 84
+     },
+     {
+      "unit": "nl1-taal-laatste-letters",
+      "lastDay": 108
+     },
+     {
+      "unit": "nl1-taal-woorden-opschrijven",
+      "lastDay": 122
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nl1-taal-start",
+     "lesson": "1:first-middle-last-sound#eerste-middelste-en-laatste-klank",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-letters-schrijven",
+     "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-luisteren-en-vertellen",
+     "lesson": "1:recite-poem#een-versje-uit-je-hoofd",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "toets-taal-en-lezen-groep-3",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lesson": "K:rhyme#rijmt-het-of-niet",
+     "n": 4,
+     "title": "Rijmt het of niet?",
+     "type": "K-352",
+     "rank": null,
+     "placed": "Rhyme shows whether a child listens to the sound of a word and not only to what it means."
+    },
+    {
+     "unit": "nlk-taal-woorden-sorteren",
+     "lesson": "K:category-sort#wat-hoort-bij-elkaar-dieren-fruit-en",
+     "n": 1,
+     "title": "Wat hoort bij elkaar? Dieren, fruit en voertuigen",
+     "type": "K-235",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:two-meanings#een-woord-twee-plaatjes",
+       "n": 5,
+       "title": "Eén woord, twee plaatjes",
+       "type": "K-909"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+     "lesson": "K:count-syllables#sorteren-een-twee-of-drie-klappen",
+     "n": 5,
+     "title": "Sorteren: één, twee of drie klappen",
+     "type": "K-234",
+     "rank": null,
+     "placed": "Counting the claps comes before hearing single sounds."
+    },
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lesson": "K:beginning-sounds#begint-het-met-dezelfde-klank",
+     "n": 1,
+     "title": "Begint het met dezelfde klank?",
+     "type": "K-535",
+     "rank": null,
+     "ruled": "The first sound of a word: the letters of the first weeks of groep 3 begin there."
+    },
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lesson": "K:push-the-sounds#klanken-plakken-met-blokjes",
+     "n": 7,
+     "title": "Klanken plakken met blokjes",
+     "type": "K-916",
+     "rank": null,
+     "ruled": "Putting three sounds together is the step from groep 2 to reading."
+    },
+    {
+     "unit": "nlk-taal-letters-ontdekken",
+     "lesson": "K:letter-identification#zoek-de-letter",
+     "n": 2,
+     "title": "Zoek de letter",
+     "type": "K-229",
+     "rank": null,
+     "ruled": "Seeing the same letter again; no child has to know a number of letters when groep 3 begins."
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "nlk-taal-verhalen-en-poppenkast",
+     "lesson": "K:problem-and-solution#wat-is-het-probleem-en-hoe-loopt",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lesson": "K:beginning-sounds#begint-het-met-dezelfde-klank",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-vertellen",
+     "lesson": "K:describe-and-say-more#kijk-eens-wat-ik-heb-laten-zien",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-letters-ontdekken",
+     "lesson": "K:letter-identification#zoek-de-letter",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-in-gesprek",
+     "lesson": "K:voice-that-fits#zachte-stem-harde-stem",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-precies-zeggen",
+     "lesson": "K:act-out-verbs#lopen-sluipen-huppelen-doe-het-voor",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-weetjes-en-media",
+     "lesson": "K:class-research-plan#wij-zoeken-het-uit-vragen-kijken-vinden",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-taal-klaar-voor-groep-3",
+     "lesson": "K:choose-a-book-and-read#zelf-een-boek-kiezen-en-alleen-lezen",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lesson": "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-eerste-schrijfpatronen",
+     "lesson": "K:pre-writing-strokes#omlaag-opzij-en-schuin-rechte-lijnen",
+     "reason": "The hand is seen in the first writing lessons of groep 3."
+    },
+    {
+     "unit": "nlk-taal-rondjes-en-lussen",
+     "lesson": "K:pre-writing-strokes#rondje-vierkant-en-driehoek-natrekken",
+     "reason": "The hand is seen in the first writing lessons of groep 3."
+    },
+    {
+     "unit": "nlk-taal-prentenboeken",
+     "lesson": "K:new-word-in-a-story#een-nieuw-woord-uit-het-prentenboek",
+     "reason": "How a child looks at a book is seen in the book corner, not on a sheet."
+    },
+    {
+     "unit": "nlk-taal-briefjes-en-lijstjes",
+     "lesson": "K:print-around-us#overal-staat-iets-letters-en-tekens-om",
+     "reason": "The first weeks of groep 3 build on sounds and letters; the signs around us were asked in groep 2."
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "toets-rekenen-groep-4",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "nl2-herhaling-tot-20",
+     "lesson": "1:fluency-within-20#herhaling-tot-20",
+     "n": 1,
+     "title": "Hoofdrekenen tot 20",
+     "type": "G1-208",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#herhaling-tot-20-2",
+       "n": 2,
+       "title": "Kleine som, grote som",
+       "type": "G1-561"
+      },
+      {
+       "lesson": "1:fact-families#herhaling-tot-20",
+       "n": 3,
+       "title": "Rekenhuisjes met stipsommen",
+       "type": "G1-222"
+      },
+      {
+       "lesson": "1:doubles-halves#herhaling-tot-20",
+       "n": 4,
+       "title": "Verdubbelen en halveren tot 20",
+       "type": "G1-271"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-getallen-tot-100",
+     "lesson": "1:one-ten-more-less#getallen-tot-100",
+     "n": 4,
+     "title": "10 meer, 10 minder",
+     "type": "G1-132",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 6,
+       "title": "Sprongen op het honderdveld",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "2:bundle-ten-ones",
+       "n": 1,
+       "title": "Bundelen: tien eenheden zijn een tiental",
+       "type": "G1-560"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#getallen-tot-100",
+       "n": 3,
+       "title": "Getallen tot 100 vergelijken en ordenen",
+       "type": "G1-135"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 8,
+       "title": "Een getallenlijn die niet bij 0 begint",
+       "type": "G2-305"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-rekenen-tot-100",
+     "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+     "n": 5,
+     "title": "Tientallen en eenheden apart optellen",
+     "type": "G2-504",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
+       "n": 4,
+       "title": "Optellen over het tiental",
+       "type": "G1-557"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-lege-getallenlijn",
+     "lesson": "1:open-number-line#lege-getallenlijn-2",
+     "n": 3,
+     "title": "Aftrekken op de lege getallenlijn",
+     "type": "G2-501",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:open-number-line#lege-getallenlijn",
+       "n": 2,
+       "title": "Optellen op de lege getallenlijn",
+       "type": "G2-500"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lesson": "3:times-tables#keersommen-en-tafels-4",
+     "n": 11,
+     "title": "De tafel van 4",
+     "type": "G3-368",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "level": 3,
+     "alts": [
+      {
+       "lesson": "3:times-tables#keersommen-en-tafels-3",
+       "n": 10,
+       "title": "De tafel van 3",
+       "type": "G3-367"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-verhaaltjessommen-tot-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 1,
+     "title": "Vraag, som, antwoord met het strokenmodel",
+     "type": "G2-509",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100",
+       "n": 2,
+       "title": "Hoeveel waren er eerst?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-2",
+       "n": 3,
+       "title": "Vergelijken met twee stroken",
+       "type": "G2-512"
+      },
+      {
+       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-3",
+       "n": 4,
+       "title": "Verhaaltjessommen in twee stappen",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-meten",
+     "lesson": "2:measure-with-ruler",
+     "n": 1,
+     "title": "Meten met de liniaal",
+     "type": "G2-235",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-lengths",
+       "n": 3,
+       "title": "Hoeveel langer?",
+       "type": "G2-236"
+      },
+      {
+       "lesson": "2:compare-lengths#meten",
+       "n": 4,
+       "title": "Verhaaltjessommen met lengtes",
+       "type": "G2-518"
+      },
+      {
+       "lesson": "2:line-plots",
+       "n": 5,
+       "title": "Meten en de uitkomsten in een grafiek zetten",
+       "type": "G2-516"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-eerlijk-delen-en-breuken",
+     "lesson": "2:odd-even",
+     "n": 1,
+     "title": "Even en oneven getallen tot 100",
+     "type": "G2-352",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:fraction-of-a-set",
+       "n": 6,
+       "title": "De helft en een kwart van een hoeveelheid",
+       "type": "G2-233"
+      },
+      {
+       "lesson": "2:share-and-group#eerlijk-delen-en-breuken",
+       "n": 2,
+       "title": "Eerlijk verdelen en hoe vaak past het?",
+       "type": "G2-217"
+      },
+      {
+       "lesson": "2:equal-shares-shapes",
+       "n": 4,
+       "title": "Helften: eerlijke stukken?",
+       "type": "G2-232"
+      },
+      {
+       "lesson": "2:equal-shares-shapes#eerlijk-delen-en-breuken",
+       "n": 5,
+       "title": "Kwarten, met derden als extra",
+       "type": "G2-234"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lesson": "2:time-5-min-quarter",
+     "n": 1,
+     "title": "Kwart over en kwart voor",
+     "type": "G2-250",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "1:time-set-hands#klok-kalender-geld",
+       "n": 2,
+       "title": "Wijzers tekenen: kwart over en kwart voor",
+       "type": "G1-235"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-figuren-en-symmetrie",
+     "lesson": "2:2d-attributes",
+     "n": 1,
+     "title": "Vlakke figuren sorteren op zijden",
+     "type": "G2-241",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:3d-faces-edges-vertices",
+       "n": 3,
+       "title": "Vlakken, ribben en hoekpunten",
+       "type": "G2-242"
+      },
+      {
+       "lesson": "2:symmetry-line",
+       "n": 4,
+       "title": "Is het een spiegellijn?",
+       "type": "G2-248"
+      },
+      {
+       "lesson": "2:symmetry-complete",
+       "n": 5,
+       "title": "Maak de spiegeltekening af",
+       "type": "G2-264"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-grafieken-en-roosters",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Van turfjes naar een grafiek",
+     "type": "G2-239",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:grid-coordinates",
+       "n": 3,
+       "title": "Coördinaten in een rooster",
+       "type": "G2-279"
+      },
+      {
+       "lesson": "2:line-plots#grafieken-en-roosters",
+       "n": 4,
+       "title": "Een grafiek met kruisjes lezen",
+       "type": "G2-240"
+      },
+      {
+       "lesson": "2:scaled-pictograph",
+       "n": 5,
+       "title": "Elk plaatje telt voor twee",
+       "type": "G2-238"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "toets-rekenen-groep-4",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "nl2-herhaling-tot-20",
+     "lesson": "1:fluency-within-20#herhaling-tot-20",
+     "n": 1,
+     "title": "Hoofdrekenen tot 20",
+     "type": "G1-208",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:fact-families#herhaling-tot-20",
+       "n": 3,
+       "title": "Rekenhuisjes met stipsommen",
+       "type": "G1-222"
+      },
+      {
+       "lesson": "1:doubles-halves#herhaling-tot-20",
+       "n": 4,
+       "title": "Verdubbelen en halveren tot 20",
+       "type": "G1-271"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-herhaling-tot-20",
+     "lesson": "1:fluency-within-20#herhaling-tot-20-2",
+     "n": 2,
+     "title": "Kleine som, grote som",
+     "type": "G1-561",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:fact-families#herhaling-tot-20",
+       "n": 3,
+       "title": "Rekenhuisjes met stipsommen",
+       "type": "G1-222"
+      },
+      {
+       "lesson": "1:doubles-halves#herhaling-tot-20",
+       "n": 4,
+       "title": "Verdubbelen en halveren tot 20",
+       "type": "G1-271"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-getallen-tot-100",
+     "lesson": "1:one-ten-more-less#getallen-tot-100",
+     "n": 4,
+     "title": "10 meer, 10 minder",
+     "type": "G1-132",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 6,
+       "title": "Sprongen op het honderdveld",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "2:bundle-ten-ones",
+       "n": 1,
+       "title": "Bundelen: tien eenheden zijn een tiental",
+       "type": "G1-560"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#getallen-tot-100",
+       "n": 3,
+       "title": "Getallen tot 100 vergelijken en ordenen",
+       "type": "G1-135"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 8,
+       "title": "Een getallenlijn die niet bij 0 begint",
+       "type": "G2-305"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-rekenen-tot-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Tientallen erbij en eraf",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-2",
+       "n": 3,
+       "title": "Eenheden erbij en eraf",
+       "type": "G1-559"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+       "n": 5,
+       "title": "Tientallen en eenheden apart optellen",
+       "type": "G2-504"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
+       "n": 4,
+       "title": "Optellen over het tiental",
+       "type": "G1-557"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 8,
+       "title": "Aftrekken met MAB: een tiental inwisselen",
+       "type": "G2-513"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-lege-getallenlijn",
+     "lesson": "1:mental-math-to-100#lege-getallenlijn",
+     "n": 4,
+     "title": "Hoofdrekenen tot 100",
+     "type": "G1-446",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:open-number-line",
+       "n": 1,
+       "title": "Springen op de lege getallenlijn",
+       "type": "G1-438"
+      },
+      {
+       "lesson": "1:open-number-line#lege-getallenlijn",
+       "n": 2,
+       "title": "Optellen op de lege getallenlijn",
+       "type": "G2-500"
+      },
+      {
+       "lesson": "1:open-number-line#lege-getallenlijn-2",
+       "n": 3,
+       "title": "Aftrekken op de lege getallenlijn",
+       "type": "G2-501"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lesson": "3:times-tables#keersommen-en-tafels",
+     "n": 8,
+     "title": "De tafel van 10",
+     "type": "G3-366",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "level": 3
+    }
+   ],
+   "taughtBy": {
+    "half": 20,
+    "of": 40,
+    "units": [
+     {
+      "unit": "nl2-herhaling-tot-20",
+      "lastDay": 3
+     },
+     {
+      "unit": "nl2-getallen-tot-100",
+      "lastDay": 7
+     },
+     {
+      "unit": "nl2-rekenen-tot-100",
+      "lastDay": 11
+     },
+     {
+      "unit": "nl2-lege-getallenlijn",
+      "lastDay": 14
+     },
+     {
+      "unit": "nl2-keersommen-en-tafels",
+      "lastDay": 20
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "toets-rekenen-groep-4",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "nl1-getallen-tot-20",
+     "lesson": "1:number-words",
+     "n": 7,
+     "title": "Getallen in woorden tot 20",
+     "type": "G1-223",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tens-and-ones",
+       "n": 2,
+       "title": "Van 11 tot 19: één tiental en eenheden",
+       "type": "G1-564"
+      },
+      {
+       "lesson": "1:number-line-placement#getallen-tot-20",
+       "n": 3,
+       "title": "De getallenlijn tot 20",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 5,
+       "title": "Meer, minder of evenveel? De tekens",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-optellen-aftrekken-tot-10",
+     "lesson": "1:missing-number-equations",
+     "n": 6,
+     "title": "Stipsommen tot 10",
+     "type": "G1-218",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Plaatjes en domino’s optellen",
+       "type": "G1-110"
+      },
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 3,
+       "title": "Doorstrepen en aftrekken",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:write-the-equation",
+       "n": 4,
+       "title": "Schrijf de som bij de plaatjes",
+       "type": "G1-444"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-splitsen-tot-10",
+     "lesson": "1:fact-families",
+     "n": 5,
+     "title": "Rekenhuisjes tot 10",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#splitsen-tot-10",
+       "n": 1,
+       "title": "Splitsen tot 10",
+       "type": "K-243"
+      },
+      {
+       "lesson": "1:make-10#splitsen-tot-10",
+       "n": 4,
+       "title": "Maak er 10 van: verliefde harten",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-verdubbelen-en-halveren",
+     "lesson": "1:doubles-halves",
+     "n": 1,
+     "title": "Verdubbelen en halveren met plaatjes",
+     "type": "G1-270",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves#verdubbelen-en-halveren-2",
+       "n": 3,
+       "title": "Verdubbelen en halveren tot 20",
+       "type": "G1-296"
+      },
+      {
+       "lesson": "1:near-doubles",
+       "n": 4,
+       "title": "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij",
+       "type": "G1-449"
+      },
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 5,
+       "title": "Even of oneven?",
+       "type": "G1-370"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-tellen-tot-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 6,
+     "title": "Eén meer, één minder",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:skip-counting",
+       "n": 7,
+       "title": "Tellen met sprongen van 10",
+       "type": "G1-123"
+      },
+      {
+       "lesson": "1:hundreds-chart#tellen-tot-100",
+       "n": 3,
+       "title": "Het honderdveld",
+       "type": "G1-129"
+      },
+      {
+       "lesson": "1:tens-and-ones#tellen-tot-100-2",
+       "n": 10,
+       "title": "Tientallen en eenheden",
+       "type": "G1-120"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-rekenen-tot-20",
+     "lesson": "1:missing-number-equations#rekenen-tot-20",
+     "n": 5,
+     "title": "Stipsommen tot 20",
+     "type": "G1-215",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#rekenen-tot-20-3",
+       "n": 7,
+       "title": "Plus- en minsommen tot 20 uit het hoofd",
+       "type": "G1-216"
+      },
+      {
+       "lesson": "1:fluency-within-20#rekenen-tot-20",
+       "n": 1,
+       "title": "Optellen over het tiental: eerst naar 10",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#rekenen-tot-20-2",
+       "n": 2,
+       "title": "Aftrekken over het tiental",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-verhaaltjessommen-tot-20",
+     "lesson": "1:word-problems#verhaaltjessommen-tot-20",
+     "n": 1,
+     "title": "Verhaaltjessommen tot 10 met plaatjes",
+     "type": "G1-240",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-problems#verhaaltjessommen-tot-20-2",
+       "n": 2,
+       "title": "Verhaaltjessommen: welk deel ontbreekt?",
+       "type": "G1-567"
+      },
+      {
+       "lesson": "1:word-problems#verhaaltjessommen-tot-20-5",
+       "n": 5,
+       "title": "Verhaaltjessommen: vergelijken",
+       "type": "G1-511"
+      },
+      {
+       "lesson": "1:add-three-addends#verhaaltjessommen-tot-20",
+       "n": 7,
+       "title": "Drie getallen optellen: zoek eerst 10",
+       "type": "G1-570"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-klok-kalender-geld",
+     "lesson": "1:time-set-hands",
+     "n": 2,
+     "title": "Wijzers tekenen: hele en halve uren",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:time-read",
+       "n": 1,
+       "title": "Klokkijken: hele en halve uren",
+       "type": "G1-148"
+      },
+      {
+       "lesson": "1:days-months-seasons",
+       "n": 5,
+       "title": "Gisteren, vandaag, morgen",
+       "type": "G1-319"
+      },
+      {
+       "lesson": "1:days-months-seasons#klok-kalender-geld",
+       "n": 6,
+       "title": "De maanden van het jaar",
+       "type": "G1-321"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "nl1-vormen-meten-grafieken",
+     "lesson": "1:shape-attributes#vormen-meten-grafieken",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "toets-taal-en-lezen-groep-4",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "nl2-taal-zinnen",
+     "lesson": "1:joining-words#twee-zinnen-plakken-met-en-maar-want",
+     "n": 7,
+     "title": "Twee zinnen plakken met en, maar, want en dus",
+     "type": "G1-594",
+     "rank": null,
+     "placed": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lesson": "2:dictation-sound-groups#zinnendictee-denk-aan-de-klankgroep",
+     "n": 7,
+     "title": "Zinnendictee: denk aan de klankgroep",
+     "type": "G2-110",
+     "rank": null,
+     "placed": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    },
+    {
+     "unit": "nl2-taal-dieren-en-informatie",
+     "lesson": "2:hard-words-detective#moeilijk-woord-zo-kom-je-erachter",
+     "n": 2,
+     "title": "Moeilijk woord? Zo kom je erachter",
+     "type": "G2-923",
+     "rank": null,
+     "placed": "What a word means in a text of facts: groep 5 reads many of them."
+    },
+    {
+     "unit": "nl2-taal-woordsoorten",
+     "lesson": "2:verb-forms#de-goede-vorm-in-de-zin",
+     "n": 7,
+     "title": "De goede vorm van het werkwoord in de zin",
+     "type": "G2-335",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-classes#zelfstandig-naamwoord-of-werkwoord",
+       "n": 1,
+       "title": "Zelfstandig naamwoord of werkwoord?",
+       "type": "G1-293"
+      },
+      {
+       "lesson": "2:articles-definite-indefinite#lidwoorden-de-het-en-een",
+       "n": 2,
+       "title": "Lidwoorden: de, het en een",
+       "type": "G2-639"
+      },
+      {
+       "lesson": "1:word-classes#hoe-is-het-het-bijvoeglijk-naamwoord",
+       "n": 3,
+       "title": "Hoe is het? Het bijvoeglijk naamwoord",
+       "type": "G1-300"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:lengthen-to-spell#maak-het-woord-langer-hond-of-hont",
+     "n": 1,
+     "title": "Maak het woord langer: hond of hont?",
+     "type": "G2-643",
+     "rank": null,
+     "placed": "Making a word longer is the rule groep 5 builds on."
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:spelling-rules#de-spellingdetective-welke-is-het",
+     "n": 3,
+     "title": "De spellingdetective: welke is het?",
+     "type": "G2-324",
+     "rank": null,
+     "ruled": "Ei or ij cannot be heard either."
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:au-or-ou#weetwoorden-met-au-en-ou",
+     "n": 4,
+     "title": "Weetwoorden met au en ou",
+     "type": "G2-111",
+     "rank": null,
+     "ruled": "Au or ou cannot be heard: the words to remember are a large part of the spelling of this half year."
+    },
+    {
+     "unit": "nl2-taal-woorddelen",
+     "lesson": "2:diminutives-je-tje#huisje-en-stoeltje-verkleinwoorden",
+     "n": 3,
+     "title": "Huisje en stoeltje: verkleinwoorden",
+     "type": "G2-113",
+     "rank": null,
+     "placed": "The child writes the small word itself (-je, -tje, -pje): the large new thing of the last months."
+    },
+    {
+     "unit": "nl2-taal-dieper-lezen",
+     "lesson": "2:read-and-answer#het-antwoord-in-de-tekst-vinden",
+     "n": 1,
+     "title": "Het antwoord in de tekst vinden",
+     "type": "G2-270",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#waarom-deed-ze-dat-redenen-en-gevoelens",
+       "n": 2,
+       "title": "Waarom deed ze dat? Redenen en gevoelens",
+       "type": "G2-272"
+      },
+      {
+       "lesson": "2:questions-on-and-between-lines#vragen-op-de-regel-en-tussen-de",
+       "n": 4,
+       "title": "Vragen op de regel en tussen de regels",
+       "type": "G2-714"
+      },
+      {
+       "lesson": "2:tell-the-most-important#vertel-het-belangrijkste-wie-waar-wat-hoe",
+       "n": 5,
+       "title": "Vertel het belangrijkste: wie, waar, wat, hoe loopt het af",
+       "type": "G2-715"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-taal-woordenschat",
+     "lesson": "2:synonyms#woorden-die-hetzelfde-betekenen",
+     "n": 3,
+     "title": "Woorden die hetzelfde betekenen",
+     "type": "G2-358",
+     "rank": null,
+     "placed": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nl2-taal-praten-en-luisteren",
+     "lesson": "2:ask-to-clarify#ik-snap-het-niet-wat-vraag-ik",
+     "reason": "Talking and listening are heard in a real talk: the teacher uses the observation sheet of the first unit check."
+    },
+    {
+     "unit": "nl2-taal-verbonden-schrift",
+     "lesson": "2:cursive-writing#woorden-en-namen-met-een-schrijfhoofdletter",
+     "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    },
+    {
+     "unit": "nl2-taal-spelling-start",
+     "lesson": "2:v-f-z-s-at-the-start#vuur-of-fiets-zon-of-sok-v",
+     "reason": "A check of groep 4 stays at nine short parts; this unit is asked in the check of the middle of the year or inside another part."
+    },
+    {
+     "unit": "nl2-taal-verhalen-begrijpen",
+     "lesson": "2:predict-and-check#voor-het-lezen-titel-plaatje-en-soort",
+     "reason": "A check of groep 4 stays at nine short parts; this unit is asked in the check of the middle of the year or inside another part."
+    },
+    {
+     "unit": "nl2-taal-gedichten-en-voorlezen",
+     "lesson": "2:read-aloud-with-marks#voorlezen-met-tekens-pauze-hard-en-zacht",
+     "reason": "Reading aloud is heard, not circled."
+    },
+    {
+     "unit": "nl2-taal-boeken-en-sprookjes",
+     "lesson": "2:book-profile#mijn-boek-titel-schrijver-en-hoofdpersoon",
+     "reason": "A check of groep 4 stays at nine short parts; this unit is asked in the check of the middle of the year or inside another part."
+    },
+    {
+     "unit": "nl2-taal-teksten-schrijven",
+     "lesson": "2:friendly-letter#een-brief-schrijven",
+     "reason": "Writing a text of its own is not circled: the teacher lays the story of the last unit check beside this check."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "toets-taal-en-lezen-groep-4",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "nl2-taal-verhalen-begrijpen",
+     "lesson": "2:read-and-answer#een-verhaal-lezen-en-vragen-beantwoorden",
+     "n": 2,
+     "title": "Een verhaal lezen en vragen beantwoorden",
+     "type": "G2-254",
+     "rank": null,
+     "placed": "Reading a story and answering is the heart of this half year."
+    },
+    {
+     "unit": "nl2-taal-zinnen",
+     "lesson": "2:sentence-boundaries#hoofdletter-en-punt-waar-stopt-de-zin",
+     "n": 1,
+     "title": "Hoofdletter en punt: waar stopt de zin?",
+     "type": "G2-274",
+     "rank": null,
+     "ruled": "The end of the sentence comes back in every text a child writes."
+    },
+    {
+     "unit": "nl2-taal-zinnen",
+     "lesson": "1:joining-words#twee-zinnen-plakken-met-en-maar-want",
+     "n": 7,
+     "title": "Twee zinnen plakken met en, maar, want en dus",
+     "type": "G1-594",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:sentence-types#vertellen-vragen-of-uitroepen",
+       "n": 3,
+       "title": "Vertellen, vragen of uitroepen?",
+       "type": "G2-638"
+      },
+      {
+       "lesson": "2:sentence-boundaries#namen-met-een-hoofdletter-punt-of-vraagteken",
+       "n": 4,
+       "title": "Namen met een hoofdletter, punt of vraagteken",
+       "type": "G2-282"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lesson": "2:double-consonant-after-short-vowel#katten-sokken-en-bussen-een-dubbele-medeklinker",
+     "n": 4,
+     "title": "Katten, sokken en bussen: een dubbele medeklinker",
+     "type": "G2-108",
+     "rank": null,
+     "ruled": "The rule itself beside the choice in the sentence."
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lesson": "2:open-or-closed#manen-of-mannen-kies-en-leg-uit",
+     "n": 5,
+     "title": "Manen of mannen? Kies en leg uit",
+     "type": "G2-109",
+     "rank": null,
+     "placed": "Open or closed is the spelling of this half year."
+    },
+    {
+     "unit": "nl2-taal-dieren-en-informatie",
+     "lesson": "2:text-features#kopjes-en-plaatjes-helpen-bij-het-lezen",
+     "n": 1,
+     "title": "Kopjes en plaatjes helpen bij het lezen",
+     "type": "G2-660",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hard-words-detective#moeilijk-woord-zo-kom-je-erachter",
+       "n": 2,
+       "title": "Moeilijk woord? Zo kom je erachter",
+       "type": "G2-923"
+      },
+      {
+       "lesson": "2:compare-two-animals#twee-dieren-vergelijken-hetzelfde-en-anders",
+       "n": 7,
+       "title": "Twee dieren vergelijken: hetzelfde en anders",
+       "type": "G2-342"
+      },
+      {
+       "lesson": "2:write-an-instruction#schrijf-een-stappenplan",
+       "n": 8,
+       "title": "Schrijf een stappenplan",
+       "type": "G2-741"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 125.5,
+    "of": 251,
+    "units": [
+     {
+      "unit": "nl2-taal-praten-en-luisteren",
+      "lastDay": 15
+     },
+     {
+      "unit": "nl2-taal-spelling-start",
+      "lastDay": 32
+     },
+     {
+      "unit": "nl2-taal-verhalen-begrijpen",
+      "lastDay": 47
+     },
+     {
+      "unit": "nl2-taal-zinnen",
+      "lastDay": 64
+     },
+     {
+      "unit": "nl2-taal-verbonden-schrift",
+      "lastDay": 79
+     },
+     {
+      "unit": "nl2-taal-klankgroepen",
+      "lastDay": 97
+     },
+     {
+      "unit": "nl2-taal-dieren-en-informatie",
+      "lastDay": 118
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nl2-taal-praten-en-luisteren",
+     "lesson": "2:ask-to-clarify#ik-snap-het-niet-wat-vraag-ik",
+     "reason": "Talking and listening are heard in a real talk: the teacher uses the observation sheet of the first unit check."
+    },
+    {
+     "unit": "nl2-taal-verbonden-schrift",
+     "lesson": "2:cursive-writing#woorden-en-namen-met-een-schrijfhoofdletter",
+     "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    },
+    {
+     "unit": "nl2-taal-spelling-start",
+     "lesson": "2:v-f-z-s-at-the-start#vuur-of-fiets-zon-of-sok-v",
+     "reason": "The part with three consonants asks the child to write whole words."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "toets-taal-en-lezen-groep-4",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "nl1-taal-woorden-opschrijven",
+     "lesson": "1:sound-dictation#klankdictee-luister-hak-en-schrijf",
+     "n": 4,
+     "title": "Klankdictee: luister, hak en schrijf",
+     "type": "G1-163",
+     "rank": null,
+     "placed": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    },
+    {
+     "unit": "nl1-taal-medeklinkers-bij-elkaar",
+     "lesson": "1:blends-end#twee-medeklinkers-achteraan-kast-tent-lamp",
+     "n": 2,
+     "title": "Twee medeklinkers achteraan: kast, tent, lamp",
+     "type": "G1-591",
+     "rank": null,
+     "ruled": "Two consonants at the end (kast, lamp) are lost more often over the summer than two at the start."
+    },
+    {
+     "unit": "nl1-taal-hoofdletters-en-alfabet",
+     "lesson": "K:capital-letter#een-zin-begint-met-een-hoofdletter-en",
+     "n": 3,
+     "title": "Een zin begint met een hoofdletter en eindigt met een punt",
+     "type": "G1-718",
+     "rank": null,
+     "ruled": "The capital letter and the full stop: the first unit of sentences of groep 4 builds on them."
+    },
+    {
+     "unit": "nl1-taal-haai-beer-leeuw",
+     "lesson": "1:eer-oor-eur#beer-oor-en-deur",
+     "n": 2,
+     "title": "Beer, oor en deur",
+     "type": "G1-168",
+     "rank": null,
+     "ruled": "Beer, oor and deur: a vowel that changes before the r, the first thing the spelling of groep 4 builds on."
+    },
+    {
+     "unit": "nl1-taal-verhalen-lezen",
+     "lesson": "1:story-key-details#zoek-het-antwoord-in-het-verhaal",
+     "n": 2,
+     "title": "Zoek het antwoord in het verhaal",
+     "type": "G1-579",
+     "rank": null,
+     "ruled": "The year begins with stories and questions; this shows who can find an answer in a text."
+    },
+    {
+     "unit": "nl1-taal-twee-lettergrepen",
+     "lesson": "1:syllables-split#welke-lettergreep-ontbreekt",
+     "n": 3,
+     "title": "Welke lettergreep ontbreekt?",
+     "type": "G1-326",
+     "rank": null,
+     "ruled": "Reading words of two syllables carries every text of groep 4."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "nl1-taal-medeklinkers-bij-elkaar",
+     "lesson": "1:blends-start#twee-medeklinkers-vooraan-stoel-krab-vlag",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-hoofdletters-en-alfabet",
+     "lesson": "K:letter-case#grote-en-kleine-letter-bij-elkaar",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-haai-beer-leeuw",
+     "lesson": "1:aai-ooi-oei#haai-kooi-en-boei",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-verhalen-lezen",
+     "lesson": "1:story-key-details#zoek-het-antwoord-in-het-verhaal",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-twee-lettergrepen",
+     "lesson": "1:syllables-split#woorden-in-lettergrepen-verdelen",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-zinnen-lezen",
+     "lesson": "1:question-words#wie-wat-of-waar",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-woorden-en-betekenis",
+     "lesson": "1:articles#de-of-het-sorteer-de-woorden",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-weetjes-lezen",
+     "lesson": "1:story-or-information#verhaal-of-weetjes",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-taal-zelf-schrijven",
+     "lesson": "1:write-a-sentence#een-zin-bij-een-plaatje",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nl1-taal-eerste-letters",
+     "lesson": "1:phoneme-boxes#hakken-een-vakje-per-klank",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-nieuwe-letters",
+     "lesson": "1:letter-sound-intro#de-letters-ee-en-b",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-letters-tot-de-kerst",
+     "lesson": "1:letter-sound-intro#de-letters-o-en-l",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-laatste-letters",
+     "lesson": "K:cvc-build#woorden-bouwen-met-letters",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-start",
+     "lesson": "1:first-middle-last-sound#eerste-middelste-en-laatste-klank",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-luisteren-en-vertellen",
+     "lesson": "1:recite-poem#een-versje-uit-je-hoofd",
+     "reason": "Talking and listening are heard in a real talk: the teacher uses the observation sheet of the first unit check."
+    },
+    {
+     "unit": "nl1-taal-letters-schrijven",
+     "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
+     "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "toets-rekenen-groep-5",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "nl3-getallen-tot-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 5,
+     "title": "Getallen tot 1000 vergelijken en ordenen",
+     "type": "G2-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 6,
+       "title": "100 meer, 100 minder",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "3:arithmetic-patterns",
+       "n": 8,
+       "title": "Kraak het patroon: vooruit en achteruit",
+       "type": "G3-326"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 2,
+       "title": "Honderdtallen, tientallen en eenheden",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:expanded-form-digit-value",
+       "n": 3,
+       "title": "Wat is het cijfer waard?",
+       "type": "G2-223"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-de-tafels",
+     "lesson": "3:times-tables#de-tafels-2",
+     "n": 3,
+     "title": "De tafel van 6",
+     "type": "G3-402",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables#de-tafels-3",
+       "n": 4,
+       "title": "De tafel van 7",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-5",
+       "n": 6,
+       "title": "De tafel van 8",
+       "type": "G3-404"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-6",
+       "n": 7,
+       "title": "De tafel van 9",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-9",
+       "n": 10,
+       "title": "Keer tientallen: 4 × 30",
+       "type": "G3-491"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-afronden-en-schatten",
+     "lesson": "3:rounding#afronden-en-schatten-2",
+     "n": 4,
+     "title": "Afronden op tientallen en honderdtallen",
+     "type": "G3-391",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "3:estimate-by-rounding",
+       "n": 5,
+       "title": "Eerst afronden, dan schatten",
+       "type": "G3-389"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-delen",
+     "lesson": "3:mult-div-relationship#delen",
+     "n": 3,
+     "title": "Rekenhuisjes: keer en delen",
+     "type": "G3-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:division-remainder#delen",
+       "n": 5,
+       "title": "Gaat het op? Deelsommen met en zonder rest",
+       "type": "G3-381"
+      },
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 2,
+       "title": "De ontbrekende factor en keerfamilies",
+       "type": "G3-312"
+      },
+      {
+       "lesson": "3:division-remainder",
+       "n": 4,
+       "title": "Delen met rest",
+       "type": "G3-377"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-verhaaltjessommen-en-geld",
+     "lesson": "3:muldiv-word-problems",
+     "n": 1,
+     "title": "Verhaaltjessommen: keer en hoe vaak past het",
+     "type": "G3-371",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
+       "n": 3,
+       "title": "Verhaaltjessommen: alles door elkaar",
+       "type": "G3-376"
+      },
+      {
+       "lesson": "3:two-step-word-problems#verhaaltjessommen-en-geld",
+       "n": 5,
+       "title": "Twee stappen: keer en delen",
+       "type": "G3-486"
+      },
+      {
+       "lesson": "3:two-step-word-problems",
+       "n": 4,
+       "title": "Twee stappen tot 1000: erbij en eraf",
+       "type": "G3-485"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-klok-en-tijd",
+     "lesson": "3:time-to-minute",
+     "n": 3,
+     "title": "Tot op de minuut",
+     "type": "G3-354",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "3:add-subtract-time",
+       "n": 6,
+       "title": "Tijd optellen en aftrekken",
+       "type": "G3-356"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-cijferend-optellen-aftrekken",
+     "lesson": "3:column-regrouping#cijferend-optellen-aftrekken-4",
+     "n": 11,
+     "title": "Onthouden en lenen door elkaar",
+     "type": "G3-357",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "alts": [
+      {
+       "lesson": "2:column-method#cijferend-optellen-aftrekken-4",
+       "n": 9,
+       "title": "Aftrekken met lenen tot 1000",
+       "type": "G2-502"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-gewicht-inhoud-temperatuur",
+     "lesson": "2:read-jugs",
+     "n": 1,
+     "title": "Maatbekers aflezen: milliliter en liter",
+     "type": "G2-260",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:thermometer",
+       "n": 4,
+       "title": "Warm of koud? De thermometer",
+       "type": "G3-345"
+      },
+      {
+       "lesson": "2:mass-grams",
+       "n": 2,
+       "title": "Weegschalen aflezen in gram",
+       "type": "G2-261"
+      },
+      {
+       "lesson": "2:mass-grams#gewicht-inhoud-temperatuur",
+       "n": 3,
+       "title": "Aflezen met kleine stapjes",
+       "type": "G2-262"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-omtrek-en-oppervlakte",
+     "lesson": "3:area-model#omtrek-en-oppervlakte",
+     "n": 2,
+     "title": "Oppervlakte van de rechthoek: lengte keer breedte",
+     "type": "G3-488",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:perimeter",
+       "n": 5,
+       "title": "Omtrek: loop langs de rand",
+       "type": "G3-337"
+      },
+      {
+       "lesson": "3:volume-cubes",
+       "n": 7,
+       "title": "Blokkentorens: hoeveel blokjes?",
+       "type": "G3-346"
+      },
+      {
+       "lesson": "3:area-model",
+       "n": 1,
+       "title": "Oppervlakte: tel de vierkantjes",
+       "type": "G3-313"
+      },
+      {
+       "lesson": "3:same-perimeter",
+       "n": 6,
+       "title": "Zelfde omtrek, andere oppervlakte",
+       "type": "G3-339"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-breuken",
+     "lesson": "3:fraction-unit-build",
+     "n": 2,
+     "title": "Breuken benoemen en kleuren",
+     "type": "G3-315",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:partition-equal-areas",
+       "n": 1,
+       "title": "Gelijke stukken",
+       "type": "G3-343"
+      },
+      {
+       "lesson": "3:compare-fractions",
+       "n": 4,
+       "title": "Welke breuk is groter?",
+       "type": "G3-319"
+      },
+      {
+       "lesson": "3:fraction-of-set",
+       "n": 5,
+       "title": "Een breuk van een hoeveelheid",
+       "type": "G3-320"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-hoeken-figuren-grafieken",
+     "lesson": "3:symmetry",
+     "n": 3,
+     "title": "Hoeveel spiegellijnen?",
+     "type": "G3-342",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:right-angles",
+       "n": 1,
+       "title": "Rechte hoeken zoeken",
+       "type": "G3-341"
+      },
+      {
+       "lesson": "3:scaled-graphs",
+       "n": 5,
+       "title": "Grafieken met een schaal",
+       "type": "G3-333"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "toets-rekenen-groep-5",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "nl3-getallen-tot-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 5,
+     "title": "Getallen tot 1000 vergelijken en ordenen",
+     "type": "G2-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 6,
+       "title": "100 meer, 100 minder",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "3:arithmetic-patterns",
+       "n": 8,
+       "title": "Kraak het patroon: vooruit en achteruit",
+       "type": "G3-326"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 2,
+       "title": "Honderdtallen, tientallen en eenheden",
+       "type": "G2-222"
+      },
+      {
+       "lesson": "2:expanded-form-digit-value",
+       "n": 3,
+       "title": "Wat is het cijfer waard?",
+       "type": "G2-223"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-de-tafels",
+     "lesson": "3:times-tables#de-tafels-2",
+     "n": 3,
+     "title": "De tafel van 6",
+     "type": "G3-402",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables#de-tafels-3",
+       "n": 4,
+       "title": "De tafel van 7",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-5",
+       "n": 6,
+       "title": "De tafel van 8",
+       "type": "G3-404"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-6",
+       "n": 7,
+       "title": "De tafel van 9",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#de-tafels-9",
+       "n": 10,
+       "title": "Keer tientallen: 4 × 30",
+       "type": "G3-491"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-afronden-en-schatten",
+     "lesson": "2:round-to-ten",
+     "n": 1,
+     "title": "Afronden op tientallen",
+     "type": "G2-221",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:rounding",
+       "n": 2,
+       "title": "Afronden op honderdtallen",
+       "type": "G3-323"
+      },
+      {
+       "lesson": "3:rounding#afronden-en-schatten",
+       "n": 3,
+       "title": "Naar boven of naar beneden afronden?",
+       "type": "G3-387"
+      },
+      {
+       "lesson": "3:rounding#afronden-en-schatten-2",
+       "n": 4,
+       "title": "Afronden op tientallen en honderdtallen",
+       "type": "G3-391"
+      },
+      {
+       "lesson": "3:estimate-by-rounding",
+       "n": 5,
+       "title": "Eerst afronden, dan schatten",
+       "type": "G3-389"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-delen",
+     "lesson": "3:mult-div-relationship#delen",
+     "n": 3,
+     "title": "Rekenhuisjes: keer en delen",
+     "type": "G3-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:division-remainder#delen",
+       "n": 5,
+       "title": "Gaat het op? Deelsommen met en zonder rest",
+       "type": "G3-381"
+      },
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 2,
+       "title": "De ontbrekende factor en keerfamilies",
+       "type": "G3-312"
+      },
+      {
+       "lesson": "3:division-remainder",
+       "n": 4,
+       "title": "Delen met rest",
+       "type": "G3-377"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-verhaaltjessommen-en-geld",
+     "lesson": "3:muldiv-word-problems",
+     "n": 1,
+     "title": "Verhaaltjessommen: keer en hoe vaak past het",
+     "type": "G3-371",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
+       "n": 3,
+       "title": "Verhaaltjessommen: alles door elkaar",
+       "type": "G3-376"
+      },
+      {
+       "lesson": "3:two-step-word-problems#verhaaltjessommen-en-geld",
+       "n": 5,
+       "title": "Twee stappen: keer en delen",
+       "type": "G3-486"
+      },
+      {
+       "lesson": "3:two-step-word-problems",
+       "n": 4,
+       "title": "Twee stappen tot 1000: erbij en eraf",
+       "type": "G3-485"
+      }
+     ]
+    },
+    {
+     "unit": "nl3-klok-en-tijd",
+     "lesson": "3:time-to-minute",
+     "n": 3,
+     "title": "Tot op de minuut",
+     "type": "G3-354",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:add-subtract-time",
+       "n": 6,
+       "title": "Tijd optellen en aftrekken",
+       "type": "G3-356"
+      },
+      {
+       "lesson": "3:time-12-24",
+       "n": 4,
+       "title": "De 24-uursklok",
+       "type": "G3-355"
+      },
+      {
+       "lesson": "3:elapsed-duration",
+       "n": 5,
+       "title": "Hoeveel tijd is er voorbij?",
+       "type": "G3-344"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 20,
+    "of": 40,
+    "units": [
+     {
+      "unit": "nl3-getallen-tot-1000",
+      "lastDay": 4
+     },
+     {
+      "unit": "nl3-de-tafels",
+      "lastDay": 9
+     },
+     {
+      "unit": "nl3-afronden-en-schatten",
+      "lastDay": 11
+     },
+     {
+      "unit": "nl3-delen",
+      "lastDay": 15
+     },
+     {
+      "unit": "nl3-verhaaltjessommen-en-geld",
+      "lastDay": 17
+     },
+     {
+      "unit": "nl3-klok-en-tijd",
+      "lastDay": 20
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "toets-rekenen-groep-5",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "nl2-getallen-tot-100",
+     "lesson": "1:one-ten-more-less#getallen-tot-100",
+     "n": 4,
+     "title": "10 meer, 10 minder",
+     "type": "G1-132",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 6,
+       "title": "Sprongen op het honderdveld",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "2:bundle-ten-ones",
+       "n": 1,
+       "title": "Bundelen: tien eenheden zijn een tiental",
+       "type": "G1-560"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#getallen-tot-100",
+       "n": 3,
+       "title": "Getallen tot 100 vergelijken en ordenen",
+       "type": "G1-135"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 8,
+       "title": "Een getallenlijn die niet bij 0 begint",
+       "type": "G2-305"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-rekenen-tot-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Tientallen erbij en eraf",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-2",
+       "n": 3,
+       "title": "Eenheden erbij en eraf",
+       "type": "G1-559"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-4",
+       "n": 5,
+       "title": "Tientallen en eenheden apart optellen",
+       "type": "G2-504"
+      },
+      {
+       "lesson": "1:mental-math-to-100#rekenen-tot-100-3",
+       "n": 4,
+       "title": "Optellen over het tiental",
+       "type": "G1-557"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 8,
+       "title": "Aftrekken met MAB: een tiental inwisselen",
+       "type": "G2-513"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-lege-getallenlijn",
+     "lesson": "1:mental-math-to-100#lege-getallenlijn",
+     "n": 4,
+     "title": "Hoofdrekenen tot 100",
+     "type": "G1-446",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:open-number-line",
+       "n": 1,
+       "title": "Springen op de lege getallenlijn",
+       "type": "G1-438"
+      },
+      {
+       "lesson": "1:open-number-line#lege-getallenlijn",
+       "n": 2,
+       "title": "Optellen op de lege getallenlijn",
+       "type": "G2-500"
+      },
+      {
+       "lesson": "1:open-number-line#lege-getallenlijn-2",
+       "n": 3,
+       "title": "Aftrekken op de lege getallenlijn",
+       "type": "G2-501"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lesson": "3:times-tables#keersommen-en-tafels",
+     "n": 8,
+     "title": "De tafel van 10",
+     "type": "G3-366",
+     "rank": null,
+     "placed": "The end of the school year asks the harder step of this unit.",
+     "level": 3
+    },
+    {
+     "unit": "nl2-verhaaltjessommen-tot-100",
+     "lesson": "2:two-step-word-problems",
+     "n": 1,
+     "title": "Vraag, som, antwoord met het strokenmodel",
+     "type": "G2-509",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100",
+       "n": 2,
+       "title": "Hoeveel waren er eerst?",
+       "type": "G2-510"
+      },
+      {
+       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-2",
+       "n": 3,
+       "title": "Vergelijken met twee stroken",
+       "type": "G2-512"
+      },
+      {
+       "lesson": "2:two-step-word-problems#verhaaltjessommen-tot-100-3",
+       "n": 4,
+       "title": "Verhaaltjessommen in twee stappen",
+       "type": "G2-511"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-meten",
+     "lesson": "2:measure-with-ruler",
+     "n": 1,
+     "title": "Meten met de liniaal",
+     "type": "G2-235",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:compare-lengths",
+       "n": 3,
+       "title": "Hoeveel langer?",
+       "type": "G2-236"
+      },
+      {
+       "lesson": "2:compare-lengths#meten",
+       "n": 4,
+       "title": "Verhaaltjessommen met lengtes",
+       "type": "G2-518"
+      },
+      {
+       "lesson": "2:line-plots",
+       "n": 5,
+       "title": "Meten en de uitkomsten in een grafiek zetten",
+       "type": "G2-516"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-eerlijk-delen-en-breuken",
+     "lesson": "2:odd-even",
+     "n": 1,
+     "title": "Even en oneven getallen tot 100",
+     "type": "G2-352",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:fraction-of-a-set",
+       "n": 6,
+       "title": "De helft en een kwart van een hoeveelheid",
+       "type": "G2-233"
+      },
+      {
+       "lesson": "2:share-and-group#eerlijk-delen-en-breuken",
+       "n": 2,
+       "title": "Eerlijk verdelen en hoe vaak past het?",
+       "type": "G2-217"
+      },
+      {
+       "lesson": "2:equal-shares-shapes",
+       "n": 4,
+       "title": "Helften: eerlijke stukken?",
+       "type": "G2-232"
+      },
+      {
+       "lesson": "2:equal-shares-shapes#eerlijk-delen-en-breuken",
+       "n": 5,
+       "title": "Kwarten, met derden als extra",
+       "type": "G2-234"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lesson": "2:time-5-min-quarter",
+     "n": 1,
+     "title": "Kwart over en kwart voor",
+     "type": "G2-250",
+     "rank": null,
+     "ruled": "The end of groep 4 is not asked without a clock (review 2026-12-22)."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lesson": "2:time-5-min-quarter",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-figuren-en-symmetrie",
+     "lesson": "2:2d-attributes",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-grafieken-en-roosters",
+     "lesson": "2:bar-graphs",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nl2-herhaling-tot-20",
+     "lesson": "1:fluency-within-20#herhaling-tot-20",
+     "reason": "Work of groep 3; the tables and the clock of groep 4 take its place (review 2026-12-22)."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "toets-taal-en-lezen-groep-5",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "nl3-taal-leestekens",
+     "lesson": "3:dialogue-and-description#wie-zegt-het-vooraan-achteraan-dubbele-punt",
+     "n": 5,
+     "title": "Wie zegt het? Vooraan, achteraan, dubbele punt",
+     "type": "G3-664",
+     "rank": null,
+     "placed": "All signs of direct speech at once: comma, colon, quotation marks."
+    },
+    {
+     "unit": "nl3-taal-informatie-begrijpen",
+     "lesson": "3:main-idea-key-details#het-belangrijkste-van-elke-alinea",
+     "n": 5,
+     "title": "Het belangrijkste van elke alinea",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "Finding the main point is what groep 6 builds on."
+    },
+    {
+     "unit": "nl3-taal-zinsontleding",
+     "lesson": "3:finite-verb#de-persoonsvorm-vinden-maak-er-een-vraag",
+     "n": 2,
+     "title": "De persoonsvorm vinden: maak er een vraag van",
+     "type": "G3-111",
+     "rank": null,
+     "ruled": "The finite verb carries all verb spelling: it is the core of the year."
+    },
+    {
+     "unit": "nl3-taal-zinsontleding",
+     "lesson": "3:subject#het-onderwerp-wie-of-wat",
+     "n": 3,
+     "title": "Het onderwerp: wie of wat?",
+     "type": "G3-661",
+     "rank": null,
+     "placed": "The subject: groep 6 goes on with the predicate."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lesson": "3:stem-on-d#ik-word-hij-wordt-werkwoorden-met-een",
+     "n": 5,
+     "title": "Ik word, hij wordt: werkwoorden met een d",
+     "type": "G3-107",
+     "rank": null,
+     "placed": "Stem on d plus t: the hardest verb rule of groep 5."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lesson": "3:past-tense-te-de#maakte-of-speelde-verleden-tijd-met-te",
+     "n": 7,
+     "title": "Maakte of speelde? Verleden tijd met te of de",
+     "type": "G3-108",
+     "rank": null,
+     "ruled": "The past tense with te or de belongs to the end of groep 5."
+    },
+    {
+     "unit": "nl3-taal-verhalen-ontleden",
+     "lesson": "3:story-arc#de-spanningsboog",
+     "n": 5,
+     "title": "De spanningsboog",
+     "type": "G3-697",
+     "rank": null,
+     "placed": "The build-up of a story, used for reading and for writing."
+    },
+    {
+     "unit": "nl3-taal-woorddelen",
+     "lesson": "3:diminutives-etje-pje-kje#balletje-bloempje-kettinkje-verkleinwoorden",
+     "n": 3,
+     "title": "Balletje, bloempje, kettinkje: verkleinwoorden",
+     "type": "G3-109",
+     "rank": null,
+     "placed": "The child writes the diminutive itself."
+    },
+    {
+     "unit": "nl3-taal-woordsoorten",
+     "lesson": "3:parts-of-speech#benoem-de-woordsoorten",
+     "n": 1,
+     "title": "Benoem de woordsoorten",
+     "type": "G3-530",
+     "rank": null,
+     "placed": "All word classes of groep 5 in one part."
+    },
+    {
+     "unit": "nl3-taal-leenwoorden-en-apostrof",
+     "lesson": "3:apostrophe-s#fotos-babys-en-s-ochtends-de-apostrof",
+     "n": 4,
+     "title": "Foto’s, baby’s en ’s ochtends: de apostrof",
+     "type": "G3-117",
+     "rank": null,
+     "placed": "The apostrophe is a rule the child can apply; the loan words are learned by heart."
+    },
+    {
+     "unit": "nl3-taal-woordenschat",
+     "lesson": "3:literal-nonliteral#uitdrukkingen-wat-betekent-dat-echt",
+     "n": 6,
+     "title": "Uitdrukkingen: wat betekent dat echt?",
+     "type": "G3-970",
+     "rank": null,
+     "placed": "Meaning beyond the word itself."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nl3-taal-samen-overleggen",
+     "lesson": "3:ask-and-summarize#samenvatten-en-doorvragen",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl3-taal-spreekbeurt",
+     "lesson": "3:take-notes-and-sort#aantekeningen-maken-en-ordenen",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl3-taal-boeken",
+     "lesson": "3:choose-a-book#welk-boek-past-bij-mij-kaft-en",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-spelling-herhalen",
+     "lesson": "3:sound-groups-in-longer-words#klankgroepen-in-lange-woorden-tomaten-en-kapotte",
+     "reason": "The rules of groep 4 come back in the words of the other spelling parts."
+    },
+    {
+     "unit": "nl3-taal-gedichten-en-toneel",
+     "lesson": "3:poem-rhyme-simile-repetition#gedichten-ontdekken-rijm-vergelijking-herhaling",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-verhaal-schrijven",
+     "lesson": "3:time-words-in-stories#niet-steeds-en-toen-andere-tijdwoorden",
+     "reason": "Writing a text of its own is not circled: the teacher lays the text of the last unit check beside this check."
+    },
+    {
+     "unit": "nl3-taal-zakelijk-schrijven",
+     "lesson": "3:write-for-a-reader#voor-wie-schrijf-ik-denk-aan-je",
+     "reason": "Writing a text of its own is not circled: the teacher lays the text of the last unit check beside this check."
+    },
+    {
+     "unit": "nl3-taal-taal-om-ons-heen",
+     "lesson": "3:compare-languages#een-woord-in-veel-talen",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-terugkijken",
+     "lesson": "3:comics-and-picture-books#strips-lezen-tekstballon-denkwolkje-geluidswoord",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-bronnen-en-media",
+     "lesson": "3:who-wrote-it-and-why#wie-schreef-de-tekst-en-waarom",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "toets-taal-en-lezen-groep-5",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "nl3-taal-spelling-herhalen",
+     "lesson": "3:sound-groups-in-longer-words#klankgroepen-in-lange-woorden-tomaten-en-kapotte",
+     "n": 1,
+     "title": "Klankgroepen in lange woorden: tomaten en kapotte",
+     "type": "G3-101",
+     "rank": null,
+     "ruled": "Open and closed syllables in long words: the rule most mistakes come from."
+    },
+    {
+     "unit": "nl3-taal-spelling-herhalen",
+     "lesson": "3:sentence-dictation#zinnendictee-luister-schrijf-en-kijk-na",
+     "n": 5,
+     "title": "Zinnendictee: luister, schrijf en kijk na",
+     "type": "G3-103",
+     "rank": null,
+     "placed": "The child writes a whole sentence: the rules of groep 4 have to work together."
+    },
+    {
+     "unit": "nl3-taal-leestekens",
+     "lesson": "3:dialogue-and-description#wat-zegt-ze-aanhalingstekens",
+     "n": 4,
+     "title": "Wat zegt ze? Aanhalingstekens",
+     "type": "G3-663",
+     "rank": null,
+     "placed": "Quotation marks are the new punctuation of groep 5."
+    },
+    {
+     "unit": "nl3-taal-informatie-begrijpen",
+     "lesson": "3:how-sentences-connect#signaalwoorden-want-daarom-maar-daarna",
+     "n": 4,
+     "title": "Signaalwoorden: want, daarom, maar, daarna",
+     "type": "G3-829",
+     "rank": null,
+     "placed": "Signal words hold a text of facts together; the child meets them in every subject."
+    },
+    {
+     "unit": "nl3-taal-zinsontleding",
+     "lesson": "3:finite-verb#de-persoonsvorm-vinden-maak-er-een-vraag",
+     "n": 2,
+     "title": "De persoonsvorm vinden: maak er een vraag van",
+     "type": "G3-111",
+     "rank": null,
+     "placed": "Without the finite verb there is no verb spelling."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lesson": "3:stem-plus-t#ik-werk-jij-werkt-hij-werkt-ik",
+     "n": 3,
+     "title": "Ik werk, jij werkt, hij werkt: ik-vorm plus t",
+     "type": "G3-105",
+     "rank": null,
+     "placed": "Stem plus t is the verb spelling of this half year."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lesson": "3:past-tense-verbs#liep-zag-en-at-sterke-werkwoorden",
+     "n": 8,
+     "title": "Liep, zag en at: sterke werkwoorden",
+     "type": "G3-655",
+     "rank": null,
+     "ruled": "The past tense of the strong verbs is heard; who says loopte needs help now."
+    },
+    {
+     "unit": "nl3-taal-verhalen-ontleden",
+     "lesson": "3:central-message#de-les-van-de-fabel",
+     "n": 7,
+     "title": "De les van de fabel",
+     "type": "G3-978",
+     "rank": null,
+     "placed": "The child draws a conclusion from a whole short story."
+    }
+   ],
+   "taughtBy": {
+    "half": 141.5,
+    "of": 283,
+    "units": [
+     {
+      "unit": "nl3-taal-samen-overleggen",
+      "lastDay": 15
+     },
+     {
+      "unit": "nl3-taal-spelling-herhalen",
+      "lastDay": 28
+     },
+     {
+      "unit": "nl3-taal-boeken",
+      "lastDay": 45
+     },
+     {
+      "unit": "nl3-taal-leestekens",
+      "lastDay": 58
+     },
+     {
+      "unit": "nl3-taal-informatie-begrijpen",
+      "lastDay": 73
+     },
+     {
+      "unit": "nl3-taal-zinsontleding",
+      "lastDay": 84
+     },
+     {
+      "unit": "nl3-taal-werkwoorden",
+      "lastDay": 103
+     },
+     {
+      "unit": "nl3-taal-verhalen-ontleden",
+      "lastDay": 122
+     },
+     {
+      "unit": "nl3-taal-gedichten-en-toneel",
+      "lastDay": 137
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nl3-taal-samen-overleggen",
+     "lesson": "3:ask-and-summarize#samenvatten-en-doorvragen",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl3-taal-boeken",
+     "lesson": "3:choose-a-book#welk-boek-past-bij-mij-kaft-en",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-gedichten-en-toneel",
+     "lesson": "3:poem-rhyme-simile-repetition#gedichten-ontdekken-rijm-vergelijking-herhaling",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "toets-taal-en-lezen-groep-5",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "nl2-taal-spelling-start",
+     "lesson": "2:write-aai-eeuw-words#schrijf-goed-haai-kooi-groei-leeuw-nieuw",
+     "n": 5,
+     "title": "Schrijf goed: haai, kooi, groei, leeuw en nieuw",
+     "type": "G2-103",
+     "rank": null,
+     "placed": "The child writes the words itself; v or f and z or s come back in the first unit of groep 5."
+    },
+    {
+     "unit": "nl2-taal-zinnen",
+     "lesson": "2:sentence-types#vertellen-vragen-of-uitroepen",
+     "n": 3,
+     "title": "Vertellen, vragen of uitroepen?",
+     "type": "G2-638",
+     "rank": null,
+     "placed": "Statement, question or exclamation: the unit on punctuation goes on from here."
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lesson": "2:open-or-closed#manen-of-mannen-kies-en-leg-uit",
+     "n": 5,
+     "title": "Manen of mannen? Kies en leg uit",
+     "type": "G2-109",
+     "rank": null,
+     "placed": "One letter or two: the first unit of groep 5 builds on this rule."
+    },
+    {
+     "unit": "nl2-taal-dieren-en-informatie",
+     "lesson": "2:compare-two-animals#twee-dieren-vergelijken-hetzelfde-en-anders",
+     "n": 7,
+     "title": "Twee dieren vergelijken: hetzelfde en anders",
+     "type": "G2-342",
+     "rank": null,
+     "placed": "Two animals in a short text: what is the same and what is not."
+    },
+    {
+     "unit": "nl2-taal-woordsoorten",
+     "lesson": "2:verb-forms#de-goede-vorm-in-de-zin",
+     "n": 7,
+     "title": "De goede vorm van het werkwoord in de zin",
+     "type": "G2-335",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-classes#zelfstandig-naamwoord-of-werkwoord",
+       "n": 1,
+       "title": "Zelfstandig naamwoord of werkwoord?",
+       "type": "G1-293"
+      },
+      {
+       "lesson": "2:articles-definite-indefinite#lidwoorden-de-het-en-een",
+       "n": 2,
+       "title": "Lidwoorden: de, het en een",
+       "type": "G2-639"
+      },
+      {
+       "lesson": "1:word-classes#hoe-is-het-het-bijvoeglijk-naamwoord",
+       "n": 3,
+       "title": "Hoe is het? Het bijvoeglijk naamwoord",
+       "type": "G1-300"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:au-or-ou#weetwoorden-met-au-en-ou",
+     "n": 4,
+     "title": "Weetwoorden met au en ou",
+     "type": "G2-111",
+     "rank": null,
+     "ruled": "The words with au and ou are learned by heart and fade over the summer."
+    },
+    {
+     "unit": "nl2-taal-dieper-lezen",
+     "lesson": "2:read-and-answer#waarom-deed-ze-dat-redenen-en-gevoelens",
+     "n": 2,
+     "title": "Waarom deed ze dat? Redenen en gevoelens",
+     "type": "G2-272",
+     "rank": null,
+     "ruled": "Shows who finds a reason or a feeling in a story alone."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "nl2-taal-gedichten-en-voorlezen",
+     "lesson": "2:read-aloud-with-marks#voorlezen-met-tekens-pauze-hard-en-zacht",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:spelling-talk#hoe-schrijf-je-dat-vertel-hoe-je",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-taal-boeken-en-sprookjes",
+     "lesson": "2:book-profile#mijn-boek-titel-schrijver-en-hoofdpersoon",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-taal-woorddelen",
+     "lesson": "2:unstressed-endings#sleutel-moeder-molen-woorden-op-el-er",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-taal-dieper-lezen",
+     "lesson": "2:read-and-answer#het-antwoord-in-de-tekst-vinden",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-taal-woordenschat",
+     "lesson": "1:alphabetical-order#op-alfabet-kijk-naar-de-tweede-letter",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-taal-teksten-schrijven",
+     "lesson": "2:friendly-letter#een-brief-schrijven",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nl2-taal-praten-en-luisteren",
+     "lesson": "2:ask-to-clarify#ik-snap-het-niet-wat-vraag-ik",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl2-taal-verbonden-schrift",
+     "lesson": "2:cursive-writing#woorden-en-namen-met-een-schrijfhoofdletter",
+     "reason": "Handwriting is seen in the work of the child."
+    },
+    {
+     "unit": "nl2-taal-verhalen-begrijpen",
+     "lesson": "2:predict-and-check#voor-het-lezen-titel-plaatje-en-soort",
+     "reason": "Titles and pictures come back when the child reads the texts of this check."
+    }
+   ]
+  }
+ ],
+ "rulings": {
+  "year-k-math-end": {
+   "drop": [
+    {
+     "unit": "nlk-erbij-en-eraf",
+     "lesson": "K:take-away",
+     "reason": "Five sheets are too many for groep 2 (review 2026-12-22); this unit is asked by its own check."
+    },
+    {
+     "unit": "nlk-splitsen",
+     "lesson": "K:number-bonds-k",
+     "reason": "Five sheets are too many for groep 2 (review 2026-12-22); this unit is asked by its own check."
+    },
+    {
+     "unit": "nlk-cijfers",
+     "lesson": "K:numeral-formation#cijfers",
+     "reason": "Four sheets at most in groep 2; the children write figures in most of the other parts."
+    },
+    {
+     "unit": "nlk-plaats-en-richting",
+     "lesson": "K:position-words",
+     "reason": "Ten parts at most in groep 2; the checks of the beginning and the middle of the year ask this unit, time and measuring take its place."
+    },
+    {
+     "unit": "nlk-groot-en-klein",
+     "lesson": "K:compare-size-extremes",
+     "reason": "Ten parts at most in groep 2; the checks of the beginning and the middle of the year ask this unit, time and measuring take its place."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-vormen",
+     "lessons": [
+      "K:count-sides",
+      "2:solids-in-real-life"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nlk-tijd",
+     "lessons": [
+      "K:tell-full-hours"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nlk-meten",
+     "lessons": [
+      "K:weigh-with-a-balance"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  },
+  "year-3-math-beginning": {
+   "drop": [
+    {
+     "unit": "nl2-herhaling-tot-20",
+     "lesson": "1:fluency-within-20#herhaling-tot-20",
+     "reason": "Work of groep 3; the tables and the clock of groep 4 take its place (review 2026-12-22)."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lesson": "2:time-5-min-quarter",
+     "reason": "The end of groep 4 is not asked without a clock (review 2026-12-22)."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lessons": [
+      "3:times-tables#keersommen-en-tafels"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit.",
+     "level": 3
+    }
+   ]
+  },
+  "year-1-math-end": {
+   "place": [
+    {
+     "unit": "nl1-verdubbelen-en-halveren",
+     "lessons": [
+      "1:near-doubles",
+      "1:doubles-halves"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl1-rekenen-tot-20",
+     "lessons": [
+      "1:fluency-within-20#rekenen-tot-20-3",
+      "1:fluency-within-20#rekenen-tot-20-2"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl1-verhaaltjessommen-tot-20",
+     "lessons": [
+      "1:word-problems#verhaaltjessommen-tot-20-2",
+      "1:word-problems#verhaaltjessommen-tot-20-5"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl1-klok-kalender-geld",
+     "lessons": [
+      "1:time-set-hands",
+      "1:time-read"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  },
+  "year-2-math-end": {
+   "place": [
+    {
+     "unit": "nl2-rekenen-tot-100",
+     "lessons": [
+      "1:mental-math-to-100#rekenen-tot-100-4",
+      "1:mental-math-to-100#rekenen-tot-100-3"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl2-lege-getallenlijn",
+     "lessons": [
+      "1:open-number-line#lege-getallenlijn-2",
+      "1:open-number-line#lege-getallenlijn"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lessons": [
+      "3:times-tables#keersommen-en-tafels-4",
+      "3:times-tables#keersommen-en-tafels-3"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit.",
+     "level": 3
+    },
+    {
+     "unit": "nl2-klok-kalender-geld",
+     "lessons": [
+      "2:time-5-min-quarter",
+      "1:time-set-hands#klok-kalender-geld"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "place": [
+    {
+     "unit": "nl3-afronden-en-schatten",
+     "lessons": [
+      "3:rounding#afronden-en-schatten-2",
+      "3:estimate-by-rounding"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl3-cijferend-optellen-aftrekken",
+     "lessons": [
+      "3:column-regrouping#cijferend-optellen-aftrekken-4",
+      "2:column-method#cijferend-optellen-aftrekken-4"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    },
+    {
+     "unit": "nl3-klok-en-tijd",
+     "lessons": [
+      "3:time-to-minute",
+      "3:add-subtract-time"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit."
+    }
+   ]
+  },
+  "year-2-math-middle": {
+   "place": [
+    {
+     "unit": "nl2-keersommen-en-tafels",
+     "lessons": [
+      "3:times-tables#keersommen-en-tafels"
+     ],
+     "reason": "The end of the school year asks the harder step of this unit.",
+     "level": 3
+    }
+   ]
+  },
+  "year-1-literacy-end": {
+   "drop": [
+    {
+     "unit": "nl1-taal-eerste-letters",
+     "lesson": "1:phoneme-boxes#hakken-een-vakje-per-klank",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-nieuwe-letters",
+     "lesson": "1:letter-sound-intro#de-letters-ee-en-b",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-letters-tot-de-kerst",
+     "lesson": "1:letter-sound-intro#de-letters-o-en-l",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-laatste-letters",
+     "lesson": "K:cvc-build#woorden-bouwen-met-letters",
+     "reason": "A check of groep 3 stays at nine short parts; the letters of the first months are asked in the check of the middle of the year and in every word the child reads here."
+    },
+    {
+     "unit": "nl1-taal-hoofdletters-en-alfabet",
+     "lesson": "K:letter-case#grote-en-kleine-letter-bij-elkaar",
+     "reason": "The part on checking a sentence (zelf-schrijven) asks the capital letter and the full stop."
+    },
+    {
+     "unit": "nl1-taal-start",
+     "lesson": "1:first-middle-last-sound#eerste-middelste-en-laatste-klank",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-letters-schrijven",
+     "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-luisteren-en-vertellen",
+     "lesson": "1:recite-poem#een-versje-uit-je-hoofd",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl1-taal-woorden-opschrijven",
+     "lessons": [
+      "1:spell-picture-words#zelf-schrijven-zonder-woordbank"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-twee-lettergrepen",
+     "lessons": [
+      "1:two-syllable-words-soft-e#bakker-moeder-en-water-zo-lees-je"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-weetjes-lezen",
+     "lessons": [
+      "1:info-text-key-details#zoek-het-antwoord-in-de-weetjestekst"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-zelf-schrijven",
+     "lessons": [
+      "1:revise-and-edit-checklist#lees-je-tekst-na-en-maak-hem"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
+  },
+  "year-1-literacy-middle": {
+   "drop": [
+    {
+     "unit": "nl1-taal-start",
+     "lesson": "1:first-middle-last-sound#eerste-middelste-en-laatste-klank",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-letters-schrijven",
+     "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    },
+    {
+     "unit": "nl1-taal-luisteren-en-vertellen",
+     "lesson": "1:recite-poem#een-versje-uit-je-hoofd",
+     "reason": "The unit check asks this while the teacher watches and listens; the check of the year asks sounds, reading and writing."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl1-taal-letters-tot-de-kerst",
+     "lessons": [
+      "1:word-families-syllable-reading#mkm-woorden-lezen-in-rijtjes"
+     ],
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "nl1-taal-laatste-letters",
+     "lessons": [
+      "1:long-or-short-vowel#korte-of-lange-klank-man-of-maan"
+     ],
+     "reason": "Short or long is what children of groep 3 mix up most in January."
+    }
+   ]
+  },
+  "year-2-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "nl1-taal-eerste-letters",
+     "lesson": "1:phoneme-boxes#hakken-een-vakje-per-klank",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-nieuwe-letters",
+     "lesson": "1:letter-sound-intro#de-letters-ee-en-b",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-letters-tot-de-kerst",
+     "lesson": "1:letter-sound-intro#de-letters-o-en-l",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-laatste-letters",
+     "lesson": "K:cvc-build#woorden-bouwen-met-letters",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-start",
+     "lesson": "1:first-middle-last-sound#eerste-middelste-en-laatste-klank",
+     "reason": "The letters and the short words come back in every word the child writes and reads in the later parts; a check of groep 4 does not begin with single letters."
+    },
+    {
+     "unit": "nl1-taal-luisteren-en-vertellen",
+     "lesson": "1:recite-poem#een-versje-uit-je-hoofd",
+     "reason": "Talking and listening are heard in a real talk: the teacher uses the observation sheet of the first unit check."
+    },
+    {
+     "unit": "nl1-taal-letters-schrijven",
+     "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
+     "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl1-taal-woorden-opschrijven",
+     "lessons": [
+      "1:sound-dictation#klankdictee-luister-hak-en-schrijf"
+     ],
+     "reason": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl1-taal-medeklinkers-bij-elkaar",
+     "lesson": "1:blends-end#twee-medeklinkers-achteraan-kast-tent-lamp",
+     "reason": "Two consonants at the end (kast, lamp) are lost more often over the summer than two at the start."
+    },
+    {
+     "unit": "nl1-taal-hoofdletters-en-alfabet",
+     "lesson": "K:capital-letter#een-zin-begint-met-een-hoofdletter-en",
+     "reason": "The capital letter and the full stop: the first unit of sentences of groep 4 builds on them."
+    },
+    {
+     "unit": "nl1-taal-haai-beer-leeuw",
+     "lesson": "1:eer-oor-eur#beer-oor-en-deur",
+     "reason": "Beer, oor and deur: a vowel that changes before the r, the first thing the spelling of groep 4 builds on."
+    },
+    {
+     "unit": "nl1-taal-twee-lettergrepen",
+     "lesson": "1:syllables-split#welke-lettergreep-ontbreekt",
+     "reason": "Reading words of two syllables carries every text of groep 4."
+    },
+    {
+     "unit": "nl1-taal-verhalen-lezen",
+     "lesson": "1:story-key-details#zoek-het-antwoord-in-het-verhaal",
+     "reason": "The year begins with stories and questions; this shows who can find an answer in a text."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "drop": [
+    {
+     "unit": "nl2-taal-praten-en-luisteren",
+     "lesson": "2:ask-to-clarify#ik-snap-het-niet-wat-vraag-ik",
+     "reason": "Talking and listening are heard in a real talk: the teacher uses the observation sheet of the first unit check."
+    },
+    {
+     "unit": "nl2-taal-verbonden-schrift",
+     "lesson": "2:cursive-writing#woorden-en-namen-met-een-schrijfhoofdletter",
+     "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    },
+    {
+     "unit": "nl2-taal-spelling-start",
+     "lesson": "2:v-f-z-s-at-the-start#vuur-of-fiets-zon-of-sok-v",
+     "reason": "The part with three consonants asks the child to write whole words."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl2-taal-verhalen-begrijpen",
+     "lessons": [
+      "2:read-and-answer#een-verhaal-lezen-en-vragen-beantwoorden"
+     ],
+     "reason": "Reading a story and answering is the heart of this half year."
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lessons": [
+      "2:open-or-closed#manen-of-mannen-kies-en-leg-uit"
+     ],
+     "reason": "Open or closed is the spelling of this half year."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lesson": "2:double-consonant-after-short-vowel#katten-sokken-en-bussen-een-dubbele-medeklinker",
+     "reason": "The rule itself beside the choice in the sentence."
+    },
+    {
+     "unit": "nl2-taal-zinnen",
+     "lesson": "2:sentence-boundaries#hoofdletter-en-punt-waar-stopt-de-zin",
+     "reason": "The end of the sentence comes back in every text a child writes."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "drop": [
+    {
+     "unit": "nl2-taal-praten-en-luisteren",
+     "lesson": "2:ask-to-clarify#ik-snap-het-niet-wat-vraag-ik",
+     "reason": "Talking and listening are heard in a real talk: the teacher uses the observation sheet of the first unit check."
+    },
+    {
+     "unit": "nl2-taal-verbonden-schrift",
+     "lesson": "2:cursive-writing#woorden-en-namen-met-een-schrijfhoofdletter",
+     "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    },
+    {
+     "unit": "nl2-taal-spelling-start",
+     "lesson": "2:v-f-z-s-at-the-start#vuur-of-fiets-zon-of-sok-v",
+     "reason": "A check of groep 4 stays at nine short parts; this unit is asked in the check of the middle of the year or inside another part."
+    },
+    {
+     "unit": "nl2-taal-verhalen-begrijpen",
+     "lesson": "2:predict-and-check#voor-het-lezen-titel-plaatje-en-soort",
+     "reason": "A check of groep 4 stays at nine short parts; this unit is asked in the check of the middle of the year or inside another part."
+    },
+    {
+     "unit": "nl2-taal-gedichten-en-voorlezen",
+     "lesson": "2:read-aloud-with-marks#voorlezen-met-tekens-pauze-hard-en-zacht",
+     "reason": "Reading aloud is heard, not circled."
+    },
+    {
+     "unit": "nl2-taal-boeken-en-sprookjes",
+     "lesson": "2:book-profile#mijn-boek-titel-schrijver-en-hoofdpersoon",
+     "reason": "A check of groep 4 stays at nine short parts; this unit is asked in the check of the middle of the year or inside another part."
+    },
+    {
+     "unit": "nl2-taal-teksten-schrijven",
+     "lesson": "2:friendly-letter#een-brief-schrijven",
+     "reason": "Writing a text of its own is not circled: the teacher lays the story of the last unit check beside this check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl2-taal-zinnen",
+     "lessons": [
+      "1:joining-words#twee-zinnen-plakken-met-en-maar-want"
+     ],
+     "reason": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lessons": [
+      "2:dictation-sound-groups#zinnendictee-denk-aan-de-klankgroep"
+     ],
+     "reason": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    },
+    {
+     "unit": "nl2-taal-dieren-en-informatie",
+     "lessons": [
+      "2:hard-words-detective#moeilijk-woord-zo-kom-je-erachter"
+     ],
+     "reason": "What a word means in a text of facts: groep 5 reads many of them."
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lessons": [
+      "2:lengthen-to-spell#maak-het-woord-langer-hond-of-hont"
+     ],
+     "reason": "Making a word longer is the rule groep 5 builds on."
+    },
+    {
+     "unit": "nl2-taal-woordenschat",
+     "lessons": [
+      "2:synonyms#woorden-die-hetzelfde-betekenen"
+     ],
+     "reason": "The part that asks the most of a child at this moment of the year: it writes or decides itself."
+    },
+    {
+     "unit": "nl2-taal-woorddelen",
+     "lessons": [
+      "2:diminutives-je-tje#huisje-en-stoeltje-verkleinwoorden"
+     ],
+     "reason": "The child writes the small word itself (-je, -tje, -pje): the large new thing of the last months."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:au-or-ou#weetwoorden-met-au-en-ou",
+     "reason": "Au or ou cannot be heard: the words to remember are a large part of the spelling of this half year."
+    },
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:spelling-rules#de-spellingdetective-welke-is-het",
+     "reason": "Ei or ij cannot be heard either."
+    }
+   ]
+  },
+  "year-k-literacy-end": {
+   "drop": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lesson": "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-eerste-schrijfpatronen",
+     "lesson": "K:pre-writing-strokes#omlaag-opzij-en-schuin-rechte-lijnen",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    },
+    {
+     "unit": "nlk-taal-rondjes-en-lussen",
+     "lesson": "K:pre-writing-strokes#rondje-vierkant-en-driehoek-natrekken",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    },
+    {
+     "unit": "nlk-taal-prentenboeken",
+     "lesson": "K:new-word-in-a-story#een-nieuw-woord-uit-het-prentenboek",
+     "reason": "How a child looks at a book is seen in the book corner, not on a sheet."
+    },
+    {
+     "unit": "nlk-taal-vertellen",
+     "lesson": "K:describe-and-say-more#kijk-eens-wat-ik-heb-laten-zien",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-in-gesprek",
+     "lesson": "K:voice-that-fits#zachte-stem-harde-stem",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-weetjes-en-media",
+     "lesson": "K:class-research-plan#wij-zoeken-het-uit-vragen-kijken-vinden",
+     "reason": "A moment to look at one child of groep 2 has six to eight very short parts; this subject is asked in the moment of its own unit."
+    },
+    {
+     "unit": "nlk-taal-klaar-voor-groep-3",
+     "lesson": "K:choose-a-book-and-read#zelf-een-boek-kiezen-en-alleen-lezen",
+     "reason": "How a child looks at a book is seen in the book corner, not on a sheet."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lessons": [
+      "K:rhyme#rijmt-het-of-niet"
+     ],
+     "reason": "Rhyme is what a child of groep 2 should hear without help in June."
+    },
+    {
+     "unit": "nlk-taal-woorden-sorteren",
+     "lessons": [
+      "K:two-meanings#een-woord-twee-plaatjes"
+     ],
+     "reason": "One word for two things asks more than putting a word in a group, which the middle of the year asks."
+    },
+    {
+     "unit": "nlk-taal-briefjes-en-lijstjes",
+     "lessons": [
+      "K:make-a-list#ik-maak-een-lijstje"
+     ],
+     "reason": "The signs around us are asked in the middle of the year; in June the child knows what a list is for."
+    },
+    {
+     "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+     "lessons": [
+      "K:count-syllables#sorteren-een-twee-of-drie-klappen"
+     ],
+     "reason": "Counting the claps is the step after hearing which word is long."
+    },
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lessons": [
+      "K:push-the-sounds#klanken-plakken-met-blokjes"
+     ],
+     "reason": "Putting three sounds together is the step groep 3 begins with."
+    },
+    {
+     "unit": "nlk-taal-verhalen-en-poppenkast",
+     "lessons": [
+      "K:problem-and-solution#wat-is-het-probleem-en-hoe-loopt"
+     ],
+     "level": 3,
+     "reason": "What goes wrong and what helps shows whether the child follows a story."
+    },
+    {
+     "unit": "nlk-taal-letters-ontdekken",
+     "lessons": [
+      "K:letter-identification#zoek-de-letter"
+     ],
+     "reason": "Seeing the same letter again; no child has to know a number of letters in June."
+    },
+    {
+     "unit": "nlk-taal-precies-zeggen",
+     "lessons": [
+      "K:say-it-right#zeg-het-goed-een-ei-twee-eieren"
+     ],
+     "reason": "One or more, heard in the word itself."
+    }
+   ]
+  },
+  "year-k-literacy-middle": {
+   "drop": [
+    {
+     "unit": "nlk-taal-eerste-schrijfpatronen",
+     "lesson": "K:pre-writing-strokes#omlaag-opzij-en-schuin-rechte-lijnen",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    },
+    {
+     "unit": "nlk-taal-rondjes-en-lussen",
+     "lesson": "K:pre-writing-strokes#rondje-vierkant-en-driehoek-natrekken",
+     "reason": "The hand is seen while the child draws: the teacher keeps a drawing of September, January and June side by side."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lessons": [
+      "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je"
+     ],
+     "reason": "Listening to an explanation is asked of the child every day."
+    },
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lessons": [
+      "K:rhyme#rijmt-het-of-niet"
+     ],
+     "reason": "Rhyme comes back at the end: the teacher sees what grew."
+    },
+    {
+     "unit": "nlk-taal-prentenboeken",
+     "lessons": [
+      "K:new-word-in-a-story#een-nieuw-woord-uit-het-prentenboek"
+     ],
+     "level": 3,
+     "reason": "A new word that is explained: what the child brings to every story."
+    },
+    {
+     "unit": "nlk-taal-woorden-sorteren",
+     "lessons": [
+      "K:category-sort#wat-hoort-bij-elkaar-dieren-fruit-en"
+     ],
+     "reason": "Words in a group; one word for two things comes at the end of the year."
+    },
+    {
+     "unit": "nlk-taal-briefjes-en-lijstjes",
+     "lessons": [
+      "K:print-around-us#overal-staat-iets-letters-en-tekens-om"
+     ],
+     "reason": "Knowing what a sign tells you."
+    },
+    {
+     "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+     "lessons": [
+      "K:long-and-short-words#lange-en-korte-woorden"
+     ],
+     "reason": "Hearing which word is long comes before counting the claps."
+    }
+   ]
+  },
+  "year-1-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "nlk-taal-ik-en-mijn-groep",
+     "lesson": "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+     "reason": "Talking, asking and listening to each other are heard in the circle and in the corners: the teacher uses the observation sheet of the unit."
+    },
+    {
+     "unit": "nlk-taal-eerste-schrijfpatronen",
+     "lesson": "K:pre-writing-strokes#omlaag-opzij-en-schuin-rechte-lijnen",
+     "reason": "The hand is seen in the first writing lessons of groep 3."
+    },
+    {
+     "unit": "nlk-taal-rondjes-en-lussen",
+     "lesson": "K:pre-writing-strokes#rondje-vierkant-en-driehoek-natrekken",
+     "reason": "The hand is seen in the first writing lessons of groep 3."
+    },
+    {
+     "unit": "nlk-taal-prentenboeken",
+     "lesson": "K:new-word-in-a-story#een-nieuw-woord-uit-het-prentenboek",
+     "reason": "How a child looks at a book is seen in the book corner, not on a sheet."
+    },
+    {
+     "unit": "nlk-taal-briefjes-en-lijstjes",
+     "lesson": "K:print-around-us#overal-staat-iets-letters-en-tekens-om",
+     "reason": "The first weeks of groep 3 build on sounds and letters; the signs around us were asked in groep 2."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-taal-luisteren-en-rijmen",
+     "lessons": [
+      "K:rhyme#rijmt-het-of-niet"
+     ],
+     "reason": "Rhyme shows whether a child listens to the sound of a word and not only to what it means."
+    },
+    {
+     "unit": "nlk-taal-zinnen-woorden-klankgroepen",
+     "lessons": [
+      "K:count-syllables#sorteren-een-twee-of-drie-klappen"
+     ],
+     "reason": "Counting the claps comes before hearing single sounds."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lesson": "K:beginning-sounds#begint-het-met-dezelfde-klank",
+     "reason": "The first sound of a word: the letters of the first weeks of groep 3 begin there."
+    },
+    {
+     "unit": "nlk-taal-klanken-horen",
+     "lesson": "K:push-the-sounds#klanken-plakken-met-blokjes",
+     "reason": "Putting three sounds together is the step from groep 2 to reading."
+    },
+    {
+     "unit": "nlk-taal-letters-ontdekken",
+     "lesson": "K:letter-identification#zoek-de-letter",
+     "reason": "Seeing the same letter again; no child has to know a number of letters when groep 3 begins."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "nl2-taal-praten-en-luisteren",
+     "lesson": "2:ask-to-clarify#ik-snap-het-niet-wat-vraag-ik",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl2-taal-verbonden-schrift",
+     "lesson": "2:cursive-writing#woorden-en-namen-met-een-schrijfhoofdletter",
+     "reason": "Handwriting is seen in the work of the child."
+    },
+    {
+     "unit": "nl2-taal-verhalen-begrijpen",
+     "lesson": "2:predict-and-check#voor-het-lezen-titel-plaatje-en-soort",
+     "reason": "Titles and pictures come back when the child reads the texts of this check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl2-taal-spelling-start",
+     "lessons": [
+      "2:write-aai-eeuw-words#schrijf-goed-haai-kooi-groei-leeuw-nieuw"
+     ],
+     "reason": "The child writes the words itself; v or f and z or s come back in the first unit of groep 5."
+    },
+    {
+     "unit": "nl2-taal-klankgroepen",
+     "lessons": [
+      "2:open-or-closed#manen-of-mannen-kies-en-leg-uit"
+     ],
+     "reason": "One letter or two: the first unit of groep 5 builds on this rule."
+    },
+    {
+     "unit": "nl2-taal-zinnen",
+     "lessons": [
+      "2:sentence-types#vertellen-vragen-of-uitroepen"
+     ],
+     "reason": "Statement, question or exclamation: the unit on punctuation goes on from here."
+    },
+    {
+     "unit": "nl2-taal-dieren-en-informatie",
+     "lessons": [
+      "2:compare-two-animals#twee-dieren-vergelijken-hetzelfde-en-anders"
+     ],
+     "reason": "Two animals in a short text: what is the same and what is not."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl2-taal-weetwoorden-en-verlengen",
+     "lesson": "2:au-or-ou#weetwoorden-met-au-en-ou",
+     "reason": "The words with au and ou are learned by heart and fade over the summer."
+    },
+    {
+     "unit": "nl2-taal-dieper-lezen",
+     "lesson": "2:read-and-answer#waarom-deed-ze-dat-redenen-en-gevoelens",
+     "reason": "Shows who finds a reason or a feeling in a story alone."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "drop": [
+    {
+     "unit": "nl3-taal-samen-overleggen",
+     "lesson": "3:ask-and-summarize#samenvatten-en-doorvragen",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl3-taal-boeken",
+     "lesson": "3:choose-a-book#welk-boek-past-bij-mij-kaft-en",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-gedichten-en-toneel",
+     "lesson": "3:poem-rhyme-simile-repetition#gedichten-ontdekken-rijm-vergelijking-herhaling",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl3-taal-spelling-herhalen",
+     "lessons": [
+      "3:sentence-dictation#zinnendictee-luister-schrijf-en-kijk-na"
+     ],
+     "reason": "The child writes a whole sentence: the rules of groep 4 have to work together."
+    },
+    {
+     "unit": "nl3-taal-leestekens",
+     "lessons": [
+      "3:dialogue-and-description#wat-zegt-ze-aanhalingstekens"
+     ],
+     "reason": "Quotation marks are the new punctuation of groep 5."
+    },
+    {
+     "unit": "nl3-taal-informatie-begrijpen",
+     "lessons": [
+      "3:how-sentences-connect#signaalwoorden-want-daarom-maar-daarna"
+     ],
+     "reason": "Signal words hold a text of facts together; the child meets them in every subject."
+    },
+    {
+     "unit": "nl3-taal-zinsontleding",
+     "lessons": [
+      "3:finite-verb#de-persoonsvorm-vinden-maak-er-een-vraag"
+     ],
+     "reason": "Without the finite verb there is no verb spelling."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lessons": [
+      "3:stem-plus-t#ik-werk-jij-werkt-hij-werkt-ik"
+     ],
+     "reason": "Stem plus t is the verb spelling of this half year."
+    },
+    {
+     "unit": "nl3-taal-verhalen-ontleden",
+     "lessons": [
+      "3:central-message#de-les-van-de-fabel"
+     ],
+     "reason": "The child draws a conclusion from a whole short story."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl3-taal-spelling-herhalen",
+     "lesson": "3:sound-groups-in-longer-words#klankgroepen-in-lange-woorden-tomaten-en-kapotte",
+     "reason": "Open and closed syllables in long words: the rule most mistakes come from."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lesson": "3:past-tense-verbs#liep-zag-en-at-sterke-werkwoorden",
+     "reason": "The past tense of the strong verbs is heard; who says loopte needs help now."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "drop": [
+    {
+     "unit": "nl3-taal-samen-overleggen",
+     "lesson": "3:ask-and-summarize#samenvatten-en-doorvragen",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl3-taal-spreekbeurt",
+     "lesson": "3:take-notes-and-sort#aantekeningen-maken-en-ordenen",
+     "reason": "Talking and presenting are heard: the teacher uses the observation sheet of the unit check."
+    },
+    {
+     "unit": "nl3-taal-boeken",
+     "lesson": "3:choose-a-book#welk-boek-past-bij-mij-kaft-en",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-spelling-herhalen",
+     "lesson": "3:sound-groups-in-longer-words#klankgroepen-in-lange-woorden-tomaten-en-kapotte",
+     "reason": "The rules of groep 4 come back in the words of the other spelling parts."
+    },
+    {
+     "unit": "nl3-taal-gedichten-en-toneel",
+     "lesson": "3:poem-rhyme-simile-repetition#gedichten-ontdekken-rijm-vergelijking-herhaling",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-verhaal-schrijven",
+     "lesson": "3:time-words-in-stories#niet-steeds-en-toen-andere-tijdwoorden",
+     "reason": "Writing a text of its own is not circled: the teacher lays the text of the last unit check beside this check."
+    },
+    {
+     "unit": "nl3-taal-zakelijk-schrijven",
+     "lesson": "3:write-for-a-reader#voor-wie-schrijf-ik-denk-aan-je",
+     "reason": "Writing a text of its own is not circled: the teacher lays the text of the last unit check beside this check."
+    },
+    {
+     "unit": "nl3-taal-taal-om-ons-heen",
+     "lesson": "3:compare-languages#een-woord-in-veel-talen",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-terugkijken",
+     "lesson": "3:comics-and-picture-books#strips-lezen-tekstballon-denkwolkje-geluidswoord",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    },
+    {
+     "unit": "nl3-taal-bronnen-en-media",
+     "lesson": "3:who-wrote-it-and-why#wie-schreef-de-tekst-en-waarom",
+     "reason": "A check of groep 5 stays at eight to twelve short parts; this unit is asked by its own check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl3-taal-leestekens",
+     "lessons": [
+      "3:dialogue-and-description#wie-zegt-het-vooraan-achteraan-dubbele-punt"
+     ],
+     "reason": "All signs of direct speech at once: comma, colon, quotation marks."
+    },
+    {
+     "unit": "nl3-taal-informatie-begrijpen",
+     "lessons": [
+      "3:main-idea-key-details#het-belangrijkste-van-elke-alinea"
+     ],
+     "reason": "Finding the main point is what groep 6 builds on."
+    },
+    {
+     "unit": "nl3-taal-zinsontleding",
+     "lessons": [
+      "3:subject#het-onderwerp-wie-of-wat"
+     ],
+     "reason": "The subject: groep 6 goes on with the predicate."
+    },
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lessons": [
+      "3:stem-on-d#ik-word-hij-wordt-werkwoorden-met-een"
+     ],
+     "reason": "Stem on d plus t: the hardest verb rule of groep 5."
+    },
+    {
+     "unit": "nl3-taal-verhalen-ontleden",
+     "lessons": [
+      "3:story-arc#de-spanningsboog"
+     ],
+     "reason": "The build-up of a story, used for reading and for writing."
+    },
+    {
+     "unit": "nl3-taal-woorddelen",
+     "lessons": [
+      "3:diminutives-etje-pje-kje#balletje-bloempje-kettinkje-verkleinwoorden"
+     ],
+     "reason": "The child writes the diminutive itself."
+    },
+    {
+     "unit": "nl3-taal-woordsoorten",
+     "lessons": [
+      "3:parts-of-speech#benoem-de-woordsoorten"
+     ],
+     "reason": "All word classes of groep 5 in one part."
+    },
+    {
+     "unit": "nl3-taal-leenwoorden-en-apostrof",
+     "lessons": [
+      "3:apostrophe-s#fotos-babys-en-s-ochtends-de-apostrof"
+     ],
+     "reason": "The apostrophe is a rule the child can apply; the loan words are learned by heart."
+    },
+    {
+     "unit": "nl3-taal-woordenschat",
+     "lessons": [
+      "3:literal-nonliteral#uitdrukkingen-wat-betekent-dat-echt"
+     ],
+     "reason": "Meaning beyond the word itself."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl3-taal-werkwoorden",
+     "lesson": "3:past-tense-te-de#maakte-of-speelde-verleden-tijd-met-te",
+     "reason": "The past tense with te or de belongs to the end of groep 5."
+    },
+    {
+     "unit": "nl3-taal-zinsontleding",
+     "lesson": "3:finite-verb#de-persoonsvorm-vinden-maak-er-een-vraag",
+     "reason": "The finite verb carries all verb spelling: it is the core of the year."
+    }
+   ]
+  }
+ }
+}

@@ -19,7 +19,14 @@
      "point": "K:position-words",
      "title": "Hvor er den? På, under, ved siden av",
      "objective": "Barna bruker ordene på, under, ved siden av, øverst, i midten og nederst om hvor noe er, og setter ring rundt bildet på stedet som nevnes.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-064",
@@ -60,7 +67,14 @@
      "point": "K:position-words",
      "title": "Venstre og høyre, inni og utenfor",
      "objective": "Barna finner venstre og høyre side av en strek og hva som er inni og utenfor en stor figur, og setter ring rundt hvert bilde på stedet som nevnes.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-065",
@@ -104,10 +118,10 @@
      "objective": "Barna sammenligner bildene i en rad og setter ring rundt det største eller det høyeste.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -152,10 +166,10 @@
      "objective": "Barna setter ring rundt det lengste bildet i hver rad og rundt alle de store bildene i en blandet gruppe.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -201,10 +215,10 @@
      "objective": "Barna ordner tre og fem bilder etter størrelse og nummererer dem fra 1 (minst) til 3 eller 5 (størst).",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -249,10 +263,10 @@
      "objective": "Barna ordner fire bilder etter høyde og nummererer dem fra 1 (lavest) til 4 (høyest).",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -293,10 +307,10 @@
      "objective": "Barna ser på to ting fra hverdagen, tenker på hvordan de er i virkeligheten, og setter ring rundt den tyngste.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -338,10 +352,10 @@
      "objective": "Barna ser på en blandet gruppe bilder, teller hver sort for seg og skriver hvor mange det er av hver.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -400,10 +414,10 @@
      "objective": "Barna gir hver ting nøyaktig én makker ved å tegne en strek mellom dem, én og én.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -451,13 +465,7 @@
        "rel": "teaches",
        "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Overgangen mellom barnehage og skole"
-      },
-      {
-       "rel": "prepares",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -507,10 +515,10 @@
      "objective": "Barna ser raskt på en liten gruppe og setter ring rundt hvor mange det er, uten å telle én og én.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -563,13 +571,7 @@
        "rel": "teaches",
        "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Overgangen mellom barnehage og skole"
-      },
-      {
-       "rel": "prepares",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -620,10 +622,10 @@
      "objective": "Barna leser et tall og fargelegger eller tegner nøyaktig så mange, og stopper når de når tallet.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -676,13 +678,7 @@
        "rel": "teaches",
        "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Overgangen mellom barnehage og skole"
-      },
-      {
-       "rel": "prepares",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -731,10 +727,10 @@
      "objective": "Barna sporer og skriver tallene 0 til 4, begynner hvert tall ved den oransje prikken og følger pilene.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -786,10 +782,10 @@
      "objective": "Barna sporer tallene 5 til 9 og så alle tallene fra 0 til 9, med start ved den oransje prikken.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -842,10 +838,10 @@
      "objective": "Barna sporer tallene fra 1 til 10, teller bildene i en rad og sporer tallet som viser hvor mange det er.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -897,10 +893,10 @@
      "objective": "Barna teller to grupper av samme slag, én på rad og én spredt, skriver hvor mange det er i hver og setter ring rundt ✓ eller ✗ for om det er like mange.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -941,10 +937,10 @@
      "objective": "Barna leser tallet i hver del av et bilde og fargelegger delen med fargen koden gir for det tallet.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1006,10 +1002,10 @@
      "objective": "Barna trekker strek fra hvert bilde til en makker i den andre raden, setter ring rundt raden som har flest og fargelegger stjernen når det er like mange.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1050,10 +1046,10 @@
      "objective": "Barna sammenligner to grupper og setter ring rundt gruppen med flest eller gruppen med færrest.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1104,10 +1100,10 @@
      "objective": "Barna ser på tre grupper i hver rad, finner de to gruppene som har like mange og setter ring rundt begge.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1153,10 +1149,10 @@
      "objective": "Barna teller en gruppe på opptil 9 bilder, tegner én til eller krysser ut én slik merket sier, og skriver hvor mange det er nå.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1197,10 +1193,10 @@
      "objective": "Barna ser på to tall fra 1 til 10 i hver rute, finner det største og fargelegger det.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1248,10 +1244,10 @@
      "objective": "Barna ser på en stor gruppe, setter ring rundt det beste anslaget av to tall og sjekker etterpå ved å telle.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1296,10 +1292,10 @@
      "objective": "Barna viser et antall med tellestreker, der den femte streken går på skrå over de fire første, og leser tellestreker som et tall.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1338,10 +1334,10 @@
      "objective": "Barna skriver navnet sitt med én bokstav i hver rute, teller bokstavene, skriver navnet til en venn og setter ring rundt navnet med flest bokstaver.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1398,10 +1394,10 @@
      "objective": "Barna kjenner igjen og navngir sirkel, kvadrat, trekant og rektangel, også når figuren er snudd eller smal, og fargelegger figurer etter en figurkode.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1455,10 +1451,10 @@
      "objective": "Barna leter i et fullt bilde etter alle bildene eller figurene som er like den i ruten, og setter ring rundt alle.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1497,10 +1493,10 @@
      "objective": "Barna ser på bilder av ting fra hverdagen og fargelegger figuren tingen har: sirkel eller rektangel.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1543,10 +1539,10 @@
      "objective": "Barna teller sidene på en figur, skriver tallet og trekker strek fra hver figur til antallet sider den har.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1596,10 +1592,10 @@
      "objective": "Barna legger tangrambrikker sammen til en figur og tegner strekene der brikkene møtes inni en figur.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1642,10 +1638,10 @@
      "objective": "Barna teller trekantene og kvadratene i tangrambilder og skriver hvor mange det er av hver.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1688,10 +1684,10 @@
      "objective": "Barna sorterer figurer i flate figurer og romfigurer og trekker strek til riktig kurv: flate figurer til venstre, romfigurer til høyre.",
      "standards": [
       {
-       "rel": "ahead",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1733,10 +1729,10 @@
      "objective": "Barna kobler kule, kube, sylinder, kjegle, prisme og pyramide til ting fra hverdagen med samme form, og sier navnet på romfiguren.",
      "standards": [
       {
-       "rel": "ahead",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1770,7 +1766,14 @@
      "point": "K:mirror-image",
      "title": "Speilbilder",
      "objective": "Barna ser på et bilde og velger det bildet som viser det slik et speil ville vist det.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-063",
@@ -1821,10 +1824,10 @@
      "objective": "Barna leser et mønster høyt, finner enheten som gjentar seg og setter ring rundt det som kommer etter, i mønstre med to og tre deler.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1868,10 +1871,10 @@
      "objective": "Barna finner det som kommer etter i AABB-mønstre og det som hører hjemme i en tom rute midt i et mønster.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1916,10 +1919,10 @@
      "objective": "Barna finner det som kommer etter i mønstre der det som endrer seg, er størrelsen (stor, liten) eller retningen (opp, ned).",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -1964,10 +1967,10 @@
      "objective": "Barna finner gruppen som kommer etter i et mønster som vokser, og figuren som kommer etter i et mønster av geometriske figurer.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2012,10 +2015,10 @@
      "objective": "Barna setter bildene i en gruppe sammen to og to og sier at tallet er et partall når alle har en makker, og et oddetall når én blir til overs.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2060,10 +2063,10 @@
      "objective": "Barna sier de sju ukedagene i rekkefølge fra mandag og nummererer dem fra 1 til 7.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2119,10 +2122,10 @@
      "objective": "Barna sporer tallene fra 11 til 20, med start ved den oransje prikken, og ser at alle tallene har to sifre.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2170,13 +2173,7 @@
        "rel": "teaches",
        "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Overgangen mellom barnehage og skole"
-      },
-      {
-       "rel": "prepares",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2218,10 +2215,10 @@
      "objective": "Barna teller langs en tallstripe til 10 og til 20 og skriver tallene som mangler.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2275,10 +2272,10 @@
      "objective": "Barna trekker strek fra prikk til prikk i tallrekkefølge, fra 1 til 10 og fra 11 til 20, til bildet er ferdig.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2329,10 +2326,10 @@
      "objective": "Barna trekker strek fra prikk til prikk i riktig rekkefølge til bildet kommer fram, og bruker tallrekka helt til 20.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2376,10 +2373,10 @@
      "objective": "Barna leser tallet i hver del av et bilde med mange deler og fargelegger delen med fargen som hører til tallet.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2422,10 +2419,10 @@
      "objective": "Barna skriver tallet som kommer før og tallet som kommer etter, og teller baklengs fra 10.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2479,10 +2476,10 @@
      "objective": "Barna skriver tallet som kommer mellom to tall, og trekker strek fra prikk til prikk mens de teller baklengs fra 10 til 1.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2537,10 +2534,10 @@
      "objective": "Barna starter på tallet som står på en lukket eske, teller videre på bildene ved siden av og skriver hvor mange det er til sammen, opp til 10.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2579,7 +2576,14 @@
      "point": "K:ordinal-position",
      "title": "Første, andre, tredje",
      "objective": "Barna finner første, andre, tredje og senere plass i en rekke ved å telle fra den enden som er merket med pil eller flagg.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-030",
@@ -2627,7 +2631,14 @@
      "point": "K:ordinal-position",
      "title": "Hvilken plass? Tell fra begge sider",
      "objective": "Barna skriver plassen til merkede bilder i en rekke og teller fra flagget, som kan stå i den ene eller den andre enden.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-031",
@@ -2692,10 +2703,10 @@
      "objective": "Barna setter ring rundt ti av 11 til 19 ruter, skriver hvor mange som er igjen og skriver tallet, for eksempel ti og tre er 13.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2730,10 +2741,10 @@
      "objective": "Barna teller det som er i to tierruter, én full og én med 1 til 9, skriver tallet og fullfører regnestykket med ti og resten.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2775,10 +2786,10 @@
      "objective": "Barna leser et tall over ti og tegner like mange prikker i to tierruter, med den første tierruta full før de begynner på den andre.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2814,10 +2825,10 @@
      "objective": "Barna skriver tallet som mangler i en tallvenn der ti er den ene delen og det hele er et tall fra 11 til 19.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2867,10 +2878,10 @@
      "objective": "Barna legger to grupper sammen, teller alle og skriver hvor mange det er til sammen.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2910,10 +2921,10 @@
      "objective": "Barna ser på en tierrute der noen prikker er strøket over, teller prikkene som er igjen og skriver hvor mange det er.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2954,10 +2965,10 @@
      "objective": "Barna lytter til regnefortellinger der to grupper legges sammen, fargelegger bildene slik fortellingen sier, lar resten stå hvite og skriver tallene.",
      "standards": [
       {
-       "rel": "ahead",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -2999,10 +3010,10 @@
      "objective": "Barna lytter til regnefortellinger der noen kommer til eller noen går bort, tegner dem i ruta og skriver svaret.",
      "standards": [
       {
-       "rel": "ahead",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3044,10 +3055,10 @@
      "objective": "Barna regner ut pluss- og minusstykker og fargelegger hver figur med fargen som hører til svaret.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3104,10 +3115,10 @@
      "objective": "Barna deler et tall opp til 10 i to deler og skriver delen som mangler i den stiplede sirkelen.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3159,10 +3170,10 @@
      "objective": "Barna deler 6 og 7 i to deler, fargelegger delene i rødt og blått og skriver delen som mangler i tallvennene.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3216,10 +3227,10 @@
      "objective": "Barna skriver delen som mangler i tallvenner der det hele er 8 eller 9.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3276,10 +3287,10 @@
      "objective": "Barna skriver delen som mangler i hver etasje i et tallhus og finner alle måtene å dele tallet på taket i to deler.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3334,10 +3345,10 @@
      "objective": "Barna ser hvor mange det er i alt og hvor mange som synes, finner hvor mange som gjemmer seg under koppen, med tall opp til 9, og fargelegger delene av 5 og 10 i en tierrute.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3386,16 +3397,10 @@
      "objective": "Barna finner hvor mange prikker som mangler for å lage 10, og hvor mange som gjemmer seg under koppen når det er 10 i alt.",
      "standards": [
       {
-       "rel": "ahead",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
-      },
-      {
-       "rel": "prepares",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3443,10 +3448,10 @@
      "objective": "Barna finner tiervennene, de to tallene som er 10 til sammen, med og uten telleprikker, og skriver tallet som mangler.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -3503,10 +3508,10 @@
      "objective": "Barna legger sammen de to delene i en tallvenn og skriver det hele, med tall fra 6 til 10, i den stiplede sirkelen.",
      "standards": [
       {
-       "rel": "prepares",
-       "framework": "LK20",
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
        "code": null,
-       "title": "Kompetansemål etter 2. trinn"
+       "title": "Antall, rom og form"
       }
      ],
      "paper": [
@@ -6849,12 +6854,6 @@
      "standards": [
       {
        "rel": "teaches",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
-      },
-      {
-       "rel": "prepares",
        "framework": "LK20",
        "code": null,
        "title": "Kompetansemål etter 2. trinn"
@@ -12450,12 +12449,6 @@
        "framework": "LK20",
        "code": null,
        "title": "Kompetansemål etter 2. trinn"
-      },
-      {
-       "rel": "prepares",
-       "framework": "LK20",
-       "code": null,
-       "title": "Kompetansemål etter 2. trinn"
       }
      ],
      "paper": [
@@ -13436,6 +13429,12 @@
      "title": "Forfatter og illustratør: hvem har laget boka?",
      "objective": "Elevene finner tittel, forfatter og illustratør på en bok og vet hva de to gjør.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 2. trinn"
+      },
       {
        "rel": "prepares",
        "framework": "LK20",
@@ -22973,7 +22972,14 @@
      "point": "K:same-different-visual",
      "title": "Likt og ulikt: finn den som er annerledes",
      "objective": "Barna ser på alle bildene i en rad og setter ring rundt det ene som er annerledes, og trekker en strek mellom de 6 bildeparene som er helt like.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-039",
@@ -23010,7 +23016,14 @@
      "point": "K:spot-the-difference",
      "title": "Hva er forandret? Tre feil og tre tomme steder",
      "objective": "Barna sammenligner bildet øverst og bildet nederst del for del, setter ring rundt de 3 store feilene og rundt de 3 tomme stedene der noe mangler, og krysser av i en rute for hver.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-397",
@@ -23058,7 +23071,14 @@
      "point": "K:shadow-closure",
      "title": "Skygger og deler av bilder",
      "objective": "Barna kobler hvert bilde til skyggen med samme omriss (4 til 6 par), og ser på den øverste delen av et bilde og setter ring rundt det hele bildet den hører til, blant tre bilder.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-057",
@@ -23097,7 +23117,14 @@
      "point": "K:mazes",
      "title": "Labyrint: finn veien fram",
      "objective": "Barna ser over labyrinten før de starter, tegner én sammenhengende strek langs veien fra starten til målet og går tilbake når veien stopper.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
      "paper": [
       {
        "type": "K-405",

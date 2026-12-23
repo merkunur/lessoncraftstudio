@@ -97,6 +97,8 @@ export const countedLessons = (u: Unit) => u.lessons.filter((l) => !l.extra && !
 /** the subject of the preschool theme units (Stage D-4): a theme week with four daily blocks */
 export const THEME_SUBJECT = 'theme';
 /** the texts of a page about a preschool theme: a text written for preschool (`<key>_P`, Swedish förskola) stands in for the general one */
+/** a text of one grade (key_K: the Norwegian barnehage) stands over the general one */
+export const gradeTexts = (ui: UnitUi, grade: string): UnitUi => Object.assign({}, ui, Object.fromEntries(Object.entries(ui).filter(([k]) => k.endsWith('_' + grade)).map(([k, v]) => [k.slice(0, -1 - grade.length), v])));
 export const preschoolTexts = (ui: UnitUi): UnitUi => Object.assign({}, ui, Object.fromEntries(Object.entries(ui).filter(([k]) => k.endsWith('_P')).map(([k, v]) => [k.slice(0, -2), v])));
 /** the Teacher-only observation checklist of a preschool theme unit (scripts/units/build-guide.js) */
 export const unitChecklistFile = (unit: Unit) => `units/${unit.id}/observation-checklist`;

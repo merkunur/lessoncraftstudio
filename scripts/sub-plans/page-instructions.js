@@ -64,7 +64,7 @@ for (const b of plan) {
   if (HAND[b.core]) { out[b.core] = HAND[b.core]; continue; }
   if (OLD.includes(b.type)) continue;
   if (out[b.core] || !fs.existsSync(f)) continue;
-  const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/ (?:Made with|Créé avec) .*$/, '');
+  const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/-[⁠​]?t[⁠​]? [⁠​]?u(?!\p{L})/gu, '-tu').replace(/ (?:Made with|Créé avec) .*$/, '');
   if (READ && bare(text.replace(/[\u2060\u200b\u00ad]/g, '')).includes(bare(own))) continue;
   if (READ) { const d = readDirection(b.type, b.title, text); if (d) out[b.core] = d; else bad.push(b.type + ' ' + b.core + ': ' + text.slice(0, 160)); continue; }
   if (text.includes(own)) continue;

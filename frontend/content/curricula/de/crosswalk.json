@@ -11417,6 +11417,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the animals of the rocky shore",
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11451,6 +11455,10 @@
   },
   "2:thermometer-celsius": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the testing of old weather signs",
    "by": "authored"
   },
   "2:ice-melt-fastest": {
@@ -12160,6 +12168,14 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for comparing ways of learning",
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for choosing among objects that meet the same need",
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -13195,12 +13211,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the traces of people in nature nearby",
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the way of goods between countries",
    "by": "authored"
   },
   "2:why-countries-trade": {
@@ -13229,6 +13253,10 @@
   },
   "2:moses-and-pesach": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story behind the Hindu feast of lights",
    "by": "authored"
   },
   "2:places-and-ways-of-life": {
@@ -13291,6 +13319,10 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a home of the 1960s",
    "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
@@ -13380,8 +13412,16 @@
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
   },
+  "2:primstav": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the old Norwegian calendar stick",
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what a child can do when a right is broken",
    "by": "authored"
   },
   "2:freedom-of-conscience": {
@@ -13475,6 +13515,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the temples of Hindus and Buddhists",
+   "by": "authored"
+  },
   "2:golden-rule": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
@@ -13491,6 +13535,16 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "M.3.1.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -13607,12 +13661,24 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:overseas-france": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:where-people-live-landscapes": {
@@ -13759,6 +13825,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
@@ -13797,6 +13867,14 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the hunter-gatherers of the Old Stone Age",
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the cave paintings of the Old Stone Age",
    "by": "authored"
   },
   "3:first-farmers": {
@@ -13865,6 +13943,18 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -13965,6 +14055,10 @@
   },
   "3:childrens-rights": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the right of every child to go to school",
    "by": "authored"
   },
   "3:human-rights-why": {
@@ -14840,6 +14934,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for common illnesses and how they spread",
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14854,6 +14952,10 @@
   },
   "2:balanced-menu": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a balanced menu",
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the cooking of a simple meal",
    "by": "authored"
   },
   "2:portions-of-each-food-group": {

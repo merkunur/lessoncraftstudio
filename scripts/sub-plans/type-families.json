@@ -1,6 +1,12 @@
 {
  "$comment": "The worksheet family of each type the English and German sub packs use (scripts/sub-plans/type-families.js, from the catalogue table); kind: the kind of text of a reading-comprehension type; topic: a second family for a type that teaches what another family teaches. A week day hands out no family (or topic) twice, except a story and an informational text.",
  "types": {
+  "G1-021": {
+   "family": "feelings"
+  },
+  "G1-028": {
+   "family": "maps"
+  },
   "G1-052": {
    "family": "syllable-reading"
   },
@@ -33,6 +39,93 @@
   },
   "G1-063": {
    "family": "sentence-building"
+  },
+  "G1-065": {
+   "family": "human-body"
+  },
+  "G1-066": {
+   "family": "human-body"
+  },
+  "G1-067": {
+   "family": "healthy-habits"
+  },
+  "G1-071": {
+   "family": "science-sort"
+  },
+  "G1-072": {
+   "family": "science-sort"
+  },
+  "G1-074": {
+   "family": "science-sort"
+  },
+  "G1-075": {
+   "family": "measurement"
+  },
+  "G1-076": {
+   "family": "science-sort"
+  },
+  "G1-077": {
+   "family": "science-match"
+  },
+  "G1-078": {
+   "family": "science-match"
+  },
+  "G1-079": {
+   "family": "science-sort"
+  },
+  "G1-080": {
+   "family": "science-match"
+  },
+  "G1-081": {
+   "family": "sorting-categories"
+  },
+  "G1-082": {
+   "family": "sorting-categories"
+  },
+  "G1-083": {
+   "family": "maps"
+  },
+  "G1-084": {
+   "family": "maps"
+  },
+  "G1-085": {
+   "family": "calendar"
+  },
+  "G1-086": {
+   "family": "calendar"
+  },
+  "G1-087": {
+   "family": "sorting-categories"
+  },
+  "G1-088": {
+   "family": "calendar"
+  },
+  "G1-089": {
+   "family": "seasons"
+  },
+  "G1-090": {
+   "family": "calendar"
+  },
+  "G1-091": {
+   "family": "telling-time"
+  },
+  "G1-092": {
+   "family": "story-sequencing"
+  },
+  "G1-093": {
+   "family": "family"
+  },
+  "G1-094": {
+   "family": "feelings"
+  },
+  "G1-098": {
+   "family": "maps"
+  },
+  "G1-099": {
+   "family": "maps"
+  },
+  "G1-100": {
+   "family": "maps"
   },
   "G1-101": {
    "family": "picture-arithmetic"
@@ -155,6 +248,9 @@
   },
   "G1-160": {
    "family": "sorting-categories"
+  },
+  "G1-162": {
+   "family": "weather-symbols"
   },
   "G1-164": {
    "family": "spelling-rules"
@@ -506,6 +602,9 @@
    "family": "days-and-months"
   },
   "G1-321": {
+   "family": "days-and-months"
+  },
+  "G1-322": {
    "family": "days-and-months"
   },
   "G1-323": {
@@ -982,6 +1081,9 @@
   "G1-640": {
    "family": "animal-life-cycles"
   },
+  "G1-641": {
+   "family": "plants"
+  },
   "G1-653": {
    "family": "feelings"
   },
@@ -1193,6 +1295,9 @@
   "G1-759": {
    "family": "road-safety"
   },
+  "G1-761": {
+   "family": "science-sort"
+  },
   "G1-762": {
    "family": "healthy-habits"
   },
@@ -1238,6 +1343,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G1-802": {
+   "family": "family"
+  },
   "G1-806": {
    "family": "spelling-rules"
   },
@@ -1270,6 +1378,9 @@
   },
   "G1-870": {
    "family": "science-match"
+  },
+  "G1-876": {
+   "family": "habitats"
   },
   "G1-882": {
    "family": "phonological-awareness"
@@ -1318,6 +1429,18 @@
   "G1-922": {
    "family": "word-problems"
   },
+  "G1-952": {
+   "family": "science-sort"
+  },
+  "G1-954": {
+   "family": "healthy-habits"
+  },
+  "G1-955": {
+   "family": "plants"
+  },
+  "G1-958": {
+   "family": "sorting-categories"
+  },
   "G1-959": {
    "family": "maps"
   },
@@ -1362,6 +1485,72 @@
   },
   "G2-062": {
    "family": "capitals-punctuation"
+  },
+  "G2-064": {
+   "family": "human-body"
+  },
+  "G2-065": {
+   "family": "human-body"
+  },
+  "G2-067": {
+   "family": "science-match"
+  },
+  "G2-068": {
+   "family": "habitats"
+  },
+  "G2-071": {
+   "family": "weather-symbols"
+  },
+  "G2-072": {
+   "family": "science-sort"
+  },
+  "G2-073": {
+   "family": "science-sort"
+  },
+  "G2-077": {
+   "family": "science-match"
+  },
+  "G2-079": {
+   "family": "healthy-habits"
+  },
+  "G2-080": {
+   "family": "healthy-habits"
+  },
+  "G2-082": {
+   "family": "feelings"
+  },
+  "G2-083": {
+   "family": "all-about-me"
+  },
+  "G2-084": {
+   "family": "all-about-me"
+  },
+  "G2-087": {
+   "family": "all-about-me"
+  },
+  "G2-088": {
+   "family": "story-sequencing"
+  },
+  "G2-090": {
+   "family": "maps"
+  },
+  "G2-091": {
+   "family": "maps"
+  },
+  "G2-092": {
+   "family": "science-sequence"
+  },
+  "G2-093": {
+   "family": "weather-symbols"
+  },
+  "G2-094": {
+   "family": "maps"
+  },
+  "G2-095": {
+   "family": "habitats"
+  },
+  "G2-096": {
+   "family": "maps"
   },
   "G2-103": {
    "family": "spelling-rules"
@@ -1942,6 +2131,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-416": {
+   "family": "healthy-habits"
+  },
   "G2-472": {
    "family": "money"
   },
@@ -2066,8 +2258,26 @@
    "family": "reading-comprehension",
    "kind": "story"
   },
+  "G2-584": {
+   "family": "science-sort"
+  },
+  "G2-585": {
+   "family": "science-sort"
+  },
+  "G2-596": {
+   "family": "science-sort"
+  },
+  "G2-597": {
+   "family": "science-sort"
+  },
+  "G2-601": {
+   "family": "plants"
+  },
   "G2-612": {
    "family": "healthy-habits"
+  },
+  "G2-614": {
+   "family": "all-about-me"
   },
   "G2-615": {
    "family": "science-match"
@@ -2224,6 +2434,9 @@
   "G2-690": {
    "family": "science-sort"
   },
+  "G2-691": {
+   "family": "science-sort"
+  },
   "G2-692": {
    "family": "science-sort"
   },
@@ -2344,6 +2557,9 @@
   "G2-741": {
    "family": "sentence-building"
   },
+  "G2-743": {
+   "family": "science-sort"
+  },
   "G2-746": {
    "family": "science-sort"
   },
@@ -2375,6 +2591,27 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-777": {
+   "family": "maps"
+  },
+  "G2-800": {
+   "family": "healthy-habits"
+  },
+  "G2-803": {
+   "family": "healthy-habits"
+  },
+  "G2-809": {
+   "family": "healthy-habits"
+  },
+  "G2-810": {
+   "family": "healthy-habits"
+  },
+  "G2-830": {
+   "family": "family"
+  },
+  "G2-857": {
+   "family": "habitats"
+  },
   "G2-872": {
    "family": "spelling-rules"
   },
@@ -2397,6 +2634,21 @@
   },
   "G2-900": {
    "family": "science-sort"
+  },
+  "G2-901": {
+   "family": "maps"
+  },
+  "G2-902": {
+   "family": "measurement"
+  },
+  "G2-903": {
+   "family": "plants"
+  },
+  "G2-911": {
+   "family": "family"
+  },
+  "G2-912": {
+   "family": "family"
   },
   "G2-919": {
    "family": "write-the-word"
@@ -2481,6 +2733,54 @@
   "G3-063": {
    "family": "synonyms"
   },
+  "G3-101": {
+   "family": "spelling-rules"
+  },
+  "G3-102": {
+   "family": "spelling-rules"
+  },
+  "G3-104": {
+   "family": "verb-forms"
+  },
+  "G3-105": {
+   "family": "verb-forms"
+  },
+  "G3-106": {
+   "family": "verb-forms"
+  },
+  "G3-107": {
+   "family": "verb-forms"
+  },
+  "G3-108": {
+   "family": "verb-forms"
+  },
+  "G3-109": {
+   "family": "spelling-rules"
+  },
+  "G3-110": {
+   "family": "spelling-rules"
+  },
+  "G3-111": {
+   "family": "word-classes"
+  },
+  "G3-112": {
+   "family": "word-classes"
+  },
+  "G3-113": {
+   "family": "synonyms"
+  },
+  "G3-114": {
+   "family": "spelling-rules"
+  },
+  "G3-115": {
+   "family": "spelling-rules"
+  },
+  "G3-116": {
+   "family": "spelling-rules"
+  },
+  "G3-117": {
+   "family": "spelling-rules"
+  },
   "G3-173": {
    "family": "mental-math"
   },
@@ -2495,6 +2795,9 @@
   },
   "G3-184": {
    "family": "multiplication-tables"
+  },
+  "G3-201": {
+   "family": "matching"
   },
   "G3-215": {
    "family": "science-match"
@@ -2559,6 +2862,9 @@
   },
   "G3-261": {
    "family": "verb-forms"
+  },
+  "G3-262": {
+   "family": "sorting-categories"
   },
   "G3-301": {
    "family": "arrays-multiplication"
@@ -2848,6 +3154,9 @@
   "G3-410": {
    "family": "multiplication-tables"
   },
+  "G3-417": {
+   "family": "sorting-categories"
+  },
   "G3-422": {
    "family": "science-match"
   },
@@ -2857,8 +3166,17 @@
   "G3-442": {
    "family": "odd-one-out"
   },
+  "G3-443": {
+   "family": "capitals-punctuation"
+  },
   "G3-446": {
    "family": "word-parts"
+  },
+  "G3-448": {
+   "family": "spelling-rules"
+  },
+  "G3-449": {
+   "family": "compound-words"
   },
   "G3-450": {
    "family": "word-parts"
@@ -2869,7 +3187,14 @@
   "G3-452": {
    "family": "verb-forms"
   },
+  "G3-454": {
+   "family": "word-classes"
+  },
   "G3-465": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-468": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },
@@ -2991,6 +3316,9 @@
   "G3-535": {
    "family": "verb-forms"
   },
+  "G3-536": {
+   "family": "verb-forms"
+  },
   "G3-540": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3031,9 +3359,16 @@
   "G3-569": {
    "family": "story-sequencing"
   },
+  "G3-574": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-576": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-600": {
+   "family": "earth-and-space"
   },
   "G3-604": {
    "family": "healthy-habits"
@@ -3158,6 +3493,9 @@
   "G3-658": {
    "family": "word-classes"
   },
+  "G3-659": {
+   "family": "sentence-building"
+  },
   "G3-660": {
    "family": "sentence-building"
   },
@@ -3200,6 +3538,13 @@
   "G3-679": {
    "family": "feelings"
   },
+  "G3-684": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-685": {
+   "family": "rhyming-words"
+  },
   "G3-692": {
    "family": "feelings"
   },
@@ -3208,6 +3553,9 @@
   },
   "G3-697": {
    "family": "story-sequencing"
+  },
+  "G3-699": {
+   "family": "sentence-building"
   },
   "G3-702": {
    "family": "story-sequencing"
@@ -3408,9 +3756,19 @@
   "G3-784": {
    "family": "feelings"
   },
+  "G3-829": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-837": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G3-860": {
+   "family": "family"
+  },
+  "G3-865": {
+   "family": "science-sort"
   },
   "G3-867": {
    "family": "science-match"
@@ -3424,6 +3782,9 @@
   "G3-882": {
    "family": "healthy-habits"
   },
+  "G3-893": {
+   "family": "family"
+  },
   "G3-910": {
    "family": "multiplication-tables"
   },
@@ -3435,6 +3796,13 @@
   },
   "G3-920": {
    "family": "science-sort"
+  },
+  "G3-934": {
+   "family": "prepositions"
+  },
+  "G3-941": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-970": {
    "family": "reading-comprehension",
@@ -3464,6 +3832,10 @@
    "kind": "lesson"
   },
   "G3-979": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-980": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },
@@ -4633,6 +5005,9 @@
   "K-778": {
    "family": "recycling"
   },
+  "K-783": {
+   "family": "maps"
+  },
   "K-785": {
    "family": "all-about-me"
   },
@@ -4678,6 +5053,12 @@
   },
   "K-854": {
    "family": "healthy-habits"
+  },
+  "K-857": {
+   "family": "secret-code"
+  },
+  "K-870": {
+   "family": "feelings"
   },
   "K-871": {
    "family": "matching"
@@ -4806,6 +5187,9 @@
    "family": "question-words"
   },
   "K-938": {
+   "family": "sorting-categories"
+  },
+  "K-939": {
    "family": "sorting-categories"
   },
   "K-940": {

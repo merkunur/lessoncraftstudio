@@ -7,5 +7,5 @@ module.exports = makeType(PAGES, {
   i18n: { en: { title: "Write a Letter or an Invitation (Swedish)", instruction: "Write the letter with the sentence starters." } },
 });
 // each level is one of the two: level 2 the letter, levels 1 and 3 the invitation (native review 2026-12-22)
-module.exports.copyStrings = (strings, { difficulty }) => ({ ...strings, title: Number(difficulty) === 2 ? 'Skriva ett brev' : 'Skriva en inbjudan' });
+module.exports.copyStrings = (strings, { locale, difficulty }) => (locale !== 'sv' ? strings : { ...strings, title: Number(difficulty) === 2 ? 'Skriva ett brev' : 'Skriva en inbjudan' }); // Swedish only: Norwegian keeps its own title (2026-12-23)
 Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-779'));

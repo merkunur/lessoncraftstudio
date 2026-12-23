@@ -27,27 +27,79 @@ const fit = (...texts) => texts.find((t) => t.length <= 160) || texts[texts.leng
 module.exports = {
   locale: 'nl', SUBJECTS, GRADES, POSITIONS,
   weekSlug: 'week',
+  // het Nederlandse schooljaar heeft hooguit 40 lesweken
+  schoolWeeks: 40,
   slug: (S, G) => 'invalles-' + S.slug + '-' + G.slug,
   week: (S, G, w, n) => ({
     title: 'Invalles ' + S.word + ', ' + G.word + ': week ' + w,
     metaTitle: 'Invalles ' + S.word + ' ' + G.word + ', week ' + w + ': herhaling',
-    metaDescription: fit(...[' van het schooljaar', ''].map((of) => 'Invalles ' + S.word + ' voor ' + G.word + ', week ' + w + of + ': ' + n + ' werkbladen die alleen herhalen wat de klas al kent, 45 minuten, met draaiboek voor de invaller.')),
+    metaDescription: fit(...[' van het schooljaar', ''].map((of) => 'Invalles ' + S.word + ' voor ' + G.word + ', week ' + w + of + ': ' + n + ' werkbladen die alleen herhalen wat de groep al kan, 45 minuten, met draaiboek voor de invaller.')),
   }),
   fixed: (S, G, P, n) => ({
     title: 'Invalles ' + S.word + ', ' + G.word + ': ' + P.word,
     metaTitle: 'Invalles ' + S.word + ' ' + G.word + ': ' + P.short,
     metaDescription: 'Invalles ' + S.word + ' voor ' + G.word + ' ' + P.meta + ': ' + n + ' werkbladen om te herhalen, 45 minuten, met draaiboek voor de invaller.',
   }),
-  SLOTS: require('./_lesson-slots.js'),
+  // rekenen (nakijkronde 2026-12-22): twee bladen voor iedereen in 45 minuten. Tien minuten samen beginnen, twee keer een kwartier met een
+  // blad, vijf minuten samen afsluiten; het blad van begin en eind is een reserveblad (lists/nl-rings-rekenen.js)
+  SLOTS: { ...require('./_lesson-slots.js'), math: [['morning', false, 10], ['math', true, 15], ['numbers|problems|logic', false, 15], ['closing', false, 5]] },
+  typeCap: (g, s) => (s === 'math' ? 5 : 0),
+  preferFresh: (g, s) => (s === 'math' ? 230 : 0),
+  pause: (grade, subject, week, key) => require('./nl-rings-taal-2.js').pause(grade, subject, week, key) || require('./nl-rings-rekenen.js').pause(grade, subject, week, key),
+  oral: (grade, subject, week, key) => require('./nl-rings-taal-5.js')(grade, subject, week, key) || require('./nl-rings-taal-2.js')(grade, subject, week, key) || require('./nl-rings-taal-4.js')(grade, subject, week, key) || (subject === 'literacy' ? require('./nl-rings.js')(grade, subject, week, key) : require('./nl-rings-rekenen.js').oral(grade, subject, week, key)),
+  // taal groep 3: a task with pictures only is not called Lezen (ui.nl.json block_sprache)
+  keyOf: (s, e) => (s === 'literacy' && require('./nl-rings-taal-2.js').KEY[e.type]) || (s === 'literacy' && e.kind === 'reading' && ['K-043', 'K-235', 'K-351', 'K-379'].includes(e.type) ? 'sprache' : null),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
   // plan, lessons or pool do not exist yet is skipped; a NEW group goes at the END, so the lessons before it keep their pages.
   ORDER: [
-    ...['K', '1', '2', '3'].flatMap((g) => [['fixed', g, 'math'], ['fixed', g, 'literacy']]),
-    ...['K', '1', '2', '3'].flatMap((g) => [['weeks', g, 'literacy'], ['weeks', g, 'math']]),
+    ...['K', '1', '2', '3'].flatMap((g) => [['fixed', g, 'math'], ['fixed', g, 'literacy']]).filter(([, g, s]) => !(g === '1' && s === 'literacy')).filter(([, g, s]) => !(g === '2' && s === 'literacy')).filter(([, g, s]) => !(g === 'K' && s === 'literacy')).filter(([, g, s]) => !(g === '3' && s === 'literacy')),
+    ...['K', '1', '2', '3'].flatMap((g) => [['weeks', g, 'literacy'], ['weeks', g, 'math']]).filter(([, g, s]) => !(g === '1' && s === 'literacy')).filter(([, g, s]) => !(g === '2' && s === 'literacy')).filter(([, g, s]) => !(g === 'K' && s === 'literacy')).filter(([, g, s]) => !(g === '3' && s === 'literacy')),
+    // (nl-units-1) taal of groep 3 came later: at the end, so the lessons before it keep their pages
+    ['fixed', '1', 'literacy'], ['weeks', '1', 'literacy'],
+    // (nl-units-2) taal van groep 4 kwam later: achteraan, zodat de lessen ervoor hun bladen houden
+    ['fixed', '2', 'literacy'], ['weeks', '2', 'literacy'],
+    // (nl-units-k) taal van groep 2 kwam later: achteraan, zodat de lessen ervoor hun bladen houden
+    ['fixed', 'K', 'literacy'], ['weeks', 'K', 'literacy'],
+    // (nl-units-3) taal van groep 5 kwam later: achteraan, zodat de lessen ervoor hun bladen houden
+    ['fixed', '3', 'literacy'], ['weeks', '3', 'literacy'],
   ],
   EXCLUDED: { ...require('./_lesson-excluded.js') },
   // LESSONS[school year][subject][early|middle|late] = [[kind, minutes, teaching point, worksheet type] × 4]; the first block
   // opens the lesson, the last one closes it, 35 to 45 minutes. Every block is review (scripts/sub-plans/position.js). Model:
   // LESSONS in lists/build-sv-defs.js
-  LESSONS: {},
+  LESSONS: {
+    K: { literacy: {
+      early: [['morning', 10, 'K:fruit-vegetable', 'K-202'], ['reading', 15, 'K:talk-rules', 'K-923'], ['writing', 10, 'K:pre-writing-strokes', 'K-387'], ['closing', 10, 'K:pre-writing-strokes', 'K-420']],
+      middle: [['morning', 10, 'K:fruit-vegetable', 'K-202'], ['phonics', 15, 'K:long-and-short-words', 'K-904'], ['reading', 10, 'K:category-sort', 'K-235'], ['closing', 10, 'K:pre-writing-strokes', 'K-418']],
+      late: [['morning', 10, 'K:fruit-vegetable', 'K-202'], ['reading', 15, 'K:retell-beginning-middle-end', 'K-941'], ['phonics', 10, 'K:onset-rime-blend', 'K-908'], ['closing', 10, 'K:pre-writing-strokes', 'K-425']],
+    }, math: {
+      early: [['morning', 10, 'K:same-different-visual', 'K-039'], ['math', 15, 'K:count-how-many', 'K-004'], ['numbers', 15, 'K:position-words', 'K-067'], ['closing', 5, 'K:mazes', 'K-405']],
+      middle: [['morning', 10, 'K:compare-size-extremes', 'K-035'], ['math', 15, 'K:compare-groups', 'K-010'], ['numbers', 15, 'K:count-sides', 'K-075'], ['closing', 5, 'K:mazes', 'K-413']],
+      late: [['morning', 10, 'K:before-after-back', 'K-021'], ['math', 15, 'K:one-more-one-less', 'K-443'], ['numbers', 15, 'K:compare-groups', 'K-641'], ['closing', 5, 'K:patterns', 'K-049']],
+    } },
+    1: { literacy: {"early":[["morning",10,"K:letter-identification","K-229"],["phonics",15,"K:segment-phonemes","K-329"],["writing",10,"K:pre-writing-strokes","K-246"],["closing",10,"K:mazes","K-405"]],"middle":[["morning",10,"K:word-picture-match","K-225"],["phonics",15,"1:similar-sounds","G1-699"],["writing",10,"1:word-families-syllable-reading","G1-306"],["closing",10,"K:pre-writing-strokes","K-424"]],"late":[["morning",10,"K:letter-case","K-222"],["reading",15,"1:story-key-details","G1-579"],["writing",10,"1:unscramble-sentence","G1-282"],["closing",10,"1:read-and-follow","G1-252"]]},
+    math: {
+      early: [['morning', 10, 'K:before-after-back', 'K-021'], ['math', 15, 'K:number-bonds-k', 'K-274'], ['numbers', 15, 'K:count-sides', 'K-076'], ['closing', 5, 'K:mazes', 'K-411']],
+      middle: [['morning', 10, '1:fluency-within-20', 'G1-214'], ['math', 15, '1:fact-families', 'G1-219'], ['numbers', 15, '1:number-line-placement', 'G1-275'], ['closing', 5, '1:find-the-differences', 'G1-413']],
+      late: [['morning', 10, '1:fluency-within-20', 'G1-216'], ['math', 15, '1:fact-families', 'G1-221'], ['problems', 15, '1:word-problems', 'G1-567'], ['closing', 5, '1:make-10', 'G1-427']],
+    } },
+    2: { literacy: {
+      early: [['morning', 10, '1:alphabetical-order', 'G1-245'], ['phonics', 15, '1:ch-words', 'G1-171'], ['writing', 10, '1:compound-and-two-part-words', 'G1-602'], ['closing', 10, '1:find-the-differences', 'G1-412']],
+      middle: [['morning', 10, '1:syllables-split', 'G1-328'], ['phonics', 15, '2:open-or-closed', 'G2-109'], ['writing', 10, '2:sentence-types', 'G2-638'], ['closing', 10, '1:read-and-follow', 'G1-252']],
+      late: [['morning', 10, '1:word-classes', 'G1-293'], ['reading', 15, '2:read-and-answer', 'G2-270'], ['writing', 10, '2:verb-forms', 'G2-335'], ['closing', 10, '2:find-differences', 'G2-389']],
+    }, math: {
+      early: [['morning', 10, '1:fluency-within-20', 'G1-216'], ['math', 15, '1:fact-families', 'G1-220'], ['numbers', 15, '1:time-read', 'G1-149'], ['closing', 5, '1:mazes', 'G1-420']],
+      middle: [['morning', 10, '1:mental-math-to-100', 'G1-558'], ['math', 15, '1:open-number-line', 'G2-500'], ['numbers', 15, '2:number-line-not-from-zero', 'G2-305'], ['closing', 5, '1:find-the-differences', 'G1-413']],
+      late: [['morning', 10, '3:times-tables', 'G3-365'], ['math', 15, '1:coins', 'G1-229'], ['numbers', 15, '2:equal-shares-shapes', 'G2-232'], ['closing', 5, '2:grid-coordinates', 'G2-279']],
+    } },
+    3: { literacy: {
+      early: [['morning', 10, '2:word-classes', 'G2-286'], ['reading', 15, '2:read-and-answer', 'G2-270'], ['writing', 10, '2:sentence-boundaries', 'G2-307'], ['closing', 10, '2:describe-a-picture', 'G2-300']],
+      middle: [['morning', 10, '3:subject', 'G3-661'], ['phonics', 15, '2:lengthen-to-spell', 'G3-448'], ['reading', 10, '3:check-statements-against-text', 'G3-465'], ['closing', 10, '2:synonyms~doing-stage', 'G2-374']],
+      late: [['morning', 10, '3:comparing-adjectives-adverbs', 'G3-657'], ['reading', 15, '3:main-idea-key-details', 'G3-672'], ['writing', 10, '3:dialogue-and-description', 'G3-663'], ['closing', 10, '3:superordinate-words', 'G3-442']],
+    }, math: {
+      early: [['morning', 10, '3:times-tables', 'G3-365'], ['math', 15, '1:open-number-line', 'G2-501'], ['numbers', 15, '2:shopping-money', 'G2-293'], ['closing', 5, '1:mazes', 'G1-422']],
+      middle: [['morning', 10, '3:times-tables', 'G3-358'], ['math', 15, '3:mult-div-relationship', 'G3-312'], ['numbers', 15, '3:rounding', 'G3-388'], ['closing', 5, '2:find-differences', 'G2-389']],
+      late: [['morning', 10, '3:times-tables', 'G3-358'], ['math', 15, '3:division-remainder', 'G3-377'], ['numbers', 15, '3:thermometer', 'G3-345'], ['closing', 5, '2:grid-coordinates', 'G2-279']],
+    } },
+  },
 };

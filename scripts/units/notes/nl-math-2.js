@@ -566,7 +566,7 @@ module.exports = {
       },
     },
     '2:equal-shares-shapes#eerlijk-delen-en-breuken': {
-      title: 'Kwarten en derden',
+      title: 'Kwarten, met derden als extra',
       objective: 'De leerlingen kleuren een derde of een kwart van een vorm en omcirkelen de vorm die de gevraagde breuk goed laat zien.',
       note: {
         mistake: 'Kinderen kleuren bij een kwart vier stukken in, omdat er “4” in de breuk staat. Bij het kiezen nemen ze een vorm die in vier stukken is verdeeld, ook als de stukken niet gelijk zijn.',

@@ -265,8 +265,8 @@
    "title": "Feesten en tradities",
    "grade": "1",
    "subject": "social",
-   "metaTitle": "Feesten groep 3: Sint-Maarten tot Suikerfeest",
-   "metaDescription": "{L} lessen in {W} weken: groep 3 zet feesten in de jaarkring, leest over Sint-Maarten, Sinterklaas en Kerst en ziet hoe families Suikerfeest vieren.",
+   "metaTitle": "Feesten groep 3: Sinterklaas, Kerst, Suikerfeest",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 zet feesten in de jaarkring, leest over Sint-Maarten, Sinterklaas en Kerst en zet Suikerfeest, Divali en Chanoeka naast elkaar.",
    "weeks": 4,
    "points": [
     {
@@ -308,11 +308,13 @@
      "line": "KD38 KD56"
     },
     {
-     "point": "1:suikerfeest-at-home",
-     "needs": "nl-social-23",
-     "id": "suikerfeest",
-     "title": "Suikerfeest: het feest na de ramadan",
-     "kind": "needs",
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-933"
+     ],
+     "id": "feesten-naast-elkaar",
+     "title": "Feesten naast elkaar: wat en wanneer?",
+     "kind": "sibling",
      "line": "KD38"
     }
    ]

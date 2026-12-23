@@ -28,7 +28,9 @@ const units = JSON.parse(fs.readFileSync(path.join(U, 'units.' + loc + '.json'),
 const uiAll = JSON.parse(fs.readFileSync(path.join(U, 'ui.' + loc + '.json'), 'utf8'));
 // a preschool theme takes the texts written for preschool where the language has them (`<key>_P`: Swedish förskola)
 let ui = uiAll;
-const textsFor = (unit) => { ui = unit.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll; };
+const textsFor = (unit) => { ui = unit.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : gradeTexts(unit.grade); };
+// (no-units-k) a text of the barnehage (key_K) stands over the general one in the guides of that grade
+const gradeTexts = (g) => (String(g) !== 'K' ? uiAll : { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_K$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) });
 // the units that have a live unit check (Part 7): only their guide names "the unit check" as the end of the unit
 const checksFile = path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json');
 const liveChecks = new Set(fs.existsSync(checksFile) ? JSON.parse(fs.readFileSync(checksFile, 'utf8')).checks.filter((c) => c.status === 'live' || process.argv.includes('--with-pilot')).map((c) => c.unit) : []);
@@ -87,11 +89,11 @@ const docOf = (title, body) => '<!doctype html><html lang="' + loc + '"><head><m
 
 function html(unit) {
   textsFor(unit);
-  const grade = messages.seo.educational_level[LEVEL_KEY[unit.grade]] || unit.grade;
+  const grade = ui.gradeName || messages.seo.educational_level[LEVEL_KEY[unit.grade]] || unit.grade;   // (no-units-k) gradeName_K: «Siste år i barnehagen», no school year
   const subject = ui['subject_' + unit.subject + '_' + unit.grade] || ui['subject_' + unit.subject] || unit.subject;
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
   // (a framework without codes, such as the German Bildungsstandards, is named by the heading the objective stands under)
-  const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches').map((s) => (s.code ? [s.framework, s.code].join(' ') : (s.title || s.framework))).filter(Boolean))];
+  const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches' || (ui.guideColStandards && s.rel === 'extends')).map((s) => (s.code ? [s.framework, s.code].join(' ') : (s.title || s.framework))).filter(Boolean))];
   // a PRESCHOOL THEME week (Stage D-4): its four daily blocks by strand, with each block's line of the observation checklist
   const theme = unit.subject === 'theme';
   const glance = theme
@@ -104,7 +106,7 @@ function html(unit) {
   const cover = '<section class="page cover"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ...(unit.subject === 'theme' ? [ui.unitWord] : [subject, ui.unitWord])].join(' · ')) + '</p><h1>' + esc(unit.title) + '</h1><p class="kind">' + esc(ui.guideTitle) + '</p>'
     + '<p class="facts">' + esc(fill(ui.factLessons, { n: counted })) + (extra && ui.factExtra ? ' · ' + esc(fill(ui.factExtra, { n: extra })) : '') + ' · ' + esc(unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })) + '</p>'
     + (unitEnd ? '<p class="facts">' + esc(unitEnd) + '</p>' : '') + (unit.remark ? '<p class="facts"><b>' + esc(unit.remark) + '</b></p>' : '')
-    + '<h2>' + esc(ui.guideGlance) + '</h2><table class="glance"><thead><tr><th></th><th>' + esc(ui.guideColLesson) + '</th><th>' + esc(ui.guideColPages) + '</th><th>' + esc(theme ? ui.noteCheck : ui.standardTeaches) + '</th></tr></thead><tbody>' + glance + '</tbody></table>'
+    + '<h2>' + esc(ui.guideGlance) + '</h2><table class="glance"><thead><tr><th></th><th>' + esc(ui.guideColLesson) + '</th><th>' + esc(ui.guideColPages) + '</th><th>' + esc(theme ? ui.noteCheck : ui.guideColStandards || ui.standardTeaches) + '</th></tr></thead><tbody>' + glance + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + unit.slug) + '</p></section>';
   const lessons = unit.lessons.map((l) => {
     const need = [];

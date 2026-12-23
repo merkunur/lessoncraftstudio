@@ -51,9 +51,10 @@ const DISPLAY = `'Baloo 2',cursive`, BODY = `'Nunito',sans-serif`;
 const MAX_LINE = 22;   // letters and spaces a printed line of a page may hold at 22 px or more in a 300 px column
 const linesOf = (text) => text.split('|').map((x) => x.trim());
 // a book may name the line-art drawing itself (`bw`: a theme, or 'theme/noun' where the colour picture is a drawing of our
-// own that the library has under another name), where the twin of the colour picture is not the clearer one
+// own that the library has under another name, or a line drawing of our own, 'sachunterricht/<name>-linje', 2026-12-23),
+// where the twin of the colour picture is not the clearer one
 const bwNoun = (p) => (p.bw && p.bw.includes('/') ? p.bw.split('/')[1] : p.noun);
-const twin = (p) => { const th = manifest().themes; if (p.bw) { const t = p.bw.split('/')[0]; return th[t] && th[t].nouns[bwNoun(p)] ? t : undefined; } return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
+const twin = (p) => { const th = manifest().themes; if (p.bw) { const t = p.bw.split('/')[0]; return (th[t] && th[t].nouns[bwNoun(p)]) || (p.bw.includes('/') && ownArt(t, bwNoun(p))) ? t : undefined; } return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
 
 /** SILENT LETTERS (2026-12-21, French): a gate with `mute(book, lex)` names the letters of each word that are not heard
  *  ({ word: [positions] }); they print grey, on paper and on screen (interactive-page-turn.js), as French CP books print
@@ -70,7 +71,7 @@ function pictureOf(p, bw, id) {
   const theme = bw ? twin(p) : p.theme, noun = bw ? bwNoun(p) : p.noun;
   if (bw && !theme) throw new Error(`${id}: no line-art drawing of ${p.theme}/${p.noun} — the book is refused in the version to colour`);
   // (2026-12-21) a page drawing of our own (theme sachunterricht: helmet on the ice, Nordic post and fire service …) is no library file
-  if (!bw && ownArt(p.theme, p.noun)) return { theme: p.theme, noun: p.noun };
+  if (ownArt(theme, noun)) return { theme, noun };
   if (!themes[theme] || !themes[theme].nouns[noun]) throw new Error(`${id}: no picture ${theme}/${noun} in the library — refused`);
   return { theme, noun };
 }

@@ -1,11 +1,11 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-22 night, French maths + themes and Norwegian 2. trinn live) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-23 morning, Swedish complete, French GS world year live) — replace this section at the end of every step; never stack notes
 
 0. **THE 2x USAGE PERIOD IS ON (operator 2026-12-21): PLAN §0.0 first.** Swedish, French, Norwegian and Dutch in parallel, up to
    12 Opus agents (12 render places). Where a line below says "2 agents" or "Swedish only / next language after", §0.0 wins.
    Ready: `scripts/daily/shared-put.js` (tested), `lcs-stage-d/stage-p/` (RESERVED.md, PRIMER-COMMON.md, folders per language).
-   **State after round 14 (LOG 2026-12-22 (12)): SWEDISH COMPLETE (only its defect batch and page texts left); French language, maths and theme years live (open: world units); Norwegian maths, norsk 1. and 2. trinn live; Dutch language years built, being placed one after the other.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
+   **State after round 15 (LOG 2026-12-23 (1)): SWEDISH COMPLETE, every row and its corrections. French: only the world units of CP, CE1, CE2 are open (being placed in that order) and 2 thinking lessons of GS. Norwegian: maths, norsk 1. and 2. trinn live; norsk K and 3. trinn being placed; world pages 1. trinn live, 2. trinn being published. Dutch: language and maths complete in the folder, all waiting for ONE Dutch release (after nl-units-3 is placed); world pages groep 3 + 4 live.** Who runs and who waits: `stage-p/publish/AGENTS.md`. Register of every batch, its agent, numbers and state: `lcs-stage-d/stage-p/RESERVED.md`
    (read it first, also its sections "Owed"); briefs `stage-p/briefs/`, progress `stage-p/progress/<batch>.md`, review findings `stage-p/<loc>/<batch>/REVIEW*.tsv`.
    - **Readers: COMPLETE, 300 live in each of sv, fr, no, nl.** Publishing recipe (also for Finnish): `stage-p/publish/pubq-own.sh "<name> <loc> <READY-ids> <zip folder>"` (own server folder, trial, then live only when
      the trial is clean; in place: `updman.js` + `pub-upd-own.sh`; `wait-idle.sh` before every queue) → in the clean copy `C:/Users/rkgen/lcs-wt` `after-publish.sh rdx k628,k629,k630,k631` (NOT the prefix rdr) → `live-list.sh <loc>`

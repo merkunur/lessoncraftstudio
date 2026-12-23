@@ -1,5 +1,31 @@
 {
  "$comment": "The lessons the Dutch entry checks ask (what a child brings from the year before): points.<subject> = lesson keys \"K:position-words\" or \"K:position-words#lesson-id\"; byGrade.<grade>.<subject> overrides them for one grade. The drafter stops at a subject without a list.",
- "points": {},
- "byGrade": {}
+ "points": {
+  "math": [
+   "K:position-words",
+   "K:count-how-many",
+   "K:subitize",
+   "K:compare-size-extremes",
+   "K:compare-groups",
+   "K:shape-naming"
+  ]
+ },
+ "byGrade": {
+  "1": {
+   "literacy": [
+    "1:rhyming#rijmwoorden-lezen-en-schrijven",
+    "1:phoneme-boxes#hakken-een-vakje-per-klank",
+    "1:letter-sound-intro#de-letters-i-en-k",
+    "1:letter-sound-intro#de-letters-s-en-v"
+   ]
+  },
+  "K": {
+   "literacy": [
+    "K:listening-to-noises#wat-hoor-je-geluiden-herkennen",
+    "K:listen-to-an-explanation#luister-naar-de-uitleg-wat-heb-je",
+    "K:same-or-different-words#hetzelfde-of-anders-woorden-precies-horen",
+    "K:category-sort#wat-hoort-bij-elkaar-dieren-fruit-en"
+   ]
+  }
+ }
 }

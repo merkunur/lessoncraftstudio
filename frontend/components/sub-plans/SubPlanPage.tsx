@@ -37,6 +37,8 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
   // Kita group, an Angebot and a Fachkraft, not of a class, a lesson and a Lehrkraft)
   const ui: SubUi = { ...baseUi };
   for (const k of Object.keys(baseUi)) if (baseUi[k + '_' + pack.grade] != null) ui[k] = baseUi[k + '_' + pack.grade];
+  // the name of a moment in one subject and grade (2026-12-23): in a science lesson the third moment is no « Lecture »
+  for (const b of pack.blocks) { const own = baseUi[`block_${b.key}_${pack.subject}_${pack.grade}`]; if (own) ui[`block_${b.key}`] = own; }
   const plan = tTier('name');
   const gate = await getTeacherGate(locale);
   const gradeLabel = ui[`gradeName_${pack.grade}`] ? ui[`gradeName_${pack.grade}`] : LEVEL_KEY[pack.grade] ? tLevel(LEVEL_KEY[pack.grade]) : pack.grade;

@@ -15,20 +15,50 @@
 'use strict';
 const PAGES = [
   {
-    id: 'kerndoelen-rekenen', registry: 'nl', framework: 'kerndoelen-2026-rekenen-wiskunde', partBy: 'label', subject: 'math', grades: ['1-8'], gradeLabel: 'groep 2 t/m 5',
+    id: 'kerndoelen-rekenen', byGrade: true, registry: 'nl', framework: 'kerndoelen-2026-rekenen-wiskunde', partBy: 'label', subject: 'math', grades: ['1-8'], gradeLabel: 'groep 2 t/m 5',
     names: { K10: 'Getallen en verhoudingen', K11: 'Meten', K12: 'Tabellen en grafieken', K13: 'Patronen en verbanden', K14: 'Meetkunde', K15: 'Problemen oplossen', K16: 'Wiskundetaal en gereedschap', K17: 'Houding tegenover wiskunde', K18: 'Rekenen in het dagelijks leven' },
     slug: 'kerndoelen-rekenen-groep-2-3-4-5',
     title: 'Kerndoelen rekenen 2026: onze lessen voor groep 2 t/m 5 per kerndoel',
     metaTitle: 'Kerndoelen rekenen 2026: lessen voor groep 2 t/m 5',
     metaDescription: 'De kerndoelen rekenen en wiskunde van 2026 op een rij, met bij elk kerndoel onze lessen en werkbladen voor groep 2, 3, 4 en 5 en wat er nog ontbreekt.',
   },
+  // (nl-units-1, 2026-12-22) one address for all groups: slug and texts name no group, gradeLabel names those whose language units are live.
+  // The page counts live lessons only, so it comes in with the first live language year (run this script and assemble.js after going live)
   {
-    id: 'jonge-kind-rekenen', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.REK'], subject: 'math', grades: ['K'], gradeLabel: 'groep 1-2',
+    when: 'nl1-taal-eerste-letters', id: 'kerndoelen-nederlands', registry: 'nl', framework: 'kerndoelen-2026-nederlands', partBy: 'label', subject: 'ela', grades: ['1-8'], gradeLabel: 'literacy',
+    names: { K1: 'Taalrijke school', K2: 'Teksten begrijpen', K3: 'Spreken en schrijven', K4: 'Gesprekken voeren', K5: 'Terugkijken op je taal', K6: 'Hoe taal in elkaar zit', K7: 'Verschillende talen', K8: 'Boeken en verhalen ervaren', K9: 'Verhalen en gedichten begrijpen' },
+    slug: 'kerndoelen-nederlands-taal-en-lezen',
+    title: 'Kerndoelen Nederlands 2026: onze lessen taal en lezen per kerndoel',
+    metaTitle: 'Kerndoelen Nederlands 2026: lessen taal en lezen',
+    metaDescription: 'De kerndoelen Nederlands van 2026 op een rij, met bij elk kerndoel onze lessen lezen, taal en schrijven voor de basisschool en wat er nog ontbreekt.',
+  },
+  {
+    id: 'jonge-kind-rekenen', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.REK'], subject: 'math', grades: ['K'], unitGrades: ['K', '1'], gradeLabel: 'groep 1-2',
     slug: 'rekendoelen-kleuters-groep-1-2',
     title: 'Rekendoelen voor kleuters: de doelen van SLO met onze lessen',
     metaTitle: 'Rekendoelen kleuters groep 1-2: SLO-doelen en lessen',
     metaDescription: 'De rekendoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: bij elk onderdeel onze lessen en werkbladen en hoeveel doelen ze behandelen.',
   },
+  // (nl-units-k, 2026-12-23) the goals for language in groep 1-2: comes in with the live language units of groep 2 (run this script and assemble.js after going live)
+  {
+    when: 'nlk-taal-ik-en-mijn-groep', id: 'jonge-kind-taal', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.TAAL'], subject: 'literacy', grades: ['K'], unitGrades: ['K', '1'], gradeLabel: 'groep 1-2',
+    slug: 'taaldoelen-kleuters-groep-1-2',
+    title: 'Taaldoelen voor kleuters: de doelen van SLO met onze lessen',
+    metaTitle: 'Taaldoelen kleuters groep 1-2: SLO-doelen en lessen',
+    metaDescription: 'De taaldoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: luisteren, vertellen, gesprekken, boeken, klanken en eerste letters, met onze lessen.',
+  },
 ];
-module.exports = PAGES;
-if (require.main === module) require('./_write-defs.js')('nl', PAGES);
+// `when`: the page comes in once this unit is live
+const UNITS = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', '..', 'frontend', 'content', 'units', 'units.nl.json'), 'utf8')).units.filter((u) => u.status === 'live');
+const LIVE = new Set(UNITS.map((u) => u.id));
+// gradeLabel 'literacy' = the groups whose language units are live: groep 3 · groep 3 en 4 · groep 2, 3, 4 en 5
+const groups = (subject) => { const g = ['K', '1', '2', '3'].filter((x) => UNITS.some((u) => u.subject === subject && String(u.grade) === x)).map((x) => ({ K: 2, 1: 3, 2: 4, 3: 5 })[x]); return 'groep ' + (g.length > 1 ? g.slice(0, -1).join(', ') + ' en ' + g[g.length - 1] : g[0]); };
+// (nl-units-3, 2026-12-23) title and descriptions of the page of taal en lezen name the same groups as its gradeLabel
+const KERNDOELEN = (label) => ({
+  title: 'Kerndoelen Nederlands 2026: onze lessen taal en lezen voor ' + label,
+  metaTitle: 'Kerndoelen Nederlands 2026: lessen voor ' + label.replace(/^groep (\d), .* en (\d)$/, 'groep $1 t/m $2'),
+  metaDescription: 'De kerndoelen Nederlands van 2026 op een rij, met bij elk kerndoel onze lessen lezen, taal en schrijven voor ' + label + ' en wat er nog ontbreekt.',
+});
+const READY = PAGES.filter((p) => !p.when || LIVE.has(p.when)).map(({ when, ...p }) => (p.gradeLabel === 'literacy' ? { ...p, ...KERNDOELEN(groups('literacy')), gradeLabel: groups('literacy') } : p));
+module.exports = READY;
+if (require.main === module) require('./_write-defs.js')('nl', READY);

@@ -456,6 +456,10 @@
     {
      "id": "JK.K.REK.16.4",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.17.6",
+     "rel": "teaches"
     }
    ],
    "why": "Laying a figure from smaller shapes studies the shapes and leads up to building after an example."
@@ -464,7 +468,7 @@
    "rows": [
     {
      "id": "JK.K.REK.17.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Recognising a mirrored picture prepares the experiments with real mirrors that the card asks for."
@@ -610,7 +614,7 @@
     },
     {
      "id": "JK.K.REK.18.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The class makes a picture graph from counted pictures and reads which row has the most."
@@ -954,7 +958,7 @@
    "rows": [
     {
      "id": "JK.K.TAAL.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "JK.K.OJW.4.4",
@@ -1343,6 +1347,10 @@
     {
      "id": "JK.K.TAAL.8.10",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.2.7",
+     "rel": "teaches"
     }
    ],
    "why": "Cover and pictures are used to guess the story and clues in it to check the guess."
@@ -1425,6 +1433,10 @@
     {
      "id": "JK.K.TAAL.4.7",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.3",
+     "rel": "teaches"
     }
    ],
    "why": "Partners ask, answer and ask again and stay with the subject for three turns."
@@ -1506,6 +1518,10 @@
     },
     {
      "id": "JK.K.TAAL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.6.2",
      "rel": "teaches"
     }
    ],
@@ -3386,6 +3402,14 @@
     {
      "id": "JK.P.REK.10.3",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.13.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.3",
+     "rel": "teaches"
     }
    ],
    "why": "Morning, afternoon, evening and night are named with what one does then."
@@ -3906,6 +3930,10 @@
     {
      "id": "JK.K.OJW.9.3",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.5.1",
+     "rel": "teaches"
     }
    ],
    "why": "Children meet the word of another language beside their own."
@@ -3961,6 +3989,10 @@
     },
     {
      "id": "JK.K.TAAL.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.1",
      "rel": "teaches"
     }
    ],
@@ -5991,6 +6023,10 @@
     },
     {
      "id": "JK.K.SEO.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.6.7",
      "rel": "teaches"
     }
    ],

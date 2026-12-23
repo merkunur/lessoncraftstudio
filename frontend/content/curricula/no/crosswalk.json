@@ -1419,6 +1419,11 @@
      "id": "KM13234",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -13201,6 +13206,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "KM13810",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13806",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13819",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13272,6 +13297,26 @@
     {
      "id": "KM13812",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "KM13812",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13807",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13806",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -14769,6 +14814,31 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "KM14164",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "KM13821",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13820",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -16856,6 +16926,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "KM14723",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14719",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13815",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16869,6 +16959,26 @@
     },
     {
      "id": "KM13811",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "KM14729",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13617",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14717",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -16936,6 +17046,22 @@
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14587",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "2:diwali-rama-sita": {
    "rows": [
     {
      "id": "KM14598",
@@ -17067,6 +17193,21 @@
     {
      "id": "KM14720",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "KM14720",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14718",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -17214,6 +17355,26 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "KM13811",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14669",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13238",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "rows": [
     {
@@ -17225,6 +17386,26 @@
      "id": "KM14595",
      "rel": "teaches",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "KM14724",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14670",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14676",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -17395,6 +17576,32 @@
    "by": "authored",
    "noneSchool": "its goals stand in the plan for KRLE, whose rows are in a file of their own (crosswalk-krle-authored.json)"
   },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "KM14596",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14588",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -17441,6 +17648,26 @@
     {
      "id": "KM14588",
      "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "KM13236",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13529",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14588",
+     "rel": "teaches",
      "grade": "1-4"
     }
    ],
@@ -17633,12 +17860,24 @@
    ],
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "none": "no Norwegian competence goal registered here asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "none": "no Norwegian competence goal registered here asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "none": "no Norwegian competence goal registered here asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:overseas-france": {
    "none": "no Norwegian competence goal registered here asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no Norwegian competence goal registered here asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:where-people-live-landscapes": {
@@ -17884,6 +18123,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -17981,6 +18230,26 @@
     {
      "id": "KM14669",
      "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -18117,6 +18386,24 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no Norwegian competence goal registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "no Norwegian competence goal registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no Norwegian competence goal registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -18335,6 +18622,16 @@
      "id": "KM14595",
      "rel": "prepares",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "KM14670",
+     "rel": "teaches",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -19637,6 +19934,16 @@
    ],
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "KM13814",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "rows": [
     {
@@ -19660,6 +19967,26 @@
     {
      "id": "KM13623",
      "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "KM13621",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM13619",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM13616",
+     "rel": "prepares",
      "grade": "1-4"
     }
    ],
@@ -20719,6 +21046,16 @@
      "id": "KM13239",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"

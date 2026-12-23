@@ -29,6 +29,9 @@
   ],
   "1:cloze": [
    "K-389"
+  ],
+  "K:build-by-steps": [
+   "K-153"
   ]
  },
  "points": [
@@ -11521,6 +11524,126 @@
    "skill": "Read a view of a place where people work: what is made, sold or offered there"
   },
   {
+   "tp": "3:ways-to-learn-well",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:ways-to-learn-well",
+   "skill": "Name what helps the brain to learn: sleep, attention, practice, testing yourself",
+   "sharedTypes": [
+    "G2-917"
+   ]
+  },
+  {
+   "tp": "3:one-need-many-objects",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:one-need-many-objects",
+   "skill": "Compare several objects that answer the same need, then and now",
+   "sharedTypes": [
+    "G2-851"
+   ]
+  },
+  {
+   "tp": "3:paleolithic-hunter-gatherers",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:paleolithic-hunter-gatherers",
+   "skill": "Describe how hunter-gatherers ate, moved and lived in the Paleolithic",
+   "sharedTypes": [
+    "G3-231"
+   ]
+  },
+  {
+   "tp": "3:read-a-cave-painting",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:read-a-cave-painting",
+   "skill": "Describe a cave painting and separate what we know from what we suppose",
+   "sharedTypes": [
+    "G3-233"
+   ]
+  },
+  {
+   "tp": "3:mountains-of-france",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:mountains-of-france",
+   "skill": "Find and name the mountain ranges of France on a map",
+   "sharedTypes": [
+    "G3-042"
+   ]
+  },
+  {
+   "tp": "3:rivers-of-france",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:rivers-of-france",
+   "skill": "Find the great rivers of France and the sea where each one ends",
+   "sharedTypes": [
+    "G3-414"
+   ]
+  },
+  {
+   "tp": "3:many-or-few-people-in-france",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:many-or-few-people-in-france",
+   "skill": "Read a population map of France and find crowded and empty areas",
+   "sharedTypes": [
+    "G3-240"
+   ]
+  },
+  {
+   "tp": "3:president-of-the-republic",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:president-of-the-republic",
+   "skill": "Tell what the President of the French Republic does and how he or she is elected",
+   "sharedTypes": [
+    "G3-037"
+   ]
+  },
+  {
+   "tp": "3:how-the-king-ruled",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:how-the-king-ruled",
+   "skill": "Explain how taxes, coins, justice and an army gave a medieval king power",
+   "sharedTypes": [
+    "G3-038"
+   ]
+  },
+  {
+   "tp": "3:hundred-years-war",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:hundred-years-war",
+   "skill": "Place the Hundred Years’ War on a time line and tell who fought and why",
+   "sharedTypes": [
+    "G2-832"
+   ]
+  },
+  {
+   "tp": "3:capetians-and-valois-frieze",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:capetians-and-valois-frieze",
+   "skill": "Place the kings of two dynasties on a time line",
+   "sharedTypes": [
+    "G3-416"
+   ]
+  },
+  {
+   "tp": "3:school-for-every-child",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:school-for-every-child",
+   "skill": "Explain why going to school is a right and how that right was won",
+   "sharedTypes": [
+    "G2-033"
+   ]
+  },
+  {
    "tp": "K:one-rhyme-two-ways",
    "grade": "K",
    "strand": "Foundational Skills",
@@ -11813,6 +11936,90 @@
    "strand": "Social Studies",
    "code": "READINESS:from-milk-to-cheese",
    "skill": "Put the steps from milk to cheese in order and explain rind, whey and ripening"
+  },
+  {
+   "tp": "2:common-illnesses",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:common-illnesses",
+   "skill": "Tell common childhood illnesses apart and know what helps"
+  },
+  {
+   "tp": "2:vegetable-soup",
+   "grade": "2",
+   "strand": "Health",
+   "code": "READINESS:vegetable-soup",
+   "skill": "Read a soup recipe, put the steps in order and double the amounts"
+  },
+  {
+   "tp": "2:primstav",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:primstav",
+   "skill": "Read the signs and dates on a primstav, the old Norwegian calendar stick"
+  },
+  {
+   "tp": "2:weather-signs",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:weather-signs",
+   "skill": "Watch the weather for some days and check whether old weather signs are right"
+  },
+  {
+   "tp": "2:rocky-shore",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:rocky-shore",
+   "skill": "Name animals and seaweed on a rocky shore and tell what they do at low tide"
+  },
+  {
+   "tp": "2:when-a-right-is-broken",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:when-a-right-is-broken",
+   "skill": "Recognise that a right of the child is broken and know whom to tell"
+  },
+  {
+   "tp": "2:home-in-the-1960s",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:home-in-the-1960s",
+   "skill": "Look at a home in the 1960s, name the things and compare them with today"
+  },
+  {
+   "tp": "2:goods-on-a-journey",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:goods-on-a-journey",
+   "skill": "Follow goods on their way to Norway and out of Norway, and see who works along the way"
+  },
+  {
+   "tp": "2:traces-of-people",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:traces-of-people",
+   "skill": "Find traces of people in nature nearby and tell what helps and what harms"
+  },
+  {
+   "tp": "2:temples-hindu-buddhist",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:temples-hindu-buddhist",
+   "skill": "Know what a Hindu temple and a Buddhist temple look like and what people do there"
+  },
+  {
+   "tp": "2:patterns-in-holy-buildings",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:patterns-in-holy-buildings",
+   "skill": "See, continue and make patterns like those in a mosque and a stave church"
+  },
+  {
+   "tp": "2:diwali-rama-sita",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:diwali-rama-sita",
+   "skill": "Retell the story of Rama and Sita and know why Hindus light lamps at Diwali"
   }
  ]
 }

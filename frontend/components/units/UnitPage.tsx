@@ -13,7 +13,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
+import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, gradeTexts, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
 import { curriculumCodeLinks } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
 import UnitCheckSection from '@/components/units/UnitCheckSection';
@@ -238,7 +238,7 @@ function Lesson({ lesson, locale, ui, codeLinks, readers, pair }: { pair?: numbe
 
 export default async function UnitPage({ locale, unit, ui: texts, plan }: { locale: string; unit: Unit; ui: UnitUi; plan: UnitPlan | null }) {
   // a preschool theme takes the texts written for preschool where the language has them (`<key>_P`: Swedish förskola)
-  const ui = unit.subject === THEME_SUBJECT ? preschoolTexts(texts) : texts;
+  const ui = unit.subject === THEME_SUBJECT ? preschoolTexts(texts) : unit.grade === 'K' ? gradeTexts(texts, 'K') : texts;
   const codeLinks = await curriculumCodeLinks(locale);
   // a lesson that hands out a reader links to the books of the same set or level (the reader hubs, Part 8.2)
   const readerUi = await getReaderUi(locale);
@@ -260,7 +260,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
   ]);
   const planName = tTier('name');
   const gate = await getTeacherGate(locale);          // the panel that explains the plan when a Teacher-only file is asked for (Part 11.2)
-  const gradeLabel = LEVEL_KEY[unit.grade] ? tLevel(LEVEL_KEY[unit.grade]) : unit.grade;
+  const gradeLabel = ui.gradeName ? ui.gradeName : LEVEL_KEY[unit.grade] ? tLevel(LEVEL_KEY[unit.grade]) : unit.grade;
   const subjectLabel = ui[`subject_${unit.subject}_${unit.grade}`] || ui[`subject_${unit.subject}`] || unit.subject;
   const url = canonicalUrl(localePath(locale, 'units', unit.slug));
   // a preschool theme (Stage D-4) has no unit check: its teacher keeps an observation checklist during the week

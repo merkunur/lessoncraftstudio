@@ -34,8 +34,8 @@ const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : 
 
 function html(plan, dense) {
   // a preschool theme plan takes the texts written for preschool where the language has them (`<key>_P`)
-  ui = plan.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll;
-  const grade = messages.seo.educational_level[LEVEL_KEY[plan.grade]] || plan.grade;
+  ui = plan.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : String(plan.grade) === 'K' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_K$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : uiAll;   // (no-units-k) key_K: a text of the barnehage
+  const grade = ui.gradeName || messages.seo.educational_level[LEVEL_KEY[plan.grade]] || plan.grade;
   const subject = ui['subject_' + plan.subject + '_' + plan.grade] || ui['subject_' + plan.subject] || plan.subject;
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);
   const weekText = (r) => (r.from === r.to ? fill(ui.planWeekOne, { n: r.from }) : fill(ui.planWeeksRange, { from: r.from, to: r.to }));

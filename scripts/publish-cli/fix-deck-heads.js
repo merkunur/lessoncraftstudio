@@ -54,6 +54,7 @@ module.exports = { rewrite };
 
 const sha = (s) => crypto.createHash('sha1').update(s).digest('hex');
 const moving = { t: new Set(rows.filter((r) => r.title).map((r) => (byId.get(r.slug) || {}).id)), d: new Set(rows.filter((r) => r.description).map((r) => (byId.get(r.slug) || {}).id)) };   // pages whose own text changes too
+const own = (v) => Buffer.from(v).toString();   // a cut-out string keeps its whole page in memory (20,115 pages: 4 GB)
 const plan = [], refused = []; let same = 0; const nt = new Map(), nd = new Map();
 for (const r of rows) {
   try {
@@ -67,7 +68,7 @@ for (const r of rows) {
     if (row && r.description && dH.has(dh) && dH.get(dh) !== row.id && !moving.d.has(dH.get(dh))) throw new Error('description used by ' + dH.get(dh));
     if (r.title && nt.has(th)) throw new Error('title twice: ' + nt.get(th)); if (r.description && nd.has(dh)) throw new Error('description twice: ' + nd.get(dh));
     if (r.title) nt.set(th, r.slug); if (r.description) nd.set(dh, r.slug);
-    plan.push({ slug: r.slug, f, r, was: sha(html), id: row && row.id, th, dh, thOld: row && row.th, dhOld: row && row.dh, t0: x.t0, d0: x.d0, t: r.title, d: r.description });
+    plan.push({ slug: r.slug, f, r, was: sha(html), id: row && row.id, th, dh, thOld: row && row.th, dhOld: row && row.dh, t0: own(x.t0), d0: own(x.d0), t: r.title, d: r.description });
   } catch (e) { refused.push({ slug: r.slug, why: e.message }); }
 }
 fs.writeFileSync(path.join(OUT, 'plan.json'), JSON.stringify(plan.map(({ r, ...p }) => p), null, 1)); fs.writeFileSync(path.join(OUT, 'refused.json'), JSON.stringify(refused, null, 1));
@@ -81,6 +82,9 @@ if (CONFIRM) {
     const st = fs.statSync(p.f), tmp = p.f + '.head-tmp'; fs.writeFileSync(tmp, rewrite(html, p.r).out, { mode: st.mode }); try { fs.chownSync(tmp, st.uid, st.gid); } catch (_) { /* not root */ } fs.renameSync(tmp, p.f); n++;
   }
   const q = (s) => "'" + String(s).replace(/'/g, "''") + "'"; const w = plan.filter((p) => p.id && (p.th !== p.thOld || p.dh !== p.dhOld));
+  // a page may take the title another page of the list gives up: that page's old hash goes first (unique per language)
+  const by = new Map(w.map((p) => [p.id, p])), free = [...new Set(w.flatMap((p) => [tH.get(p.th), dH.get(p.dh)].filter((o) => o && o !== p.id && by.has(o))))];
+  if (!NODB) for (let i = 0; i < free.length; i += 1000) psql(`update decks set title_hash=null, description_hash=null where id::text in (${free.slice(i, i + 1000).map(q).join(',')})`);
   if (!NODB) for (let i = 0; i < w.length; i += 500) psql(`update decks d set title_hash=v.th, description_hash=v.dh from (values ${w.slice(i, i + 500).map((p) => `(${q(p.id)},${q(p.th)},${q(p.dh)})`).join(',')}) as v(id,th,dh) where d.id::text=v.id`);
   console.log(`written ${n} pages, ${NODB ? 0 : w.length} rows; now clear the Cloudflare cache of these addresses`);
 }

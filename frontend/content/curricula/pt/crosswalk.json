@@ -8575,6 +8575,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8620,6 +8630,16 @@
   },
   "2:thermometer-celsius": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "EF01GE10",
+     "rel": "extends",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:ice-melt-fastest": {
@@ -9513,6 +9533,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:ways-to-learn-well": {
+   "none": "no skill of the BNCC registered here asks for comparing ways of learning",
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "none": "no skill of the BNCC registered here asks for choosing among objects that meet the same need",
+   "by": "authored"
+  },
   "K:birds-eye-view": {
    "rows": [
     {
@@ -10399,12 +10427,37 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "EF02HI11",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "EF03GE05",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "EF04GE08",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "2:why-countries-trade": {
@@ -10432,6 +10485,10 @@
    "by": "authored"
   },
   "2:moses-and-pesach": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
@@ -10506,6 +10563,16 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "EF03HI08",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
@@ -10602,8 +10669,22 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "EF02HI07",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "no skill of the BNCC registered here asks for what a child can do when a right is broken",
    "by": "authored"
   },
   "2:freedom-of-conscience": {
@@ -10697,6 +10778,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
   "2:golden-rule": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
@@ -10707,6 +10792,21 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "EF02MA11",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02MA10",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -10829,6 +10929,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "EF03GE06",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "EF03GE06",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -10841,6 +10961,16 @@
   },
   "3:overseas-france": {
    "none": "no skill of the BNCC registered here asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "EF03GE07",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:where-people-live-landscapes": {
@@ -11036,6 +11166,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "none": "no skill of the BNCC registered here asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "none": "no skill of the BNCC registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
@@ -11074,6 +11208,31 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "EF04HI02",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "EF04HI04",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "EF05HI10",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
    "by": "authored"
   },
   "3:first-farmers": {
@@ -11153,6 +11312,18 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no skill of the BNCC registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no skill of the BNCC registered here asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "no skill of the BNCC registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no skill of the BNCC registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -11243,6 +11414,16 @@
   },
   "3:childrens-rights": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "EF03HI12",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:human-rights-why": {
@@ -11874,6 +12055,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "EF04CI08",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11892,6 +12083,21 @@
      "id": "EF05CI08",
      "rel": "prepares",
      "grade": "5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "EF12LP04",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "EF03LP11",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"

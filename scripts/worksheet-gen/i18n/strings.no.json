@@ -7009,7 +7009,7 @@
   },
   "G3-718": {
     "title": "Hva er i sesong? Norsk mat gjennom året",
-    "instruction": "Når er maten i sesong i Norge? Kryss av. Les om butikken og kryss av.",
+    "instruction": "Når er maten i sesong i Norge? Kryss av. Hva er riktig? Kryss av.",
     "printTitle": "Hva er i sesong? Norsk mat gjennom året"
   },
   "G3-719": {
@@ -7019,5 +7019,56 @@
   "G3-736": {
     "title": "Oppfinnelser som forandret hverdagen",
     "instruction": "Se på årstallene. Skriv 1 til 4. Hva hjelper det oss med? Trekk strek."
+  },
+  "G2-133": {
+    "title": "Forkjølet, omgangssyk eller vannkopper?",
+    "instruction": "Les om barna. Hvilken sykdom er det? Hva hjelper? Kryss av."
+  },
+  "G2-134": {
+    "title": "Vi lager grønnsakssuppe",
+    "instruction": "Les oppskriften. Skriv tallet. Sett stegene i rekkefølge."
+  },
+  "G2-135": {
+    "title": "Primstaven: sommerside og vinterside",
+    "instruction": "Hvilken dag hører til tegnet? Trekk strek. Hvilken side? Kryss av.",
+    "printTitle": "Primstaven: sommerside og vinterside"
+  },
+  "G2-136": {
+    "title": "Værtegn: Stemmer det?",
+    "instruction": "Les hva 2A så. Tell og skriv tallet. Se på været selv."
+  },
+  "G2-137": {
+    "title": "Livet i fjæra",
+    "instruction": "Hva heter det? Skriv. Hva gjør dyret når vannet går bort? Kryss av."
+  },
+  "G2-138": {
+    "title": "Når en rettighet blir brutt: Hvem sier jeg fra til?",
+    "instruction": "Hvilken rettighet handler det om? Kryss av. Hvem kan hjelpe? Kryss av."
+  },
+  "G2-139": {
+    "title": "Hjemme på 1960-tallet",
+    "instruction": "Skriv bokstaven til hver ting. Hva bruker vi i dag? Trekk strek."
+  },
+  "G2-140": {
+    "title": "Bananen og T-skjorta på reise",
+    "instruction": "Følg varen. Skriv 1 til 5. Hvem arbeider på veien? Trekk strek.",
+    "printTitle": "Bananen og T-⁠skjorta på reise"
+  },
+  "G2-141": {
+    "title": "Spor av mennesker i nærmiljøet",
+    "instruction": "Finn sporene. Skriv bokstaven. Hva forteller sporet? Trekk strek."
+  },
+  "G2-142": {
+    "title": "Hinduisme og buddhisme: templet",
+    "instruction": "Les om de to templene. Kryss av. Skriv ordene som mangler.",
+    "printTitle": "Hinduisme og buddhisme: templet"
+  },
+  "G2-143": {
+    "title": "Mønstre i moskeen og stavkirka",
+    "instruction": "Gjør mønstrene ferdige på prikkene. Fargelegg. Kryss av."
+  },
+  "G2-144": {
+    "title": "Divali: Rama og Sita",
+    "instruction": "Les fortellingen. Skriv 1 til 5. Hvem er det? Trekk strek."
   }
 }

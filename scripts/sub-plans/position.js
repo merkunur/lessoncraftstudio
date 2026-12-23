@@ -21,6 +21,9 @@ function planWeeks(unitsFile) {
   const inNominal = new Map();   // point → the first further lesson in the school year its id names
   const ORDER_OF = (g) => 'PK123'.indexOf(String(g));
   const nominal = (point) => String(point).split(':')[0];
+  // (fr-units-world-1, 2026-12-23) a point with further lessons only, one after the school year its id names and one in or before it
+  // (K:natural-made: the CP and a theme of the petite section), stands in the earlier one, whichever plan the file lists first
+  const earlier = (p, x, y) => y.grade != null && ORDER_OF(y.grade) > ORDER_OF(nominal(p)) && ORDER_OF(x.grade) <= ORDER_OF(nominal(p));
   // a plan of further units to choose from (choice: true, German Sachunterricht 2026-12-17) is no school year in order
   // and may not be taught at all: a point is placed by the year plans; one that stands ONLY in a choice plan is marked
   // `choice`, and no review day takes it (refusedWeek)
@@ -45,7 +48,7 @@ function planWeeks(unitsFile) {
         for (const l of unit.lessons) {
           if (l.extra) continue;
           const on = Math.max(1, doneOn.get(l.withLesson || l.n)), at = { plan: plan.id, to: row.from - 1 + Math.ceil(on / 5), of: plan.weeks, grade: String(unit.grade) };
-          if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && !out.has(l.point)) out.set(l.point, at);
+          if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && (!out.has(l.point) || earlier(l.point, at, out.get(l.point)))) out.set(l.point, at);
           if (l.id && String(unit.grade) === nominal(l.point) && !inNominal.has(l.point)) inNominal.set(l.point, at);
         }
         continue;
@@ -61,7 +64,7 @@ function planWeeks(unitsFile) {
         const at = CALENDAR[unit.id]
           ? { plan: plan.id, to: row.from - 1 + Math.ceil(inUnit * unit.weeks / unit.days), of: plan.weeks, grade: String(unit.grade) }
           : { plan: plan.id, to: row.to, of: plan.weeks, day, ofDays, grade: String(unit.grade) };
-        if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && !out.has(l.point)) out.set(l.point, at);
+        if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && (!out.has(l.point) || earlier(l.point, at, out.get(l.point)))) out.set(l.point, at);
         if (l.id && String(unit.grade) === nominal(l.point) && !inNominal.has(l.point)) inNominal.set(l.point, at);
       }
       day += UNIT_END;

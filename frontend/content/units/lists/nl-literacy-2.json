@@ -7,7 +7,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Spreken en luisteren groep 4: samen praten | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken voor de start van groep 4: vragen als je iets niet snapt, luisteren met een doel, rollen in een groepje, vriendelijk vragen en uitleggen.",
+   "metaDescription": "{L} lessen in {W} weken voor de start van groep 4: vragen als je iets niet snapt, luisteren met een doel, rollen in een groepje, vriendelijk vragen en de talen van de klas.",
    "weeks": 2,
    "points": [
     {
@@ -67,6 +67,17 @@
      ]
     },
     {
+     "point": "1:language-portrait",
+     "id": "welke-talen-spreken-wij",
+     "title": "Welke talen spreken wij?",
+     "line": "Welke talen spreken wij?",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G1-680"
+     ]
+    },
+    {
      "point": "2:give-oral-instructions",
      "id": "leg-het-uit-eerst-dan-daarna-tot",
      "title": "Leg het uit: eerst, dan, daarna, tot slot",
@@ -93,6 +104,31 @@
    "weeks": 3,
    "points": [
     {
+     "point": "2:digraphs",
+     "id": "klanken-tellen-in-zinnen-oe-aa-en-ee",
+     "title": "Klanken tellen in zinnen: oe, aa en ee",
+     "line": "Klanken tellen in zinnen: oe, aa en ee",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G2-372"
+     ]
+    },
+    {
+     "point": "2:copy-correctly",
+     "id": "goed-overschrijven-in-vijf-stappen",
+     "title": "Goed overschrijven in vijf stappen",
+     "line": "K6.B",
+     "slo": "T3 S3",
+     "kind": "sibling",
+     "types": [
+      "G2-642"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
      "point": "2:v-f-z-s-at-the-start",
      "id": "vuur-of-fiets-zon-of-sok-v",
      "title": "Vuur of fiets, zon of sok: v, f, z en s vooraan",
@@ -103,8 +139,8 @@
     },
     {
      "point": "2:three-consonants",
-     "id": "drie-medeklinkers-bij-elkaar-strik-en-herfst",
-     "title": "Drie medeklinkers bij elkaar: strik en herfst",
+     "id": "drie-medeklinkers-bij-elkaar-strik-en-worst",
+     "title": "Drie medeklinkers bij elkaar: strik en worst",
      "line": "K6.B",
      "slo": "T3",
      "kind": "needs",
@@ -136,20 +172,6 @@
      "slo": "T3",
      "kind": "needs",
      "needs": "nl-literacy-27"
-    },
-    {
-     "point": "2:copy-correctly",
-     "id": "goed-overschrijven-in-vijf-stappen",
-     "title": "Goed overschrijven in vijf stappen",
-     "line": "K6.B",
-     "slo": "T3 S3",
-     "kind": "sibling",
-     "types": [
-      "G2-642"
-     ],
-     "from": [
-      "de"
-     ]
     }
    ]
   },
@@ -173,6 +195,17 @@
      "types": [
       "G2-274",
       "G2-307"
+     ]
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "punt-of-vraagteken",
+     "title": "Punt of vraagteken?",
+     "line": "Punt of vraagteken?",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G2-281"
      ]
     },
     {
@@ -248,7 +281,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Begrijpend lezen groep 4: verhalen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken begrijpend lezen: voorspellen met titel en plaatje, vragen bij een verhaal, een film in je hoofd, een woord invullen en wie bedoeld wordt.",
+   "metaDescription": "{L} lessen in {W} weken begrijpend lezen: voorspellen met titel en plaatje, vragen bij een verhaal, een film in je hoofd en wie hij of zij is, met een leesboekje.",
    "weeks": 2,
    "points": [
     {
@@ -275,6 +308,18 @@
      "types": [
       "G2-254",
       "G2-269"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "een-boekje-lezen-een-doos-voor-twee",
+     "title": "Een boekje lezen: Een doos voor twee",
+     "line": "Een boekje lezen: Een doos voor twee",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "K-629",
+      "K-631"
      ]
     },
     {
@@ -323,9 +368,20 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Spelling groep 4: open en gesloten lettergreep | Lessen",
-   "metaDescription": "{L} lessen in {W} weken spelling van de klankgroepen: de laatste klank horen, ramen met één a, bommen met dubbel m, bomen of bommen, meervouden en een zinnendictee.",
+   "metaDescription": "{L} lessen in {W} weken spelling van de klankgroepen: lettergrepen tellen, de laatste klank horen, ramen met één a, katten met dubbel t en een zinnendictee.",
    "weeks": 3,
    "points": [
+    {
+     "point": "1:syllables-split",
+     "id": "lettergrepen-tellen-twee-of-drie",
+     "title": "Lettergrepen tellen: twee of drie?",
+     "line": "Lettergrepen tellen: twee of drie?",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G1-328"
+     ]
+    },
     {
      "point": "2:end-of-the-sound-group",
      "id": "klankgroepen-wat-hoor-je-aan-het-eind",
@@ -346,8 +402,8 @@
     },
     {
      "point": "2:double-consonant-after-short-vowel",
-     "id": "bommen-katten-en-bussen-een-dubbele-medeklinker",
-     "title": "Bommen, katten en bussen: een dubbele medeklinker",
+     "id": "katten-sokken-en-bussen-een-dubbele-medeklinker",
+     "title": "Katten, sokken en bussen: een dubbele medeklinker",
      "line": "K6.B",
      "slo": "T3",
      "kind": "needs",
@@ -355,8 +411,8 @@
     },
     {
      "point": "2:open-or-closed",
-     "id": "bomen-of-bommen-kies-en-leg-uit",
-     "title": "Bomen of bommen? Kies en leg uit",
+     "id": "manen-of-mannen-kies-en-leg-uit",
+     "title": "Manen of mannen? Kies en leg uit",
      "line": "K6.B",
      "slo": "T3 T1",
      "kind": "needs",
@@ -391,7 +447,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Woordsoorten groep 4: naamwoord en werkwoord | Lessen",
-   "metaDescription": "{L} lessen in {W} weken woordsoorten: zelfstandig naamwoord of werkwoord, de lidwoorden de, het en een, bijvoeglijk naamwoord en de vormen bij ik, jij, hij en wij.",
+   "metaDescription": "{L} lessen in {W} weken woordsoorten: zelfstandig naamwoord of werkwoord, de lidwoorden de, het en een, het bijvoeglijk naamwoord en ik loop, jij loopt, wij lopen.",
    "weeks": 3,
    "points": [
     {
@@ -443,6 +499,18 @@
      ]
     },
     {
+     "point": "2:word-classes",
+     "id": "woordsoorten-door-elkaar-zonder-plaatjes",
+     "title": "Woordsoorten door elkaar, zonder plaatjes",
+     "line": "Woordsoorten door elkaar, zonder plaatjes",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G2-286",
+      "G2-287"
+     ]
+    },
+    {
      "point": "2:verb-forms",
      "id": "ik-loop-jij-loopt-wij-lopen",
      "title": "Ik loop, jij loopt, wij lopen",
@@ -452,6 +520,17 @@
      "types": [
       "G2-317",
       "G2-334"
+     ]
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "de-goede-vorm-in-de-zin",
+     "title": "De goede vorm van het werkwoord in de zin",
+     "line": "De goede vorm van het werkwoord in de zin",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G2-335"
      ]
     },
     {
@@ -698,7 +777,7 @@
     {
      "point": "2:practise-learning-words",
      "id": "weetwoorden-oefenen-overschrijven-en-maatjesdictee",
-     "title": "Weetwoorden oefenen: overschrijven en maatjesdictee",
+     "title": "Weetwoorden oefenen en maatjesdictee",
      "line": "K6.B",
      "slo": "T3",
      "kind": "sibling",
@@ -732,7 +811,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Informatieve teksten groep 4: dieren | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken: kopjes en plaatjes gebruiken, moeilijke woorden ophelderen, bronnen kiezen, een dierenpaspoort maken, dieren vergelijken en presenteren.",
+   "metaDescription": "{L} lessen in {W} weken: kopjes gebruiken, moeilijke woorden, bronnen kiezen, een dierenpaspoort maken, zinnen schrijven over een dier en erover vertellen.",
    "weeks": 3,
    "points": [
     {
@@ -787,6 +866,18 @@
      "types": [
       "G2-339",
       "G2-340"
+     ]
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "schrijf-drie-zinnen-over-een-dier",
+     "title": "Schrijf drie zinnen over een dier",
+     "line": "Schrijf drie zinnen over een dier",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G2-341",
+      "G2-318"
      ]
     },
     {
@@ -849,9 +940,21 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Woordenschat groep 4: synoniemen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken woordenschat: tegenstellingen, woorden die hetzelfde betekenen, van een beetje tot heel erg, andere woorden voor zeggen en verzamelwoorden.",
+   "metaDescription": "{L} lessen in {W} weken woordenschat: op alfabet zoeken, tegenstellingen, woorden die hetzelfde betekenen, van een beetje tot heel erg en verzamelwoorden.",
    "weeks": 2,
    "points": [
+    {
+     "point": "1:alphabetical-order",
+     "id": "op-alfabet-kijk-naar-de-tweede-letter",
+     "title": "Op alfabet: kijk naar de tweede letter",
+     "line": "Op alfabet: kijk naar de tweede letter",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "G1-263",
+      "G1-264"
+     ]
+    },
     {
      "point": "1:opposites",
      "id": "tegenstellingen-in-een-zin",
@@ -935,7 +1038,7 @@
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Boeken en sprookjes groep 4 | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken leesplezier: naar de bibliotheek, een boek bekijken, een leeslogboek, kenmerken van sprookjes, twee versies vergelijken en jouw mening.",
+   "metaDescription": "{L} lessen in {W} weken leesplezier: naar de bibliotheek, een boekje lezen, een leeslogboek, sprookjes herkennen, twee versies vergelijken en jouw mening.",
    "weeks": 3,
    "points": [
     {
@@ -964,6 +1067,18 @@
      ],
      "from": [
       "de"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "een-boekje-lezen-krak-op-zolder",
+     "title": "Een boekje lezen: Krak op zolder",
+     "line": "Een boekje lezen: Krak op zolder",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "K-629",
+      "K-631"
      ]
     },
     {
@@ -997,7 +1112,7 @@
     {
      "point": "2:two-versions-of-a-tale",
      "id": "twee-keer-roodkapje-vergelijk",
-     "title": "Twee keer Roodkapje: vergelijk",
+     "title": "Twee keer Roodkapje: vergelijk de verhalen",
      "line": "K2.B",
      "slo": "L3",
      "kind": "sibling",
@@ -1174,6 +1289,18 @@
      ]
     },
     {
+     "point": "K:read-picture-book",
+     "id": "een-boekje-lezen-oma-wil-zitten",
+     "title": "Een boekje lezen: Oma wil zitten",
+     "line": "Een boekje lezen: Oma wil zitten",
+     "slo": "",
+     "kind": "existing",
+     "types": [
+      "K-629",
+      "K-631"
+     ]
+    },
+    {
      "point": "2:questions-on-and-between-lines",
      "id": "vragen-op-de-regel-en-tussen-de",
      "title": "Vragen op de regel en tussen de regels",
@@ -1239,7 +1366,7 @@
     {
      "point": "2:true-story-plan-draft",
      "id": "iets-wat-ik-heb-meegemaakt-plannen-en",
-     "title": "Iets wat ik heb meegemaakt: plannen en schrijven",
+     "title": "Iets meegemaakt: maak een plan en schrijf",
      "line": "K3.B",
      "slo": "S1 S2",
      "kind": "sibling",
@@ -1313,18 +1440,18 @@
   "2": [
    "nl2-taal-praten-en-luisteren",
    "nl2-taal-spelling-start",
-   "nl2-taal-zinnen",
    "nl2-taal-verhalen-begrijpen",
+   "nl2-taal-zinnen",
+   "nl2-taal-verbonden-schrift",
    "nl2-taal-klankgroepen",
+   "nl2-taal-dieren-en-informatie",
    "nl2-taal-woordsoorten",
    "nl2-taal-gedichten-en-voorlezen",
-   "nl2-taal-verbonden-schrift",
    "nl2-taal-weetwoorden-en-verlengen",
-   "nl2-taal-dieren-en-informatie",
-   "nl2-taal-woordenschat",
    "nl2-taal-boeken-en-sprookjes",
    "nl2-taal-woorddelen",
    "nl2-taal-dieper-lezen",
+   "nl2-taal-woordenschat",
    "nl2-taal-teksten-schrijven"
   ]
  }

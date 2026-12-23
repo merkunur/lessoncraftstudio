@@ -1,0 +1,294 @@
+{
+ "$comment": "Rulings for the checks of groep 2 language (batch nl-units-k); laid over lists/nl.json by build-checks.js.",
+ "drop": {
+  "nlk-taal-ik-en-mijn-groep": {
+   "K:all-about-me-personal#dit-ben-ik": "[nl-units-k] Every answer of the child is right here: there is no key.",
+   "K:write-my-name#mijn-naam-de-letters-van-mij": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:greet-ask-and-tell#hallo-ik-heet-begroeten-en-vragen": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:whole-body-listening#luisteren-doe-je-met-je-hele-lijf": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:bilingual-cards#een-ding-veel-woorden-mijn-talen-thuis": "[nl-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-taal-eerste-schrijfpatronen": {
+   "K:pre-writing-strokes#waar-begin-ik-van-de-stip-de": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:pre-writing-strokes#zigzag-bergen-en-onweer": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-taal-luisteren-en-rijmen": {
+   "K:make-the-sounds#mondgymnastiek-zo-maak-je-de-klank": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:rhyme#rijmparen-zoeken": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:rhyme#rijmmemorie": "[nl-units-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:rhyme-and-beat-in-poems#versjes-en-aftelrijmpjes-klappen": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:finish-the-rhyme#zelf-rijmen-maak-het-versje-af": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-taal-prentenboeken": {
+   "K:book-parts#een-boek-van-voor-naar-achter-kaft": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:left-to-right#van-links-naar-rechts-van-boven-naar": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:story-questions#een-verhaal-horen-wie-wat-en-waar": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:story-who-where#teken-bij-het-verhaal-zo-zie-ik": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:story-sequencing#het-verhaal-op-volgorde-leggen": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:story-sequencing#eerst-dan-tot-slot": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-taal-woorden-sorteren": {
+   "K:category-sort#knippen-sorteren-en-plakken": "[nl-units-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:category-odd-one-out#welke-hoort-er-niet-bij": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:opposites#tegenstellingen-groot-en-klein-warm-en-koud": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:picture-dictionary#zoeken-in-het-beeldwoordenboek": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:my-new-words#mijn-nieuwe-woorden-van-deze-week": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:use-new-words-in-talk#praatplaat-gebruik-het-nieuwe-woord": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-taal-rondjes-en-lussen": {
+   "K:pre-writing-strokes#groot-middel-klein-precies-natrekken": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-taal-briefjes-en-lijstjes": {
+   "K:write-for-a-reason#een-kaart-voor-iemand": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:dictate-a-story#ik-vertel-jij-schrijft-op": "[nl-units-k] Every answer of the child is right here: there is no key.",
+   "K:my-own-message#dit-heb-ik-geschreven-mijn-eigen-bericht": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:decorate-a-word#versier-het-woord": "[nl-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-taal-zinnen-woorden-klankgroepen": {
+   "K:how-many-words#hoeveel-woorden-heeft-de-zin": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:count-syllables#klankgroepen-klappen-en-tellen": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:syllable-blend-take-away-swap#klankgroepen-plakken-weglaten-en-wisselen": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-taal-verhalen-en-poppenkast": {
+   "K:types-of-texts#verhaal-versje-of-weetjesboek": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:fairy-tale-fable-rhyme#sprookje-dierenverhaal-of-versje": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:retell-beginning-middle-end#navertellen-begin-midden-en-eind": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:feel-with-a-character#hoe-voelt-de-kleine-eend-zich-nu": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:compare-two-stories#twee-verhalen-vergelijken": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:characters-in-a-play#poppenkast-de-bremer-stadsmuzikanten": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-taal-klanken-horen": {
+   "K:beginning-sounds#sorteren-op-beginklank": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:sound-position#waar-hoor-je-de-klank-in-het": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:digraphs-k#hoor-je-oe-of-ui": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:onset-rime-blend#robottaal-het-begin-en-de-rest": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:segment-phonemes#hakken-hoeveel-klanken-hoor-je": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-taal-vertellen": {
+   "K:tell-an-experience#de-vertelhand-wie-waar-en-wat-gebeurde": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:watch-your-listeners#snappen-ze-mij-kijken-naar-je-luisteraars": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:speak-clearly#ik-voel-me-omdat": "[nl-units-k] Every answer of the child is right here: there is no key.",
+   "K:listen-and-follow-directions#kleurdictee-luister-en-kleur": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-taal-letters-ontdekken": {
+   "K:beginning-sounds#de-letter-van-de-week": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:beginning-sounds#welke-letter-hoort-bij-de-eerste-klank": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:label-first-sounds#zet-de-eerste-letter-erbij": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:letter-formation#mijn-eerste-kleine-letters-natrekken": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:word-sentence-tracing#eerste-woorden-natrekken": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:word-picture-match#welk-woord-hoort-bij-het-plaatje": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-taal-in-gesprek": {
+   "K:keep-a-conversation-going#vragen-antwoorden-en-doorvragen": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:why-we-talk#waarom-praten-we-lachen-uitleggen-vragen-goedmaken": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:opinions-i-hear#wat-vind-jij-wat-vindt-de-ander": "[nl-units-k] Every answer of the child is right here: there is no key.",
+   "K:look-back-on-a-talk#hoe-ging-het-in-de-kring-terugkijken": "[nl-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-taal-precies-zeggen": {
+   "K:singular-plural#een-en-meer": "[nl-units-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:articles#de-of-het": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:make-the-sentence-longer#maak-de-zin-langer": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-taal-weetjes-en-media": {
+   "K:pictures-and-text#plaatjes-die-iets-uitleggen-bloem-en-boom": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:books-screens-sounds#prentenboek-scherm-of-luisterboek": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:posters-persuade#wat-wil-de-poster-van-mij": "[nl-units-k] Length: a check of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-taal-klaar-voor-groep-3": {
+   "K:opinion-favorite-why#mijn-lievelingsboek-omdat": "[nl-units-k] Every answer of the child is right here: there is no key.",
+   "K:small-moment-draw-write#dit-heb-ik-meegemaakt-tekenen-en-schrijven": "[nl-units-k] What this lesson is about is seen or heard while the child is busy; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:all-about-me-personal#dit-kan-ik-al": "[nl-units-k] Every answer of the child is right here: there is no key."
+  }
+ },
+ "instruction": {
+  "K-185": "Luister naar de uitleg. Zet een kring om het goede plaatje.",
+  "K-923": "Kijk naar het plaatje. Zet een kring om de duim omhoog of omlaag.",
+  "K-422": "Luister en kijk naar de lijnen. Zet een kring om de goede lijn.",
+  "K-245": "Luister en kijk goed. Zet een kring om de goede lijn.",
+  "K-903": "Luister naar het geluid. Zet een kring om het goede plaatje.",
+  "K-914": "Luister heel precies naar het woord. Zet een kring om het goede plaatje.",
+  "K-352": "Zeg de woorden. Zet een kring om het plaatje dat rijmt.",
+  "K-940": "Luister naar de naam van het boek. Zet een kring om het goede plaatje.",
+  "K-926": "Luister naar het nieuwe woord. Zet een kring om het goede plaatje.",
+  "K-235": "Luister en kijk. Zet een kring om wat er ook bij hoort.",
+  "K-909": "Luister naar de zin. Zet een kring om het goede plaatje.",
+  "K-421": "Luister en kijk naar de lijnen. Zet een kring om de goede lijn.",
+  "K-246": "Luister en kijk goed. Zet een kring om de goede lijn.",
+  "K-386": "Luister en kijk naar de vormen. Zet een kring om de goede vorm.",
+  "K-905": "Luister naar de vraag. Zet een kring om wat je helpt.",
+  "K-189": "Luister. Zet een kring om wat er op het lijstje hoort.",
+  "K-904": "Zeg en klap de woorden. Zet een kring om het goede plaatje.",
+  "K-915": "Luister en plak de woorden aan elkaar. Zet een kring om het goede plaatje.",
+  "K-234": "Zeg het woord en klap mee. Zet een kring om het goede aantal stippen.",
+  "K-942": "Luister naar wat er misgaat. Zet een kring om wat helpt.",
+  "K-192": "Kijk goed. Zet een kring om het kind of om de draak.",
+  "K-535": "Zeg de woorden langzaam. Zet een kring om het goede plaatje.",
+  "K-326": "Zeg het woord langzaam. Zet een kring om het treintje.",
+  "K-916": "Luister naar de robot en plak de klanken aan elkaar. Zet een kring om het goede plaatje.",
+  "K-928": "Luister naar het hele raadsel. Zet een kring om het goede plaatje.",
+  "K-194": "Luister. Zet een kring om wat bij het verhaal hoort.",
+  "K-229": "Kijk naar de letter in het vak. Zet een kring om dezelfde letter.",
+  "K-918": "Luister en kijk goed. Zet er een kring om.",
+  "K-930": "Luister. Zet een kring om de stem die past.",
+  "K-932": "Luister. Zet een kring om wie kan helpen.",
+  "K-875": "Luister goed: is het er één of zijn het er meer? Zet een kring om het goede plaatje.",
+  "K-199": "Luister waar de poes zit. Zet een kring om het goede plaatje.",
+  "K-935": "Luister hoe het dier beweegt. Zet een kring om het goede plaatje.",
+  "K-945": "Luister naar de weetjes. Zet een kring om het goede plaatje.",
+  "K-947": "Luister. Zet een kring om wat er nu komt.",
+  "K-950": "Luister naar de vraag. Zet een kring om hoe je het uitzoekt.",
+  "K-951": "Luister en kijk naar de boeken. Zet een kring om het boek dat past.",
+  "K-248": "Luister en kijk naar de rijen. Zet een kring om de goede rij."
+ },
+ "take": {
+  "K-185": 3,
+  "K-923": 3,
+  "K-422": 3,
+  "K-245": 3,
+  "K-903": 3,
+  "K-914": 3,
+  "K-352": 3,
+  "K-940": 3,
+  "K-926": 3,
+  "K-235": 3,
+  "K-909": 3,
+  "K-421": 3,
+  "K-246": 3,
+  "K-386": 3,
+  "K-905": 3,
+  "K-189": 3,
+  "K-904": 3,
+  "K-915": 3,
+  "K-234": 3,
+  "K-942": 3,
+  "K-192": 3,
+  "K-535": 3,
+  "K-326": 3,
+  "K-916": 3,
+  "K-928": 3,
+  "K-194": 3,
+  "K-229": 3,
+  "K-918": 4,
+  "K-930": 3,
+  "K-932": 3,
+  "K-875": 4,
+  "K-199": 2,
+  "K-935": 3,
+  "K-945": 2,
+  "K-947": 3,
+  "K-950": 3,
+  "K-951": 2,
+  "K-248": 3
+ },
+ "seeds": {},
+ "kindAttr": {
+  "K-918": "part",
+  "K-875": "part",
+  "K-234": "part",
+  "K-923": "part",
+  "K-192": "part",
+  "K-326": "part",
+  "K-930": "part"
+ },
+ "mixKinds": [
+  "K-918",
+  "K-875",
+  "K-234",
+  "K-923",
+  "K-192",
+  "K-326",
+  "K-930"
+ ],
+ "shapesOk": [
+  "K-185",
+  "K-923",
+  "K-422",
+  "K-245",
+  "K-903",
+  "K-914",
+  "K-352",
+  "K-940",
+  "K-926",
+  "K-235",
+  "K-909",
+  "K-421",
+  "K-246",
+  "K-386",
+  "K-905",
+  "K-189",
+  "K-904",
+  "K-915",
+  "K-234",
+  "K-942",
+  "K-192",
+  "K-535",
+  "K-326",
+  "K-916",
+  "K-928",
+  "K-194",
+  "K-229",
+  "K-918",
+  "K-930",
+  "K-932",
+  "K-875",
+  "K-199",
+  "K-935",
+  "K-945",
+  "K-947",
+  "K-950",
+  "K-951",
+  "K-248"
+ ],
+ "otherKinds": "^(nlk-taal-|year-k-literacy-|year-1-literacy-beginning$|placement-letters-sounds$)",
+ "kindOrder": {
+  "nlk-taal-zinnen-woorden-klankgroepen|K-234": {
+   "A": [
+    "choose 1 ·twee",
+    "choose 1 ·een",
+    "choose 1 ·drie"
+   ],
+   "B": [
+    "choose 1 ·drie",
+    "choose 1 ·een",
+    "choose 1 ·twee"
+   ]
+  },
+  "placement-letters-sounds|K-234": {
+   "A": [
+    "choose 1 ·twee",
+    "choose 1 ·een",
+    "choose 1 ·drie"
+   ],
+   "B": [
+    "choose 1 ·drie",
+    "choose 1 ·een",
+    "choose 1 ·twee"
+   ]
+  },
+  "year-1-literacy-beginning|K-234": {
+   "A": [
+    "choose 1 ·een",
+    "choose 1 ·drie",
+    "choose 1 ·twee"
+   ],
+   "B": [
+    "choose 1 ·drie",
+    "choose 1 ·een",
+    "choose 1 ·twee"
+   ]
+  },
+  "year-k-literacy-end|K-234": {
+   "A": [
+    "choose 1 ·een",
+    "choose 1 ·drie",
+    "choose 1 ·twee"
+   ],
+   "B": [
+    "choose 1 ·drie",
+    "choose 1 ·twee",
+    "choose 1 ·een"
+   ]
+  }
+ },
+ "listenMark": "^(year-1-literacy-beginning|placement-letters-sounds)$"
+}

@@ -50,13 +50,17 @@
   "K:arrow-code-paths": {
    "rows": [
     {
+     "id": "K14.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.15.5",
      "rel": "teaches",
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:what-is-in-the-wrong-place": {
    "rows": [
@@ -172,6 +176,11 @@
   "K:measure-fair": {
    "rows": [
     {
+     "id": "K11.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.8.1",
      "rel": "teaches",
      "grade": "K"
@@ -187,8 +196,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:compare-area": {
    "rows": [
@@ -243,6 +251,11 @@
   "K:estimate-with-hands-and-feet": {
    "rows": [
     {
+     "id": "K11.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.8.5",
      "rel": "teaches",
      "grade": "K"
@@ -253,8 +266,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:measure-material-for-crafts": {
    "rows": [
@@ -439,6 +451,11 @@
   "K:compare-numbers-to-20": {
    "rows": [
     {
+     "id": "K10.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.3.2",
      "rel": "teaches",
      "grade": "K"
@@ -449,8 +466,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:count-how-many": {
    "rows": [
@@ -521,13 +537,17 @@
   "K:numbers-around-us": {
    "rows": [
     {
+     "id": "K10.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.3.6",
      "rel": "teaches",
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:subitize": {
    "rows": [
@@ -738,6 +758,11 @@
   "K:make-a-picture-graph": {
    "rows": [
     {
+     "id": "K12.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.P.REK.15.2",
      "rel": "teaches",
      "grade": "P"
@@ -754,12 +779,11 @@
     },
     {
      "id": "JK.K.REK.18.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:income-or-gift": {
    "rows": [
@@ -775,6 +799,11 @@
   "K:name-the-coins": {
    "rows": [
     {
+     "id": "K11.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.14.1",
      "rel": "teaches",
      "grade": "K"
@@ -785,8 +814,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pay-with-whole-euros": {
    "rows": [
@@ -1062,6 +1090,11 @@
   "K:my-day": {
    "rows": [
     {
+     "id": "K11.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.P.REK.10.1",
      "rel": "teaches",
      "grade": "P"
@@ -1075,10 +1108,19 @@
      "id": "JK.P.REK.10.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.K.REK.13.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.13.3",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:read-a-day-plan": {
    "rows": [
@@ -1254,6 +1296,11 @@
   "K:compare-capacity": {
    "rows": [
     {
+     "id": "K11.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.REK.10.1",
      "rel": "teaches",
      "grade": "K"
@@ -1279,8 +1326,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:draw-shapes": {
    "rows": [
@@ -1510,6 +1556,11 @@
      "id": "JK.K.REK.16.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.17.6",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1558,7 +1609,7 @@
     },
     {
      "id": "JK.K.REK.17.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -4124,7 +4175,7 @@
    "rows": [
     {
      "id": "KD54",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -4184,7 +4235,7 @@
     },
     {
      "id": "JK.K.TAAL.2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -4235,6 +4286,11 @@
     },
     {
      "id": "JK.K.TAAL.10.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.8.1",
      "rel": "teaches",
      "grade": "K"
     }
@@ -4340,6 +4396,11 @@
   "K:make-a-list": {
    "rows": [
     {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.10.5",
      "rel": "teaches",
      "grade": "K"
@@ -4355,8 +4416,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:spoken-written-words": {
    "rows": [
@@ -4457,6 +4517,11 @@
   "K:finish-the-rhyme": {
    "rows": [
     {
+     "id": "K3.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.7.5",
      "rel": "teaches",
      "grade": "K"
@@ -4472,8 +4537,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:one-rhyme-two-ways": {
    "rows": [
@@ -4559,7 +4623,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:how-many-words": {
    "rows": [
@@ -4655,7 +4719,7 @@
    "rows": [
     {
      "id": "K3.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -5010,7 +5074,7 @@
    "rows": [
     {
      "id": "K6.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -5040,7 +5104,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -5161,6 +5225,11 @@
   "K:feel-with-a-character": {
    "rows": [
     {
+     "id": "K8.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.6.4",
      "rel": "teaches",
      "grade": "K"
@@ -5179,10 +5248,14 @@
      "id": "JK.K.SEO.10.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.6.7",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-who-where": {
    "rows": [
@@ -5352,13 +5425,17 @@
   "K:real-or-made-up": {
    "rows": [
     {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.8.7",
      "rel": "teaches",
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:tale-characters": {
    "rows": [
@@ -5400,6 +5477,11 @@
     {
      "id": "JK.K.TAAL.8.10",
      "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.2.7",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -5484,6 +5566,11 @@
      "id": "JK.K.TAAL.6.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.6.2",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -5536,6 +5623,11 @@
   "K:listen-to-an-explanation": {
    "rows": [
     {
+     "id": "K2.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.2.1",
      "rel": "teaches",
      "grade": "K"
@@ -5546,8 +5638,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:talk-rules": {
    "rows": [
@@ -5587,6 +5678,11 @@
   "K:opinions-i-hear": {
    "rows": [
     {
+     "id": "K4.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.2.4",
      "rel": "teaches",
      "grade": "K"
@@ -5607,11 +5703,15 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:look-back-on-a-talk": {
    "rows": [
+    {
+     "id": "K5.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
     {
      "id": "JK.K.TAAL.4.10",
      "rel": "teaches",
@@ -5623,8 +5723,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5682,12 +5781,22 @@
      "id": "JK.K.TAAL.4.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.4.3",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
   },
   "K:why-we-talk": {
    "rows": [
+    {
+     "id": "K4.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
     {
      "id": "JK.K.TAAL.4.4",
      "rel": "teaches",
@@ -5699,8 +5808,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5802,6 +5910,11 @@
   "K:stay-on-topic": {
    "rows": [
     {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.3.6",
      "rel": "teaches",
      "grade": "K"
@@ -5812,8 +5925,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5981,7 +6093,7 @@
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:speak-clearly": {
    "rows": [
@@ -6016,6 +6128,11 @@
   "K:watch-your-listeners": {
    "rows": [
     {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.3.8",
      "rel": "teaches",
      "grade": "K"
@@ -6031,8 +6148,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -6330,6 +6446,11 @@
      "id": "JK.K.OJW.9.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.5.1",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -6408,7 +6529,7 @@
    "rows": [
     {
      "id": "K2.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -6433,7 +6554,7 @@
    "rows": [
     {
      "id": "K6.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -6561,7 +6682,7 @@
    "rows": [
     {
      "id": "K2.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -6611,6 +6732,16 @@
   "K:read-picture-book": {
    "rows": [
     {
+     "id": "K2.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K8.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.P.TAAL.6.1",
      "rel": "teaches",
      "grade": "P"
@@ -6631,8 +6762,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:read-decodable-text": {
    "rows": [
@@ -6944,6 +7074,11 @@
   "K:my-own-message": {
    "rows": [
     {
+     "id": "K3.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
      "id": "JK.K.TAAL.10.4",
      "rel": "teaches",
      "grade": "K"
@@ -6959,8 +7094,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:what-to-share-online": {
    "rows": [
@@ -7033,7 +7167,7 @@
    "rows": [
     {
      "id": "K3.A",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -7058,7 +7192,7 @@
    "rows": [
     {
      "id": "K6.B",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-8"
     },
     {
@@ -8186,6 +8320,11 @@
     },
     {
      "id": "K8.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K8.B",
      "rel": "teaches",
      "grade": "1-8"
     }
@@ -14303,6 +14442,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14378,6 +14527,16 @@
     },
     {
      "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "KD43",
      "rel": "teaches",
      "grade": "1-8"
     }
@@ -16006,6 +16165,26 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "K5.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "KD44",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -18180,6 +18359,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18194,6 +18388,21 @@
     {
      "id": "KD50",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD50",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -18253,6 +18462,16 @@
    "by": "authored"
   },
   "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
    "rows": [
     {
      "id": "KD38",
@@ -18403,6 +18622,21 @@
     },
     {
      "id": "KD44",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "KD51",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD52",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -18578,6 +18812,16 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "KD51",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "rows": [
     {
@@ -18587,6 +18831,21 @@
     },
     {
      "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -18785,6 +19044,16 @@
    ],
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -18812,6 +19081,21 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "K13.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -19065,6 +19349,26 @@
    ],
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -19077,6 +19381,21 @@
   },
   "3:overseas-france": {
    "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "KD49",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
     {
      "id": "KD50",
      "rel": "teaches",
@@ -19375,6 +19694,16 @@
    ],
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -19436,6 +19765,31 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "KD51",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:first-farmers": {
@@ -19627,6 +19981,46 @@
    ],
    "by": "authored"
   },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD51",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19786,6 +20180,16 @@
     },
     {
      "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "KD51",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -21253,6 +21657,16 @@
    ],
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "rows": [
     {
@@ -21287,6 +21701,16 @@
     {
      "id": "KD34",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],

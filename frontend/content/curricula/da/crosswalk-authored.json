@@ -12890,6 +12890,182 @@
   "1:siddhartha-and-the-swan": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for comparing ways of learning",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HIS.4.K2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the cooking of a simple meal",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the old Norwegian calendar stick",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names species of the rocky shore, says what they do when the tide is out and what the starfish eats and writes a question of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for what a child can do when a right is broken",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the way of goods between countries",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "NT.2.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NT.2.K3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds traces of people in a picture and outside near the school, sorts what helps and what harms nature, writes them down and says what the class can do. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MAT.3.K1",
+     "rel": "prepares"
+    },
+    {
+     "id": "BIL.3.K1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

@@ -18,7 +18,7 @@ function yearHtml(c, h) {
   // parts are all lessons of its own grade (the beginning of a later grade asks the year before)
   const entry = time === 'beginning' && c.sections.every((s) => gradeOf(s.unit) === g);
   const prev = GRADES[GRADES.indexOf(g) - 1];
-  const how0 = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui['tpYearHow_beginning_' + g] || ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time + '_' + g] || ui['tpYearHow_' + time];
+  const how0 = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui['tpYearHow_beginning_' + g] || ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time + '_' + g + '_' + c.subject] || ui['tpYearHow_' + time + '_' + g] || ui['tpYearHow_' + time];
   // (fr-units-1, 2026-12-22) an end-of-year text may say what the check does not hold: {n} parts from {u} of {m} units, {list} = the
   // units without a part ([[…]] stands only when there is one); tpYearNote_<time>_<grade>_<subject> = what the teacher checks besides
   const all = units ? [...units.values()].filter((x) => String(x.grade) === g && x.subject === c.subject) : [], used = new Set(c.sections.map((s) => s.unit)), none = all.filter((x) => !used.has(x.id));
@@ -32,7 +32,7 @@ function yearHtml(c, h) {
     + (ui.tpNoTotal ? '' : '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>');
   const next = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(fill(entry ? ui.tpYearTeach : ui.tpYearReteach, { unit: unitName(s), n: s.unitLesson, title: s.lessonTitle }).replace(loc === 'sv' ? /([?!])\.$/ : /$^/, '$1')) + '</td><td class="url">' + esc(HOST + '/' + loc + '/units/' + s.unitSlug + '#lesson-' + s.unitLesson) + '</td></tr>').join('');
   // the class record: the name, the form a child took, one column per part, the total
-  const head = '<tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th>' + c.sections.map((s) => '<th>' + s.part + '<small> /' + s.cards + '</small></th>').join('') + (ui.tpNoTotal ? '' : '<th>' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>';
+  const head = '<tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th>' + c.sections.map((s) => '<th>' + s.part + (ui.tpGridPlain ? '' : '<small> /' + s.cards + '</small>') + '</th>').join('') + (ui.tpNoTotal ? '' : '<th>' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>';
   const line = '<tr><td class="name"></td><td class="ab"></td>' + c.sections.map(() => '<td></td>').join('') + (ui.tpNoTotal ? '' : '<td class="b"></td>') + '</tr>';
   const title = fill(ui.tpYearTitle, { check: c.title });
   return '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(title) + '</title>'

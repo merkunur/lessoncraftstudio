@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 777,
+ "count": 861,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -261,11 +261,23 @@
    "row": "#239 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "around the house/pillow": {
+   "kind": "redraw",
+   "vocabKey": "pillow",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "around the house/sink": {
    "kind": "redraw",
    "vocabKey": "sink",
    "row": "#112 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "around the house/stairs": {
+   "kind": "redraw",
+   "vocabKey": "stairs",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "At the Supermarket/bagel": {
    "kind": "redraw",
@@ -501,6 +513,12 @@
    "row": "#45 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "body parts/knee": {
+   "kind": "redraw",
+   "vocabKey": "knee",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "body parts/nail": {
    "kind": "redraw",
    "vocabKey": "nail",
@@ -519,6 +537,12 @@
    "row": "QUEUE-RDR.json",
    "accepted": "2026-12-09"
   },
+  "body parts/shoulder": {
+   "kind": "redraw",
+   "vocabKey": "shoulder",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "body parts/thumb": {
    "kind": "redraw",
    "vocabKey": "thumb",
@@ -530,6 +554,12 @@
    "vocabKey": "toe",
    "row": "#229 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "body parts/tongue": {
+   "kind": "redraw",
+   "vocabKey": "tongue",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "breakfast/biscuit": {
    "kind": "redraw",
@@ -801,11 +831,23 @@
    "row": "#35 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "clothing/shirt": {
+   "kind": "redraw",
+   "vocabKey": "shirt",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "clothing/slippers": {
    "kind": "redraw",
    "vocabKey": "slippers",
    "row": "#193 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "clothing/sweater": {
+   "kind": "redraw",
+   "vocabKey": "sweater",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "clothing/sweatpants": {
    "kind": "redraw",
@@ -1106,11 +1148,23 @@
    "row": "#134 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "fruits/mango": {
+   "kind": "redraw",
+   "vocabKey": "mango",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "fruits/papaya": {
    "kind": "redraw",
    "vocabKey": "papaya",
    "row": "#144 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "fruits/peach": {
+   "kind": "redraw",
+   "vocabKey": "peach",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "fruits/plum": {
    "kind": "redraw",
@@ -1328,6 +1382,12 @@
    "row": "#155 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "pets/gerbil": {
+   "kind": "redraw",
+   "vocabKey": "gerbil",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "pets/hamster": {
    "kind": "redraw",
    "vocabKey": "hamster",
@@ -1345,6 +1405,12 @@
    "vocabKey": "package",
    "row": "#122 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "post office/scale": {
+   "kind": "redraw",
+   "vocabKey": "scale",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "post office/scissors": {
    "kind": "new",
@@ -1509,12 +1575,26 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/avondwandelaars": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/balise-orientation": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/ballon-col-de-cygne": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/barn-ljust": {
    "kind": "new",
@@ -1551,6 +1631,13 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/bateau-couche": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/baverhydda": {
    "kind": "new",
    "vocabKey": null,
@@ -1564,6 +1651,13 @@
    "page": true,
    "row": "K-985 Die Geschichte von Sankt Martin (German Kita, KITA-1)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/beverpels": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/bibel-noa-1": {
    "kind": "new",
@@ -1740,6 +1834,13 @@
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/blauwe-scherf": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/blot-kattunge": {
    "kind": "new",
    "vocabKey": null,
@@ -1809,6 +1910,13 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/bruine-kikker": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 3: corrected after the source check; frog for zestig-kikkers",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/brunost": {
    "kind": "new",
@@ -1880,6 +1988,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/buste-marianne": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/buttsnutefrosk": {
    "kind": "new",
    "vocabKey": null,
@@ -1893,6 +2008,34 @@
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/cabosse-cacao": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/camera-manivelle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/caracteres-coree": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/caracteres-plomb": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/casque-velo": {
    "kind": "new",
@@ -1914,6 +2057,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/chouette-tete-ronde": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/cle-laiton-anneau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/comic-heldin": {
    "kind": "new",
@@ -2181,6 +2338,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/fiskeogle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/fjallskivling": {
    "kind": "new",
    "vocabKey": null,
@@ -2215,6 +2379,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/fram-skip": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/framtand": {
    "kind": "new",
@@ -2300,6 +2471,13 @@
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/gammel-ski": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/garntofs": {
    "kind": "new",
    "vocabKey": null,
@@ -2377,6 +2555,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/gewone-pad": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/gips-arm": {
    "kind": "new",
    "vocabKey": null,
@@ -2426,6 +2611,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/grijper-boot": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/grodyngel": {
    "kind": "new",
    "vocabKey": null,
@@ -2439,6 +2631,20 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/grues-en-v": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/guignol": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/gumma-stekpanna": {
    "kind": "new",
@@ -2615,6 +2821,13 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/horloge-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/humla-ovan": {
    "kind": "new",
    "vocabKey": null,
@@ -2642,6 +2855,13 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/hunebed": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/igel": {
    "kind": "new",
@@ -2881,6 +3101,13 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/klesmoll-larve": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/klette": {
    "kind": "new",
    "vocabKey": null,
@@ -2908,6 +3135,13 @@
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/kon-tiki-flate": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/kopfhoerer-laut": {
    "kind": "new",
@@ -2972,6 +3206,13 @@
    "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/kudde-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4: line art of a buttoned shirt and of one pillow, for pages in black and white (WISHES.md)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/kuehlakku": {
    "kind": "new",
    "vocabKey": null,
@@ -3013,6 +3254,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/laks-hopper": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/laksetrapp": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/lampion": {
    "kind": "new",
@@ -3076,6 +3331,20 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/lewis-dronning": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/lewis-vakt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/lindenblatt": {
    "kind": "new",
@@ -3147,6 +3416,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/maan-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/maedchen-rollstuhl": {
    "kind": "new",
    "vocabKey": null,
@@ -3217,6 +3493,20 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/menhir": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/merkur": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/merrie": {
    "kind": "new",
    "vocabKey": null,
@@ -3252,6 +3542,13 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/mjolkpaket-ensam": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4: beside the library picture for Swedish and other preschool pages (WISHES.md)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/modepuppe": {
    "kind": "new",
    "vocabKey": null,
@@ -3265,6 +3562,13 @@
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/mont-saint-michel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/moske": {
    "kind": "new",
@@ -3294,6 +3598,13 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/mug-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/myra-ovan": {
    "kind": "new",
    "vocabKey": null,
@@ -3307,6 +3618,13 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/nackros-vit": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4: beside the library picture for Swedish and other preschool pages (WISHES.md)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/nasduk": {
    "kind": "new",
@@ -3420,6 +3738,20 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/ooievaar-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/oor-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/opa-bauch": {
    "kind": "new",
    "vocabKey": null,
@@ -3447,6 +3779,41 @@
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/paardentram": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/paardentram-straat": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 3: corrected after the source check; frog for zestig-kikkers",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/paddenscherm": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/paludier-las": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/paludier-long-las": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 3: corrected after the source check; frog for zestig-kikkers",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/pannkaka-hoppar": {
    "kind": "new",
@@ -3482,6 +3849,13 @@
    "page": true,
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/peniche-habitee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/penna-av": {
    "kind": "new",
@@ -3574,6 +3948,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/pink-shirt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/plakat-opp-ned": {
    "kind": "new",
    "vocabKey": null,
@@ -3595,12 +3976,26 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/platform-scale": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/platt-tv": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/pleine-lune": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/poisson-aquarium": {
    "kind": "new",
@@ -3615,6 +4010,13 @@
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/pont-du-gard": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/postfiliale": {
    "kind": "new",
@@ -3826,6 +4228,13 @@
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/rue-moyen-age": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/rullator": {
    "kind": "new",
    "vocabKey": null,
@@ -3888,6 +4297,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/schip-in-ijs": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/schneegloeckchen": {
    "kind": "new",
@@ -3994,6 +4410,13 @@
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/skjorta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4: line art of a buttoned shirt and of one pillow, for pages in black and white (WISHES.md)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/skog-genom": {
    "kind": "new",
    "vocabKey": null,
@@ -4050,12 +4473,26 @@
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/slak-emmer-geel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/slange-i-vann": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/sluis": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/smasten": {
    "kind": "new",
@@ -4204,6 +4641,13 @@
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/step-los": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/stiefel-mit-nuessen": {
    "kind": "new",
    "vocabKey": null,
@@ -4294,6 +4738,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/svaneogle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/synagoge": {
    "kind": "new",
@@ -4393,6 +4844,13 @@
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/thermometer-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/tjock-is": {
    "kind": "new",
    "vocabKey": null,
@@ -4413,6 +4871,13 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/tour-eiffel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/traces-bottes": {
    "kind": "new",
@@ -4484,6 +4949,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/tval": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4: beside the library picture for Swedish and other preschool pages (WISHES.md)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/uilenbal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/utsikt-by": {
    "kind": "new",
    "vocabKey": null,
@@ -4518,6 +4997,20 @@
    "page": true,
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/vaxkritor": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4: beside the library picture for Swedish and other preschool pages (WISHES.md)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/venus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/veulen-staat": {
    "kind": "new",
@@ -4554,6 +5047,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/volcan-lave": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
+  "sachunterricht/vuurtoren-lamp": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/waddenveer": {
    "kind": "new",
    "vocabKey": null,
@@ -4581,6 +5088,13 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/wandelmedaille": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
   },
   "sachunterricht/waschmaschine-voll": {
    "kind": "new",
@@ -4659,6 +5173,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/wolvenspoor": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
+   "accepted": "2026-12-23"
+  },
   "sachunterricht/wormenpot": {
    "kind": "new",
    "vocabKey": null,
@@ -4707,17 +5228,47 @@
    "row": "#120 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "space/mercury": {
+   "kind": "redraw",
+   "vocabKey": "mercury",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
+  "space/neptune": {
+   "kind": "redraw",
+   "vocabKey": "neptune",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "space/telescope": {
    "kind": "redraw",
    "vocabKey": "telescope",
    "row": "#113 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "space/uranus": {
+   "kind": "redraw",
+   "vocabKey": "uranus",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
+  "space/venus": {
+   "kind": "redraw",
+   "vocabKey": "venus",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "spring/bird": {
    "kind": "redraw",
    "vocabKey": "bird",
    "row": "#141 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "spring/bud": {
+   "kind": "redraw",
+   "vocabKey": "bud",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "spring/chick": {
    "kind": "redraw",
@@ -4888,6 +5439,12 @@
    "row": "#58 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "tools/nail": {
+   "kind": "redraw",
+   "vocabKey": "metal-nail",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
+  },
   "toys/ball": {
    "kind": "redraw",
    "vocabKey": "ball",
@@ -4947,6 +5504,12 @@
    "vocabKey": "bulldozer",
    "row": "#68 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "vehicles/fire_truck": {
+   "kind": "redraw",
+   "vocabKey": null,
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "vehicles/scooter": {
    "kind": "redraw",
@@ -5079,6 +5642,12 @@
    "vocabKey": "scarf",
    "row": "#148 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "winter/sled": {
+   "kind": "redraw",
+   "vocabKey": "sled",
+   "row": "#art-4 (WISHES.md, the picture reads wrongly) drawings-needed-10b.json",
+   "accepted": "2026-12-23"
   },
   "winter/sledding": {
    "kind": "redraw",

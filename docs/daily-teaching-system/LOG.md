@@ -3062,3 +3062,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - **On-screen checks showed old drawings:** 580 of 1,760 forms named the library's address for a picture that had been redrawn; 22 pictures were missing in fr and no (added at once). Now every form uses the drawing's own address (`screen-form.js` overlayUrl); `scripts/assessments/screen-pictures.js --write --pack=<folder>` corrects built forms and packs the files for makers-assets.
 - New faults for every page builder (BUILD-PAGES.md, 12-23): the right option was the longest in 48 % of the choices; level 3 = level 2 word for word; school rules ≠ preschool rules.
 - 52 new goals have rows in all 15 registries (`crosswalk-new-6.js`). 15 library pictures that children misread are redrawn (art-4).
+
+## 2026-12-23 (2) — PARALLEL ROUND 16 (DUTCH: language and maths of groep 2 to 5 complete)
+
+- Readers: 300 live in sv, fr, no, nl; 126 books in six languages renewed with corrected drawings, 4 new Dutch books to colour.
+- Dutch live with this release: taal groep 2 (16 units), 3 (17), 4 (15), 5 (19) = 429 lessons; tijd and meten in groep 2; 116 unit checks, 24 checks of the year, 9 placement checks, 333 substitute lessons, checklist pages kerndoelen Nederlands, rekenen en wiskunde and aanbodsdoelen kleuters; every year in 40 weeks, coverage 0 gaps.
+- No substitute lesson of the Dutch years hands out a sheet that a lesson uses (`stage-p/nl/units-k/noclash.js` + `subloop.sh`, run in turn until "0 added").
+- Pages published: yqk (no 2. trinn world, 1,365). 377 Swedish pages renewed with redrawn pictures (planets without stripes, flags, fire engine facing its fire).
+- `fix-deck-heads.js`: 20,115 pages in memory needed 4 GB (a cut-out string keeps its whole page alive); titles that move between two pages: the old hash goes first.
+- Search identity: new baseline 12-23 (six intended changes: sv homepage and activities, one fr page).
+- A live check of a hub can read a stored copy for 10 minutes after a deploy; the server itself (127.0.0.1:3000) is the truth.

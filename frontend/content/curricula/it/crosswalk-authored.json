@@ -12802,6 +12802,234 @@
   "1:siddhartha-and-the-swan": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "none": "no goal of the Italian Indicazioni registered here asks for comparing ways of learning",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "GEO.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the great mountain ranges of France on a map and puts the summits in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "GEO.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows the great rivers of France on a map to their sea and names a city on each. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a population map with its legend and looks for reasons why many or few people live somewhere. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "STO.5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.5.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child places the dates of the Hundred Years War, completes its story and works out how long it lasted. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child places kings on a time line from 987 to the end of the Middle Ages and reads a family tree.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "TEC.5.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a recipe, puts the steps in order, names the tools, doubles the amounts and lays the table; the class cooks the soup in groups. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells the summer side from the winter side of the old Norwegian calendar stick, matches signs to dates and draws a sign for its own birthday. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names species of the rocky shore, says what they do when the tide is out and what the starfish eats and writes a question of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "no goal of the Italian Indicazioni registered here asks for what a child can do when a right is broken",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the way of goods between countries",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds traces of people in a picture and outside near the school, sorts what helps and what harms nature, writes them down and says what the class can do. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MAT.5.27",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

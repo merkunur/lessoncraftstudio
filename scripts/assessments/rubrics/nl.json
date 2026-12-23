@@ -1,3 +1,2549 @@
 {
- "$comment": "Dutch writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Dutch writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part.",
+ "nl1-taal-start": {
+  "type": "G1-679",
+  "level": 2,
+  "taskA": "kring:buiten",
+  "taskB": "kring:dier",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Luister naar de opdracht. Teken eerst en vertel daarna.",
+  "childNote": "Teken op een los blad. Luister ook goed als een ander vertelt.",
+  "teacherNote": "Lees de opdracht voor en laat elk kind op een los blad tekenen. Loop rond en kijk vijf tellen per kind naar hand en houding. Laat daarna per dag vier of vijf kinderen in de kring vertellen; zo ben je in een week rond. Een vraag van jou om een kind op gang te helpen hoort erbij en kost geen punt. Durft een kind nog niet in de kring, luister dan in een klein groepje. Een kind dat thuis een andere taal spreekt, mag aanwijzen op de tekening en losse woorden gebruiken: noteer dan wat het al wel vertelt.",
+  "points": [
+   {
+    "id": "vertellen",
+    "name": "Vertellen bij de tekening",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind zegt niets of noemt één woord, ook als jij doorvraagt.",
+     "example": "“Bal.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt wat er op de tekening staat en geeft antwoord op een vraag.",
+     "example": "“Ik ga voetballen.” – “Met wie?” – “Met Sam.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt uit zichzelf twee of meer dingen die bij elkaar horen.",
+     "example": "“Ik ga voetballen met Sam. Wij doen het op het pleintje en ik ben de keeper.”"
+    },
+    "next": {
+     "notYet": "Les 1, ‘Praten in de klas: onze afspraken’: laat het kind eerst aan één maatje vertellen, met de tekening in de hand.",
+     "nearly": "Les 1: vraag in de kring door met wie, waar en wat toen, en laat het kind daarna alles nog eens achter elkaar zeggen.",
+     "secure": "Les 1: laat het kind zelf een vraag bedenken voor wie na hem vertelt."
+    }
+   },
+   {
+    "id": "beurt",
+    "name": "Luisteren en op je beurt wachten",
+    "kind": "conventions",
+    "label": "Gesprek",
+    "notYet": {
+     "shows": "Het kind praat door anderen heen of is met iets anders bezig.",
+     "example": "Het roept “Ik ook!” terwijl een ander vertelt."
+    },
+    "nearly": {
+     "shows": "Het kind luistert een poosje, maar heeft een seintje van jou nodig.",
+     "example": "Na een blik van jou gaat de vinger omhoog."
+    },
+    "secure": {
+     "shows": "Het kind luistert naar wie er praat, wacht op zijn beurt en gaat in op wat de ander zei.",
+     "example": "“Ik heb ook een kat, net als Noor.”"
+    },
+    "next": {
+     "notYet": "Les 1: speel de afspraak ‘vinger opsteken’ na met een poppetje dat er steeds doorheen praat.",
+     "nearly": "Les 1: spreek één geheim seintje af en gebruik alleen dat.",
+     "secure": "Les 1: laat het kind een groepje van drie leiden en de beurt doorgeven."
+    }
+   },
+   {
+    "id": "potlood",
+    "name": "Goed zitten en het potlood vasthouden",
+    "kind": "conventions",
+    "label": "Schrijfhouding",
+    "notYet": {
+     "shows": "Het potlood zit in de vuist, of het kind hangt met zijn hoofd vlak boven het blad.",
+     "example": "De hele arm beweegt mee en het blad schuift weg."
+    },
+    "nearly": {
+     "shows": "Het kind begint goed, maar na een minuut verschuiven de vingers of de rug.",
+     "example": "De duim kruipt over het potlood heen."
+    },
+    "secure": {
+     "shows": "Het kind houdt het potlood losjes met drie vingers vast, zit rechtop en houdt met de andere hand het blad tegen.",
+     "example": "De pols ligt op tafel en alleen de vingers bewegen."
+    },
+    "next": {
+     "notYet": "Les 2, ‘Zo zit ik, zo houd ik mijn potlood’: oefen met een kort dik potlood of een stukje krijt, dat past niet in een vuist.",
+     "nearly": "Les 2: leg midden onder het werken even stil en laat iedereen handen en voeten nakijken.",
+     "secure": "Les 3, ‘Lijnen overtrekken: tekenen met een vaste hand’: neem het moeilijker blad met kleinere lijnen."
+    }
+   }
+  ]
+ },
+ "nl1-taal-letters-schrijven": {
+  "type": "G1-731",
+  "level": 2,
+  "taskA": "over:tas",
+  "taskB": "over:pet",
+  "lines": 2,
+  "instruction": "Lees de zin met je juf of meester. Schrijf hem netjes over op de lijnen.",
+  "teacherNote": "Lees de zin samen voordat de kinderen beginnen. Het voorbeeld blijft liggen en een kind mag er zo vaak naar kijken als het wil. Tijd telt niet mee. Neem de kinderen in groepjes van vijf of zes: waar een letter begint en welke kant het potlood op gaat, zie je alleen terwijl het kind schrijft. Schrijft een kind met links, leg het blad dan schuin de andere kant op, met het voorbeeld in het zicht. Een zin begint hier nog zonder hoofdletter: die komt later in het jaar.",
+  "points": [
+   {
+    "id": "overschrijven",
+    "name": "De hele zin overschrijven",
+    "kind": "content",
+    "label": "Overschrijven",
+    "notYet": {
+     "shows": "Er staan maar een paar letters, of er ontbreken woorden.",
+     "example": "A: “ik pak” · B: “mam pet”"
+    },
+    "nearly": {
+     "shows": "Alle woorden staan er, maar er is een letter vergeten of verwisseld.",
+     "example": "A: “ik pak en tas.” · B: “mam kopt een pet.”"
+    },
+    "secure": {
+     "shows": "Elk woord staat er met al zijn letters, en ook de punt.",
+     "example": "A: “ik pak een tas.” · B: “mam koopt een pet.”"
+    },
+    "next": {
+     "notYet": "Les 3, ‘Woorden overtrekken en zelf schrijven’: laat één woord hakken, overtrekken en dan zelf schrijven.",
+     "nearly": "Les 3: laat het kind na elk woord met de vinger letter voor letter vergelijken.",
+     "secure": "Les 4, ‘Ruimte tussen de woorden’: het kind bedenkt zelf een zin met bekende letters."
+    }
+   },
+   {
+    "id": "beweging",
+    "name": "De letters in de goede richting schrijven",
+    "kind": "conventions",
+    "label": "Schrijfbeweging",
+    "notYet": {
+     "shows": "Veel letters beginnen onderaan of worden uit losse stukjes getekend.",
+     "example": "De a is een rondje met later een streepje ertegenaan."
+    },
+    "nearly": {
+     "shows": "De meeste letters gaan goed; bij een of twee letters loopt het potlood de verkeerde kant op.",
+     "example": "De k gaat goed, maar de s begint onderaan."
+    },
+    "secure": {
+     "shows": "Het kind begint bij elke letter op de goede plek en schrijft hem zonder haperen.",
+     "example": "De a gaat in één beweging: rond, omhoog en weer omlaag."
+    },
+    "next": {
+     "notYet": "Les 2, ‘Kleine letters overtrekken en zelf schrijven’: schrijf de letter eerst groot in de lucht en op het bord, en zeg de beweging hardop.",
+     "nearly": "Les 2: oefen alleen de letter die nog verkeerd gaat, met de stip als begin.",
+     "secure": "Les 1, ‘Romp, stok en staart: letters op de lijn’: neem het moeilijker blad, met hele woorden."
+    }
+   },
+   {
+    "id": "op-de-lijn",
+    "name": "De letters op de lijn zetten",
+    "kind": "conventions",
+    "label": "Op de lijn",
+    "notYet": {
+     "shows": "De letters zweven of zakken door de lijn, en grote en kleine letters zijn even hoog.",
+     "example": "De p staat met zijn staart op de lijn."
+    },
+    "nearly": {
+     "shows": "De rompen staan meestal op de lijn, maar een stok is te kort of een staart te hoog.",
+     "example": "De k is niet hoger dan de a."
+    },
+    "secure": {
+     "shows": "De romp staat op de lijn, de stok gaat omhoog en de staart gaat onder de lijn door.",
+     "example": "De p zakt netjes, de k en de t steken erbovenuit."
+    },
+    "next": {
+     "notYet": "Les 1: kleur eerst de strook tussen de lijnen en laat het kind alleen letters met een romp schrijven.",
+     "nearly": "Les 1: laat het kind bij elke letter zeggen: alleen romp, romp met stok of romp met staart.",
+     "secure": "Les 3: het kind zoekt in zijn eigen werk het woord dat het best op de lijn staat en vertelt waarom."
+    }
+   },
+   {
+    "id": "ruimte",
+    "name": "Ruimte tussen de woorden",
+    "kind": "conventions",
+    "label": "Ruimte",
+    "notYet": {
+     "shows": "De woorden zitten aan elkaar vast; je ziet niet waar een woord ophoudt.",
+     "example": "“ikpakeentas.”"
+    },
+    "nearly": {
+     "shows": "Er is ruimte, maar niet overal, of er zit een gat midden in een woord.",
+     "example": "“ik pak eentas.”"
+    },
+    "secure": {
+     "shows": "Tussen alle woorden zit ongeveer één vinger ruimte en de letters van een woord staan bij elkaar.",
+     "example": "“ik pak een tas.” met drie gelijke tussenruimtes."
+    },
+    "next": {
+     "notYet": "Les 4: zeg de zin, klap bij elk woord en leg voor elk woord een blokje neer.",
+     "nearly": "Les 4: het kind legt na elk woord een vinger of een ijslollystokje neer.",
+     "secure": "Les 4: neem het moeilijker blad, waarop het kind zelf een plakzin uit elkaar haalt."
+    }
+   }
+  ]
+ },
+ "nl1-taal-luisteren-en-vertellen": {
+  "type": "G1-737",
+  "level": 2,
+  "taskA": "laatzien:leuk",
+  "taskB": "laatzien:gekregen",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Laat je ding zien en vertel. Je juf of meester luistert.",
+  "childNote": "Houd het zo vast dat iedereen het ziet. Ben je klaar? Dan mogen de anderen iets vragen.",
+  "teacherNote": "Luister in de kring naar twee of drie kinderen per dag en laat thuis een paar dagen van tevoren weten wanneer een kind aan de beurt is. Heeft een kind niets bij zich, dan kiest het iets uit de klas of een tekening. Het hoeft niet nieuw of duur te zijn: een steen of een veer is net zo goed. Stokt het verhaal, stel dan één vraag: wat is het, van wie is het, of waarom is het bijzonder? Dat is gewone hulp en kost geen punt. Een kind dat niet voor de hele kring durft, vertelt aan jou en een maatje.",
+  "points": [
+   {
+    "id": "vertellen",
+    "name": "Vertellen over het ding",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind zegt alleen hoe het ding heet, ook als je doorvraagt.",
+     "example": "“Een steen.”"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt er één ding bij, of geeft korte antwoorden op vragen.",
+     "example": "“Dat is een steen. Hij is glad.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt wat het is, waar het vandaan komt en waarom het dit heeft gekozen.",
+     "example": "“Deze steen komt van het strand. Ik vond hem met opa. Hij is bijzonder, want er zit een streep in.”"
+    },
+    "next": {
+     "notYet": "Les 3, ‘Laat zien en vertel: mijn spreekkaart’: het kind oefent eerst met een maatje en wijst op de kaart aan waar het is.",
+     "nearly": "Les 3: vraag: “Waarom is het bijzonder?” en laat het antwoord beginnen met want of omdat.",
+     "secure": "Les 5, ‘Mijn talen: het taalportret’: het kind vertelt over iets wat je niet kunt vasthouden."
+    }
+   },
+   {
+    "id": "zinnen",
+    "name": "In hele zinnen praten",
+    "kind": "conventions",
+    "label": "Zinnen",
+    "notYet": {
+     "shows": "Het kind antwoordt met losse woorden of wijst aan.",
+     "example": "Het wijst naar de streep en zegt: “Daar.”"
+    },
+    "nearly": {
+     "shows": "Het kind maakt zinnen, maar ze zijn heel kort of stoppen halverwege.",
+     "example": "“Hij kan … hij kan rijden.”"
+    },
+    "secure": {
+     "shows": "De meeste zinnen zijn af en ook wie het ding niet kent, begrijpt het verhaal.",
+     "example": "“Als je hem naar achteren trekt, rijdt hij vanzelf vooruit.”"
+    },
+    "next": {
+     "notYet": "Les 3: zeg het begin voor, zoals “Ik vond hem …”, en laat het kind de zin afmaken.",
+     "nearly": "Les 3: zeg de zin van het kind heel terug en laat hem nog een keer vertellen.",
+     "secure": "Les 1, ‘Een versje uit je hoofd’: laat het kind een regel van een versje voordoen, met de goede zinsmelodie."
+    }
+   },
+   {
+    "id": "publiek",
+    "name": "Praten tegen de luisteraars",
+    "kind": "conventions",
+    "label": "Stem",
+    "notYet": {
+     "shows": "Het kind praat zo zacht dat de kring het niet kan volgen.",
+     "example": "Het fluistert tegen het ding in zijn hand."
+    },
+    "nearly": {
+     "shows": "Het begin is goed te horen, maar daarna zakt de stem.",
+     "example": "De laatste zin gaat over in gemompel."
+    },
+    "secure": {
+     "shows": "Iedereen in de kring kan het horen. Het kind geeft antwoord als iemand iets vraagt.",
+     "example": "Het wacht tot het stil is en laat het ding rondgaan."
+    },
+    "next": {
+     "notYet": "Les 3: laat het kind eerst voor een groepje van drie vertellen.",
+     "nearly": "Les 1: oefen het versje met een fluisterstem, een gewone stem en een stem voor de hele gymzaal.",
+     "secure": "Les 4, ‘Vragen als je iets niet snapt’: het kind nodigt de luisteraars uit om een vraag te stellen."
+    }
+   }
+  ]
+ },
+ "nl2-taal-praten-en-luisteren": {
+  "type": "G2-657",
+  "level": 2,
+  "taskA": "gesprek:spel",
+  "taskB": "gesprek:boek",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Praat met je groepje over de vraag. Ieder heeft een rol. Kies samen één antwoord.",
+  "childNote": "Rollen: voorzitter, tijdbewaker, materiaalbaas en verslaggever.",
+  "teacherNote": "Vorm groepjes van vier en geef ieder kind een rolkaart: voorzitter, tijdbewaker, materiaalbaas en verslaggever. Bij drie kinderen doet de voorzitter ook het materiaal. Zet een zandloper van vijf minuten klaar. Luister per dag bij één of twee groepjes en omcirkel de punten terwijl de kinderen praten. Een kind dat nog weinig Nederlands spreekt, mag wijzen, voordoen en korte zinnen gebruiken; dat telt mee.",
+  "points": [
+   {
+    "id": "doorvragen",
+    "name": "Doorvragen als je iets niet snapt",
+    "kind": "content",
+    "label": "Vragen",
+    "notYet": {
+     "shows": "Het kind haalt zijn schouders op of zegt alleen “hè?” als het iets niet snapt.",
+     "example": "Noor noemt een spel dat Daan niet kent. Daan zegt niets en wacht af."
+    },
+    "nearly": {
+     "shows": "Het kind zegt dat het iets niet snapt, maar niet wat het mist.",
+     "example": "“Ik snap het niet.”"
+    },
+    "secure": {
+     "shows": "Het kind vraagt precies naar wat het mist.",
+     "example": "“Hoe gaat dat spel? Kun je het voordoen?”"
+    },
+    "next": {
+     "notYet": "Les 1, “Ik snap het niet: wat vraag ik?”: het kind krijgt twee vraagkaarten op tafel en kiest er één.",
+     "nearly": "Les 1: vraag “Hoorde je het niet, of ken je het woord niet?” en laat het kind de goede kaart pakken.",
+     "secure": "Les 1: het kind speelt mompelaar voor een maatje en geeft tips."
+    }
+   },
+   {
+    "id": "luisteren-reageren",
+    "name": "Laten uitpraten en reageren op een ander",
+    "kind": "content",
+    "label": "Luisteren",
+    "notYet": {
+     "shows": "Het kind praat door een ander heen of doet niet mee met het gesprek.",
+     "example": "“Nee! Voetbal! Voetbal!”"
+    },
+    "nearly": {
+     "shows": "Het kind laat een ander uitpraten, maar zegt daarna iets wat er niet bij past.",
+     "example": "Sem vertelt over een spookboek. Yara wacht en zegt: “Ik heb een hond.”"
+    },
+    "secure": {
+     "shows": "Het kind wacht tot de ander klaar is en zegt iets over dat idee.",
+     "example": "“Dat boek is spannend, maar misschien te eng voor Tess.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Luisteren met een luisterdoel”: het kind zegt eerst na wat zijn maatje zei.",
+     "nearly": "Les 2: geef het kind een luistervraag voor het gesprek: “Welk idee had Sem?”",
+     "secure": "Les 2: het kind bedenkt zelf een luistervraag voor de groep."
+    }
+   },
+   {
+    "id": "rol",
+    "name": "Je rol uitvoeren",
+    "kind": "content",
+    "label": "Rol",
+    "notYet": {
+     "shows": "Het kind doet niets met zijn rol of weet niet wat die is.",
+     "example": "De zandloper is leeg en de tijdbewaker zegt niets."
+    },
+    "nearly": {
+     "shows": "Het kind doet zijn rol als iemand het eraan herinnert.",
+     "example": "De voorzitter geeft een beurt nadat de juf naar de rolkaart wijst."
+    },
+    "secure": {
+     "shows": "Het kind doet zijn rol uit zichzelf, het hele gesprek.",
+     "example": "“Nog één minuut. Wie heeft er nog niets gezegd?”"
+    },
+    "next": {
+     "notYet": "Les 3, “Rollen in een groepje: voorzitter, tijdbewaker, verslaggever”: het kind doet dezelfde rol nog eens, met één zin op zijn kaart.",
+     "nearly": "Les 3: het kind zegt voor het gesprek hardop wat zijn rol doet.",
+     "secure": "Les 3: het kind probeert de rol die het nog nooit had."
+    }
+   },
+   {
+    "id": "vriendelijk",
+    "name": "Vriendelijk vragen en duidelijk praten",
+    "kind": "conventions",
+    "label": "Taal",
+    "notYet": {
+     "shows": "Het kind geeft bevelen, of de anderen verstaan het niet.",
+     "example": "“Geef hier!”"
+    },
+    "nearly": {
+     "shows": "Het kind vraagt soms vriendelijk, maar valt terug in bevelen als het haast heeft.",
+     "example": "“Mag ik de zandloper? Nou, geef dan!”"
+    },
+    "secure": {
+     "shows": "Het kind stelt vriendelijke vragen in zinnen die iedereen verstaat.",
+     "example": "“Wil jij eerst vertellen, Bas?”"
+    },
+    "next": {
+     "notYet": "Les 4, “Vriendelijk vragen: hoe klinkt mijn zin?”: het kind zegt een bevel van het blad na als vraag.",
+     "nearly": "Les 4: spreek samen een teken af dat het kind helpt om opnieuw te vragen.",
+     "secure": "Les 6, “Leg het uit: eerst, dan, daarna, tot slot”: het kind legt het gekozen spel uit aan een ander groepje."
+    }
+   }
+  ]
+ },
+ "nl2-taal-verbonden-schrift": {
+  "type": "G2-929",
+  "level": 2,
+  "taskA": "schrift:mat",
+  "taskB": "schrift:meer",
+  "lines": 0,
+  "instruction": "Schrijf in verbonden schrift. Zit rechtop en houd je blad iets schuin.",
+  "teacherNote": "Kijk terwijl de kinderen schrijven: houding en pengreep zie je niet meer op het blad. Leert je school een andere lettervorm, dan is die goed. Een kind dat niet verbonden schrijft, schrijft alles in blokschrift; de eerste rij sla je dan over. Snelheid telt niet mee.",
+  "points": [
+   {
+    "id": "verbinden",
+    "name": "Letters in een woord verbinden",
+    "kind": "content",
+    "label": "Verbinden",
+    "notYet": {
+     "shows": "De meeste letters staan los van elkaar.",
+     "example": "In lamp staan de l, de a, de m en de p los."
+    },
+    "nearly": {
+     "shows": "De meeste letters zitten vast; bij lastige verbindingen stopt de pen.",
+     "example": "In brood is er een gat na de r."
+    },
+    "secure": {
+     "shows": "De letters van een woord zitten aan elkaar, ook na de o en de r.",
+     "example": "Het woord worm of brood is in één beweging geschreven."
+    },
+    "next": {
+     "notYet": "Les 1, “Letters aan elkaar: i, u, t en w”: het kind verbindt eerst twee letters, zoals ui en ie.",
+     "nearly": "Les 1: het kind oefent br en or, groot in de lucht en daarna klein op de lijn.",
+     "secure": "Les 3, “Woorden en namen met een schrijfhoofdletter”: het kind kiest een lang woord en schrijft het in één keer door."
+    }
+   },
+   {
+    "id": "ruimte",
+    "name": "Ruimte laten tussen de woorden",
+    "kind": "content",
+    "label": "Ruimte",
+    "notYet": {
+     "shows": "De woorden van de zin staan aan elkaar; een lezer moet zoeken waar een woord begint.",
+     "example": "“Dekatslaaptopdemat.”"
+    },
+    "nearly": {
+     "shows": "Tussen de meeste woorden zit ruimte, op één of twee plekken niet.",
+     "example": "“De kat slaapt opde mat.”"
+    },
+    "secure": {
+     "shows": "Tussen alle woorden zit ongeveer evenveel ruimte.",
+     "example": "Tussen de woorden past steeds een pink."
+    },
+    "next": {
+     "notYet": "Les 5, “Zinnen overschrijven in verbonden schrift”: het kind zegt elk woord, schrijft het en legt zijn pink erachter.",
+     "nearly": "Les 5: het kind zet stipjes op de plek waar het ruimte vergat.",
+     "secure": "Les 5: het kind schrijft een zin over uit zijn eigen leesboek."
+    }
+   },
+   {
+    "id": "lijn-en-maat",
+    "name": "Letters op de lijn en even groot",
+    "kind": "conventions",
+    "label": "Lijn en maat",
+    "notYet": {
+     "shows": "De letters zweven of zakken; kleine letters en letters met een lus zijn even groot.",
+     "example": "De a en de l in lamp zijn even hoog."
+    },
+    "nearly": {
+     "shows": "De letters staan meestal op de lijn, maar worden in een woord groter of kleiner.",
+     "example": "In fiets is de s twee keer zo groot als de i."
+    },
+    "secure": {
+     "shows": "De letters staan op de lijn; kleine letters zijn even groot en lussen gaan tot de bovenste lijn.",
+     "example": "In lamp steekt alleen de l omhoog en alleen de p omlaag."
+    },
+    "next": {
+     "notYet": "Les 2, “Alle kleine schrijfletters”: het kind schrijft e en l om en om en let op de lijnen.",
+     "nearly": "Les 6, “Potlood, balpen of vulpen? Leesbaar schrijven”: het kind kijkt een eigen zin na op grootte.",
+     "secure": "Les 6: het kind geeft een maatje een tip over één letter."
+    }
+   },
+   {
+    "id": "houding",
+    "name": "Goed zitten en de pen losjes vasthouden",
+    "kind": "conventions",
+    "label": "Houding",
+    "notYet": {
+     "shows": "Het kind hangt over tafel of knijpt hard in de pen.",
+     "example": "De knokkels zijn wit en het blad krijgt gaatjes."
+    },
+    "nearly": {
+     "shows": "Het kind begint goed, maar zakt na een paar regels weg.",
+     "example": "Bij de zin steunt het hoofd op de vrije hand."
+    },
+    "secure": {
+     "shows": "Het kind zit rechtop, houdt het blad vast en schrijft met een losse hand.",
+     "example": "De hand schuift mee over de regel."
+    },
+    "next": {
+     "notYet": "Les 1: doe eerst losse golven in de lucht en op een groot vel.",
+     "nearly": "Les 2: het kind schrijft drie mooie letters en legt dan even de pen neer.",
+     "secure": "Les 6: het kind probeert een andere pen en vertelt wat prettig schrijft."
+    }
+   }
+  ]
+ },
+ "nl2-taal-teksten-schrijven": {
+  "type": "G2-669",
+  "level": 2,
+  "taskA": "meegemaakt:kwijt",
+  "taskB": "meegemaakt:nat",
+  "lines": 11,
+  "instruction": "Schrijf een verhaal over iets wat jij echt hebt meegemaakt. Lees de opdracht in het vak.",
+  "teacherNote": "Laat de kinderen eerst een minuut aan een maatje vertellen wat zij hebben meegemaakt. Daarna schrijft ieder vijf of zes zinnen. Je spelt geen woorden voor; een kind mag wel naar de woordkaarten met eerst, toen en opeens kijken.",
+  "points": [
+   {
+    "id": "begin-midden-slot",
+    "name": "Een begin, een midden en een slot schrijven",
+    "kind": "content",
+    "label": "Opbouw",
+    "notYet": {
+     "shows": "Er staan losse zinnen; de lezer weet niet waar of wanneer het verhaal speelt.",
+     "example": "“Mijn sjaal. Hij was weg.”"
+    },
+    "nearly": {
+     "shows": "Het verhaal heeft een begin, maar het stopt opeens of er mist een stuk in het midden.",
+     "example": "“In de winter was ik mijn sjaal kwijt. Ik zocht overal.”"
+    },
+    "secure": {
+     "shows": "Het begin zegt wie, waar of wanneer, daarna gebeurt er iets en de laatste zin maakt het verhaal af.",
+     "example": "“Eindelijk zag ik hem. De sneeuwpop had mijn sjaal om!”"
+    },
+    "next": {
+     "notYet": "Les 3, “Iets wat ik heb meegemaakt”: het kind vertelt eerst hardop en tekent bij begin, midden en slot één plaatje.",
+     "nearly": "Les 4, “Een goed begin en een goed slot”: het kind leest twee slotzinnen en kiest welke bij zijn verhaal past.",
+     "secure": "Les 4: het kind schrijft een tweede begin en vraagt een maatje welk begin nieuwsgierig maakt."
+    }
+   },
+   {
+    "id": "precies-vertellen",
+    "name": "Precies vertellen wat er gebeurt",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "De zinnen zeggen alleen dat het leuk of stom was.",
+     "example": "“Het was heel leuk.”"
+    },
+    "nearly": {
+     "shows": "De lezer weet wat er gebeurde, maar bijna elke zin begint met en toen.",
+     "example": "“En toen zocht ik. En toen vond ik hem.”"
+    },
+    "secure": {
+     "shows": "Er staat wat iemand ziet, hoort, zegt of voelt, en de zinnen beginnen verschillend.",
+     "example": "“Opeens begon het te gieten. Mijn sokken sopten bij elke stap.”"
+    },
+    "next": {
+     "notYet": "Les 3: vraag “Wat zag je? Wat hoorde je?” en laat het kind er één antwoord bij schrijven.",
+     "nearly": "Les 2, “Vertel het verhaal na met startwoorden”: het kind vervangt twee keer en toen door opeens, even later of eindelijk.",
+     "secure": "Les 3: het kind voegt een zin toe waarin iemand iets zegt."
+    }
+   },
+   {
+    "id": "verzorgd-schrijven",
+    "name": "Zinnen en woorden goed schrijven",
+    "kind": "conventions",
+    "label": "Zinnen en spelling",
+    "notYet": {
+     "shows": "Hoofdletters en punten ontbreken bijna overal; veel woorden zijn moeilijk te herkennen.",
+     "example": "“ik was me sjal kweit en ik zogt”"
+    },
+    "nearly": {
+     "shows": "De meeste zinnen hebben een hoofdletter en een punt; in geoefende woorden staan nog fouten.",
+     "example": "“Ik zogt in alle tasen.”"
+    },
+    "secure": {
+     "shows": "Elke zin begint met een hoofdletter en eindigt met een punt, een vraagteken of een uitroepteken. De geoefende woorden kloppen bijna allemaal.",
+     "example": "“Ik zocht in alle tassen. Waar was hij nou?”"
+    },
+    "next": {
+     "notYet": "Les 5, “Lees je tekst hardop en maak hem beter”: het kind leest zijn tekst voor en zet een punt waar de stem stopt.",
+     "nearly": "Les 5: het kind zoekt drie woorden waarover het twijfelt en zegt welke regel helpt.",
+     "secure": "Les 5: het kind schrijft de tekst netjes over voor het klassenboek."
+    }
+   }
+  ]
+ },
+ "nlk-taal-ik-en-mijn-groep": {
+  "type": "K-922",
+  "level": 2,
+  "taskA": "beer",
+  "taskB": "gast",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel wie jij bent. Je juf of meester luistert.",
+  "childNote": "Dit vertel en speel je.",
+  "teacherNote": "Neem één kind tegelijk en een knuffel. Doe eerst zelf voor hoe jij je voorstelt. Een kind dat nog weinig Nederlands spreekt, mag het ook laten zien of in zijn eigen taal zeggen.",
+  "ui": {
+   "observeLine": "Deel {part}: vertellen wie je bent. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het kennismaken",
+   "tpObsPart": "Kennismaken"
+  },
+  "points": [
+   {
+    "id": "vertellen",
+    "name": "Iets over zichzelf vertellen",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind zegt nog niets.",
+     "example": "Kruipt achter een ander kind."
+    },
+    "nearly": {
+     "shows": "Het kind noemt zijn naam, en meer als je ernaar vraagt.",
+     "example": "‘Ik ben Sem.’ En na een vraag: ‘Vijf.’"
+    },
+    "secure": {
+     "shows": "Het kind vertelt uit zichzelf twee of drie dingen.",
+     "example": "‘Ik ben Sem, ik ben vijf en ik houd van bouwen.’"
+    },
+    "next": {
+     "notYet": "Terug naar les 1, ‘Dit ben ik’: laat het kind bij zijn tekening vertellen, alleen met jou.",
+     "nearly": "Speel les 3, ‘Hallo, ik heet …: begroeten en vragen’ nog eens met de handpop en begin de zin: ‘Ik houd van …’",
+     "secure": "Laat het kind een nieuw kind of een gast rondleiden."
+    }
+   },
+   {
+    "id": "groeten",
+    "name": "Groeten en iets vragen",
+    "kind": "content",
+    "label": "Groeten",
+    "notYet": {
+     "shows": "Het kind begint meteen met spelen of zegt niets.",
+     "example": "Pakt de beer en loopt weg."
+    },
+    "nearly": {
+     "shows": "Het kind zegt hallo als jij begint.",
+     "example": "Zwaait terug."
+    },
+    "secure": {
+     "shows": "Het kind zegt hallo en vraagt iets terug.",
+     "example": "‘Hallo, hoe heet jij?’"
+    },
+    "next": {
+     "notYet": "Zing elke ochtend de namen en speel les 3, ‘Hallo, ik heet …: begroeten en vragen’.",
+     "nearly": "Laat het kind ’s morgens met jou bij de deur staan en kinderen groeten.",
+     "secure": "Geef het kind een vraag van de dag die het aan drie kinderen stelt."
+    }
+   },
+   {
+    "id": "beurt",
+    "name": "Luisteren als een ander praat",
+    "kind": "conventions",
+    "label": "Om de beurt",
+    "notYet": {
+     "shows": "Het kind praat door de ander heen.",
+     "example": "Roept zijn naam als een ander vertelt."
+    },
+    "nearly": {
+     "shows": "Het kind wacht als jij een teken geeft.",
+     "example": "Kijkt naar het praatkaartje en is dan stil."
+    },
+    "secure": {
+     "shows": "Het kind wacht tot de ander klaar is en gaat in op wat die vertelde.",
+     "example": "Knikt en is daarna zelf aan de beurt."
+    },
+    "next": {
+     "notYet": "Bekijk samen de afspraken van les 4, ‘Praten in de kring: onze afspraken’ en oefen in een kring van vier.",
+     "nearly": "Geef het kind iets in handen dat zegt wie er praat, een steen of een beertje.",
+     "secure": "Vraag het kind wat een ander net vertelde."
+    }
+   }
+  ]
+ },
+ "nlk-taal-eerste-schrijfpatronen": {
+  "type": "K-387",
+  "level": 2,
+  "taskA": "bergen",
+  "taskB": "zee",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Teken op een groot vel. Je juf of meester kijkt.",
+  "childNote": "Dit teken je op een groot vel papier.",
+  "teacherNote": "Neem één kind tegelijk. Geef het een groot vel en een dik potlood of een krijtje. Noem één ding tegelijk en doe niets voor. Kijk naar de hand en de arm, niet naar hoe mooi het wordt.",
+  "ui": {
+   "observeLine": "Deel {part}: tekenen op een groot vel. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het tekenen",
+   "tpObsPart": "Tekenen"
+  },
+  "points": [
+   {
+    "id": "lijnen",
+    "name": "De lijn tekenen die jij noemt",
+    "kind": "content",
+    "label": "Lijnen",
+    "notYet": {
+     "shows": "Het kind krabbelt of tekent steeds dezelfde lijn.",
+     "example": "Regen, weg en bergen zijn allemaal rondjes."
+    },
+    "nearly": {
+     "shows": "Rechte lijnen lukken, punten of golven nog niet.",
+     "example": "De bergen lijken op golven."
+    },
+    "secure": {
+     "shows": "Je ziet duidelijk welke lijn wat is.",
+     "example": "De bergen hebben punten, de golven zijn rond."
+    },
+    "next": {
+     "notYet": "Maak de lijnen eerst groot met je lijf, zoals in les 2, ‘Omlaag, opzij en schuin: rechte lijnen’.",
+     "nearly": "Voel het verschil tussen scherp en rond: les 3, ‘Zigzag: bergen en onweer’ en les 4, ‘Golven en bogen’.",
+     "secure": "Laat het kind een rand van zijn eigen patroon tekenen."
+    }
+   },
+   {
+    "id": "sturen",
+    "name": "Stoppen waar je wilt",
+    "kind": "content",
+    "label": "Sturen",
+    "notYet": {
+     "shows": "De lijn schiet over het hele vel.",
+     "example": "De weg loopt door op de tafel."
+    },
+    "nearly": {
+     "shows": "Het kind stopt bijna op tijd, de lijn is nog bibberig.",
+     "example": "De regendruppel is langer dan bedoeld."
+    },
+    "secure": {
+     "shows": "Het kind begint en stopt waar het wil.",
+     "example": "De weg gaat van rand tot rand."
+    },
+    "next": {
+     "notYet": "Rijd met een autootje over de lijn, zoals in les 1, ‘Waar begin ik? Van de stip de pijl achterna’.",
+     "nearly": "Teken paden op het plein met krijt en loop erover.",
+     "secure": "Geef een kleiner vel."
+    }
+   },
+   {
+    "id": "greep",
+    "name": "Het potlood vasthouden",
+    "kind": "conventions",
+    "label": "Potloodgreep",
+    "notYet": {
+     "shows": "Het kind houdt het potlood in zijn vuist.",
+     "example": "De hele arm beweegt mee."
+    },
+    "nearly": {
+     "shows": "Het kind houdt het met vingers vast, maar drukt hard of wisselt vaak van hand.",
+     "example": "De punt breekt af."
+    },
+    "secure": {
+     "shows": "Het kind houdt het potlood ontspannen met zijn vingers vast.",
+     "example": "De hand ligt op tafel."
+    },
+    "next": {
+     "notYet": "Werk met knijpers, klei en korte krijtjes: dan komen de vingers vanzelf op hun plek.",
+     "nearly": "Laat kleuren met heel weinig kracht en daarna met veel: voel je het verschil?",
+     "secure": "Wissel af met kwast, stift en houtskool."
+    }
+   }
+  ]
+ },
+ "nlk-taal-luisteren-en-rijmen": {
+  "type": "K-910",
+  "level": 2,
+  "taskA": "kat",
+  "taskB": "beer",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Zeg het versje en maak het rijm af. Je juf of meester luistert.",
+  "childNote": "Dit zeg en klap je samen.",
+  "teacherNote": "Zeg en klap het versje met drie of vier kinderen die het goed kennen. Vraag daarna één kind tegelijk om de rijmregels af te maken en wacht vijf tellen. Een raar woord dat rijmt, is ook goed.",
+  "ui": {
+   "observeLine": "Deel {part}: een versje zeggen en rijmen. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het rijmen",
+   "tpObsPart": "Rijmen en klappen"
+  },
+  "points": [
+   {
+    "id": "rijmen",
+    "name": "Een rijmwoord vinden",
+    "kind": "content",
+    "label": "Rijmen",
+    "notYet": {
+     "shows": "Het kind noemt een woord dat past maar niet rijmt.",
+     "example": "Op de mat ligt een … ‘hond’."
+    },
+    "nearly": {
+     "shows": "Het kind vindt een rijmwoord bij een van de twee regels of als je begint.",
+     "example": "‘k …’, ‘Kat!’"
+    },
+    "secure": {
+     "shows": "Het kind vindt bij allebei de regels een woord dat rijmt.",
+     "example": "‘Kat!’ of ‘Rat!’"
+    },
+    "next": {
+     "notYet": "Speel les 4, ‘Rijmt het of niet?’ met je duim omhoog en omlaag.",
+     "nearly": "Leg de paren van les 5, ‘Rijmparen zoeken’ nog eens bij elkaar.",
+     "secure": "Verzin samen een versje, zoals in les 8, ‘Zelf rijmen: maak het versje af’."
+    }
+   },
+   {
+    "id": "zeggen",
+    "name": "Een versje meezeggen",
+    "kind": "content",
+    "label": "Meezeggen",
+    "notYet": {
+     "shows": "Het kind luistert en doet niet mee.",
+     "example": "Kijkt naar de andere kinderen."
+    },
+    "nearly": {
+     "shows": "Het kind zegt het laatste woord van de regels mee.",
+     "example": "‘… stap!’"
+    },
+    "secure": {
+     "shows": "Het kind zegt het hele versje mee.",
+     "example": "Begint er zelf al aan."
+    },
+    "next": {
+     "notYet": "Zeg hetzelfde versje een week lang elke dag, met gebaren erbij.",
+     "nearly": "Laat steeds een woord meer weg en wacht.",
+     "secure": "Laat het kind voordoen voor de groep."
+    }
+   },
+   {
+    "id": "klappen",
+    "name": "De maat klappen",
+    "kind": "conventions",
+    "label": "Maat",
+    "notYet": {
+     "shows": "Het kind klapt door elkaar.",
+     "example": "Klapt ook als het versje stil is."
+    },
+    "nearly": {
+     "shows": "Het kind klapt een regel mee en raakt dan de maat kwijt.",
+     "example": "Begint goed, gaat dan sneller."
+    },
+    "secure": {
+     "shows": "Het kind klapt gelijk met het versje.",
+     "example": "Alle handen tegelijk."
+    },
+    "next": {
+     "notYet": "Loop of stamp de maat van les 7, ‘Versjes en aftelrijmpjes klappen’ eerst met je voeten.",
+     "nearly": "Klap heel langzaam en zacht.",
+     "secure": "Speel de maat met een trommel."
+    }
+   }
+  ]
+ },
+ "nlk-taal-prentenboeken": {
+  "type": "K-925",
+  "level": 2,
+  "taskA": "bekend",
+  "taskB": "nieuw",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Pak een boek en vertel. Je juf of meester luistert.",
+  "childNote": "Dit doe je met een prentenboek.",
+  "teacherNote": "Ga naast het kind zitten in de boekenhoek. Laat het zelf een boek pakken en geef het niet goed om in handen. Zeg weinig: ‘En wat zie je hier?’ is genoeg.",
+  "ui": {
+   "observeLine": "Deel {part}: een prentenboek bekijken en vertellen. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het boek",
+   "tpObsPart": "Vertellen bij een boek"
+  },
+  "points": [
+   {
+    "id": "boek",
+    "name": "Weten hoe een boek werkt",
+    "kind": "content",
+    "label": "Het boek",
+    "notYet": {
+     "shows": "Het kind begint achteraan of houdt het boek ondersteboven.",
+     "example": "Slaat tien bladzijden tegelijk om."
+    },
+    "nearly": {
+     "shows": "Het kind houdt het boek goed, maar slaat stukken over.",
+     "example": "Mist twee platen."
+    },
+    "secure": {
+     "shows": "Het kind begint vooraan en slaat bladzijde voor bladzijde om.",
+     "example": "Wijst de titel aan."
+    },
+    "next": {
+     "notYet": "Doe het samen verkeerd en weer goed, zoals in les 1, ‘Een boek van voor naar achter: kaft, titel en schrijver’.",
+     "nearly": "Geef een dun boek met stevige bladzijden.",
+     "secure": "Laat het kind voorlezen aan een knuffel of een jonger kind."
+    }
+   },
+   {
+    "id": "vertellen",
+    "name": "Vertellen bij de platen",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind wijst dingen aan.",
+     "example": "‘Hond. Boom.’"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt bij elke plaat iets los van de rest.",
+     "example": "‘Hij loopt. Hier slaapt hij.’"
+    },
+    "secure": {
+     "shows": "Het kind maakt er een doorgaand verhaal van.",
+     "example": "‘Hij is zijn bal kwijt, dus gaat hij zoeken.’"
+    },
+    "next": {
+     "notYet": "Praat over één plaat tegelijk, met de vragen van les 4, ‘Een verhaal horen: wie, wat en waar?’.",
+     "nearly": "Vraag steeds: ‘En toen?’",
+     "secure": "Schrijf het verhaal van het kind op en lees het voor."
+    }
+   },
+   {
+    "id": "wie",
+    "name": "Zeggen wie er is en waar",
+    "kind": "conventions",
+    "label": "Wie en waar",
+    "notYet": {
+     "shows": "Het kind zegt ‘hij’ en ‘daar’.",
+     "example": "‘Hij gaat daar.’"
+    },
+    "nearly": {
+     "shows": "Het kind zegt wie het is, en waar als je het vraagt.",
+     "example": "‘De beer. In het bos.’"
+    },
+    "secure": {
+     "shows": "Het kind zegt uit zichzelf wie en waar.",
+     "example": "‘De beer woont in een groot bos.’"
+    },
+    "next": {
+     "notYet": "Doe je ogen dicht: ‘Ik zie het niet. Wie is er?’",
+     "nearly": "Speel het na met poppen, zoals in les 4, ‘Een verhaal horen: wie, wat en waar?’.",
+     "secure": "Teken samen de plek, zoals in les 5, ‘Teken bij het verhaal: zo zie ik het voor me’."
+    }
+   }
+  ]
+ },
+ "nlk-taal-woorden-sorteren": {
+  "type": "K-188",
+  "level": 2,
+  "taskA": "kleed",
+  "taskB": "buiten",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Leg bij elkaar wat bij elkaar hoort. Je juf of meester kijkt en luistert.",
+  "childNote": "Dit doe je met echte dingen.",
+  "teacherNote": "Neem één kind tegelijk. Leg twaalf dingen klaar die op meer dan één manier bij elkaar kunnen: op soort, op kleur, op waar je ze gebruikt. Elke indeling is goed als het kind kan zeggen waarom. Neem buiten geen bessen of paddenstoelen mee.",
+  "ui": {
+   "observeLine": "Deel {part}: dingen sorteren en uitleggen. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het sorteren",
+   "tpObsPart": "Sorteren en uitleggen"
+  },
+  "points": [
+   {
+    "id": "groepen",
+    "name": "Groepjes maken",
+    "kind": "content",
+    "label": "Groepjes",
+    "notYet": {
+     "shows": "Het kind speelt met de dingen of legt ze in een rij.",
+     "example": "Maakt een trein van de spullen."
+    },
+    "nearly": {
+     "shows": "Het kind maakt een groepje, en de rest blijft liggen.",
+     "example": "Alle lepels bij elkaar."
+    },
+    "secure": {
+     "shows": "Het kind geeft alles een plek in een groepje.",
+     "example": "Kleren, dingen om te eten, speelgoed."
+    },
+    "next": {
+     "notYet": "Sorteer echte dingen in twee hoepels, zoals bij les 1, ‘Wat hoort bij elkaar? Dieren, fruit en voertuigen’.",
+     "nearly": "Vraag: ‘Waar zou deze bij kunnen?’",
+     "secure": "Vraag om een tweede manier."
+    }
+   },
+   {
+    "id": "waarom",
+    "name": "Zeggen waarom",
+    "kind": "content",
+    "label": "Waarom",
+    "notYet": {
+     "shows": "Het kind zegt ‘omdat dat zo hoort’ of niets.",
+     "example": "Haalt zijn schouders op."
+    },
+    "nearly": {
+     "shows": "Het kind noemt iets wat klopt bij één ding.",
+     "example": "‘Die is ook rood.’"
+    },
+    "secure": {
+     "shows": "Het kind zegt wat het hele groepje gemeen heeft.",
+     "example": "‘Dit trek je allemaal aan.’"
+    },
+    "next": {
+     "notYet": "Zeg het voor: ‘Dit zijn allemaal …’",
+     "nearly": "Speel les 3, ‘Welke hoort er niet bij?’ met drie dingen.",
+     "secure": "Laat het kind een groepje maken en raad zelf waarom."
+    }
+   },
+   {
+    "id": "woorden",
+    "name": "Precieze woorden gebruiken",
+    "kind": "conventions",
+    "label": "Woorden",
+    "notYet": {
+     "shows": "Het kind zegt ‘dat ding’ en ‘die’.",
+     "example": "‘Die hoort daar.’"
+    },
+    "nearly": {
+     "shows": "Het kind noemt de dingen, nog niet de groep.",
+     "example": "‘Sok, muts, jas.’"
+    },
+    "secure": {
+     "shows": "Het kind gebruikt ook het woord voor de groep.",
+     "example": "‘Dat zijn kleren.’"
+    },
+    "next": {
+     "notYet": "Zoek de woorden op in les 6, ‘Zoeken in het beeldwoordenboek’.",
+     "nearly": "Geef elk groepje samen een naam en hang er een kaartje bij.",
+     "secure": "Zet de nieuwe woorden bij les 7, ‘Mijn nieuwe woorden van deze week’."
+    }
+   }
+  ]
+ },
+ "nlk-taal-rondjes-en-lussen": {
+  "type": "K-432",
+  "level": 2,
+  "taskA": "slak",
+  "taskB": "huis",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Teken op een vel papier. Je juf of meester kijkt.",
+  "childNote": "Dit teken je op een vel papier.",
+  "teacherNote": "Neem één kind tegelijk. Geef het een vel en een zacht potlood. Noem één ding tegelijk en wacht tot het klaar is. Een schuin raam of een deuk in de bal is prima.",
+  "ui": {
+   "observeLine": "Deel {part}: rondjes en vormen tekenen. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij rondjes en vormen",
+   "tpObsPart": "Vormen tekenen"
+  },
+  "points": [
+   {
+    "id": "rond",
+    "name": "Een rondje sluiten",
+    "kind": "content",
+    "label": "Rondje",
+    "notYet": {
+     "shows": "Het rondje wordt een krabbel met veel rondes.",
+     "example": "De bal is een kluwen."
+    },
+    "nearly": {
+     "shows": "Het rondje blijft een stukje open of schiet door.",
+     "example": "Er zit een deurtje in de bal."
+    },
+    "secure": {
+     "shows": "Het rondje komt uit waar het begon.",
+     "example": "De bal is dicht."
+    },
+    "next": {
+     "notYet": "Draai grote rondjes met een natte spons, zoals bij les 1, ‘Rond en rond: cirkels en spiralen’.",
+     "nearly": "Zet een stip op het begin: daar moet je weer uitkomen.",
+     "secure": "Teken een hele rij ballen van groot naar klein."
+    }
+   },
+   {
+    "id": "hoeken",
+    "name": "Hoeken maken",
+    "kind": "content",
+    "label": "Hoeken",
+    "notYet": {
+     "shows": "Een raam en een dak worden ook rond.",
+     "example": "Alles is een rondje."
+    },
+    "nearly": {
+     "shows": "Een of twee hoeken lukken.",
+     "example": "Het raam heeft drie hoeken en een bocht."
+    },
+    "secure": {
+     "shows": "Het kind stopt bij elke hoek en gaat dan verder.",
+     "example": "Het raam heeft vier hoeken."
+    },
+    "next": {
+     "notYet": "Leg een vierkant met stokjes en voel aan de hoeken.",
+     "nearly": "Stop bij elke hoek en zeg ‘stop’, zoals bij les 3, ‘Rondje, vierkant en driehoek natrekken’.",
+     "secure": "Bouw er een kasteel van vormen mee."
+    }
+   },
+   {
+    "id": "vloeiend",
+    "name": "Doortekenen zonder steeds te stoppen",
+    "kind": "conventions",
+    "label": "In één keer",
+    "notYet": {
+     "shows": "Het kind tilt het potlood steeds op.",
+     "example": "De krul bestaat uit losse streepjes."
+    },
+    "nearly": {
+     "shows": "Het kind tekent door, maar perst of houdt zijn adem in.",
+     "example": "Het papier krijgt een deuk."
+    },
+    "secure": {
+     "shows": "Het kind tekent soepel in één beweging.",
+     "example": "De krul draait zonder hapering."
+    },
+    "next": {
+     "notYet": "Schilder krullen op muziek, met een grote kwast.",
+     "nearly": "Volg de lijnen van les 2, ‘Lussen en achtjes’ eerst met je vinger.",
+     "secure": "Teken met links en rechts om de beurt een lus en kijk wat fijn gaat."
+    }
+   }
+  ]
+ },
+ "nlk-taal-briefjes-en-lijstjes": {
+  "type": "K-190",
+  "level": 2,
+  "taskA": "briefje",
+  "taskB": "lijstje",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Maak iets om te lezen. Je juf of meester kijkt en luistert.",
+  "childNote": "Dit maak je aan de schrijftafel.",
+  "teacherNote": "Neem één kind tegelijk. Leg briefjes, potloden, stiften en stempels klaar. Zeg vooraf: tekenen, krabbelen, letters, alles mag. Vraag daarna: ‘Lees het mij eens voor.’ Er bestaat hier geen fout.",
+  "ui": {
+   "observeLine": "Deel {part}: een briefje of een lijstje maken. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het schrijven",
+   "tpObsPart": "Zelf iets schrijven"
+  },
+  "points": [
+   {
+    "id": "boodschap",
+    "name": "Iets willen zeggen",
+    "kind": "content",
+    "label": "Boodschap",
+    "notYet": {
+     "shows": "Het kind tekent zomaar iets.",
+     "example": "Een regenboog, zonder te weten voor wie."
+    },
+    "nearly": {
+     "shows": "Het kind weet voor wie, maar nog niet wat erin staat.",
+     "example": "‘Voor mama.’"
+    },
+    "secure": {
+     "shows": "Het kind weet voor wie of waarvoor, en wat er staat.",
+     "example": "‘Voor Mila: kom je spelen?’"
+    },
+    "next": {
+     "notYet": "Vraag vooraf: ‘Voor wie is het? Wat moet hij weten?’, zoals bij les 3, ‘Een kaart voor iemand’.",
+     "nearly": "Laat het kind het eerst hardop zeggen en dan pas schrijven.",
+     "secure": "Laat het briefje echt bezorgen en wacht op antwoord."
+    }
+   },
+   {
+    "id": "tekens",
+    "name": "Tekens gebruiken",
+    "kind": "content",
+    "label": "Tekens",
+    "notYet": {
+     "shows": "Er staat alleen een tekening.",
+     "example": "Een groot huis."
+    },
+    "nearly": {
+     "shows": "Er staan krabbels of letterachtige tekens naast de tekening.",
+     "example": "Golfjes in een rij."
+    },
+    "secure": {
+     "shows": "Er staan ook letters bij, al is het er maar één.",
+     "example": "De M van Mila en een hartje."
+    },
+    "next": {
+     "notYet": "Bekijk samen wat er overal staat: les 1, ‘Overal staat iets: letters en tekens om ons heen’.",
+     "nearly": "Leg de naamkaartjes van de klas op de schrijftafel.",
+     "secure": "Zeg samen langzaam het woord: welke klank hoor je vooraan?"
+    }
+   },
+   {
+    "id": "lezen",
+    "name": "Zeggen wat er staat",
+    "kind": "conventions",
+    "label": "Voorlezen",
+    "notYet": {
+     "shows": "Het kind weet niet wat er staat.",
+     "example": "‘Dat moet jij lezen.’"
+    },
+    "nearly": {
+     "shows": "Het kind bedenkt steeds iets anders.",
+     "example": "Eerst ‘hallo’, later ‘kusje’."
+    },
+    "secure": {
+     "shows": "Het kind leest het en zegt een uur later hetzelfde.",
+     "example": "‘Melk, banaan, brood.’"
+    },
+    "next": {
+     "notYet": "Schrijf op wat het kind vertelt, zoals bij les 4, ‘Ik vertel, jij schrijft op’.",
+     "nearly": "Vraag het nog eens als het kind zijn briefje brengt.",
+     "secure": "Speel winkeltje met het lijstje."
+    }
+   }
+  ]
+ },
+ "nlk-taal-zinnen-woorden-klankgroepen": {
+  "type": "K-912",
+  "level": 2,
+  "taskA": "olifant",
+  "taskB": "ananas",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Klap, plak en haal weg. Je juf of meester luistert.",
+  "childNote": "Dit zeg en klap je.",
+  "teacherNote": "Neem één kind tegelijk. Zeg de woorden rustig, zonder het klappen al voor te doen. Wijs op de plaatjes van de praatplaat als een kind een woord niet kent. Het weglaten is het moeilijkste stuk: dat hoeft nog niet te lukken.",
+  "ui": {
+   "observeLine": "Deel {part}: klappen, plakken en weglaten. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij de klankgroepen",
+   "tpObsPart": "Klappen en plakken"
+  },
+  "points": [
+   {
+    "id": "klappen",
+    "name": "Een woord in klankgroepen klappen",
+    "kind": "content",
+    "label": "Klappen",
+    "notYet": {
+     "shows": "Het kind klapt één keer of heel vaak.",
+     "example": "Olifant: één grote klap."
+    },
+    "nearly": {
+     "shows": "Korte woorden lukken, lange nog niet.",
+     "example": "To-maat goed, o-li-fant met twee klappen."
+    },
+    "secure": {
+     "shows": "Het kind klapt alle drie de woorden goed.",
+     "example": "O-li-fant: drie klappen."
+    },
+    "next": {
+     "notYet": "Begin met de namen van de klas, zoals bij les 4, ‘Klankgroepen klappen en tellen’.",
+     "nearly": "Spring het woord: elke klankgroep een sprong.",
+     "secure": "Zoek woorden met drie en vier klappen, zoals bij les 2, ‘Lange en korte woorden’."
+    }
+   },
+   {
+    "id": "plakken",
+    "name": "Twee woorden aan elkaar plakken",
+    "kind": "content",
+    "label": "Plakken",
+    "notYet": {
+     "shows": "Het kind zegt een van de twee woorden na.",
+     "example": "‘Jas.’"
+    },
+    "nearly": {
+     "shows": "Het kind zegt ze na elkaar, met een stukje stilte.",
+     "example": "‘Regen … jas.’"
+    },
+    "secure": {
+     "shows": "Het kind plakt ze tot één woord en weet wat het is.",
+     "example": "‘Regenjas! Die heb ik ook.’"
+    },
+    "next": {
+     "notYet": "Leg twee plaatjes naast elkaar, zoals bij les 3, ‘Twee woorden, één nieuw woord’.",
+     "nearly": "Schuif twee blokken tegen elkaar terwijl je het zegt.",
+     "secure": "Verzin samen gekke woorden: bananenjas."
+    }
+   },
+   {
+    "id": "weglaten",
+    "name": "Een stuk weglaten",
+    "kind": "conventions",
+    "label": "Weglaten",
+    "notYet": {
+     "shows": "Het kind zegt het hele woord nog eens.",
+     "example": "‘Sneeuwpop.’"
+    },
+    "nearly": {
+     "shows": "Het lukt met plaatjes of blokken erbij.",
+     "example": "Schuift een blok weg en zegt dan ‘pop’."
+    },
+    "secure": {
+     "shows": "Het lukt op het gehoor.",
+     "example": "‘Pop!’"
+    },
+    "next": {
+     "notYet": "Wacht hier rustig mee; speel eerst veel met plakken.",
+     "nearly": "Gebruik de blokken van les 6, ‘Klankgroepen plakken, weglaten en wisselen’.",
+     "secure": "Laat het kind jou een raadsel opgeven."
+    }
+   }
+  ]
+ },
+ "nlk-taal-verhalen-en-poppenkast": {
+  "type": "K-941",
+  "level": 2,
+  "taskA": "biggen",
+  "taskB": "muzikanten",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel het verhaal na. Je juf of meester luistert.",
+  "childNote": "Dit verhaal vertel je met de poppen.",
+  "teacherNote": "Lees het verhaal een dag eerder nog eens voor. Laat één kind tegelijk vertellen. Leg stokpoppen of plaatjes klaar en laat ze gebruiken. Wacht als het even stil is en vraag dan alleen: ‘En toen?’",
+  "ui": {
+   "observeLine": "Deel {part}: een verhaal navertellen. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het navertellen",
+   "tpObsPart": "Navertellen"
+  },
+  "points": [
+   {
+    "id": "volgorde",
+    "name": "Begin, midden en eind",
+    "kind": "content",
+    "label": "Volgorde",
+    "notYet": {
+     "shows": "Het kind noemt losse stukjes.",
+     "example": "‘De wolf! En stro.’"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt begin en eind, het midden ontbreekt.",
+     "example": "Van op weg gaan meteen naar het eind."
+    },
+    "secure": {
+     "shows": "Het kind vertelt begin, midden en eind op volgorde.",
+     "example": "Eerst het ene, dan het volgende, en hoe het afloopt."
+    },
+    "next": {
+     "notYet": "Leg eerst de platen van les 4, ‘Navertellen: begin, midden en eind’ op volgorde.",
+     "nearly": "Vraag bij de ontbrekende plaat: ‘Wat gebeurde er tussenin?’",
+     "secure": "Laat het kind het verhaal aan een andere groep vertellen."
+    }
+   },
+   {
+    "id": "wie",
+    "name": "Vertellen wie erbij horen",
+    "kind": "content",
+    "label": "Wie",
+    "notYet": {
+     "shows": "Het kind zegt alleen ‘hij’ en ‘die’.",
+     "example": "‘En toen ging die weg.’"
+    },
+    "nearly": {
+     "shows": "Het kind noemt een of twee van hen.",
+     "example": "‘De wolf.’"
+    },
+    "secure": {
+     "shows": "Het kind noemt ze allemaal, en wat ze doen of zeggen.",
+     "example": "‘Het derde biggetje bouwt een huis van steen.’"
+    },
+    "next": {
+     "notYet": "Zet de poppen op een rij en geef ze samen een naam.",
+     "nearly": "Geef elke pop een stem, zoals bij les 8, ‘Poppenkast: De Bremer stadsmuzikanten’.",
+     "secure": "Vraag wat een van hen dacht of voelde."
+    }
+   },
+   {
+    "id": "woorden",
+    "name": "Woorden van het verhaal gebruiken",
+    "kind": "conventions",
+    "label": "Verhaaltaal",
+    "notYet": {
+     "shows": "Het kind speelt het voor, zonder woorden.",
+     "example": "Blaast heel hard."
+    },
+    "nearly": {
+     "shows": "Het kind gebruikt steeds ‘en toen’.",
+     "example": "‘En toen … en toen …’"
+    },
+    "secure": {
+     "shows": "Het kind gebruikt woorden en zinnen uit het verhaal.",
+     "example": "‘Er waren eens …’ of een regel die steeds terugkomt."
+    },
+    "next": {
+     "notYet": "Vertel samen: jij begint de zin, het kind maakt hem af.",
+     "nearly": "Lees hetzelfde verhaal nog drie keer deze week.",
+     "secure": "Kies samen een ander verhaal, zoals bij les 7, ‘Twee verhalen vergelijken’, en vertel dat na."
+    }
+   }
+  ]
+ },
+ "nlk-taal-klanken-horen": {
+  "type": "K-329",
+  "level": 2,
+  "taskA": "maan",
+  "taskB": "sok",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Praat als een robot. Je juf of meester luistert.",
+  "childNote": "Dit zeg je als een robot.",
+  "teacherNote": "Neem één kind tegelijk. Zeg de klanken zoals je ze hoort, mmm en niet em, met een korte stilte ertussen. Laat het kind blokjes schuiven als het wil. Begin met plakken; hakken is moeilijker.",
+  "ui": {
+   "observeLine": "Deel {part}: klanken plakken en hakken. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij de klanken",
+   "tpObsPart": "Robottaal"
+  },
+  "points": [
+   {
+    "id": "plakken",
+    "name": "Klanken aan elkaar plakken",
+    "kind": "content",
+    "label": "Plakken",
+    "notYet": {
+     "shows": "Het kind zegt de laatste klank of een ander woord.",
+     "example": "k-i-p: ‘poes’."
+    },
+    "nearly": {
+     "shows": "Een woord lukt als je de klanken langer maakt.",
+     "example": "mmm-aa-nnn: ‘maan’."
+    },
+    "secure": {
+     "shows": "Alle drie de woorden lukken.",
+     "example": "‘Maan, kip, boot!’"
+    },
+    "next": {
+     "notYet": "Speel les 6, ‘Robottaal: het begin en de rest’ met spullen op tafel, dan kan het kind kiezen.",
+     "nearly": "Schuif blokjes tegen elkaar, zoals bij les 7, ‘Klanken plakken met blokjes’.",
+     "secure": "Neem een woord met vier klanken, zoals stoel."
+    }
+   },
+   {
+    "id": "hakken",
+    "name": "Een woord in klanken hakken",
+    "kind": "content",
+    "label": "Hakken",
+    "notYet": {
+     "shows": "Het kind zegt het woord na.",
+     "example": "‘Vis.’"
+    },
+    "nearly": {
+     "shows": "Het kind hoort de eerste klank en de rest.",
+     "example": "‘v-is.’"
+    },
+    "secure": {
+     "shows": "Het kind hoort alle klanken.",
+     "example": "‘v-i-s.’"
+    },
+    "next": {
+     "notYet": "Begin met alleen de eerste klank: welke hoor je vooraan?",
+     "nearly": "Zeg het woord langzaam bij de hokjes van les 8, ‘Hakken: hoeveel klanken hoor je?’.",
+     "secure": "Laat het kind een robotwoord voor de kring bedenken."
+    }
+   },
+   {
+    "id": "plek",
+    "name": "Horen of een klank vooraan zit",
+    "kind": "conventions",
+    "label": "Vooraan",
+    "notYet": {
+     "shows": "Het kind noemt een letter die het kent, zonder te luisteren.",
+     "example": "‘De S van Sem.’"
+    },
+    "nearly": {
+     "shows": "Het lukt bij klanken die je lang kunt maken.",
+     "example": "zzz bij zon wel, b bij boom niet."
+    },
+    "secure": {
+     "shows": "Het kind hoort waar het woord mee begint.",
+     "example": "‘Boom, met een b.’"
+    },
+    "next": {
+     "notYet": "Speel les 1, ‘Begint het met dezelfde klank?’ met de namen van de klas.",
+     "nearly": "Luister naar de treinen van les 3, ‘Vooraan, in het midden of achteraan?’: locomotief of laatste wagon?",
+     "secure": "Zoek in de klas dingen die met dezelfde klank beginnen."
+    }
+   }
+  ]
+ },
+ "nlk-taal-vertellen": {
+  "type": "K-927",
+  "level": 2,
+  "taskA": "buiten",
+  "taskB": "samen",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel iets wat jij hebt meegemaakt. Je juf of meester luistert.",
+  "childNote": "Dit vertel je.",
+  "teacherNote": "Laat één kind tegelijk vertellen, met één of twee kinderen die luisteren, niet voor de hele kring. Het mag over iets heel kleins gaan. Vertelt een kind iets waar je je zorgen over maakt, luister dan rustig en volg de afspraken van je school.",
+  "ui": {
+   "observeLine": "Deel {part}: vertellen wat je meemaakte. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het vertellen",
+   "tpObsPart": "Vertellen"
+  },
+  "points": [
+   {
+    "id": "vertelhand",
+    "name": "Wie, waar en wat er gebeurde",
+    "kind": "content",
+    "label": "De vertelhand",
+    "notYet": {
+     "shows": "Het kind noemt één ding.",
+     "example": "‘Sneeuw.’"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt wat er gebeurde; wie en waar pas als je het vraagt.",
+     "example": "‘Ik viel.’ ‘Waar was dat?’ ‘Op het ijs.’"
+    },
+    "secure": {
+     "shows": "Het kind vertelt uit zichzelf wie, waar en wat.",
+     "example": "‘Ik was met opa bij de sloot en toen viel ik.’"
+    },
+    "next": {
+     "notYet": "Pak samen de vingers van les 1, ‘De vertelhand: wie, waar en wat gebeurde er?’ vast en begin bij wie.",
+     "nearly": "Vraag alleen naar de vinger die nog mist.",
+     "secure": "Vraag ook hoe het voelde."
+    }
+   },
+   {
+    "id": "bijblijven",
+    "name": "Bij het verhaal blijven",
+    "kind": "content",
+    "label": "Eén verhaal",
+    "notYet": {
+     "shows": "Het kind springt van het een naar het ander.",
+     "example": "Van het ijs naar de verjaardag van oma."
+    },
+    "nearly": {
+     "shows": "Het kind dwaalt af en komt terug als je helpt.",
+     "example": "‘O ja, op het ijs …’"
+    },
+    "secure": {
+     "shows": "Het kind maakt zijn verhaal af.",
+     "example": "‘… en toen kregen we warme melk.’"
+    },
+    "next": {
+     "notYet": "Laat het kind bij een eigen tekening vertellen.",
+     "nearly": "Speel les 3, ‘Blijf bij je verhaal: wat hoort erbij?’.",
+     "secure": "Laat het kind bedenken wat het weg kan laten."
+    }
+   },
+   {
+    "id": "luisteraars",
+    "name": "Letten op wie luistert",
+    "kind": "conventions",
+    "label": "Luisteraars",
+    "notYet": {
+     "shows": "Het kind praat zo zacht dat de anderen het niet horen.",
+     "example": "De kinderen vragen: ‘Wat zeg je?’"
+    },
+    "nearly": {
+     "shows": "Het kind praat harder als je erom vraagt.",
+     "example": "‘Ik was bij OPA.’"
+    },
+    "secure": {
+     "shows": "Het kind merkt dat de anderen iets niet snappen en helpt ze verder.",
+     "example": "Doet voor hoe hij viel."
+    },
+    "next": {
+     "notYet": "Zoek een klein plekje op, met één luisteraar.",
+     "nearly": "Kijk samen naar de gezichten van les 4, ‘Snappen ze mij? Kijken naar je luisteraars’.",
+     "secure": "Laat het kind vertellen aan iemand die er niet bij was."
+    }
+   }
+  ]
+ },
+ "nlk-taal-letters-ontdekken": {
+  "type": "K-883",
+  "level": 2,
+  "taskA": "leggen",
+  "taskB": "zoeken",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Laat de letters van je naam zien. Je juf of meester kijkt en luistert.",
+  "childNote": "Dit doe je met de letters van je naam.",
+  "teacherNote": "Neem één kind tegelijk. Leg losse letters klaar, met het naamkaartje van het kind erbij. Kennis van alle letters hoort bij groep 3; hier kijk je alleen wat een kind uit zichzelf heeft opgepikt. Noem de letters bij hun klank.",
+  "ui": {
+   "observeLine": "Deel {part}: de letters van je naam. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij de letters",
+   "tpObsPart": "Letters van mijn naam"
+  },
+  "points": [
+   {
+    "id": "naam",
+    "name": "De eigen naam leggen of schrijven",
+    "kind": "content",
+    "label": "Naam",
+    "notYet": {
+     "shows": "Het kind herkent zijn naamkaartje en legt nog geen letters.",
+     "example": "Speelt met de letters."
+    },
+    "nearly": {
+     "shows": "Het kind legt de naam met het kaartje erbij, of een deel uit zijn hoofd.",
+     "example": "S en E, dan kijkt hij."
+    },
+    "secure": {
+     "shows": "Het kind legt of schrijft de naam uit zijn hoofd, soms met een letter in spiegelbeeld.",
+     "example": "SEM met een omgekeerde S."
+    },
+    "next": {
+     "notYet": "Maak de naam van klei, van stokjes, in het zand.",
+     "nearly": "Leg de letters door elkaar: kun jij ze op volgorde leggen?",
+     "secure": "Laat het kind een kaartje schrijven, zoals bij les 5, ‘Zet de eerste letter erbij’."
+    }
+   },
+   {
+    "id": "klanken",
+    "name": "Zeggen hoe een letter klinkt",
+    "kind": "content",
+    "label": "Klanken",
+    "notYet": {
+     "shows": "Het kind zegt ‘mijn letter’ of noemt een cijfer.",
+     "example": "‘Dat is van mij.’"
+    },
+    "nearly": {
+     "shows": "Het kind kent een of twee klanken.",
+     "example": "‘Dat is de mmm.’"
+    },
+    "secure": {
+     "shows": "Het kind kent de klanken van zijn hele naam.",
+     "example": "‘s, e, m.’"
+    },
+    "next": {
+     "notYet": "Neem de letter van het kind als les 1, ‘De letter van de week’.",
+     "nearly": "Zoek dingen die met die klank beginnen.",
+     "secure": "Speel les 3, ‘Welke letter hoort bij de eerste klank?’ met letters die het kind kent."
+    }
+   },
+   {
+    "id": "zoeken",
+    "name": "Een letter ergens anders terugvinden",
+    "kind": "conventions",
+    "label": "Terugvinden",
+    "notYet": {
+     "shows": "Het kind wijst zomaar een letter aan.",
+     "example": "Wijst op de O van een ander."
+    },
+    "nearly": {
+     "shows": "Het kind vindt hem met het kaartje ernaast.",
+     "example": "Houdt het kaartje bij het boek."
+    },
+    "secure": {
+     "shows": "Het kind ziet zijn letters overal.",
+     "example": "‘Op de deur staat ook een M!’"
+    },
+    "next": {
+     "notYet": "Ga met een vergrootglas op zoek, zoals bij les 2, ‘Zoek de letter’.",
+     "nearly": "Zoek eerst twee dezelfde letters uit een bak.",
+     "secure": "Vraag ook: is dit een letter of een heel woord? Zie les 4, ‘Is het een letter of een woord?’."
+    }
+   }
+  ]
+ },
+ "nlk-taal-in-gesprek": {
+  "type": "K-929",
+  "level": 2,
+  "taskA": "spel",
+  "taskB": "dier",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel, luister en vraag iets. Je juf of meester luistert.",
+  "childNote": "Hier praat je over met een ander kind.",
+  "teacherNote": "Praten doe je samen: zet het kind tegenover een ander kind bij wie het zich op zijn gemak voelt, en ga erbij zitten zonder mee te praten. Let op één kind tegelijk. Na een poosje wisselen ze om.",
+  "ui": {
+   "observeLine": "Deel {part}: praten met een ander kind. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het gesprek",
+   "tpObsPart": "Samen praten"
+  },
+  "points": [
+   {
+    "id": "luisteren",
+    "name": "Luisteren naar de ander",
+    "kind": "content",
+    "label": "Luisteren",
+    "notYet": {
+     "shows": "Het kind praat erdoorheen of loopt weg.",
+     "example": "Begint over zijn eigen spel."
+    },
+    "nearly": {
+     "shows": "Het kind is stil en wacht op zijn beurt.",
+     "example": "Friemelt aan zijn trui, maar wacht."
+    },
+    "secure": {
+     "shows": "Het kind laat merken dat het luistert.",
+     "example": "‘Echt waar?’"
+    },
+    "next": {
+     "notYet": "Oefen heel kort: één zin luisteren en die nazeggen.",
+     "nearly": "Kijk samen terug, zoals bij les 6, ‘Hoe ging het in de kring? Terugkijken’.",
+     "secure": "Vraag: ‘Wat vertelde Mila jou?’"
+    }
+   },
+   {
+    "id": "doorvragen",
+    "name": "Vragen over wat de ander zei",
+    "kind": "content",
+    "label": "Doorvragen",
+    "notYet": {
+     "shows": "Het kind vraagt niets of vertelt iets over zichzelf.",
+     "example": "‘Ik heb ook een konijn.’"
+    },
+    "nearly": {
+     "shows": "Het kind stelt een vraag over iets anders.",
+     "example": "‘Wil je straks buiten spelen?’"
+    },
+    "secure": {
+     "shows": "Het kind vraagt door op wat er verteld is.",
+     "example": "‘Wat eet jouw konijn?’"
+    },
+    "next": {
+     "notYet": "Kies tussen twee vragen, zoals bij les 1, ‘Vragen, antwoorden en doorvragen’.",
+     "nearly": "Geef een begin: ‘Wie …?’, ‘Waar …?’, ‘Hoe …?’",
+     "secure": "Laat het kind nog een vraag stellen over het antwoord."
+    }
+   },
+   {
+    "id": "stem",
+    "name": "Een stem die past",
+    "kind": "conventions",
+    "label": "Stem",
+    "notYet": {
+     "shows": "Het kind roept of fluistert zo zacht dat de ander het niet hoort.",
+     "example": "De ander zegt steeds ‘wat?’"
+    },
+    "nearly": {
+     "shows": "Het kind past zijn stem aan als je het zegt.",
+     "example": "Na een teken gaat het zachter."
+    },
+    "secure": {
+     "shows": "Het kind praat met een stem die bij de plek past.",
+     "example": "Rustig, vlak bij de ander."
+    },
+    "next": {
+     "notYet": "Speel de drie stemmen van les 2, ‘Zachte stem, harde stem’.",
+     "nearly": "Spreek een teken af voor ‘iets zachter’.",
+     "secure": "Laat het kind bedenken welke stem past in de bieb, op het plein en aan de telefoon."
+    }
+   }
+  ]
+ },
+ "nlk-taal-precies-zeggen": {
+  "type": "K-937",
+  "level": 2,
+  "taskA": "hoek",
+  "taskB": "plein",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Kijk goed en vertel wat je ziet. Je juf of meester luistert.",
+  "childNote": "Dit vertel je terwijl je rondkijkt.",
+  "teacherNote": "Loop met één kind tegelijk een klein rondje. Doe alsof je het zelf niet kunt zien: ‘Ik heb mijn bril niet op. Vertel jij het maar.’ Verbeter niet, maar zeg de zin daarna gewoon goed.",
+  "ui": {
+   "observeLine": "Deel {part}: vertellen wat je ziet. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij het vertellen wat je ziet",
+   "tpObsPart": "Precies vertellen"
+  },
+  "points": [
+   {
+    "id": "waar",
+    "name": "Zeggen waar iemand is",
+    "kind": "content",
+    "label": "Waar",
+    "notYet": {
+     "shows": "Het kind wijst en zegt ‘daar’.",
+     "example": "‘Daar is Sem.’"
+    },
+    "nearly": {
+     "shows": "Het kind gebruikt in en op, andere woorden nog niet.",
+     "example": "‘Sem is op de bank.’ Hij zit erachter."
+    },
+    "secure": {
+     "shows": "Het kind zegt precies waar.",
+     "example": "‘Sem zit achter de bank, naast de kast.’"
+    },
+    "next": {
+     "notYet": "Verstop de poes, zoals bij les 4, ‘Waar zit de poes? Op, onder, naast, in, achter’.",
+     "nearly": "Laat het kind jou met woorden naar een plek sturen.",
+     "secure": "Laat het kind twee dingen tegelijk zeggen: waar, en waarnaast."
+    }
+   },
+   {
+    "id": "doen",
+    "name": "Zeggen wat iemand doet",
+    "kind": "content",
+    "label": "Wat",
+    "notYet": {
+     "shows": "Het kind noemt de naam of zegt ‘hij doet dat’.",
+     "example": "‘Mila en Noor.’"
+    },
+    "nearly": {
+     "shows": "Het kind gebruikt gewone woorden zoals lopen en spelen.",
+     "example": "‘Mila speelt.’"
+    },
+    "secure": {
+     "shows": "Het kind zegt precies wat er gebeurt.",
+     "example": "‘Mila klimt omhoog en Noor kruipt eronderdoor.’"
+    },
+    "next": {
+     "notYet": "Doe de bewegingen voor, zoals bij les 5, ‘Sluipen, stampen, waggelen: doe het voor’.",
+     "nearly": "Vraag: ‘Loopt hij, of sluipt hij?’",
+     "secure": "Laat het kind de opdrachten geven in de speelzaal."
+    }
+   },
+   {
+    "id": "zin",
+    "name": "Hele zinnen maken",
+    "kind": "conventions",
+    "label": "Zinnen",
+    "notYet": {
+     "shows": "Het kind gebruikt losse woorden.",
+     "example": "‘Bal gooien.’"
+    },
+    "nearly": {
+     "shows": "Het kind maakt korte zinnen; de of het en één of meer gaan nog door elkaar.",
+     "example": "‘De meisje heeft twee kind.’"
+    },
+    "secure": {
+     "shows": "Het kind maakt zinnen met een extra stukje erin.",
+     "example": "‘De kinderen rennen, omdat ze de bal willen pakken.’"
+    },
+    "next": {
+     "notYet": "Zeg de zin compleet terug en praat door. Laat hem niet overzeggen.",
+     "nearly": "Speel les 3, ‘Zeg het goed: één ei, twee eieren’ met dieren op tafel.",
+     "secure": "Maak de zin nog langer, zoals bij les 6, ‘Maak de zin langer’."
+    }
+   }
+  ]
+ },
+ "nlk-taal-weetjes-en-media": {
+  "type": "K-945",
+  "level": 2,
+  "taskA": "dier",
+  "taskB": "ding",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Kies iets uit een weetjesboek en vertel. Je juf of meester luistert.",
+  "childNote": "Dit vertel je bij een weetjesboek.",
+  "teacherNote": "Neem één kind tegelijk. Leg drie weetjesboeken klaar waaruit je al hebt voorgelezen. Laat het kind bladeren en zelf kiezen. Weet je iets niet zeker, zoek het dan na afloop samen op.",
+  "ui": {
+   "observeLine": "Deel {part}: vertellen bij een weetjesboek. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op bij de weetjes",
+   "tpObsPart": "Weetjes vertellen"
+  },
+  "points": [
+   {
+    "id": "weetjes",
+    "name": "Weetjes vertellen",
+    "kind": "content",
+    "label": "Weetjes",
+    "notYet": {
+     "shows": "Het kind zegt wat het op de plaat ziet of wat het ervan vindt.",
+     "example": "‘Die is lief.’"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt één weetje.",
+     "example": "‘Hij eet muggen.’"
+    },
+    "secure": {
+     "shows": "Het kind vertelt twee of drie weetjes die kloppen.",
+     "example": "‘Hij springt met zijn achterpoten en zijn huid is nat.’"
+    },
+    "next": {
+     "notYet": "Lees één bladzijde voor en praat erover, zoals bij les 1, ‘Wat leren we uit het weetjesboek?’.",
+     "nearly": "Vraag: ‘Wat eet hij? Waar woont hij?’",
+     "secure": "Laat het kind er een blad voor het klassenboek van maken."
+    }
+   },
+   {
+    "id": "plaat",
+    "name": "De plaat erbij gebruiken",
+    "kind": "content",
+    "label": "De plaat",
+    "notYet": {
+     "shows": "Het kind kijkt niet naar de plaat.",
+     "example": "Bladert door."
+    },
+    "nearly": {
+     "shows": "Het kind wijst het hele ding aan.",
+     "example": "‘Dat is hem.’"
+    },
+    "secure": {
+     "shows": "Het kind wijst het deel aan waarover het vertelt.",
+     "example": "‘Kijk, dit zijn zijn achterpoten.’"
+    },
+    "next": {
+     "notYet": "Leg er een echt ding of een foto naast.",
+     "nearly": "Volg de lijnen met je vinger, zoals bij les 2, ‘Plaatjes die iets uitleggen: bloem en boom’.",
+     "secure": "Laat het kind zelf een plaat met lijnen tekenen."
+    }
+   },
+   {
+    "id": "echt",
+    "name": "Weten of iets echt is",
+    "kind": "conventions",
+    "label": "Echt of bedacht",
+    "notYet": {
+     "shows": "Het kind maakt er een verhaaltje van.",
+     "example": "‘En toen ging de kikker naar het feest.’"
+    },
+    "nearly": {
+     "shows": "Echt en bedacht lopen nog door elkaar.",
+     "example": "‘Hij eet vliegen en hij kan toveren.’"
+    },
+    "secure": {
+     "shows": "Het kind zegt hoe het dat weet.",
+     "example": "‘Dat stond in het boek.’"
+    },
+    "next": {
+     "notYet": "Vraag vriendelijk: ‘Is dat echt zo, of heb je het bedacht? Allebei mag.’",
+     "nearly": "Leg een verhaal en een weetjesboek over hetzelfde dier naast elkaar.",
+     "secure": "Bedenk samen hoe je iets kunt uitzoeken, zoals bij les 6, ‘Wij zoeken het uit: vragen, kijken, vinden’."
+    }
+   }
+  ]
+ },
+ "nlk-taal-klaar-voor-groep-3": {
+  "type": "K-920",
+  "level": 2,
+  "taskA": "school",
+  "taskB": "buiten",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Teken, zet er iets bij en vertel. Je juf of meester kijkt en luistert.",
+  "childNote": "Dit teken en vertel je.",
+  "teacherNote": "Neem één kind tegelijk en neem de tijd: een ochtend mag. Leg het werk daarna naast een tekening uit september en kijk er samen naar. Dit gaat naar de leerkracht van groep 3 als verhaal over het kind, niet als cijfer.",
+  "ui": {
+   "observeLine": "Deel {part}: tekenen, schrijven en vertellen. De leerkracht kijkt en luistert, en noteert in de eigen handleiding ({n} dingen om op te letten).",
+   "obsScoreTitle": "Hier let je op aan het eind van groep 2",
+   "tpObsPart": "Tekenen, schrijven, vertellen"
+  },
+  "points": [
+   {
+    "id": "vertellen",
+    "name": "Vertellen bij de tekening",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind noemt wat er getekend is.",
+     "example": "‘Bus.’"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt in een paar zinnen wat er gebeurde.",
+     "example": "‘We gingen met de bus. Het was leuk.’"
+    },
+    "secure": {
+     "shows": "Het kind vertelt een verhaal dat jij kunt volgen, ook als je er niet bij was.",
+     "example": "‘We zaten achterin en Omar zong zo hard dat de chauffeur lachte.’"
+    },
+    "next": {
+     "notYet": "Stel de vragen van de vertelhand, zoals bij les 1, ‘De vertelhand: wie, waar en wat gebeurde er?’.",
+     "nearly": "Vraag door op één stukje.",
+     "secure": "Laat het kind zijn verhaal aan de groep vertellen."
+    }
+   },
+   {
+    "id": "schrijven",
+    "name": "Er iets bij schrijven",
+    "kind": "content",
+    "label": "Schrijven",
+    "notYet": {
+     "shows": "Het kind laat alleen de tekening zien.",
+     "example": "Dat is ook werk."
+    },
+    "nearly": {
+     "shows": "Er staan krabbels, zijn naam of losse letters.",
+     "example": "S E M en een rij golfjes."
+    },
+    "secure": {
+     "shows": "Er staat iets wat klinkt als wat het kind zegt.",
+     "example": "B S voor bus."
+    },
+    "next": {
+     "notYet": "Schrijf op wat het kind zegt en laat het de letters van zijn naam erbij zetten.",
+     "nearly": "Zeg samen één woord langzaam: wat hoor je vooraan?",
+     "secure": "Maak er samen een boekje van, zoals bij les 3, ‘Dit heb ik meegemaakt: tekenen en schrijven’."
+    }
+   },
+   {
+    "id": "doorwerken",
+    "name": "Zelf beginnen en afmaken",
+    "kind": "conventions",
+    "label": "Zelf werken",
+    "notYet": {
+     "shows": "Het kind wacht tot jij zegt wat het moet doen.",
+     "example": "‘Ik weet niets.’"
+    },
+    "nearly": {
+     "shows": "Het kind begint, en gaat verder als je even komt kijken.",
+     "example": "Loopt een paar keer weg en komt terug."
+    },
+    "secure": {
+     "shows": "Het kind bedenkt iets, begint en maakt het af.",
+     "example": "Zoekt zelf de goede stift."
+    },
+    "next": {
+     "notYet": "Bekijk samen foto’s van dit jaar en kies er één.",
+     "nearly": "Spreek af: eerst tekenen, dan kom je het laten zien.",
+     "secure": "Vraag wat het in groep 3 wil leren, zoals bij les 5, ‘Dit kan ik al’."
+    }
+   }
+  ]
+ },
+ "nl3-taal-samen-overleggen": {
+  "type": "G3-693",
+  "level": 2,
+  "taskA": "overleg:geld",
+  "taskB": "overleg:dier",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Overleg met je groepje. Geef een reden bij wat je vindt. Kies aan het eind samen één plan.",
+  "childNote": "Zeg steeds iets over het idee van een ander voordat je je eigen idee vertelt.",
+  "teacherNote": "Vorm groepjes van vier en zet een zandloper van zes minuten klaar. Luister per dag bij één of twee groepjes en omcirkel de punten terwijl de kinderen praten. Een stil kind krijgt halverwege een vraag van jou: “Wat vind jij van het idee van Aya?” Een kind dat nog Nederlands leert, mag korte zinnen gebruiken en iets voordoen.",
+  "points": [
+   {
+    "id": "onderwerp",
+    "name": "Bij het onderwerp blijven",
+    "kind": "content",
+    "label": "Onderwerp",
+    "notYet": {
+     "shows": "Het kind vertelt over iets anders of doet niet mee.",
+     "example": "“Ik heb gisteren een film gezien.”"
+    },
+    "nearly": {
+     "shows": "Het kind begint bij de vraag, maar dwaalt af als een ander iets grappigs zegt.",
+     "example": "“Een schildpad! O ja, mijn neef kan heel gek dansen.”"
+    },
+    "secure": {
+     "shows": "Het kind houdt de vraag vast en haalt het groepje terug.",
+     "example": "“Wij hadden het over het geld. Wat kiezen wij?”"
+    },
+    "next": {
+     "notYet": "Les 1, “Bij het onderwerp blijven”: het kind turft mee welke zinnen over de vraag gaan.",
+     "nearly": "Les 1: leg de vraag op een kaart op tafel; het kind wijst hem aan als iemand afdwaalt.",
+     "secure": "Les 4, “De klassenvergadering”: het kind is voorzitter."
+    }
+   },
+   {
+    "id": "reden",
+    "name": "Een reden geven",
+    "kind": "content",
+    "label": "Reden",
+    "notYet": {
+     "shows": "Het kind zegt alleen wat het wil.",
+     "example": "“Ik wil een hond.”"
+    },
+    "nearly": {
+     "shows": "Er is een reden, maar die gaat alleen over het kind zelf.",
+     "example": "“Een hond, want ik vind honden lief.”"
+    },
+    "secure": {
+     "shows": "De reden gaat over de hele klas.",
+     "example": "“Vissen, want dan hoeft niemand in de vakantie te wandelen.”"
+    },
+    "next": {
+     "notYet": "Les 1: het kind maakt de zin “Ik ben het met Bo eens, omdat …” af.",
+     "nearly": "Les 1: vraag “Wie heeft daar nog meer iets aan?”",
+     "secure": "Les 1, het moeilijke blad: het kind bedenkt ook een reden tegen zijn eigen plan."
+    }
+   },
+   {
+    "id": "reageren",
+    "name": "Samenvatten en doorvragen",
+    "kind": "content",
+    "label": "Luisteren",
+    "notYet": {
+     "shows": "Het kind wacht op zijn beurt en zegt niets over wat een ander zei.",
+     "example": "Milan legt een plan uit. Lot zegt: “En ik wil boeken.”"
+    },
+    "nearly": {
+     "shows": "Het kind reageert, maar alleen met ja of nee.",
+     "example": "“Nee, dat is stom.”"
+    },
+    "secure": {
+     "shows": "Het kind zegt kort wat de ander bedoelt of vraagt door.",
+     "example": "“Dus jij wilt iets wat lang meegaat. Hoeveel kost dat?”"
+    },
+    "next": {
+     "notYet": "Les 2, “Samenvatten en doorvragen”: het kind zegt één zin van zijn maatje na.",
+     "nearly": "Les 2: geef drie vraagwoorden op kaartjes: hoe, waarom, wat dan.",
+     "secure": "Les 2: het kind vat na het gesprek het hele plan samen voor de klas."
+    }
+   },
+   {
+    "id": "toon",
+    "name": "Zeggen wat je vindt zonder iemand te kwetsen",
+    "kind": "conventions",
+    "label": "Toon",
+    "notYet": {
+     "shows": "Het kind verwijt of lacht iemand uit.",
+     "example": "“Jij verzint ook altijd iets doms.”"
+    },
+    "nearly": {
+     "shows": "Het kind zoekt vriendelijke woorden, maar schiet uit als het tegenzit.",
+     "example": "“Mag ik ook iets zeggen? Nou zeg, luister dan!”"
+    },
+    "secure": {
+     "shows": "Het kind zegt rustig wat het zelf voelt of wil.",
+     "example": "“Ik vind het jammer dat mijn idee nog niet is besproken.”"
+    },
+    "next": {
+     "notYet": "Les 3, “Ruzie? Zeg het met een ik-boodschap”: het kind maakt één zin af: ik vind het …, omdat …",
+     "nearly": "Les 3: spreek een teken af waarmee het kind om een beurt vraagt.",
+     "secure": "Les 6, “Zo bedoelde ik het niet”: het kind helpt twee anderen die elkaar niet begrijpen."
+    }
+   }
+  ]
+ },
+ "nl3-taal-boeken": {
+  "type": "G3-780",
+  "level": 2,
+  "taskA": "recensie:boek",
+  "taskB": "recensie:tip",
+  "lines": 11,
+  "instruction": "Schrijf een recensie. Lees de opdracht in het vak.",
+  "teacherNote": "Laat ieder kind zijn boek op tafel leggen, of een foto van de kaft. Voorgelezen boeken en luisterboeken tellen ook mee. Laat vooraf een minuut in tweetallen vertellen. Je spelt geen woorden voor; de titel en de naam van de schrijver kijkt het kind over.",
+  "points": [
+   {
+    "id": "inhoud",
+    "name": "Vertellen waar het boek over gaat",
+    "kind": "content",
+    "label": "Inhoud",
+    "notYet": {
+     "shows": "De titel staat er, maar je weet niet waar het boek over gaat.",
+     "example": "“Dit boek heet Storm. Het is dik.”"
+    },
+    "nearly": {
+     "shows": "Je weet over wie het gaat, maar er staat te veel in, ook het slot.",
+     "example": "“… en dan vindt hij de schat en is het uit.”"
+    },
+    "secure": {
+     "shows": "In twee of drie zinnen staat over wie het gaat en wat er misgaat. Het slot blijft geheim.",
+     "example": "“Isa blijft per ongeluk achter in het zwembad. Zij is niet alleen.”"
+    },
+    "next": {
+     "notYet": "Les 6, “Een boekrecensie schrijven”: vraag “Over wie gaat het? Wat wil hij?” en schrijf de twee antwoorden samen op.",
+     "nearly": "Les 6: het kind streept door wat na het spannendste stuk komt.",
+     "secure": "Les 1, “Welk boek past bij mij?”: het kind schrijft een flaptekst die nieuwsgierig maakt."
+    }
+   },
+   {
+    "id": "mening",
+    "name": "Een mening met een reden geven",
+    "kind": "content",
+    "label": "Mening",
+    "notYet": {
+     "shows": "De mening is één woord.",
+     "example": "“Het was leuk.”"
+    },
+    "nearly": {
+     "shows": "Er is een reden, maar die past bij elk boek.",
+     "example": "“Het was spannend, omdat het spannend was.”"
+    },
+    "secure": {
+     "shows": "De reden noemt iets uit dit boek.",
+     "example": "“Ik moest lachen om de rat, omdat hij zo deftig praat.”"
+    },
+    "next": {
+     "notYet": "Les 4, “Praten over een verhaal”: het kind zoekt één bladzijde die het leuk of saai vond.",
+     "nearly": "Les 6: vraag “Welk stukje bedoel je?” en laat het kind dat stukje noemen.",
+     "secure": "Les 5, “Twee boeken van dezelfde schrijver”: het kind vergelijkt dit boek met een ander."
+    }
+   },
+   {
+    "id": "lezer",
+    "name": "Zeggen voor wie het boek is",
+    "kind": "content",
+    "label": "Voor wie",
+    "notYet": {
+     "shows": "Dit deel ontbreekt.",
+     "example": "De recensie stopt na de mening."
+    },
+    "nearly": {
+     "shows": "Het boek is voor iedereen.",
+     "example": "“Dit boek is voor alle kinderen.”"
+    },
+    "secure": {
+     "shows": "De lezer weet of het boek bij hem past.",
+     "example": "“Hou je van griezelen? Dan is dit jouw boek.”"
+    },
+    "next": {
+     "notYet": "Les 6: het kind maakt de zin “Dit boek past bij kinderen die …” af.",
+     "nearly": "Les 1: het kind bedenkt aan welke klasgenoot het dit boek zou geven, en waarom.",
+     "secure": "Les 7, “De boekbespreking voorbereiden”: het kind beveelt zijn boek aan de klas aan."
+    }
+   },
+   {
+    "id": "verzorgd",
+    "name": "Zinnen, leestekens en spelling",
+    "kind": "conventions",
+    "label": "Verzorging",
+    "notYet": {
+     "shows": "Zinnen lopen door elkaar en hoofdletters ontbreken.",
+     "example": "“het gaat over sem en hij is bang en toen”"
+    },
+    "nearly": {
+     "shows": "De meeste zinnen kloppen; titel of naam mist een hoofdletter, of geoefende woorden zijn fout.",
+     "example": "“Het boek storm gaat over boten en golfen.”"
+    },
+    "secure": {
+     "shows": "Elke zin begint en eindigt goed, namen hebben een hoofdletter en geoefende woorden kloppen bijna allemaal.",
+     "example": "“Het boek Storm gaat over een boot in hoge golven.”"
+    },
+    "next": {
+     "notYet": "Les 6: het kind leest de recensie hardop en zet een punt waar de stem daalt.",
+     "nearly": "Blok “Spelling: lange woorden en wisselende letters”, les 4: het kind zoekt één woord op in zijn woordkaartenbak en verbetert het.",
+     "secure": "Les 6: het kind schrijft de recensie netjes over voor de map bij de boekenkast."
+    }
+   }
+  ]
+ },
+ "nl3-taal-verhaal-schrijven": {
+  "type": "G3-698",
+  "level": 2,
+  "taskA": "verhaal:sleutel",
+  "taskB": "verhaal:koffer",
+  "lines": 13,
+  "instruction": "Schrijf een spannend verhaal. Lees het begin in het vak en maak eerst een plan.",
+  "teacherNote": "Verdeel de tijd: vijf minuten plan, vijfentwintig minuten schrijven, vijf minuten nakijken met de controlelijst. Het plan mag een woordweb of vier steekwoorden zijn; je beoordeelt alleen het verhaal. Je spelt geen woorden voor. Wie langzaam schrijft, mag het slot aan jou dicteren; de inhoud telt dan gewoon mee.",
+  "points": [
+   {
+    "id": "opbouw",
+    "name": "Een verhaal met een probleem en een oplossing",
+    "kind": "content",
+    "label": "Opbouw",
+    "notYet": {
+     "shows": "Er gebeurt van alles, maar niets hangt samen.",
+     "example": "“Ik had een sleutel. Toen ging ik eten. Toen was het avond.”"
+    },
+    "nearly": {
+     "shows": "Er is een probleem, maar het is in één zin voorbij.",
+     "example": "“De deur ging open en alles was goed.”"
+    },
+    "secure": {
+     "shows": "Het verhaal bouwt op naar een hoogtepunt en de hoofdpersoon lost het zelf op.",
+     "example": "“Pas bij het derde slot klikte het. Mijn hart sloeg over.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Samen een verhaal bedenken”: het kind vult vier vakjes: wie, waar, wat gaat er mis, hoe komt het goed.",
+     "nearly": "Les 2: het kind bedenkt twee dingen die eerst mislukken.",
+     "secure": "Les 6, “Tips en tops”: het kind vraagt een maatje waar het verhaal het spannendst is."
+    }
+   },
+   {
+    "id": "spanning",
+    "name": "Precies en spannend vertellen",
+    "kind": "content",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "De lezer ziet of hoort niets.",
+     "example": "“Het was eng.”"
+    },
+    "nearly": {
+     "shows": "Er staat hier en daar een precies woord, maar veel zinnen beginnen met en toen.",
+     "example": "“En toen kraakte de trap. En toen ging ik weg.”"
+    },
+    "secure": {
+     "shows": "Sterke werkwoorden, geluiden of gedachten laten de lezer meekijken, en de zinnen beginnen verschillend.",
+     "example": "“Achter de deur schuifelde iets. Zou ik roepen?”"
+    },
+    "next": {
+     "notYet": "Les 4, “Spannend vertellen met sterke woorden”: het kind vervangt één saai woord door een geluid.",
+     "nearly": "Les 3, “Niet steeds ‘en toen’”: het kind vervangt drie keer en toen door een ander tijdwoord.",
+     "secure": "Les 4: het kind laat iemand in het verhaal iets zeggen."
+    }
+   },
+   {
+    "id": "alineas",
+    "name": "Alinea’s maken",
+    "kind": "content",
+    "label": "Alinea’s",
+    "notYet": {
+     "shows": "Alle zinnen staan achter elkaar, van boven tot onder.",
+     "example": "Eén blok tekst zonder nieuwe regel."
+    },
+    "nearly": {
+     "shows": "Er zijn nieuwe regels, maar op toevallige plekken.",
+     "example": "Na elke zin begint een nieuwe regel."
+    },
+    "secure": {
+     "shows": "Bij een andere tijd of plek begint een nieuwe alinea.",
+     "example": "“De volgende ochtend …” staat op een nieuwe regel."
+    },
+    "next": {
+     "notYet": "Les 7, “De nette versie”: het kind kleurt begin, midden en slot en maakt van elke kleur een alinea.",
+     "nearly": "Les 7: het kind zet een streepje waar de tijd of de plek verandert.",
+     "secure": "Les 7: het kind bedenkt een titel die nog niets verklapt."
+    }
+   },
+   {
+    "id": "verzorgd",
+    "name": "Zinnen, leestekens en spelling",
+    "kind": "conventions",
+    "label": "Verzorging",
+    "notYet": {
+     "shows": "Punten en hoofdletters ontbreken bijna overal.",
+     "example": "“ik rende weg de deur viel digt”"
+    },
+    "nearly": {
+     "shows": "De zinnen kloppen; bij werkwoorden en klankgroepen staan nog fouten.",
+     "example": "“Hij loopte naar de deurren.”"
+    },
+    "secure": {
+     "shows": "Zinnen en geoefende woorden kloppen bijna allemaal; wat iemand zegt, staat tussen aanhalingstekens.",
+     "example": "“‘Wie is daar?’ fluisterde hij.”"
+    },
+    "next": {
+     "notYet": "Les 5, “Controlelijst voor je verhaal”: het kind kijkt alleen punten en hoofdletters na.",
+     "nearly": "Les 5: het kind onderstreept alle werkwoorden en controleert die.",
+     "secure": "Les 5: het kind kijkt het verhaal van een maatje na met de lijst."
+    }
+   }
+  ]
+ },
+ "nl3-taal-spreekbeurt": {
+  "type": "G3-681",
+  "level": 2,
+  "taskA": "spreekbeurt:kan",
+  "taskB": "spreekbeurt:weten",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Houd je spreekbeurt. Kies een onderwerp dat bij de opdracht past.",
+  "childNote": "Gebruik je spiekbriefje met steekwoorden en laat iets zien.",
+  "teacherNote": "Plan twee of drie spreekbeurten per dag, vijf minuten elk, en vul het blad in terwijl het kind praat. Vorm B gebruik je als een kind later in het schooljaar nog eens aan de beurt komt. Een kind dat het heel spannend vindt, houdt de spreekbeurt eerst voor vier kinderen; de punten blijven dezelfde. Accent en een haperend woord tellen niet mee.",
+  "points": [
+   {
+    "id": "opbouw",
+    "name": "Een begin, een midden en een slot",
+    "kind": "content",
+    "label": "Opbouw",
+    "notYet": {
+     "shows": "Het kind noemt losse weetjes en stopt opeens.",
+     "example": "“Een hamster heeft tanden. Dat was het.”"
+    },
+    "nearly": {
+     "shows": "De vragen zijn te horen, maar het begin of het slot ontbreekt.",
+     "example": "Het kind begint meteen met: “Hij eet zaden.”"
+    },
+    "secure": {
+     "shows": "De klas weet steeds bij welke vraag de spreker is.",
+     "example": "“Nu vertel ik wat je nodig hebt.”"
+    },
+    "next": {
+     "notYet": "Les 5, “Mijn spreekbeurt voorbereiden”: het kind legt drie vraagkaartjes op volgorde.",
+     "nearly": "Les 5: het kind bedenkt één openingszin en één slotzin en oefent alleen die.",
+     "secure": "Les 5: het kind bedenkt een begin dat verrast, zoals een raadsel of een geluid."
+    }
+   },
+   {
+    "id": "inhoud",
+    "name": "Informatie geven die klopt",
+    "kind": "content",
+    "label": "Inhoud",
+    "notYet": {
+     "shows": "Er is weinig te leren, of het is overgeschreven en niet begrepen.",
+     "example": "Het kind leest “herbivoor” voor en weet niet wat dat is."
+    },
+    "nearly": {
+     "shows": "De informatie klopt, maar bij een vraag uit de klas komt alleen ja of nee.",
+     "example": "“Kan hij zwemmen?” “Ja.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt in eigen woorden en legt een moeilijk woord uit.",
+     "example": "“Een herbivoor eet alleen planten, dus geen vlees.”"
+    },
+    "next": {
+     "notYet": "Les 3, “Aantekeningen maken en ordenen”: het kind schrijft bij elke vraag drie steekwoorden, geen zinnen.",
+     "nearly": "Les 5: een maatje stelt twee vragen; het kind zoekt het antwoord op.",
+     "secure": "Les 4, “Van aantekeningen naar een informatieve tekst”: het kind schrijft zijn spreekbeurt uit voor de klassenmap."
+    }
+   },
+   {
+    "id": "publiek",
+    "name": "Voor de klas praten en iets laten zien",
+    "kind": "content",
+    "label": "Publiek",
+    "notYet": {
+     "shows": "Het kind leest voor van papier.",
+     "example": "Elke zin komt van het blad."
+    },
+    "nearly": {
+     "shows": "Het kind vertelt een deel zonder papier en laat iets zien zonder er iets over te zeggen.",
+     "example": "De foto gaat rond terwijl het kind doorpraat."
+    },
+    "secure": {
+     "shows": "Het kind praat tegen de klas en gebruikt wat het laat zien.",
+     "example": "“Kijk, hier zit het slot. Als je duwt, klikt het.”"
+    },
+    "next": {
+     "notYet": "Les 5: het kind oefent voor één maatje, zonder papier, één vraag.",
+     "nearly": "Les 5: zet op het spiekbriefje een sterretje waar het kind iets laat zien en er een zin bij zegt.",
+     "secure": "Les 6, “Luisteren naar een spreekbeurt: top en tip”: het kind let bij een ander op wat die laat zien en erbij zegt."
+    }
+   },
+   {
+    "id": "stem",
+    "name": "Duidelijk en rustig praten",
+    "kind": "conventions",
+    "label": "Stem",
+    "notYet": {
+     "shows": "Achter in de klas is de spreker niet te verstaan.",
+     "example": "Kinderen vragen steeds: “Wat zei je?”"
+    },
+    "nearly": {
+     "shows": "Het begin is duidelijk, daarna gaat het steeds sneller.",
+     "example": "De laatste vraag is in tien seconden klaar."
+    },
+    "secure": {
+     "shows": "Iedereen verstaat de spreker, die even wacht na iets belangrijks.",
+     "example": "“Hij weegt … honderd kilo.”"
+    },
+    "next": {
+     "notYet": "Les 5: het kind oefent met een maatje dat achter in het lokaal staat.",
+     "nearly": "Les 5: het kind zet op zijn spiekbriefje een streep waar het ademhaalt.",
+     "secure": "Blok “Gedichten, een elfje en toneel”: het kind leest een tekst voor met zachte en harde stukken."
+    }
+   }
+  ]
+ },
+ "nl3-taal-zakelijk-schrijven": {
+  "type": "G3-457",
+  "level": 2,
+  "taskA": "brief:afval",
+  "taskB": "brief:dieren",
+  "lines": 12,
+  "instruction": "Schrijf een brief met een verzoek. Lees de opdracht in het vak.",
+  "teacherNote": "Geef het kind een kladblaadje voor zijn verzoek en twee redenen. Daarna schrijft het de brief in één keer, met tien minuten om na te kijken. De naam van de ontvanger zet je op het bord; “Beste mevrouw” of “Geachte mevrouw” is allebei goed. Laat de beste brieven echt versturen als er een echte ontvanger is.",
+  "points": [
+   {
+    "id": "verzoek",
+    "name": "Duidelijk vragen wat je wilt",
+    "kind": "content",
+    "label": "Verzoek",
+    "notYet": {
+     "shows": "De lezer weet niet wat hij moet doen.",
+     "example": "“Er is veel afval.”"
+    },
+    "nearly": {
+     "shows": "Het verzoek staat er, maar pas laat of heel vaag.",
+     "example": "“Misschien kan het anders.”"
+    },
+    "secure": {
+     "shows": "Het verzoek staat aan het begin en is precies.",
+     "example": "“Wij willen graag twee extra bakken bij het fietsenhok.”"
+    },
+    "next": {
+     "notYet": "Les 3, “Een brief aan de directeur”: het kind zegt eerst hardop: “Ik wil graag dat u …”",
+     "nearly": "Les 3: vraag “Hoeveel? Waar? Wanneer?” en laat het kind één antwoord toevoegen.",
+     "secure": "Les 3: het kind biedt aan wat de klas zelf kan doen."
+    }
+   },
+   {
+    "id": "redenen",
+    "name": "Redenen geven die de lezer overtuigen",
+    "kind": "content",
+    "label": "Redenen",
+    "notYet": {
+     "shows": "Er staat geen reden, of alleen dat het leuk is.",
+     "example": "“Want dat is leuk.”"
+    },
+    "nearly": {
+     "shows": "Er is één goede reden, maar zonder uitleg.",
+     "example": "“Dan is het schoner.”"
+    },
+    "secure": {
+     "shows": "Er zijn twee redenen en minstens één gaat over anderen.",
+     "example": "“Dan hoeft de conciërge niet elke dag te rapen.”"
+    },
+    "next": {
+     "notYet": "Les 4, “Mijn mening met goede argumenten”: het kind kiest uit drie redenen de sterkste.",
+     "nearly": "Les 4: het kind schrijft achter de reden een zin met bijvoorbeeld.",
+     "secure": "Les 4: het kind bedenkt wat de lezer kan tegenwerpen en antwoordt daarop."
+    }
+   },
+   {
+    "id": "vorm",
+    "name": "De vorm van een brief",
+    "kind": "content",
+    "label": "Briefvorm",
+    "notYet": {
+     "shows": "Aanhef en groet ontbreken.",
+     "example": "De tekst begint met “Ik wil”."
+    },
+    "nearly": {
+     "shows": "Een van de delen mist, of je en u staan door elkaar.",
+     "example": "“Kunt u helpen? Dan zie ik je maandag.”"
+    },
+    "secure": {
+     "shows": "Aanhef, verzoek, redenen, groet en naam staan er, en de schrijver zegt steeds u.",
+     "example": "“Beste mevrouw Kaya, …” en onderaan “Met vriendelijke groet, Tijn”."
+    },
+    "next": {
+     "notYet": "Les 3, het makkelijke blad: het kind legt de delen van een brief op volgorde.",
+     "nearly": "Blok “Samen overleggen: gesprekken in groep 5”, les 5: het kind onderstreept elke u en uw en verbetert wat niet past.",
+     "secure": "Les 1, “Voor wie schrijf ik?”: het kind schrijft hetzelfde verzoek aan een vriend en vergelijkt."
+    }
+   },
+   {
+    "id": "verzorgd",
+    "name": "Zinnen en spelling",
+    "kind": "conventions",
+    "label": "Verzorging",
+    "notYet": {
+     "shows": "Veel woorden zijn moeilijk te herkennen; punten ontbreken.",
+     "example": "“wij wilen baken op het plijn”"
+    },
+    "nearly": {
+     "shows": "De zinnen kloppen; bij werkwoorden of lange woorden staan nog fouten.",
+     "example": "“De wind waaid het papier weg.”"
+    },
+    "secure": {
+     "shows": "De brief kan zo op de post: zinnen en geoefende woorden kloppen bijna allemaal.",
+     "example": "“De wind waait het papier over het plein.”"
+    },
+    "next": {
+     "notYet": "Les 7, “Is mijn handschrift goed leesbaar?”: het kind laat een maatje de brief voorlezen en verbetert waar die stokt.",
+     "nearly": "Blok “Leenwoorden, woorden op tie en de apostrof”, les 5: het kind loopt zijn brief na als foutendetective.",
+     "secure": "Les 6, “Typen”: het kind maakt de nette versie op de computer."
+    }
+   }
+  ]
+ },
+ "nl3-taal-terugkijken": {
+  "type": "G3-266",
+  "level": 2,
+  "taskA": "strip:raaf",
+  "taskB": "strip:vos",
+  "lines": 0,
+  "instruction": "Teken een strip bij dit verhaal. Verdeel het over vier plaatjes. Gebruik een tekstballon, een denkwolkje en een geluidswoord.",
+  "teacherNote": "Lees het verhaal één keer voor en laat de kinderen eerst met een stip in elk vak zetten wat daar komt. Je kijkt naar het vertellen, niet naar hoe mooi de tekening is: poppetjes van streepjes zijn goed. Een kind dat niet kan of wil tekenen, zegt per vak wat er te zien moet zijn en schrijft alleen de ballonnen.",
+  "points": [
+   {
+    "id": "volgorde",
+    "name": "Een verhaal over vier plaatjes verdelen",
+    "kind": "content",
+    "label": "Vier plaatjes",
+    "notYet": {
+     "shows": "De plaatjes laten vier keer hetzelfde zien, of het eind ontbreekt.",
+     "example": "In elk vak staat de raaf naast de kan."
+    },
+    "nearly": {
+     "shows": "Het begin en het eind zijn te herkennen, maar een stap ertussen is weg.",
+     "example": "De raaf ziet de kan en in het volgende vak drinkt hij al."
+    },
+    "secure": {
+     "shows": "Wie het verhaal niet kent, kan het aan de vier plaatjes navertellen.",
+     "example": "Kan met weinig water, steentje in de snavel, water hoger, raaf drinkt."
+    },
+    "next": {
+     "notYet": "Les 2, “Een fabel als strip tekenen”: vier kinderen beelden vier momenten uit en het kind tekent die na.",
+     "nearly": "Les 2: vraag “Wat gebeurt er tussen dit plaatje en het volgende?”",
+     "secure": "Les 2, het moeilijke blad: het kind bedenkt zelf een ander slot."
+    }
+   },
+   {
+    "id": "ballonnen",
+    "name": "Tekstballon, denkwolkje en geluidswoord gebruiken",
+    "kind": "content",
+    "label": "Ballonnen",
+    "notYet": {
+     "shows": "Er staat geen tekst bij, of de tekst staat los in het vak.",
+     "example": "Naast de vos staat: “vos wil druiven”."
+    },
+    "nearly": {
+     "shows": "Er is een tekstballon, maar ook gedachten staan erin, of er staat in wat je al ziet.",
+     "example": "In een tekstballon staat: “Ik spring nu.”"
+    },
+    "secure": {
+     "shows": "Zeggen, denken en geluid zien er elk anders uit en voegen iets toe.",
+     "example": "Een wolkje met “Hoe kom ik daarbij?” en “plons” naast de kan."
+    },
+    "next": {
+     "notYet": "Les 1, “Strips lezen”: het kind wijst in een stripboek drie tekstballonnen en drie wolkjes aan.",
+     "nearly": "Les 1: vraag “Hoort de ander dit ook, of zit het in zijn hoofd?”",
+     "secure": "Les 1, het moeilijke blad: het kind tekent zelf een strip met een ballon, een wolkje en een geluid."
+    }
+   },
+   {
+    "id": "leesbaar",
+    "name": "Leesbaar en goed gespeld",
+    "kind": "conventions",
+    "label": "Leesbaar",
+    "notYet": {
+     "shows": "De letters zijn te klein of lopen de ballon uit.",
+     "example": "De laatste woorden passen er niet meer in."
+    },
+    "nearly": {
+     "shows": "De tekst is te lezen; in korte zinnen staan nog fouten.",
+     "example": "“ze zijn vast zuur”, zonder hoofdletter en punt."
+    },
+    "secure": {
+     "shows": "Alle ballonnen zijn in één keer te lezen en de zinnen kloppen.",
+     "example": "“Wat heb ik een dorst!” met een uitroepteken."
+    },
+    "next": {
+     "notYet": "Les 2: het kind schrijft eerst de tekst en tekent daarna de ballon eromheen.",
+     "nearly": "Blok “Zinnen en leestekens: komma en aanhalingstekens”: het kind kijkt per ballon de eerste letter en het laatste teken na.",
+     "secure": "Les 3, “Wat lezen wij graag?”: het kind schrijft een korte boekentip bij een stripboek."
+    }
+   }
+  ]
+ }
 }

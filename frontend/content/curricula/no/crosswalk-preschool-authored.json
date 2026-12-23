@@ -5180,6 +5180,30 @@
     }
    ],
    "why": "The child hears how people say \"I\" in different ways, says who is speaking and finds out how it is said at home. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:fact-fluency-colour-code": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children count two small groups together or take some away and colour by the number they find: play with number, amount and counting, not a goal to reach.",
+   "review": "no-units-k, read against the text of the Rammeplan 2026-12-23"
+  },
+  "1:secret-code": {
+   "rows": [
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children find the letter that belongs to a picture and see a secret word appear; the adult reads it out and nobody has to know a letter.",
+   "review": "no-units-k, read against the text of the Rammeplan 2026-12-22"
   }
  }
 }

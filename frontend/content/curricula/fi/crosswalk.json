@@ -8151,6 +8151,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8191,6 +8206,16 @@
   },
   "2:thermometer-celsius": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "YM.1-2.T6",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:ice-melt-fastest": {
@@ -9253,6 +9278,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "YM.3-6.T2",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "YM.3-6.T7",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "K:birds-eye-view": {
    "rows": [
     {
@@ -10125,12 +10170,37 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "YM.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.T3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:why-countries-trade": {
@@ -10180,6 +10250,10 @@
    "by": "authored"
   },
   "2:moses-and-pesach": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
@@ -10243,6 +10317,10 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "none": "no goal of the Finnish syllabuses registered here asks for a home of the 1960s",
    "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
@@ -10327,8 +10405,22 @@
    "none": "no goal of the documents registered here names life in the past for these grades",
    "by": "authored"
   },
+  "2:primstav": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the old Norwegian calendar stick",
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:freedom-of-conscience": {
@@ -10417,6 +10509,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
   "2:golden-rule": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
@@ -10433,6 +10529,16 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MA.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -10565,6 +10671,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -10585,6 +10711,16 @@
     {
      "id": "YM.3-6.S3",
      "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches",
      "grade": "3-6"
     }
    ],
@@ -10752,6 +10888,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
@@ -10790,6 +10930,14 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the hunter-gatherers of the Old Stone Age",
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the cave paintings of the Old Stone Age",
    "by": "authored"
   },
   "3:first-farmers": {
@@ -10858,6 +11006,18 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -10948,6 +11108,10 @@
   },
   "3:childrens-rights": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the right of every child to go to school",
    "by": "authored"
   },
   "3:human-rights-why": {
@@ -11643,6 +11807,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "YM.1-2.T15",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11665,6 +11839,16 @@
     {
      "id": "YM.1-2.T15",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],

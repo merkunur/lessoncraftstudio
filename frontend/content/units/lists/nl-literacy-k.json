@@ -7,7 +7,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Taal groep 2: Kennismaken en kringgesprek | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken voor de start van groep 2: dit ben ik, mijn naam, elkaar begroeten, afspraken in de kring, goed luisteren, uitleg volgen en thuistalen.",
+   "metaDescription": "{L} lessen in {W} weken voor de start van groep 2: wie ben ik, mijn naam, elkaar begroeten, afspraken in de kring, goed luisteren en de talen van thuis.",
    "weeks": 2,
    "points": [
     {
@@ -137,7 +137,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Schrijfpatronen groep 2: strepen en bogen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken voorbereidend schrijven: beginnen bij de stip, rechte en schuine lijnen, zigzag, golven en bogen, eerst groot en dan steeds kleiner.",
+   "metaDescription": "{L} lessen in {W} weken voorbereidend schrijven: beginnen bij de stip, rechte en schuine lijnen, zigzag, golven en bogen. Eerst groot bewegen, dan klein.",
    "weeks": 2,
    "points": [
     {
@@ -209,7 +209,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Rijmen groep 2: luisteren en rijmen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken fonologisch bewustzijn: geluiden herkennen, woorden precies horen, rijmwoorden vinden, versjes klappen en zelf een versje afmaken.",
+   "metaDescription": "{L} lessen in {W} weken: geluiden herkennen, precies luisteren, rijmwoorden vinden, versjes klappen en zelf een versje afmaken. Voor kleuters van groep 2.",
    "weeks": 3,
    "points": [
     {
@@ -292,7 +292,7 @@
     {
      "point": "K:rhyme",
      "id": "rijmmemorie",
-     "title": "Rijmmemorie",
+     "title": "Rijmmemory",
      "line": "K9.B",
      "slo": "L4",
      "jk": [
@@ -347,7 +347,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Prentenboek groep 2: voorlezen en navertellen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken bij het voorlezen: de kaft en de titel, de leesrichting, voorspellen, vragen bij een verhaal, een nieuw woord en plaatjes op volgorde.",
+   "metaDescription": "{L} lessen in {W} weken voorlezen in groep 2: kaft en titel, de leesrichting, voorspellen, vragen bij een verhaal, een nieuw woord en plaatjes op volgorde.",
    "weeks": 3,
    "points": [
     {
@@ -463,7 +463,7 @@
     {
      "point": "K:story-sequencing",
      "id": "het-verhaal-op-volgorde-leggen",
-     "title": "Het verhaal op volgorde leggen",
+     "title": "Het verhaal op volgorde: welk plaatje eerst?",
      "line": "K9.A",
      "slo": "L3 M3",
      "jk": [
@@ -505,7 +505,7 @@
     {
      "point": "K:category-sort",
      "id": "wat-hoort-bij-elkaar-dieren-fruit-en",
-     "title": "Wat hoort bij elkaar? Dieren, fruit en kleren",
+     "title": "Wat hoort bij elkaar? Dieren, fruit en voertuigen",
      "line": "K2.A",
      "slo": "M3",
      "jk": [
@@ -632,6 +632,77 @@
    ]
   },
   {
+   "id": "nlk-taal-rondjes-en-lussen",
+   "slug": "schrijfpatronen-rondjes-lussen-en-vormen-groep-2",
+   "title": "Schrijfpatronen: rondjes, lussen en vormen",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Schrijfpatronen groep 2: rondjes en lussen | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken voorbereidend schrijven: rond en rond als de letter o, spiralen, lussen en achtjes, vormen natrekken en van groot naar klein werken.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rond-en-rond-cirkels-en-spiralen",
+     "title": "Rond en rond: cirkels en spiralen",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-421",
+      "K-424"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "lussen-en-achtjes",
+     "title": "Lussen en achtjes",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-246",
+      "K-236"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "rondje-vierkant-en-driehoek-natrekken",
+     "title": "Rondje, vierkant en driehoek natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-386",
+      "K-430"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "groot-middel-klein-precies-natrekken",
+     "title": "Groot, middel, klein: precies natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.4"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-432"
+     ]
+    }
+   ]
+  },
+  {
    "id": "nlk-taal-briefjes-en-lijstjes",
    "slug": "schrijven-met-een-doel-lijstje-en-kaart-groep-2",
    "title": "Lijstjes, kaarten en briefjes: schrijven met een doel",
@@ -733,78 +804,6 @@
      ],
      "kind": "needs",
      "needs": "nl-literacy-7"
-    }
-   ]
-  },
-  {
-   "id": "nlk-taal-rondjes-en-lussen",
-   "slug": "schrijfpatronen-rondjes-lussen-en-vormen-groep-2",
-   "title": "Schrijfpatronen: rondjes, lussen en vormen",
-   "grade": "K",
-   "subject": "literacy",
-   "metaTitle": "Schrijfpatronen groep 2: rondjes en lussen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken voorbereidend schrijven: rond en rond als de letter o, spiralen, lussen en achtjes, vormen natrekken en van groot naar klein werken.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "K:pre-writing-strokes",
-     "id": "rond-en-rond-cirkels-en-spiralen",
-     "title": "Rond en rond: cirkels en spiralen",
-     "line": "K3.A",
-     "slo": "S3",
-     "jk": [
-      "JK.K.TAAL.10.4"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-421",
-      "K-424"
-     ]
-    },
-    {
-     "point": "K:pre-writing-strokes",
-     "id": "lussen-en-achtjes",
-     "title": "Lussen en achtjes",
-     "line": "K3.A",
-     "slo": "S3",
-     "jk": [
-      "JK.K.TAAL.10.4"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-246",
-      "K-236"
-     ]
-    },
-    {
-     "point": "K:pre-writing-strokes",
-     "id": "rondje-vierkant-en-driehoek-natrekken",
-     "title": "Rondje, vierkant en driehoek natrekken",
-     "line": "K3.A",
-     "slo": "S3",
-     "jk": [
-      "JK.K.TAAL.10.4"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-386",
-      "K-430"
-     ]
-    },
-    {
-     "point": "K:pre-writing-strokes",
-     "id": "groot-middel-klein-precies-natrekken",
-     "title": "Groot, middel, klein: precies natrekken",
-     "line": "K3.A",
-     "slo": "S3",
-     "jk": [
-      "JK.K.TAAL.10.4"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-432",
-      "K-429"
-     ]
     }
    ]
   },
@@ -1200,146 +1199,6 @@
    ]
   },
   {
-   "id": "nlk-taal-letters-ontdekken",
-   "slug": "letters-ontdekken-letter-van-de-week-groep-2",
-   "title": "Letters ontdekken",
-   "grade": "K",
-   "subject": "literacy",
-   "metaTitle": "Letters groep 2: letter van de week | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken letterkennis in de kleutergroep: de letter van de week, letters zoeken, een klank bij een letter, letters natrekken en de eerste woordjes.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "K:beginning-sounds",
-     "id": "de-letter-van-de-week",
-     "title": "De letter van de week",
-     "line": "K2.A",
-     "slo": "L4",
-     "jk": [
-      "JK.K.TAAL.7.4",
-      "JK.K.TAAL.7.1"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-317"
-     ]
-    },
-    {
-     "point": "K:letter-identification",
-     "id": "zoek-de-letter",
-     "title": "Zoek de letter",
-     "line": "K2.A",
-     "slo": "L4 L5",
-     "jk": [
-      "JK.K.TAAL.7.4",
-      "JK.K.TAAL.10.1"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-229",
-      "K-327"
-     ]
-    },
-    {
-     "point": "K:beginning-sounds",
-     "id": "welke-letter-hoort-bij-de-eerste-klank",
-     "title": "Welke letter hoort bij de eerste klank?",
-     "line": "K6.A",
-     "slo": "L4",
-     "jk": [
-      "JK.K.TAAL.7.4",
-      "JK.K.TAAL.7.1"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-328",
-      "K-221"
-     ]
-    },
-    {
-     "point": "K:spoken-written-words",
-     "id": "is-het-een-letter-of-een-woord",
-     "title": "Is het een letter of een woord?",
-     "line": "K6.A",
-     "slo": "T2 L4",
-     "jk": [
-      "JK.K.TAAL.7.6",
-      "JK.K.TAAL.5.1"
-     ],
-     "kind": "sibling",
-     "types": [
-      "K-918"
-     ],
-     "from": [
-      "de"
-     ]
-    },
-    {
-     "point": "K:label-first-sounds",
-     "id": "zet-de-eerste-letter-erbij",
-     "title": "Zet de eerste letter erbij",
-     "line": "K6.B",
-     "slo": "S1 L4",
-     "jk": [
-      "JK.K.TAAL.7.2",
-      "JK.K.TAAL.10.5"
-     ],
-     "kind": "sibling",
-     "types": [
-      "K-883"
-     ],
-     "from": [
-      "en"
-     ]
-    },
-    {
-     "point": "K:letter-formation",
-     "id": "mijn-eerste-kleine-letters-natrekken",
-     "title": "Mijn eerste kleine letters natrekken",
-     "line": "K3.A",
-     "slo": "S3",
-     "jk": [
-      "JK.K.TAAL.10.1"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-283",
-      "K-278"
-     ]
-    },
-    {
-     "point": "K:word-sentence-tracing",
-     "id": "eerste-woorden-natrekken",
-     "title": "Eerste woorden natrekken",
-     "line": "K3.A",
-     "slo": "S3",
-     "jk": [
-      "JK.K.TAAL.10.5"
-     ],
-     "kind": "existing",
-     "types": [
-      "G1-430",
-      "K-289"
-     ]
-    },
-    {
-     "point": "K:word-picture-match",
-     "id": "welk-woord-hoort-bij-het-plaatje",
-     "title": "Welk woord hoort bij het plaatje?",
-     "line": "K2.A",
-     "slo": "L5",
-     "jk": [
-      "JK.K.TAAL.7.2"
-     ],
-     "kind": "existing",
-     "types": [
-      "K-347",
-      "K-225"
-     ]
-    }
-   ]
-  },
-  {
    "id": "nlk-taal-vertellen",
    "slug": "vertellen-in-de-kring-groep-2",
    "title": "Vertellen in de kring",
@@ -1445,6 +1304,143 @@
      ],
      "from": [
       "de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-taal-letters-ontdekken",
+   "slug": "letters-ontdekken-letter-van-de-week-groep-2",
+   "title": "Letters ontdekken",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Letters groep 2: letter van de week | Lessenserie",
+   "metaDescription": "{L} lessen in {W} weken letters in de kleutergroep: de letter van de week, letters zoeken, een klank bij een letter en wie wil trekt letters over. Zonder haast.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "de-letter-van-de-week",
+     "title": "De letter van de week",
+     "line": "K2.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-317"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "zoek-de-letter",
+     "title": "Zoek de letter",
+     "line": "K2.A",
+     "slo": "L4 L5",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.10.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-229",
+      "K-327"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "welke-letter-hoort-bij-de-eerste-klank",
+     "title": "Welke letter hoort bij de eerste klank?",
+     "line": "K6.A",
+     "slo": "L4",
+     "jk": [
+      "JK.K.TAAL.7.4",
+      "JK.K.TAAL.7.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-328"
+     ]
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "is-het-een-letter-of-een-woord",
+     "title": "Is het een letter of een woord?",
+     "line": "K6.A",
+     "slo": "T2 L4",
+     "jk": [
+      "JK.K.TAAL.7.6",
+      "JK.K.TAAL.5.1"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-918"
+     ],
+     "from": [
+      "de"
+     ]
+    },
+    {
+     "point": "K:label-first-sounds",
+     "id": "zet-de-eerste-letter-erbij",
+     "title": "Zet de eerste letter erbij",
+     "line": "K6.B",
+     "slo": "S1 L4",
+     "jk": [
+      "JK.K.TAAL.7.2",
+      "JK.K.TAAL.10.5"
+     ],
+     "kind": "sibling",
+     "types": [
+      "K-883"
+     ],
+     "from": [
+      "en"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "mijn-eerste-kleine-letters-natrekken",
+     "title": "Mijn eerste kleine letters natrekken",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.1"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-283",
+      "K-278"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "eerste-woorden-natrekken",
+     "title": "Eerst het plaatje, dan het woord",
+     "line": "K3.A",
+     "slo": "S3",
+     "jk": [
+      "JK.K.TAAL.10.5"
+     ],
+     "kind": "existing",
+     "types": [
+      "G1-430"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "welk-woord-hoort-bij-het-plaatje",
+     "title": "Welk woord hoort bij het plaatje?",
+     "line": "K2.A",
+     "slo": "L5",
+     "jk": [
+      "JK.K.TAAL.7.2"
+     ],
+     "kind": "existing",
+     "types": [
+      "K-347"
      ]
     }
    ]
@@ -1573,8 +1569,7 @@
      ],
      "kind": "existing",
      "types": [
-      "K-349",
-      "K-302"
+      "K-349"
      ]
     },
     {
@@ -1614,7 +1609,7 @@
     {
      "point": "K:place-words",
      "id": "waar-is-de-poes-op-onder-naast",
-     "title": "Waar is de poes? Op, onder, naast, in, achter",
+     "title": "Waar zit de poes? Op, onder, naast, in, achter",
      "line": "K2.A",
      "slo": "M2 T2",
      "jk": [
@@ -1622,11 +1617,7 @@
      ],
      "kind": "sibling",
      "types": [
-      "K-548"
-     ],
-     "from": [
-      "en",
-      "de"
+      "K-199"
      ]
     },
     {
@@ -1791,7 +1782,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Klaar voor groep 3: taal in de laatste weken | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken aan het eind van groep 2: je lievelingsboek, zelf een boek lezen, een belevenis tekenen, moeilijke schrijfpatronen en wat je al kunt.",
+   "metaDescription": "{L} lessen in {W} weken aan het eind van groep 2: je lievelingsboek, zelf een boek kiezen, tekenen wat je hebt meegemaakt en vertellen wat je al kunt.",
    "weeks": 2,
    "points": [
     {
@@ -1815,7 +1806,7 @@
     {
      "point": "K:choose-a-book-and-read",
      "id": "zelf-een-boek-kiezen-en-alleen-lezen",
-     "title": "Zelf een boek kiezen en alleen lezen",
+     "title": "Zelf een boek kiezen en bekijken",
      "line": "K8.A",
      "slo": "L1",
      "jk": [
@@ -1851,7 +1842,7 @@
     {
      "point": "K:pre-writing-strokes",
      "id": "moeilijke-schrijfpatronen-voor-kleuters-die-klaar-zijn",
-     "title": "Moeilijke schrijfpatronen voor kleuters die klaar zijn",
+     "title": "Kleine patronen, lange rijen",
      "line": "K3.A",
      "slo": "S3",
      "jk": [
@@ -1859,8 +1850,8 @@
      ],
      "kind": "existing",
      "types": [
-      "K-247",
-      "K-248"
+      "K-248",
+      "K-247"
      ]
     },
     {
@@ -1889,13 +1880,13 @@
    "nlk-taal-luisteren-en-rijmen",
    "nlk-taal-prentenboeken",
    "nlk-taal-woorden-sorteren",
-   "nlk-taal-briefjes-en-lijstjes",
    "nlk-taal-rondjes-en-lussen",
+   "nlk-taal-briefjes-en-lijstjes",
    "nlk-taal-zinnen-woorden-klankgroepen",
    "nlk-taal-verhalen-en-poppenkast",
    "nlk-taal-klanken-horen",
-   "nlk-taal-letters-ontdekken",
    "nlk-taal-vertellen",
+   "nlk-taal-letters-ontdekken",
    "nlk-taal-in-gesprek",
    "nlk-taal-precies-zeggen",
    "nlk-taal-weetjes-en-media",

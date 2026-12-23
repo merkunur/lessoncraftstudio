@@ -8415,6 +8415,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8455,6 +8465,16 @@
   },
   "2:thermometer-celsius": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "F3.SPC.8.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:ice-melt-fastest": {
@@ -9306,6 +9326,20 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "F4.HC.6.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "none": "no content of the Mexican programme for these grades asks for choosing among objects that meet the same need",
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -10246,12 +10280,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "F3.SPC.4.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.SPC.4.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "none": "no content of the Mexican programme for these grades asks for the way of goods between countries",
    "by": "authored"
   },
   "2:why-countries-trade": {
@@ -10280,6 +10333,10 @@
   },
   "2:moses-and-pesach": {
    "none": "no goal of the documents registered here names religions or festivals",
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
+   "none": "no content of the Mexican programme for these grades asks for the story behind the Hindu feast of lights",
    "by": "authored"
   },
   "2:places-and-ways-of-life": {
@@ -10336,6 +10393,21 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "F3.ENS.17.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.16.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
@@ -10442,8 +10514,33 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "F3.ENS.4.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "F3.HC.16.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.ENS.6.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:freedom-of-conscience": {
@@ -10544,6 +10641,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "none": "no content of the Mexican programme for these grades asks for the temples of Hindus and Buddhists",
+   "by": "authored"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -10560,6 +10661,16 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.7",
+     "rel": "extends",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -10676,12 +10787,24 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "none": "no content of the Mexican programme for these grades asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "none": "no content of the Mexican programme for these grades asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "none": "no content of the Mexican programme for these grades asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:overseas-france": {
    "none": "no content of the Mexican programme for these grades asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no content of the Mexican programme for these grades asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:where-people-live-landscapes": {
@@ -10857,6 +10980,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "none": "no content of the Mexican programme for these grades asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -10901,6 +11028,26 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:first-farmers": {
@@ -10981,6 +11128,18 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no content of the Mexican programme for these grades asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no content of the Mexican programme for these grades asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "no content of the Mexican programme for these grades asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no content of the Mexican programme for these grades asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -11076,6 +11235,21 @@
   },
   "3:childrens-rights": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "F4.ENS.13.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.18.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:human-rights-why": {
@@ -11781,6 +11955,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11801,6 +11985,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "none": "no content of the Mexican programme for these grades asks for the cooking of a simple meal",
    "by": "authored"
   },
   "2:portions-of-each-food-group": {

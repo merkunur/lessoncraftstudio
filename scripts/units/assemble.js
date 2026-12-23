@@ -32,6 +32,9 @@ const LAENDER_OF = { sachunterricht: [['nw', 'de-nw'], ['by', 'de-by'], ['sn', '
 // Swedish NO and SO (2026-12-21): the year designs cite the Lgr22 lines each lesson teaches (`cites.lgr22`, up to three):
 // the lesson shows exactly those, not every line its teaching point touches in the crosswalk
 const OWN_CITES = { 'sv:science': ['lgr22', 'sv'], 'sv:social': ['lgr22', 'sv'] };
+// Norwegian barnehage (2026-12-23, native review): the years before school follow the Rammeplan for barnehagen. Their lessons
+// show its fagområder (rows of grade P in the registry), never the school's competence aims (LK20)
+const BARNEHAGE_PLAN = { 'no:P': 'rammeplan-barnehagen', 'no:K': 'rammeplan-barnehagen' };
 /** the reader books with a page-turn screen (types/_shared/reader-book.js): on screen they are read, not checked */
 const READER_BOOK_TYPES = new Set(['K-628', 'K-629']);
 const fs = require('fs');
@@ -168,6 +171,14 @@ function assemble(loc, opt = {}) {
     if (LAENDER_OF[d.subject]) return citedStandards(d, L, lw);
     if (OWN_CITES[loc + ':' + d.subject]) return ownStandards(d, L, lw);
     const e = cw[L.point] || {};
+    const plan = BARNEHAGE_PLAN[loc + ':' + d.grade];
+    if (plan) {
+      // the fagområder (chapter 9) the lesson works with; else those it touches; else the other part of the plan it stands under
+      const all = (e.rows || []).filter((r) => nodeById.has(r.id) && nodeById.get(r.id).f === plan), area = all.filter((r) => /^RP\.9\./.test(r.id));
+      const own = [area.filter((r) => r.rel === 'teaches'), area, all].find((x) => x.length) || [];
+      const seen = [...new Map(own.map((r) => { const s = shown(registry, nodeById.get(r.id)), title = s.titles[s.titles.length - 1] || null; return [title, { rel: /^RP\.9\./.test(r.id) ? 'teaches' : 'extends', framework: s.framework, code: s.code, title }]; })).values()];
+      return seen.slice(0, 2);
+    }
     const YEARS = ['P', 'K', '1', '2', '3', '4', '5', '6'];
     // 2026-11-30: Lgr22's förskoleklass rows carry the grade "F" — the K year. Unknown, it read as "teaches" in every
     // unit, so an åk 1 lesson showed a förskoleklass area as its own objective (native review of Stage F-4 sv).

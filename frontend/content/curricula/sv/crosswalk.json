@@ -13775,6 +13775,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13876,6 +13896,16 @@
     {
      "id": "NO.1-3.4.3",
      "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -15459,6 +15489,26 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "SV.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -17668,6 +17718,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17682,6 +17747,16 @@
     {
      "id": "SO.1-3.3.2",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -17774,6 +17849,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
+   "none": "the Swedish goal for classes 1 to 3 names feasts and stories of Christianity, Islam and Judaism; Hinduism comes in class 4 to 6, whose plan for religion is not registered here",
    "by": "authored"
   },
   "2:places-and-ways-of-life": {
@@ -17905,6 +17984,21 @@
     {
      "id": "SO.1-3.4.4",
      "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.1.1",
+     "rel": "teaches",
      "grade": "1-3"
     }
    ],
@@ -18063,6 +18157,16 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "rows": [
     {
@@ -18073,6 +18177,21 @@
     {
      "id": "SO.1-3.1.3",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -18243,6 +18362,10 @@
    ],
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "none": "the Swedish goal for classes 1 to 3 names Christianity, Islam and Judaism; Hinduism and Buddhism come in class 4 to 6, whose plan for religion is not registered here",
+   "by": "authored"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -18277,6 +18400,16 @@
     },
     {
      "id": "SO.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MA.1-3.2.3",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -18512,6 +18645,26 @@
    ],
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -18526,6 +18679,21 @@
    "rows": [
     {
      "id": "SO.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -18727,6 +18895,16 @@
    ],
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -18818,6 +18996,31 @@
     {
      "id": "SO.1-3.3.4",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.4",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -18967,6 +19170,24 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no content of the Swedish syllabuses registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no content of the Swedish syllabuses registered here asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "no content of the Swedish syllabuses registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -19153,6 +19374,21 @@
     {
      "id": "SO.1-3.3.8",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.2.4",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -20678,6 +20914,16 @@
    ],
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "rows": [
     {
@@ -20712,6 +20958,16 @@
     {
      "id": "NO.1-3.2.3",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],

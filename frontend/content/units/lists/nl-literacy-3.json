@@ -7,7 +7,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Spreken en luisteren groep 5: overleggen | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken gesprekken voeren: bij het onderwerp blijven, samenvatten en doorvragen, een ik-boodschap, de klassenvergadering, je of u en misverstanden.",
+   "metaDescription": "{L} lessen in {W} weken gesprekken voeren: bij het onderwerp blijven, samenvatten, doorvragen, een ik-boodschap, de klassenvergadering, je of u en misverstanden.",
    "weeks": 2,
    "points": [
     {
@@ -190,7 +190,7 @@
     {
      "point": "3:mark-key-words",
      "id": "tijdens-het-lezen-sleutelwoorden-aanstrepen",
-     "title": "Tijdens het lezen: sleutelwoorden aanstrepen",
+     "title": "Tijdens het lezen: zoek de sleutelwoorden",
      "line": "K2.A",
      "slo": "L2",
      "kind": "sibling",
@@ -458,7 +458,7 @@
    "grade": "3",
    "subject": "literacy",
    "metaTitle": "Begrijpend lezen groep 5: verhalen en fabels | Lessen",
-   "metaDescription": "{L} lessen in {W} weken: bewijs zoeken in een verhaal, gevoelens en gedachten, hoofdpersoon en bijfiguren, de verteller, de spanningsboog, plaats en fabels.",
+   "metaDescription": "{L} lessen in {W} weken: bewijs zoeken in een verhaal, gevoelens en gedachten, hoofdpersoon en bijfiguren, de verteller, de spanningsboog, de plek en fabels.",
    "weeks": 3,
    "points": [
     {
@@ -581,7 +581,7 @@
    "title": "Werkwoorden spellen: ik-vorm, plus t en verleden tijd",
    "grade": "3",
    "subject": "literacy",
-   "metaTitle": "Werkwoordspelling groep 5: ik-vorm en plus t | Lessen",
+   "metaTitle": "Werkwoordspelling groep 5: ik-vorm, t en verleden tijd | Lessen",
    "metaDescription": "{L} lessen in {W} weken werkwoordspelling: het hele werkwoord, de ik-vorm, jij en hij met een t, loop je, hij wordt, en de verleden tijd: maakte, speelde, liep.",
    "weeks": 3,
    "points": [
@@ -659,7 +659,7 @@
     {
      "point": "3:past-tense-verbs",
      "id": "liep-zag-en-at-sterke-werkwoorden",
-     "title": "Liep, zag en at: sterke werkwoorden",
+     "title": "Sterke werkwoorden: de klank verandert",
      "line": "K6.B",
      "slo": "T4",
      "kind": "sibling",
@@ -846,7 +846,7 @@
    "title": "Zinsontleding: persoonsvorm en onderwerp",
    "grade": "3",
    "subject": "literacy",
-   "metaTitle": "Zinsontleding groep 5: persoonsvorm, onderwerp | Lessen",
+   "metaTitle": "Zinsontleding groep 5: persoonsvorm en onderwerp | Lessen",
    "metaDescription": "{L} lessen in {W} weken zinsontleding: zinsdelen verschuiven, de persoonsvorm vinden met de vraagproef en de tijdproef, het onderwerp, en enkelvoud of meervoud.",
    "weeks": 2,
    "points": [
@@ -944,7 +944,7 @@
     {
      "point": "3:time-words-in-stories",
      "id": "niet-steeds-en-toen-andere-tijdwoorden",
-     "title": "Niet steeds „en toen”: andere tijdwoorden",
+     "title": "Niet steeds ‘en toen’: andere tijdwoorden",
      "line": "K3.B",
      "slo": "S1 S2",
      "kind": "sibling",
@@ -1685,7 +1685,7 @@
     {
      "point": "3:class-survey",
      "id": "wat-lezen-wij-graag-een-enquete",
-     "title": "Wat lezen wij graag? Een enquête",
+     "title": "Wat lezen we graag? Een enquête",
      "line": "K8.A",
      "slo": "L1 M1",
      "kind": "sibling",
@@ -1717,22 +1717,22 @@
   "3": [
    "nl3-taal-samen-overleggen",
    "nl3-taal-spelling-herhalen",
-   "nl3-taal-informatie-begrijpen",
    "nl3-taal-boeken",
    "nl3-taal-leestekens",
-   "nl3-taal-verhalen-ontleden",
+   "nl3-taal-informatie-begrijpen",
+   "nl3-taal-zinsontleding",
    "nl3-taal-werkwoorden",
+   "nl3-taal-verhalen-ontleden",
    "nl3-taal-gedichten-en-toneel",
    "nl3-taal-woorddelen",
-   "nl3-taal-zinsontleding",
    "nl3-taal-verhaal-schrijven",
-   "nl3-taal-bronnen-en-media",
    "nl3-taal-woordsoorten",
-   "nl3-taal-woordenschat",
-   "nl3-taal-taal-om-ons-heen",
+   "nl3-taal-bronnen-en-media",
    "nl3-taal-leenwoorden-en-apostrof",
-   "nl3-taal-zakelijk-schrijven",
    "nl3-taal-spreekbeurt",
+   "nl3-taal-taal-om-ons-heen",
+   "nl3-taal-zakelijk-schrijven",
+   "nl3-taal-woordenschat",
    "nl3-taal-terugkijken"
   ]
  }

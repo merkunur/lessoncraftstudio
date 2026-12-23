@@ -13185,6 +13185,188 @@
   "1:siddhartha-and-the-swan": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "YM.3-6.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "YM.3-6.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the hunter-gatherers of the Old Stone Age",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the cave paintings of the Old Stone Age",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the great mountain ranges of France on a map and puts the summits in order.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows the great rivers of France on a map to their sea and names a city on each.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a population map with its legend and looks for reasons why many or few people live somewhere.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the right of every child to go to school",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "YM.1-2.T15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a recipe, puts the steps in order, names the tools, doubles the amounts and lays the table; the class cooks the soup in groups. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the old Norwegian calendar stick",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "YM.1-2.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names species of the rocky shore, says what they do when the tide is out and what the starfish eats and writes a question of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says which right of the child is broken in a scene, who can help and the number of the help line and writes two adults it can tell. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "none": "no goal of the Finnish syllabuses registered here asks for a home of the 1960s",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a banana, a T-shirt and a salmon in order, says who works along the way and writes a question to one of them. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "YM.1-2.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "YM.1-2.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds traces of people in a picture and outside near the school, sorts what helps and what harms nature, writes them down and says what the class can do. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MA.1-2.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "religion is a subject of its own and is not among the documents registered here",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

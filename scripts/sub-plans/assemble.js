@@ -70,6 +70,8 @@ const printedTitle = (loc, core, own, s) => { const type = s.printTitle || s.tit
 // printed title out, the guest teacher could look for another page: the printed title then (word cards all print "Picture Word Cards")
 const plainWords = (x) => String(x || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const dayTitle = (loc, b, s) => { const own = b.title || s.printTitle || s.title; if (!TITLE_READ.has(loc) || b.type === 'K-324') return own; const print = printedTitle(loc, b.page, null, s); return plainWords(own).includes(plainWords(print)) ? own : print; };
+// (fr-units-world-1, 2026-12-23) the copies and screen pages of the lessons of this school year and the years before it: the lessons of the CP came after the substitute lessons of the grande section, another class a year later
+const upTo = new Map(), lessonsUpTo = (loc, units, grade) => { const k = loc + ' ' + grade; if (!upTo.has(k)) { const L = (units || []).filter((u) => !(loc === 'fr' && u.grade === 'P') && 'PK123'.indexOf(String(u.grade)) <= 'PK123'.indexOf(grade)); upTo.set(k, new Set([...lessonPages(L), ...L.flatMap((u) => (u.lessons || []).map((l) => (l.screen || {}).slug)).filter(Boolean)])); } return upTo.get(k); };
 const lessonPages = (units) => { const out = new Set(); const add = (v) => { const x = v && (v.slug || v); if (typeof x === 'string') out.add(x); }; for (const u of units || []) for (const l of u.lessons || []) { for (const p of l.paper || []) for (const r of ['core', 'easy', 'hard']) add(p[r]); add(l.exit); } return out; };
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
 
@@ -89,6 +91,7 @@ function assemble(loc, opt = {}) {
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
   const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(loc === 'fr' ? unitsFile.units.filter((u) => u.grade !== 'P') : unitsFile.units) : null;   // (fr-units-p) a sheet of the theme year of petite and moyenne section is another class's sheet
+  const schoolCopies = loc === 'no' && lessonCopies ? lessonPages(unitsFile.units.filter((u) => !/^nok-nor-/.test(u.id))) : null;   // (no-units-k) a sheet of språk in barnehage is another class's sheet for 1. to 3. trinn
   // --units=<file> --out=<file>: a trial run, the Swedish NO and SO lessons judged by the units of a year being placed
   const trial = loc === 'sv' && opt.units ? readJson(opt.units) : unitsFile, weeksTrial = trial === unitsFile ? weeks : planWeeks(trial);
   const SV = loc === 'sv' ? require('./sv-taught.js') : null, svTaught = SV && SV.taught(trial);
@@ -176,8 +179,8 @@ function assemble(loc, opt = {}) {
       if (!b.title && /\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
       // (fr-units-1) pin: the block's page is one of a sound or a word taught by then (lists/<loc>-weeks-pools.js pg:)
       const pin = b.pin ? new RegExp(b.pin) : null;
-      const free = (y) => (!pin || pin.test(y.slug)) && !(lessonCopies && NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) && (lessonCopies.has(y.slug) || SCREENS(loc, unitsFile.units).has(y.slug))) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
-      const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? lessonCopies : null;
+      const free = (y) => (!pin || pin.test(y.slug)) && !(lessonCopies && NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsUpTo(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
+      const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? (NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) ? lessonsUpTo(loc, unitsFile.units, String(d.grade)) : schoolCopies && String(d.grade) !== 'K' ? schoolCopies : lessonCopies) : null;
       const elsewhere = (y) => across && across.has(y.slug) && across.get(y.slug) !== String(d.grade);
       const pick = (r) => { const x = (inLessons && across && pg[r].find((y) => free(y) && !inLessons.has(y.slug) && !elsewhere(y))) || (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || (across && pg[r].find((y) => free(y) && !elsewhere(y))) || pg[r].find(free); if (x) { used.add(x.slug); if (across && !across.has(x.slug)) across.set(x.slug, String(d.grade)); } return x ? x.slug : null; };
       const core = pick(up ? 'hard' : 'core');
@@ -233,4 +236,4 @@ if (require.main === module) {
     console.log(loc + ': ' + file.packs.length + ' pack(s), ' + file.packs.reduce((n, p) => n + p.blocks.length, 0) + ' blocks → ' + path.relative(REPO, out));
   }
 }
-module.exports = { SCREENS, assemble, fileText, lessonPages };
+module.exports = { SCREENS, lessonsUpTo, assemble, fileText, lessonPages };

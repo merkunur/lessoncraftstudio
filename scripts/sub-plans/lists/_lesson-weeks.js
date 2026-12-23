@@ -61,14 +61,14 @@ const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' 
 // and the pages one school year's lessons of one subject do not hand out (skip-pages-lessons.json, as assemble.js)
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
 let SCOPE = '';
-const { SCREENS } = require('../assemble.js');
-const free = (used) => (y) => !((FRESH.never || []).includes(loc + ' ' + SCOPE) && (LESSON_COPIES.has(y.slug) || SCREENS(loc, unitsFile.units).has(y.slug))) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
+const { lessonsUpTo } = require('../assemble.js');
+const free = (used) => (y) => !((FRESH.never || []).includes(loc + ' ' + SCOPE) && lessonsUpTo(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 // (fr-units-2, 2026-12-22) the planner hands out the copy assemble.js will: no copy of a lesson, where fresh-copies.json says so
-const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
+const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), ALL_LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
 const ACROSS = (FRESH.acrossYears || []).includes(loc) ? new Map() : null;
 const freshHere = () => FRESH.locales.includes(loc) || (FRESH.years || []).includes(loc + ' ' + SCOPE);
 // (nl-math-checks review, 2026-12-22) cfg.preferFresh: points off for a type whose next page a lesson of this language hands out already (or another school year does), so another type of the same time of year comes first
-const hasOwnPage = (used, type, pin, g) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some((y) => free(used)(y) && !(LESSON_COPIES && LESSON_COPIES.has(y.slug)) && !(ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g)); };
+const hasOwnPage = (used, type, pin, g) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some((y) => free(used)(y) && !ALL_LESSON_COPIES.has(y.slug) && !(ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g)); };
 // (fr-units-1, 2026-12-22) pin: the block hands out only pages whose address ends like this (pool: pg:-chou$ = the page of one sound)
 const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) => !re || re.test(y.slug); };
 // (fr-units-k, 2026-12-22) cfg.oral(grade, subject, week or time of year, key): what the class does together in a moment without a
@@ -76,6 +76,7 @@ const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) =>
 function takePages(used, type, level, pin, spare) {
   const pg = pages.get(type);
   const g0 = SCOPE.split(' ')[0], elsewhere = (y) => ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g0;   // (fresh-copies.json acrossYears, as assemble.js)
+  const LESSON_COPIES = (FRESH.never || []).includes(loc + ' ' + SCOPE) ? lessonsUpTo(loc, unitsFile.units, g0) : ALL_LESSON_COPIES;
   const pick = (r) => { const all = pg[r].filter(pinned(pin)), x = (freshHere() && ACROSS && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug) && !elsewhere(y))) || (freshHere() && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug))) || (ACROSS && all.find((y) => free(used)(y) && !elsewhere(y))) || all.find(free(used)); if (x) { used.add(x.slug); if (ACROSS && !ACROSS.has(x.slug)) ACROSS.set(x.slug, g0); } return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');

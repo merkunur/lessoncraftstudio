@@ -865,6 +865,49 @@
     }
    ],
    "why": "The child puts the story of Siddhartha and the swan in order and says who should get the swan and why. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "KM14596",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14588",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a Hindu temple from a Buddhist one, uses the words for what is in them, reads about them and finds what is alike. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "KM14588",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own."
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the story of Rama and Sita in order, says who is who, decorates a lamp and tells why Hindus light lamps. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

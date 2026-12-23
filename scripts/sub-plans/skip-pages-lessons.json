@@ -1,108 +1,709 @@
 {
  "$comment": "Pages that the lessons of ONE school year and subject do not hand out (read by scripts/sub-plans/assemble.js and lists/build-sv-weeks.js; 2026-12-13). A page here has a defect found in review and queued for the content-fix session, while older lessons already hand it out: the global skip-pages.json would move their pages, so only the new lessons skip it and take the next copy. Remove an entry when its page is fixed only together with a rebuild of those lessons.",
  "fr": {
+  "2 science": [
+   { "slug": "conjugaison-au-present-g2317-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "conjugaison-au-present-g2337-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "conjugaison-au-present-g2338-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "jeu-des-differences-g2388-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "jeux-de-labyrinthe-g1422-6", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "les-contraires-g1337-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "logigrammes-animaux-du-zoo-g1349-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "majuscules-et-ponctuation-fruits-g2274-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "mesures-g3346-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "multiplication-en-reseaux-ete-g3314-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "nature-des-mots-creatures-de-la-foret-g2275-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "nature-des-mots-oiseaux-g2286-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "phrases-a-trous-g2350-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "pronoms-personnels-sujets-g1371-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "pronoms-personnels-sujets-g2353-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "pronoms-personnels-sujets-g2354-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "sons-complexes-g2372-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "synonymes-g2358-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "synonymes-g2374-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "synonymes-g3397-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" }
+  ],
+  "2 social": [
+   { "slug": "conjugaison-au-present-g2317-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "conjugaison-au-present-g2337-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "conjugaison-au-present-g2338-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "jeu-des-differences-g2388-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "jeux-de-labyrinthe-g1422-6", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "les-contraires-g1337-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "logigrammes-animaux-du-zoo-g1349-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "majuscules-et-ponctuation-fruits-g2274-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "mesures-g3346-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "multiplication-en-reseaux-ete-g3314-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "nature-des-mots-creatures-de-la-foret-g2275-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "nature-des-mots-oiseaux-g2286-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "phrases-a-trous-g2350-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "pronoms-personnels-sujets-g1371-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "pronoms-personnels-sujets-g2353-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "pronoms-personnels-sujets-g2354-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "sons-complexes-g2372-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "synonymes-g2358-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "synonymes-g2374-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
+   { "slug": "synonymes-g3397-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" }
+  ],
+  "1 science": [
+   {
+    "slug": "boites-a-sons-creatures-de-la-foret-k318-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "decouper-les-mots-en-syllabes-creatures-de-la-foret-g1305-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "doubles-et-moities-accessoires-g1287-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeu-des-differences-g1413-11",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeu-des-differences-g1415-12",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1420-7",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1423-6",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jours-et-mois-g1321-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jours-et-mois-g1322-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "le-ou-la-cuisine-nb-k306-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "le-ou-la-nourriture-nb-3-g1292-6",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lecture-de-consignes-jouets-g1338-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lecture-de-syllabes-g1333-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lire-le-calendrier-g2296-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-animaux-du-zoo-g1349-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "membres-de-la-famille-g1385-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "mots-interrogatifs-g1353-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nature-des-mots-fruits-g1293-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nombres-en-lettres-g1223-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nombres-en-lettres-g1224-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nombres-ordinaux-plage-g1315-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "ordre-alphabetique-oiseaux-g1262-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "phrases-a-trous-g1350-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "phrases-melangees-petit-dejeuner-g1282-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "prefixes-et-suffixes-g1397-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g1352-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g1371-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pyramides-de-nombres-g1266-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "singulier-et-pluriel-hiver-k313-5",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "singulier-et-pluriel-vetements-nb-k287-6",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sons-complexes-g1380-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g1395-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tableau-des-nombres-espace-g1129-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   }
+  ],
+  "1 social": [
+   {
+    "slug": "boites-a-sons-creatures-de-la-foret-k318-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "decouper-les-mots-en-syllabes-creatures-de-la-foret-g1305-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "doubles-et-moities-accessoires-g1287-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeu-des-differences-g1413-11",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeu-des-differences-g1415-12",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1420-7",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1423-6",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jours-et-mois-g1321-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jours-et-mois-g1322-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "le-ou-la-cuisine-nb-k306-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "le-ou-la-nourriture-nb-3-g1292-6",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lecture-de-consignes-jouets-g1338-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lecture-de-syllabes-g1333-2",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lire-le-calendrier-g2296-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-animaux-du-zoo-g1349-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "membres-de-la-famille-g1385-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "mots-interrogatifs-g1353-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nature-des-mots-fruits-g1293-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nombres-en-lettres-g1223-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nombres-en-lettres-g1224-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nombres-ordinaux-plage-g1315-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "ordre-alphabetique-oiseaux-g1262-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "phrases-a-trous-g1350-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "phrases-melangees-petit-dejeuner-g1282-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "prefixes-et-suffixes-g1397-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g1352-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g1371-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pyramides-de-nombres-g1266-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "singulier-et-pluriel-hiver-k313-5",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "singulier-et-pluriel-vetements-nb-k287-6",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sons-complexes-g1380-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g1395-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tableau-des-nombres-espace-g1129-3",
+    "why": "a lesson of the CP uses this page on screen: the substitute lesson takes another copy"
+   }
+  ],
   "K math": [
-   { "slug": "geometrie-difficile-g2244-12", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" }
+   {
+    "slug": "geometrie-difficile-g2244-12",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   }
   ],
   "1 math": [
-   { "slug": "dizaines-et-unites-facile-g1564-6", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "dizaines-et-unites-difficile-g1564-7", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "doubles-et-moities-facile-g1449-5", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "familles-d-operations-facile-g1219-7", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "jeux-de-labyrinthe-g1420-7", "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année" }
+   {
+    "slug": "dizaines-et-unites-facile-g1564-6",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "dizaines-et-unites-difficile-g1564-7",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "doubles-et-moities-facile-g1449-5",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "familles-d-operations-facile-g1219-7",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1420-7",
+    "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année"
+   }
   ],
   "2 math": [
-   { "slug": "petits-problemes-facile-boulangerie-g2506", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "mesures-difficile-jouets-g2236", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "jeux-de-labyrinthe-g1420-7", "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année" }
+   {
+    "slug": "petits-problemes-facile-boulangerie-g2506",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "mesures-difficile-jouets-g2236",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1420-7",
+    "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année"
+   }
   ],
   "3 math": [
-   { "slug": "geometrie-facile-g3342", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "geometrie-difficile-g3342", "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie" },
-   { "slug": "jeux-de-labyrinthe-g1420-7", "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année" }
+   {
+    "slug": "geometrie-facile-g3342",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "geometrie-difficile-g3342",
+    "why": "une leçon des mêmes semaines distribue déjà cette fiche : la séance de remplacement prend une autre copie"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1420-7",
+    "why": "le père Noël et son traîneau : une séance de remplacement sert toute l'année"
+   }
   ]
  },
  "no": {
   "1 literacy": [
-   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" },
-   { "slug": "lydering-lett-camping-g1312-2", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "lydering-lett-camping-k318-4", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "lydrette-ord-vanskelig-g1330-12-o", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "bokstavkjennskap-k223", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "lydrette-ord-g1330", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "lydering-lett-dyr-g1312", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "lydering-lett-i-supermarkedet-k318-2", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "bokstavkjennskap-k230", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "hoyfrekvente-ord-g1967", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" },
-   { "slug": "bildeordforraad-k225-2", "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark" }
+   {
+    "slug": "labyrintoppgaver-g1420-7",
+    "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   },
+   {
+    "slug": "lydering-lett-camping-g1312-2",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "lydering-lett-camping-k318-4",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "lydrette-ord-vanskelig-g1330-12-o",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "bokstavkjennskap-k223",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "lydrette-ord-g1330",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "lydering-lett-dyr-g1312",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "lydering-lett-i-supermarkedet-k318-2",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "bokstavkjennskap-k230",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "hoyfrekvente-ord-g1967",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   },
+   {
+    "slug": "bildeordforraad-k225-2",
+    "why": "en økt i året deler ut dette arket, og typen har ingen ledig utgave: vikartimen tar et annet ark"
+   }
   ],
   "1 math": [
-   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" }
+   {
+    "slug": "labyrintoppgaver-g1420-7",
+    "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   }
   ],
   "2 math": [
-   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" }
+   {
+    "slug": "labyrintoppgaver-g1420-7",
+    "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   }
   ],
   "3 math": [
-   { "slug": "labyrintoppgaver-g1420-7", "why": "julenissen og sleden: en vikartime skal kunne brukes hele året" }
+   {
+    "slug": "labyrintoppgaver-g1420-7",
+    "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   }
   ]
  },
  "sv": {
   "3 literacy": [
-   { "slug": "synonymer-g2358", "why": "the card kvick has lustig among its choices, a second defensible answer (kvick = slagfärdig)" },
-   { "slug": "fyll-i-ratt-ord-g2349", "why": "Många ___ pickar korn på gården: both hönor and höns are right" },
-   { "slug": "fyll-i-ratt-ord-g2349-2", "why": "Många ___ pickar korn på gården: both hönor and höns are right" },
-   { "slug": "sammansatta-ord-g2330-3", "why": "solglasögon has three parts (sol + glas + ögon): the line fits in two places" },
-   { "slug": "skriv-till-bilden-skogsdjur-g2299-3", "why": "the word bank prints gopher (English) and kardinal (a North American bird) as Swedish forest animals" },
-   { "slug": "rimord-g3755-2", "why": "Snögubben: och moroten tog vår katt reads first as the carrot took the cat" },
-   { "slug": "rimord-svar-g3755-6", "why": "Snögubben, the harder level of the same copy" },
-   { "slug": "rimord-latt-g3755-4", "why": "Snögubben, the easier level of the same copy" }
+   {
+    "slug": "synonymer-g2358",
+    "why": "the card kvick has lustig among its choices, a second defensible answer (kvick = slagfärdig)"
+   },
+   {
+    "slug": "fyll-i-ratt-ord-g2349",
+    "why": "Många ___ pickar korn på gården: both hönor and höns are right"
+   },
+   {
+    "slug": "fyll-i-ratt-ord-g2349-2",
+    "why": "Många ___ pickar korn på gården: both hönor and höns are right"
+   },
+   {
+    "slug": "sammansatta-ord-g2330-3",
+    "why": "solglasögon has three parts (sol + glas + ögon): the line fits in two places"
+   },
+   {
+    "slug": "skriv-till-bilden-skogsdjur-g2299-3",
+    "why": "the word bank prints gopher (English) and kardinal (a North American bird) as Swedish forest animals"
+   },
+   {
+    "slug": "rimord-g3755-2",
+    "why": "Snögubben: och moroten tog vår katt reads first as the carrot took the cat"
+   },
+   {
+    "slug": "rimord-svar-g3755-6",
+    "why": "Snögubben, the harder level of the same copy"
+   },
+   {
+    "slug": "rimord-latt-g3755-4",
+    "why": "Snögubben, the easier level of the same copy"
+   }
   ]
  },
  "nl": {
   "2 literacy": [
-   { "slug": "synoniemen-g1395", "why": "a copy the lessons of groep 3 hand out" },
-   { "slug": "alfabetische-volgorde-dieren-g1245", "why": "a copy the lessons of groep 3 hand out" },
-   { "slug": "sorteren-g1608", "why": "a copy the lessons of groep 3 hand out" },
-   { "slug": "lettergrepen-verdelen-rond-het-huis-g1328-2", "why": "a copy the lessons of groep 4 hand out" },
-   { "slug": "woordsoorten-speelgoed-g1293", "why": "a copy the lessons of groep 4 hand out" },
-   { "slug": "verschillen-zoeken-g2388", "why": "a copy a unit of groep 4 hands out" },
-   { "slug": "leren-tekenen-g1416-9", "why": "Santa Claus does not belong to every week of the year" }
+   {
+    "slug": "synoniemen-g1395",
+    "why": "a copy the lessons of groep 3 hand out"
+   },
+   {
+    "slug": "alfabetische-volgorde-dieren-g1245",
+    "why": "a copy the lessons of groep 3 hand out"
+   },
+   {
+    "slug": "sorteren-g1608",
+    "why": "a copy the lessons of groep 3 hand out"
+   },
+   {
+    "slug": "lettergrepen-verdelen-rond-het-huis-g1328-2",
+    "why": "a copy the lessons of groep 4 hand out"
+   },
+   {
+    "slug": "woordsoorten-speelgoed-g1293",
+    "why": "a copy the lessons of groep 4 hand out"
+   },
+   {
+    "slug": "verschillen-zoeken-g2388",
+    "why": "a copy a unit of groep 4 hands out"
+   },
+   {
+    "slug": "leren-tekenen-g1416-9",
+    "why": "Santa Claus does not belong to every week of the year"
+   }
   ],
   "1 literacy": [
-   { "slug": "hakken-en-plakken-beroepen-k329-3", "why": "the page is in the list of decks but its files answer 404 on the live site (2026-12-22)" },
-   { "slug": "husselzinnen-speelgoed-zw-g1282-2", "why": "a toy tank as the first sentence; the other copies fit a guest teacher's lesson better" },
-   { "slug": "fonologisch-bewustzijn-g1882", "why": "the same ten words as fonologisch-bewustzijn-g1882-5" },
-   { "slug": "doolhofpuzzels-g1420", "why": "a copy the lessons of this class hand out" },
-   { "slug": "letterkennis-k222-5", "why": "a copy the lessons of this class hand out" },
-   { "slug": "letterkennis-k223", "why": "a copy the lessons of this class hand out" }
+   {
+    "slug": "hakken-en-plakken-beroepen-k329-3",
+    "why": "the page is in the list of decks but its files answer 404 on the live site (2026-12-22)"
+   },
+   {
+    "slug": "husselzinnen-speelgoed-zw-g1282-2",
+    "why": "a toy tank as the first sentence; the other copies fit a guest teacher's lesson better"
+   },
+   {
+    "slug": "fonologisch-bewustzijn-g1882",
+    "why": "the same ten words as fonologisch-bewustzijn-g1882-5"
+   },
+   {
+    "slug": "doolhofpuzzels-g1420",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "letterkennis-k222-5",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "letterkennis-k223",
+    "why": "a copy the lessons of this class hand out"
+   }
   ],
   "K math": [
-   { "slug": "positiewoorden-speelgoed-k067", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tellen-met-plaatjes-dieren-k059", "why": "a copy the lessons of this class hand out" },
-   { "slug": "positiewoorden-dieren-k064", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tienraam-fruit-k004", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tellen-met-plaatjes-dieren-k011", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tellen-met-plaatjes-dieren-k007", "why": "a copy the lessons of this class hand out" },
-   { "slug": "meten-dieren-k038", "why": "a copy the lessons of this class hand out" },
-   { "slug": "groepen-vergelijken-speelgoed-k010", "why": "a copy the lessons of this class hand out" },
-   { "slug": "visueel-koppelen-speelgoed-k058", "why": "a copy the lessons of this class hand out" },
-   { "slug": "groottes-vergelijken-fruit-k035", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tellen-met-plaatjes-dieren-k060", "why": "a copy the lessons of this class hand out" },
-   { "slug": "positiewoorden-fruit-k066", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tellen-met-plaatjes-dieren-k002", "why": "a copy the lessons of this class hand out" },
-   { "slug": "vlakke-figuren-k371", "why": "a copy the lessons of this class hand out" },
-   { "slug": "meetkunde-k075", "why": "a copy the lessons of this class hand out" },
-   { "slug": "groottes-vergelijken-speelgoed-k037", "why": "a copy the lessons of this class hand out" },
-   { "slug": "patronen-dieren-k052", "why": "a copy the lessons of this class hand out" },
-   { "slug": "visuele-waarneming-dieren-k039", "why": "a copy the lessons of this class hand out" },
-   { "slug": "tellen-met-plaatjes-k070", "why": "a copy the lessons of this class hand out" },
-   { "slug": "honderdveld-fruit-k019", "why": "a copy the lessons of this class hand out" },
-   { "slug": "patronen-dieren-k050", "why": "a copy the lessons of this class hand out" },
-   { "slug": "kleuren-op-code-k266", "why": "a copy the lessons of this class hand out" },
-   { "slug": "patronen-dieren-g1155", "why": "a copy the lessons of this class hand out" }
+   {
+    "slug": "positiewoorden-speelgoed-k067",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tellen-met-plaatjes-dieren-k059",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "positiewoorden-dieren-k064",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tienraam-fruit-k004",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tellen-met-plaatjes-dieren-k011",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tellen-met-plaatjes-dieren-k007",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "meten-dieren-k038",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "groepen-vergelijken-speelgoed-k010",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "visueel-koppelen-speelgoed-k058",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "groottes-vergelijken-fruit-k035",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tellen-met-plaatjes-dieren-k060",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "positiewoorden-fruit-k066",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tellen-met-plaatjes-dieren-k002",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "vlakke-figuren-k371",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "meetkunde-k075",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "groottes-vergelijken-speelgoed-k037",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "patronen-dieren-k052",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "visuele-waarneming-dieren-k039",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tellen-met-plaatjes-k070",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "honderdveld-fruit-k019",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "patronen-dieren-k050",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "kleuren-op-code-k266",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "patronen-dieren-g1155",
+    "why": "a copy the lessons of this class hand out"
+   }
   ],
   "3 math": [
-   { "slug": "afronden-op-tientallen-g3389", "why": "a copy the lessons of this class hand out" }
+   {
+    "slug": "afronden-op-tientallen-g3389",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "delen-met-rest-dingen-die-vliegen-g3377-48",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "logigrammen-boerderijdieren-g3378-3",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "logigrammen-voertuigen-g3379-3",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "meetkunde-g3341-3",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "afronden-op-tientallen-g3389-2",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "meetkunde-g3342-3",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "logigrammen-speelgoed-g3378",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "tafels-oefenen-g3358",
+    "why": "a copy the lessons of this class hand out"
+   },
+   {
+    "slug": "logigrammen-huisdieren-g3378-2",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "tafels-oefenen-g3358-2",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   },
+   {
+    "slug": "meten-g3346-3",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   }
+  ],
+  "3 literacy": [
+   {
+    "slug": "hoofdletters-en-leestekens-g2638-3",
+    "why": "a copy the invallessen of groep 4 hand out"
+   },
+   {
+    "slug": "synoniemen-g2358-3",
+    "why": "a copy the invallessen of groep 4 hand out"
+   },
+   {
+    "slug": "hoofdletters-en-leestekens-g2638-4",
+    "why": "a copy the invallessen of groep 4 hand out"
+   },
+   {
+    "slug": "leren-tekenen-g1416-9",
+    "why": "a Father Christmas in a week that is not December"
+   },
+   {
+    "slug": "hoofdletters-en-leestekens-g2638-5",
+    "why": "a copy the invallessen of groep 4 hand out"
+   },
+   {
+    "slug": "hoofdletters-en-leestekens-g2638",
+    "why": "the copy a lesson of groep 4 uses"
+   },
+   {
+    "slug": "hij-zij-of-het-g2354-3",
+    "why": "a copy the lessons of this class play on the screen or give at the end"
+   }
   ]
  }
 }

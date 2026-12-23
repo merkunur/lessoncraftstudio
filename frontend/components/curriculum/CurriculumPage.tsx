@@ -86,7 +86,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
   const url = canonicalUrl(localePath(locale, 'curriculum', page.slug));
   // a framework family may have its own wording of a string (the Texas pages speak of student expectations)
   // (the key of the framework, then of its family: "lp-nrw-mathematik", "lp-nrw", "lp")
-  const families = page.framework.split('-').map((_, i, a) => a.slice(0, a.length - i).join('-'));
+  const families = [page.id, ...page.framework.split('-').map((_, i, a) => a.slice(0, a.length - i).join('-'))];   // (no-units-k) two pages of one framework may have their own lead: the page's own key first
   const s = (key: string) => { for (const f of families) if (ui[`${key}_${f}`]) return ui[`${key}_${f}`]; return ui[key]; };
   /** the singular form of a counted sentence, in the languages that write one down (`<key>_one`) */
   const c = (key: string, n: number) => (n === 1 && ui[`${key}_one`]) || s(key);

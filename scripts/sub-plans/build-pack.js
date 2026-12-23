@@ -75,7 +75,7 @@ function html(pack, ver) {
   // grades 2 and 3 have their own wording where the text for the youngest does not fit (key + '_23')
   const older = String(pack.grade) === '2' || String(pack.grade) === '3';
   // a text of one grade (key + '_' + grade, e.g. the grade 1 warm-up) comes before the text of grades 2 and 3
-  const t = (k) => ui[k + '_' + pack.grade] || (older && ui[k + '_23']) || ui[k];
+  const t = (k) => ui[k + '_' + pack.grade + '_' + pack.subject] || ui[k + '_' + pack.grade] || (older && ui[k + '_23']) || ui[k];
   const li = (keys) => '<ul>' + keys.map((k) => '<li>' + esc(lead(k)) + '</li>').join('') + '</ul>';
   const listOf = (names) => new Intl.ListFormat('en', { type: 'conjunction' }).format(names);
   // a lesson of an hour or more has the children stand and stretch between pages
@@ -209,6 +209,7 @@ dd.say { font-size: 11.2pt; font-weight: 600; background: #fff3c9; border-left: 
   const browser = await puppeteer.launch({ headless: 'new' });
   for (const pack of packs) for (const ver of [null, ...(FULL_ONLY ? [] : pack.versions || [])]) {
     ui = forGrade(String(pack.grade));
+    for (const b of pack.blocks) { const own = BASE_UI['block_' + b.key + '_' + pack.subject + '_' + pack.grade]; if (own) ui['block_' + b.key] = own; }   // the name of a moment in one subject and grade (fr-units-world-2)
     const page = await browser.newPage();
     const built = html(pack, ver);
     await page.setContent(built.page, { waitUntil: 'networkidle0', timeout: 120000 });

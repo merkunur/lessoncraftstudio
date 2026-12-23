@@ -238,12 +238,12 @@ module.exports = {
       note: {
         mistake: "Bij dubbelen boven de tien tellen kinderen één voor één en maken ze telfouten. Bij halveren van 14 of 18 raden ze.",
         words: "Zeg: “Het dubbele van 8? Acht en acht: eerst twee naar tien, dan nog zes: zestien.” Laat halveren met MAB of met twee rijen op het rekenrek zien.",
-        watch: "Kijk of het kind een dubbelsom gebruikt die het al kent. Wie de dubbelen tot 20 kent, is klaar voor de bijna-dubbelsommen.",
+        watch: "Kijk of het kind een dubbelsom gebruikt die het al kent. Wie de dubbelen tot 20 kent, is klaar voor de bijna-dubbelen.",
       },
     },
     '1:near-doubles': {
-      title: "Bijna-dubbelsommen",
-      objective: "De leerlingen gebruiken een dubbelsom die ze kennen, schrijven die op, tellen er één bij en schrijven de uitkomst van de bijna-dubbelsom.",
+      title: "Bijna-dubbelen: 6 + 7 is 6 + 6 en 1 erbij",
+      objective: "De leerlingen gebruiken een dubbelsom die ze kennen, schrijven die op, tellen er één bij en schrijven de uitkomst van de som die er net naast ligt.",
       note: {
         mistake: "Kinderen kiezen de verkeerde dubbelsom of tellen er één af in plaats van bij. Ze rekenen de som gewoon uit en slaan de dubbelsom over.",
         words: "Zeg bij 6 + 7: “Welke dubbele ken je? Zes en zes is twaalf. Zeven is één meer, dus twaalf en één is dertien.” Laat het op het rekenrek zien: twee rijen van zes en één kraal erbij.",
@@ -464,7 +464,7 @@ module.exports = {
       },
     },
     '1:word-problems#verhaaltjessommen-tot-20-2': {
-      title: "Verhaalsommen: welk deel ontbreekt?",
+      title: "Verhaaltjessommen: welk deel ontbreekt?",
       objective: "De leerlingen zetten de twee bekende getallen in het strookmodel met een vraagteken voor het ontbrekende deel, schrijven een som en het antwoord, tot 20.",
       note: {
         mistake: "Kinderen zetten het geheel op de plek van een deel in de strook. Ze tellen de twee getallen op omdat ze “samen” lezen, ook als het geheel al gegeven is.",
@@ -473,8 +473,8 @@ module.exports = {
       },
     },
     '1:word-problems#verhaaltjessommen-tot-20-3': {
-      title: "Verhaalsommen: wat gebeurde er in het midden?",
-      objective: "De leerlingen lossen verhaalsommen tot 20 op waarin het begin en het eind bekend zijn en de verandering ontbreekt, met een strookmodel en een som.",
+      title: "Verhaaltjessommen: wat gebeurde er in het midden?",
+      objective: "De leerlingen lossen verhaaltjessommen tot 20 op waarin het begin en het eind bekend zijn en de verandering ontbreekt, met een strookmodel en een som.",
       note: {
         mistake: "Kinderen schrijven het eindgetal als antwoord, of ze tellen begin en eind op. Ze snappen niet dat het gevraagde getal de verandering is.",
         words: "Speel het verhaal na: “Er zaten zeven kinderen in de bus. Er stapten er een paar in. Nu zijn het er twaalf. Hoeveel stapten er in?” Zeg: “Spring van zeven naar twaalf. Hoe ver is dat?”",
@@ -482,10 +482,10 @@ module.exports = {
       },
     },
     '1:word-problems#verhaaltjessommen-tot-20-4': {
-      title: "Verhaalsommen: hoeveel waren er eerst?",
-      objective: "De leerlingen lossen verhaalsommen tot 20 op waarin het begin ontbreekt, met een strookmodel en een som.",
+      title: "Verhaaltjessommen: hoeveel waren er eerst?",
+      objective: "De leerlingen lossen verhaaltjessommen tot 20 op waarin het begin ontbreekt, met een strookmodel en een som.",
       note: {
-        mistake: "Kinderen trekken af omdat er in het verhaal iets weggaat, terwijl ze juist moeten optellen om het begin te vinden. Dit is de moeilijkste soort verhaalsom.",
+        mistake: "Kinderen trekken af omdat er in het verhaal iets weggaat, terwijl ze juist moeten optellen om het begin te vinden. Dit is de moeilijkste soort verhaaltjessom.",
         words: "Zeg: “Er gingen er vijf weg en nu zijn er nog acht. Waren er eerst meer of minder dan acht?” Laat het strookmodel invullen: “Acht en vijf samen is het begin.”",
         watch: "Kijk of het kind redeneert of het begin groter of kleiner moet zijn. Laat kinderen die vastlopen het verhaal achterstevoren naspelen met blokjes.",
       },
@@ -510,16 +510,16 @@ module.exports = {
     },
     '1:add-three-addends#verhaaltjessommen-tot-20': {
       title: "Drie getallen optellen: zoek eerst 10",
-      objective: "De leerlingen tellen drie getallen op tot 20 door eerst twee getallen te zoeken die samen 10 zijn, ook in verhaalsommen met een tekening.",
+      objective: "De leerlingen tellen drie getallen op tot 20 door eerst twee getallen te zoeken die samen 10 zijn, ook in verhaaltjessommen met een tekening.",
       note: {
-        mistake: "Kinderen tellen van links naar rechts en missen de verliefde harten. Bij verhaalsommen vergeten ze een van de drie getallen.",
+        mistake: "Kinderen tellen van links naar rechts en missen de verliefde harten. Bij verhaaltjessommen vergeten ze een van de drie getallen.",
         words: "Zeg: “Kijk eerst: welke twee zijn samen tien? Die tel je eerst. 7 + 5 + 3: zeven en drie is tien, en vijf is vijftien.” Laat de twee getallen verbinden met een boogje.",
         watch: "Kijk of het kind de tien zoekt voordat het rekent. Wie dat doet, legt aan een maatje uit waarom het sneller gaat.",
       },
     },
     '1:word-problems#verhaaltjessommen-tot-20-6': {
       title: "Teken, reken, antwoord: bedenk zelf de vraag",
-      objective: "De leerlingen maken een tekening bij verhaalsommen tot 20, schrijven de som en het antwoord, en bedenken zelf een rekenvraag als die ontbreekt.",
+      objective: "De leerlingen maken een tekening bij verhaaltjessommen tot 20, schrijven de som en het antwoord, en bedenken zelf een rekenvraag als die ontbreekt.",
       note: {
         mistake: "Kinderen bedenken een vraag zonder rekenen (“Hoe heet de hond?”). Hun tekening is mooi maar laat de getallen niet zien.",
         words: "Zeg: “Een rekenvraag begint vaak met hoeveel.” Vraag: “Wat kun je met deze twee getallen uitrekenen?” Zeg bij de tekening: “Teken simpel: rondjes en streepjes zijn genoeg.”",

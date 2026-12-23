@@ -15091,6 +15091,21 @@
    ],
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "SCI.2.13.B",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.12.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "rows": [
     {
@@ -15213,6 +15228,21 @@
   },
   "2:thermometer-celsius": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "SCI.2.1.F",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.10.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:ice-melt-fastest": {
@@ -17296,6 +17326,26 @@
    ],
    "by": "authored"
   },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "HE.2.5.A",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "SCI.3.2.D",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:birds-eye-view": {
    "rows": [
     {
@@ -19341,6 +19391,21 @@
    ],
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "SS.2.5.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.11.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "rows": [
     {
@@ -19371,6 +19436,16 @@
     {
      "id": "SS.2.4.B",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "SS.2.7.C",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -19445,6 +19520,21 @@
    "rows": [
     {
      "id": "SS.2.12.A",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "SS.2.12.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.15.D",
      "rel": "prepares",
      "grade": "2"
     }
@@ -19600,6 +19690,16 @@
     },
     {
      "id": "SS.2.13.B",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "SS.2.13.A",
      "rel": "teaches",
      "grade": "2"
     }
@@ -19817,6 +19917,16 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "SS.2.15.B",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "rows": [
     {
@@ -19828,6 +19938,21 @@
      "id": "HE.1.13.B",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "HE.2.13.C",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.11.D",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -20144,6 +20269,16 @@
    ],
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "SS.2.12.A",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:golden-rule": {
    "rows": [
     {
@@ -20182,6 +20317,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for repeating picture patterns such as those in a mosque and a stave church",
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -20435,6 +20574,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "SS.3.4.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "SS.3.4.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -20447,6 +20606,16 @@
   },
   "3:overseas-france": {
    "none": "no Texas standard or prekindergarten guideline registered here asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "SS.3.4.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:where-people-live-landscapes": {
@@ -20820,6 +20989,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "rows": [
     {
@@ -20936,6 +21109,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:paleolithic-hunter-gatherers": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the hunter-gatherers of the Old Stone Age",
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:first-farmers": {
    "rows": [
     {
@@ -21030,6 +21217,30 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no Texas standard or prekindergarten guideline registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "SS.3.15.B",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "SS.3.15.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -21144,6 +21355,16 @@
    "rows": [
     {
      "id": "SS.3.8.A",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "SS.3.1.A",
      "rel": "prepares",
      "grade": "3"
     }
@@ -22625,6 +22846,26 @@
    ],
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "HE.2.2.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.2.D",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.2.E",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "rows": [
     {
@@ -22673,6 +22914,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the cooking of a simple meal",
    "by": "authored"
   },
   "2:portions-of-each-food-group": {

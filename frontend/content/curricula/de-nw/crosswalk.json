@@ -11793,6 +11793,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "SU.3.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.1.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11833,6 +11848,10 @@
   },
   "2:thermometer-celsius": {
    "none": "the NRW Sachunterricht expectations name no temperature measurement or weather observation",
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the testing of old weather signs",
    "by": "authored"
   },
   "2:ice-melt-fastest": {
@@ -13048,6 +13067,25 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for comparing ways of learning",
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "SU.5.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.5.2.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -14398,12 +14436,37 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "SU.4.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.3.1.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "SU.5.3.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:why-countries-trade": {
@@ -14443,6 +14506,16 @@
    "by": "authored"
   },
   "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
    "rows": [
     {
      "id": "SU.1.3.k1",
@@ -14535,6 +14608,16 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "SU.6.2.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
@@ -14671,8 +14754,28 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "SU.6.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "SU.1.1.k4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:freedom-of-conscience": {
@@ -14795,6 +14898,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:golden-rule": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
@@ -14811,6 +14924,16 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "M.2.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -15001,6 +15124,26 @@
    ],
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "rows": [
     {
@@ -15015,6 +15158,16 @@
    "rows": [
     {
      "id": "SU.4.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "SU.4.1.k1",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -15267,6 +15420,16 @@
    ],
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "SU.1.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
@@ -15329,6 +15492,31 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "SU.6.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.k4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "SU.6.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:first-farmers": {
@@ -15519,6 +15707,41 @@
    ],
    "by": "authored"
   },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "SU.6.1.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "SU.6.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "SU.6.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15627,6 +15850,21 @@
     {
      "id": "SU.1.1.k4",
      "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "SU.1.1.k4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.2.k1",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],
@@ -16640,6 +16878,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "SU.2.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16657,6 +16905,16 @@
     {
      "id": "SU.2.1.s1",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "SU.5.2.s1",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],

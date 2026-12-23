@@ -103,7 +103,7 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // CP, CE1 and CE2 run at 6.7 (before: 5, and CP and CE1 ran 42 and 43 weeks). Grande section: one short session a day in the workshop
 // time and a second one now and then, 5.2. Two units run side by side (numbers beside geometry, measures or data, CALENDAR below),
 // so every plan ends in week 36.
-const GRADE_SESSIONS = { 'fr:science:K': 4.3, 'fr:social:K': 4, 'fr:math:K': 5.2, 'fr:math:1': 6.7, 'fr:math:2': 6.7, 'fr:math:3': 6.7, 'sv:literacy:1': 6.3, 'sv:literacy:2': 6.2, 'sv:literacy:3': 6.2, 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 3.4, 'sv:science:2': 3.4, 'sv:science:3': 3.7, 'sv:social:K': 2.4,'sv:social:1': 3.1, 'sv:social:2': 3.2, 'sv:social:3': 3.2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
+const GRADE_SESSIONS = { 'fr:science:2': 3, 'fr:social:2': 3, 'fr:science:1': 3, 'fr:social:1': 3, 'fr:science:K': 4.3, 'fr:social:K': 4, 'fr:math:K': 5.2, 'fr:math:1': 6.7, 'fr:math:2': 6.7, 'fr:math:3': 6.7, 'sv:literacy:1': 6.3, 'sv:literacy:2': 6.2, 'sv:literacy:3': 6.2, 'fr:literacy:1': 7.7, 'sv:literacy:K': 7, 'sv:math:K': 5, 'sv:science:K': 2.5,'sv:science:1': 3.4, 'sv:science:2': 3.4, 'sv:science:3': 3.7, 'sv:social:K': 2.4,'sv:social:1': 3.1, 'sv:social:2': 3.2, 'sv:social:3': 3.2, 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:K': 2.7, 'en:social:1': 2.95, 'en:social:2': 3.65, 'en:social:3': 4.45, 'en:literacy:K': 7.7, 'en:literacy:1': 8.5, 'en:literacy:2': 7, 'en:literacy:3': 7.75, 'en:math:K': 5.25, 'en:math:1': 6, 'en:math:2': 6, 'en:math:3': 5.5, 'en:science:K': 3.4, 'en:science:1': 3.9, 'en:science:2': 3.5, 'en:science:3': 4 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
@@ -115,6 +115,8 @@ const sessionsAWeek = (grade, ctx) => {
 // letter-sounds, 15 of them before the autumn holidays (week 7). School weeks are counted, never dates: the holidays of
 // the three zones differ. 275 sessions in 36 weeks, at most eleven a week. A plan with a calendar shows overlapping weeks.
 const CALENDAR = {
+
+
   // Explorer le monde and vivre ensemble, grande section (2026-12-22, batch fr-units-world-k): school weeks. The leaves in weeks 5 to 9,
   // ice in January, sowing after the spring holidays and beside the animals, « dire non » before the last unit on the Earth.
   'frk-sci-mon-corps-bouge': [1, 4], 'frk-sci-automne-petites-betes': [5, 9], 'frk-sci-des-objets-pour-faire': [10, 14], 'frk-sci-hiver-eau-et-glace': [15, 17], 'frk-sci-prendre-soin-de-moi': [18, 20], 'frk-sci-air-ombre-aimants': [21, 23], 'frk-sci-flotte-ou-coule': [24, 26], 'frk-sci-jardin-de-la-classe': [27, 33], 'frk-sci-attention-danger': [27, 29], 'frk-sci-les-animaux': [30, 33], 'frk-sci-proteger-la-nature': [34, 36],
@@ -155,6 +157,42 @@ const CALENDAR = {
   'no3-tallene-til-1000': [1, 4], 'no3-addisjon-og-subtraksjon-til-1000': [5, 8], 'no3-avrunding-og-likevekt': [9, 12], 'no3-multiplikasjon': [13, 16],
   'no3-gangetabellen': [17, 20], 'no3-divisjon': [21, 23], 'no3-regnefortellinger-fire-regnearter': [23, 25], 'no3-klokka-og-tid': [25, 27],
   'no3-areal-og-omkrets': [28, 31], 'no3-maling-og-diagram': [32, 35], 'no3-vinkler-symmetri-koordinater': [36, 38],
+  // Dutch groep 3, taal (2026-12-22, batch nl-units-1, weeks set again after the review): 40 school weeks. The holidays (their dates differ by
+  // region and year) fall after about week 8 (herfst), 16 (kerst), 23 (voorjaar) and 31 (mei). Letters or reading go on in every week from
+  // week 2: talking and listening (12 to 16) and handwriting (6 to 9) run beside the letters, never instead of them; the letters u, j, g and ui
+  // come before Christmas, all letters are taught by week 19. At most six lesson days a week: a reading or spelling lesson a day, and one more
+  // short lesson for writing or talking (a groep 3 class has eight hours of language a week).
+  'nl1-taal-start': [1, 2], 'nl1-taal-eerste-letters': [2, 4], 'nl1-taal-nieuwe-letters': [5, 8], 'nl1-taal-letters-schrijven': [6, 9],
+  'nl1-taal-letters-tot-de-kerst': [9, 14], 'nl1-taal-luisteren-en-vertellen': [12, 16], 'nl1-taal-laatste-letters': [15, 19], 'nl1-taal-woorden-opschrijven': [19, 21],
+  'nl1-taal-medeklinkers-bij-elkaar': [21, 25], 'nl1-taal-hoofdletters-en-alfabet': [25, 27], 'nl1-taal-haai-beer-leeuw': [27, 28], 'nl1-taal-verhalen-lezen': [28, 30],
+  'nl1-taal-twee-lettergrepen': [31, 33], 'nl1-taal-zinnen-lezen': [33, 35], 'nl1-taal-woorden-en-betekenis': [35, 37], 'nl1-taal-weetjes-lezen': [37, 39],
+  'nl1-taal-zelf-schrijven': [38, 40],
+  // Dutch groep 4, taal (2026-12-22, batch nl-units-2): 40 school weeks. The holidays (their dates differ by region and year) fall after about
+  // week 8 (herfst), 16 (kerst), 23 (voorjaar) and 31 (mei). Two strands run side by side: spelling and grammar, and reading, writing and talking;
+  // every week has a spelling or grammar lesson or a reading lesson, most weeks have both, and no stretch has more than six lesson days a week.
+  // The poems stand around the Poëzieweek (the end of January), the letters and the invitation at the end of the year.
+  'nl2-taal-praten-en-luisteren': [1, 4], 'nl2-taal-spelling-start': [1, 5], 'nl2-taal-verhalen-begrijpen': [5, 9], 'nl2-taal-zinnen': [6, 10],
+  'nl2-taal-verbonden-schrift': [9, 12], 'nl2-taal-klankgroepen': [11, 16], 'nl2-taal-dieren-en-informatie': [12, 17], 'nl2-taal-woordsoorten': [17, 22],
+  'nl2-taal-gedichten-en-voorlezen': [19, 22], 'nl2-taal-weetwoorden-en-verlengen': [22, 26], 'nl2-taal-boeken-en-sprookjes': [23, 28], 'nl2-taal-woorddelen': [27, 32],
+  'nl2-taal-dieper-lezen': [29, 32], 'nl2-taal-woordenschat': [33, 40], 'nl2-taal-teksten-schrijven': [33, 40],
+  // Dutch groep 5, taal (2026-12-22, batch nl-units-3): 40 school weeks, the holidays as in groep 4 (after about week 8, 16, 23 and 31).
+  // Two strands run side by side: spelling and grammar, and reading, writing and talking; every week has a lesson of the first strand, and no
+  // stretch has more than six lesson days a week. The books stand around the Kinderboekenweek (October), the poems around the Poëzieweek (the end of
+  // January); the persoonsvorm comes before the spelling of the verbs, and the story after the arc of suspense and the speech marks.
+  'nl3-taal-samen-overleggen': [1, 4], 'nl3-taal-spelling-herhalen': [1, 4], 'nl3-taal-boeken': [5, 9], 'nl3-taal-leestekens': [5, 8],
+  'nl3-taal-informatie-begrijpen': [9, 12], 'nl3-taal-zinsontleding': [9, 11], 'nl3-taal-werkwoorden': [12, 17], 'nl3-taal-verhalen-ontleden': [13, 17],
+  'nl3-taal-gedichten-en-toneel': [18, 21], 'nl3-taal-woorddelen': [18, 21], 'nl3-taal-verhaal-schrijven': [22, 26], 'nl3-taal-woordsoorten': [22, 26],
+  'nl3-taal-bronnen-en-media': [27, 30], 'nl3-taal-leenwoorden-en-apostrof': [27, 30], 'nl3-taal-spreekbeurt': [30, 33], 'nl3-taal-taal-om-ons-heen': [31, 33],
+  'nl3-taal-zakelijk-schrijven': [34, 38], 'nl3-taal-woordenschat': [34, 39], 'nl3-taal-terugkijken': [38, 40],
+  // Dutch groep 2, taal (2026-12-22, batch nl-units-k): 40 school weeks, kleuters of 5 and 6. The holidays (their dates differ by region and
+  // year) fall after about week 8 (herfst), 16 (kerst), 23 (voorjaar) and 31 (mei). Two strands run side by side, as a kleuterdag has them: the
+  // circle (books, words, talk) and the small group (patterns, rhyme, sounds, letters). A lesson day is one circle of 10-15 minutes or one
+  // small group of 15-20 minutes. The books stand around the Kinderboekenweek (the beginning of October), the wish list before 5 December and
+  // the fairy tales and the puppets around the Nationale Voorleesdagen (the end of January).
+  'nlk-taal-ik-en-mijn-groep': [1, 3], 'nlk-taal-eerste-schrijfpatronen': [2, 4], 'nlk-taal-luisteren-en-rijmen': [4, 8], 'nlk-taal-prentenboeken': [5, 9],
+  'nlk-taal-woorden-sorteren': [9, 13], 'nlk-taal-rondjes-en-lussen': [10, 12], 'nlk-taal-briefjes-en-lijstjes': [13, 17], 'nlk-taal-zinnen-woorden-klankgroepen': [14, 18],
+  'nlk-taal-verhalen-en-poppenkast': [18, 22], 'nlk-taal-klanken-horen': [19, 24], 'nlk-taal-vertellen': [23, 26], 'nlk-taal-letters-ontdekken': [25, 30],
+  'nlk-taal-in-gesprek': [27, 31], 'nlk-taal-precies-zeggen': [31, 34], 'nlk-taal-weetjes-en-media': [34, 37], 'nlk-taal-klaar-voor-groep-3': [37, 40],
 };
 const unitWeeks = (grade, lessons, ctx) => ctx && ctx.id && CALENDAR[ctx.id] ? CALENDAR[ctx.id][1] - CALENDAR[ctx.id][0] + 1 : Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,

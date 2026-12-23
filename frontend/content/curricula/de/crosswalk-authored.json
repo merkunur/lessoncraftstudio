@@ -13113,6 +13113,108 @@
   "1:siddhartha-and-the-swan": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a story of the Buddha",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for comparing ways of learning",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for choosing among objects that meet the same need",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the hunter-gatherers of the Old Stone Age",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the cave paintings of the Old Stone Age",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the right of every child to go to school",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for common illnesses and how they spread",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the cooking of a simple meal",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the old Norwegian calendar stick",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the testing of old weather signs",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the animals of the rocky shore",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what a child can do when a right is broken",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a home of the 1960s",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the way of goods between countries",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the traces of people in nature nearby",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the temples of Hindus and Buddhists",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "M.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story behind the Hindu feast of lights",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

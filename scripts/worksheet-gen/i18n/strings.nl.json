@@ -7407,7 +7407,7 @@
   "G2-592": {
     "title": "Water verandert het land: rivier, bocht en zand",
     "instruction": "Lees over de bocht in de rivier. Schrijf de letter op.",
-    "printTitle": "Water verandert het land: rivier, bocht en zand"
+    "printTitle": "Water verandert het land: rivier, bocht en zand"
   },
   "G3-201": {
     "title": "Waaraan herinnert ons monument?",
@@ -7439,9 +7439,9 @@
     "printTitle": "Skelet en spieren"
   },
   "G3-216": {
-    "title": "Hart en hartslag: meten voor en na het springen",
+    "title": "Hart en hartslag: voor en na het springen",
     "instruction": "Meet je hartslag drie keer. Vergelijk met de tabel van Noor.",
-    "printTitle": "Hart en hartslag: meten voor en na het springen"
+    "printTitle": "Hart en hartslag: voor en na het springen"
   },
   "G3-217": {
     "title": "De reis van je boterham",
@@ -7449,18 +7449,18 @@
     "printTitle": "De reis van je boterham"
   },
   "G3-218": {
-    "title": "Zwaartekracht: welke bal is het eerst beneden?",
+    "title": "Zwaartekracht: welke bal is er eerst?",
     "instruction": "Lees de proef met de twee ballen. Kruis aan wat klopt.",
-    "printTitle": "Zwaartekracht: welke bal is het eerst beneden?"
+    "printTitle": "Zwaartekracht: welke bal is er eerst?"
   },
   "G3-219": {
     "title": "Hoe ver rolt het autootje? Een eerlijke proef",
     "instruction": "Lees de metingen en reken. Wat is de conclusie?",
-    "printTitle": "Hoe ver rolt het autootje? Een eerlijke proef"
+    "printTitle": "Hoe ver rolt het autootje? Een eerlijke proef"
   },
   "G3-220": {
     "title": "Mensen in de ruimte: een tijdlijn",
-    "instruction": "Lees de tijdlijn. Wie hoort bij welk jaar? Reken en kruis aan.",
+    "instruction": "Lees de tijdlijn. Wie hoort bij welk jaar? Trek een lijn en reken.",
     "printTitle": "Mensen in de ruimte: een tijdlijn"
   },
   "G3-222": {
@@ -7470,7 +7470,7 @@
   },
   "G3-223": {
     "title": "Programmeer een verkeerslicht",
-    "instruction": "Lees het programma. Vul de opdrachten en tijden in.",
+    "instruction": "Lees het programma. Reken met de tijden en kruis aan.",
     "printTitle": "Programmeer een verkeerslicht"
   },
   "G3-226": {
@@ -7489,9 +7489,9 @@
     "printTitle": "Waarom verhuizen mensen naar een ander land?"
   },
   "G3-241": {
-    "title": "Nieuws lezen en schrijven: wie, wat, waar, wanneer, waarom?",
+    "title": "Nieuws lezen en schrijven: de vijf W-vragen",
     "instruction": "Lees het nieuws. Beantwoord de vijf W-vragen.",
-    "printTitle": "Nieuws lezen en schrijven: wie, wat, waar, wanneer, waarom?"
+    "printTitle": "Nieuws lezen en schrijven: de vijf W-vragen"
   },
   "G3-412": {
     "title": "Vis, kikker, libel: hoe halen ze adem?",
@@ -7500,7 +7500,7 @@
   },
   "G3-415": {
     "title": "Burgemeester, wethouders en gemeenteraad",
-    "instruction": "Lees de tekst. Wie beslist? Vul de tabel in.",
+    "instruction": "Lees de tekst. Waarover beslist de gemeente? Kruis aan.",
     "printTitle": "Burgemeester, wethouders en gemeenteraad"
   },
   "G3-417": {
@@ -7538,9 +7538,9 @@
     "printTitle": "Wat heeft vuur nodig? De branddriehoek"
   },
   "G3-424": {
-    "title": "Vuur doven: water, deksel of blusdeken?",
+    "title": "Vuur doven: water of blusdeken?",
     "instruction": "Welke manier past bij welk vuur? Trek een lijn en kruis aan.",
-    "printTitle": "Vuur doven: water, deksel of blusdeken?"
+    "printTitle": "Vuur doven: water of blusdeken?"
   },
   "G3-427": {
     "title": "Van wever tot fabriek: zo ontstaat kleding",
@@ -7549,7 +7549,7 @@
   },
   "G3-428": {
     "title": "Hoe werkt een fietsbel? En een zaklamp?",
-    "instruction": "Zet op volgorde wat er in de fietsbel gebeurt. Lees verder.",
+    "instruction": "Zet op volgorde wat er in de fietsbel gebeurt. Is het waar?",
     "printTitle": "Hoe werkt een fietsbel? En een zaklamp?"
   },
   "G3-429": {
@@ -7574,7 +7574,7 @@
   },
   "G3-583": {
     "title": "Wrijving remt",
-    "instruction": "Maak je de wrijving groter of kleiner? Kruis aan en lees."
+    "instruction": "Maak je de wrijving groter of kleiner? Kruis aan en denk na."
   },
   "G3-584": {
     "title": "Trucs met een ballon: statische elektriciteit",
@@ -7583,7 +7583,7 @@
   },
   "G3-594": {
     "title": "Meelwormen kweken: een onderzoek",
-    "instruction": "Lees het logboek van de klas. Vul de tabel in.",
+    "instruction": "Welk woord ontbreekt? Lees daarna het logboek en reken.",
     "printTitle": "Meelwormen kweken: een onderzoek"
   },
   "G3-595": {
@@ -7598,7 +7598,7 @@
   },
   "G3-598": {
     "title": "Schutkleur: wie zie je niet?",
-    "instruction": "Schutkleur of juist opvallen? Kruis aan en trek de lijnen.",
+    "instruction": "Schutkleur of juist opvallen? Kruis aan. Is het waar?",
     "printTitle": "Schutkleur: wie zie je niet?"
   },
   "G3-600": {
@@ -7611,18 +7611,18 @@
     "printTitle": "Slapen, scherm, bewegen: mijn dag in kleuren"
   },
   "G3-609": {
-    "title": "Grote gevoelens: naam geven en rustig worden",
-    "instruction": "Lees de thermometer. Vul het gevoel in en kies wat helpt.",
-    "printTitle": "Grote gevoelens: naam geven en rustig worden"
+    "title": "Grote gevoelens: wat helpt jou?",
+    "instruction": "Hoe voel je je dan? Schrijf het gevoel op en kies wat helpt.",
+    "printTitle": "Grote gevoelens: wat helpt jou?"
   },
   "G3-610": {
     "title": "Een ruzie eerlijk oplossen",
     "instruction": "Maak van een verwijt een ik-zin. Kies de beste oplossing."
   },
   "G3-612": {
-    "title": "Eerlijk, moedig, behulpzaam: wat past hier?",
+    "title": "Goede eigenschappen: wat past hier?",
     "instruction": "Lees de woorden. Vul in wat bij de situatie past.",
-    "printTitle": "Eerlijk, moedig, behulpzaam: wat past hier?"
+    "printTitle": "Goede eigenschappen: wat past hier?"
   },
   "G3-616": {
     "title": "Vakken en letters: onze plaats op de kaart",
@@ -7637,7 +7637,7 @@
   "G3-623": {
     "title": "Een probleem in de buurt: schrijf de wethouder",
     "instruction": "Bedenk bij elk probleem een oplossing. Trek een lijn.",
-    "printTitle": "Een probleem in de buurt: schrijf de wethouder"
+    "printTitle": "Een probleem in de buurt: schrijf de wethouder"
   },
   "G3-626": {
     "title": "Leven rond 1900 en nu",
@@ -7649,14 +7649,14 @@
     "instruction": "Lees de tekst. Is het een recht of een wens? Kruis aan."
   },
   "G3-709": {
-    "title": "Verkiezingen: zo kies je een leerlingenraad",
+    "title": "Verkiezingen: kies een leerlingenraad",
     "instruction": "Lees de stemmen en tel ze. Wie zit er in de raad?",
-    "printTitle": "Verkiezingen: zo kies je een leerlingenraad"
+    "printTitle": "Verkiezingen: kies een leerlingenraad"
   },
   "G3-710": {
     "title": "Van Pasen tot Holi: welk feest hoort waarbij?",
     "instruction": "Lees de tabel met feesten. Zoek overeenkomsten en verschillen.",
-    "printTitle": "Van Pasen tot Holi: welk feest hoort waarbij?"
+    "printTitle": "Van Pasen tot Holi: welk feest hoort waarbij?"
   },
   "G3-712": {
     "title": "De lagen van het bos",
@@ -7683,7 +7683,7 @@
   },
   "G3-720": {
     "title": "De kringloop van het water",
-    "instruction": "Lees de tekst en vul de letters in. Zet daarna op volgorde.",
+    "instruction": "Zoek de letter in de tekening. Vul daarna de tekst in.",
     "printTitle": "De kringloop van het water"
   },
   "G3-721": {
@@ -7750,14 +7750,14 @@
     "printTitle": "Sporen van vroeger in onze omgeving"
   },
   "G3-736": {
-    "title": "Uitvindingen: van stoomtrein tot smartphone",
-    "instruction": "Lees de tijdlijn en reken met jaren. Zet op volgorde.",
-    "printTitle": "Uitvindingen: van stoomtrein tot smartphone"
+    "title": "Uitvindingen: van trein tot smartphone",
+    "instruction": "Lees de tijdlijn. Schrijf de letter op en reken met jaren.",
+    "printTitle": "Uitvindingen: van trein tot smartphone"
   },
   "G3-789": {
-    "title": "Skatebaan of parkeerplaats? Ieder kijkt anders",
+    "title": "Wat komt er op die plek? Ieder kijkt anders",
     "instruction": "Lees vier meningen. Wat is belangrijk voor wie?",
-    "printTitle": "Skatebaan of parkeerplaats? Ieder kijkt anders"
+    "printTitle": "Wat komt er op die plek? Ieder kijkt anders"
   },
   "G3-798": {
     "title": "Twee bronnen over de bevrijding",
@@ -7765,13 +7765,13 @@
     "printTitle": "Twee bronnen over de bevrijding"
   },
   "G3-813": {
-    "title": "Echt luisteren: samenvatten en doorvragen",
+    "title": "Echt luisteren: samenvatten en vragen",
     "instruction": "Lees wat iemand vertelt. Kies de samenvatting die klopt.",
-    "printTitle": "Echt luisteren: samenvatten en doorvragen"
+    "printTitle": "Echt luisteren: samenvatten en vragen"
   },
   "G3-815": {
     "title": "Grenzen aangeven en respecteren",
-    "instruction": "Kies de duidelijkste zin. Wat zie je aan iemands lijf?",
+    "instruction": "Kies de duidelijkste zin. Wat doe je? Kruis aan.",
     "printTitle": "Grenzen aangeven en respecteren"
   },
   "G3-861": {
@@ -7795,7 +7795,7 @@
   },
   "G3-866": {
     "title": "Waar wonen veel mensen? De Randstad en de rest",
-    "instruction": "Lees de kaart en de tabel. Vergelijk de provincies.",
+    "instruction": "Lees de tabel. Vergelijk de provincies en reken.",
     "printTitle": "Waar wonen veel mensen? De Randstad en de rest"
   },
   "G3-867": {
@@ -7815,7 +7815,7 @@
   },
   "G3-877": {
     "title": "Wat doet een vriendschap goed?",
-    "instruction": "Lees drie briefjes. Welk antwoord helpt de vriendschap?",
+    "instruction": "Lees wat er gebeurt. Welk antwoord helpt de vriendschap?",
     "printTitle": "Wat doet een vriendschap goed?"
   },
   "G3-882": {
@@ -7824,7 +7824,7 @@
   },
   "G3-886": {
     "title": "Wat hoort niet in de wc of de sloot?",
-    "instruction": "Lees de tekst. Waar breng je het afval heen? Kruis aan.",
+    "instruction": "Lees de tekst. Waar breng je het afval heen? Trek een lijn.",
     "printTitle": "Wat hoort niet in de wc of de sloot?"
   },
   "G3-887": {
@@ -7832,13 +7832,13 @@
     "instruction": "Zet de stappen op volgorde. Wat doe je wel, wat niet?"
   },
   "G3-888": {
-    "title": "Stadsplattegrond, fietskaart, weerkaart: welke kaart?",
+    "title": "Welke kaart kies je voor je vraag?",
     "instruction": "Lees de fietskaart. Schrijf de knooppunten op volgorde.",
-    "printTitle": "Stadsplattegrond, fietskaart, weerkaart: welke kaart?"
+    "printTitle": "Welke kaart kies je voor je vraag?"
   },
   "G3-889": {
     "title": "Waarvoor gebruik ik media?",
-    "instruction": "Informeren, vermaken of verkopen? Kruis aan."
+    "instruction": "Informeren of verkopen? Kruis aan. Is het waar?"
   },
   "G3-898": {
     "title": "Verenigingen en vrijwilligers",
@@ -7847,7 +7847,7 @@
   },
   "G3-901": {
     "title": "Tweedehands, repareren of nieuw?",
-    "instruction": "Lees de prijzen. Reken en vergelijk.",
+    "instruction": "Lees de prijzen. Reken en kies wat slim is.",
     "printTitle": "Tweedehands, repareren of nieuw?"
   },
   "G3-902": {
@@ -7856,9 +7856,9 @@
     "printTitle": "Echt of bewerkt? Reclamefoto’s"
   },
   "G3-903": {
-    "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht",
+    "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht",
     "instruction": "Lees de tabel met weergegevens. Vergelijk de vier plaatsen.",
-    "printTitle": "Het weer in Den Helder, De Bilt, Eelde en Maastricht"
+    "printTitle": "Het weer in Den Helder, De Bilt, Eelde en Maastricht"
   },
   "G3-904": {
     "title": "Een weerbericht lezen en gebruiken",
@@ -7904,5 +7904,632 @@
     "title": "Pesten en online pesten: wat doe je?",
     "instruction": "Lees de berichten uit de groepschat. Wat doe je? Kruis aan.",
     "printTitle": "Pesten en online pesten: wat doe je?"
+  },
+  "K-745": {
+    "title": "Herfstwandeling: wat hebben we gevonden?",
+    "instruction": "Een blad, een vrucht of iets anders? Kleur het rondje.",
+    "printTitle": "Herfstwandeling: wat hebben we gevonden?"
+  },
+  "K-962": {
+    "title": "Onze boom in de herfst, winter, lente en zomer",
+    "instruction": "De herfst is nummer 1. Wat komt daarna? Schrijf 2, 3 en 4.",
+    "printTitle": "Onze boom in de herfst, winter, lente en zomer"
+  },
+  "K-998": {
+    "title": "Natuurwandeling: wat zie, hoor, voel en ruik je?",
+    "instruction": "Kleur het rondje bij wat je echt zag, hoorde, voelde of rook.",
+    "printTitle": "Natuurwandeling: wat zie, hoor, voel en ruik je?"
+  },
+  "K-963": {
+    "title": "De winter komt: wat doen de dieren?",
+    "instruction": "Slaapt het, vliegt het weg of blijft het wakker? Kleur het rondje.",
+    "printTitle": "De winter komt: wat doen de dieren?"
+  },
+  "K-964": {
+    "title": "Oogst: waar groeide het?",
+    "instruction": "Onder de grond, aan een plant of aan een boom? Kleur het rondje.",
+    "printTitle": "Oogst: waar groeide het?"
+  },
+  "K-987": {
+    "title": "Samen bakken: wat doen we eerst?",
+    "instruction": "Zet het recept op volgorde. Schrijf 1, 2, 3 en 4.",
+    "printTitle": "Samen bakken: wat doen we eerst?"
+  },
+  "K-969": {
+    "title": "Samen eten: we dekken de tafel",
+    "instruction": "Wat heb je nodig? Omcirkel het in elke rij.",
+    "printTitle": "Samen eten: we dekken de tafel"
+  },
+  "K-898": {
+    "title": "Licht, schemer, donker: wanneer zie je goed?",
+    "instruction": "Geeft het zelf licht of niet? Kleur het rondje.",
+    "printTitle": "Licht, schemer, donker: wanneer zie je goed?"
+  },
+  "K-967": {
+    "title": "Schaduwspel met de zaklamp",
+    "instruction": "Valt de schaduw aan de goede kant? Omcirkel een duim.",
+    "printTitle": "Schaduwspel met de zaklamp"
+  },
+  "K-097": {
+    "title": "De zon van ochtend tot nacht",
+    "instruction": "Teken de zon op de goede plek. Is het nacht? Teken de maan.",
+    "printTitle": "De zon van ochtend tot nacht"
+  },
+  "K-975": {
+    "title": "Stroomspeurders: stekker, batterij of geen stroom?",
+    "instruction": "Een stekker, een batterij of geen stroom? Kleur het rondje.",
+    "printTitle": "Stroomspeurders: stekker, batterij of geen stroom?"
+  },
+  "K-689": {
+    "title": "De regenmeter: hoeveel regen viel er?",
+    "instruction": "Tel de streepjes. Hoe hoog staat het water? Omcirkel het getal.",
+    "printTitle": "De regenmeter: hoeveel regen viel er?"
+  },
+  "K-688": {
+    "title": "Windspeurders: hoe hard waait het?",
+    "instruction": "Geen wind, een beetje of veel wind? Kleur het rondje.",
+    "printTitle": "Windspeurders: hoe hard waait het?"
+  },
+  "K-690": {
+    "title": "Klaar voor het weer: wat trek je aan?",
+    "instruction": "Kijk naar het weer. Wat laat je thuis? Omcirkel het.",
+    "printTitle": "Klaar voor het weer: wat trek je aan?"
+  },
+  "K-747": {
+    "title": "IJs en sneeuw: waar smelt het het eerst?",
+    "instruction": "Smelt het of blijft het ijs? Kleur het rondje.",
+    "printTitle": "IJs en sneeuw: waar smelt het het eerst?"
+  },
+  "K-687": {
+    "title": "Wat heeft mijn lichaam elke dag nodig?",
+    "instruction": "Wat heeft dit kind nodig? Omcirkel het.",
+    "printTitle": "Wat heeft mijn lichaam elke dag nodig?"
+  },
+  "K-968": {
+    "title": "Tanden poetsen: ’s ochtends en ’s avonds",
+    "instruction": "Wat hoort bij tanden poetsen? Omcirkel vier dingen.",
+    "printTitle": "Tanden poetsen: ’s ochtends en ’s avonds"
+  },
+  "K-994": {
+    "title": "Naar de dokter: wie helpt mij beter worden?",
+    "instruction": "Wie helpt dit kind? En wat gebruikt de huisarts? Omcirkel.",
+    "printTitle": "Naar de dokter: wie helpt mij beter worden?"
+  },
+  "K-800": {
+    "title": "Prikbeestjes en hoofdluis: wat doe je dan?",
+    "instruction": "Kijk naar het plaatje. Is dat verstandig? Omcirkel een duim.",
+    "printTitle": "Prikbeestjes en hoofdluis: wat doe je dan?"
+  },
+  "K-706": {
+    "title": "Slapen en spelen: zo groei ik goed",
+    "instruction": "Flink bewegen of uitrusten? Kleur het rondje.",
+    "printTitle": "Slapen en spelen: zo groei ik goed"
+  },
+  "K-691": {
+    "title": "Wie eet wat? Het menu van de dieren",
+    "instruction": "Trek een lijn van elk dier naar zijn eten.",
+    "printTitle": "Wie eet wat? Het menu van de dieren"
+  },
+  "K-996": {
+    "title": "Van ei tot kuiken: wie komt er uit een ei?",
+    "instruction": "Van ei tot kuiken: schrijf 1 tot en met 5.",
+    "printTitle": "Van ei tot kuiken: wie komt er uit een ei?"
+  },
+  "K-971": {
+    "title": "Zorgen voor dieren: kijk rustig en doe zacht",
+    "instruction": "Wat heeft dit dier nodig? Omcirkel het.",
+    "printTitle": "Zorgen voor dieren: kijk rustig en doe zacht"
+  },
+  "K-972": {
+    "title": "In de moestuin: zaaien, water geven, oogsten",
+    "instruction": "Zet de tuin op volgorde. Schrijf 1, 2, 3 en 4.",
+    "printTitle": "In de moestuin: zaaien, water geven, oogsten"
+  },
+  "K-771": {
+    "title": "Mijn bonendagboek: ik denk, ik zie",
+    "instruction": "Wat denk je dat er groeit? Teken het. Kijk later en teken wat je ziet.",
+    "printTitle": "Mijn bonendagboek: ik denk, ik zie"
+  },
+  "K-973": {
+    "title": "Kriebelbeestjes: hoeveel poten tel je?",
+    "instruction": "Geen poten, zes poten of acht en meer? Kleur het rondje.",
+    "printTitle": "Kriebelbeestjes: hoeveel poten tel je?"
+  },
+  "K-692": {
+    "title": "Een plek voor de kikker: wat heeft hij nodig?",
+    "instruction": "Waar kan dit dier goed wonen? Omcirkel de plek.",
+    "printTitle": "Een plek voor de kikker: wat heeft hij nodig?"
+  },
+  "K-699": {
+    "title": "Een bootje voor de beer: eerst het plan",
+    "instruction": "Welke dingen drijven? Omcirkel drie. Teken dan je bootje.",
+    "printTitle": "Een bootje voor de beer: eerst het plan"
+  },
+  "K-700": {
+    "title": "Drijft ons bootje? Raden en uitproberen",
+    "instruction": "Kleur wat je denkt en daarna wat je ziet. Teken jullie beste bootje.",
+    "printTitle": "Drijft ons bootje? Raden en uitproberen"
+  },
+  "K-974": {
+    "title": "Welk bootje kan het meeste dragen?",
+    "instruction": "Van weinig naar veel knikkers: schrijf 1, 2, 3 en 4.",
+    "printTitle": "Welk bootje kan het meeste dragen?"
+  },
+  "K-825": {
+    "title": "Slimme onderzoekers doen veilig",
+    "instruction": "Wat heb je nodig voor dit onderzoek? Omcirkel het."
+  },
+  "K-694": {
+    "title": "Duwen of trekken?",
+    "instruction": "Duwen of trekken? Kleur het rondje.",
+    "printTitle": "Duwen of trekken?"
+  },
+  "K-698": {
+    "title": "Van de helling: welk autootje gaat het snelst?",
+    "instruction": "Van bijna plat naar heel steil: schrijf 1, 2, 3 en 4.",
+    "printTitle": "Van de helling: welk autootje gaat het snelst?"
+  },
+  "K-897": {
+    "title": "Magneten: wat blijft hangen?",
+    "instruction": "Wat blijft er aan de magneet hangen? Omcirkel vier dingen.",
+    "printTitle": "Magneten: wat blijft hangen?"
+  },
+  "K-749": {
+    "title": "Torens en bruggen: blijft het staan?",
+    "instruction": "Welke doos past bij dit bouwwerk? Tel de blokken en omcirkel.",
+    "printTitle": "Torens en bruggen: blijft het staan?"
+  },
+  "K-153": {
+    "title": "Bouwen met een stappenplan",
+    "instruction": "Bouw het na, stap voor stap. In welk plaatje zit een fout?",
+    "printTitle": "Bouwen met een stappenplan"
+  },
+  "K-026": {
+    "title": "Hijskraan en deurtje: wat kan er draaien?",
+    "instruction": "Test je hijskraan. Wat heeft een scharnier? Omcirkel drie dingen.",
+    "printTitle": "Hijskraan en deurtje: wat kan er draaien?"
+  },
+  "K-748": {
+    "title": "Waar is dat voor? Dingen van elke dag",
+    "instruction": "Wat hoort bij elkaar? Trek een lijn.",
+    "printTitle": "Waar is dat voor? Dingen van elke dag"
+  },
+  "K-784": {
+    "title": "Zelf een instrument maken",
+    "instruction": "Wat hoort bij welk instrument? Trek een lijn.",
+    "printTitle": "Zelf een instrument maken"
+  },
+  "K-976": {
+    "title": "Kapot? Eerst maken, dan pas weggooien",
+    "instruction": "Wat hoort bij elkaar? Trek een lijn van kapot naar gemaakt.",
+    "printTitle": "Kapot? Eerst maken, dan pas weggooien"
+  },
+  "K-703": {
+    "title": "In de zon of in de schaduw: waar is het warmer?",
+    "instruction": "Zon of schaduw? Kleur het rondje.",
+    "printTitle": "In de zon of in de schaduw: waar is het warmer?"
+  },
+  "K-704": {
+    "title": "Een dakje voor het ijsblokje",
+    "instruction": "Welk dakje houdt de zon tegen? Omcirkel het beste.",
+    "printTitle": "Een dakje voor het ijsblokje"
+  },
+  "K-850": {
+    "title": "Steen, zand en water: waar gebruiken we het voor?",
+    "instruction": "Steen, zand of aarde, of water? Kleur het rondje.",
+    "printTitle": "Steen, zand en water: waar gebruiken we het voor?"
+  },
+  "K-778": {
+    "title": "Goed voor morgen: zuinig zijn op de aarde",
+    "instruction": "Wat is de slimme keuze? Omcirkel dat plaatje.",
+    "printTitle": "Goed voor morgen: zuinig zijn op de aarde"
+  },
+  "K-157": {
+    "title": "Namen in onze groep: hoe heet jij?",
+    "instruction": "Vraag vier kinderen: hoe heet jij? Wat doe je graag? Teken en kleur.",
+    "printTitle": "Namen in onze groep: hoe heet jij?"
+  },
+  "K-960": {
+    "title": "Afspraken in onze groep: hoe doen wij dat?",
+    "instruction": "Doen ze wat we hebben afgesproken? Kleur een duim.",
+    "printTitle": "Afspraken in onze groep: hoe doen wij dat?"
+  },
+  "K-769": {
+    "title": "Mijn plan: kiezen, doen en terugkijken",
+    "instruction": "Kies wat je gaat doen en wat je nodig hebt. Teken en kijk terug.",
+    "printTitle": "Mijn plan: kiezen, doen en terugkijken"
+  },
+  "K-713": {
+    "title": "Om de beurt en samen delen",
+    "instruction": "Hoe kan het ook? Trek een lijn van de ruzie naar de oplossing.",
+    "printTitle": "Om de beurt en samen delen"
+  },
+  "K-782": {
+    "title": "Opruimen met plaatjes: waar hoort het?",
+    "instruction": "Bouwen, tekenen of koken? Kleur het rondje onder de goede bak.",
+    "printTitle": "Opruimen met plaatjes: waar hoort het?"
+  },
+  "K-961": {
+    "title": "Wie helpt ons op school?",
+    "instruction": "Wie roepen we erbij? Kies uit drie en omcirkel.",
+    "printTitle": "Wie helpt ons op school?"
+  },
+  "K-981": {
+    "title": "Onze school van boven: de plattegrond",
+    "instruction": "Kijk op de plattegrond. Welke ruimte is het? Omcirkel hem.",
+    "printTitle": "Onze school van boven: de plattegrond"
+  },
+  "K-113": {
+    "title": "Hoe voel jij je dan?",
+    "instruction": "Hoe zou jij je voelen? Kies uit vier gezichten. Het mogen er twee zijn.",
+    "printTitle": "Hoe voel jij je dan?"
+  },
+  "K-874": {
+    "title": "Zo zeg ik het: met mijn gezicht, stem en handen",
+    "instruction": "Luister naar de stem. Hoe klinkt het? Omcirkel het kind.",
+    "printTitle": "Zo zeg ik het: met mijn gezicht, stem en handen"
+  },
+  "K-872": {
+    "title": "Hetzelfde gebeurt, maar jij voelt iets anders",
+    "instruction": "Iemand is verdrietig of bang. Wat helpt? Omcirkel alles wat helpt.",
+    "printTitle": "Hetzelfde gebeurt, maar jij voelt iets anders"
+  },
+  "K-708": {
+    "title": "Rustig worden: wat helpt mij?",
+    "instruction": "Eerst boos, dan weer rustig: schrijf 1, 2, 3 en 4.",
+    "printTitle": "Rustig worden: wat helpt mij?"
+  },
+  "K-763": {
+    "title": "Vandaag gaat het anders dan anders",
+    "instruction": "Boven staat gisteren, onder staat vandaag. Welke kaart is anders?",
+    "printTitle": "Vandaag gaat het anders dan anders"
+  },
+  "K-750": {
+    "title": "Dit ben ik: wat ik leuk vind",
+    "instruction": "Wat vind jij leuk? Kleur het rondje of teken het erbij.",
+    "printTitle": "Dit ben ik: wat ik leuk vind"
+  },
+  "K-887": {
+    "title": "Net als ik, of juist anders?",
+    "instruction": "Vraag het aan een vriend. Kleur allebei wat jullie kiezen.",
+    "printTitle": "Net als ik, of juist anders?"
+  },
+  "K-705": {
+    "title": "Dat kan ik al! En dat leer ik nog",
+    "instruction": "Kan ik al, met hulp, of leer ik nog? Kleur het rondje.",
+    "printTitle": "Dat kan ik al! En dat leer ik nog"
+  },
+  "K-991": {
+    "title": "Aankleden: wat doe je eerst aan?",
+    "instruction": "Wat gaat er eerst aan en wat daarna? Schrijf de nummers.",
+    "printTitle": "Aankleden: wat doe je eerst aan?"
+  },
+  "K-870": {
+    "title": "Nog een keer proberen: het lukt nóg niet",
+    "instruction": "Van proberen naar gelukt: schrijf 1, 2, 3 en 4.",
+    "printTitle": "Nog een keer proberen: het lukt nóg niet"
+  },
+  "K-890": {
+    "title": "Hoe kom je dat te weten?",
+    "instruction": "Tellen, uitproberen of opzoeken? Kleur het rondje.",
+    "printTitle": "Hoe kom je dat te weten?"
+  },
+  "K-103": {
+    "title": "Iedereen doet het anders. Hoe doe jij het?",
+    "instruction": "Hoe doe jij het? En je vriend? Kleur allebei een rondje.",
+    "printTitle": "Iedereen doet het anders. Hoe doe jij het?"
+  },
+  "K-081": {
+    "title": "Een compliment geven en krijgen",
+    "instruction": "Welk compliment past erbij? Omcirkel nummer 1, 2 of 3.",
+    "printTitle": "Een compliment geven en krijgen"
+  },
+  "K-852": {
+    "title": "Iedereen leert op een eigen manier",
+    "instruction": "Is dit aardig? Kleur een duim omhoog of omlaag.",
+    "printTitle": "Iedereen leert op een eigen manier"
+  },
+  "K-989": {
+    "title": "Sinterklaas: van de boot tot pakjesavond",
+    "instruction": "Schrijf 1, 2, 3 en 4. Omcirkel wat bij Sinterklaas hoort.",
+    "printTitle": "Sinterklaas: van de boot tot pakjesavond"
+  },
+  "K-714": {
+    "title": "Wie wonen er bij jou in huis?",
+    "instruction": "Hoeveel mensen wonen hier? Tel ze en omcirkel het getal.",
+    "printTitle": "Wie wonen er bij jou in huis?"
+  },
+  "K-965": {
+    "title": "Feesten in onze families: wat hoort erbij?",
+    "instruction": "Luister goed. Welk plaatje past? Kies uit vier en omcirkel.",
+    "printTitle": "Feesten in onze families: wat hoort erbij?"
+  },
+  "K-780": {
+    "title": "Kerk, moskee, synagoge en tempel: bijzondere gebouwen",
+    "instruction": "Wat staat er boven op het gebouw? Trek een lijn.",
+    "printTitle": "Kerk, moskee, synagoge en tempel: bijzondere gebouwen"
+  },
+  "K-791": {
+    "title": "Een lied van ver of dichtbij: onze liedkaart",
+    "instruction": "Klap en stamp mee. Wat komt er nu? Omcirkel. Vul de liedkaart in.",
+    "printTitle": "Een lied van ver of dichtbij: onze liedkaart"
+  },
+  "K-790": {
+    "title": "Eén grote vraag, veel antwoorden",
+    "instruction": "Wat denk jij? En je vriend? Kleur allebei een rondje.",
+    "printTitle": "Eén grote vraag, veel antwoorden"
+  },
+  "K-095": {
+    "title": "Heel, heel lang geleden: van dinosaurus tot nu",
+    "instruction": "Van heel lang geleden tot nu: schrijf 1 tot en met 5.",
+    "printTitle": "Heel, heel lang geleden: van dinosaurus tot nu"
+  },
+  "K-716": {
+    "title": "Vroeger en nu: hoe deden ze dat zonder stroom?",
+    "instruction": "Van vroeger of van nu? Kleur het goede rondje.",
+    "printTitle": "Vroeger en nu: hoe deden ze dat zonder stroom?"
+  },
+  "G1-756": {
+    "title": "Mijn tijdlijn: van baby tot nu",
+    "instruction": "Wat hoort bij wie? Trek een lijn. Schrijf dan 1, 2 en 3.",
+    "printTitle": "Mijn tijdlijn: van baby tot nu"
+  },
+  "K-807": {
+    "title": "Een nieuwe vriend maken: mag ik meedoen?",
+    "instruction": "Kijken, hoi zeggen, vragen, spelen: schrijf 1 tot en met 4.",
+    "printTitle": "Een nieuwe vriend maken: mag ik meedoen?"
+  },
+  "K-074": {
+    "title": "Vrienden blijven: wat doen vrienden voor elkaar?",
+    "instruction": "Wat doen vrienden voor elkaar? Omcirkel er vijf.",
+    "printTitle": "Vrienden blijven: wat doen vrienden voor elkaar?"
+  },
+  "K-709": {
+    "title": "Lieve woorden en zachte handen",
+    "instruction": "Is dit een lief woord? Kleur een duim omhoog of omlaag.",
+    "printTitle": "Lieve woorden en zachte handen"
+  },
+  "K-827": {
+    "title": "Goed luisteren: welk huis bedoel ik?",
+    "instruction": "Luister naar twee dingen. Welk huis is het? Omcirkel het.",
+    "printTitle": "Goed luisteren: welk huis bedoel ik?"
+  },
+  "K-082": {
+    "title": "Samen iets groots maken",
+    "instruction": "Kies samen. Teken wie meedoet. Trek een lijn naar elke taak."
+  },
+  "K-978": {
+    "title": "Bij welke groepen hoor ik?",
+    "instruction": "Kies drie groepen waar jij bij hoort. Kleur ze en teken wie erbij is.",
+    "printTitle": "Bij welke groepen hoor ik?"
+  },
+  "K-786": {
+    "title": "Helpen: wie heeft wat nodig?",
+    "instruction": "Wat heeft deze persoon nodig? Trek een lijn.",
+    "printTitle": "Helpen: wie heeft wat nodig?"
+  },
+  "K-873": {
+    "title": "Twee vrienden, één driewieler: hoe los je dat op?",
+    "instruction": "Ze willen allebei hetzelfde. Wat helpt? Omcirkel alles wat helpt.",
+    "printTitle": "Twee vrienden, één driewieler: hoe los je dat op?"
+  },
+  "K-900": {
+    "title": "Ruzie bij de schommel: zo lossen we het op",
+    "instruction": "Van ruzie naar samen spelen: schrijf 1 tot en met 6.",
+    "printTitle": "Ruzie bij de schommel: zo lossen we het op"
+  },
+  "K-808": {
+    "title": "Pesten: zeg stop, help en vertel het",
+    "instruction": "Stop zeggen, troosten, vertellen: schrijf 1 tot en met 4.",
+    "printTitle": "Pesten: zeg stop, help en vertel het"
+  },
+  "K-710": {
+    "title": "Mijn eigen plekje: eerst vragen, dan aanraken",
+    "instruction": "Hoe kun je groeten zonder aan te raken? Omcirkel alles wat kan.",
+    "printTitle": "Mijn eigen plekje: eerst vragen, dan aanraken"
+  },
+  "K-721": {
+    "title": "Eerlijk delen: is het voor iedereen goed?",
+    "instruction": "Verdeel de koekjes eerlijk. Teken ze op de borden.",
+    "printTitle": "Eerlijk delen: is het voor iedereen goed?"
+  },
+  "K-717": {
+    "title": "Eén ding kiezen: wat wil je het liefst?",
+    "instruction": "Dit zijn jouw munten. Wat kun je hiervan kopen? Omcirkel het.",
+    "printTitle": "Eén ding kiezen: wat wil je het liefst?"
+  },
+  "K-966": {
+    "title": "Samen beslissen: we stemmen!",
+    "instruction": "Tel de stemmen. Wat hebben de meeste kinderen gekozen?",
+    "printTitle": "Samen beslissen: we stemmen!"
+  },
+  "K-977": {
+    "title": "Mijn weg naar school: goed oefenen",
+    "instruction": "Is dit veilig? Kleur een duim omhoog of omlaag.",
+    "printTitle": "Mijn weg naar school: goed oefenen"
+  },
+  "K-803": {
+    "title": "Gordel, kinderzitje en helm: goed vast, goed te zien",
+    "instruction": "Is dit veilig? Kleur een duim omhoog of omlaag.",
+    "printTitle": "Gordel, kinderzitje en helm: goed vast, goed te zien"
+  },
+  "K-746": {
+    "title": "Regels op straat, thuis en op school",
+    "instruction": "Thuis, op school of op straat? Kleur het goede rondje.",
+    "printTitle": "Regels op straat, thuis en op school"
+  },
+  "K-902": {
+    "title": "Scherp, heet of puntig: hier blijf ik af",
+    "instruction": "Waar blijf je af? Omcirkel alles wat gevaarlijk is.",
+    "printTitle": "Scherp, heet of puntig: hier blijf ik af"
+  },
+  "K-707": {
+    "title": "Bij wie kan ik terecht?",
+    "instruction": "Wie kan jou helpen? Teken op elke vinger iemand die je vertrouwt.",
+    "printTitle": "Bij wie kan ik terecht?"
+  },
+  "K-970": {
+    "title": "112 bellen: wanneer wel en wanneer niet?",
+    "instruction": "Wanneer bel je 112? Omcirkel alle plaatjes.",
+    "printTitle": "112 bellen: wanneer wel en wanneer niet?"
+  },
+  "K-854": {
+    "title": "Een naar filmpje? Uitzetten en vertellen",
+    "instruction": "Schrikken, stoppen, vertellen: schrijf 1 tot en met 4.",
+    "printTitle": "Een naar filmpje? Uitzetten en vertellen"
+  },
+  "K-787": {
+    "title": "Op de tablet: eerst vragen!",
+    "instruction": "Mag ik dit alleen doen of vraag ik het eerst? Kleur het rondje.",
+    "printTitle": "Op de tablet: eerst vragen!"
+  },
+  "K-723": {
+    "title": "Een kaart van onze buurt: wat staat waar?",
+    "instruction": "Loop met je vinger door de straat. Waar kom je uit? Omcirkel het.",
+    "printTitle": "Een kaart van onze buurt: wat staat waar?"
+  },
+  "K-983": {
+    "title": "Mijn adres: waar woon ik?",
+    "instruction": "Zet de huizen op volgorde, van het kleinste naar het grootste nummer.",
+    "printTitle": "Mijn adres: waar woon ik?"
+  },
+  "K-777": {
+    "title": "In de stad of op het platteland?",
+    "instruction": "In de stad, op het platteland of allebei? Kleur het rondje.",
+    "printTitle": "In de stad of op het platteland?"
+  },
+  "K-888": {
+    "title": "Bakkertje spelen: wat mag het zijn?",
+    "instruction": "Hoeveel munten kost het? Tel de rondjes en omcirkel het.",
+    "printTitle": "Bakkertje spelen: wat mag het zijn?"
+  },
+  "K-982": {
+    "title": "Vrije tijd in onze buurt: wat doe jij graag?",
+    "instruction": "Wat doe je als je vrij bent? Vraag vier kinderen en kleur.",
+    "printTitle": "Vrije tijd in onze buurt: wat doe jij graag?"
+  },
+  "K-980": {
+    "title": "Land en water op de wereldbol",
+    "instruction": "Waar staat de speld: op het land of in het water? Kleur het.",
+    "printTitle": "Land en water op de wereldbol"
+  },
+  "K-156": {
+    "title": "Nederland op de kaart: waar wonen wij?",
+    "instruction": "Zoek Nederland op de kaart van Europa. Kleur het. Klopt het?",
+    "printTitle": "Nederland op de kaart: waar wonen wij?"
+  },
+  "K-149": {
+    "title": "Mijn kapstok, mijn plaatje",
+    "instruction": "Bij elk plaatje hoort een haak. Trek een lijn.",
+    "printTitle": "Mijn kapstok, mijn plaatje"
+  },
+  "K-768": {
+    "title": "Wat is er weg?",
+    "instruction": "Kijk goed naar het speelgoed. Wat is er weg? Omcirkel het."
+  },
+  "K-086": {
+    "title": "Samen een spel spelen",
+    "instruction": "Wat heb je nodig voor elk spel? Trek een lijn."
+  },
+  "K-984": {
+    "title": "De oogsttafel",
+    "instruction": "Tel elke soort. Kleur evenveel rondjes."
+  },
+  "K-796": {
+    "title": "In de keuken: koken met een plaatjesrecept",
+    "instruction": "Volg het recept. Kleur een rondje bij alles wat erin gaat.",
+    "printTitle": "In de keuken: koken met een plaatjesrecept"
+  },
+  "K-154": {
+    "title": "Een rij van blad, tak en dennenappel",
+    "instruction": "Leg de spullen op de plaatjes. Wat komt daarna? Ga verder.",
+    "printTitle": "Een rij van blad, tak en dennenappel"
+  },
+  "K-145": {
+    "title": "Een paddenstoel: kijken, niet aankomen",
+    "instruction": "Wat doe je? Omcirkel in elke rij één plaatje.",
+    "printTitle": "Een paddenstoel: kijken, niet aankomen"
+  },
+  "K-151": {
+    "title": "Waar blijft de schil? Van schil tot aarde",
+    "instruction": "Wat gebeurt er met de schil? Knip en plak op volgorde.",
+    "printTitle": "Waar blijft de schil? Van schil tot aarde"
+  },
+  "K-985": {
+    "title": "Sint-Maarten: lopen met je lampion",
+    "instruction": "Wat komt eerst, wat komt daarna? Knip en plak op volgorde.",
+    "printTitle": "Sint-⁠Maarten: lopen met je lampion"
+  },
+  "K-986": {
+    "title": "Een slinger van lampionnen",
+    "instruction": "Zeg de kleuren hardop. Maak elke slinger af.",
+    "printTitle": "Een slinger van lampionnen"
+  },
+  "K-997": {
+    "title": "Zie je mij in het donker?",
+    "instruction": "Wat glimt er als er licht op valt? Omcirkel drie dingen.",
+    "printTitle": "Zie je mij in het donker?"
+  },
+  "K-155": {
+    "title": "Een liedje in plaatjes",
+    "instruction": "Wat komt eerst in het liedje? Plak op volgorde."
+  },
+  "K-152": {
+    "title": "Kruipen, springen, rollen: ons parcours",
+    "instruction": "Kies vier kaartjes. Plak jouw parcours en doe het daarna echt.",
+    "printTitle": "Kruipen, springen, rollen: ons parcours"
+  },
+  "K-144": {
+    "title": "De kerstboom gaat weer weg",
+    "instruction": "Streep door wat al in de doos ligt. Hoeveel hangt er nog?"
+  },
+  "K-150": {
+    "title": "Op de voederplank",
+    "instruction": "Tel de vogels. Waar zitten de meeste? Omcirkel."
+  },
+  "K-990": {
+    "title": "Wie liep hier? Sporen in de sneeuw",
+    "instruction": "Kijk goed naar elk spoor. Trek een lijn naar wie hier liep.",
+    "printTitle": "Wie liep hier? Sporen in de sneeuw"
+  },
+  "K-993": {
+    "title": "De verkleedkist",
+    "instruction": "Luister naar het raadsel. Omcirkel in elke rij het goede plaatje."
+  },
+  "K-992": {
+    "title": "Een masker met twee dezelfde kanten",
+    "instruction": "Teken dezelfde vormen aan de andere kant.",
+    "printTitle": "Een masker met twee dezelfde kanten"
+  },
+  "K-770": {
+    "title": "Wat wordt dit rondje?",
+    "instruction": "Dit zijn twee rondjes. Wat kunnen ze worden? Teken."
+  },
+  "K-147": {
+    "title": "Een krans van bloemen",
+    "instruction": "Ga met je vinger de krans rond. Teken wat er ontbreekt."
+  },
+  "K-158": {
+    "title": "De zwaluw komt terug: wie vliegt weg, wie blijft?",
+    "instruction": "Welke vogels vliegen weg, welke blijven hier? Trek een lijn.",
+    "printTitle": "De zwaluw komt terug: wie vliegt weg, wie blijft?"
+  },
+  "K-995": {
+    "title": "Een ei met strepen",
+    "instruction": "Ga verder met de strepen. Bedenk het laatste ei zelf."
+  },
+  "K-885": {
+    "title": "Waar kan het meeste water in?",
+    "instruction": "Wat denk je? Omcirkel. Probeer het daarna met water.",
+    "printTitle": "Waar kan het meeste water in?"
+  },
+  "K-088": {
+    "title": "Tellen en bewegen",
+    "instruction": "Tel hardop bij de plaatjes en beweeg tegelijk."
+  },
+  "K-159": {
+    "title": "Altijd een volwassene bij het water",
+    "instruction": "Wie is er klaar? Omcirkel in elke rij één plaatje.",
+    "printTitle": "Altijd een volwassene bij het water"
   }
 }

@@ -182,6 +182,7 @@
         "K:count-syllables",
         "1:syllables-split",
         "1:word-families-syllable-reading",
+        "3:sound-groups-in-longer-words",
         "2:end-of-the-sound-group"
       ]
     },
@@ -224,6 +225,7 @@
       "points": [
         "1:spell-picture-words",
         "1:digraphs",
+        "3:sentence-dictation",
         "2:dictation-sound-groups"
       ]
     },

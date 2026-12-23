@@ -13028,6 +13028,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "SU.4.3.3.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:plants-for-habitats": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13070,6 +13080,21 @@
     {
      "id": "SU.1-2.4.3.2",
      "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "SU.1-2.4.3.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.1-2.4.3.3",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -14191,6 +14216,14 @@
   },
   "3:where-scientists-learn": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ways-to-learn-well": {
+   "none": "no goal of the Saxon plans registered here asks for comparing ways of learning",
+   "by": "authored"
+  },
+  "3:one-need-many-objects": {
+   "none": "no goal of the Saxon plans registered here asks for choosing among objects that meet the same need",
    "by": "authored"
   },
   "K:birds-eye-view": {
@@ -15437,12 +15470,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:goods-on-a-journey": {
+   "none": "no goal of the Saxon plans registered here asks for the way of goods between countries",
    "by": "authored"
   },
   "2:why-countries-trade": {
@@ -15471,6 +15518,16 @@
   },
   "2:moses-and-pesach": {
    "none": "no goal of the documents registered here names religions or festivals",
+   "by": "authored"
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "2:places-and-ways-of-life": {
@@ -15549,6 +15606,21 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "SU.3.1.2",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SU.1-2.5.1.5",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:marshall-rangel-roosevelt": {
@@ -15679,8 +15751,22 @@
    ],
    "by": "authored"
   },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.5",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:equal-worth": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "no goal of the Saxon plans registered here asks for what a child can do when a right is broken",
    "by": "authored"
   },
   "2:freedom-of-conscience": {
@@ -15780,6 +15866,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:golden-rule": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
@@ -15790,6 +15886,16 @@
   },
   "2:local-church-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MA.1-2.1.5.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:who-does-what-in-town": {
@@ -15956,12 +16062,24 @@
    ],
    "by": "authored"
   },
+  "3:mountains-of-france": {
+   "none": "no goal of the Saxon plans registered here asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:rivers-of-france": {
+   "none": "no goal of the Saxon plans registered here asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:five-biggest-cities-of-france": {
    "none": "no goal of the Saxon plans registered here asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:overseas-france": {
    "none": "no goal of the Saxon plans registered here asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no goal of the Saxon plans registered here asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:where-people-live-landscapes": {
@@ -16168,6 +16286,10 @@
    ],
    "by": "authored"
   },
+  "3:president-of-the-republic": {
+   "none": "no goal of the Saxon plans registered here asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
   "3:the-three-words-together": {
    "none": "no goal of the Saxon plans registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
@@ -16206,6 +16328,14 @@
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "none": "no goal of the Saxon plans registered here asks for the hunter-gatherers of the Old Stone Age",
+   "by": "authored"
+  },
+  "3:read-a-cave-painting": {
+   "none": "no goal of the Saxon plans registered here asks for the cave paintings of the Old Stone Age",
    "by": "authored"
   },
   "3:first-farmers": {
@@ -16274,6 +16404,18 @@
   },
   "3:figures-of-the-kingdom": {
    "none": "no goal of the Saxon plans registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no goal of the Saxon plans registered here asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:hundred-years-war": {
+   "none": "no goal of the Saxon plans registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "by": "authored"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no goal of the Saxon plans registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
   "3:bronze-age-rock-carvings": {
@@ -16376,6 +16518,16 @@
   },
   "3:childrens-rights": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "SU.4.1.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:human-rights-why": {
@@ -17468,6 +17620,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:protect-five-senses": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17487,6 +17649,16 @@
      "rel": "teaches",
      "grade": "1-2"
     },
+    {
+     "id": "SU.1-2.2.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:vegetable-soup": {
+   "rows": [
     {
      "id": "SU.1-2.2.2",
      "rel": "prepares",

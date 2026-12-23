@@ -13194,6 +13194,190 @@
   "1:siddhartha-and-the-swan": {
    "none": "no content of the Mexican programme for these grades asks for a story of the Buddha",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "F4.HC.6.G3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "none": "no content of the Mexican programme for these grades asks for choosing among objects that meet the same need",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "none": "no content of the Mexican programme for these grades asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "none": "no content of the Mexican programme for these grades asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no content of the Mexican programme for these grades asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "no content of the Mexican programme for these grades asks for the President of the French Republic; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "none": "no content of the Mexican programme for these grades asks for the means by which the king ruled, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "none": "no content of the Mexican programme for these grades asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no content of the Mexican programme for these grades asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "F4.ENS.13.G3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F4.ENS.18.G3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "none": "no content of the Mexican programme for these grades asks for the cooking of a simple meal",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "F3.ENS.4.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells the summer side from the winter side of the old Norwegian calendar stick, matches signs to dates and draws a sign for its own birthday. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "F3.SPC.8.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names species of the rocky shore, says what they do when the tide is out and what the starfish eats and writes a question of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "F3.HC.16.G2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.ENS.6.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says which right of the child is broken in a scene, who can help and the number of the help line and writes two adults it can tell. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "F3.ENS.17.G2.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "F3.ENS.16.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "none": "no content of the Mexican programme for these grades asks for the way of goods between countries",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "F3.SPC.4.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.4.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds traces of people in a picture and outside near the school, sorts what helps and what harms nature, writes them down and says what the class can do. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "no content of the Mexican programme for these grades asks for the temples of Hindus and Buddhists",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "F2.SPC.5.GP2.7",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "no content of the Mexican programme for these grades asks for the story behind the Hindu feast of lights",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

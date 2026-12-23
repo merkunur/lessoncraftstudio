@@ -16289,6 +16289,272 @@
   "1:siddhartha-and-the-swan": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "KM14164",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "KM13821",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13820",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "none": "no Norwegian competence goal registered here asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "none": "no Norwegian competence goal registered here asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no Norwegian competence goal registered here asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who elects the President of the French Republic and what the President does and compares with a king. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "none": "no Norwegian competence goal registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no Norwegian competence goal registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "KM14670",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "KM13814",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "rows": [
+    {
+     "id": "KM13621",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13619",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13616",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a recipe, puts the steps in order, names the tools, doubles the amounts and lays the table; the class cooks the soup in groups. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "KM13811",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14669",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13238",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells the summer side from the winter side of the old Norwegian calendar stick, matches signs to dates and draws a sign for its own birthday. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "KM13812",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13807",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13806",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "KM13810",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13806",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13819",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names species of the rocky shore, says what they do when the tide is out and what the starfish eats and writes a question of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "KM14724",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14670",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14676",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says which right of the child is broken in a scene, who can help and the number of the help line and writes two adults it can tell. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "KM14720",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14718",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "rows": [
+    {
+     "id": "KM14729",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13617",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14717",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a banana, a T-shirt and a salmon in order, says who works along the way and writes a question to one of them. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "KM14723",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14719",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13815",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds traces of people in a picture and outside near the school, sorts what helps and what harms nature, writes them down and says what the class can do. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "KM13236",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM13529",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

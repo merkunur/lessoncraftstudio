@@ -17955,6 +17955,248 @@
   "1:siddhartha-and-the-swan": {
    "none": "no goal of the French programmes registered here asks for a story of the Buddha",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "ST.CE2.S5",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.A2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "ST.CE2.O6",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.3.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.3.A1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.H1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:mountains-of-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the great mountain ranges of France on a map and puts the summits in order.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child follows the great rivers of France on a map to their sea and names a city on each.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "rows": [
+    {
+     "id": "HG.CE2.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a population map with its legend and looks for reasons why many or few people live somewhere.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HG.CE2.H3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child places the dates of the Hundred Years War, completes its story and works out how long it lasted. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "rows": [
+    {
+     "id": "HG.CE2.H3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child places kings on a time line from 987 to the end of the Middle Ages and reads a family tree.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:common-illnesses": {
+   "rows": [
+    {
+     "id": "ST.CE1.S6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a cold, a stomach bug and chicken pox apart, says what helps and what the class can do so that an illness does not spread. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:vegetable-soup": {
+   "none": "no goal of the French programmes registered here asks for the cooking of a simple meal",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:primstav": {
+   "rows": [
+    {
+     "id": "HG.CP.H2.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child tells the summer side from the winter side of the old Norwegian calendar stick, matches signs to dates and draws a sign for its own birthday. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:weather-signs": {
+   "rows": [
+    {
+     "id": "ST.CP.M3",
+     "rel": "extends"
+    },
+    {
+     "id": "HG.CP.H1.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:rocky-shore": {
+   "rows": [
+    {
+     "id": "QM.2.C7",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.C8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names species of the rocky shore, says what they do when the tide is out and what the starfish eats and writes a question of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:when-a-right-is-broken": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:home-in-the-1960s": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HG.CE1.H3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:goods-on-a-journey": {
+   "none": "no goal of the French programmes registered here asks for the way of goods between countries",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:traces-of-people": {
+   "rows": [
+    {
+     "id": "ST.CP.V4",
+     "rel": "extends"
+    },
+    {
+     "id": "ST.CE1.V10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds traces of people in a picture and outside near the school, sorts what helps and what harms nature, writes them down and says what the class can do. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:temples-hindu-buddhist": {
+   "none": "no goal of the French programmes registered here asks for the temples of Hindus and Buddhists",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "MM.M5.35",
+     "rel": "extends"
+    },
+    {
+     "id": "MM.M5.34",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child traces, completes and continues star and braid patterns, says whether they come from a mosque or a stave church and makes a repeating pattern of its own. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "2:diwali-rama-sita": {
+   "none": "no goal of the French programmes registered here asks for the story behind the Hindu feast of lights",
+   "review": "crosswalk-new-6, 2026-12-23"
   }
  }
 }

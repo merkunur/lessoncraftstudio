@@ -237,7 +237,7 @@ const writingHtml = (s, n, key) => {
   // the child's form prints the task and the rubric's line for the child, no writing lines; the key the same table
   const kindOf = (p) => p.label || ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent'];
   const body = key
-    ? `<p class="tc-wkeyhead">${esc((R.observe && ((R.ui || {}).obsScoreTitle || ui.obsScoreTitle)) || ui.wrScoreTitle)}</p><table><thead><tr><th>${esc(ui.wrColPoint)}</th>${lv('wrNotYet', 0)}${lv('wrNearly', 1)}${lv('wrSecure', 2)}</tr></thead><tbody>`
+    ? `<p class="tc-wkeyhead">${esc((R.observe && ((R.ui || {}).obsScoreTitle || ui.obsScoreTitle)) || ui.wrScoreTitle)}</p><table><thead><tr><th>${esc((CHECK_K && ui['wrColPoint_K_' + CHECK_SUBJ]) || ui.wrColPoint)}</th>${lv('wrNotYet', 0)}${lv('wrNearly', 1)}${lv('wrSecure', 2)}</tr></thead><tbody>`
       + R.points.map((p) => `<tr data-tc-point="${esc(p.id)}"><td>${esc(p.name)} <small>${esc(kindOf(p))}</small></td>${[0, 1, 2].map((v) => `<td class="lv"><span>${NOFIG ? '' : v}</span></td>`).join('')}</tr>`).join('')
       + `</tbody></table><p class="tc-wnote">${esc((CHECK_K && ui['wrFullGuide_K_' + CHECK_SUBJ]) || ui.wrFullGuide)}</p>`
     : R.observe ? `<p class="tc-wnote" style="color:#46625b;font-size:15px">${esc(R.childNote || '')}</p>`
@@ -696,7 +696,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     };
     // (a part's alternates: the other parts of its unit's check, best first, tried in its place when it gives no part)
     const lessons = c.parts.map((p, i) => Object.assign(copy(p, i + 1), { alts: (p.alts || []).map((a) => copy(Object.assign({ unit: p.unit }, a), i + 1)) }));
-    const title = PLACEMENT ? fill(ui['placeCheckTitle_' + c.path] || ui.placeCheckTitle, { path: ui['placePath_' + c.path] }) : fill((String(c.grade) === 'K' && (ui['yearCheckTitle_K_' + c.subject] || ui.yearCheckTitle_K)) || ui.yearCheckTitle, { grade: ui['yearGrade_' + c.grade], subject: ui['yearSubject_' + c.subject], time: ui['yearTime_' + c.time + '_' + c.grade] || ui['yearTime_' + c.time] });
+    const title = PLACEMENT ? fill(ui['placeCheckTitle_' + c.path] || ui.placeCheckTitle, { path: ui['placePath_' + c.path] }) : fill((String(c.grade) === 'K' && (ui['yearCheckTitle_K_' + c.subject] || ui.yearCheckTitle_K)) || (ui['yearCheckTitle_' + c.grade + '_' + c.subject] || ui.yearCheckTitle), { grade: ui['yearGrade_' + c.grade], subject: ui['yearSubject_' + c.subject], time: ui['yearTime_' + c.time + '_' + c.grade + '_' + c.subject] || ui['yearTime_' + c.time + '_' + c.grade] || ui['yearTime_' + c.time] });
     return { id: c.id, slug: c.slug, title, grade: c.grade, subject: c.subject, status: 'live', year: c, lessons };
   };
   const units = YEAR ? blueprint.checks.filter((c) => (!only || c.id === only) && (!subject || c.subject === subject) && (!grades || grades.includes(String(c.grade)))).map(yearUnit)

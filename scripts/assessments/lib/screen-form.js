@@ -138,7 +138,7 @@ const SCREEN_READ = `window.__scRead = function (paperParts, keys) {
  * (22 pictures were missing in the French and Norwegian screen forms). screen-pictures.js sends the files.
  */
 function overlayUrl(rest) {
-  const f = require('path').join(__dirname, '..', '..', 'worksheet-gen', 'cache', 'overlay', 'themes-512', decodeURIComponent(rest));
+  const f = require('path').join(__dirname, '..', '..', 'worksheet-gen', 'cache', 'overlay', 'themes-512', decodeURIComponent(rest.split('#')[0]));   // (a mark after # is no part of the file's name)
   const fs = require('fs');
   if (!fs.existsSync(f)) throw new Error('screen form: no 512 render of the drawing ' + decodeURIComponent(rest));
   return '/makers-assets/overlay-512/' + require('crypto').createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 12) + '/' + rest;

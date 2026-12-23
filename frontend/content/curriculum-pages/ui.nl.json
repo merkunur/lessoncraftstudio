@@ -17,11 +17,11 @@
  "subject_ela": "Taal en lezen",
  "eyebrow": "{framework} · {grade}",
  "lead": "De doelen voor {grade}, elk met onze lessen en werkbladen.",
- "lead_kerndoelen-2026-rekenen-wiskunde": "De kerndoelen rekenen en wiskunde van 2026, elk met onze lessen en werkbladen voor groep 2 tot en met 5. De kerndoelen gelden voor het hele basisonderwijs, van groep 1 tot en met 8; bij elk blok staat de groep waarin wij het geven.",
+ "lead_kerndoelen-2026-rekenen-wiskunde": "De kerndoelen rekenen en wiskunde van 2026, elk met onze lessen en werkbladen voor groep 2 tot en met 5. De kerndoelen gelden voor het hele basisonderwijs, van groep 1 tot en met 8; bij elk blok staat voor welke groep het bedoeld is.",
  "factTaught": "{n} doelen met lessen of werkbladen",
  "factParts": "{n} van de {m} onderdelen met lessen",
  "factObjectives": "Lessen voor {n} van de {m} doelen",
- "factNear": "{n} waar onze lessen op voorbereiden of verder in gaan",
+ "factNear": "{n} waar onze lessen op voorbereiden of op voortbouwen",
  "factOpen": "{n} nog zonder lessen",
  "factLessons": "{n} lessen",
  "printButton": "Print het overzicht",
@@ -34,6 +34,9 @@
  "groupsTitle": "De doelen",
  "partCount": "Lessen voor {taught} van de {objectives} doelen in dit onderdeel",
  "unitLine": "{unit} ({grade})",
+ "unitFold": "{unit}: {n} lessen",
+ "unitFold_one": "{unit}: 1 les",
+ "unitFoldAll": "Alle lessen van {unit}",
  "lessonLink": "Les {n}: {title}",
  "lessonUnit": "in het blok {unit}",
  "lessonUnitOther": "in het blok {unit} ({grade})",
@@ -47,5 +50,6 @@
  "moreTitle": "Andere overzichten",
  "allPages": "Alle overzichten",
  "unitsLink": "Alle lessenseries",
- "pilotBanner": "Voorbeeld van de opmaak. Geen enkele pagina verwijst hiernaar, en zoekmachines wordt gevraagd deze pagina niet te tonen."
+ "pilotBanner": "Voorbeeld van de opmaak. Geen enkele pagina verwijst hiernaar, en zoekmachines wordt gevraagd deze pagina niet te tonen.",
+ "lead_kerndoelen-2026-nederlands": "De kerndoelen Nederlands van 2026, elk met onze lessen en werkbladen: letters leren, lezen, schrijven, spreken en luisteren. De kerndoelen gelden voor het hele basisonderwijs, van groep 1 tot en met 8. In de eerste groepen wordt aan de meeste nog maar een begin gemaakt."
 }

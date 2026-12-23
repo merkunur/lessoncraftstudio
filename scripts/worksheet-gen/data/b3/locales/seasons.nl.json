@@ -31,7 +31,9 @@
     "autumn",
     "winter"
   ],
-  "veto": [],
+  "veto": [
+    { "theme": "spring", "noun": "duckling", "reason": "the drawing is a duck, and a duck is there all year (nl teacher review 2026-12-23)" }
+  ],
   "override": {},
   "legend": {
     "winter": "codeBlue",

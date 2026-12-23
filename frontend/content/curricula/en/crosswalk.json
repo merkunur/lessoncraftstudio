@@ -9721,6 +9721,21 @@
    "none": "the point names no standard of these documents (\"READINESS:harvest-festival\")",
    "by": "code"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -10594,6 +10609,22 @@
   "P:forest-bingo": {
    "none": "the point names no standard of these documents (\"READINESS:forest-bingo\")",
    "by": "code"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "1:five-senses": {
    "rows": [
@@ -13373,6 +13404,26 @@
    ],
    "by": "review",
    "noneSchool": "Pretend play is a goal of the Head Start ELOF (P-ATL 13); C3 names buying and choosing in grades K-2 (D2.Eco.1.K-2) as a choice, not as play."
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "K:community-helpers": {
    "rows": [
@@ -18683,6 +18734,30 @@
     }
    ],
    "by": "review"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:put-materials-back": {
    "rows": [

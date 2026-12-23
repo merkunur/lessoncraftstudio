@@ -81,8 +81,131 @@
     "milk": "Mehrweg-Pfandflasche aus Glas: zurück in den Laden, kein Altglas",
     "saucepan": "Metallschrott: Wertstoffhof oder Sperrmüll, keine Tonne auf dem Blatt",
     "bolt": "Metallteil: Wertstoffhof, keine Tonne auf dem Blatt",
-    "nut": "Metallteil: Wertstoffhof, keine Tonne auf dem Blatt"
+    "nut": "Metallteil: Wertstoffhof, keine Tonne auf dem Blatt",
+    "honey": "das Glas auf dem Bild ist voll; alles auf dem Blatt ist leer",
+    "jam": "das Glas auf dem Bild ist voll Marmelade; alles auf dem Blatt ist leer",
+    "cereal": "die Packung auf dem Bild ist voll; alles auf dem Blatt ist leer",
+    "glue": "die Klebeflasche sieht voll aus und hat eine Kappe aus anderem Material",
+    "can": "die Dose auf dem Bild ist zu; die leere, offene Konservendose steht dafür da",
+    "package": "ein Paket mit Schnur und Briefmarke ist unterwegs, es ist nicht leer"
   },
+  "extraItemsOn": [
+    "K-357",
+    "K-366",
+    "K-367"
+  ],
+  "extraItems": [
+    {
+      "id": "tidning",
+      "theme": "recycling-art-sv",
+      "noun": "tidning",
+      "vocabKey": "own:tidning",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-tidning",
+      "picOpened": true,
+      "note": "eine Zeitung"
+    },
+    {
+      "id": "ritpapper",
+      "theme": "recycling-art-sv",
+      "noun": "ritpapper",
+      "vocabKey": "own:ritpapper",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-ritpapper",
+      "picOpened": true,
+      "note": "ein Kinderbild auf einem Blatt Papier"
+    },
+    {
+      "id": "aggkartong",
+      "theme": "recycling-art-sv",
+      "noun": "aggkartong",
+      "vocabKey": "own:aggkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-aggkartong",
+      "picOpened": true,
+      "note": "ein leerer Eierkarton"
+    },
+    {
+      "id": "toarulle",
+      "theme": "recycling-art-sv",
+      "noun": "toarulle",
+      "vocabKey": "own:toarulle",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-toarulle",
+      "picOpened": true,
+      "note": "eine leere Klopapierrolle"
+    },
+    {
+      "id": "glasburk",
+      "theme": "recycling-art-sv",
+      "noun": "glasburk",
+      "vocabKey": "own:glasburk",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasburk",
+      "picOpened": true,
+      "note": "ein leeres Schraubglas"
+    },
+    {
+      "id": "glasflaska",
+      "theme": "recycling-art-sv",
+      "noun": "glasflaska",
+      "vocabKey": "own:glasflaska",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasflaska",
+      "picOpened": true,
+      "note": "eine leere Glasflasche ohne Pfand"
+    },
+    {
+      "id": "yoghurtburk",
+      "theme": "recycling-art-sv",
+      "noun": "yoghurtburk",
+      "vocabKey": "own:yoghurtburk",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-yoghurtburk",
+      "picOpened": true,
+      "note": "ein leerer Joghurtbecher"
+    },
+    {
+      "id": "plastpase",
+      "theme": "recycling-art-sv",
+      "noun": "plastpase",
+      "vocabKey": "own:plastpase",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-plastpase",
+      "picOpened": true,
+      "note": "eine leere Plastiktüte (Verpackung)"
+    },
+    {
+      "id": "konservburk",
+      "theme": "recycling-art-sv",
+      "noun": "konservburk",
+      "vocabKey": "own:konservburk",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-konservburk",
+      "picOpened": true,
+      "note": "eine leere, offene Konservendose"
+    },
+    {
+      "id": "folieform",
+      "theme": "recycling-art-sv",
+      "noun": "folieform",
+      "vocabKey": "own:folieform",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-folieform",
+      "picOpened": true,
+      "note": "eine leere Aluschale"
+    }
+  ],
   "materialWords": {
     "paper": "Papier",
     "cardboard": "Pappe",

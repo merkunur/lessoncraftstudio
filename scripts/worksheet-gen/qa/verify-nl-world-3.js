@@ -41,7 +41,7 @@ const PLACE = {
   'G3-068': { 'de ingang': [174, 217], 'een draagsteen': [28, 215], 'een deksteen': [84, 45] },
   'G3-070': { 'een hoektoren': [26, 143], 'de ophaalbrug': [288, 277], 'de kantelen': [200, 45], 'de poort': [262, 183], 'de gracht': [58, 267] },
   'G3-074': { 'de molen': [186, 33], 'de ringvaart': [64, 165], 'de sloot': [277, 237], 'de dijk': [212, 137], 'het lage land': [316, 221] },
-  'G3-215': { 'het ellebooggewricht': [118, 210], 'de buigspier': [170, 33], 'het bot van de bovenarm': [22, 91], 'de strekspier': [18, 151] },
+  'G3-215': { 'het ellebooggewricht': [121, 206], 'de buigspier': [182, 36], 'het bot van de bovenarm': [34, 94], 'de strekspier': [30, 154] },
   'G3-217': { 'de mond': [212, 61], 'de dikke darm': [26, 267], 'de slokdarm': [36, 125], 'de maag': [244, 181], 'de dunne darm': [246, 257] },
   'G3-420': { 'de boogbrug': [228, 24], 'de hangbrug': [18, 194], 'de balkbrug': [18, 24], 'de ophaalbrug': [228, 194] },
   'G3-423': { brandstof: [214, 236], zuurstof: [74, 152], warmte: [256, 152] },

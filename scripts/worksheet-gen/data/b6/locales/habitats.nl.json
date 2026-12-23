@@ -21,7 +21,7 @@
     "rainforest": "Regenwoud"
   },
   "adapt": {
-    "camel-hump": "In zijn bult zit vet, zo kan hij heel lang zonder eten.",
+    "camel-hump": "In zijn bulten zit vet, zo kan hij heel lang zonder eten.",
     "giraffe-neck": "Met zijn lange nek kan hij de blaadjes hoog in de bomen pakken.",
     "elephant-trunk": "Met zijn lange slurf zuigt hij water op en pakt hij zijn eten.",
     "penguin-flippers": "Zijn vleugels zijn flippers: hij zwemt er snel mee in het ijskoude water, maar kan niet vliegen.",
@@ -253,8 +253,8 @@
       "instruction": "Omcirkel bij elk dier het eten dat het eet en het huis waarin het woont."
     },
     "G2-381": {
-      "title": "Mijn leefgebied onderzoeken: teken en schrijf",
-      "instruction": "Teken in het plaatje drie dieren die hier wonen, schrijf hun namen en een plant die hier groeit op en omcirkel het woord dat bij dit leefgebied past."
+      "title": "Mijn leefplek onderzoeken: teken en schrijf",
+      "instruction": "Teken in het plaatje drie dieren die hier wonen, schrijf hun namen en een plant die hier groeit op en omcirkel het woord dat bij deze leefplek past."
     }
   }
 }

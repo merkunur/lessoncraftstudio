@@ -13890,6 +13890,58 @@
   "1:numbers-in-play-nature-music": {
    "none": "counting small sets of the surroundings is a process of preschool; the processes of first grade start with the numbers to 100",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "F2.ENS.2.GP3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "F2.SPC.3.GP2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child marks what belongs to 17 May, colours the flag, counts things in the parade and draws itself in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what belongs to lessons and what to the after-school programme and puts the school day in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:looking-forward-to-school": {
+   "none": "no content of the Mexican programme for these grades asks for expectations of school before the first day",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:goodbye-kindergarten": {
+   "none": "no content of the Mexican programme for these grades asks for saying goodbye to kindergarten",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

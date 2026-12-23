@@ -6,6 +6,7 @@
   "exemplar": "animals",
   "remergeAcrossSyllable": [
     "alligator",
+    "angel",
     "apple",
     "baker",
     "balloon",
@@ -22,8 +23,10 @@
     "dice",
     "dishwasher",
     "drum",
+    "finger",
     "flip-flops",
     "frog",
+    "garland",
     "gazelle",
     "gecko",
     "girl",
@@ -49,6 +52,7 @@
     "raindrop",
     "satellite",
     "scarecrow",
+    "singer",
     "slippers",
     "sunflower",
     "sunglasses",
@@ -136,6 +140,7 @@
     "excited",
     "eyelashes",
     "fishing",
+    "flamingo",
     "forehead",
     "forest",
     "forklift",
@@ -148,6 +153,7 @@
     "green",
     "gymnastics",
     "halloween",
+    "handbag",
     "happy",
     "harvest",
     "heater",
@@ -164,6 +170,7 @@
     "jumping",
     "jumpsuit",
     "jupiter",
+    "kangaroo",
     "kitchen",
     "lake",
     "lemon",
@@ -171,6 +178,7 @@
     "lime",
     "lollipop",
     "macaron",
+    "mango",
     "mars",
     "medal",
     "medicine",
@@ -265,6 +273,7 @@
     "us",
     "velociraptor",
     "venus",
+    "vest",
     "wallet",
     "watch",
     "white",
@@ -272,9 +281,7 @@
     "writing",
     "xylophone",
     "yacht",
-    "yellow",
-    "handbag",
-    "vest"
+    "yellow"
   ],
   "bank": {
     "acorn": [
@@ -320,11 +327,10 @@
     ],
     "angel": [
       [
-        "e",
-        "n"
+        "e"
       ],
       [
-        "g",
+        "ng",
         "e",
         "l"
       ]
@@ -378,7 +384,8 @@
     ],
     "apron": [
       [
-        "sch",
+        "s",
+        "ch",
         "o",
         "r",
         "t"
@@ -715,7 +722,8 @@
       [
         "b",
         "a",
-        "nk"
+        "n",
+        "k"
       ]
     ],
     "bicycle": [
@@ -1383,7 +1391,8 @@
     ],
     "chimney": [
       [
-        "sch",
+        "s",
+        "ch",
         "oo",
         "r"
       ],
@@ -2079,7 +2088,8 @@
       [
         "w",
         "e",
-        "nk"
+        "n",
+        "k"
       ],
       [
         "b",
@@ -2188,17 +2198,17 @@
       [
         "v",
         "i",
-        "nk"
+        "n",
+        "k"
       ]
     ],
     "finger": [
       [
         "v",
-        "i",
-        "n"
+        "i"
       ],
       [
-        "g",
+        "ng",
         "e",
         "r"
       ]
@@ -2235,22 +2245,6 @@
         "l",
         "a",
         "g"
-      ]
-    ],
-    "flamingo": [
-      [
-        "f",
-        "l",
-        "a"
-      ],
-      [
-        "m",
-        "i",
-        "n"
-      ],
-      [
-        "g",
-        "o"
       ]
     ],
     "flashlight": [
@@ -2388,11 +2382,10 @@
       [
         "s",
         "l",
-        "i",
-        "n"
+        "i"
       ],
       [
-        "g",
+        "ng",
         "e",
         "r"
       ]
@@ -2521,7 +2514,8 @@
         "d"
       ],
       [
-        "sch",
+        "s",
+        "ch",
         "oe",
         "n"
       ]
@@ -2534,7 +2528,8 @@
         "d"
       ],
       [
-        "sch",
+        "s",
+        "ch",
         "oe"
       ],
       [
@@ -2640,7 +2635,8 @@
         "p",
         "r",
         "i",
-        "nk"
+        "n",
+        "k"
       ],
       [
         "h",
@@ -3077,21 +3073,6 @@
         "s",
         "a",
         "p"
-      ]
-    ],
-    "kangaroo": [
-      [
-        "k",
-        "a",
-        "n"
-      ],
-      [
-        "g",
-        "oe"
-      ],
-      [
-        "r",
-        "oe"
       ]
     ],
     "kayak": [
@@ -3560,17 +3541,6 @@
         "oe"
       ]
     ],
-    "mango": [
-      [
-        "m",
-        "a",
-        "n"
-      ],
-      [
-        "g",
-        "o"
-      ]
-    ],
     "map": [
       [
         "k",
@@ -3922,7 +3892,8 @@
     ],
     "notebook": [
       [
-        "sch",
+        "s",
+        "ch",
         "r",
         "i",
         "f",
@@ -4252,7 +4223,8 @@
         "n"
       ],
       [
-        "sch",
+        "s",
+        "ch",
         "i"
       ],
       [
@@ -5014,7 +4986,8 @@
         "r"
       ],
       [
-        "sch",
+        "s",
+        "ch",
         "r",
         "i"
       ],
@@ -5033,7 +5006,8 @@
     ],
     "scissors": [
       [
-        "sch",
+        "s",
+        "ch",
         "aa",
         "r"
       ]
@@ -5070,7 +5044,8 @@
     ],
     "seashell": [
       [
-        "sch",
+        "s",
+        "ch",
         "e",
         "l",
         "p"
@@ -5095,7 +5070,8 @@
     ],
     "sheep": [
       [
-        "sch",
+        "s",
+        "ch",
         "aa",
         "p"
       ]
@@ -5105,26 +5081,30 @@
         "p",
         "l",
         "a",
-        "nk"
+        "n",
+        "k"
       ]
     ],
     "ship": [
       [
-        "sch",
+        "s",
+        "ch",
         "i",
         "p"
       ]
     ],
     "shoe": [
       [
-        "sch",
+        "s",
+        "ch",
         "oe",
         "n"
       ]
     ],
     "shovel": [
       [
-        "sch",
+        "s",
+        "ch",
         "o",
         "p"
       ]
@@ -5144,11 +5124,10 @@
     "singer": [
       [
         "z",
-        "a",
-        "n"
+        "a"
       ],
       [
-        "g",
+        "ng",
         "e",
         "r"
       ]
@@ -5316,12 +5295,14 @@
         "d",
         "r",
         "a",
-        "nk"
+        "n",
+        "k"
       ]
     ],
     "spade": [
       [
-        "sch",
+        "s",
+        "ch",
         "e",
         "p"
       ],
@@ -5401,7 +5382,8 @@
     "squid": [
       [
         "i",
-        "nk",
+        "n",
+        "k",
         "t"
       ],
       [
@@ -5584,7 +5566,8 @@
         "p",
         "l",
         "a",
-        "nk"
+        "n",
+        "k"
       ]
     ],
     "suspenders": [
@@ -5659,7 +5642,8 @@
     ],
     "swing": [
       [
-        "sch",
+        "s",
+        "ch",
         "o"
       ],
       [
@@ -5927,7 +5911,8 @@
         "d"
       ],
       [
-        "sch",
+        "s",
+        "ch",
         "i",
         "l",
         "d"
@@ -6045,7 +6030,8 @@
     ],
     "turtle": [
       [
-        "sch",
+        "s",
+        "ch",
         "i",
         "l",
         "d"
@@ -6375,7 +6361,6 @@
   "texBoundary": [
     "acorn",
     "airplane",
-    "angel",
     "angelfish",
     "antelope",
     "armadillo",
@@ -6454,15 +6439,12 @@
     "face",
     "fan",
     "ferry",
-    "finger",
     "firefighter",
-    "flamingo",
     "flashlight",
     "florist",
     "foal",
     "fridge",
     "gardener",
-    "garland",
     "garlic",
     "gerbil",
     "gingerbread",
@@ -6494,7 +6476,6 @@
     "jeans",
     "jet",
     "judge",
-    "kangaroo",
     "kayak",
     "kettle",
     "key",
@@ -6519,7 +6500,6 @@
     "magpie",
     "mailbox",
     "manatee",
-    "mango",
     "marigold",
     "mask",
     "mechanic",
@@ -6586,7 +6566,6 @@
     "seal",
     "seaweed",
     "shrimp",
-    "singer",
     "sink",
     "slide",
     "slug",

@@ -41,7 +41,7 @@ add('G3-119',
   Q('Dans une fiche d\'identité, où écrit-on « la forêt » ?', 'milieu de vie | nourriture | corps'),
   Q('Que cherche-t-on pour savoir comment un animal se déplace ?', 'ses pattes ou ses ailes | la forme de ses yeux | la couleur de son dos'),
   P('Quel animal a pour milieu de vie la mare ?', '~gerris=(le gerris) | ~taupe=(la taupe) | ~criquet=(le criquet)'),
-  V(true, 'Une plante peut avoir une fiche d\'identité, elle aussi.'), V(false, 'Dans une fiche, on écrit si l\'animal est gentil ou méchant.'), V(true, 'La taille s\'écrit avec un nombre et une unité.'), V(false, 'Deux animaux de la même forêt mangent forcément la même chose.'));
+  V(true, 'Une plante peut avoir une fiche d\'identité, elle aussi.'), V(false, 'Dans une fiche, on écrit si l\'animal est gentil ou méchant.'), V(true, 'La taille s\'écrit avec un nombre et une unité.'), V(false, 'Le lapin et le renard mangent la même chose.'));
 add('G3-120',
   P('Qui a six pattes ?', '~scarabee6=le scarabée | ~araignee8=l\'araignée | ~iule=l\'iule'),
   Q('Le hérisson et le chat ont des poils et allaitent leurs petits. Ce sont des :', 'mammifères | insectes | oiseaux'),
@@ -59,13 +59,13 @@ add('G3-121',
   Q('Combien de pattes a un insecte ?', 'six | huit | dix'),
   P('Quel bocal montre un sol où les vers ont travaillé ?', '~bocal2=(les couches sont mélangées) | ~bocal1=(les couches sont bien rangées)'),
   Q('À quoi servent les galeries des vers de terre ?', 'à laisser passer l\'air et l\'eau | à garder la chaleur du soleil | à cacher des graines'),
-  V(true, 'Le sol abrite des animaux et des champignons.'), V(false, 'Le sol est fait seulement de pierres et de sable.'), V(true, 'Après l\'observation, on remet les petites bêtes à leur place.'), V(false, 'Un sol sans petites bêtes nourrit mieux les plantes.'));
+  V(true, 'Le sol abrite des animaux et des champignons.'), V(false, 'Le sol ne contient ni eau ni petites bêtes.'), V(true, 'Après l\'observation, on remet les petites bêtes à leur place.'), V(false, 'Un sol sans petites bêtes nourrit mieux les plantes.'));
 add('G2-023',
   P('Quelle feuille est au début de sa décomposition ?', '~lf1=(la feuille entière) | ~lf3=(la feuille en dentelle) | ~lf4=(les miettes de feuille)'),
   Q('Qui transforme les feuilles mortes ?', 'les petites bêtes et les champignons | les écureuils et les oiseaux | le soleil et le vent'),
   Q('Que devient la feuille à la fin ?', 'de l\'humus | du sable | une nouvelle feuille', '~lf4'),
   Q('À quoi sert l\'humus ?', 'à nourrir les plantes | à arrêter la pluie | à faire du feu', '~lf5'),
-  V(true, 'Une feuille met plusieurs mois à se décomposer.'), V(false, 'Une feuille morte ne sert plus à rien dans la forêt.'), V(true, 'Sans décomposeurs, les feuilles s\'entasseraient.'), V(false, 'Un sac en plastique se décompose aussi vite qu\'une feuille.'));
+  V(true, 'Une feuille met plusieurs mois à se décomposer.'), V(false, 'Une feuille morte reste entière pendant cent ans.'), V(true, 'Sans décomposeurs, les feuilles s\'entasseraient.'), V(false, 'Un sac en plastique se décompose aussi vite qu\'une feuille.'));
 
 /* 3 solides, liquides, eau (semaines 8 à 11) */
 add('G2-690',
@@ -85,13 +85,14 @@ add('G3-719',
   Q('Le glaçon devient de l\'eau. C\'est :', 'la fusion | la solidification | la condensation', '~glaconfond'),
   Q('Des gouttes se forment sur une vitre froide. C\'est :', 'la condensation | la fusion | la solidification', '~vitrebuee'),
   Q('À quelle température l\'eau gèle-t-elle ?', 'à 0 °C | à 10 °C | à 100 °C'),
+  Q('L\'eau de la flaque part dans l\'air. C\'est :', 'l\'évaporation | la condensation | la solidification'),
   V(true, 'La vapeur d\'eau est un gaz que l\'on ne voit pas.'), V(false, 'Quand l\'eau gèle, elle devient une autre matière.'), V(true, 'L\'eau devient solide quand elle gèle.'), V(false, 'Le petit nuage blanc au-dessus de la casserole est de la vapeur, un gaz.', '~casserole3'));
 add('G2-744',
   P('Quel dessin a été fait en dernier ?', '~flq4=(la flaque la plus petite) | ~flq2=(la flaque un peu réduite) | ~flq1=(la grande flaque)'),
   Q('Il fait soleil, la flaque disparaît. Où est l\'eau ?', 'dans l\'air | dans le Soleil | nulle part'),
   Q('Pourquoi trace-t-on le bord de la flaque à la craie ?', 'pour voir si elle rétrécit | pour la garder toute la journée | pour empêcher l\'eau de couler', '~flq2'),
   Q('Où le linge sèche-t-il le plus vite ?', 'au soleil et au vent | dans un placard fermé | dans une cave humide', '~linge3'),
-  V(true, 'Le linge peut sécher dans une pièce, sans soleil.'), V(false, 'L\'eau s\'évapore seulement quand elle bout.'), V(true, 'La même flaque sèche plus lentement à l\'ombre.'), V(false, 'Quand la flaque a séché, son eau n\'existe plus.'));
+  V(true, 'Le linge peut sécher dans une pièce, sans soleil.'), V(false, 'L\'eau d\'une flaque bout avant de s\'évaporer.'), V(true, 'La même flaque sèche plus lentement à l\'ombre.'), V(false, 'Quand la flaque a séché, son eau n\'existe plus.'));
 add('G3-385',
   Q('Comment l\'eau de la mer monte-t-elle dans l\'air ?', 'par évaporation | par la pluie | par les rivières'),
   Q('De quoi est fait un nuage ?', 'de fines gouttes d\'eau | de fumée blanche | de vapeur que l\'on voit'),
@@ -111,7 +112,7 @@ add('G3-124',
   Q('Pour savoir quel vase contient le plus d\'eau, que faut-il faire ?', 'les verser dans le même verre gradué | choisir le vase le plus haut | choisir le vase le plus large'),
   Q('1 litre, c\'est la même chose que :', '100 cL | 10 cL | 1 000 cL'),
   Q('La même eau monte plus haut dans ce vase. Pourquoi ?', 'le vase est plus étroit | il y a plus d\'eau | le vase est plus lourd', '~vhaut'),
-  V(true, 'Le volume ne change pas quand on verse l\'eau sans en perdre.'), V(false, 'Le niveau le plus haut montre toujours le plus grand volume.'), V(true, '50 cL est la moitié d\'un litre.'), V(false, 'Verser l\'eau dans un récipient large enlève de l\'eau.'));
+  V(true, 'Le volume ne change pas quand on verse l\'eau sans en perdre.'), V(false, 'Dans un verre étroit, l\'eau monte plus haut, donc il y en a plus.'), V(true, '50 cL est la moitié d\'un litre.'), V(false, 'Verser l\'eau dans un récipient large enlève de l\'eau.'));
 add('G3-721',
   Q('Une douche utilise 60 L, un bain 150 L. Combien de litres de moins pour la douche ?', '90 L | 210 L | 110 L'),
   Q('Quel geste économise l\'eau ?', 'fermer le robinet en se savonnant | laisser couler l\'eau pour qu\'elle soit froide | laver un seul verre en machine'),
@@ -192,7 +193,7 @@ add('G3-604',
   Q('Que fait-on une heure avant de dormir ?', 'on range les écrans | on commence un jeu vidéo | on court'),
   Q('Adam se couche à 20 h 30 et se lève à 7 h. Combien de temps dort-il à peu près ?', '10 h 30 min | 8 h 30 min | 13 h 30 min'),
   Q('Combien de temps devrait-on bouger par jour ?', 'au moins 1 heure | au moins 5 minutes | au moins 10 minutes'),
-  V(true, 'Aller à l\'école à pied compte comme activité physique.'), V(false, 'La lumière des écrans aide à s\'endormir.'), V(true, 'Le corps grandit pendant le sommeil.'), V(false, 'Le week-end remplace tout le sommeil de la semaine.'));
+  V(true, 'Aller à l\'école à pied compte comme activité physique.'), V(false, 'La lumière des écrans aide à s\'endormir.'), V(true, 'Le corps grandit pendant le sommeil.'), V(false, 'Le week-end, on fait une réserve de sommeil pour la semaine.'));
 add('G3-419',
   Q('Dans la liste des ingrédients, que montre le premier ?', 'celui qui est en plus grande quantité | celui qui est le meilleur | celui qui coûte le plus'),
   Q('Ingrédients : sucre, farine, beurre, œufs. Lequel est en plus grande quantité ?', 'le sucre | la farine | les œufs'),
@@ -224,13 +225,13 @@ add('G2-851',
   Q('Le minuteur, la montre et le sablier répondent au même besoin. Lequel ?', 'mesurer une durée | mesurer une longueur | s\'éclairer la nuit', '~minuteur3'),
   Q('Quel est le besoin auquel répond un nichoir ?', 'abriter des oiseaux | nourrir des oiseaux | ranger des outils', '~nichoir3'),
   P('Pour un tout-petit qui a peur du noir, quel objet choisir ?', '~veilleuse3=la veilleuse | ~bougie3=la bougie | ~lampefront=la lampe frontale'),
-  V(true, 'Un même besoin peut avoir plusieurs solutions.'), V(false, 'L\'objet le plus cher répond toujours mieux au besoin.'), V(true, 'On choisit un matériau selon l\'usage de l\'objet.'), V(false, 'Un objet ancien ne répond plus à aucun besoin.'));
+  V(true, 'Un même besoin peut avoir plusieurs solutions.'), V(false, 'L\'objet le plus cher répond toujours mieux au besoin.'), V(true, 'On choisit un matériau selon l\'usage de l\'objet.'), V(false, 'Avant l\'ampoule, on n\'avait pas besoin de s\'éclairer.'));
 add('G3-421',
   P('Quel pont porte le plus de pièces ?', '~pontacc9=(le pont en accordéon) | ~pontplat3=(le pont plat)'),
   Q('On teste trois ponts. Que garde-t-on pareil ?', 'la feuille et l\'écart | la forme du pont | rien du tout'),
   Q('Le pont A porte 3 pièces, le pont B en porte 11. Lequel est le plus résistant ?', 'le pont B | le pont A | les deux pareil'),
   Q('Comment rendre une feuille plus résistante ?', 'la plier | la couper en deux | la mouiller'),
-  V(true, 'La forme change la résistance.'), V(false, 'Un essai raté ne sert à rien.'), V(true, 'Une charge posée au milieu fait plus plier le pont.'), V(false, 'Pour comparer, on change la feuille et la forme en même temps.'));
+  V(true, 'La forme change la résistance.'), V(false, 'Un essai raté oblige à abandonner.'), V(true, 'Une charge posée au milieu fait plus plier le pont.'), V(false, 'Pour comparer, on change la feuille et la forme en même temps.'));
 add('G3-210',
   Q('Le robot regarde vers le haut. Il pivote à droite. Vers où regarde-t-il ?', 'vers la droite | vers la gauche | vers le bas'),
   Q('Avancer de 3 cases, pivoter à droite, avancer de 2 cases. Combien de cases le robot a-t-il parcourues ?', '5 cases | 3 cases | 6 cases'),
@@ -304,7 +305,7 @@ add('G3-393',
   Q('Quelles pattes poussent en premier chez le têtard ?', 'les pattes arrière | les pattes avant | les quatre ensemble'),
   Q('Qu\'ont en commun le papillon et la grenouille ?', 'ils changent de forme | ils vivent dans la mare | ils ont quatre pattes'),
   Q('Où la grenouille pond-elle ses œufs ?', 'dans l\'eau | dans un nid | sous une feuille d\'arbre'),
-  V(true, 'La queue du têtard disparaît peu à peu.'), V(false, 'Le têtard est le petit d\'un poisson.'), V(true, 'La grenouille adulte respire avec des poumons.'), V(false, 'Le chat se métamorphose, lui aussi.'));
+  V(true, 'La queue du têtard finit par disparaître entièrement.'), V(false, 'Le têtard est le petit d\'un poisson.'), V(true, 'La grenouille adulte respire avec des poumons.'), V(false, 'Le chat se métamorphose, lui aussi.'));
 add('G3-128',
   Q('Pourquoi le criquet mue-t-il ?', 'sa peau dure ne grandit pas | il a trop chaud | il veut changer de couleur', '~criquetmue'),
   Q('Quel animal mue pour grandir ?', 'le criquet | le chat | la poule'),
@@ -317,7 +318,7 @@ add('G3-127',
   Q('Une plante mesure 3 cm la semaine 1, 8 cm la semaine 2, 10 cm la semaine 3. Quand a-t-elle le plus poussé ?', 'entre les semaines 1 et 2 | entre les semaines 2 et 3 | autant les deux fois'),
   Q('Sur le graphique, la ligne est plate. Que fait la plante ?', 'elle ne grandit pas | elle grandit vite | elle rétrécit'),
   V(true, 'On mesure la même plante chaque semaine.'), V(false, 'On peut mesurer une fois au printemps et une fois en été pour voir chaque semaine.'), V(true, 'On écrit la date à côté de la mesure.'), V(false, 'Deux graines semées le même jour donnent deux plantes de même taille.'));
-T['G3-127'][5] = V(false, 'Pour suivre la croissance, une seule mesure suffit.');
+T['G3-127'][5] = V(false, 'Pour suivre la croissance, on mesure une plante différente chaque jour.');
 
 /* 10 milieux et chaînes alimentaires (semaines 32 à 36) */
 add('G3-712',
@@ -325,7 +326,7 @@ add('G3-712',
   Q('Quel étage est entre les herbes et les grands arbres ?', 'les arbustes | le sol | la mousse'),
   Q('Qu\'est-ce qui pousse à l\'étage le plus bas ?', 'la mousse | le chêne | le noisetier'),
   Q('Sous de grands arbres serrés, il y a peu d\'herbe. Pourquoi ?', 'il manque de la lumière | il y a trop d\'air | il y a trop d\'oiseaux'),
-  V(true, 'Un même animal peut passer d\'un étage à l\'autre.'), V(false, 'Personne ne vit dans le sol de la forêt.'), V(true, 'Un arbuste est plus petit qu\'un chêne adulte.'), V(false, 'Les étages de la forêt reçoivent tous la même lumière.'));
+  V(true, 'Un même animal peut passer d\'un étage à l\'autre.'), V(false, 'Personne ne vit dans le sol de la forêt.'), V(true, 'Un arbuste est plus petit qu\'un chêne adulte.'), V(false, 'Au pied des arbres, il y a plus de lumière qu\'en haut.'));
 add('G3-224',
   P('Qui marche sur l\'eau de la mare ?', '~gerris=le gerris | ~larvedytique=la larve de dytique | ~truite=la truite'),
   P('Qui guette les poissons au bord de l\'eau ?', '~heroncendre=le héron | ~taupe=la taupe | ~criquet=le criquet'),
@@ -352,7 +353,7 @@ add('G3-598',
   P('Lequel est caché sur le sable ?', '~cachsole=(la sole) | ~cachpapillon=(le papillon) | ~cachgrenouille=(la grenouille)'),
   Q('À quoi sert la couleur de cette grenouille ?', 'à ne pas être vue | à faire peur | à avoir chaud', '~cachgrenouille'),
   Q('Le lièvre reste immobile dans le champ. Pourquoi ?', 'il est plus difficile à voir | il dort jusqu\'au soir | il mange sans bouger', '~cachlievre'),
-  V(true, 'Un chasseur peut se camoufler, lui aussi.'), V(false, 'L\'animal choisit chaque matin sa couleur.'), V(true, 'Sur un autre fond, l\'animal camouflé se voit mieux.'), V(false, 'Seuls les insectes se camouflent.'));
+  V(true, 'Un chasseur peut se camoufler, lui aussi.'), V(false, 'L\'animal choisit chaque matin sa couleur.'), V(true, 'Sur un autre fond, l\'animal camouflé se voit mieux.'), V(false, 'Un animal se camoufle pour se faire remarquer.'));
 add('G3-225',
   Q('Comment s\'appelle la partie de la plage que la mer couvre et découvre ?', 'l\'estran | la dune | la falaise'),
   P('Qui s\'accroche au rocher avec son pied ?', '~patelle=la patelle | ~crevette3=la crevette | ocean life/crab=le crabe'),

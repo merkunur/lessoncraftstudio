@@ -47,6 +47,13 @@ const PAGES = [
     metaTitle: 'Taaldoelen kleuters groep 1-2: SLO-doelen en lessen',
     metaDescription: 'De taaldoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: luisteren, vertellen, gesprekken, boeken, klanken en eerste letters, met onze lessen.',
   },
+  // (nl-units-world-1, 2026-12-23) oriëntatie op jezelf en de wereld: one page for all groups, in with the first live world units (run this script and assemble.js after going live)
+  {
+    when: 'nl1-nt-dieren-dichtbij', id: 'kerndoelen-wereld', registry: 'nl', framework: 'kerndoelen-2006-orientatie', partBy: 'label', subject: 'science', grades: ['1-8'], gradeLabel: 'world',
+    names: { KD34: 'Gezondheid', KD35: 'Verkeer, geld en samen leven', KD36: 'Bestuur en burgerschap', KD37: 'Respect en regels', KD38: 'Geloof en feesten', KD39: 'Milieu', KD40: 'Planten en dieren', KD41: 'Bouw van plant, dier en mens', KD42: 'Onderzoek doen', KD43: 'Weer en klimaat', KD44: 'Hoe dingen werken', KD45: 'Ontwerpen en maken', KD46: 'Aarde en zon', KD47: 'Omgevingen vergelijken', KD48: 'Leven met water', KD49: 'De wereld verdeeld', KD50: 'Kaart en atlas', KD51: 'Bronnen en tijd', KD52: 'Tijdvakken', KD53: 'Personen en gebeurtenissen' },
+    slug: 'kerndoelen-wereldorientatie-natuur-en-techniek',
+    title: 'world', metaTitle: 'world', metaDescription: 'world',
+  },
 ];
 // `when`: the page comes in once this unit is live
 const UNITS = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', '..', 'frontend', 'content', 'units', 'units.nl.json'), 'utf8')).units.filter((u) => u.status === 'live');
@@ -59,6 +66,11 @@ const KERNDOELEN = (label) => ({
   metaTitle: 'Kerndoelen Nederlands 2026: lessen voor ' + label.replace(/^groep (\d), .* en (\d)$/, 'groep $1 t/m $2'),
   metaDescription: 'De kerndoelen Nederlands van 2026 op een rij, met bij elk kerndoel onze lessen lezen, taal en schrijven voor ' + label + ' en wat er nog ontbreekt.',
 });
-const READY = PAGES.filter((p) => !p.when || LIVE.has(p.when)).map(({ when, ...p }) => (p.gradeLabel === 'literacy' ? { ...p, ...KERNDOELEN(groups('literacy')), gradeLabel: groups('literacy') } : p));
+const WORLD = (label) => ({
+  title: 'Kerndoelen oriëntatie op jezelf en de wereld: onze lessen voor ' + label,
+  metaTitle: 'Kerndoelen wereldoriëntatie: lessen voor ' + label,
+  metaDescription: 'Kerndoel 34 tot en met 53, met bij elk kerndoel onze lessen natuur en techniek en mens en maatschappij voor ' + label + ' en wat er ontbreekt.',
+});
+const READY = PAGES.filter((p) => !p.when || LIVE.has(p.when)).map(({ when, ...p }) => (p.gradeLabel === 'literacy' ? { ...p, ...KERNDOELEN(groups('literacy')), gradeLabel: groups('literacy') } : p.gradeLabel === 'world' ? { ...p, ...WORLD(groups('science')), gradeLabel: groups('science') } : p));
 module.exports = READY;
 if (require.main === module) require('./_write-defs.js')('nl', READY);

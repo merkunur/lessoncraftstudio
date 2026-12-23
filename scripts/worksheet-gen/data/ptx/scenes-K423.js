@@ -28,7 +28,7 @@ const SCENES = [
     [{ src: 'zoo animals bw/alligator', x: 338, y: 540, fit: 330 }]),
   copy('dino-valley', 2, 'Dinosaur Valley', [...Z.volcano(560, 690, 200, 300), ...Z.fern(70, 690, 220, 5), ...Z.fern(185, 690, 130, 4), ...Z.zz(14, 661, 700, 14, 12), cloud(150, 130, 160), cloud(420, 110, 150)],
     [{ src: 'zoo animals bw/dinosaur', x: 330, y: 680, fit: 245 }]),
-  copy('rosette', 2, 'The Prize Rosette', [{ m: 'bunting', a: [20, 655, 60, 30, 8] }, ...Z.crissFence(40, 635, 690, 70, 8), ...Z.pennant(70, 600, 160), ...Z.pennant(520, 600, 160)],
+  copy('rosette', 2, 'The Prize Ribbon', [{ m: 'bunting', a: [20, 655, 60, 30, 8] }, ...Z.crissFence(40, 635, 690, 70, 8), ...Z.pennant(70, 600, 160), ...Z.pennant(520, 600, 160)],
     [{ src: 'sports bw/rosette', x: 338, y: 330, fit: 300 }]),
   copy('birthday', 2, 'Party Hats', [{ m: 'bunting', a: [20, 655, 60, 30, 8] }, ...Z.cake(338, 560, 220, 150), ...Z.zz(14, 661, 690, 20, 12), { m: 'line', a: [[[14, 600], [661, 600]]] }],
     [{ src: 'toys bw/party_hat', x: 120, y: 560, fit: 200 }, { src: 'toys bw/party_hat', x: 560, y: 560, fit: 200, flip: true }]),

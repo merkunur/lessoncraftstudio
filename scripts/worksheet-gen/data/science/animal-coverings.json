@@ -119,8 +119,7 @@
     {
       "theme": "reptiles and Amphibians",
       "noun": "turtle",
-      "bin": "scales"
-    },
+      "bin": "scales", "retired": ["en","de","fr","sv","nl","no"]},
     {
       "theme": "reptiles and Amphibians",
       "noun": "alligator",

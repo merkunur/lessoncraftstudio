@@ -2570,7 +2570,7 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "leke",
+        "w": "krype",
         "tier": 1
       },
       {
@@ -2578,11 +2578,11 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "drikke",
+        "w": "skrive",
         "tier": 1
       },
       {
-        "w": "fly",
+        "w": "gå",
         "tier": 1
       },
       {
@@ -2614,7 +2614,7 @@ const WORD_CLASSES = {
         "tier": 2
       },
       {
-        "w": "fange",
+        "w": "hente",
         "tier": 2
       },
       {
@@ -2728,11 +2728,11 @@ const WORD_CLASSES = {
         "tier": 1
       },
       {
-        "w": "kort",
+        "w": "tørr",
         "tier": 1
       },
       {
-        "w": "stille",
+        "w": "sterk",
         "tier": 2
       },
       {

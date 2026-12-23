@@ -1,0 +1,4892 @@
+{
+ "$comment": "Dutch theme year for peuters and groep 1 (3 to 5): 40 themes of one week for the 40 weeks of the Dutch school year. A point names its exact pages (`pages`) or a type and its copies (`copies`: [copy, age]); `lines` are the SLO aanbodsdoelen for the young child (pre-fase) the activity works on. Read by scripts/units/year/place-ready-nl-themes-p.js.",
+ "units": [
+  {
+   "id": "nlp-welkom",
+   "slug": "welkom-in-de-groep-peuters-kleuters",
+   "title": "Welkom in de groep",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Welkom in de groep: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten voor de eerste schoolweken met peuters en kleuters: je eigen haakje zoeken, tellen wie er is, afspraken maken en het lokaal leren kennen.",
+   "weeks": 1,
+   "why": "Eerst de mensen, de plekken en een eigen plaatje. Niets gaat ervan uit dat een kind al weet hoe een groep werkt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-welkom",
+     "title": "Naar school",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-naarschool",
+      "leesboekjes-k631-naarschool"
+     ],
+     "titles": {
+      "leesboekjes-k629-naarschool": "Boekje: Naar school",
+      "leesboekjes-k631-naarschool": "Lees en praat: Naar school"
+     },
+     "lines": [
+      "JK.P.TAAL.5.1",
+      "JK.P.TAAL.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-welkom",
+     "title": "Wat staat er in onze klas?",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-klaslokaal-k324-30"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-klaslokaal-k324-30": "Woordkaartjes: in de klas"
+     },
+     "lines": [
+      "JK.P.TAAL.1.1",
+      "JK.P.TAAL.1.2",
+      "JK.P.KO.1.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "thema-welkom",
+     "title": "Wie zijn er vandaag?",
+     "types": [
+      "K-157"
+     ],
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k157-6"
+     ],
+     "lines": [
+      "JK.P.REK.2.1",
+      "JK.P.SEO.12.1",
+      "JK.P.SEO.4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "thema-welkom",
+     "title": "Mijn kapstok, mijn plaatje",
+     "types": [
+      "K-149"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.TAAL.7.6",
+      "JK.P.SEO.12.2",
+      "JK.P.OJW.2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-group-rules",
+     "id": "thema-welkom",
+     "title": "Zo doen wij dat in onze groep",
+     "types": [
+      "K-960"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k960-6"
+     ],
+     "lines": [
+      "JK.P.SEO.6.1",
+      "JK.P.SEO.6.2",
+      "JK.P.OJW.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "thema-welkom",
+     "title": "Het hondje en de bal: zoek de weg",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "doolhofpuzzels-k406"
+     ],
+     "titles": {
+      "doolhofpuzzels-k406": "Mijn eerste doolhof: de hond en zijn bal"
+     },
+     "lines": [
+      "JK.P.BEW.1.1",
+      "JK.P.BEW.6.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-ik",
+   "slug": "dit-ben-ik-peuters-kleuters",
+   "title": "Dit ben ik",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Dit ben ik: thema voor peuters en kleuters (3-5 jaar)",
+   "metaDescription": "{L} activiteiten over jezelf voor peuters en groep 1: je naam, je leeftijd op je vingers, wat je graag doet, wat je al kunt en een verjaardag om te vieren.",
+   "weeks": 1,
+   "why": "Na het wennen komt het kind zelf: naam, leeftijd en wat het leuk vindt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-ik",
+     "title": "Dit ben ik",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-ditbenik",
+      "leesboekjes-k631-ditbenik"
+     ],
+     "titles": {
+      "leesboekjes-k629-ditbenik": "Boekje: Dit ben ik",
+      "leesboekjes-k631-ditbenik": "Lees en praat: Dit ben ik"
+     },
+     "lines": [
+      "JK.P.SEO.3.1",
+      "JK.P.OJW.16.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-my-name",
+     "id": "thema-ik",
+     "title": "Mijn naam, mijn letters",
+     "types": [
+      "K-921"
+     ],
+     "pages": [
+      "letterkennis-makkelijk-k921-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.8.4",
+      "JK.P.TAAL.8.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "thema-ik",
+     "title": "Zo oud ben ik: tellen en springen",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.3.2",
+      "JK.P.REK.2.2",
+      "JK.P.BEW.3.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "thema-ik",
+     "title": "Dit vind ik leuk, dat vind ik niet leuk",
+     "types": [
+      "K-750"
+     ],
+     "pages": [
+      "dit-ben-ik-makkelijk-k750-6"
+     ],
+     "lines": [
+      "JK.P.SEO.2.2",
+      "JK.P.SEO.3.2",
+      "JK.P.SEO.8.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-ik",
+     "title": "Hoera, jarig! De taart",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k425-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k425-3": "Overtrekken en kleuren: de taart"
+     },
+     "lines": [
+      "JK.P.REK.1.1",
+      "JK.P.KO.2.3",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-spelen",
+   "slug": "samen-spelen-peuters-kleuters",
+   "title": "Samen spelen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Samen spelen: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten om samen te spelen met peuters en kleuters: om de beurt, elkaar begroeten, een ruzie oplossen, raden wat er weg is en spelletjes op het plein.",
+   "weeks": 1,
+   "why": "Nu ze elkaars naam kennen, ontstaan de eerste vriendschappen en de eerste ruzies om een auto.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-spelen",
+     "title": "Een doos voor twee",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-eendoosvoortwee",
+      "leesboekjes-k631-eendoosvoortwee"
+     ],
+     "titles": {
+      "leesboekjes-k629-eendoosvoortwee": "Boekje: Een doos voor twee",
+      "leesboekjes-k631-eendoosvoortwee": "Lees en praat: Een doos voor twee"
+     },
+     "lines": [
+      "JK.P.SEO.7.2",
+      "JK.P.SEO.7.1",
+      "JK.P.SEO.5.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "thema-spelen",
+     "title": "Hallo! Speel je mee?",
+     "types": [
+      "K-922"
+     ],
+     "pages": [
+      "dit-ben-ik-makkelijk-k922-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.4.1",
+      "JK.P.SEO.4.3",
+      "JK.P.SEO.8.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "thema-spelen",
+     "title": "Wat is er weg?",
+     "types": [
+      "K-768"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.12.3",
+      "JK.P.TAAL.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "thema-spelen",
+     "title": "Eerst jij, dan ik",
+     "types": [
+      "K-713"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k713-6"
+     ],
+     "lines": [
+      "JK.P.SEO.6.6",
+      "JK.P.OJW.2.2",
+      "JK.P.SEO.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:picture-signs-for-order",
+     "id": "thema-spelen",
+     "title": "Opruimen met plaatjes",
+     "types": [
+      "K-782"
+     ],
+     "pages": [
+      "sorteren-makkelijk-k782-6"
+     ],
+     "lines": [
+      "JK.P.SEO.10.1",
+      "JK.P.OJW.4.1",
+      "JK.P.TAAL.6.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "thema-spelen",
+     "title": "Buiten spelen wij samen",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.BEW.8.1",
+      "JK.P.OJW.2.5",
+      "JK.P.SEO.5.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-appels",
+   "slug": "appels-en-peren-peuters-kleuters",
+   "title": "Appels en peren",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Appels en peren: herfstthema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over appels en peren voor peuters en groep 1: de oogst tellen, proeven, samen een recept volgen en ontdekken wat er met de schil gebeurt.",
+   "weeks": 1,
+   "why": "Eind september is het fruit rijp: voelen, tellen, proeven en daarna pas tekenen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-appels",
+     "title": "Appelmoes",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-appelmoes",
+      "leesboekjes-k631-appelmoes"
+     ],
+     "titles": {
+      "leesboekjes-k629-appelmoes": "Boekje: Appelmoes",
+      "leesboekjes-k631-appelmoes": "Lees en praat: Appelmoes"
+     },
+     "lines": [
+      "JK.P.TAAL.3.8",
+      "JK.P.TAAL.5.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-appels",
+     "title": "Zuur, zoet, sappig: fruit proeven",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-fruit-k324-50"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-fruit-k324-50": "Woordkaartjes: fruit"
+     },
+     "lines": [
+      "JK.P.TAAL.1.3",
+      "JK.P.OJW.21.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "thema-appels",
+     "title": "De oogsttafel",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.2.1",
+      "JK.P.REK.4.1",
+      "JK.P.REK.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "thema-appels",
+     "title": "Appelmoes koken",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.13.1",
+      "JK.P.REK.9.2",
+      "JK.P.REK.9.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "thema-appels",
+     "title": "Waar blijft de schil?",
+     "types": [
+      "K-151"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.12.2",
+      "JK.P.REK.10.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-appels",
+     "title": "Een spoor naar de appel",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "schrijfpatronen-makkelijk-fruit-k236-50"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-fruit-k236-50": "Schrijfpatronen: fruit"
+     },
+     "lines": [
+      "JK.P.KO.1.6",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-boeken",
+   "slug": "lezen-is-een-feest-peuters-kleuters",
+   "title": "Lezen is een feest",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Kinderboekenweek met peuters en kleuters: thema lezen",
+   "metaDescription": "{L} activiteiten rond de Kinderboekenweek voor peuters en groep 1: bladeren, zelf een verhaal vertellen, poppenkast spelen, een doos vol verhalen.",
+   "weeks": 1,
+   "why": "De Kinderboekenweek is in het begin van oktober.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-boeken",
+     "title": "Tien boeken",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-tienboeken",
+      "leesboekjes-k631-tienboeken"
+     ],
+     "titles": {
+      "leesboekjes-k629-tienboeken": "Boekje: Tien boeken",
+      "leesboekjes-k631-tienboeken": "Lees en praat: Tien boeken"
+     },
+     "lines": [
+      "JK.P.TAAL.5.1",
+      "JK.P.TAAL.6.2",
+      "JK.P.TAAL.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:book-parts",
+     "id": "thema-boeken",
+     "title": "Een boek van voren, van achteren en van binnen",
+     "types": [
+      "K-925"
+     ],
+     "pages": [
+      "woordenschat-makkelijk-k925-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.8.1",
+      "JK.P.TAAL.6.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:dictate-a-story",
+     "id": "thema-boeken",
+     "title": "Ik vertel, jij schrijft het op",
+     "types": [
+      "K-907"
+     ],
+     "pages": [
+      "schrijven-bij-een-plaatje-makkelijk-k907-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.8.6",
+      "JK.P.TAAL.8.2",
+      "JK.P.TAAL.2.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "thema-boeken",
+     "title": "Het grootste boek, het kleinste boek",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "groottes-vergelijken-speelgoed-k032"
+     ],
+     "lines": [
+      "JK.P.REK.7.4",
+      "JK.P.REK.7.3",
+      "JK.P.REK.8.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:choosing-one-thing",
+     "id": "thema-boeken",
+     "title": "Welk boek kies jij?",
+     "types": [
+      "K-717"
+     ],
+     "pages": [
+      "rekenen-met-geld-makkelijk-k717-6"
+     ],
+     "lines": [
+      "JK.P.SEO.14.1",
+      "JK.P.SEO.14.3",
+      "JK.P.TAAL.6.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:left-to-right",
+     "id": "thema-boeken",
+     "title": "Zo loopt je vinger door een boek",
+     "types": [
+      "K-917"
+     ],
+     "pages": [
+      "letterkennis-makkelijk-k917-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.8.1",
+      "JK.P.TAAL.9.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-herfst",
+   "slug": "herfst-in-het-bos-peuters-kleuters",
+   "title": "Herfst in het bos",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Herfst in het bos: thema voor peuters en kleuters",
+   "metaDescription": "{L} herfstactiviteiten voor peuters en groep 1: bladeren en vruchten sorteren, een patroon leggen, dieren van het bos leren kennen en buiten zoeken.",
+   "weeks": 1,
+   "why": "De bladeren vallen: een middag in het bos of het park levert alles voor deze week.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-herfst",
+     "title": "Herfst in het bos",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-herfstinhetbos",
+      "leesboekjes-k631-herfstinhetbos"
+     ],
+     "titles": {
+      "leesboekjes-k629-herfstinhetbos": "Boekje: Herfst in het bos",
+      "leesboekjes-k631-herfstinhetbos": "Lees en praat: Herfst in het bos"
+     },
+     "lines": [
+      "JK.P.OJW.14.4",
+      "JK.P.TAAL.3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-herfst",
+     "title": "Wie kom je tegen tussen de bladeren?",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-boswezens-k324-49"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-boswezens-k324-49": "Woordkaartjes: dieren van het bos"
+     },
+     "lines": [
+      "JK.P.TAAL.1.4",
+      "JK.P.OJW.15.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "thema-herfst",
+     "title": "Een rij van blad, tak en dennenappel",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.13.3",
+      "JK.P.REK.14.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:autumn-finds-sort",
+     "id": "thema-herfst",
+     "title": "Wat vonden wij: blad of vrucht?",
+     "types": [
+      "K-745"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k745-6"
+     ],
+     "lines": [
+      "JK.P.OJW.14.1",
+      "JK.P.OJW.15.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "thema-herfst",
+     "title": "Zien, horen, voelen en ruiken in het bos",
+     "types": [
+      "K-998"
+     ],
+     "pages": [
+      "bingo-makkelijk-k998-6"
+     ],
+     "lines": [
+      "JK.P.OJW.14.3",
+      "JK.P.OJW.14.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-herfst",
+     "title": "Dwarrelen als een blad",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k423-2"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k423-2": "Overtrekken: herfstbladeren"
+     },
+     "lines": [
+      "JK.P.KO.4.6",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-kabouter",
+   "slug": "paddenstoelen-en-kabouters-peuters-kleuters",
+   "title": "Paddenstoelen en kabouters",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Paddenstoelen en kabouters: thema peuters en groep 1",
+   "metaDescription": "{L} activiteiten over paddenstoelen en kabouters voor peuters en kleuters: kijken zonder aan te raken, tellen, verstoppen en lopen op kaboutervoeten.",
+   "weeks": 1,
+   "why": "Half oktober staan er de meeste paddenstoelen. Kijken mag, plukken niet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-kabouter",
+     "title": "Niet plukken!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-nietplukken",
+      "leesboekjes-k631-nietplukken"
+     ],
+     "titles": {
+      "leesboekjes-k629-nietplukken": "Boekje: Niet plukken!",
+      "leesboekjes-k631-nietplukken": "Lees en praat: Niet plukken!"
+     },
+     "lines": [
+      "JK.P.OJW.14.5",
+      "JK.P.TAAL.3.9"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "thema-kabouter",
+     "title": "Kabouterversjes klappen",
+     "types": [
+      "K-910"
+     ],
+     "pages": [
+      "rijmwoorden-makkelijk-k910-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.5.3",
+      "JK.P.TAAL.7.5",
+      "JK.P.TAAL.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "thema-kabouter",
+     "title": "Op, onder of naast de paddenstoel",
+     "types": [
+      "K-064"
+     ],
+     "pages": [
+      "positiewoorden-dieren-k064"
+     ],
+     "lines": [
+      "JK.P.REK.12.1",
+      "JK.P.REK.12.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "thema-kabouter",
+     "title": "Een paddenstoel: kijken, niet aankomen",
+     "types": [
+      "K-145"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.4.2",
+      "JK.P.OJW.14.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "thema-kabouter",
+     "title": "Sluipen als een kabouter, stampen als een reus",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synoniemen-makkelijk-k935-7"
+     ],
+     "lines": [
+      "JK.P.KO.4.2",
+      "JK.P.BEW.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-weer",
+   "slug": "regen-wind-en-wolken-peuters-kleuters",
+   "title": "Regen, wind en wolken",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Regen, wind en wolken: weerthema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over het weer voor peuters en groep 1: wat trek je aan, hoeveel regen viel er, wat doet de wind en springen in en over de plassen.",
+   "weeks": 1,
+   "why": "Rond de herfstvakantie is het weer elke dag anders, en iedereen heeft laarzen bij zich.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-weer",
+     "title": "Het regent",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-hetregent",
+      "leesboekjes-k631-hetregent"
+     ],
+     "titles": {
+      "leesboekjes-k629-hetregent": "Boekje: Het regent",
+      "leesboekjes-k631-hetregent": "Lees en praat: Het regent"
+     },
+     "lines": [
+      "JK.P.OJW.11.1",
+      "JK.P.TAAL.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:rain-gauge",
+     "id": "thema-weer",
+     "title": "Hoeveel regen viel er?",
+     "types": [
+      "K-689"
+     ],
+     "pages": [
+      "weersymbolen-makkelijk-k689-6"
+     ],
+     "lines": [
+      "JK.P.REK.8.1",
+      "JK.P.REK.2.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "thema-weer",
+     "title": "Een briesje of een storm?",
+     "types": [
+      "K-688"
+     ],
+     "pages": [
+      "weersymbolen-makkelijk-k688-6"
+     ],
+     "lines": [
+      "JK.P.OJW.11.1",
+      "JK.P.OJW.10.2",
+      "JK.P.OJW.21.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-ready",
+     "id": "thema-weer",
+     "title": "Wat trek je aan als het regent?",
+     "types": [
+      "K-690"
+     ],
+     "pages": [
+      "weersymbolen-makkelijk-k690-6"
+     ],
+     "lines": [
+      "JK.P.OJW.11.2",
+      "JK.P.SEO.14.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-weer",
+     "title": "Met laarzen in de plas",
+     "types": [
+      "K-418"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k418-5"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k418-5": "Overtrekken: regen"
+     },
+     "lines": [
+      "JK.P.BEW.3.1",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-huis",
+   "slug": "mijn-huis-peuters-kleuters",
+   "title": "Mijn huis",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Mijn huis: thema wonen voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over wonen voor peuters en kleuters: meubels en kamers, een huis bouwen, vormen zoeken, wat is gevaarlijk en wie helpt er mee thuis.",
+   "weeks": 1,
+   "why": "Buiten wordt het kouder en binnen gezelliger: het eigen huis, in alle soorten.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-huis",
+     "title": "Waar woon jij?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-waarwoonjij",
+      "leesboekjes-k631-waarwoonjij"
+     ],
+     "titles": {
+      "leesboekjes-k629-waarwoonjij": "Boekje: Waar woon jij?",
+      "leesboekjes-k631-waarwoonjij": "Lees en praat: Waar woon jij?"
+     },
+     "lines": [
+      "JK.P.TAAL.4.3",
+      "JK.P.OJW.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-huis",
+     "title": "Tafel, bank en stoel: zo ziet het er thuis uit",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-meubels-k324-52"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-meubels-k324-52": "Woordkaartjes: meubels"
+     },
+     "lines": [
+      "JK.P.REK.12.3",
+      "JK.P.TAAL.1.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "thema-huis",
+     "title": "Een huis van blokken nabouwen",
+     "types": [
+      "K-153"
+     ],
+     "pages": [
+      "meetkunde-makkelijk-k153-6"
+     ],
+     "lines": [
+      "JK.P.REK.13.2",
+      "JK.P.OJW.23.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:my-home-address",
+     "id": "thema-huis",
+     "title": "Het nummer op de voordeur",
+     "types": [
+      "K-983"
+     ],
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k983-6"
+     ],
+     "lines": [
+      "JK.P.REK.3.2",
+      "JK.P.REK.3.1",
+      "JK.P.OJW.12.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sharp-and-dangerous-things",
+     "id": "thema-huis",
+     "title": "Scherp of heet: daar blijf ik af",
+     "types": [
+      "K-902"
+     ],
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k902-6"
+     ],
+     "lines": [
+      "JK.P.OJW.4.2",
+      "JK.P.SEO.9.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-huis",
+     "title": "Een huis van vormen",
+     "types": [
+      "K-430"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k430-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k430-3": "Overtrekken: een huis van vormen"
+     },
+     "lines": [
+      "JK.P.REK.14.2",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-lampion",
+   "slug": "sint-maarten-en-lampionnen-peuters-kleuters",
+   "title": "Sint-Maarten en lampionnen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Sint-Maarten met peuters en kleuters: lampionnen",
+   "metaDescription": "{L} activiteiten rond Sint-Maarten voor peuters en groep 1: het verhaal, lampionnen met een patroon, delen met een ander en goed zichtbaar zijn in het donker.",
+   "weeks": 1,
+   "why": "Sint-Maarten is op 11 november. In streken zonder optocht is het een lichtjesweek.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-lampion",
+     "title": "De biet lacht",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-debietlacht",
+      "leesboekjes-k631-debietlacht"
+     ],
+     "titles": {
+      "leesboekjes-k629-debietlacht": "Boekje: De biet lacht",
+      "leesboekjes-k631-debietlacht": "Lees en praat: De biet lacht"
+     },
+     "lines": [
+      "JK.P.OJW.9.1",
+      "JK.P.KO.5.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:saint-martin-story",
+     "id": "thema-lampion",
+     "title": "Met je lampion langs de deuren",
+     "types": [
+      "K-985"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.20.1",
+      "JK.P.TAAL.3.8",
+      "JK.P.REK.10.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "thema-lampion",
+     "title": "Een slinger van lampionnen",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.13.3",
+      "JK.P.KO.1.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:light-helps-us-see",
+     "id": "thema-lampion",
+     "title": "Licht, schemer en donker",
+     "types": [
+      "K-898"
+     ],
+     "pages": [
+      "de-vijf-zintuigen-makkelijk-k898-6"
+     ],
+     "lines": [
+      "JK.P.OJW.21.2",
+      "JK.P.OJW.11.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "thema-lampion",
+     "title": "Zie je mij in het donker?",
+     "types": [
+      "K-997"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.7.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-lampion",
+     "title": "Rond en rond, zo rond als een lampion",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k421-5"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k421-5": "Overtrekken: rond en rond"
+     },
+     "lines": [
+      "JK.P.KO.1.2",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-nacht",
+   "slug": "dag-en-nacht-peuters-kleuters",
+   "title": "Dag en nacht",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Dag en nacht: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over dag en nacht voor peuters en groep 1: wat doe je wanneer, spelen met schaduw, wie werkt er ’s nachts en een uil in het donker.",
+   "weeks": 1,
+   "why": "Half november is het vroeg donker: schaduwen en lampen zijn er vanzelf.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-nacht",
+     "title": "Wie slaapt er niet?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-wieslaapterniet",
+      "leesboekjes-k631-wieslaapterniet"
+     ],
+     "titles": {
+      "leesboekjes-k629-wieslaapterniet": "Boekje: Wie slaapt er niet?",
+      "leesboekjes-k631-wieslaapterniet": "Lees en praat: Wie slaapt er niet?"
+     },
+     "lines": [
+      "JK.P.TAAL.4.3",
+      "JK.P.TAAL.5.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "thema-nacht",
+     "title": "Welke schaduw hoort erbij?",
+     "types": [
+      "K-057"
+     ],
+     "pages": [
+      "visueel-koppelen-makkelijk-dieren-k057-5"
+     ],
+     "lines": [
+      "JK.P.REK.14.3",
+      "JK.P.REK.14.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "thema-nacht",
+     "title": "Dag of nacht?",
+     "types": [
+      "K-208"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k208-2"
+     ],
+     "lines": [
+      "JK.P.OJW.11.3",
+      "JK.P.REK.10.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:my-day",
+     "id": "thema-nacht",
+     "title": "Van opstaan tot slapen gaan",
+     "types": [
+      "K-886"
+     ],
+     "pages": [
+      "kalender-lezen-makkelijk-k886-7"
+     ],
+     "lines": [
+      "JK.P.OJW.19.1",
+      "JK.P.OJW.19.3",
+      "JK.P.REK.15.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "thema-nacht",
+     "title": "Schaduwtoneel met de zaklamp",
+     "types": [
+      "K-967"
+     ],
+     "pages": [
+      "natuur-verbinden-makkelijk-k967-6"
+     ],
+     "lines": [
+      "JK.P.REK.14.3",
+      "JK.P.KO.3.1",
+      "JK.P.KO.3.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-nacht",
+     "title": "Vliegen als de uil, scharrelen als de egel",
+     "types": [
+      "K-420"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-k420-11"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k420-11": "Natekenen en overtrekken: de dieren van de nacht"
+     },
+     "lines": [
+      "JK.P.KO.4.3",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-bakker",
+   "slug": "bij-de-bakker-peuters-kleuters",
+   "title": "Bij de bakker",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Bij de bakker: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over de bakker voor peuters en kleuters: koekjes bakken in stappen, voor ieder één, zwaar en licht met de balans en winkeltje spelen.",
+   "weeks": 1,
+   "why": "Kneden, wegen en delen, net voordat de speculaastijd begint.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-bakker",
+     "title": "Pepernoten bakken",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-pepernotenbakken",
+      "leesboekjes-k631-pepernotenbakken"
+     ],
+     "titles": {
+      "leesboekjes-k629-pepernotenbakken": "Boekje: Pepernoten bakken",
+      "leesboekjes-k631-pepernotenbakken": "Lees en praat: Pepernoten bakken"
+     },
+     "lines": [
+      "JK.P.TAAL.3.2",
+      "JK.P.OJW.13.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "thema-bakker",
+     "title": "Voor iedereen een bordje",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "tellen-met-plaatjes-vormen-k012"
+     ],
+     "lines": [
+      "JK.P.REK.2.3",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "thema-bakker",
+     "title": "Zwaar of licht?",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "meten-boswezens-k038-2"
+     ],
+     "lines": [
+      "JK.P.REK.9.1",
+      "JK.P.REK.9.2",
+      "JK.P.REK.9.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "thema-bakker",
+     "title": "Koekjes bakken: eerst, dan, daarna",
+     "types": [
+      "K-987"
+     ],
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k987-6"
+     ],
+     "lines": [
+      "JK.P.REK.10.2",
+      "JK.P.TAAL.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:pretend-bakery",
+     "id": "thema-bakker",
+     "title": "Bakkertje spelen",
+     "types": [
+      "K-888"
+     ],
+     "pages": [
+      "rekenen-met-geld-makkelijk-k888-6"
+     ],
+     "lines": [
+      "JK.P.REK.11.1",
+      "JK.P.REK.11.2",
+      "JK.P.OJW.2.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-bakker",
+     "title": "Krullen van de bakker",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k424-2"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k424-2": "Lussen en krullen: bij de bakker"
+     },
+     "lines": [
+      "JK.P.KO.1.2",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-sint",
+   "slug": "sinterklaas-peuters-kleuters",
+   "title": "Sinterklaas",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Sinterklaas met peuters en kleuters: thema groep 1",
+   "metaDescription": "{L} activiteiten rond Sinterklaas voor peuters en groep 1: een oud lied in plaatjes, eerlijk verdelen, een kriebel in je buik en een parcours over de daken.",
+   "weeks": 1,
+   "why": "Pakjesavond is op 5 december. Rust en een vaste dag helpen tegen de spanning.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-sint",
+     "title": "De schoen van opa",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-deschoenvanopa",
+      "leesboekjes-k631-deschoenvanopa"
+     ],
+     "titles": {
+      "leesboekjes-k629-deschoenvanopa": "Boekje: De schoen van opa",
+      "leesboekjes-k631-deschoenvanopa": "Lees en praat: De schoen van opa"
+     },
+     "lines": [
+      "JK.P.KO.5.1",
+      "JK.P.TAAL.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "thema-sint",
+     "title": "Zie ginds komt de stoomboot",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.TAAL.3.5",
+      "JK.P.KO.2.3",
+      "JK.P.KO.2.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "2:share-and-group",
+     "id": "thema-sint",
+     "title": "Eén voor jou, één voor mij: eerlijk delen",
+     "types": [
+      "K-639"
+     ],
+     "pages": [
+      "keersommen-makkelijk-accessoires-k639-5"
+     ],
+     "lines": [
+      "JK.P.REK.5.2",
+      "JK.P.REK.2.5",
+      "JK.P.SEO.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "thema-sint",
+     "title": "Spannend! Fijn of niet fijn?",
+     "types": [
+      "K-333"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k333-2"
+     ],
+     "lines": [
+      "JK.P.SEO.1.1",
+      "JK.P.SEO.8.4",
+      "JK.P.SEO.8.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-things-are-for",
+     "id": "thema-sint",
+     "title": "Inpakken: papier, touw en plakband",
+     "types": [
+      "K-748"
+     ],
+     "pages": [
+      "natuur-verbinden-makkelijk-k748-6"
+     ],
+     "lines": [
+      "JK.P.KO.1.3",
+      "JK.P.KO.1.7",
+      "JK.P.OJW.22.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "thema-sint",
+     "title": "Over de daken: een parcours",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.BEW.2.1",
+      "JK.P.BEW.1.1",
+      "JK.P.BEW.3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-gevoel",
+   "slug": "blij-boos-bang-verdrietig-peuters-kleuters",
+   "title": "Blij, boos, bang of verdrietig",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Blij, boos, bang, verdrietig: gevoelens voor peuters",
+   "metaDescription": "{L} activiteiten over gevoelens voor peuters en kleuters: een gezicht lezen, zeggen wat je voelt, weer rustig worden en iemand troosten, met spel en plaatjes.",
+   "weeks": 1,
+   "why": "Na de drukte van Sinterklaas is er tijd voor wat iedereen voelt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-gevoel",
+     "title": "Slaap jij al?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-slaapjijal",
+      "leesboekjes-k631-slaapjijal"
+     ],
+     "titles": {
+      "leesboekjes-k629-slaapjijal": "Boekje: Slaap jij al?",
+      "leesboekjes-k631-slaapjijal": "Lees en praat: Slaap jij al?"
+     },
+     "lines": [
+      "JK.P.SEO.4.5",
+      "JK.P.TAAL.5.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "thema-gevoel",
+     "title": "Ik zeg het met mijn gezicht en mijn handen",
+     "types": [
+      "K-874"
+     ],
+     "pages": [
+      "lees-en-doe-makkelijk-k874-6"
+     ],
+     "lines": [
+      "JK.P.TAAL.2.7",
+      "JK.P.TAAL.4.6",
+      "JK.P.SEO.1.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "thema-gevoel",
+     "title": "Welke is anders?",
+     "types": [
+      "K-039"
+     ],
+     "pages": [
+      "visuele-waarneming-makkelijk-lichaamsdelen-k039"
+     ],
+     "lines": [
+      "JK.P.REK.14.1",
+      "JK.P.TAAL.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "thema-gevoel",
+     "title": "Hoe voel jij je dan?",
+     "types": [
+      "K-331"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k331-7"
+     ],
+     "lines": [
+      "JK.P.SEO.1.3",
+      "JK.P.OJW.1.1",
+      "JK.P.SEO.11.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:calm-down",
+     "id": "thema-gevoel",
+     "title": "Boos! En dan weer rustig",
+     "types": [
+      "K-708"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k708-6"
+     ],
+     "lines": [
+      "JK.P.SEO.8.3",
+      "JK.P.OJW.1.2",
+      "JK.P.SEO.9.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings-and-what-helps",
+     "id": "thema-gevoel",
+     "title": "Jij schrikt, ik lach",
+     "types": [
+      "K-872"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k872-6"
+     ],
+     "lines": [
+      "JK.P.SEO.13.1",
+      "JK.P.SEO.11.3",
+      "JK.P.OJW.1.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "thema-gevoel",
+     "title": "Een beer om te troosten",
+     "types": [
+      "K-402"
+     ],
+     "pages": [
+      "leren-tekenen-makkelijk-k402-2"
+     ],
+     "titles": {
+      "leren-tekenen-makkelijk-k402-2": "Een teddybeer tekenen, stap voor stap"
+     },
+     "lines": [
+      "JK.P.SEO.6.5",
+      "JK.P.KO.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-kerst",
+   "slug": "kerst-en-lichtjes-peuters-kleuters",
+   "title": "Kerst en lichtjes",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Kerst en lichtjes met peuters en kleuters: thema",
+   "metaDescription": "{L} activiteiten voor de dagen voor Kerst met peuters en groep 1: woorden van het feest, tellen in de boom, wat eten we samen en een rendier tekenen.",
+   "weeks": 1,
+   "why": "De week voor de kerstvakantie. Elk gezin viert op zijn eigen manier, of viert niet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-kerst",
+     "title": "Kerst in de klas",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-kerstindeklas",
+      "leesboekjes-k631-kerstindeklas"
+     ],
+     "titles": {
+      "leesboekjes-k629-kerstindeklas": "Boekje: Kerst in de klas",
+      "leesboekjes-k631-kerstindeklas": "Lees en praat: Kerst in de klas"
+     },
+     "lines": [
+      "JK.P.KO.5.3",
+      "JK.P.OJW.9.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-kerst",
+     "title": "Ster, elf, kerstman, maretak",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-kerstmis-k324-29"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-kerstmis-k324-29": "Woordkaartjes: Kerst"
+     },
+     "lines": [
+      "JK.P.TAAL.1.4",
+      "JK.P.TAAL.2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "thema-kerst",
+     "title": "De kerstboom gaat weer weg",
+     "types": [
+      "K-144"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.5.3",
+      "JK.P.REK.5.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "thema-kerst",
+     "title": "Een kersttafel van buiten en van binnen",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k214-2"
+     ],
+     "lines": [
+      "JK.P.OJW.22.1",
+      "JK.P.OJW.14.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "thema-kerst",
+     "title": "Het rendier is nog niet af",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "leren-tekenen-k403-12"
+     ],
+     "titles": {
+      "leren-tekenen-k403-12": "Maak de tekening van het rendier af"
+     },
+     "lines": [
+      "JK.P.KO.1.4",
+      "JK.P.SEO.10.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-winter",
+   "slug": "winter-sneeuw-en-ijs-peuters-kleuters",
+   "title": "Winter, sneeuw en ijs",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Winter, sneeuw en ijs: thema voor peuters en kleuters",
+   "metaDescription": "{L} winteractiviteiten voor peuters en groep 1: wat smelt er, van groot naar klein, hoe ziet de boom eruit en glijden als een schaatser.",
+   "weeks": 1,
+   "why": "Januari is koud. Is er geen sneeuw, dan doen ijs uit de vriezer en papieren vlokken mee.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-winter",
+     "title": "De sneeuwpop",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-desneeuwpop",
+      "leesboekjes-k631-desneeuwpop"
+     ],
+     "titles": {
+      "leesboekjes-k629-desneeuwpop": "Boekje: De sneeuwpop",
+      "leesboekjes-k631-desneeuwpop": "Lees en praat: De sneeuwpop"
+     },
+     "lines": [
+      "JK.P.TAAL.2.3",
+      "JK.P.TAAL.2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "thema-winter",
+     "title": "Klein, middelgroot, groot",
+     "types": [
+      "K-033"
+     ],
+     "pages": [
+      "groottes-vergelijken-dieren-k033"
+     ],
+     "lines": [
+      "JK.P.REK.7.4",
+      "JK.P.REK.7.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "thema-winter",
+     "title": "Waar smelt het ijs het eerst?",
+     "types": [
+      "K-747"
+     ],
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k747-6"
+     ],
+     "lines": [
+      "JK.P.OJW.21.2",
+      "JK.P.SEO.15.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "thema-winter",
+     "title": "Een boom in vier seizoenen",
+     "types": [
+      "K-341"
+     ],
+     "pages": [
+      "de-vier-seizoenen-k341"
+     ],
+     "lines": [
+      "JK.P.OJW.14.4",
+      "JK.P.OJW.11.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-winter",
+     "title": "Glijden als een schaatser",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "schrijfpatronen-makkelijk-winter-k236-97"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-winter-k236-97": "Schrijfpatronen: winter"
+     },
+     "lines": [
+      "JK.P.BEW.1.3",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-kleren",
+   "slug": "ik-kleed-me-aan-peuters-kleuters",
+   "title": "Ik kleed me aan",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Ik kleed me aan: thema kleding voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over kleding voor peuters en kleuters: wat eerst en wat daarna, sokken twee aan twee, kleren passen en zelf de knoop en de rits proberen.",
+   "weeks": 1,
+   "why": "Met jas, muts, sjaal en wanten is aankleden elke dag een les op zich.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-kleren",
+     "title": "Mijn kleren",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-mijnkleren",
+      "leesboekjes-k631-mijnkleren"
+     ],
+     "titles": {
+      "leesboekjes-k629-mijnkleren": "Boekje: Mijn kleren",
+      "leesboekjes-k631-mijnkleren": "Lees en praat: Mijn kleren"
+     },
+     "lines": [
+      "JK.P.TAAL.1.5",
+      "JK.P.TAAL.3.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-kleren",
+     "title": "Een muts, een mutsje",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-kleding-k324-33"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-kleding-k324-33": "Woordkaartjes: kleren"
+     },
+     "lines": [
+      "JK.P.TAAL.1.5",
+      "JK.P.TAAL.9.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "thema-kleren",
+     "title": "Grote kleren voor de grote pop",
+     "types": [
+      "K-040"
+     ],
+     "pages": [
+      "groottes-vergelijken-fruit-k040"
+     ],
+     "lines": [
+      "JK.P.REK.6.1",
+      "JK.P.REK.7.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "thema-kleren",
+     "title": "Wat doe je het eerst aan?",
+     "types": [
+      "K-991"
+     ],
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k991-6"
+     ],
+     "lines": [
+      "JK.P.SEO.10.5",
+      "JK.P.SEO.15.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-kleren",
+     "title": "De kledingwinkel overtrekken",
+     "types": [
+      "K-428"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-k428-8"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k428-8": "Stippellijnen: de kledingwinkel"
+     },
+     "lines": [
+      "JK.P.KO.1.3",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-winterdieren",
+   "slug": "dieren-in-de-winter-peuters-kleuters",
+   "title": "Dieren in de winter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Dieren in de winter: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over dieren in de winter voor peuters en groep 1: vogels tellen bij de voederplank, sporen volgen en ontdekken wie er slaapt en wie er wegvliegt.",
+   "weeks": 1,
+   "why": "Eind januari tellen mensen in het hele land de vogels in hun tuin.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-winterdieren",
+     "title": "Wie eet de appel?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-wieeetdeappel",
+      "leesboekjes-k631-wieeetdeappel"
+     ],
+     "titles": {
+      "leesboekjes-k629-wieeetdeappel": "Boekje: Wie eet de appel?",
+      "leesboekjes-k631-wieeetdeappel": "Lees en praat: Wie eet de appel?"
+     },
+     "lines": [
+      "JK.P.TAAL.4.3",
+      "JK.P.TAAL.3.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "thema-winterdieren",
+     "title": "Raad eens wat ik bedoel",
+     "types": [
+      "K-928"
+     ],
+     "pages": [
+      "woord-raden-makkelijk-k928-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.2.5",
+      "JK.P.TAAL.4.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "thema-winterdieren",
+     "title": "Op de voederplank",
+     "types": [
+      "K-150"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.2.4",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "thema-winterdieren",
+     "title": "Wie liep hier?",
+     "types": [
+      "K-990"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.15.1",
+      "JK.P.SEO.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "thema-winterdieren",
+     "title": "Wat doen de dieren als het koud wordt?",
+     "types": [
+      "K-963"
+     ],
+     "pages": [
+      "natuur-verbinden-makkelijk-k963-6"
+     ],
+     "lines": [
+      "JK.P.OJW.14.5",
+      "JK.P.OJW.11.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "thema-winterdieren",
+     "title": "De eekhoorn klimt naar zijn dennenappel",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "doolhofpuzzels-makkelijk-k405-4"
+     ],
+     "titles": {
+      "doolhofpuzzels-makkelijk-k405-4": "Doolhof: de eekhoorn en de dennenappel"
+     },
+     "lines": [
+      "JK.P.BEW.2.1",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-sprookje",
+   "slug": "er-was-eens-peuters-kleuters",
+   "title": "Er was eens …",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Er was eens: sprookjesthema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten rond sprookjes voor peuters en kleuters: het verhaal in drie plaatjes, een grote en een kleine stem, reuzen en muizen en zelf toneelspelen.",
+   "weeks": 1,
+   "why": "Donkere dagen zijn verteldagen, en de groep kent elkaar goed genoeg om te durven spelen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:retell-beginning-middle-end",
+     "id": "thema-sprookje",
+     "title": "De drie biggetjes: eerst, dan, tot slot",
+     "types": [
+      "K-941"
+     ],
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k941-7"
+     ],
+     "lines": [
+      "JK.P.OJW.20.1",
+      "JK.P.TAAL.3.8",
+      "JK.P.TAAL.5.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "thema-sprookje",
+     "title": "Poppenkast: De Bremer stadsmuzikanten",
+     "types": [
+      "K-944"
+     ],
+     "pages": [
+      "koppelen-makkelijk-k944-7"
+     ],
+     "lines": [
+      "JK.P.KO.3.2",
+      "JK.P.KO.3.4",
+      "JK.P.KO.3.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "thema-sprookje",
+     "title": "De stem van de wolf",
+     "types": [
+      "K-930"
+     ],
+     "pages": [
+      "tegenstellingen-makkelijk-k930-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.9.2",
+      "JK.P.KO.3.6",
+      "JK.P.KO.2.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "thema-sprookje",
+     "title": "Vijf op een rij, van klein naar groot",
+     "types": [
+      "K-034"
+     ],
+     "pages": [
+      "groottes-vergelijken-fruit-k034"
+     ],
+     "lines": [
+      "JK.P.REK.6.2",
+      "JK.P.REK.7.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kind-words",
+     "id": "thema-sprookje",
+     "title": "Lief of niet lief? Zachte handen",
+     "types": [
+      "K-709"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k709-6"
+     ],
+     "lines": [
+      "JK.P.SEO.6.4",
+      "JK.P.OJW.2.4",
+      "JK.P.SEO.4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "thema-sprookje",
+     "title": "Alles kan: ik ben een reus",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synoniemen-makkelijk-k935-8"
+     ],
+     "lines": [
+      "JK.P.KO.3.7",
+      "JK.P.KO.3.5",
+      "JK.P.KO.4.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-dokter",
+   "slug": "naar-de-dokter-peuters-kleuters",
+   "title": "Naar de dokter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Naar de dokter: thema gezondheid voor peuters",
+   "metaDescription": "{L} activiteiten over ziek zijn en gezond blijven voor peuters en kleuters: handen wassen, tanden poetsen, hoelang duurt twee minuten en zorgen voor een beer.",
+   "weeks": 1,
+   "why": "In februari is er altijd wel iemand verkouden: de dokterstas komt vanzelf op tafel.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-dokter",
+     "title": "In de ziekenauto",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-indeziekenauto",
+      "leesboekjes-k631-indeziekenauto"
+     ],
+     "titles": {
+      "leesboekjes-k629-indeziekenauto": "Boekje: In de ziekenauto",
+      "leesboekjes-k631-indeziekenauto": "Lees en praat: In de ziekenauto"
+     },
+     "lines": [
+      "JK.P.TAAL.3.6",
+      "JK.P.TAAL.4.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:subitize",
+     "id": "thema-dokter",
+     "title": "Hoeveel pleisters? Kijk snel!",
+     "types": [
+      "K-018"
+     ],
+     "pages": [
+      "tienraam-fruit-k018"
+     ],
+     "lines": [
+      "JK.P.REK.2.6",
+      "JK.P.REK.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "thema-dokter",
+     "title": "Handen wassen, stap voor stap",
+     "types": [
+      "K-382"
+     ],
+     "pages": [
+      "hygiene-en-verzorging-k382"
+     ],
+     "lines": [
+      "JK.P.OJW.18.1",
+      "JK.P.TAAL.6.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:tooth-brushing",
+     "id": "thema-dokter",
+     "title": "Tanden poetsen",
+     "types": [
+      "K-968"
+     ],
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k968-6"
+     ],
+     "lines": [
+      "JK.P.OJW.18.1",
+      "JK.P.REK.10.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:helping-others",
+     "id": "thema-dokter",
+     "title": "Wat heeft dit kind nodig?",
+     "types": [
+      "K-786"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k786-6"
+     ],
+     "lines": [
+      "JK.P.SEO.11.4",
+      "JK.P.SEO.4.4",
+      "JK.P.SEO.2.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "thema-dokter",
+     "title": "Beer is ziek: een tekening om beter te worden",
+     "types": [
+      "K-401"
+     ],
+     "pages": [
+      "leren-tekenen-makkelijk-k401-7"
+     ],
+     "titles": {
+      "leren-tekenen-makkelijk-k401-7": "Tekenen met simpele vormen"
+     },
+     "lines": [
+      "JK.P.TAAL.8.3",
+      "JK.P.KO.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-carnaval",
+   "slug": "carnaval-peuters-kleuters",
+   "title": "Carnaval",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Carnaval met peuters en kleuters: thema groep 1",
+   "metaDescription": "{L} activiteiten voor carnaval met peuters en groep 1: verkleden, een masker met twee gelijke kanten, een patroon in de slinger, muziek maken en hossen.",
+   "weeks": 1,
+   "why": "Carnaval is elk jaar op een andere datum, meestal in februari. Verkleden mag altijd.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-carnaval",
+     "title": "Wat maak ik?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-watmaakik",
+      "leesboekjes-k631-watmaakik"
+     ],
+     "titles": {
+      "leesboekjes-k629-watmaakik": "Boekje: Wat maak ik?",
+      "leesboekjes-k631-watmaakik": "Lees en praat: Wat maak ik?"
+     },
+     "lines": [
+      "JK.P.TAAL.2.8",
+      "JK.P.KO.1.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:carnival-word-cards",
+     "id": "thema-carnaval",
+     "title": "De verkleedkist",
+     "types": [
+      "K-993"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.TAAL.1.2",
+      "JK.P.KO.3.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shape-naming",
+     "id": "thema-carnaval",
+     "title": "Een masker met ronde of vierkante ogen",
+     "types": [
+      "K-368"
+     ],
+     "pages": [
+      "vlakke-figuren-makkelijk-k368-7"
+     ],
+     "lines": [
+      "JK.P.REK.14.2",
+      "JK.P.KO.1.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:space-bubble",
+     "id": "thema-carnaval",
+     "title": "Eerst vragen, dan schminken",
+     "types": [
+      "K-710"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k710-6"
+     ],
+     "lines": [
+      "JK.P.SEO.8.5",
+      "JK.P.SEO.13.2",
+      "JK.P.SEO.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:carnival-mask-mirror",
+     "id": "thema-carnaval",
+     "title": "Een masker met twee gelijke kanten",
+     "types": [
+      "K-992"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.14.4",
+      "JK.P.REK.13.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-carnaval",
+     "title": "Feesthoedjes voor de optocht",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-k423-8"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k423-8": "Overtrekken: feestmutsen"
+     },
+     "lines": [
+      "JK.P.KO.4.4",
+      "JK.P.KO.4.1",
+      "JK.P.BEW.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-zintuigen",
+   "slug": "mijn-lijf-en-zintuigen-peuters-kleuters",
+   "title": "Mijn lijf en mijn zintuigen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Mijn lijf en mijn zintuigen: thema voor peuters",
+   "metaDescription": "{L} activiteiten over het lichaam en de zintuigen voor peuters en kleuters: horen, voelen, ruiken, je lengte op de muur en wat jij fijn vindt aan je lijf.",
+   "weeks": 1,
+   "why": "Na carnaval even dichtbij: wat voel, hoor en ruik jij? De week van de Lentekriebels volgt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-zintuigen",
+     "title": "Stil!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-stil",
+      "leesboekjes-k631-stil"
+     ],
+     "titles": {
+      "leesboekjes-k629-stil": "Boekje: Stil!",
+      "leesboekjes-k631-stil": "Lees en praat: Stil!"
+     },
+     "lines": [
+      "JK.P.KO.2.1",
+      "JK.P.TAAL.3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "thema-zintuigen",
+     "title": "Oren open: wat hoor je?",
+     "types": [
+      "K-903"
+     ],
+     "pages": [
+      "de-vijf-zintuigen-makkelijk-k903-7"
+     ],
+     "lines": [
+      "JK.P.KO.2.1",
+      "JK.P.TAAL.7.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "thema-zintuigen",
+     "title": "Zo lang ben ik: een streepje in mijn map",
+     "types": [
+      "K-035"
+     ],
+     "pages": [
+      "groottes-vergelijken-voertuigen-k035"
+     ],
+     "lines": [
+      "JK.P.REK.7.5",
+      "JK.P.REK.7.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "thema-zintuigen",
+     "title": "Zien, horen, ruiken, proeven, voelen",
+     "types": [
+      "K-355"
+     ],
+     "pages": [
+      "de-vijf-zintuigen-makkelijk-k355-7"
+     ],
+     "lines": [
+      "JK.P.OJW.21.1",
+      "JK.P.OJW.14.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "thema-zintuigen",
+     "title": "Net als jij, of anders?",
+     "types": [
+      "K-887"
+     ],
+     "pages": [
+      "dit-ben-ik-makkelijk-k887-6"
+     ],
+     "lines": [
+      "JK.P.OJW.16.2",
+      "JK.P.SEO.3.2",
+      "JK.P.OJW.2.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "thema-zintuigen",
+     "title": "Jij bent mijn spiegel",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synoniemen-makkelijk-k935-9"
+     ],
+     "lines": [
+      "JK.P.KO.4.7",
+      "JK.P.SEO.4.1",
+      "JK.P.SEO.8.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-bouwen",
+   "slug": "torens-en-bruggen-peuters-kleuters",
+   "title": "Torens en bruggen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Torens en bruggen bouwen: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over bouwen voor peuters en kleuters: gereedschap, nabouwen van een voorbeeld, blijft het staan, een brug voor de auto en vormen met een naam.",
+   "weeks": 1,
+   "why": "In maart is er tijd voor grote bouwwerken die een paar dagen mogen blijven staan.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-bouwen",
+     "title": "Wat komt hier?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-watkomthier",
+      "leesboekjes-k631-watkomthier"
+     ],
+     "titles": {
+      "leesboekjes-k629-watkomthier": "Boekje: Wat komt hier?",
+      "leesboekjes-k631-watkomthier": "Lees en praat: Wat komt hier?"
+     },
+     "lines": [
+      "JK.P.TAAL.3.7",
+      "JK.P.TAAL.1.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-bouwen",
+     "title": "In de gereedschapskist",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-gereedschap-k324-81"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-gereedschap-k324-81": "Woordkaartjes: gereedschap"
+     },
+     "lines": [
+      "JK.P.KO.1.7",
+      "JK.P.TAAL.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "thema-bouwen",
+     "title": "Kijken en nabouwen",
+     "types": [
+      "K-153"
+     ],
+     "pages": [
+      "meetkunde-makkelijk-k153-7"
+     ],
+     "lines": [
+      "JK.P.REK.13.2",
+      "JK.P.REK.12.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:name-solid-shapes",
+     "id": "thema-bouwen",
+     "title": "Blokken, ballen en blikken: wat rolt er?",
+     "types": [
+      "K-644"
+     ],
+     "pages": [
+      "meetkunde-makkelijk-k644-7"
+     ],
+     "lines": [
+      "JK.P.REK.14.2",
+      "JK.P.REK.14.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "thema-bouwen",
+     "title": "Blijft de toren staan?",
+     "types": [
+      "K-749"
+     ],
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k749-6"
+     ],
+     "lines": [
+      "JK.P.OJW.23.1",
+      "JK.P.SEO.15.3",
+      "JK.P.SEO.10.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "thema-bouwen",
+     "title": "Wat wordt dit rondje?",
+     "types": [
+      "K-770"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.13.4",
+      "JK.P.KO.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-kunst",
+   "slug": "kleur-en-kunst-peuters-kleuters",
+   "title": "Kleur en kunst",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Kleur en kunst: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over kleur en kunst voor peuters en groep 1: kleuren zoeken en mengen, kijken naar een schilderij, samen een groot werk maken en lussen draaien.",
+   "weeks": 1,
+   "why": "Voor wie het hele jaar al maakt en plakt: nu kijken we ook naar wat anderen maken.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-kunst",
+     "title": "Groen, paars, grijs: kleuren zoeken",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-kleuren-k324-34"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-kleuren-k324-34": "Woordkaartjes: kleuren"
+     },
+     "lines": [
+      "JK.P.KO.1.8",
+      "JK.P.TAAL.1.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:many-answers-to-big-questions",
+     "id": "thema-kunst",
+     "title": "Ons museum: wat vind jij mooi?",
+     "types": [
+      "K-790"
+     ],
+     "pages": [
+      "dit-ben-ik-makkelijk-k790-6"
+     ],
+     "lines": [
+      "JK.P.TAAL.4.2",
+      "JK.P.KO.1.5",
+      "JK.P.KO.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns",
+     "id": "thema-kunst",
+     "title": "Om en om: kralen en verf",
+     "types": [
+      "K-046"
+     ],
+     "pages": [
+      "patronen-fruit-k046"
+     ],
+     "lines": [
+      "JK.P.REK.13.3",
+      "JK.P.REK.14.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:art-materials-and-tools",
+     "id": "thema-kunst",
+     "title": "Een reuzenschilderij van ons allemaal",
+     "types": [
+      "K-082"
+     ],
+     "pages": [
+      "koppelen-makkelijk-k082-6"
+     ],
+     "lines": [
+      "JK.P.SEO.5.5",
+      "JK.P.KO.1.4",
+      "JK.P.OJW.2.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:uses-of-rocks-soil-water",
+     "id": "thema-kunst",
+     "title": "Klei, zand en water",
+     "types": [
+      "K-850"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k850-6"
+     ],
+     "lines": [
+      "JK.P.OJW.10.1",
+      "JK.P.REK.13.1",
+      "JK.P.KO.1.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-kunst",
+     "title": "Kunst van krullen",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-k424"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k424": "Lussen en krullen: de slak"
+     },
+     "lines": [
+      "JK.P.KO.1.1",
+      "JK.P.KO.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-lente",
+   "slug": "de-lente-komt-peuters-kleuters",
+   "title": "De lente komt",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "De lente komt: thema voor peuters en kleuters",
+   "metaDescription": "{L} lenteactiviteiten voor peuters en groep 1: wie blijft en wie vliegt weg, een krans met een patroon, lang en kort, bloemen buiten en een bij die zoemt.",
+   "weeks": 1,
+   "why": "Rond 21 maart begint de lente en komen de eerste vogels terug.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-lente",
+     "title": "Wie bloeit er eerst?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-wiebloeitereerst",
+      "leesboekjes-k631-wiebloeitereerst"
+     ],
+     "titles": {
+      "leesboekjes-k629-wiebloeitereerst": "Boekje: Wie bloeit er eerst?",
+      "leesboekjes-k631-wiebloeitereerst": "Lees en praat: Wie bloeit er eerst?"
+     },
+     "lines": [
+      "JK.P.OJW.14.2",
+      "JK.P.TAAL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "thema-lente",
+     "title": "De langste en de kortste stengel",
+     "types": [
+      "K-037"
+     ],
+     "pages": [
+      "groottes-vergelijken-speelgoed-k037"
+     ],
+     "lines": [
+      "JK.P.REK.7.1",
+      "JK.P.REK.7.2",
+      "JK.P.REK.7.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "thema-lente",
+     "title": "Een krans van bloemen",
+     "types": [
+      "K-147"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.13.3",
+      "JK.P.KO.1.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "thema-lente",
+     "title": "De zwaluw komt terug",
+     "types": [
+      "K-158"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.14.1",
+      "JK.P.OJW.11.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:friendship-and-other-feelings",
+     "id": "thema-lente",
+     "title": "Vrienden en een beetje verliefd",
+     "types": [
+      "K-074"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k074-6"
+     ],
+     "lines": [
+      "JK.P.OJW.3.1",
+      "JK.P.OJW.3.2",
+      "JK.P.SEO.4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-lente",
+     "title": "Een spoor naar de bloem",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "schrijfpatronen-makkelijk-bloemen-k236-45"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-bloemen-k236-45": "Schrijfpatronen: bloemen"
+     },
+     "lines": [
+      "JK.P.KO.4.3",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-boerderij",
+   "slug": "jonge-dieren-op-de-boerderij-peuters-kleuters",
+   "title": "Jonge dieren op de boerderij",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Jonge dieren op de boerderij: thema voor peuters",
+   "metaDescription": "{L} activiteiten over de boerderij voor peuters en groep 1: jonge dieren en hun ouders, veel en weinig, zacht zijn voor dieren en rennen voor de vos.",
+   "weeks": 1,
+   "why": "In april lopen er lammeren en kalveren in de wei.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-boerderij",
+     "title": "Waar is moeder?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-waarismoeder",
+      "leesboekjes-k631-waarismoeder"
+     ],
+     "titles": {
+      "leesboekjes-k629-waarismoeder": "Boekje: Waar is moeder?",
+      "leesboekjes-k631-waarismoeder": "Lees en praat: Waar is moeder?"
+     },
+     "lines": [
+      "JK.P.TAAL.3.4",
+      "JK.P.TAAL.3.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "thema-boerderij",
+     "title": "Veel schapen, weinig koeien",
+     "types": [
+      "K-008"
+     ],
+     "pages": [
+      "groepen-vergelijken-dieren-k008"
+     ],
+     "lines": [
+      "JK.P.REK.2.5",
+      "JK.P.REK.2.8",
+      "JK.P.REK.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "thema-boerderij",
+     "title": "Baby’s in de buik en jonge dieren in de stal",
+     "types": [
+      "K-205"
+     ],
+     "pages": [
+      "natuur-verbinden-makkelijk-k205-2"
+     ],
+     "lines": [
+      "JK.P.OJW.17.2",
+      "JK.P.OJW.17.3",
+      "JK.P.OJW.17.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:caring-for-animals",
+     "id": "thema-boerderij",
+     "title": "Zacht zijn voor dieren",
+     "types": [
+      "K-971"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k971-6"
+     ],
+     "lines": [
+      "JK.P.OJW.14.5",
+      "JK.P.OJW.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "thema-boerderij",
+     "title": "Kuiken, kalf en lam zoeken de weg",
+     "types": [
+      "K-408"
+     ],
+     "pages": [
+      "doolhofpuzzels-makkelijk-k408-2"
+     ],
+     "titles": {
+      "doolhofpuzzels-makkelijk-k408-2": "Doolhof: jonge dieren zoeken de weg"
+     },
+     "lines": [
+      "JK.P.BEW.8.1",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-pasen",
+   "slug": "eieren-en-pasen-peuters-kleuters",
+   "title": "Eieren en Pasen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Eieren en Pasen: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten rond eieren en Pasen voor peuters en groep 1: eieren zoeken en delen, strepen in een patroon, binnen of buiten de mand en van ei tot kuiken.",
+   "weeks": 1,
+   "why": "Pasen is op een zondag in maart of april: schuif deze week mee.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-pasen",
+     "title": "Paaseieren zoeken",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-paaseierenzoeken",
+      "leesboekjes-k631-paaseierenzoeken"
+     ],
+     "titles": {
+      "leesboekjes-k629-paaseierenzoeken": "Boekje: Paaseieren zoeken",
+      "leesboekjes-k631-paaseierenzoeken": "Lees en praat: Paaseieren zoeken"
+     },
+     "lines": [
+      "JK.P.SEO.11.1",
+      "JK.P.TAAL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "thema-pasen",
+     "title": "Een ei met strepen",
+     "types": [
+      "K-995"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.13.3",
+      "JK.P.KO.1.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "thema-pasen",
+     "title": "Binnen of buiten het mandje?",
+     "types": [
+      "K-067"
+     ],
+     "pages": [
+      "positiewoorden-voertuigen-k067"
+     ],
+     "lines": [
+      "JK.P.REK.12.1",
+      "JK.P.REK.12.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "thema-pasen",
+     "title": "Van ei tot kuiken",
+     "types": [
+      "K-996"
+     ],
+     "pages": [
+      "groei-van-dieren-makkelijk-k996-6"
+     ],
+     "lines": [
+      "JK.P.OJW.17.3",
+      "JK.P.REK.10.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-pasen",
+     "title": "Een ei rolt weg",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k421-2"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k421-2": "Overtrekken: het kuiken en het paasei"
+     },
+     "lines": [
+      "JK.P.BEW.7.1",
+      "JK.P.BEW.6.2",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-tuin",
+   "slug": "zaaien-in-de-tuin-peuters-kleuters",
+   "title": "Zaaien in de tuin",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Zaaien in de tuin: thema planten voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over zaaien en groeien voor peuters en kleuters: een pit in de grond, water overgieten, de moestuin en telkens weer kijken naar de boon.",
+   "weeks": 1,
+   "why": "Vanaf half april kan er buiten gezaaid worden, op de vensterbank al eerder.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-tuin",
+     "title": "Een pit in de grond",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-eenpitindegrond",
+      "leesboekjes-k631-eenpitindegrond"
+     ],
+     "titles": {
+      "leesboekjes-k629-eenpitindegrond": "Boekje: Een pit in de grond",
+      "leesboekjes-k631-eenpitindegrond": "Lees en praat: Een pit in de grond"
+     },
+     "lines": [
+      "JK.P.OJW.17.1",
+      "JK.P.TAAL.3.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "thema-tuin",
+     "title": "Waar kan het meeste water in?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.8.1",
+      "JK.P.REK.8.2",
+      "JK.P.REK.8.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "thema-tuin",
+     "title": "Zaaien, water geven, oogsten",
+     "types": [
+      "K-972"
+     ],
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k972-6"
+     ],
+     "lines": [
+      "JK.P.OJW.17.1",
+      "JK.P.OJW.13.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:predict-and-observe",
+     "id": "thema-tuin",
+     "title": "Onze boon: ik denk, ik zie",
+     "types": [
+      "K-771"
+     ],
+     "pages": [
+      "delen-van-een-plant-makkelijk-k771-6"
+     ],
+     "lines": [
+      "JK.P.OJW.17.1",
+      "JK.P.OJW.17.4",
+      "JK.P.SEO.15.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-tuin",
+     "title": "Een pot voor de bloem",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k425-4"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k425-4": "Overtrekken en kleuren: de bloempot"
+     },
+     "lines": [
+      "JK.P.BEW.6.2",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-koning",
+   "slug": "koningsdag-peuters-kleuters",
+   "title": "Koningsdag",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Koningsdag met peuters en kleuters: thema groep 1",
+   "metaDescription": "{L} activiteiten voor Koningsdag met peuters en groep 1: vrijmarkt spelen, Nederland op de kaart, wie is hier de baas, een kroon maken en oude spelletjes.",
+   "weeks": 1,
+   "why": "Koningsdag is op 27 april, of op 26 april als de 27e op een zondag valt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-koning",
+     "title": "Koningsdag",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-koningsdag",
+      "leesboekjes-k631-koningsdag"
+     ],
+     "titles": {
+      "leesboekjes-k629-koningsdag": "Boekje: Koningsdag",
+      "leesboekjes-k631-koningsdag": "Lees en praat: Koningsdag"
+     },
+     "lines": [
+      "JK.P.KO.5.3",
+      "JK.P.TAAL.2.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-out-n",
+     "id": "thema-koning",
+     "title": "Precies zoveel kleuren",
+     "types": [
+      "K-011"
+     ],
+     "pages": [
+      "tellen-met-plaatjes-fruit-k011"
+     ],
+     "lines": [
+      "JK.P.REK.4.1",
+      "JK.P.REK.1.2",
+      "JK.P.REK.2.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:school-helpers",
+     "id": "thema-koning",
+     "title": "Wie is hier de baas?",
+     "types": [
+      "K-961"
+     ],
+     "pages": [
+      "natuur-verbinden-makkelijk-k961-6"
+     ],
+     "lines": [
+      "JK.P.OJW.5.1",
+      "JK.P.SEO.6.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "thema-koning",
+     "title": "Nederland kleurt oranje",
+     "types": [
+      "K-156"
+     ],
+     "pages": [
+      "dit-ben-ik-makkelijk-k156-6"
+     ],
+     "lines": [
+      "JK.P.KO.5.4",
+      "JK.P.OJW.9.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-koning",
+     "title": "De kroon van de koning",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k423-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k423-3": "Overtrekken: de kroon van de koning"
+     },
+     "lines": [
+      "JK.P.KO.1.2",
+      "JK.P.KO.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "thema-koning",
+     "title": "Oude spelletjes op het plein",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       7,
+       "3 jaar"
+      ],
+      [
+       2,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.KO.5.1",
+      "JK.P.BEW.6.2",
+      "JK.P.BEW.7.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-fiets",
+   "slug": "fietsen-en-verkeer-peuters-kleuters",
+   "title": "Fietsen en verkeer",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Fietsen en verkeer: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over fietsen en verkeer voor peuters en kleuters: borden lezen, rood is wachten, tellen hoe we naar school komen en een parcours op wielen.",
+   "weeks": 1,
+   "why": "In mei is het droog en licht genoeg voor een week op wielen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-fiets",
+     "title": "Op de fiets naar oma",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-opdefietsnaaroma",
+      "leesboekjes-k631-opdefietsnaaroma"
+     ],
+     "titles": {
+      "leesboekjes-k629-opdefietsnaaroma": "Boekje: Op de fiets naar oma",
+      "leesboekjes-k631-opdefietsnaaroma": "Lees en praat: Op de fiets naar oma"
+     },
+     "lines": [
+      "JK.P.TAAL.3.9",
+      "JK.P.REK.10.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "thema-fiets",
+     "title": "Borden en letters op straat",
+     "types": [
+      "K-905"
+     ],
+     "pages": [
+      "letterkennis-makkelijk-k905-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.6.3",
+      "JK.P.TAAL.6.4",
+      "JK.P.TAAL.8.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:make-a-picture-graph",
+     "id": "thema-fiets",
+     "title": "Lopend, fietsend of met de auto?",
+     "types": [
+      "K-823"
+     ],
+     "pages": [
+      "grafieken-lezen-makkelijk-k823-6"
+     ],
+     "lines": [
+      "JK.P.REK.15.2",
+      "JK.P.REK.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "thema-fiets",
+     "title": "Rood is wachten, groen is lopen",
+     "types": [
+      "K-369"
+     ],
+     "pages": [
+      "verkeer-en-verkeersborden-makkelijk-k369-7"
+     ],
+     "lines": [
+      "JK.P.OJW.7.1",
+      "JK.P.SEO.9.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "thema-fiets",
+     "title": "Op de fiets naar de speeltuin",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "doolhofpuzzels-k405-14"
+     ],
+     "titles": {
+      "doolhofpuzzels-k405-14": "Doolhof: op de fiets naar de speeltuin"
+     },
+     "lines": [
+      "JK.P.BEW.1.2",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-kriebel",
+   "slug": "kriebelbeestjes-peuters-kleuters",
+   "title": "Kriebelbeestjes",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Kriebelbeestjes: thema insecten voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over kleine dieren voor peuters en groep 1: van rups tot vlinder, poten tellen, wie woont waar en rollen als een rups.",
+   "weeks": 1,
+   "why": "Onder elke steen zit nu iets wat beweegt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-kriebel",
+     "title": "Blad na blad",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-bladnablad",
+      "leesboekjes-k631-bladnablad"
+     ],
+     "titles": {
+      "leesboekjes-k629-bladnablad": "Boekje: Blad na blad",
+      "leesboekjes-k631-bladnablad": "Lees en praat: Blad na blad"
+     },
+     "lines": [
+      "JK.P.OJW.17.3",
+      "JK.P.TAAL.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "thema-kriebel",
+     "title": "Ieder een maatje: meer, minder of evenveel",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "groepen-vergelijken-makkelijk-pasen-k641-3"
+     ],
+     "lines": [
+      "JK.P.REK.2.3",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "thema-kriebel",
+     "title": "Hoeveel poten tel je?",
+     "types": [
+      "K-973"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k973-6"
+     ],
+     "lines": [
+      "JK.P.OJW.15.1",
+      "JK.P.REK.2.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "thema-kriebel",
+     "title": "Wie woont waar?",
+     "types": [
+      "K-383"
+     ],
+     "pages": [
+      "dieren-en-hun-leefgebied-k383"
+     ],
+     "lines": [
+      "JK.P.OJW.14.1",
+      "JK.P.OJW.6.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-kriebel",
+     "title": "Rollen als een rups, zweven als een vlinder",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "schrijfpatronen-makkelijk-insecten-en-beestjes-k236-59"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-insecten-en-beestjes-k236-59": "Schrijfpatronen: kriebelbeestjes"
+     },
+     "lines": [
+      "JK.P.BEW.4.1",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-familie",
+   "slug": "iedereen-thuis-peuters-kleuters",
+   "title": "Iedereen thuis",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Iedereen thuis: thema familie voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over thuis voor peuters en kleuters: wie wonen er bij jou, een oud slaapliedje, bij wie kun je terecht en de kamer van oma vroeger.",
+   "weeks": 1,
+   "why": "Moederdag en Vaderdag vallen in mei en juni; deze week gaat over iedereen die voor een kind zorgt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-familie",
+     "title": "Opa breit",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-opabreit",
+      "leesboekjes-k631-opabreit"
+     ],
+     "titles": {
+      "leesboekjes-k629-opabreit": "Boekje: Opa breit",
+      "leesboekjes-k631-opabreit": "Lees en praat: Opa breit"
+     },
+     "lines": [
+      "JK.P.REK.10.3",
+      "JK.P.OJW.19.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "thema-familie",
+     "title": "Slaap, kindje, slaap",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       7,
+       "3 jaar"
+      ],
+      [
+       2,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.TAAL.2.6",
+      "JK.P.TAAL.7.5",
+      "JK.P.KO.2.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "thema-familie",
+     "title": "Met hoeveel zijn wij thuis?",
+     "types": [
+      "K-343"
+     ],
+     "pages": [
+      "dit-ben-ik-k343"
+     ],
+     "lines": [
+      "JK.P.REK.2.1",
+      "JK.P.REK.5.1",
+      "JK.P.REK.2.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "thema-familie",
+     "title": "Wie wonen er bij jou in huis?",
+     "types": [
+      "K-714"
+     ],
+     "pages": [
+      "familie-en-stamboom-makkelijk-k714-6"
+     ],
+     "lines": [
+      "JK.P.OJW.2.3",
+      "JK.P.TAAL.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:trusted-adults",
+     "id": "thema-familie",
+     "title": "Bij wie kan ik terecht?",
+     "types": [
+      "K-707"
+     ],
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k707-6"
+     ],
+     "lines": [
+      "JK.P.SEO.15.4",
+      "JK.P.SEO.8.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-familie",
+     "title": "De kamer van oma",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-k424-10"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k424-10": "Lussen en krullen: de kamer van oma"
+     },
+     "lines": [
+      "JK.P.KO.5.2",
+      "JK.P.SEO.10.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-winkel",
+   "slug": "in-de-winkel-peuters-kleuters",
+   "title": "In de winkel",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "In de winkel: thema kopen en kiezen voor peuters",
+   "metaDescription": "{L} activiteiten over de winkel voor peuters en groep 1: een boodschappenbriefje maken, kopen en betalen, duur en goedkoop en één ding kiezen.",
+   "weeks": 1,
+   "why": "De winkelhoek draait al het hele jaar; nu komen er briefjes, prijzen en keuzes bij.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-winkel",
+     "title": "Op de markt",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-opdemarkt",
+      "leesboekjes-k631-opdemarkt"
+     ],
+     "titles": {
+      "leesboekjes-k629-opdemarkt": "Boekje: Op de markt",
+      "leesboekjes-k631-opdemarkt": "Lees en praat: Op de markt"
+     },
+     "lines": [
+      "JK.P.TAAL.2.3",
+      "JK.P.OJW.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-winkel",
+     "title": "Een boodschappenbriefje maken",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-in-de-supermarkt-k324-2"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-in-de-supermarkt-k324-2": "Woordkaartjes: in de winkel"
+     },
+     "lines": [
+      "JK.P.TAAL.8.7",
+      "JK.P.TAAL.8.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pretend-bakery",
+     "id": "thema-winkel",
+     "title": "Winkeltje spelen",
+     "types": [
+      "K-888"
+     ],
+     "pages": [
+      "rekenen-met-geld-makkelijk-k888-7"
+     ],
+     "lines": [
+      "JK.P.REK.11.1",
+      "JK.P.REK.11.2",
+      "JK.P.REK.11.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:choosing-one-thing",
+     "id": "thema-winkel",
+     "title": "Eén ding kiezen",
+     "types": [
+      "K-717"
+     ],
+     "pages": [
+      "rekenen-met-geld-makkelijk-k717-7"
+     ],
+     "lines": [
+      "JK.P.SEO.14.1",
+      "JK.P.SEO.14.4",
+      "JK.P.OJW.8.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-winkel",
+     "title": "Een grote en een kleine appel",
+     "types": [
+      "K-432"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k432-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k432-3": "Groot, middel, klein: appel en banaan"
+     },
+     "lines": [
+      "JK.P.REK.7.4",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-helpers",
+   "slug": "brandweer-en-andere-helpers-peuters-kleuters",
+   "title": "Brandweer en andere helpers",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Brandweer en andere helpers: thema voor peuters",
+   "metaDescription": "{L} activiteiten over mensen die helpen voor peuters en kleuters: beroepen, wanneer bel je 112, één erbij in de kazerne en een parcours als brandweer.",
+   "weeks": 1,
+   "why": "Veel kazernes en hulpdiensten ontvangen groepen graag in het voorjaar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-helpers",
+     "title": "Wie helpt?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-wiehelpt",
+      "leesboekjes-k631-wiehelpt"
+     ],
+     "titles": {
+      "leesboekjes-k629-wiehelpt": "Boekje: Wie helpt?",
+      "leesboekjes-k631-wiehelpt": "Lees en praat: Wie helpt?"
+     },
+     "lines": [
+      "JK.P.OJW.5.3",
+      "JK.P.SEO.11.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "thema-helpers",
+     "title": "Kapper, tuinman, rechter, bibliothecaris",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-beroepen-k324-66"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-beroepen-k324-66": "Woordkaartjes: beroepen"
+     },
+     "lines": [
+      "JK.P.OJW.6.2",
+      "JK.P.TAAL.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-more-one-less",
+     "id": "thema-helpers",
+     "title": "Eén erbij in de kazerne",
+     "types": [
+      "K-443"
+     ],
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-beroepen-k443-5"
+     ],
+     "lines": [
+      "JK.P.REK.5.1",
+      "JK.P.REK.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:emergency-112",
+     "id": "thema-helpers",
+     "title": "Bellen met 1-1-2",
+     "types": [
+      "K-970"
+     ],
+     "pages": [
+      "natuur-sorteren-makkelijk-k970-6"
+     ],
+     "lines": [
+      "JK.P.OJW.4.2",
+      "JK.P.OJW.5.3",
+      "JK.P.REK.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "thema-helpers",
+     "title": "Door de tunnel, over de balk: oefenen als de brandweer",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       7,
+       "3 jaar"
+      ],
+      [
+       2,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.BEW.2.1",
+      "JK.P.BEW.4.1",
+      "JK.P.BEW.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-sloot",
+   "slug": "bij-de-sloot-peuters-kleuters",
+   "title": "Bij de sloot",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Bij de sloot: thema kikkers voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over dieren bij het water voor peuters en groep 1: kikkergeluiden, de k van kikker, wat eet wie en springen van blad naar blad.",
+   "weeks": 1,
+   "why": "In juni kwaken de kikkers en zit er leven in elke sloot. Kijken doen we samen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-sloot",
+     "title": "Kwaak!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-kwaak",
+      "leesboekjes-k631-kwaak"
+     ],
+     "titles": {
+      "leesboekjes-k629-kwaak": "Boekje: Kwaak!",
+      "leesboekjes-k631-kwaak": "Lees en praat: Kwaak!"
+     },
+     "lines": [
+      "JK.P.TAAL.3.5",
+      "JK.P.TAAL.7.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "thema-sloot",
+     "title": "K-k-k van kikker",
+     "types": [
+      "K-328"
+     ],
+     "pages": [
+      "letter-van-de-week-makkelijk-k328-19-k"
+     ],
+     "titles": {
+      "letter-van-de-week-makkelijk-k328-19-k": "Begint het met de k?"
+     },
+     "lines": [
+      "JK.P.TAAL.7.4",
+      "JK.P.TAAL.7.1",
+      "JK.P.TAAL.7.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:conservation",
+     "id": "thema-sloot",
+     "title": "Evenveel kikkers?",
+     "types": [
+      "K-445"
+     ],
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-reptielen-en-amfibieen-k445"
+     ],
+     "lines": [
+      "JK.P.REK.2.7",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-home",
+     "id": "thema-sloot",
+     "title": "Een plek voor de kikker",
+     "types": [
+      "K-692"
+     ],
+     "pages": [
+      "dieren-en-hun-leefgebied-makkelijk-k692-6"
+     ],
+     "lines": [
+      "JK.P.OJW.14.5",
+      "JK.P.OJW.15.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "thema-sloot",
+     "title": "Wie eet wat?",
+     "types": [
+      "K-691"
+     ],
+     "pages": [
+      "dieren-en-hun-leefgebied-makkelijk-k691-6"
+     ],
+     "lines": [
+      "JK.P.OJW.14.5",
+      "JK.P.TAAL.4.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-and-count",
+     "id": "thema-sloot",
+     "title": "Springen van blad naar blad",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       8,
+       "3 jaar"
+      ],
+      [
+       3,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.2.2",
+      "JK.P.REK.1.1",
+      "JK.P.BEW.3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-water",
+   "slug": "drijven-en-varen-peuters-kleuters",
+   "title": "Drijven en varen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Drijven en varen: thema water voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over water voor peuters en kleuters: vol en leeg, drijven of zinken, zelf een bootje bouwen en altijd een volwassene erbij.",
+   "weeks": 1,
+   "why": "Warm genoeg om met water te spelen, en het goede moment voor de regel bij het water.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-water",
+     "title": "Op het water",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-ophetwater",
+      "leesboekjes-k631-ophetwater"
+     ],
+     "titles": {
+      "leesboekjes-k629-ophetwater": "Boekje: Op het water",
+      "leesboekjes-k631-ophetwater": "Lees en praat: Op het water"
+     },
+     "lines": [
+      "JK.P.TAAL.2.3",
+      "JK.P.REK.12.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "thema-water",
+     "title": "Vol, leeg en overgieten",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       7,
+       "3 jaar"
+      ],
+      [
+       2,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.REK.8.2",
+      "JK.P.REK.8.3",
+      "JK.P.REK.8.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "thema-water",
+     "title": "Drijven of zinken?",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "drijven-en-zinken-k384"
+     ],
+     "lines": [
+      "JK.P.OJW.22.1",
+      "JK.P.SEO.15.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:boat-test",
+     "id": "thema-water",
+     "title": "Een bootje bouwen en proberen",
+     "types": [
+      "K-700"
+     ],
+     "pages": [
+      "drijven-en-zinken-makkelijk-k700-6"
+     ],
+     "lines": [
+      "JK.P.OJW.21.2",
+      "JK.P.KO.1.3",
+      "JK.P.SEO.15.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "thema-water",
+     "title": "Altijd een volwassene bij het water",
+     "types": [
+      "K-159"
+     ],
+     "copies": [
+      [
+       6,
+       "3 jaar"
+      ],
+      [
+       1,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.OJW.4.2",
+      "JK.P.SEO.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "thema-water",
+     "title": "De zeilboot vaart naar het eiland",
+     "types": [
+      "K-407"
+     ],
+     "pages": [
+      "doolhofpuzzels-makkelijk-k407-3"
+     ],
+     "titles": {
+      "doolhofpuzzels-makkelijk-k407-3": "Doolhof: de zeilboot en het eiland"
+     },
+     "lines": [
+      "JK.P.BEW.5.1",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-muziek",
+   "slug": "muziek-en-dans-peuters-kleuters",
+   "title": "Muziek en dans",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Muziek en dans: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over muziek voor peuters en groep 1: klappen en stoppen, zelf een instrument maken, een liedje van thuis en dansen met linten.",
+   "weeks": 1,
+   "why": "De groep kent nu genoeg liedjes voor een klein concert buiten.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-muziek",
+     "title": "Muziek",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-muziek",
+      "leesboekjes-k631-muziek"
+     ],
+     "titles": {
+      "leesboekjes-k629-muziek": "Boekje: Muziek",
+      "leesboekjes-k631-muziek": "Lees en praat: Muziek"
+     },
+     "lines": [
+      "JK.P.KO.2.6",
+      "JK.P.TAAL.5.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:songs-from-around-the-world",
+     "id": "thema-muziek",
+     "title": "Een liedje van bij jou thuis",
+     "types": [
+      "K-791"
+     ],
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k791-6"
+     ],
+     "lines": [
+      "JK.P.KO.2.4",
+      "JK.P.KO.2.6",
+      "JK.P.TAAL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "thema-muziek",
+     "title": "Klap, stamp, stop!",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7,
+       "3 jaar"
+      ],
+      [
+       2,
+       "4 jaar"
+      ]
+     ],
+     "lines": [
+      "JK.P.KO.2.5",
+      "JK.P.KO.2.7",
+      "JK.P.REK.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "thema-muziek",
+     "title": "Een trommel, een schudder, een snaar",
+     "types": [
+      "K-784"
+     ],
+     "pages": [
+      "koppelen-makkelijk-k784-6"
+     ],
+     "lines": [
+      "JK.P.KO.2.2",
+      "JK.P.KO.2.8",
+      "JK.P.OJW.22.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-muziek",
+     "title": "Dansen met linten",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k424-5"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k424-5": "Lussen en krullen: linten"
+     },
+     "lines": [
+      "JK.P.KO.4.4",
+      "JK.P.KO.4.5",
+      "JK.P.KO.4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-wereld",
+   "slug": "veel-talen-veel-feesten-peuters-kleuters",
+   "title": "Veel talen, veel feesten",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Veel talen, veel feesten: wereldthema voor peuters",
+   "metaDescription": "{L} activiteiten over talen en feesten voor peuters en groep 1: één ding met veel woorden, tellen in een andere taal, meedoen met spelen en samen dansen.",
+   "weeks": 1,
+   "why": "Aan het eind van het jaar kennen ze elkaar goed genoeg om nieuwsgierig te vragen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-wereld",
+     "title": "Ming en de lampion",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-mingendelampion",
+      "leesboekjes-k631-mingendelampion"
+     ],
+     "titles": {
+      "leesboekjes-k629-mingendelampion": "Boekje: Ming en de lampion",
+      "leesboekjes-k631-mingendelampion": "Lees en praat: Ming en de lampion"
+     },
+     "lines": [
+      "JK.P.KO.5.1",
+      "JK.P.TAAL.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "thema-wereld",
+     "title": "Eén ding, veel woorden",
+     "types": [
+      "K-906"
+     ],
+     "pages": [
+      "woordkaartjes-makkelijk-k906-7"
+     ],
+     "lines": [
+      "JK.P.OJW.9.2",
+      "JK.P.TAAL.9.1",
+      "JK.P.TAAL.9.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "thema-wereld",
+     "title": "Tellen in veel talen",
+     "types": [
+      "K-294"
+     ],
+     "pages": [
+      "van-stip-naar-stip-makkelijk-k294-7"
+     ],
+     "lines": [
+      "JK.P.REK.1.2",
+      "JK.P.REK.1.1",
+      "JK.P.OJW.9.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "thema-wereld",
+     "title": "Wat hoort bij dit feest?",
+     "types": [
+      "K-965"
+     ],
+     "pages": [
+      "natuur-verbinden-makkelijk-k965-6"
+     ],
+     "lines": [
+      "JK.P.OJW.9.1",
+      "JK.P.KO.5.3",
+      "JK.P.OJW.2.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "thema-wereld",
+     "title": "Mag ik meedoen?",
+     "types": [
+      "K-807"
+     ],
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k807-6"
+     ],
+     "lines": [
+      "JK.P.SEO.4.2",
+      "JK.P.SEO.4.3",
+      "JK.P.OJW.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-wereld",
+     "title": "Dansen uit allerlei landen",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "schrijfpatronen-makkelijk-muziek-k236-63"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-muziek-k236-63": "Schrijfpatronen: muziek"
+     },
+     "lines": [
+      "JK.P.KO.4.5",
+      "JK.P.KO.4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-strand",
+   "slug": "naar-het-strand-peuters-kleuters",
+   "title": "Naar het strand",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "metaTitle": "Naar het strand: zomerthema voor peuters en kleuters",
+   "metaDescription": "{L} zomeractiviteiten voor peuters en groep 1: een berg van zand, lange en korte schelpen, zon of schaduw en samen golven maken met een doek.",
+   "weeks": 1,
+   "why": "Zomer in de zandbak. Wie niet op reis gaat, heeft hier ook een strand.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-strand",
+     "title": "Op het strand",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-ophetstrand",
+      "leesboekjes-k631-ophetstrand"
+     ],
+     "titles": {
+      "leesboekjes-k629-ophetstrand": "Boekje: Op het strand",
+      "leesboekjes-k631-ophetstrand": "Lees en praat: Op het strand"
+     },
+     "lines": [
+      "JK.P.TAAL.3.6",
+      "JK.P.TAAL.1.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "thema-strand",
+     "title": "Lange en korte schelpen",
+     "types": [
+      "K-037"
+     ],
+     "pages": [
+      "groottes-vergelijken-vormen-k037"
+     ],
+     "lines": [
+      "JK.P.REK.7.2",
+      "JK.P.REK.7.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sun-warms",
+     "id": "thema-strand",
+     "title": "Zon of schaduw: waar is het warm?",
+     "types": [
+      "K-703"
+     ],
+     "pages": [
+      "zon-maan-en-planeten-makkelijk-k703-6"
+     ],
+     "lines": [
+      "JK.P.OJW.21.2",
+      "JK.P.OJW.18.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:land-and-water",
+     "id": "thema-strand",
+     "title": "Een berg van zand, een geul met water",
+     "types": [
+      "K-980"
+     ],
+     "pages": [
+      "kaartlezen-en-windrichtingen-makkelijk-k980-6"
+     ],
+     "lines": [
+      "JK.P.OJW.10.1",
+      "JK.P.REK.13.1",
+      "JK.P.REK.8.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-strand",
+     "title": "Golven maken met een doek",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k424-4"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k424-4": "Lussen en krullen: golven"
+     },
+     "lines": [
+      "JK.P.KO.4.7",
+      "JK.P.TAAL.8.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-groot",
+   "slug": "ik-word-groter-peuters-kleuters",
+   "title": "Ik word groter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "metaTitle": "Ik word groter: afscheid van het jaar in groep 1",
+   "metaDescription": "{L} activiteiten voor de laatste schoolweken met peuters en kleuters: wat kan ik al, een nieuw streepje op de muur, terugkijken en een kaart versturen.",
+   "weeks": 1,
+   "why": "Terugkijken zonder iets te meten behalve de lengte op de muur.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "thema-groot",
+     "title": "Ik kan het al",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "leesboekjes-k629-ikkanhetal",
+      "leesboekjes-k631-ikkanhetal"
+     ],
+     "titles": {
+      "leesboekjes-k629-ikkanhetal": "Boekje: Ik kan het al",
+      "leesboekjes-k631-ikkanhetal": "Lees en praat: Ik kan het al"
+     },
+     "lines": [
+      "JK.P.SEO.2.1",
+      "JK.P.SEO.15.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "thema-groot",
+     "title": "De vertelhand: weet je nog?",
+     "types": [
+      "K-927"
+     ],
+     "pages": [
+      "vraagwoorden-makkelijk-k927-7"
+     ],
+     "lines": [
+      "JK.P.TAAL.2.4",
+      "JK.P.TAAL.4.5",
+      "JK.P.TAAL.6.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "thema-groot",
+     "title": "Nog een streepje op mijn strook",
+     "types": [
+      "K-035"
+     ],
+     "pages": [
+      "groottes-vergelijken-fruit-k035"
+     ],
+     "lines": [
+      "JK.P.REK.7.5",
+      "JK.P.REK.7.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "thema-groot",
+     "title": "Dat kan ik al, dat leer ik nog",
+     "types": [
+      "K-705"
+     ],
+     "pages": [
+      "dit-ben-ik-makkelijk-k705-6"
+     ],
+     "lines": [
+      "JK.P.SEO.2.1",
+      "JK.P.SEO.10.4",
+      "JK.P.OJW.17.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-is-this-place-like",
+     "id": "thema-groot",
+     "title": "Wat doe jij als je vrij bent?",
+     "types": [
+      "K-982"
+     ],
+     "pages": [
+      "kaartlezen-en-windrichtingen-makkelijk-k982-6"
+     ],
+     "lines": [
+      "JK.P.OJW.6.3",
+      "JK.P.SEO.14.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plan-do-review",
+     "id": "thema-groot",
+     "title": "Kiezen, doen, vertellen",
+     "types": [
+      "K-769"
+     ],
+     "pages": [
+      "gevoelens-makkelijk-k769-6"
+     ],
+     "lines": [
+      "JK.P.SEO.10.3",
+      "JK.P.SEO.14.2",
+      "JK.P.SEO.14.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "thema-groot",
+     "title": "Een kaart om te versturen",
+     "types": [
+      "K-431"
+     ],
+     "pages": [
+      "tekeningen-overtrekken-k431"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k431": "Overtrekken: een kaart van het strand"
+     },
+     "lines": [
+      "JK.P.TAAL.6.4",
+      "JK.P.TAAL.8.3"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "P": [
+   "nlp-welkom",
+   "nlp-ik",
+   "nlp-spelen",
+   "nlp-appels",
+   "nlp-boeken",
+   "nlp-herfst",
+   "nlp-kabouter",
+   "nlp-weer",
+   "nlp-huis",
+   "nlp-lampion",
+   "nlp-nacht",
+   "nlp-bakker",
+   "nlp-sint",
+   "nlp-gevoel",
+   "nlp-kerst",
+   "nlp-winter",
+   "nlp-kleren",
+   "nlp-winterdieren",
+   "nlp-sprookje",
+   "nlp-dokter",
+   "nlp-carnaval",
+   "nlp-zintuigen",
+   "nlp-bouwen",
+   "nlp-kunst",
+   "nlp-lente",
+   "nlp-boerderij",
+   "nlp-pasen",
+   "nlp-tuin",
+   "nlp-koning",
+   "nlp-fiets",
+   "nlp-kriebel",
+   "nlp-familie",
+   "nlp-winkel",
+   "nlp-helpers",
+   "nlp-sloot",
+   "nlp-water",
+   "nlp-muziek",
+   "nlp-wereld",
+   "nlp-strand",
+   "nlp-groot"
+  ]
+ }
+}

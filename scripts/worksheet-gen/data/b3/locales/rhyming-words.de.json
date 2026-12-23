@@ -156,8 +156,8 @@
           "vocabKey": "ice",
           "word": "Eis",
           "pic": {
-            "theme": "desserts and sweets",
-            "noun": "ice_cream"
+            "theme": "winter",
+            "noun": "ice"
           },
           "sameSpelling": true,
           "productive": true,

@@ -388,7 +388,7 @@
   "strings": {
     "K-319": {
       "title": "Følelser: Koble ansiktet til ordet",
-      "instruction": "Tegn en strek fra hvert ansikt til følelsesordet som sier hvordan det har det."
+      "instruction": "Tegn en strek fra hvert ansikt til ordet for følelsen."
     },
     "K-331": {
       "title": "Hvordan føler du deg? Sett ring rundt ansiktet",

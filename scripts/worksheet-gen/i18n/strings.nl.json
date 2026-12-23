@@ -844,8 +844,8 @@
     "instruction": "Trek een lijn van elk voedsel naar de groep waar het bij hoort."
   },
   "K-203": {
-    "title": "Gezond en ongezond eten",
-    "instruction": "Trek een lijn van elk plaatje naar de groep waar het bij hoort."
+    "title": "Elke dag of af en toe? Eten en drinken sorteren",
+    "instruction": "Eet of drink je dit elke dag of af en toe? Trek een lijn naar de goede bak."
   },
   "K-204": {
     "title": "Huisdieren en wilde dieren",
@@ -2070,7 +2070,7 @@
   },
   "K-332": {
     "title": "Teken het gevoel",
-    "instruction": "Lees het gevoelswoord en teken in de lege cirkel een gezichtje dat dit gevoel laat zien."
+    "instruction": "Welk gevoel hoor je? Teken een gezicht dat zo kijkt."
   },
   "K-333": {
     "title": "Fijn of niet fijn? Sorteer de gezichtjes",
@@ -2078,7 +2078,7 @@
   },
   "K-334": {
     "title": "Welk gezichtje laat het gevoel zien?",
-    "instruction": "Lees het gevoelswoord en omcirkel in de rij het ene gezichtje dat dit gevoel laat zien."
+    "instruction": "Welk gezicht past erbij? Luister en omcirkel het."
   },
   "K-335": {
     "title": "Hoe voel ik me vandaag?",
@@ -2418,7 +2418,7 @@
     "instruction": "Kleur de stukken zoals in de legenda, knip ze langs de lijnen uit en leg ze precies op de twee figuren hieronder."
   },
   "K-354": {
-    "title": "Het lichaam",
+    "title": "Het lichaam: schrijf de woorden erbij",
     "instruction": "Schrijf elk woord uit het kader op de lijn die naar dat lichaamsdeel wijst."
   },
   "K-355": {
@@ -2427,7 +2427,7 @@
   },
   "K-356": {
     "title": "Weersymbolen",
-    "instruction": "Trek een lijn van elk weersymbool naar het woord dat erbij hoort."
+    "instruction": "Welk weer is het? Trek een lijn naar het woord."
   },
   "K-357": {
     "title": "Afval scheiden",
@@ -2478,8 +2478,8 @@
     "instruction": "Hoeveel heb je er van elk? Tel aan je eigen lichaam en schrijf het getal in het vakje."
   },
   "K-361": {
-    "title": "Het lichaam: kleur volgens de legenda",
-    "instruction": "Lees de legenda en kleur elk lichaamsdeel in de kleur die naast zijn naam staat."
+    "title": "Kleur het lichaam: elk deel zijn eigen kleur",
+    "instruction": "Kijk naar de kleur. Welk deel kleur je zo?"
   },
   "G1-356": {
     "title": "Het lichaam: schrijf het woord",
@@ -2661,7 +2661,7 @@
   },
   "K-370": {
     "title": "Familieleden: wie is wie in de stamboom?",
-    "instruction": "Zoek elke persoon in de stamboom en schrijf het nummer in het vakje naast het goede familiewoord."
+    "instruction": "Wie is wie in deze familie? Schrijf het nummer erbij."
   },
   "G1-376": {
     "title": "Delen van een plant",
@@ -7460,7 +7460,7 @@
   },
   "G3-220": {
     "title": "Mensen in de ruimte: een tijdlijn",
-    "instruction": "Lees de tijdlijn. Wie hoort bij welk jaar? Trek een lijn en reken.",
+    "instruction": "Lees de tekst en de tijdlijn. Wie hoort bij welk jaar? Trek een lijn.",
     "printTitle": "Mensen in de ruimte: een tijdlijn"
   },
   "G3-222": {
@@ -7475,7 +7475,7 @@
   },
   "G3-226": {
     "title": "Slootjesonderzoek met het schepnet",
-    "instruction": "Gebruik de zoekkaart. Schrijf de naam van het diertje op.",
+    "instruction": "Kijk naar het diertje. Lees het kenmerk en schrijf de naam op.",
     "printTitle": "Slootjesonderzoek met het schepnet"
   },
   "G3-232": {
@@ -7688,13 +7688,13 @@
   },
   "G3-721": {
     "title": "Zuinig met drinkwater",
-    "instruction": "Lees de tabel en reken. Wat spaart het meeste water?",
+    "instruction": "Lees de tabel en reken. Wat bespaart het meeste water?",
     "printTitle": "Zuinig met drinkwater"
   },
   "G3-722": {
-    "title": "Noordpool en zuidpool: trekken of afstoten?",
+    "title": "Noordpool en zuidpool: aantrekken of afstoten?",
     "instruction": "Voorspel wat de magneten doen. Is het waar? Kruis aan.",
-    "printTitle": "Noordpool en zuidpool: trekken of afstoten?"
+    "printTitle": "Noordpool en zuidpool: aantrekken of afstoten?"
   },
   "G3-723": {
     "title": "Een stroomkring: brandt het lampje?",
@@ -7728,7 +7728,7 @@
   },
   "G3-731": {
     "title": "Is mijn fiets veilig?",
-    "instruction": "Waarvoor dient het? Trek een lijn. Wat moet er kapot vandaan?"
+    "instruction": "Waarvoor dient het? Trek een lijn. Kruis daarna aan."
   },
   "G3-732": {
     "title": "De dode hoek en andere gevaren",
@@ -8000,7 +8000,7 @@
   },
   "K-998": {
     "title": "Natuurwandeling: wat zie, hoor, voel en ruik je?",
-    "instruction": "Kleur het rondje bij wat je echt zag, hoorde, voelde of rook.",
+    "instruction": "Kleur wat je echt zag, hoorde, voelde of rook. Teken het mooiste.",
     "printTitle": "Natuurwandeling: wat zie, hoor, voel en ruik je?"
   },
   "K-963": {
@@ -8095,7 +8095,7 @@
   },
   "K-996": {
     "title": "Van ei tot kuiken: wie komt er uit een ei?",
-    "instruction": "Van ei tot kuiken: schrijf 1 tot en met 5.",
+    "instruction": "Van ei tot kuiken: schrijf 1 tot en met 5. Teken wat er daarna komt.",
     "printTitle": "Van ei tot kuiken: wie komt er uit een ei?"
   },
   "K-971": {
@@ -8120,13 +8120,13 @@
   },
   "K-692": {
     "title": "Een plek voor de kikker: wat heeft hij nodig?",
-    "instruction": "Waar kan dit dier goed wonen? Omcirkel de plek.",
+    "instruction": "Waar vind je dit dier? Omcirkel de plek.",
     "printTitle": "Een plek voor de kikker: wat heeft hij nodig?"
   },
   "K-699": {
-    "title": "Een bootje voor de beer: eerst het plan",
+    "title": "Een bootje bouwen: eerst het plan",
     "instruction": "Welke dingen drijven? Omcirkel drie. Teken dan je bootje.",
-    "printTitle": "Een bootje voor de beer: eerst het plan"
+    "printTitle": "Een bootje bouwen: eerst het plan"
   },
   "K-700": {
     "title": "Drijft ons bootje? Raden en uitproberen",
@@ -8164,7 +8164,7 @@
   },
   "K-153": {
     "title": "Bouwen met een stappenplan",
-    "instruction": "Bouw het na, stap voor stap. In welk plaatje zit een fout?",
+    "instruction": "Bouw het na, stap voor stap. Omcirkel het plaatje met de fout.",
     "printTitle": "Bouwen met een stappenplan"
   },
   "K-026": {
@@ -8203,9 +8203,9 @@
     "printTitle": "Steen, zand en water: waar gebruiken we het voor?"
   },
   "K-778": {
-    "title": "Goed voor morgen: zuinig zijn op de aarde",
+    "title": "Goed voor later: zuinig zijn op de aarde",
     "instruction": "Wat is de slimme keuze? Omcirkel dat plaatje.",
-    "printTitle": "Goed voor morgen: zuinig zijn op de aarde"
+    "printTitle": "Goed voor later: zuinig zijn op de aarde"
   },
   "K-157": {
     "title": "Namen in onze groep: hoe heet jij?",
@@ -8264,7 +8264,7 @@
   },
   "K-763": {
     "title": "Vandaag gaat het anders dan anders",
-    "instruction": "Boven staat gisteren, onder staat vandaag. Welke kaart is anders?",
+    "instruction": "Boven staat gisteren, onder staat vandaag. Omcirkel de kaart die anders is.",
     "printTitle": "Vandaag gaat het anders dan anders"
   },
   "K-750": {
@@ -8289,7 +8289,7 @@
   },
   "K-870": {
     "title": "Nog een keer proberen: het lukt nóg niet",
-    "instruction": "Van proberen naar gelukt: schrijf 1, 2, 3 en 4.",
+    "instruction": "Van proberen naar gelukt: schrijf 1, 2, 3 en 4. Teken wat jij nog leert.",
     "printTitle": "Nog een keer proberen: het lukt nóg niet"
   },
   "K-890": {
@@ -8324,12 +8324,12 @@
   },
   "K-965": {
     "title": "Feesten in onze families: wat hoort erbij?",
-    "instruction": "Luister goed. Welk plaatje past? Kies uit vier en omcirkel.",
+    "instruction": "Luister naar het feest. Welk plaatje hoort erbij? Omcirkel het.",
     "printTitle": "Feesten in onze families: wat hoort erbij?"
   },
   "K-780": {
     "title": "Kerk, moskee, synagoge en tempel: bijzondere gebouwen",
-    "instruction": "Wat staat er boven op het gebouw? Trek een lijn.",
+    "instruction": "Welk teken zie je op het gebouw? Trek een lijn.",
     "printTitle": "Kerk, moskee, synagoge en tempel: bijzondere gebouwen"
   },
   "K-791": {
@@ -8344,7 +8344,7 @@
   },
   "K-095": {
     "title": "Heel, heel lang geleden: van dinosaurus tot nu",
-    "instruction": "Van heel lang geleden tot nu: schrijf 1 tot en met 5.",
+    "instruction": "Van heel lang geleden tot nu: schrijf 1 tot en met 5. Teken later.",
     "printTitle": "Heel, heel lang geleden: van dinosaurus tot nu"
   },
   "K-716": {
@@ -8369,7 +8369,7 @@
   },
   "K-709": {
     "title": "Lieve woorden en zachte handen",
-    "instruction": "Is dit een lief woord? Kleur een duim omhoog of omlaag.",
+    "instruction": "Zijn dit lieve woorden? Kleur een duim omhoog of omlaag.",
     "printTitle": "Lieve woorden en zachte handen"
   },
   "K-827": {
@@ -8423,7 +8423,7 @@
   },
   "K-966": {
     "title": "Samen beslissen: we stemmen!",
-    "instruction": "Tel de stemmen. Wat hebben de meeste kinderen gekozen?",
+    "instruction": "Tel de stemmen. Omcirkel wat de meeste kinderen kozen.",
     "printTitle": "Samen beslissen: we stemmen!"
   },
   "K-977": {
@@ -8448,7 +8448,7 @@
   },
   "K-707": {
     "title": "Bij wie kan ik terecht?",
-    "instruction": "Wie kan jou helpen? Teken op elke vinger iemand die je vertrouwt.",
+    "instruction": "Wie kan jou helpen? Teken op de vingers wie jij vertrouwt.",
     "printTitle": "Bij wie kan ik terecht?"
   },
   "K-970": {
@@ -8488,7 +8488,7 @@
   },
   "K-982": {
     "title": "Vrije tijd in onze buurt: wat doe jij graag?",
-    "instruction": "Wat doe je als je vrij bent? Vraag vier kinderen en kleur.",
+    "instruction": "Wat doe je als je vrij bent? Vraag vier kinderen. Teken hun gezicht en kleur.",
     "printTitle": "Vrije tijd in onze buurt: wat doe jij graag?"
   },
   "K-980": {
@@ -8498,7 +8498,7 @@
   },
   "K-156": {
     "title": "Nederland op de kaart: waar wonen wij?",
-    "instruction": "Zoek Nederland op de kaart van Europa. Kleur het. Klopt het?",
+    "instruction": "Zoek Nederland op de kaart van Europa. Kleur het. Klopt het? Kleur een duim.",
     "printTitle": "Nederland op de kaart: waar wonen wij?"
   },
   "K-094": {
@@ -8619,7 +8619,7 @@
   },
   "K-144": {
     "title": "De kerstboom gaat weer weg",
-    "instruction": "Streep door wat al in de doos ligt. Hoeveel hangt er nog?"
+    "instruction": "Streep door wat al in de doos ligt. Kleur een rondje voor wat er nog hangt."
   },
   "K-150": {
     "title": "Op de voederplank",
@@ -8635,9 +8635,9 @@
     "instruction": "Luister naar het raadsel. Omcirkel in elke rij het goede plaatje."
   },
   "K-992": {
-    "title": "Een masker met twee dezelfde kanten",
+    "title": "Een masker met twee gelijke kanten",
     "instruction": "Teken dezelfde vormen aan de andere kant.",
-    "printTitle": "Een masker met twee dezelfde kanten"
+    "printTitle": "Een masker met twee gelijke kanten"
   },
   "K-770": {
     "title": "Wat wordt dit rondje?",
@@ -8663,11 +8663,11 @@
   },
   "K-088": {
     "title": "Tellen en bewegen",
-    "instruction": "Tel hardop bij de plaatjes en beweeg tegelijk."
+    "instruction": "Tel hardop, beweeg en kleur de rondjes."
   },
   "K-159": {
     "title": "Altijd een volwassene bij het water",
-    "instruction": "Wie is er klaar? Omcirkel in elke rij één plaatje.",
+    "instruction": "Wie mag mee? Omcirkel in elke rij één plaatje.",
     "printTitle": "Altijd een volwassene bij het water"
   },
   "G2-167": {

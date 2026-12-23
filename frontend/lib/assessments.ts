@@ -6,6 +6,9 @@
  * The student forms are printables like any worksheet (GET /api/quota/dl?kind=form, counted as a download); the
  * answer keys and the teacher pages are Teacher-only files (kind=teacher). A check is shown on its unit's page when
  * its status is live. */
+import type { Unit } from '@/lib/units';
+import PART_LESSONS from '@/content/assessments/part-lessons.json';
+
 /** `also`: the other lessons a part asks of (one part for the tables of 2, 5 and 10), each with its number and title */
 export interface CheckPart { part: number; lesson: number; title: string; type: string; tasks: number; also?: { lesson: number; title: string }[] }
 /** the title of a part with the lessons it also asks of */
@@ -18,7 +21,7 @@ export interface UnitCheck {
   notCovered: number[];
   forms: { A: { pages: number }; B: { pages: number } };
   /** (Wave 4) the writing part of a writing unit, scored with the guide on the teacher pages: 0–2 per point */
-  writing?: { part: number; points: { id: string; kind: string; max: number }[]; observe?: boolean; ui?: { observeLine?: string } };
+  writing?: { part: number; type: string; points: { id: string; kind: string; max: number }[]; observe?: boolean; ui?: { observeLine?: string } };
 }
 export type AssessmentUi = Record<string, string>;
 /** The year before school (grade K): a language may give any string a second wording under <key>_K (a check there is play and
@@ -30,6 +33,16 @@ export const uiForGrade = (ui: AssessmentUi, grade: string, subject = ''): Asses
   for (const t of tails) for (const k of Object.keys(ui)) if (k.endsWith(t) && ui[k.slice(0, -t.length)] != null) out[k.slice(0, -t.length)] = ui[k];
   return out;
 };
+
+/** The lessons the writing, speaking or observation part of a check belongs to: the lesson that hands out its worksheet type (exceptions:
+ *  part-lessons.json). They are in the check, so the page does not list them as left out (2026-12-23; the same rule for the teacher pages:
+ *  scripts/assessments/lib/part-lesson.js). */
+export function partLessons(locale: string, unit: Unit, check: UnitCheck): number[] {
+  const type = check.writing?.type;
+  if (!type) return [];
+  const own = (PART_LESSONS as unknown as Record<string, Record<string, number[]>>)[locale]?.[unit.id];
+  return own ?? unit.lessons.filter((l) => l.paper.some((p) => p.type === type)).map((l) => l.n);
+}
 
 const cache = new Map<string, unknown>();
 async function load<T>(key: string, importer: () => Promise<{ default: unknown }>): Promise<T | null> {

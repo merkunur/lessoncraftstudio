@@ -531,7 +531,12 @@ function assemble(loc, opt = {}) {
     const sameKind = (defsFile.plans || []).filter((q) => q.grade === p.grade && q.subject === p.subject);
     for (const u of units) if (u.grade === p.grade && u.subject === p.subject && !sameKind.some((q) => (q.units || []).includes(u.id))) bad(where + ': the unit ' + u.id + ' of this grade and subject is not in the plan');
     const live = rows.length > 0 && rows.every((r) => units.find((x) => x.id === r.id).status === 'live');
-    const framework = (rows.flatMap((r) => units.find((x) => x.id === r.id).lessons.flatMap((l) => l.standards)).find((x) => x.rel === 'teaches' && x.code) || {}).framework || null;
+    // the plan is named after the framework most of its codes come from; the code of ANOTHER framework says its own name
+    // (2026-12-23: German Sachunterricht has LehrplanPLUS and Lehrplan Sachsen, "Kl. 1/2, LB 1" stood under LehrplanPLUS)
+    const taught = (id) => units.find((x) => x.id === id).lessons.flatMap((l) => l.standards).filter((x) => x.rel === 'teaches' && x.code);
+    const many = new Map(); for (const r of rows) for (const x of taught(r.id)) many.set(x.framework, (many.get(x.framework) || 0) + 1);
+    const framework = [...many.keys()].sort((x, y) => many.get(y) - many.get(x))[0] || null;
+    if (many.size > 1) for (const r of rows) r.standards = [...new Set(taught(r.id).map((x) => (x.framework === framework ? '' : x.framework + ' ') + x.code))];
     // {units} and {weeks} in a plan's page title and description are filled in here, so they always say what the plan holds
     const said = (t) => String(t || '').replace('{units}', String(rows.length)).replace('{weeks}', String(week));
     for (const r of rows) r.standards.sort((x, y) => x.localeCompare(y, 'en', { numeric: true }));

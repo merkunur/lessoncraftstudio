@@ -166,7 +166,7 @@
   {
    "id": "ls-L19",
    "kind": "simple",
-   "text": "How many {noun} are in the picture?",
+   "text": "How many {noun} are in the book?",
    "noun": "pl",
    "uses": [
     "fix"
@@ -241,7 +241,7 @@
   {
    "id": "ls-L7",
    "kind": "simple",
-   "text": "Vier {noun} sind auf dem Bild.",
+   "text": "Vier {noun} sind im Bilderbuch.",
    "noun": "pl",
    "uses": [
     "fix"
@@ -349,7 +349,7 @@
   {
    "id": "ls-L19",
    "kind": "simple",
-   "text": "Wie viele {noun} sind auf der Seite?",
+   "text": "Wie viele {noun} sind im Bilderbuch?",
    "noun": "pl",
    "uses": [
     "fix"
@@ -697,7 +697,7 @@
   {
    "id": "ls-L17",
    "kind": "simple",
-   "text": "Pourquoi y a-t-il cinq {noun} sur la page ?",
+   "text": "Pourquoi y a-t-il cinq {noun} au tableau ?",
    "noun": "pl",
    "uses": [
     "fix"
@@ -1303,7 +1303,7 @@
   {
    "id": "ls-L3",
    "kind": "simple",
-   "text": "Vi räknar åtta {noun} på bilden.",
+   "text": "Vi räknar åtta {noun} på tavlan.",
    "noun": "pl",
    "uses": [
     "fix"
@@ -1339,7 +1339,7 @@
   {
    "id": "ls-L7",
    "kind": "simple",
-   "text": "På sidan finns det nio {noun}.",
+   "text": "I bilderboken finns det nio {noun}.",
    "noun": "pl",
    "uses": [
     "fix"
@@ -1669,7 +1669,7 @@
   {
    "id": "ls-L3",
    "kind": "simple",
-   "text": "Vi teller åtte {noun} på bildet.",
+   "text": "Vi teller åtte {noun} på tavla.",
    "noun": "pl",
    "uses": [
     "fix"
@@ -1705,7 +1705,7 @@
   {
    "id": "ls-L7",
    "kind": "simple",
-   "text": "På siden er det ni {noun}.",
+   "text": "I bildeboka er det ni {noun}.",
    "noun": "pl",
    "uses": [
     "fix"

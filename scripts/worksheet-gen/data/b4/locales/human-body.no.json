@@ -106,7 +106,7 @@
     },
     "K-360": {
       "title": "Kroppen vår: hvor mange?",
-      "instruction": "Hvor mange har du av hver del? Tell på din egen kropp og skriv tallet i ruta."
+      "instruction": "Hvor mange ser du på tegningen? Tell og skriv tallet i ruta."
     },
     "K-361": {
       "title": "Kroppen vår: fargelegg etter fargenøkkelen",
@@ -121,8 +121,8 @@
       "instruction": "Hver kropp mangler én del. Sett ring rundt bildet av delen som mangler, og tegn den på."
     },
     "K-363": {
-      "title": "Kroppen vår: hvilke finnes det to av?",
-      "instruction": "Sett ring rundt hver del av kroppen du har to av."
+      "title": "Kroppen vår: hva har vi to av?",
+      "instruction": "Sett ring rundt det barnet på tegningen har to av."
     }
   }
 }

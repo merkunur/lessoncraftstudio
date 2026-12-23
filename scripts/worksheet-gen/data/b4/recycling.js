@@ -66,7 +66,27 @@ const RECYCLING = {
       { key: 'compost', label: 'Compost', longLabel: 'Compost (food scraps)', color: null, colorWord: null, materials: ['organic'], packagingOnly: false },
     ],
     route: {},
-    excludeItems: {},
+    // 2026-12-23 (sv-fr-defects-3): every thing on the page is empty, so the full jar, box and can give way to drawings of empty ones
+    // (primitives/recycling-art-sv.js; no plastic bag: US curbside carts do not take it)
+    excludeItems: {
+      honey: "the picture shows honey, not an empty jar",
+      jam: "the jar in the picture is full; everything on the page is empty",
+      cereal: "the box in the picture is full; everything on the page is empty",
+      can: "the can in the picture is closed; the empty, open can stands in for it",
+      package: "a parcel with string and a stamp is on its way to someone; it is not empty",
+    },
+    extraItemsOn: ['K-357', 'K-366', 'K-367'],
+    extraItems: [
+      {id: "tidning", theme: "recycling-art-sv", noun: "tidning", vocabKey: "own:tidning", material: "paper", packaging: false, family: "sv-tidning", picOpened: true, note: "a newspaper"},
+      {id: "ritpapper", theme: "recycling-art-sv", noun: "ritpapper", vocabKey: "own:ritpapper", material: "paper", packaging: false, family: "sv-ritpapper", picOpened: true, note: "a child’s drawing on a sheet of paper"},
+      {id: "aggkartong", theme: "recycling-art-sv", noun: "aggkartong", vocabKey: "own:aggkartong", material: "cardboard", packaging: true, family: "sv-aggkartong", picOpened: true, note: "an empty egg carton (cardboard)"},
+      {id: "toarulle", theme: "recycling-art-sv", noun: "toarulle", vocabKey: "own:toarulle", material: "cardboard", packaging: true, family: "sv-toarulle", picOpened: true, note: "an empty toilet paper roll"},
+      {id: "glasburk", theme: "recycling-art-sv", noun: "glasburk", vocabKey: "own:glasburk", material: "glass", packaging: true, family: "sv-glasburk", picOpened: true, note: "an empty glass jar"},
+      {id: "glasflaska", theme: "recycling-art-sv", noun: "glasflaska", vocabKey: "own:glasflaska", material: "glass", packaging: true, family: "sv-glasflaska", picOpened: true, note: "an empty glass bottle"},
+      {id: "yoghurtburk", theme: "recycling-art-sv", noun: "yoghurtburk", vocabKey: "own:yoghurtburk", material: "plastic", packaging: true, family: "sv-yoghurtburk", picOpened: true, note: "an empty yogurt cup"},
+      {id: "konservburk", theme: "recycling-art-sv", noun: "konservburk", vocabKey: "own:konservburk", material: "metal", packaging: true, family: "sv-konservburk", picOpened: true, note: "an empty, open can"},
+      {id: "folieform", theme: "recycling-art-sv", noun: "folieform", vocabKey: "own:folieform", material: "metal", packaging: true, family: "sv-folieform", picOpened: true, note: "an empty foil pan"},
+    ],
     materialWords: { paper: 'paper', cardboard: 'cardboard', glass: 'glass', plastic: 'plastic', metal: 'metal' },
     colorConvention: null,
     refuse: ['color'],

@@ -1044,7 +1044,7 @@ async function main() {
     {
       for (const it of GLOBAL.items) faceRefs.add(it.theme + '/' + it.noun);
       let missing = 0;
-      for (const ref of faceRefs) { const [theme, noun] = ref.split('/'); const p = path.join(WEBP_THEMES, theme, noun + '@2x.webp'); if (!ok(fs.existsSync(p), `picture on disk: ${p} is absent`)) missing++; }
+      for (const ref of faceRefs) { if (/data:image\/svg/.test(ref)) continue; /* a drawing written into the page (recycling-art-sv.js), no library file */ const [theme, noun] = ref.split('/'); const p = path.join(WEBP_THEMES, theme, noun + '@2x.webp'); if (!ok(fs.existsSync(p), `picture on disk: ${p} is absent`)) missing++; }
       ok(faceRefs.size >= GLOBAL.items.length, 'picture on disk: no face reference collected (vacuous)');
       console.log(`pictures on disk: ${faceRefs.size} refs (37 bank items + every face picture) checked as <theme>/<noun>@2x.webp under image-library-webp/themes, ${missing} missing`);
     }
@@ -1201,7 +1201,7 @@ async function main() {
       const { found } = await gateOf('K-366', 'which', t, FX.sv, 'sv', FX.sv.strings['K-366'], 'PF4', true);
       const a = judge('PF4 excluded item', found, /row 1 saucepan stamped metall but bin\(item, sv\) = null/);
       const g = clone(GLOBAL); g.items = g.items.filter((it) => it.material !== 'glass');
-      let refused = []; try { faceType('K-366', g, en).build({ theme: null, difficulty: 2, locale: 'en' }, { rng: makeRng('pf4') }); } catch (e) { refused = [e.message]; }
+      let refused = []; try { faceType('K-366', g, { ...en, extraItems: en.extraItems.filter((it) => it.material !== 'glass') }).build({ theme: null, difficulty: 2, locale: 'en' }, { rng: makeRng('pf4') }); } catch (e) { refused = [e.message]; }
       const b = judge('PF4 empty pool', refused, /bin glass cannot give \d items under the fences \(pool 0; refuse, never a filler\)/);
       if (a) killedF++; if (b) killedF++; }
 
@@ -1280,16 +1280,16 @@ async function main() {
     { let refused = []; try { loadBank('recycling', 'xx'); } catch (e) { refused = [e.message]; }
       if (judge('P16', refused, /has no xx block — the xx panel has not authored it \(refuse, never fall back to en\)/)) killed++; }
     // P17 — a bin whose pool is emptied → the spec REFUSES (no filler)
-    { const g = clone(GLOBAL); g.items = g.items.filter((it) => it.material !== 'metal');
+    { const g = clone(TYPE._globalFor(en, 'K-357')); g.items = g.items.filter((it) => it.material !== 'metal');
       let refused = []; try { TYPE._buildWith({ global: g, block: en }, { difficulty: 2, locale: 'en' }, { rng: makeRng('p17') }); } catch (e) { refused = [e.message]; }
       if (judge('P17', refused, /bin metal has no admissible item \(pool 0; refuse, never a filler\)/)) killed++; }
     // PR11 — perBinMax read off the level index (undefined in the resolved config) → the guard fires before render
     { const t = Object.assign({}, TYPE, { difficulty: { 2: Object.assign({}, d2, { perBinMax: undefined }) } });
-      let refused = []; try { t._buildWith({ global: GLOBAL, block: en }, { difficulty: 2, locale: 'en' }, { rng: makeRng('pr11') }); } catch (e) { refused = [e.message]; }
+      let refused = []; try { t._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, { difficulty: 2, locale: 'en' }, { rng: makeRng('pr11') }); } catch (e) { refused = [e.message]; }
       if (judge('PR11', refused, /config perBinMax is undefined — the guard needs the resolved config/)) killed++; }
     // PR1 — two tiles of one bin adjacent in the strip → verify() position leak
     { const t = Object.assign({}, TYPE, { build(args, ctx) {
-        const out = TYPE._buildWith({ global: GLOBAL, block: en }, args, ctx);
+        const out = TYPE._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, args, ctx);
         const tiles = [...out.bodyHtml.matchAll(TILE_RE)];
         const byBin = {}; tiles.forEach((m, i) => (byBin[m[2]] = byBin[m[2]] || []).push(i));
         const pair = Object.values(byBin).find((p) => p.length >= 2);
@@ -1302,7 +1302,7 @@ async function main() {
       if (judge('PR1', r.verify, /tiles sit side by side \(position leak\)/)) killed++; }
     // PR2 — envelope + letter on one page → verify() family
     { const t = Object.assign({}, TYPE, { build(args, ctx) {
-        const out = TYPE._buildWith({ global: GLOBAL, block: en }, args, ctx);
+        const out = TYPE._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, args, ctx);
         const tiles = [...out.bodyHtml.matchAll(TILE_RE)];
         const victims = tiles.filter((m) => !['envelope', 'letter', 'paper', 'package'].includes(m[1])).slice(0, 2);
         out.bodyHtml = out.bodyHtml.replace(victims[0][0], tileOf(IDS.envelope, 'paper', d2)).replace(victims[1][0], tileOf(IDS.letter, 'paper', d2));
@@ -1312,7 +1312,7 @@ async function main() {
       if (judge('PR2', r.verify, /family "env" twice on the page/)) killed++; }
     // PR7 — an <img src> from pictureFor (At the Supermarket/apple for fruits/apple) → verify() src not the opened picture
     { const t = Object.assign({}, TYPE, { build(args, ctx) {
-        const out = TYPE._buildWith({ global: GLOBAL, block: en }, args, ctx);
+        const out = TYPE._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, args, ctx);
         const tiles = [...out.bodyHtml.matchAll(TILE_RE)];
         const victim = tiles.find((m) => !['paper', 'letter', 'package', 'apple'].includes(m[1]));
         const swapped = tileOf(IDS.apple, 'compost', d2).replace(fileUri('fruits', 'apple'), fileUri('At the Supermarket', 'apple'));
@@ -1324,7 +1324,7 @@ async function main() {
     // PR8 — a sv page with saucepan in the strip → the node gate (excluded for locale)
     { const sv = blockFor(en, 'sv', FIX.sv());
       const t = Object.assign({}, TYPE, { build(args, ctx) {
-        const out = TYPE._buildWith({ global: GLOBAL, block: sv }, args, ctx);
+        const out = TYPE._buildWith({ global: TYPE._globalFor(sv, 'K-357'), block: sv }, args, ctx);
         const tiles = [...out.bodyHtml.matchAll(TILE_RE)];
         const victim = tiles.find((m) => m[2] === 'metall');
         out.bodyHtml = out.bodyHtml.replace(victim[0], tileOf(IDS.saucepan, 'metall', d2));
@@ -1349,7 +1349,7 @@ async function main() {
       const b = control('PR10 Plastica', f2);
       if (a && b) killed++; }
     // PR-SPARSE — the zone block stretched back to the design's 425 (the level the reviewer read as SPARSE) → the gate's zone ceiling AND verify() fire
-    { const t = Object.assign({}, TYPE, { build(args, ctx) { const out = TYPE._buildWith({ global: GLOBAL, block: en }, args, ctx); out.bodyHtml = out.bodyHtml.replace('style="height:' + d2.zone + 'px"></div>', 'style="height:425px"></div>'); return out; } });
+    { const t = Object.assign({}, TYPE, { build(args, ctx) { const out = TYPE._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, args, ctx); out.bodyHtml = out.bodyHtml.replace('style="height:' + d2.zone + 'px"></div>', 'style="height:425px"></div>'); return out; } });
       const r = await renderWith(page, t, { difficulty: 2, locale: 'en', baseName: 'K-357-gate-poison-SPARSE', strings: en.strings[BASE_ID] });
       const found = collect(() => assertRender('PR-SPARSE', r, d2, null));
       const a = judge('PR-SPARSE gate', found, /line zone \d+ px > \d+: the page reads SPARSE/, `measured ${Math.round(r.m.zone)} px`);
@@ -1357,11 +1357,11 @@ async function main() {
       if (a) killed++; if (b) killed++; }
     // PR-SHORT — the previous build's d2 stack (tile 72 / binH 176 / zone 240 = 530) → the gate's stage floor + one-line slack fire (sparse); verify() fires on binH
     { const t = Object.assign({}, TYPE, { difficulty: { 2: Object.assign({}, d2, { tile: 72, iconPx: 60, binH: 176, zone: 240 }) } });
-      let refused = null; try { t._buildWith({ global: GLOBAL, block: en }, { difficulty: 2, locale: 'en' }, { rng: makeRng('short') }); } catch (e) { refused = e.message; }
+      let refused = null; try { t._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, { difficulty: 2, locale: 'en' }, { rng: makeRng('short') }); } catch (e) { refused = e.message; }
       const guard = judge('PR-SHORT spec guard', refused ? [refused] : [], /binH 176 outside 240\.\.300/);
       // past the spec guard (the guard removed) the RENDER must still fail: the gate measures the stage, verify() the bin height
       const t2 = Object.assign({}, t, { _buildWith(bankData, args, ctx) { const saved = TYPE.difficulty; TYPE.difficulty = t.difficulty; const g = /binH d+ outside/; void g; let out; try { out = TYPE._buildWith.call(Object.assign({}, TYPE, { difficulty: { 2: Object.assign({}, t.difficulty[2], { binH: 240 }) } }), bankData, args, ctx); } finally { TYPE.difficulty = saved; } out.bodyHtml = out.bodyHtml.replace(/height:240px" data-lcs-bin=/g, 'height:176px" data-lcs-bin=').replace(/data-lcs-bin-h="240"/, 'data-lcs-bin-h="176"').replace(/<svg ([^>]*) height="240"/g, '<svg $1 height="176"').replace(/viewBox="0 0 117 240"/g, 'viewBox="0 0 117 176"').replace(/data-lcs-bin-h="240"/g, 'data-lcs-bin-h="176"'); return out; } });
-      const r = await renderWith(page, Object.assign({}, TYPE, { build(args, ctx) { return t2._buildWith({ global: GLOBAL, block: en }, args, ctx); } }), { difficulty: 2, locale: 'en', baseName: 'K-357-gate-poison-SHORT', strings: en.strings[BASE_ID] });
+      const r = await renderWith(page, Object.assign({}, TYPE, { build(args, ctx) { return t2._buildWith({ global: TYPE._globalFor(en, 'K-357'), block: en }, args, ctx); } }), { difficulty: 2, locale: 'en', baseName: 'K-357-gate-poison-SHORT', strings: en.strings[BASE_ID] });
       const found = collect(() => assertRender('PR-SHORT', r, Object.assign({}, d2, { tile: 72, iconPx: 60, binH: 176, zone: 240 }), { oneLine: true }));
       const a = judge('PR-SHORT stage floor', found, /stage \d+ px < 630 at d2: the apparatus does not fill the page \(sparse\)/, `stage ${Math.round(r.m.stageH)} px, slack ${Math.round(r.m.slackBelow)}`);
       const b = judge('PR-SHORT one-line slack', found, /px of slack under the bins > 180 \(sparse\)/);

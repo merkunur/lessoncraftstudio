@@ -9677,6 +9677,16 @@
    ],
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -10334,6 +10344,16 @@
      "id": "HSU1/2.3.1.9",
      "rel": "prepares",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.i3",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -13145,6 +13165,26 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:community-helpers": {
@@ -17922,6 +17962,26 @@
   },
   "K:if-i-choose-this": {
    "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the consequence of an own choice",
+   "by": "authored"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.2.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:put-materials-back": {

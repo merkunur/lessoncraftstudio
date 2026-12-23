@@ -15,7 +15,7 @@ import { canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
-import { fill, paperHref } from '@/lib/units';
+import { fill, paperHref, standardName } from '@/lib/units';
 import { CurriculumPageData, CurriculumUi, codeAnchor, CurriculumItem, groupAnchor } from '@/lib/curriculum-pages';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
@@ -109,7 +109,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
       itemListElement: taughtItems.map((it, i) => ({
         '@type': 'ListItem',
         position: i + 1,
-        name: isParts ? `${page.frameworkShort}: ${it.title}` : `${page.frameworkShort} ${it.code}`,
+        name: isParts ? `${page.frameworkShort}: ${it.title}` : standardName(page.frameworkShort, it.code),
         ...(it.lessons && it.lessons[0] ? { url: canonicalUrl(localePath(locale, 'units', it.lessons[0].unit)) + `#lesson-${it.lessons[0].n}` } : {}),
         ...(it.units && it.units[0] ? { url: canonicalUrl(localePath(locale, 'units', it.units[0].unit)) } : {}),
       })),

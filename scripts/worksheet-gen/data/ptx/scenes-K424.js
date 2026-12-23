@@ -52,8 +52,8 @@ const SCENES = [
   copy('reef', 2, 'The Reef', [{ src: 'sea life bw 2/seahorse' }, 'kelp', 'ammonite', 'bubbleLoops', { src: 'sea life bw/octopus' }]),
   copy('rainforest', 2, 'The Rainforest', [{ src: 'animals bw 5/chameleon' }, 'vine', { src: 'animals bw/monkey_2' }, 'fiddlehead', 'coiledSnake']),
   copy('park', 2, 'In the Park', [{ src: 'animals bw 5/squirrel' }, 'yoyo', 'rose', { src: 'sea life bw 2/snail' }, 'balloonCurl']),
-  copy('sweet-shop', 2, 'The Sweet Shop', [{ src: 'dessert bw/cupcake' }, 'curlyStraw', 'candy', 'creamMug', 'cinnamonRoll']),   // the swiss roll read as a toilet roll (visual review)
-  copy('sitting-room', 2, 'Grandma’s Sitting Room', [{ src: 'household bw/telephone' }, 'teapot', 'yarnBall', 'slinky', 'spiralRug']),
+  copy('sweet-shop', 2, 'The Candy Store', [{ src: 'dessert bw/cupcake' }, 'curlyStraw', 'candy', 'creamMug', 'cinnamonRoll']),   // the swiss roll read as a toilet roll (visual review)
+  copy('sitting-room', 2, 'Grandma’s Living Room', [{ src: 'household bw/telephone' }, 'teapot', 'yarnBall', 'slinky', 'spiralRug']),
   // L3 — six frames, more turns, finer lines
   copy('deep-sea', 3, 'The Deep Sea', [{ src: 'sea life bw 2/octopus' }, 'nautilus', { src: 'animals bw/seahorse' }, 'kelp', 'jellyCurls', 'whirlpool']),
   copy('reptile-house', 3, 'The Reptile House', [{ src: 'zoo animals bw/snake' }, 'coiledSnake', { src: 'animals bw/chameleon' }, 'ropeCoil', { src: 'animals bw 5/snake' }, 'ammonite']),
@@ -61,6 +61,6 @@ const SCENES = [
   copy('woodland', 3, 'In the Woods', [{ src: 'animals bw/squirrel' }, 'spiderWeb', 'coiledSnake', 'vine', { src: 'animals bw 2/squirrel' }, { src: 'animals bw/snail', k: 1 }]),
   // the funfair's drawn loops are light (a coaster, a streamer measured 380-520 px): the library's spiral lollipops and a
   // prize rosette carry the length (the published page's bow and pinwheel are not reused)
-  copy('funfair', 3, 'The Funfair', [{ src: 'Christmas bw/lollipop', k: 1 }, 'candyFloss', 'candy', { src: 'sports bw/rosette', k: 1 }, 'helterSkelter', { src: 'Easter bw/lollipop', k: 1 }]),
+  copy('funfair', 3, 'The Fair', [{ src: 'Christmas bw/lollipop', k: 1 }, 'candyFloss', 'candy', { src: 'sports bw/rosette', k: 1 }, 'helterSkelter', { src: 'Easter bw/lollipop', k: 1 }]),
 ];
 module.exports = { SCENES };

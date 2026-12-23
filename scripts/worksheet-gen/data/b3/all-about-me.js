@@ -166,9 +166,11 @@ const ALL_ABOUT_ME_PICTURES = {
     // run the pointer through another feature: the nose lane at the design's y 196 sends its line THROUGH the
     // left ear (measured 10.5 px from the ear's centre); at 0.73 (y 263 of 360) it clears every disc by >= 37 px.
     anchors: {
-      hair: { x: 0.50, y: 0.20, side: 'L' }, nose: { x: 0.50, y: 0.68, side: 'L', lane: 0.73 },
-      eye: { x: 0.655, y: 0.59, side: 'R' }, ear: { x: 0.86, y: 0.64, side: 'R' }, mouth: { x: 0.50, y: 0.84, side: 'R' },
-      eyebrow: { x: 0.32, y: 0.47, side: 'L' }, chin: { x: 0.50, y: 0.93, side: 'R' },
+      // (2026-12-23) measured again on the face redrawn on 6 December: the old places had the nose's dot on the mouth, the ear's
+      // beside the head and the mouth's on the neck. A redrawn face = measure these seven again (the gate compares the pixels).
+      hair: { x: 0.50, y: 0.18, side: 'L', lane: 0.04 }, nose: { x: 0.50, y: 0.565, side: 'L', lane: 0.73 },
+      eye: { x: 0.60, y: 0.485, side: 'R', lane: 0.06 }, ear: { x: 0.82, y: 0.50, side: 'R', lane: 0.36 }, mouth: { x: 0.50, y: 0.68, side: 'R', lane: 0.60 },
+      eyebrow: { x: 0.40, y: 0.387, side: 'L', lane: 0.32 }, chin: { x: 0.50, y: 0.755, side: 'R', lane: 0.82 },
     },
   },
   actions: [

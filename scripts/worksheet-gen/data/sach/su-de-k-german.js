@@ -11,6 +11,7 @@
 'use strict';
 const path = require('path');
 const WG = path.join(__dirname, '..', '..');
+const platform = require('../../lib/platform/index.js');   // a data module is asked for through the platform: the makers bundle this file
 
 const OR = { or: 'oder' };
 const WL = { 'writing lines': 'Schreiblinien' };
@@ -19,7 +20,7 @@ const TRY = { 'Try 1': 'Versuch 1', 'Try 2': 'Versuch 2', 'Try 3': 'Versuch 3' }
 /** a swap of a bank field for ONE build (restored in a finally by su-de-k-german.js) */
 function swapField(file, field, value) {
   return () => {
-    const B = require(path.join(WG, file));
+    const B = platform.requireData(path.join(WG, file));
     const save = B[field];
     B[field] = typeof value === 'function' ? value(save) : value;
     return () => { B[field] = save; };

@@ -1678,6 +1678,8 @@
     "K:wants-needs",
     "K:how-needs-and-wants-are-met",
     "K:pretend-bakery",
+    "K:constitution-day",
+    "K:school-day-and-sfo",
     "K:community-helpers",
     "K:helping-others",
     "K:hot-cold-places",
@@ -1982,6 +1984,7 @@
     "K:body-in-motion",
     "K:fruit-vegetable",
     "K:harvest-festival",
+    "K:fish-to-table",
     "K:from-the-farm-not-the-factory",
     "K:seasons",
     "K:our-tree-through-the-year",
@@ -2059,7 +2062,8 @@
     "P:fire-brigade-kit",
     "P:caterpillar-to-butterfly",
     "P:be-seen",
-    "P:forest-bingo"
+    "P:forest-bingo",
+    "K:human-life-cycle"
    ]
   }
  }

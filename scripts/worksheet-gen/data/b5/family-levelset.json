@@ -192,22 +192,22 @@
   },
   "no": {
     "riddleFrames": {
-      "MZ.M": "{egoGen} mosters mamma er {egoGen} ___.",
-      "MZ.F": "{egoGen} mosters pappa er {egoGen} ___.",
-      "MB.M": "{egoGen} morbrors mamma er {egoGen} ___.",
-      "MB.F": "{egoGen} morbrors pappa er {egoGen} ___.",
-      "FZ.M": "{egoGen} fasters mamma er {egoGen} ___.",
-      "FZ.F": "{egoGen} fasters pappa er {egoGen} ___.",
-      "FB.M": "{egoGen} farbrors mamma er {egoGen} ___.",
-      "FB.F": "{egoGen} farbrors pappa er {egoGen} ___.",
-      "MZD": "{egoGen} mosters datter er {egoGen} ___.",
-      "MZS": "{egoGen} mosters sønn er {egoGen} ___.",
-      "MBD": "{egoGen} morbrors datter er {egoGen} ___.",
-      "MBS": "{egoGen} morbrors sønn er {egoGen} ___.",
-      "FZD": "{egoGen} fasters datter er {egoGen} ___.",
-      "FZS": "{egoGen} fasters sønn er {egoGen} ___.",
-      "FBD": "{egoGen} farbrors datter er {egoGen} ___.",
-      "FBS": "{egoGen} farbrors sønn er {egoGen} ___."
+      "MZ.M": "{egoGen} mammas søster har en mamma. Hun er {egoGen} ___.",
+      "MZ.F": "{egoGen} mammas søster har en pappa. Han er {egoGen} ___.",
+      "MB.M": "{egoGen} mammas bror har en mamma. Hun er {egoGen} ___.",
+      "MB.F": "{egoGen} mammas bror har en pappa. Han er {egoGen} ___.",
+      "FZ.M": "{egoGen} pappas søster har en mamma. Hun er {egoGen} ___.",
+      "FZ.F": "{egoGen} pappas søster har en pappa. Han er {egoGen} ___.",
+      "FB.M": "{egoGen} pappas bror har en mamma. Hun er {egoGen} ___.",
+      "FB.F": "{egoGen} pappas bror har en pappa. Han er {egoGen} ___.",
+      "MZD": "{egoGen} tantes datter er {egoGen} ___.",
+      "MZS": "{egoGen} tantes sønn er {egoGen} ___.",
+      "MBD": "{egoGen} onkels datter er {egoGen} ___.",
+      "MBS": "{egoGen} onkels sønn er {egoGen} ___.",
+      "FZD": "{egoGen} tantes datter er {egoGen} ___.",
+      "FZS": "{egoGen} tantes sønn er {egoGen} ___.",
+      "FBD": "{egoGen} onkels datter er {egoGen} ___.",
+      "FBS": "{egoGen} onkels sønn er {egoGen} ___."
     }
   },
   "fi": {

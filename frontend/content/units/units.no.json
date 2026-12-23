@@ -12511,8 +12511,8 @@
    "subject": "math",
    "title": "Tallene til 20 og tallinja",
    "metaTitle": "Matematikk 1. trinn: Tallene til 20 og tallinja | Opplegg",
-   "metaDescription": "Matematikk 1. trinn: 8 økter over 5 uker der elevene ser tallene 11 til 19 som tiere og enere, skriver tallord, bruker tallinja og finner tallvenner til 20.",
-   "days": 23,
+   "metaDescription": "Matematikk 1. trinn: 9 økter over 5 uker der elevene ser 11 til 19 som tiere og enere, bruker tallinja og finner tall i natur, lek og musikk.",
+   "days": 25,
    "weeks": 5,
    "lessons": [
     {
@@ -12912,6 +12912,41 @@
       "words": "Si: «Par dem: én fra hver gruppe. Den som har noen igjen, har flest.» For tegnet: «Den åpne siden vender mot det største tallet.» Les alltid fra venstre: «6 er mindre enn 8.»",
       "watch": "Be eleven lese hele uttrykket høyt. Den som får riktig tegn med gruppene, men ikke med tallene, legger tallene med tellebrikker eller i tierruta. Tosifrede tall sammenligner dere i 2. trinn."
      },
+     "days": 2
+    },
+    {
+     "n": 9,
+     "point": "1:numbers-in-play-nature-music",
+     "title": "Tall rundt oss: natur, lek, musikk og eventyr",
+     "objective": "Elevene finner mengder i eventyr, natur, bilder, lek og musikk, teller dem og skriver tallet, og klapper rytmer mens de teller.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 2. trinn"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-168",
+       "title": "Tall i lek, natur, musikk og eventyr",
+       "core": "telle-bilder-k168",
+       "easy": "telle-bilder-lett-k168-6",
+       "hard": "telle-bilder-vanskelig-k168-11"
+      }
+     ],
+     "routine": "Økt 1: Gå ut. Elevene leter to og to etter noe det er tre av, fem av og sju av: blader, steiner, kongler. Legg funnene på bakken og tell sammen. Finn noen kløverblad: Hvor mange småblad har hvert av dem? Inne igjen: Se på et bilde eller et strikket mønster i klasserommet. Hvor mange blader har rosa? Hvor mange like figurer finner dere? Klapp så en rytme med tre grupper, for eksempel 1, 3 og 1. Klassen klapper etter og sier hvor mange klapp det var. Økt 2: Fortell Gullhår og de tre bjørnene. Elevene bygger en skål, en stol og en seng til hver bjørn av klosser og teller tingene. Så kommer arket. Les oppgavene høyt.",
+     "exit": {
+      "slug": "telle-bilder-k168-2",
+      "title": "Tall i lek, natur, musikk og eventyr"
+     },
+     "note": {
+      "mistake": "Elevene teller grisene og skriver 3, selv om spørsmålet gjelder alle beina. Når de klapper, begynner noen på én igjen for hver gruppe.",
+      "words": "«Hva er det vi skal telle: grisene eller beina?» «Tegn en strek for hvert bein, og tell strekene.» «Klapp en gang til, og tell videre hele veien.»",
+      "watch": "Se hvem som legger sammen gruppene, og hvem som teller én og én. Begge kommer fram, men det første er et steg videre. Den som mister tellingen i rytmen, legger en kloss for hvert klapp. På det lette arket teller elevene på tegninger. På det vanskelige finner de to og to tegninger med like mange og lager en egen rytme; la dem klappe den for klassen."
+     },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -27642,7 +27677,7 @@
    "subject": "math",
    "title": "Addisjon og subtraksjon til 1000",
    "metaTitle": "Matematikk 3. trinn: Pluss og minus til 1000 | Opplegg",
-   "metaDescription": "Matematikk 3. trinn: 7 økter over 4 uker der elevene regner med tresifrede tall, veksler tiere og hundrere og stiller opp med tierovergang.",
+   "metaDescription": "Matematikk 3. trinn: 8 økter over 4 uker der elevene regner med tresifrede tall, veksler tiere og hundrere og sjekker svaret med motsatt regneart.",
    "days": 20,
    "weeks": 4,
    "lessons": [
@@ -27688,7 +27723,8 @@
       "words": "Si: «Jeg skal ta bort 7 enere og har bare 2. Veksle én tier til ti enere. Nå har jeg 12 enere.» Spør: «Hvor mange tiere er igjen etter vekslingen?» La elevene krysse ja eller nei høyt: «Er det nok enere?»",
       "watch": "Sjekk oppgavene der det andre tallet har flere enere enn det første. Den som skriver forskjellen mellom sifrene, skal veksle en ekte tierstav til ti enerkuber noen ganger til."
      },
-     "days": 2
+     "planDays": 1,
+     "days": 1
     },
     {
      "n": 2,
@@ -27959,7 +27995,8 @@
       "words": "Si: «Finn to enere som blir ti, og stryk dem. Legg så til resten.» Spør: «Hvor mange enere til sammen? Hvor mange tiere er det i 23 enere?» Si: «To tiere går opp i den lille ruta, tre enere blir stående.»",
       "watch": "Be eleven peke på hver ener mens hun legger sammen. Sjekk oppgavene der enerne blir 20 eller mer; der viser det seg om eleven forstår hva tallet i den lille ruta betyr."
      },
-     "days": 2
+     "planDays": 1,
+     "days": 1
     },
     {
      "n": 7,
@@ -28018,6 +28055,41 @@
       "mistake": "Når pluss og minus står om hverandre, legger elevene sammen i et minusstykke eller veksler i et plusstykke. Andre glemmer minnetallet på tierplassen når de også må veksle på hundrerplassen.",
       "words": "Si: «Se på tegnet før du begynner.» Spør ved hver plass: «Blir det ti eller mer? Da skriver du minnetall. Er det for lite å ta fra? Da veksler du.» Ta ett stykke av hver sort på tavla og la elevene forklare stegene.",
       "watch": "La elevene ringe rundt regnetegnet før de regner. Se etter feil som går igjen hos samme elev: hører de til pluss eller til minus? Det avgjør hva du øver videre på."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 8,
+     "point": "3:check-results",
+     "title": "Sjekk svaret med motsatt regneart",
+     "objective": "Elevene sjekker pluss- og minusstykker innenfor 1000 med motsatt regneart, finner svarene som er feil, retter dem og gjør et overslag.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 3. trinn"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-292",
+       "title": "Addisjon og subtraksjon: Sjekk svaret med motsatt regneart",
+       "core": "hoderegning-g3292",
+       "easy": "hoderegning-lett-g3292-6",
+       "hard": "hoderegning-vanskelig-g3292-11"
+      }
+     ],
+     "routine": "Økt 1: Skriv 642 − 318 = 334 på tavla, og si ikke at svaret er feil. Elevene regner 334 + 318 på ark. Ble det 642? Hva gikk galt? Tegn en lang strek for det hele og to korte under for delene, og vis at pluss og minus bruker de samme tre tallene. Økt 2: Elevene arbeider med arket. Etterpå lager hver elev to regnestykker, ett med riktig svar og ett med feil, og bytter med en medelev, som sjekker begge med motsatt regneart.",
+     "exit": {
+      "slug": "hoderegning-g3292-2",
+      "title": "Addisjon og subtraksjon: Sjekk svaret med motsatt regneart"
+     },
+     "note": {
+      "mistake": "Elevene sjekker ved å regne det samme stykket en gang til og gjør den samme feilen om igjen. Andre tar feil tall når de snur: De legger det de trakk fra, til det første tallet i stedet for til svaret.",
+      "words": "«Hvilket tall er det hele, og hva er delene?» «Begynn med svaret. Legg til det du trakk fra. Er du tilbake der du startet?» «Er svaret i nærheten av overslaget?»",
+      "watch": "Fire stykker er ferdig regnet, og noen av svarene er feil. Se om eleven lar sjekken avgjøre, eller om krysset kommer først. Elever som strever med tresifrede tall, tar det lette arket, der en tegning viser det hele og delene. Det vanskelige arket snur oppgaven: Hvilket tall mangler, og hvordan kan pluss hjelpe når det står minus?"
      },
      "planDays": 2,
      "days": 2
@@ -28794,7 +28866,7 @@
    "subject": "math",
    "title": "Den lille gangetabellen",
    "metaTitle": "Matematikk 3. trinn: Den lille gangetabellen | Opplegg",
-   "metaDescription": "Matematikk 3. trinn: 7 økter over 4 uker der elevene lærer 2-, 5-, 10-, 3- og 4-gangen, dobler og halverer og deler opp vanskelige gangestykker.",
+   "metaDescription": "Matematikk 3. trinn: 8 økter over 4 uker der elevene lærer 2-, 5-, 10-, 3- og 4-gangen og dobler og halverer tosifrede tall for å gange og dele.",
    "days": 20,
    "weeks": 4,
    "lessons": [
@@ -28919,8 +28991,8 @@
       "words": "Si: «7 · 10 er 7 tiere. Sju tiere er sytti.» Bruk tierstavene: «Hvor mange staver? Hvor mye er det?» Knytt det til 5-gangen: «10-gangen er det dobbelte av 5-gangen.»",
       "watch": "Spør hva 6 · 10 betyr med klosser. Den som sier «seks tierstaver», forstår hvorfor nullen kommer; den som bare sier «en null bak», trenger klossene en gang til."
      },
-     "planDays": 2,
-     "days": 2
+     "planDays": 1,
+     "days": 1
     },
     {
      "n": 3,
@@ -29037,8 +29109,8 @@
       "words": "Les maskinen høyt først: «Denne maskinen dobler.» Spør når inngangstallet mangler: «8 kom ut av halveringsmaskinen. Hva gikk inn? Hva er 8 halvparten av?» Si: «Halvering er det motsatte av dobling.»",
       "watch": "Sjekk radene der inngangstallet mangler; de krever at eleven tenker baklengs. Tallene på arket er små for 3. trinn: be eleven doble og halvere større tall muntlig, som 35, 48 og 120."
      },
-     "planDays": 2,
-     "days": 2
+     "planDays": 1,
+     "days": 1
     },
     {
      "n": 5,
@@ -29200,6 +29272,41 @@
       "words": "Si: «Del der du kan regne lett, gjerne ved femte rad.» Spør: «Hvor mange rader over streken? Under? Hvor mange i hver rad?» Si: «5 · 8 er 40, 2 · 8 er 16. Til sammen 56.»",
       "watch": "Se hvor eleven setter streken. Den som velger fem eller ti rader, har forstått poenget; spør om de også kunne delt et annet sted."
      },
+     "days": 2
+    },
+    {
+     "n": 8,
+     "point": "3:double-halve-two-digit",
+     "title": "Dobling og halvering med tosifrede tall",
+     "objective": "Elevene dobler og halverer tosifrede tall i hodet ved å dele dem opp, også når de må veksle.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 3. trinn"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-185",
+       "title": "Dobling og halvering med tosifrede tall",
+       "core": "det-dobbelte-og-halvparten-g3185",
+       "easy": "det-dobbelte-og-halvparten-lett-g3185-6",
+       "hard": "det-dobbelte-og-halvparten-vanskelig-g3185-11"
+      }
+     ],
+     "routine": "Økt 1: Del ut tierstaver og enere. Elevene bygger 27 og dobler: 4 tiere og 14 enere. Hva gjør vi med 14 enere? Så skal 72 deles i to like hauger: Den siste tieren må veksles i ti enere. Skriv oppdelingen på tavla: 72 = 60 + 12. Økt 2: Elevene arbeider med arket. Avslutt med en doblingskjede: Start på 15, og doble så langt klassen klarer: 30, 60, 120. Gå så hele veien tilbake med halvering.",
+     "exit": {
+      "slug": "det-dobbelte-og-halvparten-g3185-2",
+      "title": "Dobling og halvering med tosifrede tall"
+     },
+     "note": {
+      "mistake": "Elevene dobler sifrene hver for seg og skriver 414 for det dobbelte av 27, eller de glemmer den nye tieren og svarer 44. Når de halverer 72, vet de ikke hva de skal gjøre med den sjuende tieren, og svarer 31.",
+      "words": "«Det dobbelte av 20 er 40, og det dobbelte av 7 er 14. Hvor mye blir det til sammen?» «Kan du dele sju tiere i to like deler? Hva om du tar seks av dem først?»",
+      "watch": "Se hvem som deler opp tallet slik at begge delene er lette å halvere: 72 = 60 + 12, ikke 70 + 2. På det lette arket trenger ingen å veksle. På det vanskelige bruker elevene dobling til å gange med 4 og 8, halvering til å dele på 4, og ti ganger tallet til å gange med 5. Spør den som er rask, hvorfor det virker."
+     },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -30620,9 +30727,10 @@
    "subject": "math",
    "title": "Vinkler, symmetri og koordinater",
    "metaTitle": "Matematikk 3. trinn: Vinkler, symmetri og koordinater",
-   "metaDescription": "Matematikk 3. trinn: 5 økter over 3 uker der elevene finner rette vinkler, sorterer firkanter, teller speillinjer og plasserer punkter i rutenett.",
+   "metaDescription": "Matematikk 3. trinn: 7 økter over 3 uker der elevene finner rette vinkler, sorterer firkanter, teller speillinjer og bruker et koordinatsystem.",
    "days": 15,
    "weeks": 3,
+   "endDays": 2,
    "lessons": [
     {
      "n": 1,
@@ -30770,7 +30878,8 @@
       "words": "Si: «Prøv alle brettene: opp og ned, bortover, fra hjørne til hjørne.» Bruk utklipte figurer: «Brett den. Passer halvdelene nøyaktig?» Spør: «Et kvadrat har 4 speillinjer. Hvorfor har et rektangel som ikke er et kvadrat, bare 2?»",
       "watch": "Del ut papirfigurer som kan brettes. Sjekk det lange rektangelet: den som skriver 4 for det, har ikke prøvd å brette langs en diagonal."
      },
-     "days": 3
+     "planDays": 2,
+     "days": 2
     },
     {
      "n": 4,
@@ -30824,7 +30933,8 @@
       "words": "Si: «Bokstaven først: skyv én finger langs bokstavene til B. Så tallet: skyv en annen finger langs tallene til 2. Der fingrene møtes, er B2.» Deretter: «Si koden før du fargelegger.»",
       "watch": "Bildet sjekker arbeidet: en rute på feil plass synes med en gang. Se hvem som bruker to fingre og hvem som gjetter. Å skrive koden til en rute er vanskeligere enn å finne den; gjør det som nummer to."
      },
-     "days": 2
+     "planDays": 1,
+     "days": 1
     },
     {
      "n": 5,
@@ -30879,6 +30989,78 @@
       "words": "Si: «Bruk to fingre også her, eller en linjal langs raden.» Spør: «Hvilken kolonne? Hvilken rad? Si koden før du fargelegger.» Kryss av hver kode i lista når ruta er farget.",
       "watch": "Se på bildet: ruter som stikker ut, viser hvor eleven gled. La de raske lage et eget lite bilde på rutepapir og skrive kodene til en klassekamerat, som så skal tegne bildet."
      },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 6,
+     "point": "3:coordinate-points",
+     "title": "Koordinatsystemet: punkter med to tall",
+     "objective": "Elevene finner og tegner punkter i et koordinatsystem ut fra to tall og trekker strek mellom punktene til en figur.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 3. trinn"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-186",
+       "title": "Koordinatsystemet: Finn og tegn punkter",
+       "core": "koordinater-i-rutenett-g3186",
+       "easy": "koordinater-i-rutenett-lett-g3186-6",
+       "hard": "koordinater-i-rutenett-vanskelig-g3186-11"
+      }
+     ],
+     "routine": "Økt 1: Tegn et koordinatsystem i skolegården med kritt: to akser med tall fra 0 til 6. To elever får hvert sitt tallpar, for eksempel (3, 5) og (5, 3), og går dit: først bortover, så oppover. Står de på samme sted? La klassen forklare forskjellen. Økt 2: Elevene arbeider med arket og leker så «hemmelig figur» to og to: Den ene tegner en trekant eller en firkant i et koordinatsystem på rutepapir og leser opp hjørnene, den andre tegner figuren uten å se.",
+     "exit": {
+      "slug": "koordinater-i-rutenett-g3186-2",
+      "title": "Koordinatsystemet: Finn og tegn punkter"
+     },
+     "note": {
+      "mistake": "Elevene bytter om tallene, så (3, 5) blir (5, 3). På arket står det en bokstav der også, så feilen er lett å overse. Andre setter punktet inne i en rute og ikke der linjene møtes, eller de begynner å telle på 1 og ikke på 0.",
+      "words": "«Bortover først, så oppover.» «Et punkt ligger der to linjer møtes.» «Pek på 0. Vis meg veien til punktet med fingeren.»",
+      "watch": "Den som finner feil bokstav, har ofte byttet om tallene: Be eleven vise veien med fingeren. I oppgave 2 viser figuren selv om punktene er riktige. På det lette arket leser elevene av punkter, skriver tallene og går noen ruter videre. På det vanskelige finner de hjørnet som mangler, og en regel for punkter som følger et mønster."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "3:coordinate-points",
+     "title": "Skattejakt: regler og instruksjoner i et koordinatspill",
+     "objective": "Elevene skriver instruksjoner steg for steg i et koordinatsystem, retter et steg som er feil, og lager regler til et eget spill.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "LK20",
+       "code": null,
+       "title": "Kompetansemål etter 3. trinn"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-187",
+       "title": "Skattejakt med koordinater: Følg og lag instruksjoner",
+       "core": "koordinater-i-rutenett-g3187",
+       "easy": "koordinater-i-rutenett-lett-g3187-6",
+       "hard": "koordinater-i-rutenett-vanskelig-g3187-11"
+      }
+     ],
+     "id": "3:coordinate-points#skattejakt",
+     "routine": "Økt 1: Tegn et koordinatsystem fra 0 til 10 på tavla, og sett en magnet på startpunktet. Skriv et hemmelig punkt på en lapp: Der ligger skatten. Klassen gir magneten én instruksjon om gangen: «Gå 3 til høyre. Gå 4 opp.» Du svarer bare «nærmere» eller «lenger unna». Skriv instruksjonene under hverandre, så alle kan følge veien en gang til. Økt 2: Etter arket lager elevene et eget spill to og to: tre skatter, to skjær, en terning og tre eller fire regler. Et annet par prøver spillet. Var noe uklart, skriver de regelen om.",
+     "exit": {
+      "slug": "koordinater-i-rutenett-g3187-2",
+      "title": "Skattejakt med koordinater: Følg og lag instruksjoner"
+     },
+     "note": {
+      "mistake": "Elevene skriver «Gå opp» uten å si hvor langt, eller de teller startpunktet som det første steget og havner ett punkt feil. Når en instruksjon er feil, visker de ut alt i stedet for å finne steget som ikke stemmer.",
+      "words": "«Kan en som ikke har vært med, følge dette?» «Sett fingeren på S. Der står du. Når du flytter fingeren, har du gått 1.» «Følg stegene ett for ett. Hvor går det galt?»",
+      "watch": "Se om hver instruksjon har både retning og antall, og om eleven prøver den før arket er ferdig. Når et steg skal rettes, holder det å endre det ene. På det lette arket følger elevene instruksjoner som er skrevet. Det vanskelige arket er et helt spill med regler og poeng; de som blir tidlig ferdige, kan spille det på ekte med en terning."
+     },
+     "planDays": 2,
      "days": 2
     }
    ]
@@ -30891,9 +31073,9 @@
    "subject": "thinking",
    "title": "Se nøye og tenk",
    "metaTitle": "Logisk tenkning Skolestart: Se nøye og tenk | Emne",
-   "metaDescription": "Logisk tenkning Skolestart: 4 økter over 2 uker der barna sammenligner bilder, finner feil og det som mangler, kobler til skygger og finner veien i en labyrint.",
-   "days": 11,
-   "weeks": 2,
+   "metaDescription": "Logisk tenkning Skolestart: 6 økter over 3 uker der barna sammenligner bilder, finner det som mangler, følger labyrinter og tegner av rute for rute.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -31083,6 +31265,87 @@
       "mistake": "Barna tegner rett mot målet over gresset mellom veiene, kjører videre inn i en blindvei i stedet for å snu, eller begynner ved flagget. Noen løfter blyanten og starter på nytt et sted som ser nærmere ut.",
       "words": "Si: «Finn starten: den blågrønne sirkelen med den hvite pilen. Finn målet: flagget.» «Gå veien med fingeren først. Stopper veien, går du tilbake dit den delte seg, og prøver den andre veien.» «Blyanten blir på veien hele tiden.» På alle arkene skal pinnsvinet til epletreet, men veiene og blindveiene er nye på hvert ark.",
       "watch": "Riktig: én sammenhengende strek inne på veien fra starten til flagget, aldri over gresset. Den som hopper over, gjetter: la barnet gå veien med fingeren igjen og si hver sving høyt («til venstre», «rett fram»). På skjermversjonen drar barnet langs veien og sjekker svaret; fasiten viser veien."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "K:matrix-logic",
+     "title": "Hva skal stå i den tomme ruta?",
+     "objective": "Barna ser hva som er likt i hver rad, setter ring rundt bildet som passer i den tomme ruta, og forteller hvordan de vet det.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-068",
+       "title": "Hva passer i åpningen?",
+       "core": "logiske-gater-yrker-k068-6"
+      }
+     ],
+     "routine": "Dag 1: Samle barna rundt en duk på gulvet. Legg tre rader: tre klosser, tre kongler, og nederst en skje, en tom tallerken og en skje. Hva skal ligge på tallerkenen? La barna først si hva som er likt i hver rad. Så lukker alle øynene, og du tar bort noe et annet sted. Etterpå leker barna det samme to og to med klosser i tre farger: den ene legger rader og tar bort én kloss, den andre finner en som passer. Dag 2: Ta arket i en liten gruppe. En finger følger raden med spørsmålstegnet før noen setter ring. På baksiden tegner barna en egen rad med en tom rute, og en venn tegner det som mangler.",
+     "exit": {
+      "slug": "logiske-gater-dyrehagedyr-sh-k068-5",
+      "title": "Hva passer i åpningen?"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Logikkoppgaver",
+      "slug": "lag-logikkoppgaver",
+      "template": "K-068"
+     },
+     "note": {
+      "mistake": "Noen setter ring rundt bildet de liker best, eller rundt flyet, fordi det står flere ganger på arket fra før. Andre ser ovenfra og ned, men bildene hører sammen bortover i raden, ikke nedover.",
+      "words": "«Si raden sammen med meg: servitør, tom rute, servitør. Hvem skal stå i midten?» «Hvorfor kan det ikke være legen?» Legg av og til feil ting i raden med vilje, og vent til noen protesterer.",
+      "watch": "Se etter én ring, rundt servitøren, og en grunn, gjerne kort: «Her er alle like.» Arket har bare én oppgave og finnes ikke i en lettere utgave; det meste skjer rundt duken. Et barn som er usikkert, kan legge de tre tingene etter tur på den tomme plassen og se om raden stemmer. Barn som vil ha mer, lager en rad med en ny regel: liten, større, størst."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "K:grid-copy",
+     "title": "Lag det samme bildet, rute for rute",
+     "objective": "Barna fargelegger de samme rutene i et tomt rutenett som i bildet ved siden av, én rad om gangen, og sammenligner bildene til slutt.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Rammeplan for barnehagen",
+       "code": null,
+       "title": "Antall, rom og form"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-298",
+       "title": "Tegn etter i rutenett uten bokstaver og tall",
+       "core": "tegn-etter-i-rutenett-k298",
+       "landing": "tegn-etter-i-rutenett-6x6"
+      },
+      {
+       "type": "K-286",
+       "title": "Tegn etter i rutenett",
+       "core": "tegn-etter-i-rutenett-k286-18",
+       "easy": "tegn-etter-i-rutenett-lett-k286-17",
+       "hard": "tegn-etter-i-rutenett-vanskelig-k286-19",
+       "landing": "tegn-etter-i-rutenett"
+      }
+     ],
+     "routine": "Dag 1: Tegn to rutenett på tre ganger tre ruter med kritt ute, eller bruk teip på gulvet. Ett barn stiller seg i en rute i det første, og et annet finner den samme ruta i det andre. Hvordan visste du det? «Øverste rad, ruta i midten.» Legg så tre erteposer i det første rutenettet, og la barna gjøre det likt i det andre. Dag 2: Ved bordet dekker en papirstrimmel bildet, slik at bare én rad synes. Barnet teller rutene, setter en liten prikk i dem som skal ha farge, ser en gang til og fargelegger. Ett bilde er nok på én dag. Til slutt ser to barn på arkene sammen, rad for rad.",
+     "maker": {
+      "id": "symmetry-grids",
+      "name": "Symmetri og ettertegning i rutenett",
+      "slug": "lag-oppgaver-om-symmetri-og-rutenett",
+      "template": "K-298"
+     },
+     "note": {
+      "mistake": "Barnet fargelegger anda eller støvelen etter hukommelsen uten å telle, og så flytter bildet seg en rute. Eller det mister raden og fargelegger den samme raden to ganger.",
+      "words": "«Sett fingeren der raden begynner. Hvor mange hvite ruter er det før den første med farge?» «Først en prikk, så farge.»",
+      "watch": "Se etter om hver rute med farge har samme plass som i bildet til venstre. Litt farge utenfor streken gjør ingenting. Det første arket har seks ganger seks ruter. Det andre har sju ganger sju; den lette utgaven har seks ganger seks, og den vanskelige har åtte ganger åtte, med bokstaver og tall langs kanten. Går et barn seg vill i rutene, kan det bruke et pluggbrett og et bilde på fire ganger fire: en plugg på feil plass er lett å flytte."
      },
      "days": 2
     }
@@ -50578,7 +50841,8 @@
       "Prikk til prikk: tell baklengs fra 20",
       "Tallvenner til 20",
       "Dagens tall",
-      "Større, mindre eller lik?"
+      "Større, mindre eller lik?",
+      "Tall rundt oss: natur, lek, musikk og eventyr"
      ],
      "standards": []
     },
@@ -52121,7 +52385,8 @@
       "Subtraksjon med veksling til 1000",
       "Subtraksjon med veksling over null",
       "Legg sammen tre og fire tall",
-      "Tierovergang: blandet øving"
+      "Tierovergang: blandet øving",
+      "Sjekk svaret med motsatt regneart"
      ],
      "standards": []
     },
@@ -52175,7 +52440,8 @@
       "Dobling og halvering",
       "Lure triks i gangetabellen",
       "Fyll ut gangetabellen",
-      "Del opp et vanskelig gangestykke"
+      "Del opp et vanskelig gangestykke",
+      "Dobling og halvering med tosifrede tall"
      ],
      "standards": []
     },
@@ -52272,7 +52538,9 @@
       "Firkanter: er det et rektangel?",
       "Hvor mange speillinjer?",
       "Koordinater i rutenett",
-      "Koordinater i større rutenett"
+      "Koordinater i større rutenett",
+      "Koordinatsystemet: punkter med to tall",
+      "Skattejakt: regler og instruksjoner i et koordinatspill"
      ],
      "standards": []
     }

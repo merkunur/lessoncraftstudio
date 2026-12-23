@@ -2587,8 +2587,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:ordinal-numbers",
-     "type": "G1-315"
+     "point": "1:days-months-seasons",
+     "type": "G1-320"
     },
     {
      "key": "numbers",
@@ -2627,8 +2627,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:days-months-seasons",
-     "type": "G1-320"
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
     },
     {
      "key": "numbers",
@@ -2666,8 +2666,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:ordinal-numbers",
-     "type": "G1-315"
+     "point": "1:fact-families",
+     "type": "G1-220"
     },
     {
      "key": "problems",
@@ -2706,8 +2706,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:fact-families",
-     "type": "G1-220"
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
     },
     {
      "key": "numbers",
@@ -2785,8 +2785,10 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:hundreds-chart",
-     "type": "K-633"
+     "point": "1:ordinal-numbers",
+     "type": "G1-315",
+     "level": "easy",
+     "pin": "^(ordenstall-lett-kjoretoy-g1315-4|ordenstall-vanskelig-tilbehor-g1315-5)$"
     },
     {
      "key": "numbers",
@@ -2825,10 +2827,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:ordinal-numbers",
-     "type": "G1-315",
-     "level": "easy",
-     "pin": "^(ordenstall-lett-kjoretoy-g1315-4|ordenstall-vanskelig-tilbehor-g1315-5)$"
+     "point": "1:hundreds-chart",
+     "type": "K-633"
     },
     {
      "key": "numbers",

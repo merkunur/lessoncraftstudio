@@ -115,7 +115,7 @@ T.trace.byLevel = { 1: {
 } };
 I.trace = {
   1: {
-    en: 'Trace the grey picture with your pencil, step by step, following the numbered steps.',
+    en: 'Trace the gray picture with your pencil, step by step, following the numbered steps.',
     de: 'Fahre das graue Bild mit dem Bleistift nach, Schritt für Schritt, so wie die nummerierten Schritte es zeigen.',
     fr: 'Repasse l\'image grise avec ton crayon, étape par étape, en suivant les étapes numérotées.',
     es: 'Repasa la imagen gris con tu lápiz, paso a paso, siguiendo los pasos numerados.',
@@ -128,7 +128,7 @@ I.trace = {
     fi: 'Piirrä kynällä harmaan kuvan viivojen päälle vaihe vaiheelta numeroitujen vaiheiden mukaan.',
   },
   2: {
-    en: 'Trace the grey picture with your pencil, then draw it yourself in the empty box beside it.',
+    en: 'Trace the gray picture with your pencil, then draw it yourself in the empty box beside it.',
     de: 'Fahre das graue Bild mit dem Bleistift nach und zeichne es dann selbst in das leere Feld daneben.',
     fr: 'Repasse l\'image grise avec ton crayon, puis dessine-la toi-même dans le cadre vide à côté.',
     es: 'Repasa la imagen gris con tu lápiz y luego dibújala tú solo en el recuadro vacío de al lado.',
@@ -141,7 +141,7 @@ I.trace = {
     fi: 'Piirrä kynällä harmaan kuvan viivojen päälle ja piirrä se sitten itse viereiseen tyhjään ruutuun.',
   },
   3: {
-    en: 'Trace the grey outline, add the lines inside it from the steps, then draw the whole picture yourself in the empty box.',
+    en: 'Trace the gray outline, add the lines inside it from the steps, then draw the whole picture yourself in the empty box.',
     de: 'Fahre den grauen Umriss nach, zeichne die Linien innen nach den Schritten dazu und zeichne dann das ganze Bild selbst in das leere Feld.',
     fr: 'Repasse le contour gris, ajoute les traits de l\'intérieur en suivant les étapes, puis dessine toute l\'image toi-même dans le cadre vide.',
     es: 'Repasa el contorno gris, agrega las líneas de adentro siguiendo los pasos y luego dibuja toda la imagen tú solo en el recuadro vacío.',
@@ -253,7 +253,7 @@ T.word = {
 };
 I.word = {
   1: {
-    en: 'Follow the steps to draw the picture in the box, then trace the grey word on both lines under it.',
+    en: 'Follow the steps to draw the picture in the box, then trace the gray word on both lines under it.',
     de: 'Zeichne das Bild mit den Schritten in das Feld und fahre dann das graue Wort auf beiden Zeilen darunter nach.',
     fr: 'Suis les étapes pour dessiner l\'image dans le cadre, puis repasse le mot gris sur les deux lignes en dessous.',
     es: 'Sigue los pasos para dibujar la imagen en el recuadro y luego repasa la palabra gris en los dos renglones de abajo.',

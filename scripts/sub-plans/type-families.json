@@ -1397,6 +1397,9 @@
   "G1-854": {
    "family": "maps"
   },
+  "G1-855": {
+   "family": "money"
+  },
   "G1-868": {
    "family": "earth-and-space"
   },
@@ -1661,6 +1664,21 @@
   },
   "G2-114": {
    "family": "spelling-rules"
+  },
+  "G2-115": {
+   "family": "science-sequence"
+  },
+  "G2-116": {
+   "family": "science-sequence"
+  },
+  "G2-119": {
+   "family": "matching"
+  },
+  "G2-120": {
+   "family": "maps"
+  },
+  "G2-121": {
+   "family": "calendar"
   },
   "G2-123": {
    "family": "story-sequencing"
@@ -2232,6 +2250,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-414": {
+   "family": "habitats"
+  },
   "G2-416": {
    "family": "healthy-habits"
   },
@@ -2368,6 +2389,12 @@
   "G2-588": {
    "family": "maps"
   },
+  "G2-589": {
+   "family": "earth-and-space"
+  },
+  "G2-590": {
+   "family": "earth-and-space"
+  },
   "G2-596": {
    "family": "science-sort"
   },
@@ -2379,6 +2406,9 @@
   },
   "G2-601": {
    "family": "plants"
+  },
+  "G2-605": {
+   "family": "healthy-habits"
   },
   "G2-611": {
    "family": "healthy-habits"
@@ -2577,6 +2607,9 @@
   "G2-699": {
    "family": "science-match"
   },
+  "G2-701": {
+   "family": "science-sort"
+  },
   "G2-702": {
    "family": "science-sequence"
   },
@@ -2677,6 +2710,9 @@
   "G2-741": {
    "family": "sentence-building"
   },
+  "G2-742": {
+   "family": "science-sort"
+  },
   "G2-743": {
    "family": "science-sort"
   },
@@ -2729,6 +2765,9 @@
   "G2-800": {
    "family": "healthy-habits"
   },
+  "G2-802": {
+   "family": "healthy-habits"
+  },
   "G2-803": {
    "family": "healthy-habits"
   },
@@ -2741,7 +2780,13 @@
   "G2-810": {
    "family": "healthy-habits"
   },
+  "G2-811": {
+   "family": "healthy-habits"
+  },
   "G2-816": {
+   "family": "healthy-habits"
+  },
+  "G2-817": {
    "family": "healthy-habits"
   },
   "G2-830": {
@@ -2750,7 +2795,13 @@
   "G2-832": {
    "family": "family"
   },
+  "G2-833": {
+   "family": "maps"
+  },
   "G2-835": {
+   "family": "money"
+  },
+  "G2-836": {
    "family": "money"
   },
   "G2-851": {
@@ -2761,6 +2812,9 @@
   },
   "G2-859": {
    "family": "science-sort"
+  },
+  "G2-860": {
+   "family": "earth-and-space"
   },
   "G2-872": {
    "family": "spelling-rules"
@@ -2804,6 +2858,9 @@
    "family": "plants"
   },
   "G2-905": {
+   "family": "money"
+  },
+  "G2-906": {
    "family": "money"
   },
   "G2-907": {

@@ -72,7 +72,7 @@ big.leeg = (DAG, step, top, unit) => { const n = Math.round(top / step), y = (v)
 
 /* ---------------------------------------------------------------- body */
 const ARM = { 'de buigspier': 'le biceps', 'de strekspier': 'le triceps', 'het bot van de bovenarm': 'l’humérus' };
-big.arm = (plooi, at = {}) => F3.bras(plooi, { at: Object.fromEntries(Object.entries(at).filter(([k]) => ARM[k]).map(([k, v]) => [ARM[k], v])) }) + (at['het ellebooggewricht'] ? mark(118, 205, at['het ellebooggewricht'], 118, 168, 13) : '');
+big.arm = (plooi, at = {}) => F3.bras(plooi, { at: Object.fromEntries(Object.entries(at).filter(([k]) => ARM[k]).map(([k, v]) => [ARM[k], v])) }) + (at['het ellebooggewricht'] ? mark(120.6, 201, at['het ellebooggewricht'], 120.6, 153, 13) : '');
 big.darmen = { vb: [270, 330], fn: (at = {}) => {
   let s = R(0, 0, 270, 330, '#F8F4EA', 8, 0) + F('M100,64 Q92,18 135,16 Q178,18 170,64 Q168,84 154,92 L154,108 Q212,112 216,140 L220,300 Q220,322 200,322 L70,322 Q50,322 50,300 L54,140 Q58,112 116,108 L116,92 Q102,84 100,64 Z', '#F6E3CF', 2.2) + F('M118,68 Q135,80 152,68 Q148,82 135,82 Q122,82 118,68 Z', '#C9524A', 1.8) + E(122, 46, 3, 3.6, OUT, 0) + E(148, 46, 3, 3.6, OUT, 0);
   s += L('M135,82 V160', OUT, 13) + L('M135,82 V160', '#E99A8B', 9) + F('M128,158 Q124,148 138,150 Q150,152 152,162 Q172,150 184,166 Q194,186 172,200 Q148,212 128,204 Q120,204 118,212 L108,210 Q108,192 124,192 Q134,188 132,176 Z', '#E58A7A', 2.2);

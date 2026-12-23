@@ -94,6 +94,11 @@ export const planLessonTitle = (r: PlanRow, n: number, ui: UnitUi) => {
 };
 /** the lessons of a unit that take class time in its weeks: not its extra lessons, not the few minutes at the start of others */
 export const countedLessons = (u: Unit) => u.lessons.filter((l) => !l.extra && !l.start).length;
+/** the name of an objective on a page: framework and code. A framework whose word the label or the code says already is not named
+ *  again: "kerndoel 10", never "Kerndoelen kerndoel 10"; "Au programme Oral › Dire", never "Programmes Oral › Dire" (2026-12-23;
+ *  the same rule in scripts/units/build-guide.js) */
+const SAID_ALREADY = new Set(['Kerndoelen', 'Programmes']);
+export const standardName = (framework: string, code?: string | null): string => [SAID_ALREADY.has(framework) ? null : framework, code].filter(Boolean).join(' ');
 /** the subject of the preschool theme units (Stage D-4): a theme week with four daily blocks */
 export const THEME_SUBJECT = 'theme';
 /** the texts of a page about a preschool theme: a text written for preschool (`<key>_P`, Swedish förskola) stands in for the general one */

@@ -57,6 +57,6 @@ const SCENES = [
   copy('toy-parade', 3, 'The Toy Parade', ['toys bw/train', 'sports bw 2/skateboard', 'Christmas bw/candy', 'objects bw/bone']),
   copy('picnic', 3, 'A Sunny Picnic', ['food bw 2/hot_dog', 'dessert bw/candy', 'beach bw/sunglasses', 'vegetables bw/cucumber']),
   copy('kitchen', 3, 'In the Kitchen', ['kitchen bw/saucepan', 'home bw/frying_pan', 'kitchen bw/plate', 'food bw/hot_dog']),
-  copy('holiday-trip', 3, 'The Holiday Trip', ['vehicles bw 2/car', 'beach bw 2/boat_2', 'sports bw/skateboard', 'travel and holiday bw/mountain']),
+  copy('holiday-trip', 3, 'The Vacation Trip', ['vehicles bw 2/car', 'beach bw 2/boat_2', 'sports bw/skateboard', 'travel and holiday bw/mountain']),
 ];
 module.exports = { SCENES };

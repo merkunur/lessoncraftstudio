@@ -216,8 +216,8 @@ const WP_MULDIV = {
       "mul": [
         "{name} heeft {n1} dozen. In elke doos zitten {n2} {noun}. Hoeveel {noun} heeft {name} in totaal?",
         "{name} maakt {n1} groepjes van {n2} {noun}. Hoeveel {noun} zijn dat bij elkaar?",
-        "{name} ziet {n1} rijen met {n2} {noun}. Hoeveel {noun} zijn dat samen?",
-        "{name} vult {n1} zakken met elk {n2} {noun}. Hoeveel {noun} zijn dat in totaal?"
+        "{name} ziet {n1} groepjes van {n2} {noun}. Hoeveel {noun} zijn dat samen?",
+        "{name} telt {n1} groepjes met in elk groepje {n2} {noun}. Hoeveel {noun} telt {name} in totaal?"
       ],
       "share": [
         "{name} verdeelt {n1} {noun} eerlijk over {n2} kinderen. Hoeveel {noun} krijgt elk kind?",
@@ -311,17 +311,17 @@ const WP_MULDIV = {
     "frames": {
       "mul": [
         "{name} har {n1} esker. I hver eske ligger det {n2} {noun}. Hvor mange {noun} har {name} til sammen?",
-        "{name} fyller {n1} poser med {n2} {noun} i hver pose. Hvor mange {noun} blir det til sammen?",
+        "{name} lager {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} blir det til sammen?",
         "{name} setter opp {n1} rader med {n2} {noun} i hver rad. Hvor mange {noun} er det i alt?",
         "{name} ser {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} ser {name}?"
       ],
       "share": [
         "{name} deler {n1} {noun} likt mellom {n2} venner. Hvor mange {noun} får hver venn?",
-        "{name} legger {n1} {noun} i {n2} esker, like mange i hver. Hvor mange {noun} ligger det i hver eske?",
+        "{name} deler {n1} {noun} i {n2} like store grupper. Hvor mange {noun} blir det i hver gruppe?",
         "{name} setter {n1} {noun} i {n2} like lange rader. Hvor mange {noun} står det i hver rad?"
       ],
       "group": [
-        "{name} har {n1} {noun}. {name} legger {n2} {noun} i hver pose. Hvor mange poser blir det?",
+        "{name} har {n1} {noun}. Det skal være {n2} {noun} i hver gruppe. Hvor mange grupper blir det?",
         "Det er {n1} {noun}. {name} lager grupper med {n2} {noun} i hver. Hvor mange grupper blir det?",
         "{name} setter {n1} {noun} i rader med {n2} {noun} i hver rad. Hvor mange rader blir det?"
       ]

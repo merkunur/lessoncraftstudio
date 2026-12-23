@@ -45,7 +45,7 @@
   "riddles": {
     "circle": [
       {
-        "text": "Jeg er rund hele veien rundt og har ingen hjørner. Hva er jeg?",
+        "text": "Jeg er helt rund og har ingen hjørner. Hva er jeg?",
         "clue": "round"
       },
       {
@@ -97,11 +97,11 @@
   "strings": {
     "base": {
       "title": "Geometriske figurer: hva heter figuren?",
-      "instruction": "Se på hver figur, også de som er snudd og smale, og ring rundt navnet til figuren."
+      "instruction": "Se på hver figur, også de som er snudd og smale, og sett ring rundt navnet på figuren."
     },
     "real-or-not": {
       "title": "Geometriske figurer: er det riktig figur?",
-      "instruction": "Les navnet i hver rad og ring rundt alle figurene som virkelig er en slik figur."
+      "instruction": "Les navnet i hver rad, og sett ring rundt alle figurene som har det navnet."
     },
     "around-us": {
       "title": "Geometriske figurer rundt oss",
@@ -109,15 +109,15 @@
     },
     "write-name": {
       "title": "Geometriske figurer med navn: skriv navnene",
-      "instruction": "Se på hver figur og skriv navnet på streken, navnene står i ruten."
+      "instruction": "Se på hver figur og skriv navnet på streken. Navnene står i ruta."
     },
     "riddles": {
       "title": "Gåter om geometriske figurer",
-      "instruction": "Les hver gåte og ring rundt navnet til figuren."
+      "instruction": "Les hver gåte, og sett ring rundt navnet på figuren."
     },
     "dot-draw": {
       "title": "Tegn geometriske figurer på prikkark",
-      "instruction": "Les navnet og trekk streker mellom prikkene slik at figuren blir tegnet, start ved den tykke streken hvis det er en."
+      "instruction": "Les navnet, og tegn figuren ved å trekke streker mellom prikkene. Begynn ved den tykke streken hvis det er en."
     }
   }
 }

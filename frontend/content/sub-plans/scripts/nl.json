@@ -1804,6 +1804,11 @@
      "say": "“Acht plaatjes. Zeg bij elk plaatje het woord met de of het ervoor. Zet een kring om het woordje dat goed klinkt.”",
      "first": "Laat de kinderen de plaatjes eerst benoemen, zonder lidwoord. Doe er één samen in een zin. Daarna werken ze in tweetallen: de een zegt het woord, de ander luistert of het goed klinkt.",
      "stuck": "Zeg de zin twee keer, met de en met het, en laat het kind kiezen. Weet een kind het niet, vertel het dan gewoon: dit moet je vaak horen."
+    },
+    "K-288": {
+     "say": "“Zeg het woord met de en met het. Wat klinkt goed: de paard of het paard? Zet een kring om dat woordje.”",
+     "first": "Benoem samen alle plaatjes. Schrijf de en het op het bord en lees ze voor. Doe het eerste plaatje samen en zeg er een hele zin bij, zoals “het paard staat in de wei”. In een zin hoor je het beter.",
+     "stuck": "Zeg twee korte zinnen voor, één met de en één met het. Het kind kiest de zin die goed klinkt. Wie thuis een andere taal spreekt, mag het woord eerst twee keer nazeggen."
     }
    }
   },
@@ -1945,6 +1950,11 @@
      "say": "“Dit zijn vijf rijen met elk een ander patroon. Begin bij de oranje stip, volg de pijl en laat je potlood zo lang mogelijk op het papier.”",
      "first": "Teken de eerste rij op het bord en zeg erbij: omhoog, opzij, omlaag, opzij, als de muur van een kasteel. De kinderen doen het met hun vinger na. Bekijk daarna samen waar elke andere rij begint.",
      "stuck": "Het kind gaat eerst met een vinger over de rij en dan pas met het potlood. Drie rijen die rustig gaan zijn beter dan vijf rijen met haast."
+    },
+    "K-427": {
+     "say": "“In de vijver zie je eenden van streepjes. Trek ze allemaal over. Tel ze dan en schrijf in het vakje hoeveel het er zijn.”",
+     "first": "Tel de eenden samen en wijs ze één voor één aan. Trek met je vinger één eend over: langs de kop, de rug en de staart. Laat zien in welk vakje straks het getal komt.",
+     "stuck": "Laat het kind een klein kruisje zetten bij elke eend die het geteld heeft. Lukt het cijfer nog niet, dan zet het voor elke eend een streepje in het vakje."
     }
    }
   },
@@ -2191,6 +2201,11 @@
      "say": "“Zeg het woord bij het plaatje en klap de stukjes. Teken onder elk stukje dat je hoort een boogje.”",
      "first": "Klap “tafel” en schrijf tafel op het bord. Teken een boogje onder ta en een boogje onder fel. Doe het eerste woord van het blad samen. Er staan ook woorden van één stukje tussen, zoals kam: die krijgen één boogje.",
      "stuck": "Het kind klapt en zegt bij elke klap alleen dat stukje: “ko”, “nijn”. Daarna wijst het aan waar het eerste stukje ophoudt."
+    },
+    "G1-327": {
+     "say": "“De lettergrepen van elk woord staan door elkaar. Lees ze hardop, zet ze in de goede volgorde en schrijf het woord op de lijn. Het plaatje helpt je.”",
+     "first": "Schrijf ter en win op het bord, in die volgorde. Vraag: “Welk woord kun je hiermee maken?” Klap samen win-ter en schrijf het woord op. Doe daarna het eerste woord van het blad met de hele groep.",
+     "stuck": "Laat het kind eerst zeggen wat er op het plaatje staat en het woord klappen. Welke lettergreep hoort het bij de eerste klap? Die komt vooraan."
     }
    }
   },
@@ -3756,6 +3771,11 @@
      "say": "“Is het fruit of is het groente? Trek van elk plaatje een lijn naar de goede bak.”",
      "first": "Lees de twee woorden op de bakken voor: fruit en groenten. Vraag wie er vandaag fruit bij zich heeft. Noem samen de plaatjes en doe het eerste samen.",
      "stuck": "Vraag: “Eet je het als tussendoortje of bij het warme eten?” Dat helpt meestal. Weet niemand het, zeg het dan gewoon."
+    },
+    "G1-763": {
+     "say": "“Dit is een oogstkalender. Bovenaan staan de maanden. Een gekleurd vakje betekent: nu kun je het oogsten. Kijk op de kalender en kruis het antwoord aan.”",
+     "first": "Zeg samen de maanden op en wijs mee. Leg dan je vinger op de eerste rij: in welke maanden is die gekleurd? Bij opdracht 2 lees je elke zin voor en kijken jullie pas daarna op de kalender: klopt het?",
+     "stuck": "Leg een blaadje onder de rij die het kind nodig heeft. Het schuift een vinger van de maand naar beneden tot aan die rij."
     }
    }
   },
@@ -3797,13 +3817,13 @@
   },
   "K:animal-groups-homes": {
    "say": "“Woont dit dier bij mensen in huis of in het wild? Trek een lijn naar de goede bak.”",
-   "first": "Lees de twee bakken voor. Vraag wie er een dier thuis heeft. Noem samen de plaatjes en doe het eerste dier samen.",
-   "stuck": "Vraag: “Zou dit dier bij jou op de bank kunnen liggen?”",
+   "first": "Lees de twee bakken voor. Vraag: “Welk dier zie je wel eens bij mensen in huis?” Noem samen de plaatjes en doe het eerste dier samen.",
+   "stuck": "Vraag: “Zou dit dier bij mensen op de bank kunnen liggen?”",
    "byType": {
     "K-204": {
      "say": "“Woont dit dier bij mensen in huis of in het wild? Trek een lijn naar de goede bak.”",
-     "first": "Lees de twee bakken voor. Vraag wie er een dier thuis heeft. Noem samen de plaatjes en doe het eerste dier samen.",
-     "stuck": "Vraag: “Zou dit dier bij jou op de bank kunnen liggen?”"
+     "first": "Lees de twee bakken voor. Vraag: “Welk dier zie je wel eens bij mensen in huis?” Noem samen de plaatjes en doe het eerste dier samen.",
+     "stuck": "Vraag: “Zou dit dier bij mensen op de bank kunnen liggen?”"
     },
     "K-209": {
      "say": "“Woont dit dier op de boerderij of in het wild? Trek een lijn naar de goede bak.”",
@@ -3867,6 +3887,11 @@
      "say": "“Bij welk seizoen hoort dit plaatje: winter, lente, zomer of herfst? Trek een lijn van de stip bij het plaatje naar de stip bij het seizoen.”",
      "first": "Lees de vier vakken voor en wijs het tekentje aan: de sneeuwvlok, de bloem, de zon en het blad. Vraag welk seizoen het nu is. Doe het eerste plaatje samen.",
      "stuck": "Noem twee seizoenen in plaats van vier: “Is dit iets voor de zomer of voor de winter?”"
+    },
+    "G1-753": {
+     "say": "“Wat doet een dier in de winter? Het slaapt, het blijft wakker of het gaat weg naar een warm land. Zet bij elk dier één kruisje. Lees dan de vraag onderaan.”",
+     "first": "Lees de drie woorden boven de vakjes voor. Neem een dier van het blad dat iedereen kent en doe dat samen. De eekhoorn slaapt niet de hele winter: hij haalt zijn verstopte eten op. De koekoek en de zwaluwen gaan weg.",
+     "stuck": "Vraag: “Vindt dit dier hier in de winter nog eten?” Zo niet, dan slaapt het of vertrekt het. Kan het heel ver vliegen?"
     }
    }
   },
@@ -3903,6 +3928,11 @@
      "say": "“Links staan mensen met hun beroep. Rechts staan dingen die zij gebruiken. Trek een lijn van elke persoon naar het ding dat erbij hoort.”",
      "first": "Noem samen de mensen en zeg wat ze doen. Beeld er één uit en laat de kinderen raden. Doe het eerste paar samen.",
      "stuck": "Vraag: “Wat doet zij de hele dag? Wat heeft ze dan in haar hand?”"
+    },
+    "G2-687": {
+     "say": "“Mensen maken iets, telen iets of helpen iemand. Lees wat iemand doet en kruis aan welk soort werk het is. Daarna trek je een lijn naar wat je bij dat werk nodig hebt.”",
+     "first": "Geef van elk een voorbeeld: een tafel maken, bloemen telen, iemand helpen. Lees de zinnen voor. Bij helpen is er na het werk geen ding om vast te pakken.",
+     "stuck": "Vraag: “Heb je aan het eind een ding, een oogst of iemand die geholpen is?” Dat is het soort werk. Bij opdracht 2 bedenk je wat iemand vasthoudt of aantrekt."
     }
    }
   },
@@ -3944,6 +3974,11 @@
      "say": "“Bij elk stoplicht heeft één lamp streepjes: die lamp brandt. Kleur hem in de goede kleur: boven rood, in het midden oranje, onder groen.”",
      "first": "Speel stoplicht: jij zegt rood en iedereen staat stil, groen en iedereen loopt op zijn plek. Zoek samen op het blad bij het eerste stoplicht de lamp met de streepjes.",
      "stuck": "Leg drie potloden onder elkaar naast het blad: rood, oranje, groen. Het kind telt van boven af. Bij het licht voor voetgangers staat het poppetje dat stilstaat boven."
+    },
+    "G1-767": {
+     "say": "“Oversteken doe je op een veilige plek. Kruis bij opdracht 1 aan of de plek veilig is. Bij opdracht 2 staan vier zinnen over oversteken door elkaar. Schrijf 1, 2, 3 en 4 erbij.”",
+     "first": "Speel het in de klas: een streep op de vloer is de stoeprand. Een kind stopt, kijkt links, rechts en nog eens links en loopt dan. Lees daarna de vier zinnen voor en zoek samen waar de 1 komt.",
+     "stuck": "Lees twee zinnen en vraag: “Wat doe je het eerst?” Oversteken komt altijd als laatste, want eerst moet de weg vrij zijn."
     }
    }
   },
@@ -4698,6 +4733,1485 @@
      "say": "“Als je praat, zeg je vaak eh, nou en hè. In een verslag schrijf je die niet op. Maak van elke praatzin een gewone, hele zin, met een hoofdletter en een punt. Er is meer dan één goede zin.”",
      "first": "Zeg: “Nou, eh, ik heb dus echt superlang gewacht, joh.” Hoe schrijf je dat in een verslag? “Ik heb lang gewacht.” Doe zin a samen en vergelijk twee oplossingen.",
      "stuck": "Laat het kind eerst de praatwoorden doorstrepen en lezen wat er overblijft. Is dat een hele zin? Wie doet het, wat gebeurt er?"
+    }
+   }
+  },
+  "1:mirrors-bounce-light": {
+   "say": "“In een spiegel zie je jezelf. Maar in welke dingen nog meer? Kruis ja of nee aan. Bij opdracht 2 schijnt een lamp in een spiegel. Zoek uit waar het licht terechtkomt.”",
+   "first": "Kijk samen in het raam: zie je iets van jezelf? Dat komt doordat de ruit glad is. Lees de dingen van opdracht 1 voor. Bij opdracht 2 legt ieder kind zijn liniaal langs de pijl, net als op het blad staat. Schijn niet met een lamp in ogen en vang geen zonlicht op.",
+   "stuck": "Vraag: “Is het glad en glimt het?” Een ruw ding, zoals een baksteen, laat geen beeld zien. Bij opdracht 2 schuift het kind met een vinger langs de liniaal tot het bij een plaatje komt.",
+   "byType": {
+    "G1-631": {
+     "say": "“In een spiegel zie je jezelf. Maar in welke dingen nog meer? Kruis ja of nee aan. Bij opdracht 2 schijnt een lamp in een spiegel. Zoek uit waar het licht terechtkomt.”",
+     "first": "Kijk samen in het raam: zie je iets van jezelf? Dat komt doordat de ruit glad is. Lees de dingen van opdracht 1 voor. Bij opdracht 2 legt ieder kind zijn liniaal langs de pijl, net als op het blad staat. Schijn niet met een lamp in ogen en vang geen zonlicht op.",
+     "stuck": "Vraag: “Is het glad en glimt het?” Een ruw ding, zoals een baksteen, laat geen beeld zien. Bij opdracht 2 schuift het kind met een vinger langs de liniaal tot het bij een plaatje komt."
+    }
+   }
+  },
+  "1:habitats-needs": {
+   "say": "“Hier staan dieren door elkaar. Onder op het blad zie je twee plekken: land en water. Trek van elk dier een lijn naar de plek waar het woont.”",
+   "first": "Noem samen alle dieren. Lees de twee plekken voor en doe het eerste dier samen. Vraag bij het antwoord: “Hoe weet je dat? Heeft het vinnen, of poten?”",
+   "stuck": "Vraag: “Waar vindt dit dier zijn eten?” Dan is de plek vaak meteen duidelijk. Kent een kind het dier niet, vertel er dan één ding over.",
+   "byType": {
+    "G1-202": {
+     "say": "“Hier staan dieren door elkaar. Onder op het blad zie je twee plekken: land en water. Trek van elk dier een lijn naar de plek waar het woont.”",
+     "first": "Noem samen alle dieren. Lees de twee plekken voor en doe het eerste dier samen. Vraag bij het antwoord: “Hoe weet je dat? Heeft het vinnen, of poten?”",
+     "stuck": "Vraag: “Waar vindt dit dier zijn eten?” Dan is de plek vaak meteen duidelijk. Kent een kind het dier niet, vertel er dan één ding over."
+    },
+    "G1-206": {
+     "say": "“Het ene dier eet planten, het andere eet dieren. Trek van elk dier een lijn naar de goede groep: planteneters of vleeseters.”",
+     "first": "Lees de twee woorden voor en trek ze uit elkaar: planten-eters, vlees-eters. Noem alle dieren op het blad. Doe er één samen en vraag: “Wat zie je zo’n dier eten?”",
+     "stuck": "Vraag: “Jaagt dit dier, of staat het de hele dag te kauwen?” Kijk ook naar de bek: scherpe tanden zijn om vlees te pakken."
+    },
+    "G2-697": {
+     "say": "“Een dier vertelt over zichzelf. Lees het raadsel en kruis aan wie het is. Daarna trek je een lijn van elk dier naar wat het nodig heeft om te leven.”",
+     "first": "Lees het eerste raadsel voor en vraag wat de klas al zeker weet. Eet het gras of insecten? Waar slaapt het? Lees dan alle dieren van opdracht 2 en de dingen die ze nodig hebben.",
+     "stuck": "Zoek in het raadsel één woord over wat het dier eet of waar het woont. Streep de dieren weg die daar niet bij passen."
+    }
+   }
+  },
+  "1:animal-classes-coverings": {
+   "say": "“Wat heeft een dier om zijn lijf? Een vacht, veren of schubben. Trek van elk dier een lijn naar het woord dat past.”",
+   "first": "Lees de drie woorden voor: vacht, veren, schubben. Strijk over je haar: zo voelt een vacht. Schubben zijn harde plaatjes die over elkaar liggen. Doe daarna twee dieren samen.",
+   "stuck": "Laat het kind vertellen wat het zou voelen als het dit dier aaide. Kan het dier vliegen, dan heeft het meestal veren, maar kijk goed.",
+   "byType": {
+    "G1-205": {
+     "say": "“Wat heeft een dier om zijn lijf? Een vacht, veren of schubben. Trek van elk dier een lijn naar het woord dat past.”",
+     "first": "Lees de drie woorden voor: vacht, veren, schubben. Strijk over je haar: zo voelt een vacht. Schubben zijn harde plaatjes die over elkaar liggen. Doe daarna twee dieren samen.",
+     "stuck": "Laat het kind vertellen wat het zou voelen als het dit dier aaide. Kan het dier vliegen, dan heeft het meestal veren, maar kijk goed."
+    }
+   }
+  },
+  "1:tree-parts": {
+   "say": "“Dit is een boom met letters erbij. Zoek bij elk woord de goede letter en schrijf hem op. Onderaan lees je wat een deel doet. Trek een lijn van het deel naar de zin.”",
+   "first": "Laat de kinderen gaan staan: voeten zijn de wortels, het lijf is de stam, de armen zijn takken, het hoofd met de armen erbij is de kroon. Zoek dan de wortels op de tekening. Lees de zinnen van opdracht 2 voor.",
+   "stuck": "Doe eerst de wortels: die zitten in de grond en halen water. Leg uit dat schors het harde buitenste laagje van de stam is, als een jas.",
+   "byType": {
+    "G1-754": {
+     "say": "“Dit is een boom met letters erbij. Zoek bij elk woord de goede letter en schrijf hem op. Onderaan lees je wat een deel doet. Trek een lijn van het deel naar de zin.”",
+     "first": "Laat de kinderen gaan staan: voeten zijn de wortels, het lijf is de stam, de armen zijn takken, het hoofd met de armen erbij is de kroon. Zoek dan de wortels op de tekening. Lees de zinnen van opdracht 2 voor.",
+     "stuck": "Doe eerst de wortels: die zitten in de grond en halen water. Leg uit dat schors het harde buitenste laagje van de stam is, als een jas."
+    }
+   }
+  },
+  "1:light-inventions": {
+   "say": "“Er zijn heel veel soorten lampen. Elke lamp helpt bij iets anders. Lees bij opdracht 1 waar de lamp bij helpt en trek de lijn. Bij opdracht 2 kruis je waar of niet waar aan.”",
+   "first": "Noem de lampen op het blad samen. Vraag: “Welke hoort bij een fiets of op straat, welke bij de zee?” Alleen als die lamp op dit blad staat, trekken jullie de lijn samen. Lees daarna de zinnen van opdracht 2 voor.",
+   "stuck": "Laat het kind bij een lamp zeggen waar je hem ziet hangen of staan. Lees dan de zinnen aan de andere kant nog eens langzaam voor.",
+   "byType": {
+    "G1-870": {
+     "say": "“Er zijn heel veel soorten lampen. Elke lamp helpt bij iets anders. Lees bij opdracht 1 waar de lamp bij helpt en trek de lijn. Bij opdracht 2 kruis je waar of niet waar aan.”",
+     "first": "Noem de lampen op het blad samen. Vraag: “Welke hoort bij een fiets of op straat, welke bij de zee?” Alleen als die lamp op dit blad staat, trekken jullie de lijn samen. Lees daarna de zinnen van opdracht 2 voor.",
+     "stuck": "Laat het kind bij een lamp zeggen waar je hem ziet hangen of staan. Lees dan de zinnen aan de andere kant nog eens langzaam voor."
+    }
+   }
+  },
+  "2:quiet-loud-sounds": {
+   "say": "“Het ene geluid is zacht, het andere hard. Kruis dat aan. Daarna lees je wat er gebeurt en kies je wat je het beste kunt doen voor je oren.”",
+   "first": "Fluister een woord en klap daarna een keer in je handen. Welke was hard? Lees de geluiden van opdracht 1 voor. Bij opdracht 2 lees je steeds eerst alle antwoorden, dan pas kiest de klas.",
+   "stuck": "Laat het kind het geluid zacht nadoen. Bij opdracht 2 vraag je: “Welk antwoord maakt het stiller voor je oren?”",
+   "byType": {
+    "G2-859": {
+     "say": "“Het ene geluid is zacht, het andere hard. Kruis dat aan. Daarna lees je wat er gebeurt en kies je wat je het beste kunt doen voor je oren.”",
+     "first": "Fluister een woord en klap daarna een keer in je handen. Welke was hard? Lees de geluiden van opdracht 1 voor. Bij opdracht 2 lees je steeds eerst alle antwoorden, dan pas kiest de klas.",
+     "stuck": "Laat het kind het geluid zacht nadoen. Bij opdracht 2 vraag je: “Welk antwoord maakt het stiller voor je oren?”"
+    }
+   }
+  },
+  "1:animal-products": {
+   "say": "“Sommige dieren geven ons iets: om te eten, om te drinken of om warme kleren van te maken. Trek van elk dier een lijn naar wat wij ervan krijgen. Lees daarna de vragen en kruis aan.”",
+   "first": "Vraag: “Wat voelt zacht en houdt je warm?” Wol! Van welk dier komt dat? Lees de vragen van opdracht 2 voor. Kaas en boter worden allebei van melk gemaakt; vertel dat erbij als niemand het weet.",
+   "stuck": "Laat het kind beginnen met het dier dat het zeker weet. Bij opdracht 2 streept het eerst weg wat zeker niet kan.",
+   "byType": {
+    "G1-751": {
+     "say": "“Sommige dieren geven ons iets: om te eten, om te drinken of om warme kleren van te maken. Trek van elk dier een lijn naar wat wij ervan krijgen. Lees daarna de vragen en kruis aan.”",
+     "first": "Vraag: “Wat voelt zacht en houdt je warm?” Wol! Van welk dier komt dat? Lees de vragen van opdracht 2 voor. Kaas en boter worden allebei van melk gemaakt; vertel dat erbij als niemand het weet.",
+     "stuck": "Laat het kind beginnen met het dier dat het zeker weet. Bij opdracht 2 streept het eerst weg wat zeker niet kan."
+    }
+   }
+  },
+  "1:weather-through-the-seasons": {
+   "say": "“Een klas heeft in elk seizoen een maand lang het weer opgeschreven. In de tabel staat hoeveel dagen de zon scheen en hoeveel dagen het regende. Zoek het antwoord in de tabel.”",
+   "first": "Lees de namen boven de tabel: winter, lente, zomer, herfst. Laat een kind het vakje aanwijzen van de regen in de winter. Welk getal staat er? Leg uit: de minste dagen, dat is het kleinste getal.",
+   "stuck": "Leg een liniaal onder de rij die je nodig hebt, zon of regen. Zoek dan in die rij het grootste of het kleinste getal en kijk welk seizoen erboven staat.",
+   "byType": {
+    "G1-162": {
+     "say": "“Een klas heeft in elk seizoen een maand lang het weer opgeschreven. In de tabel staat hoeveel dagen de zon scheen en hoeveel dagen het regende. Zoek het antwoord in de tabel.”",
+     "first": "Lees de namen boven de tabel: winter, lente, zomer, herfst. Laat een kind het vakje aanwijzen van de regen in de winter. Welk getal staat er? Leg uit: de minste dagen, dat is het kleinste getal.",
+     "stuck": "Leg een liniaal onder de rij die je nodig hebt, zon of regen. Zoek dan in die rij het grootste of het kleinste getal en kijk welk seizoen erboven staat."
+    }
+   }
+  },
+  "1:winter-birds": {
+   "say": "“Bij opdracht 1 vertellen vogels hoe ze eruitzien. Lees de zin en trek een lijn naar de goede vogel. Bij opdracht 2 ga je zelf vogels tellen: voor elke vogel zet je een streepje.”",
+   "first": "Lees de eerste zin voor. Welke kleur zoek je? Teken op het bord hoe je turft: vier streepjes en het vijfde erdoorheen. Tellen kan vandaag door het raam. Zie je niets, dan schrijf je nul, dat is ook een antwoord.",
+   "stuck": "Laat het kind eerst de kleur in de zin zoeken en die op de vogels aanwijzen. Let daarna op de snavel of de staart.",
+   "byType": {
+    "G1-957": {
+     "say": "“Bij opdracht 1 vertellen vogels hoe ze eruitzien. Lees de zin en trek een lijn naar de goede vogel. Bij opdracht 2 ga je zelf vogels tellen: voor elke vogel zet je een streepje.”",
+     "first": "Lees de eerste zin voor. Welke kleur zoek je? Teken op het bord hoe je turft: vier streepjes en het vijfde erdoorheen. Tellen kan vandaag door het raam. Zie je niets, dan schrijf je nul, dat is ook een antwoord.",
+     "stuck": "Laat het kind eerst de kleur in de zin zoeken en die op de vogels aanwijzen. Let daarna op de snavel of de staart."
+    }
+   }
+  },
+  "1:weather": {
+   "say": "“Dit is het weer van een hele schoolweek. Lees de vraag, zoek het goede plaatje en zet een kring om de dag.”",
+   "first": "Wijs samen de dagen aan van maandag tot vrijdag en vertel wat elk plaatje betekent. Lees de eerste vraag voor. Waar staat dat weer? Welke dag hoort erbij?",
+   "stuck": "Dek de andere dagen af en vraag bij elk plaatje: “Is dit het weer uit de vraag?” Lees de naam van de dag samen.",
+   "byType": {
+    "G1-363": {
+     "say": "“Dit is het weer van een hele schoolweek. Lees de vraag, zoek het goede plaatje en zet een kring om de dag.”",
+     "first": "Wijs samen de dagen aan van maandag tot vrijdag en vertel wat elk plaatje betekent. Lees de eerste vraag voor. Waar staat dat weer? Welke dag hoort erbij?",
+     "stuck": "Dek de andere dagen af en vraag bij elk plaatje: “Is dit het weer uit de vraag?” Lees de naam van de dag samen."
+    }
+   }
+  },
+  "1:tree-leaves-fruits": {
+   "say": "“Van welke boom komt een eikel? En een kastanje? Trek een lijn van elke vrucht naar het blad van dezelfde boom. Lees dan het raadsel en kruis de boom aan.”",
+   "first": "Bekijk de bladeren samen: welk blad lijkt op een hand, welk op een hart, welk heeft een golfrand? Zeg dat het neusje het propellertje van de esdoorn is. Doe de eikel samen: die hoort bij het blad met de golfrand.",
+   "stuck": "Laat het kind één blad goed bekijken en vertellen hoe de rand loopt. Kleine nootjes en vruchten zijn lastig: doe de laatste twee samen.",
+   "byType": {
+    "G1-764": {
+     "say": "“Van welke boom komt een eikel? En een kastanje? Trek een lijn van elke vrucht naar het blad van dezelfde boom. Lees dan het raadsel en kruis de boom aan.”",
+     "first": "Bekijk de bladeren samen: welk blad lijkt op een hand, welk op een hart, welk heeft een golfrand? Zeg dat het neusje het propellertje van de esdoorn is. Doe de eikel samen: die hoort bij het blad met de golfrand.",
+     "stuck": "Laat het kind één blad goed bekijken en vertellen hoe de rand loopt. Kleine nootjes en vruchten zijn lastig: doe de laatste twee samen."
+    }
+   }
+  },
+  "1:healthy-habits": {
+   "say": "“Je poetst je tanden aan drie kanten: aan de binnenkant, aan de buitenkant en bovenop. Schrijf bij elke tekening waar de borstel poetst. Zet daarna de stappen op volgorde.”",
+   "first": "Doe het samen voor met een vinger voor je mond: de buitenkant is bij je wang, de binnenkant bij je tong, bovenop is waar je kauwt. Lees de woorden in het woordvak. Vraag niet wie er vandaag gepoetst heeft.",
+   "stuck": "Kijk op de tekening waar de tong en de wang staan. Zit de borstel aan de kant van de wang, dan is het de buitenkant.",
+   "byType": {
+    "G1-752": {
+     "say": "“Je poetst je tanden aan drie kanten: aan de binnenkant, aan de buitenkant en bovenop. Schrijf bij elke tekening waar de borstel poetst. Zet daarna de stappen op volgorde.”",
+     "first": "Doe het samen voor met een vinger voor je mond: de buitenkant is bij je wang, de binnenkant bij je tong, bovenop is waar je kauwt. Lees de woorden in het woordvak. Vraag niet wie er vandaag gepoetst heeft.",
+     "stuck": "Kijk op de tekening waar de tong en de wang staan. Zit de borstel aan de kant van de wang, dan is het de buitenkant."
+    }
+   }
+  },
+  "1:schijf-van-vijf": {
+   "say": "“De Schijf van Vijf heeft vijf vakken. Elk vak heeft een nummer. Kijk bij elk plaatje in welk vak het hoort en schrijf het nummer op. Teken daarna je eten voor een middag, met iets uit vak 1, vak 4 en vak 5.”",
+   "first": "Lees de vijf vakken voor en laat bij elk vak een kind iets noemen dat niet op het blad staat. Praat niet over wat kinderen zelf bij zich hebben: wat je tekent, mag verzonnen zijn.",
+   "stuck": "Vraag: “Drink je het, smeer je het, of groeit het aan een plant of boom?” Eén vraag tegelijk brengt het kind bij het vak.",
+   "byType": {
+    "G1-930": {
+     "say": "“De Schijf van Vijf heeft vijf vakken. Elk vak heeft een nummer. Kijk bij elk plaatje in welk vak het hoort en schrijf het nummer op. Teken daarna je eten voor een middag, met iets uit vak 1, vak 4 en vak 5.”",
+     "first": "Lees de vijf vakken voor en laat bij elk vak een kind iets noemen dat niet op het blad staat. Praat niet over wat kinderen zelf bij zich hebben: wat je tekent, mag verzonnen zijn.",
+     "stuck": "Vraag: “Drink je het, smeer je het, of groeit het aan een plant of boom?” Eén vraag tegelijk brengt het kind bij het vak."
+    }
+   }
+  },
+  "1:find-the-added-sugar": {
+   "say": "“In sommige dranken zit veel suiker. Hier staat hoeveel klontjes er in één glas zitten. Tel ze en schrijf het getal op. Lees dan de vraag en kijk nog eens naar de klontjes.”",
+   "first": "Tel de klontjes van het eerste glas samen en tik ze aan. Vraag: “In welke drank zit helemaal geen suiker?” Bij opdracht 3 tekent ieder kind voor zichzelf; het blad wordt niet voorgelezen of vergeleken.",
+   "stuck": "Laat het kind elk klontje dat het telt met potlood een stipje geven. Vergelijk daarna de getallen, niet de glazen.",
+   "byType": {
+    "G1-833": {
+     "say": "“In sommige dranken zit veel suiker. Hier staat hoeveel klontjes er in één glas zitten. Tel ze en schrijf het getal op. Lees dan de vraag en kijk nog eens naar de klontjes.”",
+     "first": "Tel de klontjes van het eerste glas samen en tik ze aan. Vraag: “In welke drank zit helemaal geen suiker?” Bij opdracht 3 tekent ieder kind voor zichzelf; het blad wordt niet voorgelezen of vergeleken.",
+     "stuck": "Laat het kind elk klontje dat het telt met potlood een stipje geven. Vergelijk daarna de getallen, niet de glazen."
+    }
+   }
+  },
+  "1:from-bulb-to-tulip": {
+   "say": "“Hoe wordt een bol een tulp? De plaatjes staan door elkaar. Schrijf 1 bij wat het eerst komt en ga door tot 5. Zoek daarna de delen van de tulp en schrijf de letters op.”",
+   "first": "Vraag: “Wanneer gaat de bol in de grond?” In de herfst: daar komt de 1. Lees alle zinnen voor en laat steeds zoeken wat daarna komt. Bij opdracht 2 wijzen jullie eerst samen de bloem en de bol aan.",
+   "stuck": "Lees twee zinnen en vraag welke het eerst komt. In de grond gaat voor boven de grond. Schrijf het cijfer pas op als het kind zeker is.",
+   "byType": {
+    "G1-931": {
+     "say": "“Hoe wordt een bol een tulp? De plaatjes staan door elkaar. Schrijf 1 bij wat het eerst komt en ga door tot 5. Zoek daarna de delen van de tulp en schrijf de letters op.”",
+     "first": "Vraag: “Wanneer gaat de bol in de grond?” In de herfst: daar komt de 1. Lees alle zinnen voor en laat steeds zoeken wat daarna komt. Bij opdracht 2 wijzen jullie eerst samen de bloem en de bol aan.",
+     "stuck": "Lees twee zinnen en vraag welke het eerst komt. In de grond gaat voor boven de grond. Schrijf het cijfer pas op als het kind zeker is."
+    }
+   }
+  },
+  "1:life-cycles-bird-mammal-fish": {
+   "say": "“Is het dier een vogel, een zoogdier of een vis? Zet een kruisje. Bij opdracht 2 lees je hoe een jong dier begint. Trek een lijn naar de zin die klopt.”",
+   "first": "Lees de drie woorden bovenaan. Wie kan van elk nog een ander dier bedenken, dat niet op het blad staat? Vertel bij opdracht 2 van welk dier een kuiken en een lam de jongen zijn.",
+   "stuck": "Vraag: “Heeft het vleugels? Heeft het vinnen? Drinkt het melk bij zijn moeder?” Na één keer ja weet het kind het.",
+   "byType": {
+    "G1-900": {
+     "say": "“Is het dier een vogel, een zoogdier of een vis? Zet een kruisje. Bij opdracht 2 lees je hoe een jong dier begint. Trek een lijn naar de zin die klopt.”",
+     "first": "Lees de drie woorden bovenaan. Wie kan van elk nog een ander dier bedenken, dat niet op het blad staat? Vertel bij opdracht 2 van welk dier een kuiken en een lam de jongen zijn.",
+     "stuck": "Vraag: “Heeft het vleugels? Heeft het vinnen? Drinkt het melk bij zijn moeder?” Na één keer ja weet het kind het."
+    }
+   }
+  },
+  "1:like-parents": {
+   "say": "“Een jong lijkt op zijn ouders, maar niet in alles. Trek eerst de lijn van elk dier naar zijn jong. Kijk dan goed naar de twee tekeningen: wat hebben ze allebei, en wat heeft alleen de ouder?”",
+   "first": "Lees de namen van de jongen voor en laat raden wie erbij hoort. Bij opdracht 2 wijst een kind op beide tekeningen hetzelfde deel aan, bijvoorbeeld de poten. Zie je ze twee keer? Dan kruis je allebei aan.",
+   "stuck": "Bedek eerst het jonge dier. Wat zie je bij de ouder? Schuif dan je hand weg en zoek hetzelfde bij het jong.",
+   "byType": {
+    "G1-640": {
+     "say": "“Een jong lijkt op zijn ouders, maar niet in alles. Trek eerst de lijn van elk dier naar zijn jong. Kijk dan goed naar de twee tekeningen: wat hebben ze allebei, en wat heeft alleen de ouder?”",
+     "first": "Lees de namen van de jongen voor en laat raden wie erbij hoort. Bij opdracht 2 wijst een kind op beide tekeningen hetzelfde deel aan, bijvoorbeeld de poten. Zie je ze twee keer? Dan kruis je allebei aan.",
+     "stuck": "Bedek eerst het jonge dier. Wat zie je bij de ouder? Schuif dan je hand weg en zoek hetzelfde bij het jong."
+    }
+   }
+  },
+  "1:food-chains": {
+   "say": "“Dieren eten planten, en sommige dieren eten andere dieren. Zo krijg je een keten. Schrijf 1 bij de plant, 2 bij het dier dat de plant eet en 3 bij het dier dat daarna komt. Dan lees je de vragen.”",
+   "first": "Noem de drie plaatjes van opdracht 1. Welke kan niet lopen of vliegen? Dat is de plant, daar schrijven jullie samen 1. Laat drie kinderen de keten uitbeelden en wijs aan wie wie eet.",
+   "stuck": "Vraag steeds: “Wie eet jou?” Begin bij de plant. Het antwoord is het volgende plaatje in de keten.",
+   "byType": {
+    "G1-877": {
+     "say": "“Dieren eten planten, en sommige dieren eten andere dieren. Zo krijg je een keten. Schrijf 1 bij de plant, 2 bij het dier dat de plant eet en 3 bij het dier dat daarna komt. Dan lees je de vragen.”",
+     "first": "Noem de drie plaatjes van opdracht 1. Welke kan niet lopen of vliegen? Dat is de plant, daar schrijven jullie samen 1. Laat drie kinderen de keten uitbeelden en wijs aan wie wie eet.",
+     "stuck": "Vraag steeds: “Wie eet jou?” Begin bij de plant. Het antwoord is het volgende plaatje in de keten."
+    }
+   }
+  },
+  "1:animal-tracks": {
+   "say": "“Dieren laten sporen achter in zand, modder of sneeuw. Kijk goed naar de vorm. Wie liep hier? Trek de lijn. Lees daarna de vragen en kruis aan.”",
+   "first": "Teken op het bord drie streepjes die bij elkaar komen: zo’n spoor maakt een vogel. Bekijk samen de sporen van opdracht 1 en doe dat van de laarzen als eerste, want daar zie je de zool. Vertel dat een ree hoeven heeft en een kat ronde kussentjes.",
+   "stuck": "Laat het kind tellen: hoeveel tenen zie je, of zijn het twee hoeven? Vergelijk dan met de poten van de dieren.",
+   "byType": {
+    "G1-772": {
+     "say": "“Dieren laten sporen achter in zand, modder of sneeuw. Kijk goed naar de vorm. Wie liep hier? Trek de lijn. Lees daarna de vragen en kruis aan.”",
+     "first": "Teken op het bord drie streepjes die bij elkaar komen: zo’n spoor maakt een vogel. Bekijk samen de sporen van opdracht 1 en doe dat van de laarzen als eerste, want daar zie je de zool. Vertel dat een ree hoeven heeft en een kat ronde kussentjes.",
+     "stuck": "Laat het kind tellen: hoeveel tenen zie je, of zijn het twee hoeven? Vergelijk dan met de poten van de dieren."
+    }
+   }
+  },
+  "1:sow-and-plant": {
+   "say": "“Zaaien doe je in stappen. Bij opdracht 1 staan ze door elkaar. Schrijf 1 bij wat je het eerst doet en ga door tot 5. Bij opdracht 2 trek je een lijn van het gereedschap naar wat je ermee doet.”",
+   "first": "Doe het zaaien voor zonder spullen: een gleuf trekken, zaadjes erin, aarde erop, water geven, en veel later oogsten. De klas zegt wat je doet. Vertel wat een pootstokje is: een stok met een punt.",
+   "stuck": "Vraag: “Kan er al water bij als het zaadje nog in het zakje zit?” Zo vindt het kind de volgorde. Oogsten komt altijd als laatste.",
+   "byType": {
+    "G1-955": {
+     "say": "“Zaaien doe je in stappen. Bij opdracht 1 staan ze door elkaar. Schrijf 1 bij wat je het eerst doet en ga door tot 5. Bij opdracht 2 trek je een lijn van het gereedschap naar wat je ermee doet.”",
+     "first": "Doe het zaaien voor zonder spullen: een gleuf trekken, zaadjes erin, aarde erop, water geven, en veel later oogsten. De klas zegt wat je doet. Vertel wat een pootstokje is: een stok met een punt.",
+     "stuck": "Vraag: “Kan er al water bij als het zaadje nog in het zakje zit?” Zo vindt het kind de volgorde. Oogsten komt altijd als laatste."
+    }
+   }
+  },
+  "1:migrating-birds": {
+   "say": "“Een trekvogel vliegt in de herfst naar een warm land. Een standvogel blijft hier. Kruis bij elke vogel aan wat hij is. Lees dan de zinnen: waar of niet waar?”",
+   "first": "Zeg de twee woorden en laat de klas bij trekvogel met de armen vliegen en bij standvogel op de vloer stampen. Noem een zwaluw: vliegen. Een huismus: stampen. Doe daarna de eerste vogel van het blad samen.",
+   "stuck": "Vraag: “Wat eet deze vogel?” Vindt hij alleen vliegende insecten, dan is er in de winter niets en gaat hij weg. Een mees eet ook zaden en vet.",
+   "byType": {
+    "G1-952": {
+     "say": "“Een trekvogel vliegt in de herfst naar een warm land. Een standvogel blijft hier. Kruis bij elke vogel aan wat hij is. Lees dan de zinnen: waar of niet waar?”",
+     "first": "Zeg de twee woorden en laat de klas bij trekvogel met de armen vliegen en bij standvogel op de vloer stampen. Noem een zwaluw: vliegen. Een huismus: stampen. Doe daarna de eerste vogel van het blad samen.",
+     "stuck": "Vraag: “Wat eet deze vogel?” Vindt hij alleen vliegende insecten, dan is er in de winter niets en gaat hij weg. Een mees eet ook zaden en vet."
+    }
+   }
+  },
+  "1:five-senses": {
+   "say": "“Je hebt vijf zintuigen: je ziet, ruikt, hoort, voelt en proeft. Bij elk plaatje past er één het best. Trek een lijn van de stip naar het goede vak.”",
+   "first": "Lees de vijf woorden in de vakken en laat bij elk woord het lichaamsdeel aanwijzen: ogen, neus, oren, huid, tong. Doe samen het eerste plaatje. Past er nog een zintuig bij? Kies dan het zintuig dat je het meest nodig hebt.",
+   "stuck": "Laat het kind doen alsof het het ding in de hand heeft. Wat doet het: eraan ruiken, erin bijten, ernaar luisteren?",
+   "byType": {
+    "G1-357": {
+     "say": "“Je hebt vijf zintuigen: je ziet, ruikt, hoort, voelt en proeft. Bij elk plaatje past er één het best. Trek een lijn van de stip naar het goede vak.”",
+     "first": "Lees de vijf woorden in de vakken en laat bij elk woord het lichaamsdeel aanwijzen: ogen, neus, oren, huid, tong. Doe samen het eerste plaatje. Past er nog een zintuig bij? Kies dan het zintuig dat je het meest nodig hebt.",
+     "stuck": "Laat het kind doen alsof het het ding in de hand heeft. Wat doet het: eraan ruiken, erin bijten, ernaar luisteren?"
+    }
+   }
+  },
+  "1:conifers": {
+   "say": "“Een naaldboom heeft geen platte bladeren maar naalden. Kijk hoe de naalden aan de tak zitten en trek een lijn naar de goede boom. Lees dan de zinnen en kruis waar of niet waar aan.”",
+   "first": "Laat het met vingers zien: één vinger is de spar, naalden een voor een. Twee vingers is de den, naalden met z’n tweeën. Alle vingers bij elkaar is de lariks, naalden in een bosje. Zoek daarna de takken op het blad.",
+   "stuck": "Laat het kind de naalden tellen die uit één punt van de tak komen: één, twee of een heel bosje.",
+   "byType": {
+    "G1-951": {
+     "say": "“Een naaldboom heeft geen platte bladeren maar naalden. Kijk hoe de naalden aan de tak zitten en trek een lijn naar de goede boom. Lees dan de zinnen en kruis waar of niet waar aan.”",
+     "first": "Laat het met vingers zien: één vinger is de spar, naalden een voor een. Twee vingers is de den, naalden met z’n tweeën. Alle vingers bij elkaar is de lariks, naalden in een bosje. Zoek daarna de takken op het blad.",
+     "stuck": "Laat het kind de naalden tellen die uit één punt van de tak komen: één, twee of een heel bosje."
+    }
+   }
+  },
+  "1:sink-float": {
+   "say": "“Sommige dingen blijven op het water liggen: die drijven. Andere gaan naar de bodem: die zinken. Denk bij elk ding goed na en trek een lijn naar drijven of zinken.”",
+   "first": "Lees de twee woorden voor en doe ze met een hand voor: boven blijven of naar beneden gaan. Noem alle dingen op het blad. Laat bij het eerste ding twee kinderen vertellen wat ze denken en waarom.",
+   "stuck": "Vraag: “Waar is het van gemaakt?” Hout en kurk drijven, metaal en steen zinken meestal. Een hol ding vol lucht drijft ook.",
+   "byType": {
+    "G1-204": {
+     "say": "“Sommige dingen blijven op het water liggen: die drijven. Andere gaan naar de bodem: die zinken. Denk bij elk ding goed na en trek een lijn naar drijven of zinken.”",
+     "first": "Lees de twee woorden voor en doe ze met een hand voor: boven blijven of naar beneden gaan. Noem alle dingen op het blad. Laat bij het eerste ding twee kinderen vertellen wat ze denken en waarom.",
+     "stuck": "Vraag: “Waar is het van gemaakt?” Hout en kurk drijven, metaal en steen zinken meestal. Een hol ding vol lucht drijft ook."
+    }
+   }
+  },
+  "K:read-a-day-plan": {
+   "say": "“Bovenaan zie je wat een klas op een dag doet, van links naar rechts. Kijk naar de pijl. Wijst hij naar rechts, dan zoek je wat erna komt. Wijst hij naar links, dan zoek je wat ervoor kwam. Zet een kring om het goede plaatje.”",
+   "first": "Vertel samen de dag bij de plaatjes bovenaan: eerst …, dan … Leg bij elke rij een vinger op hetzelfde plaatje in de dag en schuif één stap opzij. In de laatste rij tel je hoeveel dingen de klas vóór dat plaatje doet.",
+   "stuck": "Laat het kind de pijl natekenen in de lucht. Zeg erbij: “erna” of “ervoor”. Zoek dan het plaatje bovenaan en zet er één stap bij.",
+   "byType": {
+    "K-110": {
+     "say": "“Bovenaan zie je wat een klas op een dag doet, van links naar rechts. Kijk naar de pijl. Wijst hij naar rechts, dan zoek je wat erna komt. Wijst hij naar links, dan zoek je wat ervoor kwam. Zet een kring om het goede plaatje.”",
+     "first": "Vertel samen de dag bij de plaatjes bovenaan: eerst …, dan … Leg bij elke rij een vinger op hetzelfde plaatje in de dag en schuif één stap opzij. In de laatste rij tel je hoeveel dingen de klas vóór dat plaatje doet.",
+     "stuck": "Laat het kind de pijl natekenen in de lucht. Zeg erbij: “erna” of “ervoor”. Zoek dan het plaatje bovenaan en zet er één stap bij."
+    }
+   }
+  },
+  "1:big-feelings-and-stress": {
+   "say": "“Lees wat er gebeurt. Hoe zou jij je dan voelen? Kruis het gevoel aan dat past. Bij opdracht 2 kies je wat jou helpt. Daar is alles goed.”",
+   "first": "Lees vraag a rustig voor. Let op de zin over het lichaam: een buik die kriebelt, een hart dat bonst. Welk gevoel hoort daarbij? Zeg dat opdracht 3 voor het kind zelf is en dat niemand het hoeft te laten zien.",
+   "stuck": "Laat het kind het gezicht erbij trekken. Lees daarna de drie woorden nog eens voor en vraag welk woord bij dat gezicht hoort.",
+   "byType": {
+    "G1-835": {
+     "say": "“Lees wat er gebeurt. Hoe zou jij je dan voelen? Kruis het gevoel aan dat past. Bij opdracht 2 kies je wat jou helpt. Daar is alles goed.”",
+     "first": "Lees vraag a rustig voor. Let op de zin over het lichaam: een buik die kriebelt, een hart dat bonst. Welk gevoel hoort daarbij? Zeg dat opdracht 3 voor het kind zelf is en dat niemand het hoeft te laten zien.",
+     "stuck": "Laat het kind het gezicht erbij trekken. Lees daarna de drie woorden nog eens voor en vraag welk woord bij dat gezicht hoort."
+    }
+   }
+  },
+  "1:medicine-safety": {
+   "say": "“Op sommige verpakkingen staat een teken. Dat waarschuwt je. Trek een lijn van het teken naar wat het betekent. Bij opdracht 2 kruis je aan of je iets zelf mag pakken.”",
+   "first": "Wijs de tekens een voor een aan en vraag wat de kinderen erop zien: een vlam, een doodshoofd, een hand. Lees de betekenissen voor. Zeg duidelijk: zie je zo’n teken, dan blijf je eraf en roep je een volwassene.",
+   "stuck": "Vraag: “Kun je er ziek van worden, of kan het prikken in je ogen?” Dan pak je het niet zelf. Ook pillen en hoestdrank krijg je alleen van een volwassene die voor je zorgt.",
+   "byType": {
+    "G1-841": {
+     "say": "“Op sommige verpakkingen staat een teken. Dat waarschuwt je. Trek een lijn van het teken naar wat het betekent. Bij opdracht 2 kruis je aan of je iets zelf mag pakken.”",
+     "first": "Wijs de tekens een voor een aan en vraag wat de kinderen erop zien: een vlam, een doodshoofd, een hand. Lees de betekenissen voor. Zeg duidelijk: zie je zo’n teken, dan blijf je eraf en roep je een volwassene.",
+     "stuck": "Vraag: “Kun je er ziek van worden, of kan het prikken in je ogen?” Dan pak je het niet zelf. Ook pillen en hoestdrank krijg je alleen van een volwassene die voor je zorgt."
+    }
+   }
+  },
+  "1:nederland-on-the-map": {
+   "say": "“Dit is Nederland op de kaart. Om Nederland heen liggen andere landen en de zee. Zoek waar ze liggen en schrijf het cijfer op. Zet daarna een stip waar jij ongeveer woont.”",
+   "first": "Laat iedereen met een vinger langs de rand van Nederland gaan. Wat ligt links op de kaart? Water: dat is de Noordzee. Zoek dan België, onder Nederland. Wijs op een grote kaart aan waar jullie dorp of stad ligt, dan kan iedereen de stip zetten.",
+   "stuck": "Vraag: “Is het water of land?” Water is de Noordzee. Van de twee landen ligt Duitsland rechts op de kaart en België onderaan.",
+   "byType": {
+    "G1-935": {
+     "say": "“Dit is Nederland op de kaart. Om Nederland heen liggen andere landen en de zee. Zoek waar ze liggen en schrijf het cijfer op. Zet daarna een stip waar jij ongeveer woont.”",
+     "first": "Laat iedereen met een vinger langs de rand van Nederland gaan. Wat ligt links op de kaart? Water: dat is de Noordzee. Zoek dan België, onder Nederland. Wijs op een grote kaart aan waar jullie dorp of stad ligt, dan kan iedereen de stip zetten.",
+     "stuck": "Vraag: “Is het water of land?” Water is de Noordzee. Van de twee landen ligt Duitsland rechts op de kaart en België onderaan."
+    }
+   }
+  },
+  "1:class-meeting": {
+   "say": "“In een klassenvergadering lossen we samen iets op. Schrijf 1, 2, 3 en 4: wat gebeurt er eerst, wat daarna? Lees dan wat er gebeurt en kies wat je het beste kunt zeggen.”",
+   "first": "Vraag: “Kun je een idee kiezen als je nog niet weet wat het probleem is?” Nee, dus dat vertellen komt eerst. Lees de vier zinnen voor en speel ze kort met een verzonnen probleem: er zijn te weinig ballen op het plein.",
+   "stuck": "Zoek samen de eerste en de laatste stap. Een week later kijken of het werkt, dat kan alleen aan het eind. Dan blijven er nog twee over.",
+   "byType": {
+    "G1-773": {
+     "say": "“In een klassenvergadering lossen we samen iets op. Schrijf 1, 2, 3 en 4: wat gebeurt er eerst, wat daarna? Lees dan wat er gebeurt en kies wat je het beste kunt zeggen.”",
+     "first": "Vraag: “Kun je een idee kiezen als je nog niet weet wat het probleem is?” Nee, dus dat vertellen komt eerst. Lees de vier zinnen voor en speel ze kort met een verzonnen probleem: er zijn te weinig ballen op het plein.",
+     "stuck": "Zoek samen de eerste en de laatste stap. Een week later kijken of het werkt, dat kan alleen aan het eind. Dan blijven er nog twee over."
+    }
+   }
+  },
+  "1:folktales-and-legends": {
+   "say": "“Dit blad gaat over een sage: een heel oud verhaal over een echte plaats. Ik vertel het eerst. Daarna schrijf je bij de zinnen 1 tot en met 5: wat gebeurde er het eerst?”",
+   "first": "Vertel het kort: een rijke vrouw in Stavoren wil het mooiste van de wereld. Haar schipper brengt graan, zij laat het in zee gooien. Haar ring komt terug in een vis, zand houdt de schepen tegen en ze wordt arm. Doe samen de 1.",
+   "stuck": "Laat het kind het verhaal zelf vertellen met behulp van de zinnen. Vraag steeds: “En wat gebeurde er toen?”",
+   "byType": {
+    "G2-907": {
+     "say": "“Dit blad gaat over een sage: een heel oud verhaal over een echte plaats. Ik vertel het eerst. Daarna schrijf je bij de zinnen 1 tot en met 5: wat gebeurde er het eerst?”",
+     "first": "Vertel het kort: een rijke vrouw in Stavoren wil het mooiste van de wereld. Haar schipper brengt graan, zij laat het in zee gooien. Haar ring komt terug in een vis, zand houdt de schepen tegen en ze wordt arm. Doe samen de 1.",
+     "stuck": "Laat het kind het verhaal zelf vertellen met behulp van de zinnen. Vraag steeds: “En wat gebeurde er toen?”"
+    }
+   }
+  },
+  "K:class-rules": {
+   "say": "“Op dit blad zie je kinderen in de klas. Doet het kind het goed? Kruis ja of nee aan. Lees dan welke regel helpt. Onderaan teken je een regel die jij belangrijk vindt.”",
+   "first": "Vraag de klas welke regels hier hangen, dan weet je ze zelf ook. Bekijk samen het eerste plaatje: wat doet het kind, en is dat fijn voor de anderen? Lees bij opdracht 2 alle antwoorden voor.",
+   "stuck": "Laat het kind vertellen wat het op het plaatje ziet, zonder ja of nee. Vraag dan pas: “Zou jij dat ook zo doen?”",
+   "byType": {
+    "K-712": {
+     "say": "“Op dit blad zie je kinderen in de klas. Doet het kind het goed? Kruis ja of nee aan. Lees dan welke regel helpt. Onderaan teken je een regel die jij belangrijk vindt.”",
+     "first": "Vraag de klas welke regels hier hangen, dan weet je ze zelf ook. Bekijk samen het eerste plaatje: wat doet het kind, en is dat fijn voor de anderen? Lees bij opdracht 2 alle antwoorden voor.",
+     "stuck": "Laat het kind vertellen wat het op het plaatje ziet, zonder ja of nee. Vraag dan pas: “Zou jij dat ook zo doen?”"
+    }
+   }
+  },
+  "K:simple-calendar": {
+   "say": "“Dit is een maand op de kalender. Op sommige dagen staat een plaatje. Zoek het plaatje en kijk welk getal erbij staat. De rode rand is vandaag. Bij het bed tel je hoeveel nachtjes je nog moet slapen.”",
+   "first": "Lees de naam van de maand en de dagen erboven. Wijs de dag met de rode rand aan. Tel samen de nachtjes tot het eerste plaatje: van de rode dag naar de dag ernaast is één nachtje.",
+   "stuck": "Laat het kind met een vinger van dag naar dag springen en bij elke sprong tellen. De rode dag zelf telt niet mee.",
+   "byType": {
+    "K-137": {
+     "say": "“Dit is een maand op de kalender. Op sommige dagen staat een plaatje. Zoek het plaatje en kijk welk getal erbij staat. De rode rand is vandaag. Bij het bed tel je hoeveel nachtjes je nog moet slapen.”",
+     "first": "Lees de naam van de maand en de dagen erboven. Wijs de dag met de rode rand aan. Tel samen de nachtjes tot het eerste plaatje: van de rode dag naar de dag ernaast is één nachtje.",
+     "stuck": "Laat het kind met een vinger van dag naar dag springen en bij elke sprong tellen. De rode dag zelf telt niet mee."
+    }
+   }
+  },
+  "K:days-of-week": {
+   "say": "“De zeven dagen van de week staan door elkaar. Maandag heeft al een 1. Schrijf bij de andere dagen het goede nummer, tot en met 7.”",
+   "first": "Zeg de dagen samen op en tel mee op je vingers: maandag is één, dinsdag is twee. Vraag: “Welke dag is het vandaag?” en zoek die dag op het blad.",
+   "stuck": "Laat het kind bij maandag beginnen en hardop doorpraten tot de dag die het zoekt. Kijk met welke letters het woord begint.",
+   "byType": {
+    "K-321": {
+     "say": "“De zeven dagen van de week staan door elkaar. Maandag heeft al een 1. Schrijf bij de andere dagen het goede nummer, tot en met 7.”",
+     "first": "Zeg de dagen samen op en tel mee op je vingers: maandag is één, dinsdag is twee. Vraag: “Welke dag is het vandaag?” en zoek die dag op het blad.",
+     "stuck": "Laat het kind bij maandag beginnen en hardop doorpraten tot de dag die het zoekt. Kijk met welke letters het woord begint."
+    }
+   }
+  },
+  "1:where-in-the-classroom": {
+   "say": "“Dit is een tekening van een klas. Alles staat naast elkaar. Wat staat er links en wat staat er rechts? Kijk goed en kruis aan. Bij opdracht 2 kijk je of de zin klopt.”",
+   "first": "Laat iedereen de linkerhand opsteken en ermee naar de linkerkant van het blad wijzen. Noem samen wat er op de tekening staat, van links naar rechts. Doe vraag a samen.",
+   "stuck": "Leg een streepje papier op het ding uit de vraag. Wat zie je aan de linkerkant ervan, en wat aan de rechterkant?",
+   "byType": {
+    "G1-852": {
+     "say": "“Dit is een tekening van een klas. Alles staat naast elkaar. Wat staat er links en wat staat er rechts? Kijk goed en kruis aan. Bij opdracht 2 kijk je of de zin klopt.”",
+     "first": "Laat iedereen de linkerhand opsteken en ermee naar de linkerkant van het blad wijzen. Noem samen wat er op de tekening staat, van links naar rechts. Doe vraag a samen.",
+     "stuck": "Leg een streepje papier op het ding uit de vraag. Wat zie je aan de linkerkant ervan, en wat aan de rechterkant?"
+    }
+   }
+  },
+  "1:grown-ups-phone-number": {
+   "say": "“112 bel je alleen als er snel hulp nodig is van politie, brandweer of ambulance. Lees wat er gebeurt en kruis ja of nee aan. Daarna maak je een noodkaart voor jezelf.”",
+   "first": "Vraag: “Wanneer bel je 112?” Bedenk samen een voorbeeld. Lees de zinnen voor. Weet een kind het nummer van thuis niet uit zijn hoofd, dan laat het de regel leeg; dat vult het thuis in. De kaart gaat mee naar huis en komt niet aan de muur.",
+   "stuck": "Vraag: “Is er iemand in gevaar? Moet er nu meteen hulp komen?” Twee keer ja is 112. Anders vraag je een volwassene die in de buurt is.",
+   "byType": {
+    "G1-950": {
+     "say": "“112 bel je alleen als er snel hulp nodig is van politie, brandweer of ambulance. Lees wat er gebeurt en kruis ja of nee aan. Daarna maak je een noodkaart voor jezelf.”",
+     "first": "Vraag: “Wanneer bel je 112?” Bedenk samen een voorbeeld. Lees de zinnen voor. Weet een kind het nummer van thuis niet uit zijn hoofd, dan laat het de regel leeg; dat vult het thuis in. De kaart gaat mee naar huis en komt niet aan de muur.",
+     "stuck": "Vraag: “Is er iemand in gevaar? Moet er nu meteen hulp komen?” Twee keer ja is 112. Anders vraag je een volwassene die in de buurt is."
+    }
+   }
+  },
+  "1:festivals-of-the-year": {
+   "say": "“Er zijn veel feesten in een jaar. Op dit blad lees je over vier feesten. Lees eerst wat erbij staat. Kijk daarna welk feest bij de zin hoort en of het elk jaar op dezelfde dag is.”",
+   "first": "Lees de vier stukjes rustig voor, ook de regel over de datum. Vraag niet wie wat viert; wie het zelf wil vertellen, mag dat. Doe de eerste vraag samen en laat aanwijzen waar het antwoord staat.",
+   "stuck": "Lees één stukje opnieuw en leg een vinger op de laatste regel. Staat er een vaste dag, zoals 25 december, of staat er elk jaar op een andere dag?",
+   "byType": {
+    "G1-933": {
+     "say": "“Er zijn veel feesten in een jaar. Op dit blad lees je over vier feesten. Lees eerst wat erbij staat. Kijk daarna welk feest bij de zin hoort en of het elk jaar op dezelfde dag is.”",
+     "first": "Lees de vier stukjes rustig voor, ook de regel over de datum. Vraag niet wie wat viert; wie het zelf wil vertellen, mag dat. Doe de eerste vraag samen en laat aanwijzen waar het antwoord staat.",
+     "stuck": "Lees één stukje opnieuw en leg een vinger op de laatste regel. Staat er een vaste dag, zoals 25 december, of staat er elk jaar op een andere dag?"
+    },
+    "G1-766": {
+     "say": "“Het jaar is hier een kring met twaalf maanden. Bij sommige maanden staat een feest. Zoek het feest in de kring en kruis de maand aan. Sommige feesten vallen elk jaar op een andere dag; die staan ernaast.”",
+     "first": "Lees de maanden in de kring samen, met de klok mee. Laat een kind Koningsdag zoeken en zeggen bij welke maand het staat. Doe daarna de eerste vraag samen.",
+     "stuck": "Leg een vinger op het feest en volg het streepje naar de maand. Lees dan alleen de eerste letters: okt is oktober."
+    }
+   }
+  },
+  "1:media-in-my-day": {
+   "say": "“Soms kies je een boek, soms een luisterverhaal en soms een tablet. Lees wat er gebeurt en kruis aan wat er het best bij past. Daarna kijk je of iets slim is met een tablet, of niet slim.”",
+   "first": "Lees vraag a met de antwoorden voor en laat vertellen waarom het ene beter past. Vraag niet hoelang kinderen thuis op een scherm kijken. Bij opdracht 2 lees je elke zin twee keer.",
+   "stuck": "Vraag: “Wat heb je nodig: je ogen, je oren of je handen?” In het donker is luisteren handig.",
+   "byType": {
+    "G1-958": {
+     "say": "“Soms kies je een boek, soms een luisterverhaal en soms een tablet. Lees wat er gebeurt en kruis aan wat er het best bij past. Daarna kijk je of iets slim is met een tablet, of niet slim.”",
+     "first": "Lees vraag a met de antwoorden voor en laat vertellen waarom het ene beter past. Vraag niet hoelang kinderen thuis op een scherm kijken. Bij opdracht 2 lees je elke zin twee keer.",
+     "stuck": "Vraag: “Wat heb je nodig: je ogen, je oren of je handen?” In het donker is luisteren handig."
+    }
+   }
+  },
+  "1:different-ways-to-learn": {
+   "say": "“Iedereen maakt fouten als hij iets leert. Sommige zinnen helpen je dan verder, andere niet. Lees de zin en kruis aan. Bij opdracht 2 kies je wat je het beste kunt doen.”",
+   "first": "Vertel iets wat jij zelf vaak moest oefenen. Lees dan zin a voor. Wat zou je gaan doen als je dat tegen jezelf zegt? Verder oefenen of ophouden? Zo kijk je bij elke zin.",
+   "stuck": "Laat het kind de zin zacht tegen zichzelf zeggen. Vraag: “Ga je daarna nog een keer proberen?” Dan helpt de zin.",
+   "byType": {
+    "G1-837": {
+     "say": "“Iedereen maakt fouten als hij iets leert. Sommige zinnen helpen je dan verder, andere niet. Lees de zin en kruis aan. Bij opdracht 2 kies je wat je het beste kunt doen.”",
+     "first": "Vertel iets wat jij zelf vaak moest oefenen. Lees dan zin a voor. Wat zou je gaan doen als je dat tegen jezelf zegt? Verder oefenen of ophouden? Zo kijk je bij elke zin.",
+     "stuck": "Laat het kind de zin zacht tegen zichzelf zeggen. Vraag: “Ga je daarna nog een keer proberen?” Dan helpt de zin."
+    }
+   }
+  },
+  "1:good-citizen": {
+   "say": "“Kinderen vertellen wat ze deden. Was dat helpen, eerlijk zijn of je aan een afspraak houden? Zet bij elke zin één kruisje. Lees daarna wat er gebeurt en kies.”",
+   "first": "Leg de drie woorden uit met iets kleins: een deur openhouden is helpen, zeggen dat jij het deed is eerlijk zijn, op tijd komen zoals beloofd is een afspraak. Lees de zinnen een voor een voor.",
+   "stuck": "Zoek het woord beloofd: dan gaat het om een afspraak. Zegt het kind iets wat moeilijk was om te vertellen? Dan is het eerlijk zijn.",
+   "byType": {
+    "G1-654": {
+     "say": "“Kinderen vertellen wat ze deden. Was dat helpen, eerlijk zijn of je aan een afspraak houden? Zet bij elke zin één kruisje. Lees daarna wat er gebeurt en kies.”",
+     "first": "Leg de drie woorden uit met iets kleins: een deur openhouden is helpen, zeggen dat jij het deed is eerlijk zijn, op tijd komen zoals beloofd is een afspraak. Lees de zinnen een voor een voor.",
+     "stuck": "Zoek het woord beloofd: dan gaat het om een afspraak. Zegt het kind iets wat moeilijk was om te vertellen? Dan is het eerlijk zijn."
+    }
+   }
+  },
+  "1:rules-in-places": {
+   "say": "“In het zwembad, in de bieb en in de bus gelden andere regels. Lees de regel en kruis aan bij welke plek hij hoort. Trek daarna de lijn naar de reden: waarom is die regel er?”",
+   "first": "Vraag: “Wie kan een regel van onze klas noemen en zeggen waarom hij er is?” Lees de drie plekken voor en daarna regel a. Leg uit dat inchecken is: je kaart voor het apparaat houden als je in de bus stapt.",
+   "stuck": "Laat het kind zich de plek voorstellen: is er water, zijn er boeken, of rijdt het? Lees dan de regel nog een keer.",
+   "byType": {
+    "G1-653": {
+     "say": "“In het zwembad, in de bieb en in de bus gelden andere regels. Lees de regel en kruis aan bij welke plek hij hoort. Trek daarna de lijn naar de reden: waarom is die regel er?”",
+     "first": "Vraag: “Wie kan een regel van onze klas noemen en zeggen waarom hij er is?” Lees de drie plekken voor en daarna regel a. Leg uit dat inchecken is: je kaart voor het apparaat houden als je in de bus stapt.",
+     "stuck": "Laat het kind zich de plek voorstellen: is er water, zijn er boeken, of rijdt het? Lees dan de regel nog een keer."
+    }
+   }
+  },
+  "1:my-way-to-school-map": {
+   "say": "“Dit is een kaart. De lijn laat zien hoe Mats van huis naar school gaat. Volg de lijn met je vinger en kijk waar hij langs komt. Daarna teken je zelf een route naar school.”",
+   "first": "Zoek samen het huis en de school. Leg allemaal een vinger op het huis en loop tegelijk langs de lijn. Wat kom je het eerst tegen? De eigen route mag heel eenvoudig zijn en het adres hoeft er niet bij.",
+   "stuck": "Laat het kind alles hardop noemen waar de lijn langs gaat. Een gebouw dat ver van de lijn staat, daar komt Mats niet langs.",
+   "byType": {
+    "G1-777": {
+     "say": "“Dit is een kaart. De lijn laat zien hoe Mats van huis naar school gaat. Volg de lijn met je vinger en kijk waar hij langs komt. Daarna teken je zelf een route naar school.”",
+     "first": "Zoek samen het huis en de school. Leg allemaal een vinger op het huis en loop tegelijk langs de lijn. Wat kom je het eerst tegen? De eigen route mag heel eenvoudig zijn en het adres hoeft er niet bij.",
+     "stuck": "Laat het kind alles hardop noemen waar de lijn langs gaat. Een gebouw dat ver van de lijn staat, daar komt Mats niet langs."
+    }
+   }
+  },
+  "1:be-seen-in-the-dark": {
+   "say": "“Als het donker is, moet iedereen op de weg je kunnen zien. Wat valt op in het donker en wat niet? Kruis ja of nee aan. Kleur daarna de lampen van de fiets: voor wit of geel, achter rood.”",
+   "first": "Leg het woord reflecterend uit: licht dat erop valt, kaatst terug, en dan lijkt het of het zelf licht geeft. Zoek in de klas naar zo’n strook op een jas. Doe de eerste regel samen.",
+   "stuck": "Vraag: “Geeft het licht, of kaatst het licht terug?” Dan is het ja. Iets donkers verdwijnt in het donker.",
+   "byType": {
+    "G1-758": {
+     "say": "“Als het donker is, moet iedereen op de weg je kunnen zien. Wat valt op in het donker en wat niet? Kruis ja of nee aan. Kleur daarna de lampen van de fiets: voor wit of geel, achter rood.”",
+     "first": "Leg het woord reflecterend uit: licht dat erop valt, kaatst terug, en dan lijkt het of het zelf licht geeft. Zoek in de klas naar zo’n strook op een jas. Doe de eerste regel samen.",
+     "stuck": "Vraag: “Geeft het licht, of kaatst het licht terug?” Dan is het ja. Iets donkers verdwijnt in het donker."
+    }
+   }
+  },
+  "1:school-play-long-ago": {
+   "say": "“Vroeger zag school er anders uit. Links staan dingen van vroeger. Zoek rechts wat wij daar nu voor gebruiken en trek een lijn. Lees dan de vragen en kruis aan.”",
+   "first": "Noem de dingen links en vertel waar ze voor waren: een petroleumlamp gaf licht, met een kroontjespen en inkt schreef je. Wat gebruiken wij daarvoor? Doe het eerste paar samen.",
+   "stuck": "Vraag bij een oud ding: “Wat kon je ermee: schrijven, warm worden, zien of lopen?” Zoek dan rechts iets waar je hetzelfde mee doet.",
+   "byType": {
+    "G1-658": {
+     "say": "“Vroeger zag school er anders uit. Links staan dingen van vroeger. Zoek rechts wat wij daar nu voor gebruiken en trek een lijn. Lees dan de vragen en kruis aan.”",
+     "first": "Noem de dingen links en vertel waar ze voor waren: een petroleumlamp gaf licht, met een kroontjespen en inkt schreef je. Wat gebruiken wij daarvoor? Doe het eerste paar samen.",
+     "stuck": "Vraag bij een oud ding: “Wat kon je ermee: schrijven, warm worden, zien of lopen?” Zoek dan rechts iets waar je hetzelfde mee doet."
+    }
+   }
+  },
+  "1:old-postcard-clues": {
+   "say": "“Dit is een oude ansichtkaart van het strand. Kijk er eerst een poosje naar. Lees dan de zinnen. Klopt het met wat je op de kaart ziet? Onderaan teken je jezelf op dat strand.”",
+   "first": "Kijk samen in stilte en tel in je hoofd tot twintig. Elk kind noemt één ding dat het ziet. Lees zin a voor en laat op de kaart aanwijzen of het klopt. Raden hoeft niet: je kunt het zien.",
+   "stuck": "Lees één zin en laat het kind met een vinger over de hele kaart zoeken. Vindt het niets, dan klopt de zin niet.",
+   "byType": {
+    "G1-656": {
+     "say": "“Dit is een oude ansichtkaart van het strand. Kijk er eerst een poosje naar. Lees dan de zinnen. Klopt het met wat je op de kaart ziet? Onderaan teken je jezelf op dat strand.”",
+     "first": "Kijk samen in stilte en tel in je hoofd tot twintig. Elk kind noemt één ding dat het ziet. Lees zin a voor en laat op de kaart aanwijzen of het klopt. Raden hoeft niet: je kunt het zien.",
+     "stuck": "Lees één zin en laat het kind met een vinger over de hele kaart zoeken. Vindt het niets, dan klopt de zin niet."
+    }
+   }
+  },
+  "1:make-friends-solve-conflicts": {
+   "say": "“Ruzie kan gebeuren. Hier zie je vier stappen om het weer goed te maken. Schrijf 1, 2, 3 en 4. Lees dan wat er gebeurt en kies wat je kunt zeggen.”",
+   "first": "Lees de vier stappen voor. Welke is het eerst: een plan bedenken of rustig worden? Speel daarna de stappen kort met twee kinderen die hetzelfde potlood willen. Neem geen echte ruzie uit de klas.",
+   "stuck": "Vraag: “Kun je goed praten als je nog heel boos bent?” Zo vindt het kind stap 1. Doen wat je hebt afgesproken kan pas als er een plan is.",
+   "byType": {
+    "G1-836": {
+     "say": "“Ruzie kan gebeuren. Hier zie je vier stappen om het weer goed te maken. Schrijf 1, 2, 3 en 4. Lees dan wat er gebeurt en kies wat je kunt zeggen.”",
+     "first": "Lees de vier stappen voor. Welke is het eerst: een plan bedenken of rustig worden? Speel daarna de stappen kort met twee kinderen die hetzelfde potlood willen. Neem geen echte ruzie uit de klas.",
+     "stuck": "Vraag: “Kun je goed praten als je nog heel boos bent?” Zo vindt het kind stap 1. Doen wat je hebt afgesproken kan pas als er een plan is."
+    }
+   }
+  },
+  "1:help-a-friend": {
+   "say": "“Hoe help je een vriend? Lees de zin en kruis aan of dit echt helpt. Bij opdracht 2 kies je wat je zegt of doet. Bedenk hoe de ander zich voelt.”",
+   "first": "Vraag: “Wat zei iemand een keer tegen jou waardoor je je beter voelde?” Wie niets wil vertellen, luistert. Lees zin a voor en praat erover: helpen kan ook zijn dat je iemand het zelf laat doen.",
+   "stuck": "Laat het kind zeggen: “Als iemand dat bij mij deed, zou ik …” Dan weet het vaak meteen of het helpt.",
+   "byType": {
+    "G1-652": {
+     "say": "“Hoe help je een vriend? Lees de zin en kruis aan of dit echt helpt. Bij opdracht 2 kies je wat je zegt of doet. Bedenk hoe de ander zich voelt.”",
+     "first": "Vraag: “Wat zei iemand een keer tegen jou waardoor je je beter voelde?” Wie niets wil vertellen, luistert. Lees zin a voor en praat erover: helpen kan ook zijn dat je iemand het zelf laat doen.",
+     "stuck": "Laat het kind zeggen: “Als iemand dat bij mij deed, zou ik …” Dan weet het vaak meteen of het helpt."
+    }
+   }
+  },
+  "1:my-day": {
+   "say": "“Dit gaat over de dag van Milan. Is het ochtend, middag of avond? Zet een kruisje. Daarna schrijf je bij de plaatjes 1, 2, 3 en 4: wat doet hij het eerst?”",
+   "first": "Lees de zinnen voor. Vraag: “Welk woord helpt je?” Bij ontbijt weet je het al, en half drie is in de middag. Bij jullie kan een dag anders gaan: dit is de dag van Milan.",
+   "stuck": "Laat het kind bij opdracht 2 eerst zoeken wanneer Milan wakker is. Dat is 1. Vraag dan steeds: “En toen?”",
+   "byType": {
+    "G1-755": {
+     "say": "“Dit gaat over de dag van Milan. Is het ochtend, middag of avond? Zet een kruisje. Daarna schrijf je bij de plaatjes 1, 2, 3 en 4: wat doet hij het eerst?”",
+     "first": "Lees de zinnen voor. Vraag: “Welk woord helpt je?” Bij ontbijt weet je het al, en half drie is in de middag. Bij jullie kan een dag anders gaan: dit is de dag van Milan.",
+     "stuck": "Laat het kind bij opdracht 2 eerst zoeken wanneer Milan wakker is. Dat is 1. Vraag dan steeds: “En toen?”"
+    }
+   }
+  },
+  "1:our-town-places": {
+   "say": "“Waar moet je zijn als je een boek wilt lenen, of met de trein wilt? Trek een lijn van elke plek naar de zin die erbij past. Lees dan de vragen en kruis de goede plek aan.”",
+   "first": "Lees de namen van de plekken voor. Op het gemeentehuis haal je een paspoort en schrijven ze op dat er een baby is geboren. Doe de eerste plek samen.",
+   "stuck": "Lees de zin en vraag: “Wat wil deze persoon halen of doen?” Zoek dan de plek waar ze dat hebben.",
+   "byType": {
+    "G1-959": {
+     "say": "“Waar moet je zijn als je een boek wilt lenen, of met de trein wilt? Trek een lijn van elke plek naar de zin die erbij past. Lees dan de vragen en kruis de goede plek aan.”",
+     "first": "Lees de namen van de plekken voor. Op het gemeentehuis haal je een paspoort en schrijven ze op dat er een baby is geboren. Doe de eerste plek samen.",
+     "stuck": "Lees de zin en vraag: “Wat wil deze persoon halen of doen?” Zoek dan de plek waar ze dat hebben."
+    }
+   }
+  },
+  "1:caring-for-places": {
+   "say": "“Een park is van iedereen. Kruis aan wat er wel en niet mag. Bij opdracht 2 sorteer je afval: bij groente en fruit, bij papier, of terug naar de winkel, omdat er statiegeld op zit.”",
+   "first": "Leg statiegeld uit: je betaalt iets extra als je drinken koopt en krijgt dat terug als je de lege verpakking inlevert. Lees de woorden boven de vakjes voor en doe het eerste stuk afval samen.",
+   "stuck": "Vraag: “Waar is het van gemaakt?” Een schil is van een plant, een krant is papier. Zat er drinken in, en is het van plastic of metaal? Dan zit er meestal statiegeld op.",
+   "byType": {
+    "G1-661": {
+     "say": "“Een park is van iedereen. Kruis aan wat er wel en niet mag. Bij opdracht 2 sorteer je afval: bij groente en fruit, bij papier, of terug naar de winkel, omdat er statiegeld op zit.”",
+     "first": "Leg statiegeld uit: je betaalt iets extra als je drinken koopt en krijgt dat terug als je de lege verpakking inlevert. Lees de woorden boven de vakjes voor en doe het eerste stuk afval samen.",
+     "stuck": "Vraag: “Waar is het van gemaakt?” Een schil is van een plant, een krant is papier. Zat er drinken in, en is het van plastic of metaal? Dan zit er meestal statiegeld op."
+    }
+   }
+  },
+  "1:landforms-water-weather": {
+   "say": "“Nederland ziet er niet overal hetzelfde uit. Bij elke tekening staat een letter. Zoek de polder, de rivier, de heuvels en het strand met de duinen. Schrijf de letters op. Kijk dan of de zinnen kloppen.”",
+   "first": "Bekijk de vier tekeningen en laat vertellen wat er te zien is: zand, sloten, een brede stroom, een weg die omhoog gaat. Leg uit: een polder is laag, vlak land dat mensen droog houden. Zoek samen de rivier.",
+   "stuck": "Vraag: “Is het hier vlak of gaat het omhoog? Zie je zand of water?” Lees daarna de zin nog eens en kijk weer naar de tekening.",
+   "byType": {
+    "G1-854": {
+     "say": "“Nederland ziet er niet overal hetzelfde uit. Bij elke tekening staat een letter. Zoek de polder, de rivier, de heuvels en het strand met de duinen. Schrijf de letters op. Kijk dan of de zinnen kloppen.”",
+     "first": "Bekijk de vier tekeningen en laat vertellen wat er te zien is: zand, sloten, een brede stroom, een weg die omhoog gaat. Leg uit: een polder is laag, vlak land dat mensen droog houden. Zoek samen de rivier.",
+     "stuck": "Vraag: “Is het hier vlak of gaat het omhoog? Zie je zand of water?” Lees daarna de zin nog eens en kijk weer naar de tekening."
+    }
+   }
+  },
+  "1:goods-services-near-far": {
+   "say": "“Sommige mensen maken iets wat je kunt vastpakken. Andere mensen doen iets voor je. Zet bij elke zin een kruisje bij maken of bij doen. Trek daarna een lijn van de maker naar wat hij maakt.”",
+   "first": "Zeg twee zinnen: “Ik vouw iets van papier voor je” en “Ik lees je voor”. Welke is maken, welke is doen? Lees daarna de zinnen van het blad voor. Een bollenkweker laat bloembollen groeien.",
+   "stuck": "Vraag: “Kun je het na afloop mee naar huis nemen?” Een tafel wel, dus dat is maken. Geknipt haar is iets wat voor je gedaan is.",
+   "byType": {
+    "G1-666": {
+     "say": "“Sommige mensen maken iets wat je kunt vastpakken. Andere mensen doen iets voor je. Zet bij elke zin een kruisje bij maken of bij doen. Trek daarna een lijn van de maker naar wat hij maakt.”",
+     "first": "Zeg twee zinnen: “Ik vouw iets van papier voor je” en “Ik lees je voor”. Welke is maken, welke is doen? Lees daarna de zinnen van het blad voor. Een bollenkweker laat bloembollen groeien.",
+     "stuck": "Vraag: “Kun je het na afloop mee naar huis nemen?” Een tafel wel, dus dat is maken. Geknipt haar is iets wat voor je gedaan is."
+    }
+   }
+  },
+  "1:prices-market": {
+   "say": "“We gaan naar de markt. Onder alles staat een prijs in euro’s. Lees de vragen en kijk op de markt wat het kost. Bij opdracht 2 reken je uit wat je samen betaalt.”",
+   "first": "Laat vijf kinderen een prijs voorlezen. Wat kost het meest? Laat een kind twee dingen van de markt kiezen en schrijf de som op het bord: getal, plus, getal. Reken hem samen uit.",
+   "stuck": "Laat het kind de twee prijzen eerst opschrijven en dan rekenen, op de vingers of met blokjes. Bij “wat kun je niet kopen” zoekt het een prijs die hoger is dan het geld.",
+   "byType": {
+    "G2-905": {
+     "say": "“We gaan naar de markt. Onder alles staat een prijs in euro’s. Lees de vragen en kijk op de markt wat het kost. Bij opdracht 2 reken je uit wat je samen betaalt.”",
+     "first": "Laat vijf kinderen een prijs voorlezen. Wat kost het meest? Laat een kind twee dingen van de markt kiezen en schrijf de som op het bord: getal, plus, getal. Reken hem samen uit.",
+     "stuck": "Laat het kind de twee prijzen eerst opschrijven en dan rekenen, op de vingers of met blokjes. Bij “wat kun je niet kopen” zoekt het een prijs die hoger is dan het geld."
+    }
+   }
+  },
+  "1:choices-when-we-buy": {
+   "say": "“Sommige dingen heb je nodig, zoals eten. Andere dingen zijn leuk om te hebben. Kruis aan wat past. Bij opdracht 2 kun je maar één ding kopen. Wat kies je eerst?”",
+   "first": "Vraag: “Zou je een week zonder kunnen?” Zonder een spelletje wel, zonder water niet. Praat over het kind op het blad en niet over wat kinderen thuis wel of niet hebben. Lees de vraag van opdracht 2 voor.",
+   "stuck": "Laat het kind bij elk ding denken: word je ziek, koud of hongerig als je het niet hebt? Dan heb je het nodig.",
+   "byType": {
+    "G2-914": {
+     "say": "“Sommige dingen heb je nodig, zoals eten. Andere dingen zijn leuk om te hebben. Kruis aan wat past. Bij opdracht 2 kun je maar één ding kopen. Wat kies je eerst?”",
+     "first": "Vraag: “Zou je een week zonder kunnen?” Zonder een spelletje wel, zonder water niet. Praat over het kind op het blad en niet over wat kinderen thuis wel of niet hebben. Lees de vraag van opdracht 2 voor.",
+     "stuck": "Laat het kind bij elk ding denken: word je ziek, koud of hongerig als je het niet hebt? Dan heb je het nodig."
+    }
+   }
+  },
+  "2:small-animals-in-the-grass": {
+   "say": "“Een insect heeft altijd zes poten. Tel dus eerst de poten en schrijf het getal op. Lees daarna de zinnen en kruis aan: waar of niet waar?”",
+   "first": "Teken een mier op het bord: kop, borststuk, achterlijf, en aan elke kant drie poten. Tel samen. Noem de dieren op het blad en doe het eerste dier met de hele klas. Lees dan de eerste zin voor.",
+   "stuck": "Laat het kind bij elke poot een stipje zetten terwijl het telt. Een kant tellen en dan verdubbelen mag ook. Heeft het zes poten? Dan is het een insect.",
+   "byType": {
+    "G2-743": {
+     "say": "“Een insect heeft altijd zes poten. Tel dus eerst de poten en schrijf het getal op. Lees daarna de zinnen en kruis aan: waar of niet waar?”",
+     "first": "Teken een mier op het bord: kop, borststuk, achterlijf, en aan elke kant drie poten. Tel samen. Noem de dieren op het blad en doe het eerste dier met de hele klas. Lees dan de eerste zin voor.",
+     "stuck": "Laat het kind bij elke poot een stipje zetten terwijl het telt. Een kant tellen en dan verdubbelen mag ook. Heeft het zes poten? Dan is het een insect."
+    }
+   }
+  },
+  "2:food-chains": {
+   "say": "“In een voedselketen staat wie door wie wordt gegeten. Begin altijd bij de plant: die krijgt de 1. Zoek dan wie de plant eet en daarna wie dat dier eet. Let op: de tekeningen staan door elkaar.”",
+   "first": "Schrijf op het bord: gras, konijn, vos. Zet er pijltjes tussen en zeg: gras wordt gegeten door het konijn, het konijn door de vos. Noem alle plaatjes van het blad. Algen zijn heel kleine groene plantjes in het water.",
+   "stuck": "Vraag: “Wie van deze eet geen ander dier?” Dat is de plant of het dier dat planten eet. Werk van daar één stap verder en schrijf het cijfer pas op als de vorige stap klopt.",
+   "byType": {
+    "G2-698": {
+     "say": "“In een voedselketen staat wie door wie wordt gegeten. Begin altijd bij de plant: die krijgt de 1. Zoek dan wie de plant eet en daarna wie dat dier eet. Let op: de tekeningen staan door elkaar.”",
+     "first": "Schrijf op het bord: gras, konijn, vos. Zet er pijltjes tussen en zeg: gras wordt gegeten door het konijn, het konijn door de vos. Noem alle plaatjes van het blad. Algen zijn heel kleine groene plantjes in het water.",
+     "stuck": "Vraag: “Wie van deze eet geen ander dier?” Dat is de plant of het dier dat planten eet. Werk van daar één stap verder en schrijf het cijfer pas op als de vorige stap klopt."
+    }
+   }
+  },
+  "2:thermometer-celsius": {
+   "say": "“Kijk hoe hoog de rode streep komt en lees het getal ernaast. Zo weet je hoeveel graden het is. Schrijf het op. Daarna kijk je wat je bij elke temperatuur aantrekt.”",
+   "first": "Teken een thermometer op het bord met 0, 10 en 20 en zet er kleine streepjes tussen. Wijs een plek aan: hoeveel graden is dit? Vertel dat de getallen onder de nul horen bij vorst. Lees dan de eerste vraag voor.",
+   "stuck": "Leg een liniaal bij de bovenkant van de rode streep en lees het getal op de zijkant. Zit de streep tussen twee getallen, tel dan de kleine streepjes vanaf het laatste getal.",
+   "byType": {
+    "G2-902": {
+     "say": "“Kijk hoe hoog de rode streep komt en lees het getal ernaast. Zo weet je hoeveel graden het is. Schrijf het op. Daarna kijk je wat je bij elke temperatuur aantrekt.”",
+     "first": "Teken een thermometer op het bord met 0, 10 en 20 en zet er kleine streepjes tussen. Wijs een plek aan: hoeveel graden is dit? Vertel dat de getallen onder de nul horen bij vorst. Lees dan de eerste vraag voor.",
+     "stuck": "Leg een liniaal bij de bovenkant van de rode streep en lees het getal op de zijkant. Zit de streep tussen twee getallen, tel dan de kleine streepjes vanaf het laatste getal."
+    }
+   }
+  },
+  "2:meadow-and-hedge-adaptations": {
+   "say": "“Elk dier heeft iets aan zijn lijf dat hem helpt: een snavel, een vacht, stekels of sterke poten. Lees de vraag en kruis aan waarvoor het dient. Schrijf daarna het woord dat past.”",
+   "first": "Vraag: “Waar heb je je handen voor?” Net zo heeft een dier een deel dat bij zijn leven past. Lees vraag a met alle antwoorden voor. Doe bij de schrijfopdracht het eerste woord samen.",
+   "stuck": "Laat het kind eerst vertellen wat het dier doet: graven, zoeken in de grond, zich verdedigen. Zoek dan het deel dat daarbij helpt.",
+   "byType": {
+    "G2-414": {
+     "say": "“Elk dier heeft iets aan zijn lijf dat hem helpt: een snavel, een vacht, stekels of sterke poten. Lees de vraag en kruis aan waarvoor het dient. Schrijf daarna het woord dat past.”",
+     "first": "Vraag: “Waar heb je je handen voor?” Net zo heeft een dier een deel dat bij zijn leven past. Lees vraag a met alle antwoorden voor. Doe bij de schrijfopdracht het eerste woord samen.",
+     "stuck": "Laat het kind eerst vertellen wat het dier doet: graven, zoeken in de grond, zich verdedigen. Zoek dan het deel dat daarbij helpt."
+    }
+   }
+  },
+  "2:describe-materials": {
+   "say": "“Sommige dingen zijn stijf en andere buigzaam. Buig ze in gedachten: gaat het makkelijk, dan is het buigzaam. Zet een kruisje. Lees daarna waarom iets van dat materiaal is.”",
+   "first": "Houd een liniaal en een touwtje of een stuk papier op en laat zien wat buigt. Vraag bij elk ding: “Kun je dit buigen met je handen?” Lees bij opdracht 2 eerst alle antwoorden voor.",
+   "stuck": "Laat het kind iets uit zijn etui pakken dat lijkt op het ding van het blad en het buigen. Bij opdracht 2 vraag je: “Wat is er mis als het niet zo zou zijn?”",
+   "byType": {
+    "G2-584": {
+     "say": "“Sommige dingen zijn stijf en andere buigzaam. Buig ze in gedachten: gaat het makkelijk, dan is het buigzaam. Zet een kruisje. Lees daarna waarom iets van dat materiaal is.”",
+     "first": "Houd een liniaal en een touwtje of een stuk papier op en laat zien wat buigt. Vraag bij elk ding: “Kun je dit buigen met je handen?” Lees bij opdracht 2 eerst alle antwoorden voor.",
+     "stuck": "Laat het kind iets uit zijn etui pakken dat lijkt op het ding van het blad en het buigen. Bij opdracht 2 vraag je: “Wat is er mis als het niet zo zou zijn?”"
+    }
+   }
+  },
+  "2:melt-freeze-back": {
+   "say": "“Als iets warm wordt, kan het smelten: dan wordt het vloeibaar. Als het koud wordt, wordt het weer hard, dat heet stollen. Zet de plaatjes op volgorde en vul de woorden in.”",
+   "first": "Zeg: “Een blokje chocola ligt in de zon. Wat gebeurt er? En daarna in de koelkast?” Teken op het bord een blokje en een plasje met een pijl ertussen. Lees het woordvak samen: smelt en stolt.",
+   "stuck": "Vraag: “Wordt het warmer of kouder?” Warmer hoort bij smelt, kouder bij stolt. Laat het kind eerst met de vinger wijzen welke plaat het begin is.",
+   "byType": {
+    "G2-596": {
+     "say": "“Als iets warm wordt, kan het smelten: dan wordt het vloeibaar. Als het koud wordt, wordt het weer hard, dat heet stollen. Zet de plaatjes op volgorde en vul de woorden in.”",
+     "first": "Zeg: “Een blokje chocola ligt in de zon. Wat gebeurt er? En daarna in de koelkast?” Teken op het bord een blokje en een plasje met een pijl ertussen. Lees het woordvak samen: smelt en stolt.",
+     "stuck": "Vraag: “Wordt het warmer of kouder?” Warmer hoort bij smelt, kouder bij stolt. Laat het kind eerst met de vinger wijzen welke plaat het begin is."
+    }
+   }
+  },
+  "2:seeds-on-the-move": {
+   "say": "“Een plant kan niet lopen, maar haar zaad kan reizen: met de wind, in het water, in een vacht of in een buik. Trek een lijn van de plant naar de reis van haar zaad.”",
+   "first": "Schrijf vier woorden op het bord: wind, water, vacht, buik. Laat bij elk woord een kind doen hoe een zaad reist. Noem de planten op het blad en bekijk samen hoe het zaad eruitziet.",
+   "stuck": "Vraag: “Is het zaad licht met pluis, of met haakjes, of zit het in een vrucht?” Daarmee weet je al hoe het reist. Een pluisje gaat met de wind en een haakje blijft hangen.",
+   "byType": {
+    "G2-600": {
+     "say": "“Een plant kan niet lopen, maar haar zaad kan reizen: met de wind, in het water, in een vacht of in een buik. Trek een lijn van de plant naar de reis van haar zaad.”",
+     "first": "Schrijf vier woorden op het bord: wind, water, vacht, buik. Laat bij elk woord een kind doen hoe een zaad reist. Noem de planten op het blad en bekijk samen hoe het zaad eruitziet.",
+     "stuck": "Vraag: “Is het zaad licht met pluis, of met haakjes, of zit het in een vrucht?” Daarmee weet je al hoe het reist. Een pluisje gaat met de wind en een haakje blijft hangen."
+    }
+   }
+  },
+  "2:forest-species-hunt": {
+   "say": "“Dit is een zoekkaart van het bos. Bij elke zin staat iets wat je ziet, hoort of voelt. Zoek op de kaart wat het kan zijn en kruis het aan. Onderaan schrijf je de naam bij het plaatje.”",
+   "first": "Lees de eerste regel van de kaart samen: wat zie je, en wat is het dan? Doe er een uit je eigen hoofd bij: “Ik zie een plant met een blad als een veer.” Dan pas vraag a.",
+   "stuck": "Laat het kind het woord zoeken dat het meest helpt, zoals prikken, klopt of staart. Kijk dan welke regel van de kaart dat woord heeft.",
+   "byType": {
+    "G2-742": {
+     "say": "“Dit is een zoekkaart van het bos. Bij elke zin staat iets wat je ziet, hoort of voelt. Zoek op de kaart wat het kan zijn en kruis het aan. Onderaan schrijf je de naam bij het plaatje.”",
+     "first": "Lees de eerste regel van de kaart samen: wat zie je, en wat is het dan? Doe er een uit je eigen hoofd bij: “Ik zie een plant met een blad als een veer.” Dan pas vraag a.",
+     "stuck": "Laat het kind het woord zoeken dat het meest helpt, zoals prikken, klopt of staart. Kijk dan welke regel van de kaart dat woord heeft."
+    }
+   }
+  },
+  "2:meadow-plants": {
+   "say": "“Op het blad staan planten uit de berm en het weiland. Kijk naar de bloem, het blad en de steel en schrijf de naam op. Lees daarna de raadsels en kruis aan wie het is.”",
+   "first": "Wijs samen bij de eerste plant drie dingen aan: de kleur van de bloem, de vorm van het blad en de lengte van de steel. Lees de namen uit het woordvak voor. Een plant die in de berm staat, hoef je nooit te plukken.",
+   "stuck": "Laat het kind één kenmerk kiezen, zoals de kleur. Welke namen kunnen dan nog? Streep weg wat niet kan en lees dan het raadsel nog een keer.",
+   "byType": {
+    "G2-696": {
+     "say": "“Op het blad staan planten uit de berm en het weiland. Kijk naar de bloem, het blad en de steel en schrijf de naam op. Lees daarna de raadsels en kruis aan wie het is.”",
+     "first": "Wijs samen bij de eerste plant drie dingen aan: de kleur van de bloem, de vorm van het blad en de lengte van de steel. Lees de namen uit het woordvak voor. Een plant die in de berm staat, hoef je nooit te plukken.",
+     "stuck": "Laat het kind één kenmerk kiezen, zoals de kleur. Welke namen kunnen dan nog? Streep weg wat niet kan en lees dan het raadsel nog een keer."
+    }
+   }
+  },
+  "2:windmill-at-work": {
+   "say": "“Een molen gebruikt de wind om te werken. Zet op volgorde wat er gebeurt: wat gebeurt het eerst? Daarna trek je een lijn van elke molen naar het werk dat hij doet.”",
+   "first": "Draai langzaam met je armen: dat zijn de wieken. De as draait mee, de tandwielen draaien en dan begint het werk. Vraag: “Wat komt er vóór dat de wieken draaien?” Bij opdracht 2 lees je de vier molens voor.",
+   "stuck": "Leg de zinnen in gedachten in een rij: wind, wieken, binnen in de molen, het werk. De molen maalt alleen als er iets draait. Bij opdracht 2 zit in de naam vaak al wat de molen doet: zaag, koren, polder.",
+   "byType": {
+    "G2-115": {
+     "say": "“Een molen gebruikt de wind om te werken. Zet op volgorde wat er gebeurt: wat gebeurt het eerst? Daarna trek je een lijn van elke molen naar het werk dat hij doet.”",
+     "first": "Draai langzaam met je armen: dat zijn de wieken. De as draait mee, de tandwielen draaien en dan begint het werk. Vraag: “Wat komt er vóór dat de wieken draaien?” Bij opdracht 2 lees je de vier molens voor.",
+     "stuck": "Leg de zinnen in gedachten in een rij: wind, wieken, binnen in de molen, het werk. De molen maalt alleen als er iets draait. Bij opdracht 2 zit in de naam vaak al wat de molen doet: zaag, koren, polder."
+    }
+   }
+  },
+  "K:weather-ready": {
+   "say": "“Soms is het weer gevaarlijk. Dan geeft het KNMI een kleur door. Trek een lijn van de kleur naar de betekenis en kruis daarna aan wat verstandig is.”",
+   "first": "Schrijf geel, oranje en rood op het bord en vraag wat ze op straat betekenen. Bij het weer betekenen ze een waarschuwing. Lees de eerste zin van opdracht 2 voor en laat vertellen waarom het wel of niet verstandig is.",
+   "stuck": "Vraag: “Kan ik er pijn door krijgen of het koud krijgen?” Dan is het niet verstandig. Twijfelt het kind bij onweer, vraag dan wat het hoogste punt in de buurt is: daar slaat de bliksem het vaakst in.",
+   "byType": {
+    "G2-683": {
+     "say": "“Soms is het weer gevaarlijk. Dan geeft het KNMI een kleur door. Trek een lijn van de kleur naar de betekenis en kruis daarna aan wat verstandig is.”",
+     "first": "Schrijf geel, oranje en rood op het bord en vraag wat ze op straat betekenen. Bij het weer betekenen ze een waarschuwing. Lees de eerste zin van opdracht 2 voor en laat vertellen waarom het wel of niet verstandig is.",
+     "stuck": "Vraag: “Kan ik er pijn door krijgen of het koud krijgen?” Dan is het niet verstandig. Twijfelt het kind bij onweer, vraag dan wat het hoogste punt in de buurt is: daar slaat de bliksem het vaakst in."
+    }
+   }
+  },
+  "1:shadows-near-far": {
+   "say": "“Een schaduw ontstaat als iets het licht tegenhoudt. Kruis aan of er een donkere schaduw komt. Kijk dan naar de proef: waar staat de pop en hoe groot is de schaduw?”",
+   "first": "Houd je hand bij een lamp of bij het raam: wat gebeurt er met de schaduw? Doe het eerste ding op het blad samen. Bij opdracht 2 wijzen jullie de lamp, de pop en de muur aan op de tekening.",
+   "stuck": "Vraag: “Gaat het licht er helemaal doorheen, een beetje of niet?” Kun je er doorheen kijken, dan gaat het licht er ook doorheen. Bij de proef: dicht bij de lamp is de schaduw groot, verder weg kleiner.",
+   "byType": {
+    "G2-689": {
+     "say": "“Een schaduw ontstaat als iets het licht tegenhoudt. Kruis aan of er een donkere schaduw komt. Kijk dan naar de proef: waar staat de pop en hoe groot is de schaduw?”",
+     "first": "Houd je hand bij een lamp of bij het raam: wat gebeurt er met de schaduw? Doe het eerste ding op het blad samen. Bij opdracht 2 wijzen jullie de lamp, de pop en de muur aan op de tekening.",
+     "stuck": "Vraag: “Gaat het licht er helemaal doorheen, een beetje of niet?” Kun je er doorheen kijken, dan gaat het licht er ook doorheen. Bij de proef: dicht bij de lamp is de schaduw groot, verder weg kleiner."
+    }
+   }
+  },
+  "2:sun-moon-telescopes": {
+   "say": "“Bovenaan staat een tekst over kijken naar de maan. Lees hem rustig, of luister mee. De antwoorden op de vragen staan allemaal in de tekst: zoek ze en kruis aan.”",
+   "first": "Lees de tekst twee keer voor. Bij de tweede keer steken de kinderen hun vinger op als ze horen wat een krater is. Zoek samen het antwoord op vraag a en laat iemand de zin voorlezen waar het in staat.",
+   "stuck": "Leg een vinger op de vraag en zoek één belangrijk woord, zoals krater of lens. Kijk dan in de tekst waar dat woord staat en lees de zin ervoor en erna.",
+   "byType": {
+    "G2-860": {
+     "say": "“Bovenaan staat een tekst over kijken naar de maan. Lees hem rustig, of luister mee. De antwoorden op de vragen staan allemaal in de tekst: zoek ze en kruis aan.”",
+     "first": "Lees de tekst twee keer voor. Bij de tweede keer steken de kinderen hun vinger op als ze horen wat een krater is. Zoek samen het antwoord op vraag a en laat iemand de zin voorlezen waar het in staat.",
+     "stuck": "Leg een vinger op de vraag en zoek één belangrijk woord, zoals krater of lens. Kijk dan in de tekst waar dat woord staat en lees de zin ervoor en erna."
+    }
+   }
+  },
+  "2:materials": {
+   "say": "“Waarvan is het gemaakt? In elke rij staan vier dingen. Drie ervan zijn van hetzelfde materiaal en één is anders. Omcirkel het ding dat er niet bij hoort.”",
+   "first": "Noem samen de vier dingen van de eerste rij en zeg van elk het materiaal: hout, metaal, glas, plastic, papier of stof. Welke drie zijn hetzelfde? Laat een kind vertellen hoe het dat weet en doe dan pas de kring.",
+   "stuck": "Laat het kind bij elk ding zeggen: “Dit is van …” Hoort het drie keer hetzelfde woord, dan weet het genoeg. Twijfelt het, vraag dan: “Kan het breken, buigen of roesten?”",
+   "byType": {
+    "G2-348": {
+     "say": "“Waarvan is het gemaakt? In elke rij staan vier dingen. Drie ervan zijn van hetzelfde materiaal en één is anders. Omcirkel het ding dat er niet bij hoort.”",
+     "first": "Noem samen de vier dingen van de eerste rij en zeg van elk het materiaal: hout, metaal, glas, plastic, papier of stof. Welke drie zijn hetzelfde? Laat een kind vertellen hoe het dat weet en doe dan pas de kring.",
+     "stuck": "Laat het kind bij elk ding zeggen: “Dit is van …” Hoort het drie keer hetzelfde woord, dan weet het genoeg. Twijfelt het, vraag dan: “Kan het breken, buigen of roesten?”"
+    }
+   }
+  },
+  "2:best-material": {
+   "say": "“Een groep heeft getest welk materiaal water tegenhoudt. In de tabel staan de druppels die er doorheen kwamen. Reken uit hoeveel druppels het materiaal tegenhield en kies het beste voor een paraplu.”",
+   "first": "Leg uit: op elk stuk vielen evenveel druppels. Kwamen er een paar doorheen, dan heeft het materiaal de rest tegengehouden. Doe de eerste som op het bord. Lees de vraag over het beste materiaal voor.",
+   "stuck": "Laat het kind de twintig druppels als stipjes tekenen en de druppels die erdoor kwamen wegstrepen. Tel wat overblijft.",
+   "byType": {
+    "G2-585": {
+     "say": "“Een groep heeft getest welk materiaal water tegenhoudt. In de tabel staan de druppels die er doorheen kwamen. Reken uit hoeveel druppels het materiaal tegenhield en kies het beste voor een paraplu.”",
+     "first": "Leg uit: op elk stuk vielen evenveel druppels. Kwamen er een paar doorheen, dan heeft het materiaal de rest tegengehouden. Doe de eerste som op het bord. Lees de vraag over het beste materiaal voor.",
+     "stuck": "Laat het kind de twintig druppels als stipjes tekenen en de druppels die erdoor kwamen wegstrepen. Tel wat overblijft."
+    }
+   }
+  },
+  "2:sun-heat-cold": {
+   "say": "“Zon, hitte en kou zijn soms gevaarlijk voor je lijf. Lees wat je gaat doen en kies wat je beschermt. Daarna trek je een lijn van de klacht naar de goede raad.”",
+   "first": "Vraag: “Wat doe je als je op een hete dag gaat zwemmen?” Schrijf drie dingen op: insmeren, schaduw, drinken. Lees dan vraag a voor en laat horen waarom de andere antwoorden niet goed zijn.",
+   "stuck": "Laat het kind aanwijzen welk deel van het lijf last heeft: de neus, de vingers, de nek. Zoek dan de raad die precies daarover gaat.",
+   "byType": {
+    "G2-612": {
+     "say": "“Zon, hitte en kou zijn soms gevaarlijk voor je lijf. Lees wat je gaat doen en kies wat je beschermt. Daarna trek je een lijn van de klacht naar de goede raad.”",
+     "first": "Vraag: “Wat doe je als je op een hete dag gaat zwemmen?” Schrijf drie dingen op: insmeren, schaduw, drinken. Lees dan vraag a voor en laat horen waarom de andere antwoorden niet goed zijn.",
+     "stuck": "Laat het kind aanwijzen welk deel van het lijf last heeft: de neus, de vingers, de nek. Zoek dan de raad die precies daarover gaat."
+    }
+   }
+  },
+  "2:water-on-earth": {
+   "say": "“Water zit op veel plekken: in de zee, in rivieren en als ijs. Zet de reis van het water op volgorde: van de bergen naar de zee. Kruis daarna het goede antwoord aan.”",
+   "first": "Teken een berg, een bocht en een zee op het bord. Loop er met een vinger langs en vertel waar het water begint. Zout water proef je als je per ongeluk een slok neemt: dat is de zee.",
+   "stuck": "Vraag: “Waar komt het water vandaan en waar gaat het heen?” Water stroomt altijd naar beneden. Zoek dus eerst de hoogste plek.",
+   "byType": {
+    "G2-589": {
+     "say": "“Water zit op veel plekken: in de zee, in rivieren en als ijs. Zet de reis van het water op volgorde: van de bergen naar de zee. Kruis daarna het goede antwoord aan.”",
+     "first": "Teken een berg, een bocht en een zee op het bord. Loop er met een vinger langs en vertel waar het water begint. Zout water proef je als je per ongeluk een slok neemt: dat is de zee.",
+     "stuck": "Vraag: “Waar komt het water vandaan en waar gaat het heen?” Water stroomt altijd naar beneden. Zoek dus eerst de hoogste plek."
+    }
+   }
+  },
+  "1:ask-a-grown-up": {
+   "say": "“Op sommige flessen staat een teken. Dat waarschuwt je voor iets. Trek een lijn van het teken naar wat het betekent. Bij opdracht 2 kies je wat je het beste doet.”",
+   "first": "Kijk samen welke plaatjes er staan: een vlam, een doodshoofd, een hand. Wat zouden ze vertellen? Lees daarna de betekenissen voor. Zeg duidelijk: je laat zo’n fles altijd staan en haalt een volwassene.",
+   "stuck": "Vraag: “Kan er vuur van komen, word je er ziek van of doet het pijn op je huid?” Bij opdracht 2 is het antwoord waarbij een volwassene komt altijd het veiligst.",
+   "byType": {
+    "G2-692": {
+     "say": "“Op sommige flessen staat een teken. Dat waarschuwt je voor iets. Trek een lijn van het teken naar wat het betekent. Bij opdracht 2 kies je wat je het beste doet.”",
+     "first": "Kijk samen welke plaatjes er staan: een vlam, een doodshoofd, een hand. Wat zouden ze vertellen? Lees daarna de betekenissen voor. Zeg duidelijk: je laat zo’n fles altijd staan en haalt een volwassene.",
+     "stuck": "Vraag: “Kan er vuur van komen, word je er ziek van of doet het pijn op je huid?” Bij opdracht 2 is het antwoord waarbij een volwassene komt altijd het veiligst."
+    }
+   }
+  },
+  "2:germs-and-vaccines": {
+   "say": "“Lees de tekst over ziek worden en de prik. Zoek bij elke vraag het antwoord in de tekst en kruis het aan. Het gaat om wat er staat, niet om wat jij zelf hebt meegemaakt.”",
+   "first": "Lees de tekst hardop, een zin per keer. Vraag daarna: “Wat leert het lijf bij een prik?” Laat de zin aanwijzen. Vraag niet of kinderen zelf een prik hebben gehad; dat hoeft niemand te vertellen.",
+   "stuck": "Zet een streep onder de zin waarin het antwoord staat. Een moeilijk woord, zoals virus, mag je overslaan en later nog eens lezen.",
+   "byType": {
+    "G2-800": {
+     "say": "“Lees de tekst over ziek worden en de prik. Zoek bij elke vraag het antwoord in de tekst en kruis het aan. Het gaat om wat er staat, niet om wat jij zelf hebt meegemaakt.”",
+     "first": "Lees de tekst hardop, een zin per keer. Vraag daarna: “Wat leert het lijf bij een prik?” Laat de zin aanwijzen. Vraag niet of kinderen zelf een prik hebben gehad; dat hoeft niemand te vertellen.",
+     "stuck": "Zet een streep onder de zin waarin het antwoord staat. Een moeilijk woord, zoals virus, mag je overslaan en later nog eens lezen."
+    }
+   }
+  },
+  "2:signs-after-a-bite": {
+   "say": "“Na het spelen in het gras of het bos kun je een teek op je lijf vinden. Zet op volgorde wat je dan doet. Kruis daarna aan wat verstandig is en wat niet.”",
+   "first": "Vertel dat een teek een heel klein beestje is, zo groot als een speldenknop. Laat aanwijzen waar je kijkt: achter je oren, in je knieholtes, onder je oksels. Lees dan de zinnen voor en zoek samen de eerste.",
+   "stuck": "Vraag: “Zoek je eerst of haal je hem eerst weg?” Zo vind je stap 1. Bij opdracht 2 helpt één zin: een teek moet er snel en rustig uit, zonder erin te knijpen.",
+   "byType": {
+    "G2-802": {
+     "say": "“Na het spelen in het gras of het bos kun je een teek op je lijf vinden. Zet op volgorde wat je dan doet. Kruis daarna aan wat verstandig is en wat niet.”",
+     "first": "Vertel dat een teek een heel klein beestje is, zo groot als een speldenknop. Laat aanwijzen waar je kijkt: achter je oren, in je knieholtes, onder je oksels. Lees dan de zinnen voor en zoek samen de eerste.",
+     "stuck": "Vraag: “Zoek je eerst of haal je hem eerst weg?” Zo vind je stap 1. Bij opdracht 2 helpt één zin: een teek moet er snel en rustig uit, zonder erin te knijpen."
+    }
+   }
+  },
+  "2:be-a-pollinator": {
+   "say": "“Een bij helpt een bloem: ze brengt stuifmeel van de ene bloem naar de andere. Zet de vier plaatjes op volgorde, vul de woorden in en kruis dan het goede antwoord aan.”",
+   "first": "Speel het voor: een hand is de bij, een vuist is de bloem. Er plakt stuifmeel aan de hand, de hand gaat naar de volgende vuist. Lees het woordvak voor en doe de eerste zin samen.",
+   "stuck": "Laat het kind de reis van de bij met een vinger volgen op het plaatje: landen, stuifmeel, naar de volgende, achterlaten. Bij opdracht 2 probeer je welk woord goed klinkt in de zin.",
+   "byType": {
+    "G2-601": {
+     "say": "“Een bij helpt een bloem: ze brengt stuifmeel van de ene bloem naar de andere. Zet de vier plaatjes op volgorde, vul de woorden in en kruis dan het goede antwoord aan.”",
+     "first": "Speel het voor: een hand is de bij, een vuist is de bloem. Er plakt stuifmeel aan de hand, de hand gaat naar de volgende vuist. Lees het woordvak voor en doe de eerste zin samen.",
+     "stuck": "Laat het kind de reis van de bij met een vinger volgen op het plaatje: landen, stuifmeel, naar de volgende, achterlaten. Bij opdracht 2 probeer je welk woord goed klinkt in de zin."
+    }
+   }
+  },
+  "2:body-parts-food-water-air": {
+   "say": "“Dieren in en bij het water hebben iets om mee te ademen en iets om mee te eten. Kruis aan: ademt het dier met longen of met kieuwen? Schrijf daarna het deel op dat past.”",
+   "first": "Vraag: “Komt dit dier boven water om adem te halen?” Dan heeft het longen. Een vis blijft onder water en heeft kieuwen. Doe het eerste dier samen en lees de woorden voor.",
+   "stuck": "Vraag: “Komt het dier boven water om adem te halen?” Dan heeft het longen, zoals de zeehond. Een kikkervisje blijft onder water en heeft kieuwen.",
+   "byType": {
+    "G2-857": {
+     "say": "“Dieren in en bij het water hebben iets om mee te ademen en iets om mee te eten. Kruis aan: ademt het dier met longen of met kieuwen? Schrijf daarna het deel op dat past.”",
+     "first": "Vraag: “Komt dit dier boven water om adem te halen?” Dan heeft het longen. Een vis blijft onder water en heeft kieuwen. Doe het eerste dier samen en lees de woorden voor.",
+     "stuck": "Vraag: “Komt het dier boven water om adem te halen?” Dan heeft het longen, zoals de zeehond. Een kikkervisje blijft onder water en heeft kieuwen."
+    }
+   }
+  },
+  "2:rolling-vehicles": {
+   "say": "“Een groep liet een wagentje rollen over drie vloeren. In de tabel staat hoe ver het kwam. Reken uit hoeveel verder het op de ene vloer kwam dan op de andere. Daarna lees je wat er mis is.”",
+   "first": "Lees de tabel samen: welke vloer staat er, hoeveel centimeter? Vraag wie weet waarom een gladde vloer beter rolt dan tapijt. Doe de eerste som op het bord: het grote getal min het kleine.",
+   "stuck": "Leg een liniaal onder de rij van de vloer die je nodig hebt. Zoek het tweede getal en zet ze onder elkaar. Bij opdracht 2 vraag je: “Wat moet er veranderen, zodat het rechtuit gaat?”",
+   "byType": {
+    "G2-701": {
+     "say": "“Een groep liet een wagentje rollen over drie vloeren. In de tabel staat hoe ver het kwam. Reken uit hoeveel verder het op de ene vloer kwam dan op de andere. Daarna lees je wat er mis is.”",
+     "first": "Lees de tabel samen: welke vloer staat er, hoeveel centimeter? Vraag wie weet waarom een gladde vloer beter rolt dan tapijt. Doe de eerste som op het bord: het grote getal min het kleine.",
+     "stuck": "Leg een liniaal onder de rij van de vloer die je nodig hebt. Zoek het tweede getal en zet ze onder elkaar. Bij opdracht 2 vraag je: “Wat moet er veranderen, zodat het rechtuit gaat?”"
+    }
+   }
+  },
+  "2:build-a-dike": {
+   "say": "“Een dijk houdt het water tegen. Zet op volgorde hoe je een kleine dijk test. Bij opdracht 2 schrijf je bij elke uitleg de letter van het deel van de dijk.”",
+   "first": "Vertel dat een dijk uit lagen bestaat, zoals een taart, en dat elke laag iets doet. Zoek samen de letters op de tekening. Lees daarna de stappen voor en laat raden wat het eerst komt.",
+   "stuck": "Vraag: “Kun je al water gieten als er nog geen dijk is?” Nee, dus bouwen komt eerst. Bij opdracht 2 vraag je: “Wat houdt het water tegen, en wat houdt de grond vast?”",
+   "byType": {
+    "G2-116": {
+     "say": "“Een dijk houdt het water tegen. Zet op volgorde hoe je een kleine dijk test. Bij opdracht 2 schrijf je bij elke uitleg de letter van het deel van de dijk.”",
+     "first": "Vertel dat een dijk uit lagen bestaat, zoals een taart, en dat elke laag iets doet. Zoek samen de letters op de tekening. Lees daarna de stappen voor en laat raden wat het eerst komt.",
+     "stuck": "Vraag: “Kun je al water gieten als er nog geen dijk is?” Nee, dus bouwen komt eerst. Bij opdracht 2 vraag je: “Wat houdt het water tegen, en wat houdt de grond vast?”"
+    }
+   }
+  },
+  "2:reduce-reuse-recycle-replant": {
+   "say": "“Er zijn drie manieren om minder weg te gooien: minder gebruiken, nog een keer gebruiken of er iets nieuws van laten maken. Zet bij elke zin een kruisje bij de goede manier.”",
+   "first": "Schrijf de drie manieren op het bord en geef van elk een voorbeeld: één blad papier in plaats van drie, een jampot voor je penselen, een lege fles in de glasbak. Doe de eerste zin samen.",
+   "stuck": "Vraag: “Blijft het hetzelfde ding, of wordt het iets anders?” Blijft het hetzelfde en gebruikt iemand het weer, dan is het nog een keer. Gebruik je er minder van, dan is het minder.",
+   "byType": {
+    "G2-885": {
+     "say": "“Er zijn drie manieren om minder weg te gooien: minder gebruiken, nog een keer gebruiken of er iets nieuws van laten maken. Zet bij elke zin een kruisje bij de goede manier.”",
+     "first": "Schrijf de drie manieren op het bord en geef van elk een voorbeeld: één blad papier in plaats van drie, een jampot voor je penselen, een lege fles in de glasbak. Doe de eerste zin samen.",
+     "stuck": "Vraag: “Blijft het hetzelfde ding, of wordt het iets anders?” Blijft het hetzelfde en gebruikt iemand het weer, dan is het nog een keer. Gebruik je er minder van, dan is het minder."
+    }
+   }
+  },
+  "2:air-takes-space": {
+   "say": "“Een leeg glas is niet echt leeg: er zit lucht in. Op het blad staat een proef met een glas en een bak water. Lees de stappen en zet ze op volgorde. Daarna kruis je aan wat er gebeurt.”",
+   "first": "Houd een glas of een beker ondersteboven en vertel: “Stel dat ik dit recht in het water duw. Kan het water er dan in?” Je hoeft de proef niet te doen. Lees alle stappen voor en zoek samen de eerste.",
+   "stuck": "Vraag: “Wat moet je klaar hebben voordat het glas het water in gaat?” Bij het voorspellen helpt de zin: waar lucht zit, kan geen water zijn.",
+   "byType": {
+    "G2-682": {
+     "say": "“Een leeg glas is niet echt leeg: er zit lucht in. Op het blad staat een proef met een glas en een bak water. Lees de stappen en zet ze op volgorde. Daarna kruis je aan wat er gebeurt.”",
+     "first": "Houd een glas of een beker ondersteboven en vertel: “Stel dat ik dit recht in het water duw. Kan het water er dan in?” Je hoeft de proef niet te doen. Lees alle stappen voor en zoek samen de eerste.",
+     "stuck": "Vraag: “Wat moet je klaar hebben voordat het glas het water in gaat?” Bij het voorspellen helpt de zin: waar lucht zit, kan geen water zijn."
+    }
+   }
+  },
+  "2:water-is-liquid": {
+   "say": "“Druppels trekken in papier of in een spons, maar op metaal of plastic blijven ze liggen. Kruis bij elk ding aan of het water opzuigt. Daarna lees je in een tabel hoeveel druppels elk materiaal opzoog.”",
+   "first": "Vraag: “Wat pak je als er water op tafel ligt, en waarom geen lepel?” Lees dan de tabel samen: wijs een materiaal aan en laat een kind het getal noemen. Zoek in de eerste vraag het woord “samen” of “meer”.",
+   "stuck": "Laat het kind bij opdracht 1 denken aan afdrogen: lukt het daarmee? Bij de tabel legt het een liniaal onder de regel en schrijft het de twee getallen eerst naast elkaar op.",
+   "byType": {
+    "G2-690": {
+     "say": "“Druppels trekken in papier of in een spons, maar op metaal of plastic blijven ze liggen. Kruis bij elk ding aan of het water opzuigt. Daarna lees je in een tabel hoeveel druppels elk materiaal opzoog.”",
+     "first": "Vraag: “Wat pak je als er water op tafel ligt, en waarom geen lepel?” Lees dan de tabel samen: wijs een materiaal aan en laat een kind het getal noemen. Zoek in de eerste vraag het woord “samen” of “meer”.",
+     "stuck": "Laat het kind bij opdracht 1 denken aan afdrogen: lukt het daarmee? Bij de tabel legt het een liniaal onder de regel en schrijft het de twee getallen eerst naast elkaar op."
+    }
+   }
+  },
+  "2:three-ways-healthy": {
+   "say": "“Gezond zijn is meer dan niet ziek zijn. Je lijf, je gevoel en de mensen om je heen horen erbij. Lees elk probleem en trek een lijn naar iets wat helpt. Daarna kies je waar of niet waar.”",
+   "first": "Schrijf drie woorden op het bord: lijf, gevoel, samen. Lees het eerste probleem voor en vraag waar het bij hoort. Zoek samen wat helpt. Niemand hoeft iets over zichzelf te vertellen.",
+   "stuck": "Lees samen eerst alle hulp aan de rechterkant. Vraag dan bij het probleem: “Wat zou je tegen een vriend zeggen die dit heeft?”",
+   "byType": {
+    "G2-605": {
+     "say": "“Gezond zijn is meer dan niet ziek zijn. Je lijf, je gevoel en de mensen om je heen horen erbij. Lees elk probleem en trek een lijn naar iets wat helpt. Daarna kies je waar of niet waar.”",
+     "first": "Schrijf drie woorden op het bord: lijf, gevoel, samen. Lees het eerste probleem voor en vraag waar het bij hoort. Zoek samen wat helpt. Niemand hoeft iets over zichzelf te vertellen.",
+     "stuck": "Lees samen eerst alle hulp aan de rechterkant. Vraag dan bij het probleem: “Wat zou je tegen een vriend zeggen die dit heeft?”"
+    }
+   }
+  },
+  "2:clean-air": {
+   "say": "“Uitlaatgas en rook maken de lucht vies, en in een dicht lokaal wordt de lucht muf. Lees elk probleem en trek een lijn naar de oplossing. Daarna kruis je aan: waar of niet waar.”",
+   "first": "Zet samen een raam open en vraag wat dat doet met de lucht in de klas. Lees dan het eerste probleem en alle oplossingen voor. Vraag niet wie met de auto kwam: dat kiezen volwassenen.",
+   "stuck": "Vraag: “Waar komt de vieze lucht hier vandaan?” Zoek dan de oplossing die daar iets aan doet. Streep een oplossing door als die gebruikt is.",
+   "byType": {
+    "G2-900": {
+     "say": "“Uitlaatgas en rook maken de lucht vies, en in een dicht lokaal wordt de lucht muf. Lees elk probleem en trek een lijn naar de oplossing. Daarna kruis je aan: waar of niet waar.”",
+     "first": "Zet samen een raam open en vraag wat dat doet met de lucht in de klas. Lees dan het eerste probleem en alle oplossingen voor. Vraag niet wie met de auto kwam: dat kiezen volwassenen.",
+     "stuck": "Vraag: “Waar komt de vieze lucht hier vandaan?” Zoek dan de oplossing die daar iets aan doet. Streep een oplossing door als die gebruikt is."
+    }
+   }
+  },
+  "2:places-change": {
+   "say": "“Een plek kan veranderen: eerst een wei, later een wijk. Zet de platen op volgorde. Daarna staat er links een probleem en rechts een oplossing. Trek een lijn naar de oplossing die past.”",
+   "first": "Lees de zinnen bij de vier platen voor en vraag: “Wat was er al voordat er iemand kwam bouwen?” Dat wordt nummer 1. Leg bij opdracht 2 uit dat een dijk een lange heuvel is die water tegenhoudt.",
+   "stuck": "Laat het kind de laatste plaat zoeken: wanneer wonen er mensen? Vul dan de twee in het midden in. Bij opdracht 2 vraag je: “Wie heeft hier last van, en wat zou die helpen?”",
+   "byType": {
+    "G2-618": {
+     "say": "“Een plek kan veranderen: eerst een wei, later een wijk. Zet de platen op volgorde. Daarna staat er links een probleem en rechts een oplossing. Trek een lijn naar de oplossing die past.”",
+     "first": "Lees de zinnen bij de vier platen voor en vraag: “Wat was er al voordat er iemand kwam bouwen?” Dat wordt nummer 1. Leg bij opdracht 2 uit dat een dijk een lange heuvel is die water tegenhoudt.",
+     "stuck": "Laat het kind de laatste plaat zoeken: wanneer wonen er mensen? Vul dan de twee in het midden in. Bij opdracht 2 vraag je: “Wie heeft hier last van, en wat zou die helpen?”"
+    }
+   }
+  },
+  "2:dutch-landscapes": {
+   "say": "“Nederland ziet er niet overal hetzelfde uit. Er zijn duinen, polders, heide, bos, heuvels en rivieren. Lees de zin en trek een lijn naar het landschap dat erbij past. Daarna schrijf je de naam op.”",
+   "first": "Bekijk samen de platen van opdracht 1 en noem wat je ziet: zand, water, bomen, een helling. Lees dan alle zinnen voor en doe de eerste samen. Wijs bij opdracht 2 de woorden bij “Woorden” aan.",
+   "stuck": "Vraag: “Is het hier vlak of hoog, nat of droog?” Zoek dan de zin met een woord dat daarbij past, zoals sloot, zand of heuvel. Bij het schrijven mag het kind het woord overschrijven.",
+   "byType": {
+    "G2-120": {
+     "say": "“Nederland ziet er niet overal hetzelfde uit. Er zijn duinen, polders, heide, bos, heuvels en rivieren. Lees de zin en trek een lijn naar het landschap dat erbij past. Daarna schrijf je de naam op.”",
+     "first": "Bekijk samen de platen van opdracht 1 en noem wat je ziet: zand, water, bomen, een helling. Lees dan alle zinnen voor en doe de eerste samen. Wijs bij opdracht 2 de woorden bij “Woorden” aan.",
+     "stuck": "Vraag: “Is het hier vlak of hoog, nat of droog?” Zoek dan de zin met een woord dat daarbij past, zoals sloot, zand of heuvel. Bij het schrijven mag het kind het woord overschrijven."
+    }
+   }
+  },
+  "2:cardinal-directions": {
+   "say": "“Een windroos wijst de vier windrichtingen aan. De oranje punt wijst altijd naar het noorden, ook als de windroos gedraaid is. Schrijf de letters op die ontbreken: N, O, Z en W.”",
+   "first": "Teken een windroos op het bord en zeg samen met de klok mee: noord, oost, zuid, west. Draai de tekening daarna een kwartslag: waar is het oosten nu? Doe de eerste windroos van het blad samen.",
+   "stuck": "Laat het kind het blad draaien tot de oranje punt van het lijf af wijst. Dan zit oost rechts en west links. Een ezelsbruggetje met de klok mee: Nooit Opstaan Zonder Wekker.",
+   "byType": {
+    "G2-369": {
+     "say": "“Een windroos wijst de vier windrichtingen aan. De oranje punt wijst altijd naar het noorden, ook als de windroos gedraaid is. Schrijf de letters op die ontbreken: N, O, Z en W.”",
+     "first": "Teken een windroos op het bord en zeg samen met de klok mee: noord, oost, zuid, west. Draai de tekening daarna een kwartslag: waar is het oosten nu? Doe de eerste windroos van het blad samen.",
+     "stuck": "Laat het kind het blad draaien tot de oranje punt van het lijf af wijst. Dan zit oost rechts en west links. Een ezelsbruggetje met de klok mee: Nooit Opstaan Zonder Wekker."
+    }
+   }
+  },
+  "2:family-relationships": {
+   "say": "“Dit zijn raadsels over een familie. Lees de zin en bedenk wie het is: een oma, opa, oom, tante, neef of nicht. Schrijf het woord op de lijn. Een woord mag vaker voorkomen.”",
+   "first": "Teken op het bord het kind van het blad, met daarboven een ouder en daarboven weer een ouder. Los het eerste raadsel met de tekening op. Het gaat om de familie op het blad: niemand hoeft over zijn eigen familie te vertellen.",
+   "stuck": "Laat het kind de zin in twee stukken lezen, bijvoorbeeld eerst “Sems papa” en dan “de zus van …”. Teken bij elk stuk een poppetje. Dan zie je wie er bedoeld wordt.",
+   "byType": {
+    "G2-362": {
+     "say": "“Dit zijn raadsels over een familie. Lees de zin en bedenk wie het is: een oma, opa, oom, tante, neef of nicht. Schrijf het woord op de lijn. Een woord mag vaker voorkomen.”",
+     "first": "Teken op het bord het kind van het blad, met daarboven een ouder en daarboven weer een ouder. Los het eerste raadsel met de tekening op. Het gaat om de familie op het blad: niemand hoeft over zijn eigen familie te vertellen.",
+     "stuck": "Laat het kind de zin in twee stukken lezen, bijvoorbeeld eerst “Sems papa” en dan “de zus van …”. Teken bij elk stuk een poppetje. Dan zie je wie er bedoeld wordt."
+    }
+   }
+  },
+  "2:past-present-future": {
+   "say": "“Wat al voorbij is, heet het verleden. Nu is het heden, en wat nog komt, is de toekomst. Lees de woorden en zinnen en kruis aan: vroeger, nu of later. Vul daarna de moeilijke woorden in.”",
+   "first": "Schrijf drie woorden naast elkaar op het bord: vroeger, nu, later. Zeg een paar zinnen, zoals “Gisteren regende het”, en laat de kinderen wijzen. Zet er dan verleden, heden en toekomst onder.",
+   "stuck": "Zoek samen het woord dat de tijd verraadt, zoals gisteren, vandaag of morgen. Staat dat er niet, kijk dan naar het werkwoord: ik speelde, ik speel, ik ga spelen.",
+   "byType": {
+    "G2-911": {
+     "say": "“Wat al voorbij is, heet het verleden. Nu is het heden, en wat nog komt, is de toekomst. Lees de woorden en zinnen en kruis aan: vroeger, nu of later. Vul daarna de moeilijke woorden in.”",
+     "first": "Schrijf drie woorden naast elkaar op het bord: vroeger, nu, later. Zeg een paar zinnen, zoals “Gisteren regende het”, en laat de kinderen wijzen. Zet er dan verleden, heden en toekomst onder.",
+     "stuck": "Zoek samen het woord dat de tijd verraadt, zoals gisteren, vandaag of morgen. Staat dat er niet, kijk dan naar het werkwoord: ik speelde, ik speel, ik ga spelen."
+    }
+   }
+  },
+  "2:globe-toss": {
+   "say": "“Groep 4 gooide een wereldbol rond en keek steeds: ligt mijn vinger op land of op water? Tel de streepjes, schrijf het op en reken uit. Daarna kruis je aan of iets een werelddeel is of een land.”",
+   "first": "Zet op het bord vier streepjes met een streep erdoor: dat is vijf. Tel de worpen van het blad samen. Noem dan de zeven werelddelen: Europa, Azië, Afrika, Noord-Amerika, Zuid-Amerika, Oceanië en Antarctica.",
+   "stuck": "Tel eerst de groepjes van vijf en daarna de losse streepjes. Bij opdracht 3 vraag je: “Passen hier veel landen in?” Dan is het een werelddeel.",
+   "byType": {
+    "G2-590": {
+     "say": "“Groep 4 gooide een wereldbol rond en keek steeds: ligt mijn vinger op land of op water? Tel de streepjes, schrijf het op en reken uit. Daarna kruis je aan of iets een werelddeel is of een land.”",
+     "first": "Zet op het bord vier streepjes met een streep erdoor: dat is vijf. Tel de worpen van het blad samen. Noem dan de zeven werelddelen: Europa, Azië, Afrika, Noord-Amerika, Zuid-Amerika, Oceanië en Antarctica.",
+     "stuck": "Tel eerst de groepjes van vijf en daarna de losse streepjes. Bij opdracht 3 vraag je: “Passen hier veel landen in?” Dan is het een werelddeel."
+    }
+   }
+  },
+  "2:pocket-money": {
+   "say": "“Op het blad staat hoeveel geld je hebt en wat dingen kosten. Reken uit hoeveel je overhoudt of hoeveel je tekortkomt. Daarna denk je na: wat is slim om te doen met je geld?”",
+   "first": "Zeg: “Ik heb 5 euro en een bal kost 7 euro. Kan ik hem kopen? Hoeveel kom ik tekort?” Teken de euro’s als rondjes op het bord. Het geld op het blad is bedacht: praat niet over zakgeld thuis.",
+   "stuck": "Laat het kind rondjes tekenen voor het geld dat er is en rondjes doorstrepen voor de prijs. Blijft er iets over, dan houd je over. Zijn er te weinig, dan kom je tekort.",
+   "byType": {
+    "G2-676": {
+     "say": "“Op het blad staat hoeveel geld je hebt en wat dingen kosten. Reken uit hoeveel je overhoudt of hoeveel je tekortkomt. Daarna denk je na: wat is slim om te doen met je geld?”",
+     "first": "Zeg: “Ik heb 5 euro en een bal kost 7 euro. Kan ik hem kopen? Hoeveel kom ik tekort?” Teken de euro’s als rondjes op het bord. Het geld op het blad is bedacht: praat niet over zakgeld thuis.",
+     "stuck": "Laat het kind rondjes tekenen voor het geld dat er is en rondjes doorstrepen voor de prijs. Blijft er iets over, dan houd je over. Zijn er te weinig, dan kom je tekort."
+    }
+   }
+  },
+  "2:producers-consumers": {
+   "say": "“Alles wat je gebruikt, is door iemand gemaakt. Trek een lijn van elk ding naar de mensen van wie het komt. Lees daarna de vragen en kruis het goede antwoord aan.”",
+   "first": "Pak een potlood en ga samen terug: wie verkocht het, wie maakte het, waar kwam het hout vandaan? Lees dan opdracht 1 met alle antwoorden voor en doe het eerste ding samen.",
+   "stuck": "Vraag: “Wie heeft dit in zijn handen gehad voordat het af was?” Bij opdracht 2 vertelt het kind eerst zelf wat er zou gebeuren en zoekt dan het antwoord dat daarop lijkt.",
+   "byType": {
+    "G2-835": {
+     "say": "“Alles wat je gebruikt, is door iemand gemaakt. Trek een lijn van elk ding naar de mensen van wie het komt. Lees daarna de vragen en kruis het goede antwoord aan.”",
+     "first": "Pak een potlood en ga samen terug: wie verkocht het, wie maakte het, waar kwam het hout vandaan? Lees dan opdracht 1 met alle antwoorden voor en doe het eerste ding samen.",
+     "stuck": "Vraag: “Wie heeft dit in zijn handen gehad voordat het af was?” Bij opdracht 2 vertelt het kind eerst zelf wat er zou gebeuren en zoekt dan het antwoord dat daarop lijkt."
+    }
+   }
+  },
+  "2:from-milk-to-cheese": {
+   "say": "“Kaas wordt gemaakt van melk. Zet de platen op volgorde: wat gebeurt het eerst? Trek daarna een lijn van elk moeilijk woord naar wat het betekent. De laatste vraag is een denkvraag.”",
+   "first": "Lees de zinnen bij de vier platen voor. Vraag: “Is het hier nog melk of al kaas?” De melk is het begin. Schrijf de woorden wrongel, wei en rijpen op het bord en spreek ze samen uit.",
+   "stuck": "Laat het kind eerst de eerste en de laatste plaat zoeken. Bij de woorden helpt dit: wrongel is dik, wei is vocht, en rijpen is wachten.",
+   "byType": {
+    "G2-123": {
+     "say": "“Kaas wordt gemaakt van melk. Zet de platen op volgorde: wat gebeurt het eerst? Trek daarna een lijn van elk moeilijk woord naar wat het betekent. De laatste vraag is een denkvraag.”",
+     "first": "Lees de zinnen bij de vier platen voor. Vraag: “Is het hier nog melk of al kaas?” De melk is het begin. Schrijf de woorden wrongel, wei en rijpen op het bord en spreek ze samen uit.",
+     "stuck": "Laat het kind eerst de eerste en de laatste plaat zoeken. Bij de woorden helpt dit: wrongel is dik, wei is vocht, en rijpen is wachten."
+    }
+   }
+  },
+  "2:good-friends-fix-a-friendship": {
+   "say": "“Vrienden kunnen ruzie krijgen. Zet op volgorde hoe je het weer goed maakt. Trek daarna een lijn van wat er gebeurde naar wat je kunt doen.”",
+   "first": "Vraag: “Kun je goed praten als je nog heel boos bent?” Zo weet je de eerste stap. Lees de zinnen voor. Bij opdracht 2 lees je eerst de linkerkant en laat je bedenken wat zou helpen.",
+   "stuck": "Bij opdracht 2 kijk je wat er kapot of vervelend was. Een gebroken potlood maak je anders goed dan iemand buitensluiten. Zoek de zin die daarbij past.",
+   "byType": {
+    "G2-810": {
+     "say": "“Vrienden kunnen ruzie krijgen. Zet op volgorde hoe je het weer goed maakt. Trek daarna een lijn van wat er gebeurde naar wat je kunt doen.”",
+     "first": "Vraag: “Kun je goed praten als je nog heel boos bent?” Zo weet je de eerste stap. Lees de zinnen voor. Bij opdracht 2 lees je eerst de linkerkant en laat je bedenken wat zou helpen.",
+     "stuck": "Bij opdracht 2 kijk je wat er kapot of vervelend was. Een gebroken potlood maak je anders goed dan iemand buitensluiten. Zoek de zin die daarbij past."
+    }
+   }
+  },
+  "2:map-key-route": {
+   "say": "“Dit is een kaart met vakken. Boven staan letters, aan de kant cijfers. Met een letter en een cijfer weet je het vak. Schrijf op waar iets ligt. Bij opdracht 2 loop je de route met je vinger.”",
+   "first": "Laat iedereen de A aan de bovenkant en de 1 aan de zijkant aanwijzen. Waar komen ze samen? Zo zoek je elk vak. Lees de legenda voor: welk teken is de school?",
+   "stuck": "Leg twee vingers neer: één bij de letter en één bij het cijfer, en schuif ze naar elkaar toe. Bij de route zet het kind bij elk vak een stipje. Het vak waar je begint, telt niet mee als stap.",
+   "byType": {
+    "G2-833": {
+     "say": "“Dit is een kaart met vakken. Boven staan letters, aan de kant cijfers. Met een letter en een cijfer weet je het vak. Schrijf op waar iets ligt. Bij opdracht 2 loop je de route met je vinger.”",
+     "first": "Laat iedereen de A aan de bovenkant en de 1 aan de zijkant aanwijzen. Waar komen ze samen? Zo zoek je elk vak. Lees de legenda voor: welk teken is de school?",
+     "stuck": "Leg twee vingers neer: één bij de letter en één bij het cijfer, en schuif ze naar elkaar toe. Bij de route zet het kind bij elk vak een stipje. Het vak waar je begint, telt niet mee als stap."
+    }
+   }
+  },
+  "2:majority-decides-vote": {
+   "say": "“Een klas heeft gestemd. In de tabel staan de streepjes. Tel ze en reken uit hoeveel verschil er is. Lees daarna wat iemand doet en kruis aan of dat eerlijk is.”",
+   "first": "Teken op het bord vier streepjes met een vijfde erdoorheen: zo tel je met vijf tegelijk. Lees samen de tabel voor. Bij opdracht 2 vraag je: “Mag dit bij een stemming, en waarom?”",
+   "stuck": "Tel de vijftallen eerst: vijf, tien, vijftien. Daarna de losse streepjes erbij. Verschil betekent: het grote getal min het kleine.",
+   "byType": {
+    "G2-747": {
+     "say": "“Een klas heeft gestemd. In de tabel staan de streepjes. Tel ze en reken uit hoeveel verschil er is. Lees daarna wat iemand doet en kruis aan of dat eerlijk is.”",
+     "first": "Teken op het bord vier streepjes met een vijfde erdoorheen: zo tel je met vijf tegelijk. Lees samen de tabel voor. Bij opdracht 2 vraag je: “Mag dit bij een stemming, en waarom?”",
+     "stuck": "Tel de vijftallen eerst: vijf, tien, vijftien. Daarna de losse streepjes erbij. Verschil betekent: het grote getal min het kleine."
+    }
+   }
+  },
+  "1:city-suburb-town": {
+   "say": "“Sommige dingen vind je vooral in een stad en andere vooral in een dorp. Lees de zin en kruis aan waar hij het best past. Daarna trek je een lijn van elk kind naar een plek om te wonen.”",
+   "first": "Vraag: “Wie weet iets dat je in een stad ziet en niet in een dorp?” Lees de eerste zin en laat vertellen waarom. Bij opdracht 2 zoek je wat het kind graag wil: hoog, op het water, bij dieren.",
+   "stuck": "Vraag: “Is het groot en druk of klein en rustig?” Dat zegt al veel. Bij opdracht 2 zet je een streep onder het woord dat vertelt wat het kind wil.",
+   "byType": {
+    "G2-679": {
+     "say": "“Sommige dingen vind je vooral in een stad en andere vooral in een dorp. Lees de zin en kruis aan waar hij het best past. Daarna trek je een lijn van elk kind naar een plek om te wonen.”",
+     "first": "Vraag: “Wie weet iets dat je in een stad ziet en niet in een dorp?” Lees de eerste zin en laat vertellen waarom. Bij opdracht 2 zoek je wat het kind graag wil: hoog, op het water, bij dieren.",
+     "stuck": "Vraag: “Is het groot en druk of klein en rustig?” Dat zegt al veel. Bij opdracht 2 zet je een streep onder het woord dat vertelt wat het kind wil."
+    }
+   }
+  },
+  "2:make-a-timeline": {
+   "say": "“Een tijdlijn laat zien wat er wanneer gebeurde, van links naar rechts. Zoek op de lijn wat er in de vraag staat en tel de jaren ertussen. Daarna teken je iets dat het kind nu kan.”",
+   "first": "Laat iedereen een vinger leggen op wat het eerst gebeurde en naar rechts schuiven. Hoeveel stukjes schuif je op tot het volgende? Dat zijn de jaren. Lees dan de eerste vraag voor.",
+   "stuck": "Zet bij elk jaar een sprongetje met het potlood en tel de sprongen. Laat het kind eerst de twee dingen uit de vraag op de lijn zoeken.",
+   "byType": {
+    "G2-912": {
+     "say": "“Een tijdlijn laat zien wat er wanneer gebeurde, van links naar rechts. Zoek op de lijn wat er in de vraag staat en tel de jaren ertussen. Daarna teken je iets dat het kind nu kan.”",
+     "first": "Laat iedereen een vinger leggen op wat het eerst gebeurde en naar rechts schuiven. Hoeveel stukjes schuif je op tot het volgende? Dat zijn de jaren. Lees dan de eerste vraag voor.",
+     "stuck": "Zet bij elk jaar een sprongetje met het potlood en tel de sprongen. Laat het kind eerst de twee dingen uit de vraag op de lijn zoeken."
+    }
+   }
+  },
+  "2:tools-and-skills": {
+   "say": "“Een kwast kun je vastpakken, dat is gereedschap. Mooi zingen kun je niet vastpakken, dat is een vaardigheid. Kruis aan wat het is. Daarna trek je een lijn naar wat iemand moet kunnen.”",
+   "first": "Doe het voor: pak een potlood op, dat is gereedschap. Mooi kunnen schrijven is een vaardigheid, dat zit in jou. Lees de zinnen voor en laat de kinderen het in gedachten vastpakken, als dat kan.",
+   "stuck": "Vraag: “Kun je het in je hand houden?” Ja, dan is het gereedschap. Bij de beroepen vraag je: “Wat doet deze persoon de hele dag?”",
+   "byType": {
+    "G2-627": {
+     "say": "“Een kwast kun je vastpakken, dat is gereedschap. Mooi zingen kun je niet vastpakken, dat is een vaardigheid. Kruis aan wat het is. Daarna trek je een lijn naar wat iemand moet kunnen.”",
+     "first": "Doe het voor: pak een potlood op, dat is gereedschap. Mooi kunnen schrijven is een vaardigheid, dat zit in jou. Lees de zinnen voor en laat de kinderen het in gedachten vastpakken, als dat kan.",
+     "stuck": "Vraag: “Kun je het in je hand houden?” Ja, dan is het gereedschap. Bij de beroepen vraag je: “Wat doet deze persoon de hele dag?”"
+    }
+   }
+  },
+  "2:respectful-words-kindness": {
+   "say": "“Soms gaat iets mis en dan praat je in gedachten tegen jezelf. Lees wat er gebeurt en trek een lijn naar de zin die je echt verder helpt, zoals je tegen een vriend zou praten.”",
+   "first": "Zeg: “Mijn toren is gevallen.” Wat zou je tegen een vriend zeggen, en wat tegen jezelf? Schrijf twee goede zinnen op. Lees daarna de situaties op het blad voor, een voor een.",
+   "stuck": "Laat het kind de situatie zelf nazeggen: “Er ging iets mis met …” Zoek dan de zin die daarover gaat en niet over iets anders. Sorry zeggen hoort bij iets wat je een ander deed.",
+   "byType": {
+    "G2-811": {
+     "say": "“Soms gaat iets mis en dan praat je in gedachten tegen jezelf. Lees wat er gebeurt en trek een lijn naar de zin die je echt verder helpt, zoals je tegen een vriend zou praten.”",
+     "first": "Zeg: “Mijn toren is gevallen.” Wat zou je tegen een vriend zeggen, en wat tegen jezelf? Schrijf twee goede zinnen op. Lees daarna de situaties op het blad voor, een voor een.",
+     "stuck": "Laat het kind de situatie zelf nazeggen: “Er ging iets mis met …” Zoek dan de zin die daarover gaat en niet over iets anders. Sorry zeggen hoort bij iets wat je een ander deed."
+    }
+   }
+  },
+  "2:reading-feelings-clues": {
+   "say": "“Aan een gezicht kun je soms zien wat iemand voelt. Schrijf het gevoel op dat je op het plaatje ziet. Lees daarna wat er gebeurt en kruis aan hoe het kind zich kan voelen.”",
+   "first": "Kijk samen naar de eerste tekening. Wat doen de wenkbrauwen en de mond? Zeg erbij dat je het nooit helemaal zeker weet, en dat je het dan vraagt. Lees de woorden in het woordvak voor.",
+   "stuck": "Laat het kind naar de mond en de wenkbrauwen wijzen. Gaan ze omhoog of omlaag? Bij opdracht 2 vraag je: “Zou jij dat leuk vinden of niet?”",
+   "byType": {
+    "G2-809": {
+     "say": "“Aan een gezicht kun je soms zien wat iemand voelt. Schrijf het gevoel op dat je op het plaatje ziet. Lees daarna wat er gebeurt en kruis aan hoe het kind zich kan voelen.”",
+     "first": "Kijk samen naar de eerste tekening. Wat doen de wenkbrauwen en de mond? Zeg erbij dat je het nooit helemaal zeker weet, en dat je het dan vraagt. Lees de woorden in het woordvak voor.",
+     "stuck": "Laat het kind naar de mond en de wenkbrauwen wijzen. Gaan ze omhoog of omlaag? Bij opdracht 2 vraag je: “Zou jij dat leuk vinden of niet?”"
+    }
+   }
+  },
+  "2:natural-cultural-landscape": {
+   "say": "“Een wolk is er vanzelf, een fiets is door mensen gemaakt. Kruis bij elk ding aan of mensen het hebben gemaakt: ja of nee. Daarna zoek je waarvoor mensen iets hebben gemaakt.”",
+   "first": "Vraag: “Was dit er al voordat er mensen waren?” Neem een berg en een huis als voorbeeld. Lees de rij op het blad voor en bespreek de eerste drie samen.",
+   "stuck": "Vraag: “Wie heeft dit gemaakt: een mens of niemand?” Bij opdracht 2 zeg je wat het ding doet: houdt het water tegen, brengt het je naar de overkant of pompt het?",
+   "byType": {
+    "G2-753": {
+     "say": "“Een wolk is er vanzelf, een fiets is door mensen gemaakt. Kruis bij elk ding aan of mensen het hebben gemaakt: ja of nee. Daarna zoek je waarvoor mensen iets hebben gemaakt.”",
+     "first": "Vraag: “Was dit er al voordat er mensen waren?” Neem een berg en een huis als voorbeeld. Lees de rij op het blad voor en bespreek de eerste drie samen.",
+     "stuck": "Vraag: “Wie heeft dit gemaakt: een mens of niemand?” Bij opdracht 2 zeg je wat het ding doet: houdt het water tegen, brengt het je naar de overkant of pompt het?"
+    }
+   }
+  },
+  "2:reporting-or-tattling": {
+   "say": "“Sommige dingen kun je zelf oplossen. Bij andere dingen haal je hulp, omdat iemand pijn heeft of bang is. Kruis aan wat hier past. Daarna trek je een lijn naar wat je kunt zeggen.”",
+   "first": "Zeg: “Als iemand gewond raakt of steeds geplaagd wordt, haal je hulp. Als iemand op jouw stoel zit, kun je het zelf zeggen.” Lees de eerste zin voor. Laat vertellen waarom.",
+   "stuck": "Vraag: “Heeft iemand pijn, is iemand in gevaar of stopt het niet?” Eén keer ja is hulp. Twijfel je? Dan haal je hulp.",
+   "byType": {
+    "G2-817": {
+     "say": "“Sommige dingen kun je zelf oplossen. Bij andere dingen haal je hulp, omdat iemand pijn heeft of bang is. Kruis aan wat hier past. Daarna trek je een lijn naar wat je kunt zeggen.”",
+     "first": "Zeg: “Als iemand gewond raakt of steeds geplaagd wordt, haal je hulp. Als iemand op jouw stoel zit, kun je het zelf zeggen.” Lees de eerste zin voor. Laat vertellen waarom.",
+     "stuck": "Vraag: “Heeft iemand pijn, is iemand in gevaar of stopt het niet?” Eén keer ja is hulp. Twijfel je? Dan haal je hulp."
+    }
+   }
+  },
+  "2:dutch-holidays": {
+   "say": "“Dit blad gaat over dagen in het jaar. Schrijf eerst 1 tot en met 5: welke dag komt het eerst in het jaar? Daarna trek je een lijn naar waarom die dag er is.”",
+   "first": "Zeg samen de maanden op en laat bij elke dag van het blad de maand noemen. Welke komt het eerst? Leg een vinger op januari en ga verder. Niemand hoeft te vertellen wat hij thuis viert.",
+   "stuck": "Laat het kind bij elke dag eerst de maand zoeken. Schrijf de maanden als getal op: januari is 1. Dan leg je de getallen op volgorde.",
+   "byType": {
+    "G2-121": {
+     "say": "“Dit blad gaat over dagen in het jaar. Schrijf eerst 1 tot en met 5: welke dag komt het eerst in het jaar? Daarna trek je een lijn naar waarom die dag er is.”",
+     "first": "Zeg samen de maanden op en laat bij elke dag van het blad de maand noemen. Welke komt het eerst? Leg een vinger op januari en ga verder. Niemand hoeft te vertellen wat hij thuis viert.",
+     "stuck": "Laat het kind bij elke dag eerst de maand zoeken. Schrijf de maanden als getal op: januari is 1. Dan leg je de getallen op volgorde."
+    }
+   }
+  },
+  "2:bible-stories-order": {
+   "say": "“Dit is een heel oud verhaal over Noach en een boot vol dieren. Lees het of luister. Daarna schrijf je de volgorde bij de platen en kruis je aan wat er in het verhaal staat.”",
+   "first": "Lees het verhaal langzaam voor. Laat bij elke plaat vertellen wat er gebeurt. Zeg dat mensen dit verhaal al duizenden jaren vertellen en dat het in verschillende geloven voorkomt.",
+   "stuck": "Laat het kind eerst de plaat zoeken waarop de boot nog gebouwd wordt. Vraag dan: “Wat gebeurt er pas als de boot klaar is?” De regenboog komt aan het eind.",
+   "byType": {
+    "G2-750": {
+     "say": "“Dit is een heel oud verhaal over Noach en een boot vol dieren. Lees het of luister. Daarna schrijf je de volgorde bij de platen en kruis je aan wat er in het verhaal staat.”",
+     "first": "Lees het verhaal langzaam voor. Laat bij elke plaat vertellen wat er gebeurt. Zeg dat mensen dit verhaal al duizenden jaren vertellen en dat het in verschillende geloven voorkomt.",
+     "stuck": "Laat het kind eerst de plaat zoeken waarop de boot nog gebouwd wordt. Vraag dan: “Wat gebeurt er pas als de boot klaar is?” De regenboog komt aan het eind."
+    }
+   }
+  },
+  "2:living-around-1900": {
+   "say": "“Lees over een huis van rond 1900. Kijk of de zin klopt met de tekst en trek daarna een lijn van iets van toen naar iets van nu.”",
+   "first": "Lees de tekst voor en laat de kinderen in gedachten de kamer binnenlopen. Hoeveel mensen zijn er? Waar slapen ze? Doe de eerste zin samen en laat aanwijzen waar het staat.",
+   "stuck": "Zoek bij elk ding van vroeger wat je ermee deed: water halen, licht maken, slapen. Zoek dan nu iets waar je hetzelfde mee doet.",
+   "byType": {
+    "G2-119": {
+     "say": "“Lees over een huis van rond 1900. Kijk of de zin klopt met de tekst en trek daarna een lijn van iets van toen naar iets van nu.”",
+     "first": "Lees de tekst voor en laat de kinderen in gedachten de kamer binnenlopen. Hoeveel mensen zijn er? Waar slapen ze? Doe de eerste zin samen en laat aanwijzen waar het staat.",
+     "stuck": "Zoek bij elk ding van vroeger wat je ermee deed: water halen, licht maken, slapen. Zoek dan nu iets waar je hetzelfde mee doet."
+    }
+   }
+  },
+  "2:technology-then-now": {
+   "say": "“Dingen van vroeger hebben vaak een ding van nu dat hetzelfde doet. Trek een lijn van vroeger naar nu. Daarna lees je wat er is veranderd en kruis je het goede antwoord aan.”",
+   "first": "Vraag: “Waarvoor gebruikte je een telefoon met een slinger?” En nu? Noem de dingen aan de linkerkant en laat vertellen waar ze voor waren. Trek de eerste lijn samen.",
+   "stuck": "Vraag: “Ga je ermee ergens heen, praat je ermee, of maakt het warm?” Dan is de goede lijn vaak duidelijk. Bij opdracht 2 lees je alle drie de antwoorden voor.",
+   "byType": {
+    "G2-830": {
+     "say": "“Dingen van vroeger hebben vaak een ding van nu dat hetzelfde doet. Trek een lijn van vroeger naar nu. Daarna lees je wat er is veranderd en kruis je het goede antwoord aan.”",
+     "first": "Vraag: “Waarvoor gebruikte je een telefoon met een slinger?” En nu? Noem de dingen aan de linkerkant en laat vertellen waar ze voor waren. Trek de eerste lijn samen.",
+     "stuck": "Vraag: “Ga je ermee ergens heen, praat je ermee, of maakt het warm?” Dan is de goede lijn vaak duidelijk. Bij opdracht 2 lees je alle drie de antwoorden voor."
+    }
+   }
+  },
+  "2:two-accounts": {
+   "say": "“Twee kinderen waren op dezelfde dag op dezelfde plek, maar ze vertellen iets anders. Lees eerst beide verhalen. Daarna kruis je aan wie wat zegt, of dat ze het allebei zeggen.”",
+   "first": "Lees het verhaal van het eerste kind voor en vraag: “Hoe was de dag volgens hem?” Doe hetzelfde met het tweede verhaal. Zoek dan samen wat ze allebei vertellen.",
+   "stuck": "Leg een blaadje over het tweede verhaal. Staat de zin in het eerste? Draai dan om. Staat hij in allebei, dan kruis je dat aan.",
+   "byType": {
+    "G2-624": {
+     "say": "“Twee kinderen waren op dezelfde dag op dezelfde plek, maar ze vertellen iets anders. Lees eerst beide verhalen. Daarna kruis je aan wie wat zegt, of dat ze het allebei zeggen.”",
+     "first": "Lees het verhaal van het eerste kind voor en vraag: “Hoe was de dag volgens hem?” Doe hetzelfde met het tweede verhaal. Zoek dan samen wat ze allebei vertellen.",
+     "stuck": "Leg een blaadje over het tweede verhaal. Staat de zin in het eerste? Draai dan om. Staat hij in allebei, dan kruis je dat aan."
+    }
+   }
+  },
+  "2:earn-spend-save": {
+   "say": "“Dit is een kasboek: iemand schrijft op welk geld erbij komt en welk geld eraf gaat. Lees de regels en reken uit hoeveel er is. Kruis daarna aan: verdienen, uitgeven of sparen?”",
+   "first": "Lees elke regel van het kasboek samen en laat met een duim omhoog of omlaag zien of er geld bijkomt of afgaat. Doe de eerste berekening op het bord.",
+   "stuck": "Zet achter elke regel een plus of een min. Tel dan van boven naar beneden, één regel per keer. Verdienen is een plus, uitgeven een min en sparen is bewaren.",
+   "byType": {
+    "G2-836": {
+     "say": "“Dit is een kasboek: iemand schrijft op welk geld erbij komt en welk geld eraf gaat. Lees de regels en reken uit hoeveel er is. Kruis daarna aan: verdienen, uitgeven of sparen?”",
+     "first": "Lees elke regel van het kasboek samen en laat met een duim omhoog of omlaag zien of er geld bijkomt of afgaat. Doe de eerste berekening op het bord.",
+     "stuck": "Zet achter elke regel een plus of een min. Tel dan van boven naar beneden, één regel per keer. Verdienen is een plus, uitgeven een min en sparen is bewaren."
+    }
+   }
+  },
+  "2:continents": {
+   "say": "“Dit is een kaart van de hele wereld. Elk werelddeel heeft een nummer. Zoek bij elk nummer de goede naam in het kader en schrijf hem op de lijn met hetzelfde nummer.”",
+   "first": "Lees de zeven namen in het kader samen voor. Wie weet waar Europa ligt? Zoek het nummer dat erbij staat en schrijf de naam op die lijn. Hangt er een wereldkaart in de klas, dan mag iedereen daarop kijken.",
+   "stuck": "Streep elke naam die je gebruikt hebt door in het kader. Begin met wat het kind kent. Een wereldkaart, een atlas of een globe uit de klas helpt bij de laatste.",
+   "byType": {
+    "G2-370": {
+     "say": "“Dit is een kaart van de hele wereld. Elk werelddeel heeft een nummer. Zoek bij elk nummer de goede naam in het kader en schrijf hem op de lijn met hetzelfde nummer.”",
+     "first": "Lees de zeven namen in het kader samen voor. Wie weet waar Europa ligt? Zoek het nummer dat erbij staat en schrijf de naam op die lijn. Hangt er een wereldkaart in de klas, dan mag iedereen daarop kijken.",
+     "stuck": "Streep elke naam die je gebruikt hebt door in het kader. Begin met wat het kind kent. Een wereldkaart, een atlas of een globe uit de klas helpt bij de laatste."
+    }
+   }
+  },
+  "2:community-laws": {
+   "say": "“Sommige regels gelden in de hele buurt of in het hele land. Bij elke regel hoort een reden. Trek een lijn van de regel naar waarom hij er is. Daarna kruis je aan wat waar is.”",
+   "first": "Vraag: “Welke regel geldt op straat en niet alleen in de klas?” Bespreek waarom hij er is. Lees dan de regels van het blad voor en laat iedereen één reden zoeken.",
+   "stuck": "Vraag: “Wat zou er gebeuren als niemand zich hieraan hield?” Dan weet je de reden: het wordt gevaarlijk, vies of te druk.",
+   "byType": {
+    "G2-615": {
+     "say": "“Sommige regels gelden in de hele buurt of in het hele land. Bij elke regel hoort een reden. Trek een lijn van de regel naar waarom hij er is. Daarna kruis je aan wat waar is.”",
+     "first": "Vraag: “Welke regel geldt op straat en niet alleen in de klas?” Bespreek waarom hij er is. Lees dan de regels van het blad voor en laat iedereen één reden zoeken.",
+     "stuck": "Vraag: “Wat zou er gebeuren als niemand zich hieraan hield?” Dan weet je de reden: het wordt gevaarlijk, vies of te druk."
+    }
+   }
+  },
+  "2:class-flea-market": {
+   "say": "“Op dit kleedje staat wat er te koop is en wat het kost. Lees de prijzen en reken uit. Daarna kruis je aan wat een verkoper slim kan doen.”",
+   "first": "Lees de prijzen samen. Reken één ding uit op het bord: je betaalt met tien euro en het kost vier. Hoeveel krijg je terug? Zeg dat je op de vrijmarkt over de prijs mag praten, maar niet hoeft.",
+   "stuck": "Laat het kind eerst de dingen uit de vraag aankruisen op het kleedje. Tel die prijzen op. Bij wisselgeld tel je door vanaf de prijs tot tien.",
+   "byType": {
+    "G2-906": {
+     "say": "“Op dit kleedje staat wat er te koop is en wat het kost. Lees de prijzen en reken uit. Daarna kruis je aan wat een verkoper slim kan doen.”",
+     "first": "Lees de prijzen samen. Reken één ding uit op het bord: je betaalt met tien euro en het kost vier. Hoeveel krijg je terug? Zeg dat je op de vrijmarkt over de prijs mag praten, maar niet hoeft.",
+     "stuck": "Laat het kind eerst de dingen uit de vraag aankruisen op het kleedje. Tel die prijzen op. Bij wisselgeld tel je door vanaf de prijs tot tien."
+    }
+   }
+  },
+  "2:equal-worth": {
+   "say": "“Iedereen is evenveel waard, ook al is iedereen anders. Soms moet je iets aanpassen, zodat iemand kan meedoen. Trek een lijn van het kind naar wat helpt. Lees dan of iets eerlijk is.”",
+   "first": "Vraag: “Iemand heeft een arm in het gips en kan niet schrijven. Hoe doet hij toch mee?” Lees de situaties voor. Kinderen hoeven niets te vertellen over zichzelf of over een klasgenoot.",
+   "stuck": "Vraag: “Wat is hier lastig: horen, zien, lopen of de taal?” Zoek dan de oplossing die daarover gaat. Bij opdracht 2 vraag je: “Mag iedereen meedoen?”",
+   "byType": {
+    "G2-748": {
+     "say": "“Iedereen is evenveel waard, ook al is iedereen anders. Soms moet je iets aanpassen, zodat iemand kan meedoen. Trek een lijn van het kind naar wat helpt. Lees dan of iets eerlijk is.”",
+     "first": "Vraag: “Iemand heeft een arm in het gips en kan niet schrijven. Hoe doet hij toch mee?” Lees de situaties voor. Kinderen hoeven niets te vertellen over zichzelf of over een klasgenoot.",
+     "stuck": "Vraag: “Wat is hier lastig: horen, zien, lopen of de taal?” Zoek dan de oplossing die daarover gaat. Bij opdracht 2 vraag je: “Mag iedereen meedoen?”"
+    }
+   }
+  },
+  "2:safe-by-bus": {
+   "say": "“Een busreis gaat in stappen. Zet de zinnen op volgorde, van wachten tot oversteken. Daarna kruis je aan of iets veilig is in de bus.”",
+   "first": "Vertel zelf hoe je een keer met de bus ging: wachten, instappen, zitten. Lees dan alle zinnen voor. Welke hoort bij het wachten? Daar komt de 1.",
+   "stuck": "Vraag: “Ben je al in de bus of nog op straat?” Verdeel de zinnen in ervoor, erin en erna. Daarna zet je ze op volgorde.",
+   "byType": {
+    "G2-680": {
+     "say": "“Een busreis gaat in stappen. Zet de zinnen op volgorde, van wachten tot oversteken. Daarna kruis je aan of iets veilig is in de bus.”",
+     "first": "Vertel zelf hoe je een keer met de bus ging: wachten, instappen, zitten. Lees dan alle zinnen voor. Welke hoort bij het wachten? Daar komt de 1.",
+     "stuck": "Vraag: “Ben je al in de bus of nog op straat?” Verdeel de zinnen in ervoor, erin en erna. Daarna zet je ze op volgorde."
+    }
+   }
+  },
+  "1:pet-care": {
+   "say": "“Een huisdier heeft elke dag iets van je nodig, en sommige dingen doe je eens per week. Lees wat het is en kruis aan: elke dag of elke week? Kies daarna waar of niet waar.”",
+   "first": "Zoek samen welk dier er bij opdracht 1 staat. Vraag: “Wat heb jij zelf elke dag nodig?” Dat heeft dit dier ook nodig. Een huisdier hebben hoeft niet: iedereen kent wel een dier van iemand anders, of uit een boek.",
+   "stuck": "Vraag: “Wat gebeurt er als je dit een week vergeet?” Krijgt het dier dan honger of dorst, dan doe je het elke dag.",
+   "byType": {
+    "G1-761": {
+     "say": "“Een huisdier heeft elke dag iets van je nodig, en sommige dingen doe je eens per week. Lees wat het is en kruis aan: elke dag of elke week? Kies daarna waar of niet waar.”",
+     "first": "Zoek samen welk dier er bij opdracht 1 staat. Vraag: “Wat heb jij zelf elke dag nodig?” Dat heeft dit dier ook nodig. Een huisdier hebben hoeft niet: iedereen kent wel een dier van iemand anders, of uit een boek.",
+     "stuck": "Vraag: “Wat gebeurt er als je dit een week vergeet?” Krijgt het dier dan honger of dorst, dan doe je het elke dag."
+    }
+   }
+  },
+  "1:jobs-earning-money": {
+   "say": "“Sommige mensen krijgen geld voor hun werk. Een vrijwilliger helpt zonder dat hij er geld voor krijgt. Lees elke zin en kruis aan wat het is. Kijk daarna of de zinnen onderaan kloppen.”",
+   "first": "Schrijf het woord loon op het bord: dat is het geld dat je voor je werk krijgt. Lees de eerste zin voor. Welk stukje vertelt of er geld bij komt? Vraag niet wat iemand thuis voor werk doet.",
+   "stuck": "Laat het kind een streep zetten onder de woorden over geld, zoals loon, verdient of geen geld. Dan weet het welk vakje het is.",
+   "byType": {
+    "G1-667": {
+     "say": "“Sommige mensen krijgen geld voor hun werk. Een vrijwilliger helpt zonder dat hij er geld voor krijgt. Lees elke zin en kruis aan wat het is. Kijk daarna of de zinnen onderaan kloppen.”",
+     "first": "Schrijf het woord loon op het bord: dat is het geld dat je voor je werk krijgt. Lees de eerste zin voor. Welk stukje vertelt of er geld bij komt? Vraag niet wat iemand thuis voor werk doet.",
+     "stuck": "Laat het kind een streep zetten onder de woorden over geld, zoals loon, verdient of geen geld. Dan weet het welk vakje het is."
+    }
+   }
+  },
+  "1:many-jobs-one-good": {
+   "say": "“Voordat een brood in de winkel ligt, hebben veel mensen eraan gewerkt. De plaatjes staan door elkaar. Schrijf 1 bij wie het eerst werkt en ga door tot en met 5. Lees dan de vraag en kruis aan.”",
+   "first": "Vraag: “Waar is brood van gemaakt?” Van meel, en meel komt van graan. Noem de vijf mensen op het blad: de boer, de molenaar, de bakker, de chauffeur en de kassière. Zoek samen wie het graan als eerste in handen heeft.",
+   "stuck": "Vraag bij twee plaatjes: “Kan de een al beginnen als de ander nog niet klaar is?” Zonder meel kan niemand bakken.",
+   "byType": {
+    "G1-855": {
+     "say": "“Voordat een brood in de winkel ligt, hebben veel mensen eraan gewerkt. De plaatjes staan door elkaar. Schrijf 1 bij wie het eerst werkt en ga door tot en met 5. Lees dan de vraag en kruis aan.”",
+     "first": "Vraag: “Waar is brood van gemaakt?” Van meel, en meel komt van graan. Noem de vijf mensen op het blad: de boer, de molenaar, de bakker, de chauffeur en de kassière. Zoek samen wie het graan als eerste in handen heeft.",
+     "stuck": "Vraag bij twee plaatjes: “Kan de een al beginnen als de ander nog niet klaar is?” Zonder meel kan niemand bakken."
+    }
+   }
+  },
+  "2:ad-detective": {
+   "say": "“Reclame wil dat je iets koopt. Kruis eerst aan wat reclame is en wat niet. Daarna word je detective: welke truc gebruikt de reclame, en waarom werkt die?”",
+   "first": "Vraag: “Wie betaalt hiervoor, en wat wil hij dat jij doet?” Doe de eerste zin samen. Lees bij opdracht 2 alle trucs aan de linkerkant voor en laat bij de eerste twee kinderen vertellen wat zij erbij voelen.",
+   "stuck": "Laat het kind doen alsof het de reclame zelf hoort. Wil het dan opschieten, erbij horen, of blijft er iets in zijn hoofd hangen? Zoek de zin die dat zegt.",
+   "byType": {
+    "G2-677": {
+     "say": "“Reclame wil dat je iets koopt. Kruis eerst aan wat reclame is en wat niet. Daarna word je detective: welke truc gebruikt de reclame, en waarom werkt die?”",
+     "first": "Vraag: “Wie betaalt hiervoor, en wat wil hij dat jij doet?” Doe de eerste zin samen. Lees bij opdracht 2 alle trucs aan de linkerkant voor en laat bij de eerste twee kinderen vertellen wat zij erbij voelen.",
+     "stuck": "Laat het kind doen alsof het de reclame zelf hoort. Wil het dan opschieten, erbij horen, of blijft er iets in zijn hoofd hangen? Zoek de zin die dat zegt."
+    }
+   }
+  },
+  "2:changes-cannot-undo": {
+   "say": "“Sommige veranderingen kun je terugdraaien, andere blijven voor altijd. Kruis aan: kan het terug of niet? Bij opdracht 2 zoek je hoe je het weer krijgt zoals het was.”",
+   "first": "Vouw een kladblaadje dubbel en weer open: dat kan terug. Scheur er een stukje af: en nu? Lees dan de plaatjes van opdracht 1 voor. Steek zelf niets aan en verwarm niets.",
+   "stuck": "Vraag: “Is het nog steeds hetzelfde spul, of is het iets nieuws geworden?” Is er iets nieuws, zoals as, dan kan het niet meer terug.",
+   "byType": {
+    "G2-597": {
+     "say": "“Sommige veranderingen kun je terugdraaien, andere blijven voor altijd. Kruis aan: kan het terug of niet? Bij opdracht 2 zoek je hoe je het weer krijgt zoals het was.”",
+     "first": "Vouw een kladblaadje dubbel en weer open: dat kan terug. Scheur er een stukje af: en nu? Lees dan de plaatjes van opdracht 1 voor. Steek zelf niets aan en verwarm niets.",
+     "stuck": "Vraag: “Is het nog steeds hetzelfde spul, of is het iets nieuws geworden?” Is er iets nieuws, zoals as, dan kan het niet meer terug."
+    }
+   }
+  },
+  "2:day-and-night": {
+   "say": "“Op de tekening zie je de aarde en waar de zon staat. Bij elke stip hoort een nummer. Is het daar dag of nacht? Zoek het nummer in de tabel en omcirkel het goede woord.”",
+   "first": "Zoek eerst samen de zon. Welke helft van de aarde krijgt licht? Laat iedereen die helft met een vinger volgen. Kijk dan aan welke kant nummer 1 staat en omcirkel samen het antwoord.",
+   "stuck": "Leg een potlood tussen de lichte en de donkere helft. Staat het nummer aan de kant van de zon? Dan is het daar dag.",
+   "byType": {
+    "G2-368": {
+     "say": "“Op de tekening zie je de aarde en waar de zon staat. Bij elke stip hoort een nummer. Is het daar dag of nacht? Zoek het nummer in de tabel en omcirkel het goede woord.”",
+     "first": "Zoek eerst samen de zon. Welke helft van de aarde krijgt licht? Laat iedereen die helft met een vinger volgen. Kijk dan aan welke kant nummer 1 staat en omcirkel samen het antwoord.",
+     "stuck": "Leg een potlood tussen de lichte en de donkere helft. Staat het nummer aan de kant van de zon? Dan is het daar dag."
+    }
+   }
+  },
+  "2:money-then-now": {
+   "say": "“Hoe betaalden mensen vroeger, en hoe doen we dat nu? Zet de plaatjes op volgorde: 1 is het langst geleden. Beantwoord daarna de vraag en vul de woorden in.”",
+   "first": "Speel eerst een ruil: een kind heeft in gedachten een appel en wil een pen. Wanneer lukt dat? Bekijk dan de plaatjes en zoek samen wat het langst geleden is. Lees de woorden in het kader voor. Eén woord past nergens.",
+   "stuck": "Vraag bij twee plaatjes: “Welke van de twee doen wij nu nog?” Die hoort achteraan. Vertel zo nodig dat opa’s en oma’s nog met guldens hebben betaald.",
+   "byType": {
+    "G2-754": {
+     "say": "“Hoe betaalden mensen vroeger, en hoe doen we dat nu? Zet de plaatjes op volgorde: 1 is het langst geleden. Beantwoord daarna de vraag en vul de woorden in.”",
+     "first": "Speel eerst een ruil: een kind heeft in gedachten een appel en wil een pen. Wanneer lukt dat? Bekijk dan de plaatjes en zoek samen wat het langst geleden is. Lees de woorden in het kader voor. Eén woord past nergens.",
+     "stuck": "Vraag bij twee plaatjes: “Welke van de twee doen wij nu nog?” Die hoort achteraan. Vertel zo nodig dat opa’s en oma’s nog met guldens hebben betaald."
+    }
+   }
+  },
+  "2:nutrients-and-healthier-choices": {
+   "say": "“Je lijf haalt uit elk eten iets anders. Trek een lijn van het eten of drinken naar wat je lijf eruit haalt. Lees daarna de zinnen en kruis aan: waar of niet waar?”",
+   "first": "Leg twee woorden uit: energie heb je nodig om te rennen en te denken, vitamines helpen je lijf om gezond te blijven. Lees beide kanten van opdracht 1 voor. Praat over het eten op het blad, niet over wat kinderen zelf bij zich hebben.",
+   "stuck": "Begin met wat het kind zeker weet. Wat verlies je als je zweet, en wat vult dat weer aan? Streep die zin door en kijk wat er overblijft.",
+   "byType": {
+    "G2-803": {
+     "say": "“Je lijf haalt uit elk eten iets anders. Trek een lijn van het eten of drinken naar wat je lijf eruit haalt. Lees daarna de zinnen en kruis aan: waar of niet waar?”",
+     "first": "Leg twee woorden uit: energie heb je nodig om te rennen en te denken, vitamines helpen je lijf om gezond te blijven. Lees beide kanten van opdracht 1 voor. Praat over het eten op het blad, niet over wat kinderen zelf bij zich hebben.",
+     "stuck": "Begin met wat het kind zeker weet. Wat verlies je als je zweet, en wat vult dat weer aan? Streep die zin door en kijk wat er overblijft."
+    }
+   }
+  },
+  "2:religions-symbols-places": {
+   "say": "“Mensen met een geloof hebben vaak een gebouw waar ze samenkomen. Lees de zin en trek een lijn naar het gebouw dat erbij past. Kruis daarna aan wat waar is.”",
+   "first": "Lees de vier gebouwen voor: kerk, moskee, synagoge, tempel. Lees dan de zinnen en zoek samen het woord dat helpt, zoals de naam van een boek of van een groep mensen. Vraag niet wat kinderen zelf geloven; wie iets wil vertellen, mag dat.",
+   "stuck": "Schrijf voor het kind drie paren op een kladblaadje: christenen en Bijbel, moslims en Koran, joden en Thora. Zoek daarna de gebouwen erbij; het laatste blijft vanzelf over.",
+   "byType": {
+    "G2-751": {
+     "say": "“Mensen met een geloof hebben vaak een gebouw waar ze samenkomen. Lees de zin en trek een lijn naar het gebouw dat erbij past. Kruis daarna aan wat waar is.”",
+     "first": "Lees de vier gebouwen voor: kerk, moskee, synagoge, tempel. Lees dan de zinnen en zoek samen het woord dat helpt, zoals de naam van een boek of van een groep mensen. Vraag niet wat kinderen zelf geloven; wie iets wil vertellen, mag dat.",
+     "stuck": "Schrijf voor het kind drie paren op een kladblaadje: christenen en Bijbel, moslims en Koran, joden en Thora. Zoek daarna de gebouwen erbij; het laatste blijft vanzelf over."
+    }
+   }
+  },
+  "1:picture-analogies": {
+   "say": "“Kijk naar de eerste twee plaatjes: wat is er veranderd? Bij het volgende paar moet precies hetzelfde gebeuren. Zoek welk plaatje erbij past.”",
+   "first": "Doe het eerste paar samen. Laat een kind in één zin zeggen wat er verandert, bijvoorbeeld van groot naar klein. Zoek dan het antwoord bij het tweede paar.",
+   "stuck": "Leg een blaadje over het tweede paar en vraag: “Wat is er tussen deze twee anders?” Doe daarna hetzelfde bij het tweede paar.",
+   "byType": {
+    "G1-157": {
+     "say": "“Kijk naar de eerste twee plaatjes: wat is er veranderd? Bij het volgende paar moet precies hetzelfde gebeuren. Zoek welk plaatje erbij past.”",
+     "first": "Doe het eerste paar samen. Laat een kind in één zin zeggen wat er verandert, bijvoorbeeld van groot naar klein. Zoek dan het antwoord bij het tweede paar.",
+     "stuck": "Leg een blaadje over het tweede paar en vraag: “Wat is er tussen deze twee anders?” Doe daarna hetzelfde bij het tweede paar."
     }
    }
   }

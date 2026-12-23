@@ -228,7 +228,9 @@ function makeReaderBook(cfg) {
     // (no 2026-12-23) seoNameFrom: { stage, text }: from that steg on the book has another name ("lydrett" is true to steg 8 only)
     seoName: (title, loc) => {
       const own = cfg.i18n[loc] || cfg.i18n.en, late = own.seoNameFrom, b = late && booksOf(loc).find((x) => x.series === 'first' && x.title === title);
-      return ((b && b.stage >= late.stage ? late.text.replace('{N}', b.stage) : own.seoName) || '{T}').replace('{T}', title);
+      const text = (b && b.stage >= late.stage ? late.text.replace('{N}', b.stage) : own.seoName) || '{T}';
+      // a title with its own end mark takes no colon after it: "Hvilket tre er jeg? Småbok med bilder", not "jeg?: småbok" (2026-12-23)
+      return (/[?!…]$/.test(title) ? text.replace(/^\{T\}: (.)/, (m, c) => '{T} ' + c.toUpperCase()) : text).replace('{T}', title);
     },
 
     build({ locale, unit }, ctx) {

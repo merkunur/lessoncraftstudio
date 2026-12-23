@@ -13,7 +13,7 @@
    "pack": {
     "slug": "invalles-rekenen-groep-3-begin-van-het-schooljaar",
     "title": "Invalles rekenen, groep 3: begin van het schooljaar",
-    "src": "/teaching-looks/nl/g1-pack.f9b091fb.webp",
+    "src": "/teaching-looks/nl/g1-pack.089592df.webp",
     "width": 640,
     "height": 906
    },
@@ -30,6 +30,13 @@
     "src": "/teaching-looks/nl/g1-check.80a89073.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kerndoelen-rekenen-groep-2-3-4-5",
+    "title": "Kerndoelen rekenen 2026: onze lessen voor groep 2 t/m 5 per kerndoel",
+    "src": "/teaching-looks/nl/standards-kerndoelen-rekenen-groep-2-3-4-5.f41c9cd7.webp",
+    "width": 640,
+    "height": 828
    }
   },
   "2": {
@@ -43,14 +50,14 @@
    "pack": {
     "slug": "invalles-rekenen-groep-4-begin-van-het-schooljaar",
     "title": "Invalles rekenen, groep 4: begin van het schooljaar",
-    "src": "/teaching-looks/nl/g2-pack.2f50839a.webp",
+    "src": "/teaching-looks/nl/g2-pack.5ebc788b.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "jaarplanning-rekenen-groep-4",
     "title": "Rekenen groep 4: jaarplanning voor 40 weken",
-    "src": "/teaching-looks/nl/g2-plan.3b830ec0.webp",
+    "src": "/teaching-looks/nl/g2-plan.64913b38.webp",
     "width": 640,
     "height": 906
    },
@@ -60,6 +67,13 @@
     "src": "/teaching-looks/nl/g2-check.a3d23327.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kerndoelen-rekenen-groep-2-3-4-5",
+    "title": "Kerndoelen rekenen 2026: onze lessen voor groep 2 t/m 5 per kerndoel",
+    "src": "/teaching-looks/nl/standards-kerndoelen-rekenen-groep-2-3-4-5.f41c9cd7.webp",
+    "width": 640,
+    "height": 828
    }
   },
   "3": {
@@ -90,36 +104,66 @@
     "src": "/teaching-looks/nl/g3-check.0c1c5c78.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "kerndoelen-rekenen-groep-2-3-4-5",
+    "title": "Kerndoelen rekenen 2026: onze lessen voor groep 2 t/m 5 per kerndoel",
+    "src": "/teaching-looks/nl/standards-kerndoelen-rekenen-groep-2-3-4-5.f41c9cd7.webp",
+    "width": 640,
+    "height": 828
+   }
+  },
+  "P": {
+   "unit": {
+    "slug": "welkom-in-de-groep-peuters-kleuters",
+    "title": "Welkom in de groep",
+    "src": "/teaching-looks/nl/gp-unit.a5815dba.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "jaarplan-themas-peuters-groep-1",
+    "title": "Het themajaar voor peuters en groep 1",
+    "src": "/teaching-looks/nl/gp-plan.864f56f4.webp",
+    "width": 640,
+    "height": 906
    }
   },
   "K": {
    "unit": {
     "slug": "plaats-en-richting-groep-2",
     "title": "Plaats en richting",
-    "src": "/teaching-looks/nl/gk-unit.5c147791.webp",
+    "src": "/teaching-looks/nl/gk-unit.aa8dab4a.webp",
     "width": 640,
     "height": 906
    },
    "pack": {
     "slug": "invalles-rekenen-groep-2-begin-van-het-schooljaar",
     "title": "Invalles rekenen, groep 2: begin van het schooljaar",
-    "src": "/teaching-looks/nl/gk-pack.d93172ef.webp",
+    "src": "/teaching-looks/nl/gk-pack.20f1d9d2.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "jaarplanning-rekenen-groep-2",
     "title": "Rekenen groep 2: jaarplanning voor 40 weken",
-    "src": "/teaching-looks/nl/gk-plan.56bebe6a.webp",
+    "src": "/teaching-looks/nl/gk-plan.162e3460.webp",
     "width": 640,
     "height": 906
    },
    "check": {
     "slug": "plaats-en-richting-groep-2",
     "title": "Plaats en richting",
-    "src": "/teaching-looks/nl/gk-check.a8677958.webp",
+    "src": "/teaching-looks/nl/gk-check.ada05d0f.webp",
     "width": 640,
     "height": 906
+   },
+   "standards": {
+    "slug": "rekendoelen-kleuters-groep-1-2",
+    "title": "Rekendoelen voor kleuters: de doelen van SLO met onze lessen",
+    "src": "/teaching-looks/nl/standards-rekendoelen-kleuters-groep-1-2.9c0b84ba.webp",
+    "width": 640,
+    "height": 828
    }
   }
  }

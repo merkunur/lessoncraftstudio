@@ -18538,6 +18538,42 @@
   "1:numbers-in-play-nature-music": {
    "none": "counting small sets of the surroundings belongs to the programme of the maternelle",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "ST.CP.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "QM.2.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:constitution-day": {
+   "none": "no goal of the French programmes registered here asks for the national day of Norway",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:school-day-and-sfo": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:looking-forward-to-school": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:goodbye-kindergarten": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

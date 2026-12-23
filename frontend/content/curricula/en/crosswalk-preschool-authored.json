@@ -1396,6 +1396,33 @@
     }
    ],
    "why": "The child says what happens next, matches an act to its consequence, puts pictures in order and makes a choice of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours what it looks forward to and what it wonders about, and draws a question or a greeting for the school. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

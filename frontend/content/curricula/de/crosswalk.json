@@ -10185,6 +10185,17 @@
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -11146,6 +11157,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:five-senses": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
@@ -12874,6 +12896,21 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:constitution-day": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the national day of Norway",
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:community-helpers": {
    "rows": [
@@ -16124,6 +16161,33 @@
     {
      "id": "GR.3.2.2.2",
      "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares",
      "grade": "P"
     }
    ],

@@ -7,8 +7,7 @@
 'use strict';
 const { LN } = require('./su-de-3d-banks.js');
 const TYPES = {};
-for (const f of ['./su-de-3d-p1.js', './su-de-3d-p2.js', './su-de-3d-p3.js', './su-de-3d-p4.js']) {
-  let m; try { m = require(f); } catch (e) { if (e.code === 'MODULE_NOT_FOUND' && String(e.message).includes(f.slice(2))) continue; throw e; }
+for (const m of [require('./su-de-3d-p1.js'), require('./su-de-3d-p2.js'), require('./su-de-3d-p3.js'), require('./su-de-3d-p4.js')]) {   // named one by one: the makers bundle this file
   for (const [k, v] of Object.entries(m.TYPES)) {
     if (TYPES[k]) throw new Error('su-de-3d: mode twice ' + k);
     if (v.lpKey && !v.lp) v.lp = LN(v.lpKey).replace(/^Lehrplanbezug:\s*/, '');

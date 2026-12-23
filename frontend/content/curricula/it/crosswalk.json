@@ -6859,6 +6859,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -7397,6 +7412,21 @@
   },
   "P:forest-bingo": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:five-senses": {
@@ -9517,6 +9547,20 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:constitution-day": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the national day of Norway",
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:community-helpers": {
@@ -12767,6 +12811,20 @@
      "id": "TEC.5.8",
      "rel": "prepares",
      "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:looking-forward-to-school": {
+   "none": "no goal of the Italian Indicazioni registered here asks for expectations of school before the first day",
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "STO.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"

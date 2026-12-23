@@ -188,7 +188,7 @@ const FRAMES = {
         "{name} heeft {n1} {noun}. {name} krijgt er nog {n2} bij. Hoeveel {noun} heeft {name} nu?",
         "{name} ziet {n1} {noun}. Dan ziet {name} nog {n2} {noun}. Hoeveel {noun} ziet {name} in totaal?",
         "{name} vindt {n1} {noun}. Daarna vindt {name} nog {n2} {noun}. Hoeveel {noun} vindt {name} bij elkaar?",
-        "{name} telt {n1} {noun}. Even later telt {name} nog {n2} {noun}. Hoeveel {noun} zijn dat samen?"
+        "{name} telt {n1} {noun}. Daarna telt {name} nog {n2} andere {noun}. Hoeveel {noun} zijn dat samen?"
       ],
       "sub": [
         "{name} heeft {n1} {noun}. {name} geeft {n2} {noun} weg. Hoeveel {noun} heeft {name} nog over?",

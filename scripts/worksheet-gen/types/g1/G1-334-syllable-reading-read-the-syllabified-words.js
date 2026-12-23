@@ -15,4 +15,10 @@ module.exports = {
   difficulty: { 1: { ...D, lines: 4, distractors: 1, maxCount: 2, minThree: 0, rowH: 146, wordFont: 36 }, 2: D, 3: { ...D, lines: 7, distractors: 3, maxCount: 4, minThree: 2, rowH: 80 } },
   i18n: { en: { title: "Read the Syllables, Find the Picture", instruction: "Read each word syllable by syllable. Find its picture in the bank at the top and write the picture's number in the box." } },
   unitAxis: {"applicable":false},
+  // English (queue 2026-12-14): the page belongs to the Grade 1 unit on two-syllable words (RF.1.3.e), so the core page
+  // prints two-syllable words only; three-syllable words stay on level 3. Every other language keeps its build.
+  build(args, ctx) {
+    const en = args.locale === 'en' && Number(args.difficulty) === 2;
+    return base.build.call(en ? { ...this, difficulty: { ...this.difficulty, 2: { ...D, maxCount: 2, minThree: 0 } } } : this, args, ctx);
+  },
 };

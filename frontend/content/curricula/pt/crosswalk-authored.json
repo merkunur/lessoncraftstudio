@@ -13947,6 +13947,66 @@
    ],
    "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "EF03GE05",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "EF03CI05",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child marks what belongs to 17 May, colours the flag, counts things in the parade and draws itself in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "EF02HI06",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what belongs to lessons and what to the after-school programme and puts the school day in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours what it looks forward to and what it wonders about, and draws a question or a greeting for the school. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words.",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

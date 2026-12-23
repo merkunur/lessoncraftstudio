@@ -12434,11 +12434,53 @@
    "skill": "Find and count numbers in play, nature, handicraft, music, rhythms and tales, and find the same number in different things"
   },
   {
+   "tp": "K:fish-to-table",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:fish-to-table",
+   "skill": "Follow a fish from the sea to the plate, put the steps in order and tell what is made from fish"
+  },
+  {
+   "tp": "K:human-life-cycle",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:human-life-cycle",
+   "skill": "Put the stages of a human life in order, from baby to old age, and tell what somebody can do at each age"
+  },
+  {
    "tp": "K:emergency-numbers",
    "grade": "K",
    "strand": "Social Studies",
    "code": "READINESS:emergency-numbers",
    "skill": "Know the Norwegian emergency numbers 110, 112 and 113 and what to say when calling for help"
+  },
+  {
+   "tp": "K:constitution-day",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:constitution-day",
+   "skill": "Tell what happens on 17 May, recognise the flag and count things in the children’s parade"
+  },
+  {
+   "tp": "K:school-day-and-sfo",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:school-day-and-sfo",
+   "skill": "Tell what happens in lessons, what happens in the after-school programme and in which order the day goes"
+  },
+  {
+   "tp": "K:looking-forward-to-school",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:looking-forward-to-school",
+   "skill": "Tell what one looks forward to at school and ask a question about it"
+  },
+  {
+   "tp": "K:goodbye-kindergarten",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:goodbye-kindergarten",
+   "skill": "Remember the time in kindergarten, tell about it and say goodbye in a good way"
   }
  ]
 }

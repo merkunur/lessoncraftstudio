@@ -15,11 +15,12 @@
     "snow": "Quel jour neige-t-il ?",
     "rainbow": "Quel jour voit-on un arc-en-ciel ?"
   },
+  "multiWord": true,
   "cycleLabels": {
     "evaporation": "évaporation",
     "condensation": "condensation",
     "precipitation": "précipitations",
-    "collection": "collecte"
+    "collection": "retour à la mer"
   },
   "bandWords": {
     "cold": "froid",

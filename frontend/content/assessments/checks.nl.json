@@ -2969,7 +2969,7 @@
        "6831474346ea61dd"
       ],
       [
-       "fe3456a42574d9e7",
+       "6c75baab64ab294d",
        "9d7ea66a962120c8"
       ],
       [
@@ -3418,7 +3418,8 @@
     5,
     6,
     8,
-    10
+    10,
+    11
    ],
    "forms": {
     "A": {
@@ -4453,7 +4454,7 @@
        "fcc6d02e0f1f3d35"
       ],
       [
-       "c73a82570b7b9c8b"
+       "3cbed79295af73ce"
       ]
      ],
      "pos": [
@@ -4709,7 +4710,8 @@
     2,
     5,
     7,
-    8
+    8,
+    9
    ],
    "forms": {
     "A": {
@@ -14928,7 +14930,8 @@
     }
    ],
    "notCovered": [
-    2
+    2,
+    6
    ],
    "forms": {
     "A": {
@@ -21509,7 +21512,9 @@
     }
    ],
    "notCovered": [
-    4
+    4,
+    5,
+    6
    ],
    "forms": {
     "A": {
@@ -21571,25 +21576,25 @@
      "pages": 2,
      "cards": [
       [
-       "fd0d0e9cc6ba06a7",
-       "6f18dab45b5e208a"
+       "6f18dab45b5e208a",
+       "fd0d0e9cc6ba06a7"
       ],
       [
-       "89bd8f0b15226bc0",
-       "c002e3316b073774"
+       "c002e3316b073774",
+       "89bd8f0b15226bc0"
       ],
       [
-       "0d7faaafa1856c07"
+       "e8b70f27db24f501"
       ]
      ],
      "pos": [
       [
-       1,
-       0
+       0,
+       1
       ],
       [
-       1,
-       0
+       0,
+       1
       ],
       [
        2
@@ -21760,6 +21765,4653 @@
    }
   },
   {
+   "unit": "nl1-nt-dieren-dichtbij",
+   "slug": "dieren-dichtbij-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Zorgen voor een huisdier",
+     "type": "G1-761",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Wat zegt de hond? Wat zegt de kat?",
+     "type": "G1-768",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Haren, veren, schubben: wie heeft wat?",
+     "type": "G1-201",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Waar leven de dieren?",
+     "type": "G1-202",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Wat eten de dieren en wat hebben ze nodig?",
+     "type": "G1-206",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Wat krijgen we van dieren? Melk, ei, wol, honing",
+     "type": "G1-751",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8bf4461f8cc27fd5",
+       "867b18d89d32a60d"
+      ],
+      [
+       "c5006a0eb9b3725b",
+       "8491d9585cbde09d"
+      ],
+      [
+       "46b0a68538ce4ad3",
+       "3d3ddd04fb180367"
+      ],
+      [
+       "446d7aed1c405cd6",
+       "aa16466fbde5a786"
+      ],
+      [
+       "9bd928935d26d91e",
+       "690994d7907f6b94"
+      ],
+      [
+       "3a77c7eb30df465d",
+       "bfc105239b93d81d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3926f2d0a07403f1",
+       "e409c90521bf3ed4"
+      ],
+      [
+       "a3f0000a12d10e7f",
+       "1972288a3ad4d856"
+      ],
+      [
+       "3799c7392bc42cce",
+       "ffd27693255f1821"
+      ],
+      [
+       "9f66cbe7f7959853",
+       "fcf66529b5e01130"
+      ],
+      [
+       "7aeb7d5b522a43f1",
+       "5e3680cfb067541d"
+      ],
+      [
+       "f8f1e01a4cee7289",
+       "334c74b0501c228b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-het-bos-in-de-herfst",
+   "slug": "het-bos-in-de-herfst-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De boom: wortels, stam, takken en kroon",
+     "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Eikel, kastanje, beukennootje: van welke boom?",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Naaldbomen: spar, den en lariks",
+     "type": "G1-951",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Paddenstoelen: kijken mag, eten niet",
+     "type": "G1-769",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Wat is er wanneer rijp? De oogstkalender",
+     "type": "G1-763",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Dieren in de winter: slapen, blijven of vertrekken",
+     "type": "G1-753",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0fd63a7ce1231542",
+       "00b0e169a640d8b5"
+      ],
+      [
+       "967f8298ffd543d3",
+       "f00f64b12f45639b"
+      ],
+      [
+       "1493e493a678dc9e",
+       "3808d125c1b8867c"
+      ],
+      [
+       "249bc70d8392dc89",
+       "c10a307e920bd635"
+      ],
+      [
+       "b6d7a2edfdce1954",
+       "63a16045778824df"
+      ],
+      [
+       "c37eec15f720db8e",
+       "c764c52eddf22e82"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "19fad4724407174a",
+       "94a06637597f9266"
+      ],
+      [
+       "6d9630be62a5fe03",
+       "b8a04ad484356425"
+      ],
+      [
+       "d571c058d5b511db",
+       "7af65089d49f13ca"
+      ],
+      [
+       "f36a0bfdfe080324",
+       "ead96e026ff439b0"
+      ],
+      [
+       "264dfc80f7023990",
+       "9d6fccaa46e8a475"
+      ],
+      [
+       "54b7c08864f754eb",
+       "9a0e29f5e2446393"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-licht-en-schaduw",
+   "slug": "licht-spiegels-en-schaduw-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De kijkdoos: kun je iets zien zonder licht?",
+     "type": "G1-629",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Gaat het licht erdoor?",
+     "type": "G1-630",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Een spiegel kaatst het licht terug",
+     "type": "G1-631",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Een bericht seinen met de zaklamp",
+     "type": "G1-633",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Lampen helpen ons: van kaars tot vuurtoren",
+     "type": "G1-870",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fcc8efb46ec75ae1",
+       "63a5b6d361c3f22f"
+      ],
+      [
+       "990e7bbc70aa2382",
+       "efab4c3e8ed46cb2"
+      ],
+      [
+       "cd567473ca793d4d",
+       "788d6be7ae0e047f"
+      ],
+      [
+       "b91544b405a92a78",
+       "1e2d36a58d82e9d6"
+      ],
+      [
+       "4a630e81b1c0b6a4",
+       "b286538a6b6b1d2f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "016df05740969586",
+       "4a074608404d12bc"
+      ],
+      [
+       "83cd23f5539baba9",
+       "afd59d6e709f9dcb"
+      ],
+      [
+       "6f9b1f07b0d64cb9",
+       "7d578a8d3cb5c794"
+      ],
+      [
+       "7cb41584fe519aa3",
+       "6340a10d0993a034"
+      ],
+      [
+       "9273d4cc6c955a0b",
+       "1f0b3a781f0ef6e4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-geluid",
+   "slug": "geluid-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Geluid trilt: voel je het?",
+     "type": "G1-626",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Geluid laat dingen bewegen",
+     "type": "G1-627",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "De bekertelefoon",
+     "type": "G1-628",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Blazen en fluiten: geluid met lucht",
+     "type": "G1-161",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Hard en zacht: pas op je oren",
+     "type": "G2-859",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "12aea11ce8a13a2c",
+       "8082f22487d7203f"
+      ],
+      [
+       "c3a7cb4b857f9f94",
+       "2c978109d3934c20"
+      ],
+      [
+       "5c74db4d5d718656",
+       "6253386743ecee26"
+      ],
+      [
+       "39ef2777c8324c6e",
+       "98e9dc7589fb24c1"
+      ],
+      [
+       "e6c8968ecc079636",
+       "4cc96bcb288a3d6a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "16f1f7ed1dd524ff",
+       "ff97e41d7fbdbead"
+      ],
+      [
+       "574f7d02be2be9f2",
+       "3743cee6a57ecc1a"
+      ],
+      [
+       "97fd782ca8d5c190",
+       "e5134f3d2d1e2a98"
+      ],
+      [
+       "eb9716908c586fc2",
+       "0c0405fd09af13fa"
+      ],
+      [
+       "46ef95c22b2361dd",
+       "d12d13e4d6f78b77"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-winter-weer-en-vogels",
+   "slug": "winter-weer-en-vogels-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Weerwoorden en het weerbericht van de week",
+     "type": "G1-362",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sporen: wie liep hier?",
+     "type": "G1-772",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Trekvogels en standvogels",
+     "type": "G1-952",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Het weer door het jaar",
+     "type": "G1-162",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vogels tellen bij de voederplank",
+     "type": "G1-957",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a7a338664a5744d3",
+       "7dd998025219728c"
+      ],
+      [
+       "02f6c945979f3b69",
+       "68d52e7030d58d9b"
+      ],
+      [
+       "c393a66b05fac0d3",
+       "d3d48fd24b0698cc"
+      ],
+      [
+       "297b812b3aa98b11",
+       "6f6610f29ecbbbcf"
+      ],
+      [
+       "176bd4f78608d636",
+       "7f44a95d45d87ded"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8be81fa93014eacb",
+       "d2a6618c4485543a"
+      ],
+      [
+       "7a50cacd8f3f8529",
+       "fced16355a6357b0"
+      ],
+      [
+       "a4e693709d6c3e81",
+       "05185cbb7248f36a"
+      ],
+      [
+       "126d00b8ba5a67db",
+       "c8c8f940839ae846"
+      ],
+      [
+       "7264f63d502782bd",
+       "99a038dcfd10f897"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-lichaam-en-gezond-eten",
+   "slug": "lichaam-zintuigen-gezond-eten-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De delen van mijn lichaam schrijven",
+     "type": "G1-356",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Met welk zintuig merk je het?",
+     "type": "G1-357",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Zuinig op je ogen en oren",
+     "type": "G2-884",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Tandenpoetsen: binnenkant, buitenkant, bovenkant",
+     "type": "G1-752",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 9,
+     "title": "Zo stop je bacteriën: mijn gewoonteweek",
+     "type": "G1-404",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 10,
+     "title": "De Schijf van Vijf",
+     "type": "G1-930",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 11,
+     "title": "Hoeveel suiker zit erin?",
+     "type": "G1-833",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "62227b3b653bdc64",
+       "2dd06f936fff2b2b"
+      ],
+      [
+       "c938c0f9e64a118d",
+       "4fefff9d2ce46a15"
+      ],
+      [
+       "c623e5945d922486",
+       "f4a115e478c083c2"
+      ],
+      [
+       "31c118342d1b444b",
+       "c4ff8c9eca878f85"
+      ],
+      [
+       "f1d9b0719702db6f",
+       "53a0b18a10712b23"
+      ],
+      [
+       "b3b70ddb8494ecdb",
+       "425e01d235630cab"
+      ],
+      [
+       "06b2653b8b2caa02",
+       "a15310565a241fb3"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5c19a2d2c8ea3861",
+       "fc25e7d4692c7203"
+      ],
+      [
+       "2b6697a4dbf21e3b",
+       "dfd1278e68c1a7ad"
+      ],
+      [
+       "7cf358716c62b632",
+       "d1e47e15b81500c8"
+      ],
+      [
+       "02634b1edafd14f2",
+       "66976a376628d494"
+      ],
+      [
+       "9d24d93fa70a278d",
+       "98d4945f12c8d19f"
+      ],
+      [
+       "3d834352a9046be5",
+       "a206981d60c1a40c"
+      ],
+      [
+       "5bf42cbd33b81bdd",
+       "5803c8f48c3b4a6d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-bol-zaad-bloem",
+   "slug": "van-bol-en-zaad-tot-bloem-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sneeuwklokje, krokus, narcis: voorjaarsbloemen",
+     "type": "G1-765",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "De delen van een plant",
+     "type": "G1-376",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Zaaien en planten: de stappen en het gereedschap",
+     "type": "G1-955",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Van bol tot tulp",
+     "type": "G1-931",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Van zaad tot plant: knippen en plakken",
+     "type": "G1-388",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "dd0c98383925fe7e",
+       "d870a3f2bbacba13"
+      ],
+      [
+       "38c0cc4a3e8ec665",
+       "891e4d9aaa99c2e9"
+      ],
+      [
+       "84f10a8b059da82c",
+       "392c73f7181f6828"
+      ],
+      [
+       "6518a4db55d5470b",
+       "8739d61a364d11e9"
+      ],
+      [
+       "84815bf44f007029",
+       "7c895b38eed73075"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "541ee2217ad74e36",
+       "51c691b94b8330d0"
+      ],
+      [
+       "797a800c330885d5",
+       "e6601d4b569cbd96"
+      ],
+      [
+       "e27e5f59f82c7a0c",
+       "cda87eb17ce4e749"
+      ],
+      [
+       "283f5d017b075803",
+       "4c15464dea3d22af"
+      ],
+      [
+       "2698a0f4800b849e",
+       "b5f4663370438939"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G1-760",
+    "level": 2,
+    "taskA": "droog",
+    "taskB": "donker",
+    "points": [
+     {
+      "id": "kijken",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "verklaren",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "woorden",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl1-nt-dieren-groeien",
+   "slug": "dieren-groeien-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Van kikkerdril tot kikker",
+     "type": "G1-389",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Van ei tot kip, van rups tot vlinder",
+     "type": "G1-203",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vogel, zoogdier, vis: hoe groeien ze op?",
+     "type": "G1-900",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Lijkt het jong op zijn ouders?",
+     "type": "G1-640",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Wie eet wat? Een voedselketen",
+     "type": "G1-877",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "50001f6ab0e1d3f5",
+       "8261ff86dd9494b7"
+      ],
+      [
+       "20f4b9f1d2533541",
+       "96de6f0d583b75af"
+      ],
+      [
+       "ceb0f5f6636cfb20",
+       "13063ed6e9f6c075"
+      ],
+      [
+       "93dfd474a2c48add",
+       "e42b69a71ae49974"
+      ],
+      [
+       "d827c5a010b33fd1",
+       "626a0e6b1c7921dd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "29244bc00d64f5bf",
+       "c949a43a85a771a1"
+      ],
+      [
+       "d78accf2de64301b",
+       "a475c8c59c4d4244"
+      ],
+      [
+       "ddb3f69db0d90459",
+       "55ec6ea90b7396c5"
+      ],
+      [
+       "56e464ed5e8e4ea0",
+       "cb019d01e8934810"
+      ],
+      [
+       "5466c79863c37289",
+       "e0babd8681964cf5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-nt-drijven-en-materialen",
+   "slug": "drijven-zinken-en-materialen-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Waarvan is het gemaakt?",
+     "type": "G1-364",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sorteren: ruw of glad, zwaar of licht",
+     "type": "G1-898",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Drijft het of zinkt het? Eerst voorspellen",
+     "type": "G1-204",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Zinkt zwaar altijd?",
+     "type": "G1-408",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ik ontwerp een vlot",
+     "type": "G1-642",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d33759a9fc08c521",
+       "961c14dff08e7a0a"
+      ],
+      [
+       "6a752c5707b032d3",
+       "81d86b8ba129cbbe"
+      ],
+      [
+       "7bbd0a6803a349a3",
+       "ec19dab32599206b"
+      ],
+      [
+       "607f3866c8163d1e",
+       "e0244ca6bd58a6bc"
+      ],
+      [
+       "44a24e719e1ff81c",
+       "f1e0eb1dcfebae1b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "53958fdba428330b",
+       "ea9e9fededcbc663"
+      ],
+      [
+       "eb85b15d4b4dd8a4",
+       "663226f851f53dd0"
+      ],
+      [
+       "052033cf10b5b576",
+       "e048dbcfc899d18f"
+      ],
+      [
+       "b268e8c62af39499",
+       "7619fd67c6bde32a"
+      ],
+      [
+       "6934b8406792f188",
+       "07c410871860f174"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-909",
+    "level": 2,
+    "taskA": "munten",
+    "taskB": "deksel",
+    "points": [
+     {
+      "id": "voorspellen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "testen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vertellen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl1-nt-zon-maan-water",
+   "slug": "zon-maan-en-water-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mijn schaduw door de dag",
+     "type": "G1-634",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hoelang is het licht?",
+     "type": "G1-637",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Zon, aarde en maan",
+     "type": "G1-378",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Zand, klei en veen: bodemspeurders",
+     "type": "G1-874",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Van plas naar sloot, rivier en zee",
+     "type": "G1-899",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d1696a7cd0d698fd",
+       "7909fa129ead347c"
+      ],
+      [
+       "6738aae5c8ce6d8c",
+       "45922ecdfb1323a5"
+      ],
+      [
+       "92e616de80d00a9d",
+       "770e06e5ae69ec4e"
+      ],
+      [
+       "aedb4a34873ca932",
+       "d87a3c3ed9fb61ec"
+      ],
+      [
+       "89ccefb63bc6066a",
+       "f6d42e32effd42b7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9b38335bac672c92",
+       "86efb4258bc40725"
+      ],
+      [
+       "003bf67bdc5a7b45",
+       "cb956a7d23ed3d65"
+      ],
+      [
+       "c42b5d2e898d5b04",
+       "46a6ddb64bbfb2bb"
+      ],
+      [
+       "e07641e007cbd9d2",
+       "cbd4a46f359fe015"
+      ],
+      [
+       "c44b907cbd0573d3",
+       "05e346a611dca456"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-mrt-wij-zijn-groep-3",
+   "slug": "start-groep-3-samen-in-de-klas",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Onze klassenregels",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Waar staat het in ons lokaal?",
+     "type": "G1-852",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "De klassenvergadering: praten en stemmen",
+     "type": "G1-773",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Helpen, eerlijk zijn, je houden aan een afspraak",
+     "type": "G1-654",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Regels in het zwembad, de bieb en de bus",
+     "type": "G1-653",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "98d62dfd2f503754",
+       "0d49f597a1137d02"
+      ],
+      [
+       "1e24a69a0233306f",
+       "cabe118f27965045"
+      ],
+      [
+       "f44aed5738dd34ad",
+       "b4bf2bc02dc5ebdc"
+      ],
+      [
+       "126dd7517ab06067",
+       "7a3f40206ed38e5a"
+      ],
+      [
+       "ae54b0fd00b8e61f",
+       "2a61137c468a03be"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0c5be483e6962155",
+       "53ee27466a7bc910"
+      ],
+      [
+       "f3444ccf6f0abe0e",
+       "867fa1656fc4b331"
+      ],
+      [
+       "6586ba58bdf7f46b",
+       "a39de4aef0077b80"
+      ],
+      [
+       "1908c66583e4bcda",
+       "f004fdc0f8930156"
+      ],
+      [
+       "7bebfbdbb80e3f52",
+       "816d0e31f1401d02"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G1-969",
+    "level": 2,
+    "taskA": "spelen",
+    "taskB": "leren",
+    "points": [
+     {
+      "id": "vragen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "luisteren",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vertellen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl1-mrt-veilig-naar-school",
+   "slug": "veilig-naar-school-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Verkeersborden: wat betekenen ze?",
+     "type": "G1-384",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Mijn route naar school",
+     "type": "G1-777",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Val op in het donker",
+     "type": "G1-758",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a2a82b57982690f9",
+       "2d2a3ae450dd95b6"
+      ],
+      [
+       "5acbe2fe31312a55",
+       "0e5f7e441d2fa398"
+      ],
+      [
+       "a9b864b40064e309",
+       "d4bebd5cbc2947c3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "da3f89b51bb3dd9d",
+       "743f5797525accb9"
+      ],
+      [
+       "b8c1274ad49ad482",
+       "bf156c671edb7c8b"
+      ],
+      [
+       "8226c6c4af897f5c",
+       "78129e8da0bd14fd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-767",
+    "level": 2,
+    "taskA": "stoep",
+    "taskB": "auto",
+    "points": [
+     {
+      "id": "kijken",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "wachten",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "zeggen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl1-mrt-gevoelens-en-grenzen",
+   "slug": "gevoelens-vrienden-grenzen-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Vrienden maken en ruzie bijleggen",
+     "type": "G1-836",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Grapje, plagen of pesten?",
+     "type": "G1-838",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Een vriend helpen",
+     "type": "G1-652",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Nee zeggen, weglopen, vertellen",
+     "type": "G1-651",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Medicijnen: alleen van een volwassene",
+     "type": "G1-841",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Mijn noodkaart: het nummer van thuis en 112",
+     "type": "G1-950",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 10,
+     "title": "Iets naars op het scherm: wat doe je?",
+     "type": "G1-896",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "4de00f1f2a37a3f5",
+       "f00a3f3f23b27123"
+      ],
+      [
+       "f3f431f4a7abb52e",
+       "5b662b48a732b266"
+      ],
+      [
+       "da5192c3467c4719",
+       "00e36516316deb75"
+      ],
+      [
+       "7746ebac1a755def",
+       "46a8dbd214816551"
+      ],
+      [
+       "412e618392fd1bf9",
+       "421c7ce1308cdabe"
+      ],
+      [
+       "a0c2d3fe73342a5a",
+       "8733b236aae901ba"
+      ],
+      [
+       "dc504d12f8c39b9d",
+       "9f42ce223af03478"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "6df0e7785824ae58",
+       "8242a69ac81bbe6b"
+      ],
+      [
+       "79d83f923d109efa",
+       "7678253b115e0bb6"
+      ],
+      [
+       "8c6eb0364a89d227",
+       "645dbc1d7a66443d"
+      ],
+      [
+       "9e1a66b72e3343a3",
+       "6777293c92421bc1"
+      ],
+      [
+       "ebc1a62f3bb48042",
+       "ff5d4fc2bcd89ae6"
+      ],
+      [
+       "7e06ec7e35765058",
+       "b329a5949f698b29"
+      ],
+      [
+       "c0e3e600fef11fd3",
+       "9f0069aa6962289d"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-mrt-feesten-in-de-winter",
+   "slug": "feesten-en-tradities-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sint-Maarten, Sinterklaas en Kerst",
+     "type": "G1-932",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Feesten in de jaarkring",
+     "type": "G1-766",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Feesten naast elkaar: wat en wanneer?",
+     "type": "G1-933",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Het kerstverhaal in de goede volgorde",
+     "type": "G1-776",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Oud en nieuw bij twee families",
+     "type": "G2-910",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "eacdcfffcdc16b64",
+       "0c7e8d4d8d11ecba"
+      ],
+      [
+       "1710898e22802577",
+       "73d5bf569af89125"
+      ],
+      [
+       "7db9286f246b5c43",
+       "46630071b6cb027e"
+      ],
+      [
+       "01b2e052de53d27f",
+       "9014bdef589cb472"
+      ],
+      [
+       "0c030beac1c431a8",
+       "cbbaa458520d005c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7200b15e730fcfed",
+       "910d632322407bd2"
+      ],
+      [
+       "bd0d46edf8cdf241",
+       "ba9960c09abc125c"
+      ],
+      [
+       "734eb9256b3613a8",
+       "b5dd6bf291871bdc"
+      ],
+      [
+       "162e29776569e1d3",
+       "c00aa81c8efb7bf0"
+      ],
+      [
+       "188bc7297db47377",
+       "e5ffeb98ad89e8d2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-mrt-familie-en-vroeger",
+   "slug": "familie-en-vroeger-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mijn dag: ochtend, middag, avond",
+     "type": "G1-755",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Wie is het oudst?",
+     "type": "G1-385",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Mijn stamboom",
+     "type": "G1-386",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Naar school en spelen, vroeger en nu",
+     "type": "G1-658",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Speuren op een oude ansichtkaart",
+     "type": "G1-656",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 9,
+     "title": "Echt gebeurd of verzonnen?",
+     "type": "G1-757",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "69beadc6fa59c43c",
+       "8889b3628af7cdd3"
+      ],
+      [
+       "faee4a68b968fc4e",
+       "80995b2f8cfbe8ee"
+      ],
+      [
+       "abf2a3c2201f9820",
+       "f282d473436c8d34"
+      ],
+      [
+       "58119d162659e22f",
+       "2de5c7471d67b0a7"
+      ],
+      [
+       "39ba81037edc1a1c",
+       "aa4eecda4a5100fd"
+      ],
+      [
+       "e7df69d3c3e735dc",
+       "dc2183777eb58176"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "77fa7fa1f0aa42dd",
+       "2f0e69eb577ba747"
+      ],
+      [
+       "b46123e2b586c627",
+       "d8390275b5469e9b"
+      ],
+      [
+       "37d24b8e86446d6b",
+       "01e3bc812708c84e"
+      ],
+      [
+       "22025445bd72c60d",
+       "7ff458c540f2ccfa"
+      ],
+      [
+       "45f6afe18c8d8924",
+       "7c06a44862576184"
+      ],
+      [
+       "3caefb73a80297ad",
+       "3b61463e4c2a0855"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G1-774",
+    "level": 2,
+    "taskA": "school",
+    "taskB": "spelen",
+    "points": [
+     {
+      "id": "vragen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "begrijpen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gesprek",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl1-mrt-school-en-buurt",
+   "slug": "school-buurt-en-plattegrond-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De kamer van bovenaf",
+     "type": "K-563",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "De legenda van een kaart lezen",
+     "type": "G1-379",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Volg de route",
+     "type": "G1-528",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Waar moet je zijn? Bieb, huisarts, gemeentehuis",
+     "type": "G1-959",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Zorgen voor het park",
+     "type": "G1-661",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fbaa79a6443cd1d2",
+       "00941ad51cf8066e"
+      ],
+      [
+       "25548aff1653231b",
+       "e0ad469de84e18ca"
+      ],
+      [
+       "fd09ec034e609adf",
+       "c4299909266723a0"
+      ],
+      [
+       "13d7eed1fac19045",
+       "d707ffcf92bbbd3c"
+      ],
+      [
+       "c0279bed095f3f68",
+       "95acb80ad2550c18"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "39d43444d7c6c02e",
+       "f751bc1630af96ec"
+      ],
+      [
+       "f1b0d0f489b36b81",
+       "fdb1c0e94a7f0d51"
+      ],
+      [
+       "c58719e605d4c0c8",
+       "3f9ccbbed289fa54"
+      ],
+      [
+       "93d05982d8543f18",
+       "04269fca560c6935"
+      ],
+      [
+       "ddc55e459b7b91ba",
+       "9821d7b61cca1cd6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G1-530",
+    "level": 2,
+    "taskA": "klas",
+    "taskB": "plein",
+    "points": [
+     {
+      "id": "boven",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tekens",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vertellen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl1-mrt-dit-is-nederland",
+   "slug": "dit-is-nederland-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nederland op de kaart",
+     "type": "G1-935",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Duin, polder, rivier, heuvel",
+     "type": "G1-854",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Het vrouwtje van Stavoren",
+     "type": "G2-907",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Koningsdag: 27 april",
+     "type": "G1-934",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d81ff2c91edf638b",
+       "64f000ff26481aaa"
+      ],
+      [
+       "292043580eed69c5",
+       "e57a8855639c7ece"
+      ],
+      [
+       "2b0c3a6c8c464281",
+       "57cda1c03dbc014d"
+      ],
+      [
+       "a53c729bc1b0e0ee",
+       "5df509a27d7a224f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "43913cdb8a9f823b",
+       "0e4ea88b15f4b8a7"
+      ],
+      [
+       "5591825bf66f300e",
+       "e464bfe5b65431b4"
+      ],
+      [
+       "2f73b406f11e7cd9",
+       "4959d03696b21cbd"
+      ],
+      [
+       "cc3db4f3fb792f4b",
+       "ffe6742f60d8cca2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-mrt-werken-en-kopen",
+   "slug": "werken-kopen-en-sparen-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Iets maken of iets doen voor een ander",
+     "type": "G1-666",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hoeveel mensen maken één brood?",
+     "type": "G1-855",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Werken voor geld, helpen als vrijwilliger",
+     "type": "G1-667",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Op de markt: prijzen in euro’s",
+     "type": "G2-905",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Goed kiezen: wat hebben we nodig?",
+     "type": "G2-914",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Sparen voor iets groots",
+     "type": "G2-915",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cf1181faabcda3e1",
+       "cfae46791f900416"
+      ],
+      [
+       "5c4a40952bb9e981",
+       "3f356de4f7d8057f"
+      ],
+      [
+       "ca55af03ed48741c",
+       "73e7cd8b9b4f198b"
+      ],
+      [
+       "f216f8723ad2c068",
+       "4e1bb99604d7de3d"
+      ],
+      [
+       "753b938d3c86952a",
+       "4b138bd665bc26ae"
+      ],
+      [
+       "95648f53c864d9f4",
+       "964eb33c83a79a50"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2f581af0da3395f2",
+       "8835e91f7760dd28"
+      ],
+      [
+       "8deed38a479e6ca5",
+       "6d99985f5c3f5eeb"
+      ],
+      [
+       "872d67d989237b31",
+       "a287757dd37719d4"
+      ],
+      [
+       "fec94ae9969d2eb3",
+       "a632d72748010452"
+      ],
+      [
+       "7143eeba6c74ccfc",
+       "b8548ab87be31fd7"
+      ],
+      [
+       "b981b6b530ea6f58",
+       "5f529288efc67351"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl1-mrt-kinderen-in-de-wereld",
+   "slug": "kinderen-in-de-wereld-groep-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Werk dat bij de plek past",
+     "type": "G1-660",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Warme plek, koude plek",
+     "type": "K-724",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Overal nodig: eten, een huis, water",
+     "type": "G1-846",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Lepel, stokjes of je hand: zo eet je",
+     "type": "K-779",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5b8d96fdde12b4e9",
+       "d8d322efc59e301d"
+      ],
+      [
+       "15fef6e012cf6f44",
+       "be44728b9c1b0142"
+      ],
+      [
+       "5b993ab7ed6f27c6",
+       "92aff6fd3a9f3c98"
+      ],
+      [
+       "42bcfdaa63898c77",
+       "190b983e035b994f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "51ab8086e3dcb7f6",
+       "d4b30168344129ae"
+      ],
+      [
+       "8bec24a3be15d6a8",
+       "a6b47ee1a42ec230"
+      ],
+      [
+       "df06666a4726a899",
+       "f8be8cb4021a3808"
+      ],
+      [
+       "d8542835ca1d92ec",
+       "148a603165e38d8a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "nl2-aanwijzingen-en-redenen",
    "slug": "aanwijzingen-en-redenen-groep-4",
    "status": "live",
@@ -21892,6 +26544,4909 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "unit": "nl2-nt-sloot-en-weiland",
+   "slug": "berm-sloot-en-weiland-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Welke plant groeit hier? Berm en weiland",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hoeveel soorten leven er op ons schoolplein?",
+     "type": "G2-602",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Insect of niet? Tel de poten",
+     "type": "G2-743",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Wie ben ik? Dieren in weiland en heg",
+     "type": "G2-697",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Wie eet wie? Van gras tot reiger",
+     "type": "G2-698",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Handig gebouwd: snavel, vacht, stekels",
+     "type": "G2-414",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Zaden op reis: met wind, water en vacht",
+     "type": "G2-600",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 9,
+     "title": "Met de zoekkaart naar het bos",
+     "type": "G2-742",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "0e51b0892790ed5d",
+       "2aedf2d17784d30c"
+      ],
+      [
+       "8aeb3be785b03109",
+       "884063f41953d514"
+      ],
+      [
+       "d60dc37fba535cae",
+       "9676cff2ba74159e"
+      ],
+      [
+       "1dffac6383148ba8",
+       "f116e21430b652db"
+      ],
+      [
+       "48eeb6a82a0be49c",
+       "301cd90ac1c635d1"
+      ],
+      [
+       "50a213dc78e80635",
+       "914e2d4ec51d41a5"
+      ],
+      [
+       "6c6b8d917d860854",
+       "37d19fcde4fd2673"
+      ],
+      [
+       "f6b858cf0b3679bb",
+       "030a61982681602c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "a8f50c95514982ee",
+       "032ac7ccebbaf4f0"
+      ],
+      [
+       "06cc8483bd7a4903",
+       "6f769decf7e66781"
+      ],
+      [
+       "65f46dd446b3eedf",
+       "9eb322977f685dd7"
+      ],
+      [
+       "0d078ff0d0564a0d",
+       "3624184215ebfd20"
+      ],
+      [
+       "31e8c6b566109dff",
+       "7021493914a13d7d"
+      ],
+      [
+       "77e0b7622b8f7422",
+       "91eca091590d7584"
+      ],
+      [
+       "b392355633aa26c3",
+       "4429a0c7568f872f"
+      ],
+      [
+       "0c2634eda5443261",
+       "9c06e126cf697c4e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 9,
+    "type": "G2-381",
+    "level": 2,
+    "taskA": "sloot",
+    "taskB": "weiland",
+    "points": [
+     {
+      "id": "leven",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "nodig",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vertellen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-nt-lucht-en-wind",
+   "slug": "lucht-wind-en-weer-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lucht is niet niets",
+     "type": "G2-682",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "De molen: wind die werkt",
+     "type": "G2-115",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "De thermometer aflezen: hoeveel graden?",
+     "type": "G2-902",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Onweer, hitte, gladheid en storm: wat doe je?",
+     "type": "G2-683",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Schone lucht: wat maakt de lucht vies?",
+     "type": "G2-900",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c14c82eb1e472153",
+       "53d79a04c1f72f06"
+      ],
+      [
+       "e66a626952ce295b",
+       "b89ac3a3dafbb543"
+      ],
+      [
+       "d2bfed02c0157ec6",
+       "2ae7185ead537497"
+      ],
+      [
+       "b3ba6ae05d67cd5a",
+       "a6439ce81e5e554f"
+      ],
+      [
+       "b0718f99b33388fb",
+       "8149c8ff7b4901cf"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "926188114ef3804b",
+       "9e695f267693cfed"
+      ],
+      [
+       "9939fdf4b3069604",
+       "fe44f8eb7464a6e4"
+      ],
+      [
+       "0d87ecd9bd0f1e95",
+       "b586f35f661244d8"
+      ],
+      [
+       "1e41f3385f6d2503",
+       "05c3918ff64f253d"
+      ],
+      [
+       "7df8b836b3a0da59",
+       "32a4107da2e507d0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-licht-donker-magneten",
+   "slug": "licht-maan-en-magneten-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Waarom is het dag en nacht?",
+     "type": "G2-368",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Zo ontstaat een schaduw",
+     "type": "G2-689",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Maanfasen benoemen",
+     "type": "G2-367",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Zon en maan van dichtbij",
+     "type": "G2-860",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Wat trekt een magneet aan?",
+     "type": "G3-585",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5a2c954e27fe83d1",
+       "2f9932a15a0c49fd"
+      ],
+      [
+       "57ee155efbf998aa",
+       "8518a77c0c133e65"
+      ],
+      [
+       "47b3a4d3dc854455",
+       "2aa66fb1d5f24142"
+      ],
+      [
+       "43eff787abf77390",
+       "32384e76bd27b5e5"
+      ],
+      [
+       "933b7c9c3ff1d8d5",
+       "7aade78129e5fd9e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "32e0d7134d2ba633",
+       "f46180b334a9dce0"
+      ],
+      [
+       "b5fb6f4374fe74c4",
+       "2e4a75a0424bcded"
+      ],
+      [
+       "2f23ba251f1a3ca2",
+       "e6f6297b07f1b517"
+      ],
+      [
+       "8d866d05f1522e7f",
+       "292f7a0a72b611c7"
+      ],
+      [
+       "54493b6278a16b8d",
+       "8aad44e823af8b37"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-materialen",
+   "slug": "materialen-onderzoeken-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hout, metaal, glas, plastic: wat hoort er niet bij?",
+     "type": "G2-348",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hard of zacht, stijf of buigzaam?",
+     "type": "G2-584",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Het beste materiaal voor een paraplu",
+     "type": "G2-585",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Een klomp klei zinkt, een bootje van klei drijft",
+     "type": "G2-382",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e29381209fb8c5b9",
+       "5be5d8c6d3c862f0"
+      ],
+      [
+       "460eb3dcb72e2c00",
+       "83e248c0a75ea0b2"
+      ],
+      [
+       "d1d3c7906a69fdb0",
+       "e1c5d6142c755d8e"
+      ],
+      [
+       "ce0dfdec6079ff80",
+       "53531a7945dec858"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c2626b35a228f014",
+       "72dccc1ec36e7623"
+      ],
+      [
+       "bacc1762c8c1b071",
+       "a9f66dcee04efccf"
+      ],
+      [
+       "1340d80bfb33abb7",
+       "94512efbeea8b51f"
+      ],
+      [
+       "673570a537f2f900",
+       "c9ade9bb85a4589d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-warm-en-koud",
+   "slug": "smelten-en-stollen-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Waar smelt ijs het snelst?",
+     "type": "G2-595",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Smelten en weer hard worden",
+     "type": "G2-596",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kan het terug? Ei, brood, papier",
+     "type": "G2-597",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Zon, hitte en kou: zo bescherm je jezelf",
+     "type": "G2-612",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9464a60cfee967c8",
+       "035b0a8aa2a5cecc"
+      ],
+      [
+       "d1d71dacfe2bd241",
+       "7a2a5c99ee64a822"
+      ],
+      [
+       "8c727f3d1260509d",
+       "63b43ddb6c8fbe71"
+      ],
+      [
+       "f8c379abe8e9de3d",
+       "2e0dee7e6cfe1f7a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "61ac185833a6a0a5",
+       "f212d0f5b5af0405"
+      ],
+      [
+       "3a0c2c8f206ba227",
+       "565b2a76ba862609"
+      ],
+      [
+       "6b89a9c90f387df0",
+       "7acd24d2f618810c"
+      ],
+      [
+       "9a83cccdcdac759f",
+       "20369f0a608b12a2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-water-onderzoeken",
+   "slug": "water-onderzoeken-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Water stroomt, druppelt en trekt in papier",
+     "type": "G2-690",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Wat lost op in water?",
+     "type": "G2-691",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Waar blijft het water? Een meetdagboek",
+     "type": "G2-744",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "We filteren slootwater",
+     "type": "G2-745",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Zoet of zout, ijs of water: water op aarde",
+     "type": "G2-589",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Pas op: gevaarlijke vloeistoffen",
+     "type": "G2-692",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "24f083832fd85723",
+       "f8f94f41ebbce6a1"
+      ],
+      [
+       "bfb18844813f4631",
+       "fe810fa4c0c77bd6"
+      ],
+      [
+       "558f88aa09017a59",
+       "7b93ba7054a197a4"
+      ],
+      [
+       "1702cbbe3b1ebb3e",
+       "6868d159be33141b"
+      ],
+      [
+       "d53030ac39fdc995",
+       "8640967690771324"
+      ],
+      [
+       "14f5835680256b03",
+       "15c21f25324cd99f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "26417276c214004b",
+       "816f36bdde5cf181"
+      ],
+      [
+       "e55b896a1e46db26",
+       "aa1b02a3c9f032dd"
+      ],
+      [
+       "d6a320c3c9124076",
+       "9327e28a53d539e2"
+      ],
+      [
+       "047ffdff0593e583",
+       "b827ec45d91f0e28"
+      ],
+      [
+       "feccb3042eac9293",
+       "bb5a899c8091debd"
+      ],
+      [
+       "10827b18d98ffe3d",
+       "114d6536f989886d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-gezond-blijven",
+   "slug": "gezond-blijven-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Gezond: je lijf, je gevoel, je vrienden",
+     "type": "G2-605",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Waarom doen we dat? Gezonde gewoonten",
+     "type": "G2-379",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Wat geeft eten aan je lijf?",
+     "type": "G2-803",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Bacteriën, virussen en de prik",
+     "type": "G2-800",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Huisarts, tandarts of pleister?",
+     "type": "G2-904",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Tekencheck: wat doe je met een teek?",
+     "type": "G2-802",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9b6d547af13207f1",
+       "4086d0a3f5862ed1"
+      ],
+      [
+       "a8572ba5972ddb7e",
+       "2b6c1e943e32e665"
+      ],
+      [
+       "df02f4c960a9ec38",
+       "4234e670a962cc71"
+      ],
+      [
+       "921bd00c7be8d852",
+       "86301b8c87ad1d21"
+      ],
+      [
+       "5bbdd3eec39adf4d",
+       "7af69836ec02a42f"
+      ],
+      [
+       "5f2ec1d576543bf1",
+       "a06a22dc8ba9aa02"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ab29d629d26b2dbf",
+       "e6e40a78cccc084a"
+      ],
+      [
+       "94036cc94f198221",
+       "34d9d68955ae3abb"
+      ],
+      [
+       "b5ca04a16c3335c0",
+       "baf10f4a885acc17"
+      ],
+      [
+       "664b8c7aec976c5e",
+       "5972d974d0b3b1f6"
+      ],
+      [
+       "d05cd3e497b4d298",
+       "5fa14abe02635706"
+      ],
+      [
+       "3a754c6f1991f989",
+       "18c370860ae4208e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-planten-bloeien",
+   "slug": "planten-bloeien-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Wat doet elk deel van de plant?",
+     "type": "G2-364",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tuinkers in het licht en in het donker",
+     "type": "G2-903",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "De bloem van dichtbij",
+     "type": "G3-392",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Speel voor bij: bestuiven",
+     "type": "G2-601",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Van ei tot volwassen dier: gedaanteverwisseling",
+     "type": "G2-365",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Kieuwen, snavel en zwemvliezen: waarvoor?",
+     "type": "G2-857",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4aa20a84a7087249",
+       "6851c32bd279ee5d"
+      ],
+      [
+       "249f4c80e5f3285b",
+       "aef97ec71eb25600"
+      ],
+      [
+       "abbbca8ca0473e14",
+       "65443096b7de36b2"
+      ],
+      [
+       "0edf7ddac0b98573",
+       "a2a56a9555080edc"
+      ],
+      [
+       "40af2bea21aaa1e1",
+       "5be5a7023b3ada85"
+      ],
+      [
+       "b675b587aebbcba6",
+       "c97be03999f1f301"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7f682bc3ded555c8",
+       "f9bd34dc8e67daa2"
+      ],
+      [
+       "75cf7347dc37339c",
+       "194bdad10584cfaf"
+      ],
+      [
+       "a82e993187be1f8e",
+       "948c9b341a66a798"
+      ],
+      [
+       "2f924941c2f8e2c0",
+       "02c883acb098c9e6"
+      ],
+      [
+       "6c3a5a4724412da7",
+       "afe5f94bd5ee4b24"
+      ],
+      [
+       "5a2d9c1716ea0ca9",
+       "81223d3fe5e29f3b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-nt-bouwen-en-techniek",
+   "slug": "bouwen-en-techniek-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Veilig werken met gereedschap",
+     "type": "G2-699",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Bouwen volgens een tekening",
+     "type": "G2-702",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hefboom, wiel en helling",
+     "type": "G2-746",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Een wagentje dat goed rolt",
+     "type": "G2-701",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Bouw een dijk: houd het land droog",
+     "type": "G2-116",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "61db3c91b946b20c",
+       "c1dc48aa59681389"
+      ],
+      [
+       "9ff57ef3abb90bcd",
+       "79c92ebc32c069d1"
+      ],
+      [
+       "d0ee664f563ba47f",
+       "bdc76c0c44123593"
+      ],
+      [
+       "0a976553303fdc0a",
+       "e629fa4af493d493"
+      ],
+      [
+       "a096cc74e37d3c71",
+       "fbfc7d6d8f6d886d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "65350a6666f47304",
+       "c12ffd08d9dec663"
+      ],
+      [
+       "e7874a8cb3ec3273",
+       "33875800a4cc8cb0"
+      ],
+      [
+       "27802764c7c1893c",
+       "243391a7227dcf1e"
+      ],
+      [
+       "4f224788106954a0",
+       "c0838d572cdccd8f"
+      ],
+      [
+       "90b331fd9a98773a",
+       "55a4068c1bfbb620"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-700",
+    "level": 2,
+    "taskA": "blokken",
+    "taskB": "muur",
+    "points": [
+     {
+      "id": "bouwen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "verbeteren",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "uitleggen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-nt-zuinig-op-de-aarde",
+   "slug": "zuinig-op-de-aarde-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Minder, nog een keer, opnieuw",
+     "type": "G2-885",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Een lunch zonder afval",
+     "type": "G2-693",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Water en stroom besparen",
+     "type": "G2-694",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "40fd0d4c929cfc12",
+       "32a6358090044d69"
+      ],
+      [
+       "a129583d3e995a94",
+       "ca7fe63309b749ee"
+      ],
+      [
+       "a4c192f7a73e3704",
+       "1a0d15d0d9a540cb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3dec2de25ad6d855",
+       "29ca0fd0de8ee324"
+      ],
+      [
+       "623739d2b045c930",
+       "93cfc491c1432b90"
+      ],
+      [
+       "62dd05d269e4f0a7",
+       "66bd9f3ea943452f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-586",
+    "level": 2,
+    "taskA": "blokken",
+    "taskB": "doosjes",
+    "points": [
+     {
+      "id": "nieuw",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hetzelfde",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vertellen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-mrt-samen-afspreken",
+   "slug": "samen-afspreken-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Stemmen tellen: de meeste stemmen gelden",
+     "type": "G2-747",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Vriendelijk voor een ander en voor jezelf",
+     "type": "G2-811",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Zo leer ik het best",
+     "type": "G2-812",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8c62a4d89ade156d",
+       "6dd931b31dbc8c6e"
+      ],
+      [
+       "1d0473b91631c3fa",
+       "f910af957caaeecc"
+      ],
+      [
+       "6d53ff3aaefebe82",
+       "ebe12771d7cb8f23"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2d77a61e02b63aec",
+       "35ca9ac42328ecd6"
+      ],
+      [
+       "0d5f721353cd5a18",
+       "a7c65abaffc65cd0"
+      ],
+      [
+       "7b0d5c7983d1a77b",
+       "83ec6cf37b09c0f9"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-614",
+    "level": 2,
+    "taskA": "bal",
+    "taskB": "leesplek",
+    "points": [
+     {
+      "id": "mening",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "herhalen",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "afspraak",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-mrt-gevoelens-en-vriendschap",
+   "slug": "gevoelens-en-vriendschap-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Aan je gezicht te zien: gevoelens lezen",
+     "type": "G2-809",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Een goede vriend en weer goedmaken",
+     "type": "G2-810",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Klikken of hulp halen?",
+     "type": "G2-817",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Mijn twee mensen om te vertrouwen",
+     "type": "G2-815",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Ga nooit mee zonder het eerst te vragen",
+     "type": "G2-813",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Rare vraag op internet? Zeg het",
+     "type": "G2-816",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "40ced9698dc12c37",
+       "a63757c4556f6ebc"
+      ],
+      [
+       "d0a057204118c9d3",
+       "89d7e3e6a552cfdb"
+      ],
+      [
+       "a8876ce4f20df7c8",
+       "b390dfed889ca9b2"
+      ],
+      [
+       "9e1a564a48c63b05",
+       "9b4df0c85bdadeb4"
+      ],
+      [
+       "b59c820c329c8361",
+       "280d0e0364c0dffe"
+      ],
+      [
+       "a94f3ed4a1f61596",
+       "531fcf3f171a2d5a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "60e2c33a97b9119d",
+       "bad936e4bfb8e451"
+      ],
+      [
+       "e93155d017bb2312",
+       "87188af6f985d2b1"
+      ],
+      [
+       "87ab05a2d9200706",
+       "fd9f524e209f4ce5"
+      ],
+      [
+       "d906a95e039ea6d3",
+       "3e6ac955c4a1a04f"
+      ],
+      [
+       "7db9ff61aca5b880",
+       "31b73e965862dce9"
+      ],
+      [
+       "fa688e7e7bd9037e",
+       "442d6f5899957399"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G2-808",
+    "level": 2,
+    "taskA": "stift",
+    "taskB": "beurt",
+    "points": [
+     {
+      "id": "voelen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "willen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "zin",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-mrt-kaart-en-landschap",
+   "slug": "kaart-en-landschap-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ons lokaal op de plattegrond",
+     "type": "G2-678",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Een kaart met legenda en een route",
+     "type": "G2-833",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Noord, oost, zuid, west",
+     "type": "G2-369",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Duinen, polder, heide, bos en heuvels",
+     "type": "G2-120",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Natuur of door mensen gemaakt?",
+     "type": "G2-753",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Stad of dorp: hoe wonen wij?",
+     "type": "G2-679",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Zo verandert een plek",
+     "type": "G2-618",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "62d5553e584bfe8b",
+       "996390f1d512c851"
+      ],
+      [
+       "f4b73006cc7efaa7",
+       "fdaf28d0c0a44280"
+      ],
+      [
+       "c878c93761f3326f",
+       "64cfe22a010cca95"
+      ],
+      [
+       "6bd3f36eb151bda8",
+       "c75972c5dbc0a9c8"
+      ],
+      [
+       "e743830c273e79ad",
+       "0eb2b9931b8f129d"
+      ],
+      [
+       "26a823beaaa9f9de",
+       "126599cd912a2af0"
+      ],
+      [
+       "2466906217b8b138",
+       "156fb3cd98a6a4e9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a5c321b2cd7bca93",
+       "bfb4b0c2f6cd985c"
+      ],
+      [
+       "64c3849fcdf0b9d1",
+       "3c0f671a03fd9dae"
+      ],
+      [
+       "33c081883f40fadc",
+       "58dca2cc588df3fd"
+      ],
+      [
+       "b43ab3c16ae1850b",
+       "3877753e6650ea1e"
+      ],
+      [
+       "d7822a14dae9832d",
+       "b8868731ad93eb0e"
+      ],
+      [
+       "ef59851df279e347",
+       "9770d6d4dace7c00"
+      ],
+      [
+       "161f2e3ceb7d0a1b",
+       "1035a42982b9bd42"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-mrt-feesten-en-verhalen",
+   "slug": "feesten-en-verhalen-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Feest- en gedenkdagen in Nederland",
+     "type": "G2-121",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kerk, moskee, synagoge, tempel: wat hoort waar?",
+     "type": "G2-751",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lichtjes in het donker: Kerst, Chanoeka, Divali",
+     "type": "G2-620",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "De ark van Noach: een verhaal in vier platen",
+     "type": "G2-750",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1ca89b92308ad236",
+       "61119fb84d776664"
+      ],
+      [
+       "6076dc8e0dfbfd77",
+       "4174047072fa9666"
+      ],
+      [
+       "d8276f74230532f7",
+       "be69b65793a348b8"
+      ],
+      [
+       "327b46c1666ce6d9",
+       "1121c07ec0f5348b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "65250e915c941d5c",
+       "07a4c280a3b429f0"
+      ],
+      [
+       "24d96212f5d7cea3",
+       "d678669f7f8a0daa"
+      ],
+      [
+       "bff586bdcb383780",
+       "2d356500bd98bdb0"
+      ],
+      [
+       "a18dd265b8fc1b84",
+       "fa1ca9d1f4881266"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-mrt-vroeger",
+   "slug": "vroeger-en-nu-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Verleden, heden, toekomst",
+     "type": "G2-911",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Een tijdlijn lezen en maken",
+     "type": "G2-912",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Opa, tante, neef: familieraadsels",
+     "type": "G2-362",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Wonen rond 1900: bedstee, waterpomp en olielamp",
+     "type": "G2-119",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Bellen, reizen, spelen: techniek toen en nu",
+     "type": "G2-830",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Van ruilen tot pinnen: geld door de tijd",
+     "type": "G2-754",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Twee verhalen over dezelfde dag",
+     "type": "G2-624",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "eeacf775a3a922b4",
+       "e99196b0e3e8288c"
+      ],
+      [
+       "8a0b5f0d3469626d",
+       "e4c6c858e4c263a0"
+      ],
+      [
+       "167597a24cfa947f",
+       "ffc989420c67d7e5"
+      ],
+      [
+       "e4dcea5fe6a857ff",
+       "baf598c29fa30718"
+      ],
+      [
+       "6542be6566334dfd",
+       "5f0d25f63d4c309a"
+      ],
+      [
+       "fb4bda02065dac4f",
+       "158541ddbf76475d"
+      ],
+      [
+       "2e9259176507f080",
+       "9c70e0389b5444e4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7b2b0a8c65f39c46",
+       "24312ae89b9d4d02"
+      ],
+      [
+       "761be7221060d822",
+       "dc1360f35ba55b49"
+      ],
+      [
+       "4b9b0e95de7fff34",
+       "5145049ef90ef227"
+      ],
+      [
+       "49cc46e05721fbea",
+       "58b34b62b16225d6"
+      ],
+      [
+       "afc51a2f7f36fe36",
+       "a1e761389b696702"
+      ],
+      [
+       "72689a2121454859",
+       "bd0f6d2eb43bbb33"
+      ],
+      [
+       "3c199b6546118765",
+       "d31f21f3813375d2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 8,
+    "type": "G2-625",
+    "level": 2,
+    "taskA": "straat",
+    "taskB": "school",
+    "points": [
+     {
+      "id": "zien",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "denken",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vragen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-mrt-werk-en-geld",
+   "slug": "beroepen-geld-en-reclame-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Beroepen in onze buurt",
+     "type": "G2-687",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Gereedschap of vaardigheid?",
+     "type": "G2-627",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Wie maakt het, wie gebruikt het?",
+     "type": "G2-835",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Van melk tot kaas",
+     "type": "G2-123",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Verdienen, uitgeven, sparen",
+     "type": "G2-836",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Zakgeld: genoeg voor wat ik wil?",
+     "type": "G2-676",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Reclamedetective: wat willen ze van mij?",
+     "type": "G2-677",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "aea9404e9c76243c",
+       "669cd01b4740aa1f"
+      ],
+      [
+       "4a8db7fa56c6fcc1",
+       "4e80323eb21d174e"
+      ],
+      [
+       "a3762f1ba6daef41",
+       "5fc88a7d01052bb8"
+      ],
+      [
+       "c9285a37dbbd04eb",
+       "6fa8de90ddc74e29"
+      ],
+      [
+       "3e5bd26b4ccc4a55",
+       "145261eeba2fad0a"
+      ],
+      [
+       "268e51b4012a323e",
+       "9f66d5af60bec41d"
+      ],
+      [
+       "1606119f4982d5c7",
+       "b05180e00d81b973"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e9b9bddd5ddafba0",
+       "a484d5881737d39f"
+      ],
+      [
+       "3e18f08baa99daf7",
+       "6267a9acba36f645"
+      ],
+      [
+       "70960f72d580ee99",
+       "3ba03691abf85196"
+      ],
+      [
+       "3a94eb8baa86696e",
+       "390290d9e36b5d32"
+      ],
+      [
+       "411e287ee02e26a5",
+       "d163f9472ea558a4"
+      ],
+      [
+       "03fc6dfc20b784e2",
+       "d25673d774eb68fb"
+      ],
+      [
+       "70c6f6f8303260f4",
+       "21cbeed0d2f341f3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-mrt-de-wereld",
+   "slug": "werelddelen-en-de-wereld-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "De zeven werelddelen",
+     "type": "G2-370",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vang de globe: land of water?",
+     "type": "G2-590",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Banaan, kaas, rijst: waar komt het vandaan?",
+     "type": "G2-621",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "01acd9239d414a52",
+       "c604e6ec53a5e68a"
+      ],
+      [
+       "34f3b8988f4ff328",
+       "655477b6a28d7756"
+      ],
+      [
+       "f48682c804a0cee2",
+       "b69405de83d9d29b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c71ac19ac576cc74",
+       "41b7d6de0c099740"
+      ],
+      [
+       "bfa62dca33e3a140",
+       "cd34e2e146c8353a"
+      ],
+      [
+       "ed440933c47d39f1",
+       "87d3025019181dc2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-777",
+    "level": 2,
+    "taskA": "ravi-salma",
+    "taskB": "yuki-daan",
+    "points": [
+     {
+      "id": "opzoeken",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vergelijken",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "een-kind",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-mrt-koningsdag-4-en-5-mei",
+   "slug": "koningsdag-4-en-5-mei-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Regels en wetten in onze buurt",
+     "type": "G2-615",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Onze vrijmarkt: kopen en verkopen",
+     "type": "G2-906",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "4 mei stil zijn, 5 mei vrijheid vieren",
+     "type": "G2-122",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Iedereen is evenveel waard",
+     "type": "G2-748",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f4b0dbdb318976d9",
+       "bcd70a89a16ad1ac"
+      ],
+      [
+       "4a155ca3f0629f60",
+       "9c549f85812796a7"
+      ],
+      [
+       "b0ca957027799c46",
+       "2d54c1bedaaffbae"
+      ],
+      [
+       "f2845c12fdf0618b",
+       "cc2ce14a1da3868e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "941dd701ad27b11d",
+       "37e62abc51b3f022"
+      ],
+      [
+       "15b9b50f1e7788a5",
+       "230f0a807208e062"
+      ],
+      [
+       "78b2b942a93cd7e5",
+       "42172e398ba48251"
+      ],
+      [
+       "8e3808d0b760ee05",
+       "199a975dbe144679"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "nl2-mrt-verkeer",
+   "slug": "verkeersborden-en-fiets-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Gebod, verbod, waarschuwing: soorten borden",
+     "type": "G2-360",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Welk bord past hier?",
+     "type": "G2-361",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Veilig met de bus",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Stop, denk na, kies",
+     "type": "G2-611",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Veilig in en bij het water",
+     "type": "G2-118",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "08dfd9eb442db56d",
+       "701835d69b5c30c2"
+      ],
+      [
+       "6f23682bafa57a9e",
+       "d615f21e3b0f2e48"
+      ],
+      [
+       "58daf6a3f4dca2c4",
+       "986ec199af81100e"
+      ],
+      [
+       "9615e4d093503be7",
+       "8f632a0291dce8c3"
+      ],
+      [
+       "0951c6ef34bc369d",
+       "249511bdb15697be"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e565eed23d91caff",
+       "c3b41ba257ee7952"
+      ],
+      [
+       "87230209a8693428",
+       "2b109705e4263607"
+      ],
+      [
+       "4910c675d25e7f40",
+       "d7669cb46799b273"
+      ],
+      [
+       "856afd377cf997b7",
+       "ab949ab81bc2ae9c"
+      ],
+      [
+       "abf1e3514acdf86e",
+       "18effe1091b59fd6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-117",
+    "level": 2,
+    "taskA": "van-links",
+    "taskB": "van-rechts",
+    "points": [
+     {
+      "id": "kijken",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "regel",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "zeggen",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "nl2-mrt-hulp-en-gemeente",
+   "slug": "hulpdiensten-en-gemeente-groep-4",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Vuur: handig en gevaarlijk",
+     "type": "G2-684",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Ontruimen: wat doen we op school?",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Wat doet de gemeente voor ons?",
+     "type": "G2-617",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Wie doet wat? Samen een buurtfeest",
+     "type": "G2-757",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Mijn week: wat doe ik na school?",
+     "type": "G2-413",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "401e4debf7307532",
+       "c2c050232139f365"
+      ],
+      [
+       "ee704f3299e6cc27",
+       "bb103c4c4b1e7882"
+      ],
+      [
+       "5d5e8af7c0e393d5",
+       "6d9505d1e6e7acd5"
+      ],
+      [
+       "427f631fcf7dc202",
+       "1a70956edb35ae9e"
+      ],
+      [
+       "bb14182d61a7cc99",
+       "285dcff4c0963c26"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e5f5c9d0dd3f53ef",
+       "6ac2754816347156"
+      ],
+      [
+       "03447a81ffd605d8",
+       "60f0c35b9f1edf56"
+      ],
+      [
+       "ad1256861ce4d724",
+       "400e25107bdc5e5b"
+      ],
+      [
+       "bf70c9505685a093",
+       "f82f80a899e0c09c"
+      ],
+      [
+       "c3a17e8da8b4f417",
+       "5a0e4b29f44115d1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-686",
+    "level": 2,
+    "taskA": "val",
+    "taskB": "rook",
+    "points": [
+     {
+      "id": "wie",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "waar",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gesprek",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
    }
   },
   {

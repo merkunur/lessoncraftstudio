@@ -10021,6 +10021,17 @@
    ],
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "BG.3.6.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -11322,6 +11333,26 @@
     {
      "id": "BG.9.1.2",
      "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "SU.6.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.3.5.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "BG.6.1.2",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
@@ -14036,6 +14067,33 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "BG.4.4.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "BG.7.1.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "BG.7.5.4",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:community-helpers": {
    "rows": [
@@ -18420,6 +18478,37 @@
    "rows": [
     {
      "id": "BG.8.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "SU.1.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "BG.8.2.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "BG.4.1.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "BG.1.6.3",
      "rel": "prepares",
      "grade": "P"
     }

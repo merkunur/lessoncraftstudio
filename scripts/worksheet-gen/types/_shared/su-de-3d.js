@@ -189,7 +189,7 @@ const ART = {
   svgText,
   /** a bar chart grid: columns with labels, an axis 0..max with a line every step; bars (filled) or empty for the child */
   barChart({ labels, values = null, max, step, unit, w = W, h = 230, fill = '#F2784B', axisLabel = '', labelEvery = step }) {
-    const left = 58, bottom = 34, top = 14, cw = (w - left - 12) / labels.length, ph = h - bottom - top;
+    const left = 58, bottom = 34, top = axisLabel.length > 3 ? 32 : 14, /* a long word over the axis (Münzen) never lies on the top number */ cw = (w - left - 12) / labels.length, ph = h - bottom - top;
     let g = '';
     for (let v = 0; v <= max; v += step) { const y = top + ph - (v / max) * ph; g += `<line x1="${left}" y1="${y}" x2="${w - 8}" y2="${y}" stroke="${v === 0 ? '#3A3530' : v % labelEvery === 0 && labelEvery !== step ? '#8A8276' : '#C8BFAE'}" stroke-width="${v === 0 ? 2 : 1}"/>` + (v % labelEvery === 0 ? svgText(left - 8, y + 5, String(v), 14, 'end', 700) : ''); }
     labels.forEach((l, i) => {

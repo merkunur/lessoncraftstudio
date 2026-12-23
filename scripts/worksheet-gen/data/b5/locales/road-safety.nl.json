@@ -39,15 +39,15 @@
     },
     "footpath": {
       "code": "G7",
-      "regRef": "RVV 1990 Bijlage 1, G7 Voetpad (rond blauw bord, witte voetganger)",
+      "regRef": "RVV 1990 Bijlage 1, G7 Voetpad (rond blauw bord, volwassene met kind)",
       "shape": "circle",
       "rim": "white",
       "field": "blue",
-      "glyph": "walker",
+      "glyph": "adultChild",
       "text": "",
       "slash": false,
       "class": "mandatory",
-      "signedBy": "nl native panel (nt10-E, round 2, 2026-09-23): G7 is a ROUND blue sign (a gebodsbord in school use), not a square aanwijzingsbord; the G7 figure (one walker or adult with child) is UNSURE; operator review pending"
+      "signedBy": "nl native panel (nt10-E, round 2, 2026-09-23): G7 is a ROUND blue sign (a gebodsbord in school use), not a square aanwijzingsbord; the G7 picture of bijlage 1 is an adult with a child (nl-defects 2026-12-23); operator review pending"
     },
     "children": {
       "code": "J21",
@@ -212,9 +212,9 @@
     }
   },
   "meanings": {
-    "stop": "Elke auto moet hier helemaal stilstaan en voorrang geven.",
+    "stop": "Iedereen op de weg moet hier helemaal stoppen en voorrang geven.",
     "yield": "Rem af en laat het andere verkeer eerst gaan, daarna mag je verder rijden.",
-    "crossing": "Hier is een zebrapad om veilig over te steken.",
+    "crossing": "Hier mag je oversteken. Kijk eerst naar beide kanten.",
     "children": "Let op, hier kunnen kinderen de weg op lopen.",
     "no-entry": "Hier mag geen enkel voertuig de straat in.",
     "bike-path": "Dit pad is alleen voor fietsers."
@@ -229,7 +229,7 @@
       "Hier geef je voorrang: het andere verkeer mag eerst."
     ],
     "crossing": [
-      "Hier is een zebrapad: wie loopt, kan hier veilig oversteken.",
+      "Op deze plek mag je over de strepen lopen. Kijk eerst goed naar beide kanten.",
       "Auto’s moeten wachten als er iemand over het zebrapad wil."
     ],
     "children": [
@@ -270,7 +270,7 @@
     ],
     "footpath": [
       "Dit pad is alleen voor mensen die lopen.",
-      "Hier is een voetpad: hier lopen de mensen te voet."
+      "Dit is een voetpad: hier loop je, je fietst er niet."
     ]
   },
   "steps": [

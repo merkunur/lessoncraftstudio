@@ -646,7 +646,7 @@
         "kind": "cmpDiff",
         "thing": "hose",
         "size": "long",
-        "s": "De groene slang is {n1} m lang. De zwarte slang is {n2} m lang. Hoeveel langer is de groene slang?"
+        "s": "De groene tuinslang is {n1} m lang. De zwarte tuinslang is {n2} m lang. Hoeveel langer is de groene tuinslang?"
       },
       {
         "kind": "cmpMore",
@@ -664,7 +664,7 @@
         "kind": "cmpLess",
         "thing": "hose",
         "size": "long",
-        "s": "De groene slang is {n1} m lang. De zwarte slang is {n2} m korter. Hoe lang is de zwarte slang?"
+        "s": "De groene tuinslang is {n1} m lang. De zwarte tuinslang is {n2} m korter. Hoe lang is de zwarte tuinslang?"
       },
       {
         "kind": "cmpLess",
@@ -940,7 +940,7 @@
         "kind": "cmpDiff",
         "thing": "hose",
         "size": "long",
-        "s": "Den grønne slangen er {n1} m lang. Den svarte slangen er {n2} m lang. Hvor mye lengre er den grønne slangen?"
+        "s": "Den grønne hageslangen er {n1} m lang. Den svarte hageslangen er {n2} m lang. Hvor mye lengre er den grønne hageslangen?"
       },
       {
         "kind": "cmpMore",
@@ -958,7 +958,7 @@
         "kind": "cmpLess",
         "thing": "hose",
         "size": "long",
-        "s": "Den grønne slangen er {n1} m lang. Den svarte slangen er {n2} m kortere. Hvor lang er den svarte slangen?"
+        "s": "Den grønne hageslangen er {n1} m lang. Den svarte hageslangen er {n2} m kortere. Hvor lang er den svarte hageslangen?"
       },
       {
         "kind": "cmpLess",

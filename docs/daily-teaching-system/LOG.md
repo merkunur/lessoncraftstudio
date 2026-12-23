@@ -3099,3 +3099,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 29 new goals placed in order.json; new `stage-p/publish/ordgaps.js` lists goals without a place (they give dozens of false "comes LATER" failures).
 - FOUND: three kits also changed the quotes inside `<style>`: 5,055 live sheets print in Arial instead of Nunito. Repair + a gate in work.
 - Release copy: other languages keep their committed lists (`relother.js`), so a half-finished Dutch list cannot change live Dutch lessons.
+
+## 2026-12-23 (6) — PARALLEL ROUND 20 (DUTCH world years of groep 3 + 4 and preschool themes; last maths gaps nl + no)
+
+- Readers: 300 live in sv, fr, no, nl.
+- Dutch live with this release: 195 units / 1,207 lessons (was 116): natuur en techniek + mens en maatschappij of groep 3 and 4, preschool themes; 172 more substitute lessons, unit checks, checks of the year, page kerndoelen "mens, natuur en wereld". Coverage: 2 gaps left (begin checks of groep 3 wait for groep 2).
+- Norwegian: 7 lessons for the last LK20 maths goals (27 of 27). Dutch maths goals of groep 2: one left (REK.15.3, in the groep 2 batch).
+- Pages published: yqi (no last preschool year, 1,200; K-521 "fem nasjonale minoriteter" built but HELD until members have read it).
+- Dutch tool names are now Klankvakjes and Weetwoorden (tools, texts); nk is two sounds in Klankvakjes.
+- Corrected pages in the making: typeface nl/fr 5,057, nl 3,487, K-344 in 11 languages; reviewed and in the fix round: no 3,7xx; in review: sv, fr, de, en 3,823. TRAP: selections of agents said "hidden from search" for 799 visible pages: always run `ren/setvis.js` (live visibility) over a selection.
+- New guard: `qa/page-fonts.js` in the renderer refuses a sheet whose typeface does not load.

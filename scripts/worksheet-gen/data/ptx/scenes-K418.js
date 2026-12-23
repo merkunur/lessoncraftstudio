@@ -60,7 +60,7 @@ const SCENES = [
     motifs: [sun(100, 86, 36), cloud(420, 100, 160), flat(490), fence(14, 661, 700, 50, 12)],
     items: [{ src: 'animals bw 5/flamingo', x: 240, y: 490, h: 200 }, ...row(690, [{ src: 'zoo animals bw/elephant', h: 180 }, { src: 'zoo animals bw/kangaroo', h: 180 }, { src: 'beach bw/palm_tree', h: 300 }])],
   })),
-  copy('harbour', 2, 'Boats in the Harbour', () => ({
+  copy('harbour', 2, 'Boats in the Harbor', () => ({
     motifs: [cloud(560, 80, 150), ...D.houses(14, 400, 270, 3, 200), flat(270, 400, 661), ...D.pier(14, 250, 440, 4, 80), waves(14, 661, 580, 50, 7), waves(14, 661, 660, 50, 7)],
     items: [{ src: 'vehicles bw 3/boat', x: 500, y: 540, w: 260 }, { src: 'beach bw 2/boat', x: 430, y: 700, w: 190 }, { src: 'beach bw/anchor', x: 70, y: 440, h: 135 }, { src: 'sea life bw 2/seal', x: 180, y: 440, w: 140 }],
   })),

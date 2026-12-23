@@ -31,7 +31,7 @@
   "{name} ha {n1} {noun}. Ne riceve {n2} e poi ancora {n3}. {Q} {noun} ha {name} adesso?"
  ],
  "nl": [
-  "Er zijn {n1} {noun} op tafel, {n2} in een doos en {n3} in een mand. Hoeveel {noun} zijn dat samen?",
+  "Op tafel tel je {n1} {noun}, in een doos {n2} en in een mand {n3}. Hoeveel {noun} zijn dat samen?",
   "{name} vindt 's ochtends {n1} {noun}, 's middags {n2} en 's avonds {n3}. Hoeveel {noun} vindt {name} in totaal?",
   "{name} heeft {n1} {noun}. {name} krijgt er {n2} bij en daarna nog {n3}. Hoeveel {noun} heeft {name} nu?"
  ],
@@ -47,7 +47,7 @@
  ],
  "no": [
   "Det er {n1} {noun} på bordet, {n2} i en eske og {n3} i en kurv. Hvor mange {noun} er det til sammen?",
-  "{name} finner {n1} {noun} om morgenen, {n2} etter lunsj og {n3} om kvelden. Hvor mange {noun} finner {name} til sammen?",
+  "{name} teller {n1} {noun} om morgenen, {n2} etter lunsj og {n3} om kvelden. Hvor mange {noun} teller {name} til sammen?",
   "{name} har {n1} {noun}. {name} får {n2} til og så {n3} til. Hvor mange {noun} har {name} nå?"
  ],
  "fi": [

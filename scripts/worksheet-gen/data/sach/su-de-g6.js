@@ -6,8 +6,7 @@
 'use strict';
 const TYPES = {};
 const FACTS = {};
-for (const f of ['./su-de-g6-p1.js', './su-de-g6-p2.js', './su-de-g6-p3.js']) {
-  let m; try { m = require(f); } catch (e) { if (e.code === 'MODULE_NOT_FOUND' && String(e.message).includes(f.slice(2))) continue; throw e; }
+for (const m of [require('./su-de-g6-p1.js'), require('./su-de-g6-p2.js'), require('./su-de-g6-p3.js')]) {   // named one by one: the makers bundle this file
   for (const [k, v] of Object.entries(m.TYPES)) { if (TYPES[k]) throw new Error('su-de-g6: mode twice ' + k); TYPES[k] = v; }
   Object.assign(FACTS, m.FACTS || {});
 }

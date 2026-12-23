@@ -857,12 +857,12 @@
   },
   "strings": {
     "base": {
-      "title": "Synonymer: ring rundt ordet som betyr det samme",
-      "instruction": "Les det store ordet på hvert kort og ring rundt ordet under som betyr det samme."
+      "title": "Synonymer: finn ordet som betyr det samme",
+      "instruction": "Les det store ordet på hvert kort, og sett ring rundt ordet under som betyr det samme."
     },
     "pictures": {
       "title": "Synonymer med bilder: to ord til ett bilde",
-      "instruction": "Se på hvert bilde og ring rundt de to ordene under som betyr det samme og passer til bildet."
+      "instruction": "Se på hvert bilde, og sett ring rundt de to ordene under som betyr det samme og passer til bildet."
     },
     "pairs": {
       "title": "Synonympar: finn ordene som betyr det samme",

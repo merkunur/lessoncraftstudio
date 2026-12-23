@@ -69,7 +69,7 @@ const SCENES = [
     motifs: [...P.lights(560, 470, 320), ground(470), ...P.crossing(150, 580, 4), ground(690), cloud(190, 130, 170)],
     items: [{ src: 'nature bw/umbrella', x: 320, y: 470, h: 230 }, { src: 'tools bw/traffic_cone', x: 100, y: 470, h: 150 }, { src: 'tools bw/rubber_boot', x: 560, y: 690, h: 140 }],
   })),
-  copy('harbour-wall', 1, 'The Harbour Wall', () => ({
+  copy('harbour-wall', 1, 'The Harbor Wall', () => ({
     motifs: [sun(110, 80, 34), ...P.wall(240, 671, 410), { m: 'waves', a: [4, 671, 600, 80, 10] }],
     items: [{ src: 'beach bw/lighthouse', x: 120, y: 690, h: 300 }, { src: 'beach bw/sailboat', x: 420, y: 595, h: 135 }, { src: 'beach bw/anchor', x: 480, y: 408, h: 150 }],
   })),
@@ -95,23 +95,23 @@ const SCENES = [
     motifs: [...P.tower(110, 470, 330), ground(470), ground(690), cloud(380, 90, 160)],
     items: [{ src: 'vehicles bw 2/helicopter_2', x: 450, y: 430, w: 270 }, { src: 'beach bw/suitcase', x: 210, y: 470, h: 110 }, { src: 'classroom bw 2/backpack', x: 120, y: 690, h: 150 }, { src: 'travel and holiday bw/ticket', x: 330, y: 690, w: 170 }, { src: 'beach bw 2/tote_bag', x: 540, y: 690, h: 150 }],
   })),
-  copy('building-site', 2, 'The Building Site', () => ({
+  copy('building-site', 2, 'The Construction Site', () => ({
     motifs: [sun(590, 70, 30), ...P.bricks(40, 470, 5, 4, 66, 40), ground(470), ground(690)],
     items: [{ src: 'tools bw/shovel', x: 440, y: 470, h: 260 }, { src: 'tools bw/traffic_cone', x: 560, y: 470, h: 130 }, { src: 'tools bw/hammer', x: 130, y: 690, w: 150 }, { src: 'tools bw/pickaxe', x: 330, y: 690, w: 170 }, { src: 'toys bw/bucket', x: 540, y: 690, h: 130 }],
   })),
-  copy('promenade', 2, 'The Promenade', () => ({
+  copy('promenade', 2, 'The Boardwalk', () => ({
     motifs: [...P.lamp(80, 470, 300), ...P.lamp(600, 470, 300), ground(470), { m: 'waves', a: [4, 671, 560, 70, 9] }, ground(690)],
     items: [{ src: 'beach bw/parasol', x: 250, y: 470, h: 230 }, { src: 'beach bw/bucket', x: 440, y: 470, h: 130 }, { src: 'beach bw/sailboat', x: 330, y: 552, h: 120 }, { src: 'beach bw/sun', x: 338, y: 140, h: 120 }, { src: 'beach bw/umbrella', x: 150, y: 690, h: 110 }, { src: 'beach bw 2/sunglasses', x: 500, y: 690, w: 180 }],
   })),
   // ── L3 — nine to eleven pictures, small details, dots 6 px apart ────────────────────────────────────────────────────
-  copy('station-hall', 3, 'The Station Hall', () => ({
+  copy('station-hall', 3, 'The Train Station', () => ({
     motifs: [...P.hall(40, 440, 380, 400, 4), { m: 'circle', a: [150, 150, 14] }, { m: 'circle', a: [230, 130, 14] }, { m: 'circle', a: [310, 150, 14] }, ...P.lamp(640, 440, 240), ...P.lamp(640, 690, 200), ground(440), ...P.bench(380, 690, 170), ground(690), cloud(592, 92, 76), { m: 'fence', a: [14, 661, 690, 44, 12] }],
     items: [{ src: 'home and nature bw/tree_2', x: 500, y: 440, h: 170 }, { src: 'birds bw 2/bird', x: 580, y: 440, h: 80 }, { src: 'beach bw/suitcase', x: 90, y: 690, h: 100 }, { src: 'animals bw 4/cat_3', x: 210, y: 690, h: 100 },
       { src: 'travel and holiday bw/signpost', x: 320, y: 690, h: 120 }, { src: 'travel and holiday bw/ticket', x: 465, y: 630, w: 110 }, { src: 'sports bw/scooter', x: 570, y: 690, w: 90 }, { src: 'nature bw/sun', x: 500, y: 130, h: 90 }],
   })),
   // the quay across the top, then three bands of sea, each with its own boats or animals (a whale crossing the wall line,
   // a rope through the anchor — the first composition's render read)
-  copy('busy-harbour', 3, 'The Busy Harbour', () => ({
+  copy('busy-harbour', 3, 'The Busy Harbor', () => ({
     motifs: [...P.wall(14, 661, 300), ...P.lamp(40, 300, 170), ...P.lamp(636, 300, 170), { m: 'waves', a: [4, 671, 466, 60, 8] }, { m: 'waves', a: [4, 671, 584, 60, 8] }, { m: 'waves', a: [4, 671, 698, 60, 8] }, cloud(330, 70, 120), cloud(130, 100, 90)],
     items: [{ src: 'beach bw/anchor', x: 150, y: 298, h: 110 }, { src: 'beach bw/bucket', x: 250, y: 298, h: 86 }, { src: 'beach bw/parasol', x: 380, y: 298, h: 140 }, { src: 'travel and holiday bw/signpost', x: 520, y: 298, h: 110 }, { src: 'beach bw/sun', x: 560, y: 120, h: 90 },
       { src: 'beach bw/sailboat', x: 150, y: 458, h: 104 }, { src: 'beach bw 2/boat_2', x: 470, y: 458, w: 210 },
@@ -123,7 +123,7 @@ const SCENES = [
     items: [{ src: 'zoo animals bw/flamingo', x: 82, y: 440, h: 190 }, { src: 'birds bw/penguin_2', x: 300, y: 440, h: 120 }, { src: 'animals bw/bear', x: 90, y: 690, h: 130 }, { src: 'birds bw/parrot', x: 220, y: 690, h: 110 },
       { src: 'animals bw 5/lizard', x: 360, y: 690, w: 140 }, { src: 'animals bw/swan', x: 490, y: 690, h: 100 }, { src: 'animals bw 4/chick', x: 610, y: 690, h: 90 }, { src: 'home and nature bw/cloud', x: 120, y: 110, w: 120 }, { src: 'birds bw 2/duck', x: 540, y: 380, h: 70 }],
   })),
-  copy('toy-shop', 3, 'The Toy Shop Street', () => ({
+  copy('toy-shop', 3, 'Toy Store Street', () => ({
     motifs: [...P.shop(30, 440, 290, 300, 3), ...P.shop(355, 440, 290, 300, 3), ground(440), ground(690), cloud(560, 70, 110)],
     items: [{ src: 'toys bw/duck', x: 150, y: 410, h: 110 }, { src: 'toys bw 2/pinwheel', x: 470, y: 400, h: 100 }, { src: 'toys bw/duck', x: 100, y: 690, h: 100 }, { src: 'toys bw/spinning_top', x: 220, y: 690, h: 90 }, { src: 'toys bw/rocket', x: 330, y: 690, h: 120 },
       { src: 'toys bw/party_hat', x: 440, y: 690, h: 90 }, { src: 'sports bw/beach_ball', x: 560, y: 690, h: 90 }, { src: 'toys bw 2/kite', x: 610, y: 210, h: 110 }, { src: 'toys bw/ufo', x: 330, y: 140, w: 140 }, { src: 'nature bw/sun', x: 100, y: 110, h: 80 }],

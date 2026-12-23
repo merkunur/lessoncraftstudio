@@ -2167,7 +2167,7 @@
    "subject": "math",
    "title": "Vormen en figuren",
    "metaTitle": "Rekenen groep 2: Vormen en figuren | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken: vlakke figuren, zijden tellen, bouwen van een bouwkaart, tangram en passende stukken, vouwen en knippen en kijken met een spiegeltje.",
+   "metaDescription": "{L} lessen in {W} weken: vlakke figuren, zijden tellen, stempelen met blokken, bouwen van een bouwkaart, tangram, vouwen, knippen en een spiegeltje.",
    "weeks": 4,
    "lessons": [
     {
@@ -2239,6 +2239,13 @@
       "K-108"
      ],
      "withLesson": 9
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "withLesson": 4
     }
    ]
   },
@@ -2616,7 +2623,7 @@
    "subject": "math",
    "title": "Tellen tot 20",
    "metaTitle": "Rekenen groep 2: Tellen tot 20 | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken: tien en nog wat, tellen en schrijven tot 20, getallen vergelijken, doortellen vanaf de doos en betalen met hele euro’s.",
+   "metaDescription": "{L} lessen in {W} weken: tien en nog wat, tellen, schatten en schrijven tot 20, getallen vergelijken, doortellen vanaf de doos en betalen met hele euro’s.",
    "weeks": 3,
    "endDays": 2,
    "lessons": [
@@ -2675,6 +2682,16 @@
       "K-139"
      ],
      "planDays": 1
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "prefer": [
+      "tellen-met-plaatjes-fruit-k029"
+     ],
+     "withLesson": 3
     }
    ]
   },
@@ -8033,9 +8050,9 @@
    "subject": "math",
    "title": "Grafieken en roosters",
    "metaTitle": "Rekenen groep 4: Grafieken en roosters | Lessenserie",
-   "metaDescription": "{L} lessen in {W} weken: van turfjes naar een staafgrafiek, coördinaten in een rooster, een grafiek met kruisjes en een plaatje voor twee; extra: de grafiek van de klas.",
+   "metaDescription": "{L} lessen in {W} weken: van turfjes naar een staafgrafiek, coördinaten in een rooster, een robot programmeren met een stappenplan en een plaatje voor twee.",
    "weeks": 2,
-   "endDays": 2,
+   "endDays": 1,
    "lessons": [
     {
      "point": "2:bar-graphs",
@@ -8073,6 +8090,13 @@
      "point": "2:scaled-pictograph",
      "types": [
       "G2-238"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
      ],
      "planDays": 2
     }
@@ -10904,8 +10928,8 @@
    "subject": "thinking",
    "title": "Goed kijken en denken",
    "metaTitle": "Logisch denken groep 2: Goed kijken en denken",
-   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken plaatjes, zoeken verschillen en wat er ontbreekt, vinden de schaduw en zoeken de weg door een doolhof.",
-   "weeks": 2,
+   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken plaatjes, zoeken verschillen, vinden de schaduw, zoeken de weg in een doolhof en maken een tekening na op ruitjes.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:same-different-visual",
@@ -10932,6 +10956,45 @@
      "point": "K:mazes",
      "types": [
       "K-405"
+     ]
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "avoid": [
+      "visuele-logica-bloemen-k068-6",
+      "visuele-logica-dieren-k068-2",
+      "visuele-logica-huishouden-zw-k068-3",
+      "visuele-logica-klaslokaal-k068-4",
+      "visuele-logica-speelgoed-k068",
+      "visuele-logica-sport-zw-2-k068-5",
+      "visuele-logica-vormen-k068"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-298",
+      "K-286"
+     ],
+     "avoid": [
+      "natekenen-op-ruitjes-k286",
+      "natekenen-op-ruitjes-k286-2",
+      "natekenen-op-ruitjes-k286-3",
+      "natekenen-op-ruitjes-k286-4",
+      "natekenen-op-ruitjes-k286-6",
+      "natekenen-op-ruitjes-makkelijk-k286-10",
+      "natekenen-op-ruitjes-makkelijk-k286-11",
+      "natekenen-op-ruitjes-makkelijk-k286-7",
+      "natekenen-op-ruitjes-makkelijk-k286-8",
+      "natekenen-op-ruitjes-makkelijk-k286-9",
+      "natekenen-op-ruitjes-moeilijk-k286-12",
+      "natekenen-op-ruitjes-moeilijk-k286-13",
+      "natekenen-op-ruitjes-moeilijk-k286-14",
+      "natekenen-op-ruitjes-moeilijk-k286-15",
+      "natekenen-op-ruitjes-moeilijk-k286-16"
      ]
     }
    ]
@@ -10977,6 +11040,1479 @@
    ]
   },
   {
+   "id": "nl1-nt-dieren-dichtbij",
+   "slug": "dieren-dichtbij-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Dieren dichtbij: huisdier en boerderij",
+   "metaTitle": "Dieren groep 3: huisdieren en de boerderij",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 zorgt voor een huisdier, let op wat hond en kat laten zien, sorteert dieren op hun huid en ontdekt wat we van dieren krijgen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:pet-care",
+     "id": "1:pet-care#zorgen-voor-een-huisdier",
+     "types": [
+      "G1-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "id": "1:dog-cat-body-language#wat-zegt-de-hond",
+     "types": [
+      "G1-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:animal-classes-coverings",
+     "id": "1:animal-classes-coverings#haren-veren-schubben",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#waar-leven-de-dieren",
+     "types": [
+      "G1-202",
+      "G1-406",
+      "G1-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#wat-eten-de-dieren-en-wat",
+     "types": [
+      "G1-206",
+      "G1-407"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:animal-products",
+     "id": "1:animal-products#wat-krijgen-we-van-dieren",
+     "types": [
+      "G1-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-nt-het-bos-in-de-herfst",
+   "slug": "het-bos-in-de-herfst-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Het bos in de herfst",
+   "metaTitle": "Herfst groep 3: bomen, blad en paddenstoelen",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 herkent bomen aan blad en vrucht, benoemt een paddenstoel, kijkt wanneer fruit rijp is en leert hoe dieren de winter doorkomen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:tree-parts",
+     "id": "1:tree-parts#de-boom",
+     "types": [
+      "G1-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "id": "1:tree-leaves-fruits#eikel-kastanje-beukennootje",
+     "types": [
+      "G1-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:conifers",
+     "id": "1:conifers#naaldbomen",
+     "types": [
+      "G1-951"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "id": "1:mushrooms-look-never-taste#paddenstoelen",
+     "types": [
+      "G1-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#wat-is-er-wanneer-rijp",
+     "types": [
+      "G1-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#dieren-in-de-winter",
+     "types": [
+      "G1-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#teken-de-boom-in-vier-seizoenen",
+     "types": [
+      "K-341"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-nt-licht-en-schaduw",
+   "slug": "licht-spiegels-en-schaduw-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Licht, spiegels en schaduw",
+   "metaTitle": "Licht en schaduw groep 3: proefjes met licht",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 onderzoekt wat je zonder licht ziet, waar licht doorheen gaat, wat een spiegel doet en stuurt een geheim bericht met een zaklamp.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:see-with-light",
+     "id": "1:see-with-light#de-kijkdoos",
+     "types": [
+      "G1-629"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:light-through-materials",
+     "id": "1:light-through-materials#gaat-het-licht-erdoor",
+     "types": [
+      "G1-630"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:mirrors-bounce-light",
+     "id": "1:mirrors-bounce-light#een-spiegel-kaatst-het-licht-terug",
+     "types": [
+      "G1-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:light-messages",
+     "id": "1:light-messages#een-bericht-seinen-met-de-zaklamp",
+     "types": [
+      "G1-633"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:light-inventions",
+     "id": "1:light-inventions#lampen-helpen-ons",
+     "types": [
+      "G1-870"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-nt-geluid",
+   "slug": "geluid-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Geluid maken en horen",
+   "metaTitle": "Geluid groep 3: proefjes met trillingen",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 voelt dat geluid trilt, ziet rijst dansen op een trommel, belt met een bekertelefoon en vergelijkt harde en zachte geluiden.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:vibrations-make-sound",
+     "id": "1:vibrations-make-sound#geluid-trilt",
+     "types": [
+      "G1-626"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sound-moves-things",
+     "id": "1:sound-moves-things#geluid-laat-dingen-bewegen",
+     "types": [
+      "G1-627"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:cup-telephone",
+     "id": "1:cup-telephone#de-bekertelefoon",
+     "types": [
+      "G1-628"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "id": "1:sounds-from-moving-air#blazen-en-fluiten",
+     "types": [
+      "G1-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:quiet-loud-sounds",
+     "id": "2:quiet-loud-sounds#hard-en-zacht",
+     "types": [
+      "G2-859"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-nt-winter-weer-en-vogels",
+   "slug": "winter-weer-en-vogels-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Winter: het weer en de vogels",
+   "metaTitle": "Winter en weer groep 3: vogels, sporen, weer",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 leest een weerbericht, houdt het weer van het jaar bij, telt vogels bij de voederplank en zoekt uit welke vogels hier blijven.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:weather",
+     "id": "1:weather#weerwoorden-en-het-weerbericht-van",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:animal-tracks",
+     "id": "1:animal-tracks#sporen",
+     "types": [
+      "G1-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:migrating-birds",
+     "id": "1:migrating-birds#trekvogels-en-standvogels",
+     "types": [
+      "G1-952"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "id": "1:weather-through-the-seasons#het-weer-door-het-jaar",
+     "types": [
+      "G1-162"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:winter-birds",
+     "id": "1:winter-birds#vogels-tellen-bij-de-voederplank",
+     "types": [
+      "G1-957"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-nt-lichaam-en-gezond-eten",
+   "slug": "lichaam-zintuigen-gezond-eten-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Mijn lichaam, zintuigen en gezond eten",
+   "metaTitle": "Lichaam en gezond eten groep 3: Schijf van Vijf",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 schrijft de lichaamsdelen, doet proefjes met de zintuigen, leert goed poetsen en vult de broodtrommel met de Schijf van Vijf.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:body-parts",
+     "id": "1:body-parts#de-delen-van-mijn-lichaam-schrijven",
+     "types": [
+      "G1-356"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#mijn-gezicht",
+     "types": [
+      "K-344"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#met-welk-zintuig-merk-je",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#zintuigwoorden",
+     "types": [
+      "G1-360",
+      "G1-359"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#proefjes",
+     "types": [
+      "G1-770"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#buiten-hoor-ik",
+     "types": [
+      "G1-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:protect-five-senses",
+     "id": "2:protect-five-senses#zuinig-op-je-ogen-en-oren",
+     "types": [
+      "G2-884"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "1:healthy-habits#tandenpoetsen",
+     "types": [
+      "G1-752",
+      "G1-403"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "1:healthy-habits#zo-stop-je-bacterien",
+     "types": [
+      "G1-404",
+      "G1-405"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:schijf-van-vijf",
+     "id": "1:schijf-van-vijf#de-schijf-van-vijf",
+     "types": [
+      "G1-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:find-the-added-sugar",
+     "id": "1:find-the-added-sugar#hoeveel-suiker-zit-erin",
+     "types": [
+      "G1-833"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nl1-nt-bol-zaad-bloem",
+   "slug": "van-bol-en-zaad-tot-bloem-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Lente: van bol en zaad tot bloem",
+   "metaTitle": "Lente groep 3: van bol en zaad tot bloem",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 herkent voorjaarsbloemen, volgt de tulp van bol tot bloem, zaait tuinkers en onderzoekt wat een plant nodig heeft om te groeien.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:spring-flowers",
+     "id": "1:spring-flowers#sneeuwklokje-krokus-narcis",
+     "types": [
+      "G1-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:plant-needs",
+     "id": "K:plant-needs#proef-met-tuinkers",
+     "types": [
+      "G1-760"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:plant-parts",
+     "id": "1:plant-parts#de-delen-van-een-plant",
+     "types": [
+      "G1-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sow-and-plant",
+     "id": "1:sow-and-plant#zaaien-en-planten",
+     "types": [
+      "G1-955"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:from-bulb-to-tulip",
+     "id": "1:from-bulb-to-tulip#van-bol-tot-tulp",
+     "types": [
+      "G1-931"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#van-zaad-tot-plant",
+     "types": [
+      "G1-388"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nl1-nt-dieren-groeien",
+   "slug": "dieren-groeien-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Dieren groeien op",
+   "metaTitle": "Levenscyclus dieren groep 3: kip, vlinder, kikker",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 volgt kip, vlinder en kikker van ei tot groot dier, vergelijkt ouders met hun jongen en legt een eenvoudige voedselketen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#van-kikkerdril-tot-kikker",
+     "types": [
+      "G1-389",
+      "G1-390"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "1:life-cycles#van-ei-tot-kip-van-rups",
+     "types": [
+      "G1-203",
+      "G1-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:life-cycles-bird-mammal-fish",
+     "id": "1:life-cycles-bird-mammal-fish#vogel-zoogdier-vis",
+     "types": [
+      "G1-900"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:like-parents",
+     "id": "1:like-parents#lijkt-het-jong-op-zijn-ouders",
+     "types": [
+      "G1-640"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:food-chains",
+     "id": "1:food-chains#wie-eet-wat",
+     "types": [
+      "G1-877"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl1-nt-drijven-en-materialen",
+   "slug": "drijven-zinken-en-materialen-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Materialen, drijven en zinken",
+   "metaTitle": "Drijven en zinken groep 3: proefjes en vlot",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 sorteert op materiaal, voorspelt wat drijft of zinkt, controleert het in de waterbak en ontwerpt een vlot dat munten kan dragen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:materials-recycling",
+     "id": "1:materials-recycling#waarvan-is-het-gemaakt",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sort-by-property",
+     "id": "1:sort-by-property#sorteren",
+     "types": [
+      "G1-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sink-float",
+     "id": "1:sink-float#drijft-het-of-zinkt",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sink-float",
+     "id": "1:sink-float#zinkt-zwaar-altijd",
+     "types": [
+      "G1-408"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:design-a-raft",
+     "id": "1:design-a-raft#ik-ontwerp-een-vlot",
+     "types": [
+      "G1-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:test-two-rafts",
+     "id": "1:test-two-rafts#twee-vlotten-testen",
+     "types": [
+      "G2-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-nt-zon-maan-water",
+   "slug": "zon-maan-en-water-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "science",
+   "title": "Zon, maan, bodem en water",
+   "metaTitle": "Zon, maan en aarde groep 3: natuur en techniek",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 volgt de schaduw op het plein, kijkt naar zon en maan, voelt zand, klei en veen en gaat van de sloot via de rivier naar de zee.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:shadow-through-day",
+     "id": "1:shadow-through-day#mijn-schaduw-door-de-dag",
+     "types": [
+      "G1-634"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:daylight-hours",
+     "id": "1:daylight-hours#hoelang-is-het-licht",
+     "types": [
+      "G1-637"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "id": "1:sun-earth-moon#zon-aarde-en-maan",
+     "types": [
+      "G1-378",
+      "G1-391"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:soil-detectives",
+     "id": "1:soil-detectives#zand-klei-en-veen",
+     "types": [
+      "G1-874"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:puddle-to-ocean",
+     "id": "1:puddle-to-ocean#van-plas-naar-sloot-rivier",
+     "types": [
+      "G1-899"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-mrt-wij-zijn-groep-3",
+   "slug": "start-groep-3-samen-in-de-klas",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Wij zijn groep 3",
+   "metaTitle": "Burgerschap groep 3: samen in de klas",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 maakt klassenregels, vertelt over zichzelf, vergadert en stemt samen, leert van fouten en vindt de weg in het nieuwe lokaal.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:class-rules",
+     "id": "K:class-rules#onze-klassenregels",
+     "types": [
+      "K-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:meet-tell-share-feelings",
+     "id": "1:meet-tell-share-feelings#dit-ben-ik-wie-ben-jij",
+     "types": [
+      "G1-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:where-in-the-classroom",
+     "id": "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal",
+     "types": [
+      "G1-852"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#hoe-voel-ik-me-vandaag",
+     "types": [
+      "K-319",
+      "K-331"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:class-meeting",
+     "id": "1:class-meeting#de-klassenvergadering",
+     "types": [
+      "G1-773",
+      "G1-669"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "id": "1:different-ways-to-learn#van-fouten-kun-je-leren",
+     "types": [
+      "G1-837"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:good-citizen",
+     "id": "1:good-citizen#helpen-eerlijk-zijn-je-houden-aan",
+     "types": [
+      "G1-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:rules-in-places",
+     "id": "1:rules-in-places#regels-in-het-zwembad-de-bieb",
+     "types": [
+      "G1-653"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl1-mrt-veilig-naar-school",
+   "slug": "veilig-naar-school-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Veilig naar school",
+   "metaTitle": "Verkeer groep 3: veilig naar school",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 zoekt een veilige plek om over te steken, kent de eerste verkeersborden, tekent de eigen route en weet hoe je opvalt in het donker.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#waar-steek-je-veilig-over",
+     "types": [
+      "G1-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:road-signs",
+     "id": "1:road-signs#verkeersborden",
+     "types": [
+      "G1-384"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-way-to-school-map",
+     "id": "1:my-way-to-school-map#mijn-route-naar-school",
+     "types": [
+      "G1-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "id": "1:be-seen-in-the-dark#val-op-in-het-donker",
+     "types": [
+      "G1-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl1-mrt-gevoelens-en-grenzen",
+   "slug": "gevoelens-vrienden-grenzen-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Gevoelens, vrienden en grenzen",
+   "metaTitle": "Gevoelens en vriendschap groep 3: lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 herkent spanning, maakt vrienden, onderscheidt plagen en pesten, zegt nee en vraagt hulp bij een naar filmpje.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "id": "1:big-feelings-and-stress#boos-of-zenuwachtig",
+     "types": [
+      "G1-835"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "id": "1:make-friends-solve-conflicts#vrienden-maken-en-ruzie-bijleggen",
+     "types": [
+      "G1-836"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "id": "1:teasing-or-bullying#grapje-plagen-of-pesten",
+     "types": [
+      "G1-838"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:help-a-friend",
+     "id": "1:help-a-friend#een-vriend-helpen",
+     "types": [
+      "G1-652"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "id": "1:my-body-belongs-to-me#mijn-lijf-is-van-mij",
+     "types": [
+      "G1-953"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "id": "1:say-no-go-tell#nee-zeggen-weglopen-vertellen",
+     "types": [
+      "G1-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:medicine-safety",
+     "id": "1:medicine-safety#medicijnen",
+     "types": [
+      "G1-841"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "id": "1:grown-ups-phone-number#mijn-noodkaart",
+     "types": [
+      "G1-950"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:media-in-my-day",
+     "id": "1:media-in-my-day#boek-luisterverhaal-tablet",
+     "types": [
+      "G1-958"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "id": "1:online-feels-wrong-get-help#iets-naars-op-het-scherm",
+     "types": [
+      "G1-896"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "nl1-mrt-feesten-in-de-winter",
+   "slug": "feesten-en-tradities-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Feesten en tradities",
+   "metaTitle": "Feesten groep 3: Sinterklaas, Kerst, Suikerfeest",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 zet feesten in de jaarkring, leest over Sint-Maarten, Sinterklaas en Kerst en zet Suikerfeest, Divali en Chanoeka naast elkaar.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:sint-maarten-sinterklaas-kerst",
+     "id": "1:sint-maarten-sinterklaas-kerst#sint-maarten-sinterklaas-en-kerst",
+     "types": [
+      "G1-932"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:festivals-of-the-year",
+     "id": "1:festivals-of-the-year#feesten-in-de-jaarkring",
+     "types": [
+      "G1-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:festivals-of-the-year",
+     "id": "1:festivals-of-the-year#feesten-naast-elkaar",
+     "types": [
+      "G1-933"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:christmas-story",
+     "id": "1:christmas-story#het-kerstverhaal-in-de-goede-volgorde",
+     "types": [
+      "G1-776"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "id": "1:family-celebrations-traditions#oud-en-nieuw-bij-twee-families",
+     "types": [
+      "G2-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "nl1-mrt-familie-en-vroeger",
+   "slug": "familie-en-vroeger-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Mijn familie, mijn dag en vroeger",
+   "metaTitle": "Vroeger en nu groep 3: familie en tijdlijn",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 legt een stamboom en een levenslijn, zet de dag op volgorde, vraagt een oudere naar vroeger en onderzoekt een oude ansichtkaart.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:my-day",
+     "id": "1:my-day#mijn-dag",
+     "types": [
+      "G1-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-timeline",
+     "id": "1:my-timeline#mijn-levenslijn",
+     "types": [
+      "G1-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:family",
+     "id": "K:family#familiewoorden-schrijven",
+     "types": [
+      "K-375"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:family-generations",
+     "id": "1:family-generations#wie-is-het-oudst",
+     "types": [
+      "G1-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:family-generations",
+     "id": "1:family-generations#mijn-stamboom",
+     "types": [
+      "G1-386",
+      "G1-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:ask-someone-older",
+     "id": "1:ask-someone-older#vraag-het-aan-opa-oma",
+     "types": [
+      "G1-774",
+      "G1-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "id": "1:school-play-long-ago#naar-school-en-spelen-vroeger",
+     "types": [
+      "G1-658"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "id": "1:old-postcard-clues#speuren-op-een-oude-ansichtkaart",
+     "types": [
+      "G1-656"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:fact-or-fiction",
+     "id": "1:fact-or-fiction#echt-gebeurd-of-verzonnen",
+     "types": [
+      "G1-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nl1-mrt-school-en-buurt",
+   "slug": "school-buurt-en-plattegrond-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "De buurt en de plattegrond",
+   "metaTitle": "Plattegrond groep 3: onze school en buurt",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 leest een plattegrond met legenda, volgt een route, verkent de buurt met een kijkkaart en tekent een eigen kaart.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#de-kamer-van-bovenaf",
+     "types": [
+      "K-563"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#de-legenda-van-een-kaart-lezen",
+     "types": [
+      "G1-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#volg-de-route",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-528",
+      "G1-529"
+     ],
+     "avoid": [
+      "kaartlezen-en-windrichtingen-4-juli-g1529-5",
+      "kaartlezen-en-windrichtingen-diversen-g1529-2"
+     ]
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "id": "1:explore-the-neighbourhood#op-pad-in-de-buurt",
+     "types": [
+      "G1-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:our-town-places",
+     "id": "1:our-town-places#waar-moet-je-zijn",
+     "types": [
+      "G1-959"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#ik-teken-mijn-eigen-kaart",
+     "types": [
+      "G1-530"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:caring-for-places",
+     "id": "1:caring-for-places#zorgen-voor-het-park",
+     "types": [
+      "G1-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl1-mrt-dit-is-nederland",
+   "slug": "dit-is-nederland-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Dit is Nederland",
+   "metaTitle": "Thema Nederland groep 3: Koningsdag en kaart",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 viert Koningsdag, vindt Nederland en de zee op de kaart, vergelijkt duin, polder en heuvel en luistert naar een oude sage.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:nederland-on-the-map",
+     "id": "1:nederland-on-the-map#nederland-op-de-kaart",
+     "types": [
+      "G1-935"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:landforms-water-weather",
+     "id": "1:landforms-water-weather#duin-polder-rivier-heuvel",
+     "types": [
+      "G1-854"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:folktales-and-legends",
+     "id": "1:folktales-and-legends#het-vrouwtje-van-stavoren",
+     "types": [
+      "G2-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:koningsdag",
+     "id": "1:koningsdag#koningsdag",
+     "types": [
+      "G1-934"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl1-mrt-werken-en-kopen",
+   "slug": "werken-kopen-en-sparen-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Werken, kopen en sparen",
+   "metaTitle": "Geld en beroepen groep 3: kopen en sparen",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 ontdekt wie iets maakt en wie iets doet, volgt een brood van graan tot winkel, betaalt op de markt en spaart voor een doel.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:goods-services-near-far",
+     "id": "1:goods-services-near-far#iets-maken-of-iets-doen-voor",
+     "types": [
+      "G1-666"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:many-jobs-one-good",
+     "id": "1:many-jobs-one-good#hoeveel-mensen-maken-een-brood",
+     "types": [
+      "G1-855"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:jobs-earning-money",
+     "id": "1:jobs-earning-money#werken-voor-geld-helpen-als-vrijwilliger",
+     "types": [
+      "G1-667"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:prices-market",
+     "id": "1:prices-market#op-de-markt",
+     "types": [
+      "G2-905"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:choices-when-we-buy",
+     "id": "1:choices-when-we-buy#goed-kiezen",
+     "types": [
+      "G2-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:saving-goal",
+     "id": "1:saving-goal#sparen-voor-iets-groots",
+     "types": [
+      "G2-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl1-mrt-kinderen-in-de-wereld",
+   "slug": "kinderen-in-de-wereld-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "social",
+   "title": "Hier en ver weg: kinderen in de wereld",
+   "metaTitle": "Kinderen in de wereld: groep 3 wereldoriëntatie",
+   "metaDescription": "{L} lessen in {W} weken: groep 3 ziet hoe werk, kleren en huizen bij een plek passen, wat elk kind nodig heeft en hoe mensen eten met lepel, stokjes of hand.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:work-fits-land",
+     "id": "1:work-fits-land#werk-dat-bij-de-plek-past",
+     "types": [
+      "G1-660"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:hot-cold-places",
+     "id": "K:hot-cold-places#warme-plek-koude-plek",
+     "types": [
+      "K-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "id": "1:how-families-meet-needs#overal-nodig",
+     "types": [
+      "G1-846"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "id": "K:food-from-around-the-world#lepel-stokjes-of-je-hand",
+     "types": [
+      "K-779"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
    "id": "nl2-aanwijzingen-en-redenen",
    "slug": "aanwijzingen-en-redenen-groep-4",
    "status": "live",
@@ -11018,6 +12554,1431 @@
    ]
   },
   {
+   "id": "nl2-nt-sloot-en-weiland",
+   "slug": "berm-sloot-en-weiland-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Berm, sloot en weiland: planten en dieren",
+   "metaTitle": "Planten en dieren groep 4: berm, sloot, weiland",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zoekt planten en kriebelbeestjes in berm en slootkant, telt soorten op het plein en legt voedselketens van gras tot reiger.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:meadow-plants",
+     "id": "2:meadow-plants#welke-plant-groeit-hier",
+     "types": [
+      "G2-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "id": "2:schoolyard-survey#hoeveel-soorten-leven-er-op-ons",
+     "types": [
+      "G2-602"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "id": "2:small-animals-in-the-grass#insect-of-niet",
+     "types": [
+      "G2-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#wie-ben-ik",
+     "types": [
+      "G2-697"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#mijn-verslag-over-een-leefplek",
+     "types": [
+      "G2-381"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:food-chains",
+     "id": "2:food-chains#wie-eet-wie",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:meadow-and-hedge-adaptations",
+     "id": "2:meadow-and-hedge-adaptations#handig-gebouwd",
+     "types": [
+      "G2-414"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "id": "2:seeds-on-the-move#zaden-op-reis",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "id": "2:forest-species-hunt#met-de-zoekkaart-naar-het-bos",
+     "types": [
+      "G2-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "nl2-nt-lucht-en-wind",
+   "slug": "lucht-wind-en-weer-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Lucht, wind en weer",
+   "metaTitle": "Lucht en wind groep 4: proefjes, weer en molens",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 ontdekt dat lucht ruimte inneemt, leest de thermometer, weet wat je doet bij onweer en onderzoekt hoe een molen werkt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:air-takes-space",
+     "id": "2:air-takes-space#lucht-is-niet-niets",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:windmill-at-work",
+     "id": "2:windmill-at-work#de-molen",
+     "types": [
+      "G2-115"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "id": "2:thermometer-celsius#de-thermometer-aflezen-in-graden-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-ready",
+     "id": "K:weather-ready#onweer-hitte-gladheid-en-storm",
+     "types": [
+      "G2-683"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:clean-air",
+     "id": "2:clean-air#schone-lucht",
+     "types": [
+      "G2-900"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl2-nt-licht-donker-magneten",
+   "slug": "licht-maan-en-magneten-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Licht, maan en magneten",
+   "metaTitle": "Licht, schaduw en magneten groep 4: proefjes",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 verklaart dag en nacht, voorspelt waar een schaduw valt, benoemt de maanfasen en test welke dingen een magneet aantrekt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:day-and-night",
+     "id": "2:day-and-night#waarom-is-het-dag-en-nacht",
+     "types": [
+      "G2-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:shadows-near-far",
+     "id": "1:shadows-near-far#zo-ontstaat-een-schaduw",
+     "types": [
+      "G2-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:moon-phases",
+     "id": "2:moon-phases#nieuwe-maan-halve-maan-volle-maan",
+     "types": [
+      "G2-367"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:sun-moon-telescopes",
+     "id": "2:sun-moon-telescopes#zon-en-maan-door-de-telescoop",
+     "types": [
+      "G2-860"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:what-magnets-pull",
+     "id": "3:what-magnets-pull#wat-trekt-een-magneet-aan",
+     "types": [
+      "G3-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl2-nt-materialen",
+   "slug": "materialen-onderzoeken-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Materialen testen",
+   "metaTitle": "Materialen groep 4: testen, kiezen en uitproberen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 test of een materiaal hard, buigzaam of waterdicht is, kiest het beste dak voor een paraplu en laat klei drijven.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:materials",
+     "id": "2:materials#hout-metaal-glas-plastic",
+     "types": [
+      "G2-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:describe-materials",
+     "id": "2:describe-materials#hard-of-zacht-stug-of-buigzaam",
+     "types": [
+      "G2-584"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:best-material",
+     "id": "2:best-material#het-beste-materiaal-voor-een-paraplu",
+     "types": [
+      "G2-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:sink-float",
+     "id": "2:sink-float#een-klomp-klei-zinkt-een-bootje",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-nt-warm-en-koud",
+   "slug": "smelten-en-stollen-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Warm en koud: smelten en stollen",
+   "metaTitle": "Smelten en stollen groep 4: proefjes met ijs",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 meet waar ijs het snelst smelt, smelt boter en chocola en laat ze weer stollen, en kiest kleren bij hitte en kou.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:ice-melt-fastest",
+     "id": "2:ice-melt-fastest#waar-smelt-ijs-het-snelst",
+     "types": [
+      "G2-595"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:melt-freeze-back",
+     "id": "2:melt-freeze-back#smelten-en-weer-hard-worden",
+     "types": [
+      "G2-596"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:changes-cannot-undo",
+     "id": "2:changes-cannot-undo#kan-het-terug",
+     "types": [
+      "G2-597"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "id": "2:sun-heat-cold#zon-hitte-en-kou",
+     "types": [
+      "G2-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-nt-water-onderzoeken",
+   "slug": "water-onderzoeken-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Water onderzoeken",
+   "metaTitle": "Proefjes met water groep 4: natuur en techniek",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zoekt uit wat oplost in water, meet hoe water verdampt, filtert slootwater en herkent gevaarlijke vloeistoffen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:water-is-liquid",
+     "id": "2:water-is-liquid#druppels-stromen-opzuigen",
+     "types": [
+      "G2-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:dissolving",
+     "id": "2:dissolving#wat-lost-op-in-water",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:evaporation-diary",
+     "id": "2:evaporation-diary#waar-blijft-het-water",
+     "types": [
+      "G2-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:filter-water",
+     "id": "2:filter-water#we-filteren-slootwater",
+     "types": [
+      "G2-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:water-on-earth",
+     "id": "2:water-on-earth#zoet-of-zout-ijs-of-water",
+     "types": [
+      "G2-589"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:ask-a-grown-up",
+     "id": "1:ask-a-grown-up#pas",
+     "types": [
+      "G2-692"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl2-nt-gezond-blijven",
+   "slug": "gezond-blijven-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Gezond blijven",
+   "metaTitle": "Gezondheid groep 4: bewegen, eten en tekencheck",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 ontdekt wat gezond is voor lijf en hoofd, kiest een eigen doel, weet wanneer je naar de huisarts gaat en controleert op teken.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:three-ways-healthy",
+     "id": "2:three-ways-healthy#gezond",
+     "types": [
+      "G2-605"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "id": "2:healthy-habits-why#waarom-doen-we-dat",
+     "types": [
+      "G2-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "id": "2:nutrients-and-healthier-choices#wat-geeft-eten-aan-je-lijf",
+     "types": [
+      "G2-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:health-goal",
+     "id": "2:health-goal#mijn-gezonde-doel-en-wie-mij",
+     "types": [
+      "G2-608"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "id": "2:germs-and-vaccines#bacterien-virussen-en-de-prik",
+     "types": [
+      "G2-800"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "id": "2:doctor-or-dentist#huisarts-tandarts-of-pleister",
+     "types": [
+      "G2-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:signs-after-a-bite",
+     "id": "2:signs-after-a-bite#tekencheck",
+     "types": [
+      "G2-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl2-nt-planten-bloeien",
+   "slug": "planten-bloeien-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Planten bloeien, dieren veranderen",
+   "metaTitle": "Planten en bloemen groep 4: van bloem tot zaad",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 kent de taken van wortel, stengel en blad, onderzoekt een bloem, speelt voor bij en volgt de gedaantewisseling van dieren.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:plant-parts",
+     "id": "2:plant-parts#wat-doet-elk-deel-van",
+     "types": [
+      "G2-364",
+      "G2-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:plants-light-water",
+     "id": "2:plants-light-water#tuinkers-in-het-licht-en",
+     "types": [
+      "G2-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:flower-parts",
+     "id": "3:flower-parts#de-bloem-van-dichtbij",
+     "types": [
+      "G3-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "id": "2:be-a-pollinator#speel-voor-bij",
+     "types": [
+      "G2-601"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:life-cycles",
+     "id": "2:life-cycles#van-ei-tot-volwassen-dier",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:body-parts-food-water-air",
+     "id": "2:body-parts-food-water-air#kieuwen-snuit-snavel",
+     "types": [
+      "G2-857"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl2-nt-bouwen-en-techniek",
+   "slug": "bouwen-en-techniek-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Bouwen, rijden en de dijk",
+   "metaTitle": "Techniek groep 4: torens, auto's en een dijk",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 gebruikt gereedschap veilig, bouwt een stevige toren en een wagentje naar tekening en test welke dijk het water tegenhoudt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:tool-safety",
+     "id": "2:tool-safety#veilig-werken-met-gereedschap",
+     "types": [
+      "G2-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stable-tower",
+     "id": "2:stable-tower#een-toren-die-blijft-staan",
+     "types": [
+      "G2-700"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:build-to-plan",
+     "id": "2:build-to-plan#bouwen-volgens-een-tekening",
+     "types": [
+      "G2-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:simple-machines",
+     "id": "2:simple-machines#hefboom-wiel-en-helling",
+     "types": [
+      "G2-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "id": "2:rolling-vehicles#een-wagentje-dat-goed-rolt",
+     "types": [
+      "G2-701"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:build-a-dike",
+     "id": "2:build-a-dike#bouw-een-dijk",
+     "types": [
+      "G2-116"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl2-nt-zuinig-op-de-aarde",
+   "slug": "zuinig-op-de-aarde-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Zuinig op de aarde",
+   "metaTitle": "Afval, water en energie groep 4: milieu",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 gebruikt spullen nog een keer, haalt oude dingen uit elkaar, maakt een lunch zonder afval en bespaart water en stroom.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "id": "2:reduce-reuse-recycle-replant#minder-nog-een-keer-opnieuw",
+     "types": [
+      "G2-885"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:take-apart-build",
+     "id": "2:take-apart-build#uit-elkaar-halen-en-iets-nieuws",
+     "types": [
+      "G2-586"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:avoid-waste",
+     "id": "2:avoid-waste#een-lunch-zonder-afval",
+     "types": [
+      "G2-693"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:save-water-energy",
+     "id": "2:save-water-energy#water-en-stroom-besparen",
+     "types": [
+      "G2-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-mrt-samen-afspreken",
+   "slug": "samen-afspreken-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Samen afspreken en meebeslissen",
+   "metaTitle": "Burgerschap groep 4: afspraken en stemmen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 maakt een klassenafspraak, telt stemmen, kiest vriendelijke woorden en ontdekt wat helpt bij het leren.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:class-agreement",
+     "id": "2:class-agreement#mijn-mening-jouw-mening-onze-afspraak",
+     "types": [
+      "G2-614"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "id": "2:majority-decides-vote#stemmen-tellen",
+     "types": [
+      "G2-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:respectful-words-kindness",
+     "id": "2:respectful-words-kindness#vriendelijk-voor-een-ander-en-voor",
+     "types": [
+      "G2-811"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:learning-strategies",
+     "id": "2:learning-strategies#zo-leer-ik-het-best",
+     "types": [
+      "G2-812"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-mrt-gevoelens-en-vriendschap",
+   "slug": "gevoelens-en-vriendschap-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Gevoelens, vriendschap en veilig zijn",
+   "metaTitle": "Vriendschap groep 4: gevoelens en hulp vragen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zegt wat het voelt, leest gezichten, maakt het weer goed na ruzie en kent het verschil tussen klikken en hulp halen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "id": "2:thoughts-feelings-i-message#ik-denk-ik-voel-ik-wil",
+     "types": [
+      "G2-808"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "id": "2:reading-feelings-clues#aan-je-gezicht-te-zien",
+     "types": [
+      "G2-809"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "id": "2:good-friends-fix-a-friendship#een-goede-vriend-en-weer-goedmaken",
+     "types": [
+      "G2-810"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "id": "2:reporting-or-tattling#klikken-of-hulp-halen",
+     "types": [
+      "G2-817"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "id": "2:my-two-trusted-adults#mijn-twee-mensen-om-te-vertrouwen",
+     "types": [
+      "G2-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "id": "2:strangers-and-unsafe-situations#ga-nooit-mee-zonder-het-te",
+     "types": [
+      "G2-813"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:online-safety-requests",
+     "id": "2:online-safety-requests#rare-vraag-op-internet",
+     "types": [
+      "G2-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl2-mrt-kaart-en-landschap",
+   "slug": "kaart-en-landschap-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Kaarten en landschappen van Nederland",
+   "metaTitle": "Kaartlezen groep 4: legenda en landschap",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 leest plattegrond en legenda, gebruikt de windrichtingen en vergelijkt duinen, polder, heide, bos en heuvelland.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#ons-lokaal-op-de-plattegrond",
+     "types": [
+      "G2-678"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:map-key-route",
+     "id": "2:map-key-route#een-kaart-met-legenda-en",
+     "types": [
+      "G2-833"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:cardinal-directions",
+     "id": "2:cardinal-directions#noord-oost-zuid-west",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:dutch-landscapes",
+     "id": "2:dutch-landscapes#duinen-polder-heide-bos-en-heuvels",
+     "types": [
+      "G2-120"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "id": "2:natural-cultural-landscape#natuur-of-door-mensen-gemaakt",
+     "types": [
+      "G2-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:city-suburb-town",
+     "id": "1:city-suburb-town#stad-of-dorp",
+     "types": [
+      "G2-679"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:places-change",
+     "id": "2:places-change#zo-verandert-een-plek",
+     "types": [
+      "G2-618"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl2-mrt-feesten-en-verhalen",
+   "slug": "feesten-en-verhalen-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Feesten en oude verhalen",
+   "metaTitle": "Feestdagen en religies groep 4: licht en verhalen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zet feest- en gedenkdagen op volgorde, herkent kerk, moskee, synagoge en tempel en leest het verhaal van Noach.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:dutch-holidays",
+     "id": "2:dutch-holidays#feest-en-gedenkdagen-in-nederland",
+     "types": [
+      "G2-121"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "id": "2:religions-symbols-places#kerk-moskee-synagoge-tempel",
+     "types": [
+      "G2-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:winter-traditions",
+     "id": "2:winter-traditions#lichtjes-in-het-donker",
+     "types": [
+      "G2-620"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:bible-stories-order",
+     "id": "2:bible-stories-order#de-ark-van-noach",
+     "types": [
+      "G2-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-mrt-vroeger",
+   "slug": "vroeger-en-nu-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Vroeger, nu en later",
+   "metaTitle": "Vroeger en nu groep 4: tijdlijn en oude foto's",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 leest een tijdlijn, bekijkt een oude foto, ontdekt hoe een gezin rond 1900 woonde en vergelijkt oude en nieuwe techniek.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:past-present-future",
+     "id": "2:past-present-future#verleden-heden-toekomst",
+     "types": [
+      "G2-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:make-a-timeline",
+     "id": "2:make-a-timeline#een-tijdlijn-lezen-en-maken",
+     "types": [
+      "G2-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:family-relationships",
+     "id": "2:family-relationships#opa-tante-neef",
+     "types": [
+      "G2-362"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:old-photo-questions",
+     "id": "2:old-photo-questions#vragen-aan-een-oude-foto",
+     "types": [
+      "G2-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:living-around-1900",
+     "id": "2:living-around-1900#wonen-rond-1900",
+     "types": [
+      "G2-119"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:technology-then-now",
+     "id": "2:technology-then-now#bellen-reizen-spelen",
+     "types": [
+      "G2-830"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:money-then-now",
+     "id": "2:money-then-now#van-ruilen-tot-pinnen",
+     "types": [
+      "G2-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-accounts",
+     "id": "2:two-accounts#twee-verhalen-over-dezelfde-dag",
+     "types": [
+      "G2-624"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl2-mrt-werk-en-geld",
+   "slug": "beroepen-geld-en-reclame-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Werk, geld en reclame",
+   "metaTitle": "Geld en beroepen groep 4: zakgeld en reclame",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 bekijkt beroepen in de buurt, volgt melk tot kaas, rekent met zakgeld en ontdekt de trucs van reclame.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#beroepen-in-onze-buurt",
+     "types": [
+      "G2-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tools-and-skills",
+     "id": "2:tools-and-skills#gereedschap-of-vaardigheid",
+     "types": [
+      "G2-627"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:producers-consumers",
+     "id": "2:producers-consumers#wie-maakt-het-wie-gebruikt",
+     "types": [
+      "G2-835"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "id": "2:from-milk-to-cheese#van-melk-tot-kaas",
+     "types": [
+      "G2-123"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:earn-spend-save",
+     "id": "2:earn-spend-save#verdienen-uitgeven-sparen",
+     "types": [
+      "G2-836"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:pocket-money",
+     "id": "2:pocket-money#zakgeld",
+     "types": [
+      "G2-676"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:ad-detective",
+     "id": "2:ad-detective#reclamedetective",
+     "types": [
+      "G2-677",
+      "G2-607"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl2-mrt-de-wereld",
+   "slug": "werelddelen-en-de-wereld-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "De wereld: werelddelen en landen",
+   "metaTitle": "Werelddelen groep 4: land, zee en leven elders",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 vindt de werelddelen, zoekt uit of er meer land of water is, leest hoe kinderen elders leven en volgt een banaan.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:continents",
+     "id": "2:continents#de-zeven-werelddelen",
+     "types": [
+      "G2-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:globe-toss",
+     "id": "2:globe-toss#vang-de-globe",
+     "types": [
+      "G2-590"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "id": "2:places-and-ways-of-life#zo-leven-kinderen-op-vier-plekken",
+     "types": [
+      "G2-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:where-it-comes-from",
+     "id": "2:where-it-comes-from#banaan-kaas-rijst",
+     "types": [
+      "G2-621"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-mrt-koningsdag-4-en-5-mei",
+   "slug": "koningsdag-4-en-5-mei-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Vrij en gelijk: Koningsdag, 4 en 5 mei",
+   "metaTitle": "Koningsdag, 4 en 5 mei groep 4: vrij en gelijk",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 ontdekt waarvoor wetten er zijn, rekent op de vrijmarkt, leert over 4 en 5 mei en over gelijke waarde.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:community-laws",
+     "id": "2:community-laws#regels-en-wetten-in-onze-buurt",
+     "types": [
+      "G2-615"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:class-flea-market",
+     "id": "2:class-flea-market#onze-vrijmarkt",
+     "types": [
+      "G2-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:remembrance-and-liberation",
+     "id": "2:remembrance-and-liberation#4-mei-stil-zijn-5-mei",
+     "types": [
+      "G2-122"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:equal-worth",
+     "id": "2:equal-worth#iedereen-is-evenveel-waard",
+     "types": [
+      "G2-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl2-mrt-verkeer",
+   "slug": "verkeersborden-en-fiets-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Veilig in het verkeer en bij het water",
+   "metaTitle": "Verkeer groep 4: verkeersborden en fietsen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 kent soorten verkeersborden, leert linksaf slaan op de fiets, reist veilig met de bus en weet wat veilig is bij water.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:road-signs",
+     "id": "2:road-signs#gebod-verbod-waarschuwing",
+     "types": [
+      "G2-360"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:road-signs",
+     "id": "2:road-signs#welk-bord-past-hier",
+     "types": [
+      "G2-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "id": "2:cycling-first-rules#op-de-fiets",
+     "types": [
+      "G2-117"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:safe-by-bus",
+     "id": "2:safe-by-bus#veilig-met-de-bus",
+     "types": [
+      "G2-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stop-think-choose",
+     "id": "2:stop-think-choose#stop-denk-na-kies",
+     "types": [
+      "G2-611"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:safe-near-water",
+     "id": "2:safe-near-water#veilig-bij-het-water",
+     "types": [
+      "G2-118"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl2-mrt-hulp-en-gemeente",
+   "slug": "hulpdiensten-en-gemeente-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Hulp en zorg in de gemeente",
+   "metaTitle": "Hulpdiensten en 112 groep 4: brand en gemeente",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 weet hoe je 112 belt, oefent het ontruimen, ontdekt wat de gemeente voor iedereen doet en maakt een herinneringsboek.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:emergency-call",
+     "id": "2:emergency-call#112-bellen",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "id": "2:fire-useful-dangerous#vuur",
+     "types": [
+      "G2-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-protection-school",
+     "id": "2:fire-protection-school#ontruimen",
+     "types": [
+      "G2-685"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:government-services",
+     "id": "2:government-services#wat-doet-de-gemeente-voor-ons",
+     "types": [
+      "G2-617"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "id": "2:who-does-what-in-town#wie-doet-wat",
+     "types": [
+      "G2-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-free-time-week",
+     "id": "2:my-free-time-week#mijn-week",
+     "types": [
+      "G2-413"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-school-memory-book",
+     "id": "2:my-school-memory-book#ons-jaar-in-groep-4",
+     "types": [
+      "G2-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
    "id": "nl3-logicawerkplaats",
    "slug": "logicawerkplaats-groep-5",
    "status": "live",
@@ -11052,6 +14013,3997 @@
      "id": "3:logic-grids#twee-kenmerken",
      "types": [
       "G3-379"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-welkom",
+   "slug": "welkom-in-de-groep-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Welkom in de groep",
+   "metaTitle": "Welkom in de groep: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten voor de eerste schoolweken met peuters en kleuters: je eigen haakje zoeken, tellen wie er is, afspraken maken en het lokaal leren kennen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-welkom",
+     "pages": [
+      "leesboekjes-k629-naarschool",
+      "leesboekjes-k631-naarschool"
+     ],
+     "titles": {
+      "leesboekjes-k629-naarschool": "Boekje: Naar school",
+      "leesboekjes-k631-naarschool": "Lees en praat: Naar school"
+     },
+     "standards": [
+      "JK.P.TAAL.5.1",
+      "JK.P.TAAL.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-welkom",
+     "pages": [
+      "woordkaartjes-makkelijk-klaslokaal-k324-30"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-klaslokaal-k324-30": "Woordkaartjes: in de klas"
+     },
+     "standards": [
+      "JK.P.TAAL.1.1",
+      "JK.P.TAAL.1.2",
+      "JK.P.KO.1.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "P:how-many-are-we#thema-welkom",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k157-6"
+     ],
+     "standards": [
+      "JK.P.REK.2.1",
+      "JK.P.SEO.12.1",
+      "JK.P.SEO.4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "P:my-coat-hook#thema-welkom",
+     "pages": [
+      "visueel-koppelen-makkelijk-k149-6",
+      "visueel-koppelen-k149"
+     ],
+     "titles": {
+      "visueel-koppelen-makkelijk-k149-6": "Mijn kapstok, mijn plaatje (3 jaar)",
+      "visueel-koppelen-k149": "Mijn kapstok, mijn plaatje (4 jaar)"
+     },
+     "standards": [
+      "JK.P.TAAL.7.6",
+      "JK.P.SEO.12.2",
+      "JK.P.OJW.2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-group-rules",
+     "id": "K:kita-group-rules#thema-welkom",
+     "pages": [
+      "natuur-sorteren-makkelijk-k960-6"
+     ],
+     "standards": [
+      "JK.P.SEO.6.1",
+      "JK.P.SEO.6.2",
+      "JK.P.OJW.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#thema-welkom",
+     "pages": [
+      "doolhofpuzzels-k406"
+     ],
+     "titles": {
+      "doolhofpuzzels-k406": "Mijn eerste doolhof: de hond en zijn bal"
+     },
+     "standards": [
+      "JK.P.BEW.1.1",
+      "JK.P.BEW.6.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-ik",
+   "slug": "dit-ben-ik-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Dit ben ik",
+   "metaTitle": "Dit ben ik: thema voor peuters en kleuters (3-5 jaar)",
+   "metaDescription": "{L} activiteiten over jezelf voor peuters en groep 1: je naam, je leeftijd op je vingers, wat je graag doet, wat je al kunt en een verjaardag om te vieren.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-ik",
+     "pages": [
+      "leesboekjes-k629-ditbenik",
+      "leesboekjes-k631-ditbenik"
+     ],
+     "titles": {
+      "leesboekjes-k629-ditbenik": "Boekje: Dit ben ik",
+      "leesboekjes-k631-ditbenik": "Lees en praat: Dit ben ik"
+     },
+     "standards": [
+      "JK.P.SEO.3.1",
+      "JK.P.OJW.16.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-my-name",
+     "id": "K:write-my-name#thema-ik",
+     "pages": [
+      "letterkennis-makkelijk-k921-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.8.4",
+      "JK.P.TAAL.8.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#thema-ik",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k088-6",
+      "tellen-met-plaatjes-k088"
+     ],
+     "titles": {
+      "tellen-met-plaatjes-makkelijk-k088-6": "Tellen en bewegen (3 jaar)",
+      "tellen-met-plaatjes-k088": "Tellen en bewegen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.3.2",
+      "JK.P.REK.2.2",
+      "JK.P.BEW.3.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#thema-ik",
+     "pages": [
+      "dit-ben-ik-makkelijk-k750-6"
+     ],
+     "standards": [
+      "JK.P.SEO.2.2",
+      "JK.P.SEO.3.2",
+      "JK.P.SEO.8.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-ik",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k425-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k425-3": "Overtrekken en kleuren: de taart"
+     },
+     "standards": [
+      "JK.P.REK.1.1",
+      "JK.P.KO.2.3",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-spelen",
+   "slug": "samen-spelen-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Samen spelen",
+   "metaTitle": "Samen spelen: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten om samen te spelen met peuters en kleuters: om de beurt, elkaar begroeten, een ruzie oplossen, raden wat er weg is en spelletjes op het plein.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-spelen",
+     "pages": [
+      "leesboekjes-k629-eendoosvoortwee",
+      "leesboekjes-k631-eendoosvoortwee"
+     ],
+     "titles": {
+      "leesboekjes-k629-eendoosvoortwee": "Boekje: Een doos voor twee",
+      "leesboekjes-k631-eendoosvoortwee": "Lees en praat: Een doos voor twee"
+     },
+     "standards": [
+      "JK.P.SEO.7.2",
+      "JK.P.SEO.7.1",
+      "JK.P.SEO.5.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#thema-spelen",
+     "pages": [
+      "dit-ben-ik-makkelijk-k922-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.4.1",
+      "JK.P.SEO.4.3",
+      "JK.P.SEO.8.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "K:what-is-missing#thema-spelen",
+     "pages": [
+      "visuele-waarneming-makkelijk-k768-6",
+      "visuele-waarneming-k768"
+     ],
+     "titles": {
+      "visuele-waarneming-makkelijk-k768-6": "Wat is er weg? (3 jaar)",
+      "visuele-waarneming-k768": "Wat is er weg? (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.12.3",
+      "JK.P.TAAL.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#thema-spelen",
+     "pages": [
+      "gevoelens-makkelijk-k713-6"
+     ],
+     "standards": [
+      "JK.P.SEO.6.6",
+      "JK.P.OJW.2.2",
+      "JK.P.SEO.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:picture-signs-for-order",
+     "id": "K:picture-signs-for-order#thema-spelen",
+     "pages": [
+      "sorteren-makkelijk-k782-6"
+     ],
+     "standards": [
+      "JK.P.SEO.10.1",
+      "JK.P.OJW.4.1",
+      "JK.P.TAAL.6.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#thema-spelen",
+     "pages": [
+      "lees-en-doe-makkelijk-k086-6",
+      "lees-en-doe-k086"
+     ],
+     "titles": {
+      "lees-en-doe-makkelijk-k086-6": "Samen een spel spelen (3 jaar)",
+      "lees-en-doe-k086": "Samen een spel spelen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.BEW.8.1",
+      "JK.P.OJW.2.5",
+      "JK.P.SEO.5.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-appels",
+   "slug": "appels-en-peren-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Appels en peren",
+   "metaTitle": "Appels en peren: herfstthema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over appels en peren voor peuters en groep 1: de oogst tellen, proeven, samen een recept volgen en ontdekken wat er met de schil gebeurt.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-appels",
+     "pages": [
+      "leesboekjes-k629-appelmoes",
+      "leesboekjes-k631-appelmoes"
+     ],
+     "titles": {
+      "leesboekjes-k629-appelmoes": "Boekje: Appelmoes",
+      "leesboekjes-k631-appelmoes": "Lees en praat: Appelmoes"
+     },
+     "standards": [
+      "JK.P.TAAL.3.8",
+      "JK.P.TAAL.5.2"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.5.2": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-appels",
+     "pages": [
+      "woordkaartjes-makkelijk-fruit-k324-50"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-fruit-k324-50": "Woordkaartjes: fruit"
+     },
+     "standards": [
+      "JK.P.TAAL.1.3",
+      "JK.P.OJW.21.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "P:harvest-table-count#thema-appels",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k984-6",
+      "tellen-met-plaatjes-k984"
+     ],
+     "titles": {
+      "tellen-met-plaatjes-makkelijk-k984-6": "De oogsttafel (3 jaar)",
+      "tellen-met-plaatjes-k984": "De oogsttafel (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.2.1",
+      "JK.P.REK.4.1",
+      "JK.P.REK.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#thema-appels",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k796-6",
+      "tellen-met-plaatjes-k796"
+     ],
+     "titles": {
+      "tellen-met-plaatjes-makkelijk-k796-6": "In de keuken: koken met een plaatjesrecept (3 jaar)",
+      "tellen-met-plaatjes-k796": "In de keuken: koken met een plaatjesrecept (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.13.1",
+      "JK.P.REK.9.2",
+      "JK.P.REK.9.3"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.13.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "P:peel-to-soil#thema-appels",
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k151-6",
+      "verhaal-op-volgorde-k151"
+     ],
+     "titles": {
+      "verhaal-op-volgorde-makkelijk-k151-6": "Waar blijft de schil? Van schil tot aarde (3 jaar)",
+      "verhaal-op-volgorde-k151": "Waar blijft de schil? Van schil tot aarde (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.12.2",
+      "JK.P.REK.10.2"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.12.2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-appels",
+     "pages": [
+      "schrijfpatronen-makkelijk-fruit-k236-50"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-fruit-k236-50": "Schrijfpatronen: fruit"
+     },
+     "standards": [
+      "JK.P.KO.1.6",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-boeken",
+   "slug": "lezen-is-een-feest-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Lezen is een feest",
+   "metaTitle": "Kinderboekenweek met peuters en kleuters: thema lezen",
+   "metaDescription": "{L} activiteiten rond de Kinderboekenweek voor peuters en groep 1: bladeren, zelf een verhaal vertellen, poppenkast spelen, een doos vol verhalen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-boeken",
+     "pages": [
+      "leesboekjes-k629-tienboeken",
+      "leesboekjes-k631-tienboeken"
+     ],
+     "titles": {
+      "leesboekjes-k629-tienboeken": "Boekje: Tien boeken",
+      "leesboekjes-k631-tienboeken": "Lees en praat: Tien boeken"
+     },
+     "standards": [
+      "JK.P.TAAL.5.1",
+      "JK.P.TAAL.6.2",
+      "JK.P.TAAL.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:book-parts",
+     "id": "K:book-parts#thema-boeken",
+     "pages": [
+      "woordenschat-makkelijk-k925-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.8.1",
+      "JK.P.TAAL.6.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:dictate-a-story",
+     "id": "K:dictate-a-story#thema-boeken",
+     "pages": [
+      "schrijven-bij-een-plaatje-makkelijk-k907-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.8.6",
+      "JK.P.TAAL.8.2",
+      "JK.P.TAAL.2.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#thema-boeken",
+     "pages": [
+      "groottes-vergelijken-speelgoed-k032"
+     ],
+     "standards": [
+      "JK.P.REK.7.4",
+      "JK.P.REK.7.3",
+      "JK.P.REK.8.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:choosing-one-thing",
+     "id": "K:choosing-one-thing#thema-boeken",
+     "pages": [
+      "rekenen-met-geld-makkelijk-k717-6"
+     ],
+     "standards": [
+      "JK.P.SEO.14.1",
+      "JK.P.SEO.14.3",
+      "JK.P.TAAL.6.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:left-to-right",
+     "id": "K:left-to-right#thema-boeken",
+     "pages": [
+      "letterkennis-makkelijk-k917-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.8.1",
+      "JK.P.TAAL.9.3"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-herfst",
+   "slug": "herfst-in-het-bos-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Herfst in het bos",
+   "metaTitle": "Herfst in het bos: thema voor peuters en kleuters",
+   "metaDescription": "{L} herfstactiviteiten voor peuters en groep 1: bladeren en vruchten sorteren, een patroon leggen, dieren van het bos leren kennen en buiten zoeken.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-herfst",
+     "pages": [
+      "leesboekjes-k629-herfstinhetbos",
+      "leesboekjes-k631-herfstinhetbos"
+     ],
+     "titles": {
+      "leesboekjes-k629-herfstinhetbos": "Boekje: Herfst in het bos",
+      "leesboekjes-k631-herfstinhetbos": "Lees en praat: Herfst in het bos"
+     },
+     "standards": [
+      "JK.P.OJW.14.4",
+      "JK.P.TAAL.3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-herfst",
+     "pages": [
+      "woordkaartjes-makkelijk-boswezens-k324-49"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-boswezens-k324-49": "Woordkaartjes: dieren van het bos"
+     },
+     "standards": [
+      "JK.P.TAAL.1.4",
+      "JK.P.OJW.15.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "P:nature-pattern-mat#thema-herfst",
+     "pages": [
+      "patronen-makkelijk-k154-6",
+      "patronen-k154"
+     ],
+     "titles": {
+      "patronen-makkelijk-k154-6": "Een rij van blad, tak en dennenappel (3 jaar)",
+      "patronen-k154": "Een rij van blad, tak en dennenappel (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.13.3",
+      "JK.P.REK.14.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:autumn-finds-sort",
+     "id": "K:autumn-finds-sort#thema-herfst",
+     "pages": [
+      "natuur-sorteren-makkelijk-k745-6"
+     ],
+     "standards": [
+      "JK.P.OJW.14.1",
+      "JK.P.OJW.15.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "P:forest-bingo#thema-herfst",
+     "pages": [
+      "bingo-makkelijk-k998-6"
+     ],
+     "standards": [
+      "JK.P.OJW.14.3",
+      "JK.P.OJW.14.2"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.14.3": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-herfst",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k423-2"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k423-2": "Overtrekken: herfstbladeren"
+     },
+     "standards": [
+      "JK.P.KO.4.6",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-kabouter",
+   "slug": "paddenstoelen-en-kabouters-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Paddenstoelen en kabouters",
+   "metaTitle": "Paddenstoelen en kabouters: thema peuters en groep 1",
+   "metaDescription": "{L} activiteiten over paddenstoelen en kabouters voor peuters en kleuters: kijken zonder aan te raken, tellen, verstoppen en lopen op kaboutervoeten.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-kabouter",
+     "pages": [
+      "leesboekjes-k629-nietplukken",
+      "leesboekjes-k631-nietplukken"
+     ],
+     "titles": {
+      "leesboekjes-k629-nietplukken": "Boekje: Niet plukken!",
+      "leesboekjes-k631-nietplukken": "Lees en praat: Niet plukken!"
+     },
+     "standards": [
+      "JK.P.OJW.14.5",
+      "JK.P.TAAL.3.9"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#thema-kabouter",
+     "pages": [
+      "rijmwoorden-makkelijk-k910-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.5.3",
+      "JK.P.TAAL.7.5",
+      "JK.P.TAAL.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "K:position-words#thema-kabouter",
+     "pages": [
+      "positiewoorden-dieren-k064"
+     ],
+     "standards": [
+      "JK.P.REK.12.1",
+      "JK.P.REK.12.2"
+     ],
+     "standardsRel": {
+      "JK.P.REK.12.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "P:mushroom-show-an-adult#thema-kabouter",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k145-6",
+      "hygiene-en-verzorging-k145"
+     ],
+     "titles": {
+      "hygiene-en-verzorging-makkelijk-k145-6": "Een paddenstoel: kijken, niet aankomen (3 jaar)",
+      "hygiene-en-verzorging-k145": "Een paddenstoel: kijken, niet aankomen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.4.2",
+      "JK.P.OJW.14.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#thema-kabouter",
+     "pages": [
+      "synoniemen-makkelijk-k935-7"
+     ],
+     "standards": [
+      "JK.P.KO.4.2",
+      "JK.P.BEW.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-weer",
+   "slug": "regen-wind-en-wolken-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Regen, wind en wolken",
+   "metaTitle": "Regen, wind en wolken: weerthema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over het weer voor peuters en groep 1: wat trek je aan, hoeveel regen viel er, wat doet de wind en springen in en over de plassen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-weer",
+     "pages": [
+      "leesboekjes-k629-hetregent",
+      "leesboekjes-k631-hetregent"
+     ],
+     "titles": {
+      "leesboekjes-k629-hetregent": "Boekje: Het regent",
+      "leesboekjes-k631-hetregent": "Lees en praat: Het regent"
+     },
+     "standards": [
+      "JK.P.OJW.11.1",
+      "JK.P.TAAL.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:rain-gauge",
+     "id": "K:rain-gauge#thema-weer",
+     "pages": [
+      "weersymbolen-makkelijk-k689-6"
+     ],
+     "standards": [
+      "JK.P.REK.8.1",
+      "JK.P.REK.2.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:wind-watch",
+     "id": "K:wind-watch#thema-weer",
+     "pages": [
+      "weersymbolen-makkelijk-k688-6"
+     ],
+     "standards": [
+      "JK.P.OJW.11.1",
+      "JK.P.OJW.10.2",
+      "JK.P.OJW.21.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-ready",
+     "id": "K:weather-ready#thema-weer",
+     "pages": [
+      "weersymbolen-makkelijk-k690-6"
+     ],
+     "standards": [
+      "JK.P.OJW.11.2",
+      "JK.P.SEO.14.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-weer",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k418-5"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k418-5": "Overtrekken: regen"
+     },
+     "standards": [
+      "JK.P.BEW.3.1",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-huis",
+   "slug": "mijn-huis-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Mijn huis",
+   "metaTitle": "Mijn huis: thema wonen voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over wonen voor peuters en kleuters: meubels en kamers, een huis bouwen, vormen zoeken, wat is gevaarlijk en wie helpt er mee thuis.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-huis",
+     "pages": [
+      "leesboekjes-k629-waarwoonjij",
+      "leesboekjes-k631-waarwoonjij"
+     ],
+     "titles": {
+      "leesboekjes-k629-waarwoonjij": "Boekje: Waar woon jij?",
+      "leesboekjes-k631-waarwoonjij": "Lees en praat: Waar woon jij?"
+     },
+     "standards": [
+      "JK.P.TAAL.4.3",
+      "JK.P.OJW.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-huis",
+     "pages": [
+      "woordkaartjes-makkelijk-meubels-k324-52"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-meubels-k324-52": "Woordkaartjes: meubels"
+     },
+     "standards": [
+      "JK.P.REK.12.3",
+      "JK.P.TAAL.1.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "P:build-like-the-picture#thema-huis",
+     "pages": [
+      "meetkunde-makkelijk-k153-6"
+     ],
+     "standards": [
+      "JK.P.REK.13.2",
+      "JK.P.OJW.23.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:my-home-address",
+     "id": "K:my-home-address#thema-huis",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k983-6"
+     ],
+     "standards": [
+      "JK.P.REK.3.2",
+      "JK.P.REK.3.1",
+      "JK.P.OJW.12.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sharp-and-dangerous-things",
+     "id": "K:sharp-and-dangerous-things#thema-huis",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k902-6"
+     ],
+     "standards": [
+      "JK.P.OJW.4.2",
+      "JK.P.SEO.9.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-huis",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k430-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k430-3": "Overtrekken: een huis van vormen"
+     },
+     "standards": [
+      "JK.P.REK.14.2",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-lampion",
+   "slug": "sint-maarten-en-lampionnen-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Sint-Maarten en lampionnen",
+   "metaTitle": "Sint-Maarten met peuters en kleuters: lampionnen",
+   "metaDescription": "{L} activiteiten rond Sint-Maarten voor peuters en groep 1: het verhaal, lampionnen met een patroon, delen met een ander en goed zichtbaar zijn in het donker.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-lampion",
+     "pages": [
+      "leesboekjes-k629-debietlacht",
+      "leesboekjes-k631-debietlacht"
+     ],
+     "titles": {
+      "leesboekjes-k629-debietlacht": "Boekje: De biet lacht",
+      "leesboekjes-k631-debietlacht": "Lees en praat: De biet lacht"
+     },
+     "standards": [
+      "JK.P.OJW.9.1",
+      "JK.P.KO.5.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:saint-martin-story",
+     "id": "P:saint-martin-story#thema-lampion",
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k985-6",
+      "verhaal-op-volgorde-k985"
+     ],
+     "titles": {
+      "verhaal-op-volgorde-makkelijk-k985-6": "Sint-Maarten: lopen met je lampion (3 jaar)",
+      "verhaal-op-volgorde-k985": "Sint-Maarten: lopen met je lampion (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.20.1",
+      "JK.P.TAAL.3.8",
+      "JK.P.REK.10.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "P:lantern-patterns#thema-lampion",
+     "pages": [
+      "patronen-makkelijk-k986-6",
+      "patronen-k986"
+     ],
+     "titles": {
+      "patronen-makkelijk-k986-6": "Een slinger van lampionnen (3 jaar)",
+      "patronen-k986": "Een slinger van lampionnen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.13.3",
+      "JK.P.KO.1.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:light-helps-us-see",
+     "id": "K:light-helps-us-see#thema-lampion",
+     "pages": [
+      "de-vijf-zintuigen-makkelijk-k898-6"
+     ],
+     "standards": [
+      "JK.P.OJW.21.2",
+      "JK.P.OJW.11.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "P:be-seen#thema-lampion",
+     "pages": [
+      "verkeer-en-verkeersborden-makkelijk-k997-6",
+      "verkeer-en-verkeersborden-k997"
+     ],
+     "titles": {
+      "verkeer-en-verkeersborden-makkelijk-k997-6": "Zie je mij in het donker? (3 jaar)",
+      "verkeer-en-verkeersborden-k997": "Zie je mij in het donker? (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.7.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-lampion",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k421-5"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k421-5": "Overtrekken: rond en rond"
+     },
+     "standards": [
+      "JK.P.KO.1.2",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-nacht",
+   "slug": "dag-en-nacht-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Dag en nacht",
+   "metaTitle": "Dag en nacht: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over dag en nacht voor peuters en groep 1: wat doe je wanneer, spelen met schaduw, wie werkt er ’s nachts en een uil in het donker.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-nacht",
+     "pages": [
+      "leesboekjes-k629-wieslaapterniet",
+      "leesboekjes-k631-wieslaapterniet"
+     ],
+     "titles": {
+      "leesboekjes-k629-wieslaapterniet": "Boekje: Wie slaapt er niet?",
+      "leesboekjes-k631-wieslaapterniet": "Lees en praat: Wie slaapt er niet?"
+     },
+     "standards": [
+      "JK.P.TAAL.4.3",
+      "JK.P.TAAL.5.2"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.5.2": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#thema-nacht",
+     "pages": [
+      "visueel-koppelen-makkelijk-dieren-k057-5"
+     ],
+     "standards": [
+      "JK.P.REK.14.3",
+      "JK.P.REK.14.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "K:day-night#thema-nacht",
+     "pages": [
+      "natuur-sorteren-makkelijk-k208-2"
+     ],
+     "standards": [
+      "JK.P.OJW.11.3",
+      "JK.P.REK.10.1"
+     ],
+     "standardsRel": {
+      "JK.P.REK.10.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:my-day",
+     "id": "K:my-day#thema-nacht",
+     "pages": [
+      "kalender-lezen-makkelijk-k886-7"
+     ],
+     "standards": [
+      "JK.P.OJW.19.1",
+      "JK.P.OJW.19.3",
+      "JK.P.REK.15.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "K:flashlight-shadows#thema-nacht",
+     "pages": [
+      "natuur-verbinden-makkelijk-k967-6"
+     ],
+     "standards": [
+      "JK.P.REK.14.3",
+      "JK.P.KO.3.1",
+      "JK.P.KO.3.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-nacht",
+     "pages": [
+      "tekeningen-overtrekken-k420-11"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k420-11": "Natekenen en overtrekken: de dieren van de nacht"
+     },
+     "standards": [
+      "JK.P.KO.4.3",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-bakker",
+   "slug": "bij-de-bakker-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Bij de bakker",
+   "metaTitle": "Bij de bakker: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over de bakker voor peuters en kleuters: koekjes bakken in stappen, voor ieder één, zwaar en licht met de balans en winkeltje spelen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-bakker",
+     "pages": [
+      "leesboekjes-k629-pepernotenbakken",
+      "leesboekjes-k631-pepernotenbakken"
+     ],
+     "titles": {
+      "leesboekjes-k629-pepernotenbakken": "Boekje: Pepernoten bakken",
+      "leesboekjes-k631-pepernotenbakken": "Lees en praat: Pepernoten bakken"
+     },
+     "standards": [
+      "JK.P.TAAL.3.2",
+      "JK.P.OJW.13.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "K:one-to-one#thema-bakker",
+     "pages": [
+      "tellen-met-plaatjes-vormen-k012"
+     ],
+     "standards": [
+      "JK.P.REK.2.3",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#thema-bakker",
+     "pages": [
+      "meten-boswezens-k038-2"
+     ],
+     "standards": [
+      "JK.P.REK.9.1",
+      "JK.P.REK.9.2",
+      "JK.P.REK.9.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#thema-bakker",
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k987-6"
+     ],
+     "standards": [
+      "JK.P.REK.10.2",
+      "JK.P.TAAL.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:pretend-bakery",
+     "id": "K:pretend-bakery#thema-bakker",
+     "pages": [
+      "rekenen-met-geld-makkelijk-k888-6"
+     ],
+     "standards": [
+      "JK.P.REK.11.1",
+      "JK.P.REK.11.2",
+      "JK.P.OJW.2.6"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.2.6": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-bakker",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k424-2"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k424-2": "Lussen en krullen: bij de bakker"
+     },
+     "standards": [
+      "JK.P.KO.1.2",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-sint",
+   "slug": "sinterklaas-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Sinterklaas",
+   "metaTitle": "Sinterklaas met peuters en kleuters: thema groep 1",
+   "metaDescription": "{L} activiteiten rond Sinterklaas voor peuters en groep 1: een oud lied in plaatjes, eerlijk verdelen, een kriebel in je buik en een parcours over de daken.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-sint",
+     "pages": [
+      "leesboekjes-k629-deschoenvanopa",
+      "leesboekjes-k631-deschoenvanopa"
+     ],
+     "titles": {
+      "leesboekjes-k629-deschoenvanopa": "Boekje: De schoen van opa",
+      "leesboekjes-k631-deschoenvanopa": "Lees en praat: De schoen van opa"
+     },
+     "standards": [
+      "JK.P.KO.5.1",
+      "JK.P.TAAL.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "P:song-in-pictures#thema-sint",
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k155-6",
+      "verhaal-op-volgorde-k155"
+     ],
+     "titles": {
+      "verhaal-op-volgorde-makkelijk-k155-6": "Een liedje in plaatjes (3 jaar)",
+      "verhaal-op-volgorde-k155": "Een liedje in plaatjes (4 jaar)"
+     },
+     "standards": [
+      "JK.P.TAAL.3.5",
+      "JK.P.KO.2.3",
+      "JK.P.KO.2.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.3.5": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#thema-sint",
+     "pages": [
+      "keersommen-makkelijk-accessoires-k639-5"
+     ],
+     "standards": [
+      "JK.P.REK.5.2",
+      "JK.P.REK.2.5",
+      "JK.P.SEO.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "K:feelings#thema-sint",
+     "pages": [
+      "gevoelens-makkelijk-k333-2"
+     ],
+     "standards": [
+      "JK.P.SEO.1.1",
+      "JK.P.SEO.8.4",
+      "JK.P.SEO.8.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-things-are-for",
+     "id": "K:what-things-are-for#thema-sint",
+     "pages": [
+      "natuur-verbinden-makkelijk-k748-6"
+     ],
+     "standards": [
+      "JK.P.KO.1.3",
+      "JK.P.KO.1.7",
+      "JK.P.OJW.22.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#thema-sint",
+     "pages": [
+      "kaartlezen-en-windrichtingen-makkelijk-k152-6",
+      "kaartlezen-en-windrichtingen-k152"
+     ],
+     "titles": {
+      "kaartlezen-en-windrichtingen-makkelijk-k152-6": "Kruipen, springen, rollen: ons parcours (3 jaar)",
+      "kaartlezen-en-windrichtingen-k152": "Kruipen, springen, rollen: ons parcours (4 jaar)"
+     },
+     "standards": [
+      "JK.P.BEW.2.1",
+      "JK.P.BEW.1.1",
+      "JK.P.BEW.3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-gevoel",
+   "slug": "blij-boos-bang-verdrietig-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Blij, boos, bang of verdrietig",
+   "metaTitle": "Blij, boos, bang, verdrietig: gevoelens voor peuters",
+   "metaDescription": "{L} activiteiten over gevoelens voor peuters en kleuters: een gezicht lezen, zeggen wat je voelt, weer rustig worden en iemand troosten, met spel en plaatjes.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-gevoel",
+     "pages": [
+      "leesboekjes-k629-slaapjijal",
+      "leesboekjes-k631-slaapjijal"
+     ],
+     "titles": {
+      "leesboekjes-k629-slaapjijal": "Boekje: Slaap jij al?",
+      "leesboekjes-k631-slaapjijal": "Lees en praat: Slaap jij al?"
+     },
+     "standards": [
+      "JK.P.SEO.4.5",
+      "JK.P.TAAL.5.2"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.5.2": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "K:voice-that-fits#thema-gevoel",
+     "pages": [
+      "lees-en-doe-makkelijk-k874-6"
+     ],
+     "standards": [
+      "JK.P.TAAL.2.7",
+      "JK.P.TAAL.4.6",
+      "JK.P.SEO.1.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#thema-gevoel",
+     "pages": [
+      "visuele-waarneming-makkelijk-lichaamsdelen-k039"
+     ],
+     "standards": [
+      "JK.P.REK.14.1",
+      "JK.P.TAAL.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "K:feelings#thema-gevoel",
+     "pages": [
+      "gevoelens-makkelijk-k331-7"
+     ],
+     "standards": [
+      "JK.P.SEO.1.3",
+      "JK.P.OJW.1.1",
+      "JK.P.SEO.11.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:calm-down",
+     "id": "K:calm-down#thema-gevoel",
+     "pages": [
+      "gevoelens-makkelijk-k708-6"
+     ],
+     "standards": [
+      "JK.P.SEO.8.3",
+      "JK.P.OJW.1.2",
+      "JK.P.SEO.9.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings-and-what-helps",
+     "id": "K:feelings-and-what-helps#thema-gevoel",
+     "pages": [
+      "gevoelens-makkelijk-k872-6"
+     ],
+     "standards": [
+      "JK.P.SEO.13.1",
+      "JK.P.SEO.11.3",
+      "JK.P.OJW.1.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "K:how-to-draw#thema-gevoel",
+     "pages": [
+      "leren-tekenen-makkelijk-k402-2"
+     ],
+     "titles": {
+      "leren-tekenen-makkelijk-k402-2": "Een teddybeer tekenen, stap voor stap"
+     },
+     "standards": [
+      "JK.P.SEO.6.5",
+      "JK.P.KO.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-kerst",
+   "slug": "kerst-en-lichtjes-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Kerst en lichtjes",
+   "metaTitle": "Kerst en lichtjes met peuters en kleuters: thema",
+   "metaDescription": "{L} activiteiten voor de dagen voor Kerst met peuters en groep 1: woorden van het feest, tellen in de boom, wat eten we samen en een rendier tekenen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-kerst",
+     "pages": [
+      "leesboekjes-k629-kerstindeklas",
+      "leesboekjes-k631-kerstindeklas"
+     ],
+     "titles": {
+      "leesboekjes-k629-kerstindeklas": "Boekje: Kerst in de klas",
+      "leesboekjes-k631-kerstindeklas": "Lees en praat: Kerst in de klas"
+     },
+     "standards": [
+      "JK.P.KO.5.3",
+      "JK.P.OJW.9.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-kerst",
+     "pages": [
+      "woordkaartjes-makkelijk-kerstmis-k324-29"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-kerstmis-k324-29": "Woordkaartjes: Kerst"
+     },
+     "standards": [
+      "JK.P.TAAL.1.4",
+      "JK.P.TAAL.2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "P:tree-coming-down#thema-kerst",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k144-6",
+      "tellen-met-plaatjes-k144"
+     ],
+     "titles": {
+      "tellen-met-plaatjes-makkelijk-k144-6": "De kerstboom gaat weer weg (3 jaar)",
+      "tellen-met-plaatjes-k144": "De kerstboom gaat weer weg (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.5.3",
+      "JK.P.REK.5.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "K:natural-made#thema-kerst",
+     "pages": [
+      "natuur-sorteren-makkelijk-k214-2"
+     ],
+     "standards": [
+      "JK.P.OJW.22.1",
+      "JK.P.OJW.14.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "K:how-to-draw#thema-kerst",
+     "pages": [
+      "leren-tekenen-k403-12"
+     ],
+     "titles": {
+      "leren-tekenen-k403-12": "Maak de tekening van het rendier af"
+     },
+     "standards": [
+      "JK.P.KO.1.4",
+      "JK.P.SEO.10.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-winter",
+   "slug": "winter-sneeuw-en-ijs-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Winter, sneeuw en ijs",
+   "metaTitle": "Winter, sneeuw en ijs: thema voor peuters en kleuters",
+   "metaDescription": "{L} winteractiviteiten voor peuters en groep 1: wat smelt er, van groot naar klein, hoe ziet de boom eruit en glijden als een schaatser.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-winter",
+     "pages": [
+      "leesboekjes-k629-desneeuwpop",
+      "leesboekjes-k631-desneeuwpop"
+     ],
+     "titles": {
+      "leesboekjes-k629-desneeuwpop": "Boekje: De sneeuwpop",
+      "leesboekjes-k631-desneeuwpop": "Lees en praat: De sneeuwpop"
+     },
+     "standards": [
+      "JK.P.TAAL.2.3",
+      "JK.P.TAAL.2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "K:order-by-size#thema-winter",
+     "pages": [
+      "groottes-vergelijken-dieren-k033"
+     ],
+     "standards": [
+      "JK.P.REK.7.4",
+      "JK.P.REK.7.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "K:snow-ice-melt#thema-winter",
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k747-6"
+     ],
+     "standards": [
+      "JK.P.OJW.21.2",
+      "JK.P.SEO.15.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "K:seasons#thema-winter",
+     "pages": [
+      "de-vier-seizoenen-k341"
+     ],
+     "standards": [
+      "JK.P.OJW.14.4",
+      "JK.P.OJW.11.2"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.11.2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-winter",
+     "pages": [
+      "schrijfpatronen-makkelijk-winter-k236-97"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-winter-k236-97": "Schrijfpatronen: winter"
+     },
+     "standards": [
+      "JK.P.BEW.1.3",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-kleren",
+   "slug": "ik-kleed-me-aan-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Ik kleed me aan",
+   "metaTitle": "Ik kleed me aan: thema kleding voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over kleding voor peuters en kleuters: wat eerst en wat daarna, sokken twee aan twee, kleren passen en zelf de knoop en de rits proberen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-kleren",
+     "pages": [
+      "leesboekjes-k629-mijnkleren",
+      "leesboekjes-k631-mijnkleren"
+     ],
+     "titles": {
+      "leesboekjes-k629-mijnkleren": "Boekje: Mijn kleren",
+      "leesboekjes-k631-mijnkleren": "Lees en praat: Mijn kleren"
+     },
+     "standards": [
+      "JK.P.TAAL.1.5",
+      "JK.P.TAAL.3.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-kleren",
+     "pages": [
+      "woordkaartjes-makkelijk-kleding-k324-33"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-kleding-k324-33": "Woordkaartjes: kleren"
+     },
+     "standards": [
+      "JK.P.TAAL.1.5",
+      "JK.P.TAAL.9.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#thema-kleren",
+     "pages": [
+      "groottes-vergelijken-fruit-k040"
+     ],
+     "standards": [
+      "JK.P.REK.6.1",
+      "JK.P.REK.7.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "P:dressing-order#thema-kleren",
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k991-6"
+     ],
+     "standards": [
+      "JK.P.SEO.10.5",
+      "JK.P.SEO.15.1"
+     ],
+     "standardsRel": {
+      "JK.P.SEO.10.5": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-kleren",
+     "pages": [
+      "tekeningen-overtrekken-k428-8"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k428-8": "Stippellijnen: de kledingwinkel"
+     },
+     "standards": [
+      "JK.P.KO.1.3",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-winterdieren",
+   "slug": "dieren-in-de-winter-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Dieren in de winter",
+   "metaTitle": "Dieren in de winter: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over dieren in de winter voor peuters en groep 1: vogels tellen bij de voederplank, sporen volgen en ontdekken wie er slaapt en wie er wegvliegt.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-winterdieren",
+     "pages": [
+      "leesboekjes-k629-wieeetdeappel",
+      "leesboekjes-k631-wieeetdeappel"
+     ],
+     "titles": {
+      "leesboekjes-k629-wieeetdeappel": "Boekje: Wie eet de appel?",
+      "leesboekjes-k631-wieeetdeappel": "Lees en praat: Wie eet de appel?"
+     },
+     "standards": [
+      "JK.P.TAAL.4.3",
+      "JK.P.TAAL.3.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#thema-winterdieren",
+     "pages": [
+      "woord-raden-makkelijk-k928-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.2.5",
+      "JK.P.TAAL.4.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "P:bird-table-count#thema-winterdieren",
+     "pages": [
+      "groepen-vergelijken-makkelijk-k150-6",
+      "groepen-vergelijken-k150"
+     ],
+     "titles": {
+      "groepen-vergelijken-makkelijk-k150-6": "Op de voederplank (3 jaar)",
+      "groepen-vergelijken-k150": "Op de voederplank (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.2.4",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "P:snow-tracks#thema-winterdieren",
+     "pages": [
+      "natuur-verbinden-makkelijk-k990-6",
+      "natuur-verbinden-k990"
+     ],
+     "titles": {
+      "natuur-verbinden-makkelijk-k990-6": "Wie liep hier? Sporen in de sneeuw (3 jaar)",
+      "natuur-verbinden-k990": "Wie liep hier? Sporen in de sneeuw (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.15.1",
+      "JK.P.SEO.4.1"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.15.1": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "K:animals-prepare-for-winter#thema-winterdieren",
+     "pages": [
+      "natuur-verbinden-makkelijk-k963-6"
+     ],
+     "standards": [
+      "JK.P.OJW.14.5",
+      "JK.P.OJW.11.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#thema-winterdieren",
+     "pages": [
+      "doolhofpuzzels-makkelijk-k405-4"
+     ],
+     "titles": {
+      "doolhofpuzzels-makkelijk-k405-4": "Doolhof: de eekhoorn en de dennenappel"
+     },
+     "standards": [
+      "JK.P.BEW.2.1",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-sprookje",
+   "slug": "er-was-eens-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Er was eens …",
+   "metaTitle": "Er was eens: sprookjesthema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten rond sprookjes voor peuters en kleuters: het verhaal in drie plaatjes, een grote en een kleine stem, reuzen en muizen en zelf toneelspelen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:retell-beginning-middle-end",
+     "id": "K:retell-beginning-middle-end#thema-sprookje",
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k941-7"
+     ],
+     "standards": [
+      "JK.P.OJW.20.1",
+      "JK.P.TAAL.3.8",
+      "JK.P.TAAL.5.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "K:characters-in-a-play#thema-sprookje",
+     "pages": [
+      "koppelen-makkelijk-k944-7"
+     ],
+     "standards": [
+      "JK.P.KO.3.2",
+      "JK.P.KO.3.4",
+      "JK.P.KO.3.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "K:voice-that-fits#thema-sprookje",
+     "pages": [
+      "tegenstellingen-makkelijk-k930-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.9.2",
+      "JK.P.KO.3.6",
+      "JK.P.KO.2.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:order-by-size",
+     "id": "K:order-by-size#thema-sprookje",
+     "pages": [
+      "groottes-vergelijken-fruit-k034"
+     ],
+     "standards": [
+      "JK.P.REK.6.2",
+      "JK.P.REK.7.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kind-words",
+     "id": "K:kind-words#thema-sprookje",
+     "pages": [
+      "gevoelens-makkelijk-k709-6"
+     ],
+     "standards": [
+      "JK.P.SEO.6.4",
+      "JK.P.OJW.2.4",
+      "JK.P.SEO.4.5"
+     ],
+     "standardsRel": {
+      "JK.P.SEO.4.5": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#thema-sprookje",
+     "pages": [
+      "synoniemen-makkelijk-k935-8"
+     ],
+     "standards": [
+      "JK.P.KO.3.7",
+      "JK.P.KO.3.5",
+      "JK.P.KO.4.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-dokter",
+   "slug": "naar-de-dokter-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Naar de dokter",
+   "metaTitle": "Naar de dokter: thema gezondheid voor peuters",
+   "metaDescription": "{L} activiteiten over ziek zijn en gezond blijven voor peuters en kleuters: handen wassen, tanden poetsen, hoelang duurt twee minuten en zorgen voor een beer.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-dokter",
+     "pages": [
+      "leesboekjes-k629-indeziekenauto",
+      "leesboekjes-k631-indeziekenauto"
+     ],
+     "titles": {
+      "leesboekjes-k629-indeziekenauto": "Boekje: In de ziekenauto",
+      "leesboekjes-k631-indeziekenauto": "Lees en praat: In de ziekenauto"
+     },
+     "standards": [
+      "JK.P.TAAL.3.6",
+      "JK.P.TAAL.4.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:subitize",
+     "id": "K:subitize#thema-dokter",
+     "pages": [
+      "tienraam-fruit-k018"
+     ],
+     "standards": [
+      "JK.P.REK.2.6",
+      "JK.P.REK.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "K:hygiene-habits#thema-dokter",
+     "pages": [
+      "hygiene-en-verzorging-k382"
+     ],
+     "standards": [
+      "JK.P.OJW.18.1",
+      "JK.P.TAAL.6.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:tooth-brushing",
+     "id": "K:tooth-brushing#thema-dokter",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k968-6"
+     ],
+     "standards": [
+      "JK.P.OJW.18.1",
+      "JK.P.REK.10.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:helping-others",
+     "id": "K:helping-others#thema-dokter",
+     "pages": [
+      "gevoelens-makkelijk-k786-6"
+     ],
+     "standards": [
+      "JK.P.SEO.11.4",
+      "JK.P.SEO.4.4",
+      "JK.P.SEO.2.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "K:how-to-draw#thema-dokter",
+     "pages": [
+      "leren-tekenen-makkelijk-k401-7"
+     ],
+     "titles": {
+      "leren-tekenen-makkelijk-k401-7": "Tekenen met simpele vormen"
+     },
+     "standards": [
+      "JK.P.TAAL.8.3",
+      "JK.P.KO.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-carnaval",
+   "slug": "carnaval-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Carnaval",
+   "metaTitle": "Carnaval met peuters en kleuters: thema groep 1",
+   "metaDescription": "{L} activiteiten voor carnaval met peuters en groep 1: verkleden, een masker met twee gelijke kanten, een patroon in de slinger, muziek maken en hossen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-carnaval",
+     "pages": [
+      "leesboekjes-k629-watmaakik",
+      "leesboekjes-k631-watmaakik"
+     ],
+     "titles": {
+      "leesboekjes-k629-watmaakik": "Boekje: Wat maak ik?",
+      "leesboekjes-k631-watmaakik": "Lees en praat: Wat maak ik?"
+     },
+     "standards": [
+      "JK.P.TAAL.2.8",
+      "JK.P.KO.1.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:carnival-word-cards",
+     "id": "P:carnival-word-cards#thema-carnaval",
+     "pages": [
+      "woordkaartjes-makkelijk-k993-6",
+      "woordkaartjes-k993"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-k993-6": "De verkleedkist (3 jaar)",
+      "woordkaartjes-k993": "De verkleedkist (4 jaar)"
+     },
+     "standards": [
+      "JK.P.TAAL.1.2",
+      "JK.P.KO.3.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shape-naming",
+     "id": "K:shape-naming#thema-carnaval",
+     "pages": [
+      "vlakke-figuren-makkelijk-k368-7"
+     ],
+     "standards": [
+      "JK.P.REK.14.2",
+      "JK.P.KO.1.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:space-bubble",
+     "id": "K:space-bubble#thema-carnaval",
+     "pages": [
+      "gevoelens-makkelijk-k710-6"
+     ],
+     "standards": [
+      "JK.P.SEO.8.5",
+      "JK.P.SEO.13.2",
+      "JK.P.SEO.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:carnival-mask-mirror",
+     "id": "P:carnival-mask-mirror#thema-carnaval",
+     "pages": [
+      "spiegelen-makkelijk-k992-6",
+      "spiegelen-k992"
+     ],
+     "titles": {
+      "spiegelen-makkelijk-k992-6": "Een masker met twee gelijke kanten (3 jaar)",
+      "spiegelen-k992": "Een masker met twee gelijke kanten (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.14.4",
+      "JK.P.REK.13.4"
+     ],
+     "standardsRel": {
+      "JK.P.REK.14.4": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-carnaval",
+     "pages": [
+      "tekeningen-overtrekken-k423-8"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k423-8": "Overtrekken: feestmutsen"
+     },
+     "standards": [
+      "JK.P.KO.4.4",
+      "JK.P.KO.4.1",
+      "JK.P.BEW.9.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-zintuigen",
+   "slug": "mijn-lijf-en-zintuigen-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Mijn lijf en mijn zintuigen",
+   "metaTitle": "Mijn lijf en mijn zintuigen: thema voor peuters",
+   "metaDescription": "{L} activiteiten over het lichaam en de zintuigen voor peuters en kleuters: horen, voelen, ruiken, je lengte op de muur en wat jij fijn vindt aan je lijf.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-zintuigen",
+     "pages": [
+      "leesboekjes-k629-stil",
+      "leesboekjes-k631-stil"
+     ],
+     "titles": {
+      "leesboekjes-k629-stil": "Boekje: Stil!",
+      "leesboekjes-k631-stil": "Lees en praat: Stil!"
+     },
+     "standards": [
+      "JK.P.KO.2.1",
+      "JK.P.TAAL.3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "K:listening-to-noises#thema-zintuigen",
+     "pages": [
+      "de-vijf-zintuigen-makkelijk-k903-7"
+     ],
+     "standards": [
+      "JK.P.KO.2.1",
+      "JK.P.TAAL.7.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#thema-zintuigen",
+     "pages": [
+      "groottes-vergelijken-voertuigen-k035"
+     ],
+     "standards": [
+      "JK.P.REK.7.5",
+      "JK.P.REK.7.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#thema-zintuigen",
+     "pages": [
+      "de-vijf-zintuigen-makkelijk-k355-7"
+     ],
+     "standards": [
+      "JK.P.OJW.21.1",
+      "JK.P.OJW.14.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#thema-zintuigen",
+     "pages": [
+      "dit-ben-ik-makkelijk-k887-6"
+     ],
+     "standards": [
+      "JK.P.OJW.16.2",
+      "JK.P.SEO.3.2",
+      "JK.P.OJW.2.3"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.16.2": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#thema-zintuigen",
+     "pages": [
+      "synoniemen-makkelijk-k935-9"
+     ],
+     "standards": [
+      "JK.P.KO.4.7",
+      "JK.P.SEO.4.1",
+      "JK.P.SEO.8.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-bouwen",
+   "slug": "torens-en-bruggen-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Torens en bruggen",
+   "metaTitle": "Torens en bruggen bouwen: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over bouwen voor peuters en kleuters: gereedschap, nabouwen van een voorbeeld, blijft het staan, een brug voor de auto en vormen met een naam.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-bouwen",
+     "pages": [
+      "leesboekjes-k629-watkomthier",
+      "leesboekjes-k631-watkomthier"
+     ],
+     "titles": {
+      "leesboekjes-k629-watkomthier": "Boekje: Wat komt hier?",
+      "leesboekjes-k631-watkomthier": "Lees en praat: Wat komt hier?"
+     },
+     "standards": [
+      "JK.P.TAAL.3.7",
+      "JK.P.TAAL.1.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-bouwen",
+     "pages": [
+      "woordkaartjes-makkelijk-gereedschap-k324-81"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-gereedschap-k324-81": "Woordkaartjes: gereedschap"
+     },
+     "standards": [
+      "JK.P.KO.1.7",
+      "JK.P.TAAL.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "P:build-like-the-picture#thema-bouwen",
+     "pages": [
+      "meetkunde-makkelijk-k153-7"
+     ],
+     "standards": [
+      "JK.P.REK.13.2",
+      "JK.P.REK.12.1"
+     ],
+     "standardsRel": {
+      "JK.P.REK.12.1": "teaches"
+     }
+    },
+    {
+     "strand": "math",
+     "point": "K:name-solid-shapes",
+     "id": "K:name-solid-shapes#thema-bouwen",
+     "pages": [
+      "meetkunde-makkelijk-k644-7"
+     ],
+     "standards": [
+      "JK.P.REK.14.2",
+      "JK.P.REK.14.1"
+     ],
+     "standardsRel": {
+      "JK.P.REK.14.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "K:build-towers-bridges#thema-bouwen",
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k749-6"
+     ],
+     "standards": [
+      "JK.P.OJW.23.1",
+      "JK.P.SEO.15.3",
+      "JK.P.SEO.10.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "K:turn-a-shape-into-a-picture#thema-bouwen",
+     "pages": [
+      "dit-ben-ik-makkelijk-k770-6",
+      "dit-ben-ik-k770"
+     ],
+     "titles": {
+      "dit-ben-ik-makkelijk-k770-6": "Wat wordt dit rondje? (3 jaar)",
+      "dit-ben-ik-k770": "Wat wordt dit rondje? (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.13.4",
+      "JK.P.KO.1.4"
+     ],
+     "standardsRel": {
+      "JK.P.REK.13.4": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-kunst",
+   "slug": "kleur-en-kunst-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Kleur en kunst",
+   "metaTitle": "Kleur en kunst: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over kleur en kunst voor peuters en groep 1: kleuren zoeken en mengen, kijken naar een schilderij, samen een groot werk maken en lussen draaien.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-kunst",
+     "pages": [
+      "woordkaartjes-makkelijk-kleuren-k324-34"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-kleuren-k324-34": "Woordkaartjes: kleuren"
+     },
+     "standards": [
+      "JK.P.KO.1.8",
+      "JK.P.TAAL.1.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:many-answers-to-big-questions",
+     "id": "K:many-answers-to-big-questions#thema-kunst",
+     "pages": [
+      "dit-ben-ik-makkelijk-k790-6"
+     ],
+     "standards": [
+      "JK.P.TAAL.4.2",
+      "JK.P.KO.1.5",
+      "JK.P.KO.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns",
+     "id": "K:patterns#thema-kunst",
+     "pages": [
+      "patronen-fruit-k046"
+     ],
+     "standards": [
+      "JK.P.REK.13.3",
+      "JK.P.REK.14.1"
+     ],
+     "standardsRel": {
+      "JK.P.REK.13.3": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:art-materials-and-tools",
+     "id": "K:art-materials-and-tools#thema-kunst",
+     "pages": [
+      "koppelen-makkelijk-k082-6"
+     ],
+     "standards": [
+      "JK.P.SEO.5.5",
+      "JK.P.KO.1.4",
+      "JK.P.OJW.2.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:uses-of-rocks-soil-water",
+     "id": "K:uses-of-rocks-soil-water#thema-kunst",
+     "pages": [
+      "natuur-sorteren-makkelijk-k850-6"
+     ],
+     "standards": [
+      "JK.P.OJW.10.1",
+      "JK.P.REK.13.1",
+      "JK.P.KO.1.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-kunst",
+     "pages": [
+      "tekeningen-overtrekken-k424"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k424": "Lussen en krullen: de slak"
+     },
+     "standards": [
+      "JK.P.KO.1.1",
+      "JK.P.KO.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-lente",
+   "slug": "de-lente-komt-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "De lente komt",
+   "metaTitle": "De lente komt: thema voor peuters en kleuters",
+   "metaDescription": "{L} lenteactiviteiten voor peuters en groep 1: wie blijft en wie vliegt weg, een krans met een patroon, lang en kort, bloemen buiten en een bij die zoemt.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-lente",
+     "pages": [
+      "leesboekjes-k629-wiebloeitereerst",
+      "leesboekjes-k631-wiebloeitereerst"
+     ],
+     "titles": {
+      "leesboekjes-k629-wiebloeitereerst": "Boekje: Wie bloeit er eerst?",
+      "leesboekjes-k631-wiebloeitereerst": "Lees en praat: Wie bloeit er eerst?"
+     },
+     "standards": [
+      "JK.P.OJW.14.2",
+      "JK.P.TAAL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#thema-lente",
+     "pages": [
+      "groottes-vergelijken-speelgoed-k037"
+     ],
+     "standards": [
+      "JK.P.REK.7.1",
+      "JK.P.REK.7.2",
+      "JK.P.REK.7.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "P:flower-wreath-pattern#thema-lente",
+     "pages": [
+      "patronen-makkelijk-k147-6",
+      "patronen-k147"
+     ],
+     "titles": {
+      "patronen-makkelijk-k147-6": "Een krans van bloemen (3 jaar)",
+      "patronen-k147": "Een krans van bloemen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.13.3",
+      "JK.P.KO.1.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "P:birds-that-leave#thema-lente",
+     "pages": [
+      "natuur-sorteren-makkelijk-k158-6",
+      "natuur-sorteren-k158"
+     ],
+     "titles": {
+      "natuur-sorteren-makkelijk-k158-6": "De zwaluw komt terug: wie vliegt weg, wie blijft? (3 jaar)",
+      "natuur-sorteren-k158": "De zwaluw komt terug: wie vliegt weg, wie blijft? (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.14.1",
+      "JK.P.OJW.11.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:friendship-and-other-feelings",
+     "id": "K:friendship-and-other-feelings#thema-lente",
+     "pages": [
+      "gevoelens-makkelijk-k074-6"
+     ],
+     "standards": [
+      "JK.P.OJW.3.1",
+      "JK.P.OJW.3.2",
+      "JK.P.SEO.4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-lente",
+     "pages": [
+      "schrijfpatronen-makkelijk-bloemen-k236-45"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-bloemen-k236-45": "Schrijfpatronen: bloemen"
+     },
+     "standards": [
+      "JK.P.KO.4.3",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-boerderij",
+   "slug": "jonge-dieren-op-de-boerderij-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Jonge dieren op de boerderij",
+   "metaTitle": "Jonge dieren op de boerderij: thema voor peuters",
+   "metaDescription": "{L} activiteiten over de boerderij voor peuters en groep 1: jonge dieren en hun ouders, veel en weinig, zacht zijn voor dieren en rennen voor de vos.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-boerderij",
+     "pages": [
+      "leesboekjes-k629-waarismoeder",
+      "leesboekjes-k631-waarismoeder"
+     ],
+     "titles": {
+      "leesboekjes-k629-waarismoeder": "Boekje: Waar is moeder?",
+      "leesboekjes-k631-waarismoeder": "Lees en praat: Waar is moeder?"
+     },
+     "standards": [
+      "JK.P.TAAL.3.4",
+      "JK.P.TAAL.3.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#thema-boerderij",
+     "pages": [
+      "groepen-vergelijken-dieren-k008"
+     ],
+     "standards": [
+      "JK.P.REK.2.5",
+      "JK.P.REK.2.8",
+      "JK.P.REK.2.4"
+     ],
+     "standardsRel": {
+      "JK.P.REK.2.8": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "K:animal-babies#thema-boerderij",
+     "pages": [
+      "natuur-verbinden-makkelijk-k205-2"
+     ],
+     "standards": [
+      "JK.P.OJW.17.2",
+      "JK.P.OJW.17.3",
+      "JK.P.OJW.17.4"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.17.3": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:caring-for-animals",
+     "id": "K:caring-for-animals#thema-boerderij",
+     "pages": [
+      "natuur-sorteren-makkelijk-k971-6"
+     ],
+     "standards": [
+      "JK.P.OJW.14.5",
+      "JK.P.OJW.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#thema-boerderij",
+     "pages": [
+      "doolhofpuzzels-makkelijk-k408-2"
+     ],
+     "titles": {
+      "doolhofpuzzels-makkelijk-k408-2": "Doolhof: jonge dieren zoeken de weg"
+     },
+     "standards": [
+      "JK.P.BEW.8.1",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-pasen",
+   "slug": "eieren-en-pasen-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Eieren en Pasen",
+   "metaTitle": "Eieren en Pasen: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten rond eieren en Pasen voor peuters en groep 1: eieren zoeken en delen, strepen in een patroon, binnen of buiten de mand en van ei tot kuiken.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-pasen",
+     "pages": [
+      "leesboekjes-k629-paaseierenzoeken",
+      "leesboekjes-k631-paaseierenzoeken"
+     ],
+     "titles": {
+      "leesboekjes-k629-paaseierenzoeken": "Boekje: Paaseieren zoeken",
+      "leesboekjes-k631-paaseierenzoeken": "Lees en praat: Paaseieren zoeken"
+     },
+     "standards": [
+      "JK.P.SEO.11.1",
+      "JK.P.TAAL.3.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "P:easter-egg-patterns#thema-pasen",
+     "pages": [
+      "patronen-makkelijk-k995-6",
+      "patronen-k995"
+     ],
+     "titles": {
+      "patronen-makkelijk-k995-6": "Een ei met strepen (3 jaar)",
+      "patronen-k995": "Een ei met strepen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.13.3",
+      "JK.P.KO.1.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "K:position-words#thema-pasen",
+     "pages": [
+      "positiewoorden-voertuigen-k067"
+     ],
+     "standards": [
+      "JK.P.REK.12.1",
+      "JK.P.REK.12.2"
+     ],
+     "standardsRel": {
+      "JK.P.REK.12.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "P:caterpillar-to-butterfly#thema-pasen",
+     "pages": [
+      "groei-van-dieren-makkelijk-k996-6"
+     ],
+     "standards": [
+      "JK.P.OJW.17.3",
+      "JK.P.REK.10.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-pasen",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k421-2"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k421-2": "Overtrekken: het kuiken en het paasei"
+     },
+     "standards": [
+      "JK.P.BEW.7.1",
+      "JK.P.BEW.6.2",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-tuin",
+   "slug": "zaaien-in-de-tuin-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Zaaien in de tuin",
+   "metaTitle": "Zaaien in de tuin: thema planten voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over zaaien en groeien voor peuters en kleuters: een pit in de grond, water overgieten, de moestuin en telkens weer kijken naar de boon.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-tuin",
+     "pages": [
+      "leesboekjes-k629-eenpitindegrond",
+      "leesboekjes-k631-eenpitindegrond"
+     ],
+     "titles": {
+      "leesboekjes-k629-eenpitindegrond": "Boekje: Een pit in de grond",
+      "leesboekjes-k631-eenpitindegrond": "Lees en praat: Een pit in de grond"
+     },
+     "standards": [
+      "JK.P.OJW.17.1",
+      "JK.P.TAAL.3.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#thema-tuin",
+     "pages": [
+      "meten-makkelijk-k885-6",
+      "meten-k885"
+     ],
+     "titles": {
+      "meten-makkelijk-k885-6": "Waar kan het meeste water in? (3 jaar)",
+      "meten-k885": "Waar kan het meeste water in? (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.8.1",
+      "JK.P.REK.8.2",
+      "JK.P.REK.8.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "K:kita-garden#thema-tuin",
+     "pages": [
+      "volgorde-en-levenscyclus-makkelijk-k972-6"
+     ],
+     "standards": [
+      "JK.P.OJW.17.1",
+      "JK.P.OJW.13.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:predict-and-observe",
+     "id": "K:predict-and-observe#thema-tuin",
+     "pages": [
+      "delen-van-een-plant-makkelijk-k771-6"
+     ],
+     "standards": [
+      "JK.P.OJW.17.1",
+      "JK.P.OJW.17.4",
+      "JK.P.SEO.15.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-tuin",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k425-4"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k425-4": "Overtrekken en kleuren: de bloempot"
+     },
+     "standards": [
+      "JK.P.BEW.6.2",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-koning",
+   "slug": "koningsdag-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Koningsdag",
+   "metaTitle": "Koningsdag met peuters en kleuters: thema groep 1",
+   "metaDescription": "{L} activiteiten voor Koningsdag met peuters en groep 1: vrijmarkt spelen, Nederland op de kaart, wie is hier de baas, een kroon maken en oude spelletjes.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-koning",
+     "pages": [
+      "leesboekjes-k629-koningsdag",
+      "leesboekjes-k631-koningsdag"
+     ],
+     "titles": {
+      "leesboekjes-k629-koningsdag": "Boekje: Koningsdag",
+      "leesboekjes-k631-koningsdag": "Lees en praat: Koningsdag"
+     },
+     "standards": [
+      "JK.P.KO.5.3",
+      "JK.P.TAAL.2.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-out-n",
+     "id": "K:count-out-n#thema-koning",
+     "pages": [
+      "tellen-met-plaatjes-fruit-k011"
+     ],
+     "standards": [
+      "JK.P.REK.4.1",
+      "JK.P.REK.1.2",
+      "JK.P.REK.2.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:school-helpers",
+     "id": "K:school-helpers#thema-koning",
+     "pages": [
+      "natuur-verbinden-makkelijk-k961-6"
+     ],
+     "standards": [
+      "JK.P.OJW.5.1",
+      "JK.P.SEO.6.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "P:our-flag#thema-koning",
+     "pages": [
+      "dit-ben-ik-makkelijk-k156-6"
+     ],
+     "standards": [
+      "JK.P.KO.5.4",
+      "JK.P.OJW.9.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-koning",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k423-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k423-3": "Overtrekken: de kroon van de koning"
+     },
+     "standards": [
+      "JK.P.KO.1.2",
+      "JK.P.KO.5.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#thema-koning",
+     "pages": [
+      "lees-en-doe-makkelijk-k086-7",
+      "lees-en-doe-k086-2"
+     ],
+     "titles": {
+      "lees-en-doe-makkelijk-k086-7": "Samen een spel spelen (3 jaar)",
+      "lees-en-doe-k086-2": "Samen een spel spelen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.KO.5.1",
+      "JK.P.BEW.6.2",
+      "JK.P.BEW.7.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-fiets",
+   "slug": "fietsen-en-verkeer-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Fietsen en verkeer",
+   "metaTitle": "Fietsen en verkeer: thema voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over fietsen en verkeer voor peuters en kleuters: borden lezen, rood is wachten, tellen hoe we naar school komen en een parcours op wielen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-fiets",
+     "pages": [
+      "leesboekjes-k629-opdefietsnaaroma",
+      "leesboekjes-k631-opdefietsnaaroma"
+     ],
+     "titles": {
+      "leesboekjes-k629-opdefietsnaaroma": "Boekje: Op de fiets naar oma",
+      "leesboekjes-k631-opdefietsnaaroma": "Lees en praat: Op de fiets naar oma"
+     },
+     "standards": [
+      "JK.P.TAAL.3.9",
+      "JK.P.REK.10.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#thema-fiets",
+     "pages": [
+      "letterkennis-makkelijk-k905-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.6.3",
+      "JK.P.TAAL.6.4",
+      "JK.P.TAAL.8.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:make-a-picture-graph",
+     "id": "K:make-a-picture-graph#thema-fiets",
+     "pages": [
+      "grafieken-lezen-makkelijk-k823-6"
+     ],
+     "standards": [
+      "JK.P.REK.15.2",
+      "JK.P.REK.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "K:road-safety#thema-fiets",
+     "pages": [
+      "verkeer-en-verkeersborden-makkelijk-k369-7"
+     ],
+     "standards": [
+      "JK.P.OJW.7.1",
+      "JK.P.SEO.9.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#thema-fiets",
+     "pages": [
+      "doolhofpuzzels-k405-14"
+     ],
+     "titles": {
+      "doolhofpuzzels-k405-14": "Doolhof: op de fiets naar de speeltuin"
+     },
+     "standards": [
+      "JK.P.BEW.1.2",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-kriebel",
+   "slug": "kriebelbeestjes-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Kriebelbeestjes",
+   "metaTitle": "Kriebelbeestjes: thema insecten voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over kleine dieren voor peuters en groep 1: van rups tot vlinder, poten tellen, wie woont waar en rollen als een rups.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-kriebel",
+     "pages": [
+      "leesboekjes-k629-bladnablad",
+      "leesboekjes-k631-bladnablad"
+     ],
+     "titles": {
+      "leesboekjes-k629-bladnablad": "Boekje: Blad na blad",
+      "leesboekjes-k631-bladnablad": "Lees en praat: Blad na blad"
+     },
+     "standards": [
+      "JK.P.OJW.17.3",
+      "JK.P.TAAL.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#thema-kriebel",
+     "pages": [
+      "groepen-vergelijken-makkelijk-pasen-k641-3"
+     ],
+     "standards": [
+      "JK.P.REK.2.3",
+      "JK.P.REK.2.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "K:garden-minibeasts#thema-kriebel",
+     "pages": [
+      "natuur-sorteren-makkelijk-k973-6"
+     ],
+     "standards": [
+      "JK.P.OJW.15.1",
+      "JK.P.REK.2.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#thema-kriebel",
+     "pages": [
+      "dieren-en-hun-leefgebied-k383"
+     ],
+     "standards": [
+      "JK.P.OJW.14.1",
+      "JK.P.OJW.6.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-kriebel",
+     "pages": [
+      "schrijfpatronen-makkelijk-insecten-en-beestjes-k236-59"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-insecten-en-beestjes-k236-59": "Schrijfpatronen: kriebelbeestjes"
+     },
+     "standards": [
+      "JK.P.BEW.4.1",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-familie",
+   "slug": "iedereen-thuis-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Iedereen thuis",
+   "metaTitle": "Iedereen thuis: thema familie voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over thuis voor peuters en kleuters: wie wonen er bij jou, een oud slaapliedje, bij wie kun je terecht en de kamer van oma vroeger.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-familie",
+     "pages": [
+      "leesboekjes-k629-opabreit",
+      "leesboekjes-k631-opabreit"
+     ],
+     "titles": {
+      "leesboekjes-k629-opabreit": "Boekje: Opa breit",
+      "leesboekjes-k631-opabreit": "Lees en praat: Opa breit"
+     },
+     "standards": [
+      "JK.P.REK.10.3",
+      "JK.P.OJW.19.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "P:song-in-pictures#thema-familie",
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k155-7",
+      "verhaal-op-volgorde-k155-2"
+     ],
+     "titles": {
+      "verhaal-op-volgorde-makkelijk-k155-7": "Een liedje in plaatjes (3 jaar)",
+      "verhaal-op-volgorde-k155-2": "Een liedje in plaatjes (4 jaar)"
+     },
+     "standards": [
+      "JK.P.TAAL.2.6",
+      "JK.P.TAAL.7.5",
+      "JK.P.KO.2.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#thema-familie",
+     "pages": [
+      "dit-ben-ik-k343"
+     ],
+     "standards": [
+      "JK.P.REK.2.1",
+      "JK.P.REK.5.1",
+      "JK.P.REK.2.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#thema-familie",
+     "pages": [
+      "familie-en-stamboom-makkelijk-k714-6"
+     ],
+     "standards": [
+      "JK.P.OJW.2.3",
+      "JK.P.TAAL.4.5"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.2.3": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:trusted-adults",
+     "id": "K:trusted-adults#thema-familie",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k707-6"
+     ],
+     "standards": [
+      "JK.P.SEO.15.4",
+      "JK.P.SEO.8.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-familie",
+     "pages": [
+      "tekeningen-overtrekken-k424-10"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k424-10": "Lussen en krullen: de kamer van oma"
+     },
+     "standards": [
+      "JK.P.KO.5.2",
+      "JK.P.SEO.10.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-winkel",
+   "slug": "in-de-winkel-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "In de winkel",
+   "metaTitle": "In de winkel: thema kopen en kiezen voor peuters",
+   "metaDescription": "{L} activiteiten over de winkel voor peuters en groep 1: een boodschappenbriefje maken, kopen en betalen, duur en goedkoop en één ding kiezen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-winkel",
+     "pages": [
+      "leesboekjes-k629-opdemarkt",
+      "leesboekjes-k631-opdemarkt"
+     ],
+     "titles": {
+      "leesboekjes-k629-opdemarkt": "Boekje: Op de markt",
+      "leesboekjes-k631-opdemarkt": "Lees en praat: Op de markt"
+     },
+     "standards": [
+      "JK.P.TAAL.2.3",
+      "JK.P.OJW.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-winkel",
+     "pages": [
+      "woordkaartjes-makkelijk-in-de-supermarkt-k324-2"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-in-de-supermarkt-k324-2": "Woordkaartjes: in de winkel"
+     },
+     "standards": [
+      "JK.P.TAAL.8.7",
+      "JK.P.TAAL.8.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:pretend-bakery",
+     "id": "K:pretend-bakery#thema-winkel",
+     "pages": [
+      "rekenen-met-geld-makkelijk-k888-7"
+     ],
+     "standards": [
+      "JK.P.REK.11.1",
+      "JK.P.REK.11.2",
+      "JK.P.REK.11.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:choosing-one-thing",
+     "id": "K:choosing-one-thing#thema-winkel",
+     "pages": [
+      "rekenen-met-geld-makkelijk-k717-7"
+     ],
+     "standards": [
+      "JK.P.SEO.14.1",
+      "JK.P.SEO.14.4",
+      "JK.P.OJW.8.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-winkel",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k432-3"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k432-3": "Groot, middel, klein: appel en banaan"
+     },
+     "standards": [
+      "JK.P.REK.7.4",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-helpers",
+   "slug": "brandweer-en-andere-helpers-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Brandweer en andere helpers",
+   "metaTitle": "Brandweer en andere helpers: thema voor peuters",
+   "metaDescription": "{L} activiteiten over mensen die helpen voor peuters en kleuters: beroepen, wanneer bel je 112, één erbij in de kazerne en een parcours als brandweer.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-helpers",
+     "pages": [
+      "leesboekjes-k629-wiehelpt",
+      "leesboekjes-k631-wiehelpt"
+     ],
+     "titles": {
+      "leesboekjes-k629-wiehelpt": "Boekje: Wie helpt?",
+      "leesboekjes-k631-wiehelpt": "Lees en praat: Wie helpt?"
+     },
+     "standards": [
+      "JK.P.OJW.5.3",
+      "JK.P.SEO.11.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#thema-helpers",
+     "pages": [
+      "woordkaartjes-makkelijk-beroepen-k324-66"
+     ],
+     "titles": {
+      "woordkaartjes-makkelijk-beroepen-k324-66": "Woordkaartjes: beroepen"
+     },
+     "standards": [
+      "JK.P.OJW.6.2",
+      "JK.P.TAAL.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-more-one-less",
+     "id": "K:one-more-one-less#thema-helpers",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-beroepen-k443-5"
+     ],
+     "standards": [
+      "JK.P.REK.5.1",
+      "JK.P.REK.5.3"
+     ],
+     "standardsRel": {
+      "JK.P.REK.5.3": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:emergency-112",
+     "id": "K:emergency-112#thema-helpers",
+     "pages": [
+      "natuur-sorteren-makkelijk-k970-6"
+     ],
+     "standards": [
+      "JK.P.OJW.4.2",
+      "JK.P.OJW.5.3",
+      "JK.P.REK.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#thema-helpers",
+     "pages": [
+      "kaartlezen-en-windrichtingen-makkelijk-k152-7",
+      "kaartlezen-en-windrichtingen-k152-2"
+     ],
+     "titles": {
+      "kaartlezen-en-windrichtingen-makkelijk-k152-7": "Kruipen, springen, rollen: ons parcours (3 jaar)",
+      "kaartlezen-en-windrichtingen-k152-2": "Kruipen, springen, rollen: ons parcours (4 jaar)"
+     },
+     "standards": [
+      "JK.P.BEW.2.1",
+      "JK.P.BEW.4.1",
+      "JK.P.BEW.1.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-sloot",
+   "slug": "bij-de-sloot-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Bij de sloot",
+   "metaTitle": "Bij de sloot: thema kikkers voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over dieren bij het water voor peuters en groep 1: kikkergeluiden, de k van kikker, wat eet wie en springen van blad naar blad.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-sloot",
+     "pages": [
+      "leesboekjes-k629-kwaak",
+      "leesboekjes-k631-kwaak"
+     ],
+     "titles": {
+      "leesboekjes-k629-kwaak": "Boekje: Kwaak!",
+      "leesboekjes-k631-kwaak": "Lees en praat: Kwaak!"
+     },
+     "standards": [
+      "JK.P.TAAL.3.5",
+      "JK.P.TAAL.7.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#thema-sloot",
+     "pages": [
+      "letter-van-de-week-makkelijk-k328-19-k"
+     ],
+     "titles": {
+      "letter-van-de-week-makkelijk-k328-19-k": "Begint het met de k?"
+     },
+     "standards": [
+      "JK.P.TAAL.7.4",
+      "JK.P.TAAL.7.1",
+      "JK.P.TAAL.7.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:conservation",
+     "id": "K:conservation#thema-sloot",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-reptielen-en-amfibieen-k445"
+     ],
+     "standards": [
+      "JK.P.REK.2.7",
+      "JK.P.REK.2.5"
+     ],
+     "standardsRel": {
+      "JK.P.REK.2.7": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-home",
+     "id": "K:animal-home#thema-sloot",
+     "pages": [
+      "dieren-en-hun-leefgebied-makkelijk-k692-6"
+     ],
+     "standards": [
+      "JK.P.OJW.14.5",
+      "JK.P.OJW.15.1"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.14.5": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "K:animal-food#thema-sloot",
+     "pages": [
+      "dieren-en-hun-leefgebied-makkelijk-k691-6"
+     ],
+     "standards": [
+      "JK.P.OJW.14.5",
+      "JK.P.TAAL.4.3"
+     ],
+     "standardsRel": {
+      "JK.P.OJW.14.5": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#thema-sloot",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k088-8",
+      "tellen-met-plaatjes-k088-3"
+     ],
+     "titles": {
+      "tellen-met-plaatjes-makkelijk-k088-8": "Tellen en bewegen (3 jaar)",
+      "tellen-met-plaatjes-k088-3": "Tellen en bewegen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.2.2",
+      "JK.P.REK.1.1",
+      "JK.P.BEW.3.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-water",
+   "slug": "drijven-en-varen-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Drijven en varen",
+   "metaTitle": "Drijven en varen: thema water voor peuters en groep 1",
+   "metaDescription": "{L} activiteiten over water voor peuters en kleuters: vol en leeg, drijven of zinken, zelf een bootje bouwen en altijd een volwassene erbij.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-water",
+     "pages": [
+      "leesboekjes-k629-ophetwater",
+      "leesboekjes-k631-ophetwater"
+     ],
+     "titles": {
+      "leesboekjes-k629-ophetwater": "Boekje: Op het water",
+      "leesboekjes-k631-ophetwater": "Lees en praat: Op het water"
+     },
+     "standards": [
+      "JK.P.TAAL.2.3",
+      "JK.P.REK.12.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#thema-water",
+     "pages": [
+      "meten-makkelijk-k885-7",
+      "meten-k885-2"
+     ],
+     "titles": {
+      "meten-makkelijk-k885-7": "Waar kan het meeste water in? (3 jaar)",
+      "meten-k885-2": "Waar kan het meeste water in? (4 jaar)"
+     },
+     "standards": [
+      "JK.P.REK.8.2",
+      "JK.P.REK.8.3",
+      "JK.P.REK.8.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "K:sink-float#thema-water",
+     "pages": [
+      "drijven-en-zinken-k384"
+     ],
+     "standards": [
+      "JK.P.OJW.22.1",
+      "JK.P.SEO.15.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:boat-test",
+     "id": "K:boat-test#thema-water",
+     "pages": [
+      "drijven-en-zinken-makkelijk-k700-6"
+     ],
+     "standards": [
+      "JK.P.OJW.21.2",
+      "JK.P.KO.1.3",
+      "JK.P.SEO.15.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "P:safe-at-the-water#thema-water",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k159-6",
+      "hygiene-en-verzorging-k159"
+     ],
+     "titles": {
+      "hygiene-en-verzorging-makkelijk-k159-6": "Altijd een volwassene bij het water (3 jaar)",
+      "hygiene-en-verzorging-k159": "Altijd een volwassene bij het water (4 jaar)"
+     },
+     "standards": [
+      "JK.P.OJW.4.2",
+      "JK.P.SEO.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#thema-water",
+     "pages": [
+      "doolhofpuzzels-makkelijk-k407-3"
+     ],
+     "titles": {
+      "doolhofpuzzels-makkelijk-k407-3": "Doolhof: de zeilboot en het eiland"
+     },
+     "standards": [
+      "JK.P.BEW.5.1",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-muziek",
+   "slug": "muziek-en-dans-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Muziek en dans",
+   "metaTitle": "Muziek en dans: thema voor peuters en kleuters",
+   "metaDescription": "{L} activiteiten over muziek voor peuters en groep 1: klappen en stoppen, zelf een instrument maken, een liedje van thuis en dansen met linten.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-muziek",
+     "pages": [
+      "leesboekjes-k629-muziek",
+      "leesboekjes-k631-muziek"
+     ],
+     "titles": {
+      "leesboekjes-k629-muziek": "Boekje: Muziek",
+      "leesboekjes-k631-muziek": "Lees en praat: Muziek"
+     },
+     "standards": [
+      "JK.P.KO.2.6",
+      "JK.P.TAAL.5.2"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.5.2": "teaches"
+     }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:songs-from-around-the-world",
+     "id": "K:songs-from-around-the-world#thema-muziek",
+     "pages": [
+      "verhaal-op-volgorde-makkelijk-k791-6"
+     ],
+     "standards": [
+      "JK.P.KO.2.4",
+      "JK.P.KO.2.6",
+      "JK.P.TAAL.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#thema-muziek",
+     "pages": [
+      "tellen-met-plaatjes-makkelijk-k088-7",
+      "tellen-met-plaatjes-k088-2"
+     ],
+     "titles": {
+      "tellen-met-plaatjes-makkelijk-k088-7": "Tellen en bewegen (3 jaar)",
+      "tellen-met-plaatjes-k088-2": "Tellen en bewegen (4 jaar)"
+     },
+     "standards": [
+      "JK.P.KO.2.5",
+      "JK.P.KO.2.7",
+      "JK.P.REK.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "K:build-instruments#thema-muziek",
+     "pages": [
+      "koppelen-makkelijk-k784-6"
+     ],
+     "standards": [
+      "JK.P.KO.2.2",
+      "JK.P.KO.2.8",
+      "JK.P.OJW.22.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-muziek",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k424-5"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k424-5": "Lussen en krullen: linten"
+     },
+     "standards": [
+      "JK.P.KO.4.4",
+      "JK.P.KO.4.5",
+      "JK.P.KO.4.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-wereld",
+   "slug": "veel-talen-veel-feesten-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Veel talen, veel feesten",
+   "metaTitle": "Veel talen, veel feesten: wereldthema voor peuters",
+   "metaDescription": "{L} activiteiten over talen en feesten voor peuters en groep 1: één ding met veel woorden, tellen in een andere taal, meedoen met spelen en samen dansen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-wereld",
+     "pages": [
+      "leesboekjes-k629-mingendelampion",
+      "leesboekjes-k631-mingendelampion"
+     ],
+     "titles": {
+      "leesboekjes-k629-mingendelampion": "Boekje: Ming en de lampion",
+      "leesboekjes-k631-mingendelampion": "Lees en praat: Ming en de lampion"
+     },
+     "standards": [
+      "JK.P.KO.5.1",
+      "JK.P.TAAL.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#thema-wereld",
+     "pages": [
+      "woordkaartjes-makkelijk-k906-7"
+     ],
+     "standards": [
+      "JK.P.OJW.9.2",
+      "JK.P.TAAL.9.1",
+      "JK.P.TAAL.9.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#thema-wereld",
+     "pages": [
+      "van-stip-naar-stip-makkelijk-k294-7"
+     ],
+     "standards": [
+      "JK.P.REK.1.2",
+      "JK.P.REK.1.1",
+      "JK.P.OJW.9.2"
+     ],
+     "standardsRel": {
+      "JK.P.REK.1.2": "teaches"
+     }
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#thema-wereld",
+     "pages": [
+      "natuur-verbinden-makkelijk-k965-6"
+     ],
+     "standards": [
+      "JK.P.OJW.9.1",
+      "JK.P.KO.5.3",
+      "JK.P.OJW.2.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:making-a-new-friend",
+     "id": "K:making-a-new-friend#thema-wereld",
+     "pages": [
+      "hygiene-en-verzorging-makkelijk-k807-6"
+     ],
+     "standards": [
+      "JK.P.SEO.4.2",
+      "JK.P.SEO.4.3",
+      "JK.P.OJW.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-wereld",
+     "pages": [
+      "schrijfpatronen-makkelijk-muziek-k236-63"
+     ],
+     "titles": {
+      "schrijfpatronen-makkelijk-muziek-k236-63": "Schrijfpatronen: muziek"
+     },
+     "standards": [
+      "JK.P.KO.4.5",
+      "JK.P.KO.4.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlp-strand",
+   "slug": "naar-het-strand-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "title": "Naar het strand",
+   "metaTitle": "Naar het strand: zomerthema voor peuters en kleuters",
+   "metaDescription": "{L} zomeractiviteiten voor peuters en groep 1: een berg van zand, lange en korte schelpen, zon of schaduw en samen golven maken met een doek.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-strand",
+     "pages": [
+      "leesboekjes-k629-ophetstrand",
+      "leesboekjes-k631-ophetstrand"
+     ],
+     "titles": {
+      "leesboekjes-k629-ophetstrand": "Boekje: Op het strand",
+      "leesboekjes-k631-ophetstrand": "Lees en praat: Op het strand"
+     },
+     "standards": [
+      "JK.P.TAAL.3.6",
+      "JK.P.TAAL.1.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#thema-strand",
+     "pages": [
+      "groottes-vergelijken-vormen-k037"
+     ],
+     "standards": [
+      "JK.P.REK.7.2",
+      "JK.P.REK.7.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sun-warms",
+     "id": "K:sun-warms#thema-strand",
+     "pages": [
+      "zon-maan-en-planeten-makkelijk-k703-6"
+     ],
+     "standards": [
+      "JK.P.OJW.21.2",
+      "JK.P.OJW.18.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:land-and-water",
+     "id": "K:land-and-water#thema-strand",
+     "pages": [
+      "kaartlezen-en-windrichtingen-makkelijk-k980-6"
+     ],
+     "standards": [
+      "JK.P.OJW.10.1",
+      "JK.P.REK.13.1",
+      "JK.P.REK.8.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-strand",
+     "pages": [
+      "tekeningen-overtrekken-makkelijk-k424-4"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-makkelijk-k424-4": "Lussen en krullen: golven"
+     },
+     "standards": [
+      "JK.P.KO.4.7",
+      "JK.P.TAAL.8.7"
+     ],
+     "standardsRel": {
+      "JK.P.TAAL.8.7": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlp-groot",
+   "slug": "ik-word-groter-peuters-kleuters",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "title": "Ik word groter",
+   "metaTitle": "Ik word groter: afscheid van het jaar in groep 1",
+   "metaDescription": "{L} activiteiten voor de laatste schoolweken met peuters en kleuters: wat kan ik al, een nieuw streepje op de muur, terugkijken en een kaart versturen.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#thema-groot",
+     "pages": [
+      "leesboekjes-k629-ikkanhetal",
+      "leesboekjes-k631-ikkanhetal"
+     ],
+     "titles": {
+      "leesboekjes-k629-ikkanhetal": "Boekje: Ik kan het al",
+      "leesboekjes-k631-ikkanhetal": "Lees en praat: Ik kan het al"
+     },
+     "standards": [
+      "JK.P.SEO.2.1",
+      "JK.P.SEO.15.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "K:tell-an-experience#thema-groot",
+     "pages": [
+      "vraagwoorden-makkelijk-k927-7"
+     ],
+     "standards": [
+      "JK.P.TAAL.2.4",
+      "JK.P.TAAL.4.5",
+      "JK.P.TAAL.6.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#thema-groot",
+     "pages": [
+      "groottes-vergelijken-fruit-k035"
+     ],
+     "standards": [
+      "JK.P.REK.7.5",
+      "JK.P.REK.7.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:i-can",
+     "id": "K:i-can#thema-groot",
+     "pages": [
+      "dit-ben-ik-makkelijk-k705-6"
+     ],
+     "standards": [
+      "JK.P.SEO.2.1",
+      "JK.P.SEO.10.4",
+      "JK.P.OJW.17.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:what-is-this-place-like",
+     "id": "K:what-is-this-place-like#thema-groot",
+     "pages": [
+      "kaartlezen-en-windrichtingen-makkelijk-k982-6"
+     ],
+     "standards": [
+      "JK.P.OJW.6.3",
+      "JK.P.SEO.14.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plan-do-review",
+     "id": "K:plan-do-review#thema-groot",
+     "pages": [
+      "gevoelens-makkelijk-k769-6"
+     ],
+     "standards": [
+      "JK.P.SEO.10.3",
+      "JK.P.SEO.14.2",
+      "JK.P.SEO.14.3"
+     ],
+     "standardsRel": {
+      "JK.P.SEO.10.3": "teaches"
+     }
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#thema-groot",
+     "pages": [
+      "tekeningen-overtrekken-k431"
+     ],
+     "titles": {
+      "tekeningen-overtrekken-k431": "Overtrekken: een kaart van het strand"
+     },
+     "standards": [
+      "JK.P.TAAL.6.4",
+      "JK.P.TAAL.8.3"
      ]
     }
    ]
@@ -11199,6 +18151,47 @@
    ]
   },
   {
+   "id": "plan-1-science",
+   "subject": "science",
+   "slug": "jaarplanning-natuur-en-techniek-groep-3",
+   "title": "Natuur en techniek in groep 3: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan natuur en techniek groep 3",
+   "metaDescription": "Jaarplan natuur en techniek voor groep 3: {units} blokken in {weeks} weken, van het herfstbos tot de schaduw op het plein. Eerst kijken en doen, dan het werkblad.",
+   "grade": "1",
+   "units": [
+    "nl1-nt-dieren-dichtbij",
+    "nl1-nt-het-bos-in-de-herfst",
+    "nl1-nt-licht-en-schaduw",
+    "nl1-nt-geluid",
+    "nl1-nt-winter-weer-en-vogels",
+    "nl1-nt-lichaam-en-gezond-eten",
+    "nl1-nt-bol-zaad-bloem",
+    "nl1-nt-dieren-groeien",
+    "nl1-nt-drijven-en-materialen",
+    "nl1-nt-zon-maan-water"
+   ]
+  },
+  {
+   "id": "plan-1-social",
+   "subject": "social",
+   "slug": "jaarplanning-mens-en-maatschappij-groep-3",
+   "title": "Mens en maatschappij in groep 3: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan mens en maatschappij groep 3",
+   "metaDescription": "Jaarplan mens en maatschappij voor groep 3: {units} blokken in {weeks} weken over de klas, verkeer, feesten, vroeger en nu, de buurt, Nederland, geld en de wereld.",
+   "grade": "1",
+   "units": [
+    "nl1-mrt-wij-zijn-groep-3",
+    "nl1-mrt-veilig-naar-school",
+    "nl1-mrt-gevoelens-en-grenzen",
+    "nl1-mrt-feesten-in-de-winter",
+    "nl1-mrt-familie-en-vroeger",
+    "nl1-mrt-school-en-buurt",
+    "nl1-mrt-dit-is-nederland",
+    "nl1-mrt-werken-en-kopen",
+    "nl1-mrt-kinderen-in-de-wereld"
+   ]
+  },
+  {
    "id": "plan-2-literacy",
    "slug": "jaarplanning-taal-groep-4",
    "grade": "2",
@@ -11270,6 +18263,48 @@
      "week": 40,
      "what": "spare"
     }
+   ]
+  },
+  {
+   "id": "plan-2-science",
+   "subject": "science",
+   "slug": "jaarplanning-natuur-en-techniek-groep-4",
+   "title": "Natuur en techniek in groep 4: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan natuur en techniek groep 4",
+   "metaDescription": "Jaarplan natuur en techniek voor groep 4: {units} blokken in {weeks} weken, van slootkant en molen tot dijk en afval. Eerst kijken en proberen, dan het blad.",
+   "grade": "2",
+   "units": [
+    "nl2-nt-sloot-en-weiland",
+    "nl2-nt-lucht-en-wind",
+    "nl2-nt-licht-donker-magneten",
+    "nl2-nt-materialen",
+    "nl2-nt-warm-en-koud",
+    "nl2-nt-water-onderzoeken",
+    "nl2-nt-gezond-blijven",
+    "nl2-nt-planten-bloeien",
+    "nl2-nt-bouwen-en-techniek",
+    "nl2-nt-zuinig-op-de-aarde"
+   ]
+  },
+  {
+   "id": "plan-2-social",
+   "subject": "social",
+   "slug": "jaarplanning-mens-en-maatschappij-groep-4",
+   "title": "Mens en maatschappij in groep 4: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan mens en maatschappij groep 4",
+   "metaDescription": "Jaarplan mens en maatschappij voor groep 4: {units} blokken in {weeks} weken over afspraken, kaarten, feesten, vroeger, geld, 4 en 5 mei, verkeer en de gemeente.",
+   "grade": "2",
+   "units": [
+    "nl2-mrt-samen-afspreken",
+    "nl2-mrt-gevoelens-en-vriendschap",
+    "nl2-mrt-kaart-en-landschap",
+    "nl2-mrt-feesten-en-verhalen",
+    "nl2-mrt-vroeger",
+    "nl2-mrt-werk-en-geld",
+    "nl2-mrt-de-wereld",
+    "nl2-mrt-koningsdag-4-en-5-mei",
+    "nl2-mrt-verkeer",
+    "nl2-mrt-hulp-en-gemeente"
    ]
   },
   {
@@ -11352,6 +18387,57 @@
      "week": 40,
      "what": "spare"
     }
+   ]
+  },
+  {
+   "id": "plan-p-theme",
+   "slug": "jaarplan-themas-peuters-groep-1",
+   "grade": "P",
+   "subject": "theme",
+   "title": "Het themajaar voor peuters en groep 1",
+   "metaTitle": "Thema’s voor peuters en groep 1: jaarplan van {units} weken",
+   "metaDescription": "{units} thema’s voor peuters en kleuters van 3 tot 5 jaar, van september tot juli: taal, rekenspel, de wereld en bewegen, met de werkbladen van elke week.",
+   "units": [
+    "nlp-welkom",
+    "nlp-ik",
+    "nlp-spelen",
+    "nlp-appels",
+    "nlp-boeken",
+    "nlp-herfst",
+    "nlp-kabouter",
+    "nlp-weer",
+    "nlp-huis",
+    "nlp-lampion",
+    "nlp-nacht",
+    "nlp-bakker",
+    "nlp-sint",
+    "nlp-gevoel",
+    "nlp-kerst",
+    "nlp-winter",
+    "nlp-kleren",
+    "nlp-winterdieren",
+    "nlp-sprookje",
+    "nlp-dokter",
+    "nlp-carnaval",
+    "nlp-zintuigen",
+    "nlp-bouwen",
+    "nlp-kunst",
+    "nlp-lente",
+    "nlp-boerderij",
+    "nlp-pasen",
+    "nlp-tuin",
+    "nlp-koning",
+    "nlp-fiets",
+    "nlp-kriebel",
+    "nlp-familie",
+    "nlp-winkel",
+    "nlp-helpers",
+    "nlp-sloot",
+    "nlp-water",
+    "nlp-muziek",
+    "nlp-wereld",
+    "nlp-strand",
+    "nlp-groot"
    ]
   }
  ],

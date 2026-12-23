@@ -9306,7 +9306,7 @@
      "sg"
     ],
     "text": [
-     "{name} vangt een {gap} aan de hengel.",
+     "{name} vangt een {gap} met een hengel.",
      "Een {gap} klapt met zijn vinnen en blaft.",
      "Ver weg vaart een groot {gap}."
     ],
@@ -9398,7 +9398,7 @@
     ],
     "text": [
      "De {gap} heeft een hoorn op zijn neus.",
-     "De {gap} draagt een bult op zijn rug.",
+     "De {gap} draagt twee bulten op zijn rug.",
      "De {gap} springt weg op zijn achterpoten."
     ],
     "fits": [

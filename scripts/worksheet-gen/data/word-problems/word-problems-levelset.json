@@ -623,7 +623,7 @@
     ],
     "addChange": [
       "{name} har {n1} {noun}. {name} får noen til. Nå har {name} {n3} {noun}. Hvor mange {noun} fikk {name}?",
-      "Det ligger {n1} {noun} i en eske. {name} legger noen til i esken. Nå ligger det {n3} {noun} i esken. Hvor mange {noun} la {name} i?",
+      "Det ligger {n1} {noun} i en eske. {name} legger noen til i esken. Nå ligger det {n3} {noun} i esken. Hvor mange {noun} la {name} oppi?",
       "{name} finner {n1} {noun}. Etterpå finner {name} noen til. Nå har {name} {n3} {noun}. Hvor mange {noun} fant {name} etterpå?",
       "{name} har {n1} {noun}. {name2} gir {name} noen til. Nå har {name} {n3} {noun}. Hvor mange {noun} fikk {name} av {name2}?",
       "Det ligger {n1} {noun} på bordet. {name} kommer med noen til. Nå ligger det {n3} {noun} på bordet. Hvor mange {noun} kom {name} med?"
@@ -653,7 +653,7 @@
       "{name} fordeler {n1} {noun} likt i {n2} kurver. Hvor mange {noun} havner i hver kurv?"
     ],
     "group": [
-      "{name} deler ut alle de {n1} {noun}, {n2} til hvert barn. Hvor mange barn får {noun}?",
+      "{name} deler ut {n1} {noun}, {n2} til hvert barn. Hvor mange barn får {noun}?",
       "{name} legger {n1} {noun} på tallerkener, {n2} {noun} på hver tallerken. Hvor mange tallerkener trenger {name}?",
       "{name} legger {n1} {noun} i kurver. Det er plass til {n2} {noun} i en kurv. Hvor mange kurver fyller {name}?"
     ]

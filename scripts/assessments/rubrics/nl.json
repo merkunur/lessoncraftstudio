@@ -2545,5 +2545,1235 @@
     }
    }
   ]
+ },
+ "nl1-nt-bol-zaad-bloem": {
+  "type": "G1-760",
+  "level": 2,
+  "taskA": "droog",
+  "taskB": "donker",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Kijk naar de bakjes tuinkers en vertel wat je ziet.",
+  "childNote": "Je mag de bakjes oppakken en je eigen blad van de proef erbij houden.",
+  "teacherNote": "Gebruik de bakjes van les 2 of zaai een week van tevoren nieuwe: voor vorm A één bakje met en één zonder water, voor vorm B één in het licht en één in een donkere kast. Eén kind tegelijk, twee minuten. In het donker schieten de plantjes vaak juist lang op en worden ze geel: een kind dat dat ziet, heeft goed gekeken.",
+  "points": [
+   {
+    "id": "kijken",
+    "name": "Zeggen wat er te zien is",
+    "kind": "content",
+    "label": "Kijken",
+    "notYet": {
+     "shows": "Het kind zegt wat het mooi vindt of wat het verwacht had, niet wat er staat.",
+     "example": "“Tuinkers is lekker.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt één verschil tussen de bakjes.",
+     "example": "“Deze zijn groen.”"
+    },
+    "secure": {
+     "shows": "Het kind vergelijkt de twee bakjes en noemt twee verschillen, zoals kleur en lengte.",
+     "example": "“Hier zijn ze lang en geel, daar kort en groen.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Proef met tuinkers: wat heeft een plant nodig?”: bekijk samen één bakje en vraag alleen naar de kleur, daarna naar de lengte.",
+     "nearly": "Les 2: leg een strookje papier naast de plantjes en laat het kind de lengte aftekenen.",
+     "secure": "Het kind tekent de twee bakjes naast elkaar en schrijft er een woord bij."
+    }
+   },
+   {
+    "id": "verklaren",
+    "name": "Zeggen hoe het komt",
+    "kind": "content",
+    "label": "Verklaren",
+    "notYet": {
+     "shows": "Het kind weet niet meer wat er met de bakjes is gedaan.",
+     "example": "“Die is gewoon stuk.”"
+    },
+    "nearly": {
+     "shows": "Het kind weet wat er anders was, maar legt het verband niet.",
+     "example": "“Deze stond in de kast.”"
+    },
+    "secure": {
+     "shows": "Het kind verbindt wat het ziet met wat er anders was.",
+     "example": "“Zonder water komen de zaadjes niet uit.”"
+    },
+    "next": {
+     "notYet": "Les 2: plak op elk bakje een kaartje met een druppel of een zon en herhaal samen wat jullie deden.",
+     "nearly": "Les 2: geef het begin van de zin, “Dit bakje … omdat …”, en laat het kind hem afmaken.",
+     "secure": "Vraag wat er gebeurt als je het bakje nu wel water of licht geeft, en laat het kind dat uitproberen."
+    }
+   },
+   {
+    "id": "woorden",
+    "name": "De woorden van de plant gebruiken",
+    "kind": "conventions",
+    "label": "Woorden",
+    "notYet": {
+     "shows": "Het kind wijst en zegt “die” en “dat”.",
+     "example": "“Dat ding daar.”"
+    },
+    "nearly": {
+     "shows": "Het kind gebruikt één woord uit het blok.",
+     "example": "“De blaadjes zijn klein.”"
+    },
+    "secure": {
+     "shows": "Het kind gebruikt twee of meer woorden uit het blok op de goede plaats.",
+     "example": "“De steel is lang en je ziet het worteltje.”"
+    },
+    "next": {
+     "notYet": "Les 3, “De delen van een plant”: het kind wijst op een echte plant aan wat jij noemt.",
+     "nearly": "Les 3: het kind raadt welk deel van de plant je beschrijft.",
+     "secure": "Les 6, “Van zaad tot plant: knippen en plakken”: het kind vertelt bij de plaatjes het hele verhaal."
+    }
+   }
+  ]
+ },
+ "nl1-nt-drijven-en-materialen": {
+  "type": "G2-909",
+  "level": 2,
+  "taskA": "munten",
+  "taskB": "deksel",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Zeg eerst wat je denkt. Probeer het daarna en vertel wat er gebeurde.",
+  "childNote": "Leg de munten er één voor één op.",
+  "teacherNote": "Zet een lage bak met een laag water op een handdoek en blijf erbij. Vorm A: twee vlotten uit de klas die van elkaar verschillen; vorm B: een plastic deksel en een plankje van ongeveer dezelfde grootte. Gebruik gelijke munten. Twee kinderen tegelijk, vier minuten. Een voorspelling die niet uitkomt, kost geen punten.",
+  "points": [
+   {
+    "id": "voorspellen",
+    "name": "Voorspellen met een reden",
+    "kind": "content",
+    "label": "Voorspellen",
+    "notYet": {
+     "shows": "Het kind begint meteen met munten leggen.",
+     "example": "Er liggen al vier munten op voordat het iets zegt."
+    },
+    "nearly": {
+     "shows": "Het kind voorspelt, maar geeft geen reden.",
+     "example": "“Deze wint.”"
+    },
+    "secure": {
+     "shows": "Het kind voorspelt en zegt waarom.",
+     "example": "“Op het brede vlot kunnen er meer, want dat kantelt niet.”"
+    },
+    "next": {
+     "notYet": "Les 3, “Drijft het of zinkt het? Eerst voorspellen”: het kind legt eerst een kaartje bij wat het verwacht, dan pas gaat er iets in het water.",
+     "nearly": "Les 4, “Zinkt zwaar altijd?”: vraag bij elk ding waarom het kind dat denkt.",
+     "secure": "Les 5, “Ik ontwerp een vlot”: het kind verandert één ding aan zijn plan en zegt wat dat zal doen."
+    }
+   },
+   {
+    "id": "testen",
+    "name": "Eerlijk testen",
+    "kind": "content",
+    "label": "Testen",
+    "notYet": {
+     "shows": "Het kind gooit de munten erop of speelt met het water.",
+     "example": "Het vlot kantelt door een handvol munten tegelijk."
+    },
+    "nearly": {
+     "shows": "Het kind legt de munten rustig neer, maar telt niet of doet het tweede vlot anders.",
+     "example": "Bij het ene vlot legt het de munten in het midden, bij het andere op de rand."
+    },
+    "secure": {
+     "shows": "Het kind doet het bij allebei op dezelfde manier en telt.",
+     "example": "“Eén, twee, drie … bij acht ging hij onder.”"
+    },
+    "next": {
+     "notYet": "Les 6, “Twee vlotten testen: hoeveel munten?”: test samen één vlot en tel hardop.",
+     "nearly": "Les 6: spreek vooraf af waar de munten komen en laat een maatje opletten.",
+     "secure": "Het kind doet de proef nog eens en kijkt of er hetzelfde uitkomt."
+    }
+   },
+   {
+    "id": "vertellen",
+    "name": "Vertellen wat er gebeurde",
+    "kind": "conventions",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind zegt alleen wie er won.",
+     "example": "“Die!”"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt wat er gebeurde, zonder terug te kijken naar de voorspelling.",
+     "example": "“Hij ging naar beneden bij zes.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt wat er gebeurde en vergelijkt dat met zijn voorspelling.",
+     "example": "“Ik dacht het plankje, maar op het deksel konden er meer.”"
+    },
+    "next": {
+     "notYet": "Les 6: het kind wijst op zijn blad de uitkomst aan en jij zegt de zin voor.",
+     "nearly": "Les 6: vraag na de test: wat dacht je eerst, en klopte dat?",
+     "secure": "Het kind vertelt de proef aan een klasgenoot die er niet bij was."
+    }
+   }
+  ]
+ },
+ "nl1-mrt-wij-zijn-groep-3": {
+  "type": "G1-969",
+  "level": 2,
+  "taskA": "spelen",
+  "taskB": "leren",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Stel de vraag aan je klasgenoot. Vertel daarna wat je hebt gehoord.",
+  "childNote": "Je mag het nog een keer vragen als je het niet hebt verstaan.",
+  "teacherNote": "Neem steeds twee kinderen apart in een groepje van vier. Het ene kind vraagt, het andere antwoordt; daarna wisselen ze. Of een kind de ander aankijkt en of het verlegen is, telt niet mee. Een kind dat nog weinig Nederlands spreekt, mag een voorbeeldvraag van jou nazeggen.",
+  "points": [
+   {
+    "id": "vragen",
+    "name": "Een vraag stellen",
+    "kind": "content",
+    "label": "Vragen",
+    "notYet": {
+     "shows": "Het kind stelt geen vraag, maar vertelt over zichzelf.",
+     "example": "“Ik hou van voetballen.”"
+    },
+    "nearly": {
+     "shows": "Het kind stelt een vraag waar alleen ja of nee op past.",
+     "example": "“Vind je voetbal leuk?”"
+    },
+    "secure": {
+     "shows": "Het kind stelt een open vraag die bij de opdracht past.",
+     "example": "“Wat speel jij het liefst?”"
+    },
+    "next": {
+     "notYet": "Les 2, “Dit ben ik, wie ben jij?”: zeg de vraag samen in koor en laat het kind hem dan aan een maatje stellen.",
+     "nearly": "Les 2: hang de woorden wie, wat en waar op; het kind begint zijn vraag met een van die woorden.",
+     "secure": "Het kind stelt na het antwoord nog een vraag die erbij past."
+    }
+   },
+   {
+    "id": "luisteren",
+    "name": "Laten merken dat je hebt geluisterd",
+    "kind": "content",
+    "label": "Luisteren",
+    "notYet": {
+     "shows": "Het kind praat door het antwoord heen of loopt weg.",
+     "example": "De ander is nog bezig met zijn zin."
+    },
+    "nearly": {
+     "shows": "Het kind wacht op het antwoord, maar weet het daarna niet meer.",
+     "example": "“Hij zei iets met een spel.”"
+    },
+    "secure": {
+     "shows": "Het kind wacht tot de ander klaar is en weet wat die zei.",
+     "example": "“Hij speelt graag verstoppertje, met zijn zus.”"
+    },
+    "next": {
+     "notYet": "Les 5, “De klassenvergadering: praten en stemmen”: gebruik de praatbal; wie hem vastheeft, praat.",
+     "nearly": "Les 2: het kind zegt het antwoord meteen na tegen het maatje: klopt dat?",
+     "secure": "Het kind onthoudt de antwoorden van twee klasgenoten."
+    }
+   },
+   {
+    "id": "vertellen",
+    "name": "Doorvertellen aan de groep",
+    "kind": "conventions",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind vertelt over zichzelf in plaats van over de ander.",
+     "example": "“Ik speel met lego.”"
+    },
+    "nearly": {
+     "shows": "Het kind zegt één woord.",
+     "example": "“Lego.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt in een zin wat de ander zei, met zijn naam erbij.",
+     "example": "“Milan bouwt graag met lego.”"
+    },
+    "next": {
+     "notYet": "Les 2: geef het begin, “… speelt graag …”, en laat het kind de zin afmaken.",
+     "nearly": "Les 2: het kind oefent de zin eerst tegen jou en dan tegen de groep.",
+     "secure": "Het kind vertelt ook wat het zelf net zo of juist anders vindt."
+    }
+   }
+  ]
+ },
+ "nl1-mrt-veilig-naar-school": {
+  "type": "G1-767",
+  "level": 2,
+  "taskA": "stoep",
+  "taskB": "auto",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Steek over en zeg hardop wat je doet.",
+  "childNote": "Je staat op de stoep. Ga pas als je denkt dat het kan.",
+  "teacherNote": "Teken de straat met krijt op het plein of plak hem met tape in de gymzaal, nooit op de echte weg. Eén kind tegelijk, één minuut. Een ander kind of jij speelt wat er aankomt: in vorm A een fiets, in vorm B een auto. Kom één keer van links en één keer van rechts, pas als het kind aan de stoeprand staat. Ook wie alles goed doet, steekt op de echte weg nog samen met een volwassene over.",
+  "points": [
+   {
+    "id": "kijken",
+    "name": "Stoppen en kijken",
+    "kind": "content",
+    "label": "Kijken",
+    "notYet": {
+     "shows": "Het kind loopt door zonder te stoppen.",
+     "example": "Het rent naar de overkant."
+    },
+    "nearly": {
+     "shows": "Het kind stopt, maar kijkt naar één kant.",
+     "example": "Het kijkt naar links en gaat."
+    },
+    "secure": {
+     "shows": "Het kind stopt bij de stoeprand, kijkt naar links, naar rechts en nog een keer naar links, en luistert.",
+     "example": "“Links niets, rechts niets, links nog steeds niets.”"
+    },
+    "next": {
+     "notYet": "Les 1, “Waar steek je veilig over?”: loop naast het kind en doe de stappen samen.",
+     "nearly": "Les 1: laat de speelauto of speelfiets van rechts komen, zodat het kind merkt waarom het twee kanten op kijkt.",
+     "secure": "Het kind doet de stappen voor aan een klasgenoot."
+    }
+   },
+   {
+    "id": "wachten",
+    "name": "Wachten tot het kan",
+    "kind": "content",
+    "label": "Wachten",
+    "notYet": {
+     "shows": "Het kind gaat terwijl er iets aankomt of denkt dat iedereen altijd stopt.",
+     "example": "“Die auto stopt wel.”"
+    },
+    "nearly": {
+     "shows": "Het kind ziet dat er iets aankomt, maar stopt midden op de straat.",
+     "example": "Het blijft op de streep staan."
+    },
+    "secure": {
+     "shows": "Het kind blijft op de stoep tot de straat vrij is en loopt dan rechtdoor naar de overkant.",
+     "example": "“Ik wacht, daar komt nog iets.”"
+    },
+    "next": {
+     "notYet": "Les 1: het kind speelt zelf de auto en merkt dat je niet meteen stilstaat.",
+     "nearly": "Les 1: spreek af: twijfel je, dan blijf je op de stoep.",
+     "secure": "Les 3, “Mijn route naar school”: het kind wijst op zijn route de beste plek om over te steken aan en zegt waarom."
+    }
+   },
+   {
+    "id": "zeggen",
+    "name": "Zeggen wat je doet",
+    "kind": "conventions",
+    "label": "Woorden",
+    "notYet": {
+     "shows": "Het kind zegt niets of iets wat het niet doet.",
+     "example": "Het zegt “kijken” en loopt al."
+    },
+    "nearly": {
+     "shows": "Het kind noemt één stap.",
+     "example": "“Ik kijk.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt de stappen in de goede volgorde.",
+     "example": "“Ik stop, ik kijk links, rechts, links, en nu kan ik gaan.”"
+    },
+    "next": {
+     "notYet": "Les 1: de klas zegt de stappen samen terwijl één kind loopt.",
+     "nearly": "Les 1: vraag bij elke stap: wat deed je hiervoor, en wat komt nu?",
+     "secure": "Het kind maakt met drie tekeningen een kaart met de stappen voor een kleuter."
+    }
+   }
+  ]
+ },
+ "nl1-mrt-familie-en-vroeger": {
+  "type": "G1-774",
+  "level": 2,
+  "taskA": "school",
+  "taskB": "spelen",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Stel twee vragen over vroeger. Vertel daarna wat je hebt gehoord.",
+  "childNote": "Bedenk je vragen eerst. Je mag je blad erbij houden.",
+  "teacherNote": "Nodig een ouder iemand uit: een conciërge, een voorleesopa, een buurvrouw. Lukt dat niet, dan speel jij iemand van vroeger. Vijf kinderen tegelijk aan tafel; elk kind stelt zijn vragen. Welke familie een kind heeft, doet er niet toe: niemand hoeft over thuis te vertellen. Of een kind de ander aankijkt of zacht praat, telt niet mee.",
+  "points": [
+   {
+    "id": "vragen",
+    "name": "Vragen stellen over vroeger",
+    "kind": "content",
+    "label": "Vragen",
+    "notYet": {
+     "shows": "Het kind vraagt iets wat niet over vroeger gaat.",
+     "example": "“Heb je een hond?”"
+    },
+    "nearly": {
+     "shows": "Het kind stelt één vraag over vroeger, of twee waar alleen ja of nee op past.",
+     "example": "“Was school leuk?”"
+    },
+    "secure": {
+     "shows": "Het kind stelt twee vragen waarop iemand iets kan vertellen.",
+     "example": "“Waar schreef u mee op school?”"
+    },
+    "next": {
+     "notYet": "Les 6, “Vraag het aan opa, oma of de buurvrouw”: het kind kiest uit drie vraagkaartjes en zegt de vraag na.",
+     "nearly": "Les 6: verander samen een ja-of-neevraag in een vraag met hoe, wat of waarmee.",
+     "secure": "Het kind bedenkt een vraag bij het antwoord dat het net kreeg."
+    }
+   },
+   {
+    "id": "begrijpen",
+    "name": "Weten wat er gezegd is",
+    "kind": "content",
+    "label": "Begrijpen",
+    "notYet": {
+     "shows": "Het kind vertelt iets anders dan er is gezegd.",
+     "example": "Mevrouw vertelde over een lei, het kind over een tablet."
+    },
+    "nearly": {
+     "shows": "Het kind weet één ding dat is gezegd.",
+     "example": "“Ze had een lei.”"
+    },
+    "secure": {
+     "shows": "Het kind weet van beide vragen het antwoord en ziet wat er nu anders is.",
+     "example": "“Zij schreef op een lei, wij in een schrift.”"
+    },
+    "next": {
+     "notYet": "Les 7, “Naar school en spelen, vroeger en nu”: het kind wijst het voorwerp aan waarover je vertelt.",
+     "nearly": "Les 7: het kind legt plaatjes van vroeger en nu naast elkaar en noemt één verschil.",
+     "secure": "Les 8, “Speuren op een oude ansichtkaart”: het kind zoekt op de kaart iets wat bij het verhaal past."
+    }
+   },
+   {
+    "id": "gesprek",
+    "name": "Een gesprek voeren",
+    "kind": "conventions",
+    "label": "Gesprek",
+    "notYet": {
+     "shows": "Het kind praat door het antwoord heen of gaat weg voordat het klaar is.",
+     "example": "Het stelt vraag twee terwijl de ander nog vertelt."
+    },
+    "nearly": {
+     "shows": "Het kind laat de ander uitpraten.",
+     "example": "Na het antwoord stopt het gesprek opeens."
+    },
+    "secure": {
+     "shows": "Het kind laat de ander uitpraten en bedankt aan het eind.",
+     "example": "“Dank u wel dat u het vertelde.”"
+    },
+    "next": {
+     "notYet": "Les 6: oefen met een maatje; wie vraagt, houdt een kaartje omhoog tot het antwoord klaar is.",
+     "nearly": "Les 6: spreek een begin en een slot af: groeten en bedanken.",
+     "secure": "Het kind helpt een ander kind met zijn vragen."
+    }
+   }
+  ]
+ },
+ "nl1-mrt-school-en-buurt": {
+  "type": "G1-530",
+  "level": 2,
+  "taskA": "klas",
+  "taskB": "plein",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Teken een kaart met tekens en vertel erbij.",
+  "childNote": "Kijk alsof je een vogel bent: alles van boven.",
+  "teacherNote": "Vorm A tekenen de kinderen in de klas, vorm B met een klembord op het plein. Groepjes van vier, tien minuten. Of de tekening netjes is, telt niet mee. Laat daarna een klasgenoot iets opzoeken op de kaart: dan zie je of hij werkt.",
+  "points": [
+   {
+    "id": "boven",
+    "name": "Van bovenaf tekenen",
+    "kind": "content",
+    "label": "Van boven",
+    "notYet": {
+     "shows": "Het kind tekent de dingen zoals het ervoor staat.",
+     "example": "De tafel heeft vier poten, de deur heeft een klink."
+    },
+    "nearly": {
+     "shows": "Een deel is van bovenaf, een deel van opzij.",
+     "example": "De tafels zijn vierkanten, maar de kast heeft deurtjes."
+    },
+    "secure": {
+     "shows": "Alles is van bovenaf getekend en staat ongeveer op de goede plek.",
+     "example": "Het bord zit aan dezelfde kant als in het echt."
+    },
+    "next": {
+     "notYet": "Les 1, “De kamer van bovenaf”: het kind gaat naast een tafel staan, kijkt recht naar beneden en tekent alleen de vorm.",
+     "nearly": "Les 1: leg een doos op papier en trek hem om; vergelijk met de kast op de kaart.",
+     "secure": "Het kind zet er iets bij wat verder weg staat, zoals de gang of het hek."
+    }
+   },
+   {
+    "id": "tekens",
+    "name": "Tekens met uitleg",
+    "kind": "content",
+    "label": "Tekens",
+    "notYet": {
+     "shows": "Er zijn geen tekens, of niemand weet wat ze betekenen.",
+     "example": "Er staan rondjes op het blad en het kind weet niet meer waarvoor."
+    },
+    "nearly": {
+     "shows": "Er zijn tekens, maar de uitleg ontbreekt bij een deel.",
+     "example": "De glijbaan staat erbij, de boom niet."
+    },
+    "secure": {
+     "shows": "Elk teken staat in de legenda en betekent steeds hetzelfde.",
+     "example": "Drie groene rondjes, en in de legenda: groen rondje, boom."
+    },
+    "next": {
+     "notYet": "Les 2, “De legenda van een kaart lezen”: het kind zoekt bij elk teken op de kaart de uitleg.",
+     "nearly": "Les 2: laat een maatje naar elk teken vragen; wat niet in de legenda staat, zet het kind erbij.",
+     "secure": "Het kind bedenkt een teken dat ook een kleuter begrijpt."
+    }
+   },
+   {
+    "id": "vertellen",
+    "name": "Vertellen waar iets is",
+    "kind": "conventions",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind wijst zonder iets te zeggen.",
+     "example": "“Daar.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt wat er staat.",
+     "example": "“Dit is de kast.”"
+    },
+    "secure": {
+     "shows": "Het kind zegt waar iets is met woorden als naast, tussen, links of achter.",
+     "example": "“De kast staat naast de deur.”"
+    },
+    "next": {
+     "notYet": "Blok “Wij zijn groep 3”, les 3: speel het verstopspel en zeg steeds waar het ding ligt.",
+     "nearly": "Les 3, “Volg de route”: het kind vertelt een route van drie stappen terwijl een maatje met zijn vinger meeloopt.",
+     "secure": "Het kind beschrijft een plek op de kaart en een klasgenoot raadt welke."
+    }
+   }
+  ]
+ },
+ "nl2-nt-sloot-en-weiland": {
+  "type": "G2-381",
+  "level": 2,
+  "taskA": "sloot",
+  "taskB": "weiland",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel over de leefplek op de foto: wat leeft er en wat vindt het daar?",
+  "childNote": "Wijzen mag. Je mag ook eerst iets tekenen.",
+  "teacherNote": "Leg twee duidelijke foto’s klaar, met planten en dieren erop: voor vorm A een sloot, voor vorm B een weiland. Neem niet de foto’s uit de les. Eén kind tegelijk, twee minuten. Kent een kind de naam van een dier niet, dan mag het vertellen hoe het eruitziet. Netjes tekenen telt niet mee.",
+  "points": [
+   {
+    "id": "leven",
+    "name": "Zeggen wat er leeft",
+    "kind": "content",
+    "label": "Wat leeft er",
+    "notYet": {
+     "shows": "Het kind noemt dingen die niet leven of dieren die er niet bij horen.",
+     "example": "“Een steen en een leeuw.” Weiland: “Een hek en een olifant.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt één of twee dingen die er leven.",
+     "example": "“Er zit een kikker.” Weiland: “Er loopt een koe.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt minstens drie dingen die er leven, planten en dieren.",
+     "example": "“Riet, een kikker en een eend.” Weiland: “Gras, klaver, een haas en een kievit.”"
+    },
+    "next": {
+     "notYet": "Les 1, “Welke plant groeit hier?”: zoek samen op de foto eerst alles wat groen is, dan alles wat beweegt.",
+     "nearly": "Les 4, “Wie ben ik?”: het kind kiest twee dierenkaartjes die bij de plek passen.",
+     "secure": "Het kind zoekt met de zoekkaart uit les 9 de naam op van iets wat het nog niet kent."
+    }
+   },
+   {
+    "id": "nodig",
+    "name": "Zeggen wat een dier daar vindt",
+    "kind": "content",
+    "label": "Wat is er nodig",
+    "notYet": {
+     "shows": "Het kind zegt alleen dat het dier er is.",
+     "example": "“Die woont daar gewoon.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt één ding dat het dier er vindt.",
+     "example": "“De eend heeft water.” Weiland: “De koe heeft gras.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt twee dingen, zoals eten, water of een plek om te schuilen.",
+     "example": "“De kikker eet vliegen en kan zich in het riet verstoppen.” Weiland: “De kievit legt haar eieren op de grond en zoekt wormen in het gras.”"
+    },
+    "next": {
+     "notYet": "Les 5, “Mijn leefgebied onderzoeken”: vraag bij één dier: wat eet het, en waar slaapt het?",
+     "nearly": "Les 6, “Wie eet wie?”: het kind zoekt bij het dier een schakel ervoor of erna.",
+     "secure": "Vraag wat er met het dier gebeurt als de sloot droog komt te staan."
+    }
+   },
+   {
+    "id": "vertellen",
+    "name": "Duidelijk vertellen",
+    "kind": "conventions",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind wijst alleen, ook als je doorvraagt.",
+     "example": "“Dat en dat.”"
+    },
+    "nearly": {
+     "shows": "Het kind antwoordt met losse woorden op jouw vragen.",
+     "example": "“Kikker. Water.” Weiland: “Koe. Gras.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt met zinnen of met tekeningen en woorden erbij, zodat een ander het begrijpt.",
+     "example": "“In de sloot leven kikkers, want daar zijn vliegen.” Weiland: “In het weiland leven kieviten, want daar zijn wormen.”"
+    },
+    "next": {
+     "notYet": "Les 5: geef het begin van de zin: “In de … leeft een …, want …”.",
+     "nearly": "Les 5: het kind vertelt het eerst aan een maatje.",
+     "secure": "Het kind maakt een bordje voor bij de sloot met twee zinnen voor wandelaars."
+    }
+   }
+  ]
+ },
+ "nl2-nt-bouwen-en-techniek": {
+  "type": "G2-700",
+  "level": 2,
+  "taskA": "blokken",
+  "taskB": "muur",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Bouw, test met wind en maak je bouwwerk beter.",
+  "childNote": "Omvallen hoort bij het testen. Je mag opnieuw beginnen.",
+  "teacherNote": "Geef tien gelijke blokken. Vorm A is een toren, vorm B een muur. Wapper zelf met een map, steeds van dezelfde afstand. Vier kinderen tegelijk, tien minuten. Hoe hoog het wordt, telt niet mee.",
+  "points": [
+   {
+    "id": "bouwen",
+    "name": "Stevig bouwen",
+    "kind": "content",
+    "label": "Bouwen",
+    "notYet": {
+     "shows": "Het kind stapelt zonder te letten op wat er omvalt.",
+     "example": "Het valt drie keer op dezelfde manier om."
+    },
+    "nearly": {
+     "shows": "Het kind bouwt iets wat blijft staan zolang niemand wappert.",
+     "example": "Toren: tien blokken recht op elkaar. Muur: twee rijen met de naden precies boven elkaar."
+    },
+    "secure": {
+     "shows": "Het kind maakt de onderkant breed of zwaar, zodat het blijft staan.",
+     "example": "“Onderaan leg ik er vier.” Muur: “Ik leg de stenen half over elkaar, dan blijft de muur staan.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Een toren die blijft staan”: zet een smalle en een brede toren naast elkaar en wapper.",
+     "nearly": "Les 2: vraag voor het testen: waar kan de wind hem pakken?",
+     "secure": "Het kind bouwt een toren van dezelfde blokken die een boek kan dragen."
+    }
+   },
+   {
+    "id": "verbeteren",
+    "name": "Testen en verbeteren",
+    "kind": "content",
+    "label": "Verbeteren",
+    "notYet": {
+     "shows": "Het kind bouwt na het omvallen precies hetzelfde weer op.",
+     "example": "“Nog een keer.”"
+    },
+    "nearly": {
+     "shows": "Het kind verandert iets met een tip van jou.",
+     "example": "Na de vraag “Hoe is de onderkant?” legt het er een blok bij."
+    },
+    "secure": {
+     "shows": "Het kind verandert zelf één ding en test opnieuw.",
+     "example": "“Ik zet er steunen tegen en dan kijken we weer.”"
+    },
+    "next": {
+     "notYet": "Les 2: spreek af: na elke test verander je één ding.",
+     "nearly": "Les 2: het kind wijst eerst aan waar de toren begon te vallen.",
+     "secure": "Les 3, “Bouwen volgens een tekening”: het kind tekent zijn beste toren, zodat een ander hem kan namaken."
+    }
+   },
+   {
+    "id": "uitleggen",
+    "name": "Uitleggen wat je deed",
+    "kind": "conventions",
+    "label": "Uitleggen",
+    "notYet": {
+     "shows": "Het kind zegt alleen dat het goed of fout ging.",
+     "example": "“Hij viel om.”"
+    },
+    "nearly": {
+     "shows": "Het kind vertelt wat het veranderde.",
+     "example": "“Ik heb hem breder gemaakt.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt wat het veranderde en waarom.",
+     "example": "“Ik heb hem breder gemaakt, want hij viel steeds opzij.” Muur: “Ik heb de naden laten verspringen, want hij viel steeds om.”"
+    },
+    "next": {
+     "notYet": "Les 2: maak een foto voor en na, en laat het kind het verschil aanwijzen.",
+     "nearly": "Les 2: geef het begin: “Ik heb … gedaan, want …”.",
+     "secure": "Het kind geeft een ander groepje een tip."
+    }
+   }
+  ]
+ },
+ "nl2-nt-zuinig-op-de-aarde": {
+  "type": "G2-586",
+  "level": 2,
+  "taskA": "blokken",
+  "taskB": "doosjes",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Haal het uit elkaar en maak er iets anders van.",
+  "childNote": "Je hoeft niet alle delen te gebruiken.",
+  "teacherNote": "Vorm A: zet een bouwwerk van tien blokken klaar, zoals een poort. Vorm B: hetzelfde bouwwerk van tien lege doosjes. Vier kinderen tegelijk, tien minuten. Of het mooi wordt, telt niet mee.",
+  "points": [
+   {
+    "id": "nieuw",
+    "name": "Iets nieuws maken van dezelfde delen",
+    "kind": "content",
+    "label": "Nieuw maken",
+    "notYet": {
+     "shows": "Het kind laat het bouwwerk zoals het is of bouwt hetzelfde nog eens.",
+     "example": "De poort staat er weer."
+    },
+    "nearly": {
+     "shows": "Het kind verandert een klein stuk.",
+     "example": "De poort krijgt een blok erbovenop."
+    },
+    "secure": {
+     "shows": "Het kind maakt met de delen iets anders.",
+     "example": "“Eerst was het een poort, nu is het een trap.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Uit elkaar halen en iets nieuws bouwen”: haal samen alles los en leg de delen op een rij.",
+     "nearly": "Les 2: het kind trekt een kaartje met een ding dat het kan bouwen: een brug, een stoel, een boot.",
+     "secure": "Het kind bouwt nog iets anders met precies dezelfde delen."
+    }
+   },
+   {
+    "id": "hetzelfde",
+    "name": "Zeggen wat hetzelfde bleef",
+    "kind": "content",
+    "label": "Wat bleef gelijk",
+    "notYet": {
+     "shows": "Het kind zegt dat alles anders is.",
+     "example": "“Het is nu heel ander spul.”"
+    },
+    "nearly": {
+     "shows": "Het kind ziet dat de delen dezelfde zijn, maar vertelt niet wat er veranderde.",
+     "example": "“Het zijn dezelfde blokken.” Doosjes: “Het zijn dezelfde doosjes.”"
+    },
+    "secure": {
+     "shows": "Het kind zegt wat gelijk bleef en wat anders werd.",
+     "example": "“Het zijn nog steeds tien blokken, maar de vorm is anders.” Doosjes: “Het zijn nog steeds tien doosjes, maar nu is het een kasteel.”"
+    },
+    "next": {
+     "notYet": "Les 2: tel samen de delen voor en na het bouwen.",
+     "nearly": "Les 2: vraag: wat zou iemand herkennen die het oude bouwwerk zag?",
+     "secure": "Les 1, “Minder, nog een keer, opnieuw”: het kind bedenkt welk oud ding thuis of op school een nieuw leven kan krijgen."
+    }
+   },
+   {
+    "id": "vertellen",
+    "name": "Vertellen hoe je het maakte",
+    "kind": "conventions",
+    "label": "Vertellen",
+    "notYet": {
+     "shows": "Het kind zegt alleen de naam.",
+     "example": "“Een boot.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt één stap.",
+     "example": "“Ik heb dit erbovenop gezet.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt in de goede volgorde wat het deed.",
+     "example": "“Eerst haalde ik het los, toen maakte ik de bodem, en daarna de zijkant.”"
+    },
+    "next": {
+     "notYet": "Les 2: het kind wijst op zijn bouwwerk aan wat het eerst deed.",
+     "nearly": "Les 2: gebruik de woorden eerst, toen en daarna op kaartjes.",
+     "secure": "Het kind schrijft de stappen op, zodat een maatje het kan nabouwen."
+    }
+   }
+  ]
+ },
+ "nl2-mrt-samen-afspreken": {
+  "type": "G2-614",
+  "level": 2,
+  "taskA": "bal",
+  "taskB": "leesplek",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel wat jij vindt, herhaal wat de ander vindt en maak samen een afspraak.",
+  "childNote": "Zeggen mag, schrijven of tekenen mag ook.",
+  "teacherNote": "Twee kinderen tegelijk, vier minuten. Beoordeel nooit welke mening een kind heeft of hoe hard het praat. Een kind dat nog weinig Nederlands spreekt, mag de zinnen “Ik vind …” en “Jij vindt …” op een kaartje voor zich leggen.",
+  "points": [
+   {
+    "id": "mening",
+    "name": "Je mening geven met een reden",
+    "kind": "content",
+    "label": "Mening",
+    "notYet": {
+     "shows": "Het kind zegt niet wat het vindt, ook niet met een kaartje erbij.",
+     "example": "“Weet ik niet.”"
+    },
+    "nearly": {
+     "shows": "Het kind zegt wat het vindt.",
+     "example": "“Ik vind dat we moeten voetballen.” Leeshoek: “Ik vind dat het er stil moet zijn.”"
+    },
+    "secure": {
+     "shows": "Het kind zegt wat het vindt en waarom.",
+     "example": "“Ik vind dat we om de beurt moeten, want iedereen wil de bal.” Leeshoek: “Ik vind dat er twee kinderen tegelijk mogen, want anders is het te druk.”"
+    },
+    "next": {
+     "notYet": "Les 1, “Mijn mening, jouw mening, onze afspraak”: het kind kiest uit twee plannen en zegt de zin na.",
+     "nearly": "Les 1: hang het woord want op en vraag door: waarom vind je dat?",
+     "secure": "Het kind bedenkt ook een reden voor het plan van de ander."
+    }
+   },
+   {
+    "id": "herhalen",
+    "name": "Zeggen wat de ander vindt",
+    "kind": "conventions",
+    "label": "Herhalen",
+    "notYet": {
+     "shows": "Het kind zegt nog een keer wat het zelf vindt.",
+     "example": "“Maar ik wil voetballen.”"
+    },
+    "nearly": {
+     "shows": "Het kind weet een deel van wat de ander zei.",
+     "example": "“Hij wil iets met tikkertje.” Leeshoek: “Zij wil iets met kussens.”"
+    },
+    "secure": {
+     "shows": "Het kind zegt in eigen woorden wat de ander vindt.",
+     "example": "“Jij vindt dus dat de bal weg moet als we tikkertje doen.” Leeshoek: “Jij vindt dus dat je er ook mag fluisteren.”"
+    },
+    "next": {
+     "notYet": "Les 1: spreek af: je mag pas je eigen mening geven als je die van de ander hebt herhaald.",
+     "nearly": "Les 1: het kind vraagt erachteraan: klopt dat?",
+     "secure": "Het kind vertelt aan de groep wat twee anderen vinden."
+    }
+   },
+   {
+    "id": "afspraak",
+    "name": "Een afspraak maken",
+    "kind": "content",
+    "label": "Afspraak",
+    "notYet": {
+     "shows": "Er komt geen afspraak, of één kind beslist.",
+     "example": "“We doen het zoals ik zeg.”"
+    },
+    "nearly": {
+     "shows": "De kinderen maken een afspraak als jij voorstellen doet.",
+     "example": "Ze kiezen uit twee plannen die jij noemt."
+    },
+    "secure": {
+     "shows": "De kinderen maken zelf een afspraak die voor allebei werkt.",
+     "example": "“Op maandag en woensdag de bal, op de andere dagen tikkertje.” Leeshoek: “Twee kinderen tegelijk, en na tien minuten wisselen we.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Stemmen tellen”: bespreek wat je kunt doen als niet iedereen hetzelfde wil.",
+     "nearly": "Les 1: geef drie manieren op kaartjes: om de beurt, samen iets nieuws, vandaag jij en morgen ik.",
+     "secure": "De kinderen schrijven hun afspraak op en kijken na een week of hij werkt."
+    }
+   }
+  ]
+ },
+ "nl2-mrt-gevoelens-en-vriendschap": {
+  "type": "G2-808",
+  "level": 2,
+  "taskA": "stift",
+  "taskB": "beurt",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Wat kan de pop zeggen? Maak een ik-zin.",
+  "childNote": "Je mag de pop laten praten of de kaartjes met gezichten gebruiken.",
+  "teacherNote": "Speel de situatie zelf voor met twee handpoppen; het kind geeft de tweede pop een stem. Eén kind tegelijk, twee minuten. Gebruik geen ruzie die echt is gebeurd. Welk gevoel een kind kiest, is altijd goed. Speelt een kind liever niet, dan wijst het gezichten aan of schrijft het de zin.",
+  "points": [
+   {
+    "id": "voelen",
+    "name": "Zeggen wat iemand voelt",
+    "kind": "content",
+    "label": "Voelen",
+    "notYet": {
+     "shows": "Het kind zegt iets over de andere pop in plaats van over het gevoel.",
+     "example": "“Jij bent gemeen.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt of wijst een gevoel aan.",
+     "example": "“Boos.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt een gevoel en zegt waardoor het komt.",
+     "example": "“Ik ben boos, want je pakte mijn stift.” Beurt: “Ik ben teleurgesteld, want jij ging voor je beurt.”"
+    },
+    "next": {
+     "notYet": "Les 2, “Aan je gezicht te zien”: het kind kiest het gezicht dat bij de pop past.",
+     "nearly": "Les 1, “Ik denk, ik voel, ik wil graag”: geef het begin: “Ik ben …, want …”.",
+     "secure": "Het kind bedenkt nog een gevoel dat de pop kan hebben."
+    }
+   },
+   {
+    "id": "willen",
+    "name": "Zeggen wat je graag wilt",
+    "kind": "content",
+    "label": "Willen",
+    "notYet": {
+     "shows": "Het kind zegt wat de ander niet mag of laat de pop terugpakken.",
+     "example": "“Afblijven!”"
+    },
+    "nearly": {
+     "shows": "Het kind zegt wat het wil hebben.",
+     "example": "“Ik wil mijn stift.” Beurt: “Ik wil mijn beurt.”"
+    },
+    "secure": {
+     "shows": "Het kind vraagt iets wat de ander kan doen.",
+     "example": "“Ik wil graag dat je het eerst vraagt.” Beurt: “Ik wil graag dat we om de beurt gaan.”"
+    },
+    "next": {
+     "notYet": "Les 1: speel het twee keer, één keer met een verwijt en één keer met een vraag; wat werkt beter?",
+     "nearly": "Les 1: het kind maakt de zin af: “Ik wil graag dat jij …”.",
+     "secure": "Les 4, “Klikken of hulp halen?”: wat doet de pop als de ander toch doorgaat?"
+    }
+   },
+   {
+    "id": "zin",
+    "name": "Een ik-zin maken",
+    "kind": "conventions",
+    "label": "Ik-zin",
+    "notYet": {
+     "shows": "De zin begint met jij en gaat over wat de ander fout doet.",
+     "example": "“Jij pakt altijd alles.”"
+    },
+    "nearly": {
+     "shows": "De zin begint met ik, maar er zit een verwijt in.",
+     "example": "“Ik vind dat jij stom doet.”"
+    },
+    "secure": {
+     "shows": "De zin begint met ik en gaat over het eigen gevoel of de eigen wens.",
+     "example": "“Ik word verdrietig als ik niet mee mag doen.”"
+    },
+    "next": {
+     "notYet": "Les 1: leg drie kaartjes op volgorde: ik voel, want, ik wil graag.",
+     "nearly": "Les 1: het kind verandert drie jij-zinnen in ik-zinnen.",
+     "secure": "Het kind laat de andere pop een antwoord geven."
+    }
+   }
+  ]
+ },
+ "nl2-mrt-vroeger": {
+  "type": "G2-625",
+  "level": 2,
+  "taskA": "straat",
+  "taskB": "school",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vertel wat je ziet, wat je denkt en wat je wilt vragen.",
+  "childNote": "Neem de tijd om te kijken. Een vraag zonder antwoord is ook goed.",
+  "teacherNote": "Leg voor vorm A een oude foto van een straat klaar en voor vorm B een van een klas; het archief van je gemeente heeft ze vaak op zijn website. Neem niet de foto uit de les. Eén kind tegelijk, twee minuten. Je kunt zelf ook niet alles weten: zeg dat gerust.",
+  "points": [
+   {
+    "id": "zien",
+    "name": "Zeggen wat er te zien is",
+    "kind": "content",
+    "label": "Zien",
+    "notYet": {
+     "shows": "Het kind vertelt iets wat niet op de foto staat.",
+     "example": "“Ze gaan naar de film.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt één ding op de foto.",
+     "example": "“Een paard.” School: “Een bord.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt drie dingen die echt op de foto staan.",
+     "example": "“Een paard, een kar en kinderen met klompen.” School: “Banken, een kachel en een juf met een lange rok.”"
+    },
+    "next": {
+     "notYet": "Les 4, “Vragen aan een oude foto”: dek de foto half af en noem samen wat er in het open stuk staat.",
+     "nearly": "Les 4: het kind zoekt één ding vooraan en één ding ver weg.",
+     "secure": "Het kind noemt iets wat je nu ook nog in een straat of klas ziet."
+    }
+   },
+   {
+    "id": "denken",
+    "name": "Zeggen wat je denkt en waardoor",
+    "kind": "content",
+    "label": "Denken",
+    "notYet": {
+     "shows": "Het kind zegt dat iets zo is, zonder te kijken.",
+     "example": "“Die mensen zijn arm.”"
+    },
+    "nearly": {
+     "shows": "Het kind zegt wat het denkt.",
+     "example": "“Ik denk dat het koud is.”"
+    },
+    "secure": {
+     "shows": "Het kind zegt wat het denkt en wijst aan waardoor.",
+     "example": "“Ik denk dat het koud is, want ze dragen dikke jassen.” School: “Ik denk dat ze stil moeten zijn, want ze zitten met hun armen over elkaar.”"
+    },
+    "next": {
+     "notYet": "Les 4: leg twee kaartjes neer: ik zie en ik denk; het kind wijst aan welke zin het zegt.",
+     "nearly": "Les 4: vraag bij elke gedachte: waar zie je dat?",
+     "secure": "Les 8, “Twee verhalen over dezelfde dag”: wat zou een kind op de foto over die dag vertellen?"
+    }
+   },
+   {
+    "id": "vragen",
+    "name": "Een vraag stellen",
+    "kind": "conventions",
+    "label": "Vragen",
+    "notYet": {
+     "shows": "Het kind stelt geen vraag, ook niet met een vraagwoord erbij.",
+     "example": "“Klaar.”"
+    },
+    "nearly": {
+     "shows": "Het kind stelt een vraag waar alleen ja of nee op past.",
+     "example": "“Is het oud?”"
+    },
+    "secure": {
+     "shows": "Het kind stelt een vraag waarop je iets kunt gaan uitzoeken.",
+     "example": "“Wat verkocht die man op zijn kar?” School: “Wat schreven ze op die lei?”"
+    },
+    "next": {
+     "notYet": "Les 4: het kind trekt een kaartje met wie, wat, waar of waarom en maakt daar een vraag mee.",
+     "nearly": "Les 4: verander samen een ja-of-neevraag in een vraag met hoe of wat.",
+     "secure": "Het kind bedenkt aan wie het de vraag kan stellen."
+    }
+   }
+  ]
+ },
+ "nl2-mrt-de-wereld": {
+  "type": "G2-777",
+  "level": 2,
+  "taskA": "ravi-salma",
+  "taskB": "yuki-daan",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vergelijk twee kinderen: wat is hetzelfde en wat is anders?",
+  "childNote": "Je mag met je vinger de rij in de tabel volgen.",
+  "teacherNote": "Geef het kind de tabel van het blad uit les 3 erbij. Eén kind tegelijk, twee minuten. Lees de tabel voor als het kind dat prettig vindt: lezen telt hier niet mee. Vraag een kind nooit te vertellen hoe het in het land van zijn familie is.",
+  "points": [
+   {
+    "id": "opzoeken",
+    "name": "Iets opzoeken in de tabel",
+    "kind": "content",
+    "label": "Opzoeken",
+    "notYet": {
+     "shows": "Het kind vertelt iets wat niet in de tabel staat.",
+     "example": "“Zij woont vast in een hut.”"
+    },
+    "nearly": {
+     "shows": "Het kind vindt iets als jij de rij aanwijst.",
+     "example": "“Met de bus.”"
+    },
+    "secure": {
+     "shows": "Het kind vindt zelf bij allebei de kinderen wat er staat.",
+     "example": "“Hier staat hoe hij naar school gaat en hier hoe zij gaat.”"
+    },
+    "next": {
+     "notYet": "Les 3, “Zo leven kinderen op vier plekken”: leg een liniaal onder de rij en lees hem samen.",
+     "nearly": "Les 3: stel drie vragen waarop het antwoord in één vakje staat.",
+     "secure": "Het kind bedenkt zelf een vraag bij de tabel voor een maatje."
+    }
+   },
+   {
+    "id": "vergelijken",
+    "name": "Zeggen wat hetzelfde en wat anders is",
+    "kind": "content",
+    "label": "Vergelijken",
+    "notYet": {
+     "shows": "Het kind vertelt over één kind.",
+     "example": "“Ravi gaat met de bus.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt een verschil.",
+     "example": "“Hij gaat met de bus en zij niet.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt een verschil en ook iets wat hetzelfde is.",
+     "example": "“Ze gaan anders naar school, maar allebei leren ze lezen.”"
+    },
+    "next": {
+     "notYet": "Les 3: leg twee kaartjes neer, hetzelfde en anders, en leg bij elk een feit uit de tabel.",
+     "nearly": "Les 3: vraag na elk verschil: en wat is hetzelfde?",
+     "secure": "Het kind vergelijkt een van de kinderen met een kind uit een boek dat jullie lazen."
+    }
+   },
+   {
+    "id": "een-kind",
+    "name": "Over een kind praten, niet over een heel land",
+    "kind": "conventions",
+    "label": "Eén kind",
+    "notYet": {
+     "shows": "Het kind maakt van één kind een heel land, ook als je doorvraagt.",
+     "example": "“In Japan eten ze altijd vis.”"
+    },
+    "nearly": {
+     "shows": "Het kind verbetert zijn zin als je vraagt: iedereen?",
+     "example": "“Nee, Yuki eet vis.”"
+    },
+    "secure": {
+     "shows": "Het kind vertelt over het kind uit de tabel.",
+     "example": "“Yuki eet op school soep, rijst en vis.”"
+    },
+    "next": {
+     "notYet": "Les 3: vraag bij elke zin met alle of altijd: geldt dat ook voor alle kinderen in Nederland?",
+     "nearly": "Les 3: het kind begint elke zin met de naam van het kind.",
+     "secure": "Les 4, “Banaan, kaas, rijst”: het kind zoekt iets op wat in veel landen gegeten wordt."
+    }
+   }
+  ]
+ },
+ "nl2-mrt-verkeer": {
+  "type": "G2-117",
+  "level": 2,
+  "taskA": "van-links",
+  "taskB": "van-rechts",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Doe het op de weg op het plein en zeg hardop wat je doet.",
+  "childNote": "Lopen mag, een step mag ook.",
+  "teacherNote": "Teken met krijt een zijstraat die op een weg uitkomt, met een rij haaientanden waarvan de punten naar het kind wijzen. Oefen nooit op de echte weg. Een klasgenoot komt eraan over de weg: in vorm A van links, in vorm B van rechts. Eén kind tegelijk, één minuut. Fietsen kunnen is niet nodig: wie loopt, een rolstoel heeft of een handbike gebruikt, doet dezelfde stappen. Kan een kind zijn hand niet uitsteken, dan zegt het de richting.",
+  "points": [
+   {
+    "id": "kijken",
+    "name": "Kijken voor je iets doet",
+    "kind": "content",
+    "label": "Kijken",
+    "notYet": {
+     "shows": "Het kind gaat zonder te kijken.",
+     "example": "Het slaat meteen af of rijdt door."
+    },
+    "nearly": {
+     "shows": "Het kind kijkt, maar pas als het al bezig is.",
+     "example": "Het steekt eerst zijn hand uit en kijkt dan pas."
+    },
+    "secure": {
+     "shows": "Het kind kijkt eerst en daarna nog een keer.",
+     "example": "“Eerst kijk ik naar links en rechts, en voor ik ga nog een keer.”"
+    },
+    "next": {
+     "notYet": "Les 3, “Op de fiets”: loop de weg samen en stop bij elke stap.",
+     "nearly": "Les 3: een maatje achter het kind steekt vingers op; het kind kijkt om en zegt hoeveel.",
+     "secure": "Het kind zegt wie er bij de zijstraat allemaal aan kunnen komen."
+    }
+   },
+   {
+    "id": "regel",
+    "name": "De regel toepassen",
+    "kind": "content",
+    "label": "De regel",
+    "notYet": {
+     "shows": "Het kind kent de regel nog niet.",
+     "example": "Het gaat over de haaientanden terwijl er iemand komt, of slaat af zonder teken."
+    },
+    "nearly": {
+     "shows": "Het kind past de regel toe als jij het teken aanwijst.",
+     "example": "“O ja, haaientanden, dan moet ik wachten.”"
+    },
+    "secure": {
+     "shows": "Het kind past de regel zelf toe.",
+     "example": "Het wacht bij de haaientanden tot de ander voorbij is en steekt dan zijn linkerhand uit."
+    },
+    "next": {
+     "notYet": "Les 1, “Gebod, verbod, waarschuwing”: zoek bij elk teken de betekenis.",
+     "nearly": "Les 3: leg vier kaartjes met de stappen op volgorde en doe ze daarna.",
+     "secure": "Les 2, “Welk bord past hier?”: het kind bedenkt welk bord er bij de getekende weg past."
+    }
+   },
+   {
+    "id": "zeggen",
+    "name": "Zeggen wat je doet",
+    "kind": "conventions",
+    "label": "Woorden",
+    "notYet": {
+     "shows": "Het kind zegt iets anders dan het doet.",
+     "example": "Het zegt “rechts” en gaat naar links."
+    },
+    "nearly": {
+     "shows": "Het kind noemt één stap.",
+     "example": "“Hand uit.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt de stappen in de volgorde waarin het ze doet.",
+     "example": "“Kijken, wachten, hand uit, nog eens kijken, afslaan.”"
+    },
+    "next": {
+     "notYet": "Les 3: de klas zegt de stappen samen terwijl één kind loopt.",
+     "nearly": "Les 3: vraag steeds: en wat komt nu?",
+     "secure": "Het kind legt de stappen uit aan een kind van groep 3."
+    }
+   }
+  ]
+ },
+ "nl2-mrt-hulp-en-gemeente": {
+  "type": "G2-686",
+  "level": 2,
+  "taskA": "val",
+  "taskB": "rook",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Bel met de telefoon van karton en vertel wat er aan de hand is.",
+  "childNote": "De centrale stelt vragen. Luister en geef antwoord.",
+  "teacherNote": "Gebruik een telefoon van karton, nooit een echte. Jij speelt de centrale en vraagt: “112, politie, brandweer of ambulance?”, “In welke plaats en straat?” en “Wat is er gebeurd?” Geef het kind een kaartje met een verzonnen adres; het hoeft zijn eigen adres niet te zeggen. Eén kind tegelijk, twee minuten. Een kind dat zoiets heeft meegemaakt, hoeft niet te bellen: laat het de stappen op kaartjes leggen.",
+  "points": [
+   {
+    "id": "wie",
+    "name": "Zeggen wie er moet komen",
+    "kind": "content",
+    "label": "Wie",
+    "notYet": {
+     "shows": "Het kind weet niet welke hulp het moet vragen.",
+     "example": "“Iemand.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt de goede hulp als jij de drie nog eens noemt.",
+     "example": "“De … ambulance.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt meteen de goede hulp.",
+     "example": "“De brandweer, want er is rook.”"
+    },
+    "next": {
+     "notYet": "Les 1, “112 bellen”: het kind legt plaatjes bij politie, brandweer en ambulance.",
+     "nearly": "Les 1: noem vijf situaties; het kind zegt telkens wie er komt.",
+     "secure": "Het kind bedenkt een situatie waarin je 112 niet belt."
+    }
+   },
+   {
+    "id": "waar",
+    "name": "Zeggen waar het is",
+    "kind": "content",
+    "label": "Waar",
+    "notYet": {
+     "shows": "Het kind vertelt het verhaal, maar geen plek.",
+     "example": "“Hij ligt hier.”"
+    },
+    "nearly": {
+     "shows": "Het kind noemt een deel van het adres.",
+     "example": "“In de Dorpsstraat.”"
+    },
+    "secure": {
+     "shows": "Het kind noemt de plaats en de straat van het kaartje.",
+     "example": "“Dorpsstraat 5 in Meerdam.”"
+    },
+    "next": {
+     "notYet": "Les 1: het kind leest het kaartje voordat het belt.",
+     "nearly": "Les 1: oefen in tweetallen alleen de vraag waar.",
+     "secure": "Het kind zegt hoe je kunt vertellen waar je bent als je de straat niet weet."
+    }
+   },
+   {
+    "id": "gesprek",
+    "name": "Antwoorden en aan de lijn blijven",
+    "kind": "conventions",
+    "label": "Het gesprek",
+    "notYet": {
+     "shows": "Het kind hangt op voordat alles gezegd is.",
+     "example": "Na één zin legt het de telefoon neer."
+    },
+    "nearly": {
+     "shows": "Het kind geeft antwoord, maar hangt op voordat het mag.",
+     "example": "“Er is rook. Dag!”"
+    },
+    "secure": {
+     "shows": "Het kind geeft antwoord op de vragen en wacht tot de centrale zegt dat het mag ophangen.",
+     "example": "“Mag ik nu ophangen?”"
+    },
+    "next": {
+     "notYet": "Les 1: spreek af dat de centrale altijd het laatste woord heeft.",
+     "nearly": "Les 1: een maatje luistert en steekt een duim op als wie, waar en wat gezegd zijn.",
+     "secure": "Het kind speelt zelf de centrale en stelt de drie vragen."
+    }
+   }
+  ]
  }
 }

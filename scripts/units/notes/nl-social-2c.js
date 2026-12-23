@@ -1,0 +1,126 @@
+'use strict';
+// Dutch groep 4, mens en maatschappij (2026-12-23, batch nl-units-world-2): Koningsdag, 4 en 5 mei: vrij en gelijk; Veilig in het verkeer en bij het water;
+// Hulp halen en samen zorgen.
+module.exports = { loc: 'nl', points: {
+'2:community-laws#regels-en-wetten-in-onze-buurt': {
+  title: 'Regels en wetten in onze buurt',
+  objective: 'De kinderen houden een huisregel en een wet uit elkaar en leggen bij een regel uit waarvoor die er is.',
+  routine: 'Loop een rondje rond school met een klembord en teken elk bord dat een regel geeft: hond aan de lijn, 30, verboden te fietsen. Terug in de klas kiest ieder groepje één bord en speelt wat er gebeurt als het bord er niet was. Hang de borden daarna onder drie kopjes: van onze school, van de gemeente, van het hele land. Waar hoort “vinger opsteken”? En “gordel om”? Op het blad zoeken de kinderen bij elke regel de reden.',
+  note: { mistake: 'Alles wat moet, heet een wet. Vraag: “Geldt dit ook in een andere school, en in een andere stad?”',
+    words: 'Leer de vraag naar het waarom: “Deze regel is er, zodat …”',
+    watch: 'Een wet geldt ook voor grote mensen, ook voor de koning en de minister-president. Regels zijn ooit door mensen bedacht en kunnen dus veranderen; daar mag je over meepraten. Vraag niet welke regels er bij een kind thuis gelden. Loop op de stoep en spreek vooraf af wie voorop en wie achteraan gaat.' } },
+'2:class-flea-market#onze-vrijmarkt': {
+  title: 'Onze vrijmarkt: kopen en verkopen',
+  objective: 'De kinderen kopen en verkopen op een nagespeelde vrijmarkt en rekenen uit hoeveel het samen is en wat je terugkrijgt.',
+  routine: 'Dag 1: elk tweetal tekent vijf dingen op karton en bedenkt een prijs van één tot vijf euro in hele euro’s. Oefen wat een verkoper zegt: goedendag, wat kost het, dit krijgt u terug. Dag 2: leg kleden neer. De helft verkoopt, de andere helft krijgt tien fiches en koopt. Na tien minuten wisselen. Welke spullen bleven liggen? Wat kun je dan met de prijs doen? Met die ervaring gaan de sommen op het blad vlot.',
+  note: { mistake: 'Bij teruggeven wordt de prijs gegeven in plaats van het verschil. Tel door: van acht naar tien zijn het er twee.',
+    words: 'Marktzinnen: “Ik vraag er drie euro voor.” en “Mag het ook voor twee?”',
+    watch: 'Speel met fiches en karton, dan heeft iedereen evenveel en raakt er niets echts zoek. Koningsdag is op 27 april, of op de 26e als de 27e een zondag is. Er zijn ook kinderen die nooit op een vrijmarkt komen; vertel dus eerst wat er te zien is. Wie niets verkoopt, heeft niets fout gedaan: kijk samen naar prijs en plek.' } },
+'2:remembrance-and-liberation#4-mei-stil-zijn-5-mei': {
+  title: '4 mei stil zijn, 5 mei vrijheid vieren',
+  objective: 'De kinderen vertellen waarom we op 4 mei stil zijn en waarom we op 5 mei vrijheid vieren.',
+  routine: 'Vertel rustig en met eigen woorden: er was oorlog in Nederland, van 1940 tot 1945. Mensen mochten niet zeggen wat ze dachten. Veel mensen werden gedood, onder wie heel veel Joodse mensen. Lees dan samen de tekst op het blad. Laat de vlag zien, eerst halfstok, dan in top. Oefen een korte stilte van een halve minuut. Praat daarna over de andere dag: wat mag jij vandaag allemaal zelf kiezen?',
+  note: { mistake: '4 en 5 mei worden één lang feest. De ene dag denken we aan mensen die gedood zijn, de andere dag vieren we dat we vrij zijn.',
+    words: '“Herdenken” is samen denken aan iemand of iets van vroeger. “Halfstok” zie je beter dan je het kunt uitleggen.',
+    watch: 'Beantwoord vragen kort en eerlijk en laat geen beelden van oorlog zien. Vertel een kind dat zelf voor oorlog is gevlucht, en de volwassenen bij wie het woont, van tevoren wat jullie gaan doen; het mag tijdens de stilte ergens anders zijn. In de stilte mag een kind ook tekenen of naar buiten kijken. Laat niemand oorlog naspelen. Doe deze les voor de meivakantie als jullie op 4 mei vrij zijn.' } },
+'2:equal-worth#iedereen-is-evenveel-waard': {
+  title: 'Iedereen is evenveel waard',
+  objective: 'De kinderen leggen uit waarom iedereen evenveel waard is en bedenken wat er nodig is zodat iedereen mee kan doen.',
+  routine: 'Ga in een kring staan en noem steeds iets op: wie houdt van regen, wie kan fluiten, wie spreekt er meer dan één taal? Wie wil, doet een stap naar voren. Steeds staat er een andere groep in het midden. Lees dan een klein verhaal: Sam zit in een rolstoel en er is een trap. Wat is hier het probleem, Sam of de trap? Zoek in tweetallen een oplossing. Op het blad staan er nog meer zulke situaties.',
+  note: { mistake: 'Eerlijk zou zijn dat iedereen precies hetzelfde krijgt. Een bril voor iedereen helpt alleen wie slecht ziet; eerlijk is dat iedereen mee kan doen.',
+    words: 'Zeg “Sam zit in een rolstoel”, en zoek de oplossing in het gebouw, het spel of het blad.',
+    watch: 'Kies bij het spel geen vragen over uiterlijk, geloof, geld of gezin. Wie blijft staan, hoeft dat niet uit te leggen. In de Grondwet staat in artikel 1 dat iedereen in Nederland in gelijke gevallen gelijk wordt behandeld. Wordt er in jullie klas iemand buitengesloten, gebruik dan deze les niet als standje maar praat apart met de betrokken kinderen.' } },
+
+'2:road-signs#gebod-verbod-waarschuwing': {
+  title: 'Gebod, verbod, waarschuwing: soorten borden',
+  objective: 'De kinderen delen verkeersborden aan vorm en kleur in bij waarschuwing, verbod of gebod.',
+  routine: 'Knip twaalf verkeersborden uit en leg ze door elkaar op de grond. Zeg nog niets over soorten. Kun jij ze in drie groepen leggen? De meeste groepjes kiezen vanzelf vorm of kleur. Vertel dan wat de vorm zegt: een driehoek met de punt naar boven waarschuwt, een rond bord met een rode rand verbiedt, een rond blauw bord zegt wat moet. Laat een kind een bord omhooghouden en de anderen uitbeelden wat je dan doet.',
+  note: { mistake: 'Het rode ronde bord met een voetganger wordt gelezen als “hier loop je”. Rood om de rand betekent juist: niet doen.',
+    words: 'Drie zinnen, drie borden: “Pas op, …”, “Hier mag je niet …”, “Hier moet je …”.',
+    watch: 'Er zijn ook vierkante blauwe borden, zoals dat van het zebrapad; die geven informatie en horen bij geen van de drie. Leg ze apart als een kind ermee komt. Het stopbord heeft als enige acht hoeken, zodat je het zelfs herkent als er sneeuw op ligt. Kijk op weg naar de gymzaal welke borden jullie echt tegenkomen.' } },
+'2:road-signs#welk-bord-past-hier': {
+  title: 'Welk bord past hier?',
+  objective: 'De kinderen kiezen bij een beschreven plek het verkeersbord dat erbij past en zeggen waarom de andere niet passen.',
+  routine: 'Teken met krijt of tape een klein dorp op de vloer: een straat, een school, een zebrapad, een smal pad. Lees een zin voor, bijvoorbeeld dat er vaak kinderen oversteken. Tweetallen zetten er een bord neer van papier en vertellen waarom. Wissel één bord om voor een verkeerd bord en laat de klas zoeken wat er niet klopt. Zo gaat het op het blad ook: de zin vertelt wat er aan de hand is.',
+  note: { mistake: 'Kinderen kiezen het bord met het plaatje uit de zin: er staat “fiets”, dus het fietsbord. Laat eerst zeggen of het mag, moet of oppassen is.',
+    words: 'Vraag bij elke zin: “Voor wie is dit bord, voor de fietser, de voetganger of de automobilist?”',
+    watch: 'Een leeg rond bord met een rode rand betekent dat je er niet in mag rijden, met geen enkel voertuig; lopen mag wel. Kinderen vinden dat vreemd, want er staat niets op. Een bord maakt een straat niet vanzelf veilig: kijken blijft nodig. Welke borden er bij jullie staan, verschilt per wijk.' } },
+'2:cycling-first-rules#op-de-fiets': {
+  title: 'Op de fiets: fietspad, bel en hand uitsteken',
+  objective: 'De kinderen noemen de stappen bij linksaf slaan en vertellen wat er op een veilige fiets zit.',
+  routine: 'Teken op het plein een weg met een fietspad en een zijstraat. Eerst te voet: kijk links achterom, steek je linkerhand uit, kijk nog een keer, sla rustig af. Zeg de stappen samen hardop. Laat daarna een paar kinderen het op een fiets of step doen, een voor een. Zet ondertussen één fiets op zijn kop. Doet de rem het, de bel, de lamp? Binnen volgt het blad met borden en stappen.',
+  note: { mistake: 'Kinderen steken eerst hun hand uit en kijken dan pas. Oefen het kijken los, zonder dat het stuur meedraait.',
+    words: '“Haaientanden” zijn de witte driehoeken op de weg. Wijzen de punten naar jou, dan laat jij de ander voorgaan.',
+    watch: 'Niet elk kind heeft een fiets of kan fietsen: te voet leer je de stappen ook en een step mag. Wie een loopfiets, driewieler of handbike gebruikt, doet daarmee mee. Op straat fietsen kinderen van deze leeftijd met een volwassene. Zet het oefenen op een plek zonder auto’s en laat het blad geen vervanging zijn van het echte oefenen.' } },
+'2:safe-by-bus#veilig-met-de-bus': {
+  title: 'Veilig met de bus',
+  objective: 'De kinderen zetten de stappen van een busreis op volgorde en vertellen hoe je veilig wacht, zit en uitstapt.',
+  routine: 'Zet stoelen in rijen en maak van een bezem een halte. Eén kind is chauffeur, een ander houdt het apparaat om in te checken vast. Speel de rit twee keer: eerst gewoon, dan met een fout erin die de klas moet vinden. Iemand staat te dicht op de rand, iemand vergeet uit te checken. Bespreek vooral het einde: je bent uitgestapt, en nu? Wachten tot de bus weg is. Zet dan op het blad de zes stappen op volgorde.',
+  note: { mistake: 'Na het uitstappen lopen kinderen vlak voor de bus langs naar de overkant. Laat zien dat de automobilist je dan niet ziet.',
+    words: 'Inchecken en uitchecken: “Bij het instappen zeg je de bus hallo met je kaart, bij het uitstappen zeg je dag.”',
+    watch: 'Bij sommige bussen stap je achterin in, en in kleine buurtbusjes gaat het weer anders; vertel hoe het bij jullie is. Een kind in een rolstoel gaat via de plank naar binnen, en de chauffeur helpt. Rijdt er in jullie dorp geen bus, neem dan de trein of tram als voorbeeld. Duwen speel je niet echt na.' } },
+'2:stop-think-choose#stop-denk-na-kies': {
+  title: 'Stop, denk na, kies',
+  objective: 'De kinderen gebruiken de stappen stop, denk na en kies om een veilige keuze te maken en vertellen waarom.',
+  routine: 'Leer de klas drie gebaren: hand omhoog, vinger tegen je hoofd, duim omhoog. Vertel dan een spannend moment en stop middenin: “Je bal rolt de straat op, en …” Alle handen gaan omhoog. Wat kan er gebeuren? Welke keuzes zijn er? Doe zo drie momenten, ook een waarbij een vriend je uitdaagt. Oefen hoe je nee zegt en iets anders voorstelt. Daarna kiezen de kinderen op het blad.',
+  note: { mistake: 'Als een vriend het ook doet, lijkt het veilig. Vraag: “Wordt het dak lager als jullie met z’n tweeën springen?”',
+    words: 'Een nee met een plan: “Nee, dat vind ik gevaarlijk. Zullen we …?”',
+    watch: 'Niet alles wat spannend is, is onveilig: klimmen en rennen hoort bij spelen. Het gaat om het ene moment van nadenken. Een helm en een zwemvest helpen alleen als ze passen en dicht zitten, en ook met een zwemvest blijft er een volwassene in de buurt. Heeft iemand geen eigen helm, dan leen je er een die past.' } },
+'2:safe-near-water#veilig-bij-het-water': {
+  title: 'Veilig in en bij het water',
+  objective: 'De kinderen vertellen wat veilig is bij sloot, zwembad en zee en hoe je helpt als iemand in het water valt.',
+  routine: 'Leg een blauw zeil in de speelzaal: dat is de sloot. Er ligt een pop in. Wat doe je? Eerst zo hard roepen als je kunt. Dan op je buik gaan liggen en een sjaal of stok aanreiken. Elk kind oefent het een keer met de pop. Zeg erbij wat je nooit doet: erin springen. Bekijk daarna de vlaggen van het strand en maak het blad, waar de vier stappen op volgorde komen.',
+  note: { mistake: '“Ik kan goed zwemmen, dus ik spring erin.” Zelfs volwassenen komen zo in gevaar. Roep, reik, en laat 112 bellen.',
+    words: 'Drie woorden om te onthouden: “Roep, reik, bel.”',
+    watch: 'Lang niet elk kind heeft al een zwemdiploma en soms is zwemles thuis een zorg; vraag er niet naar en vergelijk niet. Weet jij van een gezin dat hulp kan gebruiken, dan bestaan er regelingen via de gemeente. Is er in de familie iemand verdronken, bereid het kind dan voor of bied iets anders aan. Een rode vlag op het strand betekent: verboden te zwemmen.' } },
+
+'2:emergency-call#112-bellen': {
+  title: '112 bellen: waar, wat, wie?',
+  objective: 'De kinderen vertellen wanneer je 112 belt en wat je dan zegt.',
+  routine: 'Ga met je rug naar een kind zitten en speel de centrale: “112, politie, brandweer of ambulance? In welke plaats?” De beller heeft een telefoon van karton en een kaartje met wat er is gebeurd. De klas luistert of alles gezegd is: wie er moet komen, waar en wat. Doe er drie, met een brand, een val en iets wat geen spoed heeft. Bij het laatste besluit de klas: bellen of niet? Dan volgt het blad.',
+  note: { mistake: 'Kinderen vertellen eerst het hele verhaal en vergeten te zeggen waar ze zijn. Zeg eerst wie er moet komen en waar je bent, daarna wat er is gebeurd.',
+    words: '“Spoed” betekent: er is nu meteen hulp nodig, het kan niet wachten.',
+    watch: 'Oefen nooit met een echte telefoon, ook niet zonder kaart erin, want dan kan er toch iemand opnemen. Is er een volwassene in de buurt, dan belt die. Twijfelt een kind of het erg genoeg is, dan mag het bellen. Heeft een kind iets naars meegemaakt, laat het dan geen patiënt of beller spelen. Voor politie zonder haast is er 0900-8844.' } },
+'2:fire-useful-dangerous#vuur': {
+  title: 'Vuur: handig en gevaarlijk',
+  objective: 'De kinderen vertellen waarvoor mensen vuur gebruiken en wat je doet om veilig te blijven.',
+  routine: 'Leg een pan, een kaars en een foto van een kampvuur neer. Waarvoor gebruiken mensen vuur? Schrijf daarnaast wat er mis kan gaan. Steek zelf één waxinelichtje aan op een stenen bord, met een emmer water ernaast, en zet er een glazen pot overheen. Wat gebeurt er? De vlam krijgt geen lucht meer. Laat daarna het geluid van een rookmelder horen en oefen samen laag blijven. Het blad vraagt naar de reden van elke regel.',
+  note: { mistake: 'Kinderen willen zich bij brand verstoppen onder het bed of in de kast. Zeg het vaak: je gaat naar buiten en roept zo hard je kunt.',
+    words: 'Oorzaak en gevolg: “Houd een kaars weg van het gordijn, want stof vliegt snel in brand.”',
+    watch: 'Alleen jij steekt iets aan, en de kinderen zitten op afstand. Vertel van tevoren dat er een hard geluid komt. Een kind dat brand heeft meegemaakt, mag buiten het lokaal wachten of iets anders doen. Stuur kinderen niet naar huis met een controlelijst. Ga nooit terug voor een knuffel of een dier; vertel het buiten aan de brandweer.' } },
+'2:fire-protection-school#ontruimen': {
+  title: 'Ontruimen: wat doen we op school?',
+  objective: 'De kinderen zetten de stappen van een ontruiming op volgorde en herkennen de borden op de vluchtroute.',
+  routine: 'Loop de route naar de verzamelplaats, zonder alarm en op gewone snelheid. Tel onderweg de groene borden. Wat staat erop? En de rode? Terug in het lokaal vertelt ieder tweetal de weg in vier zinnen. Loop hem nu nog eens, maar in stilte en met de lijst met namen in je hand. Buiten lees je de namen voor. Waarom doe je dat? Dan komen de stappen op het blad op volgorde.',
+  note: { mistake: 'Kinderen willen eerst hun jas of tas pakken. Laat ze voelen hoeveel tijd dat met zijn allen bij de kapstok kost.',
+    words: '“Ontruimen” is dat iedereen een gebouw verlaat. “Verzamelplaats” is waar je elkaar buiten weer vindt.',
+    watch: 'Vraag van tevoren bij de bedrijfshulpverleners van je school welk signaal er klinkt en waar jullie verzamelen. Schrikt een kind van hard geluid, vertel dan de tijd van de oefening of loop naast hem. Voor een kind dat slecht loopt of een rolstoel gebruikt, ligt vast wie er meegaat; oefen dat ook. Wie op de wc zit, sluit aan bij de dichtstbijzijnde groep.' } },
+'2:government-services#wat-doet-de-gemeente-voor-ons': {
+  title: 'Wat doet de gemeente voor ons?',
+  objective: 'De kinderen noemen wat de gemeente regelt en bij wie je iets kunt vragen of melden.',
+  routine: 'Vraag de kinderen iets te noemen wat ze vandaag onderweg gebruikten en wat van niemand persoonlijk is: stoep, lantaarn, bankje, boom. Wie zorgt daarvoor? Bekijk op de website van jullie gemeente samen een foto van de burgemeester en zoek de knop om iets te melden. Is er bij jullie iets stuk? Meld het echt en houd bij wat ermee gebeurt. Op het blad zoeken de kinderen wat je in vier situaties doet.',
+  note: { mistake: 'De burgemeester zou alles alleen beslissen. De gemeenteraad beslist over de grote plannen, en die is door de inwoners gekozen.',
+    words: 'Zeg wat de gemeente is met iets wat je kunt zien: “De mensen die zorgen voor de straten, het park en de bibliotheek in onze plaats.”',
+    watch: 'Het geld komt voor een groot deel van het Rijk en ook van belasting: iedereen betaalt mee voor iets wat iedereen gebruikt. Een kind dat brieven van de gemeente met spanning thuis kent, hoeft daar niet over te praten. Bij de melding schrijf je alleen de plek en geen namen van kinderen. Wees eerlijk dat het soms weken duurt.' } },
+'2:who-does-what-in-town#wie-doet-wat': {
+  title: 'Wie doet wat? Samen een buurtfeest',
+  objective: 'De kinderen verdelen taken voor een feest en vertellen wat er misgaat als een taak niet gebeurt.',
+  routine: 'Kies iets kleins wat jullie echt kunnen organiseren, zoals een voorleeshalfuur voor de kleuters. Schrijf alle taken op losse briefjes: vragen of het mag, uitnodigen, klaarzetten, voorlezen, opruimen. Trek er één weg. Wat gaat er nu mis? Zo ontdekt de klas dat elke taak telt. Dan kiest ieder een taak en een maatje. Het blad over het buurtfeest gebruiken jullie als voorbeeld voor de volgorde.',
+  note: { mistake: 'Kinderen beginnen met versieren en vergeten te vragen of het mag. Vraag bij elke stap: “Wat moet er eerst klaar zijn?”',
+    words: '“Vrijwilliger” is iemand die helpt zonder dat hij er geld voor krijgt.',
+    watch: 'Laat de taken niet altijd bij dezelfde kinderen terechtkomen: wie vaak opruimt, mag nu presenteren. Kies iets wat thuis geen geld kost en waarvoor niemand iets lekkers hoeft mee te brengen. Na afloop praat je over het werk en niet over wie het best was: wat hadden we een volgende keer eerder moeten doen?' } },
+'2:my-free-time-week#mijn-week': {
+  title: 'Mijn week: wat doe ik na school?',
+  objective: 'De kinderen lezen een weekschema en vertellen wat er op welke dag gebeurt.',
+  routine: 'Teken een weekschema op het bord voor een verzonnen kind en vul het samen. Elke dag één ding, en op één dag niets. Stel vragen met “na” en “voor”: wat doet zij op de dag na dinsdag? Laat de kinderen ook een vraag voor elkaar maken. Lees daarna het schema op het blad. Wie wil, maakt een eigen schema van de week, echt of zoals hij hem graag zou hebben.',
+  note: { mistake: '“De dag na maandag” wordt maandag na school. Leg een vinger op maandag en schuif één regel naar beneden.',
+    words: 'Oefen met: “De dag na dinsdag is …” Namen van dagen schrijf je met een kleine letter.',
+    watch: 'Sport en clubs kosten geld en tijd en zijn dus geen maat voor een leuke week. Zeg hardop dat een middag zonder plan ook een plan is. Sommige kinderen zijn om de week ergens anders, of helpen veel in huis. Een verzonnen schema is daarom net zo goed als een echt schema, en niemand hoeft zijn week voor te lezen.' } },
+'2:my-school-memory-book#ons-jaar-in-groep-4': {
+  title: 'Ons jaar in groep 4: herinneringsboek',
+  objective: 'De kinderen zetten het schooljaar op volgorde en vertellen wat ze hebben geleerd.',
+  routine: 'Dag 1: leg foto’s, werk en de kalender van dit jaar op tafel. Tweetallen vertellen elkaar: “Weet je nog …?” Hang samen acht momenten in de goede volgorde aan de lijn die er al sinds het blok over vroeger hangt. Dan het blad. Dag 2: ieder maakt zijn eigen bladzijde met wat nu lukt, wat lastig was en waarom gelachen werd. Bundel alles en lees een paar bladzijden voor aan de groep die volgend jaar groep 4 wordt.',
+  note: { mistake: 'Kinderen denken bij een jaar aan januari tot december. Een schooljaar begint na de zomer, dus Nieuwjaar komt pas halverwege.',
+    words: '“Eerst, daarna, later, op het laatst” helpen om acht momenten in één verhaal te vertellen.',
+    watch: 'Een kind dat halverwege kwam, begint waar zijn eigen verhaal op deze school begint; vraag of het ook iets van zijn vorige school wil tekenen. Zoek vooraf of iedereen op minstens één foto staat en gebruik alleen foto’s waarvoor toestemming is. Is er dit jaar iets verdrietigs gebeurd, geef dat dan ook een plek, in overleg met de kinderen om wie het gaat.' } },
+} };

@@ -4513,45 +4513,6 @@
     ]
    ]
   },
-  "no3-logikkverksted": {
-   "of": "4e8230200440e961",
-   "A": [
-    [
-     "c0a286bc349a8abe",
-     "d770b4f45b5be21c"
-    ],
-    [
-     "84ba916f0e11b0c5",
-     "c9b03ad7fd5f4e4f"
-    ],
-    [
-     "ebed31849f42577e",
-     "fd9f12afc2a0a77b"
-    ],
-    [
-     "2aba58e8fee0f5dc",
-     "7a72e887756599b0"
-    ]
-   ],
-   "B": [
-    [
-     "a3c2f2f279b1bbfc",
-     "d32f267a2ec3540e"
-    ],
-    [
-     "dea4b11859d8717e",
-     "9f41d2b8d0b444ac"
-    ],
-    [
-     "b99f1045ff12b79e",
-     "099fa1bb6b8f105b"
-    ],
-    [
-     "1e7901846dbeea75",
-     "f923fbf317359bb5"
-    ]
-   ]
-  },
   "no2-nat-skogen": {
    "of": "7f68c9c9ba1c9207",
    "A": [
@@ -5380,6 +5341,45 @@
     [
      "fc1f94629d2f7925",
      "3e2df8b1d9793609"
+    ]
+   ]
+  },
+  "no3-logikkverksted": {
+   "of": "4e8230200440e961",
+   "A": [
+    [
+     "c0a286bc349a8abe",
+     "d770b4f45b5be21c"
+    ],
+    [
+     "84ba916f0e11b0c5",
+     "c9b03ad7fd5f4e4f"
+    ],
+    [
+     "ebed31849f42577e",
+     "fd9f12afc2a0a77b"
+    ],
+    [
+     "2aba58e8fee0f5dc",
+     "7a72e887756599b0"
+    ]
+   ],
+   "B": [
+    [
+     "a3c2f2f279b1bbfc",
+     "d32f267a2ec3540e"
+    ],
+    [
+     "dea4b11859d8717e",
+     "9f41d2b8d0b444ac"
+    ],
+    [
+     "b99f1045ff12b79e",
+     "099fa1bb6b8f105b"
+    ],
+    [
+     "1e7901846dbeea75",
+     "f923fbf317359bb5"
     ]
    ]
   }

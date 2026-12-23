@@ -94,6 +94,7 @@
     {
      "point": "K:feelings",
      "types": [
+      "K-113",
       "K-334",
       "K-332"
      ],
@@ -266,6 +267,7 @@
     {
      "point": "K:family",
      "types": [
+      "K-714",
       "K-370"
      ],
      "id": "wie-hoort-bij-wie",
@@ -338,8 +340,7 @@
     {
      "point": "K:days-of-week",
      "types": [
-      "K-321",
-      "K-337"
+      "K-137"
      ],
      "id": "de-dagen-van-de-week",
      "title": "De dagen van de week",
@@ -383,7 +384,7 @@
      "line": "JK.K.OJW.21.3"
     },
     {
-     "point": "K:long-long-ago",
+     "point": "K:very-long-ago",
      "needs": "nl-social-11",
      "id": "heel-heel-lang-geleden",
      "title": "Heel, heel lang geleden: de tijdlijn aan de muur",

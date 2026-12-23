@@ -45,9 +45,9 @@ const MODES = Object.keys(FACES);
 
 const EN_STRINGS = {
   base: { title: 'Picture Tracing: Trace the Garden Path to the Door', printTitle: 'The Path to the Door', instruction: 'Trace every dashed line to finish the garden, from the sun and the cloud down to the path and the rabbit.' },
-  'first-tracing': { title: 'Tracing Worksheets for Preschool: My First Big Whale', printTitle: 'My First Tracing', instruction: 'Start at the dot. Trace the big whale slowly, all the way round.' },
+  'first-tracing': { title: 'Tracing Worksheets for Preschool: My First Big Whale', printTitle: 'My First Tracing', instruction: 'Start at the dot. Trace the big whale slowly, all the way around.' },
   'look-then-trace': { title: 'Trace the Picture: Look at the Animal, Then Trace It', printTitle: 'Look, Then Trace', instruction: 'Look at the picture in the frame. Then trace the same animal next to it.' },
-  'round-and-round': { title: 'Tracing for Toddlers and Preschoolers: Round Pictures', printTitle: 'Round and Round', instruction: 'Start at each dot and trace round and round, like the letter o.' },
+  'round-and-round': { title: 'Tracing for Toddlers and Preschoolers: Round Pictures', printTitle: 'Round and Round', instruction: 'Start at each dot and trace around and around, like the letter o.' },
   'straight-lines': { title: 'Straight-Line Picture Tracing: Down, Across and Slanted', printTitle: 'Down, Across, Slanted', instruction: 'Look at the arrow above each column. Trace one column at a time: down, then across, then slanted.' },
   zigzags: { title: 'Trace the Picture: Zigzag Mountains and a Stormy Camp', printTitle: 'Storm over the Camp', instruction: 'Trace the whole picture. Stop at every tip of the zigzags: the mountains, the trees, the tent and the lightning.' },
   curls: { title: 'Tracing Pictures for Kids: Spirals and Loops', printTitle: 'The Spiral Gallery', instruction: 'Trace the spirals and loops: the snail, the lollipop, the bow, the pretzel and the pinwheel.' },

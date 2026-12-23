@@ -58776,7 +58776,7 @@
       "Two Texts, One Topic: Alike and Different"
      ],
      "standards": [
-      "2.2.2",
+      "NHES 2.2.2",
       "RI.1.5",
       "RI.1.7",
       "RI.1.8",
@@ -59602,10 +59602,10 @@
       "Good Science Listeners"
      ],
      "standards": [
+      "Common Core SL.K.1.a",
       "K-2-ETS1-3",
       "K-PS2-1",
-      "K-PS2-2",
-      "SL.K.1.a"
+      "K-PS2-2"
      ]
     },
     {
@@ -59642,8 +59642,8 @@
       "Animal Babies and What They Need"
      ],
      "standards": [
-      "K-LS1-1",
-      "L.K.5.a"
+      "Common Core L.K.5.a",
+      "K-LS1-1"
      ]
     },
     {
@@ -59664,10 +59664,10 @@
       "Recycle, Reuse, and Keep Earth Clean"
      ],
      "standards": [
+      "Common Core L.K.5.a",
       "K-ESS3-3",
       "K-PS3-1",
-      "K-PS3-2",
-      "L.K.5.a"
+      "K-PS3-2"
      ]
     }
    ]
@@ -59820,7 +59820,7 @@
       "Heavy or Light? Does Heavy Always Sink?"
      ],
      "standards": [
-      "SL.1.1"
+      "Common Core SL.1.1"
      ]
     }
    ]
@@ -60241,11 +60241,11 @@
       "Hot Places, Cold Places"
      ],
      "standards": [
+      "Common Core L.K.5.a",
       "D2.Geo.2.K-2",
       "D2.Geo.3.K-2",
       "D2.Geo.4.K-2",
-      "D2.Geo.6.K-2",
-      "L.K.5.a"
+      "D2.Geo.6.K-2"
      ]
     }
    ]
@@ -60842,8 +60842,8 @@
       "All About Me: What Could It Be?"
      ],
      "standards": [
-      "1.2.1",
-      "4.2.4",
+      "NHES 1.2.1",
+      "NHES 4.2.4",
       "P-ATL 5",
       "P-ATL 12",
       "P-LC 1",
@@ -60873,8 +60873,8 @@
       "Feelings Faces Pencil Paths: Lines and Crosses"
      ],
      "standards": [
-      "4.2.1",
-      "8.2.1",
+      "NHES 4.2.1",
+      "NHES 8.2.1",
       "P-ATL 1",
       "P-LC 4",
       "P-LC 6",
@@ -60949,7 +60949,7 @@
       "Community Helpers Maze: The Firefighter and the Truck"
      ],
      "standards": [
-      "1.2.3",
+      "NHES 1.2.3",
       "P-ATL 7",
       "P-LC 6",
       "P-LC 7",
@@ -61237,8 +61237,8 @@
       "Healthy Eating Pencil Paths to Breakfast"
      ],
      "standards": [
-      "5.2.4",
-      "7.2.1",
+      "NHES 5.2.4",
+      "NHES 7.2.1",
       "P-LC 6",
       "P-LIT 3",
       "P-MATH 5",
@@ -61293,7 +61293,7 @@
       "Valentine Pencil Paths: Hearts, Slants and Crosses"
      ],
      "standards": [
-      "4.2.5",
+      "NHES 4.2.5",
       "P-ATL 4",
       "P-LC 6",
       "P-MATH 4",
@@ -61319,8 +61319,8 @@
       "Doctors and Healthy Habits: Pencil Paths and Bath Time"
      ],
      "standards": [
-      "1.2.3",
-      "7.2.1",
+      "NHES 1.2.3",
+      "NHES 7.2.1",
       "P-LC 6",
       "P-LIT 3",
       "P-MATH 4",

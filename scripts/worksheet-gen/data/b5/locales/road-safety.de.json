@@ -188,7 +188,7 @@
   },
   "meanings": {
     "stop": "Ganz anhalten und die anderen zuerst fahren lassen.",
-    "crossing": "Hier ist ein Zebrastreifen zum sicheren Überqueren.",
+    "crossing": "Hier ist ein Zebrastreifen für alle, die zu Fuß gehen.",
     "children": "Achtung, hier können Kinder auf die Straße laufen.",
     "no-entry": "Hier darf kein Fahrzeug hineinfahren.",
     "footpath": "Dieser Weg ist nur für Fußgänger.",
@@ -200,7 +200,7 @@
       "Hier müssen Autofahrer stehen bleiben und schauen, ob die Straße frei ist."
     ],
     "crossing": [
-      "Hier ist ein Zebrastreifen: Wer zu Fuß geht, kommt sicher über die Straße.",
+      "Hier ist ein Zebrastreifen. Schau nach beiden Seiten, bevor du gehst.",
       "Autos müssen hier warten, wenn Kinder über den Zebrastreifen gehen wollen."
     ],
     "children": [

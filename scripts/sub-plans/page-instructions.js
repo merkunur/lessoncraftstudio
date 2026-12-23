@@ -28,6 +28,8 @@ const READ = {
 }[loc];
 const plan = READ ? JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + loc + '.json'), 'utf8')).packs.flatMap((p) => p.blocks.filter((b) => b.core))
   : JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', 'weeks-plan-' + loc + '.json'), 'utf8'));
+// (nl-units-world-2, 2026-12-23) the finished packs too: a day without a week (start, middle, end of the year) may hand out a copy the week plan does not list
+if (loc === 'nl') plan.push(...JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.nl.json'), 'utf8')).packs.flatMap((p) => p.blocks.filter((b) => b.core)));
 const strings = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.' + loc + '.json'), 'utf8'));
 const textName = require('./text-file.js');
 const OUT = path.join(__dirname, 'page-instructions.json');

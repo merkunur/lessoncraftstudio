@@ -183,20 +183,20 @@
  "no": {
   "addStart": {
    "place": [
-    "Det ligger {noun} i en eske. {name} legger {n2} til oppi esken. Nå ligger det {n3} {noun} i esken. Hvor mange {noun} lå det i esken fra starten?",
-    "Det ligger {noun} på bordet. {name} legger {n2} til på bordet. Nå ligger det {n3} {noun} på bordet. Hvor mange {noun} lå det på bordet fra starten?"
+    "Det ligger {noun} i en eske. {name} legger {n2} til oppi esken. Nå ligger det {n3} {noun} i esken. Hvor mange {noun} lå det i esken til å begynne med?",
+    "Det ligger {noun} på bordet. {name} legger {n2} til på bordet. Nå ligger det {n3} {noun} på bordet. Hvor mange {noun} lå det på bordet til å begynne med?"
    ],
    "people": [
-    "{name} har noen {noun}. {name} får {n2} til. Nå har {name} {n3} {noun}. Hvor mange {noun} hadde {name} fra starten?"
+    "{name} har noen {noun}. {name} får {n2} til. Nå har {name} {n3} {noun}. Hvor mange {noun} hadde {name} til å begynne med?"
    ]
   },
   "subStart": {
    "place": [
-    "Det ligger {noun} i en eske. {name} tar ut {n2}. Nå ligger det {n3} {noun} igjen i esken. Hvor mange {noun} lå det i esken fra starten?",
-    "Det ligger {noun} på en hylle. {name} tar ned {n2}. Nå ligger det {n3} {noun} igjen på hylla. Hvor mange {noun} lå det på hylla fra starten?"
+    "Det ligger {noun} i en eske. {name} tar ut {n2}. Nå ligger det {n3} {noun} igjen i esken. Hvor mange {noun} lå det i esken til å begynne med?",
+    "Det ligger {noun} på en hylle. {name} tar ned {n2}. Nå ligger det {n3} {noun} igjen på hylla. Hvor mange {noun} lå det på hylla til å begynne med?"
    ],
    "people": [
-    "{name} har noen {noun}. {name} gir bort {n2}. Nå har {name} {n3} {noun} igjen. Hvor mange {noun} hadde {name} fra starten?"
+    "{name} har noen {noun}. {name} gir bort {n2}. Nå har {name} {n3} {noun} igjen. Hvor mange {noun} hadde {name} til å begynne med?"
    ]
   }
  },

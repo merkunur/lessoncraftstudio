@@ -70,8 +70,131 @@
   "excludeItems": {
     "saucepan": "une casserole se porte à la déchèterie (ferraille), pas dans un bac de la maison",
     "bolt": "un boulon se porte à la déchèterie (ferraille), pas dans un bac de la maison",
-    "nut": "un écrou se porte à la déchèterie (ferraille), pas dans un bac de la maison"
+    "nut": "un écrou se porte à la déchèterie (ferraille), pas dans un bac de la maison",
+    "honey": "le pot de l’image est plein ; tout ce qui est sur la feuille est vide",
+    "jam": "le pot de l’image est plein de confiture ; tout ce qui est sur la feuille est vide",
+    "cereal": "la boîte de l’image est pleine ; tout ce qui est sur la feuille est vide",
+    "glue": "le tube de colle semble plein et son bouchon est d’une autre matière",
+    "can": "la boîte de l’image est fermée ; la boîte de conserve vide et ouverte la remplace",
+    "package": "un colis avec une ficelle et un timbre est en route, il n’est pas vide"
   },
+  "extraItemsOn": [
+    "K-357",
+    "K-366",
+    "K-367"
+  ],
+  "extraItems": [
+    {
+      "id": "tidning",
+      "theme": "recycling-art-sv",
+      "noun": "tidning",
+      "vocabKey": "own:tidning",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-tidning",
+      "picOpened": true,
+      "note": "un journal"
+    },
+    {
+      "id": "ritpapper",
+      "theme": "recycling-art-sv",
+      "noun": "ritpapper",
+      "vocabKey": "own:ritpapper",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-ritpapper",
+      "picOpened": true,
+      "note": "un dessin d’enfant sur une feuille"
+    },
+    {
+      "id": "aggkartong",
+      "theme": "recycling-art-sv",
+      "noun": "aggkartong",
+      "vocabKey": "own:aggkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-aggkartong",
+      "picOpened": true,
+      "note": "une boîte à œufs en carton, vide"
+    },
+    {
+      "id": "toarulle",
+      "theme": "recycling-art-sv",
+      "noun": "toarulle",
+      "vocabKey": "own:toarulle",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-toarulle",
+      "picOpened": true,
+      "note": "un rouleau de papier toilette vide"
+    },
+    {
+      "id": "glasburk",
+      "theme": "recycling-art-sv",
+      "noun": "glasburk",
+      "vocabKey": "own:glasburk",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasburk",
+      "picOpened": true,
+      "note": "un bocal en verre vide"
+    },
+    {
+      "id": "glasflaska",
+      "theme": "recycling-art-sv",
+      "noun": "glasflaska",
+      "vocabKey": "own:glasflaska",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasflaska",
+      "picOpened": true,
+      "note": "une bouteille en verre vide"
+    },
+    {
+      "id": "yoghurtburk",
+      "theme": "recycling-art-sv",
+      "noun": "yoghurtburk",
+      "vocabKey": "own:yoghurtburk",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-yoghurtburk",
+      "picOpened": true,
+      "note": "un pot de yaourt vide"
+    },
+    {
+      "id": "plastpase",
+      "theme": "recycling-art-sv",
+      "noun": "plastpase",
+      "vocabKey": "own:plastpase",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-plastpase",
+      "picOpened": true,
+      "note": "un sachet en plastique vide"
+    },
+    {
+      "id": "konservburk",
+      "theme": "recycling-art-sv",
+      "noun": "konservburk",
+      "vocabKey": "own:konservburk",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-konservburk",
+      "picOpened": true,
+      "note": "une boîte de conserve ouverte et vide"
+    },
+    {
+      "id": "folieform",
+      "theme": "recycling-art-sv",
+      "noun": "folieform",
+      "vocabKey": "own:folieform",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-folieform",
+      "picOpened": true,
+      "note": "une barquette en aluminium vide"
+    }
+  ],
   "materialWords": {
     "paper": "papier",
     "cardboard": "carton",

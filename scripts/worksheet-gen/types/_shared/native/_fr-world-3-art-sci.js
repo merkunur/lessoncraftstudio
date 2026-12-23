@@ -70,7 +70,7 @@ function filtre(at = {}, noms = false) {
   s += L('M232,18 L232,150 L294,196 L294,214 M388,18 L388,150 L326,196 L326,214', OUT, 3) + L('M236,58 h148 M236,96 h148 M236,136 h148', '#8A7B62', 1.6) + F('M310,220 q5,8 0,11 q-5,-3 0,-11 Z', WB, 1.4) + F('M262,238 L358,238 L352,282 L268,282 Z', '#F3FAFD', 0) + F('M265,260 L355,260 L352,282 L268,282 Z', '#BFE3F2', 0) + L('M262,238 L268,282 L352,282 L358,238', OUT, 3);
   s += rot(150, 40, 62, F('M-26,-30 L26,-30 L20,34 L-20,34 Z', '#F3FAFD', 2.6) + F('M-23,-6 L24,-26 L20,34 L-20,34 Z', '#A88A5C', 0)) + F('M178,50 Q214,24 246,40 L246,48 Q214,34 184,60 Z', '#A88A5C', 1.4);
   const P = { 'l’eau trouble': [90, 60, 132, 46], 'le gravier': [452, 60, 386, 76], 'le sable': [452, 108, 386, 116], 'le coton': [452, 156, 370, 152], 'l’eau limpide': [452, 262, 350, 272] };
-  return s + Object.keys(P).filter((k) => at[k]).map((k) => mark(...P[k].slice(0, 2), at[k], ...P[k].slice(2), 15)).join('') + (noms ? Object.keys(P).map((k, i) => T(i ? 474 : 22, P[k][1] + 6, k, 17, OUT, 'start')).join('') : '');
+  return s + Object.keys(P).filter((k) => at[k]).map((k) => mark(...P[k].slice(0, 2), at[k], ...P[k].slice(2), 15)).join('') + (noms ? Object.keys(P).map((k, i) => L(i ? `M468,${P[k][1]} L${P[k][2] - 14},${P[k][3]}` : 'M84,86 L130,50', OUT, 1.8) + E(...(i ? [P[k][2] - 14, P[k][3]] : [130, 50]), 3, 3, OUT, 0) + T(i ? 474 : 22, i ? P[k][1] + 6 : 104, k, 17, OUT, 'start')).join('') : '');
 }
 /* ---- the hourglass of two bottles */
 const pet = (x, y, s, dir, sand = 0) => G(x, y, s, `<g transform="scale(1 ${dir})">` + F('M-6,0 L6,0 L6,6 Q17,12 17,24 L17,46 Q17,50 13,50 L-13,50 Q-17,50 -17,46 L-17,24 Q-17,12 -6,6 Z', '#EEF7FB', 0) + (sand ? (dir > 0 ? F(`M-17,${50 - sand} L17,${50 - sand} L17,46 Q17,50 13,50 L-13,50 Q-17,50 -17,46 Z`, '#E3C27A', 0) : F(`M-6,0 L6,0 L6,6 Q${sand > 14 ? 17 : 12},${10} ${sand > 14 ? 17 : 13},${f1(8 + sand * 0.7)} L${sand > 14 ? -17 : -13},${f1(8 + sand * 0.7)} Q${sand > 14 ? -17 : -12},10 -6,6 Z`, '#E3C27A', 0)) : '') + L('M-6,0 L-6,6 Q-17,12 -17,24 L-17,46 Q-17,50 -13,50 L13,50 Q17,50 17,46 L17,24 Q17,12 6,6 L6,0 Z', OUT, 2.2) + '</g>');
@@ -103,8 +103,8 @@ OWN.ruban = () => R(18, 34, 64, 36, '#6FB7E0', 6, 2.4) + rot(50, 52, 0, L('M28,4
 OWN.sacplast = () => F('M24,34 L76,34 L82,90 L18,90 Z', '#8CC7E8', 2.4) + L('M34,34 Q32,10 42,10 Q50,12 46,34 M54,34 Q50,12 58,10 Q68,10 66,34', OUT, 4.6) + L('M34,34 Q32,10 42,10 Q50,12 46,34 M54,34 Q50,12 58,10 Q68,10 66,34', '#8CC7E8', 2) + L('M32,48 L36,80 M62,50 L60,72', W1, 2.4);
 
 /* ================================================================ the arm */
-/** an arm with biceps and triceps, frame 300 x 220: plie = bent; at letters; col = colour the working muscle; noms */
-function bras(plie, { at = {}, col = true, noms = false } = {}) {
+/** an arm with biceps and triceps, frame 300 x 220: plie = bent; at letters; col = colour the working muscle */
+function bras(plie, { at = {}, col = true } = {}) {
   const S0 = [64, 40], Cx = [118, 164], M0 = plie ? [196, 82] : [262, 196], sk = '#F2D6B8', os = '#FBF6EA';
   const seg = (a, b, w, c, sw = 2.4) => L(`M${a} L${b}`, OUT, w + sw * 2) + L(`M${a} L${b}`, c, w);
   const l2 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
@@ -115,7 +115,7 @@ function bras(plie, { at = {}, col = true, noms = false } = {}) {
   s += L(`M${mid(0.06, 8).map(f1)} L${pb.map(f1)} L${att.map(f1)}`, OUT, 5.4) + L(`M${mid(0.06, 8).map(f1)} L${pb.map(f1)} L${att.map(f1)}`, W1, 2.8) + L(`M${mid(0.06, -8).map(f1)} L${pt.map(f1)} L${(Cx[0] - 12)},${Cx[1] + 6}`, OUT, 5.4) + L(`M${mid(0.06, -8).map(f1)} L${pt.map(f1)} L${(Cx[0] - 12)},${Cx[1] + 6}`, W1, 2.8);
   s += rot(...pb, ang, E(0, 0, bic[0], bic[1], col ? '#D9534F' : W1, 2.4) + (col ? L(`M${-bic[0] + 7},${-bic[1] * 0.35} Q0,${-bic[1] * 0.7} ${bic[0] - 7},${-bic[1] * 0.35}`, '#F0A8A4', 1.8) : '')) + rot(...pt, ang, E(0, 0, tri[0], tri[1], col ? '#4A7BD0' : W1, 2.4) + (col ? L(`M${-tri[0] + 7},${-tri[1] * 0.35} Q0,${-tri[1] * 0.7} ${tri[0] - 7},${-tri[1] * 0.35}`, '#A9C2EE', 1.8) : ''));
   const P = plie ? { 'le biceps': [170, 28, 106, 92], 'le triceps': [18, 146, 70, 112], 'l’humérus': [22, 86, 78, 78], 'un tendon': [196, 168, 132, 144], 'le radius et le cubitus': [240, 118, 176, 108] } : { 'le biceps': [170, 40, 108, 92], 'le triceps': [18, 146, 72, 112], 'l’humérus': [22, 90, 82, 82], 'un tendon': [204, 118, 148, 158], 'le radius et le cubitus': [150, 208, 196, 180] };
-  return R(0, 0, 300, 220, '#F8F4EA', 6, 0) + s + Object.keys(P).filter((k) => at[k]).map((k) => mark(...P[k].slice(0, 2), at[k], ...P[k].slice(2), 13)).join('') + (noms ? '' : '');
+  return R(0, 0, 300, 220, '#F8F4EA', 6, 0) + G(12, 2, 0.92, s + Object.keys(P).filter((k) => at[k]).map((k) => mark(...P[k].slice(0, 2), at[k], ...P[k].slice(2), 14)).join(''));     // 0.92: the stretched arm is 234 high, the panel 220
 }
 /** two drawings of the arm side by side, frame 620 x 226 */
 const deuxBras = (o = {}) => G(0, 3, 1, bras(true, { ...o, at: o.at || {} })) + G(320, 3, 1, bras(false, { ...o, at: o.at2 || {} })) + mark(20, 24, '1', undefined, 0, 14) + mark(340, 24, '2', undefined, 0, 14);

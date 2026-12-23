@@ -1,0 +1,6 @@
+{
+ "$comment": "Rulings of the batch gaps-nl-no (2026-12-23). Laid over lists/no.json by build-checks.js.",
+ "units": {
+  "nok-se-noye-og-tenk": { "turnPos": ["K-039", "K-397"] }
+ }
+}

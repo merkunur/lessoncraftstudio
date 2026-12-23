@@ -1,0 +1,1957 @@
+{
+ "$comment": "Dutch theme year (batch nl-themes-p, 2026-12-23): the teaching points → the SLO aanbodsdoelen for the young child, pre-fase (peuters), the activities of the 40 themes teach. Read by scripts/curricula/build-nl.js through theme-year-nl.js, after the other authored files; an objective already there is not repeated.",
+ "points": {
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.16.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.17.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.10.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.17.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.19.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.11.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.12.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Naar school\" (Welkom in de groep), \"Dit ben ik\" (Dit ben ik), \"Een doos voor twee\" (Samen spelen) and 35 more themes."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.21.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.15.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat staat er in onze klas?\" (Welkom in de groep), \"Zuur, zoet, sappig: fruit proeven\" (Appels en peren), \"Wie kom je tegen tussen de bladeren?\" (Herfst in het bos) and 7 more themes."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.12.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wie zijn er vandaag?\" (Welkom in de groep)."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.12.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Mijn kapstok, mijn plaatje\" (Welkom in de groep)."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zo doen wij dat in onze groep\" (Welkom in de groep)."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "JK.P.BEW.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Het hondje en de bal: zoek de weg\" (Welkom in de groep), \"De eekhoorn klimt naar zijn dennenappel\" (Dieren in de winter), \"Kuiken, kalf en lam zoeken de weg\" (Jonge dieren op de boerderij) and 2 more themes."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Mijn naam, mijn letters\" (Dit ben ik)."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zo oud ben ik: tellen en springen\" (Dit ben ik), \"Springen van blad naar blad\" (Bij de sloot), \"Klap, stamp, stop!\" (Muziek en dans)."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Dit vind ik leuk, dat vind ik niet leuk\" (Dit ben ik), \"Net als jij, of anders?\" (Mijn lijf en mijn zintuigen)."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.14.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Hoera, jarig! De taart\" (Dit ben ik), \"Een spoor naar de appel\" (Appels en peren), \"Dwarrelen als een blad\" (Herfst in het bos) and 20 more themes."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Hallo! Speel je mee?\" (Samen spelen)."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "JK.P.REK.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat is er weg?\" (Samen spelen)."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Eerst jij, dan ik\" (Samen spelen)."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Opruimen met plaatjes\" (Samen spelen)."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "JK.P.BEW.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Buiten spelen wij samen\" (Samen spelen), \"Oude spelletjes op het plein\" (Koningsdag)."
+  },
+  "P:harvest-table-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"De oogsttafel\" (Appels en peren)."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Waar blijft de schil?\" (Appels en peren)."
+  },
+  "K:book-parts": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een boek van voren, van achteren en van binnen\" (Lezen is een feest)."
+  },
+  "K:dictate-a-story": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Ik vertel, jij schrijft het op\" (Lezen is een feest)."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "JK.P.REK.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Het grootste boek, het kleinste boek\" (Lezen is een feest), \"Grote kleren voor de grote pop\" (Ik kleed me aan), \"Zo lang ben ik: een streepje in mijn map\" (Mijn lijf en mijn zintuigen) and 3 more themes."
+  },
+  "K:choosing-one-thing": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.14.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Welk boek kies jij?\" (Lezen is een feest), \"Eén ding kiezen\" (In de winkel)."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.9.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zo loopt je vinger door een boek\" (Lezen is een feest)."
+  },
+  "P:nature-pattern-mat": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een rij van blad, tak en dennenappel\" (Herfst in het bos)."
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat vonden wij: blad of vrucht?\" (Herfst in het bos)."
+  },
+  "P:forest-bingo": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zien, horen, voelen en ruiken in het bos\" (Herfst in het bos)."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Kabouterversjes klappen\" (Paddenstoelen en kabouters)."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een paddenstoel: kijken, niet aankomen\" (Paddenstoelen en kabouters)."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "JK.P.KO.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.8.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Sluipen als een kabouter, stampen als een reus\" (Paddenstoelen en kabouters), \"Alles kan: ik ben een reus\" (Er was eens …), \"Jij bent mijn spiegel\" (Mijn lijf en mijn zintuigen)."
+  },
+  "K:rain-gauge": {
+   "rows": [
+    {
+     "id": "JK.P.REK.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Hoeveel regen viel er?\" (Regen, wind en wolken)."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een briesje of een storm?\" (Regen, wind en wolken)."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.14.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat trek je aan als het regent?\" (Regen, wind en wolken)."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.23.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een huis van blokken nabouwen\" (Mijn huis), \"Kijken en nabouwen\" (Torens en bruggen)."
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "JK.P.REK.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.12.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Het nummer op de voordeur\" (Mijn huis)."
+  },
+  "K:sharp-and-dangerous-things": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Scherp of heet: daar blijf ik af\" (Mijn huis)."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "JK.P.KO.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een slinger van lampionnen\" (Sint-Maarten en lampionnen)."
+  },
+  "K:light-helps-us-see": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.11.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Licht, schemer en donker\" (Sint-Maarten en lampionnen)."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Welke schaduw hoort erbij?\" (Dag en nacht)."
+  },
+  "K:my-day": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.19.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.15.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Van opstaan tot slapen gaan\" (Dag en nacht)."
+  },
+  "K:flashlight-shadows": {
+   "rows": [
+    {
+     "id": "JK.P.KO.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Schaduwtoneel met de zaklamp\" (Dag en nacht)."
+  },
+  "K:one-to-one": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Voor iedereen een bordje\" (Bij de bakker)."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "JK.P.REK.9.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zwaar of licht?\" (Bij de bakker)."
+  },
+  "P:baking-steps": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Koekjes bakken: eerst, dan, daarna\" (Bij de bakker)."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "JK.P.KO.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zie ginds komt de stoomboot\" (Sinterklaas), \"Slaap, kindje, slaap\" (Iedereen thuis)."
+  },
+  "2:share-and-group": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Eén voor jou, één voor mij: eerlijk delen\" (Sinterklaas)."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.8.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.8.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Spannend! Fijn of niet fijn?\" (Sinterklaas), \"Hoe voel jij je dan?\" (Blij, boos, bang of verdrietig)."
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Inpakken: papier, touw en plakband\" (Sinterklaas)."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "JK.P.BEW.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.BEW.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Over de daken: een parcours\" (Sinterklaas), \"Door de tunnel, over de balk: oefenen als de brandweer\" (Brandweer en andere helpers)."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Ik zeg het met mijn gezicht en mijn handen\" (Blij, boos, bang of verdrietig), \"De stem van de wolf\" (Er was eens …)."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Welke is anders?\" (Blij, boos, bang of verdrietig)."
+  },
+  "K:calm-down": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Boos! En dan weer rustig\" (Blij, boos, bang of verdrietig)."
+  },
+  "K:how-to-draw": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een beer om te troosten\" (Blij, boos, bang of verdrietig), \"Het rendier is nog niet af\" (Kerst en lichtjes), \"Beer is ziek: een tekening om beter te worden\" (Naar de dokter)."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.14.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een kersttafel van buiten en van binnen\" (Kerst en lichtjes)."
+  },
+  "K:order-by-size": {
+   "rows": [
+    {
+     "id": "JK.P.REK.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Klein, middelgroot, groot\" (Winter, sneeuw en ijs), \"Vijf op een rij, van klein naar groot\" (Er was eens …)."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Waar smelt het ijs het eerst?\" (Winter, sneeuw en ijs)."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.15.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat doe je het eerst aan?\" (Ik kleed me aan)."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Raad eens wat ik bedoel\" (Dieren in de winter)."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Op de voederplank\" (Dieren in de winter)."
+  },
+  "P:snow-tracks": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wie liep hier?\" (Dieren in de winter)."
+  },
+  "K:animals-prepare-for-winter": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat doen de dieren als het koud wordt?\" (Dieren in de winter)."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.20.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"De drie biggetjes: eerst, dan, tot slot\" (Er was eens …)."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "JK.P.KO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Poppenkast: De Bremer stadsmuzikanten\" (Er was eens …)."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Lief of niet lief? Zachte handen\" (Er was eens …)."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Hoeveel pleisters? Kijk snel!\" (Naar de dokter)."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Handen wassen, stap voor stap\" (Naar de dokter)."
+  },
+  "K:tooth-brushing": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.10.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Tanden poetsen\" (Naar de dokter)."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat heeft dit kind nodig?\" (Naar de dokter)."
+  },
+  "P:carnival-word-cards": {
+   "rows": [
+    {
+     "id": "JK.P.KO.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"De verkleedkist\" (Carnaval)."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een masker met ronde of vierkante ogen\" (Carnaval)."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.13.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Eerst vragen, dan schminken\" (Carnaval)."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "JK.P.REK.13.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een masker met twee gelijke kanten\" (Carnaval)."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "JK.P.KO.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Oren open: wat hoor je?\" (Mijn lijf en mijn zintuigen)."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Blokken, ballen en blikken: wat rolt er?\" (Torens en bruggen)."
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.23.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.10.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Blijft de toren staan?\" (Torens en bruggen)."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat wordt dit rondje?\" (Torens en bruggen)."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Ons museum: wat vind jij mooi?\" (Kleur en kunst)."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Om en om: kralen en verf\" (Kleur en kunst)."
+  },
+  "K:art-materials-and-tools": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een reuzenschilderij van ons allemaal\" (Kleur en kunst)."
+  },
+  "K:uses-of-rocks-soil-water": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Klei, zand en water\" (Kleur en kunst)."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een krans van bloemen\" (De lente komt)."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"De zwaluw komt terug\" (De lente komt)."
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Vrienden en een beetje verliefd\" (De lente komt)."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.17.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Baby’s in de buik en jonge dieren in de stal\" (Jonge dieren op de boerderij)."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zacht zijn voor dieren\" (Jonge dieren op de boerderij)."
+  },
+  "P:easter-egg-patterns": {
+   "rows": [
+    {
+     "id": "JK.P.KO.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een ei met strepen\" (Eieren en Pasen)."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Van ei tot kuiken\" (Eieren en Pasen)."
+  },
+  "K:kita-garden": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zaaien, water geven, oogsten\" (Zaaien in de tuin)."
+  },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.17.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Onze boon: ik denk, ik zie\" (Zaaien in de tuin)."
+  },
+  "K:count-out-n": {
+   "rows": [
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Precies zoveel kleuren\" (Koningsdag)."
+  },
+  "K:school-helpers": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wie is hier de baas?\" (Koningsdag)."
+  },
+  "P:our-flag": {
+   "rows": [
+    {
+     "id": "JK.P.KO.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Nederland kleurt oranje\" (Koningsdag)."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Borden en letters op straat\" (Fietsen en verkeer)."
+  },
+  "K:make-a-picture-graph": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Lopend, fietsend of met de auto?\" (Fietsen en verkeer)."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.9.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Rood is wachten, groen is lopen\" (Fietsen en verkeer)."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Veel schapen, weinig koeien\" (Jonge dieren op de boerderij), \"Ieder een maatje: meer, minder of evenveel\" (Kriebelbeestjes)."
+  },
+  "K:garden-minibeasts": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Hoeveel poten tel je?\" (Kriebelbeestjes)."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wie woont waar?\" (Kriebelbeestjes)."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Met hoeveel zijn wij thuis?\" (Iedereen thuis)."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wie wonen er bij jou in huis?\" (Iedereen thuis)."
+  },
+  "K:trusted-adults": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.15.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.8.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Bij wie kan ik terecht?\" (Iedereen thuis)."
+  },
+  "K:pretend-bakery": {
+   "rows": [
+    {
+     "id": "JK.P.REK.11.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Bakkertje spelen\" (Bij de bakker), \"Winkeltje spelen\" (In de winkel)."
+  },
+  "K:emergency-112": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Bellen met 1-1-2\" (Brandweer en andere helpers)."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"K-k-k van kikker\" (Bij de sloot)."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Evenveel kikkers?\" (Bij de sloot)."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een plek voor de kikker\" (Bij de sloot)."
+  },
+  "K:animal-food": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wie eet wat?\" (Bij de sloot)."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "JK.P.REK.8.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Waar kan het meeste water in?\" (Zaaien in de tuin), \"Vol, leeg en overgieten\" (Drijven en varen)."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Drijven of zinken?\" (Drijven en varen)."
+  },
+  "K:boat-test": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.15.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een bootje bouwen en proberen\" (Drijven en varen)."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Altijd een volwassene bij het water\" (Drijven en varen)."
+  },
+  "K:songs-from-around-the-world": {
+   "rows": [
+    {
+     "id": "JK.P.KO.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een liedje van bij jou thuis\" (Muziek en dans)."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "JK.P.KO.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een trommel, een schudder, een snaar\" (Muziek en dans)."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.9.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.9.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Eén ding, veel woorden\" (Veel talen, veel feesten)."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.9.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Tellen in veel talen\" (Veel talen, veel feesten)."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.KO.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat hoort bij dit feest?\" (Veel talen, veel feesten)."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Mag ik meedoen?\" (Veel talen, veel feesten)."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Zon of schaduw: waar is het warm?\" (Naar het strand)."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.10.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.REK.8.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Een berg van zand, een geul met water\" (Naar het strand)."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.TAAL.6.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"De vertelhand: weet je nog?\" (Ik word groter)."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "JK.P.SEO.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.OJW.17.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Dat kan ik al, dat leer ik nog\" (Ik word groter)."
+  },
+  "K:what-is-this-place-like": {
+   "rows": [
+    {
+     "id": "JK.P.OJW.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.P.SEO.14.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year for peuters and groep 1 the group works on these objectives with real things, play and talk, then with the sheet: \"Wat doe jij als je vrij bent?\" (Ik word groter)."
+  }
+ }
+}

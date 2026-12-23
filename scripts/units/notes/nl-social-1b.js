@@ -1,0 +1,103 @@
+'use strict';
+// Dutch groep 3, mens en maatschappij (2026-12-23, batch nl-units-world-1): Feesten van het jaar; Mijn familie en vroeger.
+module.exports = { loc: 'nl', points: {
+'1:sint-maarten-sinterklaas-kerst#sint-maarten-sinterklaas-en-kerst': {
+  title: 'Sint-Maarten, Sinterklaas en Kerst',
+  objective: 'De kinderen vertellen wat bij Sint-Maarten, Sinterklaas en Kerst hoort en zetten de drie feesten in de goede volgorde.',
+  routine: 'Vul drie tassen, elk met drie voorwerpen: een lampion, een mandarijn en een liedje op papier; een schoen, een gedicht en een zakje kruidnoten; een kerstbal, een stalletje en een kaart. Haal ze door elkaar uit de tassen en laat de klas ze terugleggen. Hang dan drie kaarten op de kalender: 11 november, 5 december, 25 december. Hoeveel nachtjes slapen zitten ertussen? Daarna kruisen de kinderen het blad aan.',
+  note: { mistake: 'Alles met lichtjes heet Kerst. Vraag waar de lichtjes zijn: in een lampion op straat of in een boom binnen?',
+    words: 'Geef de zin: “Bij … hoort …, want …” Zo vertellen ze meer dan één woord.',
+    watch: 'Sint-Maarten wordt maar in een deel van Nederland gevierd; woont er bij jullie niemand die langs de deuren gaat, vertel er dan over als een gebruik van elders. Niet elk kind viert deze feesten en niet elk kind krijgt iets in zijn schoen. Kinderen die erover willen vertellen, vertellen; de rest luistert mee. Over wie de schoen vult, zeg je niets.' } },
+'1:festivals-of-the-year#feesten-in-de-jaarkring': {
+  title: 'Feesten in de jaarkring',
+  objective: 'De kinderen zoeken een feest op in de jaarkring en noemen de maand waarin het valt.',
+  routine: 'Leg twaalf hoepels in een kring op de vloer, met in elke hoepel een maandkaart. Loop er samen doorheen en noem de maanden hardop. Leg dan de feestkaarten in de goede hoepel. Voor Pasen, Suikerfeest, Divali en Chanoeka is er een apart vak naast de kring: die schuiven. Zoek op een kalender waar ze dit jaar liggen en leg ze daar met een knijper vast. Ga tot slot in de maand van je verjaardag staan.',
+  note: { mistake: 'Kinderen denken dat het jaar ophoudt bij december. Loop vanuit de decemberhoepel gewoon door naar januari: een kring heeft geen eind.',
+    words: 'Vraag: “Welk feest komt hierna?” en “Welk feest was er net vóór?” Die twee samen maken de kring rond.',
+    watch: 'Lees de zinnen voor, want zoveel kunnen de kinderen in december nog niet zelf lezen. Sommige gezinnen vieren geen verjaardagen; ga dan in je lievelingsmaand staan, dat kan iedereen. Vul lege hoepels aan met iets van jullie klas, zoals de dag dat jullie naar de boerderij gaan.' } },
+'1:festivals-of-the-year#feesten-naast-elkaar': {
+  title: 'Feesten naast elkaar: wat en wanneer?',
+  objective: 'De kinderen vertellen van een paar feesten wat er gevierd wordt en of de datum elk jaar gelijk is.',
+  routine: 'Hang de feestkaarten naast elkaar, allemaal even groot, en lees ze één voor één voor. Stel bij elk feest dezelfde twee vragen: wat vieren mensen hier, en wanneer? Leg dan twee kalenders naast elkaar, van dit jaar en van vorig jaar. Kinderen zoeken een feest op in allebei. Staat het op dezelfde dag of is het verschoven? Met wat ze vonden, maken ze het blad.',
+  note: { mistake: 'Een feest waarvan de datum schuift, lijkt minder belangrijk. Leg uit dat het bij een andere kalender hoort, die naar de maan kijkt.',
+    words: 'Zeg “christenen vieren”, “moslims vieren”, “hindoes vieren”, “joden vieren”. Zo klopt het voor ieder kind, zonder “wij” en “zij”.',
+    watch: 'Maak van een kind geen vertegenwoordiger van zijn geloof. Vraag dus niet: “Hoe doen jullie dat thuis?” Wil een kind er zelf iets over vertellen, geef het dan rustig de tijd. In één gezin kan het bovendien anders gaan dan in een ander gezin met hetzelfde feest. Geef elk feest evenveel aandacht.' } },
+'1:christmas-story#het-kerstverhaal-in-de-goede-volgorde': {
+  title: 'Het kerstverhaal in de goede volgorde',
+  objective: 'De kinderen vertellen het kerstverhaal na met wat eerst, daarna en ten slotte gebeurt.',
+  routine: 'Vertel het verhaal zonder boek, met een paar houten poppen, een doekje en een doosje als stal. Zeg vooraf: dit verhaal vertellen christenen al heel lang, het staat in de Bijbel. Vertel het een tweede keer en stop halverwege: wat kwam er nu ook weer? Laat groepjes het naspelen terwijl een verteller de woorden geeft. Leg dan de plaatjes op volgorde en vergelijk met het blad.',
+  note: { mistake: 'De herders en de wijzen komen door elkaar. In dit verhaal wonen de herders dichtbij en komen eerst; de wijzen reizen van ver en komen daarna.',
+    words: 'Leg drie kaartjes neer als kapstok: “eerst”, “toen” en “ten slotte”. Elke zin van het verhaal begint met een van de drie.',
+    watch: 'Vraag op een school met kinderen van allerlei achtergronden niet wie dit gelooft. Vragen als “was dat echt?” beantwoord je met: “Christenen geloven dat. Andere mensen geloven iets anders.” Kinderen die thuis geen Kerst vieren, kennen Jezus misschien wel uit een ander verhaal; dat is een mooie aanvulling als ze het willen vertellen.' } },
+'1:family-celebrations-traditions#oud-en-nieuw-bij-twee-families': {
+  title: 'Oud en nieuw bij twee families',
+  objective: 'De kinderen vergelijken hoe twee families oudejaarsavond vieren en noemen wat verschilt en wat hetzelfde is.',
+  routine: 'Lees de tekst over Sem en Meryem twee keer voor. Bij de tweede keer gaan de kinderen links staan als het over Sem gaat, rechts bij Meryem en in het midden als het bij allebei gebeurt. Het midden wordt voller dan ze dachten. Zet daarna de zinnen in twee kringen die elkaar overlappen. Oefen ten slotte het aftellen, maar dan van twintig naar nul, en wens elkaar iets toe voor het nieuwe jaar.',
+  note: { mistake: 'Kinderen zoeken alleen wat anders is. Vraag bij elke zin eerst: “Doet de ander dat ook?”',
+    words: 'Oefen het vergelijken: “Sem …, maar Meryem …” en “Ze … allebei.”',
+    watch: 'Sem en Meryem zijn verzonnen; ze staan niet voor alle families met zo’n naam. In januari vraag je niet wie er wat gegeten of gekregen heeft: niet iedereen had een feest. Vuurwerk is voor veel kinderen ook gewoon eng, en voor sommige gevluchte kinderen klinkt het als oorlog. Noem de regel nog eens: opraapvuurwerk laat je liggen.' } },
+
+'1:my-day#mijn-dag': {
+  title: 'Mijn dag: ochtend, middag, avond',
+  objective: 'De kinderen vertellen wat ze ’s morgens, ’s middags en ’s avonds doen en zetten een dag in de goede volgorde.',
+  routine: 'Span een waslijn met vier borden: ochtend, middag, avond, nacht. Speel samen in stilte een hele dag in twee minuten: opstaan, tanden poetsen, naar school, spelen, eten, slapen. Bevries af en toe: waar zijn we op de lijn? Kinderen hangen hun eigen tekeningen aan de lijn. Bij welk bord hangt het voller dan bij de andere? Vertel daarna in tweetallen je dag en maak het blad over Milan.',
+  note: { mistake: 'De middag begint voor veel kinderen pas na school. Leg de lunch op de waslijn: vanaf twaalf uur heet het middag.',
+    words: 'Oefen de korte woorden met de ’s ervoor: “’s morgens sta ik op, ’s middags speel ik, ’s avonds eet ik, ’s nachts slaap ik”.',
+    watch: 'Laat de kinderen kiezen wat ze vertellen. Een dag met een ouder die ’s nachts werkt, een nacht bij opa of een middag op de opvang loopt anders, en dat is geen fout. Vraag niet hoe laat iemand naar bed moet. Vandaag is een goede dag om ook de dag van de school zelf op te hangen: dat geeft houvast na de vakantie.' } },
+'1:my-timeline#mijn-levenslijn': {
+  title: 'Mijn levenslijn: van baby tot groep 3',
+  objective: 'De kinderen zetten gebeurtenissen uit hun leven op volgorde op een tijdlijn en vertellen wat ze nu kunnen wat vroeger niet kon.',
+  routine: 'Rol een lange strook papier uit met de getallen 0 tot en met 7, één stap per jaar. Loop de strook af als een baby die kruipt, een peuter die wiebelt en een kind dat hinkelt. Wat kun je bij 2, wat bij 4? Maak dan je eigen lijn met een touwtje en vier tekeningen. Op het blad staat een kind dat leert lopen, naar groep 1 gaat en leert lezen; waar zit jij nu?',
+  note: { mistake: 'Kinderen zetten vroeger rechts, omdat ze daar begonnen zijn met tekenen. Hang een pijl boven de lijn: links lang geleden, rechts nu.',
+    words: 'Zeg: “Toen ik klein was, … Nu kan ik …” Die twee zinnen dragen de hele les.',
+    watch: 'Vertel een week eerder aan de ouders dat deze les komt. Kinderen die geadopteerd, gevlucht of uit huis geplaatst zijn, hebben soms stukken waar niemand iets van weet. Laat elk kind zelf kiezen waar zijn lijn begint; “toen ik op deze school kwam” is ook een goed begin. Vraag niet om babyfoto’s, een tekening werkt voor iedereen.' } },
+'K:family#familiewoorden-schrijven': {
+  title: 'Familiewoorden schrijven',
+  objective: 'De kinderen verbinden familiewoorden als opa, zus en neef met de goede persoon en schrijven of overtrekken ze.',
+  routine: 'Geef twaalf kinderen een kaart met een familiewoord en laat ze een verzonnen familie vormen: wie staat naast wie? “Ik ben de zus van …, dus jij bent mijn …” Speel het twee keer met andere kinderen. Schrijf de woorden daarna op het bord en onderstreep wat lastig klinkt. Op de bladen zoeken, verbinden en schrijven de kinderen. Wie klaar is, schrijft een woord dat bij zijn eigen familie hoort.',
+  note: { mistake: 'Kinderen verwisselen neef en broer, of zeggen dat een tante “oud” is. Een familiewoord zegt hoe je bij elkaar hoort, niet hoe oud je bent.',
+    words: 'Neef en nicht hebben in het Nederlands twee betekenissen: het kind van je oom of tante, en het kind van je broer of zus. Zeg er steeds bij welke je bedoelt: “Mijn neef Sam, de zoon van mijn oom.”',
+    watch: 'Een familie heeft geen vaste vorm: twee moeders, een stiefvader, een pleegouder, een oma die alles doet. Schrijf op het bord ook de woorden die kinderen zelf gebruiken, zoals anneanne, papi of bonuszus. Vraag niemand om uit te leggen wie er niet is.' } },
+'1:family-generations#wie-is-het-oudst': {
+  title: 'Wie is het oudst?',
+  objective: 'De kinderen zetten mensen van een familie van de oudste naar de jongste generatie en gebruiken de woorden ouder, jonger, oudst en jongst.',
+  routine: 'Zes kinderen krijgen een rolkaart van een verzonnen familie: opa, oma, papa, tante, broertje, zusje. Zonder te praten zoeken ze hun rij: vooraan de oudste generatie, daarachter hun kinderen, achteraan de kleinkinderen. Wie hoort naast wie? Geef de rijen de nummers 1, 2 en 3 en wissel van spelers. Op het blad staan steeds drie mensen naast elkaar; de kinderen schrijven er 1, 2 en 3 bij, te beginnen bij de oudste generatie.',
+  note: { mistake: 'Groot is niet hetzelfde als oud. Zet een lange tiener naast een kleine oma: wie van de twee werd eerder geboren?',
+    words: 'Vergelijk steeds twee mensen: “Mira is jonger dan Bas, maar ouder dan de baby.”',
+    watch: 'Schat nooit de leeftijd van iemand uit de klas of van een ouder. Dat de grootste niet altijd de oudste is, laat je zien met twee poppetjes of plaatjes: een lange tiener en een kleine oma. Het blad gaat over generaties en niet over jaren: een tante kan jonger zijn dan een neef, en toch staat ze een rij hoger. Het woord generatie zeggen jullie hardop, schrijven hoeft niet.' } },
+'1:family-generations#mijn-stamboom': {
+  title: 'Mijn stamboom',
+  objective: 'De kinderen vullen een stamboom in met drie lagen en vertellen wie de ouder van wie is.',
+  routine: 'Leg een stamboom van een verzonnen familie op de grond met touw als takken: grootouders boven, ouders in het midden, kinderen beneden. Loop met een poppetje van oma naar kleinkind: hoeveel stappen? Lees de aanwijzingen van het eerste blad voor als raadsels: wie is de broer van Bram? Pas als de klas het zeker weet, gaat de naam in het vak. Op het tweede blad tekent elk kind de mensen die belangrijk voor hem zijn. Dat kan familie zijn, maar ook een buurvrouw of een verzonnen familie.',
+  note: { mistake: 'Broers en zussen komen boven of onder elkaar te staan. Vraag: “Hebben ze dezelfde ouders?” Dan staan ze naast elkaar.',
+    words: 'Lees de boom hardop: “Dit is de moeder van …, en dat is het kind van …”',
+    watch: 'Laat dit blad nooit verplicht over thuis gaan. Een kind met een pleeggezin, een ouder die is overleden of een ouder die het niet kent, kiest zonder uitleg de verzonnen familie, en maak die keuze voor de hele klas gewoon: jij vult er ook een in. Er is altijd plaats voor een extra tak of een gezin met twee huizen.' } },
+'1:ask-someone-older#vraag-het-aan-opa-oma': {
+  title: 'Vraag het aan opa, oma of de buurvrouw',
+  objective: 'De kinderen bedenken vragen over vroeger, stellen ze beleefd aan iemand die ouder is en bewaren het antwoord.',
+  routine: 'Dag 1: lees het verhaal van oma Riet voor en speel een halfuur haar spelletjes: knikkeren, hoepelen, touwtjespringen. Wat zouden jullie háár willen vragen? Verzamel vragen die met hoe, waar en wat beginnen. Dag 2: ontvang iemand uit de buurt van vijfenzestig of ouder. De kinderen stellen om de beurt een vraag, luisteren en tekenen het antwoord. Kies samen het antwoord dat jullie het meest verbaasde en hang het op.',
+  note: { mistake: 'Kinderen stellen vragen met ja of nee als antwoord: “Was het leuk?” Laat hen “Hoe …” ervoor zetten, dan komt er een verhaal.',
+    words: 'Bij een volwassene die je niet kent zeg je “u”. Oefen het begin: “Dag mevrouw, mag ik u iets vragen?”',
+    watch: 'Oma Riet is verzonnen; jullie gast is echt en kan iets heel anders vertellen. Dat is geen fout: twee mensen herinneren zich niet hetzelfde. Bespreek met de gast vooraf wat hij wel en niet wil vertellen, want voor sommigen was vroeger moeilijk. Kinderen zonder opa of oma in de buurt vragen het aan de conciërge of aan jou.' } },
+'1:school-play-long-ago#naar-school-en-spelen-vroeger': {
+  title: 'Naar school en spelen, vroeger en nu',
+  objective: 'De kinderen vergelijken school en spelen van ongeveer honderd jaar geleden met nu en vertellen wat bleef.',
+  routine: 'Verbouw het lokaal voor een halfuur: tafels in rijen, handen op tafel, opstaan als je antwoord geeft. Schrijf met krijt op een stuk zwart karton alsof het een lei is en veeg het uit met een natte doek. Lees samen “aap, noot, mies”. Haal daarna de rijen weer weg: wat vond je prettig en wat niet? Op het blad trekken de kinderen lijnen van toen naar nu.',
+  note: { mistake: 'Vroeger is voor kinderen één groot vak: met dinosaurussen, ridders en opa tegelijk. Hang op de tijdlijn erbij: zo’n honderd jaar geleden.',
+    words: 'Drie woorden om te vergelijken: “vroeger wel, nu niet”, “nu wel, vroeger niet”, “allebei”.',
+    watch: 'Maak van vroeger geen armoede en van nu geen vooruitgang op alle punten: buiten spelen op straat kon toen meer dan nu. Leen als het kan een echte lei of een leesplankje bij een museum of een opa. In andere landen zag school er in dezelfde tijd weer anders uit; daar weet een ouder misschien iets van te vertellen.' } },
+'1:old-postcard-clues#speuren-op-een-oude-ansichtkaart': {
+  title: 'Speuren op een oude ansichtkaart',
+  objective: 'De kinderen zoeken op een oude ansichtkaart aanwijzingen en vertellen waaraan ze zien dat de kaart van vroeger is.',
+  routine: 'Wees een museum: iedereen krijgt een vergrootglas en kijkt een minuut zonder te praten naar de kaart. Verzamel op het bord eerst alleen zinnen die met “ik zie” beginnen. Pas als er tien staan, komt de tweede rij: “ik denk …, want …”. Vergelijk daarna met een foto van een strand van nu. Schrijf tot slot zelf een kaart aan iemand, met een tekening aan de voorkant en een echte naam erop.',
+  note: { mistake: 'Kinderen schrijven op wat ze verwachten in plaats van wat er staat. Vraag: “Leg je vinger erop. Waar zie je dat?”',
+    words: 'Oefen het verschil tussen “ik zie een badhokje” en “ik denk dat ze zich daar omkleedden”.',
+    watch: 'De kaart op het blad is door ons getekend en verzonnen, zeg dat er eerlijk bij. Neem voor het speuren daarnaast een echte oude kaart mee; op een rommelmarkt kosten ze weinig. Een foto laat maar één moment zien: vraag ook wat je níet kunt weten, zoals wat het weer de volgende dag deed.' } },
+'1:fact-or-fiction#echt-gebeurd-of-verzonnen': {
+  title: 'Echt gebeurd of verzonnen?',
+  objective: 'De kinderen zeggen van een verhaal of het echt kan zijn of verzonnen is en leggen uit hoe ze dat weten.',
+  routine: 'Vertel drie dingen over jezelf, waarvan er één niet waar is. De klas mag vragen stellen en kiest dan. Doe daarna hetzelfde met drie boeken: een sprookje, een informatieboek over het strand en een verhaal over een kind op school. Waaraan merk je het? Schrijf de aanwijzingen op. In groepjes verzinnen de kinderen zelf twee ware en één verzonnen zin. Sluit af met het blad.',
+  note: { mistake: 'Verzonnen wordt hetzelfde gevonden als liegen. Een schrijver die een draak bedenkt, liegt niet: iedereen weet dat het een verhaal is.',
+    words: 'Vraag bij twijfel: “Kan dat? En waar zou je het kunnen opzoeken?”',
+    watch: 'Er bestaat een grijs gebied, en dat is het leukste deel: een verhaal over een echte plek met dingen die nooit gebeurd zijn. Bewaar die gedachte voor de sage over Stavoren in de lente. Laat verhalen uit een geloof hier buiten; daar gaat het om wat mensen geloven en niet om waar of verzonnen.' } },
+} };

@@ -128,6 +128,7 @@ export const INTERACTIVE_LEVEL_SET_TYPES: ReadonlySet<string> = new Set<string>(
 // Year pages batch yqh
 // Year pages batch yqe
 // Year pages batch yqs
+// Year pages batch yqi
 export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly string[]>> = {
   feelings: ['g2748', 'g2979', 'g2982', 'k786', 'k331', 'k332', 'k708', 'k709', 'k710', 'g1649', 'g3609', 'g3610', 'k712', 'k713', 'k720', 'k721', 'g1653', 'g1654', 'g1665', 'g1669', 'g3612', 'g3613', 'g3629', 'g1679', 'g1732', 'k735', 'k740', 'g2655', 'g2657', 'g2658', 'g2659', 'g3679', 'g3688', 'g3692', 'g3728', 'g2727', 'g2731', 'g3739', 'g3778', 'g3784', 'g3813', 'g3814', 'g3815', 'g3816', 'g3820', 'k761', 'k762', 'k765', 'k769', 'k774', 'g1893', 'k852', 'k870', 'k872', 'k873', 'k931', 'g1969', 'g3263', 'k081', 'k103', 'g1060', 'g1020', 'g1021', 'k113', 'g2026', 'k142', 'k193', 'k195', 'g1094', 'g1095', 'k074', 'g2082', 'g2100', 'g1978', 'g1979', 'k219', 'k220', 'k301'],   // k331 how YOU would feel (an opinion: no face is the one right answer, 2026-11-30), g3612 civic virtues, g3613 our class constitution, g3629 deciding together (Grade 3 social studies, batch S3, 2026-11-25); k712, k713, k720, k721: Kindergarten social studies pages, g1653, g1654, g1665, g1669: Grade 1 (batch S1), print only (Stage D-5, 2026-11-24); k708-k710: Kindergarten health pages, print only (Stage D-5 batch K2, 2026-11-23); g3609-g3610: Grade 3 health pages, print only (batch 3, 2026-11-24); + English curriculum batch T1 (2026-12-14): PDF only; + English curriculum batch T4 (2026-12-15): PDF only
   opposites: ['g1336', 'k930', 'k936'],   // Pair Up: sorting words into written pairs (Level Set 2026-09-28)
@@ -175,7 +176,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   rounding: ['g2974', 'g3648', 'g2942'],   // Stage E-2 SV (2026-11-26): k727, g1676, g1677, g2637, g3647-g3652 (Swedish Year pages; PDF only)
   'sound-boxes': ['g1723', 'k729', 'k732', 'k878', 'k892', 'k916', 'g1163'],   // Stage F-3 SV-A (yfb, 2026-11-29): Swedish F and åk 1 svenska Level Set, print only
   articles: ['g2639'],   // Stage F-3 DE-2a (yfd, 2026-11-30): German Klasse 2 Deutsch Level Set, print only
-  calendar: ['g2908', 'g1755', 'g1766', 'g1775', 'g1956', 'k886', 'g2917', 'g3435', 'k613', 'k137', 'g1085', 'g1086', 'g1088', 'g1090', 'k072', 'k073', 'k092', 'g2121', 'g2135'],   // German Sachunterricht SU-1 (Klasse 1), PDF only; g1775 Advent, Lucia and Christmas (Swedish NOSO-1, 2026-12-10)
+  calendar: ['g2908', 'g1755', 'g1766', 'g1775', 'g1956', 'k886', 'g2917', 'g3435', 'k613', 'k137', 'g1085', 'g1086', 'g1088', 'g1090', 'k072', 'k073', 'k092', 'g2121', 'g2135', 'k528'],   // German Sachunterricht SU-1 (Klasse 1), PDF only; g1775 Advent, Lucia and Christmas (Swedish NOSO-1, 2026-12-10)
   'picture-writing': ['g3745', 'g3750', 'g3756'],   // Swedish svenska åk 3 SV-3a (Level Set yfq), PDF only
   pronouns: ['k847', 'g3962', 'g3001', 'g3002', 'k120'],   // English Texas batch TX4 (2026-12-15, Level Set ych): ELAR pages, PDF only
   'division-with-remainder': ['g3854'],   // German math C2 (batch DE-MATH-C2, Level Set ygd, 2026-12-17), PDF only

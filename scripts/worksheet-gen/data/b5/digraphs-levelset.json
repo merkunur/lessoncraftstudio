@@ -7803,7 +7803,7 @@
    "G1-392": "Sons complexes : complète avec {TEAMS_OR}",
    "G1-393": "Lire des mots avec des sons complexes et les relier aux images",
    "G1-394": "Où entends-tu le son {TEAMS_OR} dans le mot ?",
-   "G2-372": "Le son {TARGET} dans des phrases : entoure et compte"
+   "G2-372": "Les lettres « {TARGET} » dans des phrases : entoure et compte"
   }
  },
  "pt": {
@@ -11050,82 +11050,6 @@
     ],
     "items": [
      {
-      "vocabKey": "bear",
-      "theme": "forest creatures",
-      "noun": "bear",
-      "word": "beer",
-      "seg": [
-       "b",
-       "ee",
-       "r"
-      ],
-      "snd": [
-       "b",
-       "eː",
-       "r"
-      ],
-      "silent": [],
-      "stem": "beer",
-      "picOpened": true
-     },
-     {
-      "vocabKey": "duck",
-      "theme": "farm animals",
-      "noun": "duck",
-      "word": "eend",
-      "seg": [
-       "ee",
-       "n",
-       "d"
-      ],
-      "snd": [
-       "eː",
-       "n",
-       "t"
-      ],
-      "silent": [],
-      "stem": "eend",
-      "picOpened": true
-     },
-     {
-      "vocabKey": "feather",
-      "theme": "easter",
-      "noun": "feather",
-      "word": "veer",
-      "seg": [
-       "v",
-       "ee",
-       "r"
-      ],
-      "snd": [
-       "v",
-       "eː",
-       "r"
-      ],
-      "silent": [],
-      "stem": "veer",
-      "picOpened": true
-     },
-     {
-      "vocabKey": "pear",
-      "theme": "fruits",
-      "noun": "pear",
-      "word": "peer",
-      "seg": [
-       "p",
-       "ee",
-       "r"
-      ],
-      "snd": [
-       "p",
-       "eː",
-       "r"
-      ],
-      "silent": [],
-      "stem": "peer",
-      "picOpened": true
-     },
-     {
       "vocabKey": "leg",
       "theme": "body parts",
       "noun": "leg",
@@ -11205,6 +11129,62 @@
       ],
       "silent": [],
       "stem": "zeester",
+      "picOpened": true
+     },
+     {
+      "vocabKey": "camel",
+      "theme": "animals",
+      "noun": "camel",
+      "word": "kameel",
+      "seg": [
+       "k",
+       "a",
+       "m",
+       "ee",
+       "l"
+      ],
+      "snd": [
+       "k",
+       "aː",
+       "m",
+       "eː",
+       "l"
+      ],
+      "silent": [],
+      "stem": "kameel",
+      "picOpened": true
+     },
+     {
+      "vocabKey": "dice",
+      "theme": "toys",
+      "noun": "dice",
+      "word": "dobbelsteen",
+      "seg": [
+       "d",
+       "o",
+       "b",
+       "b",
+       "e",
+       "l",
+       "s",
+       "t",
+       "ee",
+       "n"
+      ],
+      "snd": [
+       "d",
+       "ɔ",
+       "b",
+       "b",
+       "ə",
+       "l",
+       "s",
+       "t",
+       "eː",
+       "n"
+      ],
+      "silent": [],
+      "stem": "dobbelsteen",
       "picOpened": true
      }
     ]

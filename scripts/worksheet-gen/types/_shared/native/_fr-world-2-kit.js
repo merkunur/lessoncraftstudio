@@ -16,6 +16,8 @@ const tenir = (t) => t.replace(/([a-zéèê])-(?=(?:t-)?(?:il|elle|ils|elles|on|
 const UN = 'cm|mm|m|km|g|kg|grammes?|V|volts?|€|euros?|°C|°|ans|an|mois|jours|heures|minutes|secondes|pattes|dents|pas|cases|points?|millions|milliards|siècles?|décennies|h|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|élèves|enfants|fois|av\\.';
 const nb = (s) => F.ty(s).replace(new RegExp(`(\\d) (?=(?:${UN})(?![a-zéèû]))`, 'g'), '$1' + NB).replace(/av\. J\.-C\./g, `av.${NB}J.-C.`).replace(/(\d) (?=\d{3}(?!\d))/g, '$1' + NB).replace(/\bLouis XIV/g, `Louis${NB}XIV`).replace(/ (?=–)/g, NB).replace(/\bvers (?=\d)/g, 'vers' + NB);
 const typo = (html) => F.typo(html).replace(/>([^<>]+)</g, (m, t) => '>' + nb(t) + '<');
+/** the typography of a page, its <style> left alone: inside it 'Nunito' became ’Nunito’ and the page printed Arial (2026-12-23, qa/page-fonts.js) */
+const body = (h) => h.split(/(<style[\s\S]*?<\/style>)/).map((x, i) => (i % 2 ? x : typo(x))).join('');
 
 /* ---------------------------------------------------------------- figures: '@x' · 'z:x' · 'y:x' become things and scenes of the shared kit */
 const done = {};
@@ -24,6 +26,7 @@ function name(k) {
   const m = /^(@|z:|y:)([\w-]+)(#\d+)?$/.exec(k); if (!m) return k; const [, p, n, v = ''] = m;
   if (p === '@') { if (ART.OWN[n]) return own('t', n, ART.OWN[n], false); if (ART.SC[n]) return own('t', n, ART.SC[n], true) + v; throw new Error('fr-world-2: no picture ' + k); }
   const A = p === 'z:' ? kArt().OBJ : kArt().SC; if (!A[n]) throw new Error('fr-world-2: no picture ' + k);
+  if (p === 'z:' && v) return own('z' + v.slice(1), n, () => A[n](+v.slice(1)), false);   // a thing of the shared kit takes no number: each state is a thing of its own (the melted ice cube, 2026-12-23)
   return own(p[0], n, A[n], p === 'y:') + v;
 }
 const deep = (x) => (typeof x === 'string' ? (/^(@|z:|y:)[\w-]+(#\d+)?$/.test(x) ? name(x) : x) : Array.isArray(x) ? x.map(deep) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, deep(v)])) : x);
@@ -91,7 +94,7 @@ function tightOf(q, lv, ctx) {
 function buildPage(p, difficulty, ctx, unit) {
   const q = p.units ? { ...p, ...p.units[unit || Object.keys(p.units)[0]], u: unit || Object.keys(p.units)[0], id: p.id, title: p.title.replace('{L}', p.units[unit || Object.keys(p.units)[0]].low) } : p, lv = Number(difficulty) || 2, r = F.buildPage(prep(q, tightOf(q, lv, ctx)), difficulty, ctx);
   const fix = (x) => ({ ...x, title: tenir(nb(x.title)), bodyHtml: typo(x.bodyHtml || '') });
-  return { ...r, bodyHtml: typo(r.bodyHtml), extraPages: (r.extraPages || []).map(fix) };
+  return { ...r, bodyHtml: body(r.bodyHtml), extraPages: (r.extraPages || []).map(fix) };
 }
 /** the register line of a new type */
 const T = (slug, type, point, strand, skillEn, en) => ({ slug, type, point: point.replace(/^=/, '').includes(':') ? point.replace(/^=/, '') : '2:' + point, reuse: point.startsWith('='), strand, skillEn, en });

@@ -838,7 +838,7 @@
   "strings": {
     "base": {
       "title": "Sett inn riktig ord",
-      "instruction": "Se på bildet. Finn ordet som passer i setningen i ordbanken, og skriv det i ruta."
+      "instruction": "Se på bildet. Finn ordet i ordbanken som passer i setningen, og skriv det i ruta."
     },
     "letters": {
       "title": "Sett inn riktig ord: én bokstav i hver rute",

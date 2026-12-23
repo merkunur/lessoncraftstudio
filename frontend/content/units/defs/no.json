@@ -4363,7 +4363,7 @@
    "subject": "math",
    "title": "Tallene til 20 og tallinja",
    "metaTitle": "Matematikk 1. trinn: Tallene til 20 og tallinja | Opplegg",
-   "metaDescription": "Matematikk 1. trinn: 8 økter over 5 uker der elevene ser tallene 11 til 19 som tiere og enere, skriver tallord, bruker tallinja og finner tallvenner til 20.",
+   "metaDescription": "Matematikk 1. trinn: {L} økter over {W} uker der elevene ser 11 til 19 som tiere og enere, bruker tallinja og finner tall i natur, lek og musikk.",
    "weeks": 5,
    "lessons": [
     {
@@ -4418,6 +4418,13 @@
      "types": [
       "G1-114"
      ]
+    },
+    {
+     "point": "1:numbers-in-play-nature-music",
+     "types": [
+      "K-168"
+     ],
+     "planDays": 2
     }
    ]
   },
@@ -9131,14 +9138,15 @@
    "subject": "math",
    "title": "Addisjon og subtraksjon til 1000",
    "metaTitle": "Matematikk 3. trinn: Pluss og minus til 1000 | Opplegg",
-   "metaDescription": "Matematikk 3. trinn: 7 økter over 4 uker der elevene regner med tresifrede tall, veksler tiere og hundrere og stiller opp med tierovergang.",
+   "metaDescription": "Matematikk 3. trinn: {L} økter over {W} uker der elevene regner med tresifrede tall, veksler tiere og hundrere og sjekker svaret med motsatt regneart.",
    "weeks": 4,
    "lessons": [
     {
      "point": "2:subtract-with-blocks",
      "types": [
       "G2-513"
-     ]
+     ],
+     "planDays": 1
     },
     {
      "point": "2:column-method",
@@ -9173,7 +9181,8 @@
      "id": "2:column-method#addisjon-og-subtraksjon-til-1000-3",
      "types": [
       "G2-514"
-     ]
+     ],
+     "planDays": 1
     },
     {
      "point": "3:column-regrouping",
@@ -9181,6 +9190,13 @@
      "types": [
       "G3-357",
       "G3-363"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
      ],
      "planDays": 2
     }
@@ -9313,7 +9329,7 @@
    "subject": "math",
    "title": "Den lille gangetabellen",
    "metaTitle": "Matematikk 3. trinn: Den lille gangetabellen | Opplegg",
-   "metaDescription": "Matematikk 3. trinn: 7 økter over 4 uker der elevene lærer 2-, 5-, 10-, 3- og 4-gangen, dobler og halverer og deler opp vanskelige gangestykker.",
+   "metaDescription": "Matematikk 3. trinn: {L} økter over {W} uker der elevene lærer 2-, 5-, 10-, 3- og 4-gangen og dobler og halverer tosifrede tall for å gange og dele.",
    "weeks": 4,
    "lessons": [
     {
@@ -9329,7 +9345,7 @@
      "types": [
       "G3-366"
      ],
-     "planDays": 2
+     "planDays": 1
     },
     {
      "point": "3:times-tables",
@@ -9345,7 +9361,7 @@
      "types": [
       "G1-451"
      ],
-     "planDays": 2
+     "planDays": 1
     },
     {
      "point": "3:commutative",
@@ -9369,6 +9385,13 @@
      "types": [
       "G3-483"
      ]
+    },
+    {
+     "point": "3:double-halve-two-digit",
+     "types": [
+      "G3-185"
+     ],
+     "planDays": 2
     }
    ]
   },
@@ -9623,7 +9646,7 @@
    "subject": "math",
    "title": "Vinkler, symmetri og koordinater",
    "metaTitle": "Matematikk 3. trinn: Vinkler, symmetri og koordinater",
-   "metaDescription": "Matematikk 3. trinn: 5 økter over 3 uker der elevene finner rette vinkler, sorterer firkanter, teller speillinjer og plasserer punkter i rutenett.",
+   "metaDescription": "Matematikk 3. trinn: {L} økter over {W} uker der elevene finner rette vinkler, sorterer firkanter, teller speillinjer og bruker et koordinatsystem.",
    "weeks": 3,
    "lessons": [
     {
@@ -9643,14 +9666,16 @@
      "point": "3:symmetry",
      "types": [
       "G3-342"
-     ]
+     ],
+     "planDays": 2
     },
     {
      "point": "2:grid-coordinates",
      "types": [
       "G2-279",
       "G2-308"
-     ]
+     ],
+     "planDays": 1
     },
     {
      "point": "2:grid-coordinates",
@@ -9658,9 +9683,26 @@
      "types": [
       "G2-302",
       "G2-303"
-     ]
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "3:coordinate-points",
+     "types": [
+      "G3-186"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:coordinate-points",
+     "id": "3:coordinate-points#skattejakt",
+     "types": [
+      "G3-187"
+     ],
+     "planDays": 2
     }
-   ]
+   ],
+   "endDays": 2
   },
   {
    "id": "nok-se-noye-og-tenk",
@@ -9670,8 +9712,8 @@
    "subject": "thinking",
    "title": "Se nøye og tenk",
    "metaTitle": "Logisk tenkning Skolestart: Se nøye og tenk | Emne",
-   "metaDescription": "Logisk tenkning Skolestart: 4 økter over 2 uker der barna sammenligner bilder, finner feil og det som mangler, kobler til skygger og finner veien i en labyrint.",
-   "weeks": 2,
+   "metaDescription": "Logisk tenkning Skolestart: {L} økter over {W} uker der barna sammenligner bilder, finner det som mangler, følger labyrinter og tegner av rute for rute.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:same-different-visual",
@@ -9698,6 +9740,46 @@
      "point": "K:mazes",
      "types": [
       "K-405"
+     ]
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "prefer": [
+      "logiske-gater-yrker-k068-6"
+     ],
+     "avoid": [
+      "logiske-gater-blomster-k068-4",
+      "logiske-gater-former-k068",
+      "logiske-gater-jul-k068-2",
+      "logiske-gater-leker-k068",
+      "logiske-gater-reiser-og-ferie-sh-k068-3"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-298",
+      "K-286"
+     ],
+     "avoid": [
+      "tegn-etter-i-rutenett-k286",
+      "tegn-etter-i-rutenett-k286-2",
+      "tegn-etter-i-rutenett-k286-3",
+      "tegn-etter-i-rutenett-k286-4",
+      "tegn-etter-i-rutenett-k286-6",
+      "tegn-etter-i-rutenett-lett-k286-10",
+      "tegn-etter-i-rutenett-lett-k286-11",
+      "tegn-etter-i-rutenett-lett-k286-7",
+      "tegn-etter-i-rutenett-lett-k286-8",
+      "tegn-etter-i-rutenett-lett-k286-9",
+      "tegn-etter-i-rutenett-vanskelig-k286-12",
+      "tegn-etter-i-rutenett-vanskelig-k286-13",
+      "tegn-etter-i-rutenett-vanskelig-k286-14",
+      "tegn-etter-i-rutenett-vanskelig-k286-15",
+      "tegn-etter-i-rutenett-vanskelig-k286-16"
      ]
     }
    ]

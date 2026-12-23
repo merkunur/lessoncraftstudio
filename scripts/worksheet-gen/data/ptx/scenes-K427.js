@@ -28,7 +28,7 @@ const SCENES = [
   // ── L1 — 3, 5, 4, 3, 5 big pictures with few strokes (the simplest band-1 outlines: measured traced length); one
   // distractor kind. K-427 is a narrow face like K-426: its difficulty is the COUNT, so L1 is lighter per picture, not
   // a quarter lighter per page (five K-1 pictures cannot weigh less than the published five ducks)
-  copy('rock-pool', 1, 'Starfish in the Rock Pool', T('starfish'), { level: 1, key: 'sea life bw/starfish', size: { h: 175 }, n: 3, seed: 2,
+  copy('rock-pool', 1, 'Starfish in the Tide Pool', T('starfish'), { level: 1, key: 'sea life bw/starfish', size: { h: 175 }, n: 3, seed: 2,
     region: { x0: 44, y0: 292, x1: 631, y1: 694 }, models: [{ src: 'beach bw/seashell', h: 110 }],
     decor: [{ m: 'roundRect', a: [24, 276, 627, 434, 110], w: 2.5 }, G('waves', [160, 380, 236, 46, 5])], modelX0: 420 }),
   copy('whale-sea', 1, 'Whales in the Sea', T('whales'), { level: 1, key: 'sea life bw 2/whale', size: { w: 175 }, n: 5, seed: 4,

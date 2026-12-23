@@ -74,6 +74,10 @@ K-226 es camping/forest
 K-226 es breakfast/honey
 K-226 nl camping/deer
 K-226 nl insects and bugs/worm
+K-226 nl bakery/bun
+K-226 nl accessories/whistle
+K-226 nl At the Supermarket/candy
+K-226 nl kitchen tools/whisk
 K-226 no At the Supermarket/milk
 K-226 no kitchen tools/sponge
 K-226 no body parts/finger

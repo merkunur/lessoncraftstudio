@@ -8,8 +8,8 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Burgerschap groep 4: afspraken en stemmen",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 maakt een klassenafspraak, telt stemmen, ontdekt wat gelijke waarde betekent en leert vriendelijke woorden kiezen.",
-   "weeks": 4,
+   "metaDescription": "{L} lessen in {W} weken: groep 4 maakt een klassenafspraak, telt stemmen, kiest vriendelijke woorden en ontdekt wat helpt bij het leren.",
+   "weeks": 3,
    "points": [
     {
      "point": "2:class-agreement",
@@ -19,7 +19,9 @@
      "id": "mijn-mening-jouw-mening-onze-afspraak",
      "title": "Mijn mening, jouw mening, onze afspraak",
      "kind": "sibling",
-     "line": "KD37 KD36"
+     "line": "KD37",
+     "prepares": "KD36",
+     "planDays": 1
     },
     {
      "point": "2:majority-decides-vote",
@@ -29,7 +31,8 @@
      "id": "stemmen-tellen",
      "title": "Stemmen tellen: de meeste stemmen gelden",
      "kind": "sibling",
-     "line": "KD36"
+     "prepares": "KD36 K12.A",
+     "planDays": 1
     },
     {
      "point": "2:respectful-words-kindness",
@@ -39,17 +42,8 @@
      "id": "vriendelijk-voor-een-ander-en-voor",
      "title": "Vriendelijk voor een ander en voor jezelf",
      "kind": "sibling",
-     "line": "KD37 KD34"
-    },
-    {
-     "point": "2:equal-worth",
-     "types": [
-      "G2-748"
-     ],
-     "id": "iedereen-is-evenveel-waard",
-     "title": "Iedereen is evenveel waard",
-     "kind": "sibling",
-     "line": "KD37 KD38"
+     "prepares": "KD37 K4.A",
+     "planDays": 1
     },
     {
      "point": "2:learning-strategies",
@@ -59,85 +53,8 @@
      "id": "zo-leer-ik-het-best",
      "title": "Zo leer ik het best",
      "kind": "sibling",
-     "line": "KD37 KD34"
-    },
-    {
-     "point": "2:community-laws",
-     "types": [
-      "G2-615"
-     ],
-     "id": "regels-en-wetten-in-onze-buurt",
-     "title": "Regels en wetten in onze buurt",
-     "kind": "sibling",
-     "line": "KD36 KD37"
-    }
-   ]
-  },
-  {
-   "id": "nl2-mrt-verkeer",
-   "slug": "verkeersborden-en-fiets-groep-4",
-   "title": "Verkeersborden en fietsen",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Verkeer groep 4: verkeersborden en fietsen",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 kent soorten verkeersborden, fietst met de hand uit, stapt veilig in en uit de bus en weet wat veilig is bij water.",
-   "weeks": 4,
-   "points": [
-    {
-     "point": "2:road-signs",
-     "types": [
-      "G2-360"
-     ],
-     "id": "gebod-verbod-waarschuwing",
-     "title": "Gebod, verbod, waarschuwing: soorten borden",
-     "kind": "existing",
-     "line": "KD35"
-    },
-    {
-     "point": "2:road-signs",
-     "types": [
-      "G2-361"
-     ],
-     "id": "welk-bord-past-hier",
-     "title": "Welk bord past hier?",
-     "kind": "existing",
-     "line": "KD35"
-    },
-    {
-     "point": "2:cycling-first-rules",
-     "needs": "nl-social-26",
-     "id": "op-de-fiets",
-     "title": "Op de fiets: fietspad, bel en hand uitsteken",
-     "kind": "needs",
-     "line": "KD35"
-    },
-    {
-     "point": "2:safe-by-bus",
-     "types": [
-      "G2-680"
-     ],
-     "id": "veilig-met-de-bus",
-     "title": "Veilig met de bus",
-     "kind": "sibling",
-     "line": "KD35"
-    },
-    {
-     "point": "2:stop-think-choose",
-     "types": [
-      "G2-611"
-     ],
-     "id": "stop-denk-na-kies",
-     "title": "Stop, denk na, kies: helm en zwemvest",
-     "kind": "sibling",
-     "line": "KD35 KD34"
-    },
-    {
-     "point": "2:safe-near-water",
-     "needs": "nl-social-27",
-     "id": "veilig-bij-het-water",
-     "title": "Veilig bij het water: het zwemdiploma",
-     "kind": "needs",
-     "line": "KD35 KD34 KD48"
+     "prepares": "KD35 K5.A",
+     "planDays": 1
     }
    ]
   },
@@ -148,7 +65,7 @@
    "grade": "2",
    "subject": "social",
    "metaTitle": "Vriendschap groep 4: gevoelens en hulp vragen",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 zegt wat het voelt en nodig heeft, leest gezichten, maakt het weer goed na ruzie en kent het verschil tussen klikken en hulp halen.",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zegt wat het voelt, leest gezichten, maakt het weer goed na ruzie en kent het verschil tussen klikken en hulp halen.",
    "weeks": 5,
    "points": [
     {
@@ -159,7 +76,9 @@
      "id": "ik-denk-ik-voel-ik-wil",
      "title": "Ik denk, ik voel, ik wil graag",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "prepares": "K4.A",
+     "planDays": 1
     },
     {
      "point": "2:reading-feelings-clues",
@@ -169,7 +88,9 @@
      "id": "aan-je-gezicht-te-zien",
      "title": "Aan je gezicht te zien: gevoelens lezen",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "2:good-friends-fix-a-friendship",
@@ -179,7 +100,9 @@
      "id": "een-goede-vriend-en-weer-goedmaken",
      "title": "Een goede vriend en weer goedmaken",
      "kind": "sibling",
-     "line": "KD37 KD34"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "2:reporting-or-tattling",
@@ -189,27 +112,9 @@
      "id": "klikken-of-hulp-halen",
      "title": "Klikken of hulp halen?",
      "kind": "sibling",
-     "line": "KD37 KD35"
-    },
-    {
-     "point": "2:strangers-and-unsafe-situations",
-     "types": [
-      "G2-813"
-     ],
-     "id": "ga-nooit-mee-zonder-het-te",
-     "title": "Ga nooit mee zonder het eerst te vragen",
-     "kind": "sibling",
-     "line": "KD35 KD34"
-    },
-    {
-     "point": "2:online-safety-requests",
-     "types": [
-      "G2-816"
-     ],
-     "id": "rare-vraag-op-internet",
-     "title": "Rare vraag op internet? Zeg het",
-     "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "2:my-two-trusted-adults",
@@ -219,139 +124,31 @@
      "id": "mijn-twee-mensen-om-te-vertrouwen",
      "title": "Mijn twee mensen om te vertrouwen",
      "kind": "sibling",
-     "line": "KD34 KD35"
-    }
-   ]
-  },
-  {
-   "id": "nl2-mrt-feesten-en-verhalen",
-   "slug": "feesten-en-verhalen-groep-4",
-   "title": "Feesten en oude verhalen",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Religies en feesten groep 4: symbolen en verhalen",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 herkent symbolen en gebedshuizen van vijf godsdiensten, luistert naar een Bijbelverhaal en vergelijkt feesten van licht.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "2:religions-symbols-places",
-     "types": [
-      "G2-751"
-     ],
-     "id": "kerk-moskee-synagoge-tempel",
-     "title": "Kerk, moskee, synagoge, tempel: wat hoort waar?",
-     "kind": "sibling",
-     "line": "KD38"
+     "line": "KD35 KD34",
+     "planDays": 1
     },
     {
-     "point": "2:bible-stories-order",
+     "point": "2:strangers-and-unsafe-situations",
      "types": [
-      "G2-750"
+      "G2-813"
      ],
-     "id": "de-ark-van-noach",
-     "title": "De ark van Noach: een verhaal in vier platen",
+     "id": "ga-nooit-mee-zonder-het-te",
+     "title": "Ga nooit mee zonder het eerst te vragen",
      "kind": "sibling",
-     "line": "KD38 KD56"
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
     },
     {
-     "point": "2:winter-traditions",
+     "point": "2:online-safety-requests",
      "types": [
-      "G2-620"
+      "G2-816"
      ],
-     "id": "lichtjes-in-het-donker",
-     "title": "Lichtjes in het donker: Kerst, Chanoeka, Divali",
+     "id": "rare-vraag-op-internet",
+     "title": "Rare vraag op internet? Zeg het",
      "kind": "sibling",
-     "line": "KD38 KD56"
-    }
-   ]
-  },
-  {
-   "id": "nl2-mrt-vroeger",
-   "slug": "vroeger-en-nu-groep-4",
-   "title": "Vroeger, nu en later",
-   "grade": "2",
-   "subject": "social",
-   "metaTitle": "Vroeger en nu groep 4: tijdlijn en oude foto's",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 leest een tijdlijn, bekijkt een oude foto, ontdekt hoe een gezin rond 1900 woonde en vergelijkt oude en nieuwe techniek.",
-   "weeks": 5,
-   "points": [
-    {
-     "point": "2:past-present-future",
-     "types": [
-      "G2-911"
-     ],
-     "id": "verleden-heden-toekomst",
-     "title": "Verleden, heden, toekomst",
-     "kind": "sibling",
-     "line": "KD51"
-    },
-    {
-     "point": "2:make-a-timeline",
-     "types": [
-      "G2-912"
-     ],
-     "id": "een-tijdlijn-lezen-en-maken",
-     "title": "Een tijdlijn lezen en maken",
-     "kind": "sibling",
-     "line": "KD51"
-    },
-    {
-     "point": "2:living-around-1900",
-     "needs": "nl-social-28",
-     "id": "wonen-rond-1900",
-     "title": "Wonen rond 1900: bedstee, waterpomp en olielamp",
-     "kind": "needs",
-     "line": "KD52 KD51 KD56"
-    },
-    {
-     "point": "2:old-photo-questions",
-     "types": [
-      "G2-625"
-     ],
-     "id": "vragen-aan-een-oude-foto",
-     "title": "Vragen aan een oude foto",
-     "kind": "sibling",
-     "line": "KD51"
-    },
-    {
-     "point": "2:technology-then-now",
-     "types": [
-      "G2-830"
-     ],
-     "id": "bellen-reizen-spelen",
-     "title": "Bellen, reizen, spelen: techniek toen en nu",
-     "kind": "sibling",
-     "line": "KD51 KD44"
-    },
-    {
-     "point": "2:money-then-now",
-     "types": [
-      "G2-754"
-     ],
-     "id": "van-ruilen-tot-pinnen",
-     "title": "Van ruilen tot pinnen: geld door de tijd",
-     "kind": "sibling",
-     "line": "KD51 KD35"
-    },
-    {
-     "point": "2:family-relationships",
-     "types": [
-      "G2-362"
-     ],
-     "id": "opa-tante-neef",
-     "title": "Opa, tante, neef: familieraadsels",
-     "kind": "existing",
-     "line": "KD51"
-    },
-    {
-     "point": "2:two-accounts",
-     "types": [
-      "G2-624"
-     ],
-     "id": "twee-verhalen-over-dezelfde-dag",
-     "title": "Twee verhalen over dezelfde dag",
-     "kind": "sibling",
-     "line": "KD51"
+     "line": "KD35",
+     "planDays": 1
     }
    ]
   },
@@ -373,7 +170,9 @@
      "id": "ons-lokaal-op-de-plattegrond",
      "title": "Ons lokaal op de plattegrond",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "K14.A",
+     "prepares": "KD50",
+     "planDays": 2
     },
     {
      "point": "2:map-key-route",
@@ -383,7 +182,8 @@
      "id": "een-kaart-met-legenda-en",
      "title": "Een kaart met legenda en een route",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "2:cardinal-directions",
@@ -394,35 +194,20 @@
      "id": "noord-oost-zuid-west",
      "title": "Noord, oost, zuid, west",
      "kind": "existing",
-     "line": "KD50"
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "2:dutch-landscapes",
-     "needs": "nl-social-29",
      "id": "duinen-polder-heide-bos-en-heuvels",
      "title": "Duinen, polder, heide, bos en heuvels",
-     "kind": "needs",
-     "line": "KD47 KD48"
-    },
-    {
-     "point": "1:city-suburb-town",
-     "types": [
-      "G2-679"
-     ],
-     "id": "stad-of-dorp",
-     "title": "Stad of dorp: hoe wonen wij?",
      "kind": "sibling",
-     "line": "KD47"
-    },
-    {
-     "point": "2:places-change",
+     "line": "KD50",
      "types": [
-      "G2-618"
+      "G2-120"
      ],
-     "id": "zo-verandert-een-plek",
-     "title": "Zo verandert een plek",
-     "kind": "sibling",
-     "line": "KD47 KD39"
+     "prepares": "KD47 KD48",
+     "planDays": 1
     },
     {
      "point": "2:natural-cultural-landscape",
@@ -432,45 +217,282 @@
      "id": "natuur-of-door-mensen-gemaakt",
      "title": "Natuur of door mensen gemaakt?",
      "kind": "sibling",
-     "line": "KD47 KD39"
+     "prepares": "KD47",
+     "planDays": 1
+    },
+    {
+     "point": "1:city-suburb-town",
+     "types": [
+      "G2-679"
+     ],
+     "id": "stad-of-dorp",
+     "title": "Stad of dorp: hoe wonen wij?",
+     "kind": "sibling",
+     "line": "KD47",
+     "planDays": 1
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "id": "zo-verandert-een-plek",
+     "title": "Zo verandert een plek",
+     "kind": "sibling",
+     "prepares": "KD47 KD39",
+     "planDays": 1
     }
    ]
   },
   {
-   "id": "nl2-mrt-koningsdag-4-en-5-mei",
-   "slug": "feest-en-gedenkdagen-groep-4",
-   "title": "Koningsdag, 4 en 5 mei",
+   "id": "nl2-mrt-feesten-en-verhalen",
+   "slug": "feesten-en-verhalen-groep-4",
+   "title": "Feesten en oude verhalen",
    "grade": "2",
    "subject": "social",
-   "metaTitle": "4 en 5 mei groep 4: lessen herdenken en vieren",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 zet de feest- en gedenkdagen van Nederland op volgorde, rekent op de vrijmarkt en leert waarom we stil zijn en vrijheid vieren.",
-   "weeks": 2,
+   "metaTitle": "Feestdagen en religies groep 4: licht en verhalen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zet feest- en gedenkdagen op volgorde, herkent kerk, moskee, synagoge en tempel en leest het verhaal van Noach.",
+   "weeks": 3,
    "points": [
     {
      "point": "2:dutch-holidays",
-     "needs": "nl-social-30",
      "id": "feest-en-gedenkdagen-in-nederland",
      "title": "Feest- en gedenkdagen in Nederland",
-     "kind": "needs",
-     "line": "KD36 KD56 KD38"
-    },
-    {
-     "point": "2:class-flea-market",
-     "types": [
-      "G2-906"
-     ],
-     "id": "onze-vrijmarkt",
-     "title": "Onze vrijmarkt: kopen en verkopen",
      "kind": "sibling",
-     "line": "KD35 KD56"
+     "line": "KD56",
+     "types": [
+      "G2-121"
+     ],
+     "prepares": "KD36 KD38 KD51",
+     "planDays": 1
     },
     {
-     "point": "2:remembrance-and-liberation",
-     "needs": "nl-social-31",
-     "id": "4-mei-stil-zijn-5-mei",
-     "title": "4 mei stil zijn, 5 mei vrijheid vieren",
-     "kind": "needs",
-     "line": "KD36 KD53 KD37"
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "id": "kerk-moskee-synagoge-tempel",
+     "title": "Kerk, moskee, synagoge, tempel: wat hoort waar?",
+     "kind": "sibling",
+     "line": "KD38",
+     "planDays": 1
+    },
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "id": "lichtjes-in-het-donker",
+     "title": "Lichtjes in het donker: Kerst, Chanoeka, Divali",
+     "kind": "sibling",
+     "line": "KD38",
+     "prepares": "KD56",
+     "planDays": 1
+    },
+    {
+     "point": "2:bible-stories-order",
+     "types": [
+      "G2-750"
+     ],
+     "id": "de-ark-van-noach",
+     "title": "De ark van Noach: een verhaal in vier platen",
+     "kind": "sibling",
+     "line": "KD38",
+     "prepares": "KD56",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl2-mrt-vroeger",
+   "slug": "vroeger-en-nu-groep-4",
+   "title": "Vroeger, nu en later",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Vroeger en nu groep 4: tijdlijn en oude foto's",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 leest een tijdlijn, bekijkt een oude foto, ontdekt hoe een gezin rond 1900 woonde en vergelijkt oude en nieuwe techniek.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "id": "verleden-heden-toekomst",
+     "title": "Verleden, heden, toekomst",
+     "kind": "sibling",
+     "line": "KD51",
+     "planDays": 1
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "id": "een-tijdlijn-lezen-en-maken",
+     "title": "Een tijdlijn lezen en maken",
+     "kind": "sibling",
+     "line": "KD51",
+     "planDays": 2
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "id": "opa-tante-neef",
+     "title": "Opa, tante, neef: familieraadsels",
+     "kind": "existing",
+     "line": "K2.A",
+     "planDays": 1
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "id": "vragen-aan-een-oude-foto",
+     "title": "Vragen aan een oude foto",
+     "kind": "sibling",
+     "line": "KD51",
+     "planDays": 1
+    },
+    {
+     "point": "2:living-around-1900",
+     "id": "wonen-rond-1900",
+     "title": "Wonen rond 1900: bedstee, waterpomp en olielamp",
+     "kind": "sibling",
+     "types": [
+      "G2-119"
+     ],
+     "prepares": "KD51 KD52 KD56",
+     "planDays": 1
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "id": "bellen-reizen-spelen",
+     "title": "Bellen, reizen, spelen: techniek toen en nu",
+     "kind": "sibling",
+     "prepares": "KD51 KD44",
+     "planDays": 1
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "id": "van-ruilen-tot-pinnen",
+     "title": "Van ruilen tot pinnen: geld door de tijd",
+     "kind": "sibling",
+     "line": "KD51",
+     "prepares": "KD35",
+     "planDays": 1
+    },
+    {
+     "point": "2:two-accounts",
+     "types": [
+      "G2-624"
+     ],
+     "id": "twee-verhalen-over-dezelfde-dag",
+     "title": "Twee verhalen over dezelfde dag",
+     "kind": "sibling",
+     "line": "KD51 K2.B",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl2-mrt-werk-en-geld",
+   "slug": "beroepen-geld-en-reclame-groep-4",
+   "title": "Werk, geld en reclame",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Geld en beroepen groep 4: zakgeld en reclame",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 bekijkt beroepen in de buurt, volgt melk tot kaas, rekent met zakgeld en ontdekt de trucs van reclame.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "G2-687"
+     ],
+     "id": "beroepen-in-onze-buurt",
+     "title": "Beroepen in onze buurt",
+     "kind": "sibling",
+     "prepares": "KD47",
+     "planDays": 1
+    },
+    {
+     "point": "2:tools-and-skills",
+     "types": [
+      "G2-627"
+     ],
+     "id": "gereedschap-of-vaardigheid",
+     "title": "Gereedschap of vaardigheid?",
+     "kind": "sibling",
+     "prepares": "KD44 KD47",
+     "planDays": 1
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "id": "wie-maakt-het-wie-gebruikt",
+     "title": "Wie maakt het, wie gebruikt het?",
+     "kind": "sibling",
+     "prepares": "KD35 KD47",
+     "planDays": 1
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "id": "van-melk-tot-kaas",
+     "title": "Van melk tot kaas",
+     "kind": "sibling",
+     "types": [
+      "G2-123"
+     ],
+     "prepares": "KD44 KD47 KD56",
+     "planDays": 1
+    },
+    {
+     "point": "2:earn-spend-save",
+     "types": [
+      "G2-836"
+     ],
+     "id": "verdienen-uitgeven-sparen",
+     "title": "Verdienen, uitgeven, sparen",
+     "kind": "sibling",
+     "line": "KD35",
+     "planDays": 1
+    },
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "id": "zakgeld",
+     "title": "Zakgeld: genoeg voor wat ik wil?",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "K11.A",
+     "planDays": 1
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677",
+      "G2-607"
+     ],
+     "id": "reclamedetective",
+     "title": "Reclamedetective: wat willen ze van mij?",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "K2.C",
+     "planDays": 2
     }
    ]
   },
@@ -492,7 +514,8 @@
      "id": "de-zeven-werelddelen",
      "title": "De zeven werelddelen",
      "kind": "existing",
-     "line": "KD50"
+     "line": "KD50",
+     "planDays": 1
     },
     {
      "point": "2:globe-toss",
@@ -502,7 +525,9 @@
      "id": "vang-de-globe",
      "title": "Vang de globe: land of water?",
      "kind": "sibling",
-     "line": "KD49 KD50"
+     "line": "KD50",
+     "prepares": "KD49",
+     "planDays": 1
     },
     {
      "point": "2:places-and-ways-of-life",
@@ -512,7 +537,9 @@
      "id": "zo-leven-kinderen-op-vier-plekken",
      "title": "Zo leven kinderen op vier plekken",
      "kind": "sibling",
-     "line": "KD47 KD49"
+     "line": "KD47",
+     "prepares": "KD49",
+     "planDays": 1
     },
     {
      "point": "2:where-it-comes-from",
@@ -522,88 +549,146 @@
      "id": "banaan-kaas-rijst",
      "title": "Banaan, kaas, rijst: waar komt het vandaan?",
      "kind": "sibling",
-     "line": "KD47 KD49"
+     "line": "KD47 KD50",
+     "planDays": 1
     }
    ]
   },
   {
-   "id": "nl2-mrt-werk-en-geld",
-   "slug": "beroepen-geld-en-reclame-groep-4",
-   "title": "Werk, geld en reclame",
+   "id": "nl2-mrt-koningsdag-4-en-5-mei",
+   "slug": "koningsdag-4-en-5-mei-groep-4",
+   "title": "Vrij en gelijk: Koningsdag, 4 en 5 mei",
    "grade": "2",
    "subject": "social",
-   "metaTitle": "Geld en beroepen groep 4: zakgeld en reclame",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 bekijkt beroepen in de buurt, volgt melk tot kaas, rekent met zakgeld en ontdekt de trucs van reclame.",
+   "metaTitle": "Koningsdag, 4 en 5 mei groep 4: vrij en gelijk",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 ontdekt waarvoor wetten er zijn, rekent op de vrijmarkt, leert over 4 en 5 mei en over gelijke waarde.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "id": "regels-en-wetten-in-onze-buurt",
+     "title": "Regels en wetten in onze buurt",
+     "kind": "sibling",
+     "prepares": "KD36 KD37",
+     "planDays": 1
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "id": "onze-vrijmarkt",
+     "title": "Onze vrijmarkt: kopen en verkopen",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "K11.A",
+     "planDays": 2
+    },
+    {
+     "point": "2:remembrance-and-liberation",
+     "id": "4-mei-stil-zijn-5-mei",
+     "title": "4 mei stil zijn, 5 mei vrijheid vieren",
+     "kind": "sibling",
+     "line": "KD53",
+     "types": [
+      "G2-122"
+     ],
+     "prepares": "KD52 KD36",
+     "planDays": 1
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "id": "iedereen-is-evenveel-waard",
+     "title": "Iedereen is evenveel waard",
+     "kind": "sibling",
+     "prepares": "KD37 KD38",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl2-mrt-verkeer",
+   "slug": "verkeersborden-en-fiets-groep-4",
+   "title": "Veilig in het verkeer en bij het water",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Verkeer groep 4: verkeersborden en fietsen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 kent soorten verkeersborden, leert linksaf slaan op de fiets, reist veilig met de bus en weet wat veilig is bij water.",
    "weeks": 4,
    "points": [
     {
-     "point": "K:community-helpers",
+     "point": "2:road-signs",
      "types": [
-      "G2-687"
+      "G2-360"
      ],
-     "id": "beroepen-in-onze-buurt",
-     "title": "Beroepen in onze buurt",
-     "kind": "sibling",
-     "line": "KD47 KD35"
+     "id": "gebod-verbod-waarschuwing",
+     "title": "Gebod, verbod, waarschuwing: soorten borden",
+     "kind": "existing",
+     "line": "KD35",
+     "planDays": 1
     },
     {
-     "point": "2:tools-and-skills",
+     "point": "2:road-signs",
      "types": [
-      "G2-627"
+      "G2-361"
      ],
-     "id": "gereedschap-of-vaardigheid",
-     "title": "Gereedschap of vaardigheid?",
-     "kind": "sibling",
-     "line": "KD44 KD47"
+     "id": "welk-bord-past-hier",
+     "title": "Welk bord past hier?",
+     "kind": "existing",
+     "line": "KD35",
+     "planDays": 1
     },
     {
-     "point": "2:from-milk-to-cheese",
-     "needs": "nl-social-32",
-     "id": "van-melk-tot-kaas",
-     "title": "Van melk tot kaas",
-     "kind": "needs",
-     "line": "KD44 KD47 KD56"
+     "point": "2:cycling-first-rules",
+     "id": "op-de-fiets",
+     "title": "Op de fiets: fietspad, bel en hand uitsteken",
+     "kind": "sibling",
+     "line": "KD35",
+     "types": [
+      "G2-117"
+     ],
+     "planDays": 1
     },
     {
-     "point": "2:producers-consumers",
+     "point": "2:safe-by-bus",
      "types": [
-      "G2-835"
+      "G2-680"
      ],
-     "id": "wie-maakt-het-wie-gebruikt",
-     "title": "Wie maakt het, wie gebruikt het?",
+     "id": "veilig-met-de-bus",
+     "title": "Veilig met de bus",
      "kind": "sibling",
-     "line": "KD35 KD47"
+     "line": "KD35",
+     "planDays": 1
     },
     {
-     "point": "2:pocket-money",
+     "point": "2:stop-think-choose",
      "types": [
-      "G2-676"
+      "G2-611"
      ],
-     "id": "zakgeld",
-     "title": "Zakgeld: genoeg voor wat ik wil?",
+     "id": "stop-denk-na-kies",
+     "title": "Stop, denk na, kies",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
     },
     {
-     "point": "2:earn-spend-save",
-     "types": [
-      "G2-836"
-     ],
-     "id": "verdienen-uitgeven-sparen",
-     "title": "Verdienen, uitgeven, sparen",
+     "point": "2:safe-near-water",
+     "id": "veilig-bij-het-water",
+     "title": "Veilig in en bij het water",
      "kind": "sibling",
-     "line": "KD35"
-    },
-    {
-     "point": "2:ad-detective",
+     "line": "KD35",
      "types": [
-      "G2-677",
-      "G2-607"
+      "G2-118"
      ],
-     "id": "reclamedetective",
-     "title": "Reclamedetective",
-     "kind": "sibling",
-     "line": "KD35"
+     "prepares": "KD34",
+     "planDays": 1
     }
    ]
   },
@@ -615,7 +700,7 @@
    "subject": "social",
    "metaTitle": "Hulpdiensten en 112 groep 4: brand en gemeente",
    "metaDescription": "{L} lessen in {W} weken: groep 4 weet hoe je 112 belt, oefent het ontruimen, ontdekt wat de gemeente voor iedereen doet en maakt een herinneringsboek.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "2:emergency-call",
@@ -625,7 +710,9 @@
      "id": "112-bellen",
      "title": "112 bellen: waar, wat, wie?",
      "kind": "sibling",
-     "line": "KD35 KD34"
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
     },
     {
      "point": "2:fire-useful-dangerous",
@@ -635,7 +722,9 @@
      "id": "vuur",
      "title": "Vuur: handig en gevaarlijk",
      "kind": "sibling",
-     "line": "KD35 KD42"
+     "line": "KD35",
+     "prepares": "KD42",
+     "planDays": 1
     },
     {
      "point": "2:fire-protection-school",
@@ -645,7 +734,8 @@
      "id": "ontruimen",
      "title": "Ontruimen: wat doen we op school?",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "planDays": 1
     },
     {
      "point": "2:government-services",
@@ -655,7 +745,8 @@
      "id": "wat-doet-de-gemeente-voor-ons",
      "title": "Wat doet de gemeente voor ons?",
      "kind": "sibling",
-     "line": "KD36"
+     "line": "KD36",
+     "planDays": 1
     },
     {
      "point": "2:who-does-what-in-town",
@@ -665,7 +756,8 @@
      "id": "wie-doet-wat",
      "title": "Wie doet wat? Samen een buurtfeest",
      "kind": "sibling",
-     "line": "KD36 KD37"
+     "prepares": "KD37 KD36",
+     "planDays": 1
     },
     {
      "point": "2:my-free-time-week",
@@ -675,7 +767,9 @@
      "id": "mijn-week",
      "title": "Mijn week: wat doe ik na school?",
      "kind": "sibling",
-     "line": "KD35 KD34"
+     "line": "KD34",
+     "prepares": "KD35",
+     "planDays": 1
     },
     {
      "point": "2:my-school-memory-book",
@@ -685,7 +779,8 @@
      "id": "ons-jaar-in-groep-4",
      "title": "Ons jaar in groep 4: herinneringsboek",
      "kind": "sibling",
-     "line": "KD51"
+     "line": "KD51",
+     "planDays": 2
     }
    ]
   }
@@ -693,14 +788,14 @@
  "plans": {
   "2": [
    "nl2-mrt-samen-afspreken",
-   "nl2-mrt-verkeer",
    "nl2-mrt-gevoelens-en-vriendschap",
+   "nl2-mrt-kaart-en-landschap",
    "nl2-mrt-feesten-en-verhalen",
    "nl2-mrt-vroeger",
-   "nl2-mrt-kaart-en-landschap",
-   "nl2-mrt-koningsdag-4-en-5-mei",
-   "nl2-mrt-de-wereld",
    "nl2-mrt-werk-en-geld",
+   "nl2-mrt-de-wereld",
+   "nl2-mrt-koningsdag-4-en-5-mei",
+   "nl2-mrt-verkeer",
    "nl2-mrt-hulp-en-gemeente"
   ]
  }

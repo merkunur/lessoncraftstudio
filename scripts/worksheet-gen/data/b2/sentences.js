@@ -307,7 +307,7 @@ const SENTENCES = {
       {
         "id": "s6",
         "kind": "simple",
-        "text": "Die {noun} sind im Karton.",
+        "text": "Die {noun} sind im Malbuch.",
         "noun": "pl",
         "uses": [
           "fix"
@@ -374,7 +374,7 @@ const SENTENCES = {
       {
         "id": "s13",
         "kind": "simple",
-        "text": "Meine {noun} sind ganz neu.",
+        "text": "Die {noun} sind ganz toll.",
         "noun": "pl",
         "uses": [
           "unscramble",
@@ -709,7 +709,7 @@ const SENTENCES = {
       {
         "id": "s6",
         "kind": "simple",
-        "text": "Il y a quatre {noun} sur le dessin.",
+        "text": "Il y a quatre {noun} dans l’album.",
         "noun": "pl",
         "uses": [
           "fix"
@@ -1961,7 +1961,7 @@ const SENTENCES = {
       {
         "id": "s3",
         "kind": "simple",
-        "text": "Hvor er mine {noun}?",
+        "text": "Hvor ser du {noun}?",
         "noun": "pl",
         "uses": [
           "unscramble",
@@ -1971,7 +1971,7 @@ const SENTENCES = {
       {
         "id": "s4",
         "kind": "simple",
-        "text": "{name} teller sine {noun}.",
+        "text": "{name} teller fem {noun}.",
         "noun": "pl",
         "uses": [
           "unscramble",

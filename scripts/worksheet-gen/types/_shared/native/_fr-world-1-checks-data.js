@@ -45,13 +45,13 @@ add('G1-404',
   P('Avec quoi se brosse-t-on les dents ?', 'around the house/toothbrush=(la brosse à dents) | around the house/comb=(le peigne) | kitchen tools/sponge=(l\'éponge)'),
   P('Où jette-t-on un mouchoir utilisé ?', '!poubelle=(dans la poubelle) | classroom/table=(sur la table) | accessories/backpack=(dans le cartable)'),
   P('Avec quoi se mouche-t-on ?', 'hospital/tissue=(un mouchoir) | clothing/sweater=(la manche du pull) | body parts/hand=(la main)'),
-  V(true, 'On se lave les mains avant de manger.'), V(false, 'De l\'eau sans savon enlève tous les microbes.'), V(true, 'On se lave les mains après être allé aux toilettes.'), V(false, 'On peut prêter sa brosse à dents.'));
+  V(true, 'On se lave toujours les mains avant de manger.'), V(false, 'L\'eau sans savon nettoie mieux que l\'eau avec du savon.'), V(true, 'On se lave les mains après être allé aux toilettes.'), V(false, 'On peut prêter sa brosse à dents.'));
 add('G1-958',
   P('Où regarde-t-on un écran ?', 'su/tablet-klick=(une tablette) | classroom/book=(un livre) | k:cyklar=(du vélo)'),
   P('Quel moment est sans écran ?', 'k:cyklar=(faire du vélo) | su/platt-tv=(regarder un dessin animé) | !smartphone=(regarder un téléphone)'),
   P('Que vaut-il mieux faire juste avant de dormir ?', 'k:saga=(écouter une histoire) | su/tablet-klick=(jouer sur une tablette) | su/platt-tv=(regarder la télévision)'),
   P('Quel objet n\'a pas d\'écran ?', 'classroom/book=(le livre) | !portable=(l\'ordinateur) | !smartphone=(le téléphone)'),
-  V(true, 'Je demande à un adulte avant d\'allumer un écran.'), V(false, 'Un écran dans le lit aide à bien dormir.'), V(true, 'On mange sans écran pour se parler.'), V(false, 'Regarder un dessin animé fait bouger tout le corps.'));
+  V(true, 'Je demande à un adulte avant d\'allumer un écran.'), V(false, 'Un écran dans le lit aide à bien dormir.'), V(true, 'On mange sans écran pour se parler.'), V(false, 'Regarder un dessin animé fait travailler les jambes.'));
 
 /* 2 la nature autour de l'école (semaines 5 à 8) */
 add('G1-876',
@@ -59,19 +59,19 @@ add('G1-876',
   P('Lequel est vivant ?', 'insects and bugs/snail=(l\'escargot) | !coquille=(la coquille vide) | !caillou=(le caillou)'),
   P('Par quoi commence-t-on le terrarium ?', '!terr1=(la terre) | !terr3=(les escargots) | !terr4=(le couvercle)'),
   P('Que fait-on en dernier ?', '!terr4=(le couvercle percé) | !terr1=(la terre) | !terr2=(la mousse et les feuilles)'),
-  V(true, 'Le couvercle a des trous pour laisser passer l\'air.'), V(false, 'Un escargot rentré dans sa coquille est mort.'), V(true, 'L\'escargot a besoin d\'humidité.'), V(false, 'On garde les escargots dans la classe toute l\'année.'));
+  V(true, 'Le couvercle a des trous pour laisser passer l\'air.'), V(false, 'Un escargot rentré dans sa coquille est mort.'), V(true, 'L\'escargot a besoin d\'humidité.'), V(false, 'Les escargots restent en classe pendant les vacances.'));
 add('G1-764',
   P('Quelle feuille vient du chêne ?', 'su/eichenblatt=(le chêne) | su/kastanienblatt=(le marronnier) | !feuilleErable=(l\'érable)'),
   P('Quelle feuille vient du marronnier ?', 'su/kastanienblatt=(le marronnier) | su/lindenblatt=(le tilleul) | su/buchenblatt=(le hêtre)'),
   P('Quelle feuille vient de l\'érable ?', '!feuilleErable=(l\'érable) | su/eichenblatt=(le chêne) | su/buchenblatt=(le hêtre)'),
   P('Quelle feuille a la forme d\'un cœur ?', 'su/lindenblatt=(le tilleul) | su/eichenblatt=(le chêne) | su/kastanienblatt=(le marronnier)'),
-  V(true, 'Le gland est le fruit du chêne.'), V(false, 'Toutes les feuilles d\'arbre ont la même forme.'), V(true, 'On peut reconnaître un arbre à sa feuille.'), V(false, 'On peut manger le marron du marronnier.'));
+  V(true, 'Le gland est le fruit du chêne.'), V(false, 'La feuille du chêne ressemble à une aiguille.'), V(true, 'On peut reconnaître un arbre à sa feuille.'), V(false, 'On peut manger le marron du marronnier.'));
 add('G1-754',
   Q('Que porte le sapin sur ses branches ?', 'des aiguilles | des feuilles larges | des roses'),
   P('Quel arbre a des feuilles larges et plates ?', 'su/ek=(le chêne) | su/tall=(le pin) | su/tanne=(le sapin)'),
   Q('Quel arbre est un conifère ?', 'le pin | le chêne | le marronnier'),
   P('Lequel est un cône ?', 'camping/pinecone=(la pomme de pin) | su/kastanie=(le marron) | breakfast/apple=(la pomme)'),
-  V(true, 'Le chêne perd ses feuilles en automne.'), V(false, 'Le sapin perd toutes ses aiguilles en automne.'), V(true, 'Les graines du pin sont dans la pomme de pin.'), V(false, 'Tous les arbres gardent leurs feuilles en hiver.'));
+  V(true, 'Le chêne perd ses feuilles en automne.'), V(false, 'En hiver, le sapin n\'a plus d\'aiguilles.'), V(true, 'Les graines du pin sont dans la pomme de pin.'), V(false, 'En hiver, le marronnier garde ses feuilles.'));
 add('G1-769',
   P('Lequel est un champignon ?', 'su/karljohan=(le champignon) | su/notter=(la noix) | easter/flower=(la fleur)'),
   P('Tu trouves un champignon. Que fais-tu ?', 'k:berattar=je le dis à un adulte | body parts/hand=je le touche | body parts/mouth=je le goûte'),
@@ -81,7 +81,7 @@ add('G1-202',
   P('Qui vit dans la forêt ?', 'forest creatures/squirrel=(l\'écureuil) | ocean life/whale=(la baleine) | ocean life/crab=(le crabe)'),
   P('Qui ne vit pas dans la mer ?', 'forest creatures/hedgehog=(le hérisson) | ocean life/octopus=(la pieuvre) | ocean life/shark=(le requin)'),
   P('Qui vit sous la terre ?', 'forest creatures/earthworm=(le ver de terre) | farm animals/horse=(le cheval) | ocean life/fish=(le poisson)'),
-  V(true, 'La grenouille vit près de la mare.'), V(false, 'La baleine vit dans la rivière.'), V(true, 'Un animal trouve à manger là où il vit.'), V(false, 'Tous les oiseaux vivent dans la forêt.'));
+  V(true, 'La grenouille vit près de la mare.'), V(false, 'La baleine vit dans la rivière.'), V(true, 'Un animal trouve à manger là où il vit.'), V(false, 'Le canard vit au fond d\'un terrier.'));
 
 /* 3 vivant ou non vivant (semaines 9 à 11) */
 add('K-201',
@@ -101,7 +101,7 @@ add('G1-072',
   P('Lequel vient d\'une plante ?', 'miscellaneous/leaf=(la feuille) | !coquille=(la coquille) | easter/feather=(la plume)'),
   P('Lequel n\'a jamais été vivant ?', '!sable=(le sable) | miscellaneous/leaf=(la feuille tombée) | spring/grass=(l\'herbe)'),
   P('Lequel a été fabriqué par un animal ?', '!toile=(la toile d\'araignée) | !nuage=(le nuage) | camping/rock=(le rocher)'),
-  V(true, 'Le miel est fait par les abeilles.'), V(false, 'Le nid pousse tout seul dans l\'arbre.'), V(true, 'Une coquille vide a été faite par un escargot.'), V(false, 'Le pull de laine est vivant, puisqu\'il vient du mouton.'));
+  V(true, 'Le vrai miel vient toujours des abeilles.'), V(false, 'Le nid pousse tout seul dans l\'arbre.'), V(true, 'Une coquille vide a été faite par un escargot.'), V(false, 'Le pull de laine est vivant, puisqu\'il vient du mouton.'));
 add('G1-751',
   P('Qui donne la laine ?', 'farm animals/sheep=(le mouton) | farm animals/pig=(le cochon) | farm animals/horse=(le cheval)'),
   P('Qui donne les œufs ?', 'farm animals/hen=(la poule) | farm animals/cow=(la vache) | farm animals/dog=(le chien)'),
@@ -117,7 +117,7 @@ add('G2-902',
   P('Quel thermomètre montre 10 °C ?', 'th:10=(10 °C) | th:0=(0 °C) | th:20=(20 °C)'),
   V(true, 'Quand il fait plus chaud, le liquide monte.'), V(false, 'À 30 °C, il faut mettre un manteau.'), V(true, 'L\'eau gèle à 0 °C.'), V(false, 'Quand il fait très froid, le liquide monte.'));
 add('G1-073',
-  V(true, 'On lit le thermomètre chaque jour au même endroit.'), V(false, 'On met le thermomètre en plein soleil.'), V(true, 'On écrit la température dans le tableau.'), V(false, 'On lit le thermomètre chaque jour à une heure différente.'),
+  V(true, 'On lit le thermomètre chaque jour au même endroit.'), V(false, 'On met le thermomètre en plein soleil.'), V(true, 'On écrit la température tous les jours dans le tableau.'), V(false, 'On lit le thermomètre chaque jour à une heure différente.'),
   P('Ce thermomètre est au soleil. Où faut-il le mettre ?', '!preau=(à l\'ombre, sous le préau) | !radiateur=(sur le radiateur)', 'th:35'),
   P('Lundi 5 °C, mardi 10 °C : quel thermomètre pour mardi ?', 'th:10=(10 °C) | th:5=(5 °C) | th:0=(0 °C)'),
   P('Avec quoi mesure-t-on la température ?', 'weather/thermometer=(le thermomètre) | !montre=(la montre) | classroom/ruler=(la règle)'),
@@ -147,7 +147,7 @@ add('G1-075',
   P('Lequel est petit et lourd ?', '!petanque=la boule | !essuietout=l\'essuie-tout | !baudruche=le ballon'),
   Q('Comment savoir lequel est le plus lourd ?', 'avec une balance | avec une règle | avec une montre'),
   Q('Une plume et une pomme : laquelle est la plus légère ?', 'la plume | la pomme'),
-  V(true, 'Un objet peut être grand et léger.'), V(false, 'Le plus gros est toujours le plus lourd.'), V(true, 'Un petit objet peut être plus lourd qu\'un grand objet.'), V(false, 'Deux objets de même taille ont toujours la même masse.'));
+  V(true, 'Un objet peut être grand et léger.'), V(false, 'Un gros ballon de plage est plus lourd qu\'une boule de pétanque.'), V(true, 'Un petit objet peut être plus lourd qu\'un grand objet.'), V(false, 'Une boule en mousse est aussi lourde qu\'une pierre de même taille.'));
 add('G1-911',
   P('Sur quelle balance les deux objets ont-ils la même masse ?', 'bal:e=(la balance en équilibre) | bal:l=(la balance qui penche du côté du cube) | bal:r=(la balance qui penche du côté de la balle)'),
   P('Sur quelle balance la balle est-elle plus lourde que le cube ?', 'bal:r=(la balance qui penche du côté de la balle) | bal:e=(la balance en équilibre) | bal:l=(la balance qui penche du côté du cube)'),
@@ -173,7 +173,7 @@ add('G1-076',
   P('Lequel est un objet technique ?', 'tools/hammer=le marteau | camping/pinecone=la pomme de pin | !baton=la branche'),
   Q('À quoi sert un parapluie ?', 'à rester au sec | à voir la nuit | à couper du pain', 'accessories/umbrella'),
   Q('Qui a fabriqué la clé ?', 'des humains | un animal | la nature', 'around the house/key'),
-  V(true, 'Un objet technique a été pensé pour servir à quelque chose.'), V(false, 'Un caillou trouvé par terre est un objet technique.'), V(true, 'La brosse à dents est un objet technique.'), V(false, 'Un objet technique a toujours une pile.'));
+  V(true, 'Tous les objets techniques ont été pensés pour servir à quelque chose.'), V(false, 'Un caillou trouvé par terre est un objet technique.'), V(true, 'La brosse à dents est un objet technique.'), V(false, 'Un objet technique a toujours une pile.'));
 add('G1-364',
   P('Lequel est en métal ?', 'around the house/key=la clé | around the house/pillow=l\'oreiller | classroom/book=le livre'),
   P('Lequel est en laine ?', 'winter/sweater=le pull | kitchen tools/glass=le verre | tools/nail=le clou'),
@@ -217,13 +217,13 @@ add('G1-763',
   P('Que récolte-t-on en hiver, dans les champs d\'ici ?', 'vegetables/leek=le poireau | vegetables/tomato=la tomate | fruits/cherry=la cerise'),
   P('Que récolte-t-on au printemps ?', 'vegetables/asparagus=l\'asperge | vegetables/eggplant=l\'aubergine | At the Supermarket/grapes=le raisin'),
   Q('Que lit-on sur l\'étiquette du marché ?', 'le pays d\'origine | l\'heure du repas | le nom du client'),
-  V(true, 'La citrouille se récolte en automne.'), V(false, 'Les cerises d\'ici sont mûres en janvier.'), V(true, 'Une fraise de janvier a poussé loin d\'ici ou sous serre.'), V(false, 'Toutes les saisons donnent les mêmes légumes.'));
+  V(true, 'La citrouille se récolte en automne.'), V(false, 'Les cerises d\'ici sont mûres en janvier.'), V(true, 'Une fraise de janvier a poussé loin d\'ici ou sous serre.'), V(false, 'Le potager donne les mêmes légumes en été et en hiver.'));
 add('G1-954',
   P('Quelle boisson choisit-on le plus souvent ?', '!eau=l\'eau | At the Supermarket/soda=le soda | !jusraisin=le jus'),
   P('Tu as du pain, du fromage et de l\'eau. Qu\'ajoutes-tu pour varier ton goûter ?', 'fruits/pear=(la poire) | bakery/baguette=(la baguette) | At the Supermarket/cheese=(le fromage)'),
   Q('Que veut dire « varier » son goûter ?', 'changer d\'aliments | manger très vite | manger plus'),
   Q('Lequel de ces goûters est varié ?', 'pain, lait et pomme | biscuits et bonbons | trois pommes'),
-  V(true, 'On peut manger un gâteau de temps en temps.'), V(false, 'Un bon goûter est le même tous les jours.'), V(true, 'Quand on a soif, on boit de l\'eau.'), V(false, 'Il faut finir quatre aliments à chaque goûter.'));
+  V(true, 'On peut manger un gâteau de temps en temps.'), V(false, 'Un bon goûter est le même tous les jours.'), V(true, 'Quand on a soif, on boit de l\'eau.'), V(false, 'Le goûter remplace le repas du soir.'));
 add('G1-834',
   Q('Mon camarade est allergique. Il respire mal. Que fais-tu ?', 'j\'appelle un adulte | je lui donne à boire | j\'attends un peu'),
   Q('Mon camarade est allergique. Puis-je partager mon gâteau ?', 'je demande d\'abord | oui, un petit bout | oui, s\'il le veut'),
@@ -255,7 +255,7 @@ add('G1-641',
   P('Laquelle est une plante adulte ?', 'flowers/sunflower=(le tournesol en fleur) | !petitTournesol=(le petit tournesol) | !pousse2=(le petit pois de deux feuilles)'),
   Q('Qu\'est-ce qui montre que la plante est adulte ?', 'elle a des fleurs | elle est verte | elle a une tige'),
   Q('Avec quoi mesure-t-on la plante ?', 'une règle | un thermomètre | une balance'),
-  V(true, 'Le petit tournesol deviendra très grand.'), V(false, 'Une petite plante est toujours une jeune plante.'), V(true, 'Une jeune plante n\'a pas encore de fruits.'), V(false, 'Le jeune haricot a déjà des gousses.'));
+  V(true, 'Le petit tournesol deviendra très grand.'), V(false, 'Un vieux chêne et une vieille pâquerette ont la même taille.'), V(true, 'Une jeune plante n\'a pas encore de fruits.'), V(false, 'Le jeune haricot a déjà des gousses.'));
 
 /* 9 les animaux (semaines 27 à 32) */
 add('G1-201',
@@ -307,7 +307,7 @@ add('G1-365',
   P('Lequel peut-on recycler avec les papiers ?', '!papier=la feuille | !trognon=le trognon | !mouchoir=le mouchoir sale'),
   Q('Quel est le meilleur déchet ?', 'celui qu\'on ne fait pas | celui qu\'on jette par terre | le plus petit'),
   Q('Qui porte le verre cassé ?', 'l\'adulte | le plus grand élève | personne'),
-  V(true, 'Une gourde évite de jeter des bouteilles.'), V(false, 'Un mouchoir sale va avec les papiers.'), V(true, 'Le verre peut être fondu et servir encore.'), V(false, 'On trie de la même façon dans toutes les communes.'));
+  V(true, 'Une gourde évite de jeter des bouteilles.'), V(false, 'Un mouchoir sale va avec les papiers.'), V(true, 'Le verre peut être fondu et servir encore.'), V(false, 'Une bouteille en verre va avec les restes de repas.'));
 add('G2-694',
   P('Où gaspille-t-on de l\'eau ?', 'k:kranrinner=(le robinet coule) | su/wasserhahn-zudrehen=(je ferme le robinet)'),
   Q('Quel geste économise la lumière ?', 'j\'éteins en sortant | je laisse allumé | j\'allume deux lampes'),
@@ -319,7 +319,7 @@ add('G2-695',
   Q('Quelle idée la classe peut-elle réaliser ?', 'planter des fleurs | construire une piscine | refaire toute l\'école'),
   P('Que peut-on installer pour les plantes de la cour ?', '!bacfleurs=le bac à fleurs | !parking=le parking | !bacpiles=le bac à piles'),
   P('Où va la peau de banane ?', '!composteur=le composteur | !bacfleurs=le bac à fleurs | !bacpiles=le bac à piles'),
-  V(true, 'Chaque élève a une voix quand on vote.'), V(false, 'On vote toujours pour son meilleur ami.'), V(true, 'Prendre soin de la cour, c\'est l\'affaire de tous.'), V(false, 'La cour appartient aux plus grands.'));
+  V(true, 'Chaque élève a une voix quand on vote.'), V(false, 'Voter, c\'est crier plus fort que les autres.'), V(true, 'Prendre soin de la cour, c\'est l\'affaire de tous.'), V(false, 'La cour appartient aux plus grands.'));
 require('./_fr-world-1-checks-data-soc.js')({ add, V, P, Q });
 
 /* ================================================================ the parts the teacher watches */

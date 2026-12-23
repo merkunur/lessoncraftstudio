@@ -22,10 +22,10 @@
    "metaDescription": "Kompetansemålene i matematikk etter 2. og 3. trinn i LK20: hvor mange av målene øktene våre dekker, og alle økter og arbeidsark ordnet etter emne.",
    "counts": {
     "objectives": 27,
-    "taught": 24,
+    "taught": 27,
     "near": 0,
     "open": 0,
-    "lessons": 157,
+    "lessons": 162,
     "parts": 2,
     "partsTaught": 2
    },
@@ -40,7 +40,7 @@
        "state": "taught",
        "counts": {
         "objectives": 15,
-        "taught": 14
+        "taught": 15
        },
        "units": [
         {
@@ -166,6 +166,10 @@
           {
            "n": 7,
            "title": "Dagens tall"
+          },
+          {
+           "n": 9,
+           "title": "Tall rundt oss: natur, lek, musikk og eventyr"
           }
          ]
         },
@@ -801,7 +805,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 10
+        "taught": 12
        },
        "units": [
         {
@@ -861,6 +865,10 @@
           {
            "n": 7,
            "title": "Tierovergang: blandet øving"
+          },
+          {
+           "n": 8,
+           "title": "Sjekk svaret med motsatt regneart"
           }
          ]
         },
@@ -926,6 +934,10 @@
           {
            "n": 7,
            "title": "Del opp et vanskelig gangestykke"
+          },
+          {
+           "n": 8,
+           "title": "Dobling og halvering med tosifrede tall"
           }
          ]
         },
@@ -991,6 +1003,21 @@
           {
            "n": 6,
            "title": "Samme omkrets, nytt areal"
+          }
+         ]
+        },
+        {
+         "unit": "vinkler-symmetri-og-koordinater-3-trinn",
+         "unitTitle": "Vinkler, symmetri og koordinater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Koordinatsystemet: punkter med to tall"
+          },
+          {
+           "n": 7,
+           "title": "Skattejakt: regler og instruksjoner i et koordinatspill"
           }
          ]
         }
@@ -3462,7 +3489,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 93,
+    "lessons": 94,
     "parts": 1,
     "partsTaught": 1
    },
@@ -3989,6 +4016,10 @@
           {
            "n": 4,
            "title": "Labyrint: finn veien fram"
+          },
+          {
+           "n": 5,
+           "title": "Hva skal stå i den tomme ruta?"
           }
          ]
         }

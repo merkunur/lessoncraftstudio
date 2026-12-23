@@ -6681,6 +6681,44 @@
    ],
    "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page."
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.21.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up."
+  },
   "K:emergency-numbers": {
    "rows": [
     {
@@ -6693,6 +6731,49 @@
     }
    ],
    "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say."
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what belongs to lessons and what to the after-school programme and puts the school day in order. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.9.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.1.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours what it looks forward to and what it wonders about, and draws a question or a greeting for the school. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

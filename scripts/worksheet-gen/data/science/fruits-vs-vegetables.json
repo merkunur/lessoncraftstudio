@@ -26,7 +26,7 @@
         "fr": "Légumes",
         "it": "Verdura",
         "pt": "Legumes e Verduras",
-        "nl": "Groenten",
+        "nl": "Groente",
         "sv": "Grönsaker",
         "da": "Grøntsager",
         "no": "Grønnsaker",
@@ -95,7 +95,11 @@
     {
       "theme": "vegetables",
       "noun": "potato",
-      "bin": "vegetables"
+      "bin": "vegetables",
+      "retired": [
+        "nl"
+      ],
+      "retiredWhy": "2026-12-23 nl-defects review: in the Schijf van Vijf the potato stands with bread, pasta and rice, not with the vegetables"
     },
     {
       "theme": "vegetables",

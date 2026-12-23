@@ -101,13 +101,14 @@ const RETIRED_PICTURES = new Set(['activities/picnic']);
 const retiredPicture = (theme, noun) => RETIRED_PICTURES.has((String(theme) + '/' + String(noun)).toLowerCase()) && !require('../lib/colour-art.js').redrawn(theme, noun);
 /** All nouns of a theme that resolve to a vocab key (label-safe), retired drawings left out. */
 // (sv-fr-defects-3, 2026-12-23) no crab, fish, camel, antelope, yak or unicorn on a farm page: the types that take their pictures from here and
-// print no word beside them. The types with words leave them out through OFF_THEME in lib/b2-common.js. Pages only, not the makers.
+// print no word beside them. The types with words leave them out through OFF_THEME in lib/b2-common.js. The makers follow with their next release
+// (parity: the browser build draws what Node draws).
 const NOT_ON_A_FARM = new Set(['antelope', 'camel', 'crab', 'fish', 'unicorn', 'yak']);
 const FARM_LOCALES = new Set(['sv', 'fr', 'de', 'en']);
 function labelSafeNouns(theme) {
   const t = themeEntry(theme);
   const C = require('../lib/colour-art.js');
-  const farm = theme === 'farm animals bw' && platform.kind === 'node' && FARM_LOCALES.has((C.ctxNow() || {}).loc);
+  const farm = theme === 'farm animals bw' && FARM_LOCALES.has((C.ctxNow() || {}).loc);
   return Object.entries(t.nouns)
     .filter(([noun]) => !(farm && NOT_ON_A_FARM.has(noun)))
     .filter(([noun, v]) => v.vocabKey && !retiredPicture(theme, noun) && !(v.overlay && C.unread(theme, noun)))
@@ -119,6 +120,7 @@ function sourceFile(theme, noun) {
   const entry = themeEntry(theme).nouns[noun];
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
   const lp = require('../lib/colour-art.js').localPicture(theme, noun);   // (a language's own picture, lib/colour-art.js LOC_PICTURES)
+  if (lp && lp.page && platform.kind !== 'node') return overlayPath(lp.theme, lp.noun, lp.file);
   if (lp) return lp.page ? path.join(CACHE, 'overlay', 'themes', lp.theme, lp.file) : sourceFile(lp.theme, lp.noun);
   if (entry.overlay && platform.kind === 'node') return path.join(CACHE, 'overlay', 'themes', theme, entry.files[0]);
   if (entry.overlay) return overlayPath(theme, noun, entry.files[0]);
@@ -188,4 +190,4 @@ function labelsForKey(vocabKey, locale) {
   return (v && v[locale]) || null;
 }
 
-module.exports = { manifest, themeEntry, labelSafeNouns, fileUri, sourceFile, labels, labelsForKey, retiredPicture, RETIRED_PICTURES, WRONG_PICTURES, RENAMED_PICTURES };
+module.exports = { manifest, themeEntry, labelSafeNouns, fileUri, sourceFile, overlayPath, labels, labelsForKey, retiredPicture, RETIRED_PICTURES, WRONG_PICTURES, RENAMED_PICTURES };

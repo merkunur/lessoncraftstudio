@@ -9,12 +9,12 @@
 const L = (en, rest = {}) => ({ en, ...rest });
 const LS = {
   base: { title: L('Picture Tracing: {NAME}'), printTitle: L('{NAME}'), instruction: L('Trace every dashed line to finish the picture.') },
-  'first-tracing': { title: L('My First Tracing: {NAME}'), instruction: L('Start at the dot. Trace the big picture slowly, all the way round.') },
+  'first-tracing': { title: L('My First Tracing: {NAME}'), instruction: L('Start at the dot. Trace the big picture slowly, all the way around.') },
   'look-then-trace': { title: L('Look, Then Trace: {NAME}'), instruction: L('Look at each picture in a frame. Then trace the same picture next to it.') },
-  'round-and-round': { title: L('Round Pictures to Trace: {NAME}'), instruction: L('Start at each dot and trace round and round, like the letter o.') },
+  'round-and-round': { title: L('Round Pictures to Trace: {NAME}'), instruction: L('Start at each dot and trace around and around, like the letter o.') },
   'straight-lines': { title: L('Straight-Line Tracing: {NAME}'), instruction: L('Look at the arrow above each column. Trace one column at a time: down, then across, then slanted.') },
   zigzags: { title: L('Zigzag Picture Tracing: {NAME}'), printTitle: L('{NAME}'), instruction: L('Trace the whole picture. Stop at every tip of the zigzags.') },
-  curls: { title: L('Spirals and Loops to Trace: {NAME}'), printTitle: L('{NAME}'), instruction: L('Trace the spirals and loops round and round.') },
+  curls: { title: L('Spirals and Loops to Trace: {NAME}'), printTitle: L('{NAME}'), instruction: L('Trace the spirals and loops around and around.') },
   'trace-and-color': { title: L('Trace and Color: {NAME}'), printTitle: L('{NAME}'), instruction: L('Trace the whole picture. Then color it in any colors you like.') },
   'where-to-start': { title: L('Where Do I Start? {NAME}'), instruction: L('Start at each dot and follow the arrow. Go down the stairs, one picture at a time.') },
   'trace-and-count': { title: L('Trace and Count: {NAME}'), printTitle: L('{NAME}'), instruction: L('Trace the pictures. Count them. Write how many in the box.') },

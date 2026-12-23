@@ -13,7 +13,7 @@ add('G1-082',
   P('Qui apprend à lire aux élèves ?', '!prof=(le professeur) | !entretien=(l\'agent d\'entretien) | !cantine=(le cuisinier)'),
   P('Qui nettoie la classe ?', '!entretien=(l\'agent d\'entretien) | !infirmier=(l\'infirmier) | !directrice=(la directrice)'),
   P('Qui soigne et parle de la santé ?', '!infirmier=(l\'infirmier) | !cantine=(le cuisinier) | !prof=(le professeur)'),
-  V(true, 'On dit bonjour à tous les adultes de l\'école.'), V(false, 'Seule la maîtresse peut m\'aider.'), V(true, 'La directrice ou le directeur s\'occupe de toute l\'école.'), V(false, 'Le cuisinier corrige les cahiers.'));
+  V(true, 'On dit bonjour aux adultes de l\'école.'), V(false, 'Seule la maîtresse peut m\'aider.'), V(true, 'La directrice ou le directeur s\'occupe de toute l\'école.'), V(false, 'Le cuisinier corrige les cahiers.'));
 add('G1-081',
   P('Pour être écouté, que doit faire la classe ?', 'c:handupp=(lever la main et écouter) | k:skrattar=(se moquer) | k:kastar=(jeter un livre)'),
   P('Quel élève respecte les autres ?', 'k:delar=(il partage les feutres) | k:skrattar=(il se moque) | k:river=(il casse la tour)'),
@@ -25,7 +25,7 @@ add('G1-654',
   P('Des livres sont par terre. Que fait-on ?', '!range=(on range) | k:kastar=(on jette) | k:skrattar=(on rit)'),
   P('Un camarade est tombé. Que fait-on ?', 'k:hjalpupp=(on l\'aide) | k:skrattar=(on se moque) | k:tarmossan=(on prend son bonnet)'),
   P('Qui distribue les feuilles ?', '!distribue=(il distribue) | !arrose=(il arrose) | !range=(il range)'),
-  V(true, 'Filles et garçons font tous les services.'), V(false, 'On rend service pour avoir un cadeau.'), V(true, 'Avant d\'aider, je demande : tu veux de l\'aide ?'), V(false, 'Ranger la classe, c\'est seulement le travail de la maîtresse.'));
+  V(true, 'Filles et garçons font tous les services.'), V(false, 'On rend service pour avoir un cadeau.'), V(true, 'Avant d\'aider, je demande toujours : tu veux de l\'aide ?'), V(false, 'Ranger la classe, c\'est seulement le travail de la maîtresse.'));
 add('K-870',
   P('Que fait-on en premier ?', 'P:t1=(je construis) | P:t2=(la tour tombe) | P:t4=(la tour tient)'),
   P('La tour est tombée. Que fait-on ensuite ?', 'P:t3=(je cherche une autre idée) | k:river=(je casse tout)', 'P:t2'),
@@ -55,7 +55,7 @@ add('G1-083',
   P('Dans quelle classe les tables sont-elles en rangées ?', 'pl:Th.R3=(en rangées) | pl:Th.I3=(en îlots)'),
   P('Voici un plan. Trouve le même.', 'pl:Th.Pb.I3=(le même) | pl:Tb.Ph.I3=(tableau et porte changés)', 'pl:Th.Pb.I3'),
   P('Dans quelle classe les tables sont-elles en îlots ?', 'pl:Th.I3=(en îlots) | pl:Th.R2=(en rangées)'),
-  V(true, 'Pour comparer deux plans, on regarde une chose à la fois.'), V(false, 'Toutes les classes ont le même plan.'), V(true, 'Deux classes peuvent avoir la porte au même endroit.'), V(false, 'Quand on change les tables de place, le plan reste juste.'));
+  V(true, 'Pour comparer deux plans, on regarde une chose à la fois.'), V(false, 'Quand on déplace les tables, l\'ancien plan reste juste.'), V(true, 'Deux classes peuvent avoir la porte au même endroit.'), V(false, 'Quand on change les tables de place, le plan reste juste.'));
 add('G1-084',
   P('Où mange-t-on à midi ?', 'P:lunch=(la cantine) | P:bibliotek=(la bibliothèque) | k:tvatta=(les toilettes)'),
   P('Où joue-t-on à la récréation ?', 'k:leker=(la cour) | c:handupp=(la classe) | P:lunch=(la cantine)'),
@@ -73,7 +73,7 @@ add('G1-028',
 add('G1-087',
   P('Où entend-on La Marseillaise ?', '!ceremonie=(à la cérémonie) | k:sover=(au lit) | k:borsta=(devant le lavabo)'),
   P('Que fait-on quand on écoute l\'hymne ?', '!ceremonie=(on se tient droit) | k:springer=(on court) | k:skrattar=(on se moque)'),
-  V(true, 'La Marseillaise est l\'hymne de la France.'), V(false, 'La Marseillaise est une berceuse.'), V(true, 'On entend La Marseillaise avant un match de l\'équipe de France.'), V(false, 'On entend La Marseillaise seulement le 14 juillet.'), V(true, 'Un hymne est le chant d\'un pays.'), V(false, 'Tous les pays ont le même hymne.'));
+  V(true, 'La Marseillaise est l\'hymne de la France.'), V(false, 'La Marseillaise est une berceuse.'), V(true, 'On entend La Marseillaise avant un match de l\'équipe de France.'), V(false, 'On écoute La Marseillaise allongé par terre.'), V(true, 'Un hymne est le chant d\'un pays.'), V(false, 'Tous les pays ont le même hymne.'));
 add('G1-088',
   P('Que fait-on le 11 novembre ?', '!ceremonie=(on se souvient) | !bal=(on danse) | !feuartifice=(on regarde un feu d\'artifice)'),
   P('Que fait-on souvent le 14 juillet ?', '!feuartifice=(un feu d\'artifice) | !hiver=(un bonhomme de neige) | !premierjour=(la rentrée)'),
@@ -131,7 +131,7 @@ add('G1-758',
   P('Quel cartable se voit le mieux dans la lumière des phares ?', '!cartablerefl=(bandes réfléchissantes) | accessories/backpack=(sans bande)'),
   Q('Que fait une bande réfléchissante ?', 'elle renvoie la lumière | elle empêche d\'avoir froid | elle fait du bruit'),
   Q('Quand faut-il surtout être bien vu ?', 'quand il fait sombre | en plein soleil | dans la classe'),
-  V(true, 'Avec un gilet jaune, je regarde quand même avant de traverser.'), V(false, 'La bande réfléchissante s\'allume toute seule.'), V(true, 'Le soir en hiver, le conducteur voit mal un manteau noir.'), V(false, 'Le noir est la couleur qui se voit le mieux la nuit.'));
+  V(true, 'Avec un gilet jaune, je regarde quand même avant de traverser.'), V(false, 'La bande réfléchissante fonctionne avec une pile.'), V(true, 'Le soir en hiver, le conducteur voit mal un manteau noir.'), V(false, 'Le noir est la couleur qui se voit le mieux la nuit.'));
 add('G1-384',
   P('Où traverse-t-on ?', 'su/passage-pieton=(sur le passage piéton) | su/kurve=(dans un virage) | su/zwischen-parkenden-autos=(entre deux voitures)'),
   Q('Un panneau rond et rouge veut dire :', 'c\'est interdit | tu peux y aller | voici un parking'),
@@ -143,13 +143,13 @@ add('G1-778',
   Q('Comment garder la trace de ce qu\'on voit ?', 'je fais un trait par chose | je devine | je m\'en souviens'),
   Q('Où marche-t-on ?', 'sur le trottoir | sur la route | entre les voitures'),
   Q('Deux groupes n\'ont pas le même nombre d\'arbres. Que fait-on ?', 'on recompte ensemble | on prend le plus grand | on efface tout'),
-  V(true, 'Un lampadaire éclaire la rue le soir.'), V(false, 'On peut compter deux fois le même banc.'), V(true, 'Pendant la promenade, on reste avec le groupe.'), V(false, 'Toutes les rues ont le même nombre d\'arbres.'));
+  V(true, 'Un lampadaire éclaire la rue le soir.'), V(false, 'On peut compter deux fois le même banc.'), V(true, 'Pendant la promenade, on reste toujours avec le groupe.'), V(false, 'Toutes les rues ont le même nombre d\'arbres.'));
 add('G1-959',
   P('Où emprunte-t-on des livres ?', '!mediatheque=(la médiathèque) | !gare=(la gare) | !stade=(le stade)'),
   P('Où prend-on le train ?', '!gare=(la gare) | !poste=(la poste) | !caserne=(la caserne)'),
   P('Où achète-t-on du pain ?', '!boulangerie=(la boulangerie) | !poste=(la poste) | !mairie=(la mairie)'),
   P('D\'où partent les pompiers ?', '!caserne=(la caserne) | !gare=(la gare) | !mediatheque=(la médiathèque)'),
-  V(true, 'Le maire travaille à la mairie.'), V(false, 'À la médiathèque, on garde les livres pour toujours.'), V(true, 'On envoie un colis à la poste.'), V(false, 'Toutes les communes ont une gare.'));
+  V(true, 'Le maire travaille à la mairie.'), V(false, 'À la médiathèque, on garde les livres pour toujours.'), V(true, 'On envoie un colis à la poste.'), V(false, 'On prend le train à la mairie.'));
 add('G1-777',
   P('Quel repère sera encore là demain ?', '!mairie=la mairie | vehicles/truck=le camion | farm animals/dog=le chien'),
   P('Quel repère sera encore là demain ?', 'su/ek=le grand arbre | toys/bicycle=le vélo | farm animals/cat=le chat'),
@@ -169,13 +169,13 @@ add('G1-802',
   P('Quel moment vient en dernier ?', '!grand=être adulte | su/los-tand=la dent tombée | !premierspas=les premiers pas'),
   Q('Sur la frise, de quel côté est le début ?', 'à gauche | à droite | au milieu'),
   Q('Qu\'est-ce qui arrive vers six ans ?', 'on perd une dent | on apprend à marcher | on boit le premier biberon', 'su/los-tand'),
-  V(true, 'Je suis né avant d\'entrer à l\'école.'), V(false, 'On apprend à lire avant d\'apprendre à marcher.'), V(true, 'La frise montre le temps qui passe.'), V(false, 'Tous les enfants marchent au même âge.'));
+  V(true, 'Je suis né avant d\'entrer à l\'école.'), V(false, 'On apprend à lire avant d\'apprendre à marcher.'), V(true, 'La frise montre le temps qui passe.'), V(false, 'Un bébé marche dès le jour de sa naissance.'));
 add('G1-093',
   P('Quelle famille a deux mamans ?', 'f:tvamammor=(deux mamans) | f:tvapappor=(deux papas) | f:pappa=(un papa)'),
   P('Quelle famille a deux papas ?', 'f:tvapappor=(deux papas) | f:pappa=(un papa) | f:tvamammor=(deux mamans)'),
   Q('Lou a deux maisons. Pourquoi ?', 'ses parents vivent séparés | sa maison est trop petite | elle change de classe', 'f:tvahem'),
   Q('Qu\'ont en commun toutes les familles ?', 'on prend soin les uns des autres | on porte le même prénom | on est quatre'),
-  V(true, 'Un enfant peut vivre avec ses grands-parents.'), V(false, 'Une vraie famille a toujours deux enfants.'), V(true, 'Il existe des familles très différentes.'), V(false, 'On peut se moquer de la famille d\'un camarade.'));
+  V(true, 'Un enfant peut vivre avec ses grands-parents.'), V(false, 'Une maman et son fils, ce n\'est pas une famille.'), V(true, 'Il existe des familles très différentes.'), V(false, 'On peut se moquer de la famille d\'un camarade.'));
 add('G1-385',
   P('Qui est de la plus ancienne génération ?', 'fam:elder.f=(la grand-mère) | fam:adult.f=(la mère) | fam:child.f=(la fille)'),
   P('Qui est de la génération des enfants ?', 'fam:child.m=(le fils) | fam:adult.m=(le père) | fam:elder.m=(le grand-père)'),
@@ -201,13 +201,13 @@ add('G1-835',
   Q('Je suis très en colère. Que fais-je d\'abord ?', 'je m\'arrête | je crie plus fort | je casse un objet'),
   Q('Un souci dure plusieurs jours. Que fais-je ?', 'j\'en parle à un adulte | je le garde pour moi | je me fâche'),
   P('Quel dessin montre quelqu\'un qui dit ce qu\'il ressent ?', 'k:berattar=(il parle) | k:sover=(il dort) | k:river=(il casse)'),
-  V(true, 'Une émotion très forte finit par redescendre.'), V(false, 'Se calmer, c\'est cacher ce qu\'on ressent.'), V(true, 'Souffler lentement aide le corps à se calmer.'), V(false, 'Seuls les petits ont des émotions fortes.'));
+  V(true, 'Une émotion très forte finit par redescendre.'), V(false, 'Se calmer, c\'est cacher ce qu\'on ressent.'), V(true, 'Souffler lentement aide le corps à se calmer.'), V(false, 'Les adultes n\'ont pas d\'émotions.'));
 add('G1-836',
   P('Que fait-on en premier après une dispute ?', 'k:b3=(on se parle) | k:b6=(chacun son tour)', 'k:b1'),
   Q('Deux enfants veulent la même balançoire. Quelle idée va aux deux ?', 'chacun son tour | le plus grand la garde | le premier la garde', 'k:b1'),
   Q('J\'ai fait tomber sa tour. Comment réparer ?', 'je la reconstruis avec lui | je m\'en vais | je dis que c\'est lui'),
   Q('Quelle phrase aide à faire la paix ?', 'Et toi, que voulais-tu ? | C\'est ta faute ! | Je ne joue plus jamais !'),
-  V(true, 'Des amis peuvent se disputer et se réconcilier.'), V(false, 'Il faut toujours faire un câlin après une dispute.'), V(true, 'Si on me frappe, j\'appelle un adulte.'), V(false, 'Celui qui crie le plus fort a raison.'));
+  V(true, 'Des amis peuvent se disputer et se réconcilier.'), V(false, 'Après une dispute, un câlin est obligatoire.'), V(true, 'Si on me frappe, j\'appelle un adulte.'), V(false, 'Celui qui crie le plus fort a raison.'));
 
 /* 8 les saisons et le temps qui passe (semaines 24 à 26) */
 add('G1-323',
@@ -271,7 +271,7 @@ add('G1-651',
   Q('Quel est le numéro pour les enfants en danger ?', 'le 119 | le 91 | le 19'),
   Q('Le premier adulte ne m\'écoute pas. Que fais-je ?', 'j\'en parle à un autre | je garde tout pour moi | j\'oublie'),
   Q('Il dit non à mon câlin. Que fais-je ?', 'je respecte son non | je le fais quand même | je me fâche', 'k:kittlanej'),
-  V(true, 'Si quelqu\'un me fait mal, ce n\'est pas ma faute.'), V(false, 'Il faut toujours obéir à un adulte, même s\'il me fait mal.'), V(true, 'J\'ai le droit de demander de l\'aide.'), V(false, 'On est obligé de faire la bise.'));
+  V(true, 'Si quelqu\'un me fait mal, ce n\'est pas ma faute.'), V(false, 'Un adulte a le droit de me faire mal.'), V(true, 'J\'ai toujours le droit de demander de l\'aide.'), V(false, 'On est obligé de faire la bise.'));
 
 /* 10 le monde (semaines 31 à 36) */
 add('G1-098',

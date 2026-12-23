@@ -27,21 +27,24 @@ module.exports = {
     },
   },
 
-  build({ theme, difficulty }, ctx) {
+  build({ theme, difficulty, locale }, ctx) {
     const d = this.difficulty[difficulty];
     const rng = ctx.rng;
     const nouns = slot.pictures(ctx, rng.sample(labelSafeNouns(theme), d.rows), labelSafeNouns(theme), theme);
     const cards = [];
     const truth = [];
+    const stageW = locale === 'de' ? 158 : 190;   // the German words take more room than + and =
     for (let i = 0; i < d.rows; i++) {
       // the TOTAL first, evenly over 2 … maxTotal, then the split: a first and b "up to the max" made the top total the
       // commonest answer (task 4 settings-space, 2026-11-01)
       const total = rng.int(2, d.maxTotal);
       const a = rng.int(1, total - 1);
       const b = total - a;
-      const fitA = fitIcons({ n: a, stageW: 190, stageH: 120, maxPx: 50, gapX: 6, gapY: 5 });
-      const fitB = fitIcons({ n: b, stageW: 190, stageH: 120, maxPx: 50, gapX: 6, gapY: 5 });
-      const op = (ch) => `<span style="font-family:'Baloo 2';font-weight:700;font-size:34px;color:#146B5E">${ch}</span>`;
+      const fitA = fitIcons({ n: a, stageW, stageH: 120, maxPx: 50, gapX: 6, gapY: 5 });
+      const fitB = fitIcons({ n: b, stageW, stageH: 120, maxPx: 50, gapX: 6, gapY: 5 });
+      // German Vorschule: no plus and equals signs before school, the words stand in their place (queue 2026-12-20)
+      const DE = locale === 'de' ? { '+': 'und', '=': 'zusammen' } : null;
+      const op = (ch) => `<span style="font-family:'Baloo 2';font-weight:700;font-size:${DE ? 20 : 34}px;color:#146B5E">${DE ? DE[ch] : ch}</span>`;
       cards.push(
         `<div class="ws-card-stage" style="gap:14px" data-lcs-a="${a}" data-lcs-b="${b}">` +
         `<div class="ws-subgroup" data-lcs-part="a">` +

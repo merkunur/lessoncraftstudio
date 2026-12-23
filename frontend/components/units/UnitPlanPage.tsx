@@ -13,7 +13,7 @@ import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, UnitPlan, UnitUi, fill, gradeTexts, planFile, planLessonTitle, planRows, preschoolTexts } from '@/lib/units';
+import { THEME_SUBJECT, UnitPlan, UnitUi, fill, gradeTexts, planFile, planLessonTitle, planRows, preschoolTexts, standardName } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
 import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
@@ -98,8 +98,8 @@ export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale
                   </ol>
                   {r.standards.length ? (
                     <p className="un-plan-standards">
-                      <span className="un-plan-standards-name">{[ui.planColStandards, plan.framework].filter(Boolean).join(', ')}{colon(locale)}</span>{' '}
-                      {r.standards.join(', ')}
+                      <span className="un-plan-standards-name">{[ui.planColStandards, plan.framework && standardName(plan.framework)].filter(Boolean).join(', ')}{colon(locale)}</span>{' '}
+                      {r.standards.join(r.standards.some((x) => x.includes(',')) ? '; ' : ', ')}
                     </p>
                   ) : null}
                 </div>

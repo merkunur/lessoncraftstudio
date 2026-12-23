@@ -1276,12 +1276,12 @@
       "instruction": "Les hvert ord øverst og skriv det på en rad i muren som står på roten til ordet."
     },
     "picture-family": {
-      "title": "Rotord med bilder: ring rundt riktig ord",
-      "instruction": "Si hva hvert bilde viser, og ring rundt det ene ordet ovenfor som er laget av ordet for bildet."
+      "title": "Rotord med bilder: sett ring rundt riktig ord",
+      "instruction": "Si hva hvert bilde viser, og sett ring rundt det ene ordet ovenfor som er laget av ordet for bildet."
     },
     "root-word": {
       "title": "Finn rotordet",
-      "instruction": "Ring rundt delen som de tre ordene har felles, og skriv den samme delen i den tomme steinen."
+      "instruction": "Sett ring rundt den delen som de tre ordene har felles, og skriv den samme delen i den tomme steinen."
     },
     "prefix-key": {
       "title": "Forstavelsene gjen-, mis- og over-: velg etter betydning",

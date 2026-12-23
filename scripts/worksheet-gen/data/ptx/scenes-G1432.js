@@ -64,7 +64,7 @@ const SCENES = [
   copy('old-town', 3, 'The Old Town Book', 'travel and holiday bw/museum', ['classroom bw/bell', 'furniture bw/stool', 'furniture bw/cabinet']),
   copy('dressing-room', 3, 'The Dressing Room Book', 'furniture bw/vanity_table', ['home bw/chandelier', 'objects bw/jacket', 'beach bw/sunglasses']),
   copy('grandma', 3, 'Grandma’s Book', 'furniture bw/dresser_2', ['apparel bw/babys_onesie', 'home bw 2/fan', 'apparel bw/scarf_2']),
-  copy('little-theatre', 3, 'The Little Theatre Book', 'travel and holiday bw/stage', ['toys bw/teddy_bear', 'household bw/lamp', 'toys bw 2/kite']),
+  copy('little-theatre', 3, 'The Little Theater Book', 'travel and holiday bw/stage', ['toys bw/teddy_bear', 'household bw/lamp', 'toys bw 2/kite']),
 ];
 if (ERR.length) throw new Error(ERR.join(' | '));
 module.exports = { SCENES, MAXD };

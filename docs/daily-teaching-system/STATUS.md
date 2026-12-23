@@ -93,8 +93,8 @@ Prepared work in lcs-stage-d/stage-f: none
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
 | Units (live, by subject) | literacy 61, math 38, thinking 4, science 14, social 18, theme 38 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 173 of 203 units, 1089 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 200/375, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 166 of 210 objectives taught or ruled out in 7 frameworks | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 173 of 203 units, 1096 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 200/375 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 171 of 210 objectives taught or ruled out in 7 frameworks | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 135 of 135 | ✅ |
 | Checks of the year | math 12, literacy 12, science 6, social 6 | ✅ |
 | Placement checks | 9 | ✅ |
@@ -112,14 +112,14 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 67, math 45, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 116 of 203 units, 743 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 259 of 620 objectives taught or ruled out in 4 frameworks; no units: kerndoelen-2006-orientatie | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 116 of 116 | ✅ |
-| Checks of the year | math 12, literacy 12 | ✅ |
+| Units (live, by subject) | literacy 67, math 45, thinking 4, science 20, social 19, theme 40 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 195 of 203 units, 1207 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 232/375 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 515 of 620 objectives taught or ruled out in 4 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 155 of 155 | ✅ |
+| Checks of the year | math 12, literacy 12, science 5, social 5 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | math 172, literacy 172 | ✅ |
-| Checklist / curriculum pages | 4 live; owed by the taught subjects: none | ✅ |
+| Sub plans (Vertretung etc.) | math 172, literacy 172, science 86, social 86 | ✅ |
+| Checklist / curriculum pages | 5 live; owed by the taught subjects: none | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 2 gaps: year 2. | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

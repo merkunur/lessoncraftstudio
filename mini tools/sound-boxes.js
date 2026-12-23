@@ -33,7 +33,7 @@ var SoundBoxes = {
   /* CURATION FLAG: reviewed per-locale during the tool's native fan-out;
      sv/da/no/fi carry [NSR-FLAG] until a native-speaker pass. */
   strings: {
-    title:        {en:'Sound Boxes',de:'Lautboxen',fr:'Boîtes à sons',it:'Caselle dei suoni',es:'Cajas de sonidos',pt:'Caixas de sons',nl:'Klankdozen',sv:'Ljudrutor',da:'Lydbokse',no:'Lydbokser',fi:'Äännelaatikot'},
+    title:        {en:'Sound Boxes',de:'Lautboxen',fr:'Boîtes à sons',it:'Caselle dei suoni',es:'Cajas de sonidos',pt:'Caixas de sons',nl:'Klankvakjes',sv:'Ljudrutor',da:'Lydbokse',no:'Lydbokser',fi:'Äännelaatikot'},
     instruction:  {en:'Tap the picture to hear the word. Put one chip in a box for each sound.',de:'Tippe auf das Bild und hör dir das Wort an. Lege für jeden Laut ein Plättchen in eine Box.',fr:'Touche l’image pour entendre le mot. Pose un jeton dans une case pour chaque son.',it:'Tocca l’immagine per sentire la parola. Metti un gettone in una casella per ogni suono.',es:'Toca la imagen para escuchar la palabra. Pon una ficha en una caja por cada sonido.',pt:'Toque na imagem para ouvir a palavra. Coloque uma ficha em uma caixa para cada som.',nl:'Tik op het plaatje om het woord te horen. Leg voor elke klank een fiche in een vak.',sv:'Tryck på bilden för att höra ordet. Lägg en bricka i en ruta för varje ljud.',da:'Tryk på billedet for at høre ordet. Læg en brik i en boks for hver lyd.',no:'Trykk på bildet for å høre ordet. Legg en brikke i en boks for hver lyd.',fi:'Napauta kuvaa, niin kuulet sanan. Laita yksi nappula laatikkoon jokaista äännettä kohden.'},
 
     /* settings drawer */
@@ -75,7 +75,7 @@ var SoundBoxes = {
     trioLabel:    {en:'Phonics tools:',de:'Werkzeuge zum Lesenlernen:',fr:'Outils de phonologie :',it:'Strumenti fonologici:',es:'Herramientas de conciencia fonológica:',pt:'Ferramentas de alfabetização:',nl:'Klankhulpjes:',sv:'Ljudverktyg:',da:'Lydværktøjer:',no:'Lydverktøy:',fi:'Äännetyökalut:'},
     siblingBbd:   {en:'Blending Board',de:'Lesemaschine',fr:'Tableau de syllabes',it:'Tabellone delle sillabe',es:'Tablero de sílabas',pt:'Quadro de sílabas',nl:'Klankenbord',sv:'Ljudtavla',da:'Lydtavle',no:'Lydtavle',fi:'Tavutaulu'},
     siblingLtl:   {en:'Letter Tiles',de:'Magnetbuchstaben',fr:'Lettres magnétiques',it:'Lettere magnetiche',es:'Letras magnéticas',pt:'Alfabeto móvel',nl:'Letterdoos',sv:'Magnetbokstäver',da:'Magnetbogstaver',no:'Magnetbokstaver',fi:'Magneettikirjaimet'},
-    siblingHwd:   {en:'Heart Words',de:'Merkwörter',fr:'Mots à cœur',it:'Parole del cuore',es:'Palabras con corazón',pt:'Palavras de coração',nl:'Hartwoorden',sv:'Hjärtord',da:'Hjerteord',no:'Hjerteord'},
+    siblingHwd:   {en:'Heart Words',de:'Merkwörter',fr:'Mots à cœur',it:'Parole del cuore',es:'Palabras con corazón',pt:'Palavras de coração',nl:'Weetwoorden',sv:'Hjärtord',da:'Hjerteord',no:'Hjerteord'},
 
     /* stage buttons + aria */
     prevWord:     {en:'Previous word',de:'Vorheriges Wort',fr:'Mot précédent',it:'Parola precedente',es:'Palabra anterior',pt:'Palavra anterior',nl:'Vorig woord',sv:'Föregående ord',da:'Forrige ord',no:'Forrige ord',fi:'Edellinen sana'},
@@ -156,8 +156,10 @@ var SoundBoxes = {
     pt: ['ch','lh','nh','rr','ss','qu','gu','ão'],
     it: ['gn','gl','sc','ch','gh','ci','gi','ll','tt','ss','nn','mm','rr','pp','cc','bb','zz','ff','gg','dd'],
     /* nl: NO 'sch' — Dutch sch = s + ch = TWO klanken (the opposite of
-       German); joining it would mis-segment every custom sch-word. */
-    nl: ['aa','ee','oo','uu','oe','ie','ij','ei','ui','eu','ou','au','ch','ng','nk'],
+       German); joining it would mis-segment every custom sch-word. No 'nk' either
+       (2026-12-23): bank = b-a-n-k, two klanken; ng is one. The worksheets
+       (K-318 family) use the same list, checked by qa/verify-b3-sound-boxes.js. */
+    nl: ['aa','ee','oo','uu','oe','ie','ij','ei','ui','eu','ou','au','ch','ng'],
     sv: ['skj','stj','sj','kj','tj','hj','lj','dj','gj','ll','tt','ss','nn','mm','pp','rr','kk','gg','ck','ng'],
     da: ['sj','hj','sk','ll','tt','ss','nn','mm','pp','rr','kk','gg','dd','bb','ng','aa'],
     no: ['skj','sj','kj','gj','hj','øy','ei','au','ll','tt','ss','nn','mm','pp','rr','kk','gg','dd','bb','ng'],

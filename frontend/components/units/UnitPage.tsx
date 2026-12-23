@@ -13,7 +13,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, gradeTexts, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
+import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, gradeTexts, pageHref, pageThumb, paperHref, preschoolTexts, standardName, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
 import { colon } from '@/lib/colon';
 import { curriculumCodeLinks } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
@@ -43,13 +43,14 @@ function Standards({ lesson, ui, codeLinks }: { lesson: UnitLesson; ui: UnitUi; 
         // a code that stands on a live curriculum page of the language links to its line there (Part 6); a framework
         // without codes is found by the title of the part the objective stands under
         const byCode = s.code ? codeLinks[`${s.framework} ${s.code}`] : undefined;
+        const name = standardName(s.framework, s.code);
         const byTitle = !s.code && s.title ? codeLinks[`${s.framework} · ${s.title}`] : undefined;
         return (
           <li key={i} className={`un-standard un-standard-${s.rel}`}>
             <span className="un-standard-rel">{label[s.rel]}</span>
             {byCode
-              ? <a className="un-standard-code un-standard-link" href={byCode}>{/^kerndoel /.test(s.code || '') ? s.code : [s.framework, s.code].filter(Boolean).join(' ')}</a>
-              : <span className="un-standard-code">{/^kerndoel /.test(s.code || '') ? s.code : [s.framework, s.code].filter(Boolean).join(' ')}</span>}
+              ? <a className="un-standard-code un-standard-link" href={byCode}>{name}</a>
+              : name ? <span className="un-standard-code">{name}</span> : null}
             {s.title ? (byTitle ? <a className="un-standard-title un-standard-link" href={byTitle}>{s.title}{s.goal ? ':' : ''}</a> : <span className="un-standard-title">{s.title}{s.goal ? ':' : ''}</span>) : null}
             {s.goal ? <span className="un-standard-title">{s.goal}</span> : null}
           </li>
@@ -291,7 +292,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
   const checklistHref = theme ? teacherFileHref(locale, unitChecklistFile(unit)) : null;
   const unitEnd = theme ? ui.themeUnitEnd : unit.endDays && ui[`unitEnd_${unit.endDays}`] ? ui[`unitEnd_${unit.endDays}`] : check ? ((unit.grade === 'K' && ui.unitEnd_K) || ui.unitEnd) : ui.unitEndOwn;
 
-  const teaches = [...new Set(unit.lessons.flatMap((l) => l.standards.filter((s) => s.rel === 'teaches' && s.code).map((s) => `${s.framework} ${s.code}`)))];
+  const teaches = [...new Set(unit.lessons.flatMap((l) => l.standards.filter((s) => s.rel === 'teaches' && s.code).map((s) => standardName(s.framework, s.code))))];
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Course',
@@ -380,7 +381,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
         <h2 className="un-lessons-title">{ui.lessonsTitle}</h2>
         {unit.lessons.map((l) => <Lesson key={l.n} lesson={l} locale={locale} ui={ui} codeLinks={codeLinks} readers={readerLinks[l.n]} pair={unit.lessons.find((x) => x.withLesson === l.n)?.n} />)}
 
-        {check && checkUi ? <UnitCheckSection locale={locale} check={check} ui={uiForGrade(checkUi, unit.grade, unit.subject)} planName={planName} /> : null}
+        {check && checkUi ? <UnitCheckSection locale={locale} unit={unit} check={check} ui={uiForGrade(checkUi, unit.grade, unit.subject)} planName={planName} /> : null}
 
         {prev || next ? (
           <nav className="un-around" aria-label={plan ? plan.title : undefined}>

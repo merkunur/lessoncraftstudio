@@ -1,5 +1,5 @@
 {
-  "lineage": true,
+  "lineage": false,
   "kin": {
     "M": "mamma",
     "F": "pappa",
@@ -11,10 +11,10 @@
     "MF": "morfar",
     "FM": "farmor",
     "FF": "farfar",
-    "MZ": "moster",
-    "FZ": "faster",
-    "MB": "morbror",
-    "FB": "farbror",
+    "MZ": "tante",
+    "FZ": "tante",
+    "MB": "onkel",
+    "FB": "onkel",
     "MZD": "kusine",
     "MZS": "fetter",
     "MBD": "kusine",
@@ -73,20 +73,12 @@
       "text": "fetter",
       "register": "K"
     },
-    "moster": {
-      "text": "moster",
+    "tante": {
+      "text": "tante",
       "register": "K"
     },
-    "faster": {
-      "text": "faster",
-      "register": "K"
-    },
-    "morbror": {
-      "text": "morbror",
-      "register": "K"
-    },
-    "farbror": {
-      "text": "farbror",
+    "onkel": {
+      "text": "onkel",
       "register": "K"
     }
   },
@@ -163,10 +155,10 @@
     "MF": "{name} er {egoGen} morfar.",
     "FM": "{name} er {egoGen} farmor.",
     "FF": "{name} er {egoGen} farfar.",
-    "MZ": "{name} er {egoGen} moster.",
-    "FZ": "{name} er {egoGen} faster.",
-    "MB": "{name} er {egoGen} morbror.",
-    "FB": "{name} er {egoGen} farbror.",
+    "MZ": "{name} er {egoGen} tante.",
+    "FZ": "{name} er {egoGen} tante.",
+    "MB": "{name} er {egoGen} onkel.",
+    "FB": "{name} er {egoGen} onkel.",
     "MZD": "{name} er {egoGen} kusine.",
     "MZS": "{name} er {egoGen} fetter.",
     "MBD": "{name} er {egoGen} kusine.",
@@ -190,7 +182,7 @@
     "mamma",
     "pappa"
   ],
-  "repeatsNote": false,
+  "repeatsNote": true,
   "repeatsNoteText": "ett ord kan passe til flere gåter",
   "generationOK": [
     "mamma",
@@ -205,10 +197,8 @@
     "farfar",
     "kusine",
     "fetter",
-    "moster",
-    "faster",
-    "morbror",
-    "farbror"
+    "tante",
+    "onkel"
   ],
   "agreeing": [
     "en",
@@ -270,8 +260,8 @@
       "instruction": "Les ledetrådene og skriv hvert navn i riktig navnerute i slektstreet."
     },
     "relation-riddles": {
-      "title": "Slektsgåter: mormor, farfar, moster eller farbror?",
-      "instruction": "Les hver gåte og skriv riktig familieord fra ruten på streken."
+      "title": "Slektsgåter: mormor, farfar, tante eller onkel?",
+      "instruction": "Les hver gåte, og skriv riktig familieord fra ruta på streken (ett ord kan passe til flere gåter)."
     },
     "tree-template": {
       "title": "Slektstre: mal til å fylle ut selv",

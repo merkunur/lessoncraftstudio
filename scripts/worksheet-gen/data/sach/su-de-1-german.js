@@ -81,7 +81,7 @@ const GERMAN = {
     html: garderobe,
     labels: {
     or: 'oder',
-    'one more class rule': 'noch eine Klassenregel',
+    'one more class rule': 'noch eine Regel',
   } },
   'K-710': { labels: {
     'my space bubble': 'meine Wohlfühlblase',

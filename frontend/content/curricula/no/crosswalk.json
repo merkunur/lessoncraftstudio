@@ -12010,6 +12010,21 @@
    ],
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "KM13617",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -13578,6 +13593,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:five-senses": {
    "rows": [
@@ -17220,6 +17246,48 @@
     }
    ],
    "by": "authored"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "RP.9.7.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "RP.6.3.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "RP.6.3.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "RP.6.3.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:community-helpers": {
    "rows": [
@@ -23026,6 +23094,43 @@
     {
      "id": "RP.1.5.2",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "RP.6.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.6.3.3",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "RP.6.3.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches",
      "grade": "P"
     }
    ],

@@ -88,8 +88,131 @@
   "excludeItems": {
     "water": "Panteflaske: PET-flaska leveres i pantemaskinen på butikken, ikke i en dunk hjemme.",
     "milk": "Melk kommer i kartong i Norge. En glassflaske med melk blir lest som kartong og hører ikke hjemme på et norsk sorteringsark.",
-    "saucepan": "Metallskrap: en kasserolle leveres på gjenvinningsstasjonen, ikke i noen dunk hjemme."
+    "saucepan": "Metallskrap: en kasserolle leveres på gjenvinningsstasjonen, ikke i noen dunk hjemme.",
+    "honey": "bildet viser en vokskake og en honningskje, ikke et glass",
+    "jam": "glasset på bildet er fullt av syltetøy; alt på arket er tomt",
+    "cereal": "esken på bildet er full; alt på arket er tomt",
+    "glue": "limflaska ser full ut og har en kork av et annet materiale",
+    "can": "boksen på bildet er lukket; den tomme, åpne hermetikkboksen står i stedet",
+    "package": "en pakke med hyssing og frimerke er på vei til noen, den er ikke tom"
   },
+  "extraItemsOn": [
+    "K-357",
+    "K-366",
+    "K-367"
+  ],
+  "extraItems": [
+    {
+      "id": "tidning",
+      "theme": "recycling-art-sv",
+      "noun": "tidning",
+      "vocabKey": "own:tidning",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-tidning",
+      "picOpened": true,
+      "note": "en avis"
+    },
+    {
+      "id": "ritpapper",
+      "theme": "recycling-art-sv",
+      "noun": "ritpapper",
+      "vocabKey": "own:ritpapper",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-ritpapper",
+      "picOpened": true,
+      "note": "en barnetegning på et løst ark"
+    },
+    {
+      "id": "aggkartong",
+      "theme": "recycling-art-sv",
+      "noun": "aggkartong",
+      "vocabKey": "own:aggkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-aggkartong",
+      "picOpened": true,
+      "note": "en eggekartong av papp"
+    },
+    {
+      "id": "toarulle",
+      "theme": "recycling-art-sv",
+      "noun": "toarulle",
+      "vocabKey": "own:toarulle",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-toarulle",
+      "picOpened": true,
+      "note": "en tom dorull"
+    },
+    {
+      "id": "glasburk",
+      "theme": "recycling-art-sv",
+      "noun": "glasburk",
+      "vocabKey": "own:glasburk",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasburk",
+      "picOpened": true,
+      "note": "et tomt syltetøyglass"
+    },
+    {
+      "id": "glasflaska",
+      "theme": "recycling-art-sv",
+      "noun": "glasflaska",
+      "vocabKey": "own:glasflaska",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasflaska",
+      "picOpened": true,
+      "note": "en tom glassflaske (uten pant)"
+    },
+    {
+      "id": "yoghurtburk",
+      "theme": "recycling-art-sv",
+      "noun": "yoghurtburk",
+      "vocabKey": "own:yoghurtburk",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-yoghurtburk",
+      "picOpened": true,
+      "note": "et tomt yoghurtbeger"
+    },
+    {
+      "id": "plastpase",
+      "theme": "recycling-art-sv",
+      "noun": "plastpase",
+      "vocabKey": "own:plastpase",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-plastpase",
+      "picOpened": true,
+      "note": "en plastpose"
+    },
+    {
+      "id": "konservburk",
+      "theme": "recycling-art-sv",
+      "noun": "konservburk",
+      "vocabKey": "own:konservburk",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-konservburk",
+      "picOpened": true,
+      "note": "en tom, åpen hermetikkboks"
+    },
+    {
+      "id": "folieform",
+      "theme": "recycling-art-sv",
+      "noun": "folieform",
+      "vocabKey": "own:folieform",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-folieform",
+      "picOpened": true,
+      "note": "en tom aluminiumsform"
+    }
+  ],
   "materialWords": {
     "paper": "papir",
     "cardboard": "papp",

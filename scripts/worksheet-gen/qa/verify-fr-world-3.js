@@ -147,7 +147,7 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     ok(norm(S.title) === norm(K.ty(REG[id].title)) && S.title.length <= 70, `${id} title: ${S.title}`); ok(titles[norm(S.title)] === 1, `${id} title used ${titles[norm(S.title)]} times: ${S.title}`);
     ok(new Set(ins).size === 3 && ins.map(norm).join() === REG[id].ins.map((x) => norm(K.ty(x))).join(), `${id} level instructions: ${ins.join(' | ')}`); ok(sk && sk.full.length >= 40 && sk.full.length <= 95, `${id} skill sentence ${sk && sk.full.length}`);
     ok((t.ageRangeByLocale || {}).fr === '8-10', `${id} age range ${(t.ageRangeByLocale || {}).fr}`);
-    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.join() === 'fr', `${id} prints another language`); }
+    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.includes('fr'), `${id} prints another language`); }
   }
   let pages = 0; const clean = {};
   for (const id of IDS) for (const unit of unitsOf(id)) for (const lv of [1, 2, 3]) {

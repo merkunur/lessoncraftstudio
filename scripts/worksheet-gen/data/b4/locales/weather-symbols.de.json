@@ -15,11 +15,12 @@
     "snow": "An welchem Tag schneit es?",
     "rainbow": "An welchem Tag gibt es einen Regenbogen?"
   },
+  "multiWord": true,
   "cycleLabels": {
     "evaporation": "Verdunstung",
     "condensation": "Kondensation",
     "precipitation": "Niederschlag",
-    "collection": "Sammlung"
+    "collection": "zurück ins Meer"
   },
   "bandWords": {
     "cold": "kalt",

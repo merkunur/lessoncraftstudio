@@ -168,17 +168,17 @@
   {"id": "ls-u3", "text": "{name} teller {noun}.", "noun": "pl"},
   {"id": "ls-u4", "text": "{name} har to små {noun}.", "noun": "pl"},
   {"id": "ls-u5", "text": "Broren min tegner fire {noun}.", "noun": "pl"},
-  {"id": "ls-u6", "text": "Læreren vår teller sine {noun}.", "noun": "pl"},
+  {"id": "ls-u6", "text": "Læreren vår teller seks {noun}.", "noun": "pl"},
   {"id": "ls-u7", "text": "{name} finner tre små {noun}.", "noun": "pl"},
   {"id": "ls-u8", "text": "Jeg vil tegne fem {noun}.", "noun": "pl"},
   {"id": "ls-u9", "text": "{name} vil tegne tre små {noun}.", "noun": "pl"},
   {"id": "ls-u10", "text": "Søsteren min ser fire bittesmå {noun}.", "noun": "pl"},
   {"id": "ls-u11", "text": "Morfar gir meg to store {noun}.", "noun": "pl", "objectsOnly": true},
-  {"id": "ls-u12", "text": "Læreren vår vil telle sine {noun}.", "noun": "pl"},
+  {"id": "ls-u12", "text": "Læreren vår vil telle seks {noun}.", "noun": "pl"},
   {"id": "ls-u13", "text": "{name} skal tegne fem store {noun}.", "noun": "pl"},
   {"id": "ls-u14", "text": "Pappa viser meg tre fine {noun}.", "noun": "pl"},
   {"id": "ls-u15", "text": "Broren min har to store {noun}.", "noun": "pl"},
-  {"id": "ls-u16", "text": "{name} vil telle alle sine {noun}.", "noun": "pl"}
+  {"id": "ls-u16", "text": "{name} vil telle fire små {noun}.", "noun": "pl"}
  ],
  "fi": [
   {"id": "ls-u1", "text": "{name} maalaa {noun}.", "noun": "partitive"},

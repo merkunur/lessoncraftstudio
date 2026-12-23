@@ -9826,7 +9826,7 @@
       "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann mit einem Magneten und kreise das Ergebnis ein.",
       "sv": "Testa och kryssa om saken dras till magneten. Rita något som magneten drar till sig.",
       "nl": "Trekt een magneet dit aan? Kruis aan.",
-      "no": "Trekker magneten på tingen? Kryss av."
+      "no": "Trekker magneten til seg tingen? Kryss av."
     },
     "2": {
       "nl": "Voorspel eerst en test daarna. Kruis aan en maak de regel af.",
@@ -16157,7 +16157,7 @@
       "de": "Kreuze an: Wird hier Wasser gespart oder verschwendet? Rechne dann mit Litern.",
       "fr": "Lis le tableau et calcule en litres.",
       "nl": "Lees de tabel en reken. Wat bespaart het meeste water?",
-      "no": "Les tabellen, og regn. Hva sparer mest vann? Kryss av."
+      "no": "Les tabellen, og regn. Hva sparer vann? Kryss av."
     },
     "3": {
       "en": "Check: does it pollute the water, or protect it? Check whether each sentence is true, and write three ways to save water.",
@@ -16444,7 +16444,7 @@
       "sv": "Kryssa vem som lever så och ordna bilderna.",
       "fr": "Quelle période ? Coche la bonne colonne.",
       "nl": "Hoort dit bij de jagers of bij de boeren? Kruis aan.",
-      "no": "Hvem hører det til? Kryss av for jeger eller bonde."
+      "no": "Hvem hører det mest til? Kryss av for jeger eller bonde."
     },
     "2": {
       "en": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3: how did people settle down?",
@@ -21252,7 +21252,7 @@
       "de": "Lies den Kasten. Darf ich das sagen, oder behalte ich es für mich? Kreise ein.",
       "sv": "Kryssa okej eller inte okej. Rita en vuxen som kan hjälpa.",
       "nl": "Mag je dit online aan iedereen laten zien? Kruis aan.",
-      "no": "Kan alle se dette på nettet? Kryss av."
+      "no": "Er det greit å dele, eller er det privat? Kryss av."
     },
     "2": {
       "en": "Sort the cards. Then check what to do in each problem.",
@@ -40458,7 +40458,7 @@
     "2": {
       "en": "Find the letter on the map. Write the province.",
       "nl": "Schrijf de twaalf provincies op. Kies uit de namen.",
-      "no": "Finn alle de 15 fylkene på kartet. Skriv tallet."
+      "no": "Bruk et atlas eller et norgeskart. Finn alle de 15 fylkene. Skriv tallet."
     },
     "3": {
       "en": "Write the twelve provinces. Use the word box.",
@@ -40830,6 +40830,90 @@
     "3": {
       "en": "Match the drawings that show the same number and make your own rhythm.",
       "no": "Finn to og to tegninger med like mange, og lag din egen rytme."
+    }
+  },
+  "K-312": {
+    "1": {
+      "en": "What happens first? Write 1, 2 and 3. Draw yourself at the table.",
+      "no": "Hva skjer først? Skriv 1, 2 og 3. Tegn deg selv ved bordet."
+    },
+    "2": {
+      "en": "Write 1, 2, 3 and 4. Color the ring by what you have tasted.",
+      "no": "Skriv 1, 2, 3 og 4. Fargelegg ringen under det du har smakt."
+    },
+    "3": {
+      "en": "How do we get fish cakes? Write 1 to 5. Draw your own fish dinner.",
+      "no": "Hvordan blir det fiskekaker? Skriv 1 til 5. Tegn din egen fiskemiddag."
+    }
+  },
+  "K-471": {
+    "1": {
+      "en": "The youngest has number 1. Who comes next? Write 2, 3 and 4.",
+      "no": "Den yngste har fått nummer 1. Hvem kommer så? Skriv 2, 3 og 4."
+    },
+    "2": {
+      "en": "Write 1 to 6, from youngest to oldest. Circle the one who is like you.",
+      "no": "Skriv 1 til 6, fra yngst til eldst. Sett ring rundt den som er like gammel som deg."
+    },
+    "3": {
+      "en": "Who says it? Listen and circle. Draw yourself as a grown-up: what do you do?",
+      "no": "Hvem sier det? Lytt, og sett ring rundt den som sier det. Tegn deg selv som voksen."
+    }
+  },
+  "K-528": {
+    "1": {
+      "en": "What belongs to 17 May? Circle four things. Color the flag.",
+      "no": "Hva hører til på 17. mai? Sett ring rundt fire ting. Fargelegg flagget."
+    },
+    "2": {
+      "en": "Look at the parade. Count, and color as many rings.",
+      "no": "Se på barnetoget. Tell, og fargelegg like mange ringer."
+    },
+    "3": {
+      "en": "Count in the parade, and color as many rings. Draw yourself in it.",
+      "no": "Tell i barnetoget, og fargelegg like mange ringer. Tegn deg selv i toget."
+    }
+  },
+  "K-559": {
+    "1": {
+      "en": "In a lesson or at the after-school club? Listen and color the ring.",
+      "no": "Er det i skoletimen eller på SFO? Lytt, og fargelegg riktig ring."
+    },
+    "2": {
+      "en": "In a lesson, at the after-school club or both? Color the right ring.",
+      "no": "I skoletimen, på SFO eller begge steder? Fargelegg riktig ring."
+    },
+    "3": {
+      "en": "Is it true? Listen, and circle the thumb. Then write 1, 2, 3 and 4.",
+      "no": "Stemmer det? Lytt, og sett ring rundt tommelen. Skriv så 1, 2, 3 og 4."
+    }
+  },
+  "K-589": {
+    "1": {
+      "en": "What do you look forward to at school? Color the rings. Draw the best.",
+      "no": "Hva gleder du deg til på skolen? Fargelegg ringene under det. Tegn det beste."
+    },
+    "2": {
+      "en": "What do you look forward to? What do you wonder about? Color and draw.",
+      "no": "Hva gleder du deg til? Hva lurer du på? Fargelegg ringene. Tegn noe du lurer på."
+    },
+    "3": {
+      "en": "Write your name. What do you wonder about? Color. Draw it for the school.",
+      "no": "Skriv navnet ditt. Hva lurer du på? Fargelegg ringen. Tegn en hilsen til skolen."
+    }
+  },
+  "K-590": {
+    "1": {
+      "en": "Listen to what to draw in each frame. The picture in the corner helps.",
+      "no": "Lytt til hva du skal tegne i hver ramme. Bildet i hjørnet hjelper deg."
+    },
+    "2": {
+      "en": "Three memories: listen, and draw in each frame.",
+      "no": "Tre minner: Lytt, og tegn i hver ramme. Bildet i hjørnet hjelper deg."
+    },
+    "3": {
+      "en": "Listen, and draw in three frames. Put your handprint in the last one.",
+      "no": "Lytt, og tegn i tre rammer. Lag et avtrykk av hånda i den siste."
     }
   }
 }

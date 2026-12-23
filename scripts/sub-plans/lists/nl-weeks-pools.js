@@ -21,6 +21,93 @@
 'use strict';
 module.exports = {
   1: {
+    // (nl-units-world-1) natuur en techniek, mens en maatschappij: every week names its own sheets (stage-p/nl/units-world-1/mk-pool.js)
+    science: {
+      morning: 'K:hygiene-habits K-382 from1 to1; K:weather-temperature K-356 from2 to2; K:five-senses K-355 from3 to3; K:hygiene-habits K-380 from4 to4; '
+        + 'K:simple-calendar K-137 from5 to5; K:days-of-week K-321 from6 to6; K:seasons K-207 from7 to7; K:hygiene-habits K-380 from8 to8; K:seasons K-322 from9 to9; '
+        + '1:habitats-needs G1-206 from10 to10; K:seasons K-207 from11 to11; K:healthy-food K-203 from12 to12; K:hygiene-habits K-380 from13 to13; K:seasons K-322 from14 to14; '
+        + 'K:five-senses K-355 from15 to15; K:days-of-week K-321 from16 to16; K:fruit-vegetable K-202 from17 to17; K:seasons K-322 from18 to18; '
+        + '1:migrating-birds G1-952 from19 to19; K:seasons K-207 from20 to20; 1:migrating-birds G1-952 from21 to21; 1:five-senses G1-357 from22 to22; '
+        + '1:animal-tracks G1-772 from23 to23; 2:quiet-loud-sounds G2-859 from24 to24; 1:winter-birds G1-957 from25 to25; K:animal-groups-homes K-209 from26 to26; '
+        + '1:sow-and-plant G1-955 from27 to27; 1:schijf-van-vijf G1-930 from28 to28; K:living-nonliving K-201 from29 to29; K:seasons K-207 from30 to30; '
+        + '1:five-senses G1-357 from31 to31; K:fruit-vegetable K-202 from32 to32; K:natural-made K-214 from33 to33; 1:life-cycles-bird-mammal-fish G1-900 from34 to34; '
+        + '1:like-parents G1-640 from35 to35; 1:animal-classes-coverings G1-205 from36 to36; 1:food-chains G1-877 from37 to37; 1:from-bulb-to-tulip G1-931 from38 to38; '
+        + 'K:healthy-food K-203 from39 to39; K:animal-groups-homes K-209 from40 to40',
+      science: 'K:healthy-food K-203 from1 to1; K:animal-groups-homes K-209 from2 to2; 1:animal-products G1-751 from3 to3; K:animal-babies K-205 from4 to4; '
+        + 'K:five-senses K-355 from5 to5; 1:conifers G1-951 from6 to6; K:fruit-vegetable G1-763 from7 to7; 1:habitats-needs G1-202 from8 to8; '
+        + '1:tree-leaves-fruits G1-764 from9 to9; K:animal-babies K-205 from10 to10; K:weather-temperature K-365 from11 to11; K:fruit-vegetable G1-763 from12 to12; '
+        + '1:habitats-needs G1-202 from13 to13; K:animal-groups-homes K-209 from14 to14; 2:quiet-loud-sounds G2-859 from15 to15; K:seasons G1-753 from16 to16; '
+        + '1:weather G1-363 from17 to17; 1:animal-tracks G1-772 from18 to18; 1:light-inventions G1-870 from19 to19; 1:weather-through-the-seasons G1-162 from20 to20; '
+        + '1:tree-parts G1-754 from21 to21; K:healthy-food K-203 from22 to22; 1:conifers G1-951 from23 to23; 1:healthy-habits G1-752 from24 to24; '
+        + '1:habitats-needs G1-206 from25 to25; 1:healthy-habits G1-752 from26 to26; 1:mirrors-bounce-light G1-631 from27 to27; 1:weather-through-the-seasons G1-162 from28 to28; '
+        + '1:five-senses G1-357 from29 to29; 1:schijf-van-vijf G1-930 from30 to30; 1:like-parents G1-640 from31 to31; 1:from-bulb-to-tulip G1-931 from32 to32; '
+        + '1:sow-and-plant G1-955 from33 to33; 1:sink-float G1-204 from34 to34; 1:winter-birds G1-957 from35 to35; 1:weather G1-363 from36 to36; 1:five-senses G1-357 from37 to37; '
+        + '1:life-cycles-bird-mammal-fish G1-900 from38 to38; 1:weather-through-the-seasons G1-162 from39 to39; 1:healthy-habits G1-752 from40 to40',
+      logic: 'K:five-senses K-355 from1 to1; K:animal-babies K-205 from2 to2; K:healthy-food K-203 from3 to3; K:animal-groups-homes K-204 from4 to4; '
+        + '1:animal-classes-coverings G1-205 from5 to5; 1:habitats-needs G1-206 from6 to6; 1:animal-products G1-751 from7 to7; 1:tree-parts G1-754 from8 to8; '
+        + 'K:living-nonliving K-201 from9 to9; K:fruit-vegetable G1-763 from10 to10; 1:animal-products G1-751 from11 to11; K:animal-groups-homes K-383 from12 to12; '
+        + '1:light-inventions G1-870 from13 to13; 1:conifers G1-951 from14 to14; K:animal-babies K-205 from15 to15; 1:tree-leaves-fruits G1-764 from16 to16; '
+        + 'K:five-senses K-355 from17 to17; 1:mirrors-bounce-light G1-631 from18 to18; 1:tree-leaves-fruits G1-764 from19 to19; 1:animal-tracks G1-772 from20 to20; '
+        + '1:weather G1-363 from21 to21; 1:winter-birds G1-957 from22 to22; K:animal-groups-homes K-204 from23 to23; 1:weather G1-363 from24 to24; '
+        + '1:schijf-van-vijf G1-930 from25 to25; 1:weather G1-363 from26 to26; 1:find-the-added-sugar G1-833 from27 to27; K:seasons G1-753 from28 to28; '
+        + '1:from-bulb-to-tulip G1-931 from29 to29; K:five-senses K-355 from30 to30; 1:animal-classes-coverings G1-205 from31 to31; 1:food-chains G1-877 from32 to32; '
+        + '1:find-the-added-sugar G1-833 from33 to33; 1:food-chains G1-877 from34 to34; K:seasons G1-753 from35 to35; 1:find-the-added-sugar G1-833 from36 to36; '
+        + 'K:animal-groups-homes K-204 from37 to37; 1:migrating-birds G1-952 from38 to38; 1:sow-and-plant G1-955 from39 to39; 1:like-parents G1-640 from40 to40',
+      closing: 'K:pre-writing-strokes K-423; K:spot-the-difference K-399; K:pre-writing-strokes G1-429 from8; K:shadow-closure K-057; K:dot-to-dot-sequence K-294; '
+        + '1:how-to-draw G1-417 from11 pg:tekenen-g1417; K:pre-writing-strokes K-428; K:mazes K-407; 1:read-and-follow G1-242 from14; K:grid-copy K-502; 1:mazes G1-420 from7; '
+        + 'K:pre-writing-strokes K-430; K:pre-writing-strokes G1-433 from9; 1:find-the-differences G1-412 from10; K:dot-to-dot-sequence K-285; K:pre-writing-strokes K-432; '
+        + '1:mazes G1-424 from13; 1:read-and-follow G1-411 from14; 1:picture-sudoku G1-158 from6; K:mazes K-410; K:word-sentence-tracing G1-430 from8; '
+        + 'K:same-different-visual K-044; 1:find-the-differences G1-413 from10; K:mazes K-409; 1:skip-counting G1-285 from12; 1:logic-picture-clues G1-349 from13; '
+        + 'K:spot-the-difference K-400; 1:mazes G1-421 from6; K:alphabet-order K-309; 1:mazes G1-425 from8; K:pre-writing-strokes G1-431 from9; '
+        + '1:find-the-differences G1-414 from10; K:mazes K-411; 1:how-to-draw G1-418 from12 pg:tekenen-g1418; K:dot-to-dot-sequence K-295; 1:mazes G1-422 from14; '
+        + '1:read-and-follow G1-409 from6; K:same-different-visual K-039; 1:find-the-differences G1-415 from8; 1:mazes G1-423 from9; K:mazes K-413; K:shadow-closure K-069; '
+        + '1:read-and-follow G1-410 from12; 1:how-to-draw G1-419 from13 pg:tekenen-g1419; 1:grid-copy G1-416 from14 pg:tekenen-g1416; K:mazes K-406; K:dot-to-dot-sequence K-296; '
+        + 'K:pre-writing-strokes K-424; 1:read-and-follow G1-252 from9',
+    },
+    social: {
+      morning: 'K:weather-temperature K-211 from1 to1; K:feelings K-331 from2 to2; 1:class-meeting G1-773 from3 to3; K:living-nonliving K-201 from4 to4; K:feelings K-331 from5 to5; '
+        + 'K:natural-made K-214 from6 to6; 1:be-seen-in-the-dark G1-758 from7 to7; K:day-night K-208 from8 to8; K:read-a-day-plan K-110 from9 to9; '
+        + 'K:weather-temperature K-211 from10 to10; 1:rules-in-places G1-653 from11 to11; K:feelings K-331 from12 to12; K:transport-flying K-206 from13 to13; '
+        + 'K:day-night K-208 from14 to14; K:animal-babies K-205 from15 to15; K:weather-temperature K-211 from16 to16; K:transport-flying K-210 from17 to17; '
+        + '1:class-meeting G1-773 from18 to18; K:living-nonliving K-201 from19 to19; K:natural-made K-214 from20 to20; K:feelings K-331 from21 to21; '
+        + 'K:natural-made K-214 from22 to22; K:transport-flying K-210 from23 to23; K:day-night K-208 from24 to24; 1:our-town-places G1-959 from25 to25; '
+        + '1:old-postcard-clues G1-656 from26 to26; 1:help-a-friend G1-652 from27 to27; 1:old-postcard-clues G1-656 from28 to28; K:weather-temperature K-211 from29 to29; '
+        + 'K:living-nonliving K-201 from30 to30; K:day-night K-208 from31 to31; 1:goods-services-near-far G1-666 from32 to32; K:transport-flying K-210 from33 to33; '
+        + '1:prices-market G2-905 from34 to34; K:day-night K-208 from35 to35; 1:my-day G1-755 from36 to36; K:natural-made K-214 from37 to37; K:transport-flying K-206 from38 to38; '
+        + '1:choices-when-we-buy G2-914 from39 to39; 1:folktales-and-legends G2-907 from40 to40',
+      social: 'K:read-a-day-plan K-110 from1 to1; K:wants-needs K-212 from2 to2; K:class-rules K-712 from3 to3; 1:where-in-the-classroom G1-852 from4 to4; '
+        + 'K:transport-flying K-206 from5 to5; K:road-safety G1-767 from6 to6; 1:different-ways-to-learn G1-837 from7 to7; K:community-helpers K-213 from8 to8; '
+        + '1:different-ways-to-learn G1-837 from9 to9; 1:be-seen-in-the-dark G1-758 from10 to10; 1:help-a-friend G1-652 from11 to11; 1:festivals-of-the-year G1-933 from12 to12; '
+        + '1:grown-ups-phone-number G1-950 from13 to13; 1:big-feelings-and-stress G1-835 from14 to14; K:transport-flying K-206 from15 to15; K:community-helpers K-213 from16 to16; '
+        + '1:festivals-of-the-year G1-766 from17 to17; 1:grown-ups-phone-number G1-950 from18 to18; 1:make-friends-solve-conflicts G1-836 from19 to19; '
+        + '1:my-day G1-755 from20 to20; 1:my-way-to-school-map G1-777 from21 to21; 1:big-feelings-and-stress G1-835 from22 to22; 1:be-seen-in-the-dark G1-758 from23 to23; '
+        + '1:help-a-friend G1-652 from24 to24; K:transport-flying K-206 from25 to25; 1:make-friends-solve-conflicts G1-836 from26 to26; 1:school-play-long-ago G1-658 from27 to27; '
+        + '1:caring-for-places G1-661 from28 to28; 1:medicine-safety G1-841 from29 to29; 1:folktales-and-legends G2-907 from30 to30; 1:caring-for-places G1-661 from31 to31; '
+        + '1:folktales-and-legends G2-907 from32 to32; 1:caring-for-places G1-661 from33 to33; 1:goods-services-near-far G1-666 from34 to34; '
+        + '1:choices-when-we-buy G2-914 from35 to35; 1:prices-market G2-905 from36 to36; 1:nederland-on-the-map G1-935 from37 to37; 1:our-town-places G1-959 from38 to38; '
+        + '1:festivals-of-the-year G1-766 from39 to39; 1:prices-market G2-905 from40 to40',
+      logic: 'K:community-helpers K-213 from1 to1; K:simple-calendar K-137 from2 to2; K:transport-flying K-210 from3 to3; 1:good-citizen G1-654 from4 to4; '
+        + '1:class-meeting G1-773 from5 to5; 1:rules-in-places G1-653 from6 to6; K:wants-needs K-212 from7 to7; 1:where-in-the-classroom G1-852 from8 to8; '
+        + 'K:transport-flying K-210 from9 to9; 1:big-feelings-and-stress G1-835 from10 to10; K:wants-needs K-212 from11 to11; 1:make-friends-solve-conflicts G1-836 from12 to12; '
+        + 'K:community-helpers K-213 from13 to13; 1:good-citizen G1-654 from14 to14; 1:different-ways-to-learn G1-837 from15 to15; 1:my-way-to-school-map G1-777 from16 to16; '
+        + '1:medicine-safety G1-841 from17 to17; K:road-safety G1-767 from18 to18; 1:rules-in-places G1-653 from19 to19; K:class-rules K-712 from20 to20; '
+        + 'K:road-safety G1-767 from21 to21; K:community-helpers K-213 from22 to22; 1:festivals-of-the-year G1-933 from23 to23; 1:school-play-long-ago G1-658 from24 to24; '
+        + '1:festivals-of-the-year G1-766 from25 to25; 1:media-in-my-day G1-958 from26 to26; K:wants-needs K-212 from27 to27; 1:my-day G1-755 from28 to28; '
+        + '1:nederland-on-the-map G1-935 from29 to29; 1:landforms-water-weather G1-854 from30 to30; 1:my-way-to-school-map G1-777 from31 to31; '
+        + '1:landforms-water-weather G1-854 from32 to32; 1:old-postcard-clues G1-656 from33 to33; 1:medicine-safety G1-841 from34 to34; 1:school-play-long-ago G1-658 from35 to35; '
+        + '1:our-town-places G1-959 from36 to36; K:class-rules K-712 from37 to37; 1:media-in-my-day G1-958 from38 to38; 1:landforms-water-weather G1-854 from39 to39; '
+        + '1:goods-services-near-far G1-666 from40 to40',
+      closing: '1:read-and-follow G1-411 from6; 1:picture-sudoku G1-158 from7; K:mazes K-410; K:word-sentence-tracing G1-430 from9; K:same-different-visual K-044; '
+        + '1:find-the-differences G1-413 from11; K:mazes K-409; 1:skip-counting G1-285 from13; 1:logic-picture-clues G1-349 from14; K:spot-the-difference K-400; '
+        + '1:mazes G1-421 from7; K:alphabet-order K-309; 1:mazes G1-425 from9; K:pre-writing-strokes G1-431 from10; 1:find-the-differences G1-414 from11; K:mazes K-411; '
+        + '1:how-to-draw G1-418 from13 pg:tekenen-g1418; K:dot-to-dot-sequence K-295; 1:mazes G1-422 from6; 1:read-and-follow G1-409 from7; K:same-different-visual K-039; '
+        + '1:find-the-differences G1-415 from9; 1:mazes G1-423 from10; K:mazes K-413; K:shadow-closure K-069; 1:read-and-follow G1-410 from13; '
+        + '1:how-to-draw G1-419 from14 pg:tekenen-g1419; 1:grid-copy G1-416 from6 pg:tekenen-g1416; K:mazes K-406; K:dot-to-dot-sequence K-296; K:pre-writing-strokes K-424; '
+        + '1:read-and-follow G1-252 from10; K:pre-writing-strokes K-423; K:spot-the-difference K-399; K:pre-writing-strokes G1-429 from13; K:shadow-closure K-057; '
+        + 'K:dot-to-dot-sequence K-294; 1:how-to-draw G1-417 from7 pg:tekenen-g1417; K:pre-writing-strokes K-428; K:mazes K-407; 1:read-and-follow G1-242 from10; '
+        + 'K:grid-copy K-502; 1:mazes G1-420 from12; K:pre-writing-strokes K-430; K:pre-writing-strokes G1-433 from14; 1:find-the-differences G1-412 from6; '
+        + 'K:dot-to-dot-sequence K-285; K:pre-writing-strokes K-432; 1:mazes G1-424 from9',
+    },
     literacy: {
       "morning": "K:rhyme K-232 to16; K:count-syllables K-233 to12; K:count-syllables K-234 from4 to18; K:letter-identification K-229 from3 to20; K:matrix-logic K-068 to14; K:spot-the-difference K-398 to16; K:grid-copy K-286 to16;K:articles K-306 from6 to28; K:articles K-307 from32; K:word-picture-match K-225 from19 to30; 1:digraphs G1-393 from26 to32; K:letter-case K-222 from25; K:alphabet-order K-223 from26; 1:word-families-syllable-reading G1-332 from24 to30; 1:long-or-short-vowel G1-495 from22 to30 pg:g1495-[45]$;1:articles G1-292 from36; 1:opposites G1-336 from37; K:singular-plural K-302 from36; 1:question-words G1-375 from36; 1:alphabetical-order G1-245 from27",
       "phonics": "K:rhyme K-352 from1 to1; K:rhyme K-352 from3 to3; K:rhyme K-352 from9 to9; K:rhyme K-352 from12 to12; K:segment-phonemes K-329 from4 to4; K:segment-phonemes K-329 from6 to6; K:segment-phonemes K-329 from8 to8; K:segment-phonemes K-329 from10 to10; 1:first-middle-last-sound G1-624 from2 to2;1:letter-sound-intro G1-682 from5 to5; 1:letter-sound-intro G1-686 from7 to7; 1:letter-sound-intro G1-688 from9 to9; 1:letter-sound-intro G1-693 from11 to11; 1:letter-sound-intro G1-694 from13 to13; 1:letter-sound-intro G1-697 from15 to15; 1:letter-sound-intro G1-698 from17 to17;1:letter-sound-intro G1-702 from19 to19; 1:letter-sound-intro G1-705 from21 to23; 1:long-or-short-vowel G1-495 from23 to23 pg:g1495-3$;K:words-one-letter-apart K-664 from14 to14; K:words-one-letter-apart K-664 from16 to16; K:words-one-letter-apart K-664 from18 to18; 1:similar-sounds G1-699 from20 to28; 1:digraphs G1-380 from26 to32; 1:digraphs G1-392 from26 to32;1:blends-start G1-493 from23; 1:blends-end G1-591 from23; 1:word-families-syllable-reading G1-333 from26 pg:g1333-3$; 1:melk-arm-words G1-164 from24; 1:sch-words G1-165 from24; 1:ng-and-nk G1-166 from24; 1:ch-words G1-171 from25; 1:final-d-words G1-172 from25; 1:final-b-words G1-173 from25;1:aai-ooi-oei G1-167 from28; 1:eer-oor-eur G1-168 from28; 1:eeuw-ieuw-uw G1-169 from28; 1:auw-ouw-words G1-174 from29;1:syllables-split G1-305 from32 to32; 1:syllables-split G1-325 from32; 1:syllables-split G1-326 from33; 1:syllables-split G1-327 from33; 1:word-families-syllable-reading G1-334 from33; 1:compound-and-two-part-words G1-602 from33; 1:two-syllable-words-soft-e G1-170 from34; 1:be-ge-ver-je-ig-lijk G1-175 from34",
@@ -68,6 +155,90 @@ module.exports = {
     },
   },
   2: {
+    // (nl-units-world-2) natuur en techniek, mens en maatschappij: every week names its own sheets (stage-p/nl/units-world-2/solve.js)
+    science: {
+      morning: '1:conifers G1-951 from1 to1; 1:tree-leaves-fruits G1-764 from2 to2; 1:animal-products G1-751 from3 to3; 1:animal-classes-coverings G1-205 from4 to4; '
+        + '1:pet-care G1-761 from5 to5; 1:life-cycles-bird-mammal-fish G1-900 from6 to6; 1:animal-classes-coverings G1-205 from7 to7; 1:food-chains G1-877 from8 to8; '
+        + '1:like-parents G1-640 from9 to9; 2:small-animals-in-the-grass G2-743 from10 to10; 1:life-cycles-bird-mammal-fish G1-900 from11 to11; 1:pet-care G1-761 from12 to12; '
+        + '1:winter-birds G1-957 from13 to13; 2:meadow-plants G2-696 from14 to14; 2:air-takes-space G2-682 from15 to15; 2:clean-air G2-900 from16 to16; '
+        + '2:forest-species-hunt G2-742 from17 to17; 2:describe-materials G2-584 from18 to18; 2:meadow-and-hedge-adaptations G2-414 from19 to19; '
+        + '2:meadow-plants G2-696 from20 to20; 2:melt-freeze-back G2-596 from21 to21; 2:windmill-at-work G2-115 from22 to22; 2:sun-heat-cold G2-612 from23 to23; '
+        + '2:clean-air G2-900 from24 to24; 1:habitats-needs G1-206 from25 to25; 2:forest-species-hunt G2-742 from26 to26; 2:water-is-liquid G2-690 from27 to27; '
+        + '1:ask-a-grown-up G2-692 from28 to28; 2:best-material G2-585 from29 to29; 2:signs-after-a-bite G2-802 from30 to30; 2:describe-materials G2-584 from31 to31; '
+        + '2:changes-cannot-undo G2-597 from32 to32; 2:materials G2-348 from33 to33; 2:nutrients-and-healthier-choices G2-803 from34 to34; 1:ask-a-grown-up G2-692 from35 to35; '
+        + '1:habitats-needs G2-697 from36 to36; 2:air-takes-space G2-682 from37 to37; 2:body-parts-food-water-air G2-857 from38 to38; '
+        + '2:nutrients-and-healthier-choices G2-803 from39 to39; 2:signs-after-a-bite G2-802 from40 to40',
+      science: '1:food-chains G1-877 from1 to1; 1:like-parents G1-640 from2 to2; 1:tree-parts G1-754 from3 to3; 1:tree-leaves-fruits G1-764 from4 to4; 1:like-parents G1-640 from5 to5; '
+        + '1:conifers G1-951 from6 to6; 2:meadow-and-hedge-adaptations G2-414 from7 to7; 1:habitats-needs G1-206 from8 to8; 1:conifers G1-951 from9 to9; '
+        + '1:sow-and-plant G1-955 from10 to10; 2:thermometer-celsius G2-902 from11 to11; K:weather-ready G2-683 from12 to12; 2:food-chains G2-698 from13 to13; '
+        + '2:small-animals-in-the-grass G2-743 from14 to14; 1:shadows-near-far G2-689 from15 to15; 2:sun-moon-telescopes G2-860 from16 to16; '
+        + '1:weather-through-the-seasons G1-162 from17 to17; 2:materials G2-348 from18 to18; 2:best-material G2-585 from19 to19; 2:thermometer-celsius G2-902 from20 to20; '
+        + '1:animal-products G1-751 from21 to21; 2:changes-cannot-undo G2-597 from22 to22; 2:air-takes-space G2-682 from23 to23; 1:winter-birds G1-957 from24 to24; '
+        + '2:seeds-on-the-move G2-600 from25 to25; 2:water-on-earth G2-589 from26 to26; 1:habitats-needs G2-697 from27 to27; 2:day-and-night G2-368 from28 to28; '
+        + '2:nutrients-and-healthier-choices G2-803 from29 to29; 2:changes-cannot-undo G2-597 from30 to30; 2:sun-moon-telescopes G2-860 from31 to31; '
+        + '2:sun-heat-cold G2-612 from32 to32; 2:be-a-pollinator G2-601 from33 to33; 2:seeds-on-the-move G2-600 from34 to34; 2:day-and-night G2-368 from35 to35; '
+        + '2:clean-air G2-900 from36 to36; 2:three-ways-healthy G2-605 from37 to37; 2:rolling-vehicles G2-701 from38 to38; 2:water-is-liquid G2-690 from39 to39; '
+        + '2:reduce-reuse-recycle-replant G2-885 from40 to40',
+      logic: '1:animal-classes-coverings G1-205 from1 to1; 1:pet-care G1-761 from2 to2; 1:habitats-needs G1-206 from3 to3; 1:life-cycles-bird-mammal-fish G1-900 from4 to4; '
+        + '1:tree-parts G1-754 from5 to5; 1:habitats-needs G1-202 from6 to6; 2:seeds-on-the-move G2-600 from7 to7; 2:meadow-plants G2-696 from8 to8; '
+        + '2:food-chains G2-698 from9 to9; 1:animal-products G1-751 from10 to10; 1:animal-classes-coverings G1-205 from11 to11; 1:tree-leaves-fruits G1-764 from12 to12; '
+        + '2:forest-species-hunt G2-742 from13 to13; 2:windmill-at-work G2-115 from14 to14; 1:habitats-needs G2-697 from15 to15; 1:sow-and-plant G1-955 from16 to16; '
+        + '1:winter-birds G1-957 from17 to17; 1:light-inventions G1-870 from18 to18; 2:sun-moon-telescopes G2-860 from19 to19; 1:mirrors-bounce-light G1-631 from20 to20; '
+        + '2:day-and-night G2-368 from21 to21; 2:materials G2-348 from22 to22; K:weather-ready G2-683 from23 to23; 1:sow-and-plant G1-955 from24 to24; '
+        + '1:shadows-near-far G2-689 from25 to25; 1:weather-through-the-seasons G1-162 from26 to26; 1:shadows-near-far G2-689 from27 to27; 2:materials G2-348 from28 to28; '
+        + 'K:weather-ready G2-683 from29 to29; 2:windmill-at-work G2-115 from30 to30; 2:three-ways-healthy G2-605 from31 to31; 2:water-on-earth G2-589 from32 to32; '
+        + '2:melt-freeze-back G2-596 from33 to33; 2:best-material G2-585 from34 to34; 2:germs-and-vaccines G2-800 from35 to35; 2:sun-heat-cold G2-612 from36 to36; '
+        + '2:be-a-pollinator G2-601 from37 to37; 2:build-a-dike G2-116 from38 to38; 2:day-and-night G2-368 from39 to39; 2:rolling-vehicles G2-701 from40 to40',
+      closing: '1:picture-analogies G1-157; 1:read-and-follow G1-339; 2:symmetry-line G2-248; 1:read-and-follow G1-338; 1:read-and-follow G1-411; K:spot-the-difference K-399; '
+        + 'K:spot-the-difference K-400; 1:find-the-differences G1-412; 1:read-and-follow G1-242; 2:find-differences G2-389; 1:read-and-follow G1-251; '
+        + '1:find-the-differences G1-414; 1:read-and-follow G1-308; 2:symmetry-line G2-247; 1:find-the-differences G1-413; 1:read-and-follow G1-340; 1:logic-picture-clues G1-349; '
+        + '1:find-the-differences G1-415; 2:symmetry-complete G1-432; 1:read-and-follow G1-341; 1:picture-sudoku G1-158; 1:read-and-follow G1-342; 2:logic-grid G2-345; '
+        + 'K:mazes K-405; 2:logic-grid G2-319; 2:logic-grid G2-344; 1:mazes G1-420; 1:how-to-draw G1-417 pg:tekenen-g1417; 1:mazes G1-424; 1:how-to-draw G1-418 pg:tekenen-g1418; '
+        + '1:mazes G1-425; 1:how-to-draw G1-419 pg:tekenen-g1419; 1:mazes G1-422; 1:read-and-follow G1-409; 1:mazes G1-421; 2:find-differences G2-388; 1:mazes G1-423; '
+        + '1:read-and-follow G1-252; 1:read-and-follow G1-410; 2:skip-count-5-10-100 G2-314 from30; 2:skip-count-5-10-100 G2-304 from30; 2:hundreds-chart-moves G2-321 from30',
+    },
+    social: {
+      morning: '1:nederland-on-the-map G1-935 from1 to1; 1:make-friends-solve-conflicts G1-836 from2 to2; 1:good-citizen G1-654 from3 to3; 1:media-in-my-day G1-958 from4 to4; '
+        + '1:jobs-earning-money G1-667 from5 to5; 1:many-jobs-one-good G1-855 from6 to6; 1:nederland-on-the-map G1-935 from7 to7; 1:make-friends-solve-conflicts G1-836 from8 to8; '
+        + '2:reporting-or-tattling G2-817 from9 to9; 1:school-play-long-ago G1-658 from10 to10; 1:many-jobs-one-good G1-855 from11 to11; 1:caring-for-places G1-661 from12 to12; '
+        + '1:school-play-long-ago G1-658 from13 to13; 2:natural-cultural-landscape G2-753 from14 to14; 2:map-key-route G2-833 from15 to15; 2:dutch-landscapes G2-120 from16 to16; '
+        + '2:cardinal-directions G2-369 from17 to17; 2:bible-stories-order G2-750 from18 to18; 2:reading-feelings-clues G2-809 from19 to19; '
+        + '2:religions-symbols-places G2-751 from20 to20; 2:dutch-holidays G2-121 from21 to21; 2:make-a-timeline G2-912 from22 to22; 2:technology-then-now G2-830 from23 to23; '
+        + '2:natural-cultural-landscape G2-753 from24 to24; 2:respectful-words-kindness G2-811 from25 to25; 2:cardinal-directions G2-369 from26 to26; '
+        + '2:tools-and-skills G2-627 from27 to27; 2:reporting-or-tattling G2-817 from28 to28; 2:living-around-1900 G2-119 from29 to29; 2:from-milk-to-cheese G2-123 from30 to30; '
+        + '2:bible-stories-order G2-750 from31 to31; 2:globe-toss G2-590 from32 to32; 2:dutch-landscapes G2-120 from33 to33; 2:tools-and-skills G2-627 from34 to34; '
+        + 'K:community-helpers G2-687 from35 to35; 2:past-present-future G2-911 from36 to36; 2:class-flea-market G2-906 from37 to37; 2:earn-spend-save G2-836 from38 to38; '
+        + '2:living-around-1900 G2-119 from39 to39; 2:equal-worth G2-748 from40 to40',
+      social: '1:rules-in-places G1-653 from1 to1; 1:media-in-my-day G1-958 from2 to2; 1:where-in-the-classroom G1-852 from3 to3; 2:respectful-words-kindness G2-811 from4 to4; '
+        + '2:majority-decides-vote G2-747 from5 to5; 1:goods-services-near-far G1-666 from6 to6; 2:majority-decides-vote G2-747 from7 to7; 1:jobs-earning-money G1-667 from8 to8; '
+        + '1:goods-services-near-far G1-666 from9 to9; 1:landforms-water-weather G1-854 from10 to10; 2:good-friends-fix-a-friendship G2-810 from11 to11; '
+        + '1:media-in-my-day G1-958 from12 to12; 1:make-friends-solve-conflicts G1-836 from13 to13; 2:places-change G2-618 from14 to14; 1:caring-for-places G1-661 from15 to15; '
+        + '1:different-ways-to-learn G1-837 from16 to16; 2:dutch-holidays G2-121 from17 to17; 1:landforms-water-weather G1-854 from18 to18; 2:map-key-route G2-833 from19 to19; '
+        + '1:my-way-to-school-map G1-777 from20 to20; 2:reading-feelings-clues G2-809 from21 to21; 2:living-around-1900 G2-119 from22 to22; 2:money-then-now G2-754 from23 to23; '
+        + '1:our-town-places G1-959 from24 to24; 2:religions-symbols-places G2-751 from25 to25; 2:make-a-timeline G2-912 from26 to26; 2:places-change G2-618 from27 to27; '
+        + '2:ad-detective G2-677 from28 to28; 2:technology-then-now G2-830 from29 to29; 2:continents G2-370 from30 to30; 1:city-suburb-town G2-679 from31 to31; '
+        + '2:family-relationships G2-362 from32 to32; 2:community-laws G2-615 from33 to33; 2:class-flea-market G2-906 from34 to34; 2:earn-spend-save G2-836 from35 to35; '
+        + '2:equal-worth G2-748 from36 to36; 2:safe-by-bus G2-680 from37 to37; 2:technology-then-now G2-830 from38 to38; 2:globe-toss G2-590 from39 to39; '
+        + '2:money-then-now G2-754 from40 to40',
+      logic: '1:jobs-earning-money G1-667 from1 to1; 1:our-town-places G1-959 from2 to2; 1:goods-services-near-far G1-666 from3 to3; 1:landforms-water-weather G1-854 from4 to4; '
+        + '1:where-in-the-classroom G1-852 from5 to5; 1:rules-in-places G1-653 from6 to6; 1:good-citizen G1-654 from7 to7; 1:my-way-to-school-map G1-777 from8 to8; '
+        + '1:our-town-places G1-959 from9 to9; 2:respectful-words-kindness G2-811 from10 to10; 1:nederland-on-the-map G1-935 from11 to11; '
+        + '1:different-ways-to-learn G1-837 from12 to12; 1:my-way-to-school-map G1-777 from13 to13; 1:different-ways-to-learn G1-837 from14 to14; '
+        + '2:good-friends-fix-a-friendship G2-810 from15 to15; 1:many-jobs-one-good G1-855 from16 to16; 2:reading-feelings-clues G2-809 from17 to17; '
+        + '2:reporting-or-tattling G2-817 from18 to18; 2:dutch-holidays G2-121 from19 to19; 2:natural-cultural-landscape G2-753 from20 to20; '
+        + '1:city-suburb-town G2-679 from21 to21; 2:two-accounts G2-624 from22 to22; 2:bible-stories-order G2-750 from23 to23; 1:school-play-long-ago G1-658 from24 to24; '
+        + '2:dutch-landscapes G2-120 from25 to25; 2:two-accounts G2-624 from26 to26; 2:past-present-future G2-911 from27 to27; 2:religions-symbols-places G2-751 from28 to28; '
+        + '2:money-then-now G2-754 from29 to29; 2:producers-consumers G2-835 from30 to30; 2:earn-spend-save G2-836 from31 to31; 2:pocket-money G2-676 from32 to32; '
+        + '2:two-accounts G2-624 from33 to33; 2:equal-worth G2-748 from34 to34; 2:community-laws G2-615 from35 to35; 2:continents G2-370 from36 to36; '
+        + 'K:community-helpers G2-687 from37 to37; 2:ad-detective G2-677 from38 to38; 2:safe-by-bus G2-680 from39 to39; 2:class-flea-market G2-906 from40 to40',
+      closing: '1:find-the-differences G1-414; 1:read-and-follow G1-308; 2:symmetry-line G2-247; 1:find-the-differences G1-413; 1:read-and-follow G1-340; 1:logic-picture-clues G1-349; '
+        + '1:find-the-differences G1-415; 2:symmetry-complete G1-432; 1:read-and-follow G1-341; 1:picture-sudoku G1-158; 1:read-and-follow G1-342; 2:logic-grid G2-345; '
+        + 'K:mazes K-405; 2:logic-grid G2-319; 2:logic-grid G2-344; 1:mazes G1-420; 1:how-to-draw G1-417 pg:tekenen-g1417; 1:mazes G1-424; 1:how-to-draw G1-418 pg:tekenen-g1418; '
+        + '1:mazes G1-425; 1:how-to-draw G1-419 pg:tekenen-g1419; 1:picture-analogies G1-157; 1:read-and-follow G1-339; 2:symmetry-line G2-248; 1:read-and-follow G1-338; '
+        + '1:read-and-follow G1-411; K:spot-the-difference K-399; K:spot-the-difference K-400; 1:find-the-differences G1-412; 1:read-and-follow G1-242; 2:find-differences G2-389; '
+        + '1:read-and-follow G1-251; 1:mazes G1-422; 1:read-and-follow G1-409; 1:mazes G1-421; 2:find-differences G2-388; 1:mazes G1-423; 1:read-and-follow G1-252; '
+        + '1:read-and-follow G1-410; 2:skip-count-5-10-100 G2-314 from30; 2:skip-count-5-10-100 G2-304 from30; 2:hundreds-chart-moves G2-321 from30',
+    },
     literacy: {
       morning: '1:alphabetical-order G1-245 from1 to1; 1:cloze G1-350 from2 to2; 1:articles G1-292 from3 to3; 1:spell-picture-words G1-301 from4 to4; 1:syllables-split G1-326 from5 to5;'
         + ' 1:alphabetical-order G1-245 from6 to6; 1:synonyms G1-395 from7 to7; 1:articles G1-292 from8 to8; 1:spell-picture-words G1-301 from9 to9;'
@@ -256,16 +427,17 @@ module.exports = {
     },
   },
   K: {
+    // (nl-units-world-1) groep 2: 18 weeks changed, see stage-p/nl/units-world-1/lay-k.js
     literacy: {
-      morning: 'K:natural-made K-214 from1 to1; K:road-safety K-373 from2 to2; K:seasons K-322 from3 to3; K:day-night K-208 from4 to4; K:mazes K-405 from5 to5;'
+      morning: 'K:natural-made K-214 from1 to1; K:same-different-visual K-044 from2 to2; K:hygiene-habits K-380 from3 to3; K:day-night K-208 from4 to4; K:mazes K-405 from5 to5;'
         + ' K:recycling K-357 from6 to6; K:animal-babies K-205 from7 to7; K:community-helpers K-213 from8 to8; K:animal-groups-homes K-204 from9 to9;'
-        + ' K:healthy-food K-203 from10 to10; K:wants-needs K-212 from11 to11; K:seasons K-207 from12 to12; K:animal-babies K-205 from13 to13; K:five-senses K-355 from14 to14;'
+        + ' K:healthy-food K-203 from10 to10; K:wants-needs K-212 from11 to11; K:spot-the-difference K-399 from12 to12; K:animal-babies K-205 from13 to13; K:five-senses K-355 from14 to14;'
         + ' K:recycling K-357 from15 to15; K:living-nonliving K-201 from16 to16; K:wants-needs K-212 from17 to17; K:transport-flying K-206 from18 to18;'
-        + ' K:natural-made K-214 from19 to19; K:healthy-food K-203 from20 to20; K:pre-writing-strokes K-420 from21 to21; K:seasons K-207 from22 to22; K:mazes K-405 from23 to23;'
-        + ' K:animal-babies K-205 from24 to24; K:pre-writing-strokes K-418 from25 to25; K:road-safety K-373 from26 to26; K:feelings K-331 from27 to27;'
+        + ' K:natural-made K-214 from19 to19; K:healthy-food K-203 from20 to20; K:pre-writing-strokes K-420 from21 to21; K:healthy-food K-203 from22 to22; K:mazes K-405 from23 to23;'
+        + ' K:animal-babies K-205 from24 to24; K:pre-writing-strokes K-418 from25 to25; K:five-senses K-355 from26 to26; K:transport-flying K-206 from27 to27;'
         + ' K:community-helpers K-213 from28 to28; K:pre-writing-strokes K-425 from29 to29; K:weather-temperature K-211 from30 to30; K:pre-writing-strokes K-428 from31 to31;'
-        + ' K:transport-flying K-210 from32 to32; K:mazes K-405 from33 to33; K:transport-flying K-206 from34 to34; K:seasons K-322 from35 to35;'
-        + ' K:pre-writing-strokes K-428 from36 to36; K:recycling K-366 from37 to37; K:road-safety K-373 from38 to38; K:living-nonliving K-201 from39 to39;'
+        + ' K:transport-flying K-210 from32 to32; K:mazes K-405 from33 to33; K:transport-flying K-206 from34 to34; K:living-nonliving K-201 from35 to35;'
+        + ' K:pre-writing-strokes K-428 from36 to36; K:recycling K-366 from37 to37; K:same-different-visual K-039 from38 to38; K:living-nonliving K-201 from39 to39;'
         + ' K:animal-groups-homes K-204 from40 to40',
       phonics: 'K:listening-to-noises K-903 from5 to5; K:same-or-different-words K-914 from7 to7; K:make-the-sounds K-186 from9 to9; K:rhyme-and-beat-in-poems K-910 from11 to11;'
         + ' K:rhyme K-232 from12 to12; K:finish-the-rhyme K-187 from13 to13; K:picture-dictionary K-913 from15 to15; K:listening-to-noises K-903 from17 to17;'
@@ -273,7 +445,7 @@ module.exports = {
         + ' K:beginning-sounds K-535 from24 to24; K:push-the-sounds K-916 from25 to25; K:onset-rime-blend K-908 from26 to26; K:syllable-blend-take-away-swap K-912 from28 to28;'
         + ' K:finish-the-rhyme K-187 from29 to29; K:spoken-written-words K-918 from30 to30; K:picture-dictionary K-913 from31 to31; K:rhyme-and-beat-in-poems K-910 from32 to32;'
         + ' K:long-and-short-words K-904 from33 to33; K:two-words-make-one K-915 from35 to35; K:beginning-sounds K-535 from37 to37; K:onset-rime-blend K-908 from39 to39',
-      reading: 'K:feelings K-331 from1 to1; K:fruit-vegetable K-202 from2 to2; K:talk-rules K-923 from3 to3; K:greet-ask-and-tell K-922 from4 to4;'
+      reading: 'K:community-helpers K-213 from1 to1; K:animal-groups-homes K-204 from2 to2; K:talk-rules K-923 from3 to3; K:greet-ask-and-tell K-922 from4 to4;'
         + ' K:listen-to-an-explanation K-185 from5 to5; K:whole-body-listening K-924 from6 to6; K:animal-groups-homes K-209 from7 to7; K:left-to-right K-917 from8 to8;'
         + ' K:book-parts K-925 from9 to9; K:new-word-in-a-story K-926 from10 to10; K:predict-and-find-clues K-940 from11 to11; K:category-sort K-235 from13 to13;'
         + ' K:use-new-words-in-talk K-188 from14 to14; K:talk-rules K-923 from15 to15; K:two-meanings K-909 from16 to16; K:print-around-us K-905 from17 to17;'
@@ -289,11 +461,11 @@ module.exports = {
         + ' K:pre-writing-strokes K-248 from40 to40',
       logic: 'K:mazes K-406 from1 to1; K:spot-the-difference K-399 from2 to2; K:mazes K-407 from3 to3',
       closing: 'K:hygiene-habits K-380 from1 to1; K:five-senses K-355 from2 to2; K:transport-flying K-210 from3 to3; K:recycling K-366 from4 to4; K:living-nonliving K-201 from5 to5;'
-        + ' K:weather-temperature K-211 from6 to6; K:feelings K-331 from7 to7; K:transport-flying K-206 from8 to8; K:plant-needs K-376 from9 to9; K:seasons K-322 from10 to10;'
-        + ' K:road-safety K-373 from11 to11; K:recycling K-366 from12 to12; K:animal-groups-homes K-204 from13 to13; K:weather-temperature K-211 from14 to14;'
-        + ' K:transport-flying K-210 from15 to15; K:community-helpers K-213 from16 to16; K:feelings K-331 from17 to17; K:recycling K-366 from18 to18;'
-        + ' K:hygiene-habits K-380 from19 to19; K:recycling K-357 from20 to20; K:day-night K-208 from21 to21; K:five-senses K-355 from22 to22; K:plant-needs K-376 from23 to23;'
-        + ' K:seasons K-322 from24 to24; K:day-night K-208 from25 to25; K:living-nonliving K-201 from26 to26; K:seasons K-207 from27 to27; K:natural-made K-214 from28 to28;'
+        + ' K:weather-temperature K-211 from6 to6; K:shadow-closure K-069 from7 to7; K:transport-flying K-206 from8 to8; K:shadow-closure K-069 from9 to9; K:hygiene-habits K-382 from10 to10;'
+        + ' K:animal-babies K-205 from11 to11; K:recycling K-366 from12 to12; K:animal-groups-homes K-204 from13 to13; K:weather-temperature K-211 from14 to14;'
+        + ' K:transport-flying K-210 from15 to15; K:community-helpers K-213 from16 to16; K:weather-temperature K-365 from17 to17; K:recycling K-366 from18 to18;'
+        + ' K:hygiene-habits K-380 from19 to19; K:recycling K-357 from20 to20; K:day-night K-208 from21 to21; K:five-senses K-355 from22 to22; K:natural-made K-214 from23 to23;'
+        + ' K:wants-needs K-212 from24 to24; K:day-night K-208 from25 to25; K:living-nonliving K-201 from26 to26; K:dot-to-dot-sequence K-294 from27 to27; K:natural-made K-214 from28 to28;'
         + ' K:animal-groups-homes K-204 from29 to29; K:five-senses K-355 from30 to30; K:wants-needs K-212 from31 to31; K:recycling K-357 from32 to32;'
         + ' K:healthy-food K-203 from33 to33; K:hygiene-habits K-380 from34 to34; K:community-helpers K-213 from35 to35; K:day-night K-208 from36 to36;'
         + ' K:weather-temperature K-211 from37 to37; K:wants-needs K-212 from38 to38; K:recycling K-357 from39 to39; K:animal-babies K-205 from40 to40',
@@ -337,3 +509,20 @@ module.exports = {
     },
   },
 };
+// (nl-sub-exit, 2026-12-23) appended to scripts/sub-plans/lists/nl-weeks-pools.js: a week whose worksheet a lesson hands out already (often as its exit sheet) and whose type has no other copy takes one of these
+{ const at = (g, s, k, w, point, type, pin) => { const P = module.exports[g][s]; P[k] = (P[k] ? P[k].replace(/;?\s*$/, '') + '; ' : '') + point + ' ' + type + ' from' + w + ' to' + w + (pin ? ' pg:' + pin : ''); };
+  const not = (g, s, k, w, type) => { const P = module.exports[g][s]; P[k] = P[k].split(';').map((x) => x.trim()).filter((x) => !(x.split(/\s+/)[1] === type && x.includes('from' + w + ' to' + w))).join('; '); };
+  at('K', 'math', 'math', 2, 'K:pre-writing-strokes', 'K-430'); at('K', 'math', 'math', 3, 'K:animal-groups-homes', 'K-209'); at('K', 'math', 'math', 4, 'K:pre-writing-strokes', 'K-432');
+  at('K', 'math', 'math', 6, 'K:pre-writing-strokes', 'K-427'); at('K', 'math', 'math', 7, 'K:animal-groups-homes', 'K-209'); at('K', 'math', 'numbers', 15, '1:measure-length-units', 'G1-139');
+  at('K', 'math', 'numbers', 22, 'K:dot-to-dot-sequence', 'K-285'); at('K', 'math', 'numbers', 24, 'K:dot-to-dot-sequence', 'K-295'); at('K', 'math', 'closing', 31, 'K:grid-copy', 'K-300'); at('K', 'math', 'closing', 40, 'K:grid-copy', 'K-299');
+  at('K', 'math', 'numbers', 31, '1:picture-graphs-sort-count', 'G1-142'); at('K', 'math', 'morning', 40, 'K:ordinal-position', 'K-336');
+  not(1, 'literacy', 'reading', 1, 'K-043'); not(1, 'literacy', 'reading', 5, 'K-043'); not(1, 'literacy', 'reading', 7, 'K-351'); for (const [w, t] of [[3, 'K-379'], [10, 'K-379'], [8, 'K-235'], [16, 'K-235']]) not(1, 'literacy', 'reading', w, t);
+  at(1, 'literacy', 'reading', 1, 'K:category-sort', 'K-235', 'k235-3$'); at(1, 'literacy', 'reading', 3, 'K:story-sequencing', 'K-379', 'k379-6$'); at(1, 'literacy', 'reading', 5, 'K:articles', 'K-288'); at(1, 'literacy', 'reading', 7, 'K:articles', 'K-288');
+  at(1, 'literacy', 'reading', 8, 'K:category-sort', 'K-235', 'k235-5$'); at(1, 'literacy', 'reading', 10, 'K:articles', 'K-288'); at(1, 'literacy', 'reading', 16, 'K:articles', 'K-288');
+  at(1, 'literacy', 'morning', 11, 'K:count-syllables', 'K-233'); at(1, 'literacy', 'morning', 14, 'K:beginning-sounds', 'K-228'); at(1, 'literacy', 'closing', 18, 'K:mazes', 'K-406');
+  at(1, 'literacy', 'morning', 29, '1:rhyming', 'G1-309'); at(1, 'literacy', 'morning', 39, '1:rhyming', 'G1-345'); at(1, 'literacy', 'closing', 7, 'K:mazes', 'K-406'); at(1, 'literacy', 'closing', 12, 'K:mazes', 'K-406');
+  at(2, 'literacy', 'morning', 7, '1:rhyming', 'G1-309'); at(2, 'literacy', 'morning', 28, '1:syllables-split', 'G1-327'); at(2, 'literacy', 'morning', 35, '1:rhyming', 'G1-345'); at(2, 'literacy', 'morning', 36, '1:syllables-split', 'G1-327'); at(2, 'literacy', 'morning', 37, '1:opposites', 'G1-307');
+  at(1, 'literacy', 'phonics', 8, 'K:beginning-sounds', 'K-535'); at(1, 'literacy', 'phonics', 10, 'K:beginning-sounds', 'K-535'); at(3, 'literacy', 'writing', 2, '2:sentence-boundaries', 'G2-307');
+  at(2, 'literacy', 'morning', 23, '1:rhyming', 'G1-346');
+  for (const w of [5, 15, 33]) at(2, 'literacy', 'closing', w, 'K:grid-copy', 'K-502');
+}

@@ -81,8 +81,130 @@
     "water": "statiegeld: de plastic fles gaat terug naar de winkel, er is geen bak voor op het blad",
     "saucepan": "metaal: een pan brengt je naar de milieustraat, er is geen bak voor op het blad",
     "bolt": "los metaal: naar de milieustraat, er is geen bak voor op het blad",
-    "nut": "los metaal: naar de milieustraat, er is geen bak voor op het blad"
+    "nut": "los metaal: naar de milieustraat, er is geen bak voor op het blad",
+    "honey": "het plaatje is een honingraat, geen glazen pot",
+    "jam": "de pot op het plaatje zit vol jam; alles op het blad is leeg",
+    "cereal": "het pak op het plaatje zit vol; alles op het blad is leeg",
+    "glue": "de lijmfles ziet er vol uit en heeft een dop van een ander materiaal",
+    "can": "het blik op het plaatje is dicht; het lege, open conservenblik staat er in plaats van",
+    "package": "een pakje met touw en een postzegel is op weg naar iemand, het is niet leeg"
   },
+  "extraItemsOn": [
+    "K-357",
+    "K-366"
+  ],
+  "extraItems": [
+    {
+      "id": "tidning",
+      "theme": "recycling-art-sv",
+      "noun": "tidning",
+      "vocabKey": "own:tidning",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-tidning",
+      "picOpened": true,
+      "note": "een krant"
+    },
+    {
+      "id": "ritpapper",
+      "theme": "recycling-art-sv",
+      "noun": "ritpapper",
+      "vocabKey": "own:ritpapper",
+      "material": "paper",
+      "packaging": false,
+      "family": "sv-ritpapper",
+      "picOpened": true,
+      "note": "een kindertekening op een los vel"
+    },
+    {
+      "id": "aggkartong",
+      "theme": "recycling-art-sv",
+      "noun": "aggkartong",
+      "vocabKey": "own:aggkartong",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-aggkartong",
+      "picOpened": true,
+      "note": "een eierdoos van karton"
+    },
+    {
+      "id": "toarulle",
+      "theme": "recycling-art-sv",
+      "noun": "toarulle",
+      "vocabKey": "own:toarulle",
+      "material": "cardboard",
+      "packaging": true,
+      "family": "sv-toarulle",
+      "picOpened": true,
+      "note": "een lege wc-rol"
+    },
+    {
+      "id": "glasburk",
+      "theme": "recycling-art-sv",
+      "noun": "glasburk",
+      "vocabKey": "own:glasburk",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasburk",
+      "picOpened": true,
+      "note": "een lege glazen pot"
+    },
+    {
+      "id": "glasflaska",
+      "theme": "recycling-art-sv",
+      "noun": "glasflaska",
+      "vocabKey": "own:glasflaska",
+      "material": "glass",
+      "packaging": true,
+      "family": "sv-glasflaska",
+      "picOpened": true,
+      "note": "een lege glazen fles (zonder statiegeld)"
+    },
+    {
+      "id": "yoghurtburk",
+      "theme": "recycling-art-sv",
+      "noun": "yoghurtburk",
+      "vocabKey": "own:yoghurtburk",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-yoghurtburk",
+      "picOpened": true,
+      "note": "een leeg yoghurtbekertje"
+    },
+    {
+      "id": "plastpase",
+      "theme": "recycling-art-sv",
+      "noun": "plastpase",
+      "vocabKey": "own:plastpase",
+      "material": "plastic",
+      "packaging": true,
+      "family": "sv-plastpase",
+      "picOpened": true,
+      "note": "een plastic tas"
+    },
+    {
+      "id": "konservburk",
+      "theme": "recycling-art-sv",
+      "noun": "konservburk",
+      "vocabKey": "own:konservburk",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-konservburk",
+      "picOpened": true,
+      "note": "een leeg, open conservenblik"
+    },
+    {
+      "id": "folieform",
+      "theme": "recycling-art-sv",
+      "noun": "folieform",
+      "vocabKey": "own:folieform",
+      "material": "metal",
+      "packaging": true,
+      "family": "sv-folieform",
+      "picOpened": true,
+      "note": "een leeg aluminium bakje"
+    }
+  ],
   "materialWords": {
     "paper": "papier",
     "cardboard": "karton",

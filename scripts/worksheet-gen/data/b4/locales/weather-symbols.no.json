@@ -15,11 +15,12 @@
     "snow": "Hvilken dag snør det?",
     "rainbow": "Hvilken dag kommer det en regnbue?"
   },
+  "multiWord": true,
   "cycleLabels": {
     "evaporation": "fordamping",
     "condensation": "kondensasjon",
     "precipitation": "nedbør",
-    "collection": "oppsamling",
+    "collection": "tilbake til havet",
     "runoff": "avrenning"
   },
   "bandWords": {

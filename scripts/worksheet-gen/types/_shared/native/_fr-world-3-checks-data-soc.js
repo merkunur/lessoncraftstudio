@@ -14,13 +14,13 @@ add('G3-135',
   Q('Je peux dire que je ne suis pas d\'accord. Quel mot de la devise est-ce ?', 'Liberté | Égalité | Fraternité'),
   Q('Les voisins aident une famille dont la maison est inondée. Quel mot de la devise est-ce ?', 'Fraternité | Liberté | Égalité'),
   Q('Où lit-on la devise ?', 'sur la façade des mairies | sur les plaques de rue | sur les panneaux de la route'),
-  V(true, 'La loi est la même pour tous.'), V(false, 'La liberté, c\'est faire tout ce que l\'on veut, même blesser.'), V(true, 'Ma liberté s\'arrête où commence celle des autres.'), V(false, 'Pour être égaux, il faut avoir le même âge.'));
+  V(true, 'La loi est la même pour tous.'), V(false, 'La liberté, c\'est faire tout ce que l\'on veut, même blesser.'), V(true, 'Ma liberté s\'arrête où commence celle des autres.'), V(false, 'Deux élèves d\'âge différent ne sont pas égaux.'));
 add('G3-709',
   Q('Awa a 11 voix, Louise 8, Samir 6. Combien de voix en tout ?', '25 voix | 11 voix | 24 voix'),
   Q('Awa a 11 voix, Louise 8, Samir 6. Qui est élue ou élu au plus grand nombre de voix ?', 'Awa | Louise | Samir'),
   P('Où met-on son bulletin ?', '~urne3=(l\'urne) | ~isoloir3=(l\'isoloir) | ~depouille3=(le tableau)'),
   Q('À quoi sert l\'isoloir ?', 'à choisir en secret | à compter les voix | à ranger les bulletins', '~isoloir3'),
-  V(true, 'Le délégué parle pour toute la classe.'), V(false, 'On doit dire pour qui l\'on a voté.'), V(true, 'On compte les bulletins devant tout le monde.'), V(false, 'Le délégué donne des ordres à la classe.'));
+  V(true, 'Le délégué parle pour toute la classe.'), V(false, 'On doit dire pour qui l\'on a voté.'), V(true, 'On compte les bulletins devant la classe.'), V(false, 'Le délégué donne des ordres à la classe.'));
 add('G3-037',
   Q('Qui élit le président ou la présidente de la République ?', 'les citoyens français de 18 ans et plus | les maires de toutes les communes | tous les habitants, même les enfants'),
   Q('Pour combien d\'années est-on élu à la présidence ?', '5 ans | 7 ans | 10 ans'),
@@ -32,7 +32,7 @@ add('G3-415',
   Q('Qui choisit le maire ?', 'le conseil municipal | le président | la directrice de l\'école'),
   Q('Pour combien d\'années le conseil municipal est-il élu ?', '6 ans | 1 an | 20 ans'),
   Q('Le toit de l\'école fuit. Qui décide de le faire réparer ?', 'la commune | les élèves | le président de la République', '~toitreparer'),
-  V(true, 'Le maire peut marier deux personnes.', '~anneaux'), V(false, 'Le maire décide seul de toutes les lois du pays.'), V(true, 'Les conseillers discutent, puis ils votent.'), V(false, 'Le président de la République choisit le maire.'));
+  V(true, 'Le maire peut marier deux personnes.', '~anneaux'), V(false, 'Le maire écrit les lois du pays.'), V(true, 'Les conseillers discutent, puis ils votent.'), V(false, 'Le président de la République choisit le maire.'));
 add('G2-757',
   Q('Un bébé est né. Que fait-on à la mairie ?', 'on déclare la naissance | on l\'inscrit au collège | on choisit son médecin', '~acte'),
   Q('Quel papier peut-on demander à la mairie ?', 'un acte de naissance | un bulletin scolaire | une ordonnance'),
@@ -52,7 +52,7 @@ add('G3-231',
   Q('Pourquoi les nomades changeaient-ils de campement ?', 'pour suivre le gibier | pour changer de champ | pour vendre des pots', '~campement'),
   P('Où dormaient les nomades du Paléolithique ?', '~tentepeaux=(sous une tente de peaux) | ~maisonbois=(dans une maison de bois)'),
   Q('Avec quoi cousait-on les vêtements au Paléolithique ?', 'une aiguille en os | une machine | une aiguille en fer', '~vetementpeau'),
-  V(true, 'Nomade veut dire que l\'on se déplace.'), V(false, 'Les nomades du Paléolithique vivaient toujours au fond des grottes.'), V(true, 'Au Paléolithique, on pêchait avec des harpons.', '~harpon'), V(false, 'Au Paléolithique, on chassait des dinosaures.'));
+  V(true, 'Nomade veut dire que l\'on se déplace.'), V(false, 'Les nomades du Paléolithique labouraient des champs.'), V(true, 'Au Paléolithique, on pêchait avec des harpons.', '~harpon'), V(false, 'Au Paléolithique, on chassait des dinosaures.'));
 add('G3-230',
   P('Quel outil est taillé dans la pierre ?', '~biface=le biface | ~harpon=le harpon | ~aiguilleos=l\'aiguille'),
   Q('À quoi le feu servait-il ?', 'à cuire et à s\'éclairer | à tailler le silex | à garder les grains', '~foyer'),
@@ -77,7 +77,7 @@ add('G3-734',
   P('Lequel va avec le Paléolithique ?', '~tentepeaux=(la tente de peaux) | ~metiertisser=(le métier à tisser) | ~poterie=(la poterie)'),
   Q('Quelle période vient en premier ?', 'le Paléolithique | le Néolithique | les deux en même temps'),
   Q('La hache polie va avec :', 'le Néolithique | le Paléolithique | l\'Antiquité', '~hachepolie'),
-  V(true, 'Le Paléolithique est bien plus long que le Néolithique.'), V(false, 'Au Paléolithique, on élevait des moutons.'), V(true, 'Au Néolithique, on construit des maisons dans des villages.'), V(false, 'Au Néolithique, on ne chassait plus du tout.'));
+  V(true, 'Le Paléolithique est bien plus long que le Néolithique.'), V(false, 'Au Paléolithique, on élevait des moutons.'), V(true, 'Au Néolithique, on construit des maisons dans des villages.'), V(false, 'Au Néolithique, on ne sait plus faire du feu.'));
 add('G3-132',
   Q('Où a-t-on trouvé Ötzi ?', 'dans la glace d\'une montagne | dans la grotte de Lascaux | dans une pyramide d\'Égypte', '~glacierotzi'),
   Q('En quel métal est la hache d\'Ötzi ?', 'en cuivre | en fer | en or', '~hachecuivre'),
@@ -116,13 +116,13 @@ add('G3-728',
   Q('« Ne le dis à personne, sinon tu seras puni. » Quel secret est-ce ?', 'un mauvais secret | un bon secret | un secret pour faire une surprise'),
   Q('Un secret te fait mal au ventre. Que fais-tu ?', 'je le raconte à un adulte | je le garde | j\'essaie de l\'oublier'),
   Q('Le premier adulte ne t\'écoute pas. Que fais-tu ?', 'je vais voir un autre adulte | je n\'en parle plus | je pense que c\'est ma faute'),
-  V(true, 'Une surprise est un secret qui finit par se dire.'), V(false, 'On doit garder tous les secrets.'), V(true, 'L\'enfant qui parle n\'est pas en faute.'), V(false, 'Un secret sur le corps doit rester caché.'));
+  V(true, 'Une surprise est un secret qui finit par se dire.'), V(false, 'On garde un secret, même s\'il fait peur.'), V(true, 'L\'enfant qui parle n\'est pas en faute.'), V(false, 'Un secret sur le corps, je le garde pour moi.'));
 add('G3-608',
   Q('Un enfant est en danger chez lui. Quel numéro peut-il appeler ?', 'le 119 | le 18 | le 3018'),
   Q('Quand peut-on appeler le 119 ?', 'jour et nuit | seulement le matin | seulement le mercredi'),
   Q('À l\'école, qui peut écouter ton problème ?', 'l\'infirmière ou la psychologue | un parent que je ne connais pas | personne, il faut attendre'),
   Q('Que veut dire « adulte de confiance » ?', 'quelqu\'un qui m\'écoute et m\'aide | quelqu\'un que je viens de rencontrer | n\'importe quel adulte'),
-  V(true, 'On peut appeler le 119 pour un ami.'), V(false, 'Il faut être sûr de tout avant de demander de l\'aide.'), V(true, 'L\'adulte de confiance peut être hors de la famille.'), V(false, 'Demander de l\'aide est réservé aux petits.'));
+  V(true, 'On peut appeler le 119 pour un ami.'), V(false, 'Pour demander de l\'aide, on attend d\'être blessé.'), V(true, 'L\'adulte de confiance peut être hors de la famille.'), V(false, 'Demander de l\'aide est réservé aux petits.'));
 T['G3-608'][0] = Q('Un enfant est en danger. Quel numéro est fait pour les enfants ?', 'le 119 | le 112 | le 15');
 add('G3-708',
   Q('En quelle année la Convention des droits de l\'enfant a-t-elle été adoptée ?', '1989 | 1789 | 2020'),
@@ -138,13 +138,13 @@ add('G3-139',
   Q('Quelle mer est au milieu de l\'Empire ?', 'la Méditerranée | la Manche | la mer du Nord', 'emp:m'),
   Q('Quel pays d\'aujourd\'hui faisait partie de l\'Empire romain ?', 'l\'Espagne | la Suède | le Japon'),
   Q('Comment les soldats allaient-ils vite d\'une ville à l\'autre ?', 'par des routes pavées | par des chemins de boue | par des tunnels', '~voieromaine'),
-  V(true, 'L\'Empire romain touchait l\'Afrique et l\'Asie.'), V(false, 'L\'Empire romain s\'arrêtait aux Alpes.'), V(true, 'Le premier empereur s\'appelait Auguste.'), V(false, 'Tout le monde parlait seulement latin dans l\'Empire.'));
+  V(true, 'L\'Empire romain touchait l\'Afrique et l\'Asie.'), V(false, 'L\'Empire romain s\'arrêtait aux Alpes.'), V(true, 'Le premier empereur s\'appelait Auguste.'), V(false, 'À l\'époque de l\'Empire, le latin n\'existait pas encore.'));
 add('G3-136',
   P('Où vivait une famille riche ?', '~domus=la domus | ~insula=l\'insula'),
   Q('Dans l\'insula, quel étage était le plus dangereux en cas d\'incendie ?', 'le dernier étage | le premier étage | le rez-de-chaussée', '~insula'),
   Q('Où avaient lieu les courses de chars ?', 'au cirque | au forum | aux thermes', '~charcourse'),
   Q('Que mangeait-on souvent, dans une famille pauvre ?', 'une bouillie de céréales | du riz | des pommes de terre'),
-  V(true, 'On montait à pied au dernier étage de l\'insula.'), V(false, 'À Rome, toutes les familles avaient un jardin.'), V(true, 'Les Romains connaissaient le pain et le fromage.'), V(false, 'Les Romains mangeaient des tomates.'));
+  V(true, 'On montait à pied au dernier étage de l\'insula.'), V(false, 'À Rome, une famille pauvre avait une grande maison avec un jardin.'), V(true, 'Les Romains connaissaient le pain et le fromage.'), V(false, 'Les Romains mangeaient des tomates.'));
 add('G3-137',
   Q('À quoi sert un aqueduc ?', 'à amener l\'eau dans la ville | à défendre la ville | à regarder un spectacle', '~aqueduc3'),
   P('Où allait-on se laver et rencontrer des amis ?', '~thermes3=les thermes | ~cirque3=le cirque | ~temple3=le temple'),
@@ -164,13 +164,13 @@ add('G3-140',
   Q('En quelle année a lieu le siège d’Alésia ?', '52 avant J.-C. | 987 | 52 après J.-C.'),
   Q('Qui commande les Gaulois ?', 'Vercingétorix | Auguste | César', '~al1'),
   Q('Où Vercingétorix a-t-il battu César, avant Alésia ?', 'à Gergovie | à Reims | à Rome', '~gergovie'),
-  V(true, 'Après Alésia, la Gaule devient romaine.'), V(false, 'Vercingétorix rentre chez lui après Alésia.'), V(true, 'Auguste est devenu empereur après la mort de César.'), V(false, 'Tous les Gaulois étaient contre César.'));
+  V(true, 'Après Alésia, la Gaule devient romaine.'), V(false, 'Vercingétorix rentre chez lui après Alésia.'), V(true, 'Auguste est devenu empereur après la mort de César.'), V(false, 'À Alésia, Vercingétorix se bat pour César.'));
 add('G3-141',
   Q('Comment sont les rues d\'une ville gallo-romaine ?', 'toutes droites | en cercle | en zigzag'),
   P('Lequel servait aux combats de gladiateurs ?', '~amphitheatre=l\'amphithéâtre | ~theatre3=le théâtre | ~temple3=le temple'),
   Q('Dans quelle ville peut-on voir des arènes romaines ?', 'Nîmes | Brest | Lille'),
   Q('Quel bâtiment avait des bassins chauds et froids ?', 'les thermes | le forum | le temple', '~hypocauste'),
-  V(true, 'Lyon s\'appelait Lugdunum.'), V(false, 'Les Romains ont bâti les villes de Gaule en bois seulement.'), V(true, 'Des monuments romains sont encore debout.'), V(false, 'Dans la ville romaine, il n\'y avait pas de boutiques.'));
+  V(true, 'Lyon s\'appelait Lugdunum.'), V(false, 'Une ville romaine n\'avait ni rue ni place.'), V(true, 'Des monuments romains sont encore debout.'), V(false, 'Dans la ville romaine, il n\'y avait pas de boutiques.'));
 add('G3-142',
   Q('Quel objet les Romains ont-ils adopté des Gaulois ?', 'le tonneau | la toge | l\'aqueduc', '~tonneau3'),
   Q('Quelle langue s\'est répandue en Gaule ?', 'le latin | l\'anglais | le grec', '~tablettelatin'),
@@ -244,7 +244,7 @@ add('G3-145',
   Q('Qu\'est-ce qui est pareil dans une rue de ville et une rue de village ?', 'des gens y habitent | le métro y passe | il y a des tours'),
   Q('« Il y a du bruit, mais tout est proche. » De quel lieu parle-t-on ?', 'du centre-ville | d\'une ferme isolée | d\'une forêt'),
   V(true, 'Un même lieu a des avantages et des inconvénients.'), V(false, 'Deux quartiers d\'une même ville se ressemblent toujours.'), V(true, 'Deux élèves peuvent préférer deux quartiers différents.'), V(false, 'On juge un quartier sans regarder.'));
-T['G3-145'][5] = V(false, 'Dans un paysage de ville, il n\'y a que des immeubles.'); T['G3-145'][7] = V(false, 'La photographie d\'un quartier montre tout le quartier.');
+T['G3-145'][5] = V(false, 'Dans un paysage de ville, il n\'y a que des immeubles.'); T['G3-145'][7] = V(false, 'La photographie montre aussi ce qui est derrière le photographe.');
 add('G3-413',
   Q('Sur un plan, comment voit-on les maisons ?', 'd\'en haut | de face | d\'en bas'),
   Q('Où cherche-t-on ce que veut dire une couleur du plan ?', 'dans la légende | dans le titre | au dos'),
@@ -265,14 +265,14 @@ add('G3-147',
   P('Quel est le premier geste du sacre ?', '~sacre1=(la promesse du roi) | ~sacre4=(la couronne) | ~sacre3=(les objets du roi)'),
   Q('Que montre la main de justice ?', 'que le roi juge | que le roi sait écrire | que le roi fait la guerre', '~mainjustice'),
   P('Quel objet le roi porte-t-il sur la tête ?', '~couronne3=(la couronne) | ~sceptre=(le sceptre) | ~mainjustice=(la main de justice)'),
-  V(true, 'Le manteau du sacre porte des fleurs de lys.', '~manteausacre'), V(false, 'C\'est un soldat qui sacre le roi.'), V(true, 'Au Moyen Âge, on croit que le pouvoir du roi vient de Dieu.'), V(false, 'Le sacre se passe en secret, sans personne.'));
+  V(true, 'Le manteau du sacre porte des fleurs de lys.', '~manteausacre'), V(false, 'C\'est un soldat qui sacre le roi.'), V(true, 'Au Moyen Âge, on croit que le pouvoir du roi vient de Dieu.'), V(false, 'Le sacre se passe en secret, la nuit.'));
 T['G3-147'][3] = Q('Avec quoi l\'archevêque touche-t-il le front du roi ?', 'de l\'huile | de l\'eau | de l\'or', '~sacre2');
 add('G3-148',
   P('Quelle carte montre le domaine du roi en 987 ?', 'dom:987=(la plus petite tache) | dom:1223=(une tache moyenne) | dom:1328=(la plus grande tache)'),
   Q('Sur la carte, que montre le bleu ?', 'les terres où le roi commande lui-même | les terres de tous les grands seigneurs | les villes qui ont une cathédrale', 'dom:1223'),
   Q('Comment le domaine du roi s\'est-il agrandi ?', 'par des guerres, des mariages, des achats | en partageant ses terres | par un vote des habitants'),
   P('Quelle carte est la plus récente ?', 'dom:1328=(la plus grande tache) | dom:987=(la plus petite tache) | dom:1223=(une tache moyenne)'),
-  V(true, 'La Normandie rejoint le domaine sous Philippe Auguste.'), V(false, 'En 987, le roi a plus de terres que tous les seigneurs.', 'dom:987'), V(true, 'Le domaine est plus petit que le royaume.'), V(false, 'De 987 à 1328, le domaine rétrécit.'),
+  V(true, 'La Normandie rejoint le domaine sous Philippe Auguste.'), V(false, 'En 987, le roi possède plus de terres que les grands seigneurs.', 'dom:987'), V(true, 'Le domaine est plus petit que le royaume.'), V(false, 'De 987 à 1328, le domaine rétrécit.'),
   V(true, 'En 1328, le roi a bien plus de terres que Hugues Capet.'), V(false, 'En 987, Marseille appartient au domaine du roi.'));
 add('G3-149',
   ...G('p',
@@ -346,7 +346,7 @@ add('G2-832',
   Q('La guerre dure de 1337 à 1453. Combien d\'années ?', '116 ans | 100 ans | 16 ans'),
   Q('Comment les paysans vivent-ils la guerre ?', 'leurs champs sont abandonnés | ils vivent dans les châteaux | ils gagnent beaucoup d\'argent', '~champabandonne'),
   P('Quel est le blason du roi de France ?', '~blasonfr=(les fleurs de lys) | ~blasonang=(les léopards)'),
-  V(true, 'Pendant la guerre de Cent Ans, il y a de longues trêves.'), V(false, 'La guerre finit par la victoire du roi d\'Angleterre.'), V(true, 'En 1453, les Anglais ne gardent que Calais.', '~calaisville'), V(false, 'La guerre de Cent Ans s\'est passée sans aucune pause.'));
+  V(true, 'Pendant la guerre de Cent Ans, il y a de longues trêves.'), V(false, 'La guerre finit par la victoire du roi d\'Angleterre.'), V(true, 'En 1453, les Anglais ne gardent que Calais.', '~calaisville'), V(false, 'Pendant la guerre de Cent Ans, on s\'est battu chaque jour.'));
 add('G3-416',
   Q('Lequel de ces rois est le premier ?', 'Hugues Capet, 987 | Philippe Auguste, 1180 | Charles VII, 1422'),
   Q('Louis IX devient roi en 1226. Il vient après :', 'Philippe Auguste, 1180 | Charles VII, 1422 | Jean le Bon, 1350'),
@@ -358,7 +358,7 @@ add('G3-418',
   Q('Dans un film, un chevalier mange des frites. Pourquoi est-ce une erreur ?', 'la pomme de terre n\'est pas encore en Europe | les chevaliers ne mangent que de la viande | la friture n\'est pas permise au château'),
   Q('Comment sait-on qu\'il y avait des tournois ?', 'par des textes de l\'époque | par des photographies | par des films anciens', '~tournoi'),
   Q('Dans un film, un chevalier porte une montre. Que dis-tu ?', 'les montres n\'existaient pas encore | tous les chevaliers en avaient une | seul le roi en avait une'),
-  V(true, 'Un film peut mélanger le vrai et l\'inventé.'), V(false, 'Tout ce que montre un film historique est vrai.'), V(true, 'Une armure protégeait le corps du chevalier.', '~chevalierarmure'), V(false, 'On a filmé de vrais chevaliers au Moyen Âge.'));
+  V(true, 'Un film peut mélanger le vrai et l\'inventé.'), V(false, 'Un film historique a été tourné à l\'époque des chevaliers.'), V(true, 'Une armure protégeait le corps du chevalier.', '~chevalierarmure'), V(false, 'On a filmé de vrais chevaliers au Moyen Âge.'));
 
 /* 11 en sécurité (semaines 32 et 33) */
 add('G3-731',
@@ -366,14 +366,14 @@ add('G3-731',
   Q('Combien de freins doit avoir un vélo ?', 'deux | un | quatre'),
   Q('À quoi sert le catadioptre ?', 'à renvoyer la lumière | à freiner plus vite | à prévenir les piétons'),
   P('Qu\'est-ce qui rend le cycliste visible, la nuit, hors de la ville ?', '~giletjaune3=(le gilet jaune) | ~montre3=(la montre)'),
-  V(true, 'Un casque doit être attaché.', '~casque3'), V(false, 'La sonnette n\'est pas utile en ville.'), V(true, 'On vérifie les freins avant de partir.'), V(false, 'Les jours de pluie, les lumières du vélo ne servent à rien.'));
+  V(true, 'Un casque se porte attaché.', '~casque3'), V(false, 'La sonnette sert seulement à jouer.'), V(true, 'On vérifie les freins avant de partir.'), V(false, 'Les jours de pluie, les lumières du vélo ne servent à rien.'));
 T['G3-731'][3] = Q('Qu\'est-ce qui rend le cycliste visible, la nuit, hors de la ville ?', 'le gilet jaune | un casque noir | la sonnette', '~giletjaune3');
 add('G3-214',
   P('Quel panneau dit : arrête-toi complètement ?', '~sstop=(le stop) | ~scedez=(cédez le passage) | ~szone30=(la zone 30)'),
   P('Quel panneau montre une piste cyclable ?', '~spiste=(le rond bleu) | ~svelonon=(le rond rouge) | ~spietons=(le carré bleu)'),
   Q('Que veut dire ce panneau ?', 'je n\'entre pas | je m\'arrête puis je passe | je roule vite', '~ssens'),
   Q('Au carrefour, il n\'y a aucun panneau. Qui passe en premier ?', 'celui qui vient de droite | celui qui vient de gauche | le plus rapide'),
-  V(true, 'Avant de tourner, je regarde derrière et je tends le bras.'), V(false, 'À vélo, on n\'a pas à respecter le stop.', '~sstop'), V(true, 'Ce panneau interdit la rue aux vélos.', '~svelonon'), V(false, 'À neuf ans, on a le droit de rouler à vélo sur le trottoir.'));
+  V(true, 'Avant de tourner, je regarde toujours derrière et je tends le bras.'), V(false, 'À vélo, on n\'a pas à respecter le stop.', '~sstop'), V(true, 'Ce panneau interdit la rue aux vélos.', '~svelonon'), V(false, 'À neuf ans, on a le droit de rouler à vélo sur le trottoir.'));
 add('G3-732',
   Q('Tu passes près des voitures garées. Quelle distance gardes-tu ?', '1 mètre environ | 10 centimètres | aucune', '~portiere'),
   Q('Pourquoi reste-t-on loin d\'un camion qui tourne ?', 'le conducteur ne nous voit pas partout | le camion fait trop de bruit pour nous | le camion roule toujours trop vite', '~feutourne'),
@@ -407,7 +407,7 @@ add('G3-789',
   Q('Lequel est utile à beaucoup d\'habitants ?', 'un jardin public | la piscine d\'une seule famille | le garage de Lucas', '~placejardin'),
   Q('Tu n\'es pas d\'accord avec Zoé. Que dis-tu ?', '« Je comprends, mais je pense que… » | « Tu dis n\'importe quoi. » | « Tais-toi. »'),
   Q('Quel mot annonce une raison ?', 'car | mais | puis'),
-  V(true, 'On peut changer d\'avis après avoir écouté.'), V(false, 'Celui qui parle le plus fort a la meilleure raison.'), V(true, 'Deux avis différents peuvent avoir chacun une bonne raison.'), V(false, 'L\'intérêt général, c\'est ce que veut une seule personne.'));
+  V(true, 'On peut changer d\'avis après avoir écouté.'), V(false, 'Celui qui parle le plus fort a la meilleure raison.'), V(true, 'Deux avis différents peuvent avoir chacun une bonne raison.'), V(false, 'L\'intérêt général, c\'est ce que veut le plus riche.'));
 add('G3-238',
   P('Une maison brûle. Qui vient ?', '~camionpompiers=(les pompiers) | ~voiturepolice=(la police)'),
   Q('Une personne respire très mal. Quel numéro appelles-tu ?', 'le 15 | le 3018 | le 119', '~ambulance3'),
@@ -426,11 +426,11 @@ add('G2-033',
   Q('Que demande la loi de 1882 ?', 'l\'instruction de tous les enfants | un uniforme pour tous les élèves | une cantine dans chaque école', '~classe1882'),
   Q('Que demande la loi de 2005 ?', 'd\'accueillir les élèves handicapés | de payer l\'école | de fermer les cantines', '~classeauj'),
   Q('Dans certains pays, l\'école est trop loin. Quel droit est difficile à exercer ?', 'le droit d\'apprendre | le droit de vote | le droit de conduire', '~ecoleloin'),
-  V(true, 'L\'école est un droit pour les filles et les garçons.'), V(false, 'Tous les enfants du monde vont à l\'école.'), V(true, 'Autrefois, beaucoup d\'enfants travaillaient aux champs.'), V(false, 'L\'école publique est réservée à certaines familles.'));
+  V(true, 'L\'école est un droit pour toutes les filles et tous les garçons.'), V(false, 'Tous les enfants du monde vont à l\'école.'), V(true, 'Autrefois, beaucoup d\'enfants travaillaient aux champs.'), V(false, 'L\'école publique est réservée à certaines familles.'));
 add('G3-241',
   Q('« Samedi, 80 personnes ont nettoyé la plage. » À quelle question répond « samedi » ?', 'Quand ? | Où ? | Qui ?'),
   Q('« Samedi, 80 personnes ont nettoyé la plage. » À quelle question répond « 80 personnes » ?', 'Qui ? | Quoi ? | Pourquoi ?'),
   Q('Laquelle est un avis ?', '« La fête était très belle. » | « La fête a duré deux heures. » | « La fête a eu lieu à Lyon. »'),
   Q('Avant de répéter une nouvelle, que fait-on ?', 'on cherche d\'où elle vient | on ajoute un détail | on la dit à tout le monde'),
-  V(true, 'Un fait peut se vérifier.'), V(false, 'Une rumeur est une information vérifiée.'), V(true, 'Un journaliste interroge plusieurs personnes.'), V(false, 'Le titre d\'un article suffit pour tout savoir.'));
+  V(true, 'Un fait peut se vérifier.'), V(false, 'Une rumeur est une information vérifiée.'), V(true, 'Un journaliste interroge plusieurs personnes.'), V(false, 'On connaît un article quand on a lu son titre.'));
 };

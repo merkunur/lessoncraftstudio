@@ -7516,6 +7516,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "EF03GE05",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -8100,6 +8110,16 @@
   },
   "P:forest-bingo": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "EF03CI05",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "1:five-senses": {
@@ -10074,6 +10094,26 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "EF02HI06",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:community-helpers": {
@@ -13256,6 +13296,26 @@
   },
   "K:if-i-choose-this": {
    "none": "no skill of the BNCC registered here asks for the consequence of an own choice",
+   "by": "authored"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:put-materials-back": {

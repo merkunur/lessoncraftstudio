@@ -113,6 +113,30 @@
      "id": "JK.K.REK.8.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.8.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.7.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -128,6 +152,24 @@
      "id": "JK.K.REK.8.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.7.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.7.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -300,6 +342,12 @@
      "id": "JK.P.REK.8.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.8.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -346,6 +394,12 @@
      "id": "JK.K.REK.16.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -388,6 +442,18 @@
      "id": "JK.K.REK.2.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -423,6 +489,12 @@
      "id": "JK.K.REK.2.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -494,6 +566,18 @@
      "id": "JK.K.REK.4.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -509,6 +593,48 @@
      "id": "JK.K.REK.5.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -570,6 +696,12 @@
      "id": "JK.K.REK.2.7",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -610,6 +742,12 @@
      "id": "JK.K.REK.2.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -645,6 +783,24 @@
      "id": "JK.K.REK.2.8",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -680,6 +836,12 @@
      "id": "JK.K.REK.17.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -781,6 +943,12 @@
      "id": "JK.K.REK.18.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -903,6 +1071,18 @@
      "id": "JK.K.REK.3.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.9.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1118,6 +1298,18 @@
      "id": "JK.K.REK.13.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.19.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.15.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1264,6 +1456,12 @@
      "id": "JK.K.REK.12.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.9.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -1379,6 +1577,12 @@
      "id": "JK.P.REK.14.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1686,6 +1890,18 @@
      "id": "JK.P.REK.2.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.SEO.12.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1707,6 +1923,12 @@
      "id": "JK.P.REK.2.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1744,6 +1966,12 @@
      "id": "JK.P.REK.13.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1760,6 +1988,12 @@
      "id": "JK.P.REK.12.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.OJW.23.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1771,6 +2005,12 @@
      "id": "JK.P.REK.13.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.KO.1.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1819,6 +2059,12 @@
      "id": "JK.P.REK.2.4",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1862,6 +2108,12 @@
      "id": "JK.P.REK.14.4",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.13.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1873,6 +2125,12 @@
      "id": "JK.P.REK.13.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.KO.1.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1884,6 +2142,12 @@
      "id": "JK.P.REK.13.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -3270,6 +3534,24 @@
      "id": "JK.K.REK.6.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4197,6 +4479,150 @@
      "id": "JK.K.TAAL.10.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.14.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.10.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.7.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.6.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4247,6 +4673,18 @@
      "id": "JK.K.TAAL.8.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.6.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4323,6 +4761,24 @@
      "id": "JK.K.TAAL.8.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.6.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.8.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4363,6 +4819,12 @@
      "id": "JK.K.TAAL.9.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.9.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4505,6 +4967,18 @@
      "id": "JK.K.OJW.22.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.7.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4776,6 +5250,12 @@
      "id": "JK.K.TAAL.10.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.8.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5021,6 +5501,12 @@
      "id": "JK.K.TAAL.7.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5157,6 +5643,54 @@
      "id": "JK.K.TAAL.3.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5353,6 +5887,24 @@
      "id": "JK.K.TAAL.2.8",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5378,6 +5930,24 @@
      "id": "JK.K.TAAL.2.10",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.20.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5781,6 +6351,36 @@
      "id": "JK.K.TAAL.3.10",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5866,6 +6466,12 @@
      "id": "JK.K.SEO.6.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5887,6 +6493,42 @@
      "id": "JK.K.TAAL.3.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.BEW.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -5933,6 +6575,24 @@
      "id": "JK.K.TAAL.3.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.6.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6030,6 +6690,24 @@
      "id": "JK.K.TAAL.10.6",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.8.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.8.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6060,6 +6738,12 @@
      "id": "JK.K.TAAL.3.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6317,6 +7001,24 @@
      "id": "JK.K.TAAL.7.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6481,6 +7183,24 @@
      "id": "JK.K.TAAL.5.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.9.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.9.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6576,6 +7296,90 @@
      "id": "JK.K.TAAL.9.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.21.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.15.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.12.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.8.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6790,6 +7594,294 @@
      "id": "JK.K.TAAL.6.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.16.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.7.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.14.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.1.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.14.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.11.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.17.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.10.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.17.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.19.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.11.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.7.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.12.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.15.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -7275,6 +8367,30 @@
      "id": "JK.P.TAAL.3.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.KO.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -7296,6 +8412,12 @@
      "id": "JK.P.OJW.9.1",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.KO.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11928,6 +13050,12 @@
      "id": "JK.K.OJW.22.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.11.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11958,6 +13086,18 @@
      "id": "JK.K.OJW.22.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12163,6 +13303,37 @@
    ],
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.16.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.13.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.13.1",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -12202,6 +13373,11 @@
     },
     {
      "id": "KD46",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD40",
      "rel": "prepares",
      "grade": "1-8"
     },
@@ -12314,6 +13490,12 @@
      "id": "JK.K.OJW.11.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.14.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12349,6 +13531,18 @@
      "id": "JK.K.OJW.11.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.10.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12389,6 +13583,18 @@
      "id": "JK.K.REK.10.5",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12445,6 +13651,18 @@
      "id": "JK.K.OJW.15.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.17.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.13.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12470,6 +13688,18 @@
      "id": "JK.K.OJW.18.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.17.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.15.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12525,6 +13755,18 @@
      "id": "JK.K.OJW.16.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12570,6 +13812,12 @@
      "id": "JK.K.OJW.16.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12595,6 +13843,12 @@
      "id": "JK.K.OJW.16.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12610,6 +13864,18 @@
      "id": "JK.K.OJW.16.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.11.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12625,6 +13891,18 @@
      "id": "JK.K.OJW.16.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.11.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12644,6 +13922,18 @@
      "id": "JK.K.OJW.15.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.14.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12674,6 +13964,18 @@
      "id": "JK.K.OJW.16.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12834,6 +14136,18 @@
      "id": "JK.K.OJW.12.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.14.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12874,6 +14188,24 @@
      "id": "JK.K.KO.5.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12915,6 +14247,24 @@
      "id": "JK.K.OJW.23.2",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.10.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.13.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13169,6 +14519,18 @@
      "id": "JK.K.REK.17.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.15.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13210,6 +14572,18 @@
      "id": "JK.K.OJW.18.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.17.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.17.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13270,6 +14644,24 @@
      "id": "JK.K.OJW.23.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13290,6 +14682,18 @@
      "id": "JK.K.REK.11.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.15.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13345,6 +14749,24 @@
      "id": "JK.K.REK.16.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.23.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.15.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.10.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13420,6 +14842,18 @@
      "id": "JK.K.OJW.23.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.22.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.15.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13485,6 +14919,24 @@
      "id": "JK.K.OJW.24.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.21.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.15.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13535,6 +14987,12 @@
      "id": "JK.P.OJW.12.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13565,6 +15023,12 @@
      "id": "JK.K.OJW.11.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13620,6 +15084,12 @@
      "id": "JK.K.REK.13.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13630,6 +15100,12 @@
      "id": "JK.P.OJW.15.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.SEO.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -13656,6 +15132,12 @@
      "id": "JK.K.SEO.9.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.15.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -13682,6 +15164,12 @@
      "id": "JK.P.OJW.17.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.REK.10.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -13709,10 +15197,36 @@
      "id": "JK.P.OJW.14.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.OJW.14.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.21.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
   },
   "1:five-senses": {
    "rows": [
@@ -16614,6 +18128,24 @@
      "id": "JK.K.OJW.10.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.10.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.13.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.8.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16649,6 +18181,18 @@
      "id": "JK.K.OJW.12.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.14.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16775,6 +18319,24 @@
      "id": "JK.K.SEO.11.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.8.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16870,6 +18432,12 @@
      "id": "JK.K.OJW.3.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16931,6 +18499,24 @@
      "id": "JK.K.OJW.9.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -16976,6 +18562,24 @@
      "id": "JK.K.KO.6.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.KO.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -17281,6 +18885,12 @@
      "id": "JK.K.SEO.5.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.5.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -17385,6 +18995,36 @@
      "id": "JK.K.SEO.13.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.14.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.6.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.14.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -17477,6 +19117,24 @@
      "id": "JK.K.SEO.11.6",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -17599,9 +19257,40 @@
      "id": "JK.K.OJW.8.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.11.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
+  },
+  "K:constitution-day": {
+   "none": "the page is about the national day of Norway; the counting on it is the job of the counting points",
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:community-helpers": {
    "rows": [
@@ -17659,6 +19348,12 @@
      "id": "JK.K.SEO.4.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -17754,8 +19449,22 @@
    "by": "authored"
   },
   "P:our-flag": {
-   "none": "the symbols of the Swedish state: no goal of this curriculum names them",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "JK.P.KO.5.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "the symbols of the Swedish state: no goal of this curriculum names them"
   },
   "K:our-two-flags": {
    "none": "not yet read against this curriculum",
@@ -17789,6 +19498,18 @@
      "id": "JK.K.OJW.5.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -18226,6 +19947,11 @@
     },
     {
      "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD52",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -21119,6 +22845,12 @@
      "id": "JK.K.OJW.7.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.9.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21195,6 +22927,12 @@
      "id": "JK.P.OJW.4.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.SEO.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21220,6 +22958,12 @@
      "id": "JK.K.OJW.19.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.TAAL.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21235,6 +22979,18 @@
      "id": "JK.K.OJW.19.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.18.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.10.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21306,8 +23062,40 @@
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:movement-course": {
-   "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "JK.P.BEW.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "a point of the year before school: no goal of the documents registered here asks for it"
   },
   "K:trusted-adults": {
    "rows": [
@@ -21330,6 +23118,18 @@
      "id": "JK.K.SEO.12.6",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.15.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.8.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21398,6 +23198,24 @@
      "id": "JK.K.OJW.14.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.REK.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.12.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21434,6 +23252,24 @@
      "id": "JK.K.SEO.6.6",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21465,6 +23301,12 @@
      "id": "JK.P.OJW.4.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.OJW.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21500,6 +23342,18 @@
      "id": "JK.K.OJW.4.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21530,6 +23384,18 @@
      "id": "JK.K.SEO.9.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.10.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.17.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21586,6 +23452,12 @@
      "id": "JK.K.OJW.1.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.9.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21616,6 +23488,12 @@
      "id": "JK.K.OJW.2.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21687,6 +23565,24 @@
      "id": "JK.K.SEO.11.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21717,6 +23613,18 @@
      "id": "JK.K.SEO.2.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.13.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -23384,6 +25292,36 @@
      "id": "KD54",
      "rel": "prepares",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.P.SEO.6.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.10.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.8.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -23399,6 +25337,24 @@
      "id": "JK.K.KO.2.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.5.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -23421,6 +25377,12 @@
      "id": "JK.P.REK.13.4",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.KO.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -23547,6 +25509,18 @@
      "id": "K2.A",
      "rel": "prepares",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -23557,6 +25531,18 @@
      "id": "JK.P.TAAL.7.6",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "JK.P.SEO.12.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -23573,6 +25559,42 @@
      "id": "JK.K.REK.15.5",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.BEW.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.8.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.BEW.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -23584,6 +25606,18 @@
      "id": "K14.A",
      "rel": "prepares",
      "grade": "1-8"
+    },
+    {
+     "id": "JK.P.REK.14.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.REK.14.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -23599,8 +25633,22 @@
    "by": "authored"
   },
   "K:what-is-missing": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
+   "rows": [
+    {
+     "id": "JK.P.REK.12.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "not yet read against this curriculum"
   },
   "K:matrix-logic": {
    "rows": [
@@ -23633,6 +25681,24 @@
      "id": "JK.K.OJW.4.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.10.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.TAAL.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -23796,6 +25862,46 @@
    ],
    "by": "authored"
   },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "KD54",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.9.6",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.1.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "KD54",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:put-materials-back": {
    "rows": [
     {
@@ -23833,6 +25939,24 @@
      "id": "JK.K.OJW.3.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.OJW.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -23913,6 +26037,24 @@
      "id": "JK.K.SEO.12.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.8.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.8.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.11.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -24203,6 +26345,24 @@
      "id": "JK.K.SEO.6.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.P.SEO.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.SEO.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "JK.P.OJW.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"

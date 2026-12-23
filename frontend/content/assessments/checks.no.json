@@ -7081,7 +7081,8 @@
     2,
     5,
     6,
-    7
+    7,
+    9
    ],
    "forms": {
     "A": {
@@ -17316,7 +17317,8 @@
    ],
    "notCovered": [
     1,
-    4
+    4,
+    8
    ],
    "forms": {
     "A": {
@@ -17906,7 +17908,8 @@
    "notCovered": [
     4,
     5,
-    7
+    7,
+    8
    ],
    "forms": {
     "A": {
@@ -18943,7 +18946,9 @@
    ],
    "notCovered": [
     2,
-    5
+    5,
+    6,
+    7
    ],
    "forms": {
     "A": {
@@ -19086,7 +19091,9 @@
     }
    ],
    "notCovered": [
-    4
+    4,
+    5,
+    6
    ],
    "forms": {
     "A": {
@@ -23102,194 +23109,6 @@
        0
       ],
       [
-       0
-      ],
-      [
-       0,
-       0
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "unit": "no3-logikkverksted",
-   "slug": "logikkverksted-3-trinn",
-   "status": "live",
-   "parts": [
-    {
-     "part": 1,
-     "lesson": 1,
-     "title": "Sorter i to sirkler",
-     "type": "G3-353",
-     "tasks": 2
-    },
-    {
-     "part": 2,
-     "lesson": 2,
-     "title": "Logikk med ja-, nei- og enten-eller-ledetråder",
-     "type": "G2-344",
-     "tasks": 2
-    },
-    {
-     "part": 3,
-     "lesson": 3,
-     "title": "Logikk 4 × 4: seks ledetråder",
-     "type": "G3-378",
-     "tasks": 2
-    },
-    {
-     "part": 4,
-     "lesson": 4,
-     "title": "Logikk med to kjennetegn: tre tabeller",
-     "type": "G3-379",
-     "tasks": 2
-    }
-   ],
-   "notCovered": [],
-   "forms": {
-    "A": {
-     "pages": 2,
-     "cards": [
-      [
-       "80133d382967f715",
-       "169ac5aeb514bae9"
-      ],
-      [
-       "0a97ebe0f3329c4d",
-       "69ac25ab76de2335"
-      ],
-      [
-       "2011131077df95a0",
-       "3ca33998024ba019"
-      ],
-      [
-       "23dd7ea39f290b78",
-       "f78a4920515c97a2"
-      ]
-     ],
-     "pos": [
-      [
-       0,
-       1
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       2,
-       0
-      ]
-     ],
-     "kinds": [
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ]
-     ],
-     "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ]
-     ]
-    },
-    "B": {
-     "pages": 2,
-     "cards": [
-      [
-       "aec1003c711684e6",
-       "7a7b11b99332842e"
-      ],
-      [
-       "548a442fa7ac2b0b",
-       "59a7c18ca3664e41"
-      ],
-      [
-       "cd79c1db3ea61ee9",
-       "33a6210f0c29f858"
-      ],
-      [
-       "54d26e52e04562c9",
-       "ddd634ce11886984"
-      ]
-     ],
-     "pos": [
-      [
-       3,
-       2
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       1
-      ]
-     ],
-     "kinds": [
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ],
-      [
-       "one",
-       "one"
-      ]
-     ],
-     "sizes": [
-      [
-       0,
-       0
-      ],
-      [
-       0,
-       0
-      ],
-      [
-       0,
        0
       ],
       [
@@ -27490,6 +27309,194 @@
        0,
        0
       ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-logikkverksted",
+   "slug": "logikkverksted-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sorter i to sirkler",
+     "type": "G3-353",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Logikk med ja-, nei- og enten-eller-ledetråder",
+     "type": "G2-344",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Logikk 4 × 4: seks ledetråder",
+     "type": "G3-378",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Logikk med to kjennetegn: tre tabeller",
+     "type": "G3-379",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "80133d382967f715",
+       "169ac5aeb514bae9"
+      ],
+      [
+       "0a97ebe0f3329c4d",
+       "69ac25ab76de2335"
+      ],
+      [
+       "2011131077df95a0",
+       "3ca33998024ba019"
+      ],
+      [
+       "23dd7ea39f290b78",
+       "f78a4920515c97a2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "aec1003c711684e6",
+       "7a7b11b99332842e"
+      ],
+      [
+       "548a442fa7ac2b0b",
+       "59a7c18ca3664e41"
+      ],
+      [
+       "cd79c1db3ea61ee9",
+       "33a6210f0c29f858"
+      ],
+      [
+       "54d26e52e04562c9",
+       "ddd634ce11886984"
+      ]
+     ],
+     "pos": [
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
       [
        0,
        0

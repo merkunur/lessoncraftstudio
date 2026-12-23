@@ -1,8 +1,8 @@
 {
   "hemisphere": "N",
   "bodies": {
-    "sun": "Solen",
-    "earth": "Jorden",
+    "sun": "Sola",
+    "earth": "Jorda",
     "moon": "Månen"
   },
   "facts": {
@@ -27,8 +27,8 @@
     "gir oss lys",
     "lyser",
     "om natten",
-    "går rundt solen",
-    "kretser rundt solen",
+    "går rundt sola",
+    "kretser rundt sola",
     "går opp",
     "går ned",
     "er rund",
@@ -56,7 +56,7 @@
   "planets": {
     "mercury": "Merkur",
     "venus": "Venus",
-    "earth": "Jorden",
+    "earth": "Jorda",
     "mars": "Mars",
     "jupiter": "Jupiter",
     "saturn": "Saturn",
@@ -64,7 +64,7 @@
     "neptune": "Neptun"
   },
   "notPlanet": {
-    "sun": "Solen",
+    "sun": "Sola",
     "moon": "Månen"
   },
   "classLabels": {
@@ -76,24 +76,24 @@
   "refuse": [],
   "strings": {
     "base": {
-      "title": "Solen, Jorden og Månen",
-      "instruction": "Les hver setning og sett kryss for om den handler om Solen, Jorden eller Månen."
+      "title": "Sola, jorda og månen",
+      "instruction": "Les hver setning og sett kryss for om den handler om sola, jorda eller månen."
     },
     "moon-phases-in-order": {
       "title": "Månens faser i riktig rekkefølge",
-      "instruction": "Se på kilen i hver rad, om månen vokser eller minker, og skriv 1 til 5 under månene i den rekkefølgen."
+      "instruction": "Kilen i hver rad viser om månen vokser eller minker. Skriv 1 til 5 under månene i riktig rekkefølge."
     },
     "moon-phase-names": {
       "title": "Månens faser: skriv navnene",
-      "instruction": "Se på hver måne og skriv navnet på strekene, hvert ord i ordbanken brukes to ganger."
+      "instruction": "Se på hver måne og skriv navnet på strekene. Hvert ord i ordbanken brukes to ganger."
     },
     "day-and-night-model": {
       "title": "Hvorfor blir det dag og natt?",
-      "instruction": "Se hvor Solen er, og ring rundt dag eller natt i tabellen for hver nummererte nål."
+      "instruction": "Se hvor sola er. Sett ring rundt dag eller natt i tabellen for hvert nummer på jordkloden."
     },
     "planets-in-order": {
-      "title": "Planetene i rekkefølge fra Solen",
-      "instruction": "Skriv navnet på hver planet på streken, start nærmest Solen og bruk hvert navn i ruten én gang."
+      "title": "Planetene i rekkefølge fra sola",
+      "instruction": "Skriv navnet på hver planet på streken. Begynn nærmest sola, og bruk hvert navn i ruta én gang."
     },
     "planet-sizes": {
       "title": "Planetene etter størrelse: kjempeplaneter og steinplaneter",

@@ -10,6 +10,8 @@ const ART = require('./_fr-world-3-art.js');
 const { S } = F, NB = '\u00a0';
 const nb = (s) => K2.ty(s).replace(/\b(Louis|Charles|Jean|Philippe|Henri) (?=[IVX]+\b)/g, '$1' + NB).replace(/\b([IVX]+e) (?=siècle)/g, '$1' + NB).replace(/(\d) (?=(?:mètres|litres?|centimètres|centilitres|grammes|kilogrammes|kilomètres|respirations|battements|habitants|étages|cL|mL|L)(?![a-zéèû]))/g, '$1' + NB).replace(/((?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)) (?=\d{4})/g, '$1' + NB);
 const typo = (html) => K2.typo(html).replace(/>([^<>]+)</g, (m, t) => '>' + nb(t) + '<');
+/** the typography of a page, its <style> left alone: inside it 'Nunito' became ’Nunito’ and the page printed Arial (2026-12-23, qa/page-fonts.js) */
+const body = (h) => h.split(/(<style[\s\S]*?<\/style>)/).map((x, i) => (i % 2 ? x : typo(x))).join('');
 
 /* ---------------------------------------------------------------- figures: '~x' */
 const done = {}, RE = /^~([\w-]+)(#\d+)?$/;
@@ -89,7 +91,7 @@ const corrige = (s) => s.replace(/([^C])[.,](?=[\s\u00a0\u202f]*:\s)/g, '$1').re
 function buildPage(p, difficulty, ctx, unit) {
   const u = p.units ? unit || Object.keys(p.units)[0] : null, q = u ? { ...p, ...p.units[u], u, id: p.id } : p, lv = Number(difficulty) || 2, r = F.buildPage(prep(q, tightOf(q, lv, ctx)), difficulty, ctx);
   const fix = (x) => ({ ...x, title: nb(x.title), bodyHtml: typo(corrige(x.bodyHtml || '')) });
-  return { ...r, bodyHtml: typo(r.bodyHtml), extraPages: (r.extraPages || []).map(fix) };
+  return { ...r, bodyHtml: body(r.bodyHtml), extraPages: (r.extraPages || []).map(fix) };
 }
 /** the title on paper: a line break after « : » or « ? », and no word cut (a printed line holds about 23 signs) */
 function brk(t0) { const t = nb(t0), m = t.match(/^(.*?(?:\u00a0[:?!])) (.+)$/); if (!m) return K2.brk(t); const hold = (s) => (s.length <= 23 ? s.replace(/ /g, NB) : s.replace(/ (?=\S{1,3}$)/, NB).replace(/((?:^| )(?:de|la|le|les|un|une|des|du|et|à|au|aux|en|d’|l’|sur)) /g, '$1' + NB)); return hold(m[1]) + ' ' + hold(m[2]); }

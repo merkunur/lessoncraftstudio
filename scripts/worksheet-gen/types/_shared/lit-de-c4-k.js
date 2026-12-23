@@ -141,7 +141,7 @@ function grosses(lv, rng) {
   if (lv >= 2) o.push(sec('Was ist dir ganz wichtig und kostbar? Male es.', KIT.draw(W, lv === 3 ? 110 : 140, '', 'Aufgabe 2: Alles, was dem Kind wichtig, kostbar oder heilig ist (ein Mensch, ein Tier, ein Ort, ein Ding, ein Glaube).')));
   if (lv === 3) o.push(sec('Erzähl von deinem Bild. Die Erzieherin schreibt ein Wort dazu.', KIT.write(1, W, 'Aufgabe 3: Ein Wort, das das Kind zu seinem Bild sagt; die Erzieherin schreibt es auf.', 40)));
   o.push(KIT.fill('draw', 'Male, woran du denkst, wenn du in den Himmel schaust.', 'Das freie Feld: Jeder Gedanke zählt (Sterne, Gott, die Oma, ein Traum).', 100));
-  return done(o, 'Meine Bilder vom Großen', 'Die Kinder malen, woran sie denken, wenn sie in den Himmel schauen, und was ihnen ganz wichtig oder heilig ist, und erzählen davon. Jeder Gedanke wird gehört; niemand bewertet ihn.', 'Gehen Sie mit den Kindern hinaus und schauen Sie gemeinsam in den Himmel. Fragen Sie: „Woran denkst du?“ Ein Kind darf auch sagen: „Das weiß ich nicht.“');
+  return done(o, 'Himmel und Herz: Meine Bilder', 'Die Kinder malen, woran sie denken, wenn sie in den Himmel schauen, und was ihnen ganz wichtig oder heilig ist, und erzählen davon. Jeder Gedanke wird gehört; niemand bewertet ihn.', 'Gehen Sie mit den Kindern hinaus und schauen Sie gemeinsam in den Himmel. Fragen Sie: „Woran denkst du?“ Ein Kind darf auch sagen: „Das weiß ich nicht.“');
 }
 
 /* ================================================================ K-796 (P) the kitchen as a lab */

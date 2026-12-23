@@ -62,7 +62,7 @@ const SCENES = [
     items: [{ src: 'vegetables bw/pumpkin', x: 175, y: 470, w: 175 }, ...row(470, [{ src: 'vegetables bw/carrot', h: 165 }, { src: 'vegetables bw/carrot', h: 150, flip: true }], 400, 610, 16), { src: 'animals bw 3/ladybug', x: 230, y: 690, w: 135 }, { src: 'farm bw/watering_can', x: 520, y: 690, w: 170 }],
   })),
   // ── L3 — eight to ten pictures ──────────────────────────────────────────────────────────────────────────────────────
-  copy('toy-shop', 3, 'The Toy Shop', () => ({
+  copy('toy-shop', 3, 'The Toy Store', () => ({
     motifs: [...C.plank(20, 226, 460, 16), ...C.plank(20, 448, 460, 16), ...C.plank(20, 672, 460, 16), ...C.shopDoor(515, 690, 120, 250)],
     items: [...row(226, [{ src: 'toys bw 2/teddy_bear', h: 140 }, { src: 'toys bw/rocking_horse', h: 130 }], 30, 460, 12),
       ...row(450, [{ src: 'toys bw 2/robot', h: 140 }, { src: 'toys bw 2/truck', w: 130 }], 30, 460, 12),

@@ -16,7 +16,7 @@ const EXAMPLE = { 'a:aa': 'water', 'e:ee': 'zebra', 'o:oo': 'bomen', 'u:uu': 'mu
 const ABOUT = {
   A: 'één korte zin per bladzijde, een vast zinspatroon en een duidelijk plaatje',
   B: 'korte zinnen en een patroon dat verandert, vaak op de laatste bladzijde',
-  C: 'kleine verhalen en weetjesboekjes, soms twee zinnen op een bladzijde',
+  C: 'kleine verhalen en weetjesboekjes, meestal twee zinnen op een bladzijde',
   D: 'verhalen en weetjesboekjes met twee zinnen per bladzijde en minder houvast aan het plaatje',
   E: 'verhalen en weetjesboekjes met twee zinnen en tot twaalf woorden per bladzijde',
   F: 'langere verhalen en weetjesboekjes, tot drie zinnen per bladzijde',
@@ -34,7 +34,7 @@ module.exports = {
   setDescription: (st, sk) => {
     const head = `Leesboekjes om te printen voor ${groepen(st.grades)}, stap ${st.n}: ${sk.skill}.`;
     const hearts = st.heart.length ? [`${st.heart.length === 1 ? 'Globaalwoord' : 'Globaalwoorden'}: ${list(st.heart)}.`, ''] : [''];
-    const tails = ['Elk boekje vouw je van één blad en heeft een praatblad voor na het lezen.', 'Elk boekje vouw je van één blad papier, met een praatblad erbij.', 'Elk boekje vouw je van één blad papier.'];
+    const tails = ['Elk boekje vouw je van één blad. Voor na het lezen is er een praatblad.', 'Elk boekje vouw je van één blad papier, met een praatblad erbij.', 'Elk boekje vouw je van één blad papier.'];
     return hearts.flatMap((h) => tails.map((t) => [head, h, t].filter(Boolean).join(' '))).find((x) => x.length <= 160) || `${head} ${tails[2]}`;
   },
   noteLine: /^Nieuw in stap \d+: .*?\.(?=\s|$)/,
@@ -43,6 +43,6 @@ module.exports = {
   notLetter: /[^a-zéèëïöü'’ -]+/g,
   index: {
     metaTitle: 'Leesboekjes groep 3 om te printen: eerste leesboekjes',
-    metaDescription: 'Eerste leesboekjes voor groep 3 om te printen en te vouwen: per stap met de letters die het kind al kent, en per niveau met plaatjes. Met een praatblad erbij.',
+    metaDescription: 'Leesboekjes voor groep 3, 4 en 5 om te printen en te vouwen: per stap met de letters die het kind al kent, en per niveau met plaatjes. Met een praatblad erbij.',
   },
 };

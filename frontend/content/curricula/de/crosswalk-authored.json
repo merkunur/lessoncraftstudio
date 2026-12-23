@@ -13427,6 +13427,30 @@
   "1:numbers-in-play-nature-music": {
    "none": "the goals name numbers and their relations, not counting in nature, music and tales",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "K:fish-to-table": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:human-life-cycle": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:constitution-day": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the national day of Norway",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:school-day-and-sfo": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:looking-forward-to-school": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:goodbye-kindergarten": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

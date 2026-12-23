@@ -57,9 +57,10 @@ MODES.sachaufgaben = (lv, rng, ctx = {}) => {
   }
   html += part('Die Eintrittspreise im Zoo. Lies die Tabelle und rechne.');
   // zoo prices as they are: a child about 8 €, an adult about 14 €; the family ticket saves 4 to 9 €
-  const pK = rng.int(7, 9), pE = rng.int(13, 16), pF = pE * 2 + pK * 2 - rng.int(4, 9);
-  html += table([['Eintritt', 'Preis'], ['Kind', `${pK} €`], ['Erwachsener', `${pE} €`], ['Familienkarte (2 Erwachsene, 2 Kinder)', `${pF} €`]], { colW: [420, 160], rowH: 30 });
+  const pK = rng.int(7, 9), pE = rng.int(13, 16); let pF = pE * 2 + pK * 2 - rng.int(4, 9);
   const k = rng.int(2, 5), e = rng.int(1, 2);
+  if (pF === e * pE + k * pK) pF -= 1;   // the sum the child works out never stands in the table as the family ticket
+  html += table([['Eintritt', 'Preis'], ['Kind', `${pK} €`], ['Erwachsener', `${pE} €`], ['Familienkarte (2 Erwachsene, 2 Kinder)', `${pF} €`]], { colW: [420, 160], rowH: 30 });
   html += card(`${sent(`${e === 1 ? 'Ein Erwachsener geht' : 'Zwei Erwachsene gehen'} mit ${k} Kindern in den Zoo. Sie kaufen Einzelkarten. Wie viel kosten die Karten zusammen?`, 450)}<div style="flex:1"></div>${ans(e * pE + k * pK, { calc: `${e}*${pE}+${k}*${pK}` })}${t('€', 17)}`, 74, 'padding:0 12px');
   if (lv >= 2) html += card(`${sent('Eine Familie mit 2 Erwachsenen und 2 Kindern kauft die Familienkarte. Wie viel Euro spart sie?', 450)}<div style="flex:1"></div>${ans(2 * pE + 2 * pK - pF, { calc: `2*${pE}+2*${pK}-${pF}` })}${t('€', 17)}`, 74, 'padding:0 12px');
   const opW = lv === 1 ? '-' : lv === 2 ? '*' : '/', [a, b] = nums(rng, opW, lv);

@@ -96,7 +96,7 @@ const NL_NO_WORD = new Set(['colors/coral', 'colors/crimson', 'colors/lime', 'co
 const NL_WORD_TYPES = new Set(['G1-242', 'G1-244', 'G1-249', 'G1-251', 'G1-252', 'G1-259', 'G1-263', 'G1-262', 'G1-283', 'G1-291', 'G1-292', 'G1-293', 'G1-300', 'G1-301', 'G1-409', 'G2-275', 'G2-278', 'G2-299', 'G2-300', 'G2-311', 'K-303', 'K-306', 'K-307', 'K-324', 'K-347', 'K-348']);
 // one name per picture: « taart » is the whole cake; « taartje » beside it asks two names for one thing
 const NL_TART_TYPES = new Set([...NL_WORD_TYPES, 'G1-264', 'G1-325', 'G1-326', 'G1-327', 'G1-328', 'G1-329', 'G1-331', 'G1-332', 'G1-334', 'K-284', 'K-290', 'K-291', 'G2-286']);
-const nlNoWord = (theme, noun) => { const c = CA().ctxNow(); if (!c) return false; const k = (String(theme) + '/' + String(noun)).toLowerCase(); if (NL_TART_TYPES.has(c.type) && (c.type === 'G1-329' ? /\/(cake|pie|sofa|peeler)$/ : /\/(tart|sofa|peeler)$/).test(k)) return true; if (!NL_WORD_TYPES.has(c.type)) return false; return NL_NO_WORD.has(k) || (c.type === 'G2-311' && /\/(microwave|chandelier)$/.test(k)); };
+const nlNoWord = (theme, noun) => { const c = CA().ctxNow(); if (!c) return false; const k = (String(theme) + '/' + String(noun)).toLowerCase(); if (NL_TART_TYPES.has(c.type) && (c.type === 'G1-329' ? /\/(cake|pie|sofa|peeler)$/ : /\/(tart|sofa|peeler)$/).test(k)) return true; if (!NL_WORD_TYPES.has(c.type)) return false; return (NL_NO_WORD.has(k) && !(c.type === 'K-324' && k === 'colors/turquoise')) || (c.type === 'G2-311' && /\/(microwave|chandelier)$/.test(k)); };
 function picExcluded(theme, noun, loc) {
   if (loc === 'nl' && nlNoWord(theme, noun)) return true;
   // (live fix round 8, REVIEW-10 ruling 6) a page round 8 republishes draws only read drawings or its live page's (lib/converge.js)

@@ -19,7 +19,9 @@
      "id": "onze-klassenregels",
      "title": "Onze klassenregels",
      "kind": "sibling",
-     "line": "KD37 KD36"
+     "line": "",
+     "prepares": "KD37 KD36",
+     "planDays": 1
     },
     {
      "point": "1:meet-tell-share-feelings",
@@ -29,7 +31,20 @@
      "id": "dit-ben-ik-wie-ben-jij",
      "title": "Dit ben ik, wie ben jij?",
      "kind": "sibling",
-     "line": "KD34 KD37"
+     "line": "KD34",
+     "prepares": "KD35",
+     "planDays": 1
+    },
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ],
+     "id": "waar-staat-het-in-ons-lokaal",
+     "title": "Waar staat het in ons lokaal?",
+     "kind": "sibling",
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "K:feelings",
@@ -40,7 +55,8 @@
      "id": "hoe-voel-ik-me-vandaag",
      "title": "Hoe voel ik me vandaag?",
      "kind": "existing",
-     "line": "KD34"
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "1:class-meeting",
@@ -51,27 +67,9 @@
      "id": "de-klassenvergadering",
      "title": "De klassenvergadering: praten en stemmen",
      "kind": "sibling",
-     "line": "KD36 KD37"
-    },
-    {
-     "point": "1:rules-in-places",
-     "types": [
-      "G1-653"
-     ],
-     "id": "regels-in-het-zwembad-de-bieb",
-     "title": "Regels in het zwembad, de bieb en de bus",
-     "kind": "sibling",
-     "line": "KD37 KD35"
-    },
-    {
-     "point": "1:good-citizen",
-     "types": [
-      "G1-654"
-     ],
-     "id": "helpen-eerlijk-zijn-je-houden-aan",
-     "title": "Helpen, eerlijk zijn, je houden aan een afspraak",
-     "kind": "sibling",
-     "line": "KD37"
+     "line": "KD37 K4.A",
+     "prepares": "KD36",
+     "planDays": 2
     },
     {
      "point": "1:different-ways-to-learn",
@@ -81,17 +79,33 @@
      "id": "van-fouten-kun-je-leren",
      "title": "Van fouten kun je leren",
      "kind": "sibling",
-     "line": "KD37 KD34"
+     "line": "",
+     "prepares": "KD37 KD34",
+     "planDays": 1
     },
     {
-     "point": "1:where-in-the-classroom",
+     "point": "1:good-citizen",
      "types": [
-      "G1-852"
+      "G1-654"
      ],
-     "id": "waar-staat-het-in-ons-lokaal",
-     "title": "Waar staat het in ons lokaal?",
+     "id": "helpen-eerlijk-zijn-je-houden-aan",
+     "title": "Helpen, eerlijk zijn, je houden aan een afspraak",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "",
+     "prepares": "KD37",
+     "planDays": 1
+    },
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "id": "regels-in-het-zwembad-de-bieb",
+     "title": "Regels in het zwembad, de bieb en de bus",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
     }
    ]
   },
@@ -113,7 +127,8 @@
      "id": "waar-steek-je-veilig-over",
      "title": "Waar steek je veilig over?",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "planDays": 1
     },
     {
      "point": "1:road-signs",
@@ -123,7 +138,8 @@
      "id": "verkeersborden",
      "title": "Verkeersborden: wat betekenen ze?",
      "kind": "existing",
-     "line": "KD35"
+     "line": "KD35",
+     "planDays": 1
     },
     {
      "point": "1:my-way-to-school-map",
@@ -133,7 +149,8 @@
      "id": "mijn-route-naar-school",
      "title": "Mijn route naar school",
      "kind": "sibling",
-     "line": "KD35 KD50"
+     "line": "KD35 KD50",
+     "planDays": 1
     },
     {
      "point": "1:be-seen-in-the-dark",
@@ -143,7 +160,9 @@
      "id": "val-op-in-het-donker",
      "title": "Val op in het donker",
      "kind": "sibling",
-     "line": "KD35 KD42"
+     "line": "KD35",
+     "prepares": "KD42",
+     "planDays": 1
     }
    ]
   },
@@ -155,7 +174,7 @@
    "subject": "social",
    "metaTitle": "Gevoelens en vriendschap groep 3: lessenserie",
    "metaDescription": "{L} lessen in {W} weken: groep 3 herkent spanning, maakt vrienden, onderscheidt plagen en pesten, zegt nee en vraagt hulp bij een naar filmpje.",
-   "weeks": 5,
+   "weeks": 7,
    "points": [
     {
      "point": "1:big-feelings-and-stress",
@@ -165,7 +184,8 @@
      "id": "boos-of-zenuwachtig",
      "title": "Boos of zenuwachtig: wat helpt mij?",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "1:make-friends-solve-conflicts",
@@ -175,7 +195,9 @@
      "id": "vrienden-maken-en-ruzie-bijleggen",
      "title": "Vrienden maken en ruzie bijleggen",
      "kind": "sibling",
-     "line": "KD34 KD37"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "1:teasing-or-bullying",
@@ -185,7 +207,9 @@
      "id": "grapje-plagen-of-pesten",
      "title": "Grapje, plagen of pesten?",
      "kind": "sibling",
-     "line": "KD37 KD34"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "1:help-a-friend",
@@ -195,7 +219,9 @@
      "id": "een-vriend-helpen",
      "title": "Een vriend helpen",
      "kind": "sibling",
-     "line": "KD37 KD34"
+     "line": "KD34",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "1:my-body-belongs-to-me",
@@ -205,7 +231,9 @@
      "id": "mijn-lijf-is-van-mij",
      "title": "Mijn lijf is van mij",
      "kind": "sibling",
-     "line": "KD34 KD38"
+     "line": "KD34",
+     "prepares": "KD38",
+     "planDays": 1
     },
     {
      "point": "1:say-no-go-tell",
@@ -215,7 +243,8 @@
      "id": "nee-zeggen-weglopen-vertellen",
      "title": "Nee zeggen, weglopen, vertellen",
      "kind": "sibling",
-     "line": "KD34 KD35"
+     "line": "KD35 KD34",
+     "planDays": 1
     },
     {
      "point": "1:medicine-safety",
@@ -225,7 +254,8 @@
      "id": "medicijnen",
      "title": "Medicijnen: alleen van een volwassene",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "1:grown-ups-phone-number",
@@ -235,7 +265,8 @@
      "id": "mijn-noodkaart",
      "title": "Mijn noodkaart: het nummer van thuis en 112",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "planDays": 1
     },
     {
      "point": "1:media-in-my-day",
@@ -245,7 +276,9 @@
      "id": "boek-luisterverhaal-tablet",
      "title": "Boek, luisterverhaal, tablet: wat kies ik?",
      "kind": "sibling",
-     "line": "KD35 KD34"
+     "line": "",
+     "prepares": "KD35 KD34",
+     "planDays": 1
     },
     {
      "point": "1:online-feels-wrong-get-help",
@@ -255,7 +288,9 @@
      "id": "iets-naars-op-het-scherm",
      "title": "Iets naars op het scherm: wat doe je?",
      "kind": "sibling",
-     "line": "KD35 KD34"
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
     }
    ]
   },
@@ -267,8 +302,20 @@
    "subject": "social",
    "metaTitle": "Feesten groep 3: Sinterklaas, Kerst, Suikerfeest",
    "metaDescription": "{L} lessen in {W} weken: groep 3 zet feesten in de jaarkring, leest over Sint-Maarten, Sinterklaas en Kerst en zet Suikerfeest, Divali en Chanoeka naast elkaar.",
-   "weeks": 4,
+   "weeks": 7,
    "points": [
+    {
+     "point": "1:sint-maarten-sinterklaas-kerst",
+     "id": "sint-maarten-sinterklaas-en-kerst",
+     "title": "Sint-Maarten, Sinterklaas en Kerst",
+     "kind": "needs",
+     "line": "KD56",
+     "types": [
+      "G1-932"
+     ],
+     "prepares": "KD38 KD51",
+     "planDays": 1
+    },
     {
      "point": "1:festivals-of-the-year",
      "types": [
@@ -277,35 +324,8 @@
      "id": "feesten-in-de-jaarkring",
      "title": "Feesten in de jaarkring",
      "kind": "sibling",
-     "line": "KD38 KD51"
-    },
-    {
-     "point": "1:sint-maarten-sinterklaas-kerst",
-     "needs": "nl-social-22",
-     "id": "sint-maarten-sinterklaas-en-kerst",
-     "title": "Sint-Maarten, Sinterklaas en Kerst",
-     "kind": "needs",
-     "line": "KD38 KD56"
-    },
-    {
-     "point": "1:christmas-story",
-     "types": [
-      "G1-776"
-     ],
-     "id": "het-kerstverhaal-in-de-goede-volgorde",
-     "title": "Het kerstverhaal in de goede volgorde",
-     "kind": "sibling",
-     "line": "KD38 KD56"
-    },
-    {
-     "point": "1:family-celebrations-traditions",
-     "types": [
-      "G2-910"
-     ],
-     "id": "oud-en-nieuw-bij-twee-families",
-     "title": "Oud en nieuw bij twee families",
-     "kind": "sibling",
-     "line": "KD38 KD56"
+     "line": "KD51 KD38",
+     "planDays": 1
     },
     {
      "point": "1:festivals-of-the-year",
@@ -315,7 +335,32 @@
      "id": "feesten-naast-elkaar",
      "title": "Feesten naast elkaar: wat en wanneer?",
      "kind": "sibling",
-     "line": "KD38"
+     "line": "KD51 KD38",
+     "planDays": 1
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "id": "het-kerstverhaal-in-de-goede-volgorde",
+     "title": "Het kerstverhaal in de goede volgorde",
+     "kind": "sibling",
+     "line": "KD38",
+     "prepares": "KD56",
+     "planDays": 1
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "id": "oud-en-nieuw-bij-twee-families",
+     "title": "Oud en nieuw bij twee families",
+     "kind": "sibling",
+     "line": "KD38",
+     "prepares": "KD56",
+     "planDays": 1
     }
    ]
   },
@@ -327,38 +372,18 @@
    "subject": "social",
    "metaTitle": "Vroeger en nu groep 3: familie en tijdlijn",
    "metaDescription": "{L} lessen in {W} weken: groep 3 legt een stamboom en een levenslijn, zet de dag op volgorde, vraagt een oudere naar vroeger en onderzoekt een oude ansichtkaart.",
-   "weeks": 5,
+   "weeks": 6,
    "points": [
     {
-     "point": "1:family-generations",
+     "point": "1:my-day",
      "types": [
-      "G1-386",
-      "G1-387"
+      "G1-755"
      ],
-     "id": "mijn-stamboom",
-     "title": "Mijn stamboom",
-     "kind": "existing",
-     "line": "KD51"
-    },
-    {
-     "point": "K:family",
-     "types": [
-      "K-375"
-     ],
-     "id": "familiewoorden-schrijven",
-     "title": "Familiewoorden schrijven",
-     "kind": "existing",
-     "line": "KD51"
-    },
-    {
-     "point": "1:family-generations",
-     "types": [
-      "G1-385"
-     ],
-     "id": "wie-is-het-oudst",
-     "title": "Wie is het oudst? Opa, moeder, kind",
-     "kind": "existing",
-     "line": "KD51"
+     "id": "mijn-dag",
+     "title": "Mijn dag: ochtend, middag, avond",
+     "kind": "sibling",
+     "line": "KD51",
+     "planDays": 1
     },
     {
      "point": "1:my-timeline",
@@ -368,17 +393,45 @@
      "id": "mijn-levenslijn",
      "title": "Mijn levenslijn: van baby tot groep 3",
      "kind": "sibling",
-     "line": "KD51"
+     "line": "KD51",
+     "planDays": 1
     },
     {
-     "point": "1:my-day",
+     "point": "K:family",
      "types": [
-      "G1-755"
+      "K-375"
      ],
-     "id": "mijn-dag",
-     "title": "Mijn dag: ochtend, middag, avond",
-     "kind": "sibling",
-     "line": "KD51"
+     "id": "familiewoorden-schrijven",
+     "title": "Familiewoorden schrijven",
+     "kind": "existing",
+     "line": "",
+     "prepares": "K2.A",
+     "planDays": 1
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385"
+     ],
+     "id": "wie-is-het-oudst",
+     "title": "Wie is het oudst? Opa, moeder, kind",
+     "kind": "existing",
+     "line": "K2.A",
+     "prepares": "KD51",
+     "planDays": 1
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-386",
+      "G1-387"
+     ],
+     "id": "mijn-stamboom",
+     "title": "Mijn stamboom",
+     "kind": "existing",
+     "line": "K2.A",
+     "prepares": "KD51",
+     "planDays": 1
     },
     {
      "point": "1:ask-someone-older",
@@ -389,7 +442,8 @@
      "id": "vraag-het-aan-opa-oma",
      "title": "Vraag het aan opa, oma of de buurvrouw",
      "kind": "sibling",
-     "line": "KD51"
+     "line": "KD51",
+     "planDays": 2
     },
     {
      "point": "1:school-play-long-ago",
@@ -399,7 +453,9 @@
      "id": "naar-school-en-spelen-vroeger",
      "title": "Naar school en spelen, vroeger en nu",
      "kind": "sibling",
-     "line": "KD51 KD56"
+     "line": "",
+     "prepares": "KD51 KD56 KD52",
+     "planDays": 1
     },
     {
      "point": "1:old-postcard-clues",
@@ -409,7 +465,8 @@
      "id": "speuren-op-een-oude-ansichtkaart",
      "title": "Speuren op een oude ansichtkaart",
      "kind": "sibling",
-     "line": "KD51"
+     "line": "KD51",
+     "planDays": 1
     },
     {
      "point": "1:fact-or-fiction",
@@ -419,7 +476,9 @@
      "id": "echt-gebeurd-of-verzonnen",
      "title": "Echt gebeurd of verzonnen?",
      "kind": "sibling",
-     "line": "KD51"
+     "line": "K2.A",
+     "prepares": "KD51",
+     "planDays": 1
     }
    ]
   },
@@ -441,7 +500,9 @@
      "id": "de-kamer-van-bovenaf",
      "title": "De kamer van bovenaf",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "K14.A",
+     "prepares": "KD50",
+     "planDays": 1
     },
     {
      "point": "1:map-key",
@@ -451,7 +512,8 @@
      "id": "de-legenda-van-een-kaart-lezen",
      "title": "De legenda van een kaart lezen",
      "kind": "existing",
-     "line": "KD50"
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "1:map-key",
@@ -462,7 +524,8 @@
      "id": "volg-de-route",
      "title": "Volg de route: links, rechts, rechtdoor",
      "kind": "existing",
-     "line": "KD50"
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "1:explore-the-neighbourhood",
@@ -472,7 +535,9 @@
      "id": "op-pad-in-de-buurt",
      "title": "Op pad in de buurt: de kijkkaart",
      "kind": "sibling",
-     "line": "KD47 KD50"
+     "line": "",
+     "prepares": "KD47 KD50",
+     "planDays": 2
     },
     {
      "point": "1:our-town-places",
@@ -482,7 +547,9 @@
      "id": "waar-moet-je-zijn",
      "title": "Waar moet je zijn? Bieb, huisarts, gemeentehuis",
      "kind": "sibling",
-     "line": "KD47 KD36"
+     "line": "",
+     "prepares": "KD47 KD36",
+     "planDays": 1
     },
     {
      "point": "1:map-key",
@@ -492,7 +559,8 @@
      "id": "ik-teken-mijn-eigen-kaart",
      "title": "Ik teken mijn eigen kaart",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "1:caring-for-places",
@@ -502,7 +570,9 @@
      "id": "zorgen-voor-het-park",
      "title": "Zorgen voor het park",
      "kind": "sibling",
-     "line": "KD39 KD37"
+     "line": "KD39",
+     "prepares": "KD37",
+     "planDays": 1
     }
    ]
   },
@@ -517,20 +587,16 @@
    "weeks": 4,
    "points": [
     {
-     "point": "1:koningsdag",
-     "needs": "nl-social-24",
-     "id": "koningsdag",
-     "title": "Koningsdag: 27 april",
-     "kind": "needs",
-     "line": "KD36 KD56"
-    },
-    {
      "point": "1:nederland-on-the-map",
-     "needs": "nl-social-25",
      "id": "nederland-op-de-kaart",
      "title": "Nederland op de kaart",
      "kind": "needs",
-     "line": "KD50 KD47"
+     "line": "KD50",
+     "types": [
+      "G1-935"
+     ],
+     "prepares": "KD47",
+     "planDays": 1
     },
     {
      "point": "1:landforms-water-weather",
@@ -540,17 +606,9 @@
      "id": "duin-polder-rivier-heuvel",
      "title": "Duin, polder, rivier, heuvel",
      "kind": "sibling",
-     "line": "KD47"
-    },
-    {
-     "point": "1:work-fits-land",
-     "types": [
-      "G1-660"
-     ],
-     "id": "werk-dat-bij-de-plek-past",
-     "title": "Werk dat bij de plek past",
-     "kind": "sibling",
-     "line": "KD47"
+     "line": "KD47",
+     "prepares": "KD43",
+     "planDays": 1
     },
     {
      "point": "1:folktales-and-legends",
@@ -560,7 +618,20 @@
      "id": "het-vrouwtje-van-stavoren",
      "title": "Het vrouwtje van Stavoren: een sage",
      "kind": "sibling",
-     "line": "KD56 KD53"
+     "line": "KD56 K2.A",
+     "planDays": 1
+    },
+    {
+     "point": "1:koningsdag",
+     "id": "koningsdag",
+     "title": "Koningsdag: 27 april",
+     "kind": "needs",
+     "line": "KD56",
+     "types": [
+      "G1-934"
+     ],
+     "prepares": "KD36",
+     "planDays": 1
     }
    ]
   },
@@ -572,7 +643,7 @@
    "subject": "social",
    "metaTitle": "Geld en beroepen groep 3: kopen en sparen",
    "metaDescription": "{L} lessen in {W} weken: groep 3 ontdekt wie iets maakt en wie iets doet, volgt een brood van graan tot winkel, betaalt op de markt en spaart voor een doel.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "1:goods-services-near-far",
@@ -582,7 +653,9 @@
      "id": "iets-maken-of-iets-doen-voor",
      "title": "Iets maken of iets doen voor een ander?",
      "kind": "sibling",
-     "line": "KD35 KD47"
+     "line": "",
+     "prepares": "KD35 KD47",
+     "planDays": 1
     },
     {
      "point": "1:many-jobs-one-good",
@@ -592,7 +665,9 @@
      "id": "hoeveel-mensen-maken-een-brood",
      "title": "Hoeveel mensen maken één brood?",
      "kind": "sibling",
-     "line": "KD44 KD47"
+     "line": "",
+     "prepares": "KD47 KD44",
+     "planDays": 1
     },
     {
      "point": "1:jobs-earning-money",
@@ -602,7 +677,9 @@
      "id": "werken-voor-geld-helpen-als-vrijwilliger",
      "title": "Werken voor geld, helpen als vrijwilliger",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "",
+     "prepares": "KD35 KD47",
+     "planDays": 1
     },
     {
      "point": "1:prices-market",
@@ -612,7 +689,8 @@
      "id": "op-de-markt",
      "title": "Op de markt: prijzen in euro's",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35 K11.A",
+     "planDays": 2
     },
     {
      "point": "1:choices-when-we-buy",
@@ -622,7 +700,8 @@
      "id": "goed-kiezen",
      "title": "Goed kiezen: wat hebben we nodig?",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "planDays": 1
     },
     {
      "point": "1:saving-goal",
@@ -632,39 +711,31 @@
      "id": "sparen-voor-iets-groots",
      "title": "Sparen voor iets groots",
      "kind": "sibling",
-     "line": "KD35"
+     "line": "KD35",
+     "planDays": 1
     }
    ]
   },
   {
    "id": "nl1-mrt-kinderen-in-de-wereld",
    "slug": "kinderen-in-de-wereld-groep-3",
-   "title": "Kinderen in de wereld",
+   "title": "Hier en ver weg: kinderen in de wereld",
    "grade": "1",
    "subject": "social",
    "metaTitle": "Kinderen in de wereld: groep 3 wereldoriëntatie",
-   "metaDescription": "{L} lessen in {W} weken: groep 3 ziet wat elke familie nodig heeft, vergelijkt eten over de hele wereld en past kleren en huizen bij warme en koude plekken.",
-   "weeks": 2,
+   "metaDescription": "{L} lessen in {W} weken: groep 3 ziet hoe werk, kleren en huizen bij een plek passen, wat elk kind nodig heeft en hoe mensen eten met lepel, stokjes of hand.",
+   "weeks": 4,
    "points": [
     {
-     "point": "1:how-families-meet-needs",
+     "point": "1:work-fits-land",
      "types": [
-      "G1-846"
+      "G1-660"
      ],
-     "id": "overal-nodig",
-     "title": "Overal nodig: eten, een huis, water",
+     "id": "werk-dat-bij-de-plek-past",
+     "title": "Werk dat bij de plek past",
      "kind": "sibling",
-     "line": "KD47 KD49"
-    },
-    {
-     "point": "K:food-from-around-the-world",
-     "types": [
-      "K-779"
-     ],
-     "id": "lepel-stokjes-of-je-hand",
-     "title": "Lepel, stokjes of je hand: zo eet je",
-     "kind": "sibling",
-     "line": "KD47 KD38"
+     "line": "KD47",
+     "planDays": 1
     },
     {
      "point": "K:hot-cold-places",
@@ -674,7 +745,32 @@
      "id": "warme-plek-koude-plek",
      "title": "Warme plek, koude plek",
      "kind": "sibling",
-     "line": "KD49 KD43"
+     "line": "",
+     "prepares": "KD49 KD43",
+     "planDays": 1
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "types": [
+      "G1-846"
+     ],
+     "id": "overal-nodig",
+     "title": "Overal nodig: eten, een huis, water",
+     "kind": "sibling",
+     "line": "KD47",
+     "planDays": 2
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "id": "lepel-stokjes-of-je-hand",
+     "title": "Lepel, stokjes of je hand: zo eet je",
+     "kind": "sibling",
+     "line": "",
+     "prepares": "KD38 KD47",
+     "planDays": 1
     }
    ]
   }

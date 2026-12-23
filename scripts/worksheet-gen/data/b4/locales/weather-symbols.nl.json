@@ -15,11 +15,12 @@
     "snow": "Op welke dag sneeuwt het?",
     "rainbow": "Op welke dag is er een regenboog?"
   },
+  "multiWord": true,
   "cycleLabels": {
     "evaporation": "verdamping",
     "condensation": "condensatie",
     "precipitation": "neerslag",
-    "collection": "verzameling",
+    "collection": "terug naar zee",
     "runoff": "afstroming"
   },
   "bandWords": {
@@ -55,7 +56,7 @@
     },
     "G3-385": {
       "title": "De waterkringloop: zet de namen erbij",
-      "instruction": "Lees de vier woorden in het kader en schrijf elk woord op de lijn met hetzelfde nummer als op de tekening."
+      "instruction": "Lees wat er in het kader staat en schrijf het op de lijn met hetzelfde nummer als op de tekening."
     },
     "G1-363": {
       "title": "Lees de weersverwachting van de week",

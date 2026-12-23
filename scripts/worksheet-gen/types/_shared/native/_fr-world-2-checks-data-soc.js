@@ -46,7 +46,7 @@ add('G2-830',
   P('Quel jouet existait déjà il y a cent ans ?', '@toupie=(la toupie) | @console=(la console)'),
   Q('Autrefois, on lavait le linge au lavoir. Qu\'est-ce qui le remplace ?', 'la machine à laver | l\'aspirateur | le grille-pain', '@lavoir'),
   Q('Avant les trains rapides, avec quoi voyageait-on ?', 'des trains à vapeur | des avions à réaction | des fusées', '@tgv'),
-  V(true, 'Autrefois comme aujourd\'hui, on a besoin de se parler de loin.'), V(false, 'Il y a cent ans, chaque famille avait un ordinateur.'), V(true, 'Certains objets anciens servent encore.'), V(false, 'Les enfants d\'autrefois n\'avaient aucun jeu.'));
+  V(true, 'Autrefois comme aujourd\'hui, on a besoin de se parler de loin.'), V(false, 'Il y a cent ans, chaque famille avait un ordinateur.'), V(true, 'Certains objets anciens servent encore.'), V(false, 'Les enfants d\'autrefois ne connaissaient pas les jeux.'));
 add('G3-893',
   Q('Combien d\'années y a-t-il dans un siècle ?', '100 ans | 10 ans | 1 000 ans'),
   Q('Combien d\'années y a-t-il dans une décennie ?', '10 ans | 100 ans | 2 ans'),
@@ -73,13 +73,13 @@ add('G2-817',
   Q('Je vois un élève harcelé. Que fais-je ?', 'je préviens un adulte | je ris avec les autres | je regarde ailleurs'),
   Q('Quel numéro aide les élèves harcelés ?', 'le 3018 | le 18 | le 114'),
   Q('Deux amis se disputent une seule fois pour un ballon. Qu\'est-ce que c\'est ?', 'une dispute | du harcèlement | un accident'),
-  V(true, 'Prévenir un adulte pour protéger quelqu\'un, ce n\'est pas rapporter.'), V(false, 'Celui qui est harcelé l\'a bien cherché.'), V(true, 'Le harcèlement se répète.'), V(false, 'Si l\'on rit seulement, on ne fait pas de mal.'));
+  V(true, 'Prévenir un adulte pour protéger quelqu\'un, ce n\'est pas rapporter.'), V(false, 'Celui qui est harcelé l\'a bien cherché.'), V(true, 'Le harcèlement se répète.'), V(false, 'Si l\'on rit, on ne peut pas blesser quelqu\'un.'));
 add('G2-748',
   Q('« Pas toi, tu as un accent ! » Qu\'est-ce que c\'est ?', 'une injustice | une règle du jeu | un compliment'),
   Q('On refuse un élève à cause de sa peau. Que dit la loi ?', 'c\'est interdit | c\'est permis dans un jeu | elle n\'en parle pas'),
   Q('Sami voit mal de loin. Qu\'est-ce qui est juste ?', 'l\'asseoir devant | le laisser au fond | lui lire moins de textes'),
   Q('J\'entends une phrase injuste. Que puis-je faire ?', 'dire que ce n\'est pas juste | la répéter | rire'),
-  V(true, 'Nous sommes différents et nous avons les mêmes droits.'), V(false, 'Être égaux, c\'est être tous pareils.'), V(true, 'Aider quelqu\'un peut rendre le jeu plus juste.'), V(false, 'Un élève en fauteuil n\'a pas le droit de jouer dehors.'));
+  V(true, 'Nous sommes différents et nous avons les mêmes droits.'), V(false, 'Être égaux, c\'est avoir la même taille.'), V(true, 'Aider quelqu\'un peut rendre le jeu plus juste.'), V(false, 'Un élève en fauteuil n\'a pas le droit de jouer dehors.'));
 add('G1-021',
   Q('Laquelle est une idée toute faite ?', 'Les filles n\'aiment pas le foot. | Lina aime le foot. | Ma sœur joue au foot.'),
   Q('« Les garçons ne pleurent pas. » Que réponds-tu ?', 'tout le monde peut pleurer | c\'est vrai | seuls les petits pleurent'),
@@ -91,7 +91,7 @@ add('G2-097',
   Q('Deux élèves de sept ans n\'ont pas la même taille. Que dit-on ?', 'chacun grandit à son rythme | le petit est malade | le grand est plus âgé'),
   Q('On se moque des oreilles d\'un élève. Que dis-tu ?', 'on ne se moque pas du corps | c\'est pour rire | il n\'a qu\'à les cacher'),
   Q('Qu\'est-ce qui change en grandissant ?', 'mes dents | mes empreintes | le jour de ma naissance'),
-  V(true, 'Il n\'y a pas deux corps tout à fait pareils.'), V(false, 'Le plus grand est toujours le plus fort et le plus âgé.'), V(true, 'Mon corps apprend à faire des choses nouvelles.'), V(false, 'On peut commenter le corps des autres si c\'est vrai.'));
+  V(true, 'Chaque corps est différent.'), V(false, 'Le plus grand est toujours le plus fort et le plus âgé.'), V(true, 'Mon corps apprend à faire des choses nouvelles.'), V(false, 'On peut commenter le corps des autres si c\'est vrai.'));
 add('G2-098',
   Q('La porte de la chambre est fermée. Que fais-tu ?', 'je frappe et j\'attends | j\'entre vite | je regarde par la serrure'),
   Q('Quel secret faut-il raconter à un adulte ?', 'celui qui me fait mal | celui d\'un cadeau | celui d\'une surprise'),
@@ -124,7 +124,7 @@ add('G2-084',
   Q('Nous portons le sac d\'un élève blessé. Quel mot ?', 'Fraternité | Liberté | Égalité'),
   Q('Je choisis moi-même mon livre. Quel mot ?', 'Liberté | Égalité | Fraternité'),
   Q('« Être libre », qu\'est-ce que cela veut dire ?', 'choisir sans gêner les autres | faire tout ce qu\'on veut | ne suivre aucune règle'),
-  V(true, 'Une fille et un garçon ont les mêmes droits.'), V(false, 'La fraternité est réservée aux frères et sœurs.'), V(true, 'Ma liberté s\'arrête quand elle gêne celle des autres.'), V(false, 'L\'égalité veut dire que tout le monde se ressemble.'));
+  V(true, 'Une fille et un garçon ont les mêmes droits.'), V(false, 'La fraternité est réservée aux frères et sœurs.'), V(true, 'Ma liberté s\'arrête quand elle gêne celle des autres.'), V(false, 'L\'égalité veut dire que les gens se ressemblent.'));
 add('G2-087',
   Q('Quelle est la langue de la République ?', 'le français | l\'anglais | le latin'),
   Q('Pourquoi faut-il une langue commune ?', 'pour se comprendre tous | pour oublier les autres | pour parler plus fort'),
@@ -145,7 +145,7 @@ add('G2-625',
   Q('« Ils ont envie d\'aller jouer. » Je le vois ou je le pense ?', 'je le pense | je le vois', '@photoblouses'),
   Q('Quel vêtement portaient souvent les élèves autrefois ?', 'une blouse | un survêtement | un maillot de bain', '@photoblouses'),
   Q('Une photo ne répond pas à ma question. Que fais-je ?', 'je cherche une autre trace | j\'invente la réponse | je jette la photo'),
-  V(true, 'Une photo montre seulement un moment.'), V(false, 'Autrefois, on prenait des photos avec un téléphone.'), V(true, 'On regarde d\'abord, on imagine ensuite.'), V(false, 'Si personne ne sourit, la classe était malheureuse.'));
+  V(true, 'Une photo ne montre qu\'un moment.'), V(false, 'Autrefois, on prenait des photos avec un téléphone.'), V(true, 'On regarde d\'abord, on imagine ensuite.'), V(false, 'Si personne ne sourit, la classe était malheureuse.'));
 add('G2-092',
   Q('Une pièce est tout en bas, une bille tout en haut. Laquelle est la plus ancienne ?', 'la pièce | la bille | les deux pareil'),
   Q('Que fait l\'archéologue avant de sortir un objet ?', 'il note l\'endroit | il le lave | il le vend'),

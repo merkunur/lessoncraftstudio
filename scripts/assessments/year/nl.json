@@ -1985,6 +1985,412 @@
    ]
   },
   {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "toets-natuur-en-techniek-groep-3",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "nl1-nt-dieren-dichtbij",
+     "lesson": "1:animal-classes-coverings#haren-veren-schubben",
+     "n": 3,
+     "title": "Haren, veren, schubben: wie heeft wat?",
+     "type": "G1-201",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-het-bos-in-de-herfst",
+     "lesson": "1:tree-parts#de-boom",
+     "n": 1,
+     "title": "De boom: wortels, stam, takken en kroon",
+     "type": "G1-754",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-licht-en-schaduw",
+     "lesson": "1:light-through-materials#gaat-het-licht-erdoor",
+     "n": 2,
+     "title": "Gaat het licht erdoor?",
+     "type": "G1-630",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-geluid",
+     "lesson": "1:vibrations-make-sound#geluid-trilt",
+     "n": 1,
+     "title": "Geluid trilt: voel je het?",
+     "type": "G1-626",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-winter-weer-en-vogels",
+     "lesson": "1:weather-through-the-seasons#het-weer-door-het-jaar",
+     "n": 4,
+     "title": "Het weer door het jaar",
+     "type": "G1-162",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-lichaam-en-gezond-eten",
+     "lesson": "1:five-senses#met-welk-zintuig-merk-je",
+     "n": 3,
+     "title": "Met welk zintuig merk je het?",
+     "type": "G1-357",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-bol-zaad-bloem",
+     "lesson": "1:plant-parts#de-delen-van-een-plant",
+     "n": 3,
+     "title": "De delen van een plant",
+     "type": "G1-376",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-dieren-groeien",
+     "lesson": "1:life-cycles#van-kikkerdril-tot-kikker",
+     "n": 1,
+     "title": "Van kikkerdril tot kikker",
+     "type": "G1-389",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-drijven-en-materialen",
+     "lesson": "1:sink-float#drijft-het-of-zinkt",
+     "n": 3,
+     "title": "Drijft het of zinkt het? Eerst voorspellen",
+     "type": "G1-204",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-zon-maan-water",
+     "lesson": "1:sun-earth-moon#zon-aarde-en-maan",
+     "n": 3,
+     "title": "Zon, aarde en maan",
+     "type": "G1-378",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "toets-natuur-en-techniek-groep-3",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "nl1-nt-dieren-dichtbij",
+     "lesson": "1:dog-cat-body-language#wat-zegt-de-hond",
+     "n": 2,
+     "title": "Wat zegt de hond? Wat zegt de kat?",
+     "type": "G1-768",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:pet-care#zorgen-voor-een-huisdier",
+       "n": 1,
+       "title": "Zorgen voor een huisdier",
+       "type": "G1-761"
+      },
+      {
+       "lesson": "1:animal-classes-coverings#haren-veren-schubben",
+       "n": 3,
+       "title": "Haren, veren, schubben: wie heeft wat?",
+       "type": "G1-201"
+      },
+      {
+       "lesson": "1:habitats-needs#wat-eten-de-dieren-en-wat",
+       "n": 5,
+       "title": "Wat eten de dieren en wat hebben ze nodig?",
+       "type": "G1-206"
+      },
+      {
+       "lesson": "1:animal-products#wat-krijgen-we-van-dieren",
+       "n": 6,
+       "title": "Wat krijgen we van dieren? Melk, ei, wol, honing",
+       "type": "G1-751"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-dieren-dichtbij",
+     "lesson": "1:habitats-needs#waar-leven-de-dieren",
+     "n": 4,
+     "title": "Waar leven de dieren?",
+     "type": "G1-202",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-het-bos-in-de-herfst",
+     "lesson": "1:tree-leaves-fruits#eikel-kastanje-beukennootje",
+     "n": 2,
+     "title": "Eikel, kastanje, beukennootje: van welke boom?",
+     "type": "G1-764",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-licht-en-schaduw",
+     "lesson": "1:see-with-light#de-kijkdoos",
+     "n": 1,
+     "title": "De kijkdoos: kun je iets zien zonder licht?",
+     "type": "G1-629",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-geluid",
+     "lesson": "1:sounds-from-moving-air#blazen-en-fluiten",
+     "n": 4,
+     "title": "Blazen en fluiten: geluid met lucht",
+     "type": "G1-161",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-winter-weer-en-vogels",
+     "lesson": "1:weather#weerwoorden-en-het-weerbericht-van",
+     "n": 1,
+     "title": "Weerwoorden en het weerbericht van de week",
+     "type": "G1-362",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 50,
+    "of": 100,
+    "units": [
+     {
+      "unit": "nl1-nt-dieren-dichtbij",
+      "lastDay": 9
+     },
+     {
+      "unit": "nl1-nt-het-bos-in-de-herfst",
+      "lastDay": 20
+     },
+     {
+      "unit": "nl1-nt-licht-en-schaduw",
+      "lastDay": 29
+     },
+     {
+      "unit": "nl1-nt-geluid",
+      "lastDay": 38
+     },
+     {
+      "unit": "nl1-nt-winter-weer-en-vogels",
+      "lastDay": 47
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "toets-mens-en-maatschappij-groep-3",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal",
+     "n": 3,
+     "title": "Waar staat het in ons lokaal?",
+     "type": "G1-852",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-veilig-naar-school",
+     "lesson": "1:road-signs#verkeersborden",
+     "n": 2,
+     "title": "Verkeersborden: wat betekenen ze?",
+     "type": "G1-384",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-gevoelens-en-grenzen",
+     "lesson": "1:grown-ups-phone-number#mijn-noodkaart",
+     "n": 8,
+     "title": "Mijn noodkaart: het nummer van thuis en 112",
+     "type": "G1-950",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-feesten-in-de-winter",
+     "lesson": "1:sint-maarten-sinterklaas-kerst#sint-maarten-sinterklaas-en-kerst",
+     "n": 1,
+     "title": "Sint-Maarten, Sinterklaas en Kerst",
+     "type": "G1-932",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-familie-en-vroeger",
+     "lesson": "1:family-generations#wie-is-het-oudst",
+     "n": 4,
+     "title": "Wie is het oudst?",
+     "type": "G1-385",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-school-en-buurt",
+     "lesson": "1:map-key#de-legenda-van-een-kaart-lezen",
+     "n": 2,
+     "title": "De legenda van een kaart lezen",
+     "type": "G1-379",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-dit-is-nederland",
+     "lesson": "1:nederland-on-the-map#nederland-op-de-kaart",
+     "n": 1,
+     "title": "Nederland op de kaart",
+     "type": "G1-935",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-werken-en-kopen",
+     "lesson": "1:prices-market#op-de-markt",
+     "n": 4,
+     "title": "Op de markt: prijzen in euro’s",
+     "type": "G2-905",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-kinderen-in-de-wereld",
+     "lesson": "K:hot-cold-places#warme-plek-koude-plek",
+     "n": 2,
+     "title": "Warme plek, koude plek",
+     "type": "K-724",
+     "rank": null,
+     "placed": "The goal of the unit groep 4 builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "toets-mens-en-maatschappij-groep-3",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "1:good-citizen#helpen-eerlijk-zijn-je-houden-aan",
+     "n": 7,
+     "title": "Helpen, eerlijk zijn, je houden aan een afspraak",
+     "type": "G1-654",
+     "rank": null,
+     "ruled": "The second part of the first unit, in the place of the lesson that is asked in June."
+    },
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "1:rules-in-places#regels-in-het-zwembad-de-bieb",
+     "n": 8,
+     "title": "Regels in het zwembad, de bieb en de bus",
+     "type": "G1-653",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-mrt-veilig-naar-school",
+     "lesson": "1:my-way-to-school-map#mijn-route-naar-school",
+     "n": 3,
+     "title": "Mijn route naar school",
+     "type": "G1-777",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:road-signs#verkeersborden",
+       "n": 2,
+       "title": "Verkeersborden: wat betekenen ze?",
+       "type": "G1-384"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-veilig-naar-school",
+     "lesson": "1:be-seen-in-the-dark#val-op-in-het-donker",
+     "n": 4,
+     "title": "Val op in het donker",
+     "type": "G1-758",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-mrt-gevoelens-en-grenzen",
+     "lesson": "1:make-friends-solve-conflicts#vrienden-maken-en-ruzie-bijleggen",
+     "n": 2,
+     "title": "Vrienden maken en ruzie bijleggen",
+     "type": "G1-836",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-mrt-feesten-in-de-winter",
+     "lesson": "1:festivals-of-the-year#feesten-in-de-jaarkring",
+     "n": 2,
+     "title": "Feesten in de jaarkring",
+     "type": "G1-766",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 44.5,
+    "of": 89,
+    "units": [
+     {
+      "unit": "nl1-mrt-wij-zijn-groep-3",
+      "lastDay": 12
+     },
+     {
+      "unit": "nl1-mrt-veilig-naar-school",
+      "lastDay": 19
+     },
+     {
+      "unit": "nl1-mrt-gevoelens-en-grenzen",
+      "lastDay": 32
+     },
+     {
+      "unit": "nl1-mrt-feesten-in-de-winter",
+      "lastDay": 40
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal",
+     "reason": "The end of the year asks this lesson; January takes another one of the unit, so no question comes twice."
+    }
+   ]
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -3161,6 +3567,1066 @@
      "unit": "nl1-taal-letters-schrijven",
      "lesson": "1:finger-spaces-neat-printing#ruimte-tussen-de-woorden",
      "reason": "Handwriting is seen in the work of the child: the teacher uses the sheet of the unit check."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "toets-natuur-en-techniek-groep-4",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "nl2-nt-sloot-en-weiland",
+     "lesson": "2:meadow-and-hedge-adaptations#handig-gebouwd",
+     "n": 7,
+     "title": "Handig gebouwd: snavel, vacht, stekels",
+     "type": "G2-414",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-lucht-en-wind",
+     "lesson": "2:thermometer-celsius#de-thermometer-aflezen-in-graden-celsius",
+     "n": 3,
+     "title": "De thermometer aflezen: hoeveel graden?",
+     "type": "G2-902",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-licht-donker-magneten",
+     "lesson": "2:day-and-night#waarom-is-het-dag-en-nacht",
+     "n": 1,
+     "title": "Waarom is het dag en nacht?",
+     "type": "G2-368",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-materialen",
+     "lesson": "2:sink-float#een-klomp-klei-zinkt-een-bootje",
+     "n": 4,
+     "title": "Een klomp klei zinkt, een bootje van klei drijft",
+     "type": "G2-382",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-warm-en-koud",
+     "lesson": "2:changes-cannot-undo#kan-het-terug",
+     "n": 3,
+     "title": "Kan het terug? Ei, brood, papier",
+     "type": "G2-597",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-water-onderzoeken",
+     "lesson": "2:dissolving#wat-lost-op-in-water",
+     "n": 2,
+     "title": "Wat lost op in water?",
+     "type": "G2-691",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-gezond-blijven",
+     "lesson": "2:nutrients-and-healthier-choices#wat-geeft-eten-aan-je-lijf",
+     "n": 3,
+     "title": "Wat geeft eten aan je lijf?",
+     "type": "G2-803",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-planten-bloeien",
+     "lesson": "2:be-a-pollinator#speel-voor-bij",
+     "n": 4,
+     "title": "Speel voor bij: bestuiven",
+     "type": "G2-601",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-bouwen-en-techniek",
+     "lesson": "2:build-a-dike#bouw-een-dijk",
+     "n": 6,
+     "title": "Bouw een dijk: houd het land droog",
+     "type": "G2-116",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-zuinig-op-de-aarde",
+     "lesson": "2:reduce-reuse-recycle-replant#minder-nog-een-keer-opnieuw",
+     "n": 1,
+     "title": "Minder, nog een keer, opnieuw",
+     "type": "G2-885",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "toets-natuur-en-techniek-groep-4",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "nl2-nt-sloot-en-weiland",
+     "lesson": "2:schoolyard-survey#hoeveel-soorten-leven-er-op-ons",
+     "n": 2,
+     "title": "Hoeveel soorten leven er op ons schoolplein?",
+     "type": "G2-602",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:meadow-plants#welke-plant-groeit-hier",
+       "n": 1,
+       "title": "Welke plant groeit hier? Berm en weiland",
+       "type": "G2-696"
+      },
+      {
+       "lesson": "2:small-animals-in-the-grass#insect-of-niet",
+       "n": 3,
+       "title": "Insect of niet? Tel de poten",
+       "type": "G2-743"
+      },
+      {
+       "lesson": "1:habitats-needs#wie-ben-ik",
+       "n": 4,
+       "title": "Wie ben ik? Dieren in weiland en heg",
+       "type": "G2-697"
+      },
+      {
+       "lesson": "2:meadow-and-hedge-adaptations#handig-gebouwd",
+       "n": 7,
+       "title": "Handig gebouwd: snavel, vacht, stekels",
+       "type": "G2-414"
+      },
+      {
+       "lesson": "2:seeds-on-the-move#zaden-op-reis",
+       "n": 8,
+       "title": "Zaden op reis: met wind, water en vacht",
+       "type": "G2-600"
+      },
+      {
+       "lesson": "2:forest-species-hunt#met-de-zoekkaart-naar-het-bos",
+       "n": 9,
+       "title": "Met de zoekkaart naar het bos",
+       "type": "G2-742"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-sloot-en-weiland",
+     "lesson": "2:food-chains#wie-eet-wie",
+     "n": 6,
+     "title": "Wie eet wie? Van gras tot reiger",
+     "type": "G2-698",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-lucht-en-wind",
+     "lesson": "2:air-takes-space#lucht-is-niet-niets",
+     "n": 1,
+     "title": "Lucht is niet niets",
+     "type": "G2-682",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-licht-donker-magneten",
+     "lesson": "1:shadows-near-far#zo-ontstaat-een-schaduw",
+     "n": 2,
+     "title": "Zo ontstaat een schaduw",
+     "type": "G2-689",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-materialen",
+     "lesson": "2:describe-materials#hard-of-zacht-stug-of-buigzaam",
+     "n": 2,
+     "title": "Hard of zacht, stijf of buigzaam?",
+     "type": "G2-584",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-warm-en-koud",
+     "lesson": "2:melt-freeze-back#smelten-en-weer-hard-worden",
+     "n": 2,
+     "title": "Smelten en weer hard worden",
+     "type": "G2-596",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 50.5,
+    "of": 101,
+    "units": [
+     {
+      "unit": "nl2-nt-sloot-en-weiland",
+      "lastDay": 15
+     },
+     {
+      "unit": "nl2-nt-lucht-en-wind",
+      "lastDay": 24
+     },
+     {
+      "unit": "nl2-nt-licht-donker-magneten",
+      "lastDay": 34
+     },
+     {
+      "unit": "nl2-nt-materialen",
+      "lastDay": 42
+     },
+     {
+      "unit": "nl2-nt-warm-en-koud",
+      "lastDay": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "toets-natuur-en-techniek-groep-4",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "nl1-nt-dieren-dichtbij",
+     "lesson": "1:pet-care#zorgen-voor-een-huisdier",
+     "n": 1,
+     "title": "Zorgen voor een huisdier",
+     "type": "G1-761",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:dog-cat-body-language#wat-zegt-de-hond",
+       "n": 2,
+       "title": "Wat zegt de hond? Wat zegt de kat?",
+       "type": "G1-768"
+      },
+      {
+       "lesson": "1:animal-classes-coverings#haren-veren-schubben",
+       "n": 3,
+       "title": "Haren, veren, schubben: wie heeft wat?",
+       "type": "G1-201"
+      },
+      {
+       "lesson": "1:habitats-needs#waar-leven-de-dieren",
+       "n": 4,
+       "title": "Waar leven de dieren?",
+       "type": "G1-202"
+      },
+      {
+       "lesson": "1:habitats-needs#wat-eten-de-dieren-en-wat",
+       "n": 5,
+       "title": "Wat eten de dieren en wat hebben ze nodig?",
+       "type": "G1-206"
+      },
+      {
+       "lesson": "1:animal-products#wat-krijgen-we-van-dieren",
+       "n": 6,
+       "title": "Wat krijgen we van dieren? Melk, ei, wol, honing",
+       "type": "G1-751"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-het-bos-in-de-herfst",
+     "lesson": "1:tree-parts#de-boom",
+     "n": 1,
+     "title": "De boom: wortels, stam, takken en kroon",
+     "type": "G1-754",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tree-leaves-fruits#eikel-kastanje-beukennootje",
+       "n": 2,
+       "title": "Eikel, kastanje, beukennootje: van welke boom?",
+       "type": "G1-764"
+      },
+      {
+       "lesson": "1:conifers#naaldbomen",
+       "n": 3,
+       "title": "Naaldbomen: spar, den en lariks",
+       "type": "G1-951"
+      },
+      {
+       "lesson": "1:mushrooms-look-never-taste#paddenstoelen",
+       "n": 4,
+       "title": "Paddenstoelen: kijken mag, eten niet",
+       "type": "G1-769"
+      },
+      {
+       "lesson": "K:fruit-vegetable#wat-is-er-wanneer-rijp",
+       "n": 5,
+       "title": "Wat is er wanneer rijp? De oogstkalender",
+       "type": "G1-763"
+      },
+      {
+       "lesson": "K:seasons#dieren-in-de-winter",
+       "n": 6,
+       "title": "Dieren in de winter: slapen, blijven of vertrekken",
+       "type": "G1-753"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-licht-en-schaduw",
+     "lesson": "1:see-with-light#de-kijkdoos",
+     "n": 1,
+     "title": "De kijkdoos: kun je iets zien zonder licht?",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:light-through-materials#gaat-het-licht-erdoor",
+       "n": 2,
+       "title": "Gaat het licht erdoor?",
+       "type": "G1-630"
+      },
+      {
+       "lesson": "1:mirrors-bounce-light#een-spiegel-kaatst-het-licht-terug",
+       "n": 3,
+       "title": "Een spiegel kaatst het licht terug",
+       "type": "G1-631"
+      },
+      {
+       "lesson": "1:light-messages#een-bericht-seinen-met-de-zaklamp",
+       "n": 4,
+       "title": "Een bericht seinen met de zaklamp",
+       "type": "G1-633"
+      },
+      {
+       "lesson": "1:light-inventions#lampen-helpen-ons",
+       "n": 5,
+       "title": "Lampen helpen ons: van kaars tot vuurtoren",
+       "type": "G1-870"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-geluid",
+     "lesson": "1:vibrations-make-sound#geluid-trilt",
+     "n": 1,
+     "title": "Geluid trilt: voel je het?",
+     "type": "G1-626",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sound-moves-things#geluid-laat-dingen-bewegen",
+       "n": 2,
+       "title": "Geluid laat dingen bewegen",
+       "type": "G1-627"
+      },
+      {
+       "lesson": "1:cup-telephone#de-bekertelefoon",
+       "n": 3,
+       "title": "De bekertelefoon",
+       "type": "G1-628"
+      },
+      {
+       "lesson": "1:sounds-from-moving-air#blazen-en-fluiten",
+       "n": 4,
+       "title": "Blazen en fluiten: geluid met lucht",
+       "type": "G1-161"
+      },
+      {
+       "lesson": "2:quiet-loud-sounds#hard-en-zacht",
+       "n": 5,
+       "title": "Hard en zacht: pas op je oren",
+       "type": "G2-859"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-winter-weer-en-vogels",
+     "lesson": "1:weather#weerwoorden-en-het-weerbericht-van",
+     "n": 1,
+     "title": "Weerwoorden en het weerbericht van de week",
+     "type": "G1-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:animal-tracks#sporen",
+       "n": 2,
+       "title": "Sporen: wie liep hier?",
+       "type": "G1-772"
+      },
+      {
+       "lesson": "1:migrating-birds#trekvogels-en-standvogels",
+       "n": 3,
+       "title": "Trekvogels en standvogels",
+       "type": "G1-952"
+      },
+      {
+       "lesson": "1:weather-through-the-seasons#het-weer-door-het-jaar",
+       "n": 4,
+       "title": "Het weer door het jaar",
+       "type": "G1-162"
+      },
+      {
+       "lesson": "1:winter-birds#vogels-tellen-bij-de-voederplank",
+       "n": 5,
+       "title": "Vogels tellen bij de voederplank",
+       "type": "G1-957"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-lichaam-en-gezond-eten",
+     "lesson": "1:body-parts#de-delen-van-mijn-lichaam-schrijven",
+     "n": 1,
+     "title": "De delen van mijn lichaam schrijven",
+     "type": "G1-356",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:five-senses#met-welk-zintuig-merk-je",
+       "n": 3,
+       "title": "Met welk zintuig merk je het?",
+       "type": "G1-357"
+      },
+      {
+       "lesson": "2:protect-five-senses#zuinig-op-je-ogen-en-oren",
+       "n": 7,
+       "title": "Zuinig op je ogen en oren",
+       "type": "G2-884"
+      },
+      {
+       "lesson": "1:healthy-habits#tandenpoetsen",
+       "n": 8,
+       "title": "Tandenpoetsen: binnenkant, buitenkant, bovenkant",
+       "type": "G1-752"
+      },
+      {
+       "lesson": "1:healthy-habits#zo-stop-je-bacterien",
+       "n": 9,
+       "title": "Zo stop je bacteriën: mijn gewoonteweek",
+       "type": "G1-404"
+      },
+      {
+       "lesson": "1:schijf-van-vijf#de-schijf-van-vijf",
+       "n": 10,
+       "title": "De Schijf van Vijf",
+       "type": "G1-930"
+      },
+      {
+       "lesson": "1:find-the-added-sugar#hoeveel-suiker-zit-erin",
+       "n": 11,
+       "title": "Hoeveel suiker zit erin?",
+       "type": "G1-833"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-bol-zaad-bloem",
+     "lesson": "1:spring-flowers#sneeuwklokje-krokus-narcis",
+     "n": 1,
+     "title": "Sneeuwklokje, krokus, narcis: voorjaarsbloemen",
+     "type": "G1-765",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:plant-parts#de-delen-van-een-plant",
+       "n": 3,
+       "title": "De delen van een plant",
+       "type": "G1-376"
+      },
+      {
+       "lesson": "1:sow-and-plant#zaaien-en-planten",
+       "n": 4,
+       "title": "Zaaien en planten: de stappen en het gereedschap",
+       "type": "G1-955"
+      },
+      {
+       "lesson": "1:from-bulb-to-tulip#van-bol-tot-tulp",
+       "n": 5,
+       "title": "Van bol tot tulp",
+       "type": "G1-931"
+      },
+      {
+       "lesson": "1:life-cycles#van-zaad-tot-plant",
+       "n": 6,
+       "title": "Van zaad tot plant: knippen en plakken",
+       "type": "G1-388"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-nt-dieren-groeien",
+     "lesson": "1:life-cycles#van-kikkerdril-tot-kikker",
+     "n": 1,
+     "title": "Van kikkerdril tot kikker",
+     "type": "G1-389",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:life-cycles#van-ei-tot-kip-van-rups",
+       "n": 2,
+       "title": "Van ei tot kip, van rups tot vlinder",
+       "type": "G1-203"
+      },
+      {
+       "lesson": "1:life-cycles-bird-mammal-fish#vogel-zoogdier-vis",
+       "n": 3,
+       "title": "Vogel, zoogdier, vis: hoe groeien ze op?",
+       "type": "G1-900"
+      },
+      {
+       "lesson": "1:like-parents#lijkt-het-jong-op-zijn-ouders",
+       "n": 4,
+       "title": "Lijkt het jong op zijn ouders?",
+       "type": "G1-640"
+      },
+      {
+       "lesson": "1:food-chains#wie-eet-wat",
+       "n": 5,
+       "title": "Wie eet wat? Een voedselketen",
+       "type": "G1-877"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "nl1-nt-drijven-en-materialen",
+     "lesson": "1:materials-recycling#waarvan-is-het-gemaakt",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "nl1-nt-zon-maan-water",
+     "lesson": "1:shadow-through-day#mijn-schaduw-door-de-dag",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "toets-mens-en-maatschappij-groep-4",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "nl2-mrt-samen-afspreken",
+     "lesson": "2:learning-strategies#zo-leer-ik-het-best",
+     "n": 4,
+     "title": "Zo leer ik het best",
+     "type": "G2-812",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-gevoelens-en-vriendschap",
+     "lesson": "2:online-safety-requests#rare-vraag-op-internet",
+     "n": 7,
+     "title": "Rare vraag op internet? Zeg het",
+     "type": "G2-816",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-kaart-en-landschap",
+     "lesson": "2:map-key-route#een-kaart-met-legenda-en",
+     "n": 2,
+     "title": "Een kaart met legenda en een route",
+     "type": "G2-833",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-feesten-en-verhalen",
+     "lesson": "2:dutch-holidays#feest-en-gedenkdagen-in-nederland",
+     "n": 1,
+     "title": "Feest- en gedenkdagen in Nederland",
+     "type": "G2-121",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-vroeger",
+     "lesson": "2:make-a-timeline#een-tijdlijn-lezen-en-maken",
+     "n": 2,
+     "title": "Een tijdlijn lezen en maken",
+     "type": "G2-912",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-werk-en-geld",
+     "lesson": "2:earn-spend-save#verdienen-uitgeven-sparen",
+     "n": 5,
+     "title": "Verdienen, uitgeven, sparen",
+     "type": "G2-836",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-de-wereld",
+     "lesson": "2:continents#de-zeven-werelddelen",
+     "n": 1,
+     "title": "De zeven werelddelen",
+     "type": "G2-370",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-koningsdag-4-en-5-mei",
+     "lesson": "2:remembrance-and-liberation#4-mei-stil-zijn-5-mei",
+     "n": 3,
+     "title": "4 mei stil zijn, 5 mei vrijheid vieren",
+     "type": "G2-122",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-verkeer",
+     "lesson": "2:safe-near-water#veilig-bij-het-water",
+     "n": 6,
+     "title": "Veilig in en bij het water",
+     "type": "G2-118",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-hulp-en-gemeente",
+     "lesson": "2:fire-useful-dangerous#vuur",
+     "n": 2,
+     "title": "Vuur: handig en gevaarlijk",
+     "type": "G2-684",
+     "rank": null,
+     "placed": "The goal of the unit groep 5 builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "toets-mens-en-maatschappij-groep-4",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "nl2-mrt-samen-afspreken",
+     "lesson": "2:majority-decides-vote#stemmen-tellen",
+     "n": 2,
+     "title": "Stemmen tellen: de meeste stemmen gelden",
+     "type": "G2-747",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-mrt-samen-afspreken",
+     "lesson": "2:respectful-words-kindness#vriendelijk-voor-een-ander-en-voor",
+     "n": 3,
+     "title": "Vriendelijk voor een ander en voor jezelf",
+     "type": "G2-811",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:learning-strategies#zo-leer-ik-het-best",
+       "n": 4,
+       "title": "Zo leer ik het best",
+       "type": "G2-812"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-gevoelens-en-vriendschap",
+     "lesson": "2:good-friends-fix-a-friendship#een-goede-vriend-en-weer-goedmaken",
+     "n": 3,
+     "title": "Een goede vriend en weer goedmaken",
+     "type": "G2-810",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:reading-feelings-clues#aan-je-gezicht-te-zien",
+       "n": 2,
+       "title": "Aan je gezicht te zien: gevoelens lezen",
+       "type": "G2-809"
+      },
+      {
+       "lesson": "2:my-two-trusted-adults#mijn-twee-mensen-om-te-vertrouwen",
+       "n": 5,
+       "title": "Mijn twee mensen om te vertrouwen",
+       "type": "G2-815"
+      },
+      {
+       "lesson": "2:strangers-and-unsafe-situations#ga-nooit-mee-zonder-het-te",
+       "n": 6,
+       "title": "Ga nooit mee zonder het eerst te vragen",
+       "type": "G2-813"
+      },
+      {
+       "lesson": "2:online-safety-requests#rare-vraag-op-internet",
+       "n": 7,
+       "title": "Rare vraag op internet? Zeg het",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-gevoelens-en-vriendschap",
+     "lesson": "2:reporting-or-tattling#klikken-of-hulp-halen",
+     "n": 4,
+     "title": "Klikken of hulp halen?",
+     "type": "G2-817",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-mrt-kaart-en-landschap",
+     "lesson": "2:cardinal-directions#noord-oost-zuid-west",
+     "n": 3,
+     "title": "Noord, oost, zuid, west",
+     "type": "G2-369",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-mrt-feesten-en-verhalen",
+     "lesson": "2:winter-traditions#lichtjes-in-het-donker",
+     "n": 3,
+     "title": "Lichtjes in het donker: Kerst, Chanoeka, Divali",
+     "type": "G2-620",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 46.5,
+    "of": 93,
+    "units": [
+     {
+      "unit": "nl2-mrt-samen-afspreken",
+      "lastDay": 7
+     },
+     {
+      "unit": "nl2-mrt-gevoelens-en-vriendschap",
+      "lastDay": 17
+     },
+     {
+      "unit": "nl2-mrt-kaart-en-landschap",
+      "lastDay": 28
+     },
+     {
+      "unit": "nl2-mrt-feesten-en-verhalen",
+      "lastDay": 35
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "toets-mens-en-maatschappij-groep-4",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "K:class-rules#onze-klassenregels",
+     "n": 1,
+     "title": "Onze klassenregels",
+     "type": "K-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal",
+       "n": 3,
+       "title": "Waar staat het in ons lokaal?",
+       "type": "G1-852"
+      },
+      {
+       "lesson": "1:class-meeting#de-klassenvergadering",
+       "n": 5,
+       "title": "De klassenvergadering: praten en stemmen",
+       "type": "G1-773"
+      },
+      {
+       "lesson": "1:good-citizen#helpen-eerlijk-zijn-je-houden-aan",
+       "n": 7,
+       "title": "Helpen, eerlijk zijn, je houden aan een afspraak",
+       "type": "G1-654"
+      },
+      {
+       "lesson": "1:rules-in-places#regels-in-het-zwembad-de-bieb",
+       "n": 8,
+       "title": "Regels in het zwembad, de bieb en de bus",
+       "type": "G1-653"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-veilig-naar-school",
+     "lesson": "1:road-signs#verkeersborden",
+     "n": 2,
+     "title": "Verkeersborden: wat betekenen ze?",
+     "type": "G1-384",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:my-way-to-school-map#mijn-route-naar-school",
+       "n": 3,
+       "title": "Mijn route naar school",
+       "type": "G1-777"
+      },
+      {
+       "lesson": "1:be-seen-in-the-dark#val-op-in-het-donker",
+       "n": 4,
+       "title": "Val op in het donker",
+       "type": "G1-758"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-gevoelens-en-grenzen",
+     "lesson": "1:make-friends-solve-conflicts#vrienden-maken-en-ruzie-bijleggen",
+     "n": 2,
+     "title": "Vrienden maken en ruzie bijleggen",
+     "type": "G1-836",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:teasing-or-bullying#grapje-plagen-of-pesten",
+       "n": 3,
+       "title": "Grapje, plagen of pesten?",
+       "type": "G1-838"
+      },
+      {
+       "lesson": "1:help-a-friend#een-vriend-helpen",
+       "n": 4,
+       "title": "Een vriend helpen",
+       "type": "G1-652"
+      },
+      {
+       "lesson": "1:say-no-go-tell#nee-zeggen-weglopen-vertellen",
+       "n": 6,
+       "title": "Nee zeggen, weglopen, vertellen",
+       "type": "G1-651"
+      },
+      {
+       "lesson": "1:medicine-safety#medicijnen",
+       "n": 7,
+       "title": "Medicijnen: alleen van een volwassene",
+       "type": "G1-841"
+      },
+      {
+       "lesson": "1:grown-ups-phone-number#mijn-noodkaart",
+       "n": 8,
+       "title": "Mijn noodkaart: het nummer van thuis en 112",
+       "type": "G1-950"
+      },
+      {
+       "lesson": "1:online-feels-wrong-get-help#iets-naars-op-het-scherm",
+       "n": 10,
+       "title": "Iets naars op het scherm: wat doe je?",
+       "type": "G1-896"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-feesten-in-de-winter",
+     "lesson": "1:sint-maarten-sinterklaas-kerst#sint-maarten-sinterklaas-en-kerst",
+     "n": 1,
+     "title": "Sint-Maarten, Sinterklaas en Kerst",
+     "type": "G1-932",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:festivals-of-the-year#feesten-in-de-jaarkring",
+       "n": 2,
+       "title": "Feesten in de jaarkring",
+       "type": "G1-766"
+      },
+      {
+       "lesson": "1:festivals-of-the-year#feesten-naast-elkaar",
+       "n": 3,
+       "title": "Feesten naast elkaar: wat en wanneer?",
+       "type": "G1-933"
+      },
+      {
+       "lesson": "1:christmas-story#het-kerstverhaal-in-de-goede-volgorde",
+       "n": 4,
+       "title": "Het kerstverhaal in de goede volgorde",
+       "type": "G1-776"
+      },
+      {
+       "lesson": "1:family-celebrations-traditions#oud-en-nieuw-bij-twee-families",
+       "n": 5,
+       "title": "Oud en nieuw bij twee families",
+       "type": "G2-910"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-familie-en-vroeger",
+     "lesson": "1:my-day#mijn-dag",
+     "n": 1,
+     "title": "Mijn dag: ochtend, middag, avond",
+     "type": "G1-755",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:family-generations#wie-is-het-oudst",
+       "n": 4,
+       "title": "Wie is het oudst?",
+       "type": "G1-385"
+      },
+      {
+       "lesson": "1:family-generations#mijn-stamboom",
+       "n": 5,
+       "title": "Mijn stamboom",
+       "type": "G1-386"
+      },
+      {
+       "lesson": "1:school-play-long-ago#naar-school-en-spelen-vroeger",
+       "n": 7,
+       "title": "Naar school en spelen, vroeger en nu",
+       "type": "G1-658"
+      },
+      {
+       "lesson": "1:old-postcard-clues#speuren-op-een-oude-ansichtkaart",
+       "n": 8,
+       "title": "Speuren op een oude ansichtkaart",
+       "type": "G1-656"
+      },
+      {
+       "lesson": "1:fact-or-fiction#echt-gebeurd-of-verzonnen",
+       "n": 9,
+       "title": "Echt gebeurd of verzonnen?",
+       "type": "G1-757"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-school-en-buurt",
+     "lesson": "K:birds-eye-view#de-kamer-van-bovenaf",
+     "n": 1,
+     "title": "De kamer van bovenaf",
+     "type": "K-563",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:map-key#de-legenda-van-een-kaart-lezen",
+       "n": 2,
+       "title": "De legenda van een kaart lezen",
+       "type": "G1-379"
+      },
+      {
+       "lesson": "1:map-key#volg-de-route",
+       "n": 3,
+       "title": "Volg de route",
+       "type": "G1-528"
+      },
+      {
+       "lesson": "1:our-town-places#waar-moet-je-zijn",
+       "n": 5,
+       "title": "Waar moet je zijn? Bieb, huisarts, gemeentehuis",
+       "type": "G1-959"
+      },
+      {
+       "lesson": "1:caring-for-places#zorgen-voor-het-park",
+       "n": 7,
+       "title": "Zorgen voor het park",
+       "type": "G1-661"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-dit-is-nederland",
+     "lesson": "1:nederland-on-the-map#nederland-op-de-kaart",
+     "n": 1,
+     "title": "Nederland op de kaart",
+     "type": "G1-935",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:landforms-water-weather#duin-polder-rivier-heuvel",
+       "n": 2,
+       "title": "Duin, polder, rivier, heuvel",
+       "type": "G1-854"
+      },
+      {
+       "lesson": "1:folktales-and-legends#het-vrouwtje-van-stavoren",
+       "n": 3,
+       "title": "Het vrouwtje van Stavoren",
+       "type": "G2-907"
+      },
+      {
+       "lesson": "1:koningsdag#koningsdag",
+       "n": 4,
+       "title": "Koningsdag: 27 april",
+       "type": "G1-934"
+      }
+     ]
+    },
+    {
+     "unit": "nl1-mrt-werken-en-kopen",
+     "lesson": "1:goods-services-near-far#iets-maken-of-iets-doen-voor",
+     "n": 1,
+     "title": "Iets maken of iets doen voor een ander",
+     "type": "G1-666",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:many-jobs-one-good#hoeveel-mensen-maken-een-brood",
+       "n": 2,
+       "title": "Hoeveel mensen maken één brood?",
+       "type": "G1-855"
+      },
+      {
+       "lesson": "1:jobs-earning-money#werken-voor-geld-helpen-als-vrijwilliger",
+       "n": 3,
+       "title": "Werken voor geld, helpen als vrijwilliger",
+       "type": "G1-667"
+      },
+      {
+       "lesson": "1:prices-market#op-de-markt",
+       "n": 4,
+       "title": "Op de markt: prijzen in euro’s",
+       "type": "G2-905"
+      },
+      {
+       "lesson": "1:choices-when-we-buy#goed-kiezen",
+       "n": 5,
+       "title": "Goed kiezen: wat hebben we nodig?",
+       "type": "G2-914"
+      },
+      {
+       "lesson": "1:saving-goal#sparen-voor-iets-groots",
+       "n": 6,
+       "title": "Sparen voor iets groots",
+       "type": "G2-915"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "nl1-mrt-kinderen-in-de-wereld",
+     "lesson": "1:work-fits-land#werk-dat-bij-de-plek-past",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     }
    ]
   },
@@ -5384,6 +6850,451 @@
      "unit": "nl3-taal-zinsontleding",
      "lesson": "3:finite-verb#de-persoonsvorm-vinden-maak-er-een-vraag",
      "reason": "The finite verb carries all verb spelling: it is the core of the year."
+    }
+   ]
+  },
+  "year-1-science-middle": {
+   "place": [
+    {
+     "unit": "nl1-nt-dieren-dichtbij",
+     "lessons": [
+      "1:habitats-needs#waar-leven-de-dieren"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-het-bos-in-de-herfst",
+     "lessons": [
+      "1:tree-leaves-fruits#eikel-kastanje-beukennootje"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-licht-en-schaduw",
+     "lessons": [
+      "1:see-with-light#de-kijkdoos"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-geluid",
+     "lessons": [
+      "1:sounds-from-moving-air#blazen-en-fluiten"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-nt-winter-weer-en-vogels",
+     "lessons": [
+      "1:weather#weerwoorden-en-het-weerbericht-van"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-1-science-end": {
+   "place": [
+    {
+     "unit": "nl1-nt-dieren-dichtbij",
+     "lessons": [
+      "1:animal-classes-coverings#haren-veren-schubben"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-het-bos-in-de-herfst",
+     "lessons": [
+      "1:tree-parts#de-boom"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-licht-en-schaduw",
+     "lessons": [
+      "1:light-through-materials#gaat-het-licht-erdoor"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-geluid",
+     "lessons": [
+      "1:vibrations-make-sound#geluid-trilt"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-winter-weer-en-vogels",
+     "lessons": [
+      "1:weather-through-the-seasons#het-weer-door-het-jaar"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-lichaam-en-gezond-eten",
+     "lessons": [
+      "1:five-senses#met-welk-zintuig-merk-je"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-bol-zaad-bloem",
+     "lessons": [
+      "1:plant-parts#de-delen-van-een-plant"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-dieren-groeien",
+     "lessons": [
+      "1:life-cycles#van-kikkerdril-tot-kikker"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-drijven-en-materialen",
+     "lessons": [
+      "1:sink-float#drijft-het-of-zinkt"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-nt-zon-maan-water",
+     "lessons": [
+      "1:sun-earth-moon#zon-aarde-en-maan"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    }
+   ]
+  },
+  "year-1-social-middle": {
+   "drop": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal",
+     "reason": "The end of the year asks this lesson; January takes another one of the unit, so no question comes twice."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lesson": "1:good-citizen#helpen-eerlijk-zijn-je-houden-aan",
+     "reason": "The second part of the first unit, in the place of the lesson that is asked in June."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lessons": [
+      "1:rules-in-places#regels-in-het-zwembad-de-bieb"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-mrt-veilig-naar-school",
+     "lessons": [
+      "1:be-seen-in-the-dark#val-op-in-het-donker"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-mrt-gevoelens-en-grenzen",
+     "lessons": [
+      "1:make-friends-solve-conflicts#vrienden-maken-en-ruzie-bijleggen"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl1-mrt-feesten-in-de-winter",
+     "lessons": [
+      "1:festivals-of-the-year#feesten-in-de-jaarkring"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-1-social-end": {
+   "place": [
+    {
+     "unit": "nl1-mrt-wij-zijn-groep-3",
+     "lessons": [
+      "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-veilig-naar-school",
+     "lessons": [
+      "1:road-signs#verkeersborden"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-gevoelens-en-grenzen",
+     "lessons": [
+      "1:grown-ups-phone-number#mijn-noodkaart"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-feesten-in-de-winter",
+     "lessons": [
+      "1:sint-maarten-sinterklaas-kerst#sint-maarten-sinterklaas-en-kerst"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-familie-en-vroeger",
+     "lessons": [
+      "1:family-generations#wie-is-het-oudst"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-school-en-buurt",
+     "lessons": [
+      "1:map-key#de-legenda-van-een-kaart-lezen"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-dit-is-nederland",
+     "lessons": [
+      "1:nederland-on-the-map#nederland-op-de-kaart"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-werken-en-kopen",
+     "lessons": [
+      "1:prices-market#op-de-markt"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    },
+    {
+     "unit": "nl1-mrt-kinderen-in-de-wereld",
+     "lessons": [
+      "K:hot-cold-places#warme-plek-koude-plek"
+     ],
+     "reason": "The goal of the unit groep 4 builds on."
+    }
+   ]
+  },
+  "year-2-science-middle": {
+   "place": [
+    {
+     "unit": "nl2-nt-sloot-en-weiland",
+     "lessons": [
+      "2:food-chains#wie-eet-wie"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-lucht-en-wind",
+     "lessons": [
+      "2:air-takes-space#lucht-is-niet-niets"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-licht-donker-magneten",
+     "lessons": [
+      "1:shadows-near-far#zo-ontstaat-een-schaduw"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-materialen",
+     "lessons": [
+      "2:describe-materials#hard-of-zacht-stug-of-buigzaam"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-nt-warm-en-koud",
+     "lessons": [
+      "2:melt-freeze-back#smelten-en-weer-hard-worden"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-2-science-end": {
+   "place": [
+    {
+     "unit": "nl2-nt-sloot-en-weiland",
+     "lessons": [
+      "2:meadow-and-hedge-adaptations#handig-gebouwd"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-lucht-en-wind",
+     "lessons": [
+      "2:thermometer-celsius#de-thermometer-aflezen-in-graden-celsius"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-licht-donker-magneten",
+     "lessons": [
+      "2:day-and-night#waarom-is-het-dag-en-nacht"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-materialen",
+     "lessons": [
+      "2:sink-float#een-klomp-klei-zinkt-een-bootje"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-warm-en-koud",
+     "lessons": [
+      "2:changes-cannot-undo#kan-het-terug"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-water-onderzoeken",
+     "lessons": [
+      "2:dissolving#wat-lost-op-in-water"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-gezond-blijven",
+     "lessons": [
+      "2:nutrients-and-healthier-choices#wat-geeft-eten-aan-je-lijf"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-planten-bloeien",
+     "lessons": [
+      "2:be-a-pollinator#speel-voor-bij"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-bouwen-en-techniek",
+     "lessons": [
+      "2:build-a-dike#bouw-een-dijk"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-nt-zuinig-op-de-aarde",
+     "lessons": [
+      "2:reduce-reuse-recycle-replant#minder-nog-een-keer-opnieuw"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    }
+   ]
+  },
+  "year-2-social-middle": {
+   "place": [
+    {
+     "unit": "nl2-mrt-samen-afspreken",
+     "lessons": [
+      "2:majority-decides-vote#stemmen-tellen"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-mrt-gevoelens-en-vriendschap",
+     "lessons": [
+      "2:reporting-or-tattling#klikken-of-hulp-halen"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-mrt-kaart-en-landschap",
+     "lessons": [
+      "2:cardinal-directions#noord-oost-zuid-west"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl2-mrt-feesten-en-verhalen",
+     "lessons": [
+      "2:winter-traditions#lichtjes-in-het-donker"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-2-social-end": {
+   "place": [
+    {
+     "unit": "nl2-mrt-samen-afspreken",
+     "lessons": [
+      "2:learning-strategies#zo-leer-ik-het-best"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-gevoelens-en-vriendschap",
+     "lessons": [
+      "2:online-safety-requests#rare-vraag-op-internet"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-kaart-en-landschap",
+     "lessons": [
+      "2:map-key-route#een-kaart-met-legenda-en"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-feesten-en-verhalen",
+     "lessons": [
+      "2:dutch-holidays#feest-en-gedenkdagen-in-nederland"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-vroeger",
+     "lessons": [
+      "2:make-a-timeline#een-tijdlijn-lezen-en-maken"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-werk-en-geld",
+     "lessons": [
+      "2:earn-spend-save#verdienen-uitgeven-sparen"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-de-wereld",
+     "lessons": [
+      "2:continents#de-zeven-werelddelen"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-koningsdag-4-en-5-mei",
+     "lessons": [
+      "2:remembrance-and-liberation#4-mei-stil-zijn-5-mei"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-verkeer",
+     "lessons": [
+      "2:safe-near-water#veilig-bij-het-water"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
+    },
+    {
+     "unit": "nl2-mrt-hulp-en-gemeente",
+     "lessons": [
+      "2:fire-useful-dangerous#vuur"
+     ],
+     "reason": "The goal of the unit groep 5 builds on."
     }
    ]
   }

@@ -7020,6 +7020,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "BH.0.K3",
+     "rel": "prepares",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -7584,6 +7594,10 @@
   },
   "P:forest-bingo": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the ages of a human life",
    "by": "authored"
   },
   "1:five-senses": {
@@ -9658,6 +9672,20 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:constitution-day": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the national day of Norway",
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "BH.0.K6",
+     "rel": "prepares",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:community-helpers": {
@@ -12780,6 +12808,26 @@
    "rows": [
     {
      "id": "BH.0.K6",
+     "rel": "prepares",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "BH.0.K6",
+     "rel": "prepares",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "BH.0.K4",
      "rel": "prepares",
      "grade": "0"
     }

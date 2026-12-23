@@ -13871,6 +13871,54 @@
    ],
    "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:constitution-day": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the national day of Norway",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what belongs to lessons and what to the after-school programme and puts the school day in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "YM.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours what it looks forward to and what it wonders about, and draws a question or a greeting for the school. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:goodbye-kindergarten": {
+   "none": "no goal of the Finnish syllabuses registered here asks for saying goodbye to kindergarten",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

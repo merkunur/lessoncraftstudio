@@ -7268,6 +7268,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "F2.ENS.2.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -7888,6 +7898,21 @@
   },
   "P:forest-bingo": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.5",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.3.GP2.4",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "1:five-senses": {
@@ -9930,6 +9955,26 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP2.5",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "K:community-helpers": {
@@ -13134,6 +13179,14 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "K:looking-forward-to-school": {
+   "none": "no content of the Mexican programme for these grades asks for expectations of school before the first day",
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "none": "no content of the Mexican programme for these grades asks for saying goodbye to kindergarten",
    "by": "authored"
   },
   "K:put-materials-back": {

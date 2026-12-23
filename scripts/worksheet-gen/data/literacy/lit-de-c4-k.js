@@ -63,7 +63,7 @@ const TOPS = [['around the house/cup', 'Tasse', 'tasse'], ['toys/ball', 'Ball', 
 const PLAN_SPOTS = [[24, 22], [146, 22], [268, 22], [24, 116], [146, 116], [268, 116]];
 
 // K-795 pictures for the sky (an impulse only)
-const SKY = [['space/sun', 'Sonne'], ['space/moon', 'Mond'], ['christmas/star', 'Stern'], ['weather/cloud', 'Wolke'], ['weather/rainbow', 'Regenbogen']];
+const SKY = [['weather/sun', 'Sonne'], ['space/moon', 'Mond'], ['christmas/star', 'Stern'], ['weather/cloud', 'Wolke'], ['weather/rainbow', 'Regenbogen']];
 
 // K-796 the kitchen as a lab: a picture recipe (picture, name, unit word)
 const INGR = [['svg:becher-mehl', 'Becher Mehl'], ['bakery/egg', 'Eier'], ['kitchen tools/spoon', 'Löffel Zucker'], ['At the Supermarket/butter', 'Stück Butter']];

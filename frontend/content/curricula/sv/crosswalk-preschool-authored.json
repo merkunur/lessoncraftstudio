@@ -5694,6 +5694,60 @@
     }
    ],
    "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child marks what belongs to 17 May, colours the flag, counts things in the parade and draws itself in it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what belongs to lessons and what to the after-school programme and puts the school day in order. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours what it looks forward to and what it wonders about, and draws a question or a greeting for the school. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words."
   }
  }
 }

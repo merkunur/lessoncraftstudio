@@ -1,9 +1,9 @@
 {
   "hemisphere": "N",
   "bodies": {
-    "sun": "Zon",
-    "earth": "Aarde",
-    "moon": "Maan"
+    "sun": "zon",
+    "earth": "aarde",
+    "moon": "maan"
   },
   "facts": {
     "ownLight": "Ik maak mijn eigen licht.",
@@ -87,8 +87,8 @@
   "refuse": [],
   "strings": {
     "base": {
-      "title": "Zon, Aarde en Maan: wie zegt het?",
-      "instruction": "Lees elke zin en zet een kruisje bij wie dat zegt: de Zon, de Aarde of de Maan."
+      "title": "Zon, aarde en maan: wie zegt het?",
+      "instruction": "Lees elke zin en zet een kruisje bij wie dat zegt: de zon, de aarde of de maan."
     },
     "moon-phases-in-order": {
       "title": "Maanfasen op volgorde zetten",

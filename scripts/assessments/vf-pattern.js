@@ -10,6 +10,8 @@
  * (SIGNAL below, per language) may not stand far more often in the false sentences than in the true ones: a child who answers « false » at every
  * such word would be right without knowing the subject. Fault: the share among the false sentences is more than 2.5 times the share among the
  * true ones, and there are at least 8 such false sentences. Measured over all checks of the run together, not check by check.
+ * For a language in PER (French, batch fr-last, 2026-12-23) also in every group of checks (fr1-sci, year-2-social …) and in every single check, in both
+ * directions: a word that stands almost only in TRUE sentences gives the answer away just as well.
  *
  *   node scripts/assessments/vf-pattern.js [--dir=out/assessments/fr] [--ids='^fr[123]-(sci|soc)-|^year-[123]-(science|social)-']      reads the dump.json of the built checks
  *   node scripts/assessments/vf-pattern.js --dir=out/assessments/no --ids='^no1-(nat|sam|krle)-'      any language whose sentences are answered vrai / faux, sant / usant, stämmer / stämmer inte, waar / niet waar
@@ -56,9 +58,12 @@ const SIGNAL = {
   no: ['alle', 'all', 'alt', 'alltid', 'aldri', 'bare', 'kun', 'må', 'helt', 'ingen'],
   sv: ['alla', 'all', 'allt', 'alltid', 'aldrig', 'bara', 'endast', 'måste', 'helt', 'ingen', 'inga'],
   nl: ['alle', 'alles', 'iedereen', 'altijd', 'nooit', 'alleen', 'enkel', 'moet', 'moeten', 'helemaal', 'niemand'],
-  fr: ['tous', 'toutes', 'tout', 'toute', 'toujours', 'jamais', 'seulement', 'uniquement', 'doit', 'doivent', 'aucun', 'aucune', 'complètement', 'entièrement'],
+  fr: ['tous', 'toutes', 'tout', 'toute', 'toujours', 'jamais', 'seulement', 'uniquement', 'doit', 'doivent', 'aucun', 'aucune', 'complètement', 'entièrement', 'faut', 'seul', 'seule', 'seuls', 'seules', 'rien', 'partout', 'forcément'],
 };
 const SHARE = 2.5, CASES = 8;
+/** the rule inside the language: a group fails from `cases` sentences on one side at more than `share` times the other; one check fails when one side has `one` more than the other */
+const PER = { fr: { share: 2.5, cases: 4, one: 3 } };
+const groupOf = (id) => id.replace(/^(year\/year-[^-]+-[^-]+).*$/, '$1').replace(/^([a-z]+\d?|[a-z]+-\d)-([a-z]+)-.*$/, '$1-$2');
 const signalOf = (text, loc) => (String(text).toLowerCase().replace(/[\u2060\u00ad]/g, '').match(/[\p{L}]+/gu) || []).filter((w) => (SIGNAL[loc] || []).includes(w));
 /** sentences [{ text, yes }] of one language → { yes: [with a signal word, all], no: […], bad: '' or what is wrong } */
 function signalCount(list, loc) {
@@ -67,6 +72,15 @@ function signalCount(list, loc) {
   const s = (c) => (c[1] ? c[0] / c[1] : 0); n.shareYes = s(n.yes); n.shareNo = s(n.no);
   n.bad = n.no[0] >= CASES && n.shareNo > SHARE * n.shareYes ? 'signal words (' + SIGNAL[loc].slice(0, 6).join(', ') + ' …) stand in ' + n.no[0] + ' of ' + n.no[1] + ' false sentences but only in ' + n.yes[0] + ' of ' + n.yes[1] + ' true ones' : '';
   return n;
+}
+/** PER: what is wrong in one group or one check → ['fr1-sci: …'] */
+function signalGroups(list, loc) {
+  const rule = PER[loc], out = []; if (!rule) return out;
+  const by = (key) => { const m = new Map(); for (const x of list) { const k = key(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); } return m; };
+  const say = (n) => n.no[0] + ' of ' + n.no[1] + ' false and ' + n.yes[0] + ' of ' + n.yes[1] + ' true sentences have a signal word';
+  for (const [k, l] of by((x) => groupOf(x.id))) { const n = signalCount(l, loc); if ((n.no[0] >= rule.cases && n.shareNo > rule.share * n.shareYes) || (n.yes[0] >= rule.cases && n.shareYes > rule.share * n.shareNo)) out.push(k + ' (group): ' + say(n)); }
+  for (const [k, l] of by((x) => x.id)) { const n = signalCount(l, loc); if (Math.abs(n.no[0] - n.yes[0]) >= rule.one) out.push(k + ': ' + say(n)); }
+  return out;
 }
 /** the sentences to judge of every built check under dir (and dir/year) whose id fits */
 function sentences(dir, ids) {
@@ -77,7 +91,7 @@ function sentences(dir, ids) {
   }
   return out;
 }
-module.exports = { vfBad, pairBad, rowBad, SIGNAL, signalOf, signalCount, sentences };
+module.exports = { vfBad, pairBad, rowBad, SIGNAL, signalOf, signalCount, signalGroups, sentences };
 if (require.main === module) {
   const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };
   const dir = path.resolve(arg('dir', path.join(__dirname, '..', '..', 'out', 'assessments', 'fr'))), ids = new RegExp(arg('ids', '^fr[123]-(sci|soc)-|^year-[123]-(science|social)-'));
@@ -87,9 +101,9 @@ if (require.main === module) {
     const root = path.join(__dirname, '..', '..', 'out', 'assessments'), langs = (sig.split('=')[1] || 'no,sv,nl,fr').split(','), pc = (x) => (100 * x).toFixed(1) + ' %', md = [];
     let faults = 0;
     for (const l of langs) {
-      const all = sentences(path.join(root, l), /./), n = signalCount(all, l); if (n.bad) faults++;
-      console.log(l + ': true ' + n.yes.join(' of ') + ' (' + pc(n.shareYes) + '), false ' + n.no.join(' of ') + ' (' + pc(n.shareNo) + ')' + (n.bad ? '  FAIL' : '  ok'));
-      const g = {}; for (const x of all) { const k = x.id.replace(/^(year\/year-[^-]+-[^-]+).*$/, '$1').replace(/^([a-z]+\d?|[a-z]+-\d)-([a-z]+)-.*$/, '$1-$2'); (g[k] = g[k] || []).push(x); }
+      const all = sentences(path.join(root, l), /./), n = signalCount(all, l), per = signalGroups(all, l); if (n.bad || per.length) faults++;
+      console.log(l + ': true ' + n.yes.join(' of ') + ' (' + pc(n.shareYes) + '), false ' + n.no.join(' of ') + ' (' + pc(n.shareNo) + ')' + (n.bad || per.length ? '  FAIL' : '  ok')); per.forEach((m) => console.log('  FAIL ' + m));
+      const g = {}; for (const x of all) { const k = groupOf(x.id); (g[k] = g[k] || []).push(x); }
       md.push({ l, n, checks: new Set(all.map((x) => x.id)).size, groups: Object.entries(g).map(([k, v]) => [k, signalCount(v, l)]), hits: all.filter((x) => !x.yes && signalOf(x.text, l).length) });
       if (process.argv.includes('--list')) md[md.length - 1].hits.forEach((x) => console.log('  ' + x.id + ' ' + x.form + ' ' + x.text));
     }
@@ -118,10 +132,20 @@ if (require.main === module) {
       const all = sentences(dir, ids), w = SIGNAL[loc][3], odd = signalCount(all.map((x) => (x.yes ? { ...x, text: x.text.replace(/[\p{L}]+/gu, (y) => (SIGNAL[loc].includes(y.toLowerCase()) ? 'x' : y)) } : { ...x, text: x.text + ' ' + w })), loc), even = signalCount(all.map((x) => ({ ...x, text: x.text + ' ' + w })), loc);
       console.log((odd.bad ? 'caught ' : 'MISSED ') + 'a signal word in every false sentence (' + loc + ')'); if (!odd.bad) missed++;
       console.log((even.bad ? 'WRONGLY FOUND ' : 'quiet at ') + 'a signal word in every sentence, true and false (' + loc + ')'); if (even.bad) missed++;
+      if (PER[loc]) {
+        // the same faults in one group and in one check only, and the other way round (only the true sentences): each must be found under its own name
+        const bare = all.map((x) => ({ ...x, text: x.text.replace(/[\p{L}]+/gu, (y) => (SIGNAL[loc].includes(y.toLowerCase()) ? 'x' : y)) })), plus = (l, hit) => l.map((x) => (hit(x) ? { ...x, text: x.text + ' ' + w } : x));
+        const many = (yes) => { const c = {}; bare.forEach((x) => { if (x.yes === yes) c[x.id] = (c[x.id] || 0) + 1; }); return Object.keys(c).sort((a, b) => c[b] - c[a])[0]; };
+        const try1 = (name, hit, id) => { const f = signalGroups(plus(bare, hit), loc).some((m) => m.startsWith(id)); console.log((f ? 'caught ' : 'MISSED ') + name + ' (' + id.trim() + ')'); if (!f) missed++; };
+        const g = groupOf(bare[0].id), f = many(false), t = many(true);
+        try1('a signal word in the false sentences of one group', (x) => groupOf(x.id) === g && !x.yes, g + ' (group)'); try1('a signal word in the true sentences of one group', (x) => groupOf(x.id) === g && x.yes, g + ' (group)');
+        try1('a signal word in the false sentences of one check', (x) => x.id === f && !x.yes, f + ':'); try1('a signal word in the true sentences of one check', (x) => x.id === t && x.yes, t + ':');
+        const q = signalGroups(plus(bare, () => true), loc).filter((m) => m.includes('(group)')).length; console.log((q ? 'WRONGLY FOUND ' : 'quiet at ') + 'a signal word in every sentence of every group'); if (q) missed++;
+      }
     }
     process.exit(missed ? 1 : 0);
   }
-  const bad = run(rows); if (loc) { const n = signalCount(sentences(dir, ids), loc); if (n.bad) bad.push(loc + ': ' + n.bad); }
+  const bad = run(rows); if (loc) { const all = sentences(dir, ids), n = signalCount(all, loc); if (n.bad) bad.push(loc + ': ' + n.bad); signalGroups(all, loc).forEach((m) => bad.push(loc + ': ' + m)); }
   bad.forEach((m) => console.log('FAIL ' + m)); console.log(rows.length + ' checks, ' + rows.reduce((n, c) => n + c.A.length + c.B.length, 0) + ' sentences, ' + bad.length + ' faults');
   process.exit(bad.length || !rows.length ? 1 : 0);
 }

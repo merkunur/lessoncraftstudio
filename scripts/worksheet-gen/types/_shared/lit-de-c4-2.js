@@ -314,7 +314,7 @@ function zuhoeren(lv, rng) {
 /* ================================================================ G2-929 pens and handwriting */
 const PENS = ['Bleistift', 'Buntstift', 'Füller', 'Filzstift'];
 function schreibgeraete(lv, rng) {
-  const o = [];
+  const o = lv >= 2 ? [ART2.hwFace()] : [];   // the VA font of the handwriting samples: without it they printed in the computer's own (2026-12-23)
   const swing = (labels) => col(labels.map((p) => KIT.cardAuto(`<div data-lc-open="1" style="display:flex;align-items:center;gap:10px"><div style="width:110px;font-family:'Nunito',sans-serif;font-weight:800;font-size:16px">${p}</div>${ART.swingRow(W - 160, 40)}</div>`, 'padding:4px 14px')), 5);
   if (lv <= 2) { o.push(sec('Schreib die Schwungreihe mit jedem Stift nach.', swing(lv === 1 ? PENS : take(rng, PENS, 2)))); KIT.note('Schwungreihe: Das Kind fährt die Reihe mit dem genannten Stift nach und spürt den Unterschied; jede ruhige Linie zählt.'); }
   if (lv >= 2) {

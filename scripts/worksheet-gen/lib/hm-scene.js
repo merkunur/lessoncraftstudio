@@ -21,12 +21,12 @@ const { corridorSvg, routePath } = require('./hm-corridor.js');
 
 let INK = null;
 // (round 10, lib/colour-art.js: a redrawn drawing is placed by the ink box measured on its overlay render, and in Node the
-//  page embeds the overlay render — in a maker the release serves it at the normal path)
+//  page embeds the overlay render — in a maker the drawing's own overlay path, 2026-12-23: the ink box is the new drawing's)
 const CA = () => require('./colour-art.js');
 const overlayOf = (src, full) => {
-  if (platform.kind !== 'node') return null;
   const [theme, noun] = src.split('/');
   const e = CA().entry(theme, noun);
+  if (platform.kind !== 'node') return e && e.kind === 'redraw' ? require('../image-cache/resolve.js').overlayPath(theme, noun, e.file) : null;
   return e && e.kind === 'redraw' ? CA().overlayFile(theme, noun, full) : null;
 };
 function ink(src) {
@@ -47,7 +47,7 @@ function fileOf(src) {
 // is ~300 dpi, and the 1536 px source made every maze PDF 5.7 MB (b7: 0.4 MB). Ink boxes stay measured on the source.
 function pageFileOf(src) {
   const o = overlayOf(src, false);
-  if (o && platform.exists(o)) return o;
+  if (o && (platform.kind !== 'node' || platform.exists(o))) return o;
   const [theme, noun] = src.split('/');
   const d = path.join(__dirname, '..', 'cache', 'themes-512', theme, noun + '@3x.webp');
   return platform.exists(d) ? d : fileOf(src);

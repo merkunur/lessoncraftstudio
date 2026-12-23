@@ -21,7 +21,11 @@
       "picOpened": true,
       "note": "a lined sheet with a clip; pale in mono (never with letter on one page, never next to package)",
       "retiredIn": [
-        "G1-364:fr"
+        "G1-364:fr",
+        "K-357:fr",
+        "K-366:fr",
+        "K-367:fr",
+        "G1-364:no"
       ]
     },
     {
@@ -88,7 +92,8 @@
         "G1-364:sv",
         "G1-364:da",
         "G1-364:no",
-        "G1-364:fi"
+        "G1-364:fi",
+        "G2-348:nl"
       ],
       "retiredWhy": "2026-11-23 D-2 teacher review: the box with a face and popcorn on top reads as a popcorn box, which is paper or cardboard, and the bank has both words (es prints one word for both)"
     },
@@ -168,7 +173,10 @@
       "family": "honey",
       "picOpened": true,
       "retiredIn": [
-        "G1-364:fr"
+        "G1-364:nl",
+        "G2-348:nl",
+        "G1-364:no",
+        "G2-348:no"
       ],
       "note": "a honey jar with a wooden lid"
     },
@@ -462,7 +470,9 @@
       "note": "a purple plastic spoon",
       "retiredIn": [
         "K-357:en",
-        "K-366:en"
+        "K-366:en",
+        "G1-364:nl",
+        "G2-348:nl"
       ]
     },
     {

@@ -4,32 +4,32 @@
     {
       "key": "healthy",
       "label": {
-        "en": "Healthy",
-        "de": "Gesund",
+        "en": "Everyday Foods",
+        "de": "Jeden Tag",
         "es": "Saludables",
         "fr": "Tous les jours",
         "it": "Sano",
         "pt": "Saudável",
-        "nl": "Gezond",
+        "nl": "Elke dag",
         "sv": "Mat vi äter ofta",
         "da": "Sund",
-        "no": "Sunn",
+        "no": "Ofte",
         "fi": "Terveellinen"
       }
     },
     {
       "key": "unhealthy",
       "label": {
-        "en": "Not Healthy",
-        "de": "Ungesund",
+        "en": "Sometimes Foods",
+        "de": "Nur manchmal",
         "es": "No saludables",
         "fr": "De temps en temps",
         "it": "Poco sano",
         "pt": "Não saudável",
-        "nl": "Ongezond",
+        "nl": "Af en toe",
         "sv": "Mat till fest",
         "da": "Usund",
-        "no": "Usunn",
+        "no": "Av og til",
         "fi": "Epäterveellinen"
       }
     }

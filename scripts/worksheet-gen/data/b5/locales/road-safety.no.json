@@ -201,7 +201,7 @@
       "Her må bilførerne stanse helt og se at veien er fri."
     ],
     "crossing": [
-      "Her er et gangfelt der du kan gå trygt over veien.",
+      "Her er et gangfelt. Se godt til begge sider før du går over.",
       "Bilene skal slippe fram barna som går over de hvite stripene."
     ],
     "children": [
@@ -260,7 +260,7 @@
   "strings": {
     "base": {
       "title": "Trafikk for barn: hva viser trafikklyset?",
-      "instruction": "Se på lampen som lyser, og ring rundt det du skal gjøre."
+      "instruction": "Se på lampen som lyser, og sett ring rundt det du skal gjøre."
     },
     "colour-lights": {
       "title": "Trafikk for barn: fargelegg trafikklysene",
@@ -280,7 +280,7 @@
     },
     "sign-quiz": {
       "title": "Trafikkquiz for barn: hvilket skilt passer?",
-      "instruction": "Les hver setning og ring rundt det ene trafikkskiltet som passer."
+      "instruction": "Les hver setning, og sett ring rundt det ene trafikkskiltet som passer."
     }
   }
 }

@@ -85,7 +85,7 @@ const NL = {
     vehicles: ['toys:train,bicycle,boat,airplane,rocket'], 'things that fly': ['birds', 'insects and bugs', 'vehicles:airplane,rocket', 'birds 2:turkey,canary,toucan,heron,swallow'], christmas: ['winter'], easter: ['spring', 'farm animals'], 'kitchen tools': ['around the house'], 'at the supermarket': ['fruits', 'vegetables'],
     flowers: ['spring:grass,worm,butterfly,bee,caterpillar,snail'], spring: ['easter'], 'ocean life': ['beach'], winter: ['clothing'], 'around the house': ['furniture', 'kitchen tools'], animals: ['farm animals', 'pets'] },
   notNamed: new Set(['carnation', 'lily', 'lotus', 'orchid', 'lilac', 'jasmine', 'clover', 'quail', 'kingfisher', 'falcon', 'hawk', 'vulture', 'weasel', 'manatee', 'oyster', 'beetle', 'seaweed', 'whisk', 'colander', 'cardigan']),
-  twoNames: new Set(['seagull', 'ship', 'sailboat', 'van', 'jacket', 'spade', 'candy', 'cup', 'whistle', 'rock', 'log', 'folder', 'chick', 'bud', 'ribbon', 'sack', 'jug', 'jar', 'mug', 'ottoman', 'lights', 'map', 'bull', 'foal', 'snowsuit', 'rug', 'icicle']),
+  twoNames: new Set(['seagull', 'ship', 'sailboat', 'van', 'jacket', 'spade', 'candy', 'cup', 'whistle', 'rock', 'log', 'folder', 'chick', 'bud', 'ribbon', 'sack', 'jug', 'jar', 'mug', 'ottoman', 'lights', 'map', 'bull', 'foal', 'snowsuit', 'rug', 'icicle', 'grill']),
   same: [['bench', 'sofa', 'couch'], ['ship', 'boat', 'ferry', 'sailboat'], ['cup', 'mug'], ['jacket', 'coat', 'cardigan'], ['chick', 'chicken'], ['cow', 'calf', 'bull'], ['sheep', 'lamb'], ['horse', 'foal'], ['mitten', 'glove', 'gloves'], ['cap', 'hat', 'beanie']],
 };
 const nlSame = (loc, a, b) => loc === 'nl' && NL.same.some((g) => g.includes(a) && g.includes(b));

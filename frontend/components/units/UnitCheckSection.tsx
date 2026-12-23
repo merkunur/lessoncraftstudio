@@ -2,16 +2,18 @@
  * the student forms (printables, counted like any download) and the Teacher-only files (answer keys, teacher pages).
  * Everything shown is generated (content/assessments/checks.<loc>.json); the only sentences are the strings of
  * content/assessments/ui.<loc>.json. The section says what the check is and what it is not. */
-import { AssessmentUi, UnitCheck, checkFormHref } from '@/lib/assessments';
+import { AssessmentUi, UnitCheck, checkFormHref, partLessons } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { fill } from '@/lib/units';
+import { fill, type Unit } from '@/lib/units';
 import AssignToClass from '@/components/class-results/AssignToClass';
 import { classLinksEnabled } from '@/lib/class-links';
 
-export default function UnitCheckSection({ locale, check, ui, planName }: { locale: string; check: UnitCheck; ui: AssessmentUi; planName: string }) {
+export default function UnitCheckSection({ locale, unit, check, ui, planName }: { locale: string; unit: Unit; check: UnitCheck; ui: AssessmentUi; planName: string }) {
   const tasks = (n: number) => (n === 1 ? ui.taskOne : fill(ui.taskMany, { n }));
   const pages = (n: number) => (n === 1 ? ui.pagesOne : fill(ui.pagesMany, { n }));
   const file = (name: string) => teacherFileHref(locale, `checks/${check.unit}/${name}`);
+  // the lesson the writing, speaking or observation part looks at IS in the check: it stands with that part, not among the lessons left out
+  const partOf = partLessons(locale, unit, check), left = check.notCovered.filter((n) => !partOf.includes(n)), ownLeft = ui[`notCovered_${check.unit}`];
   return (
     <section className="un-check" id="unit-check" aria-labelledby="un-check-title">
       <h2 id="un-check-title">{ui[`sectionTitle_${check.unit}`] ?? ui.sectionTitle}</h2>
@@ -23,9 +25,9 @@ export default function UnitCheckSection({ locale, check, ui, planName }: { loca
             <span>({tasks(p.tasks)})</span>
           </li>
         ))}
-        {check.writing && ui.writingLine ? <li><span>{fill((check.writing.observe && ((check.writing.ui && check.writing.ui.observeLine) || ui.observeLine)) || ui.writingLine, { part: check.writing.part, n: check.writing.points.length })}</span></li> : null}
+        {check.writing && ui.writingLine ? <li><span>{fill((check.writing.observe && ((check.writing.ui && check.writing.ui.observeLine) || ui.observeLine)) || ui.writingLine, { part: check.writing.part, n: check.writing.points.length })}</span>{partOf.map((n, i) => <span key={n}>{i ? ', ' : ' '}<a href={`#lesson-${n}`}>{fill(ui.lessonRef, { n })}: {unit.lessons.find((l) => l.n === n)?.title}</a></span>)}</li> : null}
       </ul>
-      {check.notCovered.length ? <p className="un-check-left">{fill(ui[`notCovered_${check.unit}`] ?? ui.notCovered, { lessons: check.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })}</p> : null}
+      {(ownLeft ? check.notCovered : left).length ? <p className="un-check-left">{fill(ownLeft ?? ui.notCovered, { lessons: left.map((n) => fill(ui.lessonRef, { n })).join(', ') })}</p> : null}
       <div className="un-check-files">
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA} · {pages(check.forms.A.pages)}</a>
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB} · {pages(check.forms.B.pages)}</a>

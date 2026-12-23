@@ -12753,6 +12753,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "SS.K.13.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.2.7.C",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:from-the-farm-not-the-factory": {
    "rows": [
     {
@@ -13955,6 +13970,21 @@
   },
   "P:forest-bingo": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "PK4.VI.B.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "SCI.1.13.B",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:five-senses": {
@@ -18340,6 +18370,31 @@
     {
      "id": "PK4.I.C.4",
      "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
@@ -24886,6 +24941,31 @@
      "id": "SS.K.15.B",
      "rel": "prepares",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "HE.K.3.A",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "SS.K.14.C",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"

@@ -199,7 +199,7 @@ function overlayFile(theme, noun, full) {
 function pageArtUri(theme, noun, full) {
   const e = entry(theme, noun);
   if (!e || !e.page || !e.file) throw new Error(`colour-art: ${theme}/${noun} is not an installed page drawing (tools/colour-art.js source --page, art-guard.js --set=colour --lock, colour-art.js install)`);
-  if (platform.kind !== 'node') throw new Error('colour-art: page drawings are drawn in Node only (' + theme + '/' + noun + ')');
+  if (platform.kind !== 'node') return platform.fileHref(require('../image-cache/resolve.js').overlayPath(theme, noun, e.file));   // a maker: its own path, shipped by release-pack.js
   const f = path.join(OVERLAY, full ? 'themes' : 'themes-512', theme, e.file);
   if (!platform.exists(f)) throw new Error(`colour-art: the overlay render of ${theme}/${noun} is missing (tools/colour-art.js install --only=${theme}/${noun})`);
   return platform.fileHref(f);
@@ -210,7 +210,7 @@ function pageArtUri(theme, noun, full) {
  * library flag is the flag of the United States, its cone is cut off and its cube is a box, its pancake is no crêpe, and its
  * camel has one hump (in French a dromadaire, never a chameau). Only pages of the language take it, inside withPage(); the draw
  * of a page stays the same, the picture alone changes. "<theme>/<noun>" (lower case) → a page drawing or a library picture.
- * Node only: a maker keeps the library picture until its next release.
+ * A maker shows the same picture from its own overlay path (2026-12-23): the live makers get it with their next release.
  */
 const NO_WORD_TYPES = ['G1-143', 'G1-142', 'G2-209', 'G2-210', 'G2-211', 'G2-212', 'G2-213', 'G2-216', 'G2-217', 'G2-235', 'G2-236', 'G2-238', 'G2-239', 'G2-248', 'G2-276', 'G2-291', 'G2-293',
   'G2-295', 'G3-301', 'G3-302', 'G3-309', 'G3-311', 'G3-312', 'G3-314', 'G3-320', 'G3-333', 'G3-377', 'K-027', 'K-044', 'K-069', 'K-236', 'K-320'];
@@ -271,7 +271,7 @@ const LOC_PICTURES = {
     // (round 2) taart = the whole round cake; a slice is a taartpunt: every page shows the whole one. The library korenbloem is red. « Een ei » = one egg.
     'bakery/cake': '4th of July/cake', 'at the supermarket/cake': '4th of July/cake', 'desserts and sweets/cake': '4th of July/cake', 'food bw 2/cake': 'dessert bw/cake',
     'bakery/pie': 'thanksgivinng/pie', 'at the supermarket/pie': 'thanksgivinng/pie', 'bakery/tart': 'desserts and sweets/tart',
-    'flowers/cornflower': 'nl-images/korenbloem', 'at the supermarket/egg': 'bakery/egg',
+    'flowers/cornflower': 'nl-images/korenbloem', 'at the supermarket/egg': { to: 'bakery/egg', notTypes: ['G2-236'] },
     'winter/ice': { to: 'desserts and sweets/ice_cream', types: ['G1-344'] },   // (nl-defects) « Ik win een prijs en krijg een ijs »: the ice you eat
     'animals/camel': 'fr-images/chameau', 'zoo animals/camel': { to: 'fr-images/chameau', notTypes: ['K-724'] }, 'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
     'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
@@ -292,7 +292,7 @@ const LOC_PICTURES = {
 /** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */
 function localPicture(theme, noun) {
   const c = ctxNow();
-  if (!c || !LOC_PICTURES[c.loc] || platform.kind !== 'node') return null;
+  if (!c || !LOC_PICTURES[c.loc]) return null;
   const row = LOC_PICTURES[c.loc][(String(theme) + '/' + String(noun)).toLowerCase()];
   const to = !row || typeof row === 'string' ? row
     : (row.types && !row.types.includes(c.type)) || (row.notTypes && row.notTypes.includes(c.type)) || (row.notTheme && row.notTheme === c.theme) ? null : row.to;

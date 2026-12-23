@@ -25982,6 +25982,82 @@
   "1:numbers-in-play-nature-music": {
    "none": "the grade 1 standards count beyond 100 and by twos, fives and tens; counting a small set is a kindergarten standard",
    "review": "gaps-nl-no, 2026-12-23"
+  },
+  "K:fish-to-table": {
+   "rows": [
+    {
+     "id": "SS.K.13.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.7.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of a fish from the sea to the plate in order, colours the fish dishes it has tasted and draws a fish dinner of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "PK4.VI.B.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.13.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:constitution-day": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child marks what belongs to 17 May, colours the flag, counts things in the parade and draws itself in it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:school-day-and-sfo": {
+   "rows": [
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what belongs to lessons and what to the after-school programme and puts the school day in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:looking-forward-to-school": {
+   "rows": [
+    {
+     "id": "HE.K.3.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours what it looks forward to and what it wonders about, and draws a question or a greeting for the school. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:goodbye-kindergarten": {
+   "rows": [
+    {
+     "id": "SS.K.14.C",
+     "rel": "prepares"
+    },
+    {
+     "id": "PK4.VII.A.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

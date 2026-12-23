@@ -318,12 +318,12 @@ TYPES.papierprofile = {
     let v;
     do v = forms.map(([n, a, b]) => [n, rng.int(a, b)]); while (new Set(v.map((x) => x[1])).size < v.length);
     const shown = rng.shuffle(v.slice());
-    const tab = { kind: 'custom', q: 'Die Klasse 3b hat Papierbrücken gebaut. So viele Münzen hat jede getragen.', make: () => ({ html: tableHtml(W, ['Papierform', ...shown.map(([n]) => n)], [['Münzen', ...shown.map(([, c]) => String(c))]], 38), h: 2 * 38 + 4, meta: [shown.map(([n, c]) => n + c).join('-')] }) };
+    const tab = { kind: 'custom', q: `Die Klasse 3${'abc'[lv - 1]} hat Papierbrücken gebaut. So viele Münzen hat jede getragen.` /* every level has its own numbers, so its own class */, make: () => ({ html: tableHtml(W, ['Papierform', ...shown.map(([n]) => n)], [['Münzen', ...shown.map(([, c]) => String(c))]], 38), h: 2 * 38 + 4, meta: [shown.map(([n, c]) => n + c).join('-')] }) };
     const most = v.reduce((m, x) => (x[1] > m[1] ? x : m)), least = v.reduce((m, x) => (x[1] < m[1] ? x : m));
     const midV = v.filter(([n]) => mid.some((m) => m[0] === n)), midMost = midV.reduce((m, x) => (x[1] > m[1] ? x : m));
     const ask = { kind: 'ask', q: 'Kreuze an.', items: [{ q: lv === 1 ? 'Welche Form hat am meisten getragen?' : 'Welche dieser drei Formen hat am meisten getragen: Knick, U-Form oder Rolle?', opts: lv === 1 ? shown.map(([n]) => n) : shown.map(([n]) => n).filter((n) => mid.some((m) => m[0] === n)), right: lv === 1 ? most[0] : midMost[0] }, { q: 'Welche Form hat am wenigsten getragen?', opts: shown.map(([n]) => n), right: least[0] }], keepOrder: true };
     const [p, q] = rng.shuffle(v.filter((x) => x !== least)).slice(0, 2).sort((x, y) => y[1] - x[1]);
-    const diff = { kind: 'fill', q: 'Rechne.', items: [{ t: `Wie viele Münzen mehr trug «${p[0]}» als «${q[0]}»?`, a: String(p[1] - q[1]) }] };
+    const diff = { kind: 'fill', q: 'Rechne.', items: [{ t: `Wie viele Münzen mehr trug die Form „${p[0]}“ als die Form „${q[0]}“?`, a: String(p[1] - q[1]) }] };
     const chart = { kind: 'custom', q: 'Male das Säulendiagramm. Male jede Säule bis zur richtigen Zahl.', make: (r, l, ART) => ({ html: ART.barChart({ labels: shown.map(([n]) => n), max: 20, step: 2, w: W, h: 230, axisLabel: 'Münzen' }), h: 230,
       key: 'Die Säulen reichen bis: ' + shown.map(([n, c]) => `${n} ${c}`).join(', ') + ' (ungerade Zahlen zwischen zwei Linien).' }) };
     if (lv === 1) return [tab, { ...ask, items: ask.items.slice(0, 1) }, diff, { kind: 'tf', q: 'Richtig oder falsch? Kreuze an.', bank: [['Gefaltetes Papier trägt mehr als flaches Papier.', true], ['Flaches Papier trägt am meisten.', false], ['Brücken aus Stahl haben auch geformte Träger.', true]], n: 2 }];

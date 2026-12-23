@@ -865,8 +865,8 @@
    ]
   },
   "s13": {
-   "animal": "sind meine pandas ganz neu / ganz neu sind meine pandas",
-   "thing": "sind meine bälle ganz neu / ganz neu sind meine bälle",
+   "animal": "sind die pandas ganz toll / ganz toll sind die pandas",
+   "thing": "sind die bälle ganz toll / ganz toll sind die bälle",
    "animalTypes": [
     "Q",
     "S"
@@ -7461,8 +7461,8 @@
    "thing": null
   },
   "s4": {
-   "animal": "teller nora sine pandaer / sine pandaer teller nora",
-   "thing": "teller nora sine baller / sine baller teller nora",
+   "animal": "teller nora fem pandaer / fem pandaer teller nora",
+   "thing": "teller nora fem baller / fem baller teller nora",
    "animalTypes": [
     "Q",
     "S"
@@ -8003,8 +8003,8 @@
    ]
   },
   "ls-u6": {
-   "animal": "teller læreren vår sine pandaer / sine pandaer teller læreren vår",
-   "thing": "teller læreren vår sine baller / sine baller teller læreren vår",
+   "animal": "teller læreren vår seks pandaer / seks pandaer teller læreren vår",
+   "thing": "teller læreren vår seks baller / seks baller teller læreren vår",
    "animalTypes": [
     "Q",
     "S"
@@ -8309,8 +8309,8 @@
    ]
   },
   "ls-u12": {
-   "animal": "vil læreren vår telle sine pandaer / sine pandaer vil læreren vår telle",
-   "thing": "vil læreren vår telle sine baller / sine baller vil læreren vår telle",
+   "animal": "vil læreren vår telle seks pandaer / seks pandaer vil læreren vår telle",
+   "thing": "vil læreren vår telle seks baller / seks baller vil læreren vår telle",
    "animalTypes": [
     "Q",
     "S"
@@ -8581,8 +8581,8 @@
    ]
   },
   "ls-u16": {
-   "animal": "vil nora telle alle sine pandaer / alle sine pandaer vil nora telle",
-   "thing": "vil nora telle alle sine baller / alle sine baller vil nora telle",
+   "animal": "vil nora telle fire små pandaer / fire små pandaer vil nora telle",
+   "thing": "vil nora telle fire små baller / fire små baller vil nora telle",
    "animalTypes": [
     "Q",
     "S"

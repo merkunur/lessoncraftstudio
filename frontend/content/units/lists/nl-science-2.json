@@ -8,8 +8,8 @@
    "grade": "2",
    "subject": "science",
    "metaTitle": "Planten en dieren groep 4: berm, sloot, weiland",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 zoekt planten en kriebelbeestjes in berm en slootkant, telt soorten op het schoolplein en legt voedselketens van gras tot reiger.",
-   "weeks": 5,
+   "metaDescription": "{L} lessen in {W} weken: groep 4 zoekt planten en kriebelbeestjes in berm en slootkant, telt soorten op het plein en legt voedselketens van gras tot reiger.",
+   "weeks": 6,
    "points": [
     {
      "point": "2:meadow-plants",
@@ -19,47 +19,8 @@
      "id": "welke-plant-groeit-hier",
      "title": "Welke plant groeit hier? Berm en weiland",
      "kind": "sibling",
-     "line": "KD40"
-    },
-    {
-     "point": "1:habitats-needs",
-     "types": [
-      "G2-697"
-     ],
-     "id": "wie-ben-ik",
-     "title": "Wie ben ik? Dieren in weiland en heg",
-     "kind": "sibling",
-     "line": "KD40"
-    },
-    {
-     "point": "2:habitats-adaptations",
-     "types": [
-      "G2-381"
-     ],
-     "id": "mijn-verslag-over-een-leefplek",
-     "title": "Mijn verslag over een leefplek",
-     "kind": "existing",
-     "line": "KD40"
-    },
-    {
-     "point": "2:small-animals-in-the-grass",
-     "types": [
-      "G2-743"
-     ],
-     "id": "insect-of-niet",
-     "title": "Insect of niet? Tel de poten",
-     "kind": "sibling",
-     "line": "KD40 KD41"
-    },
-    {
-     "point": "2:food-chains",
-     "types": [
-      "G2-698"
-     ],
-     "id": "wie-eet-wie",
-     "title": "Wie eet wie? Van gras tot reiger",
-     "kind": "sibling",
-     "line": "KD40"
+     "line": "KD40",
+     "planDays": 1
     },
     {
      "point": "2:schoolyard-survey",
@@ -69,27 +30,53 @@
      "id": "hoeveel-soorten-leven-er-op-ons",
      "title": "Hoeveel soorten leven er op ons schoolplein?",
      "kind": "sibling",
-     "line": "KD40 KD39"
+     "line": "KD40",
+     "prepares": "KD39",
+     "planDays": 2
     },
     {
-     "point": "2:forest-species-hunt",
+     "point": "2:small-animals-in-the-grass",
      "types": [
-      "G2-742"
+      "G2-743"
      ],
-     "id": "met-de-zoekkaart-naar-het-bos",
-     "title": "Met de zoekkaart naar het bos",
+     "id": "insect-of-niet",
+     "title": "Insect of niet? Tel de poten",
      "kind": "sibling",
-     "line": "KD40"
+     "line": "KD40 KD41",
+     "planDays": 1
     },
     {
-     "point": "2:seeds-on-the-move",
+     "point": "1:habitats-needs",
      "types": [
-      "G2-600"
+      "G2-697"
      ],
-     "id": "zaden-op-reis",
-     "title": "Zaden op reis: met wind, water en vacht",
+     "id": "wie-ben-ik",
+     "title": "Wie ben ik? Dieren in weiland en heg",
      "kind": "sibling",
-     "line": "KD41 KD40"
+     "line": "KD40",
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-381"
+     ],
+     "id": "mijn-verslag-over-een-leefplek",
+     "title": "Mijn leefgebied onderzoeken: teken en schrijf",
+     "kind": "existing",
+     "line": "KD40 KD41",
+     "planDays": 2
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "id": "wie-eet-wie",
+     "title": "Wie eet wie? Van gras tot reiger",
+     "kind": "sibling",
+     "line": "KD40",
+     "planDays": 1
     },
     {
      "point": "2:meadow-and-hedge-adaptations",
@@ -99,7 +86,30 @@
      "id": "handig-gebouwd",
      "title": "Handig gebouwd: snavel, vacht, stekels",
      "kind": "sibling",
-     "line": "KD41 KD40"
+     "line": "KD41 KD40",
+     "planDays": 1
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "id": "zaden-op-reis",
+     "title": "Zaden op reis: met wind, water en vacht",
+     "kind": "sibling",
+     "line": "KD41 KD40",
+     "planDays": 1
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "id": "met-de-zoekkaart-naar-het-bos",
+     "title": "Met de zoekkaart naar het bos",
+     "kind": "sibling",
+     "line": "KD40",
+     "planDays": 2
     }
    ]
   },
@@ -121,15 +131,20 @@
      "id": "lucht-is-niet-niets",
      "title": "Lucht is niet niets",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "2:windmill-at-work",
-     "needs": "nl-science-15",
      "id": "de-molen",
      "title": "De molen: wind die werkt",
-     "kind": "needs",
-     "line": "KD44 KD42 KD48"
+     "kind": "sibling",
+     "line": "KD44",
+     "types": [
+      "G2-115"
+     ],
+     "prepares": "KD42 KD48",
+     "planDays": 2
     },
     {
      "point": "2:thermometer-celsius",
@@ -137,9 +152,10 @@
       "G2-902"
      ],
      "id": "de-thermometer-aflezen-in-graden-celsius",
-     "title": "De thermometer aflezen in graden Celsius",
+     "title": "De thermometer aflezen: hoeveel graden?",
      "kind": "sibling",
-     "line": "KD43"
+     "line": "KD43 K11.A",
+     "planDays": 1
     },
     {
      "point": "K:weather-ready",
@@ -149,7 +165,8 @@
      "id": "onweer-hitte-gladheid-en-storm",
      "title": "Onweer, hitte, gladheid en storm: wat doe je?",
      "kind": "sibling",
-     "line": "KD43 KD35"
+     "prepares": "KD43 KD35",
+     "planDays": 1
     },
     {
      "point": "2:clean-air",
@@ -159,7 +176,9 @@
      "id": "schone-lucht",
      "title": "Schone lucht: wat maakt de lucht vies?",
      "kind": "sibling",
-     "line": "KD39 KD34"
+     "line": "KD39",
+     "prepares": "KD34",
+     "planDays": 1
     }
    ]
   },
@@ -181,7 +200,8 @@
      "id": "waarom-is-het-dag-en-nacht",
      "title": "Waarom is het dag en nacht?",
      "kind": "existing",
-     "line": "KD46"
+     "line": "KD46",
+     "planDays": 1
     },
     {
      "point": "1:shadows-near-far",
@@ -191,7 +211,8 @@
      "id": "zo-ontstaat-een-schaduw",
      "title": "Zo ontstaat een schaduw",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 2
     },
     {
      "point": "2:moon-phases",
@@ -199,9 +220,9 @@
       "G2-367"
      ],
      "id": "nieuwe-maan-halve-maan-volle-maan",
-     "title": "Nieuwe maan, halve maan, volle maan",
+     "title": "Maanfasen benoemen",
      "kind": "existing",
-     "line": "KD46"
+     "planDays": 1
     },
     {
      "point": "2:sun-moon-telescopes",
@@ -211,7 +232,8 @@
      "id": "zon-en-maan-door-de-telescoop",
      "title": "Zon en maan van dichtbij",
      "kind": "sibling",
-     "line": "KD46 KD53"
+     "prepares": "KD46",
+     "planDays": 1
     },
     {
      "point": "3:what-magnets-pull",
@@ -221,7 +243,65 @@
      "id": "wat-trekt-een-magneet-aan",
      "title": "Wat trekt een magneet aan?",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "nl2-nt-materialen",
+   "slug": "materialen-onderzoeken-groep-4",
+   "title": "Materialen testen",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Materialen groep 4: testen, kiezen en uitproberen",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 test of een materiaal hard, buigzaam of waterdicht is, kiest het beste dak voor een paraplu en laat klei drijven.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "id": "hout-metaal-glas-plastic",
+     "title": "Hout, metaal, glas, plastic: wat hoort er niet bij?",
+     "kind": "existing",
+     "line": "KD44 KD39",
+     "planDays": 1
+    },
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "id": "hard-of-zacht-stug-of-buigzaam",
+     "title": "Hard of zacht, stijf of buigzaam?",
+     "kind": "sibling",
+     "line": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "id": "het-beste-materiaal-voor-een-paraplu",
+     "title": "Het beste materiaal voor een paraplu",
+     "kind": "sibling",
+     "line": "KD42 KD44",
+     "planDays": 2
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "id": "een-klomp-klei-zinkt-een-bootje",
+     "title": "Een klomp klei zinkt, een bootje van klei drijft",
+     "kind": "existing",
+     "line": "KD42",
+     "planDays": 1
     }
    ]
   },
@@ -243,7 +323,8 @@
      "id": "waar-smelt-ijs-het-snelst",
      "title": "Waar smelt ijs het snelst?",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 2
     },
     {
      "point": "2:melt-freeze-back",
@@ -253,7 +334,8 @@
      "id": "smelten-en-weer-hard-worden",
      "title": "Smelten en weer hard worden",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "2:changes-cannot-undo",
@@ -263,7 +345,8 @@
      "id": "kan-het-terug",
      "title": "Kan het terug? Ei, brood, papier",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "2:sun-heat-cold",
@@ -273,7 +356,9 @@
      "id": "zon-hitte-en-kou",
      "title": "Zon, hitte en kou: zo bescherm je jezelf",
      "kind": "sibling",
-     "line": "KD34 KD43"
+     "line": "KD34",
+     "prepares": "KD43",
+     "planDays": 1
     }
    ]
   },
@@ -293,9 +378,10 @@
       "G2-690"
      ],
      "id": "druppels-stromen-opzuigen",
-     "title": "Druppels, stromen, opzuigen: water is vloeibaar",
+     "title": "Water stroomt, druppelt en trekt in papier",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "2:dissolving",
@@ -305,7 +391,8 @@
      "id": "wat-lost-op-in-water",
      "title": "Wat lost op in water?",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "2:evaporation-diary",
@@ -315,7 +402,9 @@
      "id": "waar-blijft-het-water",
      "title": "Waar blijft het water? Een meetdagboek",
      "kind": "sibling",
-     "line": "KD42 KD43"
+     "line": "KD42",
+     "prepares": "KD43",
+     "planDays": 2
     },
     {
      "point": "2:filter-water",
@@ -325,17 +414,9 @@
      "id": "we-filteren-slootwater",
      "title": "We filteren slootwater",
      "kind": "sibling",
-     "line": "KD42 KD45"
-    },
-    {
-     "point": "1:ask-a-grown-up",
-     "types": [
-      "G2-692"
-     ],
-     "id": "pas",
-     "title": "Pas op: gevaarlijke vloeistoffen",
-     "kind": "sibling",
-     "line": "KD34 KD35"
+     "line": "KD42",
+     "prepares": "KD45",
+     "planDays": 2
     },
     {
      "point": "2:water-on-earth",
@@ -345,7 +426,20 @@
      "id": "zoet-of-zout-ijs-of-water",
      "title": "Zoet of zout, ijs of water: water op aarde",
      "kind": "sibling",
-     "line": "KD49 KD47"
+     "prepares": "KD49 KD42",
+     "planDays": 1
+    },
+    {
+     "point": "1:ask-a-grown-up",
+     "types": [
+      "G2-692"
+     ],
+     "id": "pas",
+     "title": "Pas op: gevaarlijke vloeistoffen",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
     }
    ]
   },
@@ -367,7 +461,8 @@
      "id": "gezond",
      "title": "Gezond: je lijf, je gevoel, je vrienden",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "2:healthy-habits-why",
@@ -377,47 +472,8 @@
      "id": "waarom-doen-we-dat",
      "title": "Waarom doen we dat? Gezonde gewoonten",
      "kind": "existing",
-     "line": "KD34"
-    },
-    {
-     "point": "2:health-goal",
-     "types": [
-      "G2-608"
-     ],
-     "id": "mijn-gezonde-doel-en-wie-mij",
-     "title": "Mijn gezonde doel en wie mij helpt",
-     "kind": "sibling",
-     "line": "KD34"
-    },
-    {
-     "point": "2:doctor-or-dentist",
-     "types": [
-      "G2-904"
-     ],
-     "id": "huisarts-tandarts-of-pleister",
-     "title": "Huisarts, tandarts of pleister?",
-     "kind": "sibling",
-     "line": "KD34"
-    },
-    {
-     "point": "2:germs-and-vaccines",
-     "types": [
-      "G2-800"
-     ],
-     "id": "bacterien-virussen-en-de-prik",
-     "title": "Bacteriën, virussen en de prik",
-     "kind": "sibling",
-     "line": "KD34"
-    },
-    {
-     "point": "2:signs-after-a-bite",
-     "types": [
-      "G2-802"
-     ],
-     "id": "tekencheck",
-     "title": "Tekencheck: wat doe je met een teek?",
-     "kind": "sibling",
-     "line": "KD34 KD40"
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "2:nutrients-and-healthier-choices",
@@ -427,7 +483,53 @@
      "id": "wat-geeft-eten-aan-je-lijf",
      "title": "Wat geeft eten aan je lijf?",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "planDays": 1
+    },
+    {
+     "point": "2:health-goal",
+     "types": [
+      "G2-608"
+     ],
+     "id": "mijn-gezonde-doel-en-wie-mij",
+     "title": "Mijn gezonde doel en wie mij helpt",
+     "kind": "sibling",
+     "line": "KD34",
+     "planDays": 2
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "id": "bacterien-virussen-en-de-prik",
+     "title": "Bacteriën, virussen en de prik",
+     "kind": "sibling",
+     "line": "KD34",
+     "planDays": 1
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "id": "huisarts-tandarts-of-pleister",
+     "title": "Huisarts, tandarts of pleister?",
+     "kind": "sibling",
+     "line": "KD34",
+     "planDays": 1
+    },
+    {
+     "point": "2:signs-after-a-bite",
+     "types": [
+      "G2-802"
+     ],
+     "id": "tekencheck",
+     "title": "Tekencheck: wat doe je met een teek?",
+     "kind": "sibling",
+     "line": "KD34",
+     "prepares": "KD40",
+     "planDays": 1
     }
    ]
   },
@@ -450,7 +552,8 @@
      "id": "wat-doet-elk-deel-van",
      "title": "Wat doet elk deel van de plant?",
      "kind": "existing",
-     "line": "KD41"
+     "line": "KD41",
+     "planDays": 1
     },
     {
      "point": "2:plants-light-water",
@@ -460,7 +563,9 @@
      "id": "tuinkers-in-het-licht-en",
      "title": "Tuinkers in het licht en in het donker",
      "kind": "sibling",
-     "line": "KD40 KD42"
+     "line": "KD40",
+     "prepares": "KD42",
+     "planDays": 2
     },
     {
      "point": "3:flower-parts",
@@ -470,7 +575,8 @@
      "id": "de-bloem-van-dichtbij",
      "title": "De bloem van dichtbij",
      "kind": "existing",
-     "line": "KD41"
+     "line": "KD41",
+     "planDays": 1
     },
     {
      "point": "2:be-a-pollinator",
@@ -480,7 +586,8 @@
      "id": "speel-voor-bij",
      "title": "Speel voor bij: bestuiven",
      "kind": "sibling",
-     "line": "KD40 KD41"
+     "line": "KD40 KD41",
+     "planDays": 1
     },
     {
      "point": "2:life-cycles",
@@ -489,9 +596,10 @@
       "G2-366"
      ],
      "id": "van-ei-tot-volwassen-dier",
-     "title": "Van ei tot volwassen dier: gedaantewisseling",
+     "title": "Van ei tot volwassen dier: gedaanteverwisseling",
      "kind": "existing",
-     "line": "KD40"
+     "line": "KD40",
+     "planDays": 1
     },
     {
      "point": "2:body-parts-food-water-air",
@@ -499,72 +607,10 @@
       "G2-857"
      ],
      "id": "kieuwen-snuit-snavel",
-     "title": "Kieuwen, snuit, snavel: waarvoor is het?",
+     "title": "Kieuwen, snavel en zwemvliezen: waarvoor?",
      "kind": "sibling",
-     "line": "KD41"
-    }
-   ]
-  },
-  {
-   "id": "nl2-nt-materialen",
-   "slug": "materialen-onderzoeken-groep-4",
-   "title": "Materialen testen",
-   "grade": "2",
-   "subject": "science",
-   "metaTitle": "Materialen groep 4: testen, kiezen en maken",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 test of een materiaal hard, buigzaam of waterdicht is, kiest het beste dak voor een paraplu en maakt van oud iets nieuws.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "2:materials",
-     "types": [
-      "G2-348"
-     ],
-     "id": "hout-metaal-glas-plastic",
-     "title": "Hout, metaal, glas, plastic: wat hoort er niet bij?",
-     "kind": "existing",
-     "line": "KD42 KD39"
-    },
-    {
-     "point": "2:describe-materials",
-     "types": [
-      "G2-584"
-     ],
-     "id": "hard-of-zacht-stug-of-buigzaam",
-     "title": "Hard of zacht, stijf of buigzaam?",
-     "kind": "sibling",
-     "line": "KD42"
-    },
-    {
-     "point": "2:best-material",
-     "types": [
-      "G2-585"
-     ],
-     "id": "het-beste-materiaal-voor-een-paraplu",
-     "title": "Het beste materiaal voor een paraplu",
-     "kind": "sibling",
-     "line": "KD44 KD42 KD45"
-    },
-    {
-     "point": "2:take-apart-build",
-     "types": [
-      "G2-586"
-     ],
-     "id": "uit-elkaar-halen-en-iets-nieuws",
-     "title": "Uit elkaar halen en iets nieuws bouwen",
-     "kind": "sibling",
-     "line": "KD45 KD39"
-    },
-    {
-     "point": "2:sink-float",
-     "types": [
-      "G2-382",
-      "G2-383"
-     ],
-     "id": "een-klomp-klei-zinkt-een-bootje",
-     "title": "Een klomp klei zinkt, een bootje van klei drijft",
-     "kind": "existing",
-     "line": "KD42 KD44"
+     "line": "KD41",
+     "planDays": 1
     }
    ]
   },
@@ -576,7 +622,7 @@
    "subject": "science",
    "metaTitle": "Techniek groep 4: torens, auto's en een dijk",
    "metaDescription": "{L} lessen in {W} weken: groep 4 gebruikt gereedschap veilig, bouwt een stevige toren en een wagentje naar tekening en test welke dijk het water tegenhoudt.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "2:tool-safety",
@@ -586,7 +632,8 @@
      "id": "veilig-werken-met-gereedschap",
      "title": "Veilig werken met gereedschap",
      "kind": "sibling",
-     "line": "KD35 KD44"
+     "prepares": "KD35 KD44",
+     "planDays": 1
     },
     {
      "point": "2:stable-tower",
@@ -596,17 +643,9 @@
      "id": "een-toren-die-blijft-staan",
      "title": "Een toren die blijft staan",
      "kind": "sibling",
-     "line": "KD45 KD44"
-    },
-    {
-     "point": "2:rolling-vehicles",
-     "types": [
-      "G2-701"
-     ],
-     "id": "een-wagentje-dat-goed-rolt",
-     "title": "Een wagentje dat goed rolt",
-     "kind": "sibling",
-     "line": "KD45 KD42"
+     "line": "KD45",
+     "prepares": "KD44",
+     "planDays": 1
     },
     {
      "point": "2:build-to-plan",
@@ -616,7 +655,8 @@
      "id": "bouwen-volgens-een-tekening",
      "title": "Bouwen volgens een tekening",
      "kind": "sibling",
-     "line": "KD45"
+     "prepares": "KD45 KD44",
+     "planDays": 1
     },
     {
      "point": "2:simple-machines",
@@ -626,15 +666,32 @@
      "id": "hefboom-wiel-en-helling",
      "title": "Hefboom, wiel en helling",
      "kind": "sibling",
-     "line": "KD44 KD42"
+     "line": "KD44",
+     "prepares": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "id": "een-wagentje-dat-goed-rolt",
+     "title": "Een wagentje dat goed rolt",
+     "kind": "sibling",
+     "line": "KD45 KD42",
+     "planDays": 2
     },
     {
      "point": "2:build-a-dike",
-     "needs": "nl-science-16",
      "id": "bouw-een-dijk",
      "title": "Bouw een dijk: houd het land droog",
-     "kind": "needs",
-     "line": "KD48 KD45 KD42"
+     "kind": "sibling",
+     "line": "KD48 KD42",
+     "types": [
+      "G2-116"
+     ],
+     "prepares": "KD45",
+     "planDays": 2
     }
    ]
   },
@@ -645,9 +702,32 @@
    "grade": "2",
    "subject": "science",
    "metaTitle": "Afval, water en energie groep 4: milieu",
-   "metaDescription": "{L} lessen in {W} weken: groep 4 maakt een lunch zonder afval, bespaart water en stroom en bedenkt wat je kunt hergebruiken, delen of recyclen.",
+   "metaDescription": "{L} lessen in {W} weken: groep 4 gebruikt spullen nog een keer, haalt oude dingen uit elkaar, maakt een lunch zonder afval en bespaart water en stroom.",
    "weeks": 3,
    "points": [
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "id": "minder-nog-een-keer-opnieuw",
+     "title": "Minder, nog een keer, opnieuw",
+     "kind": "sibling",
+     "line": "KD39",
+     "planDays": 1
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "id": "uit-elkaar-halen-en-iets-nieuws",
+     "title": "Uit elkaar halen en iets nieuws bouwen",
+     "kind": "sibling",
+     "line": "KD45",
+     "prepares": "KD39",
+     "planDays": 1
+    },
     {
      "point": "2:avoid-waste",
      "types": [
@@ -656,7 +736,8 @@
      "id": "een-lunch-zonder-afval",
      "title": "Een lunch zonder afval",
      "kind": "sibling",
-     "line": "KD39"
+     "line": "KD39",
+     "planDays": 1
     },
     {
      "point": "2:save-water-energy",
@@ -666,17 +747,8 @@
      "id": "water-en-stroom-besparen",
      "title": "Water en stroom besparen",
      "kind": "sibling",
-     "line": "KD39"
-    },
-    {
-     "point": "2:reduce-reuse-recycle-replant",
-     "types": [
-      "G2-885"
-     ],
-     "id": "minder-nog-een-keer-opnieuw",
-     "title": "Minder, nog een keer, opnieuw",
-     "kind": "sibling",
-     "line": "KD39"
+     "line": "KD39",
+     "planDays": 2
     }
    ]
   }
@@ -686,11 +758,11 @@
    "nl2-nt-sloot-en-weiland",
    "nl2-nt-lucht-en-wind",
    "nl2-nt-licht-donker-magneten",
+   "nl2-nt-materialen",
    "nl2-nt-warm-en-koud",
    "nl2-nt-water-onderzoeken",
    "nl2-nt-gezond-blijven",
    "nl2-nt-planten-bloeien",
-   "nl2-nt-materialen",
    "nl2-nt-bouwen-en-techniek",
    "nl2-nt-zuinig-op-de-aarde"
   ]

@@ -1,0 +1,7 @@
+{
+ "$comment": "Rulings of the batch gaps-nl-no (2026-12-23). Laid over lists/nl.json by build-checks.js.",
+ "units": {
+  "nlk-goed-kijken-en-denken": { "turnPos": ["K-039", "K-397"] },
+  "nlk-tellen-tot-20": { "dropType": { "K-029": "[gaps-nl-no] Estimating is practised with real jars, not checked: the new pictures hold more than 20 things, past the numbers of this unit, and nobody can see on paper whether the child estimated or counted." } }
+ }
+}

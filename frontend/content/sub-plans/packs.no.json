@@ -5065,17 +5065,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:ordinal-numbers",
-     "type": "G1-315",
-     "title": "Skriv ordenstallene som mangler",
-     "instruction": "Noen plasser er skrevet inn. Skriv ordenstallene som mangler i de tomme rutene. Tell fra flagget.",
-     "core": "ordenstall-sykehus-g1315-3",
-     "hard": "ordenstall-vanskelig-kroppsdeler-g1315-2",
-     "easy": "ordenstall-lett-yrker-g1315-2",
+     "point": "1:days-months-seasons",
+     "type": "G1-320",
+     "title": "Månedene i riktig rekkefølge",
+     "instruction": "Januar har allerede fått 1. Nummerer de andre månedene fra 2 til 12 i årets rekkefølge.",
+     "core": "ukedager-og-maneder-g1320-2",
+     "hard": "ukedager-og-maneder-vanskelig-g1320-8",
+     "easy": "ukedager-og-maneder-lett-g1320-4",
      "script": {
-      "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
-      "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
-      "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
+      "say": "«Et år har tolv måneder. Januar er nummer 1. Hvilken måned kommer så? Gi alle månedene nummer, fra 1 til 12.»",
+      "first": "Si månedene høyt sammen, fra januar til desember. Finn februar på arket sammen, og skriv 2 i ruta.",
+      "stuck": "Skriv de tolv månedene i rekkefølge på tavla. Eleven finner den neste måneden der først og så på arket."
      }
     },
     {
@@ -5145,17 +5145,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:days-months-seasons",
-     "type": "G1-320",
-     "title": "Månedene i riktig rekkefølge",
-     "instruction": "Januar har allerede fått 1. Nummerer de andre månedene fra 2 til 12 i årets rekkefølge.",
-     "core": "ukedager-og-maneder-g1320-2",
-     "hard": "ukedager-og-maneder-vanskelig-g1320-8",
-     "easy": "ukedager-og-maneder-lett-g1320-4",
+     "point": "1:ordinal-numbers",
+     "type": "G1-315",
+     "title": "Skriv ordenstallene som mangler",
+     "instruction": "Noen plasser er skrevet inn. Skriv ordenstallene som mangler i de tomme rutene. Tell fra flagget.",
+     "core": "ordenstall-sykehus-g1315-3",
+     "hard": "ordenstall-vanskelig-kroppsdeler-g1315-2",
+     "easy": "ordenstall-lett-yrker-g1315-2",
      "script": {
-      "say": "«Et år har tolv måneder. Januar er nummer 1. Hvilken måned kommer så? Gi alle månedene nummer, fra 1 til 12.»",
-      "first": "Si månedene høyt sammen, fra januar til desember. Finn februar på arket sammen, og skriv 2 i ruta.",
-      "stuck": "Skriv de tolv månedene i rekkefølge på tavla. Eleven finner den neste måneden der først og så på arket."
+      "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
+      "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
+      "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
      }
     },
     {
@@ -5225,17 +5225,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:ordinal-numbers",
-     "type": "G1-315",
-     "title": "Skriv ordenstallene som mangler",
-     "instruction": "Noen plasser er skrevet inn. Skriv ordenstallene som mangler i de tomme rutene. Tell fra flagget.",
-     "core": "ordenstall-strand-g1315-4",
-     "hard": "ordenstall-vanskelig-gardsdyr-g1315-4",
-     "easy": "ordenstall-lett-camping-g1315-3",
+     "point": "1:fact-families",
+     "type": "G1-220",
+     "title": "Regnefamilier til 20",
+     "instruction": "Bruk de tre tallene på taket. Fullfør de fire regnestykkene som hører sammen.",
+     "core": "regnefamilier-g1220-4",
+     "hard": "regnefamilier-vanskelig-g1220-14",
+     "easy": "regnefamilier-lett-g1220-9",
      "script": {
-      "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
-      "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
-      "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
+      "say": "«På taket står tre tall som hører sammen. Regn ut de fire regnestykkene under taket: to med pluss og to med minus.»",
+      "first": "Tegn et tak på tavla med 12, 9 og 3. Spør: «Hvilke plusstykker kan vi lage? Hvilke minusstykker?» Gjør så det første huset sammen.",
+      "stuck": "Si: «Alle svarene står på taket.» Det største tallet er svaret på plusstykkene. Minusstykkene begynner med det."
      }
     },
     {
@@ -5305,17 +5305,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:fact-families",
-     "type": "G1-220",
-     "title": "Regnefamilier til 20",
-     "instruction": "Bruk de tre tallene på taket. Fullfør de fire regnestykkene som hører sammen.",
-     "core": "regnefamilier-g1220-4",
-     "hard": "regnefamilier-vanskelig-g1220-14",
-     "easy": "regnefamilier-lett-g1220-9",
+     "point": "1:ordinal-numbers",
+     "type": "G1-315",
+     "title": "Skriv ordenstallene som mangler",
+     "instruction": "Noen plasser er skrevet inn. Skriv ordenstallene som mangler i de tomme rutene. Tell fra flagget.",
+     "core": "ordenstall-strand-g1315-4",
+     "hard": "ordenstall-vanskelig-gardsdyr-g1315-4",
+     "easy": "ordenstall-lett-camping-g1315-3",
      "script": {
-      "say": "«På taket står tre tall som hører sammen. Regn ut de fire regnestykkene under taket: to med pluss og to med minus.»",
-      "first": "Tegn et tak på tavla med 12, 9 og 3. Spør: «Hvilke plusstykker kan vi lage? Hvilke minusstykker?» Gjør så det første huset sammen.",
-      "stuck": "Si: «Alle svarene står på taket.» Det største tallet er svaret på plusstykkene. Minusstykkene begynner med det."
+      "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
+      "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
+      "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
      }
     },
     {
@@ -5465,17 +5465,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:hundreds-chart",
-     "type": "K-633",
-     "title": "Tallruten til 50",
-     "instruction": "Noen tall gjemmer seg. Skriv hvert tall som mangler i ruten sin.",
-     "core": "hundrerute-frukter-k633-4",
-     "hard": "hundrerute-vanskelig-fugler-k633-3",
-     "easy": "hundrerute-lett-kjokkenredskaper-k633-3",
+     "point": "1:ordinal-numbers",
+     "type": "G1-315",
+     "title": "Skriv ordenstallene som mangler",
+     "instruction": "Noen plasser er skrevet inn. Skriv ordenstallene som mangler i de tomme rutene. Tell fra flagget.",
+     "core": "ordenstall-lett-kjoretoy-g1315-4",
+     "level": "easy",
+     "hard": "ordenstall-vanskelig-tilbehor-g1315-5",
      "script": {
-      "say": "«Her står tallene fra 1 til 50 i rader på ti. Noen tall har gjemt seg. Hvilke? Skriv dem i de tomme rutene.»",
-      "first": "Les den øverste raden høyt sammen. Pek på en tom rute, og spør: «Hvilket tall er foran? Hvilket er etter?» Se også på tallet rett over: Det er ti mindre.",
-      "stuck": "Be eleven lese raden høyt fra begynnelsen og si tallet som mangler. Alle tallene i samme kolonne slutter på det samme sifferet."
+      "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
+      "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
+      "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
      }
     },
     {
@@ -5545,17 +5545,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "1:ordinal-numbers",
-     "type": "G1-315",
-     "title": "Skriv ordenstallene som mangler",
-     "instruction": "Noen plasser er skrevet inn. Skriv ordenstallene som mangler i de tomme rutene. Tell fra flagget.",
-     "core": "ordenstall-lett-kjoretoy-g1315-4",
-     "level": "easy",
-     "hard": "ordenstall-vanskelig-tilbehor-g1315-5",
+     "point": "1:hundreds-chart",
+     "type": "K-633",
+     "title": "Tallruten til 50",
+     "instruction": "Noen tall gjemmer seg. Skriv hvert tall som mangler i ruten sin.",
+     "core": "hundrerute-frukter-k633-4",
+     "hard": "hundrerute-vanskelig-fugler-k633-3",
+     "easy": "hundrerute-lett-kjokkenredskaper-k633-3",
      "script": {
-      "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
-      "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
-      "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
+      "say": "«Her står tallene fra 1 til 50 i rader på ti. Noen tall har gjemt seg. Hvilke? Skriv dem i de tomme rutene.»",
+      "first": "Les den øverste raden høyt sammen. Pek på en tom rute, og spør: «Hvilket tall er foran? Hvilket er etter?» Se også på tallet rett over: Det er ti mindre.",
+      "stuck": "Be eleven lese raden høyt fra begynnelsen og si tallet som mangler. Alle tallene i samme kolonne slutter på det samme sifferet."
      }
     },
     {

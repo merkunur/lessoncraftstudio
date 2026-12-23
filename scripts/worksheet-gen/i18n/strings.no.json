@@ -7284,7 +7284,7 @@
   },
   "G3-071": {
     "title": "Fylkene i Norge",
-    "instruction": "Finn alle de 15 fylkene på kartet. Skriv tallet."
+    "instruction": "Bruk et atlas eller et norgeskart. Finn alle de 15 fylkene. Skriv tallet."
   },
   "G3-143": {
     "title": "Feltark: Religion og livssyn der vi bor",
@@ -7468,7 +7468,7 @@
     "printTitle": "Ballongtriks: statisk elektrisitet"
   },
   "G3-585": {
-    "title": "Hva trekker magneten på?",
+    "title": "Hva trekker magneten til seg?",
     "instruction": "Gjett først, og prøv etterpå. Hvilke metaller fester seg? Kryss av."
   },
   "G3-597": {
@@ -7524,7 +7524,7 @@
   },
   "G3-721": {
     "title": "Vannet er dyrebart",
-    "instruction": "Les tabellen, og regn. Hva sparer mest vann? Kryss av."
+    "instruction": "Les tabellen, og regn. Hva sparer vann? Kryss av."
   },
   "G3-722": {
     "title": "Nordpol og sørpol: Magneter tiltrekker og frastøter",
@@ -8056,5 +8056,35 @@
     "title": "Dette kan jeg! Og det øver jeg på",
     "instruction": "Alene, med hjelp, eller øver du? Fargelegg én ring.",
     "printTitle": "Dette kan jeg! Og det øver jeg på"
+  },
+  "K-312": {
+    "title": "Fra fjorden til middagsbordet",
+    "instruction": "Skriv 1, 2, 3 og 4. Fargelegg ringen under det du har smakt.",
+    "printTitle": "Fra fjorden til middagsbordet"
+  },
+  "K-471": {
+    "title": "Fra baby til gammel: Et menneskeliv",
+    "instruction": "Skriv 1 til 6, fra yngst til eldst. Sett ring rundt den som er like gammel som deg.",
+    "printTitle": "Fra baby til gammel: Et menneskeliv"
+  },
+  "K-528": {
+    "title": "17. mai: Vi går i barnetog",
+    "instruction": "Se på barnetoget. Tell, og fargelegg like mange ringer.",
+    "printTitle": "17. mai: Vi går i barnetog"
+  },
+  "K-559": {
+    "title": "Skole og SFO: Hva gjør vi hvor?",
+    "instruction": "I skoletimen, på SFO eller begge steder? Fargelegg riktig ring.",
+    "printTitle": "Skole og SFO: Hva gjør vi hvor?"
+  },
+  "K-589": {
+    "title": "Jeg gleder meg, og jeg lurer på",
+    "instruction": "Hva gleder du deg til? Hva lurer du på? Fargelegg ringene. Tegn noe du lurer på.",
+    "printTitle": "Jeg gleder meg, og jeg lurer på"
+  },
+  "K-590": {
+    "title": "Takk for barnehagetida: minnearket mitt",
+    "instruction": "Tre minner: Lytt, og tegn i hver ramme. Bildet i hjørnet hjelper deg.",
+    "printTitle": "Takk for barnehagetida: minnearket mitt"
   }
 }

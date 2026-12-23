@@ -17,6 +17,8 @@ const nb = (s) => K2.ty(s).replace(new RegExp(`(\\d) (?=(?:${UN})(?![a-zé]))`, 
 /* words on the labels of drawings that came with a Swedish page */
 const LABEL = [['>OLJA<', '>OLIE<'], ['>FÄRG<', '>VERF<'], ['>STOPP<', '>STOP<']];
 const typo = (html) => K2.typo(LABEL.reduce((t, [a, b]) => t.split(a).join(b), html)).replace(/>([^<>]+)</g, (m, t) => '>' + nb(t) + '<');
+/** the typography of a page, its <style> left alone: inside it 'Nunito' became ’Nunito’ and the page printed Arial (2026-12-23, qa/page-fonts.js) */
+const body = (h) => h.split(/(<style[\s\S]*?<\/style>)/).map((x, i) => (i % 2 ? x : typo(x))).join('');
 const schoon = (k) => k && k.replace(/(?<!Chr)\.(?=, | · )/g, '').replace(/([?!]), /g, '$1 · ').replace(/(?<!Chr)\.$/, '');
 
 /* ---------------------------------------------------------------- figures */
@@ -141,7 +143,7 @@ function ext(id, lv, c0) {
 const prep = (p) => ({ ...p, lv: (lv, c) => { const r = p.lv(lv, ext(p.id, lv, c)); return Array.isArray(r) ? r.filter(Boolean) : { ...r, parts: r.parts.filter(Boolean) }; } });
 function buildPage(p, difficulty, ctx) {
   const r = K2.buildPage(prep(p), difficulty, ctx), fix = (x) => ({ ...x, title: nb(x.title), bodyHtml: typo(x.bodyHtml || '').replace(/v\.Chr: /g, 'v.Chr.: ') });
-  return { ...r, meta: { ...r.meta, nl2: undefined, nl3: true }, bodyHtml: typo(r.bodyHtml), extraPages: (r.extraPages || []).map(fix) };
+  return { ...r, meta: { ...r.meta, nl2: undefined, nl3: true }, bodyHtml: body(r.bodyHtml), extraPages: (r.extraPages || []).map(fix) };
 }
 /** a title breaks after its colon or question mark when both halves fit on one line */
 function brk(t0) { const t = nb(t0), m = t.match(/^(.*?[:?!]) (.+)$/); if (!m || m[1].length > 28 || m[2].length > 28) return nb(K2.brk(t)); return m[1].replace(/ /g, NB) + ' ' + m[2].replace(/ /g, NB); }

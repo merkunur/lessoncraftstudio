@@ -28,6 +28,10 @@ const units = JSON.parse(fs.readFileSync(path.join(U, 'units.' + loc + '.json'),
 const uiAll = JSON.parse(fs.readFileSync(path.join(U, 'ui.' + loc + '.json'), 'utf8'));
 // a preschool theme takes the texts written for preschool where the language has them (`<key>_P`: Swedish förskola)
 let ui = uiAll;
+// (2026-12-23) a framework whose word the label or the code says already is not named again (as standardName in frontend/lib/units.ts):
+// "kerndoel 10", never "Kerndoelen kerndoel 10"; "Au programme Oral › Dire", never "Programmes Oral › Dire"
+const SAID_ALREADY = new Set(['Kerndoelen', 'Programmes']);
+const standardName = (framework, code) => [SAID_ALREADY.has(framework) ? null : framework, code].filter(Boolean).join(' ');
 const textsFor = (unit) => { ui = unit.subject === 'theme' ? { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_P$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) } : gradeTexts(unit.grade); };
 // (no-units-k) a text of the barnehage (key_K) stands over the general one in the guides of that grade
 const gradeTexts = (g) => (String(g) !== 'K' ? uiAll : { ...uiAll, ...Object.fromEntries(Object.entries(uiAll).filter(([k]) => /_K$/.test(k)).map(([k, v]) => [k.slice(0, -2), v])) });
@@ -93,7 +97,7 @@ function html(unit) {
   const subject = ui['subject_' + unit.subject + '_' + unit.grade] || ui['subject_' + unit.subject] || unit.subject;
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
   // (a framework without codes, such as the German Bildungsstandards, is named by the heading the objective stands under)
-  const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches' || (ui.guideColStandards && s.rel === 'extends')).map((s) => (s.code ? (/^kerndoel /.test(s.code) ? s.code : [s.framework, s.code].join(' ')) : (s.title || s.framework))).filter(Boolean))];
+  const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches' || (ui.guideColStandards && s.rel === 'extends')).map((s) => (s.code ? standardName(s.framework, s.code) : (s.title || s.framework))).filter(Boolean))];
   // a PRESCHOOL THEME week (Stage D-4): its four daily blocks by strand, with each block's line of the observation checklist
   const theme = unit.subject === 'theme';
   const glance = theme
@@ -106,7 +110,7 @@ function html(unit) {
   const cover = '<section class="page cover"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ...(unit.subject === 'theme' ? [ui.unitWord] : [subject, ui.unitWord])].join(' · ')) + '</p><h1>' + esc(unit.title) + '</h1><p class="kind">' + esc(ui.guideTitle) + '</p>'
     + '<p class="facts">' + esc(fill(ui.factLessons, { n: counted })) + (extra && ui.factExtra ? ' · ' + esc(fill(ui.factExtra, { n: extra })) : '') + ' · ' + esc(unit.weeks === 1 ? ui.factWeek : fill(ui.factWeeks, { n: unit.weeks })) + '</p>'
     + (unitEnd ? '<p class="facts">' + esc(unitEnd) + '</p>' : '') + (unit.remark ? '<p class="facts"><b>' + esc(unit.remark) + '</b></p>' : '')
-    + '<h2>' + esc(ui.guideGlance) + '</h2><table class="glance"><thead><tr><th></th><th>' + esc(ui.guideColLesson) + '</th><th>' + esc(ui.guideColPages) + '</th><th>' + esc(theme ? ui.noteCheck : ui.guideColStandards || ui.standardTeaches) + '</th></tr></thead><tbody>' + glance + '</tbody></table>'
+    + '<h2>' + esc(ui.guideGlance) + '</h2><table class="glance"><thead><tr><th></th><th>' + esc(ui.guideColLesson) + '</th><th>' + esc(ui.guideColPages) + '</th><th>' + esc(theme ? ui.noteCheck : ui.guideColStandards || ui.planColStandards || ui.standardTeaches) + '</th></tr></thead><tbody>' + glance + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + unit.slug) + '</p></section>';
   const lessons = unit.lessons.map((l) => {
     const need = [];
@@ -118,7 +122,7 @@ function html(unit) {
     if (l.maker) need.push('<li><b>' + esc(ui.slotMaker) + COLON + '</b> ' + esc(fill(ui.slotMakerText, { name: l.maker.name })) + '</li>');
     const pics = l.paper.map((p) => '<figure><img src="' + thumb(p.core) + '" alt=""><figcaption>' + esc(p.title) + '</figcaption></figure>').join('');
     const rel = { teaches: ui.standardTeaches, reviews: ui.standardReviews, ahead: ui.standardAhead, prepares: ui.standardPrepares, extends: ui.standardExtends };
-    const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc(/^kerndoel /.test(s.code || '') ? s.code : [s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) + (s.goal ? ': ' + esc(s.goal) : '') : '') + '</span>').join('');
+    const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i>' + (standardName(s.framework, s.code) ? ' <b>' + esc(standardName(s.framework, s.code)) + '</b>' : '') + (s.title ? ' ' + esc(s.title) + (s.goal ? ': ' + esc(s.goal) : '') : '') + '</span>').join('');
     const days = (ui.weekdays || '').split('|');
     // (a preschool theme block's five day lines stand on the week-at-a-glance grid, weekGrids below, not on its sheet)
     const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (place(l) ? ' · ' + place(l) : l.days && ui.lessonDays ? ' · ' + (l.days === 1 && ui.lessonDay1 ? ui.lessonDay1 : fill(ui.lessonDays, { n: l.days })) : '');

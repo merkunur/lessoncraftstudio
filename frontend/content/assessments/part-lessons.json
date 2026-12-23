@@ -1,0 +1,8 @@
+{
+ "$comment": "The writing, speaking or observation part of a unit check belongs to the lesson that hands out its worksheet type. Here stand only the parts whose lesson is another one or more than one: unit -> lessons. Read by scripts/assessments/lib/part-lesson.js (teacher pages) and frontend/lib/assessments.ts (the page of the unit).",
+ "nl": {
+  "nlk-taal-woorden-sorteren": [2],
+  "nl1-taal-start": [1, 2],
+  "nl2-taal-verbonden-schrift": [5, 6]
+ }
+}

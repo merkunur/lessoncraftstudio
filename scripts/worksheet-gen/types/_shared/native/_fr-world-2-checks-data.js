@@ -159,7 +159,7 @@ add('G2-069',
   Q('L\'eau pèse 200 g. Elle gèle. Combien pèse la glace ?', '200 g | 220 g | 180 g'),
   Q('Pourquoi une bouteille pleine se fend-elle au congélateur ?', 'la glace prend plus de place | la glace est plus lourde | le froid coupe le verre', '@bouteillefendue'),
   Q('Quel objet sert à comparer deux masses ?', 'une balance | une règle | un thermomètre'),
-  V(true, 'Quand l\'eau gèle, sa masse ne change pas.'), V(false, 'La glace prend moins de place que l\'eau.'), V(true, 'On laisse de la place dans le flacon avant de le mettre à geler.'), V(false, 'La glace est plus lourde que l\'eau qu\'on a versée.'));
+  V(true, 'Quand l\'eau gèle, sa masse ne change pas.'), V(false, 'La glace prend moins de place que l\'eau.'), V(true, 'Il faut laisser de la place dans le flacon avant de le mettre à geler.'), V(false, 'La glace est plus lourde que l\'eau qu\'on a versée.'));
 add('G2-597',
   Q('Peut-on revenir en arrière ? Lequel, oui ?', 'le beurre fondu | l\'œuf cuit | le papier brûlé'),
   Q('Lequel ne peut pas redevenir comme avant ?', 'le pain grillé | l\'eau gelée | le chocolat fondu'),
@@ -203,7 +203,7 @@ add('G3-724',
   Q('Le fil de la lampe est abîmé. Que fais-tu ?', 'je préviens un adulte | je mets du ruban | je tire dessus', '@filabime'),
   Q('Quel numéro appelle-t-on pour un accident grave ?', 'le 15 ou le 112 | le 3018 | le 119'),
   Q('Quel geste est sans danger ?', 'allumer avec les mains sèches | allumer avec les mains mouillées | tirer sur le fil'),
-  V(true, 'On n\'utilise pas de sèche-cheveux près de la baignoire.'), V(false, 'On peut mettre une clé dans une prise si on fait vite.'), V(true, 'L\'adulte coupe le courant avant de changer l\'ampoule.'), V(false, 'On touche tout de suite une personne électrisée pour l\'aider.'));
+  V(true, 'On n\'utilise pas de sèche-cheveux près de la baignoire.'), V(false, 'On peut mettre une clé dans une prise si on fait vite.'), V(true, 'L\'adulte coupe le courant avant de changer l\'ampoule.'), V(false, 'On tire par le bras une personne électrisée pour l\'aider.'));
 
 /* 7 les objets et le robot (semaines 21 à 23) */
 add('G2-077',
@@ -223,7 +223,7 @@ add('G2-699',
   Q('Ton camarade veut les ciseaux. Comment les donnes-tu ?', 'fermés, les anneaux vers lui | ouverts, les pointes vers lui | en les lançant'),
   Q('Que met-on avant de scier ?', 'des lunettes | une écharpe | un casque de vélo'),
   Q('Le manche du marteau bouge. Que fais-tu ?', 'je préviens l\'adulte | je tape doucement | je le jette'),
-  V(true, 'Le bois est bien fixé avant qu\'on le scie.'), V(false, 'On peut courir avec un tournevis dans la poche.'), V(true, 'L\'outil retourne à sa place après le travail.'), V(false, 'On passe le doigt sur les dents de la scie pour voir si elle coupe.'));
+  V(true, 'Il faut bien fixer le bois avant de le scier.'), V(false, 'On peut courir avec un tournevis dans la poche.'), V(true, 'L\'outil retourne à sa place après le travail.'), V(false, 'On passe le doigt sur les dents de la scie pour voir si elle coupe.'));
 add('G2-702',
   Q('Que lit-on avant de commencer un montage ?', 'la liste du matériel | la dernière étape | rien'),
   Q('La bande du poisson tombe. Quelle pièce manque ?', 'l\'attache parisienne | la colle du poisson | le feutre'),
@@ -296,7 +296,7 @@ add('G2-068',
   Q('La graine s\'accroche au poil du chien. Que lui donne le chien ?', 'un transport | de la nourriture | un abri'),
   Q('L\'écureuil oublie des glands. Que peut-il arriver ?', 'un chêne pousse | le chêne perd ses feuilles | un champignon pousse'),
   V(true, 'Un seul arbre peut aider beaucoup d\'animaux.'), V(false, 'Les animaux n\'ont jamais besoin des plantes.'), V(true, 'Si l\'on coupe la haie, des oiseaux perdent leur abri.'), V(false, 'Le hibou et le mulot sont des amis qui jouent ensemble.'));
-T['G2-068'][7] = V(false, 'Le mulot n\'a rien à craindre du hibou.');
+T['G2-068'][7] = V(false, 'Le mulot chasse le hibou.');
 add('G2-601',
   Q('Que transporte l\'abeille d\'une fleur à l\'autre ?', 'du pollen | des graines | de l\'eau', '@abe3'),
   Q('Que boit l\'abeille dans la fleur ?', 'du nectar | du miel | du lait', '@abe1'),
@@ -337,7 +337,7 @@ add('G2-800',
   Q('À quoi sert un vaccin ?', 'à préparer le corps à se défendre | à soigner une dent | à dormir'),
   Q('Où le médecin note-t-il les vaccins ?', 'dans le carnet de santé | dans le cahier de textes | sur la main'),
   V(true, 'Il y a des vaccins obligatoires pour les enfants.'), V(false, 'On voit les microbes à l\'œil nu.'), V(true, 'Certains microbes sont utiles.'), V(false, 'Se laver les mains tue tous les microbes du monde.'));
-T['G2-800'][7] = V(false, 'L\'eau seule nettoie aussi bien que le savon.');
+T['G2-800'][7] = V(false, 'Se rincer les mains à l\'eau remplace le savon.');
 add('G2-612',
   Q('Il fait 37 °C. À quel moment sort-on jouer ?', 'tôt le matin | à midi | à trois heures de l\'après-midi'),
   Q('C\'est la canicule. Quand bois-tu ?', 'souvent, même sans soif | seulement le soir | une fois par jour'),

@@ -2007,7 +2007,7 @@
       "instruction": "Dis le nom de chaque image et colorie une case pour dire où tu entends le son : au début, au milieu ou à la fin."
     },
     "text": {
-      "title": "Le son ou dans des phrases : entoure et compte",
+      "title": "Les lettres « ou » dans des phrases : entoure et compte",
       "instruction": "Lis les phrases, entoure chaque « ou » et écris dans la case combien tu en as trouvé dans chaque phrase."
     }
   }

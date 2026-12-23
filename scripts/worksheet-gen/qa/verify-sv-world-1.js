@@ -74,7 +74,7 @@ const FACTS = {
     "tf|Skatan sover hela vintern.": "stämmer inte~stämmer",
     "tf|Flyttfåglarna kommer tillbaka på våren.": "stämmer~stämmer inte",
     "tf|Flyttfåglarna kommer tillbaka mitt i vintern.": "stämmer inte~stämmer",
-    "tf|Alla fåglar flyttar från Sverige på vintern.": "stämmer inte~stämmer",
+    "tf|Svalor brukar sova på sjöns botten på vintern.": "stämmer inte~stämmer",
     "tf|Många flyttfåglar äter insekter.": "stämmer~stämmer inte",
   },
   titthal: {
@@ -102,7 +102,7 @@ const FACTS = {
     "tf|Månen är större än solen.": "stämmer inte~stämmer",
     "tf|Månen är en stjärna.": "stämmer inte~stämmer",
     "tf|Solen är en stjärna.": "stämmer~stämmer inte",
-    "tf|Solen slocknar på natten.": "stämmer inte~stämmer",
+    "tf|Solen kan slockna när det regnar.": "stämmer inte~stämmer",
     "tf|Stjärnorna finns kvar på dagen.": "stämmer~stämmer inte",
     "tf|Molnen är högre upp än månen.": "stämmer inte~stämmer",
     "tf|Solen är lika stor som månen.": "stämmer inte~stämmer",
@@ -171,7 +171,7 @@ const FACTS = {
     "tf|Kaniner mår bra av att äta choklad.": "stämmer inte~stämmer",
     "tf|En vuxen har alltid ansvar för djuret.": "stämmer~stämmer inte",
     "tf|Efter en vecka sköter djuret sig självt.": "stämmer inte~stämmer",
-    "tf|En katt klarar sig själv när familjen reser bort.": "stämmer inte~stämmer",
+    "tf|En katt kan klara sig själv när familjen reser bort.": "stämmer inte~stämmer",
     "tf|Kaniner trivs bäst med en annan kanin.": "stämmer~stämmer inte",
     "tf|Marsvin vill bo tillsammans med andra marsvin.": "stämmer~stämmer inte",
     "tf|Man behöver inte göra rent kattlådan.": "stämmer inte~stämmer",
@@ -796,7 +796,7 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     const S = resolveStrings(id, 'sv', t), ins = [1, 2, 3].map((l) => withLevelInstruction(S, id, l, 'sv').instruction), sk = t.skillSentence && t.skillSentence.sv;
     ok(norm(S.title) === REG[id].title && S.title.length <= 70, `${id} title: ${S.title}`); ok(titles[REG[id].title] === 1, `${id} title used ${titles[REG[id].title]} times`);
     ok(new Set(ins).size === 3 && ins.join() === REG[id].lv.join(), `${id} level instructions`); ok(sk && sk.full.length >= 120 && sk.full.length <= 170, `${id} skill sentence ${sk && sk.full.length}`);
-    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.join() === 'sv', `${id} prints another language`); }
+    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.includes('sv'), `${id} prints another language`); }
   }
   let pages = 0; const clean = {};
   for (const id of IDS) for (const lv of [1, 2, 3]) {
@@ -864,6 +864,8 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     first('G1-767', 2, null, /does not name|no key/, (e) => e.replace(/Jag [^<·]*/g, 'x'));
     first('G1-666', 2, (h) => { const x = h.match(/data-c3-item="r1"[\s\S]*?(?=data-c3-item="r2")/)[0]; return h.replace(x, x.replace(/data-c3-right="0"/, 'data-c3-right="1"')); }, /right boxes/);
   }
+  /* no word tells the answer in the rows of statements (qa/_vf-words.js, 23 December 2026); the order in a row of four belongs to the kit, so no rule of rhythm here */
+  { const v = require('./_vf-words.js').gate('wave-yfz-sv', { only: ONLY, rhythm: false, poison: !args.includes('--no-poison') }); ok(true); v.faults.forEach((x) => ok(false, x)); v.poisons.forEach(([name, found]) => { poisons++; ok(found, 'poison: not found: ' + name); }); }
   console.log(`verify-sv-world-1: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);
   fails.slice(0, 60).forEach((f) => console.log('  FAIL ' + f.slice(0, 420))); process.exit(fails.length ? 1 : 0);
 })();

@@ -12081,6 +12081,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the welfare of farm animals and pets",
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12248,6 +12252,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for following energy through a chain",
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -12326,6 +12334,10 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for harvesting from nature so that enough is left",
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -12961,6 +12973,17 @@
   "K:sami-national-day": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:goods-and-services": {
    "rows": [
@@ -13933,6 +13956,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the right of public access to nature, which belongs to the law of the Nordic countries",
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14081,6 +14108,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14171,6 +14202,10 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the trades and resources of a country",
    "by": "authored"
   },
   "3:first-humans": {
@@ -14289,6 +14324,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14341,6 +14380,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:being-left-out": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what it is like to be left out and how to include somebody",
+   "by": "authored"
+  },
   "3:nonprofits-civic-groups": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14385,6 +14428,10 @@
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
   },
+  "3:human-dignity": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for human dignity, respect and tolerance",
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -14402,6 +14449,14 @@
   },
   "3:festivals-religions": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:humanism": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for humanism as a view of life",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the holy buildings, books and leaders of the religions",
    "by": "authored"
   },
   "3:good-samaritan": {
@@ -14423,8 +14478,16 @@
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the story of the Buddha",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for how religions and views of life welcome a new child",
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -14433,6 +14496,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for art and patterns of the religions",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -15479,6 +15546,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the outer defence of the body",
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15501,6 +15572,10 @@
   },
   "3:regional-food": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for meals and table customs in different countries",
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -15609,6 +15684,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for how a baby comes to be",
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15667,6 +15746,10 @@
   },
   "3:love-and-relationships": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the kinds of relationships between people",
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what is alike and what differs between people",
    "by": "authored"
   },
   "3:support-and-acceptance": {

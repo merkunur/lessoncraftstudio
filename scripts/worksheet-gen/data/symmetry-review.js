@@ -15,6 +15,9 @@
  * wings, legs, stem, leaves, crown) land on each other. Soft shading and texture do not count; a part that is off the
  * line or on one side only does (the animals bat's nose and mouth, the persimmon's leaves, the pomegranate's leaning
  * crown, the sheep's turned body — all four left the list that day).
+ * 2026-12-23 (no-defects): the pair of flip-flops, the cymbals and the keyboard mirror and were keyed "not" (two right answers on a row); the pan
+ * with its handle, the glass with the orange slice, the honey dipper, the spoon in the porridge, the carton with its straw, the bookshelf, the
+ * hair slide and the present drawn from its corner were keyed "same on both sides" and are not.
  * borrow: "folder/noun" — a picture from another colour folder that its own folder keys symmetric and that is the same
  * kind of thing as this theme (a butterfly is an animal). Used when a theme's own folder has too few: the animals folder
  * has none whose parts mirror.
@@ -35,24 +38,24 @@ module.exports = {
     asym: ['bed', 'broom', 'chair', 'comb', 'desk', 'dustpan', 'faucet', 'hammer', 'grill', 'hose', 'knife', 'mop', 'pan', 'pen', 'pencil', 'spoon', 'toilet', 'toothpaste'],
   },
   'At the Supermarket': {
-    sym: ['bagel', 'blueberry', 'jam', 'juice', 'milk', 'muffin', 'orange', 'pasta', 'sauce', 'salt', 'water'],
+    sym: ['bagel', 'blueberry', 'jam', 'milk', 'muffin', 'orange', 'pasta', 'sauce', 'salt', 'water'],
     asym: ['bacon', 'banana', 'carrot', 'corn', 'cucumber', 'fish', 'grapes', 'melon', 'peas', 'pie', 'sausage', 'toothbrush'],
   },
   'kitchen tools': {
-    sym: ['bottle', 'bowl', 'colander', 'jar', 'pan', 'plate', 'pot'],
+    sym: ['bottle', 'bowl', 'colander', 'jar', 'plate', 'pot'],
     asym: ['jug', 'knife', 'ladle', 'pitcher', 'saucepan', 'spatula', 'tongs', 'whisk'],
   },
   classroom: {
-    sym: ['shelf', 'whiteboard'],
+    sym: ['crayon', 'whiteboard'],
     asym: ['chair', 'marker', 'pencil', 'ruler', 'tape'],
   },
   christmas: {
-    sym: ['angel', 'gingerbread', 'nutcracker', 'present', 'star'],
+    sym: ['angel', 'gingerbread', 'nutcracker', 'bell', 'star'],
     asym: ['lights', 'mistletoe', 'reindeer', 'rudolph', 'santa', 'stocking'],
   },
   clothing: {
     sym: ['beanie', 'blouse', 'dress', 'jeans', 'pants', 'shorts', 'underpants', 'vest', 'coat'],
-    asym: ['boots', 'cap', 'flip-flops', 'mitten', 'shoe'],
+    asym: ['boots', 'cap', 'scarf', 'mitten', 'shoe'],
   },
   easter: {
     sym: ['butterfly', 'egg', 'ribbon'],
@@ -63,7 +66,7 @@ module.exports = {
     asym: ['baguette', 'cheesecake', 'croissant', 'eclair'],
   },
   breakfast: {
-    sym: ['bagel', 'cereal', 'honey', 'juice', 'muffin', 'pancake', 'porridge', 'toast'],
+    sym: ['bagel', 'cereal', 'muffin', 'pancake', 'toast'],
     asym: ['bacon', 'cheese', 'croissant', 'smoothie'],
   },
   summer: {
@@ -71,7 +74,7 @@ module.exports = {
     asym: ['cap', 'dolphin', 'lemonade', 'starfish'],
   },
   accessories: {
-    sym: ['badge', 'barrette', 'apron', 'headband', 'medal', 'sunglasses', 'suspenders', 'tiara'],
+    sym: ['badge', 'apron', 'headband', 'medal', 'sunglasses', 'suspenders', 'tiara'],
     asym: ['bracelet', 'sock', 'whistle'],
   },
   'forest creatures': {
@@ -84,7 +87,7 @@ module.exports = {
   },
   music: {
     sym: ['drum', 'stage', 'violin'],
-    asym: ['cymbals', 'flute', 'guitar', 'keyboard', 'harp', 'singer', 'saxophone', 'trumpet', 'trombone', 'xylophone'],
+    asym: ['flute', 'guitar', 'harp', 'singer', 'saxophone', 'trumpet', 'trombone', 'xylophone'],
   },
   toys: {
     sym: ['shovel'],

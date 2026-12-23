@@ -21,25 +21,25 @@ add('G1-761',
   P('Wat drinkt een konijn?', '1:eau=(water) | breakfast/juice=(sap) | w:mjolk=(melk)'),
   P('Het konijn is ziek. Wie kan helpen?', 'occupations/veterinarian=(de dierenarts) | occupations/baker=(de bakker) | occupations/teacher=(de juf)'),
   P('Waarin woont een goudvis?', 'su/poisson-aquarium=(het aquarium) | w:bur=(het hok) | w:kattlada=(de kattenbak)'),
-  V(true, 'Een huisdier heeft ook in de vakantie eten nodig.'), V(false, 'Een konijn woont het liefst alleen.'), V(true, 'Ik was mijn handen als ik een dier heb geaaid.'), V(false, 'Een cavia kan een dag zonder water.'));
+  V(true, 'Een huisdier moet ook in de vakantie eten krijgen.'), V(false, 'Een konijn woont graag in zijn eentje.'), V(true, 'Ik was mijn handen als ik een dier heb geaaid.'), V(false, 'Een cavia kan een dag zonder water.'));
 add('G1-768',
   P('Welke hond is blij?', 'su/hund-freut-sich=(hij kwispelt) | su/hund-knurrt=(hij gromt) | su/hund-hat-angst=(hij kruipt weg)'),
   P('Welke kat heeft het naar haar zin?', 'su/katze-schnurrt=(zij spint) | su/katze-faucht=(zij blaast) | su/katze-hat-angst=(zij is bang)'),
   P('Welke hond is bang?', 'su/hund-hat-angst=(hij kruipt weg) | su/hund-freut-sich=(hij kwispelt) | su/hund-knurrt=(hij gromt)'),
   P('Welke kat zegt: kom niet dichterbij?', 'su/katze-faucht=(zij blaast) | su/katze-schnurrt=(zij spint)'),
-  V(false, 'Een hond die kwispelt, mag je altijd aaien.'), V(true, 'Ik vraag eerst aan de baas of ik de hond mag aaien.'), V(false, 'Een hond die gromt, wil spelen.'), V(true, 'Als een hond eet, laat je hem met rust.'));
+  V(false, 'Een hond die kwispelt, mag je altijd aaien.'), V(true, 'Ik moet eerst aan de baas vragen of ik de hond mag aaien.'), V(false, 'Een hond die gromt, wil spelen.'), V(true, 'Als een hond eet, laat je hem met rust.'));
 add('G1-201',
   P('Welk dier is een vogel?', 'birds 2/seagull=(de meeuw) | animals/bat=(de vleermuis) | insects and bugs/butterfly=(de vlinder)'),
   P('Welk dier heeft schubben?', 'reptiles and Amphibians/iguana=(de leguaan) | forest creatures/fox=(de vos) | birds 2/owl=(de uil)'),
   P('Welk dier heeft veren?', 'birds 2/penguin=(de pinguïn) | animals/bat=(de vleermuis) | ocean life/fish=(de vis)'),
   P('Welk dier heeft een vacht?', 'forest creatures/fox=(de vos) | birds 2/duck=(de eend) | reptiles and Amphibians/gecko=(de gekko)'),
-  V(true, 'Alle vogels hebben veren.'), V(false, 'Alle dieren die vliegen, zijn vogels.'), V(false, 'Een schildpad heeft een vacht.'), V(true, 'Een zoogdier drinkt melk als het jong is.'));
+  V(true, 'Alle vogels hebben veren.'), V(false, 'Alle dieren die vliegen, zijn vogels.'), V(false, 'Een schildpad heeft een vacht.'), V(true, 'Alle zoogdieren drinken melk als ze jong zijn.'));
 add('G1-202',
   P('Welk dier leeft in het water?', 'ocean life/octopus=(de octopus) | animals/rabbit=(het konijn) | farm animals/horse=(het paard)'),
   P('Welk dier leeft op het land?', 'zoo animals/elephant=(de olifant) | ocean life/jellyfish=(de kwal) | ocean life/shark=(de haai)'),
   P('Welk dier woont in het bos?', 'su/ekorre=(de eekhoorn) | ocean life/crab=(de krab) | zoo animals/lion=(de leeuw)'),
   P('Welk dier kan in het water en op het land leven?', 'forest creatures/frog=(de kikker) | ocean life/shark=(de haai) | su/ekorre=(de eekhoorn)'),
-  V(true, 'Een dier woont waar het eten kan vinden.'), V(false, 'Een eend kan alleen op het water leven.'), V(true, 'Een vis kan niet lang buiten het water.'), V(false, 'Een regenworm woont in een nest in de boom.'));
+  V(true, 'Een dier woont waar het eten kan vinden.'), V(false, 'Een eend kan niet op het land lopen.'), V(true, 'Een vis kan niet lang buiten het water.'), V(false, 'Een regenworm woont in een nest in de boom.'));
 add('G1-206',
   P('Welk dier is een planteneter?', 'farm animals/cow=(de koe) | zoo animals/lion=(de leeuw) | ocean life/shark=(de haai)'),
   P('Welk dier eet vlees?', 'zoo animals/tiger=(de tijger) | zoo animals/giraffe=(de giraf) | farm animals/horse=(het paard)'),
@@ -65,18 +65,18 @@ add('G1-764',
   P('Welk blad lijkt op een hand met vingers?', 'su/kastanienblatt=(het blad van de kastanjeboom) | su/lindenblatt=(het blad van de linde) | su/buchenblatt=(het blad van de beuk)'),
   P('Omcirkel het beukennootje.', 'su/buchecker=(het beukennootje) | 1:gland=(de eikel) | su/kastanie=(de kastanje)'),
   P('Welk blad heeft de vorm van een hart?', 'su/lindenblatt=(het blad van de linde) | su/eichenblatt=(het blad van de eik) | 1:feuilleErable=(het blad van de esdoorn)'),
-  V(false, 'De kastanjes uit het park kun je altijd eten.'), V(true, 'Uit een eikel kan een nieuwe eik groeien.'), V(true, 'Aan het blad kun je een boom herkennen.'), V(false, 'Aan een eik groeien kastanjes.'));
+  V(false, 'Kastanjes van de paardenkastanje kun je eten.'), V(true, 'Uit een eikel kan een nieuwe eik groeien.'), V(true, 'Aan het blad kun je een boom herkennen.'), V(false, 'Aan een eik groeien kastanjes.'));
 add('G1-951',
   P('Welke naalden staan met twee bij elkaar?', '!naaldden=(de den) | !naaldspar=(de spar) | !naaldlariks=(de lariks)'),
   P('Welke naalden staan in een bosje?', '!naaldlariks=(de lariks) | !naaldden=(de den) | !naaldspar=(de spar)'),
   P('Wat groeit er aan een den?', 'w:tallkotte=(een dennenappel) | su/kastanie=(een kastanje) | breakfast/apple=(een appel)'),
   P('Wat komt van een loofboom?', 'su/eichenblatt=(het blad) | su/fichtenzweig=(het takje van de spar) | su/tallkvist=(het takje van de den)'),
-  V(true, 'De spar blijft in de winter groen.'), V(false, 'Een dennenappel is fruit.'), V(true, 'De lariks verliest in de herfst zijn naalden.'), V(false, 'Alle bomen zijn in de winter kaal.'));
+  V(true, 'De spar blijft in de winter groen.'), V(false, 'Een dennenappel is fruit.'), V(true, 'De lariks verliest in de herfst zijn naalden.'), V(false, 'Een eik houdt in de winter zijn groene bladeren.'));
 add('G1-769',
   P('Je ziet een paddenstoel in het bos. Wat mag je doen?', 'o:lupp=(met een loep kijken) | !proeven=(een hapje nemen) | !trappen=(hem omtrappen)'),
   P('Je wilt de paddenstoel onthouden. Wat doe je?', 'classroom/pencil=(hem tekenen) | w:kasse=(een tas vol plukken) | !proeven=(een hapje nemen)'),
   P('Een klein kind wil een paddenstoel pakken. Wat is slim?', 'P:svampvisa=(een volwassene erbij halen) | !proeven=(zelf proeven) | !trappen=(hem omtrappen)'),
-  V(false, 'Als een slak van een paddenstoel eet, kan ik hem ook eten.'), V(true, 'Paddenstoelen helpen om dode bladeren op te ruimen.'), V(false, 'Aan de kleur zie je of een paddenstoel giftig is.'), V(true, 'Onder de grond zit nog een deel van de paddenstoel dat je niet ziet.'));
+  V(false, 'Als een slak van een paddenstoel eet, kan ik hem ook eten.'), V(true, 'Paddenstoelen helpen om dode bladeren op te ruimen.'), V(false, 'Aan de kleur zie je of een paddenstoel giftig is.'), V(true, 'Van een paddenstoel zie je niet alles: er zit ook een deel onder de grond.'));
 add('G1-763',
   P('Wat oogsten we in de herfst?', 'vegetables/pumpkin=(de pompoen) | fruits/strawberry=(de aardbei) | su/spargel=(de asperge)'),
   P('Wat is in juni rijp?', 'fruits/strawberry=(de aardbei) | vegetables/pumpkin=(de pompoen) | su/gruenkohl=(de boerenkool)'),
@@ -96,7 +96,7 @@ add('G1-629',
   P('Wat geeft zelf licht?', 'o:sol=(de zon) | furniture/mirror=(de spiegel) | o:lupp=(de loep)'),
   P('Wat helpt je om in het donker iets te zien?', 'camping/flashlight=(de zaklamp) | o:lupp=(de loep) | summer/sunglasses=(de zonnebril)'),
   P('Wat geeft zelf geen licht?', 'furniture/mirror=(de spiegel) | 6:bougie=(de kaars) | camping/flashlight=(de zaklamp)'),
-  V(true, 'Zonder licht kun je niets zien.'), V(false, 'Een kat ziet ook iets als er helemaal geen licht is.'), V(true, 'Overdag krijgen we licht van de zon.'), V(false, 'In een dichte doos zie je na lang wachten toch iets.'));
+  V(true, 'Zonder licht kun je niets zien.'), V(false, 'Een kat kan ook zien zonder licht.'), V(true, 'Overdag krijgen we licht van de zon.'), V(false, 'In een dichte doos zie je na lang wachten toch iets.'));
 add('G1-630',
   P('Waar gaat het licht goed doorheen?', '1:verre=(een leeg glas) | 6:cartonplat=(karton) | 6:planchette=(een plankje)'),
   P('Wat houdt het licht helemaal tegen?', '6:brique1=(een baksteen) | 6:vitre=(een raam) | 1:verre=(een leeg glas)'),
@@ -157,19 +157,19 @@ add('G1-362',
   P('Welk teken hoort bij onweer?', 'weather/thunderstorm=(onweer) | weather/snowflake=(sneeuw) | weather/sunny=(zon)'),
   P('Wat kan er vallen als het vriest?', 'weather/snowflake=(sneeuw) | weather/rainbow=(een regenboog) | weather/sunny=(zon)'),
   P('De hele dag is de lucht grijs. Welk teken past?', 'weather/cloudy=(bewolkt) | weather/sunny=(zon) | weather/rainbow=(een regenboog)'),
-  V(false, 'Als de zon schijnt, is het altijd warm.'), V(true, 'Het weerbericht vertelt wat voor weer we kunnen verwachten.'), V(true, 'Een regenboog zie je als het regent en de zon schijnt.'), V(false, 'Het weerbericht klopt altijd precies.'));
+  V(false, 'In de winter schijnt de zon niet.'), V(true, 'Het weerbericht vertelt wat voor weer we kunnen verwachten.'), V(true, 'Een regenboog zie je als het regent en de zon schijnt.'), V(false, 'Het weerbericht klopt altijd precies.'));
 add('G1-772',
   P('Wie liep hier door de sneeuw?', 'su/amsel=(de merel) | animals/cat=(de kat) | su/radjur=(de ree)', '4:trmerle'),
   P('Wie heeft dit spoor gemaakt?', 'animals/cat=(de kat) | su/radjur=(de ree) | su/amsel=(de merel)', '4:trchat'),
   P('Van welk dier is dit spoor?', 'su/radjur=(de ree) | su/amsel=(de merel) | animals/cat=(de kat)', '4:trchevreuil'),
   P('Welk dier sprong hier?', 'su/hare=(de haas) | su/amsel=(de merel) | animals/cat=(de kat)', '4:trlievre'),
-  V(true, 'In sneeuw en modder zie je sporen goed.'), V(false, 'In het spoor van een kat zie je altijd de nagels.'), V(true, 'Aan een spoor zie je welke kant een dier op ging.'), V(false, 'Een vogel laat ronde kussentjes achter in de sneeuw.'));
+  V(true, 'In sneeuw en modder zie je sporen goed.'), V(false, 'In het spoor van een kat zie je de nagels.'), V(true, 'Aan een spoor zie je welke kant een dier op ging.'), V(false, 'Een vogel laat ronde kussentjes achter in de sneeuw.'));
 add('G1-952',
   P('Welke vogel zie je hier de hele winter?', 'su/meise=(de pimpelmees) | w:tornseglare=(de gierzwaluw) | su/kuckuck=(de koekoek)'),
   P('Welke vogel vertrekt voor de winter?', 'P:svala=(de boerenzwaluw) | !huismus=(de huismus) | P:skata=(de ekster)'),
   Q('Waarom vertrekt de zwaluw in de herfst?', 'er zijn hier te weinig insecten | ze heeft geen nest meer | de nachten zijn te donker', 'P:svala'),
   Q('Wanneer komen de trekvogels terug?', 'in de lente | in de herfst | in de winter'),
-  V(false, 'Een huismus is een trekvogel.'), V(true, 'De grutto is een trekvogel.'), V(false, 'Een trekvogel vliegt weg en komt nooit meer terug.'), V(true, 'Een standvogel blijft het hele jaar.'));
+  V(false, 'Een huismus is een trekvogel.'), V(true, 'De grutto is een trekvogel.'), V(false, 'Een trekvogel slaapt de hele winter in zijn nest.'), V(true, 'Een standvogel blijft het hele jaar.'));
 add('G1-162',
   P('Welke boom hoort bij de winter?', '6:hiver=(de winter) | 6:ete=(de zomer) | 6:printemps=(de lente)'),
   P('Welke boom hoort bij de herfst?', '6:automne=(de herfst) | 6:ete=(de zomer) | 6:hiver=(de winter)'),
@@ -213,7 +213,7 @@ add('G1-404',
   P('Waarmee snuit je je neus?', 'hospital/tissue=(met een zakdoekje) | clothing/sweater=(met je mouw) | body parts/hand=(met je hand)'),
   Q('Wanneer was je altijd je handen?', 'na de wc | na het rekenen | na het zingen'),
   Q('Waar gaat een gebruikt zakdoekje heen?', 'in de afvalbak | terug in je zak | op de tafel'),
-  V(false, 'Als je handen er schoon uitzien, zitten er geen bacteriën op.'), V(true, 'Water met zeep haalt bacteriën van je handen.'), V(false, 'Alle bacteriën maken je ziek.'), V(true, 'Je drinkt niet uit de beker van iemand die ziek is.'));
+  V(false, 'Als je handen er schoon uitzien, zitten er geen bacteriën op.'), V(true, 'Water met zeep haalt bacteriën van je handen.'), V(false, 'Na het plassen hoef je je handen niet te wassen.'), V(true, 'Je drinkt niet uit de beker van iemand die ziek is.'));
 add('G1-930',
   P('Wat hoort in het vak groente en fruit?', 'vegetables/carrot=(de wortel) | bakery/bread=(het brood) | At the Supermarket/fish=(de vis)'),
   P('Wat hoort in het vak bij brood en aardappels?', 'su/schale-reis=(de rijst) | fruits/apple=(de appel) | bakery/egg=(het ei)'),
@@ -239,7 +239,7 @@ add('G1-376',
   Q('Langs welk deel gaat het water naar boven?', 'de stengel | de bloem | het zaadje'),
   Q('Welk deel vangt het licht van de zon?', 'het blad | de wortel | het zaadje'),
   Q('Welk deel lokt bijen?', 'de bloem | de wortel | de stengel'),
-  V(false, 'De wortels groeien naar de zon toe.'), V(true, 'In de bloem kunnen zaadjes ontstaan.'), V(true, 'Zonder water gaat een plant slap hangen.'), V(false, 'Een plant zonder bloem is altijd dood.'));
+  V(false, 'De wortels groeien naar de zon toe.'), V(true, 'In de bloem kunnen zaadjes ontstaan.'), V(true, 'Zonder water gaat een plant slap hangen.'), V(false, 'Een plant zonder bloem is dood.'));
 add('G1-955',
   P('Je gaat radijsjes zaaien. Wat doe je eerst?', 'w:sa1=(een gleuf maken) | w:sa4=(water geven) | w:sa3=(aarde erop doen)'),
   P('Waarmee geef je de zaadjes water?', '1:arrosoir=(de gieter) | 1:rateau=(de hark) | 1:beche=(de spade)'),
@@ -277,7 +277,7 @@ add('G1-900',
   P('Welk jong drinkt melk bij zijn moeder?', 'farm animals/calf=(het kalf) | farm animals/chick=(het kuiken) | farm animals/duckling=(het eendje)'),
   Q('Waar leggen de meeste vissen hun eitjes?', 'in het water | op het gras | in een holletje op het land'),
   P('Wat gebeurt er het eerst in het nest?', '!nest1=(er liggen eitjes) | !nest2=(de jongen krijgen wormen)'),
-  V(false, 'Een jonge merel drinkt melk.'), V(true, 'Een konijn wordt niet uit een ei geboren.'), V(false, 'Alle dieren zorgen lang voor hun jongen.'), V(true, 'Jonge vogels krijgen eten van hun ouders.'));
+  V(false, 'Een jonge merel drinkt melk.'), V(true, 'Niet alle jonge dieren komen uit een ei.'), V(false, 'Alle dieren zorgen lang voor hun jongen.'), V(true, 'Jonge vogels krijgen eten van hun ouders.'));
 add('G1-640',
   P('Welk jong hoort bij het paard?', 'w:fol=(het veulen) | farm animals/calf=(het kalf) | farm animals/lamb=(het lam)', 'farm animals/horse'),
   P('Welk jong hoort bij de zwaan?', '!jongezwaan=(de jonge zwaan) | farm animals/chick=(het kuiken) | farm animals/duckling=(het eendje)', 'animals/swan'),
@@ -309,7 +309,7 @@ add('G1-204',
   P('Wat drijft in een bak water?', 'w:korkar=(de kurken) | tools/hammer=(de hamer) | w:sten=(de steen)'),
   P('We leggen alles in een bak water. Wat ligt straks op de bodem?', 'tools/nail=(de spijker) | w:pinnar=(de stokjes) | w:korkar=(de kurken)'),
   P('Wat blijft drijven?', '2:lovbrunt=(het blad) | 6:clefer=(de sleutel) | tools/spanner=(de moersleutel)'),
-  V(true, 'Eerst zeg je wat je verwacht, daarna probeer je het uit.'), V(false, 'Als je verwachting niet uitkomt, is de proef mislukt.'), V(false, 'Alles wat klein is, drijft.'), V(true, 'Je kunt met een proef laten zien of iets drijft.'));
+  V(true, 'Eerst zeg je wat je verwacht, daarna probeer je het uit.'), V(false, 'Als je verwachting niet uitkomt, is de proef mislukt.'), V(false, 'Een steentje drijft, want het is klein.'), V(true, 'Je kunt met een proef laten zien of iets drijft.'));
 add('G1-408',
   P('Welke weegschaal zegt: het blok is zwaarder dan de bal?', 'bal:l=(het blok hangt laag) | bal:r=(de bal hangt laag) | bal:e=(ze hangen even hoog)'),
   P('Welke weegschaal zegt: ze zijn even zwaar?', 'bal:e=(ze hangen even hoog) | bal:l=(het blok hangt laag) | bal:r=(de bal hangt laag)'),
@@ -321,7 +321,7 @@ add('G1-642',
   P('Waarmee maak je de delen van het vlot aan elkaar vast?', 'w:snore=(met touw) | 6:clefer=(met een sleutel) | 6:cuilleremetal=(met een lepel)'),
   Q('Wat doe je voordat je gaat bouwen?', 'ik teken mijn plan | ik leg er munten op | ik test het vlot'),
   Q('Het vlot kantelt. Wat doe je?', 'ik maak het breder | ik leg er meer munten op | ik gooi het weg'),
-  V(true, 'Een lege, dichte fles blijft goed drijven.'), V(false, 'Een vlot moet zwaar zijn, anders drijft het niet.'), V(true, 'Na het testen mag je je vlot verbeteren.'), V(false, 'Een goed vlot lukt altijd in één keer.'));
+  V(true, 'Een lege, dichte fles blijft goed drijven.'), V(false, 'Een zwaar vlot drijft beter dan een licht vlot.'), V(true, 'Na het testen mag je je vlot altijd verbeteren.'), V(false, 'Een goed vlot lukt altijd in één keer.'));
 
 /* 10 zon, maan, bodem en water (week 37 tot en met 40) */
 add('G1-634',
@@ -329,7 +329,7 @@ add('G1-634',
   Q('Waar ligt je schaduw?', 'aan de andere kant dan de zon | aan de kant van de zon | altijd achter je rug'),
   P('Op welk plaatje staat de zon het hoogst?', '1:ombreMidi=(korte schaduw) | 1:ombreMatin=(lange schaduw)'),
   Q('Je schaduw is heel lang. Hoe staat de zon?', 'laag | hoog | recht boven je'),
-  V(true, 'In de loop van de dag verandert je schaduw.'), V(false, 'Je schaduw is altijd even lang als jij.'), V(true, 'Recht in de zon kijken is slecht voor je ogen.'), V(false, 'Als het bewolkt is, is je schaduw het donkerst.'));
+  V(true, 'In de loop van de dag verandert je schaduw.'), V(false, 'Je schaduw is altijd even lang als jij.'), V(true, 'Je mag nooit recht in de zon kijken.'), V(false, 'Als het bewolkt is, is je schaduw het donkerst.'));
 add('G1-637',
   Q('In welk seizoen is het het langst licht?', 'in de zomer | in de winter | in de herfst'),
   Q('In welke maand zijn de nachten het langst?', 'in december | in juni | in september'),
@@ -341,7 +341,7 @@ add('G1-378',
   Q('Wie draait om de aarde?', 'de maan | de zon | de sterren'),
   Q('Wie is het grootst?', 'de zon | de aarde | de maan'),
   Q('Waar kunnen mensen zomaar ademen?', 'op de aarde | op de maan | op de zon'),
-  V(false, '’s Nachts gaat de zon uit.'), V(true, 'De aarde draait, daardoor wordt het dag en nacht.'), V(true, 'We zien de maan omdat de zon erop schijnt.'), V(false, 'De maan is elke nacht helemaal rond.'));
+  V(false, '’s Nachts gaat de zon uit.'), V(true, 'De aarde draait, daardoor wordt het dag en nacht.'), V(true, 'We zien de maan omdat de zon erop schijnt.'), V(false, 'De maan ziet er elke nacht hetzelfde uit.'));
 add('G1-874',
   Q('Door welke grond loopt water het snelst?', 'zand | klei | veen'),
   Q('Van welke natte grond kun je een bakje maken?', 'klei | zand | veen'),

@@ -16,7 +16,7 @@
         "practices": [
           "Counting a group of objects one by one and saying how many there are altogether",
           "Matching a spoken or written number to the right quantity",
-          "Recognising small amounts at a glance, without counting every single time",
+          "Recognizing small amounts at a glance, without counting every single time",
           "Working carefully and confidently with numbers up to {max}"
         ],
         "howToPlay": [
@@ -80,7 +80,7 @@
           "It is aligned to Common Core {code} in the Geometry strand. Children explore at their own pace with gentle, immediate feedback — no timer, no score, just playful practice."
         ],
         "practices": [
-          "Recognising and naming everyday two- and three-dimensional shapes",
+          "Recognizing and naming everyday two- and three-dimensional shapes",
           "Noticing how many sides and corners a shape has",
           "Telling flat shapes apart from solid ones",
           "Describing and comparing shapes in their own words"
@@ -170,7 +170,7 @@
       ],
       "practices": [
         "Working through the {strand} skill at the heart of this activity",
-        "Connecting pictures, numbers, or words to the idea being practised",
+        "Connecting pictures, numbers, or words to the idea being practiced",
         "Trying, checking, and trying again without any pressure",
         "Building confidence one small step at a time"
       ],
@@ -180,13 +180,13 @@
         "A friendly check shows when they are right, with an easy way to try again."
       ],
       "learningGoals": [
-        "Practise and strengthen the {strand} skill behind Common Core {code}.",
+        "Practice and strengthen the {strand} skill behind Common Core {code}.",
         "Grow comfortable applying the idea in a playful, low-pressure way.",
         "Build a foundation that later learning can grow from."
       ]
     },
     "whatsInsideRange": "Numbers from {min} to {max}",
-    "whatsInsideTheme": "{theme} picture counters children can recognise",
+    "whatsInsideTheme": "{theme} picture counters children can recognize",
     "whatsInsideGrade": "Designed for Grade {grade} learners (ages about {ageRange})",
     "whatsInsideStrand": "Common Core strand: {strand}",
     "whatsInsideCode": "Aligned to Common Core standard {code}"
@@ -199,7 +199,7 @@
         "Three boards: match the model (find another shape cut into the same equal parts, even when the pieces look different), fair shares (tie a ribbon on every shape cut into equal parts) and which shape shows a fraction such as one third or three fourths, where the coral pieces roll into one lump that must fill the card’s share. Fractions can be read as words or as numbers. After a second miss every shape shows its patties. No timer, no score."
       ],
       "practices": [
-        "Recognising halves, thirds and fourths of a shape",
+        "Recognizing halves, thirds and fourths of a shape",
         "Seeing that equal shares can have different shapes",
         "Telling equal parts from unequal parts with the same count",
         "Matching a shaded share to a fraction by its amount"
@@ -211,9 +211,9 @@
         "If the patties do not match, look at the rims and gaps and choose again."
       ],
       "learningGoals": [
-        "Recognising when a shape is cut into equal shares: halves, thirds and fourths.",
+        "Recognizing when a shape is cut into equal shares: halves, thirds and fourths.",
         "Understanding that equal shares of the same whole do not need to have the same shape.",
-        "Recognising a fraction such as one third or two fourths in a picture by the amount it shows."
+        "Recognizing a fraction such as one third or two fourths in a picture by the amount it shows."
       ]
     },
     "choice-board.fraction-equal-shares.1-g-a-3": {
@@ -413,7 +413,7 @@
       "about": [
         "Every card becomes one rail of a ladder. An addition is two short rails clicked together end to end: 2 + 3 is a rail of 2 holes and a rail of 3. A subtraction is a tall rail with its top sawn off: 9 − 4 is a rail of 9 holes, and the top 4 fall away. The child taps an addition and a subtraction, and the two rails stand side by side.",
         "Then the child taps the squirrel. It climbs a rung at every height that has a hole on both rails. If the rails are the same height, it reaches the gold top rung and the acorn, and the ladder folds into a tag that reads 2 + 3 = 9 − 4: work on both sides of the equals sign, shown to be equal. If one rail is taller, the squirrel stops, and the extra holes on the taller side glow and are numbered. If it stops a second time, little rails appear on the cards to compare.",
-        "In the Undo it level, the four cards are one fact family, such as 3 + 5, 5 + 3, 8 − 5 and 8 − 3. Every rail is 8 holes tall, so height cannot decide. Each rail is two colours, and the squirrel climbs only where the colours match, so 3 + 5 goes with 8 − 5, the subtraction that takes away the part added last. The Same answer level is aligned to Common Core 1.OA.D.7; Undo it practises the link between addition and subtraction. No timer and no score."
+        "In the Undo it level, the four cards are one fact family, such as 3 + 5, 5 + 3, 8 − 5 and 8 − 3. Every rail is 8 holes tall, so height cannot decide. Each rail is two colors, and the squirrel climbs only where the colors match, so 3 + 5 goes with 8 − 5, the subtraction that takes away the part added last. The Same answer level is aligned to Common Core 1.OA.D.7; Undo it practices the link between addition and subtraction. No timer and no score."
       ],
       "practices": [
         "Understanding the equals sign as “the same as”: 2 + 3 = 9 − 4",
@@ -554,7 +554,7 @@
     "atlas-fact-files.key-detail.ri-k-1": {
       "about": [
         "Atlas the armadillo keeps fact files. The child reads a short fact, \"Bees live in a hive. They make sweet honey.\", and answers \"Where do bees live?\" by swiping a highlighter over the words in the text. The caught words drop into the question’s own sentence on the answer card: only the words that answer make it read true, and the card snaps into the drawer. Highlight the wrong words and the card reads them back so the child can see they do not fit. It is an interactive Kindergarten reading activity that plays in the browser.",
-        "Every fact has two questions, one answered in each sentence, so the answer is never always in the same place. In Fill the fact file, the child sorts the five sentences of an animal’s text into drawers (eats, lives, moves, is covered in, babies) and then decides whether three claims are in the file. In Word-bank file, the child puts the key words back into the text’s own sentences and picks three favourite facts. Pictures can be turned off so only the words count.",
+        "Every fact has two questions, one answered in each sentence, so the answer is never always in the same place. In Fill the fact file, the child sorts the five sentences of an animal’s text into drawers (eats, lives, moves, is covered in, babies) and then decides whether three claims are in the file. In Word-bank file, the child puts the key words back into the text’s own sentences and picks three favorite facts. Pictures can be turned off so only the words count.",
         "It is aligned to Common Core RI.K.1: asking and answering questions about key details in a text. Every picture comes from the picture library. No timer and no score."
       ],
       "practices": [
@@ -690,7 +690,7 @@
         "Understand that the two digits of a two-digit number stand for tens and ones",
         "Make a number from tens and ones and write the number they show",
         "Write two-digit numbers in expanded form",
-        "Recognise a ten as ten ones, the teens as a ten and some ones, and decades as tens with no ones"
+        "Recognize a ten as ten ones, the teens as a ten and some ones, and decades as tens with no ones"
       ]
     },
     "bram-board-shop.length-word-problems.2-md-b-5": {
@@ -744,7 +744,7 @@
       "about": [
         "Bolt the robot has a machine that bundles cubes, but only the child can pull its lever. A hopper drops small clumps of cubes onto a press plate. When the child pulls the lever, a band with exactly ten pockets wraps around the loose cubes. Ten cubes fill it, and it clasps into one ten that rolls onto the rack. With fewer, the band springs open, and by default it first shows its empty pockets. With more, it takes ten and pushes the rest back out.",
         "In most rounds the child makes a number, such as 34 as 3 tens and 4 loose cubes. One round starts with nine cubes laid out to look like ten; another drops cubes in threes, so they overshoot ten. In an unbundle round the child taps the scissors button to snip a ten open into ten loose cubes, and the number stays the same. Other rounds ask how many cubes there are, or ask the child to bundle every ten and fill in the tens and the ones. On Check, Bolt counts the tens by tens and then the loose cubes, and ten loose cubes left on the plate are a ten still waiting to be bundled.",
-        "Numbers go to 49 or to 99, and the band can show its empty pockets or just spring open. After a wrong try, the tens are labelled 10, 20, 30. After a second, the loose cubes are numbered too, and in the rounds where the child makes a number, the number card splits into its tens and ones. Aligned to Common Core 1.NBT.B.2.a. No timer and no score."
+        "Numbers go to 49 or to 99, and the band can show its empty pockets or just spring open. After a wrong try, the tens are labeled 10, 20, 30. After a second, the loose cubes are numbered too, and in the rounds where the child makes a number, the number card splits into its tens and ones. Aligned to Common Core 1.NBT.B.2.a. No timer and no score."
       ],
       "practices": [
         "Bundling ten ones into one ten",
@@ -763,7 +763,7 @@
         "Understand that ten ones make one ten",
         "Show a two-digit number as tens and ones",
         "See that a ten can be opened into ten ones and the number stays the same",
-        "Recognise the decades as tens with no ones"
+        "Recognize the decades as tens with no ones"
       ]
     },
     "choice-board.beginning-sound.rf-k-3-a": {
@@ -817,13 +817,13 @@
     },
     "choice-board.count-sides.k-g-b-4": {
       "about": [
-        "A red post box stands under a play mat, and its doors carry numbers from 3 to 6 (to 8 with more shapes), each with that many sticks and corner dots underneath. The shapes on the mat come turned, stretched and uneven, never just the tidy upright ones. The child drags a shape to a door, or taps the shape and then the door. It is an interactive geometry activity that runs in the browser with nothing to install.",
+        "A red mailbox stands under a play mat, and its doors carry numbers from 3 to 6 (to 8 with more shapes), each with that many sticks and corner dots underneath. The shapes on the mat come turned, stretched and uneven, never just the tidy upright ones. The child drags a shape to a door, or taps the shape and then the door. It is an interactive geometry activity that runs in the browser with nothing to install.",
         "The invention is the door. Offered a shape, it lays its sticks down one on each side. When they fit, the shape drops through into the drawer. When the door has too many sticks, one is left over and tumbles off; when it has too few, a side stays bare and glows; and a short line under the box says what happened, such as \"4 sticks for 3 sides\". Trying a door is always allowed, because every bounce shows the difference stick by stick. Tapping a side plants a numbered peg on it, and only the last peg lifts off, so each side is counted once. After two bounces every side gets a tick and every corner a dot; after four the pegs plant themselves and the right door breathes.",
-        "It is aligned to Common Core K.G.B.4: analysing shapes by their parts, such as the number of sides and corners, whatever their size or turn. Three more modes widen it. Sort by sides gives a tray of shapes and three or four numbered doors. Real or not has one big door for a triangle, a square or a rectangle: an open figure falls apart at it, a straight stick slides off a curved side, a long rectangle leaves gaps against the square door's equal sticks, and a rhombus cannot hold the square-corner marks; the harder level asks by properties instead of names. Name the doors puts shape names on the doors to read. A square fits the rectangle door (and the rhombus door), because it is one, so no round asks that question and the conversation stays with the teacher. At the end the drawer shows each posted shape with its name. Teachers choose the mode and the shapes. No timer, no score."
+        "It is aligned to Common Core K.G.B.4: analyzing shapes by their parts, such as the number of sides and corners, whatever their size or turn. Three more modes widen it. Sort by sides gives a tray of shapes and three or four numbered doors. Real or not has one big door for a triangle, a square or a rectangle: an open figure falls apart at it, a straight stick slides off a curved side, a long rectangle leaves gaps against the square door's equal sticks, and a rhombus cannot hold the square-corner marks; the harder level asks by properties instead of names. Name the doors puts shape names on the doors to read. A square fits the rectangle door (and the rhombus door), because it is one, so no round asks that question and the conversation stays with the teacher. At the end the drawer shows each posted shape with its name. Teachers choose the mode and the shapes. No timer, no score."
       ],
       "practices": [
         "Counting the sides and corners of a shape, each one once",
-        "Recognising shapes that are turned, stretched or uneven",
+        "Recognizing shapes that are turned, stretched or uneven",
         "Sorting shapes by their number of sides",
         "Telling real triangles, squares and rectangles from open, curved and lopsided look-alikes"
       ],
@@ -864,7 +864,7 @@
     },
     "choice-board.flat-solid.k-g-a-3": {
       "about": [
-        "A red letterbox stands at the end of a post office counter, and the mail bag is full of shapes: circles, squares, triangles and stars, and spheres, cubes, cylinders, cones and pyramids, some turned and some tiny. The child drags each one onto the letter tray or the parcel tray, or taps it and then taps the tray. Nothing is judged while the child sorts, and nothing turns over to give the answer away. It is an interactive geometry activity that runs in the browser with nothing to install.",
+        "A red mailbox stands at the end of a post office counter, and the mail bag is full of shapes: circles, squares, triangles and stars, and spheres, cubes, cylinders, cones and pyramids, some turned and some tiny. The child drags each one onto the letter tray or the parcel tray, or taps it and then taps the tray. Nothing is judged while the child sorts, and nothing turns over to give the answer away. It is an interactive geometry activity that runs in the browser with nothing to install.",
         "The invention is the slot. At Check each letter is turned on its edge in front of the slot: a flat shape becomes a thin line and slips through, while a solid stays thick, jams and drops back into the bag. Each parcel goes to the shelf, where a small window shows it from the side, and a flat shape put there topples into a line and slides off. A shape that comes back shows its edge-on view, a line beside a thick block, and the hint says why: flat shapes turn into a thin line on their edge, solids stay thick. A second miss puts an arrow on each shape that points to its tray. The twins are deliberate: a circle and a sphere, a square and a cube, a triangle and a pyramid share a bag.",
         "It is aligned to Common Core K.G.A.3: identifying shapes as two-dimensional (flat) or three-dimensional (solid). Two counting tasks take the idea further. A solid stands see-through on a turntable with its hidden edges dashed; the child can turn it, then pulls its tab and it opens out into its flat net. Every flat face needs a postmark before the net may go through the slot, and the child taps how many with the chips from 1 to 9: a cube has six, not the three you can see. A cylinder's curved side unrolls into a striped sheet that takes no stamp. In the everyday-things task a dice, a book, an eraser, a present, a can and a drum from the picture library wear the outline of their solid. Teachers choose the task. No timer, no score."
       ],
@@ -914,7 +914,7 @@
       "about": [
         "Every letter has two forms, and this activity keeps them in a real printer's type case: the capitals live in the upper drawer and the small letters in the lower one, which is where the words uppercase and lowercase come from. One form stands in its drawer, and the child drags its other form from the composing tray into the empty compartment, or simply taps it. The letters are set in a school typeface with the a and g that children learn to read, and a capital I, a small l and a 1 that never look alike. It is an interactive reading activity that runs in the browser with nothing to install.",
         "The invention is the back of each metal letter: every sort carries its other form there. A wrong letter dropped in the slot tips over and shows its own other form, so a D lies under the B and the column plainly holds two different letters. After that first slip the child may turn any sort over with a long press to check it; after a second, the given letter turns too and shows exactly the shape to look for. A right pair is pulled on a little press and printed onto an alphabet poster in the page's own language.",
-        "It is aligned to Common Core RF.K.1.d: recognising and naming all upper- and lowercase letters. Two more levels go further. Look-alikes lays eight sorts on a composing stick, such as b, d, p and q, n, u, m and h, or M, W, N and H, and the child taps every copy of one letter; a wrong mark turns over to show whose letter it really is. In words sets three short words under their pictures, and the child taps every copy of a letter and taps how many. Teachers choose the level and which form is given first. No timer, no score."
+        "It is aligned to Common Core RF.K.1.d: recognizing and naming all upper- and lowercase letters. Two more levels go further. Look-alikes lays eight sorts on a composing stick, such as b, d, p and q, n, u, m and h, or M, W, N and H, and the child taps every copy of one letter; a wrong mark turns over to show whose letter it really is. In words sets three short words under their pictures, and the child taps every copy of a letter and taps how many. Teachers choose the level and which form is given first. No timer, no score."
       ],
       "practices": [
         "Matching each capital with its small letter, both ways",
@@ -929,7 +929,7 @@
         "After a miss, press and hold a letter to see its back."
       ],
       "learningGoals": [
-        "Recognise and name upper- and lowercase letters, the focus of Common Core RF.K.1.d",
+        "Recognize and name upper- and lowercase letters, the focus of Common Core RF.K.1.d",
         "Know that a capital and its small letter are the same letter",
         "Find a letter among look-alikes and inside words"
       ]
@@ -983,7 +983,7 @@
     "choice-board.pick-bigger.k-c-c-7": {
       "about": [
         "A building of ten floors stands beside two animal passengers, each holding a ticket with a number on it — a pig with 6 and a dog with 9, say. Who goes higher? The child taps the passenger with the bigger number and presses Check. Then the elevator rides up: it stops at floor 6, where one passenger gets off, and carries the other on up to floor 9. It's an interactive Kindergarten activity that runs in the browser with nothing to install.",
-        "The building is a number line stood upright: its floor numbers run up the wall in counting order, so a bigger number is a higher floor, and the comparison becomes something the child can see. A child who is not sure can find both numbers on the wall first. A wrong Check says to find both numbers on the building (or, with the numbers hidden, to count the floors from the bottom); after a second, both floors light up, each in its passenger's colour, so the higher one is plain to see. A right Check says it with numbers: “Yes — 9 is bigger than 6!” Some pairs are far apart, like 8 and 2, and some are neighbours, like 7 and 8 — those are the ones that need a careful look. The two numbers are never the same.",
+        "The building is a number line stood upright: its floor numbers run up the wall in counting order, so a bigger number is a higher floor, and the comparison becomes something the child can see. A child who is not sure can find both numbers on the wall first. A wrong Check says to find both numbers on the building (or, with the numbers hidden, to count the floors from the bottom); after a second, both floors light up, each in its passenger's color, so the higher one is plain to see. A right Check says it with numbers: “Yes — 9 is bigger than 6!” Some pairs are far apart, like 8 and 2, and some are neighbors, like 7 and 8 — those are the ones that need a careful look. The two numbers are never the same.",
         "It is aligned to Common Core K.CC.C.7 — comparing two numbers between 1 and 10 presented as written numerals. Teachers can choose numbers up to 5 (a building of five floors) or up to 10, and hide the floor numbers so the floors have to be counted from the bottom. No timer, no score."
       ],
       "practices": [
@@ -1007,7 +1007,7 @@
     "choice-board.pick-smaller.k-c-c-7": {
       "about": [
         "Two big number cards stand side by side — 3 and 8, say — each with an empty tower base above it. Which number is smaller? The child taps it and presses Check. Then both towers grow at the same time, one block per beat, while a counting row underneath lights up 1, 2, 3… The tower for 3 stops at three blocks and raises a little flag; the tower for 8 keeps climbing. It's an interactive Kindergarten activity that runs in the browser with nothing to install.",
-        "The towers show what each written number means and why one is smaller: counting up from 1, the smaller number is the one you reach first, so its tower stops first. A wrong Check asks the child to count from 1 and notice which of the two numbers comes first; after a second, the towers grow for that look, the flag marking the smaller one, until the child chooses again. A right Check says it with numbers: “Yes — 3 is smaller than 8!” Some pairs are far apart, like 2 and 9, and some are neighbours, like 5 and 6 — those are the ones that need a careful look. The two numbers are never the same.",
+        "The towers show what each written number means and why one is smaller: counting up from 1, the smaller number is the one you reach first, so its tower stops first. A wrong Check asks the child to count from 1 and notice which of the two numbers comes first; after a second, the towers grow for that look, the flag marking the smaller one, until the child chooses again. A right Check says it with numbers: “Yes — 3 is smaller than 8!” Some pairs are far apart, like 2 and 9, and some are neighbors, like 5 and 6 — those are the ones that need a careful look. The two numbers are never the same.",
         "It is aligned to Common Core K.CC.C.7 — comparing two numbers between 1 and 10 presented as written numerals. Teachers can choose numbers up to 5 or up to 10, and show or hide the counting row under the towers. No timer, no score."
       ],
       "practices": [
@@ -1094,7 +1094,7 @@
       "learningGoals": [
         "The child reads common high-frequency words by sight",
         "The child tells a word apart from words that look almost the same",
-        "The child recognises the same word in sentences, also with a capital letter"
+        "The child recognizes the same word in sentences, also with a capital letter"
       ]
     },
     "choice-board.shape-id.k-g-a-2": {
@@ -1173,7 +1173,7 @@
     "choice-board.which-more.k-c-c-6": {
       "about": [
         "Two mats, two groups that belong together — bees and flowers, bunnies and carrots, squirrels and acorns. Which group has more, or are they the same? The child taps “More” on the group with more, or “The same”, and presses Check. It's an interactive Kindergarten activity that runs in the browser with nothing to install.",
-        "The spacing is often a trick: in many rounds the smaller group is spread out across its mat while the bigger one huddles together, so the group that looks bigger is the one with fewer — but not always, so the eye can't be trusted either way. That is the classic trap of comparing by eye, and the activity gives the child two honest ways past it. One is matching: a tap on one in the top group and then one in the bottom group gives both the same bow — a colour and a shape — and whoever is left without a bow shows which group has more; if nobody is left over, the groups are the same. The other is counting both groups. A wrong answer brings a hint: pair them up, or look for the ones without a partner. After a second, the rest are paired and the ones without a partner are ringed. A right answer bows every pair, numbers both groups and says it with numbers: “10 is more than 7”.",
+        "The spacing is often a trick: in many rounds the smaller group is spread out across its mat while the bigger one huddles together, so the group that looks bigger is the one with fewer — but not always, so the eye can't be trusted either way. That is the classic trap of comparing by eye, and the activity gives the child two honest ways past it. One is matching: a tap on one in the top group and then one in the bottom group gives both the same bow — a color and a shape — and whoever is left without a bow shows which group has more; if nobody is left over, the groups are the same. The other is counting both groups. A wrong answer brings a hint: pair them up, or look for the ones without a partner. After a second, the rest are paired and the ones without a partner are ringed. A right answer bows every pair, numbers both groups and says it with numbers: “10 is more than 7”.",
         "It is aligned to Common Core K.CC.C.6 — saying whether the number of objects in one group is greater than, less than or equal to the number in another, by matching and counting, up to 10. Teachers can choose groups up to 5 or up to 10, and switch the spacing trick off. No timer, no score."
       ],
       "practices": [
@@ -1267,7 +1267,7 @@
     "clock-digital.match-clocks.2-md-c-7": {
       "about": [
         "A digital clock and a clock with hands can show the same time, and a child has to learn to see that they do. Sprocket's Clock is a small switchboard: four clocks with hands, each with a socket and a lamp, and three digital cards, each with a cable. The child plugs every card into the clock it thinks shows the same time. One clock matches no card: it is a trap built for one common mistake, such as swapped hands or a short hand drawn on the wrong number.",
-        "When the child presses Check, each card draws its own time as dashed hands on the clock it is plugged into. Where the dashed hands sit exactly on the clock's hands, the lamp lights and that pair stays plugged in. Where they do not, two sets of hands share one face, and the hand that disagrees blinks: the short hand when the hour is wrong, the long hand when the minutes are wrong. The hint names what to look at, and a second miss adds dots every five minutes along the dashed long hand and makes the numbers beside the dashed short hand bold. Hour digits and short hands are coral, minute digits and long hands are teal, so the card and the clock use one colour code.",
+        "When the child presses Check, each card draws its own time as dashed hands on the clock it is plugged into. Where the dashed hands sit exactly on the clock's hands, the lamp lights and that pair stays plugged in. Where they do not, two sets of hands share one face, and the hand that disagrees blinks: the short hand when the hour is wrong, the long hand when the minutes are wrong. The hint names what to look at, and a second miss adds dots every five minutes along the dashed long hand and makes the numbers beside the dashed short hand bold. Hour digits and short hands are coral, minute digits and long hands are teal, so the card and the clock use one color code.",
         "There are two levels: o'clock and half past, then quarter hours and five-minute times. A setting shows all twelve numbers on the clocks or only 12, 3, 6 and 9. It follows Common Core 2.MD.C.7 (tell and write time from analog and digital clocks to the nearest five minutes). It works with the sound off, and there is no timer and no score."
       ],
       "practices": [
@@ -1338,8 +1338,8 @@
     },
     "clock-digital.read-hour.1-md-b-3": {
       "about": [
-        "Sprocket's clock has an orange short hand and a green long hand, and every digital card is written in the same two colours: the hour in orange, the minutes in green. A digital time is the two hands written down. The child reads the clock and taps a card. On Check the card docks under the clock and its two parts ride out: the hour along the short hand to the number that hand points to, the minutes along the long hand to the small 00 label at the 12. Each part clicks home only on its own number.",
-        "Reading the long hand as the hour is the classic mistake. A 12:00 card on a 3 o'clock clock sends its 12 out along the short hand to the 3, where it does not fit, and the 3 lights up. A neighbouring hour does not fit either. When both parts fit, an hour passes: the long hand runs one lap, the short hand steps to the next number and the display flips. After that the child can tap the long hand to make more hours pass. With O'clock and half past, a 30 label appears at the 6; at half past the hour rides out to the rim between two numbers and slides back to the one the short hand has passed. Hand colours: Off draws both hands in black and the cards in one colour, the step to an ordinary clock.",
+        "Sprocket's clock has an orange short hand and a green long hand, and every digital card is written in the same two colors: the hour in orange, the minutes in green. A digital time is the two hands written down. The child reads the clock and taps a card. On Check the card docks under the clock and its two parts ride out: the hour along the short hand to the number that hand points to, the minutes along the long hand to the small 00 label at the 12. Each part clicks home only on its own number.",
+        "Reading the long hand as the hour is the classic mistake. A 12:00 card on a 3 o'clock clock sends its 12 out along the short hand to the 3, where it does not fit, and the 3 lights up. A neighboring hour does not fit either. When both parts fit, an hour passes: the long hand runs one lap, the short hand steps to the next number and the display flips. After that the child can tap the long hand to make more hours pass. With O'clock and half past, a 30 label appears at the 6; at half past the hour rides out to the rim between two numbers and slides back to the one the short hand has passed. Hand colors: Off draws both hands in black and the cards in one color, the step to an ordinary clock.",
         "Hints talk about the hands and never give the answer. Aligned to Common Core 1.MD.B.3. No timer and no score."
       ],
       "practices": [
@@ -1353,7 +1353,7 @@
         "Press Check: the orange hour rides the short hand and the green minutes ride the long hand. A part that does not fit stops short of the number.",
         "Not yet? The hand that sent a part back glows, and its number lights up. Tap another card and check again.",
         "After a right answer, tap the long hand to make an hour pass.",
-        "In the settings, choose the times (O'clock · O'clock and half past) and the hand colours (On · Off)."
+        "In the settings, choose the times (O'clock · O'clock and half past) and the hand colors (On · Off)."
       ],
       "learningGoals": [
         "Tell time in hours and half-hours from an analog clock and match it to its digital time — the focus of Common Core 1.MD.B.3.",
@@ -1388,7 +1388,7 @@
     "clock-digital.read-quarter-hour.2-md-c-7": {
       "about": [
         "The hardest thing about quarter to is the hour. At 3:45 the short hand is nearly on the 4, so children write 4:45. Sprocket's Clock answers that with a machine. A marble run sits on the clock: every time the long hand reaches the 12, a numbered ball rolls down the chute into the cup. The ball in the cup is always the hour that has begun, so at quarter to four the 4-ball is still waiting at the top and the cup still holds the 3.",
-        "Each round shows a clock and four flip-clock cards: the right hour or its neighbour, with the right minutes or their mirror (3:15 and 3:45). Every wrong card is a real reading mistake. Tapping a card posts its guess on the clock: its hour as a marble over the cup's closed lid, its minutes as a little pin in the rim. Check opens the lid. A wrong hour bounces off the ball in the cup: a later hour is still waiting at the top of the chute, an earlier one is already in the tray of past hours. Wrong minutes leave the pin standing away from the long hand, with a dotted line showing the gap. After a second miss, the clock runs on to the 12 so the child sees the next ball drop only then, and runs back.",
+        "Each round shows a clock and four flip-clock cards: the right hour or its neighbor, with the right minutes or their mirror (3:15 and 3:45). Every wrong card is a real reading mistake. Tapping a card posts its guess on the clock: its hour as a marble over the cup's closed lid, its minutes as a little pin in the rim. Check opens the lid. A wrong hour bounces off the ball in the cup: a later hour is still waiting at the top of the chute, an earlier one is already in the tray of past hours. Wrong minutes leave the pin standing away from the long hand, with a dotted line showing the gap. After a second miss, the clock runs on to the 12 so the child sees the next ball drop only then, and runs back.",
         "There are two levels: quarter hours, then five-minute times. A setting shows or hides the tray of past hours. Once a time is read, the long hand can be dragged round, and a ball drops at every 12. It follows Common Core 2.MD.C.7 (tell and write time from analog and digital clocks to the nearest five minutes). It works with the sound off, and there is no timer and no score."
       ],
       "practices": [
@@ -1456,7 +1456,7 @@
     },
     "clock-read.tell-time.1-md-b-3": {
       "about": [
-        "Owl's cuckoo clock has a brass spring key on its side. The child drags the key round anticlockwise and both hands run backwards together, one click for every five minutes. The key stops by itself when the long hand reaches the 12, and at that moment the short hand stands exactly on the hour the clock is in, and that number is ringed. Let go and the clock whirrs forward to the real time. Then the child answers: tap the picture card of what Owl is doing at that time, write the time on two wheels, find the clock that matches a digital time, or pull the key out and wind the clock on to Owl's next activity.",
+        "Owl's cuckoo clock has a brass spring key on its side. The child drags the key round counterclockwise and both hands run backwards together, one click for every five minutes. The key stops by itself when the long hand reaches the 12, and at that moment the short hand stands exactly on the hour the clock is in, and that number is ringed. Let go and the clock whirrs forward to the real time. Then the child answers: tap the picture card of what Owl is doing at that time, write the time on two wheels, find the clock that matches a digital time, or pull the key out and wind the clock on to Owl's next activity.",
         "The classic mistake at half past is to read the hour the short hand is nearer: 7:30 read as 8:30. Winding back shows it at once, because the short hand lands on the 7, never on the 8. After a wrong answer the spring winds the clock back by itself; after a second one, beads count the minutes in fives from the 12 to the long hand. On a right answer the cuckoo door opens and Owl pops out holding the picture of what she is doing. On the hour she bobs as many times as the hour, a row of dots lighting one per bob, so the count is seen with the sound off. Afterwards the child may wind the clock freely through Owl's day.",
         "Hints talk about the hands and never give the answer. Aligned to Common Core 1.MD.B.3. No timer and no score."
       ],
@@ -1467,7 +1467,7 @@
         "Setting a clock to a given time by winding it on"
       ],
       "howToPlay": [
-        "Look at Owl's clock. Drag the key round anticlockwise (or press ◀) to wind both hands back to the hour, then let go.",
+        "Look at Owl's clock. Drag the key round counterclockwise (or press ◀) to wind both hands back to the hour, then let go.",
         "Answer: tap the picture card with the right time, turn the two wheels, tap the matching clock, or wind the clock on with ▶ to the time on the sign.",
         "Press Check. Not yet? The clock winds back by itself and rings the hour. A second miss counts the minutes in fives.",
         "After a right answer Owl pops out, and you can wind the clock freely.",
@@ -1509,7 +1509,7 @@
     "clock.tell-time-5-min.2-md-c-7": {
       "about": [
         "Setting a clock means placing two hands, and the short one is the hard one: at 9:20 it is not on the 9 but a third of the way to the 10. A digital readout cannot catch that mistake, because a clock with the short hand on the 9 still reads 9:20. Set the Clock catches it with the clock itself.",
-        "A time appears on a card, in digits and in words. The child drags the long hand to the minutes and the short hand to the hour; the hands are loose and nothing reads them back. At Check, the readout shows the time the hands make, a brass gear slides into the centre, and the clock runs on to the next o'clock. A clock set right arrives with the short hand exactly on a number, and the bell strikes that hour, one mark per stroke. If the short hand was in the wrong place, the clock arrives crooked, between two numbers, and the bell clanks. Each kind of mistake gets its own help: a ring where the long hand belongs, or the right gap for the short hand shaded. After a second miss, a ring of minutes appears outside the numbers and dashed slots show where both hands go.",
+        "A time appears on a card, in digits and in words. The child drags the long hand to the minutes and the short hand to the hour; the hands are loose and nothing reads them back. At Check, the readout shows the time the hands make, a brass gear slides into the center, and the clock runs on to the next o'clock. A clock set right arrives with the short hand exactly on a number, and the bell strikes that hour, one mark per stroke. If the short hand was in the wrong place, the clock arrives crooked, between two numbers, and the bell clanks. Each kind of mistake gets its own help: a ring where the long hand belongs, or the right gap for the short hand shaded. After a second miss, a ring of minutes appears outside the numbers and dashed slots show where both hands go.",
         "There are four levels: o'clock and half past, quarter hours, five-minute times, and a mix. A setting shows the ring of minutes (05, 10, 15 … 55) for children who are new to five-minute times. It follows Common Core 2.MD.C.7 (tell and write time from analog and digital clocks to the nearest five minutes). It works with the sound off, and there is no timer and no score."
       ],
       "practices": [
@@ -1602,7 +1602,7 @@
     "comparison-creek.river-steer.k-cc-c-7": {
       "about": [
         "A creek forks twice on its way to a pond where a friend is waiting — a frog, a fox, a hedgehog. At each fork two number buoys float, one in each channel, and a little sign at the top gives the rule for this trip: follow the bigger numbers, or follow the smaller ones. The child taps one number at each fork, the planned route lights up, and Check sends a sailboat down it. It's an interactive Kindergarten activity that runs in the browser with nothing to install.",
-        "The rule changes from trip to trip, so the child has to read the sign and the numbers every time — a child who always picks the bigger number will not get through. If the route is wrong, the boat sails as far as it can and stops in the reeds at the first wrong fork, and that fork is ringed: which number there is bigger (or smaller)? After a second try, dots appear under the two numbers at that fork, so the child can count which has more. A right route takes the boat all the way to the friend: “Yes — you followed the bigger numbers, 7 and 5, all the way to the pond!” Some forks are far apart, like 2 and 7, and some are neighbours, like 7 and 8. The two numbers are never the same.",
+        "The rule changes from trip to trip, so the child has to read the sign and the numbers every time — a child who always picks the bigger number will not get through. If the route is wrong, the boat sails as far as it can and stops in the reeds at the first wrong fork, and that fork is ringed: which number there is bigger (or smaller)? After a second try, dots appear under the two numbers at that fork, so the child can count which has more. A right route takes the boat all the way to the friend: “Yes — you followed the bigger numbers, 7 and 5, all the way to the pond!” Some forks are far apart, like 2 and 7, and some are neighbors, like 7 and 8. The two numbers are never the same.",
         "It is aligned to Common Core K.CC.C.7 — comparing two numbers between 1 and 10 presented as written numerals. Teachers can choose numbers up to 5 or up to 10, and a rule that changes every trip, or always the bigger, or always the smaller. No timer, no score."
       ],
       "practices": [
@@ -1671,8 +1671,8 @@
     },
     "cvc-builder.build-blend-word.rf-1-3": {
       "about": [
-        "Every letter is a little glass dropper of its own colour of paint. The child looks at the picture (a ship, a chick, a frog, a bell) and pours the letters of its word into six paint wells, one well for each sound. Letters that make one sound together share a well, and letters that keep their own sounds each get a well of their own. Build Blend and Digraph Words is a Grade 1 phonics activity about exactly that decision.",
-        "Press Check and a paddle stirs the wells. S and h in one well swirl into a brand-new green, because sh is one sound; f and r in one well refuse to mix and run in stripes, because frog keeps both sounds. An sh broken across two wells leans across the wall, and a wrong letter clouds grey. There are always six wells, so the wells never tell how many sounds a word has, and the tray always holds a trap or two (a c beside the s, an l beside the r). When every well is right, the paint dries into the word's colour strip and goes on the colour shelf, where every sh is the same green wherever it sat. Two more clues: Team jars (pour the missing sh, ch or ck into the empty well) and Sentence (find every word with sh).",
+        "Every letter is a little glass dropper of its own color of paint. The child looks at the picture (a ship, a chick, a frog, a bell) and pours the letters of its word into six paint wells, one well for each sound. Letters that make one sound together share a well, and letters that keep their own sounds each get a well of their own. Build Blend and Digraph Words is a Grade 1 phonics activity about exactly that decision.",
+        "Press Check and a paddle stirs the wells. S and h in one well swirl into a brand-new green, because sh is one sound; f and r in one well refuse to mix and run in stripes, because frog keeps both sounds. An sh broken across two wells leans across the wall, and a wrong letter clouds gray. There are always six wells, so the wells never tell how many sounds a word has, and the tray always holds a trap or two (a c beside the s, an l beside the r). When every well is right, the paint dries into the word's color strip and goes on the color shelf, where every sh is the same green wherever it sat. Two more clues: Team jars (pour the missing sh, ch or ck into the empty well) and Sentence (find every word with sh).",
         "It is aligned to Common Core RF.1.3: knowing the spelling-sound correspondences for common consonant digraphs, and decoding regularly spelled one-syllable words. No timer and no score."
       ],
       "practices": [
@@ -1684,7 +1684,7 @@
       "howToPlay": [
         "Look at the picture and say the word slowly. Tap the picture to hear it.",
         "Tap a dropper to pour it into the next empty well, or drag it onto a well. To put two letters in one well, drag the second one onto the first.",
-        "Press Check and watch the paint: one new colour means one sound, stripes mean two sounds. Fix any well and stir again."
+        "Press Check and watch the paint: one new color means one sound, stripes mean two sounds. Fix any well and stir again."
       ],
       "learningGoals": [
         "Know the common consonant digraphs sh, ch and ck, the focus of Common Core RF.1.3.",
@@ -1763,7 +1763,7 @@
     },
     "digby-number-trace.numeral-formation.k-cc-a-3": {
       "about": [
-        "One writing line, three boxes. The first box shows the whole road of the numeral with a green start dot; the second only a faint line; the third is empty. The child writes the number with a finger in each box in turn — 0 to 9, one numeral per round — and the ink appears only where the finger has actually travelled the stroke, from its start. When the third box is done, the three numerals the child wrote stand on the line and the number is spoken. It is an interactive Kindergarten handwriting activity that runs in the browser on tablets, phones and computers, with nothing to install.",
+        "One writing line, three boxes. The first box shows the whole road of the numeral with a green start dot; the second only a faint line; the third is empty. The child writes the number with a finger in each box in turn — 0 to 9, one numeral per round — and the ink appears only where the finger has actually traveled the stroke, from its start. When the third box is done, the three numerals the child wrote stand on the line and the number is spoken. It is an interactive Kindergarten handwriting activity that runs in the browser on tablets, phones and computers, with nothing to install.",
         "The big idea is the handwriting-book method — model, trace, copy — with the help fading inside one line, so the last numeral is the child’s own. Stroke order and direction are built in: a stroke only counts when it is drawn from its starting point along its path, so a numeral drawn from the bottom, or flipped, does not pass. The slips young writers make are named from the finger’s own path — started at the other end, flipped the wrong way, went round the wrong way, stopped short — and after three tries the faint line comes back to help, then the whole road. A walker can show the strokes on request, and Rub out starts a box again. Settings keep the full guide in every box for a class that needs it, or remove it for one that is ready to write alone; the paper can show three lines or one.",
         "It is aligned to Common Core K.CC.A.3 — writing numbers from 0 to 20 and representing a number of objects with a written numeral. No timer, no score — just calm, playful practice."
       ],
@@ -1856,7 +1856,7 @@
     "field-guide.text-features.1-ri-5": {
       "about": [
         "Detective Dewey's field guide cannot be flipped through. The only way into it is through its own tools: tap a line in the contents and the book opens at that page, tap a heading and its section unfolds, tap a bold word and the book turns to Words to Know. The creatures in the book (the Gribbet, the Wuzzle and the Nim) are made up, so no child can answer from what they already know. The Field Guide is a Grade 1 reading activity about using text features to find a fact.",
-        "Send the book to the wrong line and it opens the wrong page, in plain view: asked how the Gribbet can glow, a child who taps \"Snoud: all about swimming\" lands on a page about swimming. The fact is always the page's second sentence (\"At night the frell glows, so the Gribbet can find its way.\"), so the child reads the page instead of tapping the first line. There are also labelled pictures of real animals, and a closed book with tabs and a screen book with buttons for choosing the right tool.",
+        "Send the book to the wrong line and it opens the wrong page, in plain view: asked how the Gribbet can glow, a child who taps \"Snoud: all about swimming\" lands on a page about swimming. The fact is always the page's second sentence (\"At night the frell glows, so the Gribbet can find its way.\"), so the child reads the page instead of tapping the first line. There are also labeled pictures of real animals, and a closed book with tabs and a screen book with buttons for choosing the right tool.",
         "It is aligned to Common Core 1.RI.5: know and use text features to locate key facts. No timer and no score."
       ],
       "practices": [
@@ -2001,8 +2001,8 @@
     },
     "fractions.partition-thirds.2-g-a-3": {
       "about": [
-        "Thirds are hard to make by eye. Children cut a triangle into three strips of the same height and call them thirds, or draw a line across a circle and one more from the centre and count three parts. The Rain Table lets the shape itself show whether the parts are really equal.",
-        "The shape is a little rain table. Tap a notch on its edge and a wall drops straight across; tap a peg on its rim and a wall runs in from the centre pin. Then press Check and it rains evenly over the table: every part drains into its own glass tube, so equal parts fill their tubes to the same gold line. A bigger part spills over, a smaller one stops short, and a part with no tube runs off into the puddle tray. Strips of the same height in a triangle fill 1 : 3 : 5, so the mistake shows itself.",
+        "Thirds are hard to make by eye. Children cut a triangle into three strips of the same height and call them thirds, or draw a line across a circle and one more from the center and count three parts. The Rain Table lets the shape itself show whether the parts are really equal.",
+        "The shape is a little rain table. Tap a notch on its edge and a wall drops straight across; tap a peg on its rim and a wall runs in from the center pin. Then press Check and it rains evenly over the table: every part drains into its own glass tube, so equal parts fill their tubes to the same gold line. A bigger part spills over, a smaller one stops short, and a part with no tube runs off into the puddle tray. Strips of the same height in a triangle fill 1 : 3 : 5, so the mistake shows itself.",
         "The shapes are a circle, a triangle, a hexagon, a square, a rectangle, a square turned on its corner and an oval, and in one round three walls from the middle of a square make three pieces that look nothing alike but fill three tubes to the same line. Choose halves, thirds or fourths, and turn on coloring to color a fraction such as two thirds of the finished shape. After a second miss, dotted walls show one way to do it. No timer, no score."
       ],
       "practices": [
@@ -2320,7 +2320,7 @@
       ],
       "learningGoals": [
         "Measure a length as the number of same-size units laid end to end — the focus of Common Core 1.MD.A.2.",
-        "Recognise gaps, overlaps, units of another size and a crooked start as reasons a measurement is wrong.",
+        "Recognize gaps, overlaps, units of another size and a crooked start as reasons a measurement is wrong.",
         "Order three objects by their measured lengths.",
         "Understand that measuring with a bigger unit gives a smaller number."
       ]
@@ -2353,12 +2353,12 @@
       "about": [
         "A line plot is read by deciding which of its X's a question is about. \"How many shells are longer than 5 cm?\" is about every X after the 5, not the 5 itself, and \"which length is the most common?\" is answered with a length, not with how many X's it has. Shelly's Tide-Line puts that decision in the child's hands.",
         "The plot is drawn on a beach. Two wave handles push the sea in from the left and the right (they stop only in the gaps between numbers), and a buoy raises the sea level one row at a time. Shells under water turn blue but stay visible. The child keeps dry exactly the shells the question is about, then answers. Check looks at the tide first, so \"longer than 5\" with the 5s still dry is not right, even with the right number.",
-        "Three levels: read the tide-line (how many at a length, longer, shorter, the most common length, the longest minus the shortest, how many more); measure and plot, where real shells are measured on a ruler from 0 (they do not always arrive there) and dropped as X's; and halves, on a beach marked in half centimetres. A second miss moves the sea to the right place, numbers what to count and rings the answer. No timer, no score."
+        "Three levels: read the tide-line (how many at a length, longer, shorter, the most common length, the longest minus the shortest, how many more); measure and plot, where real shells are measured on a ruler from 0 (they do not always arrive there) and dropped as X's; and halves, on a beach marked in half centimeters. A second miss moves the sea to the right place, numbers what to count and rings the answer. No timer, no score."
       ],
       "practices": [
         "Read how many measurements are at, above or below a length on a line plot",
         "Find the most common length and the difference between the longest and the shortest",
-        "Measure lengths from the 0 of a ruler to the nearest centimetre and half centimetre",
+        "Measure lengths from the 0 of a ruler to the nearest centimeter and half centimeter",
         "Record each measurement as an X above its number"
       ],
       "howToPlay": [
@@ -2491,7 +2491,7 @@
     },
     "match-pairs.add-it-both-ways.1-oa-b-3": {
       "about": [
-        "The two numbers on every card are blocks of snap-cubes. The child taps a card, then the card they think is its twin: on the way over, the two blocks leapfrog across the plus sign, so 4 + 7 becomes 7 + 4 with nothing gained or lost, and the card settles only onto its true twin. In most rounds all six cards make the same total, so the total alone never finds a twin; a card laid on an impostor shows the very cube where the colours disagree.",
+        "The two numbers on every card are blocks of snap-cubes. The child taps a card, then the card they think is its twin: on the way over, the two blocks leapfrog across the plus sign, so 4 + 7 becomes 7 + 4 with nothing gained or lost, and the card settles only onto its true twin. In most rounds all six cards make the same total, so the total alone never finds a twin; a card laid on an impostor shows the very cube where the colors disagree.",
         "Take-away cards carry the other half of every fact family: 11 − 4 = 7 and 11 − 7 = 4 are twins, because the two parts trade places across the equals sign while the whole stays first. Tap the minus sign and the whole tries to jump over its own part, and bounces back. There are numbers to 10 and to 20, and turnaround, take-away or mixed rounds.",
         "It is aligned to Common Core 1.OA.B.3: apply the properties of operations as strategies to add and subtract. It works with the sound off, and there is no timer and no score."
       ],
@@ -2868,9 +2868,9 @@
     },
     "numberbond.add-three.1-oa-a-2": {
       "about": [
-        "Three numbers sit in a three-part number bond as three glassy drops of beads. Drag one drop onto another, or tap one and then the other, and they melt into one drop that keeps every bead's colour. When a drop holds ten beads or more, the first ten click into a 2 × 5 frame inside a gold ring: the pearl. Any extra beads gather in a small droplet beside it.",
+        "Three numbers sit in a three-part number bond as three glassy drops of beads. Drag one drop onto another, or tap one and then the other, and they melt into one drop that keeps every bead's color. When a drop holds ten beads or more, the first ten click into a 2 × 5 frame inside a gold ring: the pearl. Any extra beads gather in a small droplet beside it.",
         "Children can join the drops in any order, and every order ends in the same last drop, which rises into the whole circle. Joining the two that make ten first makes the last step easy: a pearl and four more is 14. The child types the total on the number keys, or adds in their head without joining anything.",
-        "If the answer is the sum of only two drops, those two join by themselves and the third drop is left out, pulsing. After a second miss, the pearl is labelled 10 so the child can count on from there. After a right answer, “See other ways” shows all three orders reaching the same total. Aligned to Common Core 1.OA.A.2. No timer and no score."
+        "If the answer is the sum of only two drops, those two join by themselves and the third drop is left out, pulsing. After a second miss, the pearl is labeled 10 so the child can count on from there. After a right answer, “See other ways” shows all three orders reaching the same total. Aligned to Common Core 1.OA.A.2. No timer and no score."
       ],
       "practices": [
         "Adding three numbers with a total up to 20",
@@ -2895,7 +2895,7 @@
       "about": [
         "Two bowls of things and one basket. The child pours one bowl into the basket: the basket counts the things on its tag as they fall in, then a checked cloth drops over them and only the number stays. The other bowl goes in one thing at a time through a slot in the cloth.",
         "The running count is never shown, so the child cannot count everything again from one. The only way to the total is to start at the number on the cloth and count on as each thing is posted: “8 … 9, 10, 11”. Which bowl to pour first is the child's choice, and pouring the bowl with more is quicker. Children find that out with their own hands.",
-        "When the answer is not right, the counting-on numbers appear over the posted things, starting one after the number on the cloth. On a second try the cloth lifts and everything lies in ten-frame rows in two colours. Four tasks: find the total within 20, bonds within 10, make the whole (post until the basket is full), and bigger totals to 20. The parts can be pictures, dots (like dice) or ten frames. Aligned to Common Core 1.OA.A.1. No timer and no score."
+        "When the answer is not right, the counting-on numbers appear over the posted things, starting one after the number on the cloth. On a second try the cloth lifts and everything lies in ten-frame rows in two colors. Four tasks: find the total within 20, bonds within 10, make the whole (post until the basket is full), and bigger totals to 20. The parts can be pictures, dots (like dice) or ten frames. Aligned to Common Core 1.OA.A.1. No timer and no score."
       ],
       "practices": [
         "Adding two parts by putting them together",
@@ -2920,7 +2920,7 @@
       "about": [
         "The first number sits in a ten-rack of linking cubes, and the empty slots at its end are the hole. The second number is a stick of cubes. The child taps the stick to snap it and drags a piece into the hole. A piece that is too long bounces back, one that is too short leaves empty slots glowing, and only the exact piece fills the ten.",
         "When the ten is full, the rack turns gold and the equation strip shows the strategy, as in 8 + 5 = 8 + 2 + 3 = 10 + 3. The rest of the stick waits beside the golden ten on the ones shelf, and the child types the total. Where the first number is the smaller one, a swap button lets the bigger number go into the rack instead.",
-        "A wrong total is drawn on the shelves as a ghost ten and ghost ones. The common slip of adding the whole second number after making ten (8 + 5 → 15) shows extra ghost places glowing, with a thread into the ten: those cubes are inside the ten now. On a second miss, the ten is labelled 10 so the child can count on. Aligned to Common Core 1.OA.C.6. No timer and no score."
+        "A wrong total is drawn on the shelves as a ghost ten and ghost ones. The common slip of adding the whole second number after making ten (8 + 5 → 15) shows extra ghost places glowing, with a thread into the ten: those cubes are inside the ten now. On a second miss, the ten is labeled 10 so the child can count on. Aligned to Common Core 1.OA.C.6. No timer and no score."
       ],
       "practices": [
         "Making a ten to add within 20: 8 + 5 = 10 + 3",
@@ -2944,7 +2944,7 @@
     "numberbond.make-ten.k-oa-a-4": {
       "about": [
         "A Ferris wheel has exactly ten seats, and some riders are already on — say 7. The child sets a number on the boarding gate's dial, pulls the gate lever, and that many farm animals hop in one by one while the wheel clicks round a seat each time. Then the brake comes off. It's an interactive Kindergarten math activity that runs in the browser with nothing to install.",
-        "The invention is that the wheel checks the answer by balancing. A full wheel turns a slow circle with its rim lights chasing. Too few riders, and the heavy side swings down: the wheel rocks and settles with the empty seats at the very top, where everyone can count them. Too many, and the riders who do not fit are left standing on the platform; the brake will not release, and they all hop back off so the child can turn the dial down. The seats come in two colours of five, so 7 reads as five and two more. After a second try the empty seats count on (8, 9, 10) and the dial's arrow shows which way to turn it — never the number itself. The number bond beside the wheel records each ride, such as 10 = 7 + 3, and a pass through Make 10 starts once from every number from 1 to 9. Other rounds use smaller wheels, or fill every seat with two kinds of rider and ask for the whole: 5 and 3 make 8.",
+        "The invention is that the wheel checks the answer by balancing. A full wheel turns a slow circle with its rim lights chasing. Too few riders, and the heavy side swings down: the wheel rocks and settles with the empty seats at the very top, where everyone can count them. Too many, and the riders who do not fit are left standing on the platform; the brake will not release, and they all hop back off so the child can turn the dial down. The seats come in two colors of five, so 7 reads as five and two more. After a second try the empty seats count on (8, 9, 10) and the dial's arrow shows which way to turn it — never the number itself. The number bond beside the wheel records each ride, such as 10 = 7 + 3, and a pass through Make 10 starts once from every number from 1 to 9. Other rounds use smaller wheels, or fill every seat with two kinds of rider and ask for the whole: 5 and 3 make 8.",
         "It is aligned to Common Core K.OA.A.4 — finding the number that makes 10 when added to a given number from 1 to 9 — with number bonds to 5 and within 10 as extra levels. Teachers choose Up to 5, 6 to 9 or Make 10 (the default), and can switch on seat numbers so a child can count on round the wheel. \"Fairground\" is open play: any wheel from 2 to 10 seats and any number of riders. No timer, no score."
       ],
       "practices": [
@@ -3065,7 +3065,7 @@
     },
     "opposites.antonyms.k-l-5-b": {
       "about": [
-        "Every pair of opposites lives on one rod. The rod for hot and cold is painted from red to blue; the child drops a card on it and the card slides to where its meaning lives. \"cold\" runs all the way to the far end and clicks into the clip. \"warm\" stops at the middle groove: it is only halfway. A word that means the same parks beside \"hot\", and a word from another family, like a colour, finds no place and falls off. Up and down stand on an upright rod, and \"left\" slides onto the crossing rod instead. The pictures are a ball, a jar, a door, a lamp, the sun and the moon from the picture library.",
+        "Every pair of opposites lives on one rod. The rod for hot and cold is painted from red to blue; the child drops a card on it and the card slides to where its meaning lives. \"cold\" runs all the way to the far end and clicks into the clip. \"warm\" stops at the middle groove: it is only halfway. A word that means the same parks beside \"hot\", and a word from another family, like a color, finds no place and falls off. Up and down stand on an upright rod, and \"left\" slides onto the crossing rod instead. The pictures are a ball, a jar, a door, a lamp, the sun and the moon from the picture library.",
         "The rod has five levels. Pictures has nine rods and a bedtime scene. Same or opposite? asks the child to put each word at the same end or the other end, then check. Pair up has three rods and three opposites, each with one home. Sentences finishes a sentence with the opposite, by picking a card or, with Write it, by typing the word. Prefixes hangs a clip such as \"un\" or \"dis\" at the far end and pushes the word along: only the right clip closes on it and makes \"unhappy\"; a wrong clip never turns the word into its opposite. The Words setting can hide the pictures (Words only).",
         "It is aligned to Common Core K.L.5.b: relating words to their opposites. No timer and no score."
       ],
@@ -3183,7 +3183,7 @@
     },
     "penny-alphabet-trace.letter-formation.l-k-1-a": {
       "about": [
-        "Every letter is written in the same window, and the paper moves under it like a typewriter carriage. The child starts on the green dot, traces the letter along its road, then writes it once more with only the lines and the green dot. Each finished letter glides out to the left with three clicks and sits on the line beside the others, so a letter that does not reach its line stands out next to its neighbours.",
+        "Every letter is written in the same window, and the paper moves under it like a typewriter carriage. The child starts on the green dot, traces the letter along its road, then writes it once more with only the lines and the green dot. Each finished letter glides out to the left with three clicks and sits on the line beside the others, so a letter that does not reach its line stands out next to its neighbors.",
         "Tracing only counts where the finger really went: from the green dot, the way the arrow points, stroke by stroke in order. A line drawn from the wrong end stays pale and fades away. In the writing step the road is hidden; if the letter wanders off, \"Check\" shows a shadow letter over the child's line, and a second time a spark runs along the stroke and the child traces that letter again.",
         "The alphabet wall above the paper fills with the child's own letters in alphabet order: all 26 capitals and all 26 lowercase letters. The paper is ruled like school handwriting paper. Aligned to Common Core L.K.1.a: print upper- and lowercase letters. No timer and no score."
       ],
@@ -3207,7 +3207,7 @@
     "pepper-sound-swap.substitute.rf-k-2-e": {
       "about": [
         "A word sits on a flip card, its sounds on tiles along the bottom: c · a · t. Pepper the parrot brings a new tile, h, for the first sound. The child guesses which picture the card will turn into, then Check plays the swap: the old tile pops out, the h drops in, and the card flips over to a hat. It is an interactive Kindergarten phonemic awareness activity that plays in the browser.",
-        "The card always shows the word the tiles really make. Guess the bat and the card still turns into a hat, and the bat shows its own tiles with the one that differs marked. In the swap level the child pushes tiles in from a tray: put b into cat and the card flips to a bat, a real word but not the goal; tiles that make a word with no picture turn the card grey and show only its letters. Further levels change the middle or last sound, follow word chains, and add a sound at the start or the end.",
+        "The card always shows the word the tiles really make. Guess the bat and the card still turns into a hat, and the bat shows its own tiles with the one that differs marked. In the swap level the child pushes tiles in from a tray: put b into cat and the card flips to a bat, a real word but not the goal; tiles that make a word with no picture turn the card gray and show only its letters. Further levels change the middle or last sound, follow word chains, and add a sound at the start or the end.",
         "It is aligned to Common Core RF.K.2.e, adding or substituting sounds in simple words to make new words. No timer and no score."
       ],
       "practices": [
@@ -3276,7 +3276,7 @@
     "pip-museum.curate-wing.k-g-a-2": {
       "about": [
         "Professor Pip the penguin is opening a new wing of the museum, and the treasures arrive on a conveyor belt: shapes that are turned, tiny, stretched or standing on a corner. Each pedestal carries a brass clasp in its own shape. The child drags a treasure to the pedestal that names it, or taps the treasure and then the pedestal. Treasures that fit no pedestal go through the doorway of the Mystery Gallery. It is an interactive Kindergarten geometry activity that runs in the browser with nothing to install.",
-        "The invention is the clasp. Nothing is judged while the child sorts; at Check every clasp closes round its treasure and only holds a shape that truly is its shape, however it is turned and however small it is. A treasure that does not fit rides back to the belt wearing a ghost of its own clasp: sides of equal length in the same colour, square corners marked with a lock, a gap where a figure is open and a bent rod where a side is curved, so the child sees what really makes it different. A second miss makes the right pedestal glow for the treasure the child picks up. The look-alikes are deliberate: a rhombus beside the square, an oval beside the circle, a pentagon beside the hexagon, an open square, a rectangle with rounded corners.",
+        "The invention is the clasp. Nothing is judged while the child sorts; at Check every clasp closes round its treasure and only holds a shape that truly is its shape, however it is turned and however small it is. A treasure that does not fit rides back to the belt wearing a ghost of its own clasp: sides of equal length in the same color, square corners marked with a lock, a gap where a figure is open and a bent rod where a side is curved, so the child sees what really makes it different. A second miss makes the right pedestal glow for the treasure the child picks up. The look-alikes are deliberate: a rhombus beside the square, an oval beside the circle, a pentagon beside the hexagon, an open square, a rectangle with rounded corners.",
         "It is aligned to Common Core K.G.A.2: correctly naming shapes regardless of their orientation or overall size. The last round of the shape hall ends with counting: when every clasp has closed, the child sets how many triangles and how many squares now stand in the hall. In the hall of solids, each pedestal shows an everyday object such as a ball, a dice, a can or a book in a wire cage, and the child brings each solid, standing, lying or turned, to the object with the same shape; cones, pyramids and any solid with no matching object belong in the Mystery Gallery. Teachers choose the hall and whether the plates show the names or riddles. No timer, no score."
       ],
       "practices": [
@@ -3299,7 +3299,7 @@
     },
     "pips-round.mail-route.k-cc-a-3": {
       "about": [
-        "A street of five houses, each with a printed number plate over its door, and a post van with three letters. The address on every letter is written by hand — in the same hand children learn to write their numerals — while the plates are printed, so the child cannot match shapes: the number has to be read. The child drags each letter to a house; it goes through one slot only. When the right door opens, the neighbour steps onto the doorstep, the number is spoken, and the next letter pops up. When the third letter is posted, the round checks itself. An interactive Kindergarten numeral-reading activity that runs in the browser on tablets, phones and computers, with nothing to install.",
+        "A street of five houses, each with a printed number plate over its door, and a post van with three letters. The address on every letter is written by hand — in the same hand children learn to write their numerals — while the plates are printed, so the child cannot match shapes: the number has to be read. The child drags each letter to a house; it goes through one slot only. When the right door opens, the neighbor steps onto the doorstep, the number is spoken, and the next letter pops up. When the third letter is posted, the round checks itself. An interactive Kindergarten numeral-reading activity that runs in the browser on tablets, phones and computers, with nothing to install.",
         "The big idea is reading numerals 0 to 20 as numbers, not as pictures. Every street carries the mix-ups young readers make: 13 lives next to 31, so the order of the digits matters; 14 sits among 13 and 11, so the last digit has to be read; 14 stands beside 4, so one digit is not two; and 6 sits near 9, 2 near 5, 1 near 7. A wrong door answers with its own number beside the letter's and names the slip — the same digits the other way round, look at the last digit, two digits not one — and after two misses the right plate glows. Settings keep the numbers to 10 for a class that is starting, or switch the address from written to spoken so the child listens for the number, with a Show button for a quiet room.",
         "It is aligned to Common Core K.CC.A.3 — reading written numerals from 0 to 20. No timer, no score — just calm, playful practice."
       ],
@@ -3311,13 +3311,13 @@
       ],
       "howToPlay": [
         "Take the letter from the van and read the number written on it.",
-        "Drag it to the house whose plate shows that number — it only fits through that letterbox.",
+        "Drag it to the house whose plate shows that number — it only fits through that mail slot.",
         "Post all three letters; the round checks itself and Next brings a new street."
       ],
       "learningGoals": [
         "Read numerals 0 to 20 — the focus of Common Core K.CC.A.3",
         "Understand that 13 and 31 are different numbers because digit order matters",
-        "Recognise a number whether it is handwritten or printed"
+        "Recognize a number whether it is handwritten or printed"
       ]
     },
     "place-value-regroup.add-compose-hundred.2-nbt-b-7": {
@@ -3417,7 +3417,7 @@
     },
     "place-value.expanded-form.2-nbt-a-3": {
       "about": [
-        "The Value-Key Adding Machine has a column of keys for each place, and every key is labelled with what it is worth: 100 to 900 in the hundreds, 10 to 90 in the tens, 1 to 9 in the ones. To make 247 the child presses 200, 40 and 7 and pulls the crank; the drums add the keys up and the paper tape prints 200 + 40 + 7 = 247. Making the number is writing its expanded form.",
+        "The Value-Key Adding Machine has a column of keys for each place, and every key is labeled with what it is worth: 100 to 900 in the hundreds, 10 to 90 in the tens, 1 to 9 in the ones. To make 247 the child presses 200, 40 and 7 and pulls the crank; the drums add the keys up and the paper tape prints 200 + 40 + 7 = 247. Making the number is writing its expanded form.",
         "There is no zero key. A zero place is a column where nothing is pressed, so 305 is made with 300 and 5, and the tape prints 300 + 5. A key pressed in the empty place makes the drums show another number (355 instead of 305), and pressing 30 in the tens instead of 300 gives 35, not 305. In the other jobs the child presses the keys a set of blocks is worth, finds what one bright digit is worth (the 7 in 472 is worth 70), or picks which of three sets of rods and cubes shows a two-digit number. After a second miss the ticket opens into its places with each digit's blocks, the blocks are numbered, or the right column of keys lights up.",
         "It is aligned to Common Core 2.NBT.A.3 (read and write numbers to 1000 in expanded form), and the tens-and-ones setting covers 1.NBT.B.2. It works with the sound off, and there is no timer and no score."
       ],
@@ -3583,7 +3583,7 @@
       "about": [
         "In Hattie's hat shop every person is a wooden prism with three faces: the doer (he), the one the action lands on (him) and the owner (his). A name block says who the gap stands for, with a thread down to the gap. The child lays a prism in the gap and turns it until the right face is up. The Borrowed Hat is a Grade 1 grammar activity about personal and possessive pronouns.",
         "Check fires the sentence's action arrow. In \"Pat saw him at the park\" the arrow flies from saw and lands in the face with the target; in \"He ran to the den\" it flies out of the face with the bow; in \"That is his red ball\" a string from ball ties to the face with the knot. The wrong person or the wrong face lets the arrow drop. Later levels add I, me, my and we, us, our (with the \"Sam and I\" trap), swapping a name for a prism, tying a pronoun to the names it stands for, sorting names into he, she and they, and owner words on their own: mine, hers, theirs.",
-        "It is aligned to Common Core L.1.1.d (use personal, possessive and indefinite pronouns); this activity practises personal and possessive pronouns. No timer and no score."
+        "It is aligned to Common Core L.1.1.d (use personal, possessive and indefinite pronouns); this activity practices personal and possessive pronouns. No timer and no score."
       ],
       "practices": [
         "Choose he, she or they for the person on the name block",
@@ -3743,7 +3743,7 @@
     },
     "sentence-builder.build-a-sentence.l-1-1-j": {
       "about": [
-        "A sentence is a script, and a little toy theatre acts it out word by word. The word with the capital letter opens the curtain, a number word lights that many spotlights, a describing word makes the light big or small or gives it a colour, the naming word brings the actor on, the doing word makes it act, and the full stop closes the curtain.",
+        "A sentence is a script, and a little toy theater acts it out word by word. The word with the capital letter opens the curtain, a number word lights that many spotlights, a describing word makes the light big or small or gives it a color, the naming word brings the actor on, the doing word makes it act, and the period closes the curtain.",
         "The child taps the scrambled words onto the script line and presses Check. If a word is in the wrong place, the show freezes right there and that word flickers: in \"The dog big runs.\" the dog has already walked on, and \"big\" has nothing left to describe. Only \"The big dog runs.\" plays to the end, with a bow. Later the child finds the start and the end, asks and shouts (\"Can the cat jump?\", \"The dog runs so fast!\"), and at last writes a sentence about a photo, such as \"The yellow duck walks.\", and sees whether the stage shows what the photo shows.",
         "It is aligned to Common Core L.1.1.j: produce and expand complete simple sentences, statements, questions and exclamations. No timer and no score."
       ],
@@ -3760,7 +3760,7 @@
       ],
       "learningGoals": [
         "Build complete sentences with someone and what they do.",
-        "Use capital letters, full stops, question marks and exclamation marks.",
+        "Use capital letters, periods, question marks and exclamation marks.",
         "Check a sentence against a picture."
       ]
     },
@@ -3816,7 +3816,7 @@
     "shades.pick.l-1-5-d": {
       "about": [
         "Pesto's stove knob has a word on every click. Turn it up and the flame grows one tongue per click, while the soup in the pot takes the strength of the WORD on that click. When the words stand in the right order (warm, hot, boiling), flame and soup rise together; a word in the wrong place makes the soup jump, so the child sees which word to move.",
-        "There are four things to do: order a ladder of close words from a little to a lot; read an order ticket and turn the knob to the word it needs, or find the word that goes between two others; put twin words that mean the same on one click; and sort going words and looking words onto two knobs, each by how fast or how long. The soup colours can stay hidden until the knob is turned up, so the order has to come from reading.",
+        "There are four things to do: order a ladder of close words from a little to a lot; read an order ticket and turn the knob to the word it needs, or find the word that goes between two others; put twin words that mean the same on one click; and sort going words and looking words onto two knobs, each by how fast or how long. The soup colors can stay hidden until the knob is turned up, so the order has to come from reading.",
         "It is aligned to Common Core L.1.5.d: distinguish shades of meaning among verbs and adjectives that differ in manner or intensity. It works with the sound off, and there is no timer and no score."
       ],
       "practices": [
@@ -3828,17 +3828,17 @@
       "howToPlay": [
         "Tap a word, then a click on the knob (or drag the word there). Press Turn it up.",
         "Where the soup jumps, a word is in the wrong place: swap it and try again.",
-        "In the settings, choose what to do, three or four words on the knob, and whether the soup colours show all the time."
+        "In the settings, choose what to do, three or four words on the knob, and whether the soup colors show all the time."
       ],
       "learningGoals": [
         "Order words by strength.",
         "Choose the word that fits a sentence best.",
-        "Recognise words that mean the same."
+        "Recognize words that mean the same."
       ]
     },
     "shapeforge.compose.1-g-a-2": {
       "about": [
-        "Mim the glow-smith fills lanterns with coloured glass. Behind every empty frame a lamp is burning, so every gap between the pieces shines as a bright gold sliver, and every piece that sticks out of the frame throws a dark shadow on the workshop wall. The lantern only glows when it is sealed: no light gets through and nothing sticks out. The child builds rhombuses, trapezoids, triangles, hexagons and a long bar from pattern blocks, picks the one piece that fills a hole exactly, and builds tangram shapes.",
+        "Mim the glow-smith fills lanterns with colored glass. Behind every empty frame a lamp is burning, so every gap between the pieces shines as a bright gold sliver, and every piece that sticks out of the frame throws a dark shadow on the workshop wall. The lantern only glows when it is sealed: no light gets through and nothing sticks out. The child builds rhombuses, trapezoids, triangles, hexagons and a long bar from pattern blocks, picks the one piece that fills a hole exactly, and builds tangram shapes.",
         "Some rounds ask for the same lantern a new way: the lines of the last one stay faintly in the frame, and a filling along the same lines does not count. In the missing-piece rounds size matters as much as shape: a small triangle leaves a gap of light in a medium hole. In the shadow rounds, a tangram pane that is turned or flipped leaks on one side and throws a shadow on the other. After a first miss the lamp blazes every gap; after a second, a dotted piece shows one piece that fits. A sealed lantern keeps its seams etched in silver and rises to the garland, and the child can take it apart and build it again.",
         "The first hint only says what the light shows; after a second miss the lamp points to one piece that fits. Aligned to Common Core 1.G.A.2 and K.G.B.6. No timer and no score."
       ],
@@ -3853,7 +3853,7 @@
         "Tap a piece in the lantern to turn it. Drag it off the bench to put it back in the tray.",
         "Gold light means a gap; a shadow on the wall means a piece sticks out. Press Check when the lantern looks sealed.",
         "In \"The missing piece\", drag in the one spare that fills the hole. In \"Tangram\", build the shape, or slide the pane that matches the shadow into the frame.",
-        "In the settings, choose the level (Glass pieces · The missing piece · Tangram), clear or coloured glass, and whether pieces turn themselves to fit."
+        "In the settings, choose the level (Glass pieces · The missing piece · Tangram), clear or colored glass, and whether pieces turn themselves to fit."
       ],
       "learningGoals": [
         "Compose two-dimensional shapes into a larger shape that is filled exactly.",
@@ -3914,7 +3914,7 @@
     "snippy.letter-formation.l-k-1-a": {
       "about": [
         "The child writes a letter, and the letter is recorded as it is written. Then it plays back next to Snippy's letter, and the snail on the rail under the two pads is the knob of both replays: drag Snippy back and forth and the two letters un-write and re-write themselves in step.",
-        "The rail fills with one colour band for each stroke, the child's on the top track and Snippy's below. When the letter was made the same way, the two tracks match. A stroke that went the other way carries arrows pointing back, and strokes written in another order show their colours in another order. A wobbly letter with the right start, the right direction and the right order counts as a perfect letter.",
+        "The rail fills with one color band for each stroke, the child's on the top track and Snippy's below. When the letter was made the same way, the two tracks match. A stroke that went the other way carries arrows pointing back, and strokes written in another order show their colors in another order. A wobbly letter with the right start, the right direction and the right order counts as a perfect letter.",
         "Each letter has three steps: first with numbered dots and arrows on the road, then with the road only, then on your own, with every start dot shown but no road and no numbers. Only the last step is checked. Lowercase and capitals come in eight families, from \"Snippy's letters\" to \"Capitals: the right way round\". Aligned to Common Core L.K.1.a. No timer and no score."
       ],
       "practices": [
@@ -3938,7 +3938,7 @@
       "about": [
         "Shadow stands inside a dark cupboard and cannot see the coral ring Sock has stuck on the glass. The child is Sock's voice: every word they say lights up only the things it fits, and the little door in the curtain lets just one thing through. Saying what you mean so that a listener who cannot see your world understands it is the heart of speaking clearly.",
         "The cupboard pushes back on the two real reasons young speakers are misunderstood. Say too little (“the car” when there are three cars) and every car stays lit, and two jam side by side in the door. Say too much and Shadow's three memory pegs fill up: one bead too many knocks the first word off, and the cupboard lights up again. A word that fits nothing turns every lamp off.",
-        "Two kinds of rounds: Fetch it (tap a thing to say its name, then add the word that tells it apart: big, small, on the top shelf, next to…) and Tell how you feel (tap the face that shows Sock's feeling and add the reason, “I feel sad because it is raining”, so Shadow can hold up the face and bring the right help). Aligned to Common Core SL.K.6: express thoughts, feelings and ideas clearly. Saying the words out loud is practised with a grown-up. No timer and no score."
+        "Two kinds of rounds: Fetch it (tap a thing to say its name, then add the word that tells it apart: big, small, on the top shelf, next to…) and Tell how you feel (tap the face that shows Sock's feeling and add the reason, “I feel sad because it is raining”, so Shadow can hold up the face and bring the right help). Aligned to Common Core SL.K.6: express thoughts, feelings and ideas clearly. Saying the words out loud is practiced with a grown-up. No timer and no score."
       ],
       "practices": [
         "Naming the thing you mean",
@@ -3967,7 +3967,7 @@
       ],
       "practices": [
         "Telling a shape by what it is made of: closed, straight sides, how many",
-        "Seeing that colour, size and turning do not change a shape",
+        "Seeing that color, size and turning do not change a shape",
         "Spotting look-alikes: open shapes, bent sides, one side too many",
         "Naming triangles, squares, rectangles, pentagons, hexagons, circles and half-circles"
       ],
@@ -3979,8 +3979,8 @@
         "In the settings, choose the level (Real or not? · Name it · Riddles), whether the tray is open or only used as help, and 6 or 4 shapes."
       ],
       "learningGoals": [
-        "Tell defining attributes (closed, number of straight sides) from non-defining ones (colour, size, turn).",
-        "Recognise triangles, four-sided shapes, pentagons and hexagons in any position and size.",
+        "Tell defining attributes (closed, number of straight sides) from non-defining ones (color, size, turn).",
+        "Recognize triangles, four-sided shapes, pentagons and hexagons in any position and size.",
         "Explain why an open shape or a shape with a bent side is not a triangle.",
         "Tell a square from a rectangle and a rhombus by its side lengths and square corners."
       ]
@@ -4004,7 +4004,7 @@
         "Press Check when every shape has a place."
       ],
       "learningGoals": [
-        "Recognising shapes with a given number of sides and corners.",
+        "Recognizing shapes with a given number of sides and corners.",
         "Discovering why a square is also a rectangle and a rhombus.",
         "Classifying shapes by one and by two attributes."
       ]
@@ -4245,13 +4245,13 @@
     "ten-frame.quick-facts-to-5.k-oa-a-5": {
       "about": [
         "A fact such as 3 + 2 or 5 − 2 appears, and below it stand five chunky bars, numbered 1 to 5 — each bar exactly as many blocks tall as its number. The child taps the bar that answers the fact. A right bar punches a hole in its own row of a paper music-box strip, and the next fact slides in. It's an interactive Kindergarten math activity that runs in the browser with nothing to install.",
-        "The invention is that the answers are notes. Each round is one phrase of a real song — Frère Jacques, Ode to Joy, Lightly Row — and its facts are chosen so that their answers, in order, are the notes of the tune. While the child is answering, every bar makes the same soft knock, so the melody cannot give the maths away. When the strip is full the child turns the crank: the holes play the song at its own steady tempo, never faster for a faster child, and the song's picture pops up. A wrong bar punches nothing. Instead the fact's own rods lie against that bar, and the child can see by how many blocks they stick out or fall short; in a take-away fact the blocks taken away break off the top. After a second wrong bar, a five-frame opens with the fact as counters, so the child can count and try again.",
+        "The invention is that the answers are notes. Each round is one phrase of a real song — Frère Jacques, Ode to Joy, Lightly Row — and its facts are chosen so that their answers, in order, are the notes of the tune. While the child is answering, every bar makes the same soft knock, so the melody cannot give the math away. When the strip is full the child turns the crank: the holes play the song at its own steady tempo, never faster for a faster child, and the song's picture pops up. A wrong bar punches nothing. Instead the fact's own rods lie against that bar, and the child can see by how many blocks they stick out or fall short; in a take-away fact the blocks taken away break off the top. After a second wrong bar, a five-frame opens with the fact as counters, so the child can count and try again.",
         "It is aligned to Common Core K.OA.A.5 — adding and subtracting fluently within 5 — with a To 10 level for facts up to ten. Teachers choose the level, Add and subtract or Add only, and whether facts appear as numbers, dots (dominoes and dice) or pictures of fruit. \"Notes: As you go\" lets the bars ring their notes during the round, for a music-and-maths lesson. The Music box is open play: tap any bars, then crank your own tune. No timer, no score."
       ],
       "practices": [
         "Adding and subtracting within 5 without counting from 1",
         "Seeing how far a wrong answer is from the right one",
-        "Recognising the same fact as numbers, dots and pictures",
+        "Recognizing the same fact as numbers, dots and pictures",
         "Linking a number to a length, so 5 is the longest bar"
       ],
       "howToPlay": [
@@ -4273,7 +4273,7 @@
         "It is aligned to Common Core K.OA.A.1 — representing addition and subtraction with objects, drawings and expressions; the cross-out is the picture model children later draw on paper. Teachers can choose numbers within 5, within 10 (the default) or within 20 on two ten-frames, and show the numbers as numerals or as dice and domino dots. \"Stamp anything\" is open play: all three stamps, and the equation writes itself from what is stamped. No timer, no score."
       ],
       "practices": [
-        "Showing an addition as two groups of counters in two colours",
+        "Showing an addition as two groups of counters in two colors",
         "Showing a take-away by crossing counters out of the first group",
         "Checking each number of an equation against its own counters",
         "Counting how many altogether, or how many are left"
@@ -4411,7 +4411,7 @@
     },
     "track-repair.count-to-120.1-nbt-a-1": {
       "about": [
-        "A storm has torn up the railway in Whistle Valley, and the track is a number line: every tie stands for a number. The child drags number plates onto the ties where they belong (or taps a plate, then a tie). One plate on the trolley does not belong on this stretch at all, so the child has to decide, not just fill gaps. Then the engine checks the work by counting on from the station: its headlamp lights each tie's number as it rolls, and it stops at the first plate it disagrees with.",
+        "A storm has torn up the railway in Whistle Valley, and the track is a number line: every tie stands for a number. The child drags number plates onto the ties where they belong (or taps a plate, then a tie). One plate on the cart does not belong on this stretch at all, so the child has to decide, not just fill gaps. Then the engine checks the work by counting on from the station: its headlamp lights each tie's number as it rolls, and it stops at the first plate it disagrees with.",
         "There are three tracks. On Hops the train is at a number and goes a few ties on or back; the child plants the red flag where it will stop, and the engine puffs once for each hop, so counting the start tie as “one” is easy to see. On Find the spot the child bolts plates onto ties, sometimes types the number for a tie with an arrow, and sometimes places plates on an open rail with only the two end numbers shown. On Mileposts the posts go up or down in equal jumps, and every jump shows its own size, so the plate that breaks the step stands out.",
         "Numbers go to 50 or to 120. After a second try the lamp leaves a number on every empty tie. Aligned to Common Core 1.NBT.A.1. No timer and no score."
       ],
@@ -4423,7 +4423,7 @@
       ],
       "howToPlay": [
         "Read the task and look at the numbers already on the track.",
-        "Drag a plate onto the tie where its number belongs, or tap a plate and then a tie. Leave the plate that does not belong on the trolley.",
+        "Drag a plate onto the tie where its number belongs, or tap a plate and then a tie. Leave the plate that does not belong on the cart.",
         "On Hops, plant the red flag on the tie where the train stops. When a tie has an arrow, tap it and type its number.",
         "Press Check and watch the engine count on. If it stops at a plate, move that plate and check again.",
         "In the settings, choose the track (hops, find the spot or mileposts) and the numbers (to 50 or to 120)."
@@ -4432,7 +4432,7 @@
         "Count to 120, starting at any number",
         "Locate a number on a number line by counting on from a known number",
         "Count on and back in hops to add and subtract",
-        "Recognise and continue a number pattern with a constant step"
+        "Recognize and continue a number pattern with a constant step"
       ]
     },
     "twinsies.count-twin.k-cc-b-5": {
@@ -4508,7 +4508,7 @@
     "vet-diagnosis.word-problems.1-oa-a-1": {
       "about": [
         "A patient comes to the vet as an x-ray, and its problem is a number story: “12 geese are on the pond. Some fly away. Now there are 8.” Under the story is the x-ray light box, a film with a frame for each part of the story. The child puts the story's numbers on the frames where they belong, marks the frame we don't know, and dials how many.",
-        "Then the child presses Diagnose and the film plays their own model, sentence by sentence. If a number sits on the wrong frame, the film stops there: the frame and its sentence glow together. If the dialled number is wrong, the last frame shows it, with dots spilling over the rim or sockets left empty. One of the three number cards is a decoy, often the number you get with the wrong operation: adding when the story takes away, or the other way round.",
+        "Then the child presses Diagnose and the film plays their own model, sentence by sentence. If a number sits on the wrong frame, the film stops there: the frame and its sentence glow together. If the dialed number is wrong, the last frame shows it, with dots spilling over the rim or sockets left empty. One of the three number cards is a decoy, often the number you get with the wrong operation: adding when the story takes away, or the other way round.",
         "When the film fits the story, the fog lifts, the patient heals and the equation appears (“12 − 4 = 8”). There are add-to, take-from, put-together and compare stories with the unknown in every place, plus a Groups level for equal groups and sharing. Aligned to Common Core 1.OA.A.1. No timer and no score."
       ],
       "practices": [

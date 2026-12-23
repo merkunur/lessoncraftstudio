@@ -6,7 +6,7 @@
  * chain with arrows, charts and time lines.
  */
 'use strict';
-const K2 = require('./_nl-world-2-kit.js');
+const K2 = require('./_nl-world-2-kit.js'), { takt, jaNee } = K2;
 const ART = require('./_nl-world-3-art.js');
 const DRIE = require('./_nl-world-3-drie.js');
 const { S, W } = K2, { esc } = S, X = S.K, NB = '\u00a0', B = S.B;
@@ -80,11 +80,11 @@ function ext(id, lv, c0) {
     /* pictures in every row or in none */
     if (pools.some((q) => q.some((x) => Array.isArray(x) && !x[0]))) pools = pools.map((q) => q.map((x) => (Array.isArray(x) ? x[1] : x)));
     const r0 = c0.tri(deep(h), deep(cols), deep(pools), n, p); if (cols.length !== 2) return r0;
-    const r = groot(S.sort(h, cols.map(colOf), two(pools, r0.words.length, ctx, id, lv, i++, p.sizes).map(({ c, x }) => ({ ...rowOf(x), key: c })), p)), parts = r.key.split(' · ').flatMap((x) => x.replace(/^.*?: /, '').split(', '));
+    const r = groot(S.sort(h, cols.map(colOf), jaNee(cols, two(pools, r0.words.length, ctx, id, lv, i++, p.sizes).map(({ c, x }) => ({ ...rowOf(x), key: c })), lv * 5 + S.noOf(ctx)), p)), parts = r.key.split(' · ').flatMap((x) => x.replace(/^.*?: /, '').split(', '));
     let key = r.key; if (parts.some((x) => /^[a-h]$/.test(x)) && parts.some((x) => x.length > 1)) key = key.replace(/(: |, )([a-h])(?=, | · |$)/g, (z, q, l) => q + r.words['abcdefgh'.indexOf(l)]);
     return { ...r, key: schoon(key) };
   };
-  o.vf = (h, yes, no2, n, p = {}) => { if (own.v) [yes, no2] = own.v; const m = c0.vf(h, deep(yes), deep(no2), n, p).words.length, r = S.tf(h || 'Waar of niet waar? Kruis aan.', two([yes, no2], m, ctx, id, lv, i++).map(({ c, x }) => (Array.isArray(x) ? [x[1], c === 0, fig(x[0])] : [x, c === 0])), { labels: ['waar', 'niet waar'], ...p }); return { ...r, key: schoon(r.key) }; };
+  o.vf = (h, yes, no2, n, p = {}) => { if (own.v) [yes, no2] = own.v; const m = c0.vf(h, deep(yes), deep(no2), n, p).words.length, r = S.tf(h || 'Waar of niet waar? Kruis aan.', takt(two([yes, no2], m, ctx, id, lv, i++).map(({ c, x }) => (Array.isArray(x) ? [x[1], c === 0, fig(x[0])] : [x, c === 0])), lv * 5 + S.noOf(ctx)), { labels: ['waar', 'niet waar'], ...p }); return { ...r, key: schoon(r.key) }; };
   /** one question alone is its own heading; two answers get their place from the key of this file */
   o.q = (h, L, n, p = {}) => {
     if (own.q) L = own.q;

@@ -448,7 +448,7 @@ const LABELS = {
       "tenFrames": "Vis tallet i tierruter",
       "tally": "Tellestreker",
       "beforeAfter": "Før og etter",
-      "numberLine": "Finn tallet på tallinjen",
+      "numberLine": "Finn tallet på tallinja",
       "drawIt": "Tegn med tiere og enere",
       "tenMoreLess": "10 mer, 10 mindre",
       "oneMoreLess": "1 mer, 1 mindre",

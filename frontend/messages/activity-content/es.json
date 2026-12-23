@@ -10,7 +10,7 @@
     "byStrand": {
       "Counting & Cardinality": {
         "about": [
-          "Esta es una actividad de conteo interactiva para los más pequeños, que trabaja con números hasta {max}. Funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula: no hay nada que instalar, ninguna cuenta que crear y ninguna configuración para el maestro.",
+          "Esta es una actividad de conteo interactiva para los más pequeños, que trabaja con números hasta {max}. Funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula: no hay nada que instalar ni que configurar.",
           "La actividad está alineada con el currículo oficial, dentro del eje del sentido numérico. Los niños reciben una respuesta suave e inmediata mientras avanzan, de modo que pueden seguir intentándolo hasta que la respuesta les parezca correcta. No hay cronómetro ni puntaje: solo práctica tranquila y manipulativa."
         ],
         "practices": [
@@ -76,7 +76,7 @@
       },
       "Geometry": {
         "about": [
-          "Esta actividad interactiva de figuras ayuda a los niños pequeños a observar, nombrar y comparar las figuras que los rodean. Funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula, sin nada que instalar y sin necesidad de cuenta.",
+          "Esta actividad interactiva de figuras ayuda a los niños pequeños a observar, nombrar y comparar las figuras que los rodean. Funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula, sin nada que instalar.",
           "Está alineada con el currículo oficial, dentro del eje del sentido espacial. Los niños exploran a su propio ritmo con una respuesta suave e inmediata: sin cronómetro, sin puntaje, solo práctica lúdica."
         ],
         "practices": [
@@ -98,7 +98,7 @@
       },
       "Measurement & Data": {
         "about": [
-          "Esta actividad de medición, interactiva, ayuda a los niños pequeños a comparar objetos por su tamaño —más alto, más corto y más largo— sin necesidad de contar. Funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula, sin nada que instalar y sin necesidad de cuenta.",
+          "Esta actividad de medición, interactiva, ayuda a los niños pequeños a comparar objetos por su tamaño —más alto, más corto y más largo— sin necesidad de contar. Funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula, sin nada que instalar.",
           "Está alineada con el currículo oficial, en el área {strand}. Los niños comparan a su propio ritmo con una respuesta suave e inmediata: sin cronómetro, sin puntaje, solo práctica lúdica para observar con atención cómo se miden las cosas."
         ],
         "practices": [
@@ -165,7 +165,7 @@
     },
     "generic": {
       "about": [
-        "Esta es una actividad de aprendizaje interactiva para niños pequeños que funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula. No hay nada que instalar, ninguna cuenta que crear y ninguna configuración para el maestro.",
+        "Esta es una actividad de aprendizaje interactiva para niños pequeños que funciona directamente en el navegador en tabletas, teléfonos y computadoras del aula. No hay nada que instalar ni que configurar.",
         "Está alineada con el currículo oficial, dentro del eje de {strand}. Los niños trabajan a su propio ritmo con una respuesta suave e inmediata, y no hay cronómetro ni puntaje: solo práctica tranquila y manipulativa."
       ],
       "practices": [

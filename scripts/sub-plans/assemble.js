@@ -165,7 +165,7 @@ function assemble(loc, opt = {}) {
       // pack's time of year
       const no = refused(p, d.grade, d.position, SV && ['science', 'social'].includes(d.subject) ? weeksTrial : weeks, d.week);
       if (no) bad(bw + ' (' + b.point + '): ' + no);
-      if (!p.types.includes(b.type)) { bad(bw + ': type ' + b.type + ' does not belong to ' + b.point); continue; }
+      if (!p.types.includes(b.type) && !(p.sharedTypes || []).includes(b.type)) { bad(bw + ': type ' + b.type + ' does not belong to ' + b.point); continue; }
       // the point's script, with the sentences that are true of this worksheet type only
       const base = scripts[b.point];
       // level 'hard': the type's harder page is the page for everyone (a grade above the type's own), the standard

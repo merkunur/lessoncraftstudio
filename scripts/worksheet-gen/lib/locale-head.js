@@ -19,7 +19,7 @@ const L = {
     short: (g) => (g === 'Grande section' ? 'GS' : g), inTitle: (g) => (g === 'Grande section' ? /\bGS\b|grande section/i : new RegExp('\\b' + g + '\\b', 'i')),
     who: (g) => 'pour ' + (/^(CP|CE1|CE2|CM1|CM2)$/.test(g) ? 'le ' + g : g === 'Grande section' ? 'la grande section de maternelle' : /^maternelle$/i.test(g) ? 'la maternelle' : 'la classe de ' + g),
     free: (g) => (/^C[PEM]/.test(g) ? 'Fiche d’exercices à imprimer' : 'Fiche à imprimer'), plain: 'Fiche',
-    aim: 'Objectif : ', aimable: /^(?:\p{Lu}\p{Ll}*(?:er|ir|re|oir)|S’\p{Ll}+|Se \p{Ll}+)(?=[ ,.])/u, key: 'Corrigé inclus.', pdf: 'PDF à télécharger.', print: 'PDF à télécharger, prêt à photocopier.', open: 'Pour la classe et pour la maison.',
+    aim: 'Objectif : ', aimable: /^(?!(?:Entour|Compar|Montr|Mesur|Repèr|Sépar|Prépar|Explor|Décor|Encadr|Ouvr|Découvr|Rencontr|Illustr|Insèr|Tir|Retir|Amélior)e )(?:\p{Lu}\p{Ll}*(?:er|ir|re|oir)|S’\p{Ll}+|Se \p{Ll}+)(?=[ ,.])/u, key: 'Corrigé inclus.', pdf: 'PDF à télécharger.', print: 'PDF à télécharger, prêt à photocopier.', open: 'Pour la classe et pour la maison.',
   },
   nl: {
     bw: /\s*\(?Z\s*[&/]?\s*W\)?/, inBw: ' in zwart-wit', theme: 'thema: ', keep: /^(Kerstmis|Pasen|Valentijnsdag|Thanksgiving|Halloween)/,
@@ -48,6 +48,7 @@ const curly = (s) => String(s || '').replace(/(\p{L}|\d)'(?=\p{L}|\d|\s|$)/gu, '
 /** a black-and-white picture folder says so in words, never with the mark of the folder (NB, ZW, S/H) */
 function themeName(locale, key, raw) {
   if (locale === 'nl' && key === 'birds_2' && raw) return 'Meer vogels';   // the number of a picture folder says nothing to a teacher
+  if (locale === 'fr' && raw) raw = raw.replace(/ et (Nature|Vacances)(?=\s|$)/, (m, w) => ' et ' + w.toLowerCase());   // « voyages et vacances »: no capital inside a French name
   if (!raw || !key || !L[locale] || !/_bw(_\d+)?$/.test(key)) return raw || null;
   const n = (/_bw_(\d+)$/.exec(key) || [])[1];
   return raw.replace(L[locale].bw, '').replace(/\s+\d+$/, '').trim() + L[locale].inBw + (n ? ' (' + n + ')' : '');
@@ -101,4 +102,4 @@ function localeHead(o) {
   if (/[{}]/.test(title + description)) throw new Error('locale-head: an empty name in the title or description: ' + title);
   return { title, description };
 }
-module.exports = { localeHead, themeName, hasKey, LOCALES: Object.keys(L) };
+module.exports = { localeHead, themeName, hasKey, only, LOCALES: Object.keys(L) };

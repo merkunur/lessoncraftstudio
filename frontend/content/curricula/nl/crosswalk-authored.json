@@ -18655,6 +18655,10 @@
    "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-8, 2026-12-23"
   },
+  "K:national-minorities": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
   "K:emergency-numbers": {
    "rows": [
     {
@@ -18691,6 +18695,222 @@
     }
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what is allowed on a trip in the wild, what is not and what needs asking first, names a duty and judges a trip. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a harvest calendar, says where things grow, decides whether enough is left for next year and plans a harvest near the school.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD37",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what a cow, a salmon, a hen and a dog need, judges whether an animal has a good life, suggests an improvement and says why there is a law. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "teaches"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches skin, mucus, eyelashes, tears and stomach acid to their jobs, labels them, explains a case and names what we do ourselves to keep germs out. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from egg and sperm cell to birth in order, names the main parts and writes a question for the question box. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    },
+    {
+     "id": "KD37",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which sentences about bodies and interests hold for everybody and which for some, and corrects a sentence that says what girls or boys have to like. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "KD42",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD49",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts two energy chains in order, from mountain water to a lamp and from the sun over grass and a cow to a child, and draws a chain of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a table of meals from five countries, matches meals and customs, compares with home and says how to be a good guest. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches"
+    },
+    {
+     "id": "KD35",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sees who is with the others and who is outside, chooses and writes sentences that invite, names feelings in a story and writes its ending. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares"
+    },
+    {
+     "id": "KD39",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches six kinds of work to what they bring, reads a table of work and places, sorts resources into those that run out and those that grow again and looks at the work where it lives. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:eidsvoll-1814": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the Norwegian constitution of 1814",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:words-of-religions": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts the words for building, book and leader to five religions, explains two of them and reads what a humanist ceremony is.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads how a christening, a humanist naming and Muslim and Hindu families welcome a new child, fills in a table and says what is alike.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises an icon, a star pattern, a sand mandala and a stave church door, says what each is for and finishes a mandala. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:olav-and-stiklestad": {
+   "none": "the page is about a saint king of Norway; the Dutch canon and core goals name their own history",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the story of Siddhartha and the four sights in order, says what Buddhists learn from it and draws a place to think.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads about a humanist family, compares humanism with a religion and writes a question.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-8, 2026-12-23"
   },
   "3:double-halve-two-digit": {

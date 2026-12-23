@@ -5748,6 +5748,19 @@
     }
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words."
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.1.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

@@ -55,7 +55,7 @@ add('G1-083',
   P('Dans quelle classe les tables sont-elles en rangées ?', 'pl:Th.R3=(en rangées) | pl:Th.I3=(en îlots)'),
   P('Voici un plan. Trouve le même.', 'pl:Th.Pb.I3=(le même) | pl:Tb.Ph.I3=(tableau et porte changés)', 'pl:Th.Pb.I3'),
   P('Dans quelle classe les tables sont-elles en îlots ?', 'pl:Th.I3=(en îlots) | pl:Th.R2=(en rangées)'),
-  V(true, 'Pour comparer deux plans, on regarde une chose à la fois.'), V(false, 'Quand on déplace les tables, l\'ancien plan reste juste.'), V(true, 'Deux classes peuvent avoir la porte au même endroit.'), V(false, 'Quand on change les tables de place, le plan reste juste.'));
+  V(true, 'Pour comparer deux plans, on regarde une chose à la fois.'), V(false, 'Sur un plan, on voit la classe de côté.'), V(true, 'Deux classes peuvent avoir la porte au même endroit.'), V(false, 'Quand on change les tables de place, le plan reste juste.'));
 add('G1-084',
   P('Où mange-t-on à midi ?', 'P:lunch=(la cantine) | P:bibliotek=(la bibliothèque) | k:tvatta=(les toilettes)'),
   P('Où joue-t-on à la récréation ?', 'k:leker=(la cour) | c:handupp=(la classe) | P:lunch=(la cantine)'),
@@ -175,7 +175,7 @@ add('G1-093',
   P('Quelle famille a deux papas ?', 'f:tvapappor=(deux papas) | f:pappa=(un papa) | f:tvamammor=(deux mamans)'),
   Q('Lou a deux maisons. Pourquoi ?', 'ses parents vivent séparés | sa maison est trop petite | elle change de classe', 'f:tvahem'),
   Q('Qu\'ont en commun toutes les familles ?', 'on prend soin les uns des autres | on porte le même prénom | on est quatre'),
-  V(true, 'Un enfant peut vivre avec ses grands-parents.'), V(false, 'Une maman et son fils, ce n\'est pas une famille.'), V(true, 'Il existe des familles très différentes.'), V(false, 'On peut se moquer de la famille d\'un camarade.'));
+  V(true, 'Un enfant peut vivre avec ses grands-parents.'), V(false, 'Une maman et son fils, ce n\'est pas une famille.'), V(true, 'Il existe des familles très différentes.'), V(false, 'Toutes les familles se ressemblent.'));
 add('G1-385',
   P('Qui est de la plus ancienne génération ?', 'fam:elder.f=(la grand-mère) | fam:adult.f=(la mère) | fam:child.f=(la fille)'),
   P('Qui est de la génération des enfants ?', 'fam:child.m=(le fils) | fam:adult.m=(le père) | fam:elder.m=(le grand-père)'),

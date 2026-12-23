@@ -9140,6 +9140,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "YM.3-6.S6",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9329,6 +9339,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "YM.3-6.S5",
+     "rel": "prepares",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.T17",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9461,6 +9486,21 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "YM.3-6.S6",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.T3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -9860,6 +9900,10 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the national minorities of Norway",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -10991,6 +11035,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "YM.3-6.T3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11204,6 +11258,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11300,6 +11358,16 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -11418,6 +11486,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no goal of the Finnish syllabuses registered here asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11458,6 +11530,16 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "YM.3-6.T10",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -11504,6 +11586,16 @@
    "none": "no goal of the documents registered here for these grades names human rights",
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "YM.3-6.T10",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -11523,6 +11615,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:humanism": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -11537,8 +11637,16 @@
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -11547,6 +11655,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -12489,6 +12601,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "YM.3-6.S1",
+     "rel": "prepares",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.T19",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12511,6 +12638,16 @@
   },
   "3:regional-food": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -12641,6 +12778,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "YM.3-6.S1",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12706,6 +12853,21 @@
     },
     {
      "id": "YM.3-6.T10",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "YM.3-6.S1",
+     "rel": "prepares",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.T19",
      "rel": "prepares",
      "grade": "3-6"
     }

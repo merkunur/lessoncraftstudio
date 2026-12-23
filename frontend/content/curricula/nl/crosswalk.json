@@ -1263,6 +1263,11 @@
      "id": "JK.K.REK.13.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.20.4",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -1343,6 +1348,11 @@
     },
     {
      "id": "JK.K.REK.13.9",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.20.3",
      "rel": "teaches",
      "grade": "K"
     }
@@ -1607,6 +1617,11 @@
     },
     {
      "id": "JK.K.REK.16.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.24.4",
      "rel": "teaches",
      "grade": "K"
     }
@@ -14499,6 +14514,11 @@
      "id": "JK.K.TAAL.4.2",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.5.5",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -17469,6 +17489,21 @@
    ],
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "rows": [
     {
@@ -17805,6 +17840,21 @@
    ],
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD49",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "rows": [
     {
@@ -17958,6 +18008,16 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -18218,6 +18278,11 @@
     {
      "id": "JK.K.REK.15.5",
      "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.14.1",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -18770,6 +18835,11 @@
      "id": "JK.K.OJW.21.3",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.21.5",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -19196,6 +19266,11 @@
      "id": "JK.K.OJW.8.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.2.1",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -19350,6 +19425,16 @@
      "grade": "K"
     },
     {
+     "id": "JK.K.SEO.10.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.12.3",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
      "id": "JK.P.SEO.2.3",
      "rel": "teaches",
      "grade": "P",
@@ -19391,6 +19476,22 @@
    "rows": [
     {
      "id": "JK.K.OJW.9.1",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.9.3",
      "rel": "prepares",
      "grade": "K"
     }
@@ -21618,6 +21719,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "rows": [
     {
@@ -21978,6 +22089,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -22163,6 +22278,21 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD39",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -22495,6 +22625,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "the page is about a saint king of Norway; the Dutch canon and core goals name their own history",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -22550,6 +22684,26 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD35",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -22668,6 +22822,21 @@
    ],
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -22684,6 +22853,26 @@
    "by": "authored"
   },
   "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:words-of-religions": {
    "rows": [
     {
      "id": "KD38",
@@ -22718,8 +22907,28 @@
    ],
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -22744,6 +22953,21 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -23117,6 +23341,11 @@
     {
      "id": "JK.K.SEO.12.6",
      "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.4.6",
+     "rel": "prepares",
      "grade": "K"
     },
     {
@@ -24821,6 +25050,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -24883,6 +25127,21 @@
     },
     {
      "id": "KD39",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD38",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -25051,6 +25310,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -25171,6 +25450,21 @@
     },
     {
      "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD37",
      "rel": "prepares",
      "grade": "1-8"
     }

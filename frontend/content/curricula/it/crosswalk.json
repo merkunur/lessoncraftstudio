@@ -8884,6 +8884,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9057,6 +9067,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "SCI.5.2",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9179,6 +9199,16 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -9587,6 +9617,10 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the national minorities of Norway",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -10719,6 +10753,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the right of public access to nature, which belongs to the law of the Nordic countries",
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10959,6 +10997,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11061,6 +11103,16 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -11361,6 +11413,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no goal of the Italian Indicazioni registered here asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11401,6 +11457,10 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "none": "no goal of the Italian Indicazioni registered here asks for what it is like to be left out and how to include somebody",
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -11458,6 +11518,10 @@
    "none": "no goal of the documents registered here for these grades names human rights",
    "by": "authored"
   },
+  "3:human-dignity": {
+   "none": "no goal of the Italian Indicazioni registered here asks for human dignity, respect and tolerance",
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -11470,6 +11534,14 @@
   },
   "3:festivals-religions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:humanism": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:good-samaritan": {
@@ -11486,8 +11558,16 @@
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -11496,6 +11576,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -12255,6 +12339,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12277,6 +12371,10 @@
   },
   "3:regional-food": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "none": "no goal of the Italian Indicazioni registered here asks for meals and table customs in different countries",
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -12396,6 +12494,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12454,6 +12562,10 @@
   },
   "3:love-and-relationships": {
    "none": "no goal of the Italian Indicazioni registered here asks for the kinds of relationships between people",
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "none": "no goal of the Italian Indicazioni registered here asks for what is alike and what differs between people",
    "by": "authored"
   },
   "3:support-and-acceptance": {

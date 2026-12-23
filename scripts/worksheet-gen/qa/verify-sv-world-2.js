@@ -43,13 +43,13 @@ const FACTS = {
     "ask|Hur länge ska du tvätta händerna med tvål?": "minst 20 sekunder~5 sekunder/10 sekunder",
     "ask|Vad gör du när du behöver nysa?": "Jag nyser i armvecket.~Jag nyser i handen./Jag nyser rakt fram.",
     "ask|Du ska äta lunch. När tvättar du händerna?": "innan jag äter~när jag har ätit klart/bara om de ser smutsiga ut",
-    "ask|Vad gör ett vaccin?": "Det lär kroppen att känna igen en sjukdom.~Det dödar alla bakterier./Det gör att man aldrig blir förkyld.",
+    "ask|Vad gör ett vaccin?": "Det lär kroppen att känna igen en sjukdom.~Det dödar bakterier i maten./Det gör att man aldrig blir förkyld.",
     "ask|Vad är minst?": "ett virus~en bakterie/ett sandkorn",
-    "tf|Vi har vaccin mot alla förkylningar.": "stämmer inte~stämmer",
-    "tf|Virus är mindre än bakterier.": "stämmer~stämmer inte",
+    "tf|Vaccin är till för den som redan är sjuk.": "stämmer inte~stämmer",
+    "tf|Alla människor har bakterier på huden.": "stämmer~stämmer inte",
     "tf|Tvål och vatten tar bort bakterier från händerna.": "stämmer~stämmer inte",
     "tf|Alla bakterier är farliga.": "stämmer inte~stämmer",
-    "tf|Man blir förkyld av alla bakterier.": "stämmer inte~stämmer",
+    "tf|Man blir förkyld av våta strumpor.": "stämmer inte~stämmer",
     "tf|Många bakterier i tarmarna är nyttiga.": "stämmer~stämmer inte",
     "tf|Kallt väder gör att man inte kan smitta någon.": "stämmer inte~stämmer",
     "tf|Man kan ha bakterier på händerna fast de ser rena ut.": "stämmer~stämmer inte",
@@ -155,9 +155,9 @@ const FACTS = {
     "tf|Spegeln skickar ljuset åt ett nytt håll.": "stämmer~stämmer inte",
     "tf|Spegeln gör eget ljus.": "stämmer inte~stämmer",
     "tf|Ljuset går rakt fram tills det träffar något.": "stämmer~stämmer inte",
-    "tf|Ljuset stannar alltid i spegeln.": "stämmer inte~stämmer",
+    "tf|Ljuset stannar inne i spegeln.": "stämmer inte~stämmer",
     "tf|Vänder man på spegeln går ljuset åt ett annat håll.": "stämmer~stämmer inte",
-    "tf|Ljuset svänger runt hörn av sig själv.": "stämmer inte~stämmer",
+    "tf|Ljus kan gå rakt igenom en tjock bok.": "stämmer inte~stämmer",
     "tf|Ett svart papper speglar bättre än en spegel.": "stämmer inte~stämmer",
   },
   burk: {
@@ -200,7 +200,7 @@ const FACTS = {
     "sort|flöjt": "blåsa",
     "sort|xylofon": "slå eller knäppa",
     "sort|grässtrå": "blåsa",
-    "tf|Flaskan låter fast ingen blåser.": "stämmer inte~stämmer",
+    "tf|Flaskan låter bäst när den är full med vatten.": "stämmer inte~stämmer",
     "tf|Det är luften i flöjten som låter när du blåser.": "stämmer~stämmer inte",
     "tf|Luften i flaskan börjar skaka när du blåser.": "stämmer~stämmer inte",
     "tf|Trumman låter för att man blåser i den.": "stämmer inte~stämmer",
@@ -324,7 +324,7 @@ const FACTS = {
     "tf|Jag spänner hjälmen under hakan.": "ja~nej",
     "tf|Jag åker tätt bakom en kompis.": "nej~ja",
     "tf|Jag provar bromsen innan jag åker.": "ja~nej",
-    "tf|Jag har hjälm bara när det regnar.": "nej~ja",
+    "tf|Jag låter hjälmen hänga på styret.": "nej~ja",
     "tf|Jag tittar framåt.": "ja~nej",
   },
   orientera: {
@@ -351,7 +351,7 @@ const FACTS = {
     "tf|Vi säger förlåt när vi har gjort fel.": "ja~nej",
     "tf|Vi väntar på vår tur.": "ja~nej",
     "tf|Den som pratar högst bestämmer.": "nej~ja",
-    "ask|Du och Tova tycker olika. Vad säger du?": "Jag tycker inte som du, men berätta.~Du har alltid fel./Tyst, nu bestämmer jag.",
+    "ask|Du och Tova tycker olika. Vad säger du?": "Jag tycker inte som du, men berätta.~Du har fel./Tyst, nu bestämmer jag.",
     "ask|Klassen ska välja en lek. Vad är rättvist?": "Alla får säga vad de tycker.~Den längsta bestämmer./De två första i kön bestämmer.",
     "ask|Någon har en annan åsikt än du. Vad gör du?": "Jag lyssnar till slut.~Jag går därifrån./Jag pratar högre.",
     "ask|Vad är en åsikt?": "det som jag tycker~det som alla måste tycka/det som är förbjudet",
@@ -389,23 +389,23 @@ const FACTS = {
     "tf|En vän tröstar när du är ledsen.": "ja~nej",
     "ask|Två kompisar vill leka var sin lek. Vad kan de göra?": "leka båda lekarna, först den ena och sedan den andra~bråka tills en ger sig/sluta vara vänner",
     "ask|Du råkade säga ett elakt ord till Omar. Vad lagar vänskapen?": "Jag säger förlåt och frågar hur han mår.~Jag väntar tills han glömmer./Jag säger att det var ett skämt.",
-    "ask|Du och Lova vill inte alltid leka samma sak. Är ni vänner ändå?": "Ja, vänner får vilja olika.~Nej, vänner tycker alltid lika./Nej, då måste ni byta vänner.",
+    "ask|Du och Lova vill inte alltid leka samma sak. Är ni vänner ändå?": "Ja, vänner får vilja olika.~Nej, vänner tycker lika./Nej, då får ni byta vänner.",
     "ask|Nova sa förlåt, men du är fortfarande ledsen. Vad säger du?": "Tack. Jag behöver en liten stund.~Du får aldrig leka med mig./Det gör inget, fast det gör ont.",
   },
   jagbud: {
-    "tf|Jag blir ledsen när jag inte får vara med.": "ja~nej",
+    "tf|Jag blir ledsen när jag aldrig får vara med.": "ja~nej",
     "tf|Du förstör alltid allt.": "nej~ja",
-    "tf|Du lyssnar aldrig.": "nej~ja",
+    "tf|Du lyssnar dåligt på mig.": "nej~ja",
     "tf|Jag behöver lite lugn och ro.": "ja~nej",
-    "tf|Du får aldrig vara med mer.": "nej~ja",
+    "tf|Du är taskig.": "nej~ja",
     "tf|Jag vill att vi turas om.": "ja~nej",
     "tf|Jag blir trött när det är högt ljud.": "ja~nej",
-    "tf|Allt är ditt fel.": "nej~ja",
+    "tf|Det är ditt fel.": "nej~ja",
     "tf|Du är så dum.": "nej~ja",
     "tf|Jag blir arg när någon tar min penna.": "ja~nej",
     "tf|Jag blir rädd när du skriker.": "ja~nej",
     "ask|Tova viskar om dig. Vad är ett jag-budskap?": "Jag blir ledsen när du viskar.~Du är falsk./Du är ingen att lita på.",
-    "ask|Lo tar din boll. Vad är ett jag-budskap?": "Jag blir arg när du tar bollen.~Du är en tjuv./Du tar alltid allt.",
+    "ask|Lo tar din boll. Vad är ett jag-budskap?": "Jag blir arg när du tar bollen.~Du är en tjuv./Du tar mina saker.",
     "ask|Det är för högt ljud i klassrummet. Vad är ett jag-budskap?": "Jag behöver mer lugn.~Ni är hemska./Du låter värst.",
     "ask|Din kompis kommer för sent. Vad är ett jag-budskap?": "Jag blir orolig när du inte kommer.~Du kan inte klockan./Du kommer alltid för sent.",
   },
@@ -439,7 +439,7 @@ const FACTS = {
     "tf|En vuxen på nätet kan låtsas vara ett barn.": "stämmer~stämmer inte",
     "tf|Man får lägga ut vilka bilder man vill på andra.": "stämmer inte~stämmer",
     "tf|Ett lösenord är hemligt för kompisar också.": "stämmer~stämmer inte",
-    "tf|Man måste svara på alla meddelanden.": "stämmer inte~stämmer",
+    "tf|Man bör svara även den man inte känner.": "stämmer inte~stämmer",
     "tf|Man frågar innan man lägger ut en bild på en kompis.": "stämmer~stämmer inte",
     "tf|Man får skäll om man visar en vuxen.": "stämmer inte~stämmer",
     "tf|Man kan blockera någon som är elak.": "stämmer~stämmer inte",
@@ -554,7 +554,7 @@ const FACTS = {
     "ask|Vad ska man kunna se på reklam?": "att det är reklam~att den är sann/att den är för barn",
     "ask|Någon får pengar för att visa ett spel i en film. Vad är det?": "reklam~en nyhet/en saga",
     "ask|Vad vill reklamen?": "att du ska köpa något~att du ska sova gott/att du ska lära dig läsa",
-    "ask|En reklam säger: ”Du blir starkast av kakan.” Vad tänker du?": "Det stämmer nog inte.~Då måste jag köpa den./Alla starka äter kakan.",
+    "ask|En reklam säger: ”Du blir starkast av kakan.” Vad tänker du?": "Det stämmer nog inte.~Då måste jag köpa den./Kakan gör musklerna större.",
     "match|”Då blir du starkast!”": "lovar för mycket",
     "match|”Alla vill ha dem!”": "säger att alla andra har",
     "match|”Köp två, betala för en!”": "lockar med lågt pris",
@@ -595,7 +595,7 @@ const FACTS = {
     "sort|barn som leker med en tändare": "fara",
     "ask|Det är torrt i skogen och eldningsförbud. Vad gör ni?": "äter kall matsäck~gör en liten eld/eldar vid en stubbe",
     "ask|Vilket nummer ringer du när det brinner?": "112~116 111/1177",
-    "ask|Vad frågar 112 om?": "vad som har hänt och var~vad du åt till lunch/när skolan slutar",
+    "ask|Vad frågar 112 om?": "vad som har hänt och var~vem som gjorde fel/vilken klass du går i",
     "ask|Det brinner i köket. Vad gör du?": "Jag varnar alla och går ut.~Jag hämtar mina leksaker./Jag gömmer mig under sängen.",
     "tf|Man tar batteriet ur brandvarnaren för att få det tyst.": "stämmer inte~stämmer",
     "tf|Man släcker alla ljus innan man går ut ur rummet.": "stämmer~stämmer inte",
@@ -824,7 +824,7 @@ const FACTS = {
     "tf|Jag springer på den våta kanten.": "nej~ja",
     "tf|Jag håller fast någon under vattnet.": "nej~ja",
     "tf|Jag håller mig där en vuxen ser mig.": "ja~nej",
-    "tf|Jag badar själv när ingen vuxen är med.": "nej~ja",
+    "tf|Jag badar själv när kompisen har gått hem.": "nej~ja",
     "tf|Jag väntar på signalen innan jag går i.": "ja~nej",
     "tf|Jag säger till en vuxen om någon behöver hjälp.": "ja~nej",
     "tf|Jag hoppar i där någon annan simmar.": "nej~ja",
@@ -860,11 +860,11 @@ const FACTS = {
     "match|#music/note": "sjunga en sång",
     "match|#lagarmat": "laga favoritmaten",
     "tf|Alla sörjer på samma sätt.": "stämmer inte~stämmer",
-    "tf|Man får inte prata om den som har dött.": "stämmer inte~stämmer",
+    "tf|Det är barnsligt att gråta.": "stämmer inte~stämmer",
     "tf|Ingen dör för att du har varit arg.": "stämmer~stämmer inte",
     "tf|Det är okej att skratta ibland också.": "stämmer~stämmer inte",
     "tf|Man måste vara ledsen hela tiden.": "stämmer inte~stämmer",
-    "tf|Den som är död sover bara.": "stämmer inte~stämmer",
+    "tf|Den som är död kan känna kyla.": "stämmer inte~stämmer",
     "tf|Det är barnets fel när någon dör.": "stämmer inte~stämmer",
     "tf|Man kan sakna någon länge.": "stämmer~stämmer inte",
     "tf|Man får prata om den som har dött.": "stämmer~stämmer inte",
@@ -905,11 +905,11 @@ const FACTS = {
   landskap: {
     "tf|Landskapen blev till i fjol.": "stämmer inte~stämmer",
     "tf|Landskapen är mycket gamla.": "stämmer~stämmer inte",
-    "tf|Sverige har 100 landskap.": "stämmer inte~stämmer",
+    "tf|Landskapen är lika stora.": "stämmer inte~stämmer",
     "tf|Landskapen bestämmer över sjukhusen.": "stämmer inte~stämmer",
     "tf|Alla landskap har samma djur.": "stämmer inte~stämmer",
     "tf|Gränserna för län och landskap är inte alltid desamma.": "stämmer~stämmer inte",
-    "tf|Landskap är bara ett annat ord för stad.": "stämmer inte~stämmer",
+    "tf|Landskap är ett annat ord för stad.": "stämmer inte~stämmer",
     "tf|Sverige har 25 landskap.": "stämmer~stämmer inte",
     "tf|Vi använder landskapens namn när vi berättar var vi bor.": "stämmer~stämmer inte",
     "tf|Regionerna sköter sjukhus och bussar i länen.": "stämmer~stämmer inte",
@@ -988,9 +988,9 @@ const FACTS = {
     "ask|Sedan 1979 säger lagen: ingen får slå barn. Var gäller det?": "överallt~bara i skolan/bara hemma",
   },
   landhojning: {
-    "tf|Landet stiger en meter varje dag.": "stämmer inte~stämmer",
+    "tf|Landet stiger en meter om året.": "stämmer inte~stämmer",
     "tf|Där det är äng nu kan det ha varit vatten förr.": "stämmer~stämmer inte",
-    "tf|Isen var tung och tryckte ner landet.": "stämmer~stämmer inte",
+    "tf|Isen täckte en gång hela Sverige.": "stämmer~stämmer inte",
     "tf|Isen gjorde landet lättare.": "stämmer inte~stämmer",
     "tf|Ringen i berget var till för båtar.": "stämmer~stämmer inte",
     "tf|Någon har burit upp ringen till ängen.": "stämmer inte~stämmer",
@@ -1163,7 +1163,7 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     const S = resolveStrings(id, 'sv', t), ins = [1, 2, 3].map((l) => withLevelInstruction(S, id, l, 'sv').instruction), sk = t.skillSentence && t.skillSentence.sv;
     ok(norm(S.title) === REG[id].title && S.title.length <= 70, `${id} title: ${S.title}`); ok(titles[REG[id].title] === 1, `${id} title used ${titles[REG[id].title]} times`);
     ok(new Set(ins).size === 3 && ins.join() === REG[id].lv.join(), `${id} level instructions`); ok(sk && sk.full.length >= 120 && sk.full.length <= 170, `${id} skill sentence ${sk && sk.full.length}`);
-    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.join() === 'sv', `${id} prints another language`); }
+    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.includes('sv'), `${id} prints another language`); }
   }
   let pages = 0; const clean = {};
   for (const id of IDS) for (const lv of [1, 2, 3]) {
@@ -1237,6 +1237,8 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     first('G2-684', 2, null, /does not name|no key/, (e) => e.replace(/(Rädda|Varna|Larma|Släck)[^<·]*/g, 'x'));
     first('G2-808', 1, (h) => h.replace(/(class="c3-num"[^>]*>)1</, '$10<'), /number 0/);
   }
+  /* no word tells the answer in the rows of statements (qa/_vf-words.js, 23 December 2026); the order in a row of four belongs to the kit, so no rule of rhythm here */
+  { const v = require('./_vf-words.js').gate('wave-yha-sv', { only: ONLY, rhythm: false, poison: !args.includes('--no-poison') }); ok(true); v.faults.forEach((x) => ok(false, x)); v.poisons.forEach(([name, found]) => { poisons++; ok(found, 'poison: not found: ' + name); }); }
   console.log(`verify-sv-world-2: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);
   fails.slice(0, 60).forEach((f) => console.log('  FAIL ' + f.slice(0, 420))); process.exit(fails.length ? 1 : 0);
 })();

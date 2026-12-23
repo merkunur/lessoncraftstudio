@@ -54,6 +54,21 @@ const PAGES = [
     slug: 'kerndoelen-wereldorientatie-natuur-en-techniek',
     title: 'world', metaTitle: 'world', metaDescription: 'world',
   },
+  // (nl-units-world-k, 2026-12-23) the goals for the world and for growing up together in groep 1-2: come in with the live world units of groep 2 (run this script and assemble.js after going live)
+  {
+    when: 'nlk-nt-mijn-lichaam', id: 'jonge-kind-wereld', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.OJW'], subject: 'science', grades: ['K'], unitGrades: ['K', '1'], gradeLabel: 'groep 1-2',
+    slug: 'doelen-orientatie-op-de-wereld-kleuters-groep-1-2',
+    title: 'Oriëntatie op jezelf en de wereld voor kleuters: de doelen van SLO met onze lessen',
+    metaTitle: 'Oriëntatie op de wereld kleuters: doelen en lessen',
+    metaDescription: 'De doelen voor oriëntatie op jezelf en de wereld in groep 1-2 zoals SLO ze ordent: natuur, techniek, tijd, verkeer en buurt, met onze lessen.',
+  },
+  {
+    when: 'nlk-mrt-samen-in-groep-2', id: 'jonge-kind-sociaal', registry: 'nl', framework: 'slo-jonge-kind', areas: ['JK.K.SEO'], subject: 'social', grades: ['K'], unitGrades: ['K', '1'], gradeLabel: 'groep 1-2',
+    slug: 'doelen-sociaal-emotionele-ontwikkeling-kleuters-groep-1-2',
+    title: 'Sociaal-emotionele ontwikkeling van kleuters: de doelen van SLO met onze lessen',
+    metaTitle: 'Sociaal-emotionele ontwikkeling kleuters: doelen, lessen',
+    metaDescription: 'De doelen voor sociaal-emotionele ontwikkeling in groep 1-2 zoals SLO ze ordent: gevoelens, samen spelen, ruzie en kiezen, met onze lessen.',
+  },
 ];
 // `when`: the page comes in once this unit is live
 const UNITS = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', '..', '..', 'frontend', 'content', 'units', 'units.nl.json'), 'utf8')).units.filter((u) => u.status === 'live');

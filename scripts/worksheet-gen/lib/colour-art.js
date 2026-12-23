@@ -214,8 +214,16 @@ function pageArtUri(theme, noun, full) {
  */
 const NO_WORD_TYPES = ['G1-143', 'G1-142', 'G2-209', 'G2-210', 'G2-211', 'G2-212', 'G2-213', 'G2-216', 'G2-217', 'G2-235', 'G2-236', 'G2-238', 'G2-239', 'G2-248', 'G2-276', 'G2-291', 'G2-293',
   'G2-295', 'G3-301', 'G3-302', 'G3-309', 'G3-311', 'G3-312', 'G3-314', 'G3-320', 'G3-333', 'G3-377', 'K-027', 'K-044', 'K-069', 'K-236', 'K-320'];
+// (2026-12-23, closing) the six languages alike: a nest with eggs (the library one shows two hens), a grown moose (two library drawings read as deer), a
+// peach that is no apple. Not where the page asks for a mirror line (G2-247, G2-248).
+const NOT_MIRROR = ['G2-247', 'G2-248'];
+const SHARED_PICTURES = {
+  'spring/nest': { to: 'camping/nest', notTypes: NOT_MIRROR }, 'animals/moose': { to: 'zoo animals/moose', notTypes: NOT_MIRROR },
+  'forest creatures/moose': { to: 'zoo animals/moose', notTypes: NOT_MIRROR }, 'at the supermarket/peach': 'fruits/peach',
+};
 const LOC_PICTURES = {
   fr: {
+    ...SHARED_PICTURES,
     // (native review, 2026-12-22) a page of the theme « 4 juillet » shows the statue of Liberty and the eagle: there the American flag is right
     '4th of july/flag': { to: 'fr-images/drapeau', notTheme: '4th of july' }, 'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube',
     // the crêpe reads as a crêpe beside its word; a page of counting, measuring or prices keeps the library picture
@@ -236,6 +244,7 @@ const LOC_PICTURES = {
   // (2026-12-23, sv-fr-defects-3) German: a cone with a point, a true cube, a jaguar with rosettes; the German flag; the black crow; a toad; a salt
   // cellar without an English word; a jar of honey where the page asks what is glass; fruits that are symmetrical where the page says so
   de: {
+    ...SHARED_PICTURES,
     'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
     '4th of july/flag': { to: 'de-images/flagge', notTheme: '4th of july' }, 'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau',
     'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'at the supermarket/salt': 'fr-images/sel',
@@ -244,6 +253,7 @@ const LOC_PICTURES = {
   },
   // English (US): the same drawings; the American flag, the pancakes, the salt and the camel of the library are right there
   en: {
+    ...SHARED_PICTURES,
     'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
     'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau', 'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] },
     'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
@@ -252,6 +262,7 @@ const LOC_PICTURES = {
   // (2026-12-22, sv-defects-2) Swedish: a cone with a point, a true cube, a jaguar with rosettes; the Swedish flag; the hooded crow of Sweden; one
   // thin folded pancake; a camel with two humps (pages say « har två pucklar på ryggen »; one hump is a dromedar)
   sv: {
+    ...SHARED_PICTURES,
     'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
     'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'at the supermarket/salt': 'fr-images/sel',   // (2026-12-23, sv-fr-defects-3)
     'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['G1-364', 'G2-348'] },
@@ -264,6 +275,7 @@ const LOC_PICTURES = {
   // (2026-12-23, nl-defects) Dutch: a cone with a point, a true cube, a jaguar with rosettes; the Dutch flag; the black crow; a toad that is no green
   // frog; a comb that is no brush; one thin folded pancake; a kameel has two humps (one hump is a dromedaris: K-724 writes that word and keeps the library drawing); a salt cellar without an English word
   nl: {
+    ...SHARED_PICTURES,
     'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
     '4th of july/flag': { to: 'nl-images/vlag', notTheme: '4th of july' }, 'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau',
     'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'around the house/comb': 'nl-images/kam', 'at the supermarket/salt': 'fr-images/sel',
@@ -280,6 +292,7 @@ const LOC_PICTURES = {
   // (2026-12-23, no-defects) Norwegian: a cone with a point, a true cube, a jaguar with rosettes; the Norwegian flag; the hooded crow of Norway; a toad that
   // is no green frog; a comb that is no brush; one thin folded pancake; a kamel has two humps; a salt cellar without an English word
   no: {
+    ...SHARED_PICTURES,
     'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
     '4th of july/flag': { to: 'sachunterricht/norsk-flagg', notTheme: '4th of july' }, 'birds 2/crow': 'sachunterricht/krake', 'miscellaneous/crow': 'sachunterricht/krake',
     'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'around the house/comb': 'nl-images/kam', 'at the supermarket/salt': 'fr-images/sel',
@@ -299,6 +312,19 @@ function localPicture(theme, noun) {
   if (!to) return null;
   const j = to.indexOf('/'), e = entry(to.slice(0, j), to.slice(j + 1));
   return { theme: to.slice(0, j), noun: to.slice(j + 1), page: !!(e && e.page), file: e ? e.file : null };
+}
+
+/** (2026-12-23, closing) true when the page shows the grown moose in place of animals/moose: that picture is not on the list of names a child may give
+ *  otherwise (the zoo and forest drawings are), so the ask guard must not take it for the zoo page's own */
+function standIn(key) {
+  const c = ctxNow();
+  return key === 'zoo animals/moose' && !!c && !!LOC_PICTURES[c.loc] && !NOT_MIRROR.includes(c.type) && !/^(zoo animals|forest creatures)$/i.test(c.theme || '');
+}
+
+/** a named-otherwise list with the line of spring/nest also under camping/nest, the drawing the six languages show in its place (unless its read passed) */
+function withStandIns(list, loc) {
+  if (!list || !list['spring/nest'] || list['camping/nest'] || !LOC_PICTURES[loc] || redrawn('camping', 'nest', loc)) return list;
+  return Object.assign({}, list, { 'camping/nest': list['spring/nest'] });
 }
 
 /** { <locale>: { <library noun>: [file stems a page of the language may show for it] } }: a verify() that compares a picture's file
@@ -334,5 +360,5 @@ function reset() { _data = undefined; _lc = null; _anyReview = false; _byVk = nu
 module.exports = {
   FILE, OVERLAY, PRINTED, rolesOfType, wordWhy, WORD_GROUPS, B2_PICTURE_FAULTS,
   data, entries, entry, on, reviewed, overlayKeys, withPage, wrap, ctxNow, ctxKey,
-  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, localPicture, localFileStems, derived, readKeys, reset,
+  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, localPicture, standIn, withStandIns, localFileStems, derived, readKeys, reset,
 };

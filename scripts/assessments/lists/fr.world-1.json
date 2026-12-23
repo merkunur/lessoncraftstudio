@@ -119,7 +119,7 @@
    ],
    "B": [
     "^Quel\\sobjet\\sn['’]a\\spas\\sd['’]écran\\s\\?.* → le\\slivre$",
-    "^Regarder\\sun\\sdessin\\sanimé\\sfait\\sbouger\\stout\\sle\\scorps\\..* → faux$"
+    "^Regarder\\sun\\sdessin\\sanimé\\sfait\\stravailler\\sles\\sjambes\\..* → faux$"
    ]
   },
   "fr1-sci-eau-et-masses|G1-074": {
@@ -135,11 +135,11 @@
   "fr1-sci-eau-et-masses|G1-075": {
    "A": [
     "^Comment\\ssavoir\\slequel\\sest\\sle\\splus\\slourd\\s\\?.* → avec\\sune\\sbalance$",
-    "^Deux\\sobjets\\sde\\smême\\staille\\sont\\stoujours\\sla\\smême\\smasse\\..* → faux$"
+    "^Une\\sboule\\sen\\smousse\\sest\\saussi\\slourde\\squ['’]une\\spierre\\sde\\smême\\staille\\..* → faux$"
    ],
    "B": [
     "^Lequel\\sest\\spetit\\set\\slourd\\s\\?.* → la\\sboule$",
-    "^Le\\splus\\sgros\\sest\\stoujours\\sle\\splus\\slourd\\..* → faux$"
+    "^Un\\sgros\\sballon\\sde\\splage\\sest\\splus\\slourd\\squ['’]une\\sboule\\sde\\spétanque\\..* → faux$"
    ]
   },
   "fr1-sci-eau-et-masses|G1-911": {
@@ -185,11 +185,11 @@
   "fr1-sci-nature-autour-de-l-ecole|G1-754": {
    "A": [
     "^Quel\\sarbre\\sa\\sdes\\sfeuilles\\slarges\\set\\splates\\s\\?.* → le\\schêne$",
-    "^Tous\\sles\\sarbres\\sgardent\\sleurs\\sfeuilles\\sen\\shiver\\..* → faux$"
+    "^En\\shiver,\\sle\\smarronnier\\sgarde\\sses\\sfeuilles\\..* → faux$"
    ],
    "B": [
     "^Lequel\\sest\\sun\\scône\\s\\?.* → la\\spomme\\sde\\spin$",
-    "^Le\\ssapin\\sperd\\stoutes\\sses\\saiguilles\\sen\\sautomne\\..* → faux$"
+    "^En\\shiver,\\sle\\ssapin\\sn['’]a\\splus\\sd['’]aiguilles\\..* → faux$"
    ]
   },
   "fr1-sci-nature-autour-de-l-ecole|G1-769": {
@@ -205,7 +205,7 @@
   "fr1-sci-nature-autour-de-l-ecole|G1-202": {
    "A": [
     "^Qui\\sne\\svit\\spas\\sdans\\sla\\smer\\s\\?.* → le\\shérisson$",
-    "^Tous\\sles\\soiseaux\\svivent\\sdans\\sla\\sforêt\\..* → faux$"
+    "^Le\\scanard\\svit\\sau\\sfond\\sd['’]un\\sterrier\\..* → faux$"
    ],
    "B": [
     "^Qui\\svit\\ssous\\sla\\sterre\\s\\?.* → le\\sver\\sde\\sterre$",
@@ -249,7 +249,7 @@
    ],
    "B": [
     "^Que\\sveut\\sdire\\s«\\svarier\\s»\\sson\\sgoûter\\s\\?.* → changer\\sd['’]aliments$",
-    "^Il\\sfaut\\sfinir\\squatre\\saliments\\sà\\schaque\\sgoûter\\..* → faux$"
+    "^Le\\sgoûter\\sremplace\\sle\\srepas\\sdu\\ssoir\\..* → faux$"
    ]
   },
   "fr1-sci-nos-aliments|G1-834": {
@@ -275,7 +275,7 @@
   "fr1-sci-objets-techniques|G1-076": {
    "A": [
     "^Qui\\sa\\sfabriqué\\sla\\sclé\\s\\?.* → des\\shumains$",
-    "^Un\\sobjet\\stechnique\\sa\\sété\\spensé\\spour\\sservir\\sà\\squelque\\schose\\..* → vrai$"
+    "^Tous\\sles\\sobjets\\stechniques\\sont\\sété\\spensés\\spour\\sservir\\sà\\squelque\\schose\\..* → vrai$"
    ],
    "B": [
     "^À\\squoi\\ssert\\sun\\sparapluie\\s\\?.* → à\\srester\\sau\\ssec$",
@@ -359,7 +359,7 @@
    ],
    "B": [
     "^Qu['’]est-\\u2060?ce\\squi\\smontre\\sque\\sla\\splante\\sest\\sadulte\\s\\?.* → elle\\sa\\sdes\\sfleurs$",
-    "^Une\\spetite\\splante\\sest\\stoujours\\sune\\sjeune\\splante\\..* → faux$"
+    "^Un\\svieux\\schêne\\set\\sune\\svieille\\spâquerette\\sont\\sla\\smême\\staille\\..* → faux$"
    ]
   },
   "fr1-sci-proteger-l-environnement|G1-080": {
@@ -375,7 +375,7 @@
   "fr1-sci-proteger-l-environnement|G1-365": {
    "A": [
     "^Quel\\sest\\sle\\smeilleur\\sdéchet\\s\\?.* → celui\\squ['’]on\\sne\\sfait\\spas$",
-    "^On\\strie\\sde\\sla\\smême\\sfaçon\\sdans\\stoutes\\sles\\scommunes\\..* → faux$"
+    "^Une\\sbouteille\\sen\\sverre\\sva\\savec\\sles\\srestes\\sde\\srepas\\..* → faux$"
    ],
    "B": [
     "^Lequel\\sva\\sdans\\sle\\scomposteur\\s\\?.* → le\\strognon$",
@@ -399,7 +399,7 @@
    ],
    "B": [
     "^Que\\speut-\\u2060?on\\sinstaller\\spour\\sles\\splantes\\sde\\sla\\scour\\s\\?.* → le\\sbac\\sà\\sfleurs$",
-    "^On\\svote\\stoujours\\spour\\sson\\smeilleur\\sami\\..* → faux$"
+    "^Voter,\\sc['’]est\\scrier\\splus\\sfort\\sque\\sles\\sautres\\..* → faux$"
    ]
   },
   "fr1-sci-temperature|G2-902": {
@@ -415,7 +415,7 @@
   "fr1-sci-temperature|G1-073": {
    "A": [
     "^Lundi\\s5\\s°C,\\smardi\\s10\\s°C\\s:\\squel\\sthermomètre\\spour\\smardi\\s\\?.* → 10\\s°C$",
-    "^On\\sécrit\\sla\\stempérature\\sdans\\sle\\stableau\\..* → vrai$"
+    "^On\\sécrit\\sla\\stempérature\\stous\\sles\\sjours\\sdans\\sle\\stableau\\..* → vrai$"
    ],
    "B": [
     "^Lundi\\s15\\s°C,\\smardi\\s0\\s°C\\s:\\squel\\sthermomètre\\spour\\slundi\\s\\?.* → 15\\s°C$",
@@ -465,7 +465,7 @@
   "fr1-sci-vivant-ou-non|G1-072": {
    "A": [
     "^Lequel\\sa\\sété\\slaissé\\spar\\sun\\sanimal\\s\\?.* → la\\splume$",
-    "^Le\\smiel\\sest\\sfait\\spar\\sles\\sabeilles\\..* → vrai$"
+    "^Le\\svrai\\smiel\\svient\\stoujours\\sdes\\sabeilles\\..* → vrai$"
    ],
    "B": [
     "^Lequel\\sn['’]a\\sjamais\\sété\\svivant\\s\\?.* → le\\ssable$",
@@ -545,7 +545,7 @@
   "fr1-soc-droits-et-republique|G1-087": {
    "A": [
     "^Que\\sfait-\\u2060?on\\squand\\son\\sécoute\\sl['’]hymne\\s\\?.* → on\\sse\\stient\\sdroit$",
-    "^On\\sentend\\sLa\\sMarseillaise\\sseulement\\sle\\s14\\sjuillet\\..* → faux$"
+    "^On\\sécoute\\sLa\\sMarseillaise\\sallongé\\spar\\sterre\\..* → faux$"
    ],
    "B": [
     "^Où\\sentend-\\u2060?on\\sLa\\sMarseillaise\\s\\?.* → à\\sla\\scérémonie$",
@@ -585,7 +585,7 @@
   "fr1-soc-emotions-et-confiance|G1-835": {
    "A": [
     "^Un\\ssouci\\sdure\\splusieurs\\sjours\\.\\sQue\\sfais-\\u2060?je\\s\\?.* → j['’]en\\sparle\\sà\\sun\\sadulte$",
-    "^Seuls\\sles\\spetits\\sont\\sdes\\sémotions\\sfortes\\..* → faux$"
+    "^Les\\sadultes\\sn['’]ont\\spas\\sd['’]émotions\\..* → faux$"
    ],
    "B": [
     "^Quel\\sdessin\\smontre\\squelqu['’]un\\squi\\sdit\\sce\\squ['’]il\\sressent\\s\\?.* → il\\sparle$",
@@ -759,7 +759,7 @@
    ],
    "B": [
     "^Voici\\sun\\splan\\.\\sTrouve\\sle\\smême\\..* → le\\smême$",
-    "^Toutes\\sles\\sclasses\\sont\\sle\\smême\\splan\\..* → faux$"
+    "^Quand\\son\\sdéplace\\sles\\stables,\\sl['’]ancien\\splan\\sreste\\sjuste\\..* → faux$"
    ]
   },
   "fr1-soc-ma-classe-mon-ecole|G1-084": {
@@ -799,7 +799,7 @@
    ],
    "B": [
     "^Lou\\sa\\sdeux\\smaisons\\.\\sPourquoi\\s\\?.* → ses\\sparents\\svivent\\sséparés$",
-    "^Une\\svraie\\sfamille\\sa\\stoujours\\sdeux\\senfants\\..* → faux$"
+    "^Une\\smaman\\set\\sson\\sfils,\\sce\\sn['’]est\\spas\\sune\\sfamille\\..* → faux$"
    ]
   },
   "fr1-soc-ma-vie-ma-famille|G1-385": {
@@ -855,17 +855,17 @@
   "fr1-soc-mon-corps-est-a-moi|G1-651": {
    "A": [
     "^On\\sm['’]a\\sfait\\sdu\\smal\\.\\sÀ\\squi\\spuis-\\u2060?je\\sen\\sparler\\s\\?.* → à\\sun\\sadulte\\sde\\sconfiance$",
-    "^Il\\sfaut\\stoujours\\sobéir\\sà\\sun\\sadulte,\\smême\\ss['’]il\\sme\\sfait\\smal\\..* → faux$"
+    "^Un\\sadulte\\sa\\sle\\sdroit\\sde\\sme\\sfaire\\smal\\..* → faux$"
    ],
    "B": [
     "^Quel\\sest\\sle\\snuméro\\spour\\sles\\senfants\\sen\\sdanger\\s\\?.* → le\\s119$",
-    "^J['’]ai\\sle\\sdroit\\sde\\sdemander\\sde\\sl['’]aide\\..* → vrai$"
+    "^J['’]ai\\stoujours\\sle\\sdroit\\sde\\sdemander\\sde\\sl['’]aide\\..* → vrai$"
    ]
   },
   "fr1-soc-quartier-et-chemin-de-l-ecole|G1-758": {
    "A": [
     "^Quel\\senfant\\svoit-\\u2060?on\\sle\\smieux\\sla\\snuit\\s\\?.* → gilet\\sjaune$",
-    "^La\\sbande\\sréfléchissante\\ss['’]allume\\stoute\\sseule\\..* → faux$"
+    "^La\\sbande\\sréfléchissante\\sfonctionne\\savec\\sune\\spile\\..* → faux$"
    ],
    "B": [
     "^Quel\\scartable\\sse\\svoit\\sle\\smieux\\sdans\\sla\\slumière\\sdes\\sphares\\s\\?.* → bandes\\sréfléchissantes$",
@@ -889,13 +889,13 @@
    ],
    "B": [
     "^Comment\\sgarder\\sla\\strace\\sde\\sce\\squ['’]on\\svoit\\s\\?.* → je\\sfais\\sun\\strait\\spar\\schose$",
-    "^Pendant\\sla\\spromenade,\\son\\sreste\\savec\\sle\\sgroupe\\..* → vrai$"
+    "^Pendant\\sla\\spromenade,\\son\\sreste\\stoujours\\savec\\sle\\sgroupe\\..* → vrai$"
    ]
   },
   "fr1-soc-quartier-et-chemin-de-l-ecole|G1-959": {
    "A": [
     "^Où\\sachète-\\u2060?t-\\u2060?on\\sdu\\spain\\s\\?.* → la\\sboulangerie$",
-    "^Toutes\\sles\\scommunes\\sont\\sune\\sgare\\..* → faux$"
+    "^On\\sprend\\sle\\strain\\sà\\sla\\smairie\\..* → faux$"
    ],
    "B": [
     "^Où\\sprend-\\u2060?on\\sle\\strain\\s\\?.* → la\\sgare$",
@@ -1075,17 +1075,17 @@
   "year-1-science-middle|G1-404": {
    "A": [
     "^Avec\\squoi\\sse\\sbrosse-\\u2060?t-\\u2060?on\\sles\\sdents\\s\\?.* → la\\sbrosse\\sà\\sdents$",
-    "^De\\sl['’]eau\\ssans\\ssavon\\senlève\\stous\\sles\\smicrobes\\..* → faux$"
+    "^L['’]eau\\ssans\\ssavon\\snettoie\\smieux\\sque\\sl['’]eau\\savec\\sdu\\ssavon\\..* → faux$"
    ],
    "B": [
     "^Avec\\squoi\\sse\\smouche-\\u2060?t-\\u2060?on\\s\\?.* → un\\smouchoir$",
-    "^On\\sse\\slave\\sles\\smains\\savant\\sde\\smanger\\..* → vrai$"
+    "^On\\sse\\slave\\stoujours\\sles\\smains\\savant\\sde\\smanger\\..* → vrai$"
    ]
   },
   "year-1-science-middle|G1-764": {
    "A": [
     "^Quelle\\sfeuille\\svient\\sdu\\schêne\\s\\?.* → le\\schêne$",
-    "^Toutes\\sles\\sfeuilles\\sd['’]arbre\\sont\\sla\\smême\\sforme\\..* → faux$"
+    "^La\\sfeuille\\sdu\\schêne\\sressemble\\sà\\sune\\saiguille\\..* → faux$"
    ],
    "B": [
     "^Quelle\\sfeuille\\svient\\sdu\\smarronnier\\s\\?.* → le\\smarronnier$",
@@ -1249,7 +1249,7 @@
    ],
    "B": [
     "^Qui\\sapprend\\sà\\slire\\saux\\sélèves\\s\\?.* → le\\sprofesseur$",
-    "^On\\sdit\\sbonjour\\sà\\stous\\sles\\sadultes\\sde\\sl['’]école\\..* → vrai$"
+    "^On\\sdit\\sbonjour\\saux\\sadultes\\sde\\sl['’]école\\..* → vrai$"
    ]
   },
   "year-1-social-middle|K-783": {

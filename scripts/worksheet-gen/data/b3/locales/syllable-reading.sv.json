@@ -719,7 +719,7 @@
   "complexUnits": [
     {
       "id": "r1",
-      "label": "ord med dubbelteckning: katt, boll, hatt",
+      "label": "ord med två konsonanter efter varandra: katt, boll, hatt",
       "cells": [
         "katt",
         "boll",
@@ -813,7 +813,7 @@
     },
     {
       "id": "r2",
-      "label": "ord som börjar med två konsonanter: glas, gris, kran",
+      "label": "ord som börjar eller slutar med två konsonanter: glas, gris, kran",
       "cells": [
         "glas",
         "gris",
@@ -998,7 +998,7 @@
     },
     {
       "id": "r4",
-      "label": "fler ord med dubbelteckning: lamm, kopp, tupp",
+      "label": "fler ord med två konsonanter efter varandra: lamm, tupp, mapp",
       "cells": [
         "lamm",
         "tupp",

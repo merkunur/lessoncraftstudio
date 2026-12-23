@@ -1,0 +1,3223 @@
+{
+ "$comment": "What the readers of the checks ruled for Dutch groep 5, « Natuur en techniek » and « Mens en maatschappij » (batch nl-units-world-3, 2026-12-23). Laid over lists/nl.json by build-checks.js.",
+ "pickCards": {
+  "nl3-nt-zon-aarde-ruimte|G3-432": {
+   "A": [
+    "^Waarvoor\\sis\\seen\\skompas\\shandig\\?.* → om\\seen\\srichting\\ste\\svinden$",
+    "^Midden\\sop\\sde\\sdag\\swijst\\seen\\sschaduw\\songeveer\\snaar\\shet\\snoorden\\..* → waar$"
+   ],
+   "B": [
+    "^Het\\sis\\sochtend\\sen\\sde\\szon\\skomt\\snet\\sop\\.\\sNaar\\swelke\\skant\\skijk\\sje\\sals\\sje\\shaar\\sziet\\?.* → het\\soosten$",
+    "^In\\sde\\savond\\szie\\sje\\sde\\szon\\sin\\shet\\soosten\\sondergaan\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-zon-aarde-ruimte|G3-916": {
+   "A": [
+    "^Het\\sis\\svolle\\smaan\\.\\sWanneer\\sis\\shet\\sweer\\svolle\\smaan\\?.* → na\\svier\\sweken$",
+    "^Zolang\\sde\\saarde\\sdraait,\\swisselen\\sdag\\sen\\snacht\\selkaar\\saf\\..* → waar$"
+   ],
+   "B": [
+    "^Bij\\sons\\sis\\shet\\snacht\\.\\sHoe\\skomt\\sdat\\?.* → Onze\\skant\\sis\\svan\\sde\\szon\\saf\\sgedraaid\\.$",
+    "^De\\smaan\\sdraait\\saltijd\\som\\sde\\saarde\\..* → waar$"
+   ]
+  },
+  "nl3-nt-zon-aarde-ruimte|G3-395": {
+   "A": [
+    "^Wat\\sis\\sde\\szon\\?.* → een\\sster$",
+    "^Alle\\sacht\\splaneten\\sdraaien\\som\\sde\\szon\\..* → waar$"
+   ],
+   "B": [
+    "^Welke\\svan\\sdeze\\splaneten\\sis\\svan\\ssteen\\?.* → Mars$",
+    "^De\\saarde\\sis\\seen\\skleine\\splaneet\\svan\\ssteen\\..* → waar$"
+   ]
+  },
+  "nl3-nt-zon-aarde-ruimte|G3-220": {
+   "A": [
+    "^Wat\\sdeed\\sNeil\\sArmstrong\\sin\\s1969\\?.* → Hij\\sstapte\\sop\\sde\\smaan\\.$",
+    "^Wubbo\\sOckels\\sliep\\sop\\sde\\smaan\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\sNederlander\\sging\\shet\\seerst\\sde\\sruimte\\sin\\?.* → Wubbo\\sOckels$",
+    "^De\\smaanlanding\\swas\\slater\\sdan\\sde\\svlucht\\svan\\sGagarin\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-bos|G3-712": {
+   "A": [
+    "^Waarom\\sis\\shet\\sin\\sde\\szomer\\sdonker\\sop\\sde\\sbosgrond\\?.* → De\\sbladeren\\shouden\\slicht\\stegen\\.$",
+    "^Een\\shazelaar\\shoort\\sbij\\sde\\sstruiklaag\\..* → waar$"
+   ],
+   "B": [
+    "^In\\swelke\\slaag\\svind\\sje\\sde\\skruin\\svan\\seen\\soude\\sbeuk\\?.* → in\\sde\\sboomlaag$",
+    "^De\\sstruiklaag\\sis\\shoger\\sdan\\sde\\skruidlaag\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-bos|G3-713": {
+   "A": [
+    "^In\\shet\\sbos\\szijn\\sgeen\\srupsen\\smeer\\.\\sWat\\sgebeurt\\ser\\?.* → De\\smees\\svindt\\sminder\\seten\\.$",
+    "^Een\\suil\\sen\\seen\\svos\\skunnen\\sallebei\\seen\\smuis\\seten\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\sheet\\shet\\seen\\sweb\\sen\\sgeen\\sketen\\?.* → Veel\\sketens\\szitten\\saan\\selkaar\\svast\\.$",
+    "^Een\\splant\\sin\\seen\\svoedselweb\\seet\\sde\\sdieren\\seromheen\\sop\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-bos|G3-714": {
+   "A": [
+    "^Twee\\sgroepjes\\svergelijken\\splekken\\.\\sWat\\sdoen\\sze\\sop\\sbeide\\splekken\\shetzelfde\\?.* → Ze\\smeten\\sop\\sdezelfde\\smanier\\.$",
+    "^Een\\sweiland\\skrijgt\\smeer\\szon\\sop\\sde\\sgrond\\sdan\\seen\\sbos\\..* → waar$"
+   ],
+   "B": [
+    "^Waar\\sbroedt\\seen\\skievit\\?.* → op\\sde\\sgrond\\sin\\shet\\sweiland$",
+    "^Een\\swaterlelie\\skan\\sgoed\\sgroeien\\sin\\sdroog\\sgras\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-bos|G3-598": {
+   "A": [
+    "^Een\\shaas\\smet\\seen\\sschutkleur\\shoort\\siets\\.\\sWat\\skan\\shij\\shet\\sbest\\sdoen\\som\\sniet\\sop\\ste\\svallen\\?.* → stil\\sblijven\\szitten$",
+    "^Een\\sbruin\\sdier\\sis\\sop\\ssneeuw\\smoeilijk\\ste\\szien\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sdier\\swaarschuwt\\smet\\szijn\\sfelle\\skleur\\sdat\\shet\\svies\\ssmaakt\\?.* → het\\slieveheersbeestje$",
+    "^De\\sfelle\\skleuren\\svan\\seen\\swesp\\swaarschuwen\\sandere\\sdieren\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-bos|G2-380": {
+   "A": [
+    "^Welk\\sdier\\sheeft\\sde\\sjuiste\\spoten\\som\\ste\\szwemmen\\?.* → de\\seend$",
+    "^Een\\sijsbeer\\sheeft\\seen\\sdunne\\svacht\\stegen\\sde\\skou\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Een\\sdier\\sheeft\\sgrote\\sogen\\sen\\sjaagt\\sin\\shet\\sdonker\\.\\sWie\\spast\\sdaarbij\\?.* → de\\suil$",
+    "^Een\\smol\\sheeft\\ssterke\\svoorpoten\\som\\ste\\sgraven\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-bos|G3-924": {
+   "A": [
+    "^Hoe\\skomt\\sde\\segel\\sde\\swinter\\sdoor\\?.* → Hij\\sslaapt\\smaanden\\sonder\\sbladeren\\.$",
+    "^In\\sde\\swinter\\svindt\\seen\\svogel\\sminder\\sinsecten\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sdoet\\seen\\shaas\\sals\\shet\\skoud\\swordt\\?.* → Hij\\skrijgt\\seen\\sdikkere\\svacht\\.$",
+    "^Een\\skoolmees\\svliegt\\sin\\sde\\sherfst\\snaar\\sAfrika\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-bos|G3-928": {
+   "A": [
+    "^Waarom\\szetten\\sboeren\\seen\\shek\\smet\\sstroom\\som\\shun\\sschapen\\?.* → tegen\\sde\\swolf$",
+    "^Een\\swolf\\seet\\shet\\sliefst\\sgras\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sziet\\seen\\shond\\sdie\\sje\\sniet\\skent\\.\\sWat\\sdoe\\sje\\seerst\\?.* → aan\\shet\\sbaasje\\svragen\\sof\\shet\\smag$",
+    "^De\\shond\\sstamt\\saf\\svan\\sde\\swolf\\..* → waar$"
+   ]
+  },
+  "nl3-nt-weer-en-klimaat|G3-864": {
+   "A": [
+    "^In\\seen\\sgrafiek\\svan\\sde\\stemperatuur\\sis\\sde\\sstaaf\\svan\\swoensdag\\shet\\shoogst\\.\\sWat\\sbetekent\\sdat\\?.* → Woensdag\\swas\\shet\\swarmst\\.$",
+    "^Je\\smeet\\shet\\sweer\\shet\\sbest\\selke\\sdag\\sop\\sdezelfde\\stijd\\..* → waar$"
+   ],
+   "B": [
+    "^Waarmee\\svang\\sje\\sop\\shoeveel\\sregen\\ser\\svalt\\?.* → met\\seen\\sregenmeter$",
+    "^In\\seen\\stabel\\skun\\sje\\sde\\smetingen\\svan\\seen\\sweek\\svergelijken\\..* → waar$"
+   ]
+  },
+  "nl3-nt-weer-en-klimaat|G3-904": {
+   "A": [
+    "^De\\skans\\sop\\sregen\\sis\\sheel\\sklein\\.\\sWat\\sneem\\sje\\smee\\snaar\\shet\\spark\\?.* → een\\spet$",
+    "^Een\\sweerbericht\\svertelt\\swat\\ser\\swaarschijnlijk\\skomt\\..* → waar$"
+   ],
+   "B": [
+    "^Er\\sstaat:\\swindkracht\\s7\\.\\sWat\\sbetekent\\sdat\\?.* → Het\\swaait\\shard\\.$",
+    "^Een\\skleine\\skans\\sop\\sregen\\sbetekent\\sdat\\shet\\szeker\\sdroog\\sblijft\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-weer-en-klimaat|G3-903": {
+   "A": [
+    "^Wat\\sbetekent\\seen\\sgemiddelde\\stemperatuur\\?.* → hoe\\swarm\\shet\\smeestal\\sis$",
+    "^Hoe\\smeer\\szon,\\shoe\\smeer\\sregen\\ser\\svalt\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^In\\seen\\stabel\\sstaat\\sbij\\seen\\sstad\\s800\\smm\\.\\sWat\\sis\\sdaar\\sgemeten\\?.* → de\\sregen\\sin\\seen\\sjaar$",
+    "^De\\sBilt\\sis\\seen\\sdorp\\sin\\sZuid-\\u2060?Limburg\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-weer-en-klimaat|G3-927": {
+   "A": [
+    "^In\\sde\\szomer\\sis\\shet\\sgemiddeld\\s17\\sgraden,\\sin\\sde\\swinter\\s4\\.\\sHoeveel\\sverschil\\sis\\sdat\\?.* → 13\\sgraden$",
+    "^In\\seen\\sklimaatgrafiek\\sstaan\\sgemiddelden\\svan\\sveel\\sjaren\\..* → waar$"
+   ],
+   "B": [
+    "^In\\swelk\\sseizoen\\svallen\\sde\\sbladeren\\svan\\sde\\sbomen\\?.* → in\\sde\\sherfst$",
+    "^In\\seen\\slijngrafiek\\skun\\sje\\sgeen\\stemperaturen\\saflezen\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-weer-en-klimaat|G3-865": {
+   "A": [
+    "^Een\\splek\\sheeft\\sbijna\\sgeen\\sregen\\sen\\sis\\soverdag\\sheel\\sheet\\.\\sHoe\\sheet\\sdat\\sklimaat\\?.* → woestijn$",
+    "^In\\shet\\spoolgebied\\sis\\shet\\slang\\skoud\\..* → waar$"
+   ],
+   "B": [
+    "^Hoe\\sis\\shet\\sklimaat\\sin\\sNederland\\?.* → gematigd$",
+    "^Het\\sklimaat\\svertelt\\shoe\\shet\\sweer\\sin\\sveel\\sjaren\\sis\\..* → waar$"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom|G3-722": {
+   "A": [
+    "^Welk\\sding\\strekt\\seen\\smagneet\\saan\\?.* → een\\sstalen\\sschroef$",
+    "^Een\\smagneet\\strekt\\seen\\sgouden\\sring\\saan\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waar\\sis\\seen\\sstaafmagneet\\shet\\ssterkst\\?.* → aan\\sde\\suiteinden$",
+    "^Een\\smagneet\\skan\\sdoor\\spapier\\sheen\\swerken\\..* → waar$"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom|G3-863": {
+   "A": [
+    "^Wat\\smoet\\shetzelfde\\sblijven\\sals\\sje\\smagneten\\svergelijkt\\?.* → de\\spaperclip$",
+    "^Aan\\sde\\sgrootte\\szie\\sje\\shoe\\ssterk\\seen\\smagneet\\sis\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\smeet\\sje\\selke\\smagneet\\sdrie\\skeer\\?.* → dan\\sis\\sde\\suitkomst\\sbetrouwbaarder$",
+    "^Elke\\smagneet\\sis\\seven\\ssterk\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom|G3-584": {
+   "A": [
+    "^Je\\svoelt\\seen\\sprikje\\sals\\sje\\sde\\sdeurklink\\spakt\\.\\sWat\\sis\\sdat\\?.* → een\\sklein\\svonkje$",
+    "^Twee\\sballonnen\\smet\\sdezelfde\\slading\\sduwen\\selkaar\\sweg\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\strekt\\seen\\strui\\suit\\sen\\sje\\sharen\\sstaan\\sovereind\\.\\sWat\\sis\\ser\\sgebeurd\\?.* → Je\\sharen\\szijn\\sopgeladen\\.$",
+    "^Statische\\selektriciteit\\skomt\\suit\\shet\\sstopcontact\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom|G3-723": {
+   "A": [
+    "^Je\\szet\\sde\\sschakelaar\\sopen\\.\\sWat\\sgebeurt\\ser\\smet\\shet\\slampje\\?.* → Het\\sgaat\\suit\\.$",
+    "^Een\\sbatterij\\sheeft\\seen\\splus\\sen\\seen\\smin\\..* → waar$"
+   ],
+   "B": [
+    "^Waarvan\\smaak\\sje\\seen\\sschakelaar\\sin\\sje\\seigen\\sstroomkring\\shet\\sbest\\?.* → van\\seen\\spaperclip$",
+    "^Hout\\slaat\\sstroom\\sgoed\\sdoor\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom|G3-724": {
+   "A": [
+    "^Je\\sziet\\seen\\ssnoer\\swaar\\skoper\\suit\\skomt\\.\\sWat\\sdoe\\sje\\?.* → niet\\saanraken\\sen\\siemand\\shalen$",
+    "^Een\\stelefoon\\sdie\\soplaadt,\\smag\\sje\\sgerust\\sonder\\sje\\skussen\\sleggen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\svlieger\\shangt\\sin\\seen\\skabel\\smet\\sstroom\\.\\sWat\\sdoe\\sje\\smet\\shet\\stouw\\?.* → loslaten$",
+    "^Een\\sgele\\sdriehoek\\smet\\seen\\sbliksem\\swaarschuwt\\svoor\\sstroom\\..* → waar$"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom|G3-725": {
+   "A": [
+    "^Wat\\smaakt\\sstroom\\svan\\szonlicht\\?.* → zonnepanelen$",
+    "^Aardgas\\smaken\\swe\\svan\\szonlicht\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoe\\sbespaar\\sje\\sthuis\\senergie\\?.* → de\\sverwarming\\seen\\sgraad\\slager$",
+    "^Zonlicht\\sraakt\\sop,\\snet\\sals\\ssteenkool\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-215": {
+   "A": [
+    "^Het\\shart\\spompt\\sje\\sbloed\\srond\\.\\sWat\\sis\\shet\\shart\\?.* → een\\sspier$",
+    "^Een\\sspier\\skan\\seen\\sbot\\swegduwen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sbuigt\\sje\\sarm\\.\\sWat\\sdoet\\sde\\sspier\\saan\\sde\\svoorkant\\?.* → Hij\\swordt\\skorter\\sen\\sdikker\\.$",
+    "^Je\\sknie\\sis\\seen\\sgewricht\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-216": {
+   "A": [
+    "^Je\\stelt\\s40\\sslagen\\sin\\seen\\shalve\\sminuut\\.\\sHoeveel\\szijn\\shet\\sin\\séén\\sminuut\\?.* → 80\\sslagen$",
+    "^Je\\shart\\sklopt\\salleen\\sals\\sje\\sbeweegt\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sspringt\\seen\\sminuut\\sop\\sen\\sneer\\.\\sWat\\sdoet\\sje\\shart\\?.* → Het\\sklopt\\ssneller\\.$",
+    "^Je\\skunt\\sje\\shartslag\\svoelen\\saan\\sje\\spols\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-217": {
+   "A": [
+    "^Hoelang\\sduurt\\sde\\sreis\\svan\\seen\\sboterham\\sdoor\\sje\\slijf\\?.* → één\\stot\\sdrie\\sdagen$",
+    "^Goed\\skauwen\\smaakt\\shet\\swerk\\svan\\sje\\smaag\\slichter\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sdoet\\sde\\smaag\\smet\\sje\\seten\\?.* → Ze\\skneedt\\shet\\stot\\seen\\spapje\\.$",
+    "^Spuug\\smaakt\\seen\\shap\\seten\\sglad\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-419": {
+   "A": [
+    "^Waar\\szoek\\sje\\shoeveel\\ssuiker\\sergens\\sin\\szit\\?.* → in\\shet\\svakje\\smet\\svoedingswaarde$",
+    "^Suiker\\sstaat\\ssoms\\sonder\\seen\\sandere\\snaam\\sop\\shet\\setiket\\..* → waar$"
+   ],
+   "B": [
+    "^Op\\shet\\spak\\sstaat\\sgroot:\\s“Met\\sfruit!”\\sWat\\sweet\\sje\\sdan\\snog\\sniet\\?.* → hoeveel\\ssuiker\\serin\\szit$",
+    "^Als\\ser\\seen\\sfoto\\svan\\seen\\sappel\\sop\\sstaat,\\sis\\shet\\sgezond\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-726": {
+   "A": [
+    "^Er\\szit\\seen\\skorreltje\\szand\\sin\\sje\\soog\\sen\\sje\\soog\\sgaat\\stranen\\.\\sWaar\\sis\\sdat\\sgoed\\svoor\\?.* → Het\\szand\\sspoelt\\sweg\\.$",
+    "^Je\\sknippert\\svaak\\szonder\\seraan\\ste\\sdenken\\..* → waar$"
+   ],
+   "B": [
+    "^Een\\svlieg\\skomt\\sop\\sje\\sgezicht\\saf\\.\\sWat\\sgaat\\ser\\sdicht\\?.* → je\\sooglid$",
+    "^In\\sfel\\slicht\\sworden\\sje\\spupillen\\sgroter\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-212": {
+   "A": [
+    "^Er\\sloopt\\seen\\sgeleidehond\\saan\\shet\\swerk\\.\\sWat\\sdoe\\sje\\?.* → hem\\smet\\srust\\slaten$",
+    "^Iemand\\sdie\\sniet\\skan\\szien,\\skan\\sook\\sniet\\shoren\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\svoelt\\siemand\\sdie\\sbraille\\sleest\\?.* → puntjes\\sop\\spapier$",
+    "^Een\\sbril\\sis\\svoor\\smensen\\sdie\\sniets\\shoren\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-604": {
+   "A": [
+    "^Wat\\shelpt\\som\\sgoed\\ste\\sslapen\\?.* → elke\\savond\\songeveer\\sdezelfde\\sbedtijd$",
+    "^Kinderen\\shebben\\sminder\\sslaap\\snodig\\sdan\\svolwassenen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\sactiviteit\\sis\\sbewegen\\?.* → buitenspelen$",
+    "^Tussendoor\\seven\\sbewegen\\sis\\sgoed\\svoor\\sje\\slijf\\..* → waar$"
+   ]
+  },
+  "nl3-nt-het-lichaam|G3-887": {
+   "A": [
+    "^Je\\shebt\\seen\\sbloedneus\\.\\sHoe\\shoud\\sje\\sje\\shoofd\\?.* → een\\sbeetje\\snaar\\svoren$",
+    "^Een\\sblaar\\sprik\\sje\\shet\\sbest\\smeteen\\sopen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Iemand\\sis\\sgevallen\\sen\\santwoordt\\sniet\\.\\sEr\\sis\\sgeen\\svolwassene\\.\\sWat\\sdoe\\sje\\?.* → 112\\sbellen\\sen\\serbij\\sblijven$",
+    "^Bij\\seen\\sbloedneus\\sknijp\\sje\\sje\\sneus\\seen\\stijdje\\sdicht\\..* → waar$"
+   ]
+  },
+  "nl3-nt-water|G3-919": {
+   "A": [
+    "^Welk\\sding\\sis\\svast\\?.* → een\\slepel$",
+    "^Lucht\\sis\\sniets\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sruikt\\ssoep\\sin\\sde\\sgang\\.\\sHoe\\skomt\\sdat\\?.* → De\\sgeur\\sverspreidt\\szich\\sdoor\\sde\\slucht\\.$",
+    "^Een\\sijsblokje\\sis\\swater\\sin\\svaste\\svorm\\..* → waar$"
+   ]
+  },
+  "nl3-nt-water|G3-719": {
+   "A": [
+    "^Waar\\sdroogt\\sje\\snatte\\sjas\\shet\\ssnelst\\?.* → bij\\seen\\swarme\\sverwarming$",
+    "^Smelten\\skun\\sje\\sweer\\sterugdraaien\\sdoor\\siets\\saf\\ste\\skoelen\\..* → waar$"
+   ],
+   "B": [
+    "^Aan\\shet\\sdeksel\\svan\\seen\\span\\smet\\sheet\\swater\\shangen\\sdruppels\\.\\sWat\\sis\\ser\\sgebeurd\\?.* → damp\\swerd\\swater$",
+    "^Als\\swater\\sverdampt,\\swordt\\shet\\sijs\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-water|G3-385": {
+   "A": [
+    "^Waardoor\\sverdampt\\szeewater\\?.* → de\\swarmte\\svan\\sde\\szon$",
+    "^Regenwater\\skan\\sin\\sde\\sgrond\\szakken\\..* → waar$"
+   ],
+   "B": [
+    "^Waar\\sstroomt\\seen\\srivier\\snaartoe\\?.* → naar\\szee$",
+    "^Regen\\ssmaakt\\szout,\\swant\\shet\\swater\\skomt\\suit\\szee\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-water|G3-067": {
+   "A": [
+    "^Waarvoor\\sdient\\shet\\szand\\sin\\shet\\sdrinkwaterbedrijf\\?.* → Het\\shoudt\\svuil\\stegen\\.$",
+    "^Drinkwater\\swordt\\sgetest\\svoordat\\shet\\snaar\\sde\\skraan\\sgaat\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\swas\\sons\\sdrinkwater\\seerst\\?.* → grondwater$",
+    "^Een\\swaterdruppel\\slegt\\seen\\slange\\sweg\\saf\\snaar\\sje\\skraan\\..* → waar$"
+   ]
+  },
+  "nl3-nt-water|G3-721": {
+   "A": [
+    "^Waarmee\\sgeef\\sje\\splanten\\szuinig\\swater\\?.* → met\\sregenwater$",
+    "^Een\\sbad\\skost\\sminder\\swater\\sdan\\svijf\\sminuten\\sdouchen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoe\\sspoel\\sje\\sde\\swc\\szuinig\\sdoor\\sna\\seen\\splas\\?.* → met\\sde\\skleine\\sknop$",
+    "^Kort\\sdouchen\\sbespaart\\swater\\sen\\sgas\\..* → waar$"
+   ]
+  },
+  "nl3-nt-water|G3-886": {
+   "A": [
+    "^Waar\\sgaat\\shet\\swater\\suit\\sde\\sgootsteen\\sheen\\?.* → naar\\shet\\sriool$",
+    "^Bakvet\\smag\\sje\\sgerust\\sdoor\\sde\\sgootsteen\\sspoelen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\shebt\\snog\\seen\\srestje\\sverf\\.\\sWaar\\slaat\\sje\\sdat\\?.* → bij\\shet\\sinleverpunt$",
+    "^Een\\svochtig\\sdoekje\\slost\\sin\\shet\\sriool\\svanzelf\\sop\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-levenscyclus-en-erven|G3-594": {
+   "A": [
+    "^Een\\sgroep\\sheeft\\s8\\smeelwormen,\\s3\\spoppen\\sen\\s1\\skever\\.\\sHoeveel\\sdieren\\szijn\\sdat\\ssamen\\?.* → 12\\sdieren$",
+    "^Een\\smeelworm\\swordt\\seen\\skever\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\shoud\\sje\\sbij\\sde\\smeelwormen\\seen\\slogboek\\sbij\\?.* → dan\\szie\\sje\\sde\\sverandering$",
+    "^Een\\spop\\seet\\sveel\\som\\sgroot\\ste\\sworden\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-levenscyclus-en-erven|G3-393": {
+   "A": [
+    "^Welke\\sstap\\sheeft\\sde\\svlinder\\swel\\sen\\sde\\skikker\\sniet\\?.* → de\\spop$",
+    "^Een\\skikkervisje\\sheeft\\sal\\svanaf\\sde\\seerste\\sdag\\spoten\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\shebben\\sde\\svlinder\\sen\\sde\\skikker\\sallebei\\?.* → Ze\\sbeginnen\\sals\\seen\\sei\\.$",
+    "^Een\\srups\\swordt\\seen\\svlinder\\..* → waar$"
+   ]
+  },
+  "nl3-nt-levenscyclus-en-erven|G3-595": {
+   "A": [
+    "^Een\\sveulen\\sheeft\\snet\\szo['’]n\\switte\\svlek\\sals\\szijn\\smoeder\\.\\sHoe\\skomt\\sdat\\?.* → Het\\sheeft\\sde\\svlek\\sgeërfd\\.$",
+    "^Als\\seen\\shond\\sleert\\szitten,\\skunnen\\szijn\\spuppy['’]s\\shet\\sook\\smeteen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sleert\\seen\\shond\\svan\\smensen\\?.* → een\\spoot\\sgeven$",
+    "^Een\\skat\\serft\\seen\\slitteken\\svan\\shaar\\smoeder\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-levenscyclus-en-erven|G3-596": {
+   "A": [
+    "^Twee\\sgelijke\\splanten:\\séén\\skrijgt\\smaar\\seen\\sbeetje\\saarde\\.\\sHoe\\sgroeit\\sdie\\swaarschijnlijk\\?.* → Hij\\sblijft\\skleiner\\.$",
+    "^Elke\\splant\\sheeft\\swater\\snodig\\som\\ste\\sgroeien\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\skomt\\sdoor\\sde\\somgeving\\?.* → een\\sboom\\sdie\\sscheef\\sgroeit\\sin\\sde\\swind$",
+    "^Uit\\seen\\spit\\svan\\seen\\szonnebloem\\skan\\sook\\seen\\sroos\\skomen\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-levenscyclus-en-erven|G3-600": {
+   "A": [
+    "^Hoe\\sheet\\siemand\\sdie\\snaar\\sfossielen\\szoekt\\?.* → een\\sonderzoeker$",
+    "^De\\smosasaurus\\szwom\\srond\\stoen\\ser\\sal\\ssteden\\swaren\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sdeel\\svan\\seen\\sdier\\svind\\sje\\shet\\svaakst\\sterug\\sals\\sfossiel\\?.* → de\\sbotten$",
+    "^Een\\sfossiel\\sontstaat\\sin\\séén\\sweek\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-krachten-en-bruggen|G3-218": {
+   "A": [
+    "^Je\\slaat\\seen\\szware\\sen\\seen\\slichte\\sbal\\svan\\sdezelfde\\sgrootte\\stegelijk\\svallen\\.\\sWat\\sgebeurt\\ser\\?.* → ze\\szijn\\sbijna\\stegelijk\\sbeneden$",
+    "^Op\\sde\\smaan\\sis\\ser\\sgeen\\szwaartekracht\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waardoor\\svalt\\seen\\sappel\\snaar\\sbeneden\\?.* → De\\saarde\\strekt\\seraan\\.$",
+    "^Een\\sveer\\svalt\\slangzamer\\sdan\\seen\\ssteen\\..* → waar$"
+   ]
+  },
+  "nl3-nt-krachten-en-bruggen|G3-219": {
+   "A": [
+    "^Je\\smeet\\s60,\\s62\\sen\\s95\\scm\\.\\sWat\\sdoe\\sje\\smet\\sde\\slaatste\\smeting\\?.* → opnieuw\\smeten$",
+    "^Als\\sde\\suitkomst\\sanders\\sis\\sdan\\sje\\sdacht,\\swas\\sje\\sproef\\sslecht\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\slaat\\sje\\shet\\sautootje\\slos\\sen\\sgeef\\sje\\sgeen\\sduw\\?.* → dan\\sis\\sde\\sstart\\selke\\skeer\\sgelijk$",
+    "^Je\\smag\\shalverwege\\sde\\sproef\\seen\\sandere\\sauto\\snemen\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-krachten-en-bruggen|G3-583": {
+   "A": [
+    "^Waarom\\sdoet\\seen\\svoetballer\\sschoenen\\smet\\snoppen\\saan\\?.* → voor\\smeer\\sgrip$",
+    "^Wrijving\\skan\\siets\\swarm\\smaken\\..* → waar$"
+   ],
+   "B": [
+    "^Hoe\\smaak\\sje\\sde\\swrijving\\skleiner\\?.* → met\\solie$",
+    "^Wielen\\smaken\\sde\\swrijving\\sgroter\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-krachten-en-bruggen|G3-422": {
+   "A": [
+    "^Links\\sligt\\s1\\sblok\\sop\\splaats\\s4,\\srechts\\sliggen\\s3\\sblokken\\sop\\splaats\\s1\\.\\sWat\\sdoet\\sde\\swip\\?.* → Links\\sgaat\\somlaag\\.$",
+    "^Bij\\sevenwicht\\sgaat\\sde\\szwaarste\\skant\\somlaag\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sding\\swerkt\\sals\\seen\\swip\\?.* → een\\sweegschaal\\smet\\stwee\\sschalen$",
+    "^Hoe\\sverder\\sje\\svan\\shet\\smidden\\szit,\\shoe\\smeer\\sje\\smeetelt\\..* → waar$"
+   ]
+  },
+  "nl3-nt-krachten-en-bruggen|G3-420": {
+   "A": [
+    "^Waarvoor\\sgaat\\seen\\sophaalbrug\\sopen\\?.* → voor\\seen\\sschip$",
+    "^Een\\sboogbrug\\shangt\\saan\\skabels\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sdraagt\\sde\\sweg\\sbij\\seen\\shangbrug\\?.* → kabels\\saan\\shoge\\storens$",
+    "^Een\\shangbrug\\sheeft\\seen\\sdikke\\spijler\\sin\\shet\\smidden\\snodig\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-sloot-weiland-wad|G3-929": {
+   "A": [
+    "^Waar\\sgroeit\\sriet\\shet\\sliefst\\?.* → aan\\sde\\swaterkant$",
+    "^Hoornblad\\sgroeit\\sboven\\sop\\shet\\sland\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\sis\\seen\\sdik\\sdek\\svan\\skroos\\sniet\\sgoed\\svoor\\sde\\ssloot\\?.* → Er\\skomt\\sminder\\slicht\\sin\\shet\\swater\\.$",
+    "^De\\sgele\\slis\\sdrijft\\slos\\sop\\shet\\swater\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-sloot-weiland-wad|G3-226": {
+   "A": [
+    "^Je\\svangt\\seen\\sdiertje\\sdat\\sover\\shet\\swater\\sloopt\\.\\sWelk\\sdier\\sis\\sdat\\?.* → de\\sschaatsenrijder$",
+    "^Je\\sbekijkt\\sde\\sdieren\\sin\\seen\\sbak\\smet\\sslootwater\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\sschep\\sje\\smet\\seen\\svolwassene\\serbij\\?.* → Je\\skunt\\sin\\shet\\swater\\svallen\\.$",
+    "^Je\\szet\\sde\\swaterdiertjes\\sna\\shet\\sbekijken\\sterug\\sin\\sde\\ssloot\\..* → waar$"
+   ]
+  },
+  "nl3-nt-sloot-weiland-wad|G3-412": {
+   "A": [
+    "^Welk\\sdier\\shaalt\\sals\\svolwassene\\sadem\\smet\\slongen\\?.* → de\\skikker$",
+    "^Een\\svis\\skan\\sde\\shele\\sdag\\sop\\shet\\sgras\\sblijven\\sliggen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sverliest\\seen\\skikkervisje\\sals\\shet\\sgroeit\\?.* → zijn\\sstaart$",
+    "^Een\\sjonge\\slibel\\sleeft\\sin\\shet\\swater\\..* → waar$"
+   ]
+  },
+  "nl3-nt-sloot-weiland-wad|G3-065": {
+   "A": [
+    "^Waarvoor\\sheeft\\seen\\sgrutto\\seen\\slange\\ssnavel\\?.* → om\\swormen\\ste\\spakken$",
+    "^Jonge\\sgrutto['’]s\\skunnen\\sop\\sde\\seerste\\sdag\\sal\\svliegen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoe\\shelp\\sje\\sde\\sgrutto\\sin\\shet\\sweiland\\?.* → er\\slater\\smaaien$",
+    "^Een\\sgrutto\\sblijft\\sin\\sde\\swinter\\sin\\sNederland\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-sloot-weiland-wad|G3-066": {
+   "A": [
+    "^Hoeveel\\skeer\\sper\\sdag\\swordt\\shet\\svloed\\?.* → twee\\skeer$",
+    "^Bij\\svloed\\sdaalt\\shet\\swater\\sin\\sde\\sWaddenzee\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waardoor\\sbeweegt\\shet\\swater\\svan\\sde\\szee\\svooral\\?.* → door\\sde\\smaan$",
+    "^Tussen\\shoogwater\\sen\\slaagwater\\szit\\songeveer\\szes\\suur\\..* → waar$"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur|G3-203": {
+   "A": [
+    "^Welk\\sding\\sis\\seen\\shefboom\\?.* → een\\sdeurklink$",
+    "^Een\\sgroot\\standwiel\\sdraait\\ssneller\\sdan\\shet\\skleine\\sernaast\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Drie\\standwielen\\sstaan\\sop\\seen\\srij\\.\\sHet\\seerste\\sdraait\\srechtsom\\.\\sHoe\\sdraait\\shet\\sderde\\?.* → rechtsom$",
+    "^Zonder\\sketting\\sgaat\\seen\\sfiets\\sook\\svooruit\\sals\\sje\\strapt\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur|G3-428": {
+   "A": [
+    "^Wat\\sheeft\\seen\\szaklamp\\snodig\\som\\ste\\sbranden\\?.* → een\\sbatterij$",
+    "^Geluid\\skun\\sje\\shoren\\szonder\\sde\\sbel\\ste\\szien\\..* → waar$"
+   ],
+   "B": [
+    "^De\\sbel\\sklinkt\\sopeens\\sdof\\.\\sWat\\skun\\sje\\shet\\sbest\\sdoen\\?.* → kijken\\sof\\ser\\svuil\\stussen\\szit$",
+    "^Een\\sapparaat\\sbestaat\\suit\\sdelen\\sdie\\ssamenwerken\\..* → waar$"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur|G3-222": {
+   "A": [
+    "^Waarop\\sreageert\\seen\\sschuifdeur\\?.* → op\\sbeweging$",
+    "^Mensen\\smaken\\shet\\sprogramma\\svan\\seen\\sapparaat\\..* → waar$"
+   ],
+   "B": [
+    "^Een\\slamp\\sgaat\\saan\\sals\\shet\\sdonker\\swordt\\.\\sHoe\\sweet\\shij\\sdat\\?.* → Een\\ssensor\\smeet\\shet\\slicht\\.$",
+    "^Een\\swasmachine\\sspoelt\\svoordat\\sze\\sgaat\\swassen\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur|G3-223": {
+   "A": [
+    "^Een\\sverkeerslicht\\swerkt\\smet\\seen\\sprogramma\\.\\sWat\\sgebeurt\\ser\\sna\\sde\\slaatste\\sopdracht\\?.* → het\\sprogramma\\sbegint\\sopnieuw$",
+    "^De\\sopdrachten\\svan\\seen\\sprogramma\\smogen\\sdoor\\selkaar\\sstaan\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sbetekent\\sgeel\\sbij\\seen\\sverkeerslicht\\?.* → Je\\smoet\\sstoppen\\sals\\sdat\\skan\\.$",
+    "^Een\\sverkeerslicht\\skiest\\szelf\\swanneer\\shet\\sgroen\\swordt\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur|G3-423": {
+   "A": [
+    "^Wat\\sis\\sbij\\seen\\shoutvuur\\sde\\sbrandstof\\?.* → het\\shout$",
+    "^Zand\\sis\\seen\\sgoede\\sbrandstof\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Een\\skaars\\sonder\\seen\\sglas\\sgaat\\suit\\.\\sWat\\sis\\ser\\sop\\?.* → zuurstof$",
+    "^Vuur\\sheeft\\saltijd\\sdrie\\sdingen\\snodig\\som\\ste\\sbranden\\..* → waar$"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur|G3-424": {
+   "A": [
+    "^Je\\skleren\\sstaan\\sin\\sbrand\\.\\sWat\\sdoe\\sje\\?.* → laten\\svallen\\sen\\srollen$",
+    "^Als\\sde\\sbrandweer\\skomt,\\smag\\sje\\sweer\\snaar\\sbinnen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Er\\sis\\sbrand\\sen\\sjij\\sbent\\sal\\sbuiten\\.\\sWat\\sdoe\\sje\\?.* → buiten\\sblijven$",
+    "^Je\\soefent\\sde\\svluchtroute\\svan\\sde\\sschool\\svaker\\sdan\\séén\\skeer\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten|G3-609": {
+   "A": [
+    "^Een\\sklasgenoot\\shuilt\\sin\\sde\\sgang\\.\\sWat\\skun\\sje\\sdoen\\?.* → vragen\\sof\\sje\\skunt\\shelpen$",
+    "^Een\\sgroot\\sgevoel\\sgaat\\sniet\\smeer\\svoorbij\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sbent\\sheel\\sboos\\.\\sWat\\shelpt\\som\\srustig\\ste\\sworden\\?.* → langzaam\\sademen$",
+    "^Een\\srondje\\srennen\\skan\\shelpen\\sals\\sje\\sboos\\sbent\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten|G3-612": {
+   "A": [
+    "^Je\\skrijgt\\sin\\sde\\swinkel\\ste\\sveel\\sgeld\\sterug\\.\\sWat\\sis\\seerlijk\\?.* → het\\steruggeven$",
+    "^Ook\\swie\\sbang\\sis,\\skan\\smoedig\\szijn\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\spast\\sbij\\sgeduldig\\?.* → wachten\\sop\\sje\\sbeurt$",
+    "^Je\\skunt\\soefenen\\som\\sgeduldig\\ste\\sworden\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten|G3-877": {
+   "A": [
+    "^“Geef\\sme\\sgeld,\\sanders\\sben\\sik\\sje\\svriend\\sniet\\.”\\sWat\\sis\\sdit\\?.* → dreigen$",
+    "^Na\\seen\\sruzie\\sis\\seen\\svriendschap\\svoorbij\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\smaakt\\seen\\svriendschap\\ssterker\\?.* → elkaar\\slaten\\suitpraten$",
+    "^Voor\\svriendschap\\smoet\\sje\\scadeautjes\\sgeven\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten|G3-610": {
+   "A": [
+    "^Wat\\svraag\\sje\\som\\seen\\sruzie\\sop\\ste\\slossen\\?.* → “Wat\\swil\\sjij\\sgraag\\?”$",
+    "^Een\\sjij-\\u2060?zin\\shelpt\\sbeter\\sdan\\seen\\sik-\\u2060?zin\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\szin\\sis\\seen\\sik-\\u2060?zin\\?.* → “Ik\\sbaal\\sals\\sje\\smijn\\spen\\spakt\\.”$",
+    "^Wie\\ssorry\\szegt,\\sheeft\\sverloren\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten|G3-969": {
+   "A": [
+    "^Iemand\\sstuurt\\selke\\savond\\seen\\sgemeen\\sbericht\\.\\sWat\\sdoe\\sje\\sermee\\?.* → bewaren\\sen\\slaten\\szien$",
+    "^Pesten\\svia\\seen\\stelefoon\\sis\\sook\\spesten\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\sziet\\sdat\\seen\\sklasgenoot\\swordt\\sgepest\\.\\sWat\\shelpt\\?.* → naast\\sdie\\sklasgenoot\\sgaan\\sstaan$",
+    "^Je\\skunt\\siemand\\sdie\\sgemeen\\sdoet,\\sblokkeren\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten|G3-708": {
+   "A": [
+    "^Wat\\sis\\seen\\srecht\\svan\\selk\\skind\\?.* → naar\\sschool\\sgaan$",
+    "^Alle\\skinderen\\shebben\\srecht\\sop\\sspelen\\sen\\srust\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sis\\seen\\swens\\sen\\sgeen\\srecht\\?.* → een\\snieuwe\\sspelcomputer$",
+    "^Volwassenen\\skiezen\\szelf\\swelke\\skinderen\\srechten\\skrijgen\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-jagers-en-boeren|G3-733": {
+   "A": [
+    "^Op\\seen\\stijdlijn\\sstaan\\s1900,\\s1953\\sen\\s1986\\.\\sWat\\sgebeurde\\shet\\slaatst\\?.* → wat\\sbij\\s1986\\sstaat$",
+    "^In\\selke\\seeuw\\spassen\\stien\\sdecennia\\..* → waar$"
+   ],
+   "B": [
+    "^Hoelang\\sduurt\\seen\\seeuw\\?.* → 100\\sjaar$",
+    "^Het\\sjaar\\s1872\\skwam\\sna\\shet\\sjaar\\s1953\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-jagers-en-boeren|G3-232": {
+   "A": [
+    "^Wat\\sis\\shet\\slangst\\sgeleden\\sgebouwd\\?.* → de\\shunebedden$",
+    "^Hoe\\sgroter\\seen\\sjaartal\\svoor\\sChristus,\\shoe\\skorter\\sgeleden\\shet\\sis\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sjaar\\sis\\shet\\slangst\\sgeleden\\?.* → 3000\\svoor\\sChristus$",
+    "^Voor\\sChristus\\stel\\sje\\sde\\sjaren\\sterug\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-jagers-en-boeren|G3-734": {
+   "A": [
+    "^Wat\\shoort\\sbij\\sde\\seerste\\sboeren\\?.* → een\\ssikkel\\svoor\\sgraan$",
+    "^De\\seerste\\sboeren\\swoonden\\sin\\shuizen\\svan\\sbaksteen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\swoonden\\sjagers\\svaak\\sin\\stenten\\?.* → Ze\\strokken\\ssteeds\\sverder\\.$",
+    "^Jagers\\sen\\sverzamelaars\\szochten\\shun\\seten\\sin\\sde\\snatuur\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-jagers-en-boeren|G3-068": {
+   "A": [
+    "^Waarvoor\\sdienden\\sde\\shunebedden\\?.* → Er\\swerden\\sdoden\\sin\\sbegraven\\.$",
+    "^Voor\\seen\\shunebed\\smoesten\\sveel\\smensen\\ssamenwerken\\..* → waar$"
+   ],
+   "B": [
+    "^In\\swelke\\sprovincie\\sliggen\\sde\\smeeste\\shunebedden\\?.* → in\\sDrenthe$",
+    "^De\\shunebedden\\szijn\\sgebouwd\\sdoor\\sde\\sRomeinen\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-jagers-en-boeren|G3-735": {
+   "A": [
+    "^Een\\sstraat\\sheet\\sMolenweg,\\smaar\\ser\\sstaat\\sgeen\\smolen\\.\\sWat\\sdenk\\sje\\?.* → Er\\sstond\\shier\\svroeger\\seen\\smolen\\.$",
+    "^Je\\scontroleert\\seen\\svermoeden\\smet\\seen\\sbron\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sis\\seen\\sspoor\\svan\\svroeger\\?.* → een\\sput\\svan\\seen\\soud\\sklooster$",
+    "^Een\\sjaartal\\sboven\\seen\\sdeur\\sis\\seen\\sspoor\\svan\\svroeger\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-romeinen-en-ridders|G3-069": {
+   "A": [
+    "^Waar\\skomt\\shet\\swoord\\s“muur”\\svandaan\\?.* → uit\\shet\\sLatijn$",
+    "^De\\sRomeinen\\slegden\\srechte\\swegen\\saan\\..* → waar$"
+   ],
+   "B": [
+    "^Welke\\srivier\\swas\\slang\\sde\\sgrens\\svan\\shet\\sRomeinse\\srijk\\?.* → de\\sRijn$",
+    "^De\\sRomeinen\\sbrachten\\shet\\sbadhuis\\shierheen\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-romeinen-en-ridders|G3-070": {
+   "A": [
+    "^Een\\spage\\sis\\sveertien\\sgeworden\\.\\sWat\\swordt\\shij\\sdan\\?.* → schildknaap$",
+    "^Een\\sharnas\\swas\\svan\\shout\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\shad\\seen\\skasteel\\seen\\sophaalbrug\\?.* → om\\svijanden\\sbuiten\\ste\\shouden$",
+    "^Een\\swaterput\\sin\\shet\\skasteel\\swas\\snodig\\sbij\\seen\\sbelegering\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-romeinen-en-ridders|G3-418": {
+   "A": [
+    "^Je\\sweet\\sniet\\sof\\siets\\suit\\seen\\sfilm\\sklopt\\.\\sWat\\sdoe\\sje\\?.* → het\\svergelijken\\smet\\seen\\sbron$",
+    "^Als\\siets\\sin\\seen\\sfilm\\szit,\\sis\\shet\\secht\\szo\\sgebeurd\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\sbron\\szegt\\shet\\smeest\\sover\\seen\\sechte\\sridder\\?.* → een\\sharnas\\sin\\seen\\smuseum$",
+    "^Een\\ssprookje\\sover\\sridders\\sis\\seen\\sgoede\\sbron\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-romeinen-en-ridders|G3-417": {
+   "A": [
+    "^Waar\\skun\\sje\\seen\\soud\\sschilderij\\sbekijken\\?.* → in\\seen\\smuseum$",
+    "^In\\seen\\smuseum\\smag\\sje\\sde\\soude\\sspullen\\svastpakken\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\spak\\sje\\seen\\soude\\sbrief\\smet\\sschone,\\sdroge\\shanden\\svast\\?.* → Dan\\skomen\\ser\\sgeen\\svlekken\\sop\\.$",
+    "^Een\\soude\\sbrief\\sis\\seen\\sbron\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-media-en-kopen|G3-889": {
+   "A": [
+    "^Een\\sspel\\svraagt\\sje\\stelkens\\som\\smunten\\ste\\skopen\\.\\sWaarom\\?.* → De\\smaker\\swil\\sgeld\\sverdienen\\.$",
+    "^Reclame\\sherken\\sje\\saltijd\\saan\\shet\\swoord\\sreclame\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\smedium\\sheeft\\sgeen\\sbeeld\\?.* → de\\sradio$",
+    "^Een\\skrant\\sis\\sgeen\\smedium\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-media-en-kopen|G3-882": {
+   "A": [
+    "^Een\\sonbekende\\sonline\\svraagt\\som\\seen\\sfoto\\svan\\sjou\\.\\sWat\\sdoe\\sje\\?.* → niets\\ssturen\\sen\\shet\\svertellen$",
+    "^Bij\\seen\\sspel\\smag\\sje\\sje\\sstraatnaam\\sgerust\\snoemen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\shebt\\seen\\sfoto\\svan\\seen\\svriend\\sgemaakt\\.\\sWat\\sdoe\\sje\\svoor\\sje\\shem\\sdeelt\\?.* → vragen\\sof\\shet\\smag$",
+    "^Als\\ser\\siets\\svreemds\\sop\\sje\\sscherm\\skomt,\\shaal\\sje\\seen\\svolwassene\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-media-en-kopen|G3-241": {
+   "A": [
+    "^Welke\\svraag\\shoort\\sbij\\s“op\\szaterdag”\\?.* → Wanneer\\?$",
+    "^Een\\snieuwsbericht\\svertelt\\swat\\ser\\secht\\sis\\sgebeurd\\..* → waar$"
+   ],
+   "B": [
+    "^Een\\sjournalist\\shoort\\siets\\svan\\séén\\spersoon\\.\\sWat\\sdoet\\shij\\?.* → het\\snog\\sbij\\seen\\sander\\snagaan$",
+    "^Een\\skop\\sboven\\shet\\snieuws\\smoet\\szo\\slang\\smogelijk\\szijn\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-media-en-kopen|G3-902": {
+   "A": [
+    "^In\\seen\\sfolder\\sglanst\\sde\\ssoep\\smeer\\sdan\\sin\\shet\\secht\\.\\sWaarom\\?.* → Dan\\swil\\sje\\shem\\skopen\\.$",
+    "^Een\\sfoto\\sin\\seen\\sfolder\\sis\\smeestal\\sniet\\sbewerkt\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sziet\\seen\\sfoto\\svan\\seen\\sgezicht\\szonder\\séén\\svlekje\\.\\sWat\\sdenk\\sje\\?.* → De\\sfoto\\skan\\sbewerkt\\szijn\\.$",
+    "^Een\\sreclamefoto\\swordt\\sgemaakt\\sdoor\\sde\\sklanten\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-media-en-kopen|G3-901": {
+   "A": [
+    "^Er\\sis\\seen\\sknoop\\svan\\sje\\sjas\\saf\\.\\sWat\\sis\\shet\\szuinigst\\?.* → een\\sknoop\\saannaaien$",
+    "^Tweedehands\\sbetekent\\sdat\\siets\\skapot\\sis\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waar\\svind\\sje\\stweedehands\\sspullen\\?.* → in\\seen\\skringloopwinkel$",
+    "^Een\\skapotte\\sfiets\\skun\\sje\\svaak\\slaten\\smaken\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-feesten-en-geloven|G3-710": {
+   "A": [
+    "^Welk\\sfeest\\svieren\\smoslims\\sna\\seen\\smaand\\svasten\\?.* → het\\sSuikerfeest$",
+    "^Koningsdag\\sis\\seen\\sfeest\\svan\\séén\\sgeloof\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sfeest\\svieren\\schristenen\\?.* → Pasen$",
+    "^Bij\\sDivali\\ssteken\\smensen\\slampjes\\saan\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-feesten-en-geloven|G3-081": {
+   "A": [
+    "^In\\swelke\\szee\\sliggen\\sAruba\\sen\\sCuraçao\\?.* → in\\sde\\sCaribische\\sZee$",
+    "^Het\\sKoninkrijk\\sbestaat\\suit\\svier\\slanden\\..* → waar$"
+   ],
+   "B": [
+    "^Hoe\\sreis\\sje\\shet\\ssnelst\\svan\\sAmsterdam\\snaar\\sCuraçao\\?.* → met\\shet\\svliegtuig$",
+    "^Curaçao\\sheeft\\seen\\seigen\\sregering\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-feesten-en-geloven|G3-239": {
+   "A": [
+    "^Iemand\\sverhuist\\snaar\\sSpanje\\som\\sbij\\szijn\\svriendin\\ste\\swonen\\.\\sWat\\sis\\sde\\sreden\\?.* → liefde$",
+    "^Er\\sverhuizen\\sook\\smensen\\svan\\sNederland\\snaar\\seen\\sander\\sland\\..* → waar$"
+   ],
+   "B": [
+    "^Er\\skomt\\seen\\snieuwe\\sklasgenoot\\suit\\seen\\sander\\sland\\.\\sWat\\shelpt\\?.* → laten\\szien\\swaar\\salles\\sis$",
+    "^Mensen\\sverhuizen\\spas\\ssinds\\skort\\snaar\\sandere\\slanden\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-729": {
+   "A": [
+    "^Eén\\scentimeter\\sop\\sde\\skaart\\sis\\s1\\skilometer\\.\\sEen\\sweg\\sis\\s4\\scentimeter\\.\\sHoe\\slang\\sis\\shij\\secht\\?.* → 4\\skilometer$",
+    "^Een\\slegenda\\svertelt\\swie\\sde\\skaart\\sheeft\\sgetekend\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoe\\skijk\\sje\\snaar\\seen\\splattegrond\\?.* → recht\\svan\\sboven$",
+    "^De\\sschaal\\svertelt\\shoe\\sgroot\\siets\\sin\\shet\\secht\\sis\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-888": {
+   "A": [
+    "^Je\\szoekt\\seen\\smuseum\\sin\\seen\\sonbekende\\sstad\\.\\sWelke\\skaart\\skies\\sje\\?.* → een\\splattegrond\\svan\\sde\\sstad$",
+    "^Eén\\skaart\\sgeeft\\santwoord\\sop\\selke\\svraag\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\swilt\\sweten\\sof\\shet\\smorgen\\sregent\\.\\sWelke\\skaart\\skies\\sje\\?.* → een\\sweerkaart$",
+    "^Op\\seen\\swereldkaart\\svind\\sje\\sjouw\\sstraat\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-616": {
+   "A": [
+    "^Je\\sstaat\\sin\\svak\\sB2\\sen\\sgaat\\séén\\svak\\snaar\\sbeneden\\.\\sWaar\\sben\\sje\\?.* → in\\sB3$",
+    "^Bij\\seen\\svak\\snoem\\sje\\saltijd\\seen\\sletter\\sen\\seen\\scijfer\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\szoekt\\shet\\shuis\\.\\sWelk\\svak\\snoem\\sje\\?.* → D2$",
+    "^Vak\\sC2\\sen\\svak\\sB3\\szijn\\shetzelfde\\svak\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-071": {
+   "A": [
+    "^Welke\\sprovincie\\sbestaat\\sbijna\\shelemaal\\suit\\snieuw\\sland\\?.* → Flevoland$",
+    "^Zeeland\\sligt\\saan\\sde\\sNoordzee\\..* → waar$"
+   ],
+   "B": [
+    "^Welke\\sprovincie\\sligt\\sin\\shet\\szuiden\\?.* → Limburg$",
+    "^Noord-\\u2060?Brabant\\sligt\\sboven\\sFriesland\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-072": {
+   "A": [
+    "^Welk\\swater\\sligt\\sten\\swesten\\svan\\sNederland\\?.* → de\\sNoordzee$",
+    "^Het\\sIJsselmeer\\sis\\seen\\srivier\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sis\\sde\\shoofdstad\\svan\\sNoord-\\u2060?Holland\\?.* → Haarlem$",
+    "^Zwolle\\sis\\sde\\shoofdstad\\svan\\sOverijssel\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-866": {
+   "A": [
+    "^Wat\\svind\\sje\\svooral\\sop\\shet\\splatteland\\?.* → akkers\\sen\\sweilanden$",
+    "^In\\seen\\sdichtbevolkt\\sgebied\\sstaan\\sveel\\shuizen\\sdicht\\sbij\\selkaar\\..* → waar$"
+   ],
+   "B": [
+    "^In\\sprovincie\\sA\\swonen\\s500\\smensen\\sper\\svierkante\\skilometer,\\sin\\sB\\s200\\.\\sWat\\sweet\\sje\\?.* → A\\sis\\sdichter\\sbevolkt\\.$",
+    "^Zuid-\\u2060?Holland\\sis\\sdichter\\sbevolkt\\sdan\\sDrenthe\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-073": {
+   "A": [
+    "^Je\\sneemt\\sde\\sboot\\snaar\\sLonden\\.\\sIn\\swelk\\sland\\skom\\sje\\saan\\?.* → het\\sVerenigd\\sKoninkrijk$",
+    "^België\\sligt\\sten\\szuiden\\svan\\sNederland\\..* → waar$"
+   ],
+   "B": [
+    "^Van\\swelk\\sland\\sis\\sMadrid\\sde\\shoofdstad\\?.* → Spanje$",
+    "^Zweden\\sis\\seen\\sbuurland\\svan\\sNederland\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-topografie|G3-396": {
+   "A": [
+    "^Welk\\swerelddeel\\sis\\shet\\sgrootst\\?.* → Azië$",
+    "^Afrika\\sligt\\sten\\snoorden\\svan\\sEuropa\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\swerelddeel\\sligt\\sbij\\sde\\szuidpool\\?.* → Antarctica$",
+    "^De\\sNoordzee\\sis\\seen\\soceaan\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-leven-met-water|G2-592": {
+   "A": [
+    "^Waar\\sin\\seen\\sbocht\\sstroomt\\seen\\srivier\\shet\\ssnelst\\?.* → in\\sde\\sbuitenbocht$",
+    "^In\\sde\\sbuitenbocht\\sligt\\smeestal\\seen\\sstrandje\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waar\\skomt\\seen\\sdeel\\svan\\sde\\sklei\\sin\\sNederland\\svandaan\\?.* → Rivieren\\snamen\\sdie\\smee\\.$",
+    "^Een\\srivier\\skan\\szijn\\soever\\slangzaam\\sverplaatsen\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-leven-met-water|G3-074": {
+   "A": [
+    "^Wat\\skomt\\seerst\\sals\\smensen\\seen\\spolder\\smaken\\?.* → een\\sdijk\\som\\shet\\swater\\sleggen$",
+    "^Als\\seen\\spolder\\sklaar\\sis,\\shoeft\\sniemand\\ser\\smeer\\sop\\ste\\sletten\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\swas\\sde\\sBeemster\\svoordat\\shet\\seen\\spolder\\swerd\\?.* → een\\smeer$",
+    "^Een\\spolder\\sis\\seen\\sberg\\sdie\\sis\\safgegraven\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-leven-met-water|G3-075": {
+   "A": [
+    "^Wat\\sbetekent\\sspringtij\\?.* → een\\svloed\\sdie\\sextra\\shoog\\skomt$",
+    "^De\\sDeltawerken\\sstonden\\ser\\sal\\svoor\\s1953\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarvoor\\szijn\\sde\\sDeltawerken\\sgebouwd\\?.* → om\\shet\\sland\\ste\\sbeschermen$",
+    "^De\\sOosterscheldekering\\skan\\sopen\\sen\\sdicht\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-leven-met-water|G3-965": {
+   "A": [
+    "^Waarvoor\\szijn\\ssmalle\\sstraten\\shandig\\sin\\seen\\swarm\\sland\\?.* → Er\\sis\\smeer\\sschaduw\\.$",
+    "^In\\seen\\soude\\sstad\\sstaan\\shuizen\\ssoms\\sdicht\\sop\\selkaar\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\sbouwden\\smensen\\svroeger\\seen\\shuis\\sop\\seen\\sterp\\?.* → om\\sdroog\\ste\\sblijven$",
+    "^Mensen\\spassen\\shun\\shuis\\saan\\sde\\splek\\saan\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-lichaam-en-grenzen|G3-077": {
+   "A": [
+    "^Twee\\skinderen\\sspelen\\sal\\sjaren\\ssamen\\.\\sWat\\spast\\shet\\sbest\\?.* → bevriend$",
+    "^Een\\svolwassene\\skan\\salleen\\swonen\\sen\\szich\\sgoed\\svoelen\\..* → waar$"
+   ],
+   "B": [
+    "^Rik\\sen\\sSaar\\swaren\\seen\\sstel,\\smaar\\snu\\sniet\\smeer\\.\\sZij\\swaren\\sgetrouwd\\.\\sWat\\szijn\\sze\\snu\\?.* → gescheiden$",
+    "^Twee\\smannen\\skunnen\\sin\\sNederland\\smet\\selkaar\\strouwen\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-lichaam-en-grenzen|G3-728": {
+   "A": [
+    "^Een\\snaar\\sgeheim\\smaakt\\sje\\sbang\\.\\sWat\\sdoe\\sje\\?.* → het\\seen\\svolwassene\\svertellen$",
+    "^Niemand\\smag\\sjou\\szomaar\\saanraken\\sals\\sjij\\sdat\\sniet\\swilt\\..* → waar$"
+   ],
+   "B": [
+    "^Welk\\sgeheim\\sis\\seen\\sfijn\\sgeheim\\?.* → een\\sverrassing\\svoor\\seen\\sjarige$",
+    "^Een\\snaar\\sgeheim\\sis\\sde\\sschuld\\svan\\shet\\skind\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-lichaam-en-grenzen|G3-876": {
+   "A": [
+    "^Een\\sgroep\\shaalt\\sje\\sover\\som\\sje\\shelm\\sop\\ste\\szetten\\.\\sWat\\sis\\sdit\\?.* → druk\\sdie\\shelpt$",
+    "^Wie\\séén\\skeer\\sja\\szegt,\\smoet\\sdaarna\\saltijd\\smeedoen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^“Doe\\sje\\smee\\?\\sIedereen\\sklimt\\sover\\shet\\shek!”\\sWat\\sis\\seen\\ssterk\\santwoord\\?.* → “Ik\\sdoe\\shet\\sniet\\.”$",
+    "^Als\\seen\\sgroep\\siets\\sdoet,\\sis\\shet\\svanzelf\\sveilig\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-werk-en-uitvindingen|G3-427": {
+   "A": [
+    "^Wat\\skomt\\seerst\\?.* → draad\\sspinnen$",
+    "^Een\\swever\\sthuis\\smaakte\\smeer\\sstof\\sdan\\seen\\sfabriek\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarop\\sdraaiden\\sde\\smachines\\sin\\sde\\seerste\\sfabrieken\\?.* → op\\sstoom$",
+    "^In\\seen\\sfabriek\\sbepaalde\\sde\\sarbeider\\szelf\\swanneer\\shij\\sbegon\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-werk-en-uitvindingen|G3-079": {
+   "A": [
+    "^Een\\skind\\swerkte\\svan\\s6\\suur\\s['’]s\\sochtends\\stot\\s6\\suur\\s['’]s\\savonds\\.\\sHoeveel\\suur\\sis\\sdat\\?.* → 12\\suur$",
+    "^Een\\skind\\skreeg\\sin\\sde\\sfabriek\\sevenveel\\sloon\\sals\\seen\\svolwassene\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Een\\smeisje\\svan\\stien\\swerkt\\sin\\s1880\\sin\\seen\\sfabriek\\.\\sWat\\sklopt\\ser\\?.* → Dat\\smocht\\stoen\\sniet\\smeer\\.$",
+    "^Vanaf\\s1901\\smoesten\\skinderen\\snaar\\sschool\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-werk-en-uitvindingen|G3-626": {
+   "A": [
+    "^Waarom\\sgingen\\sveel\\smensen\\srond\\s1900\\svroeg\\snaar\\sbed\\?.* → Licht\\swas\\sduur\\.$",
+    "^In\\sveel\\shuizen\\ssliepen\\skinderen\\smet\\smeer\\sin\\séén\\sbed\\..* → waar$"
+   ],
+   "B": [
+    "^Waarmee\\swaste\\smen\\srond\\s1900\\sde\\skleren\\?.* → een\\stobbe$",
+    "^Rond\\s1900\\sbewaarden\\smensen\\smelk\\sin\\sde\\skoelkast\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-werk-en-uitvindingen|G3-736": {
+   "A": [
+    "^Hoeveel\\sjaar\\szit\\ser\\stussen\\s1839\\sen\\s1876\\?.* → 37\\sjaar$",
+    "^De\\seerste\\stelevisie-\\u2060?uitzending\\sin\\sNederland\\swas\\seerder\\sdan\\sde\\seerste\\strein\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^In\\swelk\\sjaar\\sstapte\\sde\\seerste\\smens\\sop\\sde\\smaan\\?.* → in\\s1969$",
+    "^Uitvindingen\\sveranderen\\shet\\sleven\\sniet\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-werk-en-uitvindingen|G3-429": {
+   "A": [
+    "^Wie\\skan\\seen\\skleutergroep\\slesgeven\\?.* → wie\\servoor\\sgeleerd\\sheeft$",
+    "^Beroepen\\szijn\\ser\\svoor\\sjongens\\sof\\svoor\\smeisjes\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\smoet\\sje\\skunnen\\sals\\skapper\\?.* → met\\seen\\sschaar\\swerken$",
+    "^Voor\\sveel\\sberoepen\\smoet\\sje\\slang\\sleren\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-oorlog-en-vrijheid|G3-861": {
+   "A": [
+    "^In\\seen\\soude\\sbrief\\sstaat:\\s“Lieve\\sMien,\\s…\\sJe\\sbroer\\sPiet\\.”\\sVoor\\swie\\swas\\sde\\sbrief\\?.* → voor\\sMien$",
+    "^Een\\sadvertentie\\slaat\\sook\\sde\\snadelen\\szien\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarom\\smaakte\\seen\\sbedrijf\\seen\\sadvertentie\\sover\\seen\\sboot\\?.* → om\\skaartjes\\ste\\sverkopen$",
+    "^Een\\sbron\\svertelt\\sook\\siets\\sover\\swie\\shem\\smaakte\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-oorlog-en-vrijheid|G3-078": {
+   "A": [
+    "^Waarom\\smoesten\\sJoodse\\skinderen\\snaar\\saparte\\sscholen\\?.* → De\\snazi['’]s\\snamen\\shun\\srechten\\saf\\.$",
+    "^Een\\sonderduiker\\skon\\sgewoon\\snaar\\sbuiten\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sbetekent\\sonderduiken\\sin\\sde\\soorlog\\?.* → je\\sverstoppen\\som\\ste\\soverleven$",
+    "^Op\\s5\\smei\\svieren\\swe\\sdat\\sons\\sland\\svrij\\sis\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-oorlog-en-vrijheid|G3-201": {
+   "A": [
+    "^Op\\seen\\smonument\\sstaat:\\s1940-\\u2060?1945\\.\\sWat\\sweet\\sje\\sdan\\?.* → Het\\sgaat\\sover\\sde\\soorlog\\.$",
+    "^Een\\smonument\\sherinnert\\saan\\siemand\\sof\\siets\\svan\\svroeger\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\sstaan\\ser\\snamen\\sop\\seen\\smonument\\?.* → Elke\\snaam\\shoort\\sbij\\seen\\secht\\smens\\.$",
+    "^Bij\\sherdenken\\ssta\\sje\\sstil\\sbij\\swat\\ser\\sgebeurd\\sis\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-oorlog-en-vrijheid|G3-798": {
+   "A": [
+    "^Een\\soude\\sman\\svertelt\\snu\\sover\\szijn\\skindertijd\\.\\sWaar\\smoet\\sje\\saan\\sdenken\\?.* → Zijn\\sverhaal\\skan\\sveranderd\\szijn\\.$",
+    "^Een\\stekening\\svan\\seen\\skind\\suit\\s1945\\sis\\sgeen\\sbron\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^De\\sene\\sbron\\sis\\sblij\\sen\\sde\\sandere\\sverdrietig\\.\\sHoe\\skan\\sdat\\?.* → Mensen\\svoelden\\sniet\\shetzelfde\\.$",
+    "^Een\\sdagboek\\suit\\s1945\\szegt\\sniets\\sover\\sde\\sbevrijding\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-verkeer|G3-731": {
+   "A": [
+    "^Iemand\\sfietst\\sin\\shet\\sdonker\\sachter\\sjou\\.\\sWaaraan\\sziet\\shij\\sjou\\?.* → aan\\sje\\sachterlicht$",
+    "^Een\\sreflector\\skaatst\\slicht\\sterug\\..* → waar$"
+   ],
+   "B": [
+    "^Hoe\\szit\\seen\\shelm\\sgoed\\?.* → recht\\sen\\svast$",
+    "^Voor\\sop\\sje\\sfiets\\szit\\seen\\swit\\sof\\sgeel\\slicht\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-verkeer|G3-076": {
+   "A": [
+    "^Bij\\swelk\\sbord\\smoet\\sje\\seen\\sandere\\sstraat\\snemen\\?.* → verboden\\sin\\ste\\srijden$",
+    "^Je\\skijkt\\saltijd\\sgoed\\suit,\\sook\\sals\\sjij\\svoorrang\\shebt\\..* → waar$"
+   ],
+   "B": [
+    "^Welk\\sbord\\szegt:\\shier\\smoet\\sje\\sop\\shet\\sfietspad\\srijden\\?.* → het\\sfietspad$",
+    "^Wie\\slinks\\safslaat,\\sgaat\\svoor\\sop\\swie\\srechtdoor\\srijdt\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-verkeer|G3-732": {
+   "A": [
+    "^Op\\shet\\sfietspad\\sliggen\\snatte\\sbladeren\\.\\sWat\\sdoe\\sje\\?.* → langzamer\\srijden$",
+    "^Naast\\seen\\svrachtwagen\\srijden\\sis\\sveilig\\sals\\sje\\sbelt\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Er\\szit\\siemand\\sin\\seen\\sgeparkeerde\\sauto\\.\\sWaar\\slet\\sje\\sop\\?.* → dat\\shet\\sportier\\skan\\sopengaan$",
+    "^Als\\sjij\\sde\\svrachtwagen\\sziet,\\sziet\\sde\\schauffeur\\sjou\\sook\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-verkeer|G3-430": {
+   "A": [
+    "^Welke\\smanier\\svan\\sreizen\\sis\\shet\\sschoonst\\?.* → fietsen$",
+    "^Welke\\smanier\\shet\\sbest\\sis,\\shangt\\saf\\svan\\sde\\sreis\\..* → waar$"
+   ],
+   "B": [
+    "^Een\\sgezin\\smet\\szware\\sdozen\\smoet\\sver\\sweg\\.\\sWat\\sis\\shandig\\?.* → de\\sauto$",
+    "^Een\\strein\\svervoert\\sminder\\smensen\\sdan\\seen\\sauto\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-de-gemeente|G3-415": {
+   "A": [
+    "^Wie\\sbeslist\\sover\\seen\\sgroot\\splan\\svan\\sde\\sgemeente\\?.* → de\\sgemeenteraad$",
+    "^De\\sgemeenteraad\\swordt\\sgekozen\\sdoor\\sde\\sburgemeester\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sdoet\\seen\\swethouder\\?.* → een\\splan\\smaken\\sen\\suitvoeren$",
+    "^De\\sburgemeester\\smaakt\\sde\\swetten\\svoor\\sheel\\sNederland\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-de-gemeente|G3-621": {
+   "A": [
+    "^Waarom\\sbetaalt\\siedereen\\smee\\saan\\sde\\sdijken\\?.* → Iedereen\\sheeft\\ser\\siets\\saan\\.$",
+    "^De\\sbrandweer\\swordt\\svan\\sbelasting\\sbetaald\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sbetalen\\swe\\svan\\sbelasting\\?.* → scholen\\sen\\swegen$",
+    "^Ook\\skinderen\\sbetalen\\sbelasting\\sals\\sze\\siets\\skopen\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-de-gemeente|G3-709": {
+   "A": [
+    "^Wie\\sheeft\\ser\\sgewonnen\\?.* → Bo$",
+    "^Een\\skandidaat\\smag\\szelf\\sde\\sstemmen\\stellen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoeveel\\sstemmen\\sheeft\\sSara\\?.* → 6\\sstemmen$",
+    "^Wie\\sde\\smeeste\\sstemmen\\sheeft,\\swint\\sde\\sverkiezing\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-de-gemeente|G3-789": {
+   "A": [
+    "^Op\\seen\\sklein\\sveld\\spassen\\sniet\\salle\\swensen\\.\\sWat\\shelpt\\?.* → kiezen\\swat\\shet\\sbelangrijkst\\sis$",
+    "^Als\\sje\\siemands\\sreden\\skent,\\smoet\\sje\\shet\\smet\\shem\\seens\\szijn\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Een\\swinkelier\\swil\\sparkeerplaatsen\\.\\sWaarom\\swaarschijnlijk\\?.* → Dan\\skomen\\ser\\smeer\\sklanten\\.$",
+    "^Bij\\seen\\scompromis\\sgeven\\sbeide\\smensen\\siets\\stoe\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-de-gemeente|G3-898": {
+   "A": [
+    "^Wat\\sbetekent\\scontributie\\?.* → geld\\sdat\\sleden\\sbetalen$",
+    "^In\\seen\\svereniging\\sdoen\\smensen\\ssamen\\siets\\..* → waar$"
+   ],
+   "B": [
+    "^Twintig\\skinderen\\sbetalen\\selk\\s4\\seuro\\.\\sHoeveel\\sis\\sdat\\ssamen\\?.* → 80\\seuro$",
+    "^De\\scontributie\\sis\\shet\\sloon\\svan\\sde\\svrijwilligers\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-eten-en-handel|G3-716": {
+   "A": [
+    "^Wat\\skomt\\seerst\\?.* → zaaien$",
+    "^De\\sbakker\\szaait\\shet\\sgraan\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\svolgorde\\sklopt\\?.* → oogsten,\\smalen,\\sbakken$",
+    "^Deeg\\srijst\\shet\\sbest\\sals\\shet\\sheel\\skoud\\sstaat\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-eten-en-handel|G3-867": {
+   "A": [
+    "^Wat\\sbetekent\\shet\\scijfer\\s0\\sop\\seen\\sei\\?.* → biologisch$",
+    "^Scharrelkippen\\sleven\\sin\\seen\\skooi\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Op\\swelk\\sei\\sstaat\\sdat\\sde\\skip\\sin\\seen\\skooi\\sleeft\\?.* → 3-\\u2060?NL$",
+    "^Op\\selk\\sei\\suit\\sde\\swinkel\\sstaat\\seen\\scode\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-eten-en-handel|G3-868": {
+   "A": [
+    "^Op\\seen\\spak\\svlees\\sstaat\\sTGT\\s2\\smaart\\.\\sHet\\sis\\s3\\smaart\\.\\sWat\\sdoe\\sje\\?.* → weggooien$",
+    "^TGT\\sstaat\\sop\\seten\\sdat\\ssnel\\sbederft\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sdoe\\sje\\smet\\syoghurt\\sdie\\seen\\sdag\\sover\\sde\\sTHT-\\u2060?datum\\sis\\?.* → kijken\\sen\\sruiken$",
+    "^Van\\srestjes\\skun\\sje\\ssoep\\smaken\\..* → waar$"
+   ]
+  },
+  "nl3-mrt-eten-en-handel|G3-431": {
+   "A": [
+    "^Je\\swilt\\sboerenkool\\suit\\sde\\sstreek\\.\\sWanneer\\skoop\\sje\\sdie\\?.* → in\\sde\\swinter$",
+    "^Appels\\sliggen\\slang\\sgoed\\sals\\shet\\skoel\\sis\\..* → waar$"
+   ],
+   "B": [
+    "^In\\swelk\\sseizoen\\soogsten\\swe\\sasperges\\svan\\shet\\sland\\?.* → in\\sde\\slente$",
+    "^Bananen\\sgroeien\\sin\\sNederland\\sop\\shet\\sveld\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-eten-en-handel|G3-080": {
+   "A": [
+    "^Wat\\sdoet\\seen\\skraan\\sin\\sde\\shaven\\?.* → Hij\\stilt\\scontainers\\svan\\shet\\sschip\\.$",
+    "^De\\shaven\\svan\\sRotterdam\\sligt\\sin\\sLimburg\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wie\\shelpt\\seen\\sgroot\\sschip\\sveilig\\sde\\shaven\\sin\\?.* → een\\sloods$",
+    "^De\\smeeste\\scontainers\\sblijven\\svoorgoed\\sin\\sRotterdam\\..* → niet\\swaar$"
+   ]
+  },
+  "nl3-mrt-eten-en-handel|G3-202": {
+   "A": [
+    "^Waar\\sbegint\\sde\\sreis\\svan\\seen\\sT-\\u2060?shirt\\svan\\skatoen\\?.* → bij\\seen\\skatoenplant$",
+    "^Een\\sT-\\u2060?shirt\\sis\\svaak\\sweken\\sonderweg\\sover\\szee\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\skun\\sje\\sdoen\\smet\\seen\\sT-\\u2060?shirt\\sdat\\sje\\sniet\\smeer\\spast\\?.* → ruilen\\sof\\sdoorgeven$",
+    "^Aan\\seen\\sT-\\u2060?shirt\\swerken\\sveel\\smensen\\..* → waar$"
+   ]
+  },
+  "year-3-science-middle|G3-432": {
+   "A": [
+    "^Je\\sloopt\\snaar\\shet\\soosten\\sen\\sdraait\\sje\\seen\\shalve\\sslag\\som\\.\\sWelke\\skant\\sloop\\sje\\snu\\sop\\?.* → het\\swesten$",
+    "^De\\szon\\sstaat\\smidden\\sop\\sde\\sdag\\sin\\shet\\snoorden\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sstaat\\smet\\sje\\sgezicht\\snaar\\shet\\snoorden\\.\\sWaar\\sis\\shet\\szuiden\\?.* → achter\\sje$",
+    "^Op\\sde\\smeeste\\skaarten\\sligt\\shet\\snoorden\\sbovenaan\\..* → waar$"
+   ]
+  },
+  "year-3-science-middle|G3-598": {
+   "A": [
+    "^Een\\sschol\\sligt\\splat\\sop\\sde\\szandbodem\\.\\sWaarom\\szie\\sje\\shem\\sbijna\\sniet\\?.* → Hij\\sheeft\\sde\\skleur\\svan\\shet\\szand\\.$",
+    "^Een\\sschutkleur\\swerkt\\sop\\sde\\sene\\splek\\sbeter\\sdan\\sop\\sde\\sandere\\..* → waar$"
+   ],
+   "B": [
+    "^Waarvoor\\sgebruikt\\seen\\sroofdier\\seen\\sschutkleur\\?.* → om\\sdichterbij\\ste\\skomen$",
+    "^Alle\\sdieren\\shebben\\seen\\sschutkleur\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-middle|G3-924": {
+   "A": [
+    "^Welk\\sdier\\shoudt\\sgeen\\swinterslaap\\?.* → de\\shaas$",
+    "^Een\\seekhoorn\\seet\\sin\\sde\\swinter\\svan\\szijn\\svoorraad\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\sgaat\\seen\\szwaluw\\sin\\sde\\sherfst\\sweg\\?.* → Er\\szijn\\shier\\sdan\\ste\\sweinig\\sinsecten\\.$",
+    "^Een\\skikker\\skrijgt\\sin\\sde\\swinter\\seen\\sdikke\\svacht\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-middle|G3-904": {
+   "A": [
+    "^Een\\sweerbericht\\sgeldt\\svoor\\szaterdag\\.\\sWat\\sweet\\sje\\sover\\szondag\\?.* → nog\\sniets$",
+    "^Een\\soud\\sweerbericht\\shelpt\\sje\\sniet\\svoor\\smorgen\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\sgaat\\sfietsen\\.\\sEr\\skomt\\sonweer\\.\\sWat\\sdoe\\sje\\?.* → een\\sandere\\sdag\\skiezen$",
+    "^Bij\\swindkracht\\s2\\skun\\sje\\sje\\sbijna\\sniet\\sstaande\\shouden\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-middle|G3-722": {
+   "A": [
+    "^Twee\\smagneten\\sduwen\\selkaar\\sweg\\.\\sWelke\\spolen\\sliggen\\stegenover\\selkaar\\?.* → noord\\sen\\snoord$",
+    "^Een\\smagneet\\sheeft\\smaar\\séén\\spool\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Je\\sbreekt\\seen\\smagneet\\sdoormidden\\.\\sWat\\sheb\\sje\\snu\\?.* → twee\\smagneten\\smet\\selk\\stwee\\spolen$",
+    "^Een\\snoordpool\\sen\\seen\\szuidpool\\strekken\\selkaar\\saan\\..* → waar$"
+   ]
+  },
+  "year-3-science-middle|G3-725": {
+   "A": [
+    "^Welke\\sbron\\sraakt\\sop\\?.* → aardgas$",
+    "^Een\\swindmolen\\smaakt\\sstroom\\szonder\\siets\\ste\\sverbranden\\..* → waar$"
+   ],
+   "B": [
+    "^Waarom\\sstaan\\ser\\sveel\\swindmolens\\sop\\szee\\?.* → Daar\\swaait\\shet\\shard\\.$",
+    "^Korter\\sdouchen\\sbespaart\\senergie\\..* → waar$"
+   ]
+  },
+  "year-3-science-end|G3-916": {
+   "A": [
+    "^Wat\\sdoet\\sde\\saarde\\sin\\séén\\sjaar\\?.* → Ze\\sdraait\\séén\\skeer\\som\\sde\\szon\\.$",
+    "^De\\szon\\sdraait\\sin\\seen\\sdag\\som\\sde\\saarde\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^In\\seen\\smodel\\sis\\sde\\slamp\\sde\\szon\\.\\sWat\\sis\\sdan\\sde\\sgrote\\sbal\\sdie\\sronddraait\\?.* → de\\saarde$",
+    "^Als\\shet\\sbij\\sons\\sdag\\sis,\\sis\\shet\\soveral\\sop\\saarde\\sdag\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-end|G3-713": {
+   "A": [
+    "^In\\seen\\svoedselweb\\swijst\\seen\\spijl\\svan\\sde\\seikel\\snaar\\sde\\smuis\\.\\sWat\\sbetekent\\sdat\\?.* → De\\smuis\\seet\\sde\\seikel\\.$",
+    "^Een\\sree\\seet\\smuizen\\sen\\srupsen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Lees\\sde\\sketen:\\seikenblad,\\srups,\\smees\\.\\sWat\\seet\\sde\\smees\\?.* → de\\srups$",
+    "^Als\\ser\\sweinig\\smuizen\\szijn,\\smoet\\sde\\suil\\slanger\\szoeken\\..* → waar$"
+   ]
+  },
+  "year-3-science-end|G3-865": {
+   "A": [
+    "^Een\\splant\\skan\\slang\\szonder\\swater\\.\\sWaar\\spast\\shij\\shet\\sbest\\?.* → in\\sde\\swoestijn$",
+    "^In\\seen\\swoestijn\\svalt\\smeer\\sregen\\sdan\\sin\\sNederland\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sklimaat\\spast\\sbij\\sveel\\sregen\\sen\\sveel\\swarmte\\?.* → het\\sregenwoud$",
+    "^Weer\\sen\\sklimaat\\sbetekenen\\shetzelfde\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-end|G3-723": {
+   "A": [
+    "^Bij\\swelke\\skring\\sbrandt\\shet\\slampje\\?.* → de\\sdraad\\sis\\srond$",
+    "^Een\\smunt\\svan\\skoper\\sis\\seen\\sgeleider\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\slaat\\sstroom\\sdoor\\?.* → de\\spaperclip$",
+    "^Een\\sschakelaar\\slaadt\\sde\\sbatterij\\sweer\\sop\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-end|G3-215": {
+   "A": [
+    "^Waarvoor\\sheeft\\sje\\slichaam\\sbotten\\?.* → Ze\\smaken\\sje\\sstevig\\.$",
+    "^Zonder\\sspieren\\skan\\sje\\sskelet\\sgewoon\\sbewegen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoe\\sheet\\sde\\splek\\swaar\\stwee\\sbotten\\ssamenkomen\\?.* → een\\sgewricht$",
+    "^Je\\shoofd\\swordt\\sbeschermd\\sdoor\\sde\\sschedel\\..* → waar$"
+   ]
+  },
+  "year-3-science-end|G3-385": {
+   "A": [
+    "^Hoe\\skomt\\shet\\swater\\sweer\\sop\\sde\\saarde\\?.* → als\\sregen\\sof\\ssneeuw$",
+    "^Het\\swater\\sop\\saarde\\sgaat\\ssteeds\\srond\\..* → waar$"
+   ],
+   "B": [
+    "^Waaruit\\sbestaat\\seen\\swolk\\?.* → heel\\skleine\\sdruppels\\swater$",
+    "^Water\\suit\\sde\\sgrond\\skomt\\snooit\\smeer\\sin\\szee\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-end|G3-595": {
+   "A": [
+    "^Welk\\skenmerk\\serft\\seen\\spuppy\\svan\\szijn\\souders\\?.* → de\\svorm\\svan\\szijn\\soren$",
+    "^Een\\slam\\skrijgt\\skenmerken\\svan\\szijn\\smoeder\\sen\\svan\\szijn\\svader\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sheeft\\seen\\skitten\\sniet\\sgeërfd\\?.* → dat\\shij\\sop\\szijn\\snaam\\skomt$",
+    "^Jonge\\sdieren\\slijken\\svaak\\sop\\shun\\souders\\..* → waar$"
+   ]
+  },
+  "year-3-science-end|G3-218": {
+   "A": [
+    "^Een\\svel\\spapier\\sdwarrelt\\.\\sWat\\sdoe\\sje\\som\\shet\\ssneller\\ste\\slaten\\svallen\\?.* → er\\seen\\spropje\\svan\\smaken$",
+    "^Zware\\sdingen\\svallen,\\slichte\\sdingen\\sblijven\\shangen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waar\\svalt\\seen\\ssteen\\snaartoe,\\soveral\\sop\\saarde\\?.* → naar\\sde\\saarde\\stoe$",
+    "^Lucht\\shoudt\\seen\\sgroot,\\slicht\\svel\\seen\\sbeetje\\stegen\\..* → waar$"
+   ]
+  },
+  "year-3-science-end|G3-066": {
+   "A": [
+    "^Waarom\\skomen\\ser\\sbij\\slaagwater\\szoveel\\svogels\\?.* → Er\\sligt\\sdan\\seten\\sop\\sde\\sbodem\\.$",
+    "^Eb\\sen\\svloed\\swisselen\\selkaar\\selke\\sdag\\saf\\..* → waar$"
+   ],
+   "B": [
+    "^Het\\swater\\sin\\sde\\sWaddenzee\\szakt\\.\\sHoe\\sheet\\sdat\\?.* → eb$",
+    "^In\\sde\\sbodem\\svan\\sde\\sWaddenzee\\sleeft\\sniets\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-end|G3-423": {
+   "A": [
+    "^Wat\\shaalt\\seen\\sgieter\\swater\\svan\\seen\\skampvuur\\sweg\\?.* → de\\swarmte$",
+    "^Zonder\\szuurstof\\sbrandt\\seen\\svuur\\snog\\slanger\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Iemand\\sdraait\\sde\\sgaskraan\\sdicht\\sen\\sde\\svlam\\sgaat\\suit\\.\\sWat\\sis\\ser\\sweg\\?.* → de\\sbrandstof$",
+    "^Zuurstof\\szit\\sin\\sde\\slucht\\..* → waar$"
+   ]
+  },
+  "year-3-social-middle|G3-610": {
+   "A": [
+    "^Twee\\skinderen\\swillen\\sop\\sdezelfde\\sschommel\\.\\sWelke\\soplossing\\sis\\seerlijk\\svoor\\sallebei\\?.* → om\\sde\\sbeurt,\\seven\\slang$",
+    "^Je\\smag\\seen\\svolwassene\\som\\shulp\\svragen\\sbij\\seen\\sruzie\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\sbent\\snog\\ste\\sboos\\som\\ste\\spraten\\.\\sWat\\sdoe\\sje\\seerst\\?.* → even\\safkoelen$",
+    "^Een\\sgoede\\soplossing\\sis\\svoor\\salle\\skinderen\\seerlijk\\..* → waar$"
+   ]
+  },
+  "year-3-social-middle|G3-734": {
+   "A": [
+    "^Waarom\\sgingen\\sboeren\\sop\\séén\\splek\\swonen\\?.* → Hun\\sakkers\\slagen\\sdaar\\.$",
+    "^Mensen\\swaren\\seerst\\sboer\\sen\\swerden\\slater\\sjager\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Waarvoor\\smaakten\\sde\\seerste\\sboeren\\sgrote\\spotten\\?.* → om\\sgraan\\ste\\sbewaren$",
+    "^Van\\sschapen\\skregen\\sboeren\\swol\\sen\\smelk\\..* → waar$"
+   ]
+  },
+  "year-3-social-middle|G3-069": {
+   "A": [
+    "^Wat\\sbouwden\\sde\\sRomeinen\\slangs\\sde\\srivier\\?.* → forten\\sen\\storens$",
+    "^De\\sBataven\\sbouwden\\sstenen\\shuizen\\smet\\srode\\sdakpannen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wie\\swoonden\\ser\\sbij\\sde\\sRijn\\sen\\swerkten\\sals\\ssoldaat\\svoor\\sde\\sRomeinen\\?.* → de\\sBataven$",
+    "^De\\sRomeinen\\sleefden\\sin\\sdezelfde\\stijd\\sals\\sde\\sridders\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-middle|G3-882": {
+   "A": [
+    "^Een\\swachtwoord\\sis\\svan\\sjou\\.\\sMet\\swie\\sdeel\\sje\\shet\\?.* → hooguit\\smet\\sje\\souder\\sof\\sverzorger$",
+    "^Iemand\\sonline\\skan\\sdoen\\salsof\\shij\\seen\\skind\\sis\\..* → waar$"
+   ],
+   "B": [
+    "^Welk\\sgegeven\\shoud\\sje\\sprivé\\?.* → je\\sadres$",
+    "^Een\\sfoto\\sdie\\sje\\shebt\\sverstuurd,\\shaal\\sje\\smakkelijk\\soveral\\sweg\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-middle|G3-710": {
+   "A": [
+    "^Bij\\swelk\\sfeest\\sgooien\\shindoes\\smet\\sgekleurd\\spoeder\\?.* → Holi$",
+    "^Bij\\sveel\\sfeesten\\sdoen\\smensen\\siets\\ssamen\\..* → waar$"
+   ],
+   "B": [
+    "^Bij\\swelk\\sfeest\\ssteken\\sjoden\\skaarsen\\saan\\?.* → Chanoeka$",
+    "^Holi\\sen\\sDivali\\szijn\\sfeesten\\svan\\sjoden\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-middle|G3-071": {
+   "A": [
+    "^Welke\\sprovincie\\sligt\\saan\\sde\\sWaddenzee\\?.* → Friesland$",
+    "^Amsterdam\\sis\\seen\\sprovincie\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoeveel\\sprovincies\\sheeft\\sNederland\\?.* → twaalf$",
+    "^Groningen\\sen\\sDrenthe\\szijn\\sburen\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-708": {
+   "A": [
+    "^Voor\\swie\\sgelden\\sde\\srechten\\svan\\shet\\skind\\?.* → voor\\selk\\skind$",
+    "^Een\\skind\\skrijgt\\spas\\srechten\\sals\\shet\\skan\\slezen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Een\\skind\\sin\\seen\\srolstoel\\swil\\smee\\sop\\sschoolreis\\.\\sWat\\shoort\\sde\\sschool\\ste\\sdoen\\?.* → zorgen\\sdat\\shet\\smee\\skan$",
+    "^Ook\\seen\\skind\\szonder\\spaspoort\\sheeft\\srecht\\sop\\szorg\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-232": {
+   "A": [
+    "^Hoeveel\\sjaar\\szit\\ser\\stussen\\s700\\sen\\s400\\svoor\\sChristus\\?.* → 300\\sjaar$",
+    "^Het\\sjaar\\s1285\\skwam\\sna\\shet\\sjaar\\s50\\svoor\\sChristus\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sbetekent\\s“v\\.\\sChr\\.”\\sachter\\seen\\sjaartal\\?.* → voor\\sChristus$",
+    "^Op\\seen\\stijdlijn\\sstaat\\shet\\snieuwste\\svooraan\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-end|G3-070": {
+   "A": [
+    "^Wat\\sis\\seen\\sgracht\\som\\seen\\skasteel\\?.* → een\\sbrede\\ssloot$",
+    "^Een\\sridder\\ssliep\\sin\\szijn\\sharnas\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\swas\\seen\\sjongen\\seerst,\\svoordat\\shij\\sschildknaap\\swerd\\?.* → page$",
+    "^Een\\sschildknaap\\szorgde\\svoor\\shet\\sharnas\\svan\\seen\\sridder\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-241": {
+   "A": [
+    "^Wat\\shoort\\sbovenaan\\seen\\snieuwsbericht\\?.* → een\\skorte\\skop$",
+    "^In\\seen\\snieuwsbericht\\smag\\sje\\siets\\sverzinnen\\sals\\shet\\ssaai\\sis\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\svraag\\shoort\\sbij\\s“omdat\\sde\\sbrug\\sstuk\\sis”\\?.* → Waarom\\?$",
+    "^Met\\sde\\svijf\\sW-\\u2060?vragen\\skun\\sje\\seen\\sbericht\\scontroleren\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-081": {
+   "A": [
+    "^Wat\\szijn\\sBonaire,\\sSint\\sEustatius\\sen\\sSaba\\?.* → bijzondere\\sgemeenten\\svan\\sNederland$",
+    "^Het\\sKoninkrijk\\sbestaat\\suit\\szes\\slanden\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\seiland\\sis\\seen\\seigen\\sland\\sin\\shet\\sKoninkrijk\\?.* → Aruba$",
+    "^Suriname\\shoort\\snu\\snog\\sbij\\shet\\sKoninkrijk\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-end|G3-073": {
+   "A": [
+    "^Wat\\sis\\sde\\shoofdstad\\svan\\sBelgië\\?.* → Brussel$",
+    "^Nederland\\sgrenst\\saan\\stwee\\slanden\\sin\\sEuropa\\..* → waar$"
+   ],
+   "B": [
+    "^Welk\\sland\\sligt\\sten\\soosten\\svan\\sNederland\\?.* → Duitsland$",
+    "^Londen\\sis\\sde\\shoofdstad\\svan\\sFrankrijk\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-end|G3-074": {
+   "A": [
+    "^Wie\\slet\\ser\\sop\\shet\\swater\\sin\\seen\\spolder\\?.* → het\\swaterschap$",
+    "^In\\seen\\spolder\\sligt\\shet\\sland\\svaak\\slager\\sdan\\shet\\swater\\seromheen\\..* → waar$"
+   ],
+   "B": [
+    "^Waarvoor\\swerden\\sbij\\sde\\sBeemster\\smolens\\sgebruikt\\?.* → om\\swater\\sweg\\ste\\smalen$",
+    "^Een\\sgemaal\\spompt\\swater\\suit\\sde\\spolder\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-728": {
+   "A": [
+    "^Iemand\\szegt:\\s“Als\\sjij\\shet\\svertelt,\\sword\\sik\\sboos\\.”\\sWat\\sklopt\\ser\\?.* → Je\\smag\\shet\\stoch\\svertellen\\.$",
+    "^Van\\seen\\snaar\\sgeheim\\skun\\sje\\sbuikpijn\\skrijgen\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\svertelt\\siets\\snaars\\sen\\sde\\svolwassene\\sluistert\\sniet\\.\\sWat\\sdoe\\sje\\?.* → naar\\seen\\sandere\\svolwassene\\sgaan$",
+    "^Van\\seen\\sfijn\\sgeheim\\skrijg\\sje\\sbuikpijn\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-end|G3-079": {
+   "A": [
+    "^Waarom\\slieten\\souders\\shun\\skinderen\\sin\\seen\\sfabriek\\swerken\\?.* → Het\\sgezin\\shad\\shet\\sgeld\\snodig\\.$",
+    "^Kinderen\\svan\\snegen\\sgingen\\sin\\s1870\\sallemaal\\snaar\\sschool\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Wat\\sverbood\\sde\\swet\\svan\\s1874\\?.* → fabriekswerk\\svoor\\sjonge\\skinderen$",
+    "^Kinderen\\shielpen\\svroeger\\svaak\\smee\\sop\\sde\\sboerderij\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-078": {
+   "A": [
+    "^Wat\\sdoen\\swe\\sop\\s4\\smei\\?.* → We\\szijn\\sstil\\sen\\sherdenken\\.$",
+    "^De\\sbevrijding\\sbegon\\sin\\shet\\snoorden\\svan\\sNederland\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^In\\swelk\\sjaar\\swerd\\sheel\\sNederland\\sbevrijd\\?.* → in\\s1945$",
+    "^Anne\\sFrank\\szat\\smeer\\sdan\\stwee\\sjaar\\sverstopt\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-076": {
+   "A": [
+    "^Er\\sliggen\\shaaientanden\\sen\\sde\\spunten\\swijzen\\snaar\\sjou\\.\\sWat\\sdoe\\sje\\?.* → de\\sanderen\\svoor\\slaten\\sgaan$",
+    "^Op\\seen\\skruising\\szonder\\sborden\\sgaat\\seen\\stram\\svoor\\..* → waar$"
+   ],
+   "B": [
+    "^Je\\skomt\\sop\\seen\\skruising\\szonder\\sborden\\.\\sWie\\sgaat\\svoor\\?.* → wie\\svan\\srechts\\skomt$",
+    "^Een\\sfietser\\sis\\seen\\svoetganger\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-end|G3-415": {
+   "A": [
+    "^Waar\\sgaat\\sde\\sgemeente\\sover\\?.* → over\\seen\\sspeeltuin\\sin\\sde\\swijk$",
+    "^De\\sburgemeester\\slet\\sop\\sde\\sveiligheid\\..* → waar$"
+   ],
+   "B": [
+    "^Een\\splan\\sis\\ste\\sduur\\.\\sWie\\skiest\\swat\\ser\\sdan\\sgebeurt\\?.* → de\\sraad$",
+    "^De\\sinwoners\\skiezen\\sde\\sgemeenteraad\\..* → waar$"
+   ]
+  },
+  "year-3-social-end|G3-868": {
+   "A": [
+    "^Welk\\seten\\skrijgt\\svaak\\seen\\sTHT-\\u2060?datum\\?.* → een\\spak\\srijst$",
+    "^Na\\sde\\sTHT-\\u2060?datum\\smoet\\sje\\seten\\sweggooien\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Hoe\\sgooi\\sje\\sthuis\\sminder\\seten\\sweg\\?.* → met\\seen\\sboodschappenlijstje$",
+    "^Een\\skliekje\\skun\\sje\\sde\\svolgende\\sdag\\sniet\\smeer\\seten\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-science-beginning|G2-696": {
+   "A": [
+    "^Welke\\splant\\sheeft\\switte\\sblaadjes\\sen\\seen\\sgeel\\shart\\?.* → het\\smadeliefje$",
+    "^Ook\\saan\\shet\\sblad\\skun\\sje\\seen\\splant\\sherkennen\\..* → waar$"
+   ],
+   "B": [
+    "^Welke\\splant\\sverandert\\sna\\sde\\sbloei\\sin\\seen\\spluizenbol\\?.* → de\\spaardenbloem$",
+    "^De\\spinksterbloem\\sbloeit\\sin\\sde\\slente\\..* → waar$"
+   ]
+  },
+  "year-3-science-beginning|G2-115": {
+   "A": [
+    "^Wat\\skomt\\ser\\suit\\seen\\skorenmolen\\?.* → meel$"
+   ],
+   "B": [
+    "^Waarom\\sdraait\\sde\\smolenaar\\sde\\skap\\svan\\sde\\smolen\\?.* → Dan\\sstaan\\sde\\swieken\\sin\\sde\\swind\\.$"
+   ]
+  },
+  "year-3-science-beginning|G2-367": {
+   "A": [
+    "^Na\\snieuwe\\smaan\\skomt\\seerste\\skwartier\\.\\sWat\\skomt\\sdaarna\\?.* → volle\\smaan$",
+    "^De\\smaan\\swordt\\secht\\skleiner\\sen\\sdaarna\\sweer\\sgroter\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welke\\smaan\\sheet\\snieuwe\\smaan\\?.* → nieuwe\\smaan$",
+    "^Van\\svolle\\smaan\\stot\\svolle\\smaan\\sduurt\\songeveer\\seen\\smaand\\..* → waar$"
+   ]
+  },
+  "year-3-science-beginning|G2-348": {
+   "A": [
+    "^Papier\\swordt\\sgemaakt\\svan\\shout\\..* → waar$",
+    "^Welk\\sding\\sis\\svan\\shout\\?.* → de\\splank$"
+   ],
+   "B": [
+    "^Een\\sblikje\\sis\\svan\\splastic\\..* → niet\\swaar$",
+    "^Welk\\sding\\sis\\svan\\smetaal\\?.* → de\\ssleutel$"
+   ]
+  },
+  "year-3-science-beginning|G2-595": {
+   "A": [
+    "^Hoe\\swarmer\\shet\\sis,\\shoe\\ssneller\\sijs\\ssmelt\\..* → waar$",
+    "^Waar\\sblijft\\seen\\sijsblokje\\shet\\slangst\\shard\\?.* → in\\sde\\skoelkast$"
+   ],
+   "B": [
+    "^Gesmolten\\sijs\\sis\\sgeen\\swater\\smeer\\..* → niet\\swaar$",
+    "^Op\\stafel\\sduurt\\shet\\s40\\sminuten,\\sbij\\sde\\sverwarming\\s15\\.\\sHoeveel\\sminuten\\sscheelt\\sdat\\?.* → 25\\sminuten$"
+   ]
+  },
+  "year-3-science-beginning|G2-690": {
+   "A": [
+    "^Keukenpapier\\szoog\\s20\\sdruppels\\sop\\sen\\skarton\\s12\\.\\sHoeveel\\smeer\\szoog\\shet\\skeukenpapier\\sop\\?.* → 8\\sdruppels$",
+    "^Een\\svloeistof\\skun\\sje\\sop\\seen\\sstapel\\sleggen\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Welk\\sding\\szuigt\\swater\\sop\\?.* → de\\sspons$",
+    "^Een\\skatoenen\\shanddoek\\szuigt\\smeer\\swater\\sop\\sdan\\seen\\splastic\\stas\\..* → waar$"
+   ]
+  },
+  "year-3-science-beginning|G2-605": {
+   "A": [
+    "^Iemand\\sin\\seen\\srolstoel\\skan\\sniet\\sgezond\\szijn\\..* → niet\\swaar$",
+    "^Je\\shebt\\sruzie\\sgehad\\sen\\sslaapt\\sslecht\\.\\sWat\\skan\\shelpen\\?.* → erover\\spraten\\smet\\siemand$"
+   ],
+   "B": [
+    "^Praten\\sover\\sje\\sgevoel\\shoort\\sniet\\sbij\\sgezond\\sleven\\..* → niet\\swaar$",
+    "^Welke\\sdrie\\shoren\\sbij\\sgezond\\szijn\\?.* → je\\slijf,\\sje\\sgevoel,\\sje\\svrienden$"
+   ]
+  },
+  "year-3-science-beginning|G2-364": {
+   "A": [
+    "^De\\szaden\\svan\\seen\\splant\\szitten\\sin\\sde\\sbladeren\\..* → niet\\swaar$",
+    "^Welk\\sdeel\\slokt\\sbijen\\?.* → de\\sbloem$"
+   ],
+   "B": [
+    "^Een\\splant\\skan\\szonder\\sbladeren\\sgoed\\sgroeien\\..* → niet\\swaar$",
+    "^Welk\\sdeel\\shoudt\\sde\\splant\\srechtop\\?.* → de\\sstengel$"
+   ]
+  },
+  "year-3-social-beginning|G2-809": {
+   "A": [
+    "^Van\\sblijdschap\\skun\\sje\\sniet\\shuilen\\..* → niet\\swaar$",
+    "^Je\\svriend\\szit\\sstil\\sin\\seen\\shoek\\.\\sHoe\\sweet\\sje\\swat\\ser\\sis\\?.* → het\\saan\\shem\\svragen$"
+   ],
+   "B": [
+    "^Als\\siemand\\slacht,\\sweet\\sje\\szeker\\sdat\\shij\\sblij\\sis\\..* → niet\\swaar$",
+    "^Waaraan\\szie\\sje\\sop\\seen\\stekening\\sdat\\siemand\\sboos\\sis\\?.* → de\\swenkbrauwen\\sstaan\\sschuin\\somlaag$"
+   ]
+  },
+  "year-3-social-beginning|G2-678": {
+   "A": [
+    "^Je\\stekent\\seen\\stafel\\svan\\sboven\\.\\sWat\\szie\\sje\\svooral\\?.* → het\\sblad$",
+    "^Een\\splattegrond\\slaat\\szien\\shoe\\shoog\\shet\\splafond\\sis\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^In\\swelk\\svak\\sstaat\\sde\\stafel\\?.* → B2$",
+    "^De\\skast\\skan\\sop\\sde\\splattegrond\\seen\\srechthoek\\szijn\\..* → waar$"
+   ]
+  },
+  "year-3-social-beginning|G2-751": {
+   "A": [
+    "^In\\seen\\sgebedshuis\\skomen\\smensen\\sook\\som\\selkaar\\ste\\sontmoeten\\..* → waar$",
+    "^Waar\\skomen\\sjoden\\ssamen\\?.* → in\\sde\\ssynagoge$"
+   ],
+   "B": [
+    "^Voor\\seen\\smoskee\\smoet\\sje\\snaar\\seen\\sander\\sland\\..* → niet\\swaar$",
+    "^Welk\\sboek\\shoort\\sbij\\schristenen\\?.* → de\\sBijbel$"
+   ]
+  },
+  "year-3-social-beginning|G2-911": {
+   "A": [
+    "^Welke\\szin\\sgaat\\sover\\svroeger\\?.* → Ik\\sspeelde\\smet\\sde\\sstep\\.$"
+   ],
+   "B": [
+    "^“Oma\\sleerde\\sschrijven\\smet\\seen\\skroontjespen\\.”\\sWanneer\\swas\\sdat\\?.* → in\\shet\\sverleden$"
+   ]
+  },
+  "year-3-social-beginning|G2-687": {
+   "A": [
+    "^Een\\stimmervrouw\\smaakt\\seen\\skast\\.\\sWaar\\shoort\\sdat\\sbij\\?.* → bij\\smaken$",
+    "^Een\\sman\\skan\\sook\\sin\\sde\\skraamzorg\\swerken\\..* → waar$"
+   ],
+   "B": [
+    "^Een\\soude\\sman\\skan\\szich\\sniet\\szelf\\swassen\\.\\sWie\\shelpt\\shem\\?.* → de\\sverzorger$",
+    "^Een\\sbakker\\sbegint\\spas\\sals\\sde\\swinkel\\sopengaat\\..* → niet\\swaar$"
+   ]
+  },
+  "year-3-social-beginning|G2-590": {
+   "A": [
+    "^Van\\stien\\sworpen\\swaren\\ser\\sdrie\\sop\\sland\\.\\sHoeveel\\swaren\\ser\\sop\\swater\\?.* → 7\\sworpen$",
+    "^Een\\soceaan\\sis\\seen\\sheel\\sgrote\\szee\\..* → waar$"
+   ],
+   "B": [
+    "^Wat\\sis\\seen\\sland\\?.* → België$",
+    "^Een\\swereldbol\\sis\\srond,\\snet\\sals\\sde\\saarde\\..* → waar$"
+   ]
+  },
+  "year-3-social-beginning|G2-615": {
+   "A": [
+    "^Waarom\\smoeten\\sauto['’]s\\slangzaam\\srijden\\sbij\\seen\\sschool\\?.* → Er\\slopen\\sveel\\skinderen\\.$",
+    "^Een\\sregel\\sthuis\\sgeldt\\sin\\sheel\\sNederland\\..* → niet\\swaar$"
+   ],
+   "B": [
+    "^Voor\\swie\\sgeldt\\seen\\swet\\?.* → voor\\siedereen\\sin\\shet\\sland$",
+    "^Een\\sschoolregel\\skan\\sop\\seen\\sandere\\sschool\\sanders\\szijn\\..* → waar$"
+   ]
+  }
+ },
+ "units": {
+  "nl3-nt-zon-aarde-ruimte": {
+   "instruction": {
+    "G3-432": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-916": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-395": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-220": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-432": 2,
+    "G3-916": 2,
+    "G3-395": 2,
+    "G3-220": 2
+   },
+   "seeds": {
+    "G3-432": 3,
+    "G3-916": 3,
+    "G3-395": 3,
+    "G3-220": 3
+   },
+   "kindOnly": {
+    "G3-432": "fk",
+    "G3-916": "fk",
+    "G3-395": "fk",
+    "G3-220": "fk"
+   },
+   "mixKinds": [
+    "G3-432",
+    "G3-916",
+    "G3-395",
+    "G3-220"
+   ],
+   "turnPos": [
+    "G3-432",
+    "G3-916",
+    "G3-395",
+    "G3-220"
+   ],
+   "shapesOk": [
+    "G3-432",
+    "G3-916",
+    "G3-395",
+    "G3-220"
+   ]
+  },
+  "nl3-nt-het-bos": {
+   "instruction": {
+    "G3-712": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-713": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-714": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-598": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G2-380": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-924": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-928": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-712": 2,
+    "G3-713": 2,
+    "G3-714": 2,
+    "G3-598": 2,
+    "G2-380": 2,
+    "G3-924": 2,
+    "G3-928": 2
+   },
+   "seeds": {
+    "G3-712": 3,
+    "G3-713": 3,
+    "G3-714": 3,
+    "G3-598": 3,
+    "G2-380": 3,
+    "G3-924": 3,
+    "G3-928": 3
+   },
+   "kindOnly": {
+    "G3-712": "fk",
+    "G3-713": "fk",
+    "G3-714": "fk",
+    "G3-598": "fk",
+    "G2-380": "fk",
+    "G3-924": "fk",
+    "G3-928": "fk"
+   },
+   "mixKinds": [
+    "G3-712",
+    "G3-713",
+    "G3-714",
+    "G3-598",
+    "G2-380",
+    "G3-924",
+    "G3-928"
+   ],
+   "turnPos": [
+    "G3-712",
+    "G3-713",
+    "G3-714",
+    "G3-598",
+    "G2-380",
+    "G3-924",
+    "G3-928"
+   ],
+   "shapesOk": [
+    "G3-712",
+    "G3-713",
+    "G3-714",
+    "G3-598",
+    "G2-380",
+    "G3-924",
+    "G3-928"
+   ]
+  },
+  "nl3-nt-weer-en-klimaat": {
+   "instruction": {
+    "G3-864": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-904": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-903": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-927": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-865": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-864": 2,
+    "G3-904": 2,
+    "G3-903": 2,
+    "G3-927": 2,
+    "G3-865": 2
+   },
+   "seeds": {
+    "G3-864": 3,
+    "G3-904": 3,
+    "G3-903": 3,
+    "G3-927": 3,
+    "G3-865": 3
+   },
+   "kindOnly": {
+    "G3-864": "fk",
+    "G3-904": "fk",
+    "G3-903": "fk",
+    "G3-927": "fk",
+    "G3-865": "fk"
+   },
+   "mixKinds": [
+    "G3-864",
+    "G3-904",
+    "G3-903",
+    "G3-927",
+    "G3-865"
+   ],
+   "turnPos": [
+    "G3-864",
+    "G3-904",
+    "G3-903",
+    "G3-927",
+    "G3-865"
+   ],
+   "shapesOk": [
+    "G3-864",
+    "G3-904",
+    "G3-903",
+    "G3-927",
+    "G3-865"
+   ]
+  },
+  "nl3-nt-magneten-en-stroom": {
+   "instruction": {
+    "G3-722": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-863": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-584": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-723": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-724": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-725": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-722": 2,
+    "G3-863": 2,
+    "G3-584": 2,
+    "G3-723": 2,
+    "G3-724": 2,
+    "G3-725": 2
+   },
+   "seeds": {
+    "G3-722": 3,
+    "G3-863": 3,
+    "G3-584": 3,
+    "G3-723": 3,
+    "G3-724": 3,
+    "G3-725": 3
+   },
+   "kindOnly": {
+    "G3-722": "fk",
+    "G3-863": "fk",
+    "G3-584": "fk",
+    "G3-723": "fk",
+    "G3-724": "fk",
+    "G3-725": "fk"
+   },
+   "mixKinds": [
+    "G3-722",
+    "G3-863",
+    "G3-584",
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ],
+   "turnPos": [
+    "G3-722",
+    "G3-863",
+    "G3-584",
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ],
+   "shapesOk": [
+    "G3-722",
+    "G3-863",
+    "G3-584",
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ]
+  },
+  "nl3-nt-het-lichaam": {
+   "instruction": {
+    "G3-215": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-216": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-217": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-419": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-726": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-212": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-604": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-887": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-215": 2,
+    "G3-216": 2,
+    "G3-217": 2,
+    "G3-419": 2,
+    "G3-726": 2,
+    "G3-212": 2,
+    "G3-604": 2,
+    "G3-887": 2
+   },
+   "seeds": {
+    "G3-215": 3,
+    "G3-216": 3,
+    "G3-217": 3,
+    "G3-419": 3,
+    "G3-726": 3,
+    "G3-212": 3,
+    "G3-604": 3,
+    "G3-887": 3
+   },
+   "kindOnly": {
+    "G3-215": "fk",
+    "G3-216": "fk",
+    "G3-217": "fk",
+    "G3-419": "fk",
+    "G3-726": "fk",
+    "G3-212": "fk",
+    "G3-604": "fk",
+    "G3-887": "fk"
+   },
+   "mixKinds": [
+    "G3-215",
+    "G3-216",
+    "G3-217",
+    "G3-419",
+    "G3-726",
+    "G3-212",
+    "G3-604",
+    "G3-887"
+   ],
+   "turnPos": [
+    "G3-215",
+    "G3-216",
+    "G3-217",
+    "G3-419",
+    "G3-726",
+    "G3-212",
+    "G3-604",
+    "G3-887"
+   ],
+   "shapesOk": [
+    "G3-215",
+    "G3-216",
+    "G3-217",
+    "G3-419",
+    "G3-726",
+    "G3-212",
+    "G3-604",
+    "G3-887"
+   ]
+  },
+  "nl3-nt-water": {
+   "instruction": {
+    "G3-919": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-719": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-385": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-067": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-721": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-886": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-919": 2,
+    "G3-719": 2,
+    "G3-385": 2,
+    "G3-067": 2,
+    "G3-721": 2,
+    "G3-886": 2
+   },
+   "seeds": {
+    "G3-919": 3,
+    "G3-719": 3,
+    "G3-385": 3,
+    "G3-067": 3,
+    "G3-721": 3,
+    "G3-886": 3
+   },
+   "kindOnly": {
+    "G3-919": "fk",
+    "G3-719": "fk",
+    "G3-385": "fk",
+    "G3-067": "fk",
+    "G3-721": "fk",
+    "G3-886": "fk"
+   },
+   "mixKinds": [
+    "G3-919",
+    "G3-719",
+    "G3-385",
+    "G3-067",
+    "G3-721",
+    "G3-886"
+   ],
+   "turnPos": [
+    "G3-919",
+    "G3-719",
+    "G3-385",
+    "G3-067",
+    "G3-721",
+    "G3-886"
+   ],
+   "shapesOk": [
+    "G3-919",
+    "G3-719",
+    "G3-385",
+    "G3-067",
+    "G3-721",
+    "G3-886"
+   ]
+  },
+  "nl3-nt-levenscyclus-en-erven": {
+   "instruction": {
+    "G3-594": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-393": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-595": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-596": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-600": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-594": 2,
+    "G3-393": 2,
+    "G3-595": 2,
+    "G3-596": 2,
+    "G3-600": 2
+   },
+   "seeds": {
+    "G3-594": 3,
+    "G3-393": 3,
+    "G3-595": 3,
+    "G3-596": 3,
+    "G3-600": 3
+   },
+   "kindOnly": {
+    "G3-594": "fk",
+    "G3-393": "fk",
+    "G3-595": "fk",
+    "G3-596": "fk",
+    "G3-600": "fk"
+   },
+   "mixKinds": [
+    "G3-594",
+    "G3-393",
+    "G3-595",
+    "G3-596",
+    "G3-600"
+   ],
+   "turnPos": [
+    "G3-594",
+    "G3-393",
+    "G3-595",
+    "G3-596",
+    "G3-600"
+   ],
+   "shapesOk": [
+    "G3-594",
+    "G3-393",
+    "G3-595",
+    "G3-596",
+    "G3-600"
+   ]
+  },
+  "nl3-nt-krachten-en-bruggen": {
+   "instruction": {
+    "G3-218": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-219": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-583": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-422": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-420": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-218": 2,
+    "G3-219": 2,
+    "G3-583": 2,
+    "G3-422": 2,
+    "G3-420": 2
+   },
+   "seeds": {
+    "G3-218": 3,
+    "G3-219": 3,
+    "G3-583": 3,
+    "G3-422": 3,
+    "G3-420": 3
+   },
+   "kindOnly": {
+    "G3-218": "fk",
+    "G3-219": "fk",
+    "G3-583": "fk",
+    "G3-422": "fk",
+    "G3-420": "fk"
+   },
+   "mixKinds": [
+    "G3-218",
+    "G3-219",
+    "G3-583",
+    "G3-422",
+    "G3-420"
+   ],
+   "turnPos": [
+    "G3-218",
+    "G3-219",
+    "G3-583",
+    "G3-422",
+    "G3-420"
+   ],
+   "shapesOk": [
+    "G3-218",
+    "G3-219",
+    "G3-583",
+    "G3-422",
+    "G3-420"
+   ]
+  },
+  "nl3-nt-sloot-weiland-wad": {
+   "instruction": {
+    "G3-929": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-226": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-412": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-065": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-066": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-929": 2,
+    "G3-226": 2,
+    "G3-412": 2,
+    "G3-065": 2,
+    "G3-066": 2
+   },
+   "seeds": {
+    "G3-929": 3,
+    "G3-226": 3,
+    "G3-412": 3,
+    "G3-065": 3,
+    "G3-066": 3
+   },
+   "kindOnly": {
+    "G3-929": "fk",
+    "G3-226": "fk",
+    "G3-412": "fk",
+    "G3-065": "fk",
+    "G3-066": "fk"
+   },
+   "mixKinds": [
+    "G3-929",
+    "G3-226",
+    "G3-412",
+    "G3-065",
+    "G3-066"
+   ],
+   "turnPos": [
+    "G3-929",
+    "G3-226",
+    "G3-412",
+    "G3-065",
+    "G3-066"
+   ],
+   "shapesOk": [
+    "G3-929",
+    "G3-226",
+    "G3-412",
+    "G3-065",
+    "G3-066"
+   ]
+  },
+  "nl3-nt-apparaten-en-vuur": {
+   "instruction": {
+    "G3-203": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-428": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-222": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-223": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-423": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-424": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-203": 2,
+    "G3-428": 2,
+    "G3-222": 2,
+    "G3-223": 2,
+    "G3-423": 2,
+    "G3-424": 2
+   },
+   "seeds": {
+    "G3-203": 3,
+    "G3-428": 3,
+    "G3-222": 3,
+    "G3-223": 3,
+    "G3-423": 3,
+    "G3-424": 3
+   },
+   "kindOnly": {
+    "G3-203": "fk",
+    "G3-428": "fk",
+    "G3-222": "fk",
+    "G3-223": "fk",
+    "G3-423": "fk",
+    "G3-424": "fk"
+   },
+   "mixKinds": [
+    "G3-203",
+    "G3-428",
+    "G3-222",
+    "G3-223",
+    "G3-423",
+    "G3-424"
+   ],
+   "turnPos": [
+    "G3-203",
+    "G3-428",
+    "G3-222",
+    "G3-223",
+    "G3-423",
+    "G3-424"
+   ],
+   "shapesOk": [
+    "G3-203",
+    "G3-428",
+    "G3-222",
+    "G3-223",
+    "G3-423",
+    "G3-424"
+   ]
+  },
+  "nl3-mrt-samen-en-rechten": {
+   "instruction": {
+    "G3-609": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-612": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-877": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-610": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-969": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-708": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-609": 2,
+    "G3-612": 2,
+    "G3-877": 2,
+    "G3-610": 2,
+    "G3-969": 2,
+    "G3-708": 2
+   },
+   "seeds": {
+    "G3-609": 3,
+    "G3-612": 3,
+    "G3-877": 3,
+    "G3-610": 3,
+    "G3-969": 3,
+    "G3-708": 3
+   },
+   "kindOnly": {
+    "G3-609": "fk",
+    "G3-612": "fk",
+    "G3-877": "fk",
+    "G3-610": "fk",
+    "G3-969": "fk",
+    "G3-708": "fk"
+   },
+   "mixKinds": [
+    "G3-609",
+    "G3-612",
+    "G3-877",
+    "G3-610",
+    "G3-969",
+    "G3-708"
+   ],
+   "turnPos": [
+    "G3-609",
+    "G3-612",
+    "G3-877",
+    "G3-610",
+    "G3-969",
+    "G3-708"
+   ],
+   "shapesOk": [
+    "G3-609",
+    "G3-612",
+    "G3-877",
+    "G3-610",
+    "G3-969",
+    "G3-708"
+   ]
+  },
+  "nl3-mrt-jagers-en-boeren": {
+   "instruction": {
+    "G3-733": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-232": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-734": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-068": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-735": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-733": 2,
+    "G3-232": 2,
+    "G3-734": 2,
+    "G3-068": 2,
+    "G3-735": 2
+   },
+   "seeds": {
+    "G3-733": 3,
+    "G3-232": 3,
+    "G3-734": 3,
+    "G3-068": 3,
+    "G3-735": 3
+   },
+   "kindOnly": {
+    "G3-733": "fk",
+    "G3-232": "fk",
+    "G3-734": "fk",
+    "G3-068": "fk",
+    "G3-735": "fk"
+   },
+   "mixKinds": [
+    "G3-733",
+    "G3-232",
+    "G3-734",
+    "G3-068",
+    "G3-735"
+   ],
+   "turnPos": [
+    "G3-733",
+    "G3-232",
+    "G3-734",
+    "G3-068",
+    "G3-735"
+   ],
+   "shapesOk": [
+    "G3-733",
+    "G3-232",
+    "G3-734",
+    "G3-068",
+    "G3-735"
+   ]
+  },
+  "nl3-mrt-romeinen-en-ridders": {
+   "instruction": {
+    "G3-069": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-070": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-418": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-417": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-069": 2,
+    "G3-070": 2,
+    "G3-418": 2,
+    "G3-417": 2
+   },
+   "seeds": {
+    "G3-069": 3,
+    "G3-070": 3,
+    "G3-418": 3,
+    "G3-417": 3
+   },
+   "kindOnly": {
+    "G3-069": "fk",
+    "G3-070": "fk",
+    "G3-418": "fk",
+    "G3-417": "fk"
+   },
+   "mixKinds": [
+    "G3-069",
+    "G3-070",
+    "G3-418",
+    "G3-417"
+   ],
+   "turnPos": [
+    "G3-069",
+    "G3-070",
+    "G3-418",
+    "G3-417"
+   ],
+   "shapesOk": [
+    "G3-069",
+    "G3-070",
+    "G3-418",
+    "G3-417"
+   ]
+  },
+  "nl3-mrt-media-en-kopen": {
+   "instruction": {
+    "G3-889": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-882": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-241": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-902": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-901": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-889": 2,
+    "G3-882": 2,
+    "G3-241": 2,
+    "G3-902": 2,
+    "G3-901": 2
+   },
+   "seeds": {
+    "G3-889": 3,
+    "G3-882": 3,
+    "G3-241": 3,
+    "G3-902": 3,
+    "G3-901": 3
+   },
+   "kindOnly": {
+    "G3-889": "fk",
+    "G3-882": "fk",
+    "G3-241": "fk",
+    "G3-902": "fk",
+    "G3-901": "fk"
+   },
+   "mixKinds": [
+    "G3-889",
+    "G3-882",
+    "G3-241",
+    "G3-902",
+    "G3-901"
+   ],
+   "turnPos": [
+    "G3-889",
+    "G3-882",
+    "G3-241",
+    "G3-902",
+    "G3-901"
+   ],
+   "shapesOk": [
+    "G3-889",
+    "G3-882",
+    "G3-241",
+    "G3-902",
+    "G3-901"
+   ]
+  },
+  "nl3-mrt-feesten-en-geloven": {
+   "instruction": {
+    "G3-710": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-081": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-239": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-710": 2,
+    "G3-081": 2,
+    "G3-239": 2
+   },
+   "seeds": {
+    "G3-710": 3,
+    "G3-081": 3,
+    "G3-239": 3
+   },
+   "kindOnly": {
+    "G3-710": "fk",
+    "G3-081": "fk",
+    "G3-239": "fk"
+   },
+   "mixKinds": [
+    "G3-710",
+    "G3-081",
+    "G3-239"
+   ],
+   "turnPos": [
+    "G3-710",
+    "G3-081",
+    "G3-239"
+   ],
+   "shapesOk": [
+    "G3-710",
+    "G3-081",
+    "G3-239"
+   ]
+  },
+  "nl3-mrt-topografie": {
+   "instruction": {
+    "G3-729": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-888": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-616": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-071": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-072": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-866": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-073": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-396": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-729": 2,
+    "G3-888": 2,
+    "G3-616": 2,
+    "G3-071": 2,
+    "G3-072": 2,
+    "G3-866": 2,
+    "G3-073": 2,
+    "G3-396": 2
+   },
+   "seeds": {
+    "G3-729": 3,
+    "G3-888": 3,
+    "G3-616": 3,
+    "G3-071": 3,
+    "G3-072": 3,
+    "G3-866": 3,
+    "G3-073": 3,
+    "G3-396": 3
+   },
+   "kindOnly": {
+    "G3-729": "fk",
+    "G3-888": "fk",
+    "G3-616": "fk",
+    "G3-071": "fk",
+    "G3-072": "fk",
+    "G3-866": "fk",
+    "G3-073": "fk",
+    "G3-396": "fk"
+   },
+   "mixKinds": [
+    "G3-729",
+    "G3-888",
+    "G3-616",
+    "G3-071",
+    "G3-072",
+    "G3-866",
+    "G3-073",
+    "G3-396"
+   ],
+   "turnPos": [
+    "G3-729",
+    "G3-888",
+    "G3-616",
+    "G3-071",
+    "G3-072",
+    "G3-866",
+    "G3-073",
+    "G3-396"
+   ],
+   "shapesOk": [
+    "G3-729",
+    "G3-888",
+    "G3-616",
+    "G3-071",
+    "G3-072",
+    "G3-866",
+    "G3-073",
+    "G3-396"
+   ]
+  },
+  "nl3-mrt-leven-met-water": {
+   "instruction": {
+    "G2-592": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-074": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-075": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-965": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G2-592": 2,
+    "G3-074": 2,
+    "G3-075": 2,
+    "G3-965": 2
+   },
+   "seeds": {
+    "G2-592": 3,
+    "G3-074": 3,
+    "G3-075": 3,
+    "G3-965": 3
+   },
+   "kindOnly": {
+    "G2-592": "fk",
+    "G3-074": "fk",
+    "G3-075": "fk",
+    "G3-965": "fk"
+   },
+   "mixKinds": [
+    "G2-592",
+    "G3-074",
+    "G3-075",
+    "G3-965"
+   ],
+   "turnPos": [
+    "G2-592",
+    "G3-074",
+    "G3-075",
+    "G3-965"
+   ],
+   "shapesOk": [
+    "G2-592",
+    "G3-074",
+    "G3-075",
+    "G3-965"
+   ]
+  },
+  "nl3-mrt-lichaam-en-grenzen": {
+   "instruction": {
+    "G3-077": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-728": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-876": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-077": 2,
+    "G3-728": 2,
+    "G3-876": 2
+   },
+   "seeds": {
+    "G3-077": 3,
+    "G3-728": 3,
+    "G3-876": 3
+   },
+   "kindOnly": {
+    "G3-077": "fk",
+    "G3-728": "fk",
+    "G3-876": "fk"
+   },
+   "mixKinds": [
+    "G3-077",
+    "G3-728",
+    "G3-876"
+   ],
+   "turnPos": [
+    "G3-077",
+    "G3-728",
+    "G3-876"
+   ],
+   "shapesOk": [
+    "G3-077",
+    "G3-728",
+    "G3-876"
+   ]
+  },
+  "nl3-mrt-werk-en-uitvindingen": {
+   "instruction": {
+    "G3-427": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-079": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-626": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-736": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-429": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-427": 2,
+    "G3-079": 2,
+    "G3-626": 2,
+    "G3-736": 2,
+    "G3-429": 2
+   },
+   "seeds": {
+    "G3-427": 3,
+    "G3-079": 3,
+    "G3-626": 3,
+    "G3-736": 3,
+    "G3-429": 3
+   },
+   "kindOnly": {
+    "G3-427": "fk",
+    "G3-079": "fk",
+    "G3-626": "fk",
+    "G3-736": "fk",
+    "G3-429": "fk"
+   },
+   "mixKinds": [
+    "G3-427",
+    "G3-079",
+    "G3-626",
+    "G3-736",
+    "G3-429"
+   ],
+   "turnPos": [
+    "G3-427",
+    "G3-079",
+    "G3-626",
+    "G3-736",
+    "G3-429"
+   ],
+   "shapesOk": [
+    "G3-427",
+    "G3-079",
+    "G3-626",
+    "G3-736",
+    "G3-429"
+   ]
+  },
+  "nl3-mrt-oorlog-en-vrijheid": {
+   "instruction": {
+    "G3-861": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-078": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-201": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-798": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-861": 2,
+    "G3-078": 2,
+    "G3-201": 2,
+    "G3-798": 2
+   },
+   "seeds": {
+    "G3-861": 3,
+    "G3-078": 3,
+    "G3-201": 3,
+    "G3-798": 3
+   },
+   "kindOnly": {
+    "G3-861": "fk",
+    "G3-078": "fk",
+    "G3-201": "fk",
+    "G3-798": "fk"
+   },
+   "mixKinds": [
+    "G3-861",
+    "G3-078",
+    "G3-201",
+    "G3-798"
+   ],
+   "turnPos": [
+    "G3-861",
+    "G3-078",
+    "G3-201",
+    "G3-798"
+   ],
+   "shapesOk": [
+    "G3-861",
+    "G3-078",
+    "G3-201",
+    "G3-798"
+   ]
+  },
+  "nl3-mrt-verkeer": {
+   "instruction": {
+    "G3-731": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-076": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-732": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-430": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-731": 2,
+    "G3-076": 2,
+    "G3-732": 2,
+    "G3-430": 2
+   },
+   "seeds": {
+    "G3-731": 3,
+    "G3-076": 3,
+    "G3-732": 3,
+    "G3-430": 3
+   },
+   "kindOnly": {
+    "G3-731": "fk",
+    "G3-076": "fk",
+    "G3-732": "fk",
+    "G3-430": "fk"
+   },
+   "mixKinds": [
+    "G3-731",
+    "G3-076",
+    "G3-732",
+    "G3-430"
+   ],
+   "turnPos": [
+    "G3-731",
+    "G3-076",
+    "G3-732",
+    "G3-430"
+   ],
+   "shapesOk": [
+    "G3-731",
+    "G3-076",
+    "G3-732",
+    "G3-430"
+   ]
+  },
+  "nl3-mrt-de-gemeente": {
+   "instruction": {
+    "G3-415": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-621": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-709": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-789": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-898": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-415": 2,
+    "G3-621": 2,
+    "G3-709": 2,
+    "G3-789": 2,
+    "G3-898": 2
+   },
+   "seeds": {
+    "G3-415": 3,
+    "G3-621": 3,
+    "G3-709": 3,
+    "G3-789": 3,
+    "G3-898": 3
+   },
+   "kindOnly": {
+    "G3-415": "fk",
+    "G3-621": "fk",
+    "G3-709": "fk",
+    "G3-789": "fk",
+    "G3-898": "fk"
+   },
+   "mixKinds": [
+    "G3-415",
+    "G3-621",
+    "G3-709",
+    "G3-789",
+    "G3-898"
+   ],
+   "turnPos": [
+    "G3-415",
+    "G3-621",
+    "G3-709",
+    "G3-789",
+    "G3-898"
+   ],
+   "shapesOk": [
+    "G3-415",
+    "G3-621",
+    "G3-709",
+    "G3-789",
+    "G3-898"
+   ]
+  },
+  "nl3-mrt-eten-en-handel": {
+   "instruction": {
+    "G3-716": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-867": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-868": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-431": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-080": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-202": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-716": 2,
+    "G3-867": 2,
+    "G3-868": 2,
+    "G3-431": 2,
+    "G3-080": 2,
+    "G3-202": 2
+   },
+   "seeds": {
+    "G3-716": 3,
+    "G3-867": 3,
+    "G3-868": 3,
+    "G3-431": 3,
+    "G3-080": 3,
+    "G3-202": 3
+   },
+   "kindOnly": {
+    "G3-716": "fk",
+    "G3-867": "fk",
+    "G3-868": "fk",
+    "G3-431": "fk",
+    "G3-080": "fk",
+    "G3-202": "fk"
+   },
+   "mixKinds": [
+    "G3-716",
+    "G3-867",
+    "G3-868",
+    "G3-431",
+    "G3-080",
+    "G3-202"
+   ],
+   "turnPos": [
+    "G3-716",
+    "G3-867",
+    "G3-868",
+    "G3-431",
+    "G3-080",
+    "G3-202"
+   ],
+   "shapesOk": [
+    "G3-716",
+    "G3-867",
+    "G3-868",
+    "G3-431",
+    "G3-080",
+    "G3-202"
+   ]
+  },
+  "year-3-science-middle": {
+   "instruction": {
+    "G3-432": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-924": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-904": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-722": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-598": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-725": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-432": 2,
+    "G3-924": 2,
+    "G3-904": 2,
+    "G3-722": 2,
+    "G3-598": 2,
+    "G3-725": 2
+   },
+   "seeds": {
+    "G3-432": 3,
+    "G3-924": 3,
+    "G3-904": 3,
+    "G3-722": 3,
+    "G3-598": 3,
+    "G3-725": 3
+   },
+   "kindOnly": {
+    "G3-432": "fk",
+    "G3-924": "fk",
+    "G3-904": "fk",
+    "G3-722": "fk",
+    "G3-598": "fk",
+    "G3-725": "fk"
+   },
+   "mixKinds": [
+    "G3-432",
+    "G3-924",
+    "G3-904",
+    "G3-722",
+    "G3-598",
+    "G3-725"
+   ],
+   "turnPos": [
+    "G3-432",
+    "G3-924",
+    "G3-904",
+    "G3-722",
+    "G3-598",
+    "G3-725"
+   ],
+   "shapesOk": [
+    "G3-432",
+    "G3-924",
+    "G3-904",
+    "G3-722",
+    "G3-598",
+    "G3-725"
+   ]
+  },
+  "year-3-science-end": {
+   "instruction": {
+    "G3-916": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-713": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-865": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-723": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-215": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-385": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-595": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-218": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-066": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-423": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-916": 2,
+    "G3-713": 2,
+    "G3-865": 2,
+    "G3-723": 2,
+    "G3-215": 2,
+    "G3-385": 2,
+    "G3-595": 2,
+    "G3-218": 2,
+    "G3-066": 2,
+    "G3-423": 2
+   },
+   "seeds": {
+    "G3-916": 3,
+    "G3-713": 3,
+    "G3-865": 3,
+    "G3-723": 3,
+    "G3-215": 3,
+    "G3-385": 3,
+    "G3-595": 3,
+    "G3-218": 3,
+    "G3-066": 3,
+    "G3-423": 3
+   },
+   "kindOnly": {
+    "G3-916": "fk",
+    "G3-713": "fk",
+    "G3-865": "fk",
+    "G3-723": "fk",
+    "G3-215": "fk",
+    "G3-385": "fk",
+    "G3-595": "fk",
+    "G3-218": "fk",
+    "G3-066": "fk",
+    "G3-423": "fk"
+   },
+   "mixKinds": [
+    "G3-916",
+    "G3-713",
+    "G3-865",
+    "G3-723",
+    "G3-215",
+    "G3-385",
+    "G3-595",
+    "G3-218",
+    "G3-066",
+    "G3-423"
+   ],
+   "turnPos": [
+    "G3-916",
+    "G3-713",
+    "G3-865",
+    "G3-723",
+    "G3-215",
+    "G3-385",
+    "G3-595",
+    "G3-218",
+    "G3-066",
+    "G3-423"
+   ],
+   "shapesOk": [
+    "G3-916",
+    "G3-713",
+    "G3-865",
+    "G3-723",
+    "G3-215",
+    "G3-385",
+    "G3-595",
+    "G3-218",
+    "G3-066",
+    "G3-423"
+   ]
+  },
+  "year-3-social-middle": {
+   "instruction": {
+    "G3-610": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-734": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-069": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-882": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-710": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-071": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-610": 2,
+    "G3-734": 2,
+    "G3-069": 2,
+    "G3-882": 2,
+    "G3-710": 2,
+    "G3-071": 2
+   },
+   "seeds": {
+    "G3-610": 3,
+    "G3-734": 3,
+    "G3-069": 3,
+    "G3-882": 3,
+    "G3-710": 3,
+    "G3-071": 3
+   },
+   "kindOnly": {
+    "G3-610": "fk",
+    "G3-734": "fk",
+    "G3-069": "fk",
+    "G3-882": "fk",
+    "G3-710": "fk",
+    "G3-071": "fk"
+   },
+   "mixKinds": [
+    "G3-610",
+    "G3-734",
+    "G3-069",
+    "G3-882",
+    "G3-710",
+    "G3-071"
+   ],
+   "turnPos": [
+    "G3-610",
+    "G3-734",
+    "G3-069",
+    "G3-882",
+    "G3-710",
+    "G3-071"
+   ],
+   "shapesOk": [
+    "G3-610",
+    "G3-734",
+    "G3-069",
+    "G3-882",
+    "G3-710",
+    "G3-071"
+   ]
+  },
+  "year-3-social-end": {
+   "instruction": {
+    "G3-708": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-232": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-070": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-241": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-081": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-073": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-074": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-728": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-079": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-078": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-076": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-415": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar.",
+    "G3-868": "Lees of luister. Omcirkel het goede antwoord. Groen vinkje: waar. Rood kruis: niet waar."
+   },
+   "take": {
+    "G3-708": 2,
+    "G3-232": 2,
+    "G3-070": 2,
+    "G3-241": 2,
+    "G3-081": 2,
+    "G3-073": 2,
+    "G3-074": 2,
+    "G3-728": 2,
+    "G3-079": 2,
+    "G3-078": 2,
+    "G3-076": 2,
+    "G3-415": 2,
+    "G3-868": 2
+   },
+   "seeds": {
+    "G3-708": 3,
+    "G3-232": 3,
+    "G3-070": 3,
+    "G3-241": 3,
+    "G3-081": 3,
+    "G3-073": 3,
+    "G3-074": 3,
+    "G3-728": 3,
+    "G3-079": 3,
+    "G3-078": 3,
+    "G3-076": 3,
+    "G3-415": 3,
+    "G3-868": 3
+   },
+   "kindOnly": {
+    "G3-708": "fk",
+    "G3-232": "fk",
+    "G3-070": "fk",
+    "G3-241": "fk",
+    "G3-081": "fk",
+    "G3-073": "fk",
+    "G3-074": "fk",
+    "G3-728": "fk",
+    "G3-079": "fk",
+    "G3-078": "fk",
+    "G3-076": "fk",
+    "G3-415": "fk",
+    "G3-868": "fk"
+   },
+   "mixKinds": [
+    "G3-708",
+    "G3-232",
+    "G3-070",
+    "G3-241",
+    "G3-081",
+    "G3-073",
+    "G3-074",
+    "G3-728",
+    "G3-079",
+    "G3-078",
+    "G3-076",
+    "G3-415",
+    "G3-868"
+   ],
+   "turnPos": [
+    "G3-708",
+    "G3-232",
+    "G3-070",
+    "G3-241",
+    "G3-081",
+    "G3-073",
+    "G3-074",
+    "G3-728",
+    "G3-079",
+    "G3-078",
+    "G3-076",
+    "G3-415",
+    "G3-868"
+   ],
+   "shapesOk": [
+    "G3-708",
+    "G3-232",
+    "G3-070",
+    "G3-241",
+    "G3-081",
+    "G3-073",
+    "G3-074",
+    "G3-728",
+    "G3-079",
+    "G3-078",
+    "G3-076",
+    "G3-415",
+    "G3-868"
+   ]
+  }
+ },
+ "drop": {
+  "nl3-nt-water": {
+   "3:investigation#zinken-of-drijven": "[nl-units-world-3] Predicting, trying and reporting is watched: the last part of the check."
+  },
+  "nl3-nt-krachten-en-bruggen": {
+   "3:paper-profiles#papier-wordt-sterk": "[nl-units-world-3] Folding, testing and improving is watched: the last part of the check."
+  },
+  "nl3-mrt-samen-en-rechten": {
+   "3:active-listening#echt-luisteren": "[nl-units-world-3] Listening and summing up is heard: the last part of the check."
+  },
+  "nl3-mrt-feesten-en-geloven": {
+   "3:research-customs-and-food#feest-op-je-bord": "[nl-units-world-3] The talk about one dish is heard: the last part of the check."
+  },
+  "nl3-mrt-lichaam-en-grenzen": {
+   "3:boundaries#grenzen-aangeven-en-respecteren": "[nl-units-world-3] Saying no with voice and body is watched: the last part of the check."
+  },
+  "nl3-mrt-de-gemeente": {
+   "3:community-problem#een-probleem-in-de-buurt": "[nl-units-world-3] The letter is told aloud before it is written: the last part of the check."
+  }
+ }
+}

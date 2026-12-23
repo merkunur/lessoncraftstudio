@@ -12388,6 +12388,16 @@
    "none": "the point names no standard of these documents (\"DE:wolf-and-dog\")",
    "by": "code"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "K-LS1-1",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "3:camouflage": {
    "rows": [
     {
@@ -12661,6 +12671,21 @@
    "none": "the point names no standard of these documents (\"READINESS:energy-sources\")",
    "by": "code"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "4-PS3-2",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "5-PS3-1",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
   "3:changes-of-state": {
    "none": "the point names no standard of these documents (\"READINESS:changes-of-state\")",
    "by": "code"
@@ -12799,6 +12824,16 @@
     {
      "id": "5-ESS3-1",
      "rel": "teaches",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "5-ESS3-1",
+     "rel": "prepares",
      "grade": "5"
     }
    ],
@@ -13473,6 +13508,16 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "review"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
    "by": "review"
   },
   "K:goods-and-services": {
@@ -15270,6 +15315,16 @@
    ],
    "by": "review"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "D2.Civ.4.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:adapt-or-modify": {
    "rows": [
     {
@@ -15649,6 +15704,16 @@
    ],
    "by": "review"
   },
+  "3:eidsvoll-1814": {
+   "rows": [
+    {
+     "id": "D2.Civ.5.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:deciding-together": {
    "rows": [
     {
@@ -15852,6 +15917,21 @@
     {
      "id": "D2.Eco.3.3-5",
      "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Geo.8.3-5",
+     "rel": "prepares",
      "grade": "3-5"
     }
    ],
@@ -16140,6 +16220,16 @@
    "none": "the point names no standard of these documents (\"READINESS:vikings-journeys-and-myths\")",
    "by": "code"
   },
+  "3:olav-and-stiklestad": {
+   "rows": [
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:norse-and-greek-gods": {
    "none": "the point names no standard of these documents (\"READINESS:norse-and-greek-gods\")",
    "by": "code"
@@ -16182,6 +16272,16 @@
    "rows": [
     {
      "id": "D2.Civ.6.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "NHES.4.5.7",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -16261,6 +16361,21 @@
    "none": "no goal of the documents registered here for these grades names human rights",
    "by": "review"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "D2.Civ.8.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Civ.4.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -16280,6 +16395,14 @@
    "none": "the point names no standard of these documents (\"READINESS:festivals-religions\")",
    "by": "code"
   },
+  "3:humanism": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for humanism as a view of life",
+   "by": "review"
+  },
+  "3:words-of-religions": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the holy buildings, books and leaders of the religions",
+   "by": "review"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -16294,8 +16417,16 @@
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "review"
   },
+  "3:siddhartha-four-sights": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the story of the Buddha",
+   "by": "review"
+  },
   "3:cultural-celebrations": {
    "none": "C3 3-5 names no standard for cultural or ethnic celebrations.",
+   "by": "review"
+  },
+  "3:birth-and-name": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for how religions and views of life welcome a new child",
    "by": "review"
   },
   "3:research-customs-and-food": {
@@ -16304,6 +16435,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "C3 names no 3-5 standard on writers and artists who keep a community's heritage; D2.Geo.6.3-5 asks how culture shapes a place.",
+   "by": "review"
+  },
+  "3:art-in-religions": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for art and patterns of the religions",
    "by": "review"
   },
   "3:citizens-take-part": {
@@ -17821,6 +17956,21 @@
    ],
    "by": "review"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "NHES.1.5.3",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:myplate-day": {
    "rows": [
     {
@@ -17862,6 +18012,16 @@
   "3:regional-food": {
    "none": "the point names no standard of these documents (\"DE:regional-food\")",
    "by": "code"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:sleep-screens-play": {
    "rows": [
@@ -18123,6 +18283,16 @@
    ],
    "by": "review"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:four-body-systems": {
    "rows": [
     {
@@ -18281,6 +18451,10 @@
      "grade": "3-5"
     }
    ],
+   "by": "review"
+  },
+  "3:alike-and-different": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for what is alike and what differs between people",
    "by": "review"
   },
   "3:support-and-acceptance": {

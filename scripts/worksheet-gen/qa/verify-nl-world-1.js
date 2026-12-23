@@ -12,6 +12,8 @@
  *                is compared with qa/_nl-world-1-facts.js (each row read by the author). A row that is in neither fails
  *   3  tells     over the seeds every place holds the right answer in its share; yes and no are even
  *   4  render    SWEEP copies of every level through the type's own print check (behind the render slot)
+ *      vf        the words and the order of the rows waar / niet waar never tell the answer (_vf-words.js: signal words, careful
+ *                words, rhythm), over all the copies of the wave
  *   5  poison    each check must fail on a page made wrong for it, and be quiet on the same page untouched
  */
 'use strict';
@@ -20,7 +22,7 @@ const { makeRng, instanceSeed } = require(path.join(WG, 'lib', 'rng.js')), { loa
 const { resolveStrings, withLevelInstruction } = require(path.join(WG, 'i18n', 'strings.js'));
 const { NATIVE, NEW } = require(path.join(WG, 'types/_shared/native/_nl-world-1-pages.js')), K = require(path.join(WG, 'types/_shared/native/_nl-world-1-kit.js')), D = require(path.join(WG, 'types/_shared/native/_nl-world-1-art4.js'));
 const D3 = require(path.join(WG, 'types/_shared/native/_nl-world-1-art3.js'));
-const { read, norm, low } = require('./_nl-world-1-read.js'), FACTS = require('./_nl-world-1-facts.js');
+const { read, norm, low } = require('./_nl-world-1-read.js'), FACTS = require('./_nl-world-1-facts.js'), VF = require('./_vf-words.js');
 const args = process.argv.slice(2), opt = (k, d) => { const a = args.find((x) => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };
 const SEEDS = Number(opt('seeds', 400)), SWEEP = Number(opt('sweep', 5)), ONLY = opt('only', '').split(',').filter(Boolean), [PA, PN] = opt('part', '1/1').split('/').map(Number);
 const REG = { ...NATIVE, ...NEW }, IDS = Object.keys(REG).filter((x, i) => (!ONLY.length || ONLY.includes(x)) && i % PN === PA - 1);
@@ -206,7 +208,9 @@ if (require.main !== module) return;
     try { for (const id of IDS) for (const lv of [1, 2, 3]) for (let s = 1; s <= SWEEP; s++) { const S = resolveStrings(id, 'nl', types[id]), w = withLevelInstruction(S, id, lv, 'nl'); try { const r = await renderInstance({ type: types[id], theme: null, difficulty: lv, locale: 'nl', strings: { title: w.title, instruction: w.instruction, ...(w.printTitle ? { printTitle: w.printTitle } : {}), source: 'locale' }, variant: s, page, outDir: OUT, baseName: 'x' }); shots++; const bad = [].concat(r.qa.lints || [], r.qa.verify || []); ok(!bad.length, `${id} level ${lv} copy ${s}: ${JSON.stringify(bad).slice(0, 240)}`); } catch (e) { ok(false, `${id} level ${lv} copy ${s}: ${String(e.message).slice(0, 200)}`); } } } finally { await browser.close(); fs.rmSync(OUT, { recursive: true, force: true }); }
   }
   /* poison */
-  let poisons = 0; if (!args.includes('--no-poison')) {
+  // waar / niet waar: no signal word, no careful word and no rhythm tells the answer (_vf-words.js), over the copies the wave prints
+  let poisons = 0; if (PA === 1) { const G = VF.gate('wave-yqf-nl', { only: ONLY, poison: !args.includes('--no-poison') }); ok(true); G.faults.forEach((x) => ok(false, 'waar / niet waar: ' + x)); G.poisons.forEach(([n, found]) => { poisons++; ok(found, 'poison waar / niet waar: ' + n + ' is not found'); }); }
+  if (!args.includes('--no-poison')) {
     const first = (id, lv, fn, want, extraFn) => { if (!IDS.includes(id)) return; const b = clean[id + '|' + lv]; if (!b) return ok(false, `poison ${id}: no page`); const e = b.extraPages[0].bodyHtml, c = faults(b.bodyHtml, e).f, h = fn ? fn(b.bodyHtml) : b.bodyHtml, x = extraFn ? extraFn(e) : e, d = faults(h, x).f; poisons++; ok(!c.length, `poison ${id}: the clean page fails: ${c[0]}`); ok((h !== b.bodyHtml || x !== e) && d.some((q) => want.test(q)), `poison ${id} level ${lv} ${want}: not found (${d.slice(0, 2).join('; ')}${h === b.bodyHtml && x === e ? 'nothing changed' : ''})`); };
     const setKey = (id, v) => (h) => h.replace(new RegExp(`(data-c3-item="${id}" data-c3-key=")([^"]*)`), (z, a, o) => a + (typeof v === 'function' ? v(o) : v)), swapKeys = (re) => (h) => { const k = [...h.matchAll(re)]; const set = (x, w) => x.replace(/data-c3-key="[^"]*"/, `data-c3-key="${w}"`); return k.length > 1 ? h.replace(k[0][0], '\u0001').replace(k[1][0], set(k[1][0], k[0][1])).replace('\u0001', set(k[0][0], k[1][1])) : h; };
     const LET = swapKeys(/data-c3-item="b\d+" data-c3-key="([A-H1-5])"/g), NUM = swapKeys(/data-c3-item="n\d" data-c3-key="(\d)"/g), FIL = swapKeys(/data-c3-item="w\d" data-c3-key="([^"]+)"/g), VAL = swapKeys(/data-c3-item="v\d+" data-c3-key="([^"]+)"/g);

@@ -161,7 +161,7 @@ module.exports = {
         { title: 'Bunny', pic: 'animals/rabbit', poem: ['Hop, little bunny,', 'hop to the tree.', 'One for you', 'and one for me!'],
           qs: [
             { s: 'Which word rhymes with “tree”?', right: 'me', wrong: ['you', 'hop'], ev: 'me' },
-            { s: 'Which word rhymes with “me”?', right: 'tree', wrong: ['one', 'bunny'], ev: 'tree' },
+            { s: 'Which word rhymes with “me”?', right: 'tree', wrong: ['one', 'hop'], ev: 'tree' },
             { s: 'Listen: “The bug is on the rug.” Which two words rhyme?', right: 'bug, rug', wrong: ['bug, on', 'is, rug'], ev: '*' },
           ] },
         { title: 'My Cat', pic: 'animals/cat', poem: ['My cat sat', 'on a big red hat.', 'She sat and sat', 'till the hat was flat!'],

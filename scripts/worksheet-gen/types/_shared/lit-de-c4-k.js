@@ -138,9 +138,10 @@ function grosses(lv, rng) {
   const sky = take(rng, D.SKY, 3);
   o.push(sec('Schau in den Himmel. Woran denkst du?', `<div data-lc-open="1" style="display:flex;justify-content:space-around;width:${W}px">${sky.map((p) => KIT.fig(p[0], 70)).join('')}</div>`));
   KIT.note('Aufgabe 1: Die Bilder sind nur ein Anstoß; jedes Erzählen zählt.');
-  if (lv >= 2) o.push(sec('Was ist dir ganz wichtig und kostbar? Male es.', KIT.draw(W, lv === 3 ? 110 : 140, '', 'Aufgabe 2: Alles, was dem Kind wichtig, kostbar oder heilig ist (ein Mensch, ein Tier, ein Ort, ein Ding, ein Glaube).')));
+  // (review 2026-12-23) the box of task 1 stands under the pictures of task 1, not at the foot of the page
+  o.push(KIT.fill('draw', 'Male, woran du denkst, wenn du in den Himmel schaust.', 'Aufgabe 1: Jeder Gedanke zählt (Sterne, Gott, die Oma, ein Traum).', 100));
+  if (lv >= 2) o.push(sec('Was ist dir ganz wichtig und kostbar? Male es.', KIT.draw(W, lv === 3 ? 150 : 220, '', 'Aufgabe 2: Alles, was dem Kind wichtig, kostbar oder heilig ist (ein Mensch, ein Tier, ein Ort, ein Ding, ein Glaube).')));
   if (lv === 3) o.push(sec('Erzähl von deinem Bild. Die Erzieherin schreibt ein Wort dazu.', KIT.write(1, W, 'Aufgabe 3: Ein Wort, das das Kind zu seinem Bild sagt; die Erzieherin schreibt es auf.', 40)));
-  o.push(KIT.fill('draw', 'Male, woran du denkst, wenn du in den Himmel schaust.', 'Das freie Feld: Jeder Gedanke zählt (Sterne, Gott, die Oma, ein Traum).', 100));
   return done(o, 'Himmel und Herz: Meine Bilder', 'Die Kinder malen, woran sie denken, wenn sie in den Himmel schauen, und was ihnen ganz wichtig oder heilig ist, und erzählen davon. Jeder Gedanke wird gehört; niemand bewertet ihn.', 'Gehen Sie mit den Kindern hinaus und schauen Sie gemeinsam in den Himmel. Fragen Sie: „Woran denkst du?“ Ein Kind darf auch sagen: „Das weiß ich nicht.“');
 }
 

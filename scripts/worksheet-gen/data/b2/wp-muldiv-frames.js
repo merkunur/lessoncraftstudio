@@ -23,19 +23,19 @@ const WP_MULDIV = {
     "frames": {
       "mul": [
         "{name} makes {n1} groups of {noun}. There are {n2} {noun} in each group. How many {noun} does {name} have in all?",
-        "{name} sets out {n1} rows of {noun} with {n2} {noun} in each row. How many {noun} is that altogether?",
+        "{name} sets out {n1} groups of {noun} with {n2} {noun} in each group. How many {noun} is that altogether?",
         "{name} counts {n1} sets of {noun}. Each set has {n2} {noun}. How many {noun} does {name} count?",
-        "{name} sees {n1} rows of {noun}. Each row has {n2} {noun}. How many {noun} are there?"
+        "{name} sees {n1} groups of {noun}. Each group has {n2} {noun}. How many {noun} are there?"
       ],
       "share": [
         "{name} shares {n1} {noun} equally among {n2} friends. How many {noun} does each friend get?",
         "{name} sorts {n1} {noun} equally into {n2} groups. How many {noun} are in each group?",
-        "{name} lines up {n1} {noun} in {n2} equal rows. How many {noun} are in each row?"
+        "{name} splits {n1} {noun} into {n2} equal groups. How many {noun} are in each group?"
       ],
       "group": [
         "{name} has {n1} {noun}. {name} puts {n2} {noun} in each group. How many groups does {name} make?",
         "There are {n1} {noun}. {name} makes groups of {n2}. How many groups are there?",
-        "{name} arranges {n1} {noun} in rows of {n2}. How many rows does {name} make?"
+        "{name} puts {n1} {noun} in groups of {n2}. How many groups does {name} make?"
       ]
     }
   },
@@ -57,7 +57,7 @@ const WP_MULDIV = {
         "{name} hat {n1} Kisten. In jeder Kiste sind {n2} {noun}. Wie viele {noun} hat {name} insgesamt?",
         "{name} füllt {n1} Tüten. In jede Tüte kommen {n2} {noun}. Wie viele {noun} sind das zusammen?",
         "{name} hat {n1} Regale. In jedem Regal sind {n2} {noun}. Wie viele {noun} sind das insgesamt?",
-        "{name} sieht {n1} Reihen. In jeder Reihe sind {n2} {noun}. Wie viele {noun} sind das zusammen?"
+        "{name} sieht {n1} Gruppen. In jeder Gruppe sind {n2} {noun}. Wie viele {noun} sind das zusammen?"
       ],
       "share": [
         "{name} verteilt {n1} {noun} gerecht an {n2} Kinder. Wie viele {noun} bekommt jedes Kind?",
@@ -121,7 +121,7 @@ const WP_MULDIV = {
         "{name} a {n1} boîtes avec {n2} {noun} dans chaque boîte. Combien de {noun} y a-t-il en tout ?",
         "{name} remplit {n1} sacs avec {n2} {noun} dans chaque sac. Combien de {noun} cela fait-il en tout ?",
         "{name} range les {noun} sur {n1} étagères. Chaque étagère porte {n2} {noun}. Combien de {noun} y a-t-il sur les étagères ?",
-        "{name} voit {n1} rangées de {noun}. Chaque rangée a {n2} {noun}. Combien de {noun} y a-t-il en tout ?"
+        "{name} voit {n1} groupes de {n2} {noun}. Combien de {noun} y a-t-il en tout ?"
       ],
       "share": [
         "{name} partage {n1} {noun} entre {n2} amis, en parts égales. Combien de {noun} chaque ami reçoit-il ?",
@@ -248,18 +248,18 @@ const WP_MULDIV = {
       "mul": [
         "{name} har {n1} lådor. I varje låda ligger {n2} {noun}. Hur många {noun} har {name} sammanlagt?",
         "{name} fyller {n1} påsar med {n2} {noun} i varje påse. Hur många {noun} blir det tillsammans?",
-        "{name} ställer upp {n1} rader med {n2} {noun} i varje rad. Hur många {noun} är det sammanlagt?",
+        "{name} gör {n1} grupper med {n2} {noun} i varje grupp. Hur många {noun} blir det?",
         "{name} ser {n1} grupper med {n2} {noun} i varje grupp. Hur många {noun} ser {name}?"
       ],
       "share": [
         "{name} delar {n1} {noun} lika mellan {n2} kompisar. Hur många {noun} får varje kompis?",
         "{name} lägger {n1} {noun} i {n2} lådor, lika många i varje. Hur många {noun} ligger i varje låda?",
-        "{name} ställer {n1} {noun} i {n2} lika långa rader. Hur många {noun} står i varje rad?"
+        "{name} delar upp {n1} {noun} i {n2} lika stora grupper. Hur många {noun} blir det i varje grupp?"
       ],
       "group": [
         "{name} har {n1} {noun}. {name} lägger {n2} {noun} i varje påse. Hur många påsar blir det?",
         "Det finns {n1} {noun}. {name} gör grupper med {n2} {noun} i varje. Hur många grupper blir det?",
-        "{name} ställer {n1} {noun} i rader med {n2} {noun} i varje rad. Hur många rader blir det?"
+        "{name} delar upp {n1} {noun} i grupper om {n2}. Hur många grupper blir det?"
       ]
     }
   },
@@ -312,18 +312,18 @@ const WP_MULDIV = {
       "mul": [
         "{name} har {n1} esker. I hver eske ligger det {n2} {noun}. Hvor mange {noun} har {name} til sammen?",
         "{name} lager {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} blir det til sammen?",
-        "{name} setter opp {n1} rader med {n2} {noun} i hver rad. Hvor mange {noun} er det i alt?",
+        "{name} teller {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} er det i alt?",
         "{name} ser {n1} grupper med {n2} {noun} i hver gruppe. Hvor mange {noun} ser {name}?"
       ],
       "share": [
         "{name} deler {n1} {noun} likt mellom {n2} venner. Hvor mange {noun} får hver venn?",
         "{name} deler {n1} {noun} i {n2} like store grupper. Hvor mange {noun} blir det i hver gruppe?",
-        "{name} setter {n1} {noun} i {n2} like lange rader. Hvor mange {noun} står det i hver rad?"
+        "{name} fordeler {n1} {noun} likt i {n2} grupper. Hvor mange {noun} blir det i hver gruppe?"
       ],
       "group": [
         "{name} har {n1} {noun}. Det skal være {n2} {noun} i hver gruppe. Hvor mange grupper blir det?",
         "Det er {n1} {noun}. {name} lager grupper med {n2} {noun} i hver. Hvor mange grupper blir det?",
-        "{name} setter {n1} {noun} i rader med {n2} {noun} i hver rad. Hvor mange rader blir det?"
+        "{name} deler {n1} {noun} i grupper med {n2} {noun} i hver gruppe. Hvor mange grupper blir det?"
       ]
     }
   },

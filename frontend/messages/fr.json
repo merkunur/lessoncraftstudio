@@ -59,10 +59,10 @@
     },
     "fourCardGrid": {
       "sectionTitle": "Notre bibliothèque d'apprentissage",
-      "intro": "Des fiches, des créateurs de fiches et des activités interactives — tout ce dont une classe K-3 multilingue a besoin, dans plusieurs langues.",
+      "intro": "Des fiches, des créateurs de fiches et des activités interactives — tout ce dont une classe multilingue de maternelle ou de CP-CE2 a besoin, dans plusieurs langues.",
       "worksheets": {
         "title": "Fiches",
-        "description": "PDF imprimables en plusieurs langues avec illustrations K-3 et vocabulaire grammaticalement correct. Un large éventail de types d'exercices sur de nombreux thèmes.",
+        "description": "PDF imprimables en plusieurs langues avec des illustrations pour enfants et un vocabulaire grammaticalement correct. Un large éventail de types d'exercices sur de nombreux thèmes.",
         "cta": "Parcourir les fiches"
       },
       "apps": {
@@ -166,7 +166,7 @@
       },
       "assets": {
         "title": "Une vaste bibliothèque thématique, une grande collection d'images, plusieurs langues",
-        "body": "Une bibliothèque d'illustrations K-3 et un système de vocabulaire qui produit singulier, pluriel, genre et accents corrects dans onze langues."
+        "body": "Une bibliothèque d'illustrations pour enfants et un système de vocabulaire qui produit singulier, pluriel, genre et accents corrects dans onze langues."
       },
       "price": "Gratuit pour quiconque a un compte enseignant.",
       "subscribeCta": "Inscription gratuite →",
@@ -174,7 +174,7 @@
       "alreadySubscribedCta": "Accéder à l'espace de travail"
     },
     "exerciseTypeGrid": {
-      "heading": "Chaque type d'exercice K-3, dans votre langue.",
+      "heading": "Chaque type d'exercice, dans votre langue.",
       "intro": "Un large éventail de types d'exercices en mathématiques, lettres, logique et raisonnement spatial. Cliquez sur l'un d'eux pour parcourir le catalogue de ce type d'exercice dans votre langue."
     },
     "themeStrip": {
@@ -283,7 +283,7 @@
       "signIn": "Se connecter",
       "passwordHint": "Au moins 8 caractères",
       "orSignUpWith": "Ou s'inscrire avec",
-      "freeAccountInfo": "Votre compte gratuit inclut 10 téléchargements mensuels",
+      "freeAccountInfo": "Votre compte gratuit comprend 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois",
       "upgradeAnytime": "Passez à un compte premium quand vous voulez",
       "errors": {
         "allFieldsRequired": "Tous les champs sont obligatoires",
@@ -390,7 +390,7 @@
     },
     "serviceDescription": {
       "title": "2. DESCRIPTION DU SERVICE",
-      "content": "LessonCraftStudio propose des fiches et des générateurs de fiches pour les classes K-3 multilingues. Avec l'offre gratuite, vous pouvez les utiliser dans les limites d'utilisation prévues. L'abonnement Enseignant, payant, supprime ces limites et ajoute des fonctionnalités (voir la section 4). La même licence s'applique à toutes les formules (voir les Conditions de licence)."
+      "content": "LessonCraftStudio propose des fiches et des générateurs de fiches pour les classes multilingues, de la maternelle au CE2. Avec l'offre gratuite, vous pouvez les utiliser dans les limites d'utilisation prévues. L'abonnement Enseignant, payant, supprime ces limites et ajoute des fonctionnalités (voir la section 4). La même licence s'applique à toutes les formules (voir les Conditions de licence)."
     },
     "userAccounts": {
       "title": "3. COMPTES UTILISATEURS",
@@ -547,7 +547,7 @@
   },
   "license": {
     "title": "Conditions de licence",
-    "metaDescription": "Conditions de licence LessonCraftStudio. Fiches et activités K-3 gratuites ; une licence uniforme pour tous les utilisateurs ; usage personnel, en classe et en enseignement rémunéré autorisé ; pas de revente des fichiers de fiches.",
+    "metaDescription": "Conditions de licence LessonCraftStudio. Fiches et activités de la maternelle au CE2 gratuites ; une licence uniforme pour tous les utilisateurs ; usage personnel, en classe et en enseignement rémunéré autorisé ; pas de revente des fichiers de fiches.",
     "lastUpdated": "Dernière mise à jour",
     "effectiveDate": "décembre 2026",
     "grantOfLicense": {
@@ -602,8 +602,8 @@
   },
   "faq": {
     "metaTitle": "Questions Fréquentes - LessonCraftStudio",
-    "metaDescription": "Foire aux questions LessonCraftStudio — fiches K-3 et activités interactives gratuites en onze langues pour classes multilingues.",
-    "metaKeywords": "fiches K-3, classes multilingues, éducation bilingue, imprimables gratuits, activités interactives",
+    "metaDescription": "Foire aux questions LessonCraftStudio — fiches de la maternelle au CE2 et activités interactives gratuites en onze langues pour classes multilingues.",
+    "metaKeywords": "fiches maternelle et CP-CE2, classes multilingues, éducation bilingue, imprimables gratuits, activités interactives",
     "hero": {
       "title": "Questions Fréquentes",
       "subtitle": "Tout ce que vous devez savoir sur les générateurs de fiches de LessonCraftStudio"
@@ -1047,11 +1047,11 @@
     "loadError": "Impossible de charger vos demandes. Veuillez actualiser la page."
   },
   "about": {
-    "metaTitle": "À propos — Fiches K-3 en 11 langues",
-    "metaDescription": "LessonCraftStudio est une plateforme gratuite de fiches K-3 et d'activités interactives en onze langues, conçue pour classes bilingues, duales et écoles internationales.",
+    "metaTitle": "À propos — Fiches de la maternelle au CE2 en 11 langues",
+    "metaDescription": "LessonCraftStudio est une plateforme gratuite de fiches de la maternelle au CE2 et d'activités interactives en onze langues, conçue pour classes bilingues, duales et écoles internationales.",
     "hero": {
       "title": "À propos de LessonCraftStudio",
-      "subtitle": "Fiches K-3 et générateurs de fiches gratuits en 11 langues, pour classes bilingues, duales et écoles internationales"
+      "subtitle": "Fiches de la maternelle au CE2 et générateurs de fiches gratuits en 11 langues, pour classes bilingues, duales et écoles internationales"
     },
     "stats": {
       "generators": "many",
@@ -1065,7 +1065,7 @@
     },
     "mission": {
       "title": "Notre mission",
-      "description": "LessonCraftStudio donne aux enseignants des classes bilingues, duales et internationales les outils pour produire des fiches et activités K-3 dans la langue seconde de leurs élèves — sans compétences en design, sans logiciel coûteux ni heures de préparation manuelle. Chaque générateur produit, à partir de la même configuration, une fiche prête à imprimer et une version interactive jouable dans le navigateur, en quelques minutes.",
+      "description": "LessonCraftStudio donne aux enseignants des classes bilingues, duales et internationales les outils pour produire des fiches et activités de la maternelle au CE2 dans la langue seconde de leurs élèves — sans compétences en design, sans logiciel coûteux ni heures de préparation manuelle. Chaque générateur produit, à partir de la même configuration, une fiche prête à imprimer et une version interactive jouable dans le navigateur, en quelques minutes.",
       "description2": "Chaque générateur est gratuit pour les enseignants. Pas d'abonnement, pas de frais récurrents, aucune limite à ce que vous créez. Parcourez, prévisualisez, téléchargez, intégrez et partagez sans avoir à vous connecter."
     },
     "methodology": {
@@ -1087,15 +1087,15 @@
       "title": "Pour qui ?",
       "teachers": {
         "title": "Enseignants de classes bilingues et duales",
-        "description": "Constituez un catalogue de fiches et d'activités K-3 dans la langue seconde de vos élèves. Générez des séries de phonologie, de mathématiques et de vocabulaire sur de nombreux thèmes — PDFs imprimables et versions interactives jouables dans le navigateur à partir de la même configuration."
+        "description": "Constituez un catalogue de fiches et d'activités de la maternelle au CE2 dans la langue seconde de vos élèves. Générez des séries de phonologie, de mathématiques et de vocabulaire sur de nombreux thèmes — PDFs imprimables et versions interactives jouables dans le navigateur à partir de la même configuration."
       },
       "parents": {
         "title": "Parents IEF & Tuteurs",
-        "description": "Créez en quelques secondes des fiches K-3 personnalisées pour l'instruction en famille ou le soutien individuel. Chaque générateur est gratuit — aucune inscription requise."
+        "description": "Créez en quelques secondes des fiches personnalisées pour l'instruction en famille ou le soutien individuel. Chaque générateur est gratuit — aucune inscription requise."
       },
       "therapists": {
         "title": "Enseignants d'écoles internationales",
-        "description": "Proposez des fiches et activités K-3 en 11 langues depuis une seule plateforme. Chaque générateur de fiches, de nombreux thèmes et un système de vocabulaire qui restitue correctement les articles, les pluriels, le genre et les accents dans chaque langue que vous enseignez."
+        "description": "Proposez des fiches et activités de la maternelle au CE2 en 11 langues depuis une seule plateforme. Chaque générateur de fiches, de nombreux thèmes et un système de vocabulaire qui restitue correctement les articles, les pluriels, le genre et les accents dans chaque langue que vous enseignez."
       }
     },
     "cta": {
@@ -1103,7 +1103,7 @@
       "subtitle": "Commencez à créer des fiches professionnelles en quelques secondes — essai gratuit.",
       "button": "Découvrir les générateurs"
     },
-    "metaKeywords": "fiches K-3, classes multilingues, éducation bilingue, imprimables gratuits, activités interactives",
+    "metaKeywords": "fiches maternelle et CP-CE2, classes multilingues, éducation bilingue, imprimables gratuits, activités interactives",
     "expertise": {
       "title": "Conçu pour les enseignants",
       "subtitle": "Chaque fonctionnalité est conçue pour aider les enseignants à proposer plus de cours, dans plus de langues, plus vite",
@@ -1192,7 +1192,7 @@
       "educationalLevel": "Fiches pour {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Parcourez ici les fiches de {topic} au fur et à mesure que nous les ajoutons} =1 {Voici 1 fiche de {topic}} other {Voici # fiches de {topic}}}, toutes gratuites à imprimer en PDF et à jouer en ligne dans le navigateur. Elles offrent aux enseignants de maternelle et d'élémentaire un moyen rapide et sans préparation de s'entraîner avec {topic} en classe ou à la maison, chaque fiche est accompagnée d'un corrigé, et l'ensemble est disponible dans les 11 langues que nous publions. Utilisez-les pour des échauffements en classe entière, des ateliers en petits groupes ou de l'entraînement à la maison qui développe les compétences en {topic} au rythme de chaque enfant, et associez la version interactive à la version imprimable pour que les enfants reçoivent d'abord un retour immédiat puis consolident tranquillement ensuite.",
+      "exerciseType": "{count, plural, =0 {Parcourez ici les fiches de {topic} au fur et à mesure que nous les ajoutons} =1 {Voici 1 fiche de {topic}} other {Voici # fiches de {topic}}}, toutes à imprimer en PDF et à jouer en ligne dans le navigateur avec un compte gratuit. Elles offrent aux enseignants de maternelle et d'élémentaire un moyen rapide et sans préparation de s'entraîner avec {topic} en classe ou à la maison, chaque fiche est accompagnée d'un corrigé, et l'ensemble est disponible dans les 11 langues que nous publions. Utilisez-les pour des échauffements en classe entière, des ateliers en petits groupes ou de l'entraînement à la maison qui développe les compétences en {topic} au rythme de chaque enfant, et associez la version interactive à la version imprimable pour que les enfants reçoivent d'abord un retour immédiat puis consolident tranquillement ensuite.",
       "theme": "{count, plural, =0 {Les fiches sur le thème {topic} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche sur le thème {topic}} other {Cette page rassemble # fiches sur le thème {topic}}} pour la maternelle et l'élémentaire — des activités de comptage, de tri, d'association et de lecture débutante qui partagent toutes les mêmes images sympathiques de {topic}. Chacune est gratuite à imprimer et à jouer en ligne, accompagnée d'un corrigé, et prête dans les 11 langues que nous proposons. Comme les images de {topic} restent les mêmes d'une activité à l'autre, les enfants se concentrent sur la compétence plutôt que de décoder un nouveau contexte à chaque fois, ce qui rend l'ensemble pratique pour les groupes de niveaux mixtes et pour les élèves qui apprennent encore la langue de la classe.",
       "educationalLevel": "{count, plural, =0 {Les fiches pour {topic} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche pour {topic}} other {Cette page regroupe # fiches pour {topic}}}, couvrant les premières mathématiques, la phonétique et le vocabulaire au bon niveau de difficulté. Chacune est un PDF imprimable gratuit avec une activité à jouer en ligne et un corrigé, et toutes sont disponibles dans les 11 langues que nous publions. Tout ici est adapté à {topic}, vous pouvez donc les distribuer en sachant que le niveau de difficulté convient déjà, puis choisir un thème plus facile ou plus difficile lorsqu'un enfant a besoin d'une autre étape."
     },
@@ -1213,11 +1213,11 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {Les fiches de {primary} pour {secondary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {primary} pour {secondary}} other {Cette page réunit # fiches de {primary} pour {secondary}}}. Chacune est un PDF imprimable gratuit avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Associer {primary} à {secondary} réduit tout le catalogue aux fiches qui conviennent aux deux à la fois, vous pouvez ainsi adapter la tâche au niveau de votre classe et à ses centres d'intérêt en une seule étape — pratique pour préparer une séance ciblée, différencier au sein d'un groupe mixte ou proposer aux élèves rapides quelque chose qui appartient encore à la leçon.",
+      "intro": "{count, plural, =0 {Les fiches de {primary} pour {secondary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {primary} pour {secondary}} other {Cette page réunit # fiches de {primary} pour {secondary}}}. Chacune est un PDF à imprimer avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Associer {primary} à {secondary} réduit tout le catalogue aux fiches qui conviennent aux deux à la fois, vous pouvez ainsi adapter la tâche au niveau de votre classe et à ses centres d'intérêt en une seule étape — pratique pour préparer une séance ciblée, différencier au sein d'un groupe mixte ou proposer aux élèves rapides quelque chose qui appartient encore à la leçon.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {Les fiches de {primary} pour {secondary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {primary} pour {secondary}} other {Cette page réunit # fiches de {primary} pour {secondary}}}. Chacune est un PDF imprimable gratuit avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Associer le thème {primary} au niveau {secondary} ramène le catalogue aux activités qui conviennent à la fois à l'intérêt et au niveau — pratique pour préparer une séance que votre classe reconnaît et peut réellement faire, ou pour proposer aux élèves rapides quelque chose qui appartient encore à la leçon.",
-        "typeTheme": "{count, plural, =0 {Les fiches de {secondary} autour de {primary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {secondary} autour de {primary}} other {Cette page réunit # fiches de {secondary} autour de {primary}}}. Chacune est un PDF imprimable gratuit avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Rattacher le type d'exercice {secondary} au thème {primary} maintient l'entraînement régulier tout en gardant un contexte motivant — utile pour travailler une compétence à travers un sujet qui plaît déjà à votre classe, ou pour différencier au sein d'un groupe mixte.",
-        "typeLevel": "{count, plural, =0 {Les fiches de {secondary} pour {primary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {secondary} pour {primary}} other {Cette page réunit # fiches de {secondary} pour {primary}}}. Chacune est un PDF imprimable gratuit avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Adapter le format {secondary} au niveau {primary} place le défi exactement là où en est votre classe — rapide à donner pour un entraînement ciblé, une révision ou un élève rapide qui a besoin d'aller plus loin."
+        "themeLevel": "{count, plural, =0 {Les fiches de {primary} pour {secondary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {primary} pour {secondary}} other {Cette page réunit # fiches de {primary} pour {secondary}}}. Chacune est un PDF à imprimer avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Associer le thème {primary} au niveau {secondary} ramène le catalogue aux activités qui conviennent à la fois à l'intérêt et au niveau — pratique pour préparer une séance que votre classe reconnaît et peut réellement faire, ou pour proposer aux élèves rapides quelque chose qui appartient encore à la leçon.",
+        "typeTheme": "{count, plural, =0 {Les fiches de {secondary} autour de {primary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {secondary} autour de {primary}} other {Cette page réunit # fiches de {secondary} autour de {primary}}}. Chacune est un PDF à imprimer avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Rattacher le type d'exercice {secondary} au thème {primary} maintient l'entraînement régulier tout en gardant un contexte motivant — utile pour travailler une compétence à travers un sujet qui plaît déjà à votre classe, ou pour différencier au sein d'un groupe mixte.",
+        "typeLevel": "{count, plural, =0 {Les fiches de {secondary} pour {primary} apparaîtront ici à mesure que nous les publions} =1 {Cette page contient 1 fiche de {secondary} pour {primary}} other {Cette page réunit # fiches de {secondary} pour {primary}}}. Chacune est un PDF à imprimer avec une activité à jouer en ligne et un corrigé, conçue pour la maternelle et l'élémentaire et disponible dans les 11 langues que publie LessonCraftStudio. Adapter le format {secondary} au niveau {primary} place le défi exactement là où en est votre classe — rapide à donner pour un entraînement ciblé, une révision ou un élève rapide qui a besoin d'aller plus loin."
       },
       "meta": {
         "themeLevel": "Fiches gratuites et interactives de {theme} pour {level} : PDF à imprimer et activités à jouer en ligne pour la maternelle et l'élémentaire.",
@@ -1286,478 +1286,478 @@
     "overrides": {
       "kindergarten": [
         {
-          "q": "A quel age ces fiches conviennent-elles ?",
-          "a": "Elles s'adressent a la grande section de maternelle, soit aux enfants de 5 a 7 ans, et travaillent le denombrement, les premieres operations et la reconnaissance des lettres et des sons."
+          "q": "À quel âge ces fiches conviennent-elles ?",
+          "a": "Elles s'adressent à la grande section de maternelle, soit aux enfants de 5 à 7 ans, et travaillent le dénombrement, les premières opérations et la reconnaissance des lettres et des sons."
         },
         {
           "q": "Les fiches pour maternelle grande section sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "grade-1": [
         {
-          "q": "A quel age ces fiches conviennent-elles ?",
-          "a": "Elles correspondent au CP, soit aux enfants de 6 a 8 ans, et couvrent les additions et soustractions jusqu'a 20, les dizaines et unites, le dechiffrage et la logique."
+          "q": "À quel âge ces fiches conviennent-elles ?",
+          "a": "Elles correspondent au CP, soit aux enfants de 6 à 8 ans, et couvrent les additions et soustractions jusqu'à 20, les dizaines et unités, le déchiffrage et la logique."
         },
         {
           "q": "Les fiches pour CP sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "preschool": [
         {
-          "q": "A quel age ces fiches conviennent-elles ?",
-          "a": "Elles s'adressent a la petite et moyenne section de maternelle, soit aux enfants de 3 a 5 ans, et travaillent compter, associer, trier et tracer, sans lecture."
+          "q": "À quel âge ces fiches conviennent-elles ?",
+          "a": "Elles s'adressent à la petite et moyenne section de maternelle, soit aux enfants de 3 à 5 ans, et apprennent à compter, associer, trier et tracer, sans lecture."
         },
         {
           "q": "Les fiches pour maternelle petite section sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "grade-2": [
         {
-          "q": "A quel age ces fiches conviennent-elles ?",
-          "a": "Elles correspondent au CE1, soit aux enfants de 7 a 9 ans, et couvrent le calcul a deux chiffres, le debut de la multiplication, la lecture et le travail sur les mots."
+          "q": "À quel âge ces fiches conviennent-elles ?",
+          "a": "Elles correspondent au CE1, soit aux enfants de 7 à 9 ans, et couvrent le calcul à deux chiffres, le début de la multiplication, la lecture et le travail sur les mots."
         },
         {
           "q": "Les fiches pour CE1 sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "cryptogram": [
         {
           "q": "Que travaillent les enfants avec un cryptogramme ?",
-          "a": "Ils dechiffrent un code d'images pour ecrire un mot, ce qui exerce la reconnaissance des lettres, le dechiffrage et la concentration."
+          "a": "Ils déchiffrent un code d'images pour écrire un mot, ce qui exerce la reconnaissance des lettres, le déchiffrage et la concentration."
         },
         {
           "q": "Les fiches de cryptogramme sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "chart-count": [
         {
           "q": "Que travaillent les enfants avec le comptage graphique ?",
-          "a": "Ils comptent des objets et remplissent un graphique en barres, ce qui relie le denombrement aux premieres donnees et a la comparaison."
+          "a": "Ils comptent des objets et remplissent un graphique en barres, ce qui relie le dénombrement aux premières données et à la comparaison."
         },
         {
           "q": "Les fiches de comptage graphique sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "pattern-worksheet": [
         {
-          "q": "Que travaillent les enfants avec les modeles ?",
-          "a": "Ils lisent et continuent un algorithme qui se repete, de type AB ou ABC, ce qui developpe l'observation et la logique."
+          "q": "Que travaillent les enfants avec les modèles ?",
+          "a": "Ils lisent et continuent un algorithme qui se répète, de type AB ou ABC, ce qui développe l'observation et la logique."
         },
         {
-          "q": "Les fiches de modeles sont-elles gratuites ?",
+          "q": "Les fiches de modèles sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "bingo": [
         {
           "q": "Que travaillent les enfants avec le loto ?",
-          "a": "Ils ecoutent une annonce et marquent l'image, la lettre ou le nombre correspondant, ce qui exerce l'ecoute et la revision en classe entiere."
+          "a": "Ils écoutent une annonce et marquent l'image, la lettre ou le nombre correspondant, ce qui exerce l'écoute et la révision en classe entière."
         },
         {
           "q": "Les fiches de loto sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "grid-match": [
         {
           "q": "Que travaillent les enfants avec l'appariement en grille ?",
-          "a": "Ils font glisser les jetons a leur place pour relier des paires, ce qui developpe la memoire visuelle et le reperage."
+          "a": "Ils font glisser les jetons à leur place pour relier des paires, ce qui développe la mémoire visuelle et le repérage."
         },
         {
           "q": "Les fiches d'appariement en grille sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "word-guess": [
         {
-          "q": "Que travaillent les enfants avec devine le mot ?",
-          "a": "Ils completent les lettres manquantes du mot d'une image, ce qui exerce la reconnaissance des lettres et l'ecriture emergente."
+          "q": "Que travaillent les enfants avec les fiches « Devine le mot » ?",
+          "a": "Ils complètent les lettres manquantes du mot d'une image, ce qui exerce la reconnaissance des lettres et l'écriture émergente."
         },
         {
-          "q": "Les fiches de devine le mot sont-elles gratuites ?",
+          "q": "Les fiches « Devine le mot » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "word-scramble": [
         {
-          "q": "Que travaillent les enfants avec les lettres melangees ?",
-          "a": "Ils remettent les lettres dans l'ordre pour ecrire le mot d'une image, ce qui exerce l'orthographe emergente et le dechiffrage."
+          "q": "Que travaillent les enfants avec les lettres mélangées ?",
+          "a": "Ils remettent les lettres dans l'ordre pour écrire le mot d'une image, ce qui exerce l'orthographe émergente et le déchiffrage."
         },
         {
-          "q": "Les fiches de lettres melangees sont-elles gratuites ?",
+          "q": "Les fiches de lettres mélangées sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "crossword": [
         {
-          "q": "Que travaillent les enfants avec les mots croises ?",
-          "a": "Ils ecrivent des mots dans une grille qui se croise a partir d'indices illustres, ce qui exerce l'orthographe et le vocabulaire."
+          "q": "Que travaillent les enfants avec les mots croisés ?",
+          "a": "Ils écrivent des mots dans une grille qui se croise à partir d'indices illustrés, ce qui exerce l'orthographe et le vocabulaire."
         },
         {
-          "q": "Les fiches de mots croises sont-elles gratuites ?",
+          "q": "Les fiches de mots croisés sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "find-objects": [
         {
-          "q": "Que travaillent les enfants avec trouve les objets ?",
-          "a": "Ils cherchent des objets caches dans une scene et les marquent, ce qui developpe la discrimination visuelle et l'attention."
+          "q": "Que travaillent les enfants avec les fiches « Trouve les objets » ?",
+          "a": "Ils cherchent des objets cachés dans une scène et les marquent, ce qui développe la discrimination visuelle et l'attention."
         },
         {
-          "q": "Les fiches de trouve les objets sont-elles gratuites ?",
+          "q": "Les fiches « Trouve les objets » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "addition": [
         {
           "q": "Que travaillent les enfants avec l'addition ?",
-          "a": "Ils reunissent deux collections et additionnent, ce qui construit le sens du nombre et les premieres ecritures additives."
+          "a": "Ils réunissent deux collections et additionnent, ce qui construit le sens du nombre et les premières écritures additives."
         },
         {
           "q": "Les fiches d'addition sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "sudoku": [
         {
-          "q": "Que travaillent les enfants avec le sudoku illustre ?",
-          "a": "Ils placent des images pour que chaque ligne, colonne et bloc en contienne une de chaque, ce qui developpe la logique sans nombres ni lecture."
+          "q": "Que travaillent les enfants avec le sudoku illustré ?",
+          "a": "Ils placent des images pour que chaque ligne, colonne et bloc contienne chaque image une seule fois, ce qui développe la logique sans nombres ni lecture."
         },
         {
-          "q": "Les fiches de sudoku illustre sont-elles gratuites ?",
+          "q": "Les fiches de sudoku illustré sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "picture-path": [
         {
-          "q": "Que travaillent les enfants avec le parcours illustre ?",
-          "a": "Ils tracent un chemin dans une grille jusqu'au but, ce qui developpe le raisonnement spatial et le sens de la direction."
+          "q": "Que travaillent les enfants avec le parcours illustré ?",
+          "a": "Ils tracent un chemin dans une grille jusqu'au but, ce qui développe le raisonnement spatial et le sens de la direction."
         },
         {
-          "q": "Les fiches de parcours illustre sont-elles gratuites ?",
+          "q": "Les fiches de parcours illustré sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "subtraction": [
         {
           "q": "Que travaillent les enfants avec la soustraction ?",
-          "a": "Ils barrent ce qui part et comptent ce qui reste, ce qui construit le sens du nombre et les premieres ecritures soustractives."
+          "a": "Ils barrent ce qui part et comptent ce qui reste, ce qui construit le sens du nombre et les premières écritures soustractives."
         },
         {
           "q": "Les fiches de soustraction sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "code-addition": [
         {
-          "q": "Que travaillent les enfants avec l'addition codee ?",
-          "a": "Ils resolvent de petites sommes dont les resultats correspondent a des lettres pour reveler un mot, ce qui mele calcul et dechiffrage."
+          "q": "Que travaillent les enfants avec l'addition codée ?",
+          "a": "Ils résolvent de petites sommes dont les résultats correspondent à des lettres pour révéler un mot, ce qui mêle calcul et déchiffrage."
         },
         {
-          "q": "Les fiches d'addition codee sont-elles gratuites ?",
+          "q": "Les fiches d'addition codée sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "more-less": [
         {
-          "q": "Que travaillent les enfants avec plus ou moins ?",
-          "a": "Ils comparent deux groupes d'images pour dire lequel a plus, moins ou autant, ce qui developpe le sens du nombre sans lecture."
+          "q": "Que travaillent les enfants avec les fiches « Plus ou moins » ?",
+          "a": "Ils comparent deux groupes d'images pour dire lequel a plus, moins ou autant, ce qui développe le sens du nombre sans lecture."
         },
         {
-          "q": "Les fiches de plus ou moins sont-elles gratuites ?",
+          "q": "Les fiches « Plus ou moins » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "math-puzzle": [
         {
-          "q": "Que travaillent les enfants avec le puzzle mathematique ?",
-          "a": "Ils font glisser les pieces pour completer un puzzle de nombres, ce qui developpe le sens du nombre et la planification."
+          "q": "Que travaillent les enfants avec le puzzle mathématique ?",
+          "a": "Ils font glisser les pièces pour compléter un puzzle de nombres, ce qui développe le sens du nombre et la planification."
         },
         {
-          "q": "Les fiches de puzzle mathematique sont-elles gratuites ?",
+          "q": "Les fiches de puzzle mathématique sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "math-worksheet": [
         {
-          "q": "Que travaillent les enfants avec ces fiches de mathematiques ?",
-          "a": "Ils s'entrainent aux operations, completent les parties manquantes et calculent des sommes et differences variees, ce qui consolide le sens du nombre."
+          "q": "Que travaillent les enfants avec ces fiches de mathématiques ?",
+          "a": "Ils s'entraînent aux opérations, complètent les parties manquantes et calculent des sommes et différences variées, ce qui consolide le sens du nombre."
         },
         {
-          "q": "Les fiches de mathematiques sont-elles gratuites ?",
+          "q": "Les fiches de mathématiques sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "big-small": [
         {
-          "q": "Que travaillent les enfants avec grand ou petit ?",
-          "a": "Ils trouvent le plus grand et le plus petit et rangent par taille, ce qui developpe les premieres notions de grandeur et le vocabulaire."
+          "q": "Que travaillent les enfants avec les fiches « Grand ou petit » ?",
+          "a": "Ils trouvent le plus grand et le plus petit et rangent par taille, ce qui développe les premières notions de grandeur et le vocabulaire."
         },
         {
-          "q": "Les fiches de grand ou petit sont-elles gratuites ?",
+          "q": "Les fiches « Grand ou petit » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "pattern-train": [
         {
-          "q": "Que travaillent les enfants avec le train de modeles ?",
-          "a": "Ils continuent un algorithme d'images le long des wagons, ce qui developpe l'observation, la logique et l'anticipation."
+          "q": "Que travaillent les enfants avec le train de modèles ?",
+          "a": "Ils continuent un algorithme d'images le long des wagons, ce qui développe l'observation, la logique et l'anticipation."
         },
         {
-          "q": "Les fiches de train de modeles sont-elles gratuites ?",
+          "q": "Les fiches « Train de modèles » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "matching": [
         {
           "q": "Que travaillent les enfants avec l'appariement ?",
-          "a": "Ils tracent une ligne pour relier chaque element a sa paire, ce qui developpe la correspondance terme a terme et l'observation."
+          "a": "Ils tracent une ligne pour relier chaque élément à sa paire, ce qui développe la correspondance terme à terme et l'observation."
         },
         {
           "q": "Les fiches d'appariement sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "picture-sort": [
         {
-          "q": "Que travaillent les enfants avec trier les images ?",
-          "a": "Ils trient et classent les images en groupes ou categories, ce qui developpe le raisonnement et le vocabulaire des categories."
+          "q": "Que travaillent les enfants avec les fiches « Trier les images » ?",
+          "a": "Ils trient et classent les images en groupes ou catégories, ce qui développe le raisonnement et le vocabulaire des catégories."
         },
         {
-          "q": "Les fiches de trier les images sont-elles gratuites ?",
+          "q": "Les fiches « Trier les images » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "shadow-match": [
         {
-          "q": "Que travaillent les enfants avec apparier les ombres ?",
-          "a": "Ils relient chaque objet a son ombre, ce qui developpe la discrimination visuelle et le sens de la forme."
+          "q": "Que travaillent les enfants avec les fiches « Apparier les ombres » ?",
+          "a": "Ils relient chaque objet à son ombre, ce qui développe la discrimination visuelle et le sens de la forme."
         },
         {
-          "q": "Les fiches d'apparier les ombres sont-elles gratuites ?",
+          "q": "Les fiches « Apparier les ombres » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "alphabet-train": [
         {
           "q": "Que travaillent les enfants avec le train de l'alphabet ?",
-          "a": "Ils placent les lettres dans l'ordre de A a Z dans les wagons, ce qui developpe la reconnaissance des lettres et le sens de l'ordre."
+          "a": "Ils placent les lettres dans l'ordre de A à Z dans les wagons, ce qui développe la reconnaissance des lettres et le sens de l'ordre."
         },
         {
-          "q": "Les fiches de train de l'alphabet sont-elles gratuites ?",
+          "q": "Les fiches « Train de l'alphabet » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "prepositions": [
         {
-          "q": "Que travaillent les enfants avec les prepositions ?",
-          "a": "Ils choisissent l'image qui montre une position comme dans, sur, sous ou a cote, ce qui developpe le vocabulaire spatial."
+          "q": "Que travaillent les enfants avec les prépositions ?",
+          "a": "Ils choisissent l'image qui montre une position comme dans, sur, sous ou à côté, ce qui développe le vocabulaire spatial."
         },
         {
-          "q": "Les fiches de prepositions sont-elles gratuites ?",
+          "q": "Les fiches de prépositions sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "wordsearch": [
         {
-          "q": "Que travaillent les enfants avec les mots meles ?",
-          "a": "Ils trouvent des mots caches d'un theme dans une grille de lettres, ce qui developpe la reconnaissance des lettres et la recherche visuelle."
+          "q": "Que travaillent les enfants avec les mots mêlés ?",
+          "a": "Ils trouvent des mots cachés d'un thème dans une grille de lettres, ce qui développe la reconnaissance des lettres et la recherche visuelle."
         },
         {
-          "q": "Les fiches de mots meles sont-elles gratuites ?",
+          "q": "Les fiches de mots mêlés sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "find-and-count": [
         {
-          "q": "Que travaillent les enfants avec trouve et compte ?",
-          "a": "Ils trouvent des objets dans une scene et comptent combien il y en a, ce qui mele recherche visuelle et denombrement."
+          "q": "Que travaillent les enfants avec les fiches « Trouve et compte » ?",
+          "a": "Ils trouvent des objets dans une scène et comptent combien il y en a, ce qui mêle recherche visuelle et dénombrement."
         },
         {
-          "q": "Les fiches de trouve et compte sont-elles gratuites ?",
+          "q": "Les fiches « Trouve et compte » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "treasure-hunt": [
         {
-          "q": "Que travaillent les enfants avec la chasse au tresor ?",
-          "a": "Ils suivent des indices de direction sur une grille jusqu'au tresor, ce qui developpe le raisonnement spatial et la lecture de directions."
+          "q": "Que travaillent les enfants avec la chasse au trésor ?",
+          "a": "Ils suivent des indices de direction sur une grille jusqu'au trésor, ce qui développe le raisonnement spatial et la lecture de directions."
         },
         {
-          "q": "Les fiches de chasse au tresor sont-elles gratuites ?",
+          "q": "Les fiches de chasse au trésor sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "missing-pieces": [
         {
-          "q": "Que travaillent les enfants avec les pieces manquantes ?",
-          "a": "Ils font glisser la bonne piece decoupee dans chaque trou pour completer l'image, ce qui developpe la discrimination visuelle et l'attention."
+          "q": "Que travaillent les enfants avec les pièces manquantes ?",
+          "a": "Ils font glisser la bonne pièce découpée dans chaque trou pour compléter l'image, ce qui développe la discrimination visuelle et l'attention."
         },
         {
-          "q": "Les fiches de pieces manquantes sont-elles gratuites ?",
+          "q": "Les fiches de pièces manquantes sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "odd-one-out": [
         {
           "q": "Que travaillent les enfants avec l'intrus ?",
-          "a": "Ils choisissent l'image qui n'appartient pas au groupe et expliquent pourquoi, ce qui developpe le tri et le raisonnement."
+          "a": "Ils choisissent l'image qui n'appartient pas au groupe et expliquent pourquoi, ce qui développe le tri et le raisonnement."
         },
         {
-          "q": "Les fiches de l'intrus sont-elles gratuites ?",
+          "q": "Les fiches « L'intrus » sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "animals": [
         {
-          "q": "Que travaillent les enfants avec le theme des animaux ?",
-          "a": "Ils comptent, trient, associent, trouvent l'intrus et tracent des lettres autour d'un jeu d'images d'animaux, un theme pour de nombreuses competences."
+          "q": "Que travaillent les enfants avec le thème des animaux ?",
+          "a": "Ils comptent, trient, associent, trouvent l'intrus et tracent des lettres autour d'un jeu d'images d'animaux, un thème pour de nombreuses compétences."
         },
         {
-          "q": "Les fiches sur le theme des animaux sont-elles gratuites ?",
+          "q": "Les fiches sur le thème des animaux sont-elles gratuites ?",
           "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
-          "q": "Dans quelles langues sont-elles proposees ?",
-          "a": "Chaque activite est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
+          "q": "Dans quelles langues sont-elles proposées ?",
+          "a": "Chaque activité est disponible dans les 11 langues que nous publions, pour suivre la langue que vos enfants apprennent."
         }
       ],
       "christmas": [
@@ -1781,7 +1781,7 @@
         },
         {
           "q": "Faut-il s'inscrire ou payer pour les utiliser ?",
-          "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
+          "a": "Un compte gratuit suffit pour commencer : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
           "q": "Ces activités de Pâques existent-elles dans d'autres langues ?",
@@ -1795,7 +1795,7 @@
         },
         {
           "q": "Peut-on imprimer les fiches d'hiver gratuitement ?",
-          "a": "Oui, chaque fiche se télécharge gratuitement au format PDF, corrigé compris, avec un compte gratuit. Et chaque exercice se joue aussi directement en ligne, dans le navigateur."
+          "a": "Oui, avec un compte gratuit : 1 téléchargement PDF par mois. Et chaque exercice se joue aussi en ligne, dans le navigateur, jusqu'à 10 utilisations par jour."
         },
         {
           "q": "Les exercices d'hiver existent-ils en plusieurs langues ?",
@@ -1823,7 +1823,7 @@
         },
         {
           "q": "Peut-on utiliser ces fiches comme cahier de vacances ?",
-          "a": "Oui, avec un compte gratuit : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
+          "a": "Oui, à imprimer ou sur écran. Un compte gratuit comprend 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Le compte se crée en quelques secondes, sans carte bancaire."
         },
         {
           "q": "Les exercices d'été existent-ils dans d'autres langues ?",
@@ -1968,7 +1968,7 @@
     "nature_bw": "Éléments de la nature à colorier : arbre, soleil, nuage, montagne en dessins au trait imprimables. Vocabulaire de l'environnement en noir et blanc, économe en encre.",
     "objects_bw": "Objets du quotidien à colorier : sélection variée en dessins au trait imprimables. Vocabulaire courant en noir et blanc, économe en encre pour la classe.",
     "occupations": "Vocabulaire des métiers pour la maternelle : pompier, médecin, boulanger, facteur en images colorées. Découverte du monde, tri et association, imprimable ou en ligne.",
-    "ocean_life": "Vie océanique pour la maternelle : poisson, pieuvre, baleine, crabe en images colorées. Vocabulaire de la mer, comptage et tri, à imprimer ou à jouer en ligne.",
+    "ocean_life": "Animaux marins pour la maternelle : poisson, pieuvre, baleine, crabe en images colorées. Vocabulaire de la mer, comptage et tri, à imprimer ou à jouer en ligne.",
     "pets": "Vocabulaire des animaux de compagnie : chien, chat, lapin, poisson rouge en images colorées. Comptage, tri et association pour la maternelle, imprimable ou en ligne.",
     "post_office": "Vocabulaire du bureau de poste pour les petits : lettre, timbre, colis, facteur en images colorées. Métiers et quotidien, tri et association, imprimable ou en ligne.",
     "reptiles_and_amphibians": "Reptiles et amphibiens pour la maternelle : serpent, tortue, grenouille, lézard en images colorées. La faune, comptage et tri, imprimable ou en ligne.",
@@ -2124,37 +2124,37 @@
     "picture-tracing": "Dessins à repasser pour la maternelle et le CP : des images entières en pointillés à suivre au crayon, de la PS au CP. À imprimer gratuitement en PDF."
   },
   "topicProse": {
-    "animals": "Parcourez ici les fiches sur le theme des animaux, un univers familier que les enfants adorent. Le meme jeu d'images d'animaux revient au fil des activites : les enfants comptent, trient, associent, trouvent l'intrus et tracent leurs premieres lettres autour de ces personnages attachants. Un seul theme, de nombreuses competences travaillees, avec un support visuel rassurant qui motive les plus jeunes. Les activites conviennent de la maternelle aux debuts d'elementaire. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez plusieurs fiches pour un parcours complet sur les animaux. Disponible dans les 11 langues que nous publions, cette serie reunit math et lecture autour d'un theme aime.",
-    "addition": "Parcourez ici les fiches d'addition, ou les enfants reunissent deux collections et additionnent. En comptant chaque groupe d'images puis le total, ils construisent peu a peu des ecritures additives a un chiffre, puis a deux chiffres modestes. L'activite developpe le sens du nombre et le calcul, avec un support visuel rassurant quand il aide. Elle convient des la maternelle grande section et accompagne le CP. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez plusieurs fiches pour varier les sommes en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette serie rend l'addition concrete.",
-    "subtraction": "Parcourez ici les fiches de soustraction, ou les enfants enlevent ce qui part et comptent ce qui reste. En barrant les images a retirer, ils visualisent l'operation et trouvent le resultat avec assurance. L'activite construit les premieres ecritures soustractives et le sens du nombre, avec un support visuel rassurant. Elle convient des la maternelle grande section et accompagne le CP. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez plusieurs fiches pour varier les retraits en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette serie rend la soustraction concrete.",
-    "alphabet-train": "Parcourez ici les fiches de train de l'alphabet, ou les enfants placent les lettres dans l'ordre de A a Z le long des wagons d'un train. En suivant la suite alphabetique, ils completent chaque wagon avec la bonne lettre. L'activite developpe la reconnaissance des lettres et le sens de l'ordre, avec un support visuel ludique et colore. Elle convient des la maternelle grande section et accompagne le CP. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs trains pour reviser l'alphabet en s'amusant. Disponible dans les 11 langues que nous publions, cette serie ancre l'ordre des lettres.",
-    "wordsearch": "Parcourez ici les fiches de mots meles, ou les enfants trouvent des mots caches d'un theme dans une grille de lettres. En parcourant les lignes et les colonnes, ils reperent chaque mot et l'entourent. L'activite developpe la reconnaissance des lettres, la recherche visuelle et la concentration, avec un support visuel motivant. Elle convient aux jeunes lecteurs qui consolident le lien entre lettres et mots. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs grilles autour d'un meme theme pour enrichir le vocabulaire. Disponible dans les 11 langues que nous publions, cette serie rend la lecture des lettres ludique.",
-    "matching": "Parcourez ici les fiches d'appariement, ou les enfants tracent une ligne pour relier chaque element a sa paire. En observant les deux colonnes, ils reperent les correspondances et les relient une a une. L'activite developpe la correspondance terme a terme, l'observation et la concentration, avec un support visuel clair. Elle convient des la maternelle et accompagne les premiers apprentissages. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs fiches pour varier les themes a relier. Disponible dans les 11 langues que nous publions, cette serie exerce le sens des associations.",
-    "sudoku": "Parcourez ici les fiches de sudoku illustre, ou les enfants placent des images dans une grille 4x4. La regle est simple : chaque ligne, chaque colonne et chaque bloc doit contenir une image de chaque, sans aucun nombre ni lecture. L'activite developpe la logique, le raisonnement et la deduction, avec un support visuel accessible aux plus jeunes. Elle convient des la maternelle et ravit aussi les debuts d'elementaire. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour un defi calme et reflechi. Disponible dans les 11 langues que nous publions, cette serie initie au plaisir de la logique.",
-    "find-and-count": "Parcourez ici les fiches de trouve et compte, ou les enfants trouvent des objets dans une scene et comptent combien il y en a. En explorant l'image, ils reperent chaque element demande puis denombrent le total. L'activite mele recherche visuelle et denombrement, avec un support visuel riche et amusant. Elle convient des la maternelle et accompagne les debuts du calcul. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour faire verbaliser les quantites. Disponible dans les 11 langues que nous publions, cette serie unit l'observation et le comptage.",
-    "prepositions": "Parcourez ici les fiches de prepositions, ou les enfants choisissent l'image qui montre une position : dans, sur, sous, a cote. En observant chaque scene, ils reperent ou se trouve l'objet et selectionnent la bonne reponse. L'activite developpe le vocabulaire spatial, l'observation et la comprehension, avec un support visuel clair, sans lecture necessaire. Elle convient des la maternelle. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour faire verbaliser les positions. Disponible dans les 11 langues que nous publions, cette serie pose les bases du langage spatial.",
-    "picture-sort": "Parcourez ici les fiches de trier les images, ou les enfants trient et classent les images en groupes ou en categories. En observant chaque element, ils decident a quel ensemble il appartient et l'y rangent. L'activite developpe le tri, le raisonnement et le vocabulaire des categories, avec un support visuel clair, sans lecture. Elle convient des la petite section de maternelle. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour faire justifier chaque choix. Disponible dans les 11 langues que nous publions, cette serie pose les bases de la classification.",
-    "big-small": "Parcourez ici les fiches de grand ou petit, ou les enfants trouvent le plus grand ou le plus petit et rangent par taille. En comparant les images, ils ordonnent les elements et nomment les differences de grandeur. L'activite developpe les premieres notions de mesure, la comparaison et le vocabulaire, avec un support visuel clair, sans lecture. Elle convient des la petite section de maternelle. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour faire verbaliser grand, petit et moyen. Disponible dans les 11 langues que nous publions, cette serie pose les bases des grandeurs.",
-    "more-less": "Parcourez ici les fiches de plus ou moins, ou les enfants comparent deux groupes d'images. En regardant chaque collection, ils determinent laquelle a plus, moins ou autant, sans aucune lecture requise. L'activite developpe le sens du nombre, la comparaison et l'observation, avec un support visuel clair et concret. Elle convient des la petite section de maternelle. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour faire verbaliser les comparaisons. Disponible dans les 11 langues que nous publions, cette serie pose les premieres bases des quantites.",
-    "math-puzzle": "Parcourez ici les fiches de puzzle mathematique, ou les enfants font glisser les pieces pour completer un puzzle de nombres. En reflechissant a l'emplacement de chaque piece, ils reconstituent l'ensemble et renforcent leur sens du nombre. L'activite developpe la logique, la planification et l'organisation, avec un support visuel engageant. Elle convient aux enfants qui aiment manipuler et resoudre. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs puzzles pour varier les defis en classe ou a la maison. Disponible dans les 11 langues que nous publions, cette serie unit le jeu et le calcul.",
-    "math-worksheet": "Parcourez ici les fiches de mathematiques, pour un entrainement general sur les nombres. Les enfants effectuent des operations, completent les parties manquantes et travaillent des sommes et des differences variees, au fil d'exercices progressifs. L'activite consolide le calcul, le sens du nombre et l'autonomie, avec un support visuel quand il aide. Elle convient du CP au CE1 selon les contenus choisis. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez plusieurs fiches pour varier l'entrainement en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette serie offre une revision complete des nombres.",
-    "missing-pieces": "Parcourez ici les fiches de pieces manquantes, ou les enfants font glisser la bonne piece decoupee dans chaque trou pour completer l'image. En observant la forme et le contenu de chaque emplacement, ils choisissent la piece qui convient parmi plusieurs propositions. L'activite developpe la discrimination visuelle, le raisonnement et l'attention aux details, avec un support visuel engageant. Elle convient des la maternelle. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs fiches pour varier les images a reconstituer. Disponible dans les 11 langues que nous publions, cette serie aiguise l'oeil des plus jeunes.",
-    "odd-one-out": "Parcourez ici les fiches de l'intrus, ou les enfants choisissent l'image qui n'appartient pas au groupe et expliquent pourquoi. En observant chaque ensemble, ils cherchent ce qui distingue un element des autres et justifient leur choix. L'activite developpe le tri, le raisonnement et le vocabulaire, avec un support visuel clair, sans lecture necessaire. Elle convient des la maternelle et fait verbaliser les enfants. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour encourager l'explication de chaque trouver l'intrus. Disponible dans les 11 langues que nous publions, cette serie exerce le raisonnement par categories.",
-    "shadow-match": "Parcourez ici les fiches d'apparier les ombres, ou les enfants relient chaque objet a son ombre. En comparant les contours et les formes, ils retrouvent la silhouette qui correspond a chaque image. L'activite developpe la discrimination visuelle, le sens de la forme et l'observation, avec un support visuel clair, sans lecture. Elle convient des la maternelle. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs fiches pour varier les objets et les themes. Disponible dans les 11 langues que nous publions, cette serie affine le regard des plus jeunes.",
-    "code-addition": "Parcourez ici les fiches d'addition codee, ou les enfants resolvent de petites sommes pour reveler un mot. Chaque resultat correspond a une lettre : en calculant, les enfants decouvrent peu a peu le mot cache. L'activite mele calcul et dechiffrage de maniere ludique, avec un support visuel motivant. Elle convient aux jeunes calculateurs qui consolident leurs additions. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs fiches pour varier les sommes et les mots a trouver. Disponible dans les 11 langues que nous publions, cette serie unit les nombres et les lettres dans un meme jeu.",
-    "pattern-train": "Parcourez ici les fiches de train de modeles, ou les enfants continuent un algorithme d'images le long des wagons d'un train. En observant la suite qui se repete, ils devinent quel element vient ensuite et completent chaque wagon. L'activite developpe l'observation, la logique et l'anticipation, avec un support visuel ludique et colore. Elle convient aux jeunes enfants comme aux debuts d'elementaire. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs trains pour passer d'algorithmes simples a plus longs. Disponible dans les 11 langues que nous publions, cette serie exerce le sens des regularites en s'amusant.",
-    "picture-path": "Parcourez ici les fiches de parcours illustre, ou les enfants tracent un chemin dans une grille jusqu'au but. En choisissant la bonne direction case apres case, ils relient le depart a l'arrivee en evitant les obstacles. L'activite developpe le raisonnement spatial, le sens de la direction et la planification, avec un support visuel clair. Elle convient aux jeunes enfants comme aux premiers lecteurs. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs parcours pour augmenter peu a peu la difficulte. Disponible dans les 11 langues que nous publions, cette serie exerce le reperage dans l'espace.",
-    "treasure-hunt": "Parcourez ici les fiches de chasse au tresor, ou les enfants suivent des indices de direction sur une grille jusqu'au tresor. En lisant chaque consigne, ils avancent case apres case et tracent le bon chemin vers la recompense. L'activite developpe le raisonnement spatial, la lecture de directions et la planification, avec un support visuel motivant. Elle convient aux jeunes enfants comme aux premiers lecteurs. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs chasses pour augmenter peu a peu la difficulte. Disponible dans les 11 langues que nous publions, cette serie transforme le reperage en aventure.",
-    "preschool": "Parcourez ici les fiches pour maternelle petite section, concues pour les enfants de 3 a 5 ans. Les enfants comptent de petites quantites, associent et trient des images, comparent grand et petit, trouvent l'intrus et tracent leurs premieres lettres. Tout passe par un support visuel clair, sans aucune lecture requise, pour des moments simples et joyeux. Chaque activite developpe la main, l'oeil et le langage en douceur. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en classe, en coins ou a la maison. Disponible dans les 11 langues que nous publions, cette selection accompagne les tout-petits a leur rythme.",
-    "kindergarten": "Parcourez ici les fiches pour maternelle grande section, pensees pour les enfants de 5 a 7 ans. Les enfants comptent de petites quantites, associent un nombre a une quantite, abordent leurs premieres additions et soustractions, trient et continuent des algorithmes, et travaillent la reconnaissance des lettres et des sons ainsi que leurs premiers mots. Chaque activite prepare en douceur l'entree au CP, avec un support visuel rassurant. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en classe, en ateliers ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette selection accompagne chaque enfant a son rythme.",
-    "grade-1": "Parcourez ici les fiches pour CP, le cours preparatoire, adaptees aux enfants de 6 a 8 ans. Les enfants travaillent les additions et soustractions jusqu'a 20, decouvrent les dizaines et les unites, s'entrainent au dechiffrage et aux premiers mots, et exercent leur logique. Les activites consolident les apprentissages de la maternelle tout en ouvrant sur la lecture et le calcul, avec un support visuel quand il aide. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez plusieurs fiches pour varier les exercices en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette selection grandit avec chaque enfant.",
-    "grade-2": "Parcourez ici les fiches pour CE1, le cours elementaire 1, adaptees aux enfants de 7 a 9 ans. Les enfants travaillent les additions et soustractions a deux chiffres, abordent le debut de la multiplication, manipulent les dizaines et les centaines, lisent des textes plus longs et explorent les mots avec des mots croises et des mots meles, sans oublier la logique. Les activites prolongent les bases du CP vers plus d'autonomie. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez-les pour les devoirs ou les ateliers en classe. Disponible dans les 11 langues que nous publions, cette selection suit chaque enfant qui progresse.",
+    "animals": "Parcourez ici les fiches sur le thème des animaux, un univers familier que les enfants adorent. Le même jeu d'images d'animaux revient au fil des activités : les enfants comptent, trient, associent, trouvent l'intrus et tracent leurs premières lettres autour de ces personnages attachants. Un seul thème, de nombreuses compétences travaillées, avec un support visuel rassurant qui motive les plus jeunes. Les activités conviennent de la maternelle au début de l'école élémentaire. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez plusieurs fiches pour un parcours complet sur les animaux. Disponible dans les 11 langues que nous publions, cette série réunit maths et lecture autour d'un thème que les enfants aiment.",
+    "addition": "Parcourez ici les fiches d'addition, où les enfants réunissent deux collections et additionnent. En comptant chaque groupe d'images puis le total, ils construisent peu à peu des écritures additives à un chiffre, puis à deux chiffres modestes. L'activité développe le sens du nombre et le calcul, avec un support visuel rassurant quand il aide. Elle convient dès la maternelle grande section et accompagne le CP. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez plusieurs fiches pour varier les sommes en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette série rend l'addition concrète.",
+    "subtraction": "Parcourez ici les fiches de soustraction, où les enfants enlèvent ce qui part et comptent ce qui reste. En barrant les images à retirer, ils visualisent l'opération et trouvent le résultat avec assurance. L'activité construit les premières écritures soustractives et le sens du nombre, avec un support visuel rassurant. Elle convient dès la maternelle grande section et accompagne le CP. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez plusieurs fiches pour varier les retraits en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette série rend la soustraction concrète.",
+    "alphabet-train": "Parcourez ici les fiches « Train de l'alphabet », où les enfants placent les lettres dans l'ordre de A à Z le long des wagons d'un train. En suivant la suite alphabétique, ils complètent chaque wagon avec la bonne lettre. L'activité développe la reconnaissance des lettres et le sens de l'ordre, avec un support visuel ludique et coloré. Elle convient dès la maternelle grande section et accompagne le CP. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs trains pour réviser l'alphabet en s'amusant. Disponible dans les 11 langues que nous publions, cette série ancre l'ordre des lettres.",
+    "wordsearch": "Parcourez ici les fiches de mots mêlés, où les enfants trouvent des mots cachés d'un thème dans une grille de lettres. En parcourant les lignes et les colonnes, ils repèrent chaque mot et l'entourent. L'activité développe la reconnaissance des lettres, la recherche visuelle et la concentration, avec un support visuel motivant. Elle convient aux jeunes lecteurs qui consolident le lien entre lettres et mots. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs grilles autour d'un même thème pour enrichir le vocabulaire. Disponible dans les 11 langues que nous publions, cette série rend la lecture des lettres ludique.",
+    "matching": "Parcourez ici les fiches d'appariement, où les enfants tracent une ligne pour relier chaque élément à sa paire. En observant les deux colonnes, ils repèrent les correspondances et les relient une à une. L'activité développe la correspondance terme à terme, l'observation et la concentration, avec un support visuel clair. Elle convient dès la maternelle et accompagne les premiers apprentissages. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs fiches pour varier les thèmes à relier. Disponible dans les 11 langues que nous publions, cette série exerce le sens des associations.",
+    "sudoku": "Parcourez ici les fiches de sudoku illustré, où les enfants placent des images dans une grille 4x4. La règle est simple : chaque ligne, chaque colonne et chaque bloc doit contenir chaque image une seule fois, sans aucun nombre ni lecture. L'activité développe la logique, le raisonnement et la déduction, avec un support visuel accessible aux plus jeunes. Elle convient dès la maternelle et ravit aussi les élèves du début de l'école élémentaire. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour un défi calme et réfléchi. Disponible dans les 11 langues que nous publions, cette série initie au plaisir de la logique.",
+    "find-and-count": "Parcourez ici les fiches « Trouve et compte », où les enfants trouvent des objets dans une scène et comptent combien il y en a. En explorant l'image, ils repèrent chaque élément demandé puis dénombrent le total. L'activité mêle recherche visuelle et dénombrement, avec un support visuel riche et amusant. Elle convient dès la maternelle et accompagne les débuts du calcul. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour faire verbaliser les quantités. Disponible dans les 11 langues que nous publions, cette série unit l'observation et le comptage.",
+    "prepositions": "Parcourez ici les fiches de prépositions, où les enfants choisissent l'image qui montre une position : dans, sur, sous, à côté. En observant chaque scène, ils repèrent où se trouve l'objet et sélectionnent la bonne réponse. L'activité développe le vocabulaire spatial, l'observation et la compréhension, avec un support visuel clair, sans lecture nécessaire. Elle convient dès la maternelle. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour faire verbaliser les positions. Disponible dans les 11 langues que nous publions, cette série pose les bases du langage spatial.",
+    "picture-sort": "Parcourez ici les fiches « Trier les images », où les enfants trient et classent les images en groupes ou en catégories. En observant chaque élément, ils décident à quel ensemble il appartient et l'y rangent. L'activité développe le tri, le raisonnement et le vocabulaire des catégories, avec un support visuel clair, sans lecture. Elle convient dès la petite section de maternelle. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour faire justifier chaque choix. Disponible dans les 11 langues que nous publions, cette série pose les bases de la classification.",
+    "big-small": "Parcourez ici les fiches « Grand ou petit », où les enfants trouvent le plus grand ou le plus petit et rangent par taille. En comparant les images, ils ordonnent les éléments et nomment les différences de grandeur. L'activité développe les premières notions de mesure, la comparaison et le vocabulaire, avec un support visuel clair, sans lecture. Elle convient dès la petite section de maternelle. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour faire verbaliser grand, petit et moyen. Disponible dans les 11 langues que nous publions, cette série pose les bases des grandeurs.",
+    "more-less": "Parcourez ici les fiches « Plus ou moins », où les enfants comparent deux groupes d'images. En regardant chaque collection, ils déterminent laquelle a plus, moins ou autant, sans aucune lecture requise. L'activité développe le sens du nombre, la comparaison et l'observation, avec un support visuel clair et concret. Elle convient dès la petite section de maternelle. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour faire verbaliser les comparaisons. Disponible dans les 11 langues que nous publions, cette série pose les premières bases des quantités.",
+    "math-puzzle": "Parcourez ici les fiches de puzzle mathématique, où les enfants font glisser les pièces pour compléter un puzzle de nombres. En réfléchissant à l'emplacement de chaque pièce, ils reconstituent l'ensemble et renforcent leur sens du nombre. L'activité développe la logique, la planification et l'organisation, avec un support visuel engageant. Elle convient aux enfants qui aiment manipuler et résoudre. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs puzzles pour varier les défis en classe ou à la maison. Disponible dans les 11 langues que nous publions, cette série unit le jeu et le calcul.",
+    "math-worksheet": "Parcourez ici les fiches de mathématiques, pour un entraînement général sur les nombres. Les enfants effectuent des opérations, complètent les parties manquantes et travaillent des sommes et des différences variées, au fil d'exercices progressifs. L'activité consolide le calcul, le sens du nombre et l'autonomie, avec un support visuel quand il aide. Elle convient du CP au CE1 selon les contenus choisis. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez plusieurs fiches pour varier l'entraînement en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette série offre une révision complète des nombres.",
+    "missing-pieces": "Parcourez ici les fiches de pièces manquantes, où les enfants font glisser la bonne pièce découpée dans chaque trou pour compléter l'image. En observant la forme et le contenu de chaque emplacement, ils choisissent la pièce qui convient parmi plusieurs propositions. L'activité développe la discrimination visuelle, le raisonnement et l'attention aux détails, avec un support visuel engageant. Elle convient dès la maternelle. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs fiches pour varier les images à reconstituer. Disponible dans les 11 langues que nous publions, cette série aiguise l'œil des plus jeunes.",
+    "odd-one-out": "Parcourez ici les fiches « L'intrus », où les enfants choisissent l'image qui n'appartient pas au groupe et expliquent pourquoi. En observant chaque ensemble, ils cherchent ce qui distingue un élément des autres et justifient leur choix. L'activité développe le tri, le raisonnement et le vocabulaire, avec un support visuel clair, sans lecture nécessaire. Elle convient dès la maternelle et fait verbaliser les enfants. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour encourager l'explication de chaque choix. Disponible dans les 11 langues que nous publions, cette série exerce le raisonnement par catégories.",
+    "shadow-match": "Parcourez ici les fiches « Apparier les ombres », où les enfants relient chaque objet à son ombre. En comparant les contours et les formes, ils retrouvent la silhouette qui correspond à chaque image. L'activité développe la discrimination visuelle, le sens de la forme et l'observation, avec un support visuel clair, sans lecture. Elle convient dès la maternelle. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs fiches pour varier les objets et les thèmes. Disponible dans les 11 langues que nous publions, cette série affine le regard des plus jeunes.",
+    "code-addition": "Parcourez ici les fiches d'addition codée, où les enfants résolvent de petites sommes pour révéler un mot. Chaque résultat correspond à une lettre : en calculant, les enfants découvrent peu à peu le mot caché. L'activité mêle calcul et déchiffrage de manière ludique, avec un support visuel motivant. Elle convient aux jeunes calculateurs qui consolident leurs additions. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs fiches pour varier les sommes et les mots à trouver. Disponible dans les 11 langues que nous publions, cette série unit les nombres et les lettres dans un même jeu.",
+    "pattern-train": "Parcourez ici les fiches « Train de modèles », où les enfants continuent un algorithme d'images le long des wagons d'un train. En observant la suite qui se répète, ils devinent quel élément vient ensuite et complètent chaque wagon. L'activité développe l'observation, la logique et l'anticipation, avec un support visuel ludique et coloré. Elle convient aux jeunes enfants comme au début de l'école élémentaire. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs trains pour passer d'algorithmes simples à plus longs. Disponible dans les 11 langues que nous publions, cette série exerce le sens des régularités en s'amusant.",
+    "picture-path": "Parcourez ici les fiches de parcours illustré, où les enfants tracent un chemin dans une grille jusqu'au but. En choisissant la bonne direction case après case, ils relient le départ à l'arrivée en évitant les obstacles. L'activité développe le raisonnement spatial, le sens de la direction et la planification, avec un support visuel clair. Elle convient aux jeunes enfants comme aux premiers lecteurs. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs parcours pour augmenter peu à peu la difficulté. Disponible dans les 11 langues que nous publions, cette série exerce le repérage dans l'espace.",
+    "treasure-hunt": "Parcourez ici les fiches de chasse au trésor, où les enfants suivent des indices de direction sur une grille jusqu'au trésor. En lisant chaque consigne, ils avancent case après case et tracent le bon chemin vers la récompense. L'activité développe le raisonnement spatial, la lecture de directions et la planification, avec un support visuel motivant. Elle convient aux jeunes enfants comme aux premiers lecteurs. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs chasses pour augmenter peu à peu la difficulté. Disponible dans les 11 langues que nous publions, cette série transforme le repérage en aventure.",
+    "preschool": "Parcourez ici les fiches pour maternelle petite section, conçues pour les enfants de 3 à 5 ans. Les enfants comptent de petites quantités, associent et trient des images, comparent grand et petit, trouvent l'intrus et tracent leurs premières lettres. Tout passe par un support visuel clair, sans aucune lecture requise, pour des moments simples et joyeux. Chaque activité développe la main, l'œil et le langage en douceur. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en classe, en coins ou à la maison. Disponible dans les 11 langues que nous publions, cette sélection accompagne les tout-petits à leur rythme.",
+    "kindergarten": "Parcourez ici les fiches pour maternelle grande section, pensées pour les enfants de 5 à 7 ans. Les enfants comptent de petites quantités, associent un nombre à une quantité, abordent leurs premières additions et soustractions, trient et continuent des algorithmes, et travaillent la reconnaissance des lettres et des sons ainsi que leurs premiers mots. Chaque activité prépare en douceur l'entrée au CP, avec un support visuel rassurant. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en classe, en ateliers ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette sélection accompagne chaque enfant à son rythme.",
+    "grade-1": "Parcourez ici les fiches pour CP, le cours préparatoire, adaptées aux enfants de 6 à 8 ans. Les enfants travaillent les additions et soustractions jusqu'à 20, découvrent les dizaines et les unités, s'entraînent au déchiffrage et aux premiers mots, et exercent leur logique. Les activités consolident les apprentissages de la maternelle tout en ouvrant sur la lecture et le calcul, avec un support visuel quand il aide. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez plusieurs fiches pour varier les exercices en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette sélection grandit avec chaque enfant.",
+    "grade-2": "Parcourez ici les fiches pour CE1, le cours élémentaire 1, adaptées aux enfants de 7 à 9 ans. Les enfants travaillent les additions et soustractions à deux chiffres, abordent le début de la multiplication, manipulent les dizaines et les centaines, lisent des textes plus longs et explorent les mots avec des mots croisés et des mots mêlés, sans oublier la logique. Les activités prolongent les bases du CP vers plus d'autonomie. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez-les pour les devoirs ou les ateliers en classe. Disponible dans les 11 langues que nous publions, cette sélection suit chaque enfant qui progresse.",
     "addition__animals": "Les fiches d'addition sur le thème des animaux associent l'opération que les enfants travaillent à un vocabulaire qu'ils connaissent déjà bien. Le format réduit la charge cognitive sur l'image et la maintient sur l'arithmétique — utile pour les enfants qui construisent encore leur base de faits d'addition.",
     "animals__subtraction": "Les fiches de soustraction sur le thème des animaux montrent le retrait avec des créatures que les enfants reconnaissent immédiatement, ce qui rend l'opération plus facile à lire. Les images maintiennent l'attention sur la soustraction elle-même.",
     "alphabet-train__animals": "Les fiches du train de l'alphabet sur le thème des animaux utilisent les noms d'animaux comme ancrages alphabétiques — chaque wagon représente un animal dont le nom commence par une lettre différente. L'appariement renforce la correspondance lettre-son tandis que les enfants pratiquent la séquence alphabétique.",
     "animals__wordsearch": "Les mots mêlés sur le thème des animaux donnent aux enfants une grille de lettres où les cibles sont des noms de créatures familières. Utile à la fois pour le renforcement du vocabulaire et pour la pratique de la lecture en attention soutenue.",
     "animals__matching": "Les fiches d'association sur le thème des animaux associent chaque créature à ce qu'elle mange, à son habitat ou à sa lettre initiale. Les images maintiennent la charge cognitive sur la relation.",
-    "animals__sudoku": "Le sudoku illustré sur le thème des animaux place quatre créatures familières sur une grille 4×4 et demande aux enfants d'en déduire les positions manquantes. Les images sont plus faciles à mémoriser que les chiffres, ce qui rend le sudoku accessible au niveau K-3.",
+    "animals__sudoku": "Le sudoku illustré sur le thème des animaux place quatre créatures familières sur une grille 4×4 et demande aux enfants d'en déduire les positions manquantes. Les images sont plus faciles à mémoriser que les chiffres, ce qui rend le sudoku accessible dès la maternelle.",
     "animals__find-and-count": "Les fiches cherche-et-compte sur le thème des animaux placent les enfants dans une scène chargée de ferme ou de zoo et leur demandent de compter des créatures précises. L'activité exerce le balayage visuel, la correspondance terme à terme et l'écriture des chiffres dans un contexte que les enfants apprécient déjà.",
     "animals__prepositions": "Les fiches de prépositions sur le thème des animaux montrent des créatures dans des relations spatiales — le chat sous la table, l'oiseau sur la branche, le chien à côté de la niche. Le contexte familier rend le vocabulaire spatial plus facile à intérioriser.",
     "animals__picture-sort": "Les fiches de tri d'images sur le thème des animaux demandent aux enfants de regrouper les créatures selon leur alimentation, leur habitat ou leur apparence. Le tri est l'un des mouvements de classification fondamentaux, et les animaux en sont un domaine accessible.",
@@ -2184,25 +2184,25 @@
     "kindergarten__pattern-train": "Les fiches du train de motifs de grande section pratiquent la reconnaissance de motifs — alterné, répété, croissant — dans un format de train visuellement facile à lire. La reconnaissance de motifs est fondatrice en mathématiques et en lecture.",
     "kindergarten__picture-path": "Les fiches de chemin imagé de grande section pratiquent la recherche d'itinéraire à travers une grille, ce qui exerce le raisonnement spatial et la patience. Les enfants à ce niveau de développement sont prêts à considérer les itinéraires avant de poser le crayon sur le papier.",
     "grade-1__treasure-hunt": "Les chasses au trésor de CP donnent aux enfants une séquence d'indications directionnelles en plusieurs étapes à suivre sur une grille. L'activité construit le raisonnement spatial, la mémoire de travail et la fluidité du vocabulaire directionnel à un niveau que les enfants de CP peuvent soutenir.",
-    "cryptogram": "Parcourez ici les fiches de cryptogramme, ou les enfants dechiffrent un code d'images et de symboles pour ecrire un mot. Chaque symbole correspond a une lettre : en suivant la legende, les enfants reconstituent le mot cache, lettre apres lettre. C'est une facon ludique de travailler la reconnaissance des lettres, le dechiffrage et l'attention, tout en gardant un support visuel motivant. L'activite convient aux jeunes lecteurs qui consolident le lien entre lettres et sons. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs cryptogrammes pour varier les mots a decouvrir. Disponible dans les 11 langues que nous publions, cette serie ravit les curieux du code.",
-    "chart-count": "Parcourez ici les fiches de comptage graphique, ou les enfants comptent des objets puis remplissent la colonne d'un graphique en barres. En denombrant chaque categorie d'images, ils reportent le bon nombre de cases et comparent les quantites d'un coup d'oeil. L'activite relie le denombrement aux premieres donnees, avec un support visuel clair et concret. Elle convient aux enfants qui consolident le comptage et decouvrent la lecture de graphiques. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers pour des echanges sur le plus et le moins. Disponible dans les 11 langues que nous publions, cette serie rend les chiffres visuels.",
-    "pattern-worksheet": "Parcourez ici les fiches de modeles, ou les enfants lisent un algorithme qui se repete puis le continuent. En observant une suite simple, de type AB ou ABC, ils reperent la regle et completent la partie manquante. L'activite developpe l'observation, la logique et l'anticipation, avec un support visuel attrayant. Elle convient aux jeunes enfants comme aux debuts d'elementaire qui consolident le raisonnement. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs fiches pour passer d'algorithmes simples a plus complexes. Disponible dans les 11 langues que nous publions, cette serie exerce le sens des regularites pas a pas.",
-    "bingo": "Parcourez ici les fiches de loto, ou les enfants marquent sur leur carte l'image, la lettre ou le nombre annonce. A chaque tirage, ils ecoutent, cherchent la case correspondante et la couvrent, jusqu'a remplir une ligne. L'activite mele ecoute attentive et revision, et fonctionne tres bien en classe entiere, avec un support visuel clair. Elle convient a tous les debuts d'apprentissage des lettres et des nombres. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les pour animer un moment collectif joyeux et motivant. Disponible dans les 11 langues que nous publions, cette serie reunit tout le groupe autour du jeu.",
-    "grid-match": "Parcourez ici les fiches d'appariement en grille, ou les enfants font glisser les jetons jusqu'a leur place dans une grille. En reperant ou chaque element doit aller, ils relient les paires et completent le quadrillage. L'activite developpe la memoire visuelle, le reperage spatial et la concentration, avec un support visuel engageant. Elle convient aux enfants qui aiment manipuler et organiser. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs grilles pour varier les themes et les niveaux de difficulte. Disponible dans les 11 langues que nous publions, cette serie exerce le sens de l'ordre et de l'association.",
-    "word-guess": "Parcourez ici les fiches de devine le mot, ou les enfants completent les lettres manquantes pour ecrire le mot d'une image. En observant le dessin, ils retrouvent les sons et placent les bonnes lettres, une a une. L'activite travaille la reconnaissance des lettres, le dechiffrage et l'ecriture emergente, avec un support visuel rassurant. Elle convient aux jeunes lecteurs qui consolident le lien entre lettres et sons. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs mots pour enrichir le vocabulaire. Disponible dans les 11 langues que nous publions, cette serie accompagne les premiers pas vers l'ecriture.",
-    "word-scramble": "Parcourez ici les fiches de lettres melangees, ou les enfants remettent dans l'ordre les lettres d'un mot illustre. En s'appuyant sur l'image, ils reconstituent le mot en plaçant chaque lettre a sa place. L'activite developpe l'orthographe emergente, le dechiffrage et l'attention aux sons, avec un support visuel motivant. Elle convient aux jeunes lecteurs qui s'entrainent a ecrire des mots simples. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Associez plusieurs mots autour d'un meme theme pour varier l'entrainement. Disponible dans les 11 langues que nous publions, cette serie rend l'orthographe ludique.",
-    "crossword": "Parcourez ici les fiches de mots croises, ou les enfants ecrivent les lettres dans une grille qui se croise a partir d'indices illustres. Chaque image guide vers un mot a placer horizontalement ou verticalement, en partageant des lettres communes. L'activite travaille l'orthographe, le vocabulaire et le raisonnement, avec un support visuel clair. Elle convient aux jeunes lecteurs qui consolident la lecture et l'ecriture des mots. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Combinez plusieurs grilles pour enrichir le lexique en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette serie exerce l'esprit des mots croises.",
-    "find-objects": "Parcourez ici les fiches de trouve les objets, ou les enfants cherchent des objets caches dans une scene et les marquent. En explorant l'image du regard, ils reperent chaque element de la liste et le pointent. L'activite developpe la discrimination visuelle, l'attention et la patience, avec un support visuel riche et amusant. Elle convient aux jeunes enfants comme aux premiers lecteurs. Chaque fiche est gratuite a imprimer en PDF, avec une version interactive a jouer en ligne et un corrige. Utilisez-les en ateliers calmes ou en autonomie. Disponible dans les 11 langues que nous publions, cette serie transforme l'observation en jeu.",
+    "cryptogram": "Parcourez ici les fiches de cryptogramme, où les enfants déchiffrent un code d'images et de symboles pour écrire un mot. Chaque symbole correspond à une lettre : en suivant la légende, les enfants reconstituent le mot caché, lettre après lettre. C'est une façon ludique de travailler la reconnaissance des lettres, le déchiffrage et l'attention, tout en gardant un support visuel motivant. L'activité convient aux jeunes lecteurs qui consolident le lien entre lettres et sons. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs cryptogrammes pour varier les mots à découvrir. Disponible dans les 11 langues que nous publions, cette série ravit les curieux du code.",
+    "chart-count": "Parcourez ici les fiches de comptage graphique, où les enfants comptent des objets puis remplissent la colonne d'un graphique en barres. En dénombrant chaque catégorie d'images, ils reportent le bon nombre de cases et comparent les quantités d'un coup d'œil. L'activité relie le dénombrement aux premières données, avec un support visuel clair et concret. Elle convient aux enfants qui consolident le comptage et découvrent la lecture de graphiques. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers pour des échanges sur le plus et le moins. Disponible dans les 11 langues que nous publions, cette série rend les chiffres visuels.",
+    "pattern-worksheet": "Parcourez ici les fiches de modèles, où les enfants lisent un algorithme qui se répète puis le continuent. En observant une suite simple, de type AB ou ABC, ils repèrent la règle et complètent la partie manquante. L'activité développe l'observation, la logique et l'anticipation, avec un support visuel attrayant. Elle convient aux jeunes enfants comme aux élèves du début de l'école élémentaire, qui consolident le raisonnement. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs fiches pour passer d'algorithmes simples à plus complexes. Disponible dans les 11 langues que nous publions, cette série exerce le sens des régularités pas à pas.",
+    "bingo": "Parcourez ici les fiches de loto, où les enfants marquent sur leur carte l'image, la lettre ou le nombre annoncé. À chaque tirage, ils écoutent, cherchent la case correspondante et la couvrent, jusqu'à remplir une ligne. L'activité mêle écoute attentive et révision, et fonctionne très bien en classe entière, avec un support visuel clair. Elle convient à tous les débuts d'apprentissage des lettres et des nombres. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les pour animer un moment collectif joyeux et motivant. Disponible dans les 11 langues que nous publions, cette série réunit tout le groupe autour du jeu.",
+    "grid-match": "Parcourez ici les fiches d'appariement en grille, où les enfants font glisser les jetons jusqu'à leur place dans une grille. En repérant où chaque élément doit aller, ils relient les paires et complètent le quadrillage. L'activité développe la mémoire visuelle, le repérage spatial et la concentration, avec un support visuel engageant. Elle convient aux enfants qui aiment manipuler et organiser. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs grilles pour varier les thèmes et les niveaux de difficulté. Disponible dans les 11 langues que nous publions, cette série exerce le sens de l'ordre et de l'association.",
+    "word-guess": "Parcourez ici les fiches « Devine le mot », où les enfants complètent les lettres manquantes pour écrire le mot d'une image. En observant le dessin, ils retrouvent les sons et placent les bonnes lettres, une à une. L'activité travaille la reconnaissance des lettres, le déchiffrage et l'écriture émergente, avec un support visuel rassurant. Elle convient aux jeunes lecteurs qui consolident le lien entre lettres et sons. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Associez plusieurs mots pour enrichir le vocabulaire. Disponible dans les 11 langues que nous publions, cette série accompagne les premiers pas vers l'écriture.",
+    "word-scramble": "Parcourez ici les fiches de lettres mélangées, où les enfants remettent dans l'ordre les lettres d'un mot illustré. En s'appuyant sur l'image, ils reconstituent le mot en plaçant chaque lettre à sa place. L'activité développe l'orthographe émergente, le déchiffrage et l'attention aux sons, avec un support visuel motivant. Elle convient aux jeunes lecteurs qui s'entraînent à écrire des mots simples. Chaque fiche s'imprime en PDF, avec une version interactive à faire en ligne et un corrigé ; un compte gratuit suffit pour commencer. Associez plusieurs mots autour d'un même thème pour varier l'entraînement. Disponible dans les 11 langues que nous publions, cette série rend l'orthographe ludique.",
+    "crossword": "Parcourez ici les fiches de mots croisés, où les enfants écrivent les lettres dans une grille qui se croise à partir d'indices illustrés. Chaque image guide vers un mot à placer horizontalement ou verticalement, en partageant des lettres communes. L'activité travaille l'orthographe, le vocabulaire et le raisonnement, avec un support visuel clair. Elle convient aux jeunes lecteurs qui consolident la lecture et l'écriture des mots. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Combinez plusieurs grilles pour enrichir le lexique en classe ou pour les devoirs. Disponible dans les 11 langues que nous publions, cette série exerce l'esprit des mots croisés.",
+    "find-objects": "Parcourez ici les fiches « Trouve les objets », où les enfants cherchent des objets cachés dans une scène et les marquent. En explorant l'image du regard, ils repèrent chaque élément de la liste et le pointent. L'activité développe la discrimination visuelle, l'attention et la patience, avec un support visuel riche et amusant. Elle convient aux jeunes enfants comme aux premiers lecteurs. Chaque fiche s'imprime en PDF avec son corrigé et existe aussi en version interactive ; un compte gratuit suffit pour commencer. Utilisez-les en ateliers calmes ou en autonomie. Disponible dans les 11 langues que nous publions, cette série transforme l'observation en jeu.",
     "christmas": "Retrouvez ici toutes nos fiches de Noël à imprimer pour la maternelle et le CP : environ 55 activités gratuites autour du sapin, des cadeaux, des étoiles et des bonshommes de neige. Au programme : comptage et petites additions, tri et classement, algorithmes et suites logiques, jeux d'association, sans oublier la reconnaissance des lettres et les premiers mots à recomposer. Chaque fiche se télécharge en PDF avec son corrigé — pratique pour préparer les ateliers de décembre ou la dernière semaine avant les vacances — ou se joue directement en ligne. Les exercices existent en 11 langues, ce qui permet aussi de découvrir le vocabulaire de Noël dans une autre langue. En classe comme à la maison, il y a de quoi occuper joliment tout le mois de décembre.",
     "easter": "Œufs décorés, lapins, poussins et paniers garnis : nos fiches de Pâques réunissent une cinquantaine d'activités gratuites pour la maternelle et le CP. Les enfants comptent les œufs, résolvent de petites additions, trient et classent les images, poursuivent des algorithmes, associent les paires et travaillent les lettres à travers un vocabulaire tout en couleurs. Chaque fiche est disponible en PDF à imprimer, corrigé inclus, et peut aussi se faire en ligne, sans téléchargement. C'est une manière toute simple de prolonger la chasse aux œufs en classe ou à la maison, pendant la période de Pâques comme au retour des vacances. Et comme les exercices existent en 11 langues, on peut même retrouver le lapin et ses œufs en anglais, en espagnol ou en allemand.",
-    "winter": "Bonnets, moufles, luges et flocons de neige : cette page rassemble environ 55 fiches d'hiver gratuites pour la maternelle et le CP. Les images de la saison froide servent de support à toutes les activités classiques du niveau : comptage et additions simples, tri et classement, algorithmes à poursuivre, jeux d'association, reconnaissance des lettres et premiers mots de l'hiver. Chaque fiche se télécharge gratuitement en PDF avec son corrigé — idéal pour nourrir le plan de travail de janvier ou les ateliers autonomes — et se joue aussi directement en ligne. Les exercices sont proposés en 11 langues, de quoi enrichir le vocabulaire de l'hiver au-delà du français. Un thème qui accompagne naturellement la classe de la première neige jusqu'aux vacances de février.",
+    "winter": "Bonnets, moufles, luges et flocons de neige : cette page rassemble environ 55 fiches d'hiver gratuites pour la maternelle et le CP. Les images de la saison froide servent de support à toutes les activités classiques du niveau : comptage et additions simples, tri et classement, algorithmes à poursuivre, jeux d'association, reconnaissance des lettres et premiers mots de l'hiver. Chaque fiche se télécharge en PDF avec son corrigé — idéal pour nourrir le plan de travail de janvier ou les ateliers autonomes — et se joue aussi directement en ligne. Les exercices sont proposés en 11 langues, de quoi enrichir le vocabulaire de l'hiver au-delà du français. Un thème qui accompagne naturellement la classe de la première neige jusqu'aux vacances de février.",
     "spring": "Fleurs, papillons, bourgeons et petites pluies : voici nos fiches de printemps à imprimer pour la maternelle et le CP — environ 55 activités gratuites pour accompagner le retour des beaux jours. Les enfants comptent les fleurs, résolvent de petites additions, trient et classent les images du jardin, complètent des algorithmes, associent les paires et découvrent les lettres avec le vocabulaire de la saison. Chaque fiche existe en PDF à imprimer avec corrigé, ou en version à jouer directement en ligne. C'est le complément parfait d'un projet jardinage ou d'une sortie nature : on observe dehors, on s'exerce en classe. Les exercices sont disponibles en 11 langues, pour faire fleurir aussi le vocabulaire dans d'autres langues.",
     "summer": "Soleil, plage, glaces et maillots de bain : nos fiches d'été réunissent environ 55 activités gratuites pour la maternelle et le CP. On y retrouve tous les grands classiques du niveau, habillés aux couleurs des vacances : comptage et additions simples, tri et classement, algorithmes, jeux d'association, reconnaissance des lettres et premiers mots de l'été. Chaque fiche se télécharge en PDF avec son corrigé — parfait pour composer un petit cahier de vacances maison — ou se joue directement en ligne, même sur tablette. En fin d'année scolaire comme pendant les grandes vacances, ces activités permettent de garder le rythme en douceur, sans jamais transformer l'été en devoirs. Les exercices existent en 11 langues, pour réviser ou découvrir en s'amusant.",
-    "christmas__kindergarten": "Pour la grande section, nous avons réuni une quarantaine de fiches de Noël adaptées aux enfants de 5 à 7 ans. À cet âge, on compte les cadeaux jusqu'à dix et au-delà, on aborde les toutes premières additions, on poursuit des algorithmes de boules et d'étoiles et on commence à reconnaître les lettres dans les mots de Noël. Chaque fiche s'imprime gratuitement en PDF avec son corrigé, ou se joue en ligne — de quoi préparer sereinement le passage au CP, même en décembre.",
-    "easter__kindergarten": "Cette sélection regroupe une quarantaine de fiches de Pâques pensées pour la grande section (5-7 ans). Les enfants dénombrent les œufs de la chasse, découvrent les premières additions, trient les images, complètent des suites logiques de lapins et de poussins et s'entraînent à reconnaître les lettres dans le vocabulaire de Pâques. Tout est gratuit : chaque fiche existe en PDF à imprimer avec corrigé, et en version à jouer directement en ligne. Un joli moyen de consolider les acquis avant l'entrée au CP.",
-    "kindergarten__winter": "Voici une quarantaine de fiches d'hiver choisies pour la grande section, autour de 5 à 7 ans. Bonnets, flocons et bonshommes de neige servent de support pour compter, calculer ses premières additions, poursuivre des algorithmes, associer les paires et repérer les lettres dans les mots de l'hiver. Chaque fiche s'imprime gratuitement en PDF, corrigé compris, ou se fait en ligne. De quoi nourrir le plan de travail de janvier et février avec des exercices au bon niveau d'exigence.",
-    "kindergarten__spring": "Pour la grande section (5-7 ans), cette page propose une quarantaine de fiches de printemps : compter les fleurs et les papillons, résoudre de petites additions, trier les images du jardin, compléter des algorithmes et reconnaître les lettres dans le vocabulaire de la saison. Chaque fiche est gratuite, à imprimer en PDF avec son corrigé ou à jouer directement en ligne. Idéal en accompagnement d'un projet jardinage ou pour consolider les apprentissages du dernier trimestre avant le CP.",
-    "kindergarten__summer": "Une quarantaine de fiches d'été attendent ici les enfants de grande section, entre 5 et 7 ans. Sous le soleil, à la plage ou autour d'une glace, on compte, on calcule ses premières additions, on poursuit des algorithmes, on associe les paires et on repère les lettres dans les mots des vacances. Chaque fiche s'imprime gratuitement en PDF avec corrigé, ou se joue en ligne — parfait pour un cahier de vacances maison qui prépare l'entrée au CP tout en douceur."
+    "christmas__kindergarten": "Pour la grande section, nous avons réuni une quarantaine de fiches de Noël adaptées aux enfants de 5 à 7 ans. À cet âge, on compte les cadeaux jusqu'à dix et au-delà, on aborde les toutes premières additions, on poursuit des algorithmes de boules et d'étoiles et on commence à reconnaître les lettres dans les mots de Noël. Chaque fiche s'imprime en PDF avec son corrigé, ou se joue en ligne — de quoi préparer sereinement le passage au CP, même en décembre.",
+    "easter__kindergarten": "Cette sélection regroupe une quarantaine de fiches de Pâques pensées pour la grande section (5-7 ans). Les enfants dénombrent les œufs de la chasse, découvrent les premières additions, trient les images, complètent des suites logiques de lapins et de poussins et s'entraînent à reconnaître les lettres dans le vocabulaire de Pâques. Chaque fiche existe en PDF à imprimer avec corrigé, et en version à jouer directement en ligne ; un compte gratuit suffit pour commencer. Un joli moyen de consolider les acquis avant l'entrée au CP.",
+    "kindergarten__winter": "Voici une quarantaine de fiches d'hiver choisies pour la grande section, autour de 5 à 7 ans. Bonnets, flocons et bonshommes de neige servent de support pour compter, calculer ses premières additions, poursuivre des algorithmes, associer les paires et repérer les lettres dans les mots de l'hiver. Chaque fiche s'imprime en PDF, corrigé compris, ou se fait en ligne. De quoi nourrir le plan de travail de janvier et février avec des exercices au bon niveau d'exigence.",
+    "kindergarten__spring": "Pour la grande section (5-7 ans), cette page propose une quarantaine de fiches de printemps : compter les fleurs et les papillons, résoudre de petites additions, trier les images du jardin, compléter des algorithmes et reconnaître les lettres dans le vocabulaire de la saison. Chaque fiche s'imprime en PDF avec son corrigé ou se joue directement en ligne. Idéal en accompagnement d'un projet jardinage ou pour consolider les apprentissages du dernier trimestre avant le CP.",
+    "kindergarten__summer": "Une quarantaine de fiches d'été attendent ici les enfants de grande section, entre 5 et 7 ans. Sous le soleil, à la plage ou autour d'une glace, on compte, on calcule ses premières additions, on poursuit des algorithmes, on associe les paires et on repère les lettres dans les mots des vacances. Chaque fiche s'imprime en PDF avec corrigé, ou se joue en ligne — parfait pour un cahier de vacances maison qui prépare l'entrée au CP tout en douceur."
   },
   "bulk": {
     "toggleSelect": "Sélectionner",
@@ -2440,7 +2440,7 @@
     "hero": {
       "eyebrow": "Maternelle au CE2 · Conforme aux programmes · Onze langues",
       "h1": "Fiches gratuites à imprimer et activités interactives, de la maternelle au CE2, en 11 langues",
-      "keywordHeading": "Fiches K-3 gratuites en 11 langues",
+      "keywordHeading": "Fiches gratuites, maternelle à CE2, en 11 langues",
       "h1Line1Before": "Ça se joue comme un ",
       "h1Line1Squiggle": "jeu",
       "h1Line1After": ".",
@@ -2637,7 +2637,7 @@
     },
     "metaDescription": {
       "hundreds": "Des milliers de fiches sur des thèmes, niveaux d'âge et onze langues — HTML interactif et PDF imprimables, classés par type d'exercice.",
-      "safer": "Parcours les fiches d'exercices par type — HTML interactif et PDF imprimables couvrant math, lecture, casse-tête K-3 et plus."
+      "safer": "Parcours les fiches d'exercices par type — HTML interactif et PDF imprimables couvrant math, lecture, casse-tête de la maternelle au CE2 et plus."
     },
     "h1": {
       "hundreds": "Des milliers de fiches à imprimer ou à jouer en ligne",
@@ -2681,7 +2681,7 @@
   "standardsPage": {
     "meta": {
       "title": "Activités et fiches gratuites {code} en 11 langues",
-      "description": "Activités K-3 interactives et fiches imprimables gratuites alignées au Programmes officiels {code} ({strand}). Disponibles en 11 langues."
+      "description": "Activités interactives de la maternelle au CE2 et fiches imprimables gratuites alignées au Programmes officiels {code} ({strand}). Disponibles en 11 langues."
     },
     "pageTitle": "{code} — Activités et fiches gratuites",
     "intro": "Activités et fiches gratuites pour {grade} ({code}), conformes aux programmes officiels, domaine {strand}. Exercices interactifs à faire dans le navigateur et fiches imprimables, disponibles dans les 11 langues prises en charge.",
@@ -2697,7 +2697,7 @@
   "aboutPage": {
     "meta": {
       "title": "À propos",
-      "description": "À propos de LessonCraftStudio — fiches K-3 gratuites et activités interactives en 11 langues, pour les classes bilingues, plurilingues et internationales."
+      "description": "À propos de LessonCraftStudio — fiches gratuites et activités interactives de la maternelle au CE2 en 11 langues, pour les classes bilingues, plurilingues et internationales."
     },
     "pageTitle": "À propos de LessonCraftStudio",
     "intro": "LessonCraftStudio publie gratuitement des fiches et des activités interactives, de la maternelle au CE2, en 11 langues. La consultation est ouverte à tous ; un compte gratuit ajoute les activités, les outils et les téléchargements.",
@@ -2715,7 +2715,7 @@
     "choose": "Choisis une langue à apprendre",
     "learnH1": "Apprendre {lang}",
     "learnH1Tail": "— Fiches de vocabulaire pour enfants",
-    "learnIntro": "{count} fiches gratuites pour apprendre le vocabulaire en {lang} : mots croisés, association image-mot et mots mêlés sur {themes} thèmes. À imprimer en PDF ou à jouer en ligne, toujours gratuit.",
+    "learnIntro": "{count} fiches gratuites pour apprendre le vocabulaire en {lang} : mots croisés, association image-mot et mots mêlés sur {themes} thèmes. À imprimer en PDF ou à jouer en ligne ; un compte gratuit suffit pour commencer.",
     "worksheets": "{count} fiches",
     "themesWord": "thèmes",
     "allFormats": "Tous les formats",
@@ -2867,8 +2867,8 @@
       "heading": "L'offre gratuite est généreuse. L'abonnement Enseignant, c'est là que vous créez.",
       "body": "Essayez tout au rythme d'un enseignant, sans carte bancaire. Quand créer et enregistrer vos propres fiches fait partie de votre préparation de la semaine, un seul abonnement débloque le tout.",
       "freeTitle": "Gratuit — commencez ici, sans carte bancaire",
-      "free1": "Jouez à 10 fiches interactives par jour, sans connexion",
-      "free2": "Téléchargez 3 PDF à imprimer par mois — compte gratuit, sans carte bancaire",
+      "free1": "Jouez à 10 fiches interactives par jour avec un compte gratuit",
+      "free2": "Téléchargez 1 PDF à imprimer par mois — compte gratuit, sans carte bancaire",
       "free3": "Explorez les {count} générateurs de fiches",
       "free4": "Parcourez 45 309 fiches en 11 langues",
       "teacherTitle": "Enseignant",

@@ -110,7 +110,7 @@
    "grades": [
     "1-8"
    ],
-   "gradeLabel": "groep 3 en 4",
+   "gradeLabel": "groep 2, 3, 4 en 5",
    "names": {
     "KD34": "Gezondheid",
     "KD35": "Verkeer, geld en samen leven",
@@ -134,9 +134,53 @@
     "KD53": "Personen en gebeurtenissen"
    },
    "slug": "kerndoelen-wereldorientatie-natuur-en-techniek",
-   "title": "Kerndoelen oriëntatie op jezelf en de wereld: onze lessen voor groep 3 en 4",
-   "metaTitle": "Kerndoelen wereldoriëntatie: lessen voor groep 3 en 4",
-   "metaDescription": "Kerndoel 34 tot en met 53, met bij elk kerndoel onze lessen natuur en techniek en mens en maatschappij voor groep 3 en 4 en wat er ontbreekt."
+   "title": "Kerndoelen oriëntatie op jezelf en de wereld: onze lessen voor groep 2, 3, 4 en 5",
+   "metaTitle": "Kerndoelen wereldoriëntatie: lessen voor groep 2, 3, 4 en 5",
+   "metaDescription": "Kerndoel 34 tot en met 53, met bij elk kerndoel onze lessen natuur en techniek en mens en maatschappij voor groep 2, 3, 4 en 5 en wat er ontbreekt."
+  },
+  {
+   "id": "jonge-kind-wereld",
+   "status": "live",
+   "registry": "nl",
+   "framework": "slo-jonge-kind",
+   "areas": [
+    "JK.K.OJW"
+   ],
+   "subject": "science",
+   "grades": [
+    "K"
+   ],
+   "unitGrades": [
+    "K",
+    "1"
+   ],
+   "gradeLabel": "groep 1-2",
+   "slug": "doelen-orientatie-op-de-wereld-kleuters-groep-1-2",
+   "title": "Oriëntatie op jezelf en de wereld voor kleuters: de doelen van SLO met onze lessen",
+   "metaTitle": "Oriëntatie op de wereld kleuters: doelen en lessen",
+   "metaDescription": "De doelen voor oriëntatie op jezelf en de wereld in groep 1-2 zoals SLO ze ordent: natuur, techniek, tijd, verkeer en buurt, met onze lessen."
+  },
+  {
+   "id": "jonge-kind-sociaal",
+   "status": "live",
+   "registry": "nl",
+   "framework": "slo-jonge-kind",
+   "areas": [
+    "JK.K.SEO"
+   ],
+   "subject": "social",
+   "grades": [
+    "K"
+   ],
+   "unitGrades": [
+    "K",
+    "1"
+   ],
+   "gradeLabel": "groep 1-2",
+   "slug": "doelen-sociaal-emotionele-ontwikkeling-kleuters-groep-1-2",
+   "title": "Sociaal-emotionele ontwikkeling van kleuters: de doelen van SLO met onze lessen",
+   "metaTitle": "Sociaal-emotionele ontwikkeling kleuters: doelen, lessen",
+   "metaDescription": "De doelen voor sociaal-emotionele ontwikkeling in groep 1-2 zoals SLO ze ordent: gevoelens, samen spelen, ruzie en kiezen, met onze lessen."
   }
  ]
 }

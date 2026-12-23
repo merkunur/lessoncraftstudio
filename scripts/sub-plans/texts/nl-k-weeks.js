@@ -103,8 +103,8 @@ module.exports = {
           'Onder aan het blad staan de getallen op volgorde. Het kind streept elk getal door dat het heeft gehad en zoekt dan het volgende.'),
       },
     },
-    'K:draw-shapes': T('“Boven elk vak staat welke vorm je tekent. Verbind stippen met rechte lijnen, tot de vorm dicht is. Staat er al een dikke lijn? Dan begin je daar.”',
-      'Lees samen de naam boven het eerste vak. Vraag: “Hoeveel zijden heeft die vorm?” Teken op het bord eerst de hoeken als stippen en verbind ze daarna met rechte lijnen.',
+    'K:draw-shapes': T('“Ik lees voor welke vorm er in elk vak komt. Verbind de stippen met rechte lijnen, tot de vorm dicht is. Staat er al een dikke lijn? Dan begin je daar.”',
+      'Lees de naam boven het eerste vak voor. Vraag: “Hoeveel zijden heeft die vorm?” Teken op het bord eerst de hoeken als stippen en verbind ze daarna met rechte lijnen.',
       'Laat het kind eerst de hoekpunten kiezen en er een rondje om zetten. Daarna verbindt het ze met een liniaal. Bij een vierkant zijn alle zijden even lang: tel de stippen.'),
     'K:grid-copy': {
       ...T('“Links staat een plaatje in ruitjes. Rechts is alles nog leeg. Kleur rechts precies dezelfde hokjes, dan krijg je hetzelfde plaatje.”',
@@ -219,9 +219,15 @@ module.exports = {
           'Knip of teken de vorm op een los papiertje. Het kind houdt het ernaast en draait het mee: is het dezelfde vorm?'),
       },
     },
-    'K:shadow-closure': T('“Van elk plaatje zie je maar een stukje. De rest is weg. Wat is het? Omcirkel rechts het hele plaatje dat erbij hoort.”',
-      'Houd een boek voor een voorwerp, zodat er maar een stukje te zien is. “Wat is dit? Hoe weet je dat?” Kijk daarna samen naar het eerste stukje en noem wat je ziet.',
-      'Vraag naar de kleur en naar één ding dat opvalt, zoals een oor of een poot. Het kind streept rechts weg wat zeker niet kan.'),
+    'K:shadow-closure': {
+      ...T('“Van elk plaatje zie je maar een stukje. De rest is weg. Wat is het? Omcirkel rechts het hele plaatje dat erbij hoort.”',
+        'Houd een boek voor een voorwerp, zodat er maar een stukje te zien is. “Wat is dit? Hoe weet je dat?” Kijk daarna samen naar het eerste stukje en noem wat je ziet.',
+        'Vraag naar de kleur en naar één ding dat opvalt, zoals een oor of een poot. Het kind streept rechts weg wat zeker niet kan.'),
+      // the page of this lesson shows things, no animals
+      byPack: {
+        'wo2-week-4': { stuck: 'Vraag naar de kleur en naar één ding dat opvalt, zoals een streep, een wiel of een hoekje. Het kind streept rechts weg wat zeker niet kan.' },
+      },
+    },
     'K:shape-naming': {
       ...T('“In elk vak staat een vorm. Soms is hij gedraaid of heel smal. Kijk goed en omcirkel hoe de vorm heet.”',
         'Teken een cirkel, een driehoek, een vierkant en een rechthoek op het bord en schrijf de namen erbij. Lees ze samen. Bekijk dan de eerste vorm op het blad en vraag: “Hoeveel zijden?”',

@@ -307,6 +307,8 @@ const ordreDans = (dans, mots) => { let a = -1; return mots.length > 1 && mots.e
     { const tri = (s) => (low(s).match(/[a-zà-ÿœ]{3,}/g) || []).map((w) => w.slice(0, 3)); poisons++; ok(ordreDans(tri('Dire non, partir, en parler'), [tri('Je dis non.'), tri('Je pars.'), tri('J’en parle à un adulte.')]) && !ordreDans(tri(REG['G1-651'].title), [tri('Je dis non.'), tri('Je pars.')]), 'poison G1-651: a title that prints the order is not found'); }
     first('G1-767', 2, null, /two marks/, (e) => e.replace(/adulte\.\s·/, 'adulte., ·'));
   }
+  /* no word and no rhythm tells the answer in the rows of statements (qa/_vf-words.js, 23 December 2026): signal words and careful words stand as often in true as in false ones */
+  { const v = require('./_vf-words.js').gate('wave-yqb-fr', { only: ONLY, poison: !args.includes('--no-poison') }); ok(true); v.faults.forEach((x) => ok(false, x)); v.poisons.forEach(([name, found]) => { poisons++; ok(found, 'poison: not found: ' + name); }); }
   console.log(`verify-fr-world-1: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);
   fails.slice(0, Number(opt('show', 60))).forEach((f) => console.log('  FAIL ' + f.slice(0, 420))); process.exit(fails.length ? 1 : 0);
 })();

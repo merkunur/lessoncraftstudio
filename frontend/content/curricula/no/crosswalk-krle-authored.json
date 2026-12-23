@@ -966,6 +966,129 @@
     }
    ],
    "why": "The child matches words such as in love, married, living together, divorced and friends to people, tells a kind remark from an unkind one and writes a kind and honest answer to a love letter. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a harvest calendar, says where things grow, decides whether enough is left for next year and plans a harvest near the school. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "KM14593",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what a cow, a salmon, a hen and a dog need, judges whether an animal has a good life, suggests an improvement and says why there is a law. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which sentences about bodies and interests hold for everybody and which for some, and corrects a sentence that says what girls or boys have to like. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees who is with the others and who is outside, chooses and writes sentences that invite, names feelings in a story and writes its ending."
+  },
+  "3:words-of-religions": {
+   "rows": [
+    {
+     "id": "KM14596",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts the words for building, book and leader to five religions, explains two of them and reads what a humanist ceremony is. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14594",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads how a christening, a humanist naming and Muslim and Hindu families welcome a new child, fills in a table and says what is alike. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "KM14588",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child recognises an icon, a star pattern, a sand mandala and a stave church door, says what each is for and finishes a mandala."
+  },
+  "3:olav-and-stiklestad": {
+   "rows": [
+    {
+     "id": "KM14597",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14589",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the events about king Olav in order, tells history from legend and finds traces of him today. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "KM14598",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the story of Siddhartha and the four sights in order, says what Buddhists learn from it and draws a place to think."
+  },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14596",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads about a humanist family, compares humanism with a religion and writes a question. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class."
   }
  }
 }

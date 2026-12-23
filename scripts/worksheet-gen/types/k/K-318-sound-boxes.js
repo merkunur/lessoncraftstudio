@@ -89,7 +89,7 @@ const NL = {
   same: [['bench', 'sofa', 'couch'], ['ship', 'boat', 'ferry', 'sailboat'], ['cup', 'mug'], ['jacket', 'coat', 'cardigan'], ['chick', 'chicken'], ['cow', 'calf', 'bull'], ['sheep', 'lamb'], ['horse', 'foal'], ['mitten', 'glove', 'gloves'], ['cap', 'hat', 'beanie']],
 };
 const nlSame = (loc, a, b) => loc === 'nl' && NL.same.some((g) => g.includes(a) && g.includes(b));
-const floorOf = (d, loc) => (loc === 'sv' || loc === 'fr' || loc === 'nl' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
+const floorOf = (d, loc) => (loc === 'sv' || loc === 'fr' || loc === 'nl' || (loc === 'en' && d.tiers) ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
 const oneWay = (pool, loc, d) => { const p = pool.filter((e) => !twoWays(e, loc)); return loc === 'nl' || p.length >= Math.max(d.cards, d.poolFloor || 0) ? p : pool; };
 /** The sounds as the page shows them: de keeps the vocab capital in box 1. */
 const shownChunks = (e, cfg, loc) => (cfg.capitalBox1 ? [displayWord(e.word, loc).slice(0, [...e.chunks[0]].length), ...e.chunks.slice(1)] : e.chunks.slice());
@@ -156,10 +156,24 @@ function mistaught(e, loc, face) {
 }
 /** (nl-defects, 2026-12-23) a Dutch theme with no other word borrows one from its kindred themes (NL.kin): a live page kept « hond » or « krab » in
  *  its boxes, where the child hears a t or a p. The borrowed word carries its own theme for its picture (`fromTheme`). */
-const kinOf = (theme) => (NL.kin[String(theme).toLowerCase()] || []).map((x) => { const [t, ns] = x.split(':'); return { t, ok: (n) => !ns || ns.split(',').includes(n) }; });
-const borrowed = (loc, fit) => (loc !== 'nl' || !fit ? [] : kinOf(fit.theme).flatMap(({ t, ok }) => levelSetPool(eligible({ ...fit, theme: t, loc }), t, loc).filter((e) => ok(e.vocabKey) && !twoWays(e, loc)).map((e) => ({ ...e, fromTheme: t }))));
+/** (2026-12-23, before the long maker build) English and Portuguese: since « fox » and the English loanwords left the boxes (REVIEW-10B/F) the easy
+ *  levels had one or two themes left, too few for a maker. A theme that is short of words, and would be refused, borrows from these. */
+const KIN = { animals: ['farm animals', 'pets'], 'animals bw': ['animals bw 2', 'animals bw 4', 'animals bw 5', 'farm bw'],   // black and white never beside colour
+  'farm animals': ['pets', 'animals:pig,cat,dog,swan'], pets: ['farm animals', 'animals:cat,dog'],
+  'around the house': ['weather:raincoat', 'clothing:sweatshirt,hoodie'],
+  'kitchen tools': ['around the house:cup,pan,pot,sink,mop,lamp,fan'], furniture: ['around the house:bed,desk,fan,lamp,sofa,sink'], classroom: ['around the house:desk,pen,lamp,fan'], clothing: ['accessories'], accessories: ['clothing'] };
+const KIN_LOC = new Set(['en', 'pt']);
+const kinOf = (theme, loc) => (((loc === 'nl' ? NL.kin : KIN)[String(theme).toLowerCase()]) || []).map((x) => { const [t, ns] = x.split(':'); return { t, ok: (n) => !ns || ns.split(',').includes(n) }; });
+const borrowed = (loc, fit) => ((loc !== 'nl' && !KIN_LOC.has(loc)) || !fit ? [] : kinOf(fit.theme, loc).flatMap(({ t, ok }) => levelSetPool(eligible({ ...fit, theme: t, loc }), t, loc).filter((e) => ok(e.vocabKey) && !twoWays(e, loc)).map((e) => ({ ...e, fromTheme: t }))));
 /** a Dutch theme with fewer good words than the page has cards is filled up the same way (a live page of clothes, of camping …) */
-const filled = (pool, loc, face, fit) => { if (loc !== 'nl' || !fit) return pool; pool = pool.filter((e) => !mistaught(e, loc, face)); if (pool.length >= fit.d.cards) return pool; const W = new Set(pool.map((e) => e.word)); return pool.concat(distinctByWord(borrowed(loc, fit).filter((e) => !W.has(e.word) && !mistaught(e, loc, face)), (e) => e.word).slice(0, fit.d.cards - pool.length + 2)); };
+const filled = (pool, loc, face, fit) => {
+  if (KIN_LOC.has(loc) && fit) {
+    const need = Math.max(fit.d.cards, fit.d.poolFloor || 0), P = pool.filter((e) => !mistaught(e, loc, face) && !twoWays(e, loc));
+    if (pool.length >= need && P.length >= fit.d.cards) return pool;   // a page that is built today keeps its words
+    const W = new Set(P.map((e) => e.word)), more = distinctByWord(borrowed(loc, fit).filter((e) => !W.has(e.word) && !mistaught(e, loc, face)), (e) => e.word);
+    return P.length + more.length >= (loc === 'en' && fit.d.tiers ? fit.d.cards : need) && more.length ? P.concat(more) : pool;   // (en syllable rows: as many words as cards is enough, floorOf)
+  }
+  if (loc !== 'nl' || !fit) return pool; pool = pool.filter((e) => !mistaught(e, loc, face)); if (pool.length >= fit.d.cards) return pool; const W = new Set(pool.map((e) => e.word)); return pool.concat(distinctByWord(borrowed(loc, fit).filter((e) => !W.has(e.word) && !mistaught(e, loc, face)), (e) => e.word).slice(0, fit.d.cards - pool.length + 2)); };
 /** a Dutch page looks for words of its OWN theme first: a word with one sound of two letters (oor, neus) on an easy page, a shorter word on a hard one */
 function nlWords(d0, face, poolOf) {
   const w = face === 'blend' ? [{}] : [{}, { maxWide: Math.max(1, d0.maxWide) }], minG = [[d0.minG, d0.maxG], [Math.min(3, d0.minG), d0.maxG], [Math.min(3, d0.minG), Math.min(6, d0.maxG + 1)]].slice(0, face === 'blend' ? 2 : 3), syl = d0.tiers ? [{}, { minSyl: 2 }] : [{}];
@@ -396,7 +410,7 @@ module.exports = {
         const used = new Set(), rows = picks.map((e) => [e]);
         for (const [i, row] of rows.entries()) for (const x of share[i]) { if (row.length >= d.choices) break; if (ok(x, row, used)) { used.add(x.vocabKey); row.push(x); } }
         // (nl) a small theme takes its last wrong pictures from its kindred themes
-        const kinPics = loc !== 'nl' ? [] : distinctByWord(kinOf(theme).flatMap(({ t, ok: k }) => entriesFor(t, loc).filter((x) => k(x.vocabKey) && !refusedPicture(t, x.noun, loc)).map((x) => ({ ...x, word: displayWord(x.singular, loc), fromTheme: t }))), (x) => lc(x.word)).filter((x) => !all.some((y) => lc(y.word) === lc(x.word) || y.vocabKey === x.vocabKey));
+        const kinPics = loc !== 'nl' && !KIN_LOC.has(loc) ? [] : distinctByWord(kinOf(theme, loc).flatMap(({ t, ok: k }) => entriesFor(t, loc).filter((x) => (k(x.vocabKey) || loc !== 'nl') && !refusedPicture(t, x.noun, loc)).map((x) => ({ ...x, word: displayWord(x.singular, loc), fromTheme: t }))), (x) => lc(x.word)).filter((x) => !all.some((y) => lc(y.word) === lc(x.word) || y.vocabKey === x.vocabKey));
         const every = [...order, ...reserve, ...kinPics];
         for (const row of rows) for (const x of every) { if (row.length >= d.choices) break; if (ok(x, row, used)) { used.add(x.vocabKey); row.push(x); } }
         // a short row (a theme of look-alikes: pt fruits) takes a picture another row holds, that row taking an unused one

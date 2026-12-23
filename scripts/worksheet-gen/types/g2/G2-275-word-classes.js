@@ -49,6 +49,18 @@ const WCS = () => (_wcs = _wcs || require('../../lib/word-classes-screen.js'));
 // (nl-units-2, 2026-12-22, review of groep 4) verbs that are a thing as often ("het eten", "het drinken"): a picture-less chip has two
 // bins. The pools stay as they are, so no other word of any page moves: the chip alone is changed after the draw.
 const LS_VERB_SWAP = { nl: ['eten', 'drinken'] };
+// (no-defects, 2026-12-23, native review) nouns that are a verb (å måke snø, å lege, å dukke) or an adjective (lam, kort) as well, read in
+// Bokmålsordboka word by word: on a page WITHOUT pictures they have two right bins. Same way: the draw stays, the chip alone is changed.
+const LS_NOUN_TWO = {
+  no: {
+    verb: ['kake', 'måke', 'bjelle', 'pipe', 'nisse', 'tre', 'fly', 'ferge', 'teppe', 'hylle', 'pakke', 'bøtte', 'sky', 'krabbe', 'bølge', 'lege', 'maske', 'båre', 'sprøyte', 'bie', 'hake', 'øre', 'albue', 'øye', 'tromme', 'fløyte', 'harpe', 'hage', 'snegle', 'lue', 'rose', 'purre', 'klokke', 'dukke', 'huske', 'svale', 'rokke', 'reke', 'pose', 'olje', 'stige', 'forkle', 'krone', 'ape', 'flaske', 'bolle', 'mugge', 'øse', 'skje', 'sko', 'vifte', 'gjerde', 'slange', 'rake', 'vase', 'kube', 'kule'],
+    adj: ['pære', 'sky', 'stein', 'lam', 'arm', 'bein', 'kort', 'salt', 'ring', 'veterinær', 'oval'],
+    any: ['eviggrønn'],
+    first: ['tiger', 'helikopter', 'surfebrett', 'frosk', 'delfin', 'hest', 'sommerfugl', 'ambulanse', 'seng'],
+  },
+};
+// ... and a verb that is a thing of one theme only (a "hoppe" is a mare on the farm)
+const LS_VERB_THEME = { no: { 'farm animals': ['hoppe'] } };
 module.exports = {
   id: 'G2-275',
   slug: 'word-classes-sort',
@@ -135,7 +147,20 @@ module.exports = {
       swap(adjs, W.adjectives.filter(tierOk), (a) => drop.has(a.w.toLowerCase()), (a) => a.w.toLowerCase());
     }
     if (verbs.length < d.per || adjs.length < d.per) throw new Error(`G2-275: bank ${loc} short of verbs/adjectives at d${difficulty}`);
-    const two = new Set(LS_VERB_SWAP[loc] || []);
+    const bare = !d.pics || ctx.check;   // no picture beside the nouns
+    const two = new Set([...(LS_VERB_SWAP[loc] || []), ...(bare && LS_VERB_THEME[loc] && LS_VERB_THEME[loc][String(theme).replace(/_/g, ' ').toLowerCase()] || [])]);
+    const N2 = bare && LS_NOUN_TWO[loc], binsOn = d.classes || ['noun', 'verb', 'adj'];
+    const nounTwo = new Set(N2 ? [...N2.any, ...(binsOn.includes('verb') ? N2.verb : []), ...(binsOn.includes('adj') ? N2.adj : [])] : []);
+    pickN.forEach((x, i) => {
+      const w0 = (e) => e.word.toLowerCase();
+      if (!nounTwo.has(w0(x))) return;
+      const amb2 = new Set((LS_AMBIGUOUS[loc] || []).map((s) => s.toLowerCase()));
+      const key = (w) => require('../../lib/rng.js').makeRng(String(rng.seed) + '|noun|' + w).next();
+      const at = (w) => (N2.first.includes(w) ? N2.first.indexOf(w) : 99);
+      const r = nouns.filter((y) => !nounTwo.has(w0(y)) && !amb2.has(w0(y)) && !pickN.some((z) => w0(z) === w0(y))).sort((a, b) => at(w0(a)) - at(w0(b)) || key(w0(a)) - key(w0(b)))[0];
+      if (!r) throw new Error(`G2-275: no clean replacement for "${x.word}" in ${theme}/${loc}`);
+      pickN[i] = r;
+    });
     verbs.forEach((x, i) => {
       if (!two.has(x.w)) return;
       const key = (w) => require('../../lib/rng.js').makeRng(String(rng.seed) + '|swap|' + w).next();
@@ -156,7 +181,7 @@ module.exports = {
     {
       const tag = (v) => ({ ...v, word: v.w });
       const amb = new Set(((LS_AMBIGUOUS[loc]) || []).map((x) => x.toLowerCase()));
-      if (classes.includes('noun')) pickN.splice(0, pickN.length, ...slot.pictures(ctx, pickN, nouns.filter((e) => !amb.has(e.word.toLowerCase())), theme, 'noun', { derives: ['examples.noun'] }));
+      if (classes.includes('noun')) pickN.splice(0, pickN.length, ...slot.pictures(ctx, pickN, nouns.filter((e) => !amb.has(e.word.toLowerCase()) && !nounTwo.has(e.word.toLowerCase())), theme, 'noun', { derives: ['examples.noun'] }));
       if (classes.includes('verb')) verbs.splice(0, verbs.length, ...slot.words(ctx, verbs.map(tag), W.verbs.filter(tierOk).filter((v) => !drop.has(v.w.toLowerCase()) && !two.has(v.w)).map(tag), 'verb', { derives: ['examples.verb'] }));
       if (classes.includes('adj')) adjs.splice(0, adjs.length, ...slot.words(ctx, adjs.map(tag), W.adjectives.filter(tierOk).filter((a) => !drop.has(a.w.toLowerCase())).map(tag), 'adj', { derives: ['examples.adj'] }));
     }
@@ -175,7 +200,7 @@ module.exports = {
     const examples = {};
     if (d.examples) {
       const onPage = new Set(chips.map((c) => c.word.toLowerCase()));
-      const pools = { noun: nouns.filter((e) => !onPage.has(e.word.toLowerCase())).map((e) => e.word), verb: W.verbs.filter(tierOk).map((v) => v.w).filter((w) => !onPage.has(w.toLowerCase()) && !two.has(w)), adj: W.adjectives.filter(tierOk).map((a) => a.w).filter((w) => !onPage.has(w.toLowerCase())) };
+      const pools = { noun: nouns.filter((e) => !onPage.has(e.word.toLowerCase()) && !nounTwo.has(e.word.toLowerCase())).map((e) => e.word), verb: W.verbs.filter(tierOk).map((v) => v.w).filter((w) => !onPage.has(w.toLowerCase()) && !two.has(w)), adj: W.adjectives.filter(tierOk).map((a) => a.w).filter((w) => !onPage.has(w.toLowerCase())) };
       for (const c of classes) { const p = pools[c]; if (!p.length) throw new Error(`G2-275: no worked example for ${c} in ${theme}/${loc}`); examples[c] = steady(c, p); }
     }
     const chipHtml = chips.map((c) =>
@@ -217,7 +242,7 @@ module.exports = {
     const RE = /<span class="ws-tile ws-tile--word" style="([^"]*)" data-lcs-word="([^"]*)" data-lcs-class="([^"]*)"[^>]*>(?:<img class="ws-icon" src="([^"]*)"[^>]*>)?([^<]*)<\/span>/g;
     const pools = Object.fromEntries(classes.map((c) => [c, []])), seen = new Set();
     for (let guard = 0; classes.some((c) => pools[c].length < N * each) && guard < 12; guard++) {
-      const built = this._build({ theme, difficulty, locale }, { rng: ctx.rng }, true);
+      const built = this._build({ theme, difficulty, locale }, { rng: ctx.rng, check: true }, true);
       for (const m of built.bodyHtml.matchAll(RE)) {
         const c = { style: m[1], word: m[2], cls: m[3] };
         if (!pools[c.cls] || seen.has(c.word.toLowerCase()) || pools[c.cls].length >= N * each) continue;

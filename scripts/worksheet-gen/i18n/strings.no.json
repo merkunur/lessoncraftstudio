@@ -7668,6 +7668,84 @@
     "instruction": "Les gruppechatten. Svar, og velg det som hjelper. Kryss av.",
     "printTitle": "Mobbing og nettmobbing: Hva gjør vi?"
   },
+  "G3-083": {
+    "title": "Allemannsretten: rettigheter og plikter på tur",
+    "instruction": "Lov, ikke lov eller spør først? Kryss av, og skriv en grunn."
+  },
+  "G3-084": {
+    "title": "Vi høster: bær, sopp og fisk",
+    "instruction": "Les høstekalenderen, og svar. Hva er bærekraftig? Kryss av.",
+    "printTitle": "Vi høster: bær, sopp og fisk"
+  },
+  "G3-085": {
+    "title": "God dyrevelferd: Hva trenger dyra?",
+    "instruction": "Har dyret det godt? Kryss av, og svar på spørsmålene.",
+    "printTitle": "God dyrevelferd: Hva trenger dyra?"
+  },
+  "G3-086": {
+    "title": "Kroppens ytre forsvar",
+    "instruction": "Hvor er forsvaret? Skriv bokstaven, og kryss av."
+  },
+  "G3-087": {
+    "title": "Et nytt liv: fra befruktet egg til baby",
+    "instruction": "Les teksten. Nummerer trinnene fra 1 til 5. Kryss av.",
+    "printTitle": "Et nytt liv: fra befruktet egg til baby"
+  },
+  "G3-088": {
+    "title": "Gutt, jente eller bare meg? Det meste er likt",
+    "instruction": "Er det kropp, eller er det noe vi liker? Kryss av, og svar.",
+    "printTitle": "Gutt, jente eller bare meg? Det meste er likt"
+  },
+  "G3-089": {
+    "title": "Energikjeder: fra fjellvannet til lampa",
+    "instruction": "Sett begge energikjedene i rekkefølge. Nummerer fra 1 til 5. Kryss av.",
+    "printTitle": "Energikjeder: fra fjellvannet til lampa"
+  },
+  "G3-090": {
+    "title": "Måltider i Norge og verden",
+    "instruction": "Les tabellen om fem måltider. Svar på spørsmålene."
+  },
+  "G3-091": {
+    "title": "Å stå utenfor, og å bli tatt med",
+    "instruction": "Les fortellingen. Hvordan har barnet det? Kryss av, og svar."
+  },
+  "G3-092": {
+    "title": "Hva lever vi av i Norge?",
+    "instruction": "Les tabellen om arbeid i Norge. Svar på spørsmålene."
+  },
+  "G3-093": {
+    "title": "1814: Grunnloven blir til på Eidsvoll",
+    "instruction": "Nummerer fem hendelser. Hvem kunne stemme da? Kryss av."
+  },
+  "G3-094": {
+    "title": "Fagord: Hvilken religion hører ordet til?",
+    "instruction": "Les tabellen om fem religioner. Skriv ordene som mangler. Kryss av."
+  },
+  "G3-095": {
+    "title": "Når et barn får navn",
+    "instruction": "Les de fire tekstene. Fyll ut tabellen."
+  },
+  "G3-096": {
+    "title": "Ikon, kalligrafi, mandala og stavkirke",
+    "instruction": "Les tabellen om fire slags kunst. Svar på spørsmålene."
+  },
+  "G3-097": {
+    "title": "Olav den hellige og kristendommen i Norge",
+    "instruction": "Nummerer hendelsene. Historie eller legende? Kryss av."
+  },
+  "G3-098": {
+    "title": "Siddhartha blir Buddha",
+    "instruction": "Les fortellingen. Nummerer hendelsene, og svar."
+  },
+  "G3-099": {
+    "title": "Humanismen: et livssyn uten gud",
+    "instruction": "Les om familien. Svar, og sammenlign. Kryss av.",
+    "printTitle": "Humanismen: et livssyn uten gud"
+  },
+  "G3-100": {
+    "title": "Menneskeverd, respekt og toleranse",
+    "instruction": "Viser de respekt? Kryss av, og svar. Trekk en strek."
+  },
   "G3-292": {
     "title": "Addisjon og subtraksjon: Sjekk svaret med motsatt regneart",
     "instruction": "Regn motsatt vei for å sjekke. Er svaret riktig eller feil?",

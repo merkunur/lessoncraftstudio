@@ -10,7 +10,7 @@
  * (SIGNAL below, per language) may not stand far more often in the false sentences than in the true ones: a child who answers « false » at every
  * such word would be right without knowing the subject. Fault: the share among the false sentences is more than 2.5 times the share among the
  * true ones, and there are at least 8 such false sentences. Measured over all checks of the run together, not check by check.
- * For a language in PER (French, batch fr-last, 2026-12-23) also in every group of checks (fr1-sci, year-2-social …) and in every single check, in both
+ * For a language in PER (French, batch fr-last; Dutch, batch nl-units-world-2; 2026-12-23) also in every group of checks (fr1-sci, year-2-social …) and in every single check, in both
  * directions: a word that stands almost only in TRUE sentences gives the answer away just as well.
  *
  *   node scripts/assessments/vf-pattern.js [--dir=out/assessments/fr] [--ids='^fr[123]-(sci|soc)-|^year-[123]-(science|social)-']      reads the dump.json of the built checks
@@ -62,7 +62,7 @@ const SIGNAL = {
 };
 const SHARE = 2.5, CASES = 8;
 /** the rule inside the language: a group fails from `cases` sentences on one side at more than `share` times the other; one check fails when one side has `one` more than the other */
-const PER = { fr: { share: 2.5, cases: 4, one: 3 } };
+const PER = { fr: { share: 2.5, cases: 4, one: 3 }, nl: { share: 2.5, cases: 4, one: 3 } };
 const groupOf = (id) => id.replace(/^(year\/year-[^-]+-[^-]+).*$/, '$1').replace(/^([a-z]+\d?|[a-z]+-\d)-([a-z]+)-.*$/, '$1-$2');
 const signalOf = (text, loc) => (String(text).toLowerCase().replace(/[\u2060\u00ad]/g, '').match(/[\p{L}]+/gu) || []).filter((w) => (SIGNAL[loc] || []).includes(w));
 /** sentences [{ text, yes }] of one language → { yes: [with a signal word, all], no: […], bad: '' or what is wrong } */

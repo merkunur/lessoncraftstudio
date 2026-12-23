@@ -11,6 +11,9 @@
  */
 const GRADES = ['K', '1', '2', '3'];
 
+// an address breaks only after a "/" or a "-", never inside a word a teacher types (as lib/placement-pages.js)
+const urlBreaks = (escaped) => escaped.replace(/([\/-])/g, '$1<wbr>');
+
 function yearHtml(c, h) {
   const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, units } = h;
   const g = String(c.grade), time = c.year.time;
@@ -30,7 +33,7 @@ function yearHtml(c, h) {
   const total = c.sections.reduce((k, s) => k + s.cards, 0);
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
     + (ui.tpNoTotal ? '' : '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>');
-  const next = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(fill(entry ? ui.tpYearTeach : ui.tpYearReteach, { unit: unitName(s), n: s.unitLesson, title: s.lessonTitle }).replace(loc === 'sv' ? /([?!])\.$/ : /$^/, '$1')) + '</td><td class="url">' + esc(HOST + '/' + loc + '/units/' + s.unitSlug + '#lesson-' + s.unitLesson) + '</td></tr>').join('');
+  const next = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(fill(entry ? ui.tpYearTeach : ui.tpYearReteach, { unit: unitName(s), n: s.unitLesson, title: s.lessonTitle }).replace(loc === 'sv' ? /([?!])\.$/ : /$^/, '$1')) + '</td><td class="url">' + urlBreaks(esc(HOST + '/' + loc + '/units/' + s.unitSlug + '#lesson-' + s.unitLesson)) + '</td></tr>').join('');
   // the class record: the name, the form a child took, one column per part, the total
   const head = '<tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th>' + c.sections.map((s) => '<th>' + s.part + (ui.tpGridPlain ? '' : '<small> /' + s.cards + '</small>') + '</th>').join('') + (ui.tpNoTotal ? '' : '<th>' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>';
   const line = '<tr><td class="name"></td><td class="ab"></td>' + c.sections.map(() => '<td></td>').join('') + (ui.tpNoTotal ? '' : '<td class="b"></td>') + '</tr>';
@@ -48,7 +51,7 @@ function yearHtml(c, h) {
 }
 const { gradeOf } = require('./lang');
 const YEAR_CSS = `
-.next td.url { font-size: 8.5pt; color: #46625b; word-break: break-all; width: 52mm; }
+.next td.url { font-size: 8.5pt; color: #46625b; word-break: normal; overflow-wrap: break-word; width: 52mm; }
 .next td:nth-child(2) { width: 50mm; }
 .grid th.ab, .grid td.ab { width: 12mm; }
 .grid th:last-child { width: 15mm; }

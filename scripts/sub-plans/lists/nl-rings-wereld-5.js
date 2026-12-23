@@ -1,0 +1,148 @@
+/**
+ * De twee momenten zonder blad van de invallessen natuur en techniek en mens en maatschappij in groep 5 (nl-units-world-3, 2026-12-23):
+ * tien minuten samen beginnen en tien minuten rustig afsluiten. Een spel dat iets vraagt wat dit jaar pas geleerd wordt, komt na het
+ * blok van de klas. Geen begin komt twee keer voor, ook niet uit groep 3 of 4; een rustig slot hooguit vier keer. Niemand is af, niemand
+ * vertelt over thuis als het niet wil, en niemand wordt met een ander vergeleken. De invaller heeft het bord nodig en soms iets uit de klas.
+ *
+ * oral(grade, subject, week or position, key) → the text of `together`, or null where the lesson has a sheet for everyone.
+ */
+'use strict';
+const OPEN = {
+  science: {
+    1: 'Vraag het de natuur: elk tweetal bedenkt een vraag over iets buiten waarvan niemand in de klas het antwoord zeker weet. Schrijf er zes op het bord. Welke kun je door goed kijken beantwoorden, en waarvoor heb je een boek nodig?',
+    2: 'Alfabet van de natuur: ga de klas rond met het alfabet. Het eerste kind noemt een dier of plant met een a, het volgende met een b. Lukt een letter niet, dan helpt de hele klas. De q en de x slaan we over.',
+    3: 'Het geheime dier: schrijf op een briefje de naam van een dier en geef het aan een kind. De klas mag tien vragen stellen waarop het antwoord ja of nee is. Bespreek daarna welke vraag het meest hielp.',
+    4: 'Verdwaald: de klas staat achter de stoelen. Spreek af waar het noorden is, bijvoorbeeld bij het raam. Roep een windrichting en iedereen draait die kant op. Daarna geeft een kind een route van drie stappen en loopt een ander kind hem.',
+    5: 'Planeten op afstand: acht kinderen krijgen de naam van een planeet en gaan op volgorde staan, te beginnen bij de zon: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus, Neptunus. De klas verzint samen een zin om de volgorde te onthouden.',
+    6: 'Raketpraat: tel met de klas af van twintig naar nul in sprongen van twee. Bij nul fluistert iedereen wat hij zou meenemen naar de maan. Vijf kinderen zeggen het hardop en de klas bedenkt waarom je er een pak nodig hebt.',
+    7: 'Eén boom, veel gasten: teken een grote boom op het bord. De kinderen noemen wie er leeft, eet of slaapt en wijzen waar: in de kroon, op de stam, tussen de wortels. Zet bij elke gast één woord. Wie heeft de boom het hardst nodig?',
+    8: 'Het web van wol: zes kinderen zijn een eik, een rups, een mees, een muis, een vos en een uil. Leg een draad of een touw tussen wie eet en wie gegeten wordt. Laat dan de rups loslaten. Wie merkt dat het eerst?',
+    9: 'Verstopt in kleur: leg vijf potloden op tafels die ongeveer dezelfde kleur hebben als het potlood of juist niet. Laat de klas tien tellen kijken. Welke zag je het eerst? Vraag welk dier hetzelfde kunstje kent.',
+    10: 'Winterplan: lees voor: “Ik slaap.” “Ik vlieg weg.” “Ik heb iets verstopt.” “Mijn vacht wordt dikker.” De kinderen schrijven bij elke zin een dier op een kladje. Vergelijk: hoeveel verschillende dieren heeft de klas bedacht?',
+    11: 'De eerlijke tuin: teken twee vakjes op het bord, een met gras en een met struiken. We willen weten waar meer beestjes zitten. Wat moet op beide plekken hetzelfde zijn als we gaan tellen? De klas maakt een lijstje van vier regels.',
+    12: 'De weerreporter: een kind staat bij het raam en vertelt als op de radio in drie zinnen wat het ziet, zonder het woord “weer”. De anderen schatten hoeveel graden het is. Schrijf drie schattingen op en bespreek waar je op let.',
+    13: 'Kaartje uit een ander klimaat: schrijf op het bord “Het heeft hier al twee jaar niet geregend”, “Elke middag valt er een stortbui” en “De zon gaat vandaag niet onder”. In tweetallen bedenken de kinderen waar de schrijver is en wat hij aanheeft.',
+    14: 'Grafiek van de klas: laat de kinderen met een kruisje op het bord kiezen welk seizoen zij het fijnst vinden, in vier rijen boven elkaar. Er ontstaat een staafgrafiek. Stel er drie vragen over en laat een kind de vierde bedenken.',
+    15: 'Wat hoort er niet bij: schrijf rijtjes van vier op, zoals “hagel, sneeuw, wind, regen” en “thermometer, liniaal, regenmeter, windvaan”. De klas kiest en legt uit. Soms is er meer dan één goede reden: laat er twee horen.',
+    16: 'Noord of zuid: elk kind schrijft N op de ene handpalm en Z op de andere, met een vinger in de lucht mag ook. Loop rustig rond. Bij “stop” steek je naar één kind een hand uit. Trekken jullie aan of stoten jullie af? Zeg het samen.',
+    17: 'De kring die rond moet zijn: de klas geeft een klapje door, van hand op hand. Kies in het geheim met een kind af dat het klapje daar stopt. De anderen zoeken waar de kring open is. Bespreek waarom een lampje dan uitgaat.',
+    18: 'Zonder stekker: tien tellen stil. Bedenk dan zoveel mogelijk dingen die werken zonder batterij en zonder snoer. Elk groepje schrijft twee minuten. Tel de verschillende dingen van de hele klas bij elkaar op.',
+    19: 'Van kracht naar kracht: laat zien hoe je duwt, trekt, draait en buigt, alles op je plaats en zonder iemand te raken. De klas noemt bij elke beweging iets uit het lokaal waarbij je hem gebruikt, zoals een kraan of een la.',
+    20: 'Een schatting met je adem: hoe vaak adem je in een halve minuut in? Iedereen schrijft een getal op en telt daarna stil mee terwijl jij de tijd bijhoudt. Er is geen goed getal. Vraag alleen wie dichter bij zijn eigen schatting zat dan hij dacht.',
+    21: 'Botten en gewrichten: noem een beweging, zoals knikken, schrijven, hurken of een bal gooien. De kinderen doen hem langzaam en zeggen welk gewricht buigt. Hoeveel verschillende vinden we er in vijf minuten? Schrijf ze op.',
+    22: 'Praten met je handen: spreek met de klas vijf gebaren af voor “goedemorgen”, “klaar”, “help”, “stil” en “bravo”. Houd daarna drie minuten een gesprek zonder stem. Wat ging makkelijk, en wat was lastig om te zeggen?',
+    23: 'De hap vertelt: een kind begint: “Ik was een hap appel en ik ging naar binnen door …” Zes kinderen vertellen steeds een zin verder, tot de reis klaar is. De klas let op of er geen plek wordt overgeslagen.',
+    24: 'Het beste ontbijt voor een reus: wat heeft een reus nodig die de hele dag loopt? De klas kiest iets met vezels, iets voor zijn botten, iets te drinken en iets van het land. Teken het bord van de reus op het schoolbord.',
+    25: 'Oog en oor: jij zegt een zin en doet iets anders, bijvoorbeeld “ik zwaai” terwijl je klapt. De kinderen doen na wat ze zien, niet wat ze horen. Draai het na een paar keer om. Welk zintuig was de baas?',
+    26: 'Deeltjes op de dansvloer: vier kinderen staan stil dicht bij elkaar: vast. Dan schuiven ze langs elkaar: vloeibaar. Dan lopen ze rustig door het hele lokaal: gas. De klas roept de woorden en de vier veranderen mee.',
+    27: 'Wat zou jij kiezen: een dag zonder kraan, een dag zonder lamp of een dag zonder kachel? De kinderen gaan in drie hoeken staan en bedenken samen wat ze die dag anders moeten doen. Elke hoek vertelt één oplossing.',
+    28: 'De waterteller: noem alles waarvoor er vandaag op school water nodig was. Zet streepjes op het bord. Waar kun je er één van weghalen zonder dat iemand er last van heeft? De klas kiest een plan voor deze week.',
+    29: 'Van zijn ouders of later: beschrijf een veulen met een witte bles, lange benen en een litteken op zijn poot, dat naar een fluitje luistert. De kinderen steken een hand op bij wat het van zijn ouders heeft, en houden hem omlaag bij wat later kwam.',
+    30: 'Onderzoeker aan het werk: teken op het bord een grote tand, een schelp en een voetafdruk. Ze zitten in steen. Wat weet je nu over de plek van heel lang geleden? In drietallen bedenken de kinderen één zin die met “misschien” begint.',
+    31: 'Een jaar als een plant: vertel langzaam van januari tot december en laat de klas op de plaats een plant zijn die onder de grond wacht, uitkomt, bloeit, zaad maakt en verdort. Wat doet de plant in de maand waarin we nu zijn?',
+    32: 'Gelijk of anders: teken twee honden op het bord, een met lange oren en een met korte. De kinderen noemen drie dingen die hetzelfde zijn en drie die anders zijn. Bedenk samen hoe een pup van deze twee eruit zou kunnen zien.',
+    33: 'Bruggenbouwers: twee kinderen zijn de pijlers en strekken hun armen naar elkaar uit. Is de afstand klein, dan raken de handen elkaar. Ga steeds een stapje verder uit elkaar. Welke hulp zou een echte brug nu nodig hebben?',
+    34: 'Rem of glij: noem een schaats, een laars met profiel, een natte zeep, een stoeprand, een fietsrem. De kinderen wrijven hun handen langzaam bij veel wrijving en snel bij weinig. Welk ding wil juist geen wrijving?',
+    35: 'In evenwicht: iedereen staat op één been, met de armen eerst wijd en daarna langs het lijf. Wat is makkelijker? Wie liever zit, houdt een liniaal op één vinger in balans. Bespreek waar je het midden voelde.',
+    36: 'De val van het blad: laat twee even grote vellen vallen, een glad en een tot prop gemaakt. Eerst voorspelt de klas met vingers: één of twee tikken? Doe het twee keer. Waaraan ligt het verschil, als het papier even zwaar is?',
+    37: 'Eb en vloed: de klas is de zee. Bij “vloed” komen de armen langzaam omhoog, bij “eb” zakken ze. Vijf kinderen zijn vogels en zoeken alleen eten als het water laag staat. Vertel er een dag aan de Waddenzee bij.',
+    38: 'Slootpraat: ieder kind kiest in stilte een dier of een plant uit de sloot en schrijft er drie aanwijzingen over op, van moeilijk naar makkelijk. Zes kinderen lezen voor. Raadt de klas het al bij de eerste aanwijzing?',
+    39: 'Vogelhuur: een vogel zoekt een plek en zegt wat hij nodig heeft: “Nat gras, zachte grond, geen maaimachine.” De klas bedenkt ook zo’n advertentie voor een specht, een eend en een mus. Hang de mooiste zin op het bord.',
+    40: 'Het beste van dit jaar: schrijf tien woorden op die bij natuur en techniek van groep 5 horen, zoals klimaat, pool, skelet en brug. Elk tweetal kiest er één en legt hem uit zonder het woord te noemen. Raadt de klas alle tien?',
+    early: 'Drie waarnemingen: de klas kijkt een minuut naar één ding, bijvoorbeeld een plant, een kraan of de lucht. Daarna noemt elk groepje iets wat je echt ziet. Bij een zin met “ik denk” zegt de klas: dat is een idee, geen waarneming.',
+    middle: 'Meten zonder meter: hoe breed is het bord? Laat het schatten in handen, in potloden en in voeten. Drie kinderen meten het na, elk op een eigen manier. Waarom is het handig dat iedereen op de wereld dezelfde centimeter gebruikt?',
+    late: 'Uitvinden met drie woorden: schrijf wiel, veer en touw op het bord. Elk groepje bedenkt in drie minuten iets waarin ze alle drie zitten en tekent het op een kladje. Laat elk groepje in één zin zeggen waarvoor het dient.',
+  },
+  social: {
+    1: 'Drie letters, één zin: kies samen een woord van drie letters. Elk groepje maakt er in twee minuten een zin mee over deze klas. Lees de zinnen voor. Zo hoor jij als invaller meteen wat deze groep belangrijk vindt.',
+    2: 'Dat hebben we gemeen: in groepjes van vier zoeken de kinderen drie dingen die ze alle vier graag doen op school. Het moet over school gaan. Elk groepje vertelt er één en de klas zegt of dat voor meer groepjes geldt.',
+    3: 'Het nieuws uit de lucht: teken een helikopter boven een stad op het bord. Wat zie je van bovenaf wel, en wat niet? De kinderen noemen gebouwen, water en wegen en zeggen welke vorm ze van boven hebben.',
+    4: 'Het verdwaalde pakje: er ligt een pakje bij de voordeur zonder naam. Wie van de school kan helpen? De klas bedenkt een route langs drie mensen en zegt bij elk welke vraag je stelt. Speel het laatste gesprek na.',
+    5: 'De beste luisteraar: een kind vertelt in een halve minuut hoe het een lekkere boterham maakt. Een ander zegt in één zin wat het hoorde. Klopt het, dan steekt de verteller een duim op. Doe het met drie andere onderwerpen.',
+    6: 'Een woord voor een gevoel: schrijf blij op het bord. Welke woorden zijn kleiner dan blij, en welke groter? Zet ze in een rij van tevreden tot dolgelukkig. Doe daarna hetzelfde met boos. Je hoeft geen eigen verhaal te vertellen.',
+    7: 'Wens of recht in je handen: noem naar de dokter gaan, een trampoline, je mening zeggen, elke dag friet, leren lezen. Bij een recht leggen de kinderen een hand op tafel, bij een wens houden ze hem in de lucht. Laat het telkens uitleggen.',
+    8: 'Romeinse cijfers: schrijf I, V en X op het bord en vertel dat ze 1, 5 en 10 betekenen. Zet er VI, XV en XII onder. In tweetallen zoeken de kinderen de getallen uit. Waar heb je zulke cijfers weleens gezien?',
+    9: 'Leven zonder winkel: jullie zijn een groep van lang geleden en het wordt bijna avond. Verdeel het werk: wie zoekt water, wie let op het vuur, wie plukt, wie maakt het slaapplekje? Elk groepje beeldt zijn werk uit.',
+    10: 'Straatnamen lezen: schrijf Molenstraat, Havenkade, Kloosterlaan en Turfmarkt op het bord. Wat kan er vroeger geweest zijn? Laat de klas ook een straatnaam bedenken waarvan mensen over honderd jaar iets over nu kunnen leren.',
+    11: 'Reis door de tijd: loop langzaam langs het bord en noem bij elke stap honderd jaar terug. Waar stap je de kastelen binnen, en waar kom je de Romeinen tegen? De klas roept stop. Twee kinderen vertellen wat ze op die plek horen.',
+    12: 'Het wapen van de klas: ridders hadden een teken op hun schild. Teken een leeg schild in vier vakken op het bord. De klas kiest voor elk vak iets wat bij de groep past. Over smaak wordt gestemd, met vingers.',
+    13: 'Filmfouten: vertel een ridderverhaal van vijf zinnen met drie dingen die niet kunnen: een telefoon, een pak melk uit de koelkast, een verkeerslicht bij de ophaalbrug. Bij elke fout tikt de klas zacht op tafel en legt het uit.',
+    14: 'Echt, grappig of om te verkopen: lees drie zinnen voor: “De brug is morgen dicht.” “Mijn schoen kan praten.” “Nu voor maar één euro!” Welke wil iets van je? De kinderen bedenken er in tweetallen zelf nog een bij.',
+    15: 'De verbeterde foto: beschrijf een gezicht op een poster zonder een vlekje of haartje. Wat kan een computer veranderd hebben? De klas noemt vijf dingen. Eindig met iets wat een foto nooit kan laten zien, zoals hoe iemand lacht.',
+    16: 'Kapot, maar niet weg: noem een stoel met een losse poot, een sok met een gat, een puzzel zonder hoekje. De klas bedenkt wie het zou kunnen maken of wat je er nog mee kunt. Welk idee kost niets?',
+    17: 'Eerste drie tellen van een feest: maak zonder te praten een beweging of een geluid dat bij een feest past, zoals een kaars aansteken, op een trommel slaan of kleuren strooien. De klas raadt niet wie het viert, maar wat er gebeurt.',
+    18: 'Wereld van woorden: zeg “goedemorgen”, “bon dia” en “bonswa”. In het Koninkrijk spreken mensen meer talen dan Nederlands: bon dia hoor je op Curaçao, Aruba en Bonaire. Welke groeten kent de klas nog meer? Wie wil, leert er een aan de anderen.',
+    19: 'Koffer voor een nieuw land: je verhuist en er past maar één klein ding in je zak. Wat neem je mee om je nieuwe klas iets te laten zien? Iedereen denkt een minuut na. Wie wil, vertelt het. Er is geen verkeerd antwoord.',
+    20: 'Twee sterren op de kaart: schrijf op het bord de namen van tien plaatsen in Nederland. Een kind noemt er twee en de klas zegt welke het noordelijkst ligt. Een kaart in het lokaal mag je gebruiken om het na te kijken.',
+    21: 'Provincie in drie hints: “Er wonen veel mensen, er ligt een grote haven en Den Haag hoort erbij.” Doe er nog twee over een andere provincie. Daarna bedenkt elk groepje zelf drie hints, van moeilijk naar makkelijk.',
+    22: 'Een plattegrond van geheugen: iedereen doet de ogen dicht. Noem vijf plekken in het lokaal. De kinderen wijzen waar het is. Ogen open: klopte het? Teken daarna met de aanwijzingen van de klas een kaart op het bord, met een legenda.',
+    23: 'Het juiste vak: teken een raster van vier bij vier op het bord. Een kind zet in gedachten een schat in één vak en schrijft het vak op. De anderen raden met letter en cijfer. Jij zegt telkens “hoger”, “lager”, “links” of “rechts”.',
+    24: 'De dijk wordt gemaakt: verdeel vijf taken: schep, kruiwagen, klei, gras, kijken of hij sterk is. De klas beeldt ze na elkaar uit, elk groepje één taak. Waarom kan niemand worden gemist? Laat drie groepjes antwoorden.',
+    25: 'Een huis voor deze plek: “Het waait er altijd.” “Er ligt een half jaar sneeuw.” “Het water komt soms tot de stoep.” Bij elke plek bedenkt een tweetal één ding aan het huis. Teken de drie huizen met een paar lijnen op het bord.',
+    26: 'Nee in alle maten: zeg nee zo zacht als een muis, zo rustig als een rechter, zo stevig als een boom. De klas zegt het na. Oefen daarna de zin “Nee, dat wil ik niet” en laat zien hoe je erbij staat.',
+    27: 'Naar wie ga je toe: noem een plek, zoals het zwembad, de sporthal, de bibliotheek, de trein. Bij welke volwassene kun je daar om hulp vragen, en hoe herken je die? Schrijf per plek één antwoord op het bord.',
+    28: 'De stille fabriek: elk kind maakt één kleine beweging en geeft die door aan het volgende kind. Zo wordt de klas een lopende band die een denkbeeldige trui maakt. Zet de band stil: wat gebeurt er als er één stukje niet werkt?',
+    29: 'Wat kwam eerst: schrijf stoomtrein, radio, fiets, computer en zaklamp door elkaar op het bord. In groepjes maken de kinderen een volgorde. Vergelijk de rijtjes en laat elk groepje één keuze uitleggen. Zoek het later na in een boek.',
+    30: 'Beroep met een geheim: jij bent iemand met een beroep en geeft alleen antwoord met ja of nee. Werk je buiten? Heb je gereedschap? Moet je voor zonsopgang op? Na tien vragen raadt de klas. Daarna is een kind aan de beurt.',
+    31: 'Zeven tellen getuige: laat drie kinderen kort iets doen, zoals een stoel verplaatsen en een boek neerleggen. De anderen schrijven op wat ze zagen. Lees drie verslagen voor. Wat is gelijk, en wat heeft maar één kind gezien?',
+    32: 'Een steen met namen: schrijf het woord herinneren op het bord. Waarom zetten mensen soms een steen, een beeld of een bankje neer? De klas noemt redenen. Wie wil, noemt een plek in de buurt waar iets herinnerd wordt.',
+    33: 'De fiets op het bord: teken twee wielen. Om de beurt tekent een kind er één deel bij en zegt waar het voor dient. Ga door tot de fiets veilig is voor een rit in het donker. Wat vergeten mensen vaak na te kijken?',
+    34: 'Wie mag eerst: twee kinderen lopen op de plaats en ontmoeten elkaar op een denkbeeldige kruising zonder borden. Wie komt van rechts? De klas wijst wie voorgaat. Speel het daarna met haaientanden van papier op de grond.',
+    35: 'Zo kom je er: een kind moet van school naar een plek aan de andere kant van de stad. Het regent en er is geen haast. De klas noemt vier manieren van reizen en zet ze op volgorde: schoonste, goedkoopste, snelste. Is dat steeds dezelfde?',
+    36: 'Een bord vol reizen: noem wat er in een lunch kan zitten, zoals brood, kaas, een banaan en thee. De klas legt voor elk een route uit met drie haltes. Welke heeft de langste reis gemaakt, en welke is het dichtst bij gebleven?',
+    37: 'Voor iedereen of voor mij: noem een boek van de bieb, een tandenborstel, een zwembad, een broodtrommel, een dijk. Is het van ons samen, dan maken de kinderen een grote cirkel met hun armen. Wat hoort er nog meer bij van ons samen?',
+    38: 'De club van de week: elk groepje bedenkt in drie minuten een vereniging: wat doen we, wie mag erbij, wat hebben we nodig? Schrijf de namen op het bord. Welke club heeft de meeste vrijwilligers nodig, en waarom?',
+    39: 'Een dag wethouder: “Er is geld voor één ding: een speelbos, een fietsbrug of een nieuw dak op de bieb.” Drie kinderen houden elk een halve minuut een praatje. De klas stemt met een briefje. Wat zeg je tegen wie verloor?',
+    40: 'Mijn vraag aan de wereld: iedereen schrijft één vraag op die na dit jaar over mensen en landen nog open is. Leg de vragen in een doos. Trek er zes en laat de klas bedenken aan wie je ze zou kunnen stellen.',
+    early: 'De klas in getallen: hoeveel ramen, hoeveel tafels, hoeveel jassen aan de kapstok? Elk groepje schat iets en telt het na. Schrijf de getallen op als een klein bericht: “In dit lokaal zijn …” Lees het samen voor.',
+    middle: 'De afspraak met een kiertje: lees voor: “Iedereen mag vijf minuten op de computer.” Wat staat er niet in, waardoor er toch ruzie kan komen? De klas maakt de afspraak beter, tot hij in één zin past.',
+    late: 'Rondleiding: over een uur komt er bezoek dat de school niet kent. Welke drie plekken laat je zien, en wat vertel je erbij? Elk groepje maakt een route. Eén groepje houdt de rondleiding alvast in gedachten, met de klas als bezoek.',
+  },
+};
+const CLOSE = {
+  science: [
+    [1, 'Stil als een steen: iedereen zit zoals hij het fijnst zit. Luister een minuut. Welk geluid komt van ver weg en welk van dichtbij? Vier kinderen noemen er elk één. Ruim daarna op zonder dat het geluid harder wordt.'],
+    [1, 'Drie woorden bewaren: elk kind schrijft drie woorden van vandaag op de achterkant van zijn blad. Lees ze zacht aan je buur voor. Staat er bij jullie hetzelfde woord, dan onderstreep je dat.'],
+    [2, 'Voorlezen over de natuur: kies uit de klassenbibliotheek een boek over dieren, planten of techniek. Lees één bladzijde langzaam voor. Stop halverwege en vraag wat er nu zou kunnen komen. Leg het boek klaar voor wie verder wil lezen.'],
+    [4, 'De schaduw die meeloopt: strek een arm en teken heel langzaam een boog, zoals de zon van de ene kant naar de andere gaat. Aan het eind liggen je handen op tafel en is het in gedachten avond. Doe het twee keer.'],
+    [6, 'Een tak in de wind: ga staan en laat eerst alleen je vingers bewegen, dan je armen, dan je hele lijf. De wind gaat liggen en alles wordt weer stil, van boven naar beneden. Ga daarna zachtjes zitten.'],
+    [9, 'Wat past er bij: noem een woord van vandaag. Het eerste kind zegt waar het aan denkt, het volgende denkt daar weer bij door. Na tien woorden stoppen we. Weet nog iemand waar we begonnen?'],
+    [12, 'Regen op tafel: tik met één vinger zacht op tafel, dan met twee, dan met alle vingers. De bui trekt over en wordt weer zachter, tot er nog één druppel valt. Bij de laatste druppel zijn alle ogen dicht.'],
+    [15, 'Eén ding met uitleg: in tweetallen legt het ene kind het andere iets van het blad uit alsof het een jonger kind is. Daarna wisselen ze. Vraag twee tweetallen welke uitleg goed werkte.'],
+    [18, 'Je lijf nalopen: ogen dicht. Denk aan je tenen, je knieën, je rug, je schouders, je gezicht. Maak elk stukje even stevig en dan weer los. Adem drie keer rustig uit. Wie klaar is, opent langzaam zijn ogen.'],
+    [21, 'De druppel gaat slapen: vertel hoe een druppel uit een wolk valt, langs een blad glijdt, in een sloot komt en langzaam naar zee drijft. De kinderen volgen hem met een vinger over tafel. In zee ligt de vinger stil.'],
+    [25, 'Vraag voor een deskundige: aan wie zou je iets willen vragen over het onderwerp van vandaag? Een boer, een arts, een ingenieur? Schrijf met de klas één goede vraag op en leg hem op het bureau van de juf of meester.'],
+    [29, 'Bouwen met stilte: elk groepje legt om de beurt één potlood neer, zonder te praten, tot er samen een figuur ligt. Kijk er een halve minuut naar. Daarna haalt iedereen zijn eigen potlood weer weg.'],
+    [33, 'Het rijtje terug: jij noemt vijf dingen die we vandaag deden of zagen. De klas zegt ze in omgekeerde volgorde na. Lukt het ook met zeven? Doe het laatste rijtje fluisterend.'],
+    [36, 'Eén minuut raam: kijk naar buiten of naar een plaat aan de muur. Zoek iets wat er vorige week waarschijnlijk anders uitzag. Vijf kinderen vertellen het. Daarna gaan de potloden in de bak en de bladen in de map.'],
+    [38, 'De vuurtoren: iedereen zit in het donker van de eigen handen. Jij bent de vuurtoren en zegt af en toe zacht de naam van een tafelgroep. Die groep pakt zijn spullen in. De laatste groep doet dat het stilst van allemaal.'],
+  ],
+  social: [
+    [1, 'Een brief in één zin: elk kind schrijft één zin aan de eigen juf of meester over wat we vandaag hebben gedaan. Verzamel de zinnen en lees er vijf voor, zonder naam. Leg de stapel op het bureau.'],
+    [1, 'Verhaal met een open eind: lees tien minuten voor uit het boek waarin de klas bezig is, of kies een kort verhaal. Vraag niets tussendoor. Aan het eind blijft het vijf tellen stil en dan mag wie wil iets zeggen.'],
+    [3, 'De golf van stoelen: om de beurt schuift een tafelgroep de stoelen zo zacht aan dat niemand het hoort. De andere groepen luisteren met de ogen dicht en steken een vinger op als ze toch iets horen.'],
+    [5, 'Wat ging er goed: denk aan een moment waarop iemand in deze les iets aardigs of handigs deed. Zeg wat er gebeurde, niet wie het was. Zes kinderen vertellen. De klas knikt als ze het ook gezien heeft.'],
+    [8, 'Teken in tien lijnen: ieder kind maakt op een kladje een tekening van iets uit de les, met hooguit tien lijnen. Leg de tekeningen op de hoek van de tafel en loop er stil langs. Welke herken je meteen?'],
+    [11, 'Een raam in een kasteel: ogen dicht. Je staat in een hoge toren en kijkt naar buiten. Vertel langzaam wat er langskomt: een kar, een vogel, een boer. De kinderen bedenken in stilte wat er daarna komt. Drie vertellen het.'],
+    [14, 'De ring van woorden: we zeggen samen een zin over vandaag, elk kind één woord. Klopt de zin niet, dan mag het laatste kind een ander woord kiezen. Maak er drie. De mooiste komt op het bord.'],
+    [16, 'Rustig rekken: strek je handen naar het plafond, naar de zijkanten en naar je tenen. Bij elke richting noemt een kind een plek op de wereld of in Nederland. Bij de laatste plek laten we onze schouders zakken.'],
+    [20, 'Drie dingen op orde: noem drie dingen in het lokaal die niet op hun plaats liggen, zonder te zeggen wie ze gebruikt heeft. De klas zet ze in een halve minuut terug. Kijk samen rond: nu is het van iedereen weer netjes.'],
+    [23, 'Muziek zonder radio: neurie samen een bekend liedje, steeds zachter, tot je alleen nog in je hoofd zingt. Bij een teken van jou neuriet iedereen weer verder. Zijn we nog bij hetzelfde stukje? Probeer het nog eens.'],
+    [26, 'Een goede vraag bewaren: wat zou je iemand willen vragen die honderd jaar geleden in deze straat woonde? Schrijf in stilte één vraag op. Vier kinderen lezen hem voor. We zoeken vandaag geen antwoord.'],
+    [30, 'Licht uit, oren open: doe als het kan de lampen uit. Lees een gedicht of een kort stukje twee keer voor. De eerste keer luisteren de kinderen, de tweede keer kiezen ze een woord dat ze willen onthouden.'],
+    [33, 'De trein van de dag: het eerste kind zegt waarmee we begonnen en legt een hand op tafel. Het volgende vertelt wat daarna kwam. Als alle wagons er zijn, rijdt de trein zacht weg: de handen schuiven van de tafel.'],
+    [36, 'Een belofte zo klein als een erwt: bedenk iets kleins wat je morgen voor de klas kunt doen, zoals een deur openhouden. Schrijf het op en stop het in je la. Je hoeft het aan niemand te laten zien.'],
+    [38, 'Uitzwaaien: de klas maakt een rij bij de deur en zegt om de beurt één woord dat bij vandaag past. Is een woord al geweest, dan mag het nog een keer. Jij zegt het laatste woord en bedankt de groep.'],
+  ],
+};
+/** a calm moment: among those already possible, the one used least, and of these the newest; at most four times a year, never two weeks running */
+const plan = (list) => {
+  const uses = list.map(() => 0), at = {}; let last = -1;
+  const take = (w, not) => { let b = -1; list.forEach(([from], i) => { if (from <= w && i !== not && (b < 0 || uses[i] < uses[b] || (uses[i] === uses[b] && from > list[b][0]))) b = i; }); return b; };
+  for (const [p, w] of [['early', 1], ['middle', 13], ['late', 27]]) { const i = take(w, -1); uses[i]++; at[p] = list[i][1]; }
+  for (let w = 1; w <= 40; w++) { last = take(w, last); uses[last]++; at[w] = list[last][1]; }
+  return at;
+};
+const PLAN = { science: plan(CLOSE.science), social: plan(CLOSE.social) };
+module.exports = (grade, subject, at, key) => (grade !== '3' || !OPEN[subject] ? null : key === 'morning' ? OPEN[subject][at] || null : key === 'closing' ? PLAN[subject][at] || null : null);
+module.exports.OPEN = OPEN; module.exports.CLOSE = CLOSE;

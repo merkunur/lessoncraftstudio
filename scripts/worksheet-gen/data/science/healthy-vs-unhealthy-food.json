@@ -58,12 +58,14 @@
     {
       "theme": "At the Supermarket",
       "noun": "milk",
-      "bin": "healthy"
+      "bin": "healthy",
+      "retired": ["no"]
     },
     {
       "theme": "At the Supermarket",
       "noun": "water",
       "bin": "healthy",
+      "retired": ["no"],
       "picFor": { "sv": ["kitchen tools", "pitcher"] }
     },
     {
@@ -94,7 +96,8 @@
     {
       "theme": "At the Supermarket",
       "noun": "soda",
-      "bin": "unhealthy"
+      "bin": "unhealthy",
+      "retired": ["no"]
     },
     {
       "theme": "desserts and sweets",

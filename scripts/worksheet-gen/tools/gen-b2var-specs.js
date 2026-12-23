@@ -491,7 +491,7 @@ const ROWS = [
   // stop; G2-282 gives the boundary. This is the cell where neither is given.
   ['g2', 'G2-311', 'fix-the-sentence-two-sentences-one-mark', 'G2-274-fix-the-sentence.js', 2,
     { joinPairs: true, lanes: 3, ends: ['.', '?'], needQ: 1, needCaps: 1, rulH: 48, glyphH: 22, icon: 40 },
-    'Two Sentences: Full Stop or Question Mark?', 'Split the two sentences. End each with the right mark.'],
+    'Two Sentences: Period or Question Mark?', 'Split the two sentences. End each with the right mark.'],
 
   // intervals instead of lookup. `after` appears only inside d3's six-question
   // mix and has never been a page's subject.

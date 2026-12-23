@@ -19,7 +19,7 @@ module.exports = {
     flyttar: [it(P('birds 2/swallow'), 'ladusvala'), it(O('tofsvipa'), 'tofsvipa'), it(A('kranich'), 'trana'), it(O('sadesarla'), 'sädesärla'), it(O('tornseglare'), 'tornseglare'), it(A('kuckuck'), 'gök')],
     stannar: [it(O('talgoxe'), 'talgoxe'), it(A('meise'), 'blåmes'), it(O('domherre'), 'domherre'), it(P('birds 2/magpie'), 'skata'), it(P('birds 2/sparrow'), 'gråsparv'), it(O('notvacka'), 'nötväcka')],
     ja: ['Många flyttfåglar äter insekter.', 'På vintern finns det få insekter här.', 'Tranor flyger ofta tillsammans i en flock.', 'Flyttfåglarna kommer tillbaka på våren.'],
-    nej: ['Alla fåglar flyttar från Sverige på vintern.', 'Talgoxen flyttar till Afrika på hösten.', 'Skatan sover hela vintern.', 'Flyttfåglarna kommer tillbaka mitt i vintern.'],
+    nej: ['Svalor brukar sova på sjöns botten på vintern.', 'Talgoxen flyttar till Afrika på hösten.', 'Skatan sover hela vintern.', 'Flyttfåglarna kommer tillbaka mitt i vintern.'],
   },
   LADA: {
     ja: ['Det behövs ljus för att vi ska kunna se.', 'I en helt mörk låda ser man ingenting.', 'Leksaken finns kvar i lådan fast vi inte ser den.', 'Ljuset från ficklampan lyser på leksaken.'],
@@ -30,7 +30,7 @@ module.exports = {
     dag: [it(O('dagsol'), 'solen'), it(O('blahimmel'), 'blå himmel'), it(O('regnbage'), 'en regnbåge')],
     natt: [it(O('stjarnorna'), 'stjärnorna'), it(O('karlavagnen'), 'Karlavagnen'), it(O('norrsken'), 'norrsken'), it(O('stjarnfall'), 'ett stjärnfall')],
     ja: ['Månen kan synas på dagen också.', 'Solen är en stjärna.', 'Solen är mycket större än jorden.', 'Stjärnorna finns kvar på dagen.'],
-    nej: ['Solen slocknar på natten.', 'Månen är större än solen.', 'Månen är en stjärna.', 'Solen är lika stor som månen.', 'Molnen är högre upp än månen.'],
+    nej: ['Solen kan slockna när det regnar.', 'Månen är större än solen.', 'Månen är en stjärna.', 'Solen är lika stor som månen.', 'Molnen är högre upp än månen.'],
   },
   DAGEN: {
     /* name, latitude, longitude: the hours are worked out from them (checked against the almanac's 21 December in the gate) */
@@ -61,7 +61,7 @@ module.exports = {
     fel: [it(P('easter/chocolate'), 'choklad'), it(O('chips'), 'chips'), it(P('At the Supermarket/candy'), 'godis'), it(P('desserts and sweets/ice_cream'), 'glass')],
     dag: ['ge djuret mat', 'byta vatten', 'se efter att djuret mår bra', 'umgås med djuret'], dagX: { kanin: 'ge nytt hö', marsvin: 'ge nytt hö', katt: 'ta bort bajset ur kattlådan' },
     ibland: ['gå till veterinären', 'klippa klorna', 'köpa en ny påse mat', 'köpa en ny borste'], iblandX: { kanin: 'städa hela buren', marsvin: 'städa hela buren', katt: 'tvätta kattlådan med vatten' },
-    ja: ['Marsvin vill bo tillsammans med andra marsvin.', 'En vuxen har alltid ansvar för djuret.', 'Ett husdjur behöver mat varje dag.', 'Kaniner trivs bäst med en annan kanin.'], nej: ['En katt klarar sig själv när familjen reser bort.', 'Kaniner mår bra av att äta choklad.', 'Efter en vecka sköter djuret sig självt.'],
+    ja: ['Marsvin vill bo tillsammans med andra marsvin.', 'En vuxen har alltid ansvar för djuret.', 'Ett husdjur behöver mat varje dag.', 'Kaniner trivs bäst med en annan kanin.'], nej: ['En katt kan klara sig själv när familjen reser bort.', 'Kaniner mår bra av att äta choklad.', 'Efter en vecka sköter djuret sig självt.'],
     nejX: { kanin: 'Man behöver inte städa buren.', marsvin: 'Man behöver inte städa buren.', katt: 'Man behöver inte göra rent kattlådan.' },
   },
   FRANDJUR: {

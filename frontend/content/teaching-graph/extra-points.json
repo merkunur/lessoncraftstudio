@@ -101,6 +101,9 @@
   ],
   "K:emergency-numbers": [
    "K-970"
+  ],
+  "K:national-minorities": [
+   "K-906"
   ]
  },
  "points": [
@@ -12413,6 +12416,132 @@
    "skill": "Recognise the own country on a map and know that there are many more countries"
   },
   {
+   "tp": "3:right-to-roam",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:right-to-roam",
+   "skill": "I can say what I may and must do when I am on a trip in the wild."
+  },
+  {
+   "tp": "3:sustainable-harvest",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:sustainable-harvest",
+   "skill": "I can say when and where we harvest from nature and leave enough for next year."
+  },
+  {
+   "tp": "3:animal-welfare",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:animal-welfare",
+   "skill": "I can say what an animal needs to have a good life and suggest an improvement."
+  },
+  {
+   "tp": "3:outer-defence",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:outer-defence",
+   "skill": "I can name parts of the body's outer defence and say what each one does."
+  },
+  {
+   "tp": "3:new-life",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:new-life",
+   "skill": "I can put the steps of how a baby comes to be in order and name the main parts."
+  },
+  {
+   "tp": "3:alike-and-different",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:alike-and-different",
+   "skill": "I can tell which sentences about bodies and interests hold for everybody and which only for some."
+  },
+  {
+   "tp": "3:energy-chains",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:energy-chains",
+   "skill": "I can put an energy chain in order, from the sun to a lamp or to a running child."
+  },
+  {
+   "tp": "3:meals-in-norway-sapmi-world",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:meals-in-norway-sapmi-world",
+   "skill": "I can compare meals that people share and say how to be a good guest."
+  },
+  {
+   "tp": "3:being-left-out",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:being-left-out",
+   "skill": "I can say how it feels to be left out and what one can say and do to include somebody."
+  },
+  {
+   "tp": "3:what-norway-lives-off",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:what-norway-lives-off",
+   "skill": "I can name six kinds of work that Norway lives off and say which resources grow again."
+  },
+  {
+   "tp": "3:eidsvoll-1814",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:eidsvoll-1814",
+   "skill": "I can put the events of 1814 in order and say who could vote then."
+  },
+  {
+   "tp": "3:words-of-religions",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:words-of-religions",
+   "skill": "I can sort words for buildings, books and people to five religions and say what a humanist ceremony is."
+  },
+  {
+   "tp": "3:birth-and-name",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:birth-and-name",
+   "skill": "I can compare how families in different religions and life stances celebrate a new child."
+  },
+  {
+   "tp": "3:art-in-religions",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:art-in-religions",
+   "skill": "I can recognise an icon, a star pattern, a mandala and a stave church door and say what they are for."
+  },
+  {
+   "tp": "3:olav-and-stiklestad",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:olav-and-stiklestad",
+   "skill": "I can put events about Olav in order and tell history from legend."
+  },
+  {
+   "tp": "3:siddhartha-four-sights",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:siddhartha-four-sights",
+   "skill": "I can retell how Buddhists tell the life of Siddhartha and name two things they learn from it."
+  },
+  {
+   "tp": "3:humanism",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:humanism",
+   "skill": "I can say what humanists think and do, and compare it with a religion."
+  },
+  {
+   "tp": "3:human-dignity",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:human-dignity",
+   "skill": "I can explain human dignity, respect and tolerance and find them in everyday scenes."
+  },
+  {
    "tp": "3:double-halve-two-digit",
    "grade": "3",
    "strand": "Operations & Algebraic Thinking",
@@ -12446,6 +12575,13 @@
    "strand": "Science",
    "code": "READINESS:human-life-cycle",
    "skill": "Put the stages of a human life in order, from baby to old age, and tell what somebody can do at each age"
+  },
+  {
+   "tp": "K:national-minorities",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:national-minorities",
+   "skill": "Know that several peoples with their own languages and traditions have lived in Norway for a very long time"
   },
   {
    "tp": "K:emergency-numbers",

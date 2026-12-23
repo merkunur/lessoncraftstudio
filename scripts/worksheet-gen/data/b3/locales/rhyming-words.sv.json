@@ -1185,15 +1185,15 @@
   "strings": {
     "G1-309": {
       "title": "Rimord: rimma och skriv",
-      "instruction": "Säg den första bilden. Ringa in bilden som rimmar på den och skriv sedan ordet på raden."
+      "instruction": "Säg vad den första bilden föreställer. Ringa in bilden som rimmar på den och skriv sedan ordet på raden."
     },
     "K-352": {
       "title": "Rimmar det? Ja eller nej",
-      "instruction": "Säg båda bilderna högt. Om orden rimmar ringar du in bocken. Om de inte rimmar ringar du in krysset."
+      "instruction": "Säg högt vad de två bilderna föreställer. Om orden rimmar ringar du in bocken. Om de inte rimmar ringar du in krysset."
     },
     "G1-343": {
       "title": "Sortera rimorden",
-      "instruction": "Säg varje bild i banken. Hitta den stora bilden som den rimmar på och skriv bildens ord på en rad under den stora bilden."
+      "instruction": "Säg vad varje bild i banken föreställer. Hitta den stora bilden som den rimmar på och skriv bildens ord på en rad under den stora bilden."
     },
     "G1-344": {
       "title": "Gör rimmet färdigt",
@@ -1201,7 +1201,7 @@
     },
     "G1-345": {
       "title": "Rimkedjor: tre ord som rimmar",
-      "instruction": "Säg varje bild. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
+      "instruction": "Säg vad varje bild föreställer. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
     },
     "G1-346": {
       "title": "Hitta på egna rimord",

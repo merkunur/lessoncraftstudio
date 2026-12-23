@@ -15244,6 +15244,21 @@
    ],
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "rows": [
     {
@@ -15641,6 +15656,16 @@
    ],
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "rows": [
     {
@@ -15803,6 +15828,26 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "F.4.11",
+     "rel": "extends",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -17137,6 +17182,22 @@
     {
      "id": "LPFO.2.2.13",
      "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "LPFO.1.2.1",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
@@ -19219,6 +19280,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "F.5.3",
+     "rel": "extends",
+     "grade": "F"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "IDH.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19470,6 +19551,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.9",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19660,6 +19751,21 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -19931,6 +20037,10 @@
    ],
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no content of the Swedish syllabuses registered here asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "rows": [
     {
@@ -20008,6 +20118,21 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -20110,6 +20235,21 @@
    ],
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -20130,6 +20270,20 @@
     {
      "id": "SO.1-3.3.7",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:humanism": {
+   "none": "the Swedish goal for classes 1 to 3 names Christianity, Islam and Judaism; other views of life come in class 4 to 6, whose plan for religion is not registered here",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -20165,8 +20319,22 @@
    ],
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "the Swedish goal for classes 1 to 3 names stories of Christianity, Islam and Judaism; Buddhism comes in class 4 to 6, whose plan for religion is not registered here",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -20186,6 +20354,16 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -22051,6 +22229,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -22082,6 +22275,16 @@
      "id": "SO.1-3.2.5",
      "rel": "prepares",
      "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "extends",
+     "grade": "F"
     }
    ],
    "by": "authored"
@@ -22305,6 +22508,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -22393,6 +22606,21 @@
     {
      "id": "SO.1-3.1.3",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.3.8",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],

@@ -2178,6 +2178,10 @@
     {
      "id": "JK.K.TAAL.4.2",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.5.5",
+     "rel": "teaches"
     }
    ],
    "why": "The child looks at the speaker, waits and tells what a friend noticed: active listening."
@@ -2680,6 +2684,10 @@
     {
      "id": "JK.K.SEO.12.6",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.6",
+     "rel": "prepares"
     }
    ],
    "why": "The child names adults who help and tells when to go to them."
@@ -3032,6 +3040,10 @@
     {
      "id": "JK.K.OJW.8.1",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.2.1",
+     "rel": "prepares"
     }
    ],
    "why": "Telling what one needs from what one would like prepares sensible choices as a consumer."
@@ -3195,6 +3207,10 @@
     {
      "id": "JK.K.REK.15.5",
      "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.14.1",
+     "rel": "teaches"
     }
    ],
    "why": "A plan of a neighbourhood with a picture key is read and a path is found on it."
@@ -4192,6 +4208,14 @@
     {
      "id": "JK.K.SEO.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.3",
+     "rel": "prepares"
     }
    ],
    "why": "Children see who needs help and choose what helps."
@@ -5518,6 +5542,10 @@
     {
      "id": "JK.K.REK.13.7",
      "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds today, a day and a date on a week and a month calendar and counts how many sleeps are left. A goal marked as prepared comes later or asks for more than this page."
@@ -5530,6 +5558,10 @@
     },
     {
      "id": "JK.K.REK.13.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.3",
      "rel": "teaches"
     }
    ],
@@ -5569,6 +5601,10 @@
     },
     {
      "id": "JK.K.REK.16.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.24.4",
      "rel": "teaches"
     }
    ],
@@ -5873,6 +5909,10 @@
     },
     {
      "id": "JK.K.OJW.21.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.21.5",
      "rel": "teaches"
     }
    ],
@@ -6718,6 +6758,19 @@
     }
    ],
    "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up."
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.9.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page."
   },
   "K:emergency-numbers": {
    "rows": [

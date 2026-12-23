@@ -235,7 +235,7 @@ module.exports = { loc: 'nl', points: {
   check: "Gelooft een kind zijn ogen of het tellen?",
   note: {
     mistake: "Uit elkaar gelegd zijn het “er veel meer”. Jonge kinderen geloven wat ze zien; dat is geen vergissing die je wegpoetst.",
-    words: "“Er is niets bij gekomen en niets weggegaan. Hoeveel zijn het er, denk je? Tel maar.”",
+    words: "“Er is niets bijgekomen en niets weggegaan. Hoeveel zijn het er, denk je? Tel maar.”",
     watch: "Kikkers van stof zijn groter dan een kinderhand. Doe het hooguit tot vijf, tot drie bij de jongsten; verschuiven is meer dan genoeg.",
   },
 },

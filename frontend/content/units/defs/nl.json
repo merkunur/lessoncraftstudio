@@ -11000,6 +11000,1808 @@
    ]
   },
   {
+   "id": "nlk-nt-mijn-lichaam",
+   "slug": "thema-mijn-lichaam-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Mijn lichaam en mijn zintuigen",
+   "metaTitle": "Thema mijn lichaam kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters benoemen hun lichaam, onderzoeken hun zintuigen, voelen wat hart en spieren doen en vergelijken zich met dieren.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#dit-is-mijn-lichaam",
+     "types": [
+      "K-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#wat-ontbreekt-er",
+     "types": [
+      "K-362",
+      "K-360"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-body",
+     "id": "K:human-body#kleur-het-lichaam",
+     "types": [
+      "K-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:five-senses",
+     "id": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "types": [
+      "K-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:people-and-animal-bodies",
+     "id": "K:people-and-animal-bodies#handen-poten-vleugels",
+     "types": [
+      "K-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-my-body-does",
+     "id": "K:what-my-body-does#wat-doet-mijn-lichaam",
+     "types": [
+      "K-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:body-needs",
+     "id": "K:body-needs#wat-heeft-mijn-lichaam-nodig",
+     "types": [
+      "K-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-nt-herfst",
+   "slug": "thema-herfst-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Herfst: bladeren, vruchten en dieren",
+   "metaTitle": "Thema herfst kleuters: natuur in groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters zoeken herfstvruchten, volgen hun eigen boom, gebruiken buiten al hun zintuigen en zien wat dieren voor de winter doen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:nature-with-all-senses",
+     "id": "K:nature-with-all-senses#buiten-met-al-je-zintuigen",
+     "types": [
+      "K-998"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:autumn-finds-sort",
+     "id": "K:autumn-finds-sort#herfstwandeling",
+     "types": [
+      "K-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "id": "K:our-tree-through-the-year#onze-boom-door-het-jaar",
+     "types": [
+      "K-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "id": "K:animals-prepare-for-winter#egel-eekhoorn-grutto",
+     "types": [
+      "K-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#welk-seizoen-is",
+     "types": [
+      "K-322",
+      "K-339"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "de-vier-seizoenen-k322-2"
+     ],
+     "avoid": [
+      "de-vier-seizoenen-k322-4",
+      "de-vier-seizoenen-k322-5",
+      "de-vier-seizoenen-k322-6"
+     ]
+    },
+    {
+     "point": "K:living-nonliving",
+     "id": "K:living-nonliving#leeft-het-of-leeft-het-niet",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-nt-licht-en-donker",
+   "slug": "licht-en-donker-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Licht en donker",
+   "metaTitle": "Thema licht en donker kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken dag en nacht, spelen met schaduw en zaklamp, zoeken wat stroom nodig heeft en ontdekken wat de zon doet.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:day-night",
+     "id": "K:day-night#dag-en-nacht",
+     "types": [
+      "K-208"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "id": "K:light-helps-us-see#licht-schemer-donker",
+     "types": [
+      "K-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "id": "K:flashlight-shadows#schaduwtoneel-met-de-zaklamp",
+     "types": [
+      "K-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:sun-day-night-seasons",
+     "id": "K:sun-day-night-seasons#de-zon-komt-op-de-zon",
+     "types": [
+      "K-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:electricity-detectives",
+     "id": "K:electricity-detectives#stroomspeurders",
+     "types": [
+      "K-975"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nlk-nt-van-het-land",
+   "slug": "van-het-land-op-je-bord-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Van het land op je bord",
+   "metaTitle": "Waar komt ons eten vandaan? Thema voor groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters ontdekken waar groente en fruit groeien, volgen melk van koe tot tafel, bakken pepernoten en dekken samen de tafel.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:harvest-festival",
+     "id": "K:harvest-festival#waar-groeit",
+     "types": [
+      "K-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#groente-en-fruit-sorteren",
+     "types": [
+      "K-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "id": "K:from-the-farm-not-the-factory#van-de-koe-naar-de-tafel",
+     "types": [
+      "K-094"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#pepernoten-bakken",
+     "types": [
+      "K-987"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:shared-meal",
+     "id": "K:shared-meal#samen-lunchen",
+     "types": [
+      "K-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nlk-nt-weer-en-winter",
+   "slug": "thema-weer-en-winter-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Weer en winter",
+   "metaTitle": "Thema winter en weer kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters houden een weerkaart bij, meten regen en wind, kiezen kleren die bij het weer passen en onderzoeken hoe ijs smelt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#onze-weerkaart",
+     "types": [
+      "K-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#zon-wolk-regen-sneeuw",
+     "types": [
+      "K-365",
+      "K-211"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rain-gauge",
+     "id": "K:rain-gauge#de-regenmeter",
+     "types": [
+      "K-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#wat-trek-je-aan",
+     "types": [
+      "K-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:wind-watch",
+     "id": "K:wind-watch#hoe-hard-waait",
+     "types": [
+      "K-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-ready",
+     "id": "K:weather-ready#regen-storm-gladheid",
+     "types": [
+      "K-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "id": "K:snow-ice-melt#ijs-onderzoeken",
+     "types": [
+      "K-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-nt-gezond-en-schoon",
+   "slug": "gezond-en-schoon-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Gezond en schoon",
+   "metaTitle": "Gezondheid kleuters: thema voor groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters wassen hun handen goed, poetsen hun tanden, weten wie je beter maakt en praten over gezond eten, bewegen en slapen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:hygiene-habits",
+     "id": "K:hygiene-habits#handen-wassen-stap-voor-stap",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:tooth-brushing",
+     "id": "K:tooth-brushing#tandenpoetsen",
+     "types": [
+      "K-968"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:visit-the-doctor",
+     "id": "K:visit-the-doctor#naar-de-huisarts-en-de-tandarts",
+     "types": [
+      "K-994"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:healthy-food",
+     "id": "K:healthy-food#elke-dag-of-soms",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sleep-play",
+     "id": "K:sleep-play#slapen-spelen-en-bewegen",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:bug-bites-and-head-lice",
+     "id": "K:bug-bites-and-head-lice#luizen-en-teken",
+     "types": [
+      "K-800"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nlk-nt-dieren-en-hun-jongen",
+   "slug": "dieren-en-hun-jongen-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Dieren en hun jongen",
+   "metaTitle": "Thema lente en jonge dieren kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters sorteren dieren, zoeken bij elk dier het huis en het jong, en ontdekken wat uit een ei komt en wat uit de buik.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#huisdier-boerderijdier-of-wild-dier",
+     "types": [
+      "K-204",
+      "K-209"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "natuur-sorteren-k204-5",
+      "natuur-sorteren-makkelijk-k204-3",
+      "natuur-sorteren-moeilijk-k204-9"
+     ],
+     "avoid": [
+      "natuur-sorteren-k204",
+      "natuur-sorteren-k204-3"
+     ]
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#wie-woont-waar",
+     "types": [
+      "K-383"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-food",
+     "id": "K:animal-food#wat-eten-dieren",
+     "types": [
+      "K-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:caring-for-animals",
+     "id": "K:caring-for-animals#zorgen-voor-dieren",
+     "types": [
+      "K-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-babies",
+     "id": "K:animal-babies#schaap-en-lam",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:from-egg-to-chick",
+     "id": "K:from-egg-to-chick#van-ei-tot-kuiken",
+     "types": [
+      "K-996"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:baby-in-the-belly",
+     "id": "K:baby-in-the-belly#de-baby-in-de-buik",
+     "types": [
+      "K-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-nt-duwen-trekken-magneten",
+   "slug": "duwen-trekken-magneten-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Duwen, trekken en magneten",
+   "metaTitle": "Magneten en krachten kleuters: groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters werken veilig als onderzoekers, duwen en trekken, vergelijken hellingbanen en zoeken uit wat een magneet aantrekt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:safe-scientists",
+     "id": "K:safe-scientists#zo-onderzoek-je-veilig",
+     "types": [
+      "K-825"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:push-pull",
+     "id": "K:push-pull#duwen-of-trekken",
+     "types": [
+      "K-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compare-ramps",
+     "id": "K:compare-ramps#welke-helling-werkt-het-best",
+     "types": [
+      "K-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "id": "K:magnets-push-and-pull#wat-trekt-de-magneet-aan",
+     "types": [
+      "K-897"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "nlk-nt-moestuin-en-kriebelbeestjes",
+   "slug": "moestuin-en-kriebelbeestjes-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Moestuin en kriebelbeestjes",
+   "metaTitle": "Thema kriebelbeestjes en moestuin, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters zaaien en oogsten in de schooltuin, houden een bonendagboek bij en bekijken worm, slak en kever met een loep.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:plant-needs",
+     "id": "K:plant-needs#wat-heeft-een-plant-nodig",
+     "types": [
+      "K-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:predict-and-observe",
+     "id": "K:predict-and-observe#mijn-bonendagboek",
+     "types": [
+      "K-771"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:kita-garden",
+     "id": "K:kita-garden#zaaien-water-geven-oogsten-in",
+     "types": [
+      "K-972"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "id": "K:garden-minibeasts#kriebelbeestjes",
+     "types": [
+      "K-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-home",
+     "id": "K:animal-home#een-plek-voor-de-kikker",
+     "types": [
+      "K-692"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-nt-bouwen-en-techniek",
+   "slug": "bouwen-en-techniek-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Bouwen, repareren en uitvinden",
+   "metaTitle": "Thema bouwen en techniek kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters bouwen stevige torens, werken met een stappenplan, onderzoeken een hijskraan en scharnieren en repareren iets kapots.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:build-towers-bridges",
+     "id": "K:build-towers-bridges#torens-en-bruggen-die-blijven-staan",
+     "types": [
+      "K-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:build-by-steps",
+     "id": "K:build-by-steps#bouwen-met-een-stappenplan",
+     "types": [
+      "K-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:crane-and-hinge",
+     "id": "K:crane-and-hinge#de-hijskraan-en-het-scharnier",
+     "types": [
+      "K-026"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-things-are-for",
+     "id": "K:what-things-are-for#waar-is-het-voor",
+     "types": [
+      "K-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:natural-made",
+     "id": "K:natural-made#uit-de-natuur-of-door-mensen",
+     "types": [
+      "K-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "id": "K:repair-not-throw-away#kapot",
+     "types": [
+      "K-976"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:build-instruments",
+     "id": "K:build-instruments#we-bouwen-een-instrument",
+     "types": [
+      "K-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:what-travels",
+     "id": "K:what-travels#pakjes-water-en-stroom",
+     "types": [
+      "K-217"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-nt-water-en-bootjes",
+   "slug": "drijven-zinken-bootjes-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Drijven, zinken en bootjes bouwen",
+   "metaTitle": "Drijven en zinken kleuters: thema groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters testen wat drijft en wat zinkt, ontwerpen een bootje voor de beer, bouwen het en onderzoeken welk bootje het meeste draagt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:sink-float",
+     "id": "K:sink-float#wat-drijft-en-wat-zinkt",
+     "types": [
+      "K-384"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:boat-plan",
+     "id": "K:boat-plan#ik-ontwerp-een-bootje-voor",
+     "types": [
+      "K-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:boat-test",
+     "id": "K:boat-test#blijft-de-beer-droog",
+     "types": [
+      "K-700"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:boat-compare",
+     "id": "K:boat-compare#welk-bootje-draagt-het-meest",
+     "types": [
+      "K-974"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "nlk-nt-aarde-en-zon",
+   "slug": "aarde-zon-en-water-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Zon, zand, water en onze aarde",
+   "metaTitle": "Thema zomer, zand en water kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken zon en schaduw, onderzoeken zand en klei, praten over hoog water en leren hoe je afval goed scheidt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:sun-warms",
+     "id": "K:sun-warms#zon-of-schaduw",
+     "types": [
+      "K-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:make-shade",
+     "id": "K:make-shade#schaduw-voor-een-ijsblokje",
+     "types": [
+      "K-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:uses-of-rocks-soil-water",
+     "id": "K:uses-of-rocks-soil-water#zand-klei-stenen-en-water",
+     "types": [
+      "K-850"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:when-the-earth-moves",
+     "id": "K:when-the-earth-moves#hoog-water-windhoos-aardbeving",
+     "types": [
+      "K-218"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:recycling",
+     "id": "K:recycling#afval-scheiden",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "id": "K:good-for-tomorrow#goed-voor-de-aarde",
+     "types": [
+      "K-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nlk-mrt-samen-in-groep-2",
+   "slug": "samen-in-de-groep-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Samen in groep 2",
+   "metaTitle": "Start schooljaar kleuters: samen in groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters leren alle namen, maken groepsafspraken, werken met het kiesbord, wachten op hun beurt en ruimen samen op.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:everyone-in-our-group",
+     "id": "K:everyone-in-our-group#wie-zitten-er-in-onze-groep",
+     "types": [
+      "K-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:picture-signs-for-order",
+     "id": "K:picture-signs-for-order#alles-op-zijn-plek",
+     "types": [
+      "K-782"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kita-group-rules",
+     "id": "K:kita-group-rules#onze-groepsafspraken",
+     "types": [
+      "K-960"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#om-de-beurt-en-samen-delen",
+     "types": [
+      "K-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:plan-do-review",
+     "id": "K:plan-do-review#kiezen-op-het-kiesbord",
+     "types": [
+      "K-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:school-helpers",
+     "id": "K:school-helpers#wie-werken-er-op-onze-school",
+     "types": [
+      "K-961"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "id": "K:places-on-the-school-map#onze-school-van-boven",
+     "types": [
+      "K-981"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-mrt-dit-ben-ik",
+   "slug": "thema-dit-ben-ik-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Dit ben ik, dit kan ik",
+   "metaTitle": "Thema dit ben ik kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vertellen wie ze zijn, wat ze al kunnen en nog leren, geven een compliment en zien dat iedereen anders is.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:me-and-a-friend",
+     "id": "K:me-and-a-friend#dit-ben-ik",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:i-can",
+     "id": "K:i-can#dit-kan-ik-al-dit-leer",
+     "types": [
+      "K-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:dressing-order",
+     "id": "P:dressing-order#zelf-omkleden-voor-gym",
+     "types": [
+      "K-991"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-trying",
+     "id": "K:keep-trying#nog-niet-gelukt",
+     "types": [
+      "K-870"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:everyone-does-it-differently",
+     "id": "K:everyone-does-it-differently#iedereen-doet-het-anders-en-dat",
+     "types": [
+      "K-103"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:compliments",
+     "id": "K:compliments#een-compliment-geven-en-krijgen",
+     "types": [
+      "K-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:we-found-out",
+     "id": "K:we-found-out#dat-wil-ik-weten-onze-onderzoeksvraag",
+     "types": [
+      "K-890"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "id": "K:everyone-learns-their-way#ieder-leert-op-zijn-eigen-manier",
+     "types": [
+      "K-852"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-mrt-gevoelens",
+   "slug": "thema-gevoelens-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Wat voel ik, wat voel jij?",
+   "metaTitle": "Thema gevoelens en emoties kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters benoemen gevoelens, zien wat een gevoel oproept, letten op gezicht en stem en oefenen met rustig worden en eerst nadenken.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#blij-boos-bang-verdrietig",
+     "types": [
+      "K-334",
+      "K-332"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-made-me-feel",
+     "id": "K:what-made-me-feel#wat-gebeurde-er",
+     "types": [
+      "K-113"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:face-voice-body",
+     "id": "K:face-voice-body#hoe-zeg-je",
+     "types": [
+      "K-874"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:feelings-and-what-helps",
+     "id": "K:feelings-and-what-helps#jij-bang-ik-blij",
+     "types": [
+      "K-872"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:calm-down",
+     "id": "K:calm-down#weer-rustig-worden",
+     "types": [
+      "K-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:stop-think-do",
+     "id": "K:stop-think-do#stop-denk-doe",
+     "types": [
+      "K-219"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:a-new-situation",
+     "id": "K:a-new-situation#vandaag-gaat-het-anders",
+     "types": [
+      "K-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-mrt-feesten-en-familie",
+   "slug": "feesten-en-familie-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Mijn familie en onze feesten",
+   "metaTitle": "Familie en feesten kleuters: thema voor groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vertellen wie er bij hen horen, spelen Sinterklaas en ontdekken wanneer feesten als Divali, Chanoeka en Suikerfeest zijn.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:sinterklaas-feast",
+     "id": "K:sinterklaas-feast#sinterklaas",
+     "types": [
+      "K-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:family",
+     "id": "K:family#wie-hoort-bij-wie",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#allerlei-gezinnen",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#feesten-bij-ons-en-bij-jou",
+     "types": [
+      "K-965"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "id": "K:special-places-of-faith#bijzondere-plekken",
+     "types": [
+      "K-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "id": "K:songs-from-around-the-world#hallo-merhaba-salam",
+     "types": [
+      "K-791"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "id": "K:many-answers-to-big-questions#een-grote-vraag-veel-antwoorden",
+     "types": [
+      "K-790"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nlk-mrt-tijd-en-vroeger",
+   "slug": "vroeger-en-nu-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Dag, week en heel lang geleden",
+   "metaTitle": "Thema vroeger en nu kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters volgen de dagen op een kalender, ontdekken hoelang iets duurt, leggen hun levenslijn en vergelijken vroeger met nu.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:days-of-week",
+     "id": "K:days-of-week#de-dagen-van-de-week",
+     "types": [
+      "K-137"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kalender-lezen-k137-3",
+      "kalender-lezen-makkelijk-k137-7",
+      "kalender-lezen-moeilijk-k137-12"
+     ],
+     "avoid": [
+      "kalender-lezen-k137",
+      "kalender-lezen-k137-2",
+      "kalender-lezen-k137-5",
+      "kalender-lezen-makkelijk-k137-6",
+      "kalender-lezen-moeilijk-k137-11"
+     ]
+    },
+    {
+     "point": "K:simple-calendar",
+     "id": "K:simple-calendar#nog-hoeveel-nachtjes-slapen",
+     "types": [
+      "K-137"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kalender-lezen-k137-5",
+      "kalender-lezen-makkelijk-k137-8",
+      "kalender-lezen-moeilijk-k137-13"
+     ],
+     "avoid": [
+      "kalender-lezen-k137",
+      "kalender-lezen-k137-2",
+      "kalender-lezen-k137-4",
+      "kalender-lezen-makkelijk-k137-6",
+      "kalender-lezen-moeilijk-k137-11"
+     ]
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "id": "K:how-long-does-it-take#hoelang-duurt",
+     "types": [
+      "K-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:my-timeline",
+     "id": "1:my-timeline#van-baby-tot-kleuter",
+     "types": [
+      "G1-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:long-ago-today",
+     "id": "K:long-ago-today#vroeger-en-nu",
+     "types": [
+      "K-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:very-long-ago",
+     "id": "K:very-long-ago#heel-heel-lang-geleden",
+     "types": [
+      "K-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nlk-mrt-vrienden",
+   "slug": "thema-vriendschap-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Vrienden en samen spelen",
+   "metaTitle": "Thema vriendschap kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters maken vrienden en houden ze, luisteren naar elkaar, werken samen aan iets groots en praten over verliefd zijn.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:making-a-new-friend",
+     "id": "K:making-a-new-friend#mag-ik-meedoen",
+     "types": [
+      "K-807"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:staying-friends",
+     "id": "K:staying-friends#vrienden-blijven",
+     "types": [
+      "K-074"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:being-in-love",
+     "id": "K:being-in-love#verliefd-zijn",
+     "types": [
+      "K-220"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kind-words",
+     "id": "K:kind-words#lieve-woorden-zachte-handen",
+     "types": [
+      "K-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:good-science-listeners",
+     "id": "K:good-science-listeners#goed-luisteren-naar-elkaar-in",
+     "types": [
+      "K-827"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:helping-others",
+     "id": "K:helping-others#wie-heeft-hulp-nodig",
+     "types": [
+      "K-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:make-it-together",
+     "id": "K:make-it-together#samen-maken-we-iets-groots",
+     "types": [
+      "K-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:my-groups",
+     "id": "K:my-groups#bij-welke-groepen-hoor-ik",
+     "types": [
+      "K-978"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-mrt-ruzie-en-kiezen",
+   "slug": "ruzie-oplossen-en-kiezen-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Ruzie oplossen en zelf kiezen",
+   "metaTitle": "Ruzie oplossen en keuzes maken met kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters lossen een ruzie samen op, zeggen stop, maken het goed, stemmen in de kring en zien wat er na een keuze gebeurt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:solve-a-toy-problem",
+     "id": "K:solve-a-toy-problem#allebei-dezelfde-fiets",
+     "types": [
+      "K-873"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "id": "K:solve-it-in-six-steps#een-ruzie-oplossen-stap-voor-stap",
+     "types": [
+      "K-900"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "id": "K:by-accident-or-on-purpose#per-ongeluk-of-expres",
+     "types": [
+      "K-301"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "id": "K:bullying-say-stop-help-tell#stop-hou-op-opkomen-voor-jezelf",
+     "types": [
+      "K-808"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:space-bubble",
+     "id": "K:space-bubble#eerst-vragen",
+     "types": [
+      "K-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "id": "K:fair-for-everyone#eerlijk-voor-iedereen",
+     "types": [
+      "K-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:if-i-choose-this",
+     "id": "K:if-i-choose-this#als-ik-dit-kies-dan",
+     "types": [
+      "K-304"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:choosing-one-thing",
+     "id": "K:choosing-one-thing#ik-mag-een-ding-kiezen",
+     "types": [
+      "K-717"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:children-conference",
+     "id": "K:children-conference#we-stemmen",
+     "types": [
+      "K-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-mrt-veilig",
+   "slug": "thema-verkeer-en-veiligheid-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Veilig op straat en thuis",
+   "metaTitle": "Thema verkeer kleuters: veilig op straat, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters oefenen oversteken, lopen de weg naar school, kennen 112 en weten wie ze vertrouwen als er iets is, ook bij een scherm.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#rood-is-stop-groen-mag",
+     "types": [
+      "K-369",
+      "K-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#oversteken",
+     "types": [
+      "K-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:school-way-practice",
+     "id": "K:school-way-practice#mijn-weg-naar-school",
+     "types": [
+      "K-977"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:safety-gear",
+     "id": "K:safety-gear#achterop-in-de-auto-op",
+     "types": [
+      "K-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:rules-at-home-school-street",
+     "id": "K:rules-at-home-school-street#thuis-op-school-op-straat",
+     "types": [
+      "K-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "id": "K:sharp-and-dangerous-things#dit-kan-pijn-doen",
+     "types": [
+      "K-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:trusted-adults",
+     "id": "K:trusted-adults#bij-wie-kan-ik-terecht",
+     "types": [
+      "K-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:emergency-112",
+     "id": "K:emergency-112#hulp-halen",
+     "types": [
+      "K-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-to-share-online",
+     "id": "K:what-to-share-online#eerst-vragen-op-de-tablet",
+     "types": [
+      "K-787"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "id": "K:screen-feels-bad-get-help#een-naar-filmpje",
+     "types": [
+      "K-854"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nlk-mrt-onze-buurt",
+   "slug": "thema-onze-buurt-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Onze buurt: wonen, werken, spelen",
+   "metaTitle": "Thema onze buurt en beroepen kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters verkennen de buurt, leren hun adres, spelen winkel met munten en praten over verhuizen, beroepen en vrije tijd.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:neighborhood-map",
+     "id": "K:neighborhood-map#wandeling-door-de-buurt",
+     "types": [
+      "K-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:my-home-address",
+     "id": "K:my-home-address#mijn-adres-ken-ik",
+     "types": [
+      "K-983"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:town-and-country",
+     "id": "K:town-and-country#stad-of-dorp",
+     "types": [
+      "K-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:moving-house",
+     "id": "K:moving-house#verhuizen",
+     "types": [
+      "K-305"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#wat-doet-de-bakker-wat-doet",
+     "types": [
+      "K-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "natuur-verbinden-k213-3"
+     ]
+    },
+    {
+     "point": "K:pretend-bakery",
+     "id": "K:pretend-bakery#winkeltje-spelen",
+     "types": [
+      "K-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:wants-needs",
+     "id": "K:wants-needs#nodig-hebben-of-graag-willen",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:free-time",
+     "id": "K:free-time#zaterdag-wat-doen-mensen-als-ze",
+     "types": [
+      "K-982"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nlk-mrt-op-reis",
+   "slug": "thema-op-reis-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Op reis: Nederland en de wereld",
+   "metaTitle": "Thema op reis en vervoer kleuters, groep 2",
+   "metaDescription": "{L} lessen in {W} weken: kleuters kiezen het juiste vervoer, zien land en water op de globe, zoeken Nederland op de kaart en maken een plattegrond.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:transport-flying",
+     "id": "K:transport-flying#over-de-weg-over-het-water",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:land-and-water",
+     "id": "K:land-and-water#land-en-water-op-de-globe",
+     "types": [
+      "K-980"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:our-country-on-the-map",
+     "id": "K:our-country-on-the-map#landen-en-werelddelen",
+     "types": [
+      "K-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:birds-eye-view",
+     "id": "K:birds-eye-view#van-boven-gezien",
+     "types": [
+      "K-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
    "id": "nl1-kleine-speurneuzen",
    "slug": "kleine-speurneuzen-groep-3",
    "status": "live",
@@ -14016,6 +15818,1580 @@
      ]
     }
    ]
+  },
+  {
+   "id": "nl3-nt-zon-aarde-ruimte",
+   "slug": "zon-aarde-en-ruimte-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Zon, aarde en ruimte",
+   "metaTitle": "Planeten en ruimte groep 5: zonnestelsel",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 zet de planeten op volgorde, draait zelf een model van zon, aarde en maan en volgt de ruimtevaart tot André Kuipers.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:compass-and-sun",
+     "id": "3:compass-and-sun#kompas-en-zon",
+     "types": [
+      "G3-432"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "id": "3:models-sun-earth-moon#een-model-van-zon-aarde",
+     "types": [
+      "G3-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:planets",
+     "id": "3:planets#de-acht-planeten",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "id": "3:people-in-space-timeline#mensen-in-de-ruimte",
+     "types": [
+      "G3-220"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-nt-het-bos",
+   "slug": "het-bos-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Het bos: lagen, dieren en voedselweb",
+   "metaTitle": "Het bos groep 5: lagen, voedselweb en dieren",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderscheidt de lagen van het bos, legt een voedselweb, ontdekt schutkleuren en vergelijkt de wolf in Nederland met de hond.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#de-lagen-van-het-bos",
+     "types": [
+      "G3-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:forest-food-web",
+     "id": "3:forest-food-web#het-voedselweb-van-het-bos",
+     "types": [
+      "G3-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-habitats",
+     "id": "3:compare-habitats#bos-weiland-en-vijver-vergelijken",
+     "types": [
+      "G3-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:camouflage",
+     "id": "3:camouflage#schutkleur",
+     "types": [
+      "G3-598"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#zo-past-een-dier-bij-zijn",
+     "types": [
+      "G2-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "id": "3:migration-hibernation-dormancy#winterslaap-trek-of-blijven",
+     "types": [
+      "G3-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "id": "3:wolf-and-dog#de-wolf-en-de-hond",
+     "types": [
+      "G3-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-nt-weer-en-klimaat",
+   "slug": "weer-en-klimaat-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Weer en klimaat",
+   "metaTitle": "Weer en klimaat groep 5: meten en voorspellen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 meet temperatuur, neerslag en wind, leest een weerbericht, vergelijkt het weer in vier Nederlandse plaatsen en leert klimaatzones.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:weather-data",
+     "id": "3:weather-data#ons-weerstation",
+     "types": [
+      "G3-864"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "id": "3:weather-forecast-online#een-weerbericht-lezen-en-gebruiken",
+     "types": [
+      "G3-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weather-in-german-cities",
+     "id": "3:weather-in-german-cities#het-weer-in-den-helder",
+     "types": [
+      "G3-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:seasons-weather",
+     "id": "3:seasons-weather#de-temperatuur-door-het-jaar",
+     "types": [
+      "G3-927"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "id": "3:climates-of-the-world#woestijn-regenwoud-poolgebied",
+     "types": [
+      "G3-865"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-nt-magneten-en-stroom",
+   "slug": "magneten-en-stroom-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Magneten en elektriciteit",
+   "metaTitle": "Elektriciteit groep 5: stroomkring en magneten",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt de polen van een magneet, bouwt een stroomkring, test wat stroom geleidt en vergelijkt windenergie met andere bronnen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:magnet-poles",
+     "id": "3:magnet-poles#noordpool-en-zuidpool",
+     "types": [
+      "G3-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:magnet-distance",
+     "id": "3:magnet-distance#hoe-ver-werkt-een-magneet",
+     "types": [
+      "G3-863"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:static-electricity",
+     "id": "3:static-electricity#trucs-met-een-ballon",
+     "types": [
+      "G3-584"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:electric-circuit",
+     "id": "3:electric-circuit#een-stroomkring",
+     "types": [
+      "G3-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:electricity-safety",
+     "id": "3:electricity-safety#veilig-met-stroom",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:energy-sources",
+     "id": "3:energy-sources#stroom-uit-wind-zon-en-gas",
+     "types": [
+      "G3-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-nt-het-lichaam",
+   "slug": "het-menselijk-lichaam-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Het menselijk lichaam",
+   "metaTitle": "Het menselijk lichaam groep 5: skelet tot hart",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 benoemt botten en spieren, meet de hartslag, volgt het eten door het lichaam, bekijkt het oog en leest een etiket.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:skeleton-muscles",
+     "id": "3:skeleton-muscles#skelet-en-spieren",
+     "types": [
+      "G3-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:measure-pulse",
+     "id": "3:measure-pulse#hart-en-hartslag",
+     "types": [
+      "G3-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:way-of-the-food",
+     "id": "3:way-of-the-food#de-reis-van-je-boterham",
+     "types": [
+      "G3-217"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:read-the-label",
+     "id": "3:read-the-label#het-etiket-lezen",
+     "types": [
+      "G3-419"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:the-eye",
+     "id": "3:the-eye#het-oog",
+     "types": [
+      "G3-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:what-our-senses-do",
+     "id": "3:what-our-senses-do#als-een-zintuig-minder-werkt",
+     "types": [
+      "G3-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "id": "3:sleep-screens-play#slapen-scherm-bewegen",
+     "types": [
+      "G3-604"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "id": "3:first-aid-small-injuries#ehbo",
+     "types": [
+      "G3-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl3-nt-water",
+   "slug": "water-in-drie-vormen-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Water: ijs, damp en drinkwater",
+   "metaTitle": "Water groep 5: waterkringloop en drinkwater",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt ijs, water en damp, beschrijft de waterkringloop, volgt drinkwater tot de kraan en ziet wat niet door de wc mag.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:states-of-matter-changes",
+     "id": "3:states-of-matter-changes#vast-vloeibaar-gas",
+     "types": [
+      "G3-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:changes-of-state",
+     "id": "3:changes-of-state#smelten-stollen-verdampen-condenseren",
+     "types": [
+      "G3-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:water-cycle",
+     "id": "3:water-cycle#de-kringloop-van-het-water",
+     "types": [
+      "G3-385",
+      "G3-720"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:investigation",
+     "id": "3:investigation#zinken-of-drijven",
+     "types": [
+      "G3-400"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:drinking-water",
+     "id": "3:drinking-water#hoe-komt-ons-drinkwater-uit",
+     "types": [
+      "G3-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:save-water",
+     "id": "3:save-water#zuinig-met-drinkwater",
+     "types": [
+      "G3-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:water-pollution",
+     "id": "3:water-pollution#wat-hoort-niet-in-de-wc",
+     "types": [
+      "G3-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "nl3-nt-levenscyclus-en-erven",
+   "slug": "levenscyclus-en-kenmerken-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Levenscyclus en kenmerken",
+   "metaTitle": "Levenscyclus groep 5: vlinder, kikker, meelworm",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 vergelijkt vlinder en kikker, kweekt meelwormen, ontdekt wat jongen van hun ouders hebben en leest sporen uit een ver verleden.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:mealworm-life-cycle",
+     "id": "3:mealworm-life-cycle#meelwormen-kweken",
+     "types": [
+      "G3-594"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "id": "3:life-cycles-compare#vlinder-en-kikker",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:traits-from-parents",
+     "id": "3:traits-from-parents#dat-heeft-hij-van-zijn-ouders",
+     "types": [
+      "G3-595"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:traits-environment",
+     "id": "3:traits-environment#geerfd-of-door-de-omgeving",
+     "types": [
+      "G3-596"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fossils",
+     "id": "3:fossils#fossielen-vertellen-over-vroeger",
+     "types": [
+      "G3-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-nt-krachten-en-bruggen",
+   "slug": "krachten-en-bruggen-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Krachten en bruggen",
+   "metaTitle": "Krachten en bruggen groep 5: proeven en bouwen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 doet een eerlijke proef met een helling, onderzoekt zwaartekracht en wrijving, maakt papier sterk en herkent soorten bruggen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:gravity-falling-balls",
+     "id": "3:gravity-falling-balls#zwaartekracht",
+     "types": [
+      "G3-218"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "id": "3:fair-test-ramp#hoe-ver-rolt-het-autootje",
+     "types": [
+      "G3-219"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:friction",
+     "id": "3:friction#wrijving-remt",
+     "types": [
+      "G3-583"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:balance-devices",
+     "id": "3:balance-devices#wip-en-balans",
+     "types": [
+      "G3-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:paper-profiles",
+     "id": "3:paper-profiles#papier-wordt-sterk",
+     "types": [
+      "G3-421"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:bridge-types",
+     "id": "3:bridge-types#balk-boog-hangbrug-ophaalbrug",
+     "types": [
+      "G3-420"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-nt-sloot-weiland-wad",
+   "slug": "sloot-weiland-en-wad-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Leven in sloot, weiland en wad",
+   "metaTitle": "Sloot en Waddenzee groep 5: natuurlessen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt slootplanten en waterdiertjes, leert de grutto kennen en ontdekt hoe eb en vloed het wad veranderen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:water-plants",
+     "id": "3:water-plants#planten-in-en-langs-de-sloot",
+     "types": [
+      "G3-929"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "id": "3:pond-dipping-field-sheet#slootjesonderzoek-met-het-schepnet",
+     "types": [
+      "G3-226"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:animals-in-water",
+     "id": "3:animals-in-water#vis-kikker-libel",
+     "types": [
+      "G3-412"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:meadow-birds",
+     "id": "3:meadow-birds#de-grutto",
+     "types": [
+      "G3-065"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:wadden-sea-tides",
+     "id": "3:wadden-sea-tides#de-waddenzee",
+     "types": [
+      "G3-066"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-nt-apparaten-en-vuur",
+   "slug": "apparaten-programmeren-en-vuur-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Hoe werkt het? Apparaten, programma's en vuur",
+   "metaTitle": "Techniek groep 5: apparaten en programmeren",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 bekijkt tandwielen en hefbomen, ontdekt hoe een fietsbel werkt, programmeert een verkeerslicht en leert hoe je vuur dooft.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:levers-spin-and-gears",
+     "id": "3:levers-spin-and-gears#tandwielen-hefbomen-en-de-fiets",
+     "types": [
+      "G3-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:how-a-device-works",
+     "id": "3:how-a-device-works#hoe-werkt-een-fietsbel",
+     "types": [
+      "G3-428"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "id": "3:controlled-by-a-program#wat-werkt-met-een-programma",
+     "types": [
+      "G3-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:program-a-traffic-light",
+     "id": "3:program-a-traffic-light#programmeer-een-verkeerslicht",
+     "types": [
+      "G3-223"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fire-triangle",
+     "id": "3:fire-triangle#wat-heeft-vuur-nodig",
+     "types": [
+      "G3-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:extinguish",
+     "id": "3:extinguish#vuur-doven",
+     "types": [
+      "G3-424"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-mrt-samen-en-rechten",
+   "slug": "kinderrechten-en-samenleven-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Kinderrechten en samenleven",
+   "metaTitle": "Burgerschap groep 5: kinderrechten en ruzie",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 oefent luisteren, geeft gevoelens een naam, lost een ruzie eerlijk op, weet wat je doet bij pesten en kent kinderrechten.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:active-listening",
+     "id": "3:active-listening#echt-luisteren",
+     "types": [
+      "G3-813"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:big-feelings",
+     "id": "3:big-feelings#grote-gevoelens",
+     "types": [
+      "G3-609"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:civic-virtues",
+     "id": "3:civic-virtues#eerlijk-moedig-behulpzaam",
+     "types": [
+      "G3-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:healthy-unhealthy-friendships",
+     "id": "3:healthy-unhealthy-friendships#wat-doet-een-vriendschap-goed",
+     "types": [
+      "G3-877"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "id": "3:solve-a-conflict#een-ruzie-eerlijk-oplossen",
+     "types": [
+      "G3-610"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "id": "3:respond-to-bullying#pesten-en-online-pesten",
+     "types": [
+      "G3-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:childrens-rights",
+     "id": "3:childrens-rights#kinderen-hebben-rechten",
+     "types": [
+      "G3-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-mrt-jagers-en-boeren",
+   "slug": "jagers-en-boeren-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Tijd van jagers en boeren",
+   "metaTitle": "Jagers en boeren groep 5: hunebedden en tijdlijn",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 rekent met eeuwen op de tijdlijn, ontdekt hoe jagers boeren werden, bekijkt een hunebed en leest bronnen uit de eigen streek.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:timeline-decades",
+     "id": "3:timeline-decades#jaar-decennium-eeuw",
+     "types": [
+      "G3-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "id": "3:timeline-thousands-of-years#voor-en-na-christus",
+     "types": [
+      "G3-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:stone-age",
+     "id": "3:stone-age#van-jagers-naar-boeren",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:hunebedden",
+     "id": "3:hunebedden#hunebedden",
+     "types": [
+      "G3-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:primary-secondary",
+     "id": "3:primary-secondary#sporen-van-vroeger-in-onze-omgeving",
+     "types": [
+      "G3-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-romeinen-en-ridders",
+   "slug": "romeinen-en-ridders-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Romeinen en ridders",
+   "metaTitle": "Romeinen en ridders groep 5: geschiedenis",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 volgt de Romeinse grens langs de Rijn, leert het leven in een kasteel kennen en vergelijkt ridderfilms met echte bronnen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:romans-along-the-rhine",
+     "id": "3:romans-along-the-rhine#de-romeinen-langs-de-rijn",
+     "types": [
+      "G3-069"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:knights-and-castles",
+     "id": "3:knights-and-castles#ridders-en-kastelen",
+     "types": [
+      "G3-070"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:history-in-media",
+     "id": "3:history-in-media#de-ridder-in-de-film",
+     "types": [
+      "G3-418"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:museum-and-archive",
+     "id": "3:museum-and-archive#museum-en-archief",
+     "types": [
+      "G3-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-media-en-kopen",
+   "slug": "mediawijsheid-en-kopen-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Mediawijs en bewust kopen",
+   "metaTitle": "Mediawijsheid groep 5: nieuws, privacy, reclame",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt waarvoor je media gebruikt, houdt gegevens privé, prikt door reclamefoto's heen, leest nieuws en koopt bewust.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:media-functions",
+     "id": "3:media-functions#waarvoor-gebruik-ik-media",
+     "types": [
+      "G3-889"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:media-safety",
+     "id": "3:media-safety#dat-houd-ik-prive",
+     "types": [
+      "G3-882"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:news-five-questions",
+     "id": "3:news-five-questions#nieuws-lezen-en-schrijven",
+     "types": [
+      "G3-241"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:beauty-ideals",
+     "id": "3:beauty-ideals#echt-of-bewerkt",
+     "types": [
+      "G3-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "id": "3:sustainable-shopping#tweedehands-repareren-of-nieuw",
+     "types": [
+      "G3-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-feesten-en-geloven",
+   "slug": "feesten-en-koninkrijk-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Feesten, het Koninkrijk en verhuizen",
+   "metaTitle": "Feesten en Koninkrijk groep 5: lessen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 vergelijkt feesten van Pasen tot Holi, wijst de zes eilanden van het Koninkrijk aan en leest waarom mensen verhuizen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:festivals-religions",
+     "id": "3:festivals-religions#van-pasen-tot-holi",
+     "types": [
+      "G3-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "id": "3:research-customs-and-food#feest-op-je-bord",
+     "types": [
+      "G3-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:kingdom-in-the-caribbean",
+     "id": "3:kingdom-in-the-caribbean#het-koninkrijk",
+     "types": [
+      "G3-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:why-people-move",
+     "id": "3:why-people-move#waarom-verhuizen-mensen-naar-een-ander",
+     "types": [
+      "G3-239"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-topografie",
+   "slug": "topografie-provincies-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Topografie: Nederland en Europa",
+   "metaTitle": "Topografie groep 5: provincies en hoofdsteden",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 leert de twaalf provincies en hun hoofdsteden, werkt met schaal en legenda en vindt de buurlanden en de werelddelen op de kaart.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:map-scale",
+     "id": "3:map-scale#van-model-naar-kaart",
+     "types": [
+      "G3-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:map-types",
+     "id": "3:map-types#stadsplattegrond-fietskaart-weerkaart",
+     "types": [
+      "G3-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:grid-map",
+     "id": "3:grid-map#vakken-en-letters",
+     "types": [
+      "G3-616"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dutch-provinces",
+     "id": "3:dutch-provinces#de-twaalf-provincies",
+     "types": [
+      "G3-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dutch-capitals-and-waters",
+     "id": "3:dutch-capitals-and-waters#hoofdsteden-grote-steden-en-water",
+     "types": [
+      "G3-072"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:where-people-live",
+     "id": "3:where-people-live#waar-wonen-veel-mensen",
+     "types": [
+      "G3-866"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:neighbours-and-europe",
+     "id": "3:neighbours-and-europe#buurlanden-en-europa",
+     "types": [
+      "G3-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:continents-oceans",
+     "id": "3:continents-oceans#werelddelen-en-oceanen",
+     "types": [
+      "G3-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "nl3-mrt-leven-met-water",
+   "slug": "leven-met-water-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Nederland en het water",
+   "metaTitle": "Nederland en water groep 5: polders en dijken",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 ziet hoe een rivier het land verandert, hoe een meer land werd en wat er na de watersnood van 1953 is gebouwd.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:water-shapes-land",
+     "id": "2:water-shapes-land#water-verandert-het-land",
+     "types": [
+      "G2-592"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:polder-and-mill",
+     "id": "3:polder-and-mill#van-meer-naar-polder",
+     "types": [
+      "G3-074"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:flood-1953-delta-works",
+     "id": "3:flood-1953-delta-works#de-watersnood-van-1953-en",
+     "types": [
+      "G3-075"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:adapt-or-modify",
+     "id": "3:adapt-or-modify#wonen-bij-water-in-de-bergen",
+     "types": [
+      "G3-965"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-lichaam-en-grenzen",
+   "slug": "relaties-en-grenzen-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Relaties, geheimen en grenzen",
+   "metaTitle": "Relaties en grenzen groep 5: lessenserie",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 praat over verliefd zijn en allerlei relaties, zegt duidelijk nee, herkent een naar geheim en weet wie er kan helpen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:love-and-relationships",
+     "id": "3:love-and-relationships#verliefd-vrienden-samen",
+     "types": [
+      "G3-077"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:boundaries",
+     "id": "3:boundaries#grenzen-aangeven-en-respecteren",
+     "types": [
+      "G3-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "id": "3:good-and-bad-secrets#een-fijn-geheim-of-een-naar",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "id": "3:friends-pressure-say-no#groepsdruk",
+     "types": [
+      "G3-876"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "nl3-mrt-werk-en-uitvindingen",
+   "slug": "kinderarbeid-en-uitvindingen-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Van fabriek tot uitvinding: werk door de tijd",
+   "metaTitle": "Industriële tijd groep 5: kinderarbeid, stoom",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 leest over kinderen in de fabriek, volgt uitvindingen van trein tot computer en vergelijkt het leven rond 1900 met nu.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:craft-to-factory",
+     "id": "3:craft-to-factory#van-wever-tot-fabriek",
+     "types": [
+      "G3-427"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:child-labour-law",
+     "id": "3:child-labour-law#kinderen-in-de-fabriek-en",
+     "types": [
+      "G3-079"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:then-and-now",
+     "id": "3:then-and-now#leven-rond-1900-en-nu",
+     "types": [
+      "G3-626"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:inventions",
+     "id": "3:inventions#uitvindingen",
+     "types": [
+      "G3-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "id": "3:jobs-for-everyone#beroepen-zijn-voor-iedereen",
+     "types": [
+      "G3-429"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-oorlog-en-vrijheid",
+   "slug": "oorlog-en-vrijheid-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Oorlog, bevrijding en vrijheid",
+   "metaTitle": "Tweede Wereldoorlog groep 5: lessen over vrijheid",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 vraagt wie een bron maakte, leert wat er van 1940 tot 1945 in Nederland gebeurde en onderzoekt een monument.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:who-made-a-source",
+     "id": "3:who-made-a-source#voor-wie-is-deze-bron-gemaakt",
+     "types": [
+      "G3-861"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:war-and-liberation",
+     "id": "3:war-and-liberation#nederland-in-oorlog-en-bevrijd-1940",
+     "types": [
+      "G3-078"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "id": "3:what-our-place-remembers#waaraan-herinnert-ons-monument",
+     "types": [
+      "G3-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-sources-one-event",
+     "id": "3:two-sources-one-event#twee-bronnen-over-de-bevrijding",
+     "types": [
+      "G3-798"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-verkeer",
+   "slug": "verkeer-fietsen-en-voorrang-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Verkeer: fietsen en voorrang",
+   "metaTitle": "Verkeer groep 5: fietsen, voorrang, dode hoek",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 controleert de fiets, kent borden en voorrangsregels, ziet de dode hoek van een vrachtwagen en vergelijkt manieren van reizen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:safe-bicycle",
+     "id": "3:safe-bicycle#is-mijn-fiets-veilig",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:cycling-priority-rules",
+     "id": "3:cycling-priority-rules#borden-en-voorrang-voor-fietsers",
+     "types": [
+      "G3-076"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "id": "3:anticipate-traffic-dangers#de-dode-hoek-en-andere-gevaren",
+     "types": [
+      "G3-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-transport",
+     "id": "3:compare-transport#lopen-fietsen-bus-trein-of-auto",
+     "types": [
+      "G3-430"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-de-gemeente",
+   "slug": "gemeente-en-democratie-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "De gemeente: meepraten en meebeslissen",
+   "metaTitle": "Democratie groep 5: gemeente en stemmen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 kent burgemeester en gemeenteraad, houdt een verkiezing in de klas en bedenkt een oplossing voor de buurt.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:mayor-and-council",
+     "id": "3:mayor-and-council#burgemeester-wethouders-en-gemeenteraad",
+     "types": [
+      "G3-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:taxes-services",
+     "id": "3:taxes-services#belasting",
+     "types": [
+      "G3-621"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ways-to-decide",
+     "id": "3:ways-to-decide#verkiezingen",
+     "types": [
+      "G3-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "id": "3:see-a-question-differently#skatebaan-of-parkeerplaats",
+     "types": [
+      "G3-789"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:community-problem",
+     "id": "3:community-problem#een-probleem-in-de-buurt",
+     "types": [
+      "G3-623"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "id": "3:nonprofits-civic-groups#verenigingen-en-vrijwilligers",
+     "types": [
+      "G3-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "nl3-mrt-eten-en-handel",
+   "slug": "eten-en-handel-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Eten, landbouw en handel",
+   "metaTitle": "Landbouw en handel groep 5: van boer tot haven",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 volgt graan tot brood, leest de code op een ei, onderzoekt verspilling en ontdekt waarom de haven van Rotterdam zo belangrijk is.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:grain-to-bread",
+     "id": "3:grain-to-bread#van-graan-tot-brood",
+     "types": [
+      "G3-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:production-and-price",
+     "id": "3:production-and-price#de-code-op-het-ei",
+     "types": [
+      "G3-867"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:food-waste",
+     "id": "3:food-waste#weggooien-is-zonde",
+     "types": [
+      "G3-868"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:regional-food",
+     "id": "3:regional-food#uit-de-streek-of-van-ver",
+     "types": [
+      "G3-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:rotterdam-port",
+     "id": "3:rotterdam-port#de-haven-van-rotterdam",
+     "types": [
+      "G3-080"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "id": "3:mass-production-and-resources#de-reis-van-een-t-shirt",
+     "types": [
+      "G3-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
   },
   {
    "id": "nlp-welkom",
@@ -18085,6 +21461,50 @@
    ]
   },
   {
+   "id": "plan-k-science",
+   "subject": "science",
+   "slug": "jaarplanning-natuur-en-techniek-groep-2",
+   "title": "Natuur en techniek in groep 2: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan natuur en techniek groep 2",
+   "metaDescription": "Jaarplan natuur en techniek voor groep 2: {units} blokken in {weeks} weken, van herfstwandeling tot zelfgebouwd bootje. Eerst kijken, doen en praten, dan het blad.",
+   "grade": "K",
+   "units": [
+    "nlk-nt-mijn-lichaam",
+    "nlk-nt-herfst",
+    "nlk-nt-licht-en-donker",
+    "nlk-nt-van-het-land",
+    "nlk-nt-weer-en-winter",
+    "nlk-nt-gezond-en-schoon",
+    "nlk-nt-dieren-en-hun-jongen",
+    "nlk-nt-duwen-trekken-magneten",
+    "nlk-nt-moestuin-en-kriebelbeestjes",
+    "nlk-nt-bouwen-en-techniek",
+    "nlk-nt-water-en-bootjes",
+    "nlk-nt-aarde-en-zon"
+   ]
+  },
+  {
+   "id": "plan-k-social",
+   "subject": "social",
+   "slug": "jaarplanning-mens-en-maatschappij-groep-2",
+   "title": "Mens en maatschappij in groep 2: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan mens en maatschappij groep 2",
+   "metaDescription": "Jaarplan mens en maatschappij voor groep 2: {units} blokken in {weeks} weken over de groep, gevoelens, vrienden, feesten, vroeger, verkeer en de buurt.",
+   "grade": "K",
+   "units": [
+    "nlk-mrt-samen-in-groep-2",
+    "nlk-mrt-dit-ben-ik",
+    "nlk-mrt-gevoelens",
+    "nlk-mrt-feesten-en-familie",
+    "nlk-mrt-tijd-en-vroeger",
+    "nlk-mrt-vrienden",
+    "nlk-mrt-ruzie-en-kiezen",
+    "nlk-mrt-veilig",
+    "nlk-mrt-onze-buurt",
+    "nlk-mrt-op-reis"
+   ]
+  },
+  {
    "id": "plan-1-literacy",
    "slug": "jaarplanning-taal-groep-3",
    "grade": "1",
@@ -18387,6 +21807,51 @@
      "week": 40,
      "what": "spare"
     }
+   ]
+  },
+  {
+   "id": "plan-3-science",
+   "subject": "science",
+   "slug": "jaarplanning-natuur-en-techniek-groep-5",
+   "title": "Natuur en techniek in groep 5: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan natuur en techniek groep 5",
+   "metaDescription": "Jaarplan natuur en techniek voor groep 5: {units} blokken in {weeks} weken, van zon en bos tot stroom, bruggen en vuur. Eerst kijken en proberen, dan het blad.",
+   "grade": "3",
+   "units": [
+    "nl3-nt-zon-aarde-ruimte",
+    "nl3-nt-het-bos",
+    "nl3-nt-weer-en-klimaat",
+    "nl3-nt-magneten-en-stroom",
+    "nl3-nt-het-lichaam",
+    "nl3-nt-water",
+    "nl3-nt-levenscyclus-en-erven",
+    "nl3-nt-krachten-en-bruggen",
+    "nl3-nt-sloot-weiland-wad",
+    "nl3-nt-apparaten-en-vuur"
+   ]
+  },
+  {
+   "id": "plan-3-social",
+   "subject": "social",
+   "slug": "jaarplanning-mens-en-maatschappij-groep-5",
+   "title": "Mens en maatschappij in groep 5: jaarplan voor {weeks} weken",
+   "metaTitle": "Jaarplan mens en maatschappij groep 5",
+   "metaDescription": "Jaarplan mens en maatschappij voor groep 5: {units} blokken in {weeks} weken over ridders, topografie, water, kinderrechten, 1940-1945, verkeer en de gemeente.",
+   "grade": "3",
+   "units": [
+    "nl3-mrt-samen-en-rechten",
+    "nl3-mrt-jagers-en-boeren",
+    "nl3-mrt-romeinen-en-ridders",
+    "nl3-mrt-media-en-kopen",
+    "nl3-mrt-feesten-en-geloven",
+    "nl3-mrt-topografie",
+    "nl3-mrt-leven-met-water",
+    "nl3-mrt-lichaam-en-grenzen",
+    "nl3-mrt-werk-en-uitvindingen",
+    "nl3-mrt-oorlog-en-vrijheid",
+    "nl3-mrt-verkeer",
+    "nl3-mrt-de-gemeente",
+    "nl3-mrt-eten-en-handel"
    ]
   },
   {

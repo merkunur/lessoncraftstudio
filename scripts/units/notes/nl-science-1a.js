@@ -89,7 +89,7 @@ module.exports = { loc: 'nl', points: {
 'K:seasons#teken-de-boom-in-vier-seizoenen': {
   title: 'Teken de boom in vier seizoenen',
   objective: 'De kinderen tekenen hoe dezelfde boom eruitziet in de winter, de lente, de zomer en de herfst.',
-  routine: 'Ga terug naar de boom van de klas en vergelijk hem met de foto van het begin van dit blok: wat is er weg, wat is er bij gekomen? Laat elk kind met een vinger in de lucht de stam en de grote takken tekenen. Op papier staat vier keer dezelfde stam met dezelfde takken; pas daarna komen knoppen, bladeren en kleuren. De herfstboom tekenen ze buiten, naar het echt.',
+  routine: 'Ga terug naar de boom van de klas en vergelijk hem met de foto van het begin van dit blok: wat is er weg, wat is er bijgekomen? Laat elk kind met een vinger in de lucht de stam en de grote takken tekenen. Op papier staat vier keer dezelfde stam met dezelfde takken; pas daarna komen knoppen, bladeren en kleuren. De herfstboom tekenen ze buiten, naar het echt.',
   note: { mistake: 'Vier keer een heel andere boom. De boom blijft staan; alleen zijn bladeren, bloesem en vruchten veranderen.',
     words: 'Vraag: “Wat zie je in de winter wél aan een kale boom?” Knoppen: het blad van volgend jaar zit er al in.',
     watch: 'De winter staat linksboven op het blad en de herfst rechtsonder; wijs de vakken samen aan voordat iemand begint. Weet een kind niet hoe de lenteboom eruitziet, laat dat vak dan open en vul het in april aan bij de echte boom. Bewaar de bladen in een map. Zet deze maand ook vijf tulpenbollen in een pot buiten: die heeft de klas in de lente nodig.' } },

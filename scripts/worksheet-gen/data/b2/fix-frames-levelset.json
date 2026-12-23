@@ -589,7 +589,7 @@
   {
    "id": "ls-L5",
    "kind": "simple",
-   "text": "Chaque {noun} de l’image a sa couleur.",
+   "text": "Chaque {noun} de l’image a sa place.",
    "noun": "sg",
    "uses": [
     "fix"

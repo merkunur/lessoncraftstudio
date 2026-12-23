@@ -110,7 +110,7 @@
       "nl": "Kijk naar het plaatje. Zoek het woord dat in de zin past in het kader en schrijf het in het vakje. Twee woorden in het kader gebruik je niet.",
       "sv": "Titta på bilden. Hitta ordet som passar i meningen i ordlistan och skriv det i rutan. Två ord i ordlistan blir över.",
       "da": "Se på billedet. Find det ord i ordkassen, der passer i sætningen, og skriv det i feltet. To af ordene i ordkassen skal ikke bruges.",
-      "no": "Se på bildet. Finn ordet som passer i setningen i ordbanken, og skriv det i ruta. To ord i ordbanken blir ikke brukt.",
+      "no": "Se på bildet. Finn ordet i ordbanken som passer i setningen, og skriv det i ruta. To ord i ordbanken blir ikke brukt.",
       "fi": "Katso kuvaa. Etsi lauseeseen sopiva sana sanapankista ja kirjoita se laatikkoon. Kaksi sanapankin sanaa jää yli."
     }
   },
@@ -369,7 +369,7 @@
       "nl": "Zoek de woorden die tegenstellingen zijn en schrijf elk paar op een lijn. Twee woorden horen nergens bij: streep ze door.",
       "sv": "Hitta orden som är motsatser och skriv varje par på en rad. Två ord har inget par. Stryk över dem.",
       "da": "Find modsætningsparrene, og skriv hvert par på en linje. To af ordene har ingen makker. Streg dem ud.",
-      "no": "Finn ordparene som er motsetninger, og skriv hvert par på en linje. To ord har ingen partner: stryk dem ut.",
+      "no": "Finn ordparene som er motsetninger, og skriv hvert par på en linje. To ord har ingen partner: Kryss dem ut.",
       "fi": "Etsi vastakohtaparit ja kirjoita jokainen pari viivalle. Kahdella sanalla ei ole paria: vedä niiden yli viiva."
     }
   },
@@ -905,7 +905,9 @@
       "fr": "Relie et choisis les noms de métiers."
     },
     "2": {
-      "fr": "Écris les métiers au féminin et au masculin."
+      "fr": "Écris les métiers au féminin et au masculin.",
+      "nl": "Kijk naar elke persoon, lees het woord in het kader ernaast en schrijf in het stippelvak het woord voor wie dat doet.",
+      "no": "Se på hver person, les ordet på kortet og skriv ordet for personen i den stiplede ruten."
     },
     "3": {
       "de": "Schau dir jede Person an, lies das Wort daneben und schreibe das Personenwort in das gestrichelte Kästchen. Pass auf: Oft ändert sich dabei das Wort.",
@@ -1660,7 +1662,7 @@
         "instruction": "Zeg wat je op elk plaatje in het kader ziet. Zoek het grote plaatje waarop het rijmt en schrijf het woord op een lijn onder dat grote plaatje. Twee plaatjes rijmen op geen enkel groot plaatje: streep ze door."
       },
       "sv": {
-        "instruction": "Säg varje bild i banken. Hitta den stora bilden som den rimmar på och skriv bildens ord på en rad under den stora bilden. Två bilder rimmar inte på någon stor bild – stryk över dem."
+        "instruction": "Säg vad varje bild i banken föreställer. Hitta den stora bilden som den rimmar på och skriv bildens ord på en rad under den stora bilden. Två bilder rimmar inte på någon stor bild – stryk över dem."
       },
       "no": {
         "instruction": "Si hva hvert bilde i bildebanken heter. Finn det store bildet det rimer på, og skriv ordet på en linje under det store bildet. To av bildene rimer ikke på noen av de store bildene. Kryss dem ut."
@@ -1769,7 +1771,7 @@
         "instruction": "Zeg wat je op elk plaatje ziet. Zoek in het kader de twee woorden die erop rijmen en schrijf ze op de lijnen bij dat plaatje."
       },
       "sv": {
-        "instruction": "Säg varje bild. Hitta de två orden i banken som rimmar på den och skriv dem på raderna."
+        "instruction": "Säg vad varje bild föreställer. Hitta de två orden i banken som rimmar på den och skriv dem på raderna."
       },
       "no": {
         "instruction": "Si hva hvert bilde heter. Finn de to ordene i ordbanken som rimer på det, og skriv dem på linjene."
@@ -1810,7 +1812,7 @@
         "instruction": "Sano jokaisen kuvan nimi. Etsi sanapankista kolme sanaa, jotka rimmaavat sen kanssa, ja kirjoita ne kuvan viivoille. Osa sanoista ei sovi mihinkään."
       },
       "sv": {
-        "instruction": "Säg varje bild. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
+        "instruction": "Säg vad varje bild föreställer. Hitta de två orden i banken som rimmar på den och skriv dem på raderna. Några ord passar ingenstans."
       },
       "da": {
         "instruction": "Sig hvert billede. Find de to ord i banken, der rimer på det, og skriv dem på linjerne. Nogle ord passer ingen steder."
@@ -2301,7 +2303,7 @@
       "nl": "Kijk naar elke figuur, ook de gedraaide, en omcirkel de goede naam.",
       "sv": "Titta på varje form, också de vridna, och ringa in formens namn.",
       "da": "Se på hver figur, også de drejede, og sæt ring om dens navn.",
-      "no": "Se på hver figur, også de som er snudd, og ring rundt navnet til figuren.",
+      "no": "Se på hver figur, også de som er snudd, og sett ring rundt navnet på figuren.",
       "fi": "Katso jokaista kuviota, myös käännettyjä, ja rengasta kuvion nimi."
     }
   },
@@ -2445,15 +2447,15 @@
   "K-294": {
     "3": {
       "en": "Start at the orange dot. Connect the dots from 1 to 10 to finish the picture.",
-      "de": "Verbinde die Punkte von 1 bis 10, bis das Bild erscheint.",
+      "de": "Verbinde die Punkte von 1 bis 10, bis das Bild fertig ist.",
       "es": "Une los diez puntos en orden, del 1 al 10, y descubre el dibujo.",
-      "fr": "Pars du point orange et relie les points jusqu'à 10 pour découvrir le dessin.",
+      "fr": "Pars du point orange et relie les points jusqu'à 10 pour terminer le dessin.",
       "it": "Parti dal punto arancione e unisci i puntini dall'1 al 10 per scoprire il disegno.",
       "pt": "Comece no ponto laranja e ligue os dez pontos até 10 para descobrir a figura.",
-      "nl": "Begin bij de oranje stip en verbind de stippen 1 tot en met 10 op volgorde. Welk plaatje zie je?",
+      "nl": "Begin bij de oranje stip en verbind de stippen 1 tot en met 10 op volgorde. Zo maak je het plaatje af.",
       "sv": "Börja vid den orangea pricken. Dra streck från 1 till 10, så blir bilden hel.",
       "da": "Start ved den orange prik, og forbind prikkerne fra 1 til 10, så kommer billedet frem.",
-      "no": "Start på den oransje prikken. Trekk strek fra 1 til 10, så kommer bildet fram.",
+      "no": "Start på den oransje prikken. Trekk strek fra 1 til 10, så blir bildet helt.",
       "fi": "Aloita oranssista pisteestä. Yhdistä pisteet 1–10 järjestyksessä, niin kuva tulee näkyviin."
     }
   },
@@ -2465,7 +2467,7 @@
       "fr": "Pars du point orange et relie les points de 11 à 20 pour découvrir le dessin.",
       "it": "Parti dal punto arancione e unisci i numeri dall'11 al 20 per scoprire il disegno.",
       "pt": "Comece no 11 e ligue os dez pontos até chegar ao 20 para descobrir a figura.",
-      "nl": "Begin bij de oranje stip. Verbind de stippen 11 tot en met 20 op volgorde. Welk plaatje zie je?",
+      "nl": "Begin bij de oranje stip. Verbind de stippen 11 tot en met 20 op volgorde. Vertel welk plaatje je ziet.",
       "sv": "Börja vid den orangea pricken. Dra streck från 11 till 20, så kommer bilden fram.",
       "da": "Start ved den orange prik, og forbind prikkerne fra 11 til 20, så kommer billedet frem.",
       "no": "Start på den oransje prikken. Trekk strek fra 11 til 20, så kommer bildet fram.",
@@ -2480,7 +2482,7 @@
       "fr": "Compte à l'envers de 10 à 1 et relie les points pour découvrir le dessin.",
       "it": "Unisci i puntini dal 10 all'1 per scoprire il disegno.",
       "pt": "Comece no 10 e ligue os pontos contando para trás até o 1 para descobrir a figura.",
-      "nl": "Tel terug van 10 naar 1 en verbind de stippen. Welk plaatje zie je?",
+      "nl": "Tel terug van 10 naar 1 en verbind de stippen. Vertel welk plaatje je ziet.",
       "sv": "Börja vid den orangea tian, räkna nedåt till 1 och dra streck från prick till prick, så kommer bilden fram.",
       "da": "Start ved den orange prik, og forbind prikkerne baglæns fra 10 til 1, så kommer billedet frem.",
       "no": "Start på den oransje prikken, og trekk strek fra prikk til prikk mens du teller baklengs fra 10 til 1, så kommer bildet fram.",
@@ -2648,7 +2650,7 @@
       "fr": "Sans image, à l'envers : quel nombre a-t-on doublé ? De quel nombre est-ce la moitié ?",
       "it": "Senza immagini, al contrario: quale numero è stato raddoppiato? Di quale numero è la metà?",
       "pt": "Sem figuras, pense ao contrário: que número foi dobrado? De que número é a metade?",
-      "nl": "Zonder plaatjes, andersom: welk getal is verdubbeld? Van welk getal is dit de helft?",
+      "nl": "Zonder plaatjes, andersom: welk getal is verdubbeld? Van welk getal is dit de helft? Schrijf het op.",
       "sv": "Inga bilder, tänk baklänges: vilket tal har dubblats? Vilket tal är det hälften av?",
       "da": "Kun tal, og tænk baglæns: Hvilket tal er fordoblet? Hvilket tal er halveret?",
       "no": "Bare tall, og tenk baklengs: Hvilket tall er doblet? Hvilket tall er det halvparten av?",
@@ -2676,7 +2678,7 @@
       "fr": "À l'envers : quel nombre a-t-on doublé ? Combien y avait-il avant le partage ?",
       "it": "Al contrario: quale numero è stato raddoppiato? Quanti erano prima di dividere il gruppo?",
       "pt": "Pense ao contrário: que número foi dobrado? Quantos havia antes de dividir o grupo?",
-      "nl": "Andersom: welk getal is verdubbeld? Hoe groot was de hele groep voor het halveren?",
+      "nl": "Andersom: welk getal is verdubbeld? Hoe groot was de hele groep voor het halveren? Schrijf het op.",
       "sv": "Tänk baklänges: vilket tal har dubblats? Hur många var det innan gruppen delades?",
       "da": "Tænk baglæns: Hvilket tal er fordoblet? Hvor mange var der, før gruppen blev delt?",
       "no": "Tenk baklengs: Hvilket tall er doblet? Hvor mange var det før gruppen ble delt?",
@@ -2919,10 +2921,10 @@
       "fr": "La petite barre montre la fraction. Entoure la barre qui montre l'UNITÉ.",
       "it": "La barra piccola mostra la frazione. Cerchia la barra che mostra l'INTERO.",
       "pt": "A barra pequena mostra a fração. Circule a barra que mostra o INTEIRO.",
-      "nl": "De kleine staaf toont de breuk. Omcirkel de staaf die het GEHEEL toont.",
+      "nl": "De kleine staaf laat de breuk zien. Omcirkel de staaf die het GEHEEL is.",
       "sv": "Den lilla stapeln visar bråket. Ringa in stapeln som visar det HELA.",
       "da": "Den lille bjælke viser brøken. Indkreds bjælken, der viser DET HELE.",
-      "no": "Den korte søylen viser brøken. Sett ring rundt søylen som viser det HELE.",
+      "no": "Den korte staven viser brøken. Sett ring rundt staven som viser det HELE.",
       "fi": "Pieni palkki näyttää murtoluvun. Ympyröi palkki, joka näyttää KOKONAISEN."
     }
   },
@@ -3553,7 +3555,7 @@
       "nl": "Twee namen staan er al. Schrijf de namen van de andere genummerde werelddelen op hun lijn, de namen staan in het kader.",
       "sv": "Två namn är redan skrivna. Skriv namnen på de andra numrerade världsdelarna på deras rader och ta namnen från rutan.",
       "da": "To navne er allerede skrevet. Skriv navnene på de andre nummererede verdensdele på deres linjer; navnene står i boksen.",
-      "no": "To navn er allerede skrevet. Skriv navnene på de andre nummererte verdensdelene på strekene og ta navnene fra ruten.",
+      "no": "To navn er allerede skrevet. Skriv navnene på de andre nummererte verdensdelene på strekene. Navnene står i ruta.",
       "fi": "Kaksi nimeä on jo kirjoitettu. Kirjoita muiden numeroitujen maanosien nimet niiden viivoille ja ota nimet laatikosta."
     },
     "3": {
@@ -3609,7 +3611,7 @@
       "nl": "Zoek het eerste plaatje op de kaart, kijk in de richting van het woord en omcirkel het plaatje van de twee dat daar ligt.",
       "sv": "Hitta den första bilden på kartan, titta åt det håll som ordet säger och ringa in den av de två bilderna som ligger där.",
       "da": "Find det første billede på kortet, se i den retning, ordet siger, og sæt ring om det af de to billeder, der ligger dér.",
-      "no": "Finn det første bildet på kartet, se i retningen ordet sier, og ring rundt det av de to bildene som ligger der.",
+      "no": "Finn det første bildet på kartet og se i retningen ordet sier. Sett ring rundt det av de to bildene som ligger der.",
       "fi": "Etsi kartalta ensimmäinen kuva, katso siihen suuntaan, jonka sana kertoo, ja rengasta kahdesta kuvasta se, joka on siellä."
     }
   },
@@ -3831,7 +3833,7 @@
       "nl": "Schrijf de minsom: hoeveel stippen, hoeveel doorgestreept, hoeveel er over zijn.",
       "sv": "Skriv subtraktionen: hur många prickar, hur många överstrukna, hur många som är kvar.",
       "da": "Skriv minusstykket: hvor mange prikker, hvor mange overstreget, hvor mange der er tilbage.",
-      "no": "Skriv minusstykket: hvor mange prikker, hvor mange overstreket, hvor mange som er igjen.",
+      "no": "Skriv minusstykket: hvor mange prikker det var, hvor mange som har kryss, og hvor mange som er igjen.",
       "fi": "Kirjoita vähennyslasku: montako pistettä, montako yliviivattua, montako jää jäljelle."
     }
   },
@@ -6221,7 +6223,7 @@
       "pt": "Leia cada probleminha e a pergunta. Escreva a conta e a resposta.",
       "fr": "Lis chaque problème et sa question. Écris le calcul et la réponse.",
       "it": "Leggi ogni problema e la sua domanda. Scrivi l'operazione e la risposta.",
-      "nl": "Lees elke verhaalsom en de vraag. Schrijf de som en het antwoord op.",
+      "nl": "Lees elke verhaaltjessom en de vraag. Schrijf de som en het antwoord op.",
       "sv": "Läs varje räknehändelse och frågan. Skriv uträkningen och svaret.",
       "da": "Læs hver regnehistorie og spørgsmålet. Skriv regnestykket og svaret.",
       "no": "Les hver regnefortelling og spørsmålet. Skriv regnestykket og svaret.",
@@ -6314,7 +6316,7 @@
       "pt": "Leia cada probleminha. No modelo de barras, escreva os dois números que você conhece e um ponto de interrogação para a parte que falta. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans le schéma en barres, écris les deux nombres que tu connais et un point d'interrogation pour la partie manquante. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per la parte che manca. Scrivi un'operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het deel dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het deel dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i blockmodellen de två tal du vet och ett frågetecken för delen som saknas. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i blokmodellen de to tal, du kender, og et spørgsmålstegn for den del, der mangler. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i blokkmodellen de to tallene du vet, og et spørsmålstegn for delen som mangler. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -6329,7 +6331,7 @@
       "pt": "Leia cada probleminha. No modelo de barras, escreva os dois números que você conhece e um ponto de interrogação para o número que falta. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans le schéma en barres, écris les deux nombres que tu connais et un point d'interrogation pour le nombre manquant. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per il numero che manca. Scrivi un'operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i blockmodellen de två tal du vet och ett frågetecken för talet som saknas. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i blokmodellen de to tal, du kender, og et spørgsmålstegn for det tal, der mangler. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i blokkmodellen de to tallene du vet, og et spørsmålstegn for tallet som mangler. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -6344,7 +6346,7 @@
       "pt": "Leia cada probleminha. No modelo de barras, escreva os dois números que você conhece e um ponto de interrogação para o número que falta. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans le schéma en barres, écris les deux nombres que tu connais et un point d'interrogation pour le nombre manquant. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per il numero che manca. Scrivi un'operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i blockmodellen de två tal du vet och ett frågetecken för talet som saknas. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i blokmodellen de to tal, du kender, og et spørgsmålstegn for det tal, der mangler. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i blokkmodellen de to tallene du vet, og et spørsmålstegn for tallet som mangler. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -6359,7 +6361,7 @@
       "pt": "Leia cada probleminha. Desenhe no espaço em branco. Escreva os três números e some.",
       "fr": "Lis chaque problème. Dessine-le dans le cadre. Écris les trois nombres et calcule.",
       "it": "Leggi ogni problema. Disegnalo nel riquadro. Scrivi i tre numeri e calcola.",
-      "nl": "Lees elke verhaalsom. Maak er een tekening bij in het vak. Schrijf de drie getallen op en reken uit.",
+      "nl": "Lees elke verhaaltjessom. Maak er een tekening bij in het vak. Schrijf de drie getallen op en reken uit.",
       "sv": "Läs varje räknehändelse. Rita den i rutan. Skriv de tre talen och räkna.",
       "da": "Læs hver regnehistorie. Tegn den i feltet. Skriv de tre tal, og regn.",
       "no": "Les hver regnefortelling. Tegn den i ruta. Skriv de tre tallene og regn.",
@@ -6372,7 +6374,7 @@
       "pt": "Leia cada probleminha. Desenhe no espaço em branco. Escreva os três números. Procure primeiro dois números que formem 10 ou dois números iguais e depois some.",
       "fr": "Lis chaque problème. Dessine-le dans le cadre. Écris les trois nombres. Cherche d'abord deux nombres qui font 10 ou un double, puis calcule.",
       "it": "Leggi ogni problema. Disegnalo nel riquadro. Scrivi i tre numeri. Cerca prima due numeri che fanno 10 oppure due numeri uguali, poi calcola.",
-      "nl": "Lees elke verhaalsom. Maak er een tekening bij in het vak. Schrijf de drie getallen op. Zoek eerst twee getallen die samen 10 zijn of twee dezelfde getallen en reken dan uit.",
+      "nl": "Lees elke verhaaltjessom. Maak er een tekening bij in het vak. Schrijf de drie getallen op. Zoek eerst twee getallen die samen 10 zijn of twee dezelfde getallen en reken dan uit.",
       "sv": "Läs varje räknehändelse. Rita den i rutan. Skriv de tre talen. Leta först efter två tal som blir 10 tillsammans eller två lika tal och räkna sedan.",
       "da": "Læs hver regnehistorie. Tegn den i feltet. Skriv de tre tal. Find først to tal, der giver 10 tilsammen, eller to ens tal, og regn så.",
       "no": "Les hver regnefortelling. Tegn den i ruta. Skriv de tre tallene. Finn først to tall som blir 10 til sammen, eller to like tall, og regn så.",
@@ -6387,7 +6389,7 @@
       "pt": "Leia cada probleminha. No modelo de barras, escreva os dois números que você conhece e um ponto de interrogação para o número que você procura. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans le schéma en barres, écris les deux nombres que tu connais et un point d'interrogation pour le nombre que tu cherches. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per il numero che cerchi. Scrivi un'operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i blockmodellen de två tal du vet och ett frågetecken för talet du söker. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i blokmodellen de to tal, du kender, og et spørgsmålstegn for det tal, du skal finde. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i blokkmodellen de to tallene du vet, og et spørsmålstegn for tallet du skal finne. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -6402,7 +6404,7 @@
       "pt": "Leia cada probleminha. No modelo de barras, escreva os dois números que você conhece e um ponto de interrogação para o número que você procura. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans le schéma en barres, écris les deux nombres que tu connais et un point d'interrogation pour le nombre que tu cherches. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nel modello a barre scrivi i due numeri che conosci e un punto interrogativo per il numero che cerchi. Scrivi un'operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i blockmodellen de två tal du vet och ett frågetecken för talet du söker. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i blokmodellen de to tal, du kender, og et spørgsmålstegn for det tal, du skal finde. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i blokkmodellen de to tallene du vet, og et spørsmålstegn for tallet du skal finne. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -6432,7 +6434,7 @@
       "pt": "Leia cada probleminha. Nas duas barras e na parte tracejada, escreva os dois números que você conhece e um ponto de interrogação para o número que você procura. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans les deux barres et dans la partie en pointillés, écris les deux nombres que tu connais et un point d'interrogation pour le nombre que tu cherches. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nelle due barre e nella parte tratteggiata scrivi i due numeri che conosci e un punto interrogativo per il numero che cerchi. Scrivi un'operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in de twee stroken en in het stuk met de stippellijn de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in de twee stroken en in het stuk met de stippellijn de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i de två blocken och i den streckade delen de två tal du vet och ett frågetecken för talet du söker. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i de to blokke og i den stiplede del de to tal, du kender, og et spørgsmålstegn for det tal, du skal finde. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i de to blokkene og i den stiplede delen de to tallene du kjenner, og et spørsmålstegn for tallet du skal finne. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -6445,7 +6447,7 @@
       "pt": "Leia cada probleminha. Desenhe as duas barras: a barra mais comprida é a da caixa que tem mais. Mostre a diferença ao lado da barra mais curta. Escreva os dois números que você conhece e um ponto de interrogação. Escreva uma conta. Depois escreva a resposta.",
       "fr": "Lis chaque problème. Dessine les deux barres : la barre la plus longue est celle de la boîte qui en a le plus. Montre la différence à côté de la barre la plus courte. Écris les deux nombres que tu connais et un point d'interrogation. Écris un calcul. Puis écris la réponse.",
       "it": "Leggi ogni problema. Disegna le due barre: la barra più lunga è quella della scatola che ne ha di più. Mostra la differenza accanto alla barra più corta. Scrivi i due numeri che conosci e un punto interrogativo. Scrivi un'operazione. Poi scrivi la risposta.",
-      "nl": "Lees elke verhaalsom. Teken de twee stroken: de langste strook hoort bij de doos waar de meeste in zitten. Laat het verschil zien naast de kortste strook. Schrijf de twee getallen die je weet en een vraagteken erbij. Schrijf een som. Schrijf daarna het antwoord op.",
+      "nl": "Lees elke verhaaltjessom. Teken de twee stroken: de langste strook hoort bij de doos waar de meeste in zitten. Laat het verschil zien naast de kortste strook. Schrijf de twee getallen die je weet en een vraagteken erbij. Schrijf een som. Schrijf daarna het antwoord op.",
       "sv": "Läs varje räknehändelse. Rita de två blocken: det längre blocket hör till lådan med flest. Visa skillnaden bredvid det kortare blocket. Skriv de två tal du vet och ett frågetecken. Skriv en uträkning. Skriv sedan svaret.",
       "da": "Læs hver regnehistorie. Tegn de to blokke: Den længste blok er kassen med flest. Vis forskellen ved siden af den korteste blok. Skriv de to tal, du kender, og et spørgsmålstegn. Skriv et regnestykke. Skriv så svaret.",
       "no": "Les hver regnefortelling. Tegn de to blokkene: Den lengste blokken er esken med flest. Vis forskjellen ved siden av den korteste blokken. Skriv de to tallene du kjenner, og et spørsmålstegn. Skriv et regnestykke. Skriv så svaret.",
@@ -6803,7 +6805,7 @@
       "nl": "In de tabel staan de lengtes van tien potloden. Zet voor elk potlood een kruisje boven de getallenlijn. Beantwoord daarna de vragen.",
       "sv": "Tabellen visar längden på tio pennor. Rita ett kryss ovanför tallinjen för varje penna. Svara sedan på frågorna.",
       "da": "Tabellen viser længden af ti blyanter. Sæt et kryds over tallinjen for hver blyant. Svar så på spørgsmålene.",
-      "no": "Tabellen viser lengden på ti blyanter. Tegn et kryss over tallinjen for hver blyant. Svar så på spørsmålene.",
+      "no": "Tabellen viser lengden på ti blyanter. Tegn et kryss over tallinja for hver blyant. Svar så på spørsmålene.",
       "fi": "Taulukossa on kymmenen kynän pituudet. Piirrä lukusuoran yläpuolelle rasti jokaista kynää kohti. Vastaa sitten kysymyksiin."
     },
     "3": {
@@ -6886,7 +6888,7 @@
       "pt": "Leia cada probleminha. No modelo de barras, escreva os dois comprimentos que você conhece e um ponto de interrogação para o comprimento que você procura. O maior comprimento vai na barra de cima. Escreva uma conta. Depois escreva a resposta. O primeiro probleminha já está resolvido.",
       "fr": "Lis chaque problème. Dans le schéma en barres, écris les deux longueurs que tu connais et un point d’interrogation pour la longueur que tu cherches. La plus grande longueur va dans la barre du haut. Écris un calcul. Puis écris la réponse. Le premier problème est déjà résolu.",
       "it": "Leggi ogni problema. Nel modello a barre scrivi le due lunghezze che conosci e un punto interrogativo per la lunghezza che cerchi. La lunghezza maggiore va nella barra in alto. Scrivi un’operazione. Poi scrivi la risposta. Il primo problema è già risolto.",
-      "nl": "Lees elke verhaalsom. Schrijf in het strookmodel de twee lengtes die je weet en een vraagteken voor de lengte die je zoekt. De grootste lengte komt in de bovenste strook. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaalsom is al gemaakt.",
+      "nl": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee lengtes die je weet en een vraagteken voor de lengte die je zoekt. De grootste lengte komt in de bovenste strook. Schrijf een som. Schrijf daarna het antwoord op. De eerste verhaaltjessom is al gemaakt.",
       "sv": "Läs varje räknehändelse. Skriv i blockmodellen de två längder du vet och ett frågetecken för längden du söker. Den största längden skriver du i det översta blocket. Skriv en uträkning. Skriv sedan svaret. Den första räknehändelsen är redan löst.",
       "da": "Læs hver regnehistorie. Skriv i blokmodellen de to længder, du kender, og et spørgsmålstegn for den længde, du skal finde. Den største længde skal stå i den øverste blok. Skriv et regnestykke. Skriv så svaret. Den første regnehistorie er allerede løst.",
       "no": "Les hver regnefortelling. Skriv i blokkmodellen de to lengdene du vet, og et spørsmålstegn for lengden du skal finne. Den største lengden skal stå i den øverste blokken. Skriv et regnestykke. Skriv så svaret. Den første regnefortellingen er allerede løst.",
@@ -7475,7 +7477,7 @@
   },
   "K-664": {
     "1": {
-      "nl": "Lees precies. Eén letter is anders."
+      "nl": "Lees precies. Eén klank is anders."
     },
     "2": {
       "nl": "Lees precies en kies het goede woord."
@@ -8759,7 +8761,7 @@
     "3": {
       "en": "Look at our bean seed every few days. Write the day, draw what you see, and circle taller or the same. On the last day, write how many leaves it has.",
       "de": "Schau dir unsere Bohne alle paar Tage an. Schreibe den Tag auf, male, was du siehst, und kreise ein: größer oder gleich. Schreibe am letzten Tag auf, wie viele Blätter sie hat.",
-      "sv": "Skriv 1 till 4. Rita din kartong tre gånger. Vad har hänt?",
+      "sv": "Skriv 1 till 4. Rita din kartong tre gånger. Berätta vad som har hänt.",
       "fr": "Remets les six images dans l’ordre. Dessine ce qui vient après.",
       "no": "Hva kommer først? Skriv 1 til 6. Tegn hva som skjer etterpå."
     }
@@ -10167,7 +10169,7 @@
     },
     "3": {
       "en": "Circle the picture in each pair that follows a class rule and cross out the other. Then draw one more class rule being followed in the empty box.",
-      "de": "Kreise in jeder Reihe das Bild ein, auf dem das Kind eine Klassenregel einhält, und streiche das andere durch. Male dann in den leeren Kasten, wie ein Kind noch eine Klassenregel einhält.",
+      "de": "Kreise in jeder Reihe das Bild ein, auf dem das Kind sich an eine Regel hält. Streiche das andere Bild durch. Male in den leeren Kasten, wie ein Kind sich an eine andere Regel hält.",
       "sv": "Ringa in bilden i varje par där barnen följer en klassregel och kryssa över den andra. Rita sedan en klassregel till i den tomma rutan.",
       "fr": "À quoi sert la règle ? Entoure le bon numéro. Dessine une règle.",
       "nl": "Lees en kruis aan: welke regel past erbij? Schrijf zelf een regel op.",
@@ -10368,12 +10370,12 @@
   "K-726": {
     "1": {
       "en": "Vote for one book: circle it. Count the votes with your teacher and color one box for each vote.",
-      "de": "Stimme für ein Buch: Kreise es ein. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an.",
+      "de": "Stimme für ein Buch: Kreise es ein. Zählt gemeinsam die Stimmen. Male für jede Stimme ein Kästchen an.",
       "sv": "Rösta på en bok: ringa in den. Räkna rösterna med läraren och färglägg en ruta för varje röst."
     },
     "3": {
       "en": "Vote for one book. Count the votes with your teacher and color one box for each vote. Write how many votes each book got, then draw two choices for a new class vote.",
-      "de": "Stimme für ein Buch. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an. Schreibe auf, wie viele Stimmen jedes Buch hat. Male dann zwei Vorschläge für eine neue Abstimmung.",
+      "de": "Stimme für ein Buch. Zählt gemeinsam die Stimmen. Male für jede Stimme ein Kästchen an und schreibe auf, wie viele Stimmen jedes Buch hat. Male dann zwei Vorschläge für eine neue Abstimmung.",
       "sv": "Rösta på en bok. Räkna rösterna med läraren och färglägg en ruta för varje röst. Skriv hur många röster varje bok fick och rita två förslag till en ny omröstning."
     }
   },
@@ -13003,7 +13005,7 @@
     "2": {
       "en": "Which bear has the small, the middle-sized and the big bowl, chair and bed? Draw the bear’s sign in the box under each thing.",
       "sv": "Vilken björn har den lilla, den mellanstora och den stora skålen, stolen och sängen? Rita björnens tecken i rutan under varje sak.",
-      "no": "Lytt til eventyret. Skriv tall i ruta: Hva skjer først?"
+      "no": "Lytt til eventyret. Skriv 1 ved det som skjer først, og fortsett til 6."
     },
     "3": {
       "en": "Listen to the story of Goldilocks. Write 1, 2, 3 and 4 under the pictures in the order they come in the story. Last, draw how the story ended.",
@@ -14218,7 +14220,7 @@
     "1": {
       "en": "Look at the six sources. Where do you find the answer to each question? Write one or two letters in the boxes. Explain one choice.",
       "de": "Schau dir die sechs Quellen an. Wo findest du die Antwort auf jede Frage? Schreibe ein oder zwei Buchstaben in die Kästchen. Begründe eine Wahl.",
-      "nl": "Welke bron past bij de vraag?"
+      "nl": "Welke bron past bij de vraag? Omcirkel de bron."
     },
     "2": {
       "en": "Where do you find the answer to each of the eight questions? Write one or two letters in the boxes and explain one choice. Look up one question that a children’s encyclopedia can answer and write down the title and page.",
@@ -14700,7 +14702,7 @@
     "1": {
       "en": "Read the dull text. Choose new sentence starters from the toolbox. Try it with sentences 1 and 2, then rewrite the text on page 2.",
       "de": "Lies den langweiligen Text. Wähle aus der Werkzeugkiste neue Satzanfänge. Probiere es mit Satz 1 und Satz 2 und schreibe den Text dann auf Seite 2 neu.",
-      "nl": "Welk woord maakt de zin spannender?"
+      "nl": "Welk woord maakt de zin spannender en past erbij? Omcirkel het woord."
     },
     "2": {
       "en": "Read the dull text. Tick the strong verb in each sentence. Then rewrite the text on page 2 with new sentence starters and strong verbs.",
@@ -22748,7 +22750,7 @@
   "K-822": {
     "1": {
       "en": "Circle the flat shape each thing stamps.",
-      "fr": "Trie les solides : est-ce qu’ils roulent ?",
+      "fr": "Entoure les objets qui roulent, puis ceux qui ont une pointe.",
       "nl": "Welke vorm maakt de onderkant van het blok? Omcirkel."
     },
     "2": {
@@ -23699,7 +23701,7 @@
     },
     "3": {
       "en": "Circle the coin your teacher names. Then count the coins in the tray.",
-      "nl": "Wat is duur, wat is goedkoop? Klopt het wat Beer zegt?"
+      "nl": "Wat is duur, wat is goedkoop? Zet een kring. Klopt het wat Beer zegt? Kleur de goede duim."
     }
   },
   "K-850": {
@@ -24308,7 +24310,7 @@
     "3": {
       "en": "Circle the same or different and your hello. Draw what is the same and what is different.",
       "de": "Kreise ein: gleich oder anders, und wie du Hallo sagst. Male, was bei euch gleich und was anders ist.",
-      "fr": "Pose la question à un camarade. Coloriez : moi, toi. Êtes-vous pareils ?",
+      "fr": "À deux : coloriez votre rond si c’est oui. Dessinez ce que vous aimez tous les deux.",
       "nl": "Wat is bij jullie hetzelfde? Wat is anders? Teken het.",
       "no": "Fargelegg én ring hver nederst. Tegn noe som er likt hos dere, og noe som er ulikt."
     }
@@ -24850,7 +24852,7 @@
     },
     "2": {
       "en": "Check the best thing to do.",
-      "de": "Kreuze an, was das Beste ist, was du tun kannst.",
+      "de": "Kreuze an, was du am besten tust.",
       "sv": "Bråk eller mobbning? Kryssa. Vad gör du?",
       "fr": "Cible, auteur ou témoin ? Lis et complète.",
       "nl": "Lees de berichten uit de groepschat. Wat doe je? Kruis aan.",
@@ -24950,7 +24952,7 @@
     "1": {
       "en": "Say each word in German and then in your language. A grown-up writes your word down.",
       "de": "Sag jedes Wort auf Deutsch und dann in deiner Sprache. Ein Erwachsener schreibt dein Wort auf.",
-      "sv": "Säg det svenska ordet. Vad heter saken på ditt språk?",
+      "sv": "Säg det svenska ordet. Säg sedan vad saken heter på ditt språk.",
       "nl": "Hoe noem je dit bij jou thuis? Zeg het. Een volwassene schrijft het op.",
       "no": "Lytt til ordet på tre språk. Hvilket bilde er det? Sett ring."
     },
@@ -24958,7 +24960,7 @@
       "en": "Say each word in German and then in your language. A grown-up writes your word down.",
       "de": "Sag jedes Wort auf Deutsch und dann in deiner Sprache. Ein Erwachsener schreibt dein Wort auf.",
       "sv": "Säg det svenska ordet. Vad heter saken på ditt språk? Skriv eller be om hjälp.",
-      "nl": "Hoe heet het bij jou thuis? En hoe heet het in de taal van een ander kind?",
+      "nl": "Vertel hoe het bij jou thuis heet en vraag het een ander kind. Schrijf de woorden op, samen met de juf of meester.",
       "no": "Lytt til ordet på to språk. Hvilket bilde er det? Sett ring."
     },
     "3": {
@@ -25114,7 +25116,7 @@
       "sv": "Säg ordet utan den ena delen. Vad blir kvar? Ringa in bilden.",
       "fr": "Dis le mot. Enlève le début ou la fin. Que reste-t-il ? Entoure l’image.",
       "nl": "Laat een stuk van het woord weg. Wat hoor je nog? Zet een kring.",
-      "no": "Lytt godt. Hvilken del tar vi bort? Hva er igjen?"
+      "no": "Lytt godt, og ta bort den ene delen av ordet. Sett ring rundt bildet av det som er igjen."
     },
     "3": {
       "en": "Listen to the word. Swap the first syllable. Circle the picture of the new word.",
@@ -25128,7 +25130,7 @@
         "instruction": "Écoute les syllabes. Quel mot entends-tu ? Entoure l’image."
       },
       "nl": "De stukjes staan verkeerd om. Welk woord is het? Zet een kring.",
-      "no": "Nå tar vi bort bare en liten bit. Hvilket ord er igjen?"
+      "no": "Nå tar vi bort bare en liten bit. Sett ring rundt bildet av ordet som er igjen."
     }
   },
   "K-913": {
@@ -25161,7 +25163,7 @@
       "de": "Hör die zwei Wörter. Klingen sie gleich, kreise die gleichen Formen ein. Klingen sie anders, kreise die verschiedenen Formen ein.",
       "fr": "Écoute bien : est-ce le même mot ou un mot presque pareil ? Colorie le rond.",
       "nl": "Luister heel precies. Hetzelfde of anders? Kleur het rondje.",
-      "no": "Lytt etter den første lyden. Er ordene like eller ulike?"
+      "no": "Lytt etter den første lyden. Er ordene like eller ulike? Farg ringen."
     },
     "3": {
       "en": "Listen to the two words. If they sound the same, circle the same shapes. If they sound different, circle the different shapes.",
@@ -25254,7 +25256,7 @@
       "en": "Point along. Fill in a dot under each word, from left to right.",
       "de": "Zeig mit dem Finger mit, wenn der Erwachsene liest. Male unter jedes Wort einen Punkt aus, von links nach rechts.",
       "fr": "Écoute la phrase et suis-la avec le doigt. Entoure le mot demandé.",
-      "nl": "Kijk naar de zin. Wat staat er vooraan, achteraan of op de volgende regel?",
+      "nl": "Kijk naar de zin en luister naar de vraag. Zet een kring om het goede woord.",
       "no": {
         "title": "Hvor begynner vi å lese? Følg linjene",
         "instruction": "Begynn ved den grønne prikken. Følg linjene slik vi leser norsk."
@@ -25286,7 +25288,7 @@
       "en": "Draw the cover of your favourite book. Circle why you like it.",
       "de": "Male das Titelbild von deinem Lieblingsbuch. Kreise ein, warum du es magst.",
       "sv": "Rita omslaget till din favoritbok. Varför gillar du den? Ringa in.",
-      "nl": "Teken de voorkant van je lievelingsboek. Kleur het rondje: waarom is het mooi?",
+      "nl": "Teken de voorkant van je lievelingsboek. Waarom is het mooi? Kleur het rondje.",
       "no": "Lytt. Har du lyst til å høre boka? Farg ringen under ansiktet."
     },
     "2": {
@@ -25313,14 +25315,20 @@
       "de": "Male etwas, das du erlebt hast. Kreise ein, wie du dich gefühlt hast. Erzähle es einem Kind.",
       "fr": "Dessine. Dis une phrase qui commence comme celle-ci. Un adulte écrit la fin.",
       "nl": "Teken iets wat je hebt meegemaakt. Schrijf er iets bij.",
-      "no": "Lytt til fortellingen. Hva hørte til? Sett ring rundt alt."
+      "no": {
+        "title": "Lytt til fortellingen: hva hørte til?",
+        "instruction": "Lytt til fortellingen. Hva hørte til? Sett ring rundt alt."
+      }
     },
     "2": {
       "en": "Draw what happened first and what happened next. Circle how you felt. Tell a friend.",
       "de": "Male, was zuerst und was dann passiert ist. Kreise ein, wie du dich gefühlt hast. Erzähle es einem Kind.",
       "fr": "Fais deux dessins. Dis une phrase pour chacun. Un adulte écrit la fin.",
       "nl": "Wie waren erbij, waar was het en wat gebeurde er? Teken en schrijf.",
-      "no": "Lytt til fortellingen. Skriv 1, 2, 3 og 4: Hva kom først?"
+      "no": {
+        "title": "Lytt til fortellingen: sett bildene i rekkefølge",
+        "instruction": "Lytt til fortellingen. Skriv 1, 2, 3 og 4 under bildene i riktig rekkefølge."
+      }
     },
     "3": {
       "en": "Draw in three pictures what happened first, next and last. Circle how you felt. Tell it. A grown-up writes one sentence down.",
@@ -26231,8 +26239,8 @@
     "3": {
       "en": "Listen carefully and draw into the picture what you hear.",
       "de": "Hör genau zu und male in das Bild, was du hörst.",
-      "nl": "Luister goed: wat krijgt een kleur en wat blijft wit?",
-      "no": "Lytt og tenk. Hvilke plagg skal du farge?"
+      "nl": "Luister goed en kleur de tekening. Eén ding blijft wit.",
+      "no": "Lytt og tenk. Farg plaggene slik du hører. Ett plagg skal være hvitt."
     }
   },
   "K-934": {
@@ -26653,7 +26661,7 @@
       "en": "What does the poster want? Circle what we should do. Make your own poster.",
       "de": "Was will das Plakat? Kreise ein, was wir tun sollen. Mach dein eigenes Plakat.",
       "sv": "Vad vill affischen? Ringa in bilden. Gör sedan en egen affisch.",
-      "nl": "Maak zelf een poster. Wat moeten de anderen doen of weten?",
+      "nl": "Maak zelf een poster. Teken en schrijf wat de anderen moeten doen of weten.",
       "no": {
         "title": "Plakat: dette vil jeg si til alle",
         "instruction": "Lag en plakat om noe som er viktig for deg."
@@ -26699,7 +26707,7 @@
       "de": "Kreise das Buch ein, das passt. Male dein Lieblingsbuch und den Daumen an.",
       "sv": "Ringa in boken som passar. Rita sedan boken du själv väljer.",
       "fr": "Choisis un livre pour chaque enfant. Dessine ensuite le livre que tu aimes.",
-      "nl": "Kijk in je boek. Kleur voor elke minuut een vakje. Wat vond je ervan?",
+      "nl": "Kijk in je boek. Kleur voor elke minuut een vakje. Wat vond je ervan? Kleur het rondje en teken.",
       "no": {
         "title": "Jeg velger ei bok: dette vil jeg lese om",
         "instruction": "Hva vil du lese om? Sett ring, og tegn boka du velger."
@@ -29775,7 +29783,7 @@
       "en": "Listen to two big questions. Draw what you think about each.",
       "de": "Hör zwei große Fragen. Male zu jeder, was du denkst.",
       "sv": "Välj en fråga och ringa in bilden. Rita din och en kompis tanke.",
-      "fr": "Écoute et réfléchis. Entoure ton idée. As-tu changé d’avis ?",
+      "fr": "Écoute la question, entoure ton idée et dis pourquoi.",
       "no": "Lytt til spørsmålene. Tegn det du tenker, og det en venn tenker."
     },
     "3": {
@@ -30069,7 +30077,7 @@
     "2": {
       "en": "Read the hits. Circle the answer and the advert. Circle search words.",
       "de": "Lies die Treffer. Kreise die Antwort und die Werbung ein. Kreise Suchwörter ein.",
-      "nl": "Bekijk de zoekresultaten: antwoord, advertentie of iets anders?"
+      "nl": "Bekijk elk zoekresultaat. Is het een antwoord, een advertentie of iets anders? Omcirkel het."
     },
     "3": {
       "en": "Write your own search words. Circle the answer, the advert and the other hit.",
@@ -30082,7 +30090,7 @@
       "en": "Tick: information, advert or opinion? Write whom you believe.",
       "de": "Kreuze an: Information, Werbung oder Meinung? Schreib, wem du glaubst.",
       "sv": "Läs tre texter och kryssa var de kommer ifrån.",
-      "nl": "Is het informatie, reclame of een mening? Wie geloof jij?",
+      "nl": "Is het informatie, reclame of een mening? Omcirkel het goede woord. Bedenk daarna wie jij gelooft.",
       "no": "Fakta, reklame eller mening? Kryss av."
     },
     "2": {
@@ -30406,7 +30414,7 @@
     "2": {
       "en": "Build nouns, circle the article and split two words.",
       "de": "Bilde Nomen, kreise den Artikel ein und zerlege zwei Wörter.",
-      "nl": "Kijk naar het laatste deel: de of het?"
+      "nl": "Kijk naar het laatste deel van het woord. Omcirkel de of het."
     },
     "3": {
       "en": "Split nouns. Circle the article and the word class of the first part.",
@@ -31225,12 +31233,12 @@
     "1": {
       "en": "Read the scenes. Tick what is really meant.",
       "de": "Lies die Szenen. Kreuze an, was wirklich gemeint ist.",
-      "nl": "Wat wordt er echt bedoeld? Let op toon en gezicht."
+      "nl": "Wat wordt er echt bedoeld? Let op toon en gezicht. Omcirkel het goede antwoord."
     },
     "2": {
       "en": "Tick what is meant and which question clears up the misunderstanding.",
       "de": "Kreuze an, was gemeint ist und welche Frage das Missverständnis klärt.",
-      "nl": "Welke vraag helpt om het misverstand op te lossen?"
+      "nl": "Welke vraag helpt om het misverstand op te lossen? Omcirkel die vraag."
     },
     "3": {
       "en": "Tick which question clears up the misunderstanding and write how the children clear it up.",
@@ -31349,12 +31357,12 @@
     "2": {
       "en": "Count the hands, compare which is longer and measure with your own hand.",
       "de": "Zähle die Hände, vergleiche, was länger ist, und miss selbst mit deiner Hand.",
-      "nl": "Grote of kleine handen en voeten: wie heeft er meer nodig?"
+      "nl": "Grote of kleine handen en voeten: wie heeft er meer nodig? Zet een kring. Meet daarna zelf en schrijf het op."
     },
     "3": {
       "en": "Count hands and feet, compare which is longer and measure with your hand and foot.",
       "de": "Zähle Hände und Füße, vergleiche, was länger ist, und miss selbst mit Hand und Fuß.",
-      "nl": "Meet je eigen lijf. Klopt het wat Beer zegt?"
+      "nl": "Meet je eigen lijf en schrijf het op. Klopt het wat Beer zegt? Kleur de goede duim."
     }
   },
   "K-181": {
@@ -33354,7 +33362,7 @@
     },
     "3": {
       "en": "Circle the round moon. Colour four evenings. When was the moon roundest?",
-      "sv": "Ringa in den runda månen. Färglägg fyra kvällar. När var månen som rundast?"
+      "sv": "Ringa in den runda månen. Färglägg månen fyra kvällar och pricken vid den rundaste månen."
     }
   },
   "K-099": {
@@ -34423,10 +34431,16 @@
   },
   "G1-495": {
     "1": {
-      "nl": "Hoor je een korte of een lange klank? Kies en omcirkel."
+      "nl": "Hoor je een korte of een lange klank? Kies en omcirkel.",
+      "sv": "Säg varje ord. Är den färgade vokalen lång eller kort? Ringa in strecket om den är lång och pricken om den är kort.",
+      "no": "Si hvert ord. Er den fargede vokalen lang eller kort? Sett ring rundt streken hvis den er lang, og prikken hvis den er kort.",
+      "fi": "Sano jokainen sana. Onko värillinen vokaali pitkä vai lyhyt? Ympyröi viiva, jos se on pitkä, ja piste, jos se on lyhyt."
     },
     "2": {
-      "nl": "Lees, kies de letters en schrijf de klank die mist."
+      "nl": "Lees, kies de letters en schrijf de klank die mist.",
+      "sv": "Säg varje ord. Är den färgade vokalen lång eller kort? Ringa in strecket om den är lång och pricken om den är kort.",
+      "no": "Si hvert ord. Er den fargede vokalen lang eller kort? Sett ring rundt streken hvis den er lang, og prikken hvis den er kort.",
+      "fi": "Sano jokainen sana. Onko värillinen vokaali pitkä vai lyhyt? Ympyröi viiva, jos se on pitkä, ja piste, jos se on lyhyt."
     },
     "3": {
       "nl": "Hoor je een korte of een lange klank? Kies en schrijf het woord."
@@ -35201,14 +35215,14 @@
     "2": {
       "en": "Cross out what is in the box. How many are left on the tree? Colour the rings.",
       "sv": "Kryssa över det som ligger i lådan. Räkna resten och färglägg ringarna.",
-      "fr": "Barre la décoration déjà rangée. Combien en reste-t-il ?",
+      "fr": "Barre la décoration déjà rangée. Colorie un rond pour chacune de celles qui restent.",
       "nl": "Streep door wat al in de doos ligt. Kleur een rondje voor wat er nog hangt.",
       "no": "Sett kryss over det som er i kassa. Fargelegg én ring for hver ting som henger igjen."
     },
     "3": {
       "en": "Cross out everything that is in the box. How many are left on the tree? Colour the rings.",
       "sv": "Kryssa över allt som ligger i lådan. Räkna resten och färglägg ringarna.",
-      "fr": "Barre tout ce qui est déjà rangé. Combien en reste-t-il ?",
+      "fr": "Barre tout ce qui est déjà rangé. Colorie un rond pour chaque décoration qui reste.",
       "nl": "Streep alles door wat in de doos ligt. Kleur een rondje voor elk ding dat nog hangt.",
       "no": "Sett kryss over alt som er i kassa. Fargelegg én ring for hver ting som er igjen."
     }
@@ -35882,11 +35896,11 @@
   "K-160": {
     "1": {
       "en": "Move forward. Where does the goose land?",
-      "fr": "Avance. Où arrive l’oie ?"
+      "fr": "Compte les points du dé, avance et colorie la case d’arrivée."
     },
     "2": {
       "en": "The goose moves forward or back. Where does it land?",
-      "fr": "L’oie avance ou recule. Où arrive-t-elle ?"
+      "fr": "Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée."
     },
     "3": {
       "en": "Find where the goose started, then how many squares it moved.",
@@ -35896,11 +35910,11 @@
   "K-161": {
     "1": {
       "en": "Compare before and after. How many more?",
-      "fr": "Compare avant et après. Combien en plus ?"
+      "fr": "Compare avant et après. Entoure le nombre d’objets ajoutés."
     },
     "2": {
       "en": "How many objects were added or taken away?",
-      "fr": "Combien d’objets ont été ajoutés ou enlevés ?"
+      "fr": "Compare avant et après. Entoure le nombre d’objets ajoutés ou enlevés."
     },
     "3": {
       "en": "Count before, count after: write the difference.",
@@ -35952,7 +35966,7 @@
   "K-165": {
     "1": {
       "en": "Look at the scales. Which is heavier?",
-      "fr": "Regarde la balance. Qui est le plus lourd ?"
+      "fr": "Regarde la balance et entoure le paquet le plus lourd."
     },
     "2": {
       "en": "Order three parcels from lightest to heaviest.",
@@ -37117,11 +37131,11 @@
   "K-128": {
     "1": {
       "en": "Draw lines from top to bottom. Is Bear right?",
-      "nl": "Trek lijntjes van boven naar beneden. Klopt het wat Beer zegt?"
+      "nl": "Trek lijntjes van boven naar beneden. Klopt het wat Beer zegt? Kleur de goede duim."
     },
     "2": {
       "en": "Do not trust the long row: count! Is Bear right?",
-      "nl": "Kijk niet alleen naar de lange rij: tel! Klopt het wat Beer zegt?"
+      "nl": "Kijk niet alleen naar de lange rij: tel! Klopt het wat Beer zegt? Kleur de goede duim."
     },
     "3": {
       "en": "Count for yourself. Who is right? Then make it the same.",
@@ -37195,17 +37209,17 @@
     },
     "3": {
       "en": "How many more tiles fit in? Are the two rugs the same size?",
-      "nl": "Hoeveel tegels passen er nog bij? Zijn de twee kleden even groot?"
+      "nl": "Hoeveel tegels passen er nog bij? Zet een kring. Zijn de twee kleden even groot? Kleur de goede duim."
     }
   },
   "K-134": {
     "1": {
       "en": "Count the cups. Where is the most, or is it the same?",
-      "nl": "Tel de bekers. Waar zit het meeste in, of is het evenveel?"
+      "nl": "Tel de bekers. Waar zit het meeste in? Zet een kring. Is het evenveel? Zet een kring om de streepjes in het midden."
     },
     "2": {
       "en": "The water goes into another glass. Is it true what you hear?",
-      "nl": "Het water gaat naar een ander glas. Klopt het wat je hoort?"
+      "nl": "Het water gaat naar een ander glas. Klopt het wat je hoort? Kleur de goede duim."
     },
     "3": {
       "en": "Count the cups. Then measure: first think, then do.",
@@ -37247,11 +37261,11 @@
     },
     "2": {
       "en": "Find the picture on the calendar. Which date? How many sleeps?",
-      "nl": "Zoek het plaatje op de kalender. Welke datum? Hoeveel nachtjes?"
+      "nl": "Zoek het plaatje op de kalender. Welke datum? Hoeveel nachtjes? Zet een kring om het goede getal."
     },
     "3": {
       "en": "Count on in the next row. How many sleeps, which day?",
-      "nl": "Tel door op de volgende rij. Hoeveel nachtjes, welke dag?"
+      "nl": "Tel door op de volgende rij. Hoeveel nachtjes, welke dag? Zet een kring om het goede antwoord."
     }
   },
   "K-138": {
@@ -37262,7 +37276,7 @@
     },
     "2": {
       "en": "Count the claps. For whom does it take longer or shorter?",
-      "nl": "Tel de klappen. Bij wie duurt het langer of korter?",
+      "nl": "Tel de klappen. Luister naar de vraag en zet een kring. Klap daarna zelf en kleur de rondjes.",
       "fr": "Pense d’abord, fais-le ensuite avec le sablier. Colorie les ronds."
     },
     "3": {
@@ -37792,7 +37806,11 @@
   "G1-088": {
     "1": {
       "en": "Remember or celebrate? Tick. Tick the date of each picture.",
-      "fr": "Quelle est la date ? Coche. On se souvient ou on fait la fête ? Coche. Dessine."
+      "fr": {
+        "title": "Le 11 novembre et le 14 juillet",
+        "printTitle": "Le 11 novembre et le 14 juillet",
+        "instruction": "Quelle est la date ? Coche. On se souvient ou on fait la fête ? Coche. Dessine."
+      }
     },
     "2": {
       "en": "Three dates: put them in the year. Remember or celebrate? Tick.",
@@ -37918,7 +37936,7 @@
   "G1-097": {
     "1": {
       "en": "When do I want to be left alone? Tick. What do you do at the door? Tick.",
-      "fr": "Ai-je besoin d’être tranquille ? Coche. Que fait-on à la porte ? Coche."
+      "fr": "Ai-je besoin d’être seul, sans qu’on me regarde ? Coche. Que fait-on à la porte ? Coche."
     },
     "2": {
       "en": "Can I share it with everybody or keep it to myself? Tick. What do you do? Tick.",
@@ -38295,7 +38313,7 @@
     },
     "2": {
       "en": "Circle what you need. What do you do first?",
-      "nl": "Zet een kring om wat je nodig hebt. Wat doe je het eerst?"
+      "nl": "Zet een kring om wat je nodig hebt. Zet daarna een kring om wat je het eerst doet."
     },
     "3": {
       "en": "Circle what you need. Then write 1, 2, 3 in order.",
@@ -38361,11 +38379,11 @@
   "K-191": {
     "1": {
       "en": "Color and decorate the letters so that you can see what it says.",
-      "nl": "Kleur en versier de letters. Kun je zien wat er staat?"
+      "nl": "Kleur en versier de letters. Teken daarna wat er staat."
     },
     "2": {
       "en": "Decorate the two words. Can you see the difference?",
-      "nl": "Versier de twee woorden. Kun je het verschil zien?"
+      "nl": "Versier de twee woorden, elk op een andere manier. Teken daarna de eerste letter van je naam."
     },
     "3": {
       "en": "Write your name in thick letters. Decorate it with what suits you.",
@@ -38452,7 +38470,7 @@
     },
     "2": {
       "en": "Ask two children too. Who thinks the same?",
-      "nl": "Vraag het ook aan twee kinderen. Wie vindt hetzelfde?"
+      "nl": "Vraag het ook aan twee kinderen en kleur de rondjes. Trek een lijn naar wie hetzelfde vindt."
     },
     "3": {
       "en": "Ask three children. Why does one of them think that? Draw it.",
@@ -38498,7 +38516,7 @@
     },
     "2": {
       "en": "Listen closely. One picture fits but does not rhyme. Circle the one that rhymes.",
-      "nl": "Luister goed. Eén plaatje past wel, maar rijmt niet. Welk plaatje rijmt?",
+      "nl": "Luister goed. Eén plaatje past wel, maar rijmt niet. Zet een kring om het plaatje dat rijmt.",
       "no": "Lytt godt. Hvilket ord rimer og passer? Sett ring."
     },
     "3": {
@@ -39048,6 +39066,29 @@
         "title": "Phrases collées : . ? ou !",
         "printTitle": "Phrases collées : . ? ou !",
         "instruction": "Sépare les deux phrases et termine chacune par le bon signe : un point, un point d’interrogation ou un point d’exclamation."
+      },
+      "nl": {
+        "title": "Hoofdletters: punt, vraagteken of uitroepteken?",
+        "instruction": "Splits de twee zinnen en zet achter elke zin het goede leesteken: een punt, een vraagteken of een uitroepteken."
+      },
+      "sv": {
+        "title": "Två meningar: . ? eller !",
+        "printTitle": "Två meningar: . ? eller !",
+        "instruction": "Dela upp texten i två meningar. Sätt rätt tecken efter varje mening: punkt, frågetecken eller utropstecken."
+      },
+      "de": {
+        "title": "Zwei Sätze: . ? oder !",
+        "printTitle": "Zwei Sätze: . ? oder !",
+        "instruction": "Trenne die beiden Sätze. Setze an jedes Satzende das passende Zeichen: Punkt, Fragezeichen oder Ausrufezeichen."
+      },
+      "en": {
+        "title": "Two Sentences: . ? or !",
+        "printTitle": "Two Sentences: . ? or !",
+        "instruction": "Split the two sentences. End each with the right mark: a period, a question mark, or an exclamation point."
+      },
+      "no": {
+        "title": "Stor bokstav: punktum, spørsmålstegn eller utropstegn?",
+        "instruction": "Del de to setningene, og sett riktig tegn etter hver: punktum, spørsmålstegn eller utropstegn."
       }
     }
   },
@@ -39534,7 +39575,7 @@
     },
     "2": {
       "en": "Listen to a word in two ways. Same or different? Colour the ring.",
-      "no": "Lytt til ordet på to måter. Høres det likt eller ulikt ut?"
+      "no": "Lytt til ordet på to måter. Høres det likt eller ulikt ut? Farg ringen."
     },
     "3": {
       "en": "Draw who gets a fish in your home, and say the rhyme your way.",
@@ -39568,7 +39609,7 @@
     },
     "2": {
       "en": "Solve the code. Write the letters. Which three words are they?",
-      "no": "Løs koden. Skriv bokstavene. Hvilke tre ord er det?"
+      "no": "Løs koden. Skriv bokstavene, og tegn hvert ord."
     },
     "3": {
       "en": "Solve the code and find the secret message.",
@@ -39762,24 +39803,78 @@
   },
   "G1-530": {
     "1": {
-      "nl": "Welk teken hoort erbij? Trek een lijn. Maak de kaart af."
+      "nl": "Welk teken hoort erbij? Trek een lijn. Maak de kaart af.",
+      "en": "Draw a map. In the key, draw each symbol you used and write what it means.",
+      "de": "Zeichne eine Karte. Zeichne in die Legende jedes Symbol, das du benutzt hast, und schreibe dazu, was es bedeutet.",
+      "fr": "Dessine une carte. Dans la légende, dessine chaque symbole utilisé et écris ce qu'il veut dire.",
+      "es": "Dibuja un mapa. En la simbología, dibuja cada símbolo que usaste y escribe qué significa.",
+      "pt": "Desenhe um mapa. Na legenda, desenhe cada símbolo que você usou e escreva o que ele significa.",
+      "it": "Disegna una mappa. Nella legenda disegna ogni simbolo che hai usato e scrivi che cosa significa.",
+      "sv": "Rita en karta. Rita varje tecken du har använt i teckenförklaringen och skriv vad det betyder.",
+      "da": "Tegn et kort. Tegn hvert symbol, du har brugt, i signaturforklaringen, og skriv, hvad det betyder.",
+      "no": "Tegn et kart. Tegn hvert symbol du har brukt, i tegnforklaringen, og skriv hva det betyr.",
+      "fi": "Piirrä kartta. Piirrä selitykseen jokainen käyttämäsi karttamerkki ja kirjoita, mitä se tarkoittaa."
     },
     "2": {
-      "nl": "Trek een lijn. Teken je eigen kaart met tekens."
+      "nl": "Trek een lijn. Teken je eigen kaart met tekens.",
+      "en": "Draw a map. In the key, draw each symbol you used and write what it means.",
+      "de": "Zeichne eine Karte. Zeichne in die Legende jedes Symbol, das du benutzt hast, und schreibe dazu, was es bedeutet.",
+      "fr": "Dessine une carte. Dans la légende, dessine chaque symbole utilisé et écris ce qu'il veut dire.",
+      "es": "Dibuja un mapa. En la simbología, dibuja cada símbolo que usaste y escribe qué significa.",
+      "pt": "Desenhe um mapa. Na legenda, desenhe cada símbolo que você usou e escreva o que ele significa.",
+      "it": "Disegna una mappa. Nella legenda disegna ogni simbolo che hai usato e scrivi che cosa significa.",
+      "sv": "Rita en karta. Rita varje tecken du har använt i teckenförklaringen och skriv vad det betyder.",
+      "da": "Tegn et kort. Tegn hvert symbol, du har brugt, i signaturforklaringen, og skriv, hvad det betyder.",
+      "no": "Tegn et kart. Tegn hvert symbol du har brukt, i tegnforklaringen, og skriv hva det betyr.",
+      "fi": "Piirrä kartta. Piirrä selitykseen jokainen käyttämäsi karttamerkki ja kirjoita, mitä se tarkoittaa."
     },
     "3": {
-      "nl": "Lees de kaart. Teken je eigen kaart en maak een legenda."
+      "nl": "Lees de kaart. Teken je eigen kaart en maak een legenda.",
+      "en": "Draw a map. In the key, draw each symbol you used and write what it means.",
+      "de": "Zeichne eine Karte. Zeichne in die Legende jedes Symbol, das du benutzt hast, und schreibe dazu, was es bedeutet.",
+      "fr": "Dessine une carte. Dans la légende, dessine chaque symbole utilisé et écris ce qu'il veut dire.",
+      "es": "Dibuja un mapa. En la simbología, dibuja cada símbolo que usaste y escribe qué significa.",
+      "pt": "Desenhe um mapa. Na legenda, desenhe cada símbolo que você usou e escreva o que ele significa.",
+      "it": "Disegna una mappa. Nella legenda disegna ogni simbolo che hai usato e scrivi che cosa significa.",
+      "sv": "Rita en karta. Rita varje tecken du har använt i teckenförklaringen och skriv vad det betyder.",
+      "da": "Tegn et kort. Tegn hvert symbol, du har brugt, i signaturforklaringen, og skriv, hvad det betyder.",
+      "no": "Tegn et kart. Tegn hvert symbol du har brukt, i tegnforklaringen, og skriv hva det betyr.",
+      "fi": "Piirrä kartta. Piirrä selitykseen jokainen käyttämäsi karttamerkki ja kirjoita, mitä se tarkoittaa."
     }
   },
   "K-563": {
     "1": {
-      "nl": "Hoe ziet het er van bovenaf uit? Trek een lijn. Teken je eigen kamer."
+      "nl": "Hoe ziet het er van bovenaf uit? Trek een lijn. Teken je eigen kamer.",
+      "fr": "Regarde chaque objet vu de côté. Relie-le au même objet sur le plan de la pièce.",
+      "es": "Cada cosa está dibujada de lado. Únela con la misma cosa en el cuarto visto desde arriba.",
+      "pt": "Cada objeto está desenhado de lado. Ligue-o ao mesmo objeto no quarto visto de cima.",
+      "it": "Ogni oggetto è disegnato di lato. Collegalo allo stesso oggetto nella stanza vista dall'alto.",
+      "sv": "Varje sak är ritad från sidan. Dra ett streck till samma sak i rummet sett uppifrån.",
+      "da": "Hver ting er tegnet fra siden. Tegn en streg til den samme ting i værelset set ovenfra.",
+      "no": "Hver ting er tegnet fra siden. Trekk en strek til den samme tingen i rommet sett ovenfra.",
+      "fi": "Jokainen esine on piirretty sivulta. Yhdistä se samaan esineeseen ylhäältä katsotussa huoneessa."
     },
     "2": {
-      "nl": "Trek een lijn. Kijk naar de plattegrond en kruis aan."
+      "nl": "Trek een lijn. Kijk naar de plattegrond en kruis aan.",
+      "fr": "Regarde chaque objet vu de côté. Relie-le au même objet sur le plan de la pièce.",
+      "es": "Cada cosa está dibujada de lado. Únela con la misma cosa en el cuarto visto desde arriba.",
+      "pt": "Cada objeto está desenhado de lado. Ligue-o ao mesmo objeto no quarto visto de cima.",
+      "it": "Ogni oggetto è disegnato di lato. Collegalo allo stesso oggetto nella stanza vista dall'alto.",
+      "sv": "Varje sak är ritad från sidan. Dra ett streck till samma sak i rummet sett uppifrån.",
+      "da": "Hver ting er tegnet fra siden. Tegn en streg til den samme ting i værelset set ovenfra.",
+      "no": "Hver ting er tegnet fra siden. Trekk en strek til den samme tingen i rommet sett ovenfra.",
+      "fi": "Jokainen esine on piirretty sivulta. Yhdistä se samaan esineeseen ylhäältä katsotussa huoneessa."
     },
     "3": {
-      "nl": "Lees de plattegrond. Kruis aan. Teken jouw kamer van bovenaf."
+      "nl": "Lees de plattegrond. Kruis aan. Teken jouw kamer van bovenaf.",
+      "fr": "Regarde chaque objet vu de côté. Relie-le au même objet sur le plan de la pièce.",
+      "es": "Cada cosa está dibujada de lado. Únela con la misma cosa en el cuarto visto desde arriba.",
+      "pt": "Cada objeto está desenhado de lado. Ligue-o ao mesmo objeto no quarto visto de cima.",
+      "it": "Ogni oggetto è disegnato di lato. Collegalo allo stesso oggetto nella stanza vista dall'alto.",
+      "sv": "Varje sak är ritad från sidan. Dra ett streck till samma sak i rummet sett uppifrån.",
+      "da": "Hver ting er tegnet fra siden. Tegn en streg til den samme ting i værelset set ovenfra.",
+      "no": "Hver ting er tegnet fra siden. Trekk en strek til den samme tingen i rommet sett ovenfra.",
+      "fi": "Jokainen esine on piirretty sivulta. Yhdistä se samaan esineeseen ylhäältä katsotussa huoneessa."
     }
   },
   "G1-930": {
@@ -39869,7 +39964,14 @@
   "K-537": {
     "1": {
       "no": "Klipp ut kortene, og legg dem med bildet ned. Snu to kort, og si ordene høyt. Rimer ordene, får du beholde kortene!",
-      "sv": "Klipp ut korten och lägg dem upp och ner. Vänd på två kort. Om bilderna rimmar får du behålla dem!"
+      "sv": "Klipp ut korten och lägg dem upp och ner. Vänd på två kort. Om bilderna rimmar får du behålla dem!",
+      "nl": "Knip de kaartjes uit en leg ze omgekeerd neer. Draai twee kaartjes om. Rijmen de plaatjes? Dan mag je ze houden!",
+      "en": "Cut out the cards and turn them face down. Turn over two cards. If the pictures rhyme, keep them!",
+      "es": "Recorta las tarjetas y ponlas boca abajo. Voltea dos tarjetas. Si los dibujos riman, ¡quédatelas!",
+      "pt": "Recorte as cartas e vire-as para baixo. Desvire duas cartas. Se as figuras rimarem, fique com elas!",
+      "it": "Ritaglia le carte e mettile coperte. Gira due carte. Se le figure fanno rima, tienile!",
+      "da": "Klip kortene ud, og læg dem med bagsiden opad. Vend to kort. Hvis billederne rimer, må du beholde dem!",
+      "fi": "Leikkaa kortit irti ja käännä ne kuvapuoli alaspäin. Käännä kaksi korttia. Jos kuvat rimmaavat, saat pitää ne!"
     }
   },
   "G1-971": {
@@ -40762,7 +40864,8 @@
   },
   "K-356": {
     "3": {
-      "nl": "Welk weer is het? Trek een lijn naar het woord. Er blijven twee woorden over."
+      "nl": "Welk weer is het? Trek een lijn naar het woord. Er blijven twee woorden over.",
+      "no": "Tegn en strek fra hvert værsymbol til ordet som passer. To ord blir til overs."
     }
   },
   "K-337": {
@@ -40773,7 +40876,260 @@
       "nl": "Welke dagen ontbreken? Zoek ze in het kader en schrijf ze op."
     },
     "3": {
-      "nl": "Welke dagen ontbreken? Zoek ze in het kader en schrijf ze op."
+      "nl": "Welke dagen ontbreken? Zoek ze in het kader en schrijf ze op.",
+      "no": "Hvilke dager mangler? Finn dem i ordbanken, og skriv dem på riktig plass."
+    }
+  },
+  "G3-083": {
+    "1": {
+      "en": "Allowed or not? Tick the box.",
+      "no": "Er det lov på tur? Kryss av. Les regelen, og svar."
+    },
+    "2": {
+      "en": "Read the situations and tick what holds.",
+      "no": "Lov, ikke lov eller spør først? Kryss av, og skriv en grunn."
+    },
+    "3": {
+      "en": "Read about a trip. Judge it and give your reasons.",
+      "no": "Les om turen. Hva var greit, og hva må de gjøre annerledes? Skriv, og kryss av."
+    }
+  },
+  "G3-084": {
+    "1": {
+      "en": "Where do we find it? Draw a line and tick.",
+      "no": "Hvor finner vi det? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Season and place: complete the table and tick.",
+      "no": "Les høstekalenderen, og svar. Hva er bærekraftig? Kryss av."
+    },
+    "3": {
+      "en": "Read about a harvest. Judge it and plan your own.",
+      "no": "Les om turen. Høster de bærekraftig? Planlegg deres egen høsting. Kryss av."
+    }
+  },
+  "G3-085": {
+    "1": {
+      "en": "What does the animal need? Tick the boxes.",
+      "no": "Hvilket dyr er det snakk om? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Good or poor animal welfare? Tick, and answer.",
+      "no": "Har dyret det godt? Kryss av, og svar på spørsmålene."
+    },
+    "3": {
+      "en": "Read about an animal. Judge its life and suggest an improvement.",
+      "no": "Les om dyret. Har det det godt? Foreslå en forbedring. Skriv, og kryss av."
+    }
+  },
+  "G3-086": {
+    "1": {
+      "en": "What does this part do? Draw a line and tick.",
+      "no": "Hva gjør denne delen av kroppen? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Where does the defence work? Write the letter and tick.",
+      "no": "Hvor er forsvaret? Skriv bokstaven, og kryss av."
+    },
+    "3": {
+      "en": "Read what happens. Explain how the body defends itself.",
+      "no": "Les hva som skjer. Forklar hvordan kroppen forsvarer seg. Trekk en strek."
+    }
+  },
+  "G3-087": {
+    "1": {
+      "en": "Look at the drawings, answer the questions and tick true or not true.",
+      "no": "Se på tegningene. Svar, og kryss av."
+    },
+    "2": {
+      "en": "Read the text and number the steps from 1 to 5.",
+      "no": "Les teksten. Nummerer trinnene fra 1 til 5. Kryss av."
+    },
+    "3": {
+      "en": "Complete the text with the words and write your question.",
+      "no": "Skriv ordene som mangler. Skriv ditt eget spørsmål."
+    }
+  },
+  "G3-088": {
+    "1": {
+      "en": "Does it hold for everybody or for some? Tick.",
+      "no": "Gjelder det alle eller noen? Kryss av."
+    },
+    "2": {
+      "en": "Everybody or some? Is it about the body or the interests? Tick.",
+      "no": "Er det kropp, eller er det noe vi liker? Kryss av, og svar."
+    },
+    "3": {
+      "en": "Read what somebody says. Is it true for everybody? Write a better sentence.",
+      "no": "Les hva noen sier. Er det sant for alle? Skriv det bedre. Kryss av."
+    }
+  },
+  "G3-089": {
+    "1": {
+      "en": "Number the steps of the chain and tick.",
+      "no": "Nummerer trinnene i kjeden, og kryss av."
+    },
+    "2": {
+      "en": "Put both energy chains in order. Number from 1 to 5.",
+      "no": "Sett begge energikjedene i rekkefølge. Nummerer fra 1 til 5. Kryss av."
+    },
+    "3": {
+      "en": "Complete the energy chain with words and draw your own.",
+      "no": "Skriv ordene som mangler i kjeden. Tegn din egen energikjede. Kryss av."
+    }
+  },
+  "G3-090": {
+    "1": {
+      "en": "Which meal is it? Draw a line and tick.",
+      "no": "Hvilket måltid er det? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Read the table on five meals. Answer the questions.",
+      "no": "Les tabellen om fem måltider. Svar på spørsmålene."
+    },
+    "3": {
+      "en": "Read about a visit. Compare meals and write how to be a good guest.",
+      "no": "Les om besøket. Sammenlign, og skriv råd til en gjest. Kryss av."
+    }
+  },
+  "G3-091": {
+    "1": {
+      "en": "What can you say? Tick the boxes.",
+      "no": "Er barnet med eller utenfor? Kryss av. Hva kan du si?"
+    },
+    "2": {
+      "en": "Read the story. How does the child feel? Tick and answer.",
+      "no": "Les fortellingen. Hvordan har barnet det? Kryss av, og svar."
+    },
+    "3": {
+      "en": "Read the first half of the story. Write a new ending.",
+      "no": "Les begynnelsen på fortellingen. Skriv en slutt der alle er med. Kryss av."
+    }
+  },
+  "G3-092": {
+    "1": {
+      "en": "Which work gives which product? Draw a line and tick.",
+      "no": "Hvilket arbeid gir hvilken vare? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Read the table on work in Norway. Answer the questions.",
+      "no": "Les tabellen om arbeid i Norge. Svar på spørsmålene."
+    },
+    "3": {
+      "en": "Does the resource renew itself? Tick and write about the work near you.",
+      "no": "Tar ressursen slutt? Kryss av, og skriv om arbeid hos deg."
+    }
+  },
+  "G3-093": {
+    "1": {
+      "en": "Number the events of 1814. Tick true or not true.",
+      "no": "Hva kom først i 1814? Nummerer, og kryss av."
+    },
+    "2": {
+      "en": "Number five events. Who could vote then? Tick.",
+      "no": "Nummerer fem hendelser. Hvem kunne stemme da? Kryss av."
+    },
+    "3": {
+      "en": "Read the text. Answer and explain why we celebrate the day.",
+      "no": "Les teksten. Svar, og forklar hvorfor vi feirer dagen. Kryss av."
+    }
+  },
+  "G3-094": {
+    "1": {
+      "en": "Which religion does it belong to? Draw a line and tick.",
+      "no": "Hvilken religion hører det til? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Read the table on five religions. Write the missing words.",
+      "no": "Les tabellen om fem religioner. Skriv ordene som mangler. Kryss av."
+    },
+    "3": {
+      "en": "Which religion does the word belong to? Write and explain two words.",
+      "no": "Hvilken religion hører ordet til? Skriv, og forklar to ord."
+    }
+  },
+  "G3-095": {
+    "1": {
+      "en": "Read two short texts. Tick the answers.",
+      "no": "Les de to tekstene. Svar på spørsmålene, og kryss av."
+    },
+    "2": {
+      "en": "Read four short texts. Fill in the table.",
+      "no": "Les de fire tekstene. Fyll ut tabellen."
+    },
+    "3": {
+      "en": "Compare the texts and write the story of your own name.",
+      "no": "Les tekstene. Sammenlign, og skriv om navnet ditt."
+    }
+  },
+  "G3-096": {
+    "1": {
+      "en": "Which work of art is it? Draw a line and tick.",
+      "no": "Hvilket kunstverk er det? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Read the table on four works of art. Answer the questions.",
+      "no": "Les tabellen om fire slags kunst. Svar på spørsmålene."
+    },
+    "3": {
+      "en": "Complete the mandala. Write what a work of art can tell.",
+      "no": "Tegn ferdig mandalaen. Skriv hva kunst kan fortelle. Kryss av."
+    }
+  },
+  "G3-097": {
+    "1": {
+      "en": "Number the events. Tick true or not true.",
+      "no": "Hva kom først? Nummerer, og kryss av."
+    },
+    "2": {
+      "en": "Number five events. History or legend? Tick.",
+      "no": "Nummerer hendelsene. Historie eller legende? Kryss av."
+    },
+    "3": {
+      "en": "Read about Olav. History or legend? Find Olav where you live.",
+      "no": "Les om Olav. Skill historie og legende. Let etter spor. Skriv, og kryss av."
+    }
+  },
+  "G3-098": {
+    "1": {
+      "en": "Number the events of the story. Tick true or not true.",
+      "no": "Hva skjer i fortellingen? Nummerer, og kryss av."
+    },
+    "2": {
+      "en": "Read the story. Number five events and answer.",
+      "no": "Les fortellingen. Nummerer hendelsene, og svar."
+    },
+    "3": {
+      "en": "Read the story. Answer and draw a quiet place.",
+      "no": "Les fortellingen. Svar, og tegn et sted der du tenker godt."
+    }
+  },
+  "G3-099": {
+    "1": {
+      "en": "Read about the family. True or not true? Tick.",
+      "no": "Les om familien. Er det sant? Kryss av."
+    },
+    "2": {
+      "en": "Read about the family. Answer and compare.",
+      "no": "Les om familien. Svar, og sammenlign. Kryss av."
+    },
+    "3": {
+      "en": "Read about the family. Compare in two ways and write a question.",
+      "no": "Les om familien. Sammenlign, og skriv et spørsmål. Kryss av."
+    }
+  },
+  "G3-100": {
+    "1": {
+      "en": "What does the word mean? Draw a line and tick.",
+      "no": "Hva betyr ordet? Trekk en strek, og kryss av."
+    },
+    "2": {
+      "en": "Does the scene show respect? Tick and answer.",
+      "no": "Viser de respekt? Kryss av, og svar. Trekk en strek."
+    },
+    "3": {
+      "en": "Read the sentence of the declaration. Explain and write how the class shows it.",
+      "no": "Les setningen fra FN. Forklar, og skriv hva klassen gjør. Kryss av."
     }
   },
   "G3-185": {
@@ -40913,7 +41269,22 @@
     },
     "3": {
       "en": "Listen, and draw in three frames. Put your handprint in the last one.",
-      "no": "Lytt, og tegn i tre rammer. Lag et avtrykk av hånda i den siste."
+      "no": "Lytt, og tegn i tre rammer. Lag et avtrykk av hånden i den siste."
+    }
+  },
+  "G1-292": {
+    "1": {
+      "de": "Lies jedes Wort genau und schreibe es unter den passenden Artikel.",
+      "fr": "Lis chaque mot et écris-le sous un ou une.",
+      "nl": "Lees elk woord en schrijf het op een lijn bij de of bij het.",
+      "no": "Les hvert ord, og skriv det i boksen for en eller et.",
+      "en": "Read every word. Write it under the word that belongs in front of it.",
+      "es": "Escribe cada palabra bajo el o la.",
+      "pt": "Leia cada palavra e escreva-a na coluna do “o” ou na coluna do “a”.",
+      "it": "Leggi ogni parola e scrivila sotto il suo articolo.",
+      "sv": "Läs varje ordkort och skriv det under en eller ett.",
+      "da": "Læs hvert ord, og skriv det i kassen med en eller et.",
+      "fi": "Lue sana ja kirjoita se oikean otsikon alle."
     }
   }
 }

@@ -1336,8 +1336,8 @@
    }
   },
   "K:draw-shapes": {
-   "say": "“Boven elk vak staat welke vorm je tekent. Verbind stippen met rechte lijnen, tot de vorm dicht is. Staat er al een dikke lijn? Dan begin je daar.”",
-   "first": "Lees samen de naam boven het eerste vak. Vraag: “Hoeveel zijden heeft die vorm?” Teken op het bord eerst de hoeken als stippen en verbind ze daarna met rechte lijnen.",
+   "say": "“Ik lees voor welke vorm er in elk vak komt. Verbind de stippen met rechte lijnen, tot de vorm dicht is. Staat er al een dikke lijn? Dan begin je daar.”",
+   "first": "Lees de naam boven het eerste vak voor. Vraag: “Hoeveel zijden heeft die vorm?” Teken op het bord eerst de hoeken als stippen en verbind ze daarna met rechte lijnen.",
    "stuck": "Laat het kind eerst de hoekpunten kiezen en er een rondje om zetten. Daarna verbindt het ze met een liniaal. Bij een vierkant zijn alle zijden even lang: tel de stippen."
   },
   "K:grid-copy": {
@@ -1413,6 +1413,16 @@
      "say": "“Bovenaan staan drie jonge dieren. Hun moeders staan verderop. Zoek voor elk jong de weg naar zijn eigen moeder en teken een lijn.”",
      "first": "Noem samen de jonge dieren en zoek bij elk de moeder. Volg daarna met de vinger de weg van nummer 1. Pas als iedereen bij de moeder is, tekenen de kinderen de lijn.",
      "stuck": "Laat het kind één jong tegelijk doen, elk met een eigen kleur. Of het begint bij de moeder en zoekt terug naar het jong."
+    },
+    "K-270": {
+     "say": "“Zoek het plaatje linksboven: daar begin je. Rechtsonder zie je waar je naartoe gaat. Teken een lijn over de weg. Kom je bij een dood einde? Ga dan terug en probeer een andere weg.”",
+     "first": "Wijs samen aan waar je begint en waar je naartoe gaat. Laat de kinderen de weg eerst met hun vinger volgen. Pas als de vinger er is, pakken ze een potlood.",
+     "stuck": "Laat het kind bij het eindpunt beginnen en met de vinger terugzoeken naar het begin. Een dood einde mag het met een kruisje afsluiten."
+    },
+    "K-272": {
+     "say": "“Zoek het plaatje linksboven: daar begin je. Rechtsonder zie je waar je naartoe gaat. Teken een lijn over de weg. Kom je bij een dood einde? Ga dan terug en probeer een andere weg.”",
+     "first": "Wijs samen aan waar je begint en waar je naartoe gaat. Laat de kinderen de weg eerst met hun vinger volgen. Pas als de vinger er is, pakken ze een potlood.",
+     "stuck": "Laat het kind bij het eindpunt beginnen en met de vinger terugzoeken naar het begin. Een dood einde mag het met een kruisje afsluiten."
     }
    }
   },
@@ -1563,6 +1573,11 @@
      "first": "Houd je hand in het licht en wijs de schaduw op tafel aan: “Een schaduw heeft dezelfde vorm, maar geen kleuren.” Kijk samen naar het eerste plaatje, zoek rechts zijn schaduw en trek de lijn.",
      "stuck": "Laat het kind met de vinger om het plaatje heen gaan: steekt er iets uit, zoals een oor, een steel of een handvat? Zoek dat ook bij de schaduwen."
     }
+   },
+   "byPack": {
+    "wo2-week-4": {
+     "stuck": "Vraag naar de kleur en naar één ding dat opvalt, zoals een streep, een wiel of een hoekje. Het kind streept rechts weg wat zeker niet kan."
+    }
    }
   },
   "K:shape-naming": {
@@ -1596,6 +1611,16 @@
      "say": "“In elke rij staat twee keer hetzelfde stukje. Rechts is er één ding anders. Zoek het, omcirkel het en zet een vinkje in het vakje.”",
      "first": "Noem samen wat je links in de eerste rij ziet. Kijk dan rechts: “Is alles er nog? Is het even groot?” Omcirkel samen de plek die anders is en zet het vinkje.",
      "stuck": "Laat het kind één rij tegelijk doen en de rest afdekken. Het wijst links iets aan en zoekt rechts dezelfde plek."
+    },
+    "K-395": {
+     "say": "“Hier staan twee plaatjes boven elkaar die bijna hetzelfde zijn. In het onderste plaatje zijn een paar dingen anders. Vergelijk steeds dezelfde plek. Zet onder een kring om wat er anders is, en zet voor elk verschil een vinkje in een vakje.”",
+     "first": "Leg een vinger op een ding in het bovenste plaatje en een vinger op dezelfde plek in het onderste. Vraag: “Is het hetzelfde?” Zoek zo samen het eerste verschil.",
+     "stuck": "Dek van allebei de plaatjes dezelfde helft af. Dan is er minder te vergelijken."
+    },
+    "K-397": {
+     "say": "“Hier staan twee plaatjes boven elkaar die bijna hetzelfde zijn. In het onderste plaatje zijn een paar dingen anders. Vergelijk steeds dezelfde plek. Zet onder een kring om wat er anders is, en zet voor elk verschil een vinkje in een vakje.”",
+     "first": "Leg een vinger op een ding in het bovenste plaatje en een vinger op dezelfde plek in het onderste. Vraag: “Is het hetzelfde?” Zoek zo samen het eerste verschil.",
+     "stuck": "Dek van allebei de plaatjes dezelfde helft af. Dan is er minder te vergelijken."
     }
    },
    "byPage": {
@@ -1937,8 +1962,8 @@
      "stuck": "Kies samen één groot ding en laat het kind dat afmaken. De kleine stukjes mogen wachten."
     },
     "G1-431": {
-     "say": "“De titel is een vraag. Trek de stippellijnen over, dan vind je het antwoord. Klaar? Vertel je maatje wat je ziet en kleur de tekening.”",
-     "first": "Lees de vraag in de titel voor en laat de kinderen raden, zonder iets te verklappen. Begin samen met een lange lijn en laat ze daarna zelf verdergaan.",
+     "say": "“De titel is een vraag. Trek eerst de hele tekening over. Teken dan jouw antwoord op de lege plek.”",
+     "first": "Lees de vraag in de titel voor. Laat een paar kinderen een antwoord bedenken; alles wat past, is goed. Trek samen één lange lijn over en laat ze daarna zelf verdergaan.",
      "stuck": "Wijs met je vinger aan waar een lijn begint en waar hij stopt. Het kind maakt dat stukje en zoekt dan zelf het volgende."
     },
     "G1-433": {
@@ -1952,9 +1977,27 @@
      "stuck": "Het kind gaat eerst met een vinger over de rij en dan pas met het potlood. Drie rijen die rustig gaan zijn beter dan vijf rijen met haast."
     },
     "K-427": {
-     "say": "“In de vijver zie je eenden van streepjes. Trek ze allemaal over. Tel ze dan en schrijf in het vakje hoeveel het er zijn.”",
-     "first": "Tel de eenden samen en wijs ze één voor één aan. Trek met je vinger één eend over: langs de kop, de rug en de staart. Laat zien in welk vakje straks het getal komt.",
-     "stuck": "Laat het kind een klein kruisje zetten bij elke eend die het geteld heeft. Lukt het cijfer nog niet, dan zet het voor elke eend een streepje in het vakje."
+     "say": "“Hier staat steeds dezelfde tekening van streepjes. Trek ze allemaal over. Tel ze dan en schrijf in het vakje hoeveel het er zijn.”",
+     "first": "Kijk samen wat er getekend is en tel hoeveel het er zijn, met een vinger erbij. Trek met je vinger één tekening over, van begin tot eind. Laat zien in welk vakje straks het getal komt.",
+     "stuck": "Laat het kind een klein kruisje zetten bij elke tekening die het geteld heeft. Lukt het cijfer nog niet, dan zet het voor elke tekening een streepje in het vakje."
+    },
+    "K-419": {
+     "say": "“Zet je potlood op de zwarte stip en volg de pijl. Trek de grote tekening langzaam over, helemaal rond.”",
+     "first": "Zeg samen wat de tekening is. Laat iedereen eerst met een vinger over de lijn gaan, van de zwarte stip de kant van de pijl op, tot je weer bij de stip bent.",
+     "stuck": "Het kind volgt de lijn eerst met een vinger. Kijk of de andere hand het blad vasthoudt en of de vingers het potlood losjes vasthouden."
+    },
+    "K-426": {
+     "say": "“Zet je potlood op de zwarte stip en volg de pijl. Is de tekening af? Dan ga je een tree omlaag naar de volgende.”",
+     "first": "De tekeningen staan op een trap. Zoek samen de bovenste tekening en wijs de zwarte stip en de pijl aan. Laat iedereen die tekening eerst met een vinger volgen.",
+     "stuck": "Het kind volgt de lijn eerst met een vinger. Kijk of de andere hand het blad vasthoudt en of de vingers het potlood losjes vasthouden."
+    }
+   },
+   "byPage": {
+    "tekeningen-overtrekken-k425-7": {
+     "say": "“Trek de hele tekening over. Als alles af is, kleur je de tekening in met de kleuren die jij mooi vindt.”"
+    },
+    "tekeningen-overtrekken-k425-8": {
+     "say": "“Trek de hele tekening over. Als alles af is, kleur je de tekening in met de kleuren die jij mooi vindt.”"
     }
    }
   },
@@ -3934,6 +3977,11 @@
      "first": "Geef van elk een voorbeeld: een tafel maken, bloemen telen, iemand helpen. Lees de zinnen voor. Bij helpen is er na het werk geen ding om vast te pakken.",
      "stuck": "Vraag: “Heb je aan het eind een ding, een oogst of iemand die geholpen is?” Dat is het soort werk. Bij opdracht 2 bedenk je wat iemand vasthoudt of aantrekt."
     }
+   },
+   "byPage": {
+    "natuur-verbinden-k213-4": {
+     "stuck": "Vraag: “Wat doet deze persoon de hele dag? Wat heeft hij of zij daarbij nodig?”"
+    }
    }
   },
   "K:five-senses": {
@@ -3945,6 +3993,14 @@
      "say": "“Waarmee merk je dit het best: met je ogen, je oren, je neus, je tong of je handen? Trek een lijn.”",
      "first": "Wijs samen aan: ogen, oren, neus, tong, handen. Vraag bij elk: “Wat kun je ermee?” Noem dan de plaatjes en doe het eerste samen.",
      "stuck": "Doe het na: ruik, luister, doe alsof je proeft. Echt proeven doe je niet. Vraag: “Wat doe je met een bloem?”"
+    }
+   },
+   "byPage": {
+    "de-vijf-zintuigen-k355-5": {
+     "stuck": "Doe het na: ruiken, luisteren, voelen, kijken, doen alsof je proeft. Echt proeven doe je niet. Vraag: “Wat doe je het liefst met dit ding?”"
+    },
+    "de-vijf-zintuigen-k355-6": {
+     "stuck": "Doe het na: ruiken, luisteren, voelen, kijken, doen alsof je proeft. Echt proeven doe je niet. Vraag: “Wat doe je het liefst met dit ding?”"
     }
    }
   },
@@ -3963,6 +4019,11 @@
      "first": "Lees bovenaan de bakken voor en let samen op de tekens: elke bak heeft zijn eigen kleur en teken. Laat zien waar in de klas het papier heen gaat. Doe de eerste rij samen.",
      "stuck": "Dek drie bakken af, zodat het kind uit twee kiest. Vraag: “Is dit van papier, van glas of van plastic?”"
     }
+   },
+   "byPage": {
+    "afval-scheiden-k366-3": {
+     "stuck": "Dek de bakken af op twee na, zodat het kind uit twee kiest. Vraag: “Is dit van papier, van glas of van plastic? Of is het iets te eten?”"
+    }
    }
   },
   "K:road-safety": {
@@ -3979,6 +4040,11 @@
      "say": "“Oversteken doe je op een veilige plek. Kruis bij opdracht 1 aan of de plek veilig is. Bij opdracht 2 staan vier zinnen over oversteken door elkaar. Schrijf 1, 2, 3 en 4 erbij.”",
      "first": "Speel het in de klas: een streep op de vloer is de stoeprand. Een kind stopt, kijkt links, rechts en nog eens links en loopt dan. Lees daarna de vier zinnen voor en zoek samen waar de 1 komt.",
      "stuck": "Lees twee zinnen en vraag: “Wat doe je het eerst?” Oversteken komt altijd als laatste, want eerst moet de weg vrij zijn."
+    },
+    "K-369": {
+     "say": "“Kijk welke lamp brandt en voor wie het licht is: voor wie rijdt of voor wie loopt. Wat doe je dan? Zet een kring om het goede plaatje.”",
+     "first": "Speel stoplicht: jij zegt rood en iedereen staat stil, groen en iedereen loopt op zijn plek. Bekijk samen het eerste licht en lees de twee woorden voor. Zeg erbij: “Ook bij groen kijk je eerst, en je steekt over met een volwassene.”",
+     "stuck": "Vraag: “Is dit licht voor wie rijdt of voor wie loopt?” Rood is stoppen of wachten, groen is rijden of lopen."
     }
    }
   },
@@ -5516,6 +5582,11 @@
      "say": "“Soms is het weer gevaarlijk. Dan geeft het KNMI een kleur door. Trek een lijn van de kleur naar de betekenis en kruis daarna aan wat verstandig is.”",
      "first": "Schrijf geel, oranje en rood op het bord en vraag wat ze op straat betekenen. Bij het weer betekenen ze een waarschuwing. Lees de eerste zin van opdracht 2 voor en laat vertellen waarom het wel of niet verstandig is.",
      "stuck": "Vraag: “Kan ik er pijn door krijgen of het koud krijgen?” Dan is het niet verstandig. Twijfelt het kind bij onweer, vraag dan wat het hoogste punt in de buurt is: daar slaat de bliksem het vaakst in."
+    },
+    "K-690": {
+     "say": "“Kijk eerst wat voor weer het is. Drie dingen zijn handig. Eén ding laat je thuis. Zet daar een kring om.”",
+     "first": "Let op: het kind zoekt wat er níét bij past. Zeg dat twee keer. Lees de eerste vraag voor van de bladzijde voor de leerkracht en laat de kinderen bij elk ding knikken of schudden.",
+     "stuck": "Neem de dingen één voor één: “Kijk naar het weer. Neem je dit dan mee?” Bij welk ding schudt het kind zijn hoofd?"
     }
    }
   },
@@ -5545,12 +5616,12 @@
   },
   "2:materials": {
    "say": "“Waarvan is het gemaakt? In elke rij staan vier dingen. Drie ervan zijn van hetzelfde materiaal en één is anders. Omcirkel het ding dat er niet bij hoort.”",
-   "first": "Noem samen de vier dingen van de eerste rij en zeg van elk het materiaal: hout, metaal, glas, plastic, papier of stof. Welke drie zijn hetzelfde? Laat een kind vertellen hoe het dat weet en doe dan pas de kring.",
+   "first": "Noem samen de vier dingen van de eerste rij en zeg van elk het materiaal: hout, metaal, glas, plastic, papier of stof. Welke drie zijn hetzelfde? Laat een kind vertellen hoe het dat weet en zet dan pas de cirkel.",
    "stuck": "Laat het kind bij elk ding zeggen: “Dit is van …” Hoort het drie keer hetzelfde woord, dan weet het genoeg. Twijfelt het, vraag dan: “Kan het breken, buigen of roesten?”",
    "byType": {
     "G2-348": {
      "say": "“Waarvan is het gemaakt? In elke rij staan vier dingen. Drie ervan zijn van hetzelfde materiaal en één is anders. Omcirkel het ding dat er niet bij hoort.”",
-     "first": "Noem samen de vier dingen van de eerste rij en zeg van elk het materiaal: hout, metaal, glas, plastic, papier of stof. Welke drie zijn hetzelfde? Laat een kind vertellen hoe het dat weet en doe dan pas de kring.",
+     "first": "Noem samen de vier dingen van de eerste rij en zeg van elk het materiaal: hout, metaal, glas, plastic, papier of stof. Welke drie zijn hetzelfde? Laat een kind vertellen hoe het dat weet en zet dan pas de cirkel.",
      "stuck": "Laat het kind bij elk ding zeggen: “Dit is van …” Hoort het drie keer hetzelfde woord, dan weet het genoeg. Twijfelt het, vraag dan: “Kan het breken, buigen of roesten?”"
     }
    }
@@ -6212,6 +6283,2097 @@
      "say": "“Kijk naar de eerste twee plaatjes: wat is er veranderd? Bij het volgende paar moet precies hetzelfde gebeuren. Zoek welk plaatje erbij past.”",
      "first": "Doe het eerste paar samen. Laat een kind in één zin zeggen wat er verandert, bijvoorbeeld van groot naar klein. Zoek dan het antwoord bij het tweede paar.",
      "stuck": "Leg een blaadje over het tweede paar en vraag: “Wat is er tussen deze twee anders?” Doe daarna hetzelfde bij het tweede paar."
+    }
+   }
+  },
+  "3:models-sun-earth-moon": {
+   "say": "“De aarde draait om haar as en om de zon, en de maan draait om de aarde. Lees steeds wat er gebeurt en kies hoelang het duurt. Daarna denk je na over het model met een lamp en een bal.”",
+   "first": "Zet een kind in het midden als zon. Een tweede kind loopt er langzaam omheen en draait ook om zichzelf. Vraag de klas: “Welke beweging is een dag en welke een jaar?” Lees dan de eerste zin van het blad samen.",
+   "stuck": "Laat het kind de beweging met twee gummen naspelen: de ene draait, de andere gaat eromheen. Vraag daarna: “Hoe vaak zie jij dit gebeuren?”",
+   "byType": {
+    "G3-916": {
+     "say": "“De aarde draait om haar as en om de zon, en de maan draait om de aarde. Lees steeds wat er gebeurt en kies hoelang het duurt. Daarna denk je na over het model met een lamp en een bal.”",
+     "first": "Zet een kind in het midden als zon. Een tweede kind loopt er langzaam omheen en draait ook om zichzelf. Vraag de klas: “Welke beweging is een dag en welke een jaar?” Lees dan de eerste zin van het blad samen.",
+     "stuck": "Laat het kind de beweging met twee gummen naspelen: de ene draait, de andere gaat eromheen. Vraag daarna: “Hoe vaak zie jij dit gebeuren?”"
+    }
+   }
+  },
+  "3:people-in-space-timeline": {
+   "say": "“Op dit blad staat wie er als eerste de ruimte in ging en wanneer. Lees eerst de tekst helemaal. Kijk dan pas op de tijdlijn en verbind de naam met het jaar.”",
+   "first": "Schrijf twee jaartallen op het bord en vraag welk het langst geleden is. Teken er een lijn onder: links vroeger, rechts later. Lees de tekst om de beurt een zin hardop.",
+   "stuck": "Laat het kind in de tekst een streep zetten onder elk jaartal. Staat er “twee jaar later”, dan tel je er twee bij het jaar ervoor op.",
+   "byType": {
+    "G3-220": {
+     "say": "“Op dit blad staat wie er als eerste de ruimte in ging en wanneer. Lees eerst de tekst helemaal. Kijk dan pas op de tijdlijn en verbind de naam met het jaar.”",
+     "first": "Schrijf twee jaartallen op het bord en vraag welk het langst geleden is. Teken er een lijn onder: links vroeger, rechts later. Lees de tekst om de beurt een zin hardop.",
+     "stuck": "Laat het kind in de tekst een streep zetten onder elk jaartal. Staat er “twee jaar later”, dan tel je er twee bij het jaar ervoor op."
+    }
+   }
+  },
+  "2:habitats-adaptations": {
+   "say": "“Een bos heeft lagen, net als een huis verdiepingen heeft. De kruiden groeien laag, de struiken hoger en de bomen het hoogst. Zoek bij elke plant de goede laag.”",
+   "first": "Ga op je hurken zitten, dan staan, dan staan met de armen omhoog: kruidlaag, struiklaag, boomlaag. De kinderen doen mee. Lees daarna de namen van de lagen op het blad.",
+   "stuck": "Vraag: “Komt deze plant tot je knie, tot boven je hoofd of tot het dak van de school?” Zoek dan de laag die daarbij past.",
+   "byType": {
+    "G3-712": {
+     "say": "“Een bos heeft lagen, net als een huis verdiepingen heeft. De kruiden groeien laag, de struiken hoger en de bomen het hoogst. Zoek bij elke plant de goede laag.”",
+     "first": "Ga op je hurken zitten, dan staan, dan staan met de armen omhoog: kruidlaag, struiklaag, boomlaag. De kinderen doen mee. Lees daarna de namen van de lagen op het blad.",
+     "stuck": "Vraag: “Komt deze plant tot je knie, tot boven je hoofd of tot het dak van de school?” Zoek dan de laag die daarbij past."
+    }
+   }
+  },
+  "3:forest-food-web": {
+   "say": "“In een voedselweb staan veel ketens door elkaar. De pijl wijst naar het dier dat eet. Leg je vinger op een pijl en volg hem voordat je een antwoord kiest.”",
+   "first": "Schrijf op het bord: gras, een pijl, haas. Lees het samen als: gras wordt gegeten door de haas. Laat een kind er een dier achter zetten dat een haas eet. Kijk daarna pas naar het web op het blad.",
+   "stuck": "Lees de pijl als “wordt gegeten door”. Vraag het kind om één dier te kiezen en alleen de pijlen te volgen die daarnaartoe gaan.",
+   "byType": {
+    "G3-713": {
+     "say": "“In een voedselweb staan veel ketens door elkaar. De pijl wijst naar het dier dat eet. Leg je vinger op een pijl en volg hem voordat je een antwoord kiest.”",
+     "first": "Schrijf op het bord: gras, een pijl, haas. Lees het samen als: gras wordt gegeten door de haas. Laat een kind er een dier achter zetten dat een haas eet. Kijk daarna pas naar het web op het blad.",
+     "stuck": "Lees de pijl als “wordt gegeten door”. Vraag het kind om één dier te kiezen en alleen de pijlen te volgen die daarnaartoe gaan."
+    }
+   }
+  },
+  "3:camouflage": {
+   "say": "“Sommige dieren zie je bijna niet, omdat ze dezelfde kleur hebben als de plek waar ze zitten. Andere vallen juist op. Kijk bij elk dier ook naar de plek die erbij staat.”",
+   "first": "Leg een wit vel op een wit blad en daarna op een donkere tafel. Wanneer zie je het goed? Zo kijk je ook naar de dieren. Doe het eerste dier samen.",
+   "stuck": "Laat het kind twee kleuren noemen: die van het dier en die van de plek. Lijken ze op elkaar, dan valt het dier niet op.",
+   "byType": {
+    "G3-598": {
+     "say": "“Sommige dieren zie je bijna niet, omdat ze dezelfde kleur hebben als de plek waar ze zitten. Andere vallen juist op. Kijk bij elk dier ook naar de plek die erbij staat.”",
+     "first": "Leg een wit vel op een wit blad en daarna op een donkere tafel. Wanneer zie je het goed? Zo kijk je ook naar de dieren. Doe het eerste dier samen.",
+     "stuck": "Laat het kind twee kleuren noemen: die van het dier en die van de plek. Lijken ze op elkaar, dan valt het dier niet op."
+    }
+   }
+  },
+  "3:migration-hibernation-dormancy": {
+   "say": "“In de winter is er minder te eten. Elk dier lost dat anders op: slapen, wegtrekken of blijven. Lees eerst het stukje bovenaan en verbind daarna het dier met wat het doet.”",
+   "first": "Schrijf op het bord: slapen, weggaan, blijven. Vraag bij elk woord wat er lastig aan is. Lees de tekst samen en laat de kinderen de dieren noemen die op het blad staan.",
+   "stuck": "Vraag: “Wat eet dit dier, en is dat er in januari nog?” Is het eten weg, dan moet het dier slapen, weggaan of iets bewaard hebben.",
+   "byType": {
+    "G3-924": {
+     "say": "“In de winter is er minder te eten. Elk dier lost dat anders op: slapen, wegtrekken of blijven. Lees eerst het stukje bovenaan en verbind daarna het dier met wat het doet.”",
+     "first": "Schrijf op het bord: slapen, weggaan, blijven. Vraag bij elk woord wat er lastig aan is. Lees de tekst samen en laat de kinderen de dieren noemen die op het blad staan.",
+     "stuck": "Vraag: “Wat eet dit dier, en is dat er in januari nog?” Is het eten weg, dan moet het dier slapen, weggaan of iets bewaard hebben."
+    }
+   }
+  },
+  "3:wolf-and-dog": {
+   "say": "“De wolf leeft weer in Nederland en de hond is familie van hem. Lees de tekst rustig. Daarna zoek je bij elke vraag de zin waarin het antwoord staat.”",
+   "first": "Vraag wat de kinderen al van wolven weten en schrijf drie dingen op. Lees dan de tekst voor. Kijk samen welke van de drie erin terugkomen. Over sprookjes hebben we het vandaag niet.",
+   "stuck": "Laat het kind het belangrijkste woord van de vraag onderstrepen en datzelfde woord in de tekst zoeken. Het antwoord staat er meestal vlak achter.",
+   "byType": {
+    "G3-928": {
+     "say": "“De wolf leeft weer in Nederland en de hond is familie van hem. Lees de tekst rustig. Daarna zoek je bij elke vraag de zin waarin het antwoord staat.”",
+     "first": "Vraag wat de kinderen al van wolven weten en schrijf drie dingen op. Lees dan de tekst voor. Kijk samen welke van de drie erin terugkomen. Over sprookjes hebben we het vandaag niet.",
+     "stuck": "Laat het kind het belangrijkste woord van de vraag onderstrepen en datzelfde woord in de tekst zoeken. Het antwoord staat er meestal vlak achter."
+    }
+   }
+  },
+  "3:weather-data": {
+   "say": "“Een klas heeft een week lang het weer gemeten. In de tabel staan de getallen, in de grafiek worden het staven. Teken eerst de staven en beantwoord dan de vragen.”",
+   "first": "Teken een kleine grafiek op het bord met de dagen maandag en dinsdag: 5 en 9 graden. Laat zien hoe je bij de nul begint en de staaf omhoog trekt tot het goede getal. Lees daarna de tabel van het blad samen.",
+   "stuck": "Leg een liniaal onder het goede getal aan de zijkant en schuif naar de dag. Bij een verschil begin je bij het kleinste getal en tel je door.",
+   "byType": {
+    "G3-864": {
+     "say": "“Een klas heeft een week lang het weer gemeten. In de tabel staan de getallen, in de grafiek worden het staven. Teken eerst de staven en beantwoord dan de vragen.”",
+     "first": "Teken een kleine grafiek op het bord met de dagen maandag en dinsdag: 5 en 9 graden. Laat zien hoe je bij de nul begint en de staaf omhoog trekt tot het goede getal. Lees daarna de tabel van het blad samen.",
+     "stuck": "Leg een liniaal onder het goede getal aan de zijkant en schuif naar de dag. Bij een verschil begin je bij het kleinste getal en tel je door."
+    }
+   }
+  },
+  "3:weather-forecast-online": {
+   "say": "“Een weerbericht vertelt wat voor weer er waarschijnlijk komt. In de tabel staan de dagen onder elkaar. Zoek steeds in de goede kolom: graden, wind of regen.”",
+   "first": "Lees de bovenste rij van de tabel samen: wat staat er in elke kolom? Zeg dat windkracht een getal is: hoe hoger, hoe harder het waait. Zoek dan de eerste dag op.",
+   "stuck": "Laat het kind eerst zeggen waar de vraag over gaat: warmte, wind of regen. Dek de andere kolommen af met een papiertje.",
+   "byType": {
+    "G3-904": {
+     "say": "“Een weerbericht vertelt wat voor weer er waarschijnlijk komt. In de tabel staan de dagen onder elkaar. Zoek steeds in de goede kolom: graden, wind of regen.”",
+     "first": "Lees de bovenste rij van de tabel samen: wat staat er in elke kolom? Zeg dat windkracht een getal is: hoe hoger, hoe harder het waait. Zoek dan de eerste dag op.",
+     "stuck": "Laat het kind eerst zeggen waar de vraag over gaat: warmte, wind of regen. Dek de andere kolommen af met een papiertje."
+    }
+   }
+  },
+  "3:weather-in-german-cities": {
+   "say": "“In deze tabel staat het gewone weer van vier plaatsen in Nederland. Vergelijk steeds één kolom. Zo zie je waar het warmer, natter of zonniger is.”",
+   "first": "Wijs op een kaart van Nederland aan waar de vier plaatsen liggen. Hangt er geen kaart, teken dan de vorm van het land op het bord met vier stippen. Welke ligt aan zee?",
+   "stuck": "Laat het kind met de vinger langs één kolom naar beneden gaan en het grootste of het kleinste getal omcirkelen. Kijk dan pas welke plaats erbij staat.",
+   "byType": {
+    "G3-903": {
+     "say": "“In deze tabel staat het gewone weer van vier plaatsen in Nederland. Vergelijk steeds één kolom. Zo zie je waar het warmer, natter of zonniger is.”",
+     "first": "Wijs op een kaart van Nederland aan waar de vier plaatsen liggen. Hangt er geen kaart, teken dan de vorm van het land op het bord met vier stippen. Welke ligt aan zee?",
+     "stuck": "Laat het kind met de vinger langs één kolom naar beneden gaan en het grootste of het kleinste getal omcirkelen. Kijk dan pas welke plaats erbij staat."
+    }
+   }
+  },
+  "3:seasons-weather": {
+   "say": "“In de grafiek zie je hoe warm het in elke maand gemiddeld is. Zoek de maand onderaan, ga omhoog naar de lijn en lees links hoeveel graden het is.”",
+   "first": "Zeg samen de twaalf maanden op en laat de kinderen bij elke maand het seizoen roepen. Lees daarna één punt van de grafiek samen af, bijvoorbeeld februari.",
+   "stuck": "Zet de vinger op de maand en schuif recht omhoog tot de lijn, dan recht naar links. Een liniaal helpt om niet scheef te gaan.",
+   "byType": {
+    "G3-927": {
+     "say": "“In de grafiek zie je hoe warm het in elke maand gemiddeld is. Zoek de maand onderaan, ga omhoog naar de lijn en lees links hoeveel graden het is.”",
+     "first": "Zeg samen de twaalf maanden op en laat de kinderen bij elke maand het seizoen roepen. Lees daarna één punt van de grafiek samen af, bijvoorbeeld februari.",
+     "stuck": "Zet de vinger op de maand en schuif recht omhoog tot de lijn, dan recht naar links. Een liniaal helpt om niet scheef te gaan."
+    }
+   }
+  },
+  "3:climates-of-the-world": {
+   "say": "“Weer is hoe het vandaag is. Klimaat is hoe het ergens gewoonlijk is, over veel jaren. In de tabel staan vier plaatsen. Kijk naar warmte en regen samen.”",
+   "first": "Schrijf op het bord: warm of koud, nat of droog. Laat de kinderen bij Nederland kiezen. Lees dan de tabel: mm betekent hoeveel regen er in een heel jaar valt.",
+   "stuck": "Laat het kind twee vragen stellen: “Is het er warm?” en “Valt er veel regen?” Pas daarna kiest het een woord uit de rij.",
+   "byType": {
+    "G3-865": {
+     "say": "“Weer is hoe het vandaag is. Klimaat is hoe het ergens gewoonlijk is, over veel jaren. In de tabel staan vier plaatsen. Kijk naar warmte en regen samen.”",
+     "first": "Schrijf op het bord: warm of koud, nat of droog. Laat de kinderen bij Nederland kiezen. Lees dan de tabel: mm betekent hoeveel regen er in een heel jaar valt.",
+     "stuck": "Laat het kind twee vragen stellen: “Is het er warm?” en “Valt er veel regen?” Pas daarna kiest het een woord uit de rij."
+    }
+   }
+  },
+  "3:magnet-poles": {
+   "say": "“Een magneet heeft twee polen: noord en zuid. Twee magneten kunnen elkaar aantrekken of wegduwen. Kijk goed welke polen tegenover elkaar liggen en kies dan.”",
+   "first": "Laat twee kinderen magneet spelen: elk heeft een hand noord en een hand zuid. Steken ze verschillende handen uit, dan pakken ze elkaar vast; bij dezelfde handen stappen ze achteruit. Doe daarna de eerste vraag samen.",
+   "stuck": "Laat het kind op twee gummen een N en een Z schrijven en ze tegen elkaar leggen zoals in de vraag. Zijn de letters gelijk of verschillend?",
+   "byType": {
+    "G3-722": {
+     "say": "“Een magneet heeft twee polen: noord en zuid. Twee magneten kunnen elkaar aantrekken of wegduwen. Kijk goed welke polen tegenover elkaar liggen en kies dan.”",
+     "first": "Laat twee kinderen magneet spelen: elk heeft een hand noord en een hand zuid. Steken ze verschillende handen uit, dan pakken ze elkaar vast; bij dezelfde handen stappen ze achteruit. Doe daarna de eerste vraag samen.",
+     "stuck": "Laat het kind op twee gummen een N en een Z schrijven en ze tegen elkaar leggen zoals in de vraag. Zijn de letters gelijk of verschillend?"
+    }
+   }
+  },
+  "3:electric-circuit": {
+   "say": "“Stroom loopt alleen als de kring rond is. Is er ergens een gat, dan brandt het lampje niet. Zoek ook uit door welke dingen stroom kan lopen.”",
+   "first": "Laat de klas in een kring hand in hand staan en een kneepje doorgeven. Laat twee kinderen los: het kneepje komt niet meer rond. Zo werkt een stroomkring ook. Lees dan de eerste opdracht.",
+   "stuck": "Laat het kind met de vinger over de draden gaan, van de batterij tot weer bij de batterij. Moet de vinger ergens springen, dan is de kring open.",
+   "byType": {
+    "G3-723": {
+     "say": "“Stroom loopt alleen als de kring rond is. Is er ergens een gat, dan brandt het lampje niet. Zoek ook uit door welke dingen stroom kan lopen.”",
+     "first": "Laat de klas in een kring hand in hand staan en een kneepje doorgeven. Laat twee kinderen los: het kneepje komt niet meer rond. Zo werkt een stroomkring ook. Lees dan de eerste opdracht.",
+     "stuck": "Laat het kind met de vinger over de draden gaan, van de batterij tot weer bij de batterij. Moet de vinger ergens springen, dan is de kring open."
+    }
+   }
+  },
+  "3:electricity-safety": {
+   "say": "“Stroom uit het stopcontact is sterk en kan gevaarlijk zijn. Lees elke situatie en kies wat je veilig kunt doen. Is er iets kapot, dan haalt een kind altijd een volwassene.”",
+   "first": "Wijs in het lokaal een stopcontact aan zonder het aan te raken. Vraag waar in de klas nog meer stroom zit. Lees de eerste situatie voor en laat eerst nadenken, dan kiezen.",
+   "stuck": "Vraag: “Raak je iets aan waar stroom in kan zitten, of blijf je eraf?” Blijf je eraf en vertel je het, dan zit je meestal goed.",
+   "byType": {
+    "G3-724": {
+     "say": "“Stroom uit het stopcontact is sterk en kan gevaarlijk zijn. Lees elke situatie en kies wat je veilig kunt doen. Is er iets kapot, dan haalt een kind altijd een volwassene.”",
+     "first": "Wijs in het lokaal een stopcontact aan zonder het aan te raken. Vraag waar in de klas nog meer stroom zit. Lees de eerste situatie voor en laat eerst nadenken, dan kiezen.",
+     "stuck": "Vraag: “Raak je iets aan waar stroom in kan zitten, of blijf je eraf?” Blijf je eraf en vertel je het, dan zit je meestal goed."
+    }
+   }
+  },
+  "3:energy-sources": {
+   "say": "“Stroom kun je op veel manieren maken. Sommige bronnen raken een keer op, andere komen steeds terug. Bedenk bij elke bron: kunnen we die ook opmaken?”",
+   "first": "Schrijf twee woorden op het bord: “raakt op” en “komt terug”. Vraag bij appels aan een boom en bij een doos met tien koekjes waar ze horen. Doe dan de eerste bron van het blad samen.",
+   "stuck": "Vraag: “Is dit er morgen weer, zonder dat iemand het bijvult?” Bij besparen vraag je: “Gebruik je nu meer of minder?”",
+   "byType": {
+    "G3-725": {
+     "say": "“Stroom kun je op veel manieren maken. Sommige bronnen raken een keer op, andere komen steeds terug. Bedenk bij elke bron: kunnen we die ook opmaken?”",
+     "first": "Schrijf twee woorden op het bord: “raakt op” en “komt terug”. Vraag bij appels aan een boom en bij een doos met tien koekjes waar ze horen. Doe dan de eerste bron van het blad samen.",
+     "stuck": "Vraag: “Is dit er morgen weer, zonder dat iemand het bijvult?” Bij besparen vraag je: “Gebruik je nu meer of minder?”"
+    }
+   }
+  },
+  "3:skeleton-muscles": {
+   "say": "“Je botten geven je lijf steun, in een gewricht kun je buigen, en spieren trekken aan de botten. Lees de tekst over de arm en voel zelf wat er gebeurt.”",
+   "first": "Laat iedereen een hand op de bovenarm leggen en de arm langzaam buigen. Wat voel je onder je hand? Lees dan de tekst en zoek welke zin vertelt wat je net voelde.",
+   "stuck": "Laat het kind de plek bij zichzelf aanwijzen: is het hard, kun je er buigen, of is het zacht en trekt het samen? Dat zijn bot, gewricht en spier.",
+   "byType": {
+    "G3-215": {
+     "say": "“Je botten geven je lijf steun, in een gewricht kun je buigen, en spieren trekken aan de botten. Lees de tekst over de arm en voel zelf wat er gebeurt.”",
+     "first": "Laat iedereen een hand op de bovenarm leggen en de arm langzaam buigen. Wat voel je onder je hand? Lees dan de tekst en zoek welke zin vertelt wat je net voelde.",
+     "stuck": "Laat het kind de plek bij zichzelf aanwijzen: is het hard, kun je er buigen, of is het zacht en trekt het samen? Dat zijn bot, gewricht en spier."
+    }
+   }
+  },
+  "3:way-of-the-food": {
+   "say": "“Een boterham maakt een lange reis door je lijf. Lees de tekst en zet daarna de stappen op volgorde. Begin bij het begin: waar gaat het eten naar binnen?”",
+   "first": "Laat de kinderen met hun vinger over hun eigen lijf wijzen: mond, keel, maag, buik. Zeg dat poep er vandaag gewoon bij hoort. Lees daarna de tekst zin voor zin.",
+   "stuck": "Laat het kind bij elke zin van de tekst een cijfer zetten. Zoek daarna dezelfde stap in de opdracht en schrijf het cijfer over.",
+   "byType": {
+    "G3-217": {
+     "say": "“Een boterham maakt een lange reis door je lijf. Lees de tekst en zet daarna de stappen op volgorde. Begin bij het begin: waar gaat het eten naar binnen?”",
+     "first": "Laat de kinderen met hun vinger over hun eigen lijf wijzen: mond, keel, maag, buik. Zeg dat poep er vandaag gewoon bij hoort. Lees daarna de tekst zin voor zin.",
+     "stuck": "Laat het kind bij elke zin van de tekst een cijfer zetten. Zoek daarna dezelfde stap in de opdracht en schrijf het cijfer over."
+    }
+   }
+  },
+  "3:read-the-label": {
+   "say": "“Op een pak staat een etiket: wat erin zit, hoeveel suiker, en welke stoffen sommige mensen niet mogen hebben. Zoek steeds op het etiket en raad niet.”",
+   "first": "Wijs op het blad aan waar de ingrediënten staan en waar de tabel met getallen begint. Leg het woord allergeen uit: een stof waar iemand ziek van kan worden. Doe de eerste vraag samen.",
+   "stuck": "Laat het kind het woord uit de vraag, zoals melk of noten, letter voor letter op het etiket zoeken. Vette letters helpen daarbij.",
+   "byType": {
+    "G3-419": {
+     "say": "“Op een pak staat een etiket: wat erin zit, hoeveel suiker, en welke stoffen sommige mensen niet mogen hebben. Zoek steeds op het etiket en raad niet.”",
+     "first": "Wijs op het blad aan waar de ingrediënten staan en waar de tabel met getallen begint. Leg het woord allergeen uit: een stof waar iemand ziek van kan worden. Doe de eerste vraag samen.",
+     "stuck": "Laat het kind het woord uit de vraag, zoals melk of noten, letter voor letter op het etiket zoeken. Vette letters helpen daarbij."
+    }
+   }
+  },
+  "3:the-eye": {
+   "say": "“Je oog heeft kleine onderdelen, en elk onderdeel heeft een taak. Kijk eerst goed naar het oog van je buur. Verbind daarna elk deel met wat het doet.”",
+   "first": "Teken een groot oog op het bord en laat de kinderen de delen noemen die ze al kennen. Laat ze in tweetallen een halve minuut naar elkaars ogen kijken. Wie dat niet fijn vindt, gebruikt de tekening op het bord.",
+   "stuck": "Vraag: “Wat zou er misgaan als dit deel er niet was?” Laat het kind dan bij elk deel één zin zeggen voordat het een lijn trekt.",
+   "byType": {
+    "G3-726": {
+     "say": "“Je oog heeft kleine onderdelen, en elk onderdeel heeft een taak. Kijk eerst goed naar het oog van je buur. Verbind daarna elk deel met wat het doet.”",
+     "first": "Teken een groot oog op het bord en laat de kinderen de delen noemen die ze al kennen. Laat ze in tweetallen een halve minuut naar elkaars ogen kijken. Wie dat niet fijn vindt, gebruikt de tekening op het bord.",
+     "stuck": "Vraag: “Wat zou er misgaan als dit deel er niet was?” Laat het kind dan bij elk deel één zin zeggen voordat het een lijn trekt."
+    }
+   }
+  },
+  "3:what-our-senses-do": {
+   "say": "“Bij sommige mensen werken de ogen of de oren minder goed. Er zijn hulpmiddelen die dan helpen. Zoek uit wat elk hulpmiddel doet en hoe je iemand netjes helpt.”",
+   "first": "Laat de kinderen hun ogen sluiten en aan hun schrift voelen: wat merk je met je vingers? Lees dan de woorden op het blad. Vraag niet aan een kind om over zijn eigen bril of hoortoestel te vertellen, tenzij het dat zelf wil.",
+   "stuck": "Vraag: “Helpt dit bij het zien of bij het horen?” Daarmee vallen al veel antwoorden af. Lees dan pas de rest.",
+   "byType": {
+    "G3-212": {
+     "say": "“Bij sommige mensen werken de ogen of de oren minder goed. Er zijn hulpmiddelen die dan helpen. Zoek uit wat elk hulpmiddel doet en hoe je iemand netjes helpt.”",
+     "first": "Laat de kinderen hun ogen sluiten en aan hun schrift voelen: wat merk je met je vingers? Lees dan de woorden op het blad. Vraag niet aan een kind om over zijn eigen bril of hoortoestel te vertellen, tenzij het dat zelf wil.",
+     "stuck": "Vraag: “Helpt dit bij het zien of bij het horen?” Daarmee vallen al veel antwoorden af. Lees dan pas de rest."
+    }
+   }
+  },
+  "3:states-of-matter-changes": {
+   "say": "“Alles om je heen is vast, vloeibaar of een gas. Lees in het kader wat die woorden betekenen. Vraag je bij elke stof af: wat doet die in een glas?”",
+   "first": "Zet een beker neer. Leg er in gedachten een knikker in, giet er dan water in, en vraag wat er in een lege beker zit. Zo komen de drie woorden langs. Doe daarna de eerste stof samen.",
+   "stuck": "Vraag: “Houdt het zijn eigen vorm, neemt het de vorm van het glas aan, of vliegt het alle kanten op?” Lees zo nodig het kader nog eens.",
+   "byType": {
+    "G3-919": {
+     "say": "“Alles om je heen is vast, vloeibaar of een gas. Lees in het kader wat die woorden betekenen. Vraag je bij elke stof af: wat doet die in een glas?”",
+     "first": "Zet een beker neer. Leg er in gedachten een knikker in, giet er dan water in, en vraag wat er in een lege beker zit. Zo komen de drie woorden langs. Doe daarna de eerste stof samen.",
+     "stuck": "Vraag: “Houdt het zijn eigen vorm, neemt het de vorm van het glas aan, of vliegt het alle kanten op?” Lees zo nodig het kader nog eens."
+    }
+   }
+  },
+  "3:changes-of-state": {
+   "say": "“Een stof kan veranderen als het warmer of kouder wordt. Voor elke verandering is er een woord. Lees het kader en kies bij elke zin het woord dat erbij past.”",
+   "first": "Schrijf drie woorden op het bord: vast, vloeibaar, gas. Teken er pijlen tussen. Vraag bij een ijsblokje in je hand welke pijl dat is. Zoek samen het woord in het kader.",
+   "stuck": "Laat het kind twee dingen zeggen: hoe was het eerst, en hoe is het nu? Zoek daarna in het kader de zin met die twee woorden.",
+   "byType": {
+    "G3-719": {
+     "say": "“Een stof kan veranderen als het warmer of kouder wordt. Voor elke verandering is er een woord. Lees het kader en kies bij elke zin het woord dat erbij past.”",
+     "first": "Schrijf drie woorden op het bord: vast, vloeibaar, gas. Teken er pijlen tussen. Vraag bij een ijsblokje in je hand welke pijl dat is. Zoek samen het woord in het kader.",
+     "stuck": "Laat het kind twee dingen zeggen: hoe was het eerst, en hoe is het nu? Zoek daarna in het kader de zin met die twee woorden."
+    }
+   }
+  },
+  "3:water-cycle": {
+   "say": "“Water maakt steeds dezelfde ronde: van de zee naar de lucht, naar het land en weer terug. Kijk naar de letters in de tekening en vul daarna de tekst in.”",
+   "first": "Teken met je vinger een grote cirkel in de lucht en laat de klas meedoen. Vraag: “Waar komt regen vandaan, en waar gaat hij naartoe?” Bekijk dan samen de tekening op het blad.",
+   "stuck": "Laat het kind bij de zee beginnen en met de vinger de pijlen volgen. Bij elke pijl zegt het wat het water doet. Streep woorden weg die al gebruikt zijn.",
+   "byType": {
+    "G3-720": {
+     "say": "“Water maakt steeds dezelfde ronde: van de zee naar de lucht, naar het land en weer terug. Kijk naar de letters in de tekening en vul daarna de tekst in.”",
+     "first": "Teken met je vinger een grote cirkel in de lucht en laat de klas meedoen. Vraag: “Waar komt regen vandaan, en waar gaat hij naartoe?” Bekijk dan samen de tekening op het blad.",
+     "stuck": "Laat het kind bij de zee beginnen en met de vinger de pijlen volgen. Bij elke pijl zegt het wat het water doet. Streep woorden weg die al gebruikt zijn."
+    }
+   }
+  },
+  "3:drinking-water": {
+   "say": "“Water uit de kraan heeft al een hele reis gemaakt. Lees de tekst en zet de stappen op volgorde. Let op woorden als eerst, daarna en pas dan.”",
+   "first": "Vraag: “Waar was dit water gisteren?” Laat drie kinderen raden. Lees dan de tekst hardop. Leg uit dat grondwater water is dat diep in de grond zit.",
+   "stuck": "Laat het kind in de tekst een cijfer zetten bij elke stap. Welke stap komt het eerst: de grond, de pomp of de leiding?",
+   "byType": {
+    "G3-067": {
+     "say": "“Water uit de kraan heeft al een hele reis gemaakt. Lees de tekst en zet de stappen op volgorde. Let op woorden als eerst, daarna en pas dan.”",
+     "first": "Vraag: “Waar was dit water gisteren?” Laat drie kinderen raden. Lees dan de tekst hardop. Leg uit dat grondwater water is dat diep in de grond zit.",
+     "stuck": "Laat het kind in de tekst een cijfer zetten bij elke stap. Welke stap komt het eerst: de grond, de pomp of de leiding?"
+    }
+   }
+  },
+  "3:save-water": {
+   "say": "“In de tabel zie je hoeveel liter water iets kost. Daarmee reken je uit wat je kunt sparen. Lees steeds eerst de tabel en maak dan de som.”",
+   "first": "Houd een fles of een beker omhoog en zeg dat er in een literfles precies één liter past. Hoeveel flessen zou een bad kosten? Lees dan de tabel samen.",
+   "stuck": "Schrijf samen de som op: het aantal minuten keer de liters van één minuut. Bij sparen haal je het kleinste getal van het grootste af.",
+   "byType": {
+    "G3-721": {
+     "say": "“In de tabel zie je hoeveel liter water iets kost. Daarmee reken je uit wat je kunt sparen. Lees steeds eerst de tabel en maak dan de som.”",
+     "first": "Houd een fles of een beker omhoog en zeg dat er in een literfles precies één liter past. Hoeveel flessen zou een bad kosten? Lees dan de tabel samen.",
+     "stuck": "Schrijf samen de som op: het aantal minuten keer de liters van één minuut. Bij sparen haal je het kleinste getal van het grootste af."
+    }
+   }
+  },
+  "3:water-pollution": {
+   "say": "“Niet alles mag in de wc, in de gootsteen of in de sloot. Lees wat er in het riool kan gebeuren. Verbind daarna elk ding met de plek waar het wel hoort.”",
+   "first": "Vraag waar het water uit de gootsteen van de klas naartoe gaat. Teken een buis onder de straat. Lees dan de tekst en leg uit wat een inleverpunt is: daar breng je dingen die niet in de vuilnisbak mogen.",
+   "stuck": "Vraag: “Kan iemand hier ziek van worden of kan een buis ervan dichtgaan?” Streep dan eerst de plekken weg die zeker niet kunnen.",
+   "byType": {
+    "G3-886": {
+     "say": "“Niet alles mag in de wc, in de gootsteen of in de sloot. Lees wat er in het riool kan gebeuren. Verbind daarna elk ding met de plek waar het wel hoort.”",
+     "first": "Vraag waar het water uit de gootsteen van de klas naartoe gaat. Teken een buis onder de straat. Lees dan de tekst en leg uit wat een inleverpunt is: daar breng je dingen die niet in de vuilnisbak mogen.",
+     "stuck": "Vraag: “Kan iemand hier ziek van worden of kan een buis ervan dichtgaan?” Streep dan eerst de plekken weg die zeker niet kunnen."
+    }
+   }
+  },
+  "3:traits-from-parents": {
+   "say": "“Een jong lijkt op zijn ouders. Wat het van hen krijgt, heet geërfd. Andere dingen leert het pas later. Kies bij elke zin: geërfd of niet geërfd.”",
+   "first": "Bekijk samen het ouderdier en het jong op het blad. Laat de kinderen iets noemen wat gelijk is en iets wat verschilt. We hebben het vandaag over dieren, niet over onszelf.",
+   "stuck": "Vraag: “Had het jong dit al toen het geboren werd, of heeft iemand het geleerd?” Geleerd is niet geërfd.",
+   "byType": {
+    "G3-595": {
+     "say": "“Een jong lijkt op zijn ouders. Wat het van hen krijgt, heet geërfd. Andere dingen leert het pas later. Kies bij elke zin: geërfd of niet geërfd.”",
+     "first": "Bekijk samen het ouderdier en het jong op het blad. Laat de kinderen iets noemen wat gelijk is en iets wat verschilt. We hebben het vandaag over dieren, niet over onszelf.",
+     "stuck": "Vraag: “Had het jong dit al toen het geboren werd, of heeft iemand het geleerd?” Geleerd is niet geërfd."
+    }
+   }
+  },
+  "3:traits-environment": {
+   "say": "“Twee planten van dezelfde ouderplant kunnen er toch anders uitzien. Zoek uit wat er in het zaad zit en wat door de plek komt: zon, water en grond.”",
+   "first": "Schrijf op het bord twee woorden: “in het zaad” en “door de plek”. Lees het verhaal van de twee planten voor. Vraag daarna alleen: wat was er bij die planten anders?",
+   "stuck": "Laat het kind het verhaal in twee rijtjes opschrijven: wat kreeg de ene plant, en wat de andere? Wat verschilt, is de plek.",
+   "byType": {
+    "G3-596": {
+     "say": "“Twee planten van dezelfde ouderplant kunnen er toch anders uitzien. Zoek uit wat er in het zaad zit en wat door de plek komt: zon, water en grond.”",
+     "first": "Schrijf op het bord twee woorden: “in het zaad” en “door de plek”. Lees het verhaal van de twee planten voor. Vraag daarna alleen: wat was er bij die planten anders?",
+     "stuck": "Laat het kind het verhaal in twee rijtjes opschrijven: wat kreeg de ene plant, en wat de andere? Wat verschilt, is de plek."
+    }
+   }
+  },
+  "3:fossils": {
+   "say": "“Een fossiel is een spoor van een dier of een plant van heel lang geleden, in steen. Lees het verhaal van de vondst en zet daarna op volgorde hoe een fossiel ontstaat.”",
+   "first": "Vraag: “Wat zou er van een vis overblijven als er steeds meer zand op komt?” Lees de tekst voor. Schrijf het moeilijke woord mosasaurus op het bord en zeg het samen in stukjes.",
+   "stuck": "Laat het kind bij het eind beginnen: iemand vindt iets. Wat moet er daarvoor zijn gebeurd? Werk zo terug naar het begin.",
+   "byType": {
+    "G3-600": {
+     "say": "“Een fossiel is een spoor van een dier of een plant van heel lang geleden, in steen. Lees het verhaal van de vondst en zet daarna op volgorde hoe een fossiel ontstaat.”",
+     "first": "Vraag: “Wat zou er van een vis overblijven als er steeds meer zand op komt?” Lees de tekst voor. Schrijf het moeilijke woord mosasaurus op het bord en zeg het samen in stukjes.",
+     "stuck": "Laat het kind bij het eind beginnen: iemand vindt iets. Wat moet er daarvoor zijn gebeurd? Werk zo terug naar het begin."
+    }
+   }
+  },
+  "3:gravity-falling-balls": {
+   "say": "“Als je iets loslaat, valt het. De aarde trekt eraan. Maar valt iets zwaars ook sneller? Lees wat er in de proef gebeurt en denk dan pas na over je antwoord.”",
+   "first": "Laat een gum en een schrift tegelijk vallen, laag boven een tafel. De kinderen luisteren: één tik of twee? Lees daarna de proef op het blad. We doen hem zelf niet na met zware dingen.",
+   "stuck": "Laat het kind in de tekst de zin zoeken die vertelt wat er echt gebeurde. Dat telt, ook als je iets anders had gedacht.",
+   "byType": {
+    "G3-218": {
+     "say": "“Als je iets loslaat, valt het. De aarde trekt eraan. Maar valt iets zwaars ook sneller? Lees wat er in de proef gebeurt en denk dan pas na over je antwoord.”",
+     "first": "Laat een gum en een schrift tegelijk vallen, laag boven een tafel. De kinderen luisteren: één tik of twee? Lees daarna de proef op het blad. We doen hem zelf niet na met zware dingen.",
+     "stuck": "Laat het kind in de tekst de zin zoeken die vertelt wat er echt gebeurde. Dat telt, ook als je iets anders had gedacht."
+    }
+   }
+  },
+  "3:friction": {
+   "say": "“Als twee dingen langs elkaar schuiven, remmen ze elkaar af. Dat heet wrijving. Soms wil je veel wrijving, soms weinig. Bedenk bij elke zin: gaat het schuiven moeilijker of makkelijker?”",
+   "first": "Laat de kinderen hun handen snel over elkaar wrijven. Wat voel je? Vraag daarna wat er op een gladde ijsbaan gebeurt. Doe de eerste zin samen.",
+   "stuck": "Vraag: “Glijdt het hierdoor beter of juist slechter?” Slechter glijden betekent meer wrijving.",
+   "byType": {
+    "G3-583": {
+     "say": "“Als twee dingen langs elkaar schuiven, remmen ze elkaar af. Dat heet wrijving. Soms wil je veel wrijving, soms weinig. Bedenk bij elke zin: gaat het schuiven moeilijker of makkelijker?”",
+     "first": "Laat de kinderen hun handen snel over elkaar wrijven. Wat voel je? Vraag daarna wat er op een gladde ijsbaan gebeurt. Doe de eerste zin samen.",
+     "stuck": "Vraag: “Glijdt het hierdoor beter of juist slechter?” Slechter glijden betekent meer wrijving."
+    }
+   }
+  },
+  "3:balance-devices": {
+   "say": "“Op een wip telt niet alleen hoe zwaar iets is, maar ook hoe ver het van het midden ligt. Lees de regel in het kader en reken elke kant apart uit.”",
+   "first": "Leg een liniaal over een potlood met aan elke kant één gum. Schuif een gum naar buiten. Wat gebeurt er? Reken daarna één wip van het bord samen: 1 blok op plaats 3.",
+   "stuck": "Laat het kind naast elke wip twee sommetjes schrijven, één voor links en één voor rechts. Vergelijk pas daarna de twee uitkomsten.",
+   "byType": {
+    "G3-422": {
+     "say": "“Op een wip telt niet alleen hoe zwaar iets is, maar ook hoe ver het van het midden ligt. Lees de regel in het kader en reken elke kant apart uit.”",
+     "first": "Leg een liniaal over een potlood met aan elke kant één gum. Schuif een gum naar buiten. Wat gebeurt er? Reken daarna één wip van het bord samen: 1 blok op plaats 3.",
+     "stuck": "Laat het kind naast elke wip twee sommetjes schrijven, één voor links en één voor rechts. Vergelijk pas daarna de twee uitkomsten."
+    }
+   }
+  },
+  "3:bridge-types": {
+   "say": "“Bruggen zijn op verschillende manieren gebouwd. Kijk waar de weg op rust of aan hangt. Verbind daarna elke brug met de zin die vertelt hoe hij werkt.”",
+   "first": "Teken een streep tussen twee stippen op het bord: dat is de weg. Vraag hoe je kunt zorgen dat hij niet doorzakt. De kinderen noemen ideeën; teken er twee bij. Lees dan het blad.",
+   "stuck": "Laat het kind bij elke brug wijzen: waar gaat het gewicht naartoe? Naar pijlers, naar de zijkanten of naar kabels?",
+   "byType": {
+    "G3-420": {
+     "say": "“Bruggen zijn op verschillende manieren gebouwd. Kijk waar de weg op rust of aan hangt. Verbind daarna elke brug met de zin die vertelt hoe hij werkt.”",
+     "first": "Teken een streep tussen twee stippen op het bord: dat is de weg. Vraag hoe je kunt zorgen dat hij niet doorzakt. De kinderen noemen ideeën; teken er twee bij. Lees dan het blad.",
+     "stuck": "Laat het kind bij elke brug wijzen: waar gaat het gewicht naartoe? Naar pijlers, naar de zijkanten of naar kabels?"
+    }
+   }
+  },
+  "3:water-plants": {
+   "say": "“In en langs een sloot groeien planten op verschillende plekken: op de kant, op het water of eronder. Zoek bij elke plant waar je het blad ziet.”",
+   "first": "Teken een sloot van opzij: de kant, het water en de bodem. Zet op elke plek een kruisje. Lees daarna samen de namen van de planten en zeg ze hardop.",
+   "stuck": "Laat het kind de plant op de tekening opzoeken en met de vinger het blad volgen. Is dat blad nat, drijft het, of staat het droog?",
+   "byType": {
+    "G3-929": {
+     "say": "“In en langs een sloot groeien planten op verschillende plekken: op de kant, op het water of eronder. Zoek bij elke plant waar je het blad ziet.”",
+     "first": "Teken een sloot van opzij: de kant, het water en de bodem. Zet op elke plek een kruisje. Lees daarna samen de namen van de planten en zeg ze hardop.",
+     "stuck": "Laat het kind de plant op de tekening opzoeken en met de vinger het blad volgen. Is dat blad nat, drijft het, of staat het droog?"
+    }
+   }
+  },
+  "3:animals-in-water": {
+   "say": "“Een vis, een kikker en een libel leven allemaal in het water, maar niet altijd hun hele leven. Lees elke zin en bedenk van welk dier hij vertelt.”",
+   "first": "Schrijf de namen van de drie dieren op het bord. Vraag van elk dier of het ook buiten het water kan leven. Verklap nog niets over ademen. Lees dan de eerste zin.",
+   "stuck": "Laat het kind het woord in de zin zoeken dat het meest verraadt, zoals staart, stengel of kieuwen. Bij welk dier past dat woord?",
+   "byType": {
+    "G3-412": {
+     "say": "“Een vis, een kikker en een libel leven allemaal in het water, maar niet altijd hun hele leven. Lees elke zin en bedenk van welk dier hij vertelt.”",
+     "first": "Schrijf de namen van de drie dieren op het bord. Vraag van elk dier of het ook buiten het water kan leven. Verklap nog niets over ademen. Lees dan de eerste zin.",
+     "stuck": "Laat het kind het woord in de zin zoeken dat het meest verraadt, zoals staart, stengel of kieuwen. Bij welk dier past dat woord?"
+    }
+   }
+  },
+  "3:meadow-birds": {
+   "say": "“De grutto is een vogel die in natte weilanden broedt. Lees wat hij in het voorjaar en in de zomer doet. Zet daarna zijn jaar op volgorde.”",
+   "first": "Laat zien hoe lang de snavel van een grutto ongeveer is: zo lang als je hand. Waar zou zo’n snavel goed voor zijn? Lees daarna de tekst en onderstreep samen de eerste maand.",
+   "stuck": "Laat het kind de maanden in de tekst onderstrepen en op een rijtje zetten. De zinnen van de opdracht komen in dezelfde volgorde.",
+   "byType": {
+    "G3-065": {
+     "say": "“De grutto is een vogel die in natte weilanden broedt. Lees wat hij in het voorjaar en in de zomer doet. Zet daarna zijn jaar op volgorde.”",
+     "first": "Laat zien hoe lang de snavel van een grutto ongeveer is: zo lang als je hand. Waar zou zo’n snavel goed voor zijn? Lees daarna de tekst en onderstreep samen de eerste maand.",
+     "stuck": "Laat het kind de maanden in de tekst onderstrepen en op een rijtje zetten. De zinnen van de opdracht komen in dezelfde volgorde."
+    }
+   }
+  },
+  "3:wadden-sea-tides": {
+   "say": "“In de Waddenzee stijgt en daalt het water elke dag. Lees eerst de tekst en daarna de tabel met tijden. Zoek steeds of het water op dat moment omhoog of omlaag gaat.”",
+   "first": "Beweeg je handen langzaam omhoog en omlaag en zeg erbij: het water stijgt, het water daalt. De klas doet mee. Zoek dan samen in de tekst de twee woorden die daarbij horen.",
+   "stuck": "Laat het kind bij de tabel een pijltje zetten tussen twee tijden: omhoog of omlaag? Bij de uren tel je hele uren door en dan de minuten.",
+   "byType": {
+    "G3-066": {
+     "say": "“In de Waddenzee stijgt en daalt het water elke dag. Lees eerst de tekst en daarna de tabel met tijden. Zoek steeds of het water op dat moment omhoog of omlaag gaat.”",
+     "first": "Beweeg je handen langzaam omhoog en omlaag en zeg erbij: het water stijgt, het water daalt. De klas doet mee. Zoek dan samen in de tekst de twee woorden die daarbij horen.",
+     "stuck": "Laat het kind bij de tabel een pijltje zetten tussen twee tijden: omhoog of omlaag? Bij de uren tel je hele uren door en dan de minuten."
+    }
+   }
+  },
+  "3:civic-virtues": {
+   "say": "“Er zijn woorden voor wat iemand goed doet, zoals eerlijk, moedig, behulpzaam en geduldig. Lees wat er gebeurt en kies het woord dat het best past.”",
+   "first": "Schrijf de vier woorden op het bord. Speel zelf iets kleins, zoals rustig wachten bij de deur, en vraag welk woord erbij hoort. We noemen geen namen van klasgenoten.",
+   "stuck": "Vraag: “Wat doet dit kind precies?” Laat het kind dat eerst in eigen woorden zeggen en daarna pas een woord kiezen.",
+   "byType": {
+    "G3-612": {
+     "say": "“Er zijn woorden voor wat iemand goed doet, zoals eerlijk, moedig, behulpzaam en geduldig. Lees wat er gebeurt en kies het woord dat het best past.”",
+     "first": "Schrijf de vier woorden op het bord. Speel zelf iets kleins, zoals rustig wachten bij de deur, en vraag welk woord erbij hoort. We noemen geen namen van klasgenoten.",
+     "stuck": "Vraag: “Wat doet dit kind precies?” Laat het kind dat eerst in eigen woorden zeggen en daarna pas een woord kiezen."
+    }
+   }
+  },
+  "3:solve-a-conflict": {
+   "say": "“Bij een ruzie helpt het om te zeggen wat jij voelt en wat je graag wilt. Dat heet een ik-zin. Kies steeds de zin of de oplossing die voor allebei eerlijk is.”",
+   "first": "Schrijf op het bord: “Ik voel …, want … . Ik wil graag … .” Maak samen een zin over een potlood dat zonder vragen is gepakt. Gebruik geen ruzie die echt in deze klas was.",
+   "stuck": "Vraag: “Begint de zin met ik of met jij?” Bij een oplossing vraag je: “Zou jij het eerlijk vinden als je de ander was?”",
+   "byType": {
+    "G3-610": {
+     "say": "“Bij een ruzie helpt het om te zeggen wat jij voelt en wat je graag wilt. Dat heet een ik-zin. Kies steeds de zin of de oplossing die voor allebei eerlijk is.”",
+     "first": "Schrijf op het bord: “Ik voel …, want … . Ik wil graag … .” Maak samen een zin over een potlood dat zonder vragen is gepakt. Gebruik geen ruzie die echt in deze klas was.",
+     "stuck": "Vraag: “Begint de zin met ik of met jij?” Bij een oplossing vraag je: “Zou jij het eerlijk vinden als je de ander was?”"
+    }
+   }
+  },
+  "3:childrens-rights": {
+   "say": "“Elk kind op de wereld heeft rechten. Een recht is iets anders dan een wens. Lees de tekst en bedenk steeds: heeft elk kind dit nodig, of is het alleen leuk?”",
+   "first": "Schrijf recht en wens op het bord. Vraag bij “schoon water” en “een pony” waar ze horen en waarom. Vraag niet of kinderen iets thuis wel of niet hebben. Doe de eerste zin samen.",
+   "stuck": "Vraag: “Kan een kind hier echt niet zonder?” Dan is het een recht. Lees anders de tekst boven de opdracht nog eens.",
+   "byType": {
+    "G3-708": {
+     "say": "“Elk kind op de wereld heeft rechten. Een recht is iets anders dan een wens. Lees de tekst en bedenk steeds: heeft elk kind dit nodig, of is het alleen leuk?”",
+     "first": "Schrijf recht en wens op het bord. Vraag bij “schoon water” en “een pony” waar ze horen en waarom. Vraag niet of kinderen iets thuis wel of niet hebben. Doe de eerste zin samen.",
+     "stuck": "Vraag: “Kan een kind hier echt niet zonder?” Dan is het een recht. Lees anders de tekst boven de opdracht nog eens."
+    }
+   }
+  },
+  "3:timeline-decades": {
+   "say": "“Tien jaar heet een decennium en honderd jaar heet een eeuw. Op de tijdlijn zie je wat er wanneer gebeurde. Zoek het jaartal en schrijf de letter op.”",
+   "first": "Trek een lijn op het bord en zet er 1900 en 2000 op. Vraag waar 1950 komt. Laat zien dat je naar rechts steeds later komt. Reken dan samen het eerste verschil uit.",
+   "stuck": "Laat het kind vanaf het vroegste jaar met sprongen van tien doortellen tot het andere jaar. Elke sprong is een streepje op een kladblaadje.",
+   "byType": {
+    "G3-733": {
+     "say": "“Tien jaar heet een decennium en honderd jaar heet een eeuw. Op de tijdlijn zie je wat er wanneer gebeurde. Zoek het jaartal en schrijf de letter op.”",
+     "first": "Trek een lijn op het bord en zet er 1900 en 2000 op. Vraag waar 1950 komt. Laat zien dat je naar rechts steeds later komt. Reken dan samen het eerste verschil uit.",
+     "stuck": "Laat het kind vanaf het vroegste jaar met sprongen van tien doortellen tot het andere jaar. Elke sprong is een streepje op een kladblaadje."
+    }
+   }
+  },
+  "3:timeline-thousands-of-years": {
+   "say": "“Dit is een heel lange tijdlijn. Jaren voor Christus tel je terug: hoe groter het getal, hoe langer geleden. Bepaal eerst aan welke kant een jaartal staat.”",
+   "first": "Trek een lijn met in het midden een streepje. Links schrijf je v. Chr. en rechts n. Chr. Zet er 100 aan elke kant bij en vraag welke van de twee het vroegst was. Lees dan de opdracht.",
+   "stuck": "Laat het kind eerst alle jaartallen met v. Chr. omcirkelen: die komen vooraan. Zet daarna de andere van klein naar groot.",
+   "byType": {
+    "G3-232": {
+     "say": "“Dit is een heel lange tijdlijn. Jaren voor Christus tel je terug: hoe groter het getal, hoe langer geleden. Bepaal eerst aan welke kant een jaartal staat.”",
+     "first": "Trek een lijn met in het midden een streepje. Links schrijf je v. Chr. en rechts n. Chr. Zet er 100 aan elke kant bij en vraag welke van de twee het vroegst was. Lees dan de opdracht.",
+     "stuck": "Laat het kind eerst alle jaartallen met v. Chr. omcirkelen: die komen vooraan. Zet daarna de andere van klein naar groot."
+    }
+   }
+  },
+  "3:stone-age": {
+   "say": "“Heel lang trokken mensen rond om te jagen en te verzamelen. Later gingen ze op één plek graan verbouwen. Lees de tekst en zoek wat er daardoor veranderde.”",
+   "first": "Vraag: “Je hebt geen winkel en geen akker. Hoe kom je aan eten?” Laat de kinderen drie manieren noemen. Lees dan de tekst en leg uit: vee zijn dieren die een boer houdt.",
+   "stuck": "Laat het kind steeds zeggen: “Ze deden dit, en daardoor …” Welke zin past er na daardoor?",
+   "byType": {
+    "G3-734": {
+     "say": "“Heel lang trokken mensen rond om te jagen en te verzamelen. Later gingen ze op één plek graan verbouwen. Lees de tekst en zoek wat er daardoor veranderde.”",
+     "first": "Vraag: “Je hebt geen winkel en geen akker. Hoe kom je aan eten?” Laat de kinderen drie manieren noemen. Lees dan de tekst en leg uit: vee zijn dieren die een boer houdt.",
+     "stuck": "Laat het kind steeds zeggen: “Ze deden dit, en daardoor …” Welke zin past er na daardoor?"
+    }
+   }
+  },
+  "3:hunebedden": {
+   "say": "“Hunebedden zijn heel oude graven van grote stenen. Ze staan in het noorden van ons land. Lees de tekst en zet daarna op volgorde hoe het bouwen waarschijnlijk ging.”",
+   "first": "Laat de kinderen raden hoe je een steen verplaatst die net zo zwaar is als een vrachtauto, zonder machine. Lees daarna de tekst. Vertel dat niemand het heeft opgeschreven: onderzoekers zoeken het uit.",
+   "stuck": "Vraag: “Wat moet er klaar zijn voordat dit kan?” Een dak leg je pas neer als er iets onder staat. Zo vind je de volgorde.",
+   "byType": {
+    "G3-068": {
+     "say": "“Hunebedden zijn heel oude graven van grote stenen. Ze staan in het noorden van ons land. Lees de tekst en zet daarna op volgorde hoe het bouwen waarschijnlijk ging.”",
+     "first": "Laat de kinderen raden hoe je een steen verplaatst die net zo zwaar is als een vrachtauto, zonder machine. Lees daarna de tekst. Vertel dat niemand het heeft opgeschreven: onderzoekers zoeken het uit.",
+     "stuck": "Vraag: “Wat moet er klaar zijn voordat dit kan?” Een dak leg je pas neer als er iets onder staat. Zo vind je de volgorde."
+    }
+   }
+  },
+  "3:primary-secondary": {
+   "say": "“In een straat vind je sporen van vroeger: een naam, een steen, een oud gebouw. Bekijk elk spoor en bedenk wat het over vroeger kan vertellen.”",
+   "first": "Schrijf op het bord “Bakkerstraat”. Wat zou daar vroeger geweest zijn? Laat ook horen dat je het pas zeker weet als je het opzoekt. Doe dan de eerste straatnaam van het blad samen.",
+   "stuck": "Laat het kind de straatnaam in twee stukken knippen. Wat betekent het eerste stuk? Daar zit de aanwijzing in.",
+   "byType": {
+    "G3-735": {
+     "say": "“In een straat vind je sporen van vroeger: een naam, een steen, een oud gebouw. Bekijk elk spoor en bedenk wat het over vroeger kan vertellen.”",
+     "first": "Schrijf op het bord “Bakkerstraat”. Wat zou daar vroeger geweest zijn? Laat ook horen dat je het pas zeker weet als je het opzoekt. Doe dan de eerste straatnaam van het blad samen.",
+     "stuck": "Laat het kind de straatnaam in twee stukken knippen. Wat betekent het eerste stuk? Daar zit de aanwijzing in."
+    }
+   }
+  },
+  "3:romans-along-the-rhine": {
+   "say": "“Bijna tweeduizend jaar geleden woonden er Romeinen langs de Rijn. Lees wat zij bouwden en wie er al woonden. Zoek daarna van welk Latijns woord ons woord komt.”",
+   "first": "Zeg langzaam “fenestra” en laat de klas raden welk woord erop lijkt: venster, een ander woord voor raam. Zo zijn er meer. Lees daarna de tekst samen.",
+   "stuck": "Laat het kind het Latijnse woord hardop zeggen. Welke letters hoor je ook in een Nederlands woord? Bij Romeinen en Bataven lees je de tekst nog eens.",
+   "byType": {
+    "G3-069": {
+     "say": "“Bijna tweeduizend jaar geleden woonden er Romeinen langs de Rijn. Lees wat zij bouwden en wie er al woonden. Zoek daarna van welk Latijns woord ons woord komt.”",
+     "first": "Zeg langzaam “fenestra” en laat de klas raden welk woord erop lijkt: venster, een ander woord voor raam. Zo zijn er meer. Lees daarna de tekst samen.",
+     "stuck": "Laat het kind het Latijnse woord hardop zeggen. Welke letters hoor je ook in een Nederlands woord? Bij Romeinen en Bataven lees je de tekst nog eens."
+    }
+   }
+  },
+  "3:knights-and-castles": {
+   "say": "“Een kasteel was gebouwd om vijanden buiten te houden. Zoek de delen van het kasteel in de tekening. Daarna zet je op volgorde hoe een jongen ridder werd.”",
+   "first": "Teken een vierkant met vier torens op het bord. Vraag: “Hoe zou jij zorgen dat niemand zomaar binnenkomt?” Zoek dan samen het eerste woord in de tekening.",
+   "stuck": "Laat het kind bij de volgorde op de leeftijd letten: wie is het jongst en wie is al volwassen? Schrijf de leeftijd erbij.",
+   "byType": {
+    "G3-070": {
+     "say": "“Een kasteel was gebouwd om vijanden buiten te houden. Zoek de delen van het kasteel in de tekening. Daarna zet je op volgorde hoe een jongen ridder werd.”",
+     "first": "Teken een vierkant met vier torens op het bord. Vraag: “Hoe zou jij zorgen dat niemand zomaar binnenkomt?” Zoek dan samen het eerste woord in de tekening.",
+     "stuck": "Laat het kind bij de volgorde op de leeftijd letten: wie is het jongst en wie is al volwassen? Schrijf de leeftijd erbij."
+    }
+   }
+  },
+  "3:history-in-media": {
+   "say": "“Een film over ridders is spannend, maar niet alles klopt. Vergelijk wat je in de film ziet met wat we uit een bron weten. Past het bij elkaar?”",
+   "first": "Vertel dat er in een film over vroeger een kind op een fiets voorbijkomt, honderden jaren te vroeg. Wat is er mis? Lees dan de eerste rij van de tabel en vergelijk de twee vakken.",
+   "stuck": "Laat het kind eerst links lezen, dan rechts, en dan zeggen: “Dit past” of “Dit kan niet, want …”.",
+   "byType": {
+    "G3-418": {
+     "say": "“Een film over ridders is spannend, maar niet alles klopt. Vergelijk wat je in de film ziet met wat we uit een bron weten. Past het bij elkaar?”",
+     "first": "Vertel dat er in een film over vroeger een kind op een fiets voorbijkomt, honderden jaren te vroeg. Wat is er mis? Lees dan de eerste rij van de tabel en vergelijk de twee vakken.",
+     "stuck": "Laat het kind eerst links lezen, dan rechts, en dan zeggen: “Dit past” of “Dit kan niet, want …”."
+    }
+   }
+  },
+  "3:museum-and-archive": {
+   "say": "“In een museum bekijk je oude dingen. In een archief bewaren mensen oude papieren. Zoek uit waarom ze er zo voorzichtig mee zijn en wat waar hoort.”",
+   "first": "Vraag: “Wat gebeurt er met een krant die een zomer lang in de zon ligt?” Schrijf museum en archief op het bord met een plaatje van een lijst en van een map. Doe het eerste voorbeeld samen.",
+   "stuck": "Vraag: “Is het iets om naar te kijken of iets met tekst om in op te zoeken?” Bij het voorzichtig zijn vraag je: “Wat zou er anders stukgaan?”",
+   "byType": {
+    "G3-417": {
+     "say": "“In een museum bekijk je oude dingen. In een archief bewaren mensen oude papieren. Zoek uit waarom ze er zo voorzichtig mee zijn en wat waar hoort.”",
+     "first": "Vraag: “Wat gebeurt er met een krant die een zomer lang in de zon ligt?” Schrijf museum en archief op het bord met een plaatje van een lijst en van een map. Doe het eerste voorbeeld samen.",
+     "stuck": "Vraag: “Is het iets om naar te kijken of iets met tekst om in op te zoeken?” Bij het voorzichtig zijn vraag je: “Wat zou er anders stukgaan?”"
+    }
+   }
+  },
+  "3:media-functions": {
+   "say": "“Media vertellen je iets, laten je lachen of willen dat je iets koopt. Bedenk bij elk voorbeeld: wat wil de maker dat ik doe of weet?”",
+   "first": "Zeg twee zinnen: “De trein vertrekt om tien over negen” en “Koop nu de lekkerste chips!” Welke zin wil iets van je? Lees daarna het eerste voorbeeld van het blad.",
+   "stuck": "Vraag: “Wie verdient er iets aan?” Verdient iemand eraan als jij het doet, dan is het om te verkopen.",
+   "byType": {
+    "G3-889": {
+     "say": "“Media vertellen je iets, laten je lachen of willen dat je iets koopt. Bedenk bij elk voorbeeld: wat wil de maker dat ik doe of weet?”",
+     "first": "Zeg twee zinnen: “De trein vertrekt om tien over negen” en “Koop nu de lekkerste chips!” Welke zin wil iets van je? Lees daarna het eerste voorbeeld van het blad.",
+     "stuck": "Vraag: “Wie verdient er iets aan?” Verdient iemand eraan als jij het doet, dan is het om te verkopen."
+    }
+   }
+  },
+  "3:news-five-questions": {
+   "say": "“In een goed nieuwsbericht vind je het antwoord op vijf vragen: wie, wat, waar, wanneer en waarom. Lees het bericht en zoek elk antwoord op.”",
+   "first": "Schrijf de vijf vraagwoorden op het bord. Vertel in twee zinnen iets wat vanochtend in de klas gebeurde. Welke vragen kun je al beantwoorden? Lees dan het bericht.",
+   "stuck": "Laat het kind één vraagwoord tegelijk nemen. Een naam past bij wie, een plaats bij waar, een dag bij wanneer. Waarom staat vaak bij het woord omdat of voor.",
+   "byType": {
+    "G3-241": {
+     "say": "“In een goed nieuwsbericht vind je het antwoord op vijf vragen: wie, wat, waar, wanneer en waarom. Lees het bericht en zoek elk antwoord op.”",
+     "first": "Schrijf de vijf vraagwoorden op het bord. Vertel in twee zinnen iets wat vanochtend in de klas gebeurde. Welke vragen kun je al beantwoorden? Lees dan het bericht.",
+     "stuck": "Laat het kind één vraagwoord tegelijk nemen. Een naam past bij wie, een plaats bij waar, een dag bij wanneer. Waarom staat vaak bij het woord omdat of voor."
+    }
+   }
+  },
+  "3:sustainable-shopping": {
+   "say": "“Iets nieuws kopen is niet de enige keuze. Je kunt het ook tweedehands kopen of laten maken. Vergelijk de prijzen en bedenk wat er met het oude ding gebeurt.”",
+   "first": "Houd een pen omhoog die niet meer schrijft. Wat kun je ermee doen? Verzamel drie ideeën. Lees dan de prijzen op het blad en leg tweedehands uit: iemand anders heeft het al gebruikt.",
+   "stuck": "Laat het kind de twee prijzen onder elkaar zetten en het kleinste van het grootste afhalen. Rekenen met een getallenlijn mag.",
+   "byType": {
+    "G3-901": {
+     "say": "“Iets nieuws kopen is niet de enige keuze. Je kunt het ook tweedehands kopen of laten maken. Vergelijk de prijzen en bedenk wat er met het oude ding gebeurt.”",
+     "first": "Houd een pen omhoog die niet meer schrijft. Wat kun je ermee doen? Verzamel drie ideeën. Lees dan de prijzen op het blad en leg tweedehands uit: iemand anders heeft het al gebruikt.",
+     "stuck": "Laat het kind de twee prijzen onder elkaar zetten en het kleinste van het grootste afhalen. Rekenen met een getallenlijn mag."
+    }
+   }
+  },
+  "3:kingdom-in-the-caribbean": {
+   "say": "“Bij het Koninkrijk der Nederlanden horen ook zes eilanden in het Caribisch gebied. Sommige zijn een land, andere een gemeente. Lees de tekst en zoek het verschil.”",
+   "first": "Wijs op een wereldkaart Nederland en de Caribische Zee aan. Is er geen kaart, zeg dan: je vliegt er ongeveer tien uur naartoe. Zeg de namen van de eilanden samen hardop en lees dan de tekst.",
+   "stuck": "Laat het kind in de tekst twee kleuren gebruiken: één voor de eilanden die een land zijn en één voor de gemeenten.",
+   "byType": {
+    "G3-081": {
+     "say": "“Bij het Koninkrijk der Nederlanden horen ook zes eilanden in het Caribisch gebied. Sommige zijn een land, andere een gemeente. Lees de tekst en zoek het verschil.”",
+     "first": "Wijs op een wereldkaart Nederland en de Caribische Zee aan. Is er geen kaart, zeg dan: je vliegt er ongeveer tien uur naartoe. Zeg de namen van de eilanden samen hardop en lees dan de tekst.",
+     "stuck": "Laat het kind in de tekst twee kleuren gebruiken: één voor de eilanden die een land zijn en één voor de gemeenten."
+    }
+   }
+  },
+  "3:map-scale": {
+   "say": "“Een plattegrond laat een plek van boven zien, maar dan heel klein. De schaal vertelt hoe groot het in het echt is. Tel de hokjes en reken het om.”",
+   "first": "Zet je vlak naast een tafel en kijk er recht van boven op: welke vorm zie je? Teken die vorm op het bord. Lees dan op het blad wat één hokje betekent.",
+   "stuck": "Laat het kind de hokjes met een potloodpunt aantikken en hardop tellen. Vraag daarna: “En hoe lang is één hokje in het echt?”",
+   "byType": {
+    "G3-729": {
+     "say": "“Een plattegrond laat een plek van boven zien, maar dan heel klein. De schaal vertelt hoe groot het in het echt is. Tel de hokjes en reken het om.”",
+     "first": "Zet je vlak naast een tafel en kijk er recht van boven op: welke vorm zie je? Teken die vorm op het bord. Lees dan op het blad wat één hokje betekent.",
+     "stuck": "Laat het kind de hokjes met een potloodpunt aantikken en hardop tellen. Vraag daarna: “En hoe lang is één hokje in het echt?”"
+    }
+   }
+  },
+  "3:map-types": {
+   "say": "“Er zijn veel soorten kaarten. Een fietskaart vertelt iets anders dan een weerkaart. Kijk wat je wilt weten en zoek dan op de kaart van het blad.”",
+   "first": "Vraag: “Je wilt weten of het morgen regent. Heb je dan iets aan een plattegrond van de school?” Bekijk de kaart op het blad. Leg uit: een knooppunt is een plek met een nummer waar fietspaden samenkomen.",
+   "stuck": "Laat het kind met de vinger van het begin naar het eind gaan en onderweg elk nummer hardop zeggen. Zijn er twee wegen, tel dan de kilometers van allebei.",
+   "byType": {
+    "G3-888": {
+     "say": "“Er zijn veel soorten kaarten. Een fietskaart vertelt iets anders dan een weerkaart. Kijk wat je wilt weten en zoek dan op de kaart van het blad.”",
+     "first": "Vraag: “Je wilt weten of het morgen regent. Heb je dan iets aan een plattegrond van de school?” Bekijk de kaart op het blad. Leg uit: een knooppunt is een plek met een nummer waar fietspaden samenkomen.",
+     "stuck": "Laat het kind met de vinger van het begin naar het eind gaan en onderweg elk nummer hardop zeggen. Zijn er twee wegen, tel dan de kilometers van allebei."
+    }
+   }
+  },
+  "3:grid-map": {
+   "say": "“Op deze kaart heeft elk vak een naam: een letter en een cijfer. Zoek eerst de letter en ga dan naar het cijfer. Waar ze elkaar raken, is het vak.”",
+   "first": "Teken een raster van drie bij drie op het bord met letters boven en cijfers opzij. Zet een kruisje en laat de klas zeggen in welk vak het staat. Doe er nog een, dan het blad.",
+   "stuck": "Laat het kind een vinger op de letter en een vinger op het cijfer zetten en ze naar elkaar toe schuiven.",
+   "byType": {
+    "G3-616": {
+     "say": "“Op deze kaart heeft elk vak een naam: een letter en een cijfer. Zoek eerst de letter en ga dan naar het cijfer. Waar ze elkaar raken, is het vak.”",
+     "first": "Teken een raster van drie bij drie op het bord met letters boven en cijfers opzij. Zet een kruisje en laat de klas zeggen in welk vak het staat. Doe er nog een, dan het blad.",
+     "stuck": "Laat het kind een vinger op de letter en een vinger op het cijfer zetten en ze naar elkaar toe schuiven."
+    }
+   }
+  },
+  "3:dutch-provinces": {
+   "say": "“Nederland heeft twaalf provincies. Op de kaart staan nummers, en de namen staan in het kader. Begin met de provincies die je al kent en streep ze in het kader door.”",
+   "first": "Vraag in welke provincie de school staat en zoek die samen op de kaart. Welke provincies raken eraan? Lees daarna alle namen in het kader hardop.",
+   "stuck": "Geef het kind houvast: welke provincies liggen aan zee, welke helemaal onderaan? Zo blijven er steeds minder namen over.",
+   "byType": {
+    "G3-071": {
+     "say": "“Nederland heeft twaalf provincies. Op de kaart staan nummers, en de namen staan in het kader. Begin met de provincies die je al kent en streep ze in het kader door.”",
+     "first": "Vraag in welke provincie de school staat en zoek die samen op de kaart. Welke provincies raken eraan? Lees daarna alle namen in het kader hardop.",
+     "stuck": "Geef het kind houvast: welke provincies liggen aan zee, welke helemaal onderaan? Zo blijven er steeds minder namen over."
+    }
+   }
+  },
+  "3:dutch-capitals-and-waters": {
+   "say": "“Elke provincie heeft een hoofdstad. En op de kaart zie je ook grote wateren. Zoek eerst het water, daarna de hoofdstad die bij de provincie hoort.”",
+   "first": "Noem de hoofdstad van jullie eigen provincie en zoek die op de kaart. Leg uit dat Amsterdam de hoofdstad van Nederland is, maar niet van een provincie. Doe dan samen het eerste water.",
+   "stuck": "Laat het kind de namen die het zeker weet het eerst invullen. Voor de rest mag het in een atlas of op de wandkaart kijken.",
+   "byType": {
+    "G3-072": {
+     "say": "“Elke provincie heeft een hoofdstad. En op de kaart zie je ook grote wateren. Zoek eerst het water, daarna de hoofdstad die bij de provincie hoort.”",
+     "first": "Noem de hoofdstad van jullie eigen provincie en zoek die op de kaart. Leg uit dat Amsterdam de hoofdstad van Nederland is, maar niet van een provincie. Doe dan samen het eerste water.",
+     "stuck": "Laat het kind de namen die het zeker weet het eerst invullen. Voor de rest mag het in een atlas of op de wandkaart kijken."
+    }
+   }
+  },
+  "3:where-people-live": {
+   "say": "“In sommige delen van Nederland wonen veel mensen dicht bij elkaar, in andere delen is veel ruimte. Lees de tabel en vergelijk de provincies.”",
+   "first": "Laat vijf kinderen dicht bij elkaar in een hoek staan en daarna verspreid door het lokaal. Zo is dichtbevolkt en dunbevolkt. Lees dan samen de eerste rij van de tabel.",
+   "stuck": "Laat het kind de twee getallen onder elkaar zetten en het verschil uitrekenen. Hoe groter het getal, hoe meer mensen op hetzelfde stuk land.",
+   "byType": {
+    "G3-866": {
+     "say": "“In sommige delen van Nederland wonen veel mensen dicht bij elkaar, in andere delen is veel ruimte. Lees de tabel en vergelijk de provincies.”",
+     "first": "Laat vijf kinderen dicht bij elkaar in een hoek staan en daarna verspreid door het lokaal. Zo is dichtbevolkt en dunbevolkt. Lees dan samen de eerste rij van de tabel.",
+     "stuck": "Laat het kind de twee getallen onder elkaar zetten en het verschil uitrekenen. Hoe groter het getal, hoe meer mensen op hetzelfde stuk land."
+    }
+   }
+  },
+  "3:neighbours-and-europe": {
+   "say": "“Nederland ligt in Europa, naast twee buurlanden en de zee. Zoek de landen op de kaart en verbind elk land met zijn hoofdstad.”",
+   "first": "Wijs Nederland aan op de kaart van het blad. Welke landen raken ons land? Lees de hoofdsteden samen hardop. Vraag niet waar kinderen op vakantie zijn geweest.",
+   "stuck": "Laat het kind bij Nederland beginnen en van daaruit een richting zeggen: onder ons, naast ons, over het water. Zoek dan de letter.",
+   "byType": {
+    "G3-073": {
+     "say": "“Nederland ligt in Europa, naast twee buurlanden en de zee. Zoek de landen op de kaart en verbind elk land met zijn hoofdstad.”",
+     "first": "Wijs Nederland aan op de kaart van het blad. Welke landen raken ons land? Lees de hoofdsteden samen hardop. Vraag niet waar kinderen op vakantie zijn geweest.",
+     "stuck": "Laat het kind bij Nederland beginnen en van daaruit een richting zeggen: onder ons, naast ons, over het water. Zoek dan de letter."
+    }
+   }
+  },
+  "3:polder-and-mill": {
+   "say": "“Een polder is land dat vroeger onder water lag. Lees hoe mensen een meer droogmaakten. Zet de stappen daarna op volgorde.”",
+   "first": "Teken een kom met water op het bord met een dijk eromheen. Vraag: “Hoe krijg je het water eruit als er nog geen motor bestaat?” Lees daarna de tekst samen.",
+   "stuck": "Laat het kind bij elke zin vragen: kan dit al, of staat er nog water? Zo zet je de zinnen op hun plaats.",
+   "byType": {
+    "G3-074": {
+     "say": "“Een polder is land dat vroeger onder water lag. Lees hoe mensen een meer droogmaakten. Zet de stappen daarna op volgorde.”",
+     "first": "Teken een kom met water op het bord met een dijk eromheen. Vraag: “Hoe krijg je het water eruit als er nog geen motor bestaat?” Lees daarna de tekst samen.",
+     "stuck": "Laat het kind bij elke zin vragen: kan dit al, of staat er nog water? Zo zet je de zinnen op hun plaats."
+    }
+   }
+  },
+  "3:adapt-or-modify": {
+   "say": "“Overal op de wereld bouwen mensen huizen die bij hun plek passen. Lees over drie plekken en zoek uit waarom de huizen daar zo gebouwd zijn.”",
+   "first": "Vraag: “Wat zou je veranderen aan dit gebouw als het hier elke dag heel heet was?” Lees dan de tekst. Leg terp uit: een heuvel die mensen zelf hebben gemaakt.",
+   "stuck": "Laat het kind eerst zeggen wat er op die plek lastig is: water, sneeuw of hitte. Kijk dan wat er in de tekst over het huis staat.",
+   "byType": {
+    "G3-965": {
+     "say": "“Overal op de wereld bouwen mensen huizen die bij hun plek passen. Lees over drie plekken en zoek uit waarom de huizen daar zo gebouwd zijn.”",
+     "first": "Vraag: “Wat zou je veranderen aan dit gebouw als het hier elke dag heel heet was?” Lees dan de tekst. Leg terp uit: een heuvel die mensen zelf hebben gemaakt.",
+     "stuck": "Laat het kind eerst zeggen wat er op die plek lastig is: water, sneeuw of hitte. Kijk dan wat er in de tekst over het huis staat."
+    }
+   }
+  },
+  "3:craft-to-factory": {
+   "say": "“Vroeger maakte een wever thuis stof op een weefgetouw. Later kwamen er fabrieken met machines. Bedenk bij elke zin: past dit bij de wever thuis of bij de fabriek?”",
+   "first": "Laat de kinderen naar de stof van hun mouw kijken: zie je draadjes die over en onder elkaar gaan? Dat is weven. Lees daarna de eerste zin van het blad.",
+   "stuck": "Vraag: “Is het één mens die iets maakt, of zijn het veel machines?” Kies daarna de kant.",
+   "byType": {
+    "G3-427": {
+     "say": "“Vroeger maakte een wever thuis stof op een weefgetouw. Later kwamen er fabrieken met machines. Bedenk bij elke zin: past dit bij de wever thuis of bij de fabriek?”",
+     "first": "Laat de kinderen naar de stof van hun mouw kijken: zie je draadjes die over en onder elkaar gaan? Dat is weven. Lees daarna de eerste zin van het blad.",
+     "stuck": "Vraag: “Is het één mens die iets maakt, of zijn het veel machines?” Kies daarna de kant."
+    }
+   }
+  },
+  "3:child-labour-law": {
+   "say": "“Vroeger werkten veel kinderen in een fabriek. Daar kwam een wet tegen. Lees over die tijd en reken uit hoelang een dag duurde. Het meisje op het blad is verzonnen, de wet is echt.”",
+   "first": "Teken een klok en vraag hoelang een schooldag duurt. Vertel daarna dat kinderen vroeger veel langer in de fabriek waren. Lees de zinnen in het kader. Vraag niet naar werk van ouders.",
+   "stuck": "Laat het kind de uren op de vingers of op een getallenlijn doortellen, van het begin tot het eind van de dag. Bij de volgorde kijk je eerst naar de jaartallen.",
+   "byType": {
+    "G3-079": {
+     "say": "“Vroeger werkten veel kinderen in een fabriek. Daar kwam een wet tegen. Lees over die tijd en reken uit hoelang een dag duurde. Het meisje op het blad is verzonnen, de wet is echt.”",
+     "first": "Teken een klok en vraag hoelang een schooldag duurt. Vertel daarna dat kinderen vroeger veel langer in de fabriek waren. Lees de zinnen in het kader. Vraag niet naar werk van ouders.",
+     "stuck": "Laat het kind de uren op de vingers of op een getallenlijn doortellen, van het begin tot het eind van de dag. Bij de volgorde kijk je eerst naar de jaartallen."
+    }
+   }
+  },
+  "3:then-and-now": {
+   "say": "“Rond 1900 was er in de meeste huizen geen stroom en vaak ook geen kraan. Zoek welk ding van nu de plaats heeft gekregen van een ding van toen.”",
+   "first": "Vraag: “Wat zou er in dit lokaal niet werken zonder stroom?” Leg twee woorden uit: een tobbe is een grote kuip om in te wassen, en een olielamp brandt op olie. Doe dan de eerste lijn samen.",
+   "stuck": "Vraag: “Wat deden mensen met dit ding?” Zoek daarna het ding waarmee we nu hetzelfde doen.",
+   "byType": {
+    "G3-626": {
+     "say": "“Rond 1900 was er in de meeste huizen geen stroom en vaak ook geen kraan. Zoek welk ding van nu de plaats heeft gekregen van een ding van toen.”",
+     "first": "Vraag: “Wat zou er in dit lokaal niet werken zonder stroom?” Leg twee woorden uit: een tobbe is een grote kuip om in te wassen, en een olielamp brandt op olie. Doe dan de eerste lijn samen.",
+     "stuck": "Vraag: “Wat deden mensen met dit ding?” Zoek daarna het ding waarmee we nu hetzelfde doen."
+    }
+   }
+  },
+  "3:inventions": {
+   "say": "“Uitvindingen hebben het leven veranderd. Zoek op de tijdlijn wanneer iets kwam. Daarna reken je uit hoeveel jaar ertussen zit.”",
+   "first": "Vraag: “Wat was er eerder, de fiets of de computer?” Laat de klas stemmen en een reden geven. Bekijk dan samen de tijdlijn: links is het langst geleden.",
+   "stuck": "Laat het kind eerst naar het volgende hele tiental springen en dan verder tellen. Schrijf de sprongen op en tel ze bij elkaar op.",
+   "byType": {
+    "G3-736": {
+     "say": "“Uitvindingen hebben het leven veranderd. Zoek op de tijdlijn wanneer iets kwam. Daarna reken je uit hoeveel jaar ertussen zit.”",
+     "first": "Vraag: “Wat was er eerder, de fiets of de computer?” Laat de klas stemmen en een reden geven. Bekijk dan samen de tijdlijn: links is het langst geleden.",
+     "stuck": "Laat het kind eerst naar het volgende hele tiental springen en dan verder tellen. Schrijf de sprongen op en tel ze bij elkaar op."
+    }
+   }
+  },
+  "3:jobs-for-everyone": {
+   "say": "“Een beroep kies je omdat het bij je past, niet omdat je een jongen of een meisje bent. Lees wat iemand doet en zoek het beroep dat erbij hoort.”",
+   "first": "Beeld zonder woorden een beroep uit, zoals iemand die een brief bezorgt. De klas raadt. Lees daarna wat de eerste persoon op het blad vertelt en welke woorden je kunt kiezen.",
+   "stuck": "Laat het kind het werkwoord onderstrepen: wat doet deze persoon de hele dag? Zoek dan in de woorden wie dat doet.",
+   "byType": {
+    "G3-429": {
+     "say": "“Een beroep kies je omdat het bij je past, niet omdat je een jongen of een meisje bent. Lees wat iemand doet en zoek het beroep dat erbij hoort.”",
+     "first": "Beeld zonder woorden een beroep uit, zoals iemand die een brief bezorgt. De klas raadt. Lees daarna wat de eerste persoon op het blad vertelt en welke woorden je kunt kiezen.",
+     "stuck": "Laat het kind het werkwoord onderstrepen: wat doet deze persoon de hele dag? Zoek dan in de woorden wie dat doet."
+    }
+   }
+  },
+  "3:who-made-a-source": {
+   "say": "“Een brief en een reclame kunnen over hetzelfde gaan en toch heel iets anders vertellen. Zoek bij elke bron uit wie hem maakte, voor wie, en waarom.”",
+   "first": "Lees de twee bronnen voor, elk met een andere stem. Vraag alleen: “Klinken ze hetzelfde?” Schrijf dan op het bord: wie, voor wie, waarom. Vul de eerste samen in.",
+   "stuck": "Laat het kind zoeken naar een naam of een groet. Is die er niet, vraag dan: “Wat moet de lezer na het lezen doen?”",
+   "byType": {
+    "G3-861": {
+     "say": "“Een brief en een reclame kunnen over hetzelfde gaan en toch heel iets anders vertellen. Zoek bij elke bron uit wie hem maakte, voor wie, en waarom.”",
+     "first": "Lees de twee bronnen voor, elk met een andere stem. Vraag alleen: “Klinken ze hetzelfde?” Schrijf dan op het bord: wie, voor wie, waarom. Vul de eerste samen in.",
+     "stuck": "Laat het kind zoeken naar een naam of een groet. Is die er niet, vraag dan: “Wat moet de lezer na het lezen doen?”"
+    }
+   }
+  },
+  "3:safe-bicycle": {
+   "say": "“Een fiets is pas veilig als alles werkt. Elk deel heeft een taak. Verbind het deel met wat het doet en bedenk daarna wat je zelf kunt nakijken.”",
+   "first": "Teken een fiets op het bord zonder lampen, bel en remmen. De kinderen zeggen wat er nog bij moet. Vraag bij één deel waar het voor is. Vraag niet wie er een nieuwe of een oude fiets heeft.",
+   "stuck": "Vraag: “Wat gaat er mis als dit deel kapot is?” Dan weet je waar het voor dient.",
+   "byType": {
+    "G3-731": {
+     "say": "“Een fiets is pas veilig als alles werkt. Elk deel heeft een taak. Verbind het deel met wat het doet en bedenk daarna wat je zelf kunt nakijken.”",
+     "first": "Teken een fiets op het bord zonder lampen, bel en remmen. De kinderen zeggen wat er nog bij moet. Vraag bij één deel waar het voor is. Vraag niet wie er een nieuwe of een oude fiets heeft.",
+     "stuck": "Vraag: “Wat gaat er mis als dit deel kapot is?” Dan weet je waar het voor dient."
+    }
+   }
+  },
+  "3:cycling-priority-rules": {
+   "say": "“Op de fiets moet je borden kennen en weten wie er voorgaat. Kijk naar de vorm en de kleur van elk bord en lees dan wat het betekent.”",
+   "first": "Teken een rond blauw bord en een rond bord met een rode rand. Vertel: blauw zegt wat je moet of mag, een rode rand verbiedt iets. Bekijk daarna het eerste bord op het blad.",
+   "stuck": "Laat het kind eerst de kleur noemen en dan het plaatje in het bord. Lees de zinnen voor en streep weg wat zeker niet past.",
+   "byType": {
+    "G3-076": {
+     "say": "“Op de fiets moet je borden kennen en weten wie er voorgaat. Kijk naar de vorm en de kleur van elk bord en lees dan wat het betekent.”",
+     "first": "Teken een rond blauw bord en een rond bord met een rode rand. Vertel: blauw zegt wat je moet of mag, een rode rand verbiedt iets. Bekijk daarna het eerste bord op het blad.",
+     "stuck": "Laat het kind eerst de kleur noemen en dan het plaatje in het bord. Lees de zinnen voor en streep weg wat zeker niet past."
+    }
+   }
+  },
+  "3:anticipate-traffic-dangers": {
+   "say": "“In het verkeer kijk je niet alleen naar wat er is, maar ook naar wat er kan gebeuren. Lees elke situatie en bedenk wat er daarna mis kan gaan.”",
+   "first": "Speel: er rolt een bal langs de deur. Wat kan er nu komen? De dode hoek is de plek naast of vlak voor een vrachtwagen waar de chauffeur jou niet ziet. Doe dan de eerste situatie samen.",
+   "stuck": "Laat het kind de zin afmaken: “Als dit gebeurt, dan kan …” Zoek daarna de zin op het blad die daarop lijkt.",
+   "byType": {
+    "G3-732": {
+     "say": "“In het verkeer kijk je niet alleen naar wat er is, maar ook naar wat er kan gebeuren. Lees elke situatie en bedenk wat er daarna mis kan gaan.”",
+     "first": "Speel: er rolt een bal langs de deur. Wat kan er nu komen? De dode hoek is de plek naast of vlak voor een vrachtwagen waar de chauffeur jou niet ziet. Doe dan de eerste situatie samen.",
+     "stuck": "Laat het kind de zin afmaken: “Als dit gebeurt, dan kan …” Zoek daarna de zin op het blad die daarop lijkt."
+    }
+   }
+  },
+  "3:mayor-and-council": {
+   "say": "“Een gemeente regelt veel dingen in je buurt. De raad beslist, de wethouders voeren uit en de burgemeester is de voorzitter. Zoek uit waar de gemeente wel en niet over gaat.”",
+   "first": "Vraag hoe jullie gemeente heet en schrijf het op. Wat zie je buiten dat van iedereen is? Lees daarna de tekst en onderstreep samen wie er beslist.",
+   "stuck": "Vraag: “Gaat dit over onze eigen straat of stad, of over het hele land?” Alleen het eerste regelt de gemeente.",
+   "byType": {
+    "G3-415": {
+     "say": "“Een gemeente regelt veel dingen in je buurt. De raad beslist, de wethouders voeren uit en de burgemeester is de voorzitter. Zoek uit waar de gemeente wel en niet over gaat.”",
+     "first": "Vraag hoe jullie gemeente heet en schrijf het op. Wat zie je buiten dat van iedereen is? Lees daarna de tekst en onderstreep samen wie er beslist.",
+     "stuck": "Vraag: “Gaat dit over onze eigen straat of stad, of over het hele land?” Alleen het eerste regelt de gemeente."
+    }
+   }
+  },
+  "3:ways-to-decide": {
+   "say": "“Bij een verkiezing telt elke stem even zwaar. Tel de streepjes, schrijf het getal op en lees daarna de uitslag. Een blokje met een streep erdoor is vijf.”",
+   "first": "Laat de klas met vingers stemmen over twee spelletjes en turf de stemmen op het bord, steeds in blokjes van vijf. Lees daarna de eerste naam op het blad.",
+   "stuck": "Laat het kind eerst de blokjes van vijf tellen en dan de losse streepjes. Bij alle stemmen samen tel je alle getallen op.",
+   "byType": {
+    "G3-709": {
+     "say": "“Bij een verkiezing telt elke stem even zwaar. Tel de streepjes, schrijf het getal op en lees daarna de uitslag. Een blokje met een streep erdoor is vijf.”",
+     "first": "Laat de klas met vingers stemmen over twee spelletjes en turf de stemmen op het bord, steeds in blokjes van vijf. Lees daarna de eerste naam op het blad.",
+     "stuck": "Laat het kind eerst de blokjes van vijf tellen en dan de losse streepjes. Bij alle stemmen samen tel je alle getallen op."
+    }
+   }
+  },
+  "3:see-a-question-differently": {
+   "say": "“Bij een plan in de buurt wil iedereen iets anders. Achter elke mening zit een reden. Lees wat iemand zegt en schrijf op wat voor diegene belangrijk is.”",
+   "first": "Zeg: “Ik wil dat het raam dicht blijft.” Welke reden kan ik hebben? Verzamel er twee. Zo zoek je op het blad ook naar de reden achter de woorden.",
+   "stuck": "Vraag: “Wat zou er voor deze persoon misgaan als het niet doorgaat?” Schrijf dat in een paar woorden op. Er is meer dan één manier om het te zeggen.",
+   "byType": {
+    "G3-789": {
+     "say": "“Bij een plan in de buurt wil iedereen iets anders. Achter elke mening zit een reden. Lees wat iemand zegt en schrijf op wat voor diegene belangrijk is.”",
+     "first": "Zeg: “Ik wil dat het raam dicht blijft.” Welke reden kan ik hebben? Verzamel er twee. Zo zoek je op het blad ook naar de reden achter de woorden.",
+     "stuck": "Vraag: “Wat zou er voor deze persoon misgaan als het niet doorgaat?” Schrijf dat in een paar woorden op. Er is meer dan één manier om het te zeggen."
+    }
+   }
+  },
+  "3:nonprofits-civic-groups": {
+   "say": "“In een vereniging doen mensen samen iets wat ze leuk of belangrijk vinden. Leden betalen contributie en vrijwilligers helpen zonder loon. Lees de gegevens en reken.”",
+   "first": "Vraag welke verenigingen er in de buurt zijn; je hoeft niet te vragen wie er lid is. Leg contributie uit: geld dat je betaalt om mee te doen. Lees dan de tabel.",
+   "stuck": "Laat het kind bij elke som eerst zeggen wat er in de tabel staat en dan hoe vaak je het neemt. Tekenen of steeds optellen mag.",
+   "byType": {
+    "G3-898": {
+     "say": "“In een vereniging doen mensen samen iets wat ze leuk of belangrijk vinden. Leden betalen contributie en vrijwilligers helpen zonder loon. Lees de gegevens en reken.”",
+     "first": "Vraag welke verenigingen er in de buurt zijn; je hoeft niet te vragen wie er lid is. Leg contributie uit: geld dat je betaalt om mee te doen. Lees dan de tabel.",
+     "stuck": "Laat het kind bij elke som eerst zeggen wat er in de tabel staat en dan hoe vaak je het neemt. Tekenen of steeds optellen mag."
+    }
+   }
+  },
+  "P:birds-that-leave": {
+   "say": "“Dit zijn vogels. Als het koud wordt, vliegen sommige heel ver weg, naar de zon. Andere blijven hier en eten van de voederplank. Trek van elke vogel een lijn naar de goede plek.”",
+   "first": "Zeg samen hoe de vogels heten; de namen staan op de bladzijde voor de leerkracht. Vraag wie er weleens een heeft gezien. Laat de kinderen met hun armen wegvliegen of met hun vinger pikken. Doe de eerste vogel samen.",
+   "stuck": "Vraag: “Eet deze vogel vliegjes? Die zijn er in de winter niet.” Weet het kind het niet, dan zeg jij het en trekt het kind de lijn. Vogels leer je door ze vaker te zien.",
+   "byType": {
+    "K-158": {
+     "say": "“Dit zijn vogels. Als het koud wordt, vliegen sommige heel ver weg, naar de zon. Andere blijven hier en eten van de voederplank. Trek van elke vogel een lijn naar de goede plek.”",
+     "first": "Zeg samen hoe de vogels heten; de namen staan op de bladzijde voor de leerkracht. Vraag wie er weleens een heeft gezien. Laat de kinderen met hun armen wegvliegen of met hun vinger pikken. Doe de eerste vogel samen.",
+     "stuck": "Vraag: “Eet deze vogel vliegjes? Die zijn er in de winter niet.” Weet het kind het niet, dan zeg jij het en trekt het kind de lijn. Vogels leer je door ze vaker te zien."
+    }
+   }
+  },
+  "K:what-is-missing": {
+   "say": "“Op de bovenste plank staat speelgoed. Kijk goed. Op de plank eronder is er iets weg. Wat is er weg? Zet er een kring om.”",
+   "first": "Speel het eerst echt: leg drie dingen neer, dek ze af en haal er één weg. Noem daarna samen alles wat op de bovenste plank staat.",
+   "stuck": "Leg op elk ding van de bovenste plank een vinger en zoek het op de plank eronder. Wat heeft geen maatje?",
+   "byType": {
+    "K-768": {
+     "say": "“Op de bovenste plank staat speelgoed. Kijk goed. Op de plank eronder is er iets weg. Wat is er weg? Zet er een kring om.”",
+     "first": "Speel het eerst echt: leg drie dingen neer, dek ze af en haal er één weg. Noem daarna samen alles wat op de bovenste plank staat.",
+     "stuck": "Leg op elk ding van de bovenste plank een vinger en zoek het op de plank eronder. Wat heeft geen maatje?"
+    }
+   }
+  },
+  "P:harvest-table-count": {
+   "say": "“Dit is een oogsttafel. Tel van elke soort hoeveel er liggen en kleur evenveel rondjes.”",
+   "first": "Vraag wat er op de tafel ligt en noem alles samen. Tel de eerste soort hardop, met een vinger erbij. Kleur dan samen de rondjes: bij elke tik één.",
+   "stuck": "Laat het kind op elk getekend ding een blokje leggen. Schuif daarna de blokjes naar de rondjes.",
+   "byType": {
+    "K-984": {
+     "say": "“Dit is een oogsttafel. Tel van elke soort hoeveel er liggen en kleur evenveel rondjes.”",
+     "first": "Vraag wat er op de tafel ligt en noem alles samen. Tel de eerste soort hardop, met een vinger erbij. Kleur dan samen de rondjes: bij elke tik één.",
+     "stuck": "Laat het kind op elk getekend ding een blokje leggen. Schuif daarna de blokjes naar de rondjes."
+    }
+   }
+  },
+  "K:people-and-animal-bodies": {
+   "say": "“Jij hoort met je oren. Dieren horen, lopen en happen ook. Welk deel van een dier doet hetzelfde als dat van jou? Omcirkel het dier.”",
+   "first": "Doe samen vier dingen: luisteren, happen, stappen, iets pakken. Vraag steeds: “Waarmee doe je dat?” Voel ook aan je trui: die houdt je warm. De vragen van elke rij staan op de bladzijde voor de leerkracht. Lees er één voor en kijk bij elk plaatje wat er in het oranje rondje zit.",
+   "stuck": "Laat het kind het nadoen met zijn eigen lijf. Vraag dan: “Welk plaatje kan dat ook?”",
+   "byType": {
+    "K-215": {
+     "say": "“Jij hoort met je oren. Dieren horen, lopen en happen ook. Welk deel van een dier doet hetzelfde als dat van jou? Omcirkel het dier.”",
+     "first": "Doe samen vier dingen: luisteren, happen, stappen, iets pakken. Vraag steeds: “Waarmee doe je dat?” Voel ook aan je trui: die houdt je warm. De vragen van elke rij staan op de bladzijde voor de leerkracht. Lees er één voor en kijk bij elk plaatje wat er in het oranje rondje zit.",
+     "stuck": "Laat het kind het nadoen met zijn eigen lijf. Vraag dan: “Welk plaatje kan dat ook?”"
+    }
+   }
+  },
+  "K:what-my-body-does": {
+   "say": "“Je hart, je longen en je maag hebben allemaal werk. Je armen en je benen ook: je buigt ze en ze zijn sterk. Luister wat elk deel doet en trek een lijn naar het plaatje dat past.”",
+   "first": "Voel het eerst: blaas in je hand, buig je arm, leg een hand op je borst na tien sprongen op je plaats. Lees dan de zinnen van de bladzijde voor de leerkracht één voor één voor.",
+   "stuck": "Doe het ene deel samen nog eens: ademen, buigen, springen. Vraag: “Op welk plaatje doet een kind dat?”",
+   "byType": {
+    "K-096": {
+     "say": "“Je hart, je longen en je maag hebben allemaal werk. Je armen en je benen ook: je buigt ze en ze zijn sterk. Luister wat elk deel doet en trek een lijn naar het plaatje dat past.”",
+     "first": "Voel het eerst: blaas in je hand, buig je arm, leg een hand op je borst na tien sprongen op je plaats. Lees dan de zinnen van de bladzijde voor de leerkracht één voor één voor.",
+     "stuck": "Doe het ene deel samen nog eens: ademen, buigen, springen. Vraag: “Op welk plaatje doet een kind dat?”"
+    }
+   }
+  },
+  "K:body-needs": {
+   "say": "“Er is iets met dit kind. Wat heeft het nodig? Zet een kring om het ding dat helpt.”",
+   "first": "Speel dat je het koud hebt en bibber. “Wat heb ik nodig?” Lees daarna van de bladzijde voor de leerkracht bij elke rij wat er met het kind is.",
+   "stuck": "Neem de drie dingen één voor één en speel het even na: “Gaat het hiervan over? En hiervan?”",
+   "byType": {
+    "K-687": {
+     "say": "“Er is iets met dit kind. Wat heeft het nodig? Zet een kring om het ding dat helpt.”",
+     "first": "Speel dat je het koud hebt en bibber. “Wat heb ik nodig?” Lees daarna van de bladzijde voor de leerkracht bij elke rij wat er met het kind is.",
+     "stuck": "Neem de drie dingen één voor één en speel het even na: “Gaat het hiervan over? En hiervan?”"
+    }
+   }
+  },
+  "P:mushroom-show-an-adult": {
+   "say": "“Dit kind ziet een paddenstoel. Wie roept het erbij? En wat heeft het nodig als zijn handen vies zijn? Zet in elke rij een kring om het goede plaatje.”",
+   "first": "Zeg samen de regel: kijken, niet aankomen, een volwassene roepen, handen wassen. Doe de gebaren erbij: hand boven je ogen, handen op je rug, hand bij je mond, handen over elkaar wrijven.",
+   "stuck": "Laat het kind de vier gebaren nog eens doen. Wijs dan de twee plaatjes van de rij aan: “Wat hoort bij onze regel?”",
+   "byType": {
+    "K-145": {
+     "say": "“Dit kind ziet een paddenstoel. Wie roept het erbij? En wat heeft het nodig als zijn handen vies zijn? Zet in elke rij een kring om het goede plaatje.”",
+     "first": "Zeg samen de regel: kijken, niet aankomen, een volwassene roepen, handen wassen. Doe de gebaren erbij: hand boven je ogen, handen op je rug, hand bij je mond, handen over elkaar wrijven.",
+     "stuck": "Laat het kind de vier gebaren nog eens doen. Wijs dan de twee plaatjes van de rij aan: “Wat hoort bij onze regel?”"
+    }
+   }
+  },
+  "K:autumn-finds-sort": {
+   "say": "“Dit vonden kinderen bij een herfstwandeling. Is het een blad, een vrucht of iets anders? Kleur het goede rondje.”",
+   "first": "Teken de tekentjes van de kolommen op het bord en noem ze. Lees bij elke rij de regel van de bladzijde voor de leerkracht voor. Doe de eerste rij samen en vraag: “Hoe zie je dat?”",
+   "stuck": "Vraag: “Is het plat en hing het aan de boom? Dan is het een blad. Kan er een nieuwe boom uit groeien? Dan is het een vrucht.” Past het nergens, dan is het iets anders.",
+   "byType": {
+    "K-745": {
+     "say": "“Dit vonden kinderen bij een herfstwandeling. Is het een blad, een vrucht of iets anders? Kleur het goede rondje.”",
+     "first": "Teken de tekentjes van de kolommen op het bord en noem ze. Lees bij elke rij de regel van de bladzijde voor de leerkracht voor. Doe de eerste rij samen en vraag: “Hoe zie je dat?”",
+     "stuck": "Vraag: “Is het plat en hing het aan de boom? Dan is het een blad. Kan er een nieuwe boom uit groeien? Dan is het een vrucht.” Past het nergens, dan is het iets anders."
+    }
+   }
+  },
+  "K:our-tree-through-the-year": {
+   "say": "“Dit is één boom, vier keer. De herfst is nummer 1. Wat komt daarna? Schrijf 2, 3 en 4.”",
+   "first": "Kijk eerst samen uit het raam: hoe ziet een boom er nu uit? Vertel dan het jaar met je handen: bladeren vallen, een kale boom, kleine blaadjes, een volle boom.",
+   "stuck": "Leg je vinger op de herfst en vraag: “Alle bladeren zijn eraf. Welke boom is dat?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij.",
+   "byType": {
+    "K-962": {
+     "say": "“Dit is één boom, vier keer. De herfst is nummer 1. Wat komt daarna? Schrijf 2, 3 en 4.”",
+     "first": "Kijk eerst samen uit het raam: hoe ziet een boom er nu uit? Vertel dan het jaar met je handen: bladeren vallen, een kale boom, kleine blaadjes, een volle boom.",
+     "stuck": "Leg je vinger op de herfst en vraag: “Alle bladeren zijn eraf. Welke boom is dat?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij."
+    }
+   }
+  },
+  "K:animals-prepare-for-winter": {
+   "say": "“De winter komt. Slaapt dit dier, vliegt het weg of blijft het wakker? Kleur het goede rondje.”",
+   "first": "Spreek drie gebaren af: slapen met je handen onder je hoofd, wegvliegen met je armen, wakker blijven en stampen. Noem het eerste dier en laat de kinderen kiezen met een gebaar.",
+   "stuck": "Vraag: “Vindt dit dier in de winter nog eten?” Wie van insecten leeft, vindt dan bijna niets en slaapt of vliegt weg.",
+   "byType": {
+    "K-963": {
+     "say": "“De winter komt. Slaapt dit dier, vliegt het weg of blijft het wakker? Kleur het goede rondje.”",
+     "first": "Spreek drie gebaren af: slapen met je handen onder je hoofd, wegvliegen met je armen, wakker blijven en stampen. Noem het eerste dier en laat de kinderen kiezen met een gebaar.",
+     "stuck": "Vraag: “Vindt dit dier in de winter nog eten?” Wie van insecten leeft, vindt dan bijna niets en slaapt of vliegt weg."
+    }
+   }
+  },
+  "P:be-seen": {
+   "say": "“Het is donker. Sommige dingen glimmen als er licht op valt. Dan ziet iedereen jou. Zet een kring om drie dingen die zo glimmen.”",
+   "first": "Zoek samen in de gang iets met een glimmend bandje en houd het in het licht. Noem daarna alle dingen op het blad.",
+   "stuck": "Dek de helft van de plaatjes af. Vraag bij elk ding: “Zit er iets op dat glimt?”",
+   "byType": {
+    "K-997": {
+     "say": "“Het is donker. Sommige dingen glimmen als er licht op valt. Dan ziet iedereen jou. Zet een kring om drie dingen die zo glimmen.”",
+     "first": "Zoek samen in de gang iets met een glimmend bandje en houd het in het licht. Noem daarna alle dingen op het blad.",
+     "stuck": "Dek de helft van de plaatjes af. Vraag bij elk ding: “Zit er iets op dat glimt?”"
+    }
+   }
+  },
+  "K:sun-day-night-seasons": {
+   "say": "“Waar staat de zon als je wakker wordt? En als je op school eet? Teken de zon op de goede plek. Is het nacht, teken dan de maan.”",
+   "first": "Wijs binnen met een gestrekte arm hoe de zon gaat: ’s ochtends laag, midden op de dag hoog, ’s avonds aan de andere kant laag. Zeg erbij: “Naar de echte zon kijk je nooit.” Vertel bij elk vak wat het kind doet; het staat op de bladzijde voor de leerkracht.",
+   "stuck": "Laat het kind de zon eerst met een vinger aanwijzen op het blad. Pas als dat klopt, tekent het.",
+   "byType": {
+    "K-097": {
+     "say": "“Waar staat de zon als je wakker wordt? En als je op school eet? Teken de zon op de goede plek. Is het nacht, teken dan de maan.”",
+     "first": "Wijs binnen met een gestrekte arm hoe de zon gaat: ’s ochtends laag, midden op de dag hoog, ’s avonds aan de andere kant laag. Zeg erbij: “Naar de echte zon kijk je nooit.” Vertel bij elk vak wat het kind doet; het staat op de bladzijde voor de leerkracht.",
+     "stuck": "Laat het kind de zon eerst met een vinger aanwijzen op het blad. Pas als dat klopt, tekent het."
+    }
+   }
+  },
+  "K:light-helps-us-see": {
+   "say": "“Geeft dit zelf licht of niet? Kleur het goede rondje.”",
+   "first": "Wijs in de klas iets aan dat licht geeft en iets dat geen licht geeft. Vraag: “Als het helemaal donker is, zie je het dan nog?” Noem dan samen de plaatjes.",
+   "stuck": "Vraag: “Kun je dit aandoen of aansteken?” Dan geeft het zelf licht. De zon doet niemand aan, maar die geeft ook zelf licht. Een ding dat alleen glimt, geeft zelf geen licht.",
+   "byType": {
+    "K-898": {
+     "say": "“Geeft dit zelf licht of niet? Kleur het goede rondje.”",
+     "first": "Wijs in de klas iets aan dat licht geeft en iets dat geen licht geeft. Vraag: “Als het helemaal donker is, zie je het dan nog?” Noem dan samen de plaatjes.",
+     "stuck": "Vraag: “Kun je dit aandoen of aansteken?” Dan geeft het zelf licht. De zon doet niemand aan, maar die geeft ook zelf licht. Een ding dat alleen glimt, geeft zelf geen licht."
+    }
+   }
+  },
+  "K:flashlight-shadows": {
+   "say": "“De lamp schijnt op een dier. Aan welke kant valt de schaduw? Klopt het plaatje, zet dan een kring om de duim omhoog. Klopt het niet, om de duim omlaag.”",
+   "first": "Heb je een zaklamp, laat dan de schaduw van een blok op de muur zien. Schijn nooit in ogen. Anders wijs je het licht op het blad aan met je vinger: het licht komt hiervandaan, het dier houdt het tegen.",
+   "stuck": "Laat het kind met zijn vinger van de lamp naar het dier gaan en dan rechtdoor. Komt de vinger bij de schaduw uit, dan klopt het.",
+   "byType": {
+    "K-967": {
+     "say": "“De lamp schijnt op een dier. Aan welke kant valt de schaduw? Klopt het plaatje, zet dan een kring om de duim omhoog. Klopt het niet, om de duim omlaag.”",
+     "first": "Heb je een zaklamp, laat dan de schaduw van een blok op de muur zien. Schijn nooit in ogen. Anders wijs je het licht op het blad aan met je vinger: het licht komt hiervandaan, het dier houdt het tegen.",
+     "stuck": "Laat het kind met zijn vinger van de lamp naar het dier gaan en dan rechtdoor. Komt de vinger bij de schaduw uit, dan klopt het."
+    }
+   }
+  },
+  "K:harvest-festival": {
+   "say": "“Waar groeide dit: onder de grond, aan een plant of aan een boom? Kleur het goede rondje.”",
+   "first": "Laat de kinderen het uitbeelden: bukken voor onder de grond, handen bij je buik voor een plant, armen omhoog voor een boom. Noem zelf iets uit de moestuin als voorbeeld.",
+   "stuck": "Vraag: “Moet je hiervoor graven, bukken of hoog reiken?” Weet het kind het niet, dan zeg jij het en kleurt het kind het rondje.",
+   "byType": {
+    "K-964": {
+     "say": "“Waar groeide dit: onder de grond, aan een plant of aan een boom? Kleur het goede rondje.”",
+     "first": "Laat de kinderen het uitbeelden: bukken voor onder de grond, handen bij je buik voor een plant, armen omhoog voor een boom. Noem zelf iets uit de moestuin als voorbeeld.",
+     "stuck": "Vraag: “Moet je hiervoor graven, bukken of hoog reiken?” Weet het kind het niet, dan zeg jij het en kleurt het kind het rondje."
+    }
+   }
+  },
+  "K:electricity-detectives": {
+   "say": "“Zit er een snoer met een stekker aan? Zit er een batterij in? Of heeft het geen stroom nodig? Kleur het goede rondje.”",
+   "first": "Wijs in de klas één ding met een stekker aan, van een afstand. Aan het stopcontact komt niemand. Noem daarna de tekentjes boven de kolommen en doe de eerste rij samen.",
+   "stuck": "Vraag: “Kun je dit meenemen naar buiten en doet het het dan nog?” Zo ja, zit er dan een batterij in, of werkt het zonder stroom?",
+   "byType": {
+    "K-975": {
+     "say": "“Zit er een snoer met een stekker aan? Zit er een batterij in? Of heeft het geen stroom nodig? Kleur het goede rondje.”",
+     "first": "Wijs in de klas één ding met een stekker aan, van een afstand. Aan het stopcontact komt niemand. Noem daarna de tekentjes boven de kolommen en doe de eerste rij samen.",
+     "stuck": "Vraag: “Kun je dit meenemen naar buiten en doet het het dan nog?” Zo ja, zit er dan een batterij in, of werkt het zonder stroom?"
+    }
+   }
+  },
+  "K:from-the-farm-not-the-factory": {
+   "say": "“Ons eten begint niet in de winkel. Waar dan wel? Zet eerst de plaatjes op volgorde met 1, 2, 3 en 4. Zet daarna een kring om de plek waar het eten begint.”",
+   "first": "Vertel het met je handen: van het land halen, wegbrengen, klaarmaken, opeten. Zoek dan nummer 1 samen. De vragen bij het tweede deel lees je voor van de bladzijde voor de leerkracht.",
+   "stuck": "Begin achteraan: “Nu is het klaar om op te eten. Waar kwam het vandaan? En daarvoor?” Zo loopt het kind terug naar het dier of de plant.",
+   "byType": {
+    "K-094": {
+     "say": "“Ons eten begint niet in de winkel. Waar dan wel? Zet eerst de plaatjes op volgorde met 1, 2, 3 en 4. Zet daarna een kring om de plek waar het eten begint.”",
+     "first": "Vertel het met je handen: van het land halen, wegbrengen, klaarmaken, opeten. Zoek dan nummer 1 samen. De vragen bij het tweede deel lees je voor van de bladzijde voor de leerkracht.",
+     "stuck": "Begin achteraan: “Nu is het klaar om op te eten. Waar kwam het vandaan? En daarvoor?” Zo loopt het kind terug naar het dier of de plant."
+    }
+   }
+  },
+  "P:baking-steps": {
+   "say": "“Hier wordt gebakken. Wat doe je eerst? Zet de plaatjes op volgorde met 1, 2, 3 en 4.”",
+   "first": "Doe het samen na zonder spullen: kneden, rollen, uitsteken, op de plaat leggen. De oven doet een volwassene. Zoek dan het plaatje dat het eerst komt.",
+   "stuck": "Vraag: “Kan dit al, of moet er eerst nog iets gebeuren?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij het cijfer.",
+   "byType": {
+    "K-987": {
+     "say": "“Hier wordt gebakken. Wat doe je eerst? Zet de plaatjes op volgorde met 1, 2, 3 en 4.”",
+     "first": "Doe het samen na zonder spullen: kneden, rollen, uitsteken, op de plaat leggen. De oven doet een volwassene. Zoek dan het plaatje dat het eerst komt.",
+     "stuck": "Vraag: “Kan dit al, of moet er eerst nog iets gebeuren?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij het cijfer."
+    }
+   },
+   "byPage": {
+    "volgorde-en-levenscyclus-k987-4": {
+     "first": "Doe het samen na zonder spullen: alles klaarzetten, eieren breken, roeren en opeten. Het bakken doet een volwassene. Zoek dan het plaatje dat het eerst komt."
+    }
+   }
+  },
+  "K:shared-meal": {
+   "say": "“We gaan eten. Wat pak je? Zet in elke rij een kring om het ding dat je nodig hebt.”",
+   "first": "Lees de vraag van de eerste rij voor van de bladzijde voor de leerkracht. Doe het eerst expres verkeerd met een onhandig ding. Laat de kinderen lachen en kiezen.",
+   "stuck": "Speel het na met een lege hand: scheppen, prikken, smeren. Vraag: “Welk ding kan dat het best?” Eet een kind iets anders dan jullie voorbeeld, dan is dat ook goed eten.",
+   "byType": {
+    "K-969": {
+     "say": "“We gaan eten. Wat pak je? Zet in elke rij een kring om het ding dat je nodig hebt.”",
+     "first": "Lees de vraag van de eerste rij voor van de bladzijde voor de leerkracht. Doe het eerst expres verkeerd met een onhandig ding. Laat de kinderen lachen en kiezen.",
+     "stuck": "Speel het na met een lege hand: scheppen, prikken, smeren. Vraag: “Welk ding kan dat het best?” Eet een kind iets anders dan jullie voorbeeld, dan is dat ook goed eten."
+    }
+   }
+  },
+  "K:wind-watch": {
+   "say": "“Kijk wat er beweegt: de vlag, de windzak, de was of de boom. Is er geen wind, een beetje wind of harde wind? Kleur het goede rondje.”",
+   "first": "Wees samen een vlag: hang stil, wapper een beetje, wapper hard. Kijk ook even naar buiten. Doe daarna de eerste rij.",
+   "stuck": "Vraag: “Hangt het recht naar beneden of staat het bijna opzij?” Laat het kind het met zijn arm nadoen.",
+   "byType": {
+    "K-688": {
+     "say": "“Kijk wat er beweegt: de vlag, de windzak, de was of de boom. Is er geen wind, een beetje wind of harde wind? Kleur het goede rondje.”",
+     "first": "Wees samen een vlag: hang stil, wapper een beetje, wapper hard. Kijk ook even naar buiten. Doe daarna de eerste rij.",
+     "stuck": "Vraag: “Hangt het recht naar beneden of staat het bijna opzij?” Laat het kind het met zijn arm nadoen."
+    }
+   }
+  },
+  "K:rain-gauge": {
+   "say": "“In een regenmeter valt regen. Tel de streepjes tot de bovenkant van het water. Zet een kring om het goede getal.”",
+   "first": "Teken een regenmeter met vijf streepjes op het bord en kleur er drie vol. Tel samen van onder naar boven. Tel daarna de eerste regenmeter op het blad.",
+   "stuck": "Leg een strookje papier op de bovenkant van het water. Het kind telt alleen wat eronder zit en zoekt dat getal.",
+   "byType": {
+    "K-689": {
+     "say": "“In een regenmeter valt regen. Tel de streepjes tot de bovenkant van het water. Zet een kring om het goede getal.”",
+     "first": "Teken een regenmeter met vijf streepjes op het bord en kleur er drie vol. Tel samen van onder naar boven. Tel daarna de eerste regenmeter op het blad.",
+     "stuck": "Leg een strookje papier op de bovenkant van het water. Het kind telt alleen wat eronder zit en zoekt dat getal."
+    }
+   }
+  },
+  "P:snow-tracks": {
+   "say": "“Er ligt sneeuw. Iemand liep hier. Kijk goed naar het spoor en trek een lijn naar wie het was.”",
+   "first": "Teken een spoor van drie tenen op het bord. Wie zou dat zijn? De aanwijzingen bij elk spoor staan op de bladzijde voor de leerkracht; lees ze rustig voor.",
+   "stuck": "Vraag bij het grootste spoor: “Is dit van een mens of van een dier? Hoeveel tenen zie je? Loopt dit dier op twee of op vier poten?”",
+   "byType": {
+    "K-990": {
+     "say": "“Er ligt sneeuw. Iemand liep hier. Kijk goed naar het spoor en trek een lijn naar wie het was.”",
+     "first": "Teken een spoor van drie tenen op het bord. Wie zou dat zijn? De aanwijzingen bij elk spoor staan op de bladzijde voor de leerkracht; lees ze rustig voor.",
+     "stuck": "Vraag bij het grootste spoor: “Is dit van een mens of van een dier? Hoeveel tenen zie je? Loopt dit dier op twee of op vier poten?”"
+    }
+   }
+  },
+  "P:bird-table-count": {
+   "say": "“Hoeveel vogels zitten er op elke voederplank? Tel ze. Zet een kring om de plank met de meeste vogels.”",
+   "first": "Laat vijf kinderen een vogel zijn: drie op de ene plek, twee op de andere. Waar zitten er meer? Tel daarna samen op het blad.",
+   "stuck": "Laat het kind op elke vogel een blokje leggen en de blokjes in twee rijen naast elkaar zetten. De langste rij wint.",
+   "byType": {
+    "K-150": {
+     "say": "“Hoeveel vogels zitten er op elke voederplank? Tel ze. Zet een kring om de plank met de meeste vogels.”",
+     "first": "Laat vijf kinderen een vogel zijn: drie op de ene plek, twee op de andere. Waar zitten er meer? Tel daarna samen op het blad.",
+     "stuck": "Laat het kind op elke vogel een blokje leggen en de blokjes in twee rijen naast elkaar zetten. De langste rij wint."
+    }
+   }
+  },
+  "K:snow-ice-melt": {
+   "say": "“Smelt het of blijft het ijs? Kijk waar het ligt en kleur het goede rondje.”",
+   "first": "Speel een ijsblokje: sta stijf, de zon schijnt, je wordt steeds kleiner en je ligt als een plasje op de grond. Lees dan bij elk plaatje voor waar het ijs is; dat staat op de bladzijde voor de leerkracht.",
+   "stuck": "Vraag: “Is het daar warm, of vriest het?” Is het warm, dan smelt het.",
+   "byType": {
+    "K-747": {
+     "say": "“Smelt het of blijft het ijs? Kijk waar het ligt en kleur het goede rondje.”",
+     "first": "Speel een ijsblokje: sta stijf, de zon schijnt, je wordt steeds kleiner en je ligt als een plasje op de grond. Lees dan bij elk plaatje voor waar het ijs is; dat staat op de bladzijde voor de leerkracht.",
+     "stuck": "Vraag: “Is het daar warm, of vriest het?” Is het warm, dan smelt het."
+    }
+   }
+  },
+  "K:tooth-brushing": {
+   "say": "“Wat gebruik je als je je tanden poetst? Zet een kring om vier dingen.”",
+   "first": "Poets samen in de lucht: boven, onder, voor, achter. Vraag wat je daarbij in je hand hebt en wat er op de wastafel staat. Noem dan alle plaatjes.",
+   "stuck": "Loop de plaatjes langs met een blaadje eronder: “Pak je dit bij het poetsen?” Tel mee tot er vier kringen staan.",
+   "byType": {
+    "K-968": {
+     "say": "“Wat gebruik je als je je tanden poetst? Zet een kring om vier dingen.”",
+     "first": "Poets samen in de lucht: boven, onder, voor, achter. Vraag wat je daarbij in je hand hebt en wat er op de wastafel staat. Noem dan alle plaatjes.",
+     "stuck": "Loop de plaatjes langs met een blaadje eronder: “Pak je dit bij het poetsen?” Tel mee tot er vier kringen staan."
+    }
+   }
+  },
+  "K:visit-the-doctor": {
+   "say": "“Luister wat dit kind zegt. Wie helpt? Trek een lijn. Zet daarna in de onderste rij een kring om de twee dingen die de huisarts gebruikt.”",
+   "first": "Laat een knuffel zeggen dat zijn oor pijn doet. Wie kan er in zijn oor kijken? Lees dan de zinnen van de bladzijde voor de leerkracht voor.",
+   "stuck": "Zeg de zin nog eens en leg de nadruk op het woord dat helpt: een kíés, een óór, een gebroken árm. Wie weet daar veel van?",
+   "byType": {
+    "K-994": {
+     "say": "“Luister wat dit kind zegt. Wie helpt? Trek een lijn. Zet daarna in de onderste rij een kring om de twee dingen die de huisarts gebruikt.”",
+     "first": "Laat een knuffel zeggen dat zijn oor pijn doet. Wie kan er in zijn oor kijken? Lees dan de zinnen van de bladzijde voor de leerkracht voor.",
+     "stuck": "Zeg de zin nog eens en leg de nadruk op het woord dat helpt: een kíés, een óór, een gebroken árm. Wie weet daar veel van?"
+    }
+   }
+  },
+  "K:sleep-play": {
+   "say": "“Beweegt dit kind flink, of rust het uit? Kleur het goede rondje.”",
+   "first": "Ren samen op de plaats en ga daarna stil zitten met je ogen dicht. Voel je hart. Allebei heb je elke dag nodig. Doe dan de eerste rij.",
+   "stuck": "Laat het kind het nadoen: “Word je er warm en moe van, of juist rustig?”",
+   "byType": {
+    "K-706": {
+     "say": "“Beweegt dit kind flink, of rust het uit? Kleur het goede rondje.”",
+     "first": "Ren samen op de plaats en ga daarna stil zitten met je ogen dicht. Voel je hart. Allebei heb je elke dag nodig. Doe dan de eerste rij.",
+     "stuck": "Laat het kind het nadoen: “Word je er warm en moe van, of juist rustig?”"
+    }
+   }
+  },
+  "K:bug-bites-and-head-lice": {
+   "say": "“Is dit verstandig? Zet een kring om de duim omhoog of om de duim omlaag.”",
+   "first": "Zeg erbij dat iedereen luizen kan krijgen; het heeft niets met vies zijn te maken. Lees bij elk plaatje de zin van de bladzijde voor de leerkracht voor en praat er kort over.",
+   "stuck": "Vertel nog eens wat er op het plaatje gebeurt en vraag: “Wat kan er dan gebeuren?” Laat het kind zijn eigen duim opsteken en dan pas omcirkelen.",
+   "byType": {
+    "K-800": {
+     "say": "“Is dit verstandig? Zet een kring om de duim omhoog of om de duim omlaag.”",
+     "first": "Zeg erbij dat iedereen luizen kan krijgen; het heeft niets met vies zijn te maken. Lees bij elk plaatje de zin van de bladzijde voor de leerkracht voor en praat er kort over.",
+     "stuck": "Vertel nog eens wat er op het plaatje gebeurt en vraag: “Wat kan er dan gebeuren?” Laat het kind zijn eigen duim opsteken en dan pas omcirkelen."
+    }
+   }
+  },
+  "K:animal-food": {
+   "say": "“Wat eet dit dier? Trek van elk dier een lijn naar zijn eten.”",
+   "first": "Noem links alle dieren en rechts al het eten. Vraag welk dier de kinderen al kennen en begin daar.",
+   "stuck": "Vraag: “Wat zou dit dier lekker vinden? Waar zoekt het zijn eten: in de grond, in het water, op een plant?” Weet het kind het niet, dan zeg jij het.",
+   "byType": {
+    "K-691": {
+     "say": "“Wat eet dit dier? Trek van elk dier een lijn naar zijn eten.”",
+     "first": "Noem links alle dieren en rechts al het eten. Vraag welk dier de kinderen al kennen en begin daar.",
+     "stuck": "Vraag: “Wat zou dit dier lekker vinden? Waar zoekt het zijn eten: in de grond, in het water, op een plant?” Weet het kind het niet, dan zeg jij het."
+    }
+   }
+  },
+  "K:caring-for-animals": {
+   "say": "“Dit dier heeft iets nodig. Wat? Zet een kring om het goede plaatje.”",
+   "first": "Vraag: “Wat heeft een dier elke dag nodig?” Eten, water, een schone plek, rust. Lees bij elk dier de zin van de bladzijde voor de leerkracht voor.",
+   "stuck": "Lees de zin bij het dier nog eens voor. Loop dan de drie plaatjes langs: “Kan dat hiermee?”",
+   "byType": {
+    "K-971": {
+     "say": "“Dit dier heeft iets nodig. Wat? Zet een kring om het goede plaatje.”",
+     "first": "Vraag: “Wat heeft een dier elke dag nodig?” Eten, water, een schone plek, rust. Lees bij elk dier de zin van de bladzijde voor de leerkracht voor.",
+     "stuck": "Lees de zin bij het dier nog eens voor. Loop dan de drie plaatjes langs: “Kan dat hiermee?”"
+    }
+   }
+  },
+  "K:from-egg-to-chick": {
+   "say": "“Hoe komt er een kuiken uit een ei? Zet de plaatjes op volgorde met 1 tot en met 5. Teken daarna wat er nog komt.”",
+   "first": "Speel het samen: klein in je ei zitten, tikken, een pootje eruit, piep! Zoek dan het plaatje waarop de kip nog op het ei zit.",
+   "stuck": "Zoek eerst het begin en het eind. Dan blijven er drie plaatjes over: groeien, een barstje, nat uit het ei.",
+   "byType": {
+    "K-996": {
+     "say": "“Hoe komt er een kuiken uit een ei? Zet de plaatjes op volgorde met 1 tot en met 5. Teken daarna wat er nog komt.”",
+     "first": "Speel het samen: klein in je ei zitten, tikken, een pootje eruit, piep! Zoek dan het plaatje waarop de kip nog op het ei zit.",
+     "stuck": "Zoek eerst het begin en het eind. Dan blijven er drie plaatjes over: groeien, een barstje, nat uit het ei."
+    }
+   }
+  },
+  "K:safe-scientists": {
+   "say": "“Wij zijn onderzoekers. Wat hebben we nodig? Zet in elke rij een kring om het goede ding.”",
+   "first": "Lees van de bladzijde voor de leerkracht voor wat we willen weten. Vraag eerst wat de kinderen zelf zouden pakken, wijs dan pas de drie plaatjes aan.",
+   "stuck": "Wijs een ding aan dat niet past en vraag met een serieus gezicht: “Kan ik het hiermee te weten komen?”",
+   "byType": {
+    "K-825": {
+     "say": "“Wij zijn onderzoekers. Wat hebben we nodig? Zet in elke rij een kring om het goede ding.”",
+     "first": "Lees van de bladzijde voor de leerkracht voor wat we willen weten. Vraag eerst wat de kinderen zelf zouden pakken, wijs dan pas de drie plaatjes aan.",
+     "stuck": "Wijs een ding aan dat niet past en vraag met een serieus gezicht: “Kan ik het hiermee te weten komen?”"
+    }
+   }
+  },
+  "K:push-pull": {
+   "say": "“Duwt dit kind, of trekt het? Kleur het goede rondje.”",
+   "first": "Duw samen tegen de lucht en trek aan een denkbeeldig touw. Duwen is van je af, trekken is naar je toe. Doe het met een stoel voor.",
+   "stuck": "Laat het kind het plaatje nadoen. Gaat het ding van hem af of komt het achter hem aan?",
+   "byType": {
+    "K-694": {
+     "say": "“Duwt dit kind, of trekt het? Kleur het goede rondje.”",
+     "first": "Duw samen tegen de lucht en trek aan een denkbeeldig touw. Duwen is van je af, trekken is naar je toe. Doe het met een stoel voor.",
+     "stuck": "Laat het kind het plaatje nadoen. Gaat het ding van hem af of komt het achter hem aan?"
+    }
+   }
+  },
+  "K:compare-ramps": {
+   "say": "“Hier staan vier planken. Welke ligt bijna plat? Dat is nummer 1. Welke is heel steil? Schrijf 1, 2, 3 en 4.”",
+   "first": "Houd een boek voor je en zet het steeds steiler. De kinderen zeggen: plat, schuin, steil. Zoek dan samen de plank die bijna plat ligt.",
+   "stuck": "Leg een potlood langs de plank en laat het kind voelen hoe schuin het ligt. Zoek eerst nummer 1 en nummer 4.",
+   "byType": {
+    "K-698": {
+     "say": "“Hier staan vier planken. Welke ligt bijna plat? Dat is nummer 1. Welke is heel steil? Schrijf 1, 2, 3 en 4.”",
+     "first": "Houd een boek voor je en zet het steeds steiler. De kinderen zeggen: plat, schuin, steil. Zoek dan samen de plank die bijna plat ligt.",
+     "stuck": "Leg een potlood langs de plank en laat het kind voelen hoe schuin het ligt. Zoek eerst nummer 1 en nummer 4."
+    }
+   }
+  },
+  "K:magnets-push-and-pull": {
+   "say": "“De magneet gaat vissen. Wat blijft eraan hangen? Zet een kring om vier dingen.”",
+   "first": "Vraag wie weleens met een magneet heeft gespeeld. Zeg: een magneet trekt ijzer aan. Noem dan samen alle dingen op het blad. Een echte magneet is niet nodig.",
+   "stuck": "Vraag bij elk ding: “Is dit van ijzer, of van iets anders, zoals papier, hout of plastic?” Alleen ijzer blijft hangen.",
+   "byType": {
+    "K-897": {
+     "say": "“De magneet gaat vissen. Wat blijft eraan hangen? Zet een kring om vier dingen.”",
+     "first": "Vraag wie weleens met een magneet heeft gespeeld. Zeg: een magneet trekt ijzer aan. Noem dan samen alle dingen op het blad. Een echte magneet is niet nodig.",
+     "stuck": "Vraag bij elk ding: “Is dit van ijzer, of van iets anders, zoals papier, hout of plastic?” Alleen ijzer blijft hangen."
+    }
+   }
+  },
+  "K:kita-garden": {
+   "say": "“Hoe groeit een radijsje? Zet de plaatjes op volgorde met 1, 2, 3 en 4.”",
+   "first": "Speel het samen: een zaadje in de grond, water, groeien, trekken maar! Zoek dan nummer 1.",
+   "stuck": "Vraag: “Wat zit er al in de grond op dit plaatje? Wat moest er eerst gebeuren?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij.",
+   "byType": {
+    "K-972": {
+     "say": "“Hoe groeit een radijsje? Zet de plaatjes op volgorde met 1, 2, 3 en 4.”",
+     "first": "Speel het samen: een zaadje in de grond, water, groeien, trekken maar! Zoek dan nummer 1.",
+     "stuck": "Vraag: “Wat zit er al in de grond op dit plaatje? Wat moest er eerst gebeuren?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij."
+    }
+   },
+   "byPage": {
+    "volgorde-en-levenscyclus-k972-4": {
+     "say": "“Hoe groeit een tulp? Zet de plaatjes op volgorde met 1, 2, 3 en 4.”",
+     "first": "Speel het samen: een bol in de grond, slapen onder de sneeuw, blaadjes omhoog, bloeien! Zoek dan nummer 1.",
+     "stuck": "Vraag: “Wat zit er al in de grond op dit plaatje? Wat moest er eerst gebeuren?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij."
+    }
+   }
+  },
+  "K:garden-minibeasts": {
+   "say": "“Hoeveel poten heeft dit beestje? Geen poten, zes poten, of acht en meer? Kleur het goede rondje.”",
+   "first": "Teken een beestje met zes poten op het bord en tel ze samen, drie aan elke kant. Noem daarna de beestjes op het blad.",
+   "stuck": "Laat het kind bij elke poot een streepje zetten en dan tellen. Zijn het er meer dan zes, dan hoeft het niet verder te tellen.",
+   "byType": {
+    "K-973": {
+     "say": "“Hoeveel poten heeft dit beestje? Geen poten, zes poten, of acht en meer? Kleur het goede rondje.”",
+     "first": "Teken een beestje met zes poten op het bord en tel ze samen, drie aan elke kant. Noem daarna de beestjes op het blad.",
+     "stuck": "Laat het kind bij elke poot een streepje zetten en dan tellen. Zijn het er meer dan zes, dan hoeft het niet verder te tellen."
+    }
+   }
+  },
+  "K:animal-home": {
+   "say": "“Waar vind je dit dier? Zet een kring om de goede plek.”",
+   "first": "Noem de plekken: bos, sloot, zee, weiland, onder de grond. Laat de kinderen ze uitbeelden. Lees dan de vraag van de eerste rij voor van de bladzijde voor de leerkracht.",
+   "stuck": "Vraag: “Wat eet dit dier, en waar vindt het dat?” Zoek dan de plek waar het kan eten én slapen.",
+   "byType": {
+    "K-692": {
+     "say": "“Waar vind je dit dier? Zet een kring om de goede plek.”",
+     "first": "Noem de plekken: bos, sloot, zee, weiland, onder de grond. Laat de kinderen ze uitbeelden. Lees dan de vraag van de eerste rij voor van de bladzijde voor de leerkracht.",
+     "stuck": "Vraag: “Wat eet dit dier, en waar vindt het dat?” Zoek dan de plek waar het kan eten én slapen."
+    }
+   }
+  },
+  "K:build-towers-bridges": {
+   "say": "“Dit is gebouwd met blokken. Tel ze. In welke doos zitten precies die blokken? Zet er een kring om.”",
+   "first": "Bouw met vijf blokken iets kleins en tel het samen, van onder naar boven. Tel dan het eerste bouwwerk op het blad.",
+   "stuck": "Laat het kind bij elk blok een stip zetten terwijl het telt. Zo telt het geen blok twee keer.",
+   "byType": {
+    "K-749": {
+     "say": "“Dit is gebouwd met blokken. Tel ze. In welke doos zitten precies die blokken? Zet er een kring om.”",
+     "first": "Bouw met vijf blokken iets kleins en tel het samen, van onder naar boven. Tel dan het eerste bouwwerk op het blad.",
+     "stuck": "Laat het kind bij elk blok een stip zetten terwijl het telt. Zo telt het geen blok twee keer."
+    }
+   }
+  },
+  "K:what-things-are-for": {
+   "say": "“Wat hoort bij elkaar? Trek een lijn tussen de dingen die je samen gebruikt.”",
+   "first": "Doe alsof je hamert. Wat heb je nog meer nodig? Noem daarna links en rechts alle plaatjes.",
+   "stuck": "Laat het kind doen alsof het met het ding links bezig is. Vraag: “Wat mis je nog?”",
+   "byType": {
+    "K-748": {
+     "say": "“Wat hoort bij elkaar? Trek een lijn tussen de dingen die je samen gebruikt.”",
+     "first": "Doe alsof je hamert. Wat heb je nog meer nodig? Noem daarna links en rechts alle plaatjes.",
+     "stuck": "Laat het kind doen alsof het met het ding links bezig is. Vraag: “Wat mis je nog?”"
+    }
+   }
+  },
+  "K:repair-not-throw-away": {
+   "say": "“Links is het kapot. Rechts is het gemaakt. Trek een lijn van elk kapot ding naar hetzelfde ding dat weer heel is.”",
+   "first": "Laat een potlood met een stompe punt zien. “Weggooien?” Nee, slijpen! Noem dan samen wat er links kapot is.",
+   "stuck": "Vraag: “Wat is dit voor ding?” Zoek rechts eerst hetzelfde ding. Praat daarna over hoe het gemaakt is.",
+   "byType": {
+    "K-976": {
+     "say": "“Links is het kapot. Rechts is het gemaakt. Trek een lijn van elk kapot ding naar hetzelfde ding dat weer heel is.”",
+     "first": "Laat een potlood met een stompe punt zien. “Weggooien?” Nee, slijpen! Noem dan samen wat er links kapot is.",
+     "stuck": "Vraag: “Wat is dit voor ding?” Zoek rechts eerst hetzelfde ding. Praat daarna over hoe het gemaakt is."
+    }
+   }
+  },
+  "K:build-instruments": {
+   "say": "“Welk instrument maak je hiermee? Trek een lijn van elk instrument naar de spullen die je nodig hebt.”",
+   "first": "Maak samen muziek zonder spullen: schudden, tokkelen, tikken, trommelen. Noem dan de instrumenten links en de spullen rechts.",
+   "stuck": "Doe het geluid voor: “Tsj tsj tsj, er zit iets in. Wat zou dat zijn?”",
+   "byType": {
+    "K-784": {
+     "say": "“Welk instrument maak je hiermee? Trek een lijn van elk instrument naar de spullen die je nodig hebt.”",
+     "first": "Maak samen muziek zonder spullen: schudden, tokkelen, tikken, trommelen. Noem dan de instrumenten links en de spullen rechts.",
+     "stuck": "Doe het geluid voor: “Tsj tsj tsj, er zit iets in. Wat zou dat zijn?”"
+    }
+   }
+  },
+  "K:what-travels": {
+   "say": "“Water, stroom, een pakje, oma: hoe komen die bij ons? Luister en trek een lijn.”",
+   "first": "Lees de eerste vraag voor van de bladzijde voor de leerkracht en laat de kinderen eerst zelf bedenken hoe het gaat. Kijk dan pas naar de plaatjes rechts.",
+   "stuck": "Zeg de vraag nog eens korter: “Water. Komt dat met de trein of door een buis?”",
+   "byType": {
+    "K-217": {
+     "say": "“Water, stroom, een pakje, oma: hoe komen die bij ons? Luister en trek een lijn.”",
+     "first": "Lees de eerste vraag voor van de bladzijde voor de leerkracht en laat de kinderen eerst zelf bedenken hoe het gaat. Kijk dan pas naar de plaatjes rechts.",
+     "stuck": "Zeg de vraag nog eens korter: “Water. Komt dat met de trein of door een buis?”"
+    }
+   }
+  },
+  "K:boat-plan": {
+   "say": "“Je gaat een bootje bouwen. Welke drie dingen blijven drijven? Zet er een kring om. Teken daarna je bootje.”",
+   "first": "Noem alle dingen. Bij een kurk steken de kinderen hun hand omhoog: die drijft. Bij een steen gaat hun hand naar de vloer: die zinkt. Water is niet nodig.",
+   "stuck": "Vraag: “Is dit van metaal of van steen?” Dan zinkt het. In een lege fles met de dop erop zit lucht: die drijft, en een kurk ook. Elk bootje dat het kind tekent, is goed.",
+   "byType": {
+    "K-699": {
+     "say": "“Je gaat een bootje bouwen. Welke drie dingen blijven drijven? Zet er een kring om. Teken daarna je bootje.”",
+     "first": "Noem alle dingen. Bij een kurk steken de kinderen hun hand omhoog: die drijft. Bij een steen gaat hun hand naar de vloer: die zinkt. Water is niet nodig.",
+     "stuck": "Vraag: “Is dit van metaal of van steen?” Dan zinkt het. In een lege fles met de dop erop zit lucht: die drijft, en een kurk ook. Elk bootje dat het kind tekent, is goed."
+    }
+   }
+  },
+  "K:boat-compare": {
+   "say": "“In elk bootje liggen knikkers. Tel ze. Het bootje met de minste krijgt nummer 1. Schrijf 1, 2, 3 en 4.”",
+   "first": "Tel samen de knikkers van twee bootjes. Welk bootje heeft er minder? Zoek daarna het bootje met de állerminste.",
+   "stuck": "Laat het kind bij elk bootje evenveel streepjes zetten als er knikkers in liggen. Zoek dan eerst nummer 1 en nummer 4.",
+   "byType": {
+    "K-974": {
+     "say": "“In elk bootje liggen knikkers. Tel ze. Het bootje met de minste krijgt nummer 1. Schrijf 1, 2, 3 en 4.”",
+     "first": "Tel samen de knikkers van twee bootjes. Welk bootje heeft er minder? Zoek daarna het bootje met de állerminste.",
+     "stuck": "Laat het kind bij elk bootje evenveel streepjes zetten als er knikkers in liggen. Zoek dan eerst nummer 1 en nummer 4."
+    }
+   }
+  },
+  "K:sun-warms": {
+   "say": "“Staat dit in de zon of in de schaduw? Kleur het goede rondje.”",
+   "first": "Vraag: “Waar ga je zitten als je het warm hebt?” Kijk samen naar het eerste plaatje en wijs aan waar de zon schijnt.",
+   "stuck": "Vraag: “Staat er iets boven of voor dat de zon tegenhoudt?” Zo ja, dan is het schaduw.",
+   "byType": {
+    "K-703": {
+     "say": "“Staat dit in de zon of in de schaduw? Kleur het goede rondje.”",
+     "first": "Vraag: “Waar ga je zitten als je het warm hebt?” Kijk samen naar het eerste plaatje en wijs aan waar de zon schijnt.",
+     "stuck": "Vraag: “Staat er iets boven of voor dat de zon tegenhoudt?” Zo ja, dan is het schaduw."
+    }
+   }
+  },
+  "K:make-shade": {
+   "say": "“Het ijsblokje mag niet smelten. Welk dakje geeft de meeste schaduw? Zet er een kring om.”",
+   "first": "Houd een schrift voor je gezicht en daarna een doorzichtig hoesje. Waar kun je doorheen kijken? Daar komt het licht ook doorheen. Noem dan de drie dakjes van de eerste rij.",
+   "stuck": "Vraag bij elk dakje: “Kun je erdoorheen kijken?” Dan komt de zon er ook doorheen.",
+   "byType": {
+    "K-704": {
+     "say": "“Het ijsblokje mag niet smelten. Welk dakje geeft de meeste schaduw? Zet er een kring om.”",
+     "first": "Houd een schrift voor je gezicht en daarna een doorzichtig hoesje. Waar kun je doorheen kijken? Daar komt het licht ook doorheen. Noem dan de drie dakjes van de eerste rij.",
+     "stuck": "Vraag bij elk dakje: “Kun je erdoorheen kijken?” Dan komt de zon er ook doorheen."
+    }
+   }
+  },
+  "P:my-coat-hook": {
+   "say": "“Bij elk plaatje hoort een haak met hetzelfde plaatje. Trek een lijn.”",
+   "first": "Kijk samen bij de kapstok: welk plaatje of welke naam hangt er bij de haken? Noem daarna de plaatjes op het blad.",
+   "stuck": "Dek de haken af op twee na: “Is dit hetzelfde?”",
+   "byType": {
+    "K-149": {
+     "say": "“Bij elk plaatje hoort een haak met hetzelfde plaatje. Trek een lijn.”",
+     "first": "Kijk samen bij de kapstok: welk plaatje of welke naam hangt er bij de haken? Noem daarna de plaatjes op het blad.",
+     "stuck": "Dek de haken af op twee na: “Is dit hetzelfde?”"
+    }
+   }
+  },
+  "K:teach-a-game": {
+   "say": "“Met dit ding speel je een spel. Welk spel? Trek een lijn.”",
+   "first": "Beeld een spel uit zonder geluid: je springt, je gooit, je stapelt. De kinderen raden. Noem dan de dingen links en de spellen rechts.",
+   "stuck": "Laat het kind doen alsof het met het ding speelt. Welk plaatje lijkt daarop?",
+   "byType": {
+    "K-086": {
+     "say": "“Met dit ding speel je een spel. Welk spel? Trek een lijn.”",
+     "first": "Beeld een spel uit zonder geluid: je springt, je gooit, je stapelt. De kinderen raden. Noem dan de dingen links en de spellen rechts.",
+     "stuck": "Laat het kind doen alsof het met het ding speelt. Welk plaatje lijkt daarop?"
+    }
+   }
+  },
+  "K:take-turns-share": {
+   "say": "“Links hebben twee kinderen ruzie. Rechts hebben ze het opgelost. Zoek hetzelfde speelgoed en trek een lijn.”",
+   "first": "Speel met twee knuffels die allebei één blok willen. “Wat kunnen ze doen?” Bekijk dan samen het eerste plaatje links.",
+   "stuck": "Vraag: “Waar willen ze allebei mee spelen?” Zoek dat speelgoed rechts en vertel daarna hoe ze het oplosten.",
+   "byType": {
+    "K-713": {
+     "say": "“Links hebben twee kinderen ruzie. Rechts hebben ze het opgelost. Zoek hetzelfde speelgoed en trek een lijn.”",
+     "first": "Speel met twee knuffels die allebei één blok willen. “Wat kunnen ze doen?” Bekijk dan samen het eerste plaatje links.",
+     "stuck": "Vraag: “Waar willen ze allebei mee spelen?” Zoek dat speelgoed rechts en vertel daarna hoe ze het oplosten."
+    }
+   }
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "say": "“Dit zijn rondjes. Wat kunnen ze worden? Iets om te eten, iets wat rolt, een gezicht? Teken maar!”",
+   "first": "Teken een rondje op het bord en laat drie kinderen zeggen wat het kan worden. Maak er één af, heel eenvoudig. Veeg het daarna uit, dan bedenkt iedereen iets eigens.",
+   "stuck": "Draai het blad een kwartslag en vraag: “En nu?” Elk idee is goed.",
+   "byType": {
+    "K-770": {
+     "say": "“Dit zijn rondjes. Wat kunnen ze worden? Iets om te eten, iets wat rolt, een gezicht? Teken maar!”",
+     "first": "Teken een rondje op het bord en laat drie kinderen zeggen wat het kan worden. Maak er één af, heel eenvoudig. Veeg het daarna uit, dan bedenkt iedereen iets eigens.",
+     "stuck": "Draai het blad een kwartslag en vraag: “En nu?” Elk idee is goed."
+    }
+   }
+  },
+  "K:kita-group-rules": {
+   "say": "“Doen deze kinderen wat we hebben afgesproken? Kleur dan de duim omhoog. Doen ze het niet, kleur dan de duim omlaag.”",
+   "first": "Vraag drie kinderen welke afspraken jullie groep heeft. Kijk samen naar het eerste plaatje en vraag: “Wat gebeurt hier?” De zinnen staan op de bladzijde voor de leerkracht.",
+   "stuck": "Vraag: “Hoe is dit voor het andere kind?” Laat het kind zijn eigen duim opsteken en dan pas kleuren.",
+   "byType": {
+    "K-960": {
+     "say": "“Doen deze kinderen wat we hebben afgesproken? Kleur dan de duim omhoog. Doen ze het niet, kleur dan de duim omlaag.”",
+     "first": "Vraag drie kinderen welke afspraken jullie groep heeft. Kijk samen naar het eerste plaatje en vraag: “Wat gebeurt hier?” De zinnen staan op de bladzijde voor de leerkracht.",
+     "stuck": "Vraag: “Hoe is dit voor het andere kind?” Laat het kind zijn eigen duim opsteken en dan pas kleuren."
+    }
+   }
+  },
+  "K:picture-signs-for-order": {
+   "say": "“We ruimen op! Hoort dit bij bouwen, bij tekenen of bij koken? Kleur het rondje onder de goede bak.”",
+   "first": "Pak drie dingen uit de klas en vraag bij elk: “Waar ligt dit?” Noem dan de bakken boven de rondjes.",
+   "stuck": "Vraag: “Wat doe je ermee?” Bouwen, tekenen of koken?",
+   "byType": {
+    "K-782": {
+     "say": "“We ruimen op! Hoort dit bij bouwen, bij tekenen of bij koken? Kleur het rondje onder de goede bak.”",
+     "first": "Pak drie dingen uit de klas en vraag bij elk: “Waar ligt dit?” Noem dan de bakken boven de rondjes.",
+     "stuck": "Vraag: “Wat doe je ermee?” Bouwen, tekenen of koken?"
+    }
+   }
+  },
+  "P:dressing-order": {
+   "say": "“Wat doe je het eerst aan en wat daarna? Schrijf er 1, 2 en 3 bij.”",
+   "first": "Trek samen onzichtbare kleren aan: eerst de onderbroek, dan de broek, dan de schoenen. Doe daarna de bovenste rij samen.",
+   "stuck": "Vraag: “Kan je broek nog aan als je je schoenen al aanhebt?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij.",
+   "byType": {
+    "K-991": {
+     "say": "“Wat doe je het eerst aan en wat daarna? Schrijf er 1, 2 en 3 bij.”",
+     "first": "Trek samen onzichtbare kleren aan: eerst de onderbroek, dan de broek, dan de schoenen. Doe daarna de bovenste rij samen.",
+     "stuck": "Vraag: “Kan je broek nog aan als je je schoenen al aanhebt?” Lukt schrijven nog niet, dan wijst het kind en schrijf jij."
+    }
+   }
+  },
+  "K:we-found-out": {
+   "say": "“Je wilt iets weten. Ga je tellen, uitproberen of opzoeken? Kleur het goede rondje.”",
+   "first": "Vraag: “Hoeveel deuren heeft ons lokaal? Hoe weet je dat?” Tellen! Lees dan de vragen van de bladzijde voor de leerkracht één voor één voor.",
+   "stuck": "Vraag: “Kun je het hier in de klas zien of doen?” Kan dat niet, dan zoek je het op in een boek of vraag je het aan iemand die er veel van weet.",
+   "byType": {
+    "K-890": {
+     "say": "“Je wilt iets weten. Ga je tellen, uitproberen of opzoeken? Kleur het goede rondje.”",
+     "first": "Vraag: “Hoeveel deuren heeft ons lokaal? Hoe weet je dat?” Tellen! Lees dan de vragen van de bladzijde voor de leerkracht één voor één voor.",
+     "stuck": "Vraag: “Kun je het hier in de klas zien of doen?” Kan dat niet, dan zoek je het op in een boek of vraag je het aan iemand die er veel van weet."
+    }
+   }
+  },
+  "K:compliments": {
+   "say": "“Een compliment is iets aardigs over wat iemand deed. Ik zeg drie zinnen. Welke is een compliment? Zet een kring om nummer 1, 2 of 3.”",
+   "first": "Geef zelf een echt compliment aan de groep: “Jullie zaten snel klaar.” Lees dan de drie zinnen van de bladzijde voor de leerkracht voor en steek bij elke zin een vinger op.",
+   "stuck": "Lees twee van de drie zinnen nog eens. Vraag: “Van welke zin word je blij?”",
+   "byType": {
+    "K-081": {
+     "say": "“Een compliment is iets aardigs over wat iemand deed. Ik zeg drie zinnen. Welke is een compliment? Zet een kring om nummer 1, 2 of 3.”",
+     "first": "Geef zelf een echt compliment aan de groep: “Jullie zaten snel klaar.” Lees dan de drie zinnen van de bladzijde voor de leerkracht voor en steek bij elke zin een vinger op.",
+     "stuck": "Lees twee van de drie zinnen nog eens. Vraag: “Van welke zin word je blij?”"
+    }
+   }
+  },
+  "K:feelings-and-what-helps": {
+   "say": "“Een kind is verdrietig of bang. Wat helpt? Zet een kring om alles wat helpt.”",
+   "first": "Laat een knuffel verdrietig zijn en vraag: “Wat zullen we doen?” Niet iedereen wil een knuffel, dus vraag het eerst. Noem dan samen de plaatjes. Vraag niet wat een kind zelf heeft meegemaakt.",
+   "stuck": "Kijk naar één plaatje: “Wordt het kind hier blijer van, of nog verdrietiger?”",
+   "byType": {
+    "K-872": {
+     "say": "“Een kind is verdrietig of bang. Wat helpt? Zet een kring om alles wat helpt.”",
+     "first": "Laat een knuffel verdrietig zijn en vraag: “Wat zullen we doen?” Niet iedereen wil een knuffel, dus vraag het eerst. Noem dan samen de plaatjes. Vraag niet wat een kind zelf heeft meegemaakt.",
+     "stuck": "Kijk naar één plaatje: “Wordt het kind hier blijer van, of nog verdrietiger?”"
+    }
+   }
+  },
+  "K:stop-think-do": {
+   "say": "“Stop, denk, doe. Wat komt eerst? Schrijf 1, 2 en 3. Kijk dan naar de andere plaatjes. Wat doe je dan? Omcirkel het.”",
+   "first": "Zeg de drie woorden met gebaren: hand vooruit, vinger bij je hoofd, handen open. Doe het drie keer. Lees daarna de zinnen van de bladzijde voor de leerkracht voor.",
+   "stuck": "Doe de gebaren nog eens langzaam. Bij de andere plaatjes vraag je: “Is dat goed voor allebei de kinderen?”",
+   "byType": {
+    "K-219": {
+     "say": "“Stop, denk, doe. Wat komt eerst? Schrijf 1, 2 en 3. Kijk dan naar de andere plaatjes. Wat doe je dan? Omcirkel het.”",
+     "first": "Zeg de drie woorden met gebaren: hand vooruit, vinger bij je hoofd, handen open. Doe het drie keer. Lees daarna de zinnen van de bladzijde voor de leerkracht voor.",
+     "stuck": "Doe de gebaren nog eens langzaam. Bij de andere plaatjes vraag je: “Is dat goed voor allebei de kinderen?”"
+    }
+   }
+  },
+  "K:calm-down": {
+   "say": "“Dit kind is eerst boos en wordt dan weer rustig. Wat komt eerst? Schrijf 1, 2, 3 en 4.”",
+   "first": "Speel het voor: stamp, zeg stop tegen jezelf, blaas langzaam uit en vertel wat er is. De kinderen doen het blazen mee. Zoek dan nummer 1.",
+   "stuck": "Zoek eerst het boze gezicht en het gezicht dat rustig vertelt. Dan blijven er twee plaatjes over.",
+   "byType": {
+    "K-708": {
+     "say": "“Dit kind is eerst boos en wordt dan weer rustig. Wat komt eerst? Schrijf 1, 2, 3 en 4.”",
+     "first": "Speel het voor: stamp, zeg stop tegen jezelf, blaas langzaam uit en vertel wat er is. De kinderen doen het blazen mee. Zoek dan nummer 1.",
+     "stuck": "Zoek eerst het boze gezicht en het gezicht dat rustig vertelt. Dan blijven er twee plaatjes over."
+    }
+   }
+  },
+  "K:long-ago-today": {
+   "say": "“Is dit van vroeger of van nu? Kleur het goede rondje.”",
+   "first": "Vertel dat er vroeger geen stroom in huis was. Hoe deden mensen dan de was? Laat het uitbeelden. Noem daarna de tekentjes boven de rondjes.",
+   "stuck": "Vraag: “Heb jij dit weleens in een huis of op straat gezien?” Kent het kind het ding niet, vertel dan waar het voor was.",
+   "byType": {
+    "K-716": {
+     "say": "“Is dit van vroeger of van nu? Kleur het goede rondje.”",
+     "first": "Vertel dat er vroeger geen stroom in huis was. Hoe deden mensen dan de was? Laat het uitbeelden. Noem daarna de tekentjes boven de rondjes.",
+     "stuck": "Vraag: “Heb jij dit weleens in een huis of op straat gezien?” Kent het kind het ding niet, vertel dan waar het voor was."
+    }
+   }
+  },
+  "K:very-long-ago": {
+   "say": "“Wat was er het eerst, heel, heel lang geleden? Schrijf 1 tot en met 5. In het lege vak teken je wat er later komt.”",
+   "first": "Noem samen de plaatjes die op het blad staan en vertel er één zin bij; de plaatjes en de volgorde staan op de bladzijde voor de leerkracht. De stapel heel grote stenen is een hunebed: dat maakten mensen heel lang geleden.",
+   "stuck": "Zeg: “Zoek eerst het plaatje van het langst geleden. Zoek dan het plaatje dat het dichtst bij nu is.” Dan blijven er drie over.",
+   "byType": {
+    "K-095": {
+     "say": "“Wat was er het eerst, heel, heel lang geleden? Schrijf 1 tot en met 5. In het lege vak teken je wat er later komt.”",
+     "first": "Noem samen de plaatjes die op het blad staan en vertel er één zin bij; de plaatjes en de volgorde staan op de bladzijde voor de leerkracht. De stapel heel grote stenen is een hunebed: dat maakten mensen heel lang geleden.",
+     "stuck": "Zeg: “Zoek eerst het plaatje van het langst geleden. Zoek dan het plaatje dat het dichtst bij nu is.” Dan blijven er drie over."
+    }
+   }
+  },
+  "1:my-timeline": {
+   "say": "“Wat hoort bij wie? Kijk hoe groot ze zijn en trek een lijn. Kijk dan naar de plaatjes onderaan. Wie is het jongst? Schrijf 1, 2 en 3.”",
+   "first": "Speel samen: een baby kruipt, een peuter waggelt, een kleuter huppelt. Noem dan de plaatjes bovenaan. Vraag niet naar babyfoto’s of naar thuis.",
+   "stuck": "Vraag: “Is dit voor een baby, voor een kind of voor een groot mens?” Bij het tweede deel zoekt het kind eerst wie het jongst is. Bij de taarten telt het de kaarsjes.",
+   "byType": {
+    "G1-756": {
+     "say": "“Wat hoort bij wie? Kijk hoe groot ze zijn en trek een lijn. Kijk dan naar de plaatjes onderaan. Wie is het jongst? Schrijf 1, 2 en 3.”",
+     "first": "Speel samen: een baby kruipt, een peuter waggelt, een kleuter huppelt. Noem dan de plaatjes bovenaan. Vraag niet naar babyfoto’s of naar thuis.",
+     "stuck": "Vraag: “Is dit voor een baby, voor een kind of voor een groot mens?” Bij het tweede deel zoekt het kind eerst wie het jongst is. Bij de taarten telt het de kaarsjes."
+    }
+   }
+  },
+  "K:staying-friends": {
+   "say": "“Wat doen vrienden voor elkaar? Zet een kring om vijf plaatjes.”",
+   "first": "Noem samen alle plaatjes. Doe bij elk een duim omhoog of omlaag. Vraag niet wie iemands beste vriend is.",
+   "stuck": "Neem twee plaatjes: “Bij welk plaatje heeft het andere kind het fijn?” Tel mee tot er vijf kringen staan.",
+   "byType": {
+    "K-074": {
+     "say": "“Wat doen vrienden voor elkaar? Zet een kring om vijf plaatjes.”",
+     "first": "Noem samen alle plaatjes. Doe bij elk een duim omhoog of omlaag. Vraag niet wie iemands beste vriend is.",
+     "stuck": "Neem twee plaatjes: “Bij welk plaatje heeft het andere kind het fijn?” Tel mee tot er vijf kringen staan."
+    }
+   }
+  },
+  "K:good-science-listeners": {
+   "say": "“Luister goed. Ik bedoel één huis en ik zeg er twee dingen over. Zoek het pas als ik klaar ben. Zet er dan een kring om.”",
+   "first": "Speel het eerst met de klas: “Ik bedoel iets wat rood is en op de kast staat.” Lees daarna de zinnen van de bladzijde voor de leerkracht, elke zin één keer en rustig.",
+   "stuck": "Lees de zin in twee stukken. Vraag na het eerste stuk: “Welke huizen kunnen het nog zijn?” Lees dan het tweede stuk.",
+   "byType": {
+    "K-827": {
+     "say": "“Luister goed. Ik bedoel één huis en ik zeg er twee dingen over. Zoek het pas als ik klaar ben. Zet er dan een kring om.”",
+     "first": "Speel het eerst met de klas: “Ik bedoel iets wat rood is en op de kast staat.” Lees daarna de zinnen van de bladzijde voor de leerkracht, elke zin één keer en rustig.",
+     "stuck": "Lees de zin in twee stukken. Vraag na het eerste stuk: “Welke huizen kunnen het nog zijn?” Lees dan het tweede stuk."
+    }
+   }
+  },
+  "K:kind-words": {
+   "say": "“Ik zeg iets. Zijn dat lieve woorden? Kleur de duim omhoog. Doen ze pijn vanbinnen? Kleur de duim omlaag.”",
+   "first": "Zeg zelf: “Wat fijn dat je er bent.” Hoe voelt dat? Lees dan de zinnen van de bladzijde voor de leerkracht met je gewone stem, zonder een kind aan te kijken bij een zin die niet lief is.",
+   "stuck": "Vraag: “Zou jij blij kijken als iemand dat tegen jou zei?”",
+   "byType": {
+    "K-709": {
+     "say": "“Ik zeg iets. Zijn dat lieve woorden? Kleur de duim omhoog. Doen ze pijn vanbinnen? Kleur de duim omlaag.”",
+     "first": "Zeg zelf: “Wat fijn dat je er bent.” Hoe voelt dat? Lees dan de zinnen van de bladzijde voor de leerkracht met je gewone stem, zonder een kind aan te kijken bij een zin die niet lief is.",
+     "stuck": "Vraag: “Zou jij blij kijken als iemand dat tegen jou zei?”"
+    }
+   }
+  },
+  "K:helping-others": {
+   "say": "“Iemand heeft hulp nodig. Wat helpt? Trek een lijn.”",
+   "first": "Doe alsof je arm vastzit in je mouw. “Wat kun je doen?” Eerst vragen: “Zal ik helpen?” Lees dan de zinnen van de bladzijde voor de leerkracht voor.",
+   "stuck": "Vraag: “Wat gaat hier mis?” Laat het kind het zelf zeggen en vraag dan: “Wat zou jij pakken of doen?”",
+   "byType": {
+    "K-786": {
+     "say": "“Iemand heeft hulp nodig. Wat helpt? Trek een lijn.”",
+     "first": "Doe alsof je arm vastzit in je mouw. “Wat kun je doen?” Eerst vragen: “Zal ik helpen?” Lees dan de zinnen van de bladzijde voor de leerkracht voor.",
+     "stuck": "Vraag: “Wat gaat hier mis?” Laat het kind het zelf zeggen en vraag dan: “Wat zou jij pakken of doen?”"
+    }
+   }
+  },
+  "K:solve-it-in-six-steps": {
+   "say": "“Eerst is er ruzie bij de schommel, aan het eind spelen ze samen. Wat gebeurt er daartussen? Schrijf 1 tot en met 6.”",
+   "first": "Speel het met twee knuffels: stop zeggen, vertellen wat je wilt, samen iets bedenken, kiezen, doen. Zoek dan het eerste en het laatste plaatje.",
+   "stuck": "Dek drie plaatjes af. Zet eerst de andere drie op volgorde en haal dan je hand weg.",
+   "byType": {
+    "K-900": {
+     "say": "“Eerst is er ruzie bij de schommel, aan het eind spelen ze samen. Wat gebeurt er daartussen? Schrijf 1 tot en met 6.”",
+     "first": "Speel het met twee knuffels: stop zeggen, vertellen wat je wilt, samen iets bedenken, kiezen, doen. Zoek dan het eerste en het laatste plaatje.",
+     "stuck": "Dek drie plaatjes af. Zet eerst de andere drie op volgorde en haal dan je hand weg."
+    }
+   }
+  },
+  "K:by-accident-or-on-purpose": {
+   "say": "“Ging dit per ongeluk of deed het kind het expres? Kleur het goede gezichtje.”",
+   "first": "Laat een potlood uit je hand glijden: oeps, per ongeluk. Leg er daarna een met opzet op de grond. Wat was het verschil? Lees dan de zinnen van de bladzijde voor de leerkracht.",
+   "stuck": "Vraag: “Wilde het kind dat dit gebeurde?” Bij een ongeluk schrik je zelf ook.",
+   "byType": {
+    "K-301": {
+     "say": "“Ging dit per ongeluk of deed het kind het expres? Kleur het goede gezichtje.”",
+     "first": "Laat een potlood uit je hand glijden: oeps, per ongeluk. Leg er daarna een met opzet op de grond. Wat was het verschil? Lees dan de zinnen van de bladzijde voor de leerkracht.",
+     "stuck": "Vraag: “Wilde het kind dat dit gebeurde?” Bij een ongeluk schrik je zelf ook."
+    }
+   }
+  },
+  "K:if-i-choose-this": {
+   "say": "“Als je iets doet, gebeurt er daarna iets. Trek een lijn van wat iemand doet naar wat ervan komt.”",
+   "first": "Doe het voor: laat een potlood los boven de tafel. “En dan?” Lees daarna de zinnen van de bladzijde voor de leerkracht voor en laat de kinderen eerst raden.",
+   "stuck": "Begin de zin en laat hem afmaken: “Je laat je ijsje in de zon liggen, dus het ijsje …”",
+   "byType": {
+    "K-304": {
+     "say": "“Als je iets doet, gebeurt er daarna iets. Trek een lijn van wat iemand doet naar wat ervan komt.”",
+     "first": "Doe het voor: laat een potlood los boven de tafel. “En dan?” Lees daarna de zinnen van de bladzijde voor de leerkracht voor en laat de kinderen eerst raden.",
+     "stuck": "Begin de zin en laat hem afmaken: “Je laat je ijsje in de zon liggen, dus het ijsje …”"
+    }
+   }
+  },
+  "K:fair-for-everyone": {
+   "say": "“Verdeel de koekjes eerlijk. Teken op elk bord evenveel koekjes.”",
+   "first": "Verdeel zes blokjes over drie kinderen: eentje voor jou, eentje voor jou. Heeft iedereen evenveel? Doe het op het blad net zo.",
+   "stuck": "Laat het kind blokjes op de borden leggen, om de beurt één. Daarna tekent het de koekjes op de plek van de blokjes.",
+   "byType": {
+    "K-721": {
+     "say": "“Verdeel de koekjes eerlijk. Teken op elk bord evenveel koekjes.”",
+     "first": "Verdeel zes blokjes over drie kinderen: eentje voor jou, eentje voor jou. Heeft iedereen evenveel? Doe het op het blad net zo.",
+     "stuck": "Laat het kind blokjes op de borden leggen, om de beurt één. Daarna tekent het de koekjes op de plek van de blokjes."
+    }
+   }
+  },
+  "K:children-conference": {
+   "say": "“De kinderen hebben gestemd. Elke stip is een stem. Tel de stippen. Omcirkel wat de meeste kinderen kozen.”",
+   "first": "Stem eerst zelf: welk lied zingen we straks? Tel de vingers. Zing het lied dat de meeste stemmen kreeg. Doe dan de eerste rij samen.",
+   "stuck": "Laat het kind op elke stip een blokje leggen en de rijen naast elkaar leggen. Welke rij is het langst?",
+   "byType": {
+    "K-966": {
+     "say": "“De kinderen hebben gestemd. Elke stip is een stem. Tel de stippen. Omcirkel wat de meeste kinderen kozen.”",
+     "first": "Stem eerst zelf: welk lied zingen we straks? Tel de vingers. Zing het lied dat de meeste stemmen kreeg. Doe dan de eerste rij samen.",
+     "stuck": "Laat het kind op elke stip een blokje leggen en de rijen naast elkaar leggen. Welke rij is het langst?"
+    }
+   }
+  },
+  "K:solve-a-toy-problem": {
+   "say": "“Twee kinderen willen allebei hetzelfde. Wat helpt? Zet een kring om alles wat helpt.”",
+   "first": "Laat twee knuffels allebei aan één auto trekken. De kinderen bedenken wat ze kunnen doen. Bekijk daarna de plaatjes. Er is meer dan één goede oplossing.",
+   "stuck": "Vraag bij een plaatje: “Hebben ze het nu allebei fijn?”",
+   "byType": {
+    "K-873": {
+     "say": "“Twee kinderen willen allebei hetzelfde. Wat helpt? Zet een kring om alles wat helpt.”",
+     "first": "Laat twee knuffels allebei aan één auto trekken. De kinderen bedenken wat ze kunnen doen. Bekijk daarna de plaatjes. Er is meer dan één goede oplossing.",
+     "stuck": "Vraag bij een plaatje: “Hebben ze het nu allebei fijn?”"
+    }
+   }
+  },
+  "K:choosing-one-thing": {
+   "say": "“Dit zijn jouw munten. Bij elk ding staan rondjes: zoveel munten kost het. Wat kun je hiervan kopen? Zet er een kring om.”",
+   "first": "Speel winkel met drie blokjes als munten. Een ding kost twee blokjes. Kan dat? En een ding van vijf? Tel dan samen de munten van de eerste rij.",
+   "stuck": "Laat het kind bij elke munt een rondje afstrepen. Blijft er een rondje over, dan heeft het kind te weinig munten. Zijn alle rondjes afgestreept, dan kan het.",
+   "byType": {
+    "K-717": {
+     "say": "“Dit zijn jouw munten. Bij elk ding staan rondjes: zoveel munten kost het. Wat kun je hiervan kopen? Zet er een kring om.”",
+     "first": "Speel winkel met drie blokjes als munten. Een ding kost twee blokjes. Kan dat? En een ding van vijf? Tel dan samen de munten van de eerste rij.",
+     "stuck": "Laat het kind bij elke munt een rondje afstrepen. Blijft er een rondje over, dan heeft het kind te weinig munten. Zijn alle rondjes afgestreept, dan kan het."
+    }
+   }
+  },
+  "K:safety-gear": {
+   "say": "“Zit dit kind goed vast? Is het goed te zien? Is het veilig, kleur dan de duim omhoog. Is het niet veilig, kleur dan de duim omlaag.”",
+   "first": "Doe samen een onzichtbare helm op: recht op je hoofd en klik. Lees dan bij elk plaatje de zin van de bladzijde voor de leerkracht.",
+   "stuck": "Wijs het ding aan waar het om gaat: de helm, de gordel, het licht. “Zit dit goed?”",
+   "byType": {
+    "K-803": {
+     "say": "“Zit dit kind goed vast? Is het goed te zien? Is het veilig, kleur dan de duim omhoog. Is het niet veilig, kleur dan de duim omlaag.”",
+     "first": "Doe samen een onzichtbare helm op: recht op je hoofd en klik. Lees dan bij elk plaatje de zin van de bladzijde voor de leerkracht.",
+     "stuck": "Wijs het ding aan waar het om gaat: de helm, de gordel, het licht. “Zit dit goed?”"
+    }
+   }
+  },
+  "P:safe-at-the-water": {
+   "say": "“Bij het water is altijd een volwassene. Wie mag mee? Zet in elke rij een kring om het goede plaatje.”",
+   "first": "Zeg samen de regel: nooit bij het water zonder een volwassene. Noem de plek van de eerste rij; die staat op de bladzijde voor de leerkracht.",
+   "stuck": "Vraag bij elk plaatje: “Zie je een volwassene?” Zonder volwassene gaat niemand naar het water. Vaar je, of sta je op een steiger, dan heb je ook een zwemvest aan.",
+   "byType": {
+    "K-159": {
+     "say": "“Bij het water is altijd een volwassene. Wie mag mee? Zet in elke rij een kring om het goede plaatje.”",
+     "first": "Zeg samen de regel: nooit bij het water zonder een volwassene. Noem de plek van de eerste rij; die staat op de bladzijde voor de leerkracht.",
+     "stuck": "Vraag bij elk plaatje: “Zie je een volwassene?” Zonder volwassene gaat niemand naar het water. Vaar je, of sta je op een steiger, dan heb je ook een zwemvest aan."
+    }
+   }
+  },
+  "K:school-way-practice": {
+   "say": "“Is dit veilig in het verkeer? Kleur de duim omhoog of omlaag.”",
+   "first": "Speel het in de klas: stoppen bij de stoeprand, kijken, luisteren. Lees dan bij elk plaatje de zin van de bladzijde voor de leerkracht. Een kleuter steekt nooit alleen over: er is altijd een volwassene bij.",
+   "stuck": "Vraag: “Wat ziet dit kind? En kan een automobilist het kind zien?”",
+   "byType": {
+    "K-977": {
+     "say": "“Is dit veilig in het verkeer? Kleur de duim omhoog of omlaag.”",
+     "first": "Speel het in de klas: stoppen bij de stoeprand, kijken, luisteren. Lees dan bij elk plaatje de zin van de bladzijde voor de leerkracht. Een kleuter steekt nooit alleen over: er is altijd een volwassene bij.",
+     "stuck": "Vraag: “Wat ziet dit kind? En kan een automobilist het kind zien?”"
+    }
+   }
+  },
+  "K:sharp-and-dangerous-things": {
+   "say": "“Waar blijf je af omdat je je eraan kunt branden, snijden of prikken? Zet er een kring om.”",
+   "first": "Doe je handen op je rug en noem samen alle dingen. Bij iets gevaarlijks zeggen jullie: afblijven! Vraag niet wat er bij kinderen thuis ligt.",
+   "stuck": "Vraag bij één ding: “Is het heet? Is het scherp? Prikt het?” Drie keer nee? Dan komt er op dit blad geen kring omheen. Zeg erbij: “Weet je het niet zeker, dan vraag je het eerst.”",
+   "byType": {
+    "K-902": {
+     "say": "“Waar blijf je af omdat je je eraan kunt branden, snijden of prikken? Zet er een kring om.”",
+     "first": "Doe je handen op je rug en noem samen alle dingen. Bij iets gevaarlijks zeggen jullie: afblijven! Vraag niet wat er bij kinderen thuis ligt.",
+     "stuck": "Vraag bij één ding: “Is het heet? Is het scherp? Prikt het?” Drie keer nee? Dan komt er op dit blad geen kring omheen. Zeg erbij: “Weet je het niet zeker, dan vraag je het eerst.”"
+    }
+   }
+  },
+  "K:emergency-112": {
+   "say": "“112 bel je als er nú hulp moet komen. Zet een kring om de plaatjes waarbij je 112 belt.”",
+   "first": "Zeg wat je kunt doen: is er een volwassene die kan bellen, dan belt die. Ben je alleen, of kan de volwassene het niet, dan bel jij. Bekijk daarna de plaatjes. Hier wordt niet echt gebeld.",
+   "stuck": "Vraag: “Kan een volwassene dit zelf oplossen, met een doekje of een pleister?” Dan bel je geen 112.",
+   "byType": {
+    "K-970": {
+     "say": "“112 bel je als er nú hulp moet komen. Zet een kring om de plaatjes waarbij je 112 belt.”",
+     "first": "Zeg wat je kunt doen: is er een volwassene die kan bellen, dan belt die. Ben je alleen, of kan de volwassene het niet, dan bel jij. Bekijk daarna de plaatjes. Hier wordt niet echt gebeld.",
+     "stuck": "Vraag: “Kan een volwassene dit zelf oplossen, met een doekje of een pleister?” Dan bel je geen 112."
+    }
+   }
+  },
+  "K:rules-at-home-school-street": {
+   "say": "“Waar hoort deze regel bij: thuis, op school of op straat? Kleur het goede rondje.”",
+   "first": "Noem de drie plekken boven de rondjes. Lees dan elke regel voor van de bladzijde voor de leerkracht. Thuis kan het anders zijn dan bij een ander kind, en dat geeft niet.",
+   "stuck": "Vraag: “Wat zie je op het plaatje? Waar ben je dan?”",
+   "byType": {
+    "K-746": {
+     "say": "“Waar hoort deze regel bij: thuis, op school of op straat? Kleur het goede rondje.”",
+     "first": "Noem de drie plekken boven de rondjes. Lees dan elke regel voor van de bladzijde voor de leerkracht. Thuis kan het anders zijn dan bij een ander kind, en dat geeft niet.",
+     "stuck": "Vraag: “Wat zie je op het plaatje? Waar ben je dan?”"
+    }
+   }
+  },
+  "K:pretend-bakery": {
+   "say": "“Je koopt iets bij de bakker. De rondjes zeggen hoeveel munten het kost. Tel ze en zet een kring om de goede munten.”",
+   "first": "Speel bakker: “Goedemorgen, wat mag het zijn? Dat is dan drie munten.” Tel samen de rondjes onder het eerste plaatje.",
+   "stuck": "Laat het kind op elk rondje een blokje leggen en die blokjes naast de munten leggen. Is het evenveel?",
+   "byType": {
+    "K-888": {
+     "say": "“Je koopt iets bij de bakker. De rondjes zeggen hoeveel munten het kost. Tel ze en zet een kring om de goede munten.”",
+     "first": "Speel bakker: “Goedemorgen, wat mag het zijn? Dat is dan drie munten.” Tel samen de rondjes onder het eerste plaatje.",
+     "stuck": "Laat het kind op elk rondje een blokje leggen en die blokjes naast de munten leggen. Is het evenveel?"
+    }
+   }
+  },
+  "K:neighborhood-map": {
+   "say": "“Dit is een straat. Zet je vinger op de plek die ik noem. Loop zoveel huizen verder als ik zeg, de kant van de pijl op. Waar kom je uit?”",
+   "first": "Loop eerst echt: drie stappen naar de deur, tellen maar. Je begint pas te tellen bij de eerste stap. Lees dan de rijen van de bladzijde voor de leerkracht voor.",
+   "stuck": "Houd samen een vinger op het begin en zeg bij elk volgend gebouw: één, twee.",
+   "byType": {
+    "K-723": {
+     "say": "“Dit is een straat. Zet je vinger op de plek die ik noem. Loop zoveel huizen verder als ik zeg, de kant van de pijl op. Waar kom je uit?”",
+     "first": "Loop eerst echt: drie stappen naar de deur, tellen maar. Je begint pas te tellen bij de eerste stap. Lees dan de rijen van de bladzijde voor de leerkracht voor.",
+     "stuck": "Houd samen een vinger op het begin en zeg bij elk volgend gebouw: één, twee."
+    }
+   }
+  },
+  "K:town-and-country": {
+   "say": "“Zie je dit in de stad, op het platteland of allebei? Kleur het goede rondje.”",
+   "first": "Noem de tekentjes boven de rondjes en leg uit wat het platteland is: dorpen, weilanden, boerderijen. Doe de eerste rij samen.",
+   "stuck": "Vraag twee dingen: “Kom je dit tegen tussen hoge huizen? En tussen de weilanden?” Twee keer ja is allebei.",
+   "byType": {
+    "K-777": {
+     "say": "“Zie je dit in de stad, op het platteland of allebei? Kleur het goede rondje.”",
+     "first": "Noem de tekentjes boven de rondjes en leg uit wat het platteland is: dorpen, weilanden, boerderijen. Doe de eerste rij samen.",
+     "stuck": "Vraag twee dingen: “Kom je dit tegen tussen hoge huizen? En tussen de weilanden?” Twee keer ja is allebei."
+    }
+   }
+  },
+  "K:our-country-on-the-map": {
+   "say": "“Dit is een kaart van Europa. Zoek het pijltje: daar ligt Nederland. Kleur het oranje. Ik zeg iets over Nederland. Klopt het? Kleur een duim.”",
+   "first": "Laat zien hoe klein Nederland is: niet groter dan je vingertop. Als iedereen heeft gekleurd, lees je de zinnen van de bladzijde voor de leerkracht voor.",
+   "stuck": "Leg een vinger bij het pijltje en help met de rand. Bij de zinnen vraag je: “Heb je dat hier weleens gezien?”",
+   "byType": {
+    "K-156": {
+     "say": "“Dit is een kaart van Europa. Zoek het pijltje: daar ligt Nederland. Kleur het oranje. Ik zeg iets over Nederland. Klopt het? Kleur een duim.”",
+     "first": "Laat zien hoe klein Nederland is: niet groter dan je vingertop. Als iedereen heeft gekleurd, lees je de zinnen van de bladzijde voor de leerkracht voor.",
+     "stuck": "Leg een vinger bij het pijltje en help met de rand. Bij de zinnen vraag je: “Heb je dat hier weleens gezien?”"
+    }
+   }
+  },
+  "K:land-and-water": {
+   "say": "“Dit zijn stukken van de wereldkaart. Groen is land, blauw is water. Waar staat de punt van de speld? Kleur het goede rondje.”",
+   "first": "Is er een wereldbol, wijs dan land en water aan. Laat daarna op het blad zien waar de punt van de speld is; het bolletje bovenaan telt niet.",
+   "stuck": "Laat het kind de punt van de speld met een potlood aanraken. Welke kleur zie je daar?",
+   "byType": {
+    "K-980": {
+     "say": "“Dit zijn stukken van de wereldkaart. Groen is land, blauw is water. Waar staat de punt van de speld? Kleur het goede rondje.”",
+     "first": "Is er een wereldbol, wijs dan land en water aan. Laat daarna op het blad zien waar de punt van de speld is; het bolletje bovenaan telt niet.",
+     "stuck": "Laat het kind de punt van de speld met een potlood aanraken. Welke kleur zie je daar?"
+    }
+   }
+  },
+  "K:birds-eye-view": {
+   "say": "“Links zie je een ding van opzij. Rechts zie je dezelfde dingen van boven. Trek een lijn naar hetzelfde ding.”",
+   "first": "Zet een beker op de grond en laat de kinderen er recht boven kijken: een rondje! Bekijk hem daarna van opzij.",
+   "stuck": "Vraag: “Is de bovenkant rond of heeft hij hoeken?” Zoek rechts dezelfde vorm.",
+   "byType": {
+    "K-377": {
+     "say": "“Links zie je een ding van opzij. Rechts zie je dezelfde dingen van boven. Trek een lijn naar hetzelfde ding.”",
+     "first": "Zet een beker op de grond en laat de kinderen er recht boven kijken: een rondje! Bekijk hem daarna van opzij.",
+     "stuck": "Vraag: “Is de bovenkant rond of heeft hij hoeken?” Zoek rechts dezelfde vorm."
+    }
+   }
+  },
+  "P:build-like-the-picture": {
+   "say": "“Bouw het na, stap voor stap. Kleur bij elke stap een rondje. Kijk dan naar de rij eronder. Drie plaatjes zijn hetzelfde als wat jij hebt gebouwd. Eén plaatje is fout. Zet daar een kring om.”",
+   "first": "Zet voor elk tweetal een bak blokken klaar. Bouw plaatje 1, 2 en 3 samen in de kring en vraag steeds: “Welk blok kwam erbij?”",
+   "stuck": "Zet het bouwsel naast het blad en wijs één plaatje van de onderste rij aan: “Ziet dat van jou er precies zo uit?”",
+   "byType": {
+    "K-153": {
+     "say": "“Bouw het na, stap voor stap. Kleur bij elke stap een rondje. Kijk dan naar de rij eronder. Drie plaatjes zijn hetzelfde als wat jij hebt gebouwd. Eén plaatje is fout. Zet daar een kring om.”",
+     "first": "Zet voor elk tweetal een bak blokken klaar. Bouw plaatje 1, 2 en 3 samen in de kring en vraag steeds: “Welk blok kwam erbij?”",
+     "stuck": "Zet het bouwsel naast het blad en wijs één plaatje van de onderste rij aan: “Ziet dat van jou er precies zo uit?”"
+    }
+   }
+  },
+  "P:how-many-are-we": {
+   "say": "“Wie zitten er in deze groep? Vraag vier kinderen: hoe heet jij? Wat doe je graag? Teken het kind en kleur het rondje.”",
+   "first": "Begin bij jezelf: zeg hoe je heet, wijs de vier plaatjes bovenaan aan en vertel wat jij daarvan graag doet. Doe de eerste rij samen met één kind voor de groep dat dat wil.",
+   "stuck": "Loop samen naar een kind toe en stel de vraag met zijn tweeën. De streep is voor de naam: een kind dat dat al kan, schrijft zijn naam daar zelf, anders de eerste letter of niets.",
+   "byType": {
+    "K-157": {
+     "say": "“Wie zitten er in deze groep? Vraag vier kinderen: hoe heet jij? Wat doe je graag? Teken het kind en kleur het rondje.”",
+     "first": "Begin bij jezelf: zeg hoe je heet, wijs de vier plaatjes bovenaan aan en vertel wat jij daarvan graag doet. Doe de eerste rij samen met één kind voor de groep dat dat wil.",
+     "stuck": "Loop samen naar een kind toe en stel de vraag met zijn tweeën. De streep is voor de naam: een kind dat dat al kan, schrijft zijn naam daar zelf, anders de eerste letter of niets."
+    }
+   }
+  },
+  "K:what-is-in-the-wrong-place": {
+   "say": "“Links zie je hoe de kast hoort te staan. Kijk goed naar de rechterkast. Twee dingen zijn omgewisseld. Zet om allebei een kring.”",
+   "first": "Zet eerst vijf dingen op een plank. Iedereen doet de handen voor de ogen en jij wisselt er twee om. Wat is er anders?",
+   "stuck": "Ga plank voor plank: “Wat staat hier links? En rechts?” Leg een kaartje over de planken die nog niet aan de beurt zijn.",
+   "byType": {
+    "K-140": {
+     "say": "“Links zie je hoe de kast hoort te staan. Kijk goed naar de rechterkast. Twee dingen zijn omgewisseld. Zet om allebei een kring.”",
+     "first": "Zet eerst vijf dingen op een plank. Iedereen doet de handen voor de ogen en jij wisselt er twee om. Wat is er anders?",
+     "stuck": "Ga plank voor plank: “Wat staat hier links? En rechts?” Leg een kaartje over de planken die nog niet aan de beurt zijn."
+    }
+   }
+  },
+  "K:arrow-code-paths": {
+   "say": "“De bij wil naar haar plek. Naast het veld staan drie rijtjes pijlen. Volg elk rijtje met je vinger: elke pijl is één stap. Welk rijtje brengt haar er? Zet er een kring om. Over de steen kan ze niet.”",
+   "first": "Laat één kind de bij zijn. Jij wijst drie keer een kant op en het kind doet steeds één stap. Volg dan samen het eerste rijtje pijlen op het blad: komt de bij er?",
+   "stuck": "Leg een knoop op de bij en schuif hem bij elke pijl één vakje op. Zet hem voor het volgende rijtje weer terug.",
+   "byType": {
+    "K-958": {
+     "say": "“De bij wil naar haar plek. Naast het veld staan drie rijtjes pijlen. Volg elk rijtje met je vinger: elke pijl is één stap. Welk rijtje brengt haar er? Zet er een kring om. Over de steen kan ze niet.”",
+     "first": "Laat één kind de bij zijn. Jij wijst drie keer een kant op en het kind doet steeds één stap. Volg dan samen het eerste rijtje pijlen op het blad: komt de bij er?",
+     "stuck": "Leg een knoop op de bij en schuif hem bij elke pijl één vakje op. Zet hem voor het volgende rijtje weer terug."
+    }
+   }
+  },
+  "P:carnival-word-cards": {
+   "say": "“Dit komt allemaal uit de verkleedkist. Ik lees een raadsel voor. Luister naar het raadsel en zet een kring om het goede plaatje.”",
+   "first": "Noem samen alle plaatjes. Lees dan elk raadsel van de bladzijde voor de leerkracht twee keer voor, en laat pas daarna een kring zetten.",
+   "stuck": "Lees het raadsel nog eens en laat het kind voordoen waar je het draagt of hoe je het vasthoudt. Welk plaatje past daarbij?",
+   "byType": {
+    "K-993": {
+     "say": "“Dit komt allemaal uit de verkleedkist. Ik lees een raadsel voor. Luister naar het raadsel en zet een kring om het goede plaatje.”",
+     "first": "Noem samen alle plaatjes. Lees dan elk raadsel van de bladzijde voor de leerkracht twee keer voor, en laat pas daarna een kring zetten.",
+     "stuck": "Lees het raadsel nog eens en laat het kind voordoen waar je het draagt of hoe je het vasthoudt. Welk plaatje past daarbij?"
+    }
+   }
+  },
+  "P:flower-wreath-pattern": {
+   "say": "“Ga met je vinger de krans rond en zeg wat je ziet. Er komt steeds hetzelfde terug. Teken wat er in de lege rondjes hoort.”",
+   "first": "Zeg bij de eerste krans de bloemen samen hardop, als een versje. Bij een leeg rondje zijn jullie even stil: welke hoort hier?",
+   "stuck": "Begin weer bovenaan en zeg de rij zacht mee. Een gekleurde stip in plaats van een bloem is ook goed.",
+   "byType": {
+    "K-147": {
+     "say": "“Ga met je vinger de krans rond en zeg wat je ziet. Er komt steeds hetzelfde terug. Teken wat er in de lege rondjes hoort.”",
+     "first": "Zeg bij de eerste krans de bloemen samen hardop, als een versje. Bij een leeg rondje zijn jullie even stil: welke hoort hier?",
+     "stuck": "Begin weer bovenaan en zeg de rij zacht mee. Een gekleurde stip in plaats van een bloem is ook goed."
+    }
+   }
+  },
+  "P:lantern-patterns": {
+   "say": "“Zeg de kleuren van de slinger hardop, van links naar rechts. Kleur de witte lampionnen, zodat de slinger verdergaat.”",
+   "first": "Leg met blokjes een rij: rood, geel, rood, geel. Wat komt er nu? Zeg daarna samen de kleuren van de eerste slinger.",
+   "stuck": "Zing de kleuren samen en wijs mee. Bij de witte lampion wacht je: het kind zegt de kleur.",
+   "byType": {
+    "K-986": {
+     "say": "“Zeg de kleuren van de slinger hardop, van links naar rechts. Kleur de witte lampionnen, zodat de slinger verdergaat.”",
+     "first": "Leg met blokjes een rij: rood, geel, rood, geel. Wat komt er nu? Zeg daarna samen de kleuren van de eerste slinger.",
+     "stuck": "Zing de kleuren samen en wijs mee. Bij de witte lampion wacht je: het kind zegt de kleur."
+    }
+   }
+  },
+  "P:carnival-mask-mirror": {
+   "say": "“Dit is een half versierd masker. Kijk goed naar de linkerkant. Teken aan de andere kant dezelfde vormen.”",
+   "first": "Vouw een blaadje dubbel en weer open: twee kanten. Zoek op het masker de lijn in het midden en noem de vormen links.",
+   "stuck": "Leg één vinger op een vorm links en één vinger rechts, even hoog: “Hier hoort hij ook.”",
+   "byType": {
+    "K-992": {
+     "say": "“Dit is een half versierd masker. Kijk goed naar de linkerkant. Teken aan de andere kant dezelfde vormen.”",
+     "first": "Vouw een blaadje dubbel en weer open: twee kanten. Zoek op het masker de lijn in het midden en noem de vormen links.",
+     "stuck": "Leg één vinger op een vorm links en één vinger rechts, even hoog: “Hier hoort hij ook.”"
+    }
+   }
+  },
+  "K:move-and-count": {
+   "say": "“Hoeveel stippen heeft de dobbelsteen? We tellen hardop, we bewegen net zo vaak en dan kleur je de rondjes.”",
+   "first": "Tel samen de eerste dobbelsteen en doe de beweging mee. Wie liever niet springt, tikt op de knieën: het tellen blijft gelijk.",
+   "stuck": "Laat het kind bij elke stip één tik op tafel geven en één rondje kleuren.",
+   "byType": {
+    "K-088": {
+     "say": "“Hoeveel stippen heeft de dobbelsteen? We tellen hardop, we bewegen net zo vaak en dan kleur je de rondjes.”",
+     "first": "Tel samen de eerste dobbelsteen en doe de beweging mee. Wie liever niet springt, tikt op de knieën: het tellen blijft gelijk.",
+     "stuck": "Laat het kind bij elke stip één tik op tafel geven en één rondje kleuren."
+    }
+   },
+   "byPage": {
+    "tellen-met-plaatjes-k088-4": {
+     "say": "“Kijk naar de eerste rij: klap, klap, klap, stamp. We doen de hele rij samen en daarna kleur je één rondje. Na drie keer zijn de rondjes vol.”",
+     "first": "Wijs de plaatjes van links naar rechts aan, steeds even snel, en doe de eerste rij samen voor. Wie liever niet stampt, tikt op de knieën.",
+     "stuck": "Wijs mee op het blad en zeg hardop wat er komt: klap of stamp."
+    }
+   }
+  },
+  "K:how-to-draw": {
+   "say": "“Teken stap voor stap mee. Begin met plaatje 1. Bij elk volgend plaatje komen er een paar oranje lijnen bij.”",
+   "first": "Teken stap 1 en stap 2 voor op het bord, groot en langzaam. Zeg erbij wat je tekent: eerst de buitenkant, dan wat erbinnen komt.",
+   "stuck": "Dek de volgende stappen af. Het kind kijkt alleen naar de stap die nu komt. Een tekening hoeft niet op het voorbeeld te lijken.",
+   "byType": {
+    "K-396": {
+     "say": "“Teken stap voor stap mee. Begin met plaatje 1. Bij elk volgend plaatje komen er een paar oranje lijnen bij.”",
+     "first": "Teken stap 1 en stap 2 voor op het bord, groot en langzaam. Zeg erbij wat je tekent: eerst de buitenkant, dan wat erbinnen komt.",
+     "stuck": "Dek de volgende stappen af. Het kind kijkt alleen naar de stap die nu komt. Een tekening hoeft niet op het voorbeeld te lijken."
+    },
+    "K-401": {
+     "say": "“Trek eerst de stippellijntjes over. Kijk dan naar elke stap en maak de tekening af.”",
+     "first": "Laat zien dat de tekening uit gewone vormen bestaat, zoals een rondje, een ei of een streep. Trek samen de eerste vorm over.",
+     "stuck": "Laat het kind de vorm eerst met een vinger overtrekken en dan met potlood."
+    },
+    "K-402": {
+     "say": "“Trek de grijze tekening over met je potlood. Teken hem daarna zelf in het lege vak.”",
+     "first": "Volg samen met een vinger de lijnen, helemaal rond. Begin dan met potlood.",
+     "stuck": "Voor het lege vak: teken eerst de grootste vorm en dan wat erbij hoort. Lijkt het anders dan het voorbeeld, dan is het van het kind zelf."
+    },
+    "K-404": {
+     "say": "“Teken het dier stap voor stap in het vak. Eronder staat hoe het heet. Trek dat woord over en schrijf het nog een keer.”",
+     "first": "Teken de eerste stap voor op het bord. Lees het woord eronder voor en laat zien waar je met de letters begint: links.",
+     "stuck": "De tekening is het belangrijkst. Is het woord nog te veel, dan trekt het kind alleen de eerste letter over, of het laat het woord staan."
+    },
+    "K-403": {
+     "say": "“Kijk naar het hele dier. Bij het tweede dier ontbreken lijnen. Teken ze erbij. Daarna teken je onderaan zelf een dier.”",
+     "first": "Vraag: “Wat is er niet af?” Wijs samen de plekken aan. Teken er één samen.",
+     "stuck": "Leg een vinger op een deel van het hele dier en een vinger op dezelfde plek bij het tweede. Wat mist daar?"
     }
    }
   }

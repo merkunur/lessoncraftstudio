@@ -213,7 +213,7 @@ p('K-779', 'spisemate', 'Skje, pinner eller fingre? Mat fra hele verden',
   'Vite at vi spiser på ulike måter, og at alle måtene er like bra.',
   {
     zonder: ['lov'], letop: 'Vask hendene før dere spiser med fingrene. Se på allergilista før dere smaker. Spør ikke i ringen hva hver familie spiser; la den fortelle som vil.',
-    weten: 'Mange retter spiser vi på flere måter. Nudler kan man spise med pinner eller gaffel, og ris med skje, pinner eller hånda. Svar som et barn kjenner hjemmefra, er riktige.',
+    weten: 'Mange retter spiser vi på flere måter. Nudler kan man spise med pinner eller gaffel, og ris med skje, pinner eller hånden. Svar som et barn kjenner hjemmefra, er riktige.',
     lv: [
       { zo: 'Prøv først i dukkekroken: skje, pinner og fingre. Si navnet på maten. Hvordan spiser man den oftest? Barnet fargelegger én ring.',
         b: [tabel({ n: 5, h: 690, headH: 124, colPx: 90, kop: [REDSK[0], REDSK[2]], bak: [['tomatsuppe', 'linse', 'grotfat', 'yoghurt'], ['taco', 'injera', 'lefse', 'pizza', 'maiskolbe']] })], praat: 'Hvorfor er det vanskelig å spise suppe med fingrene?' },
@@ -226,7 +226,7 @@ p('K-779', 'spisemate', 'Skje, pinner eller fingre? Mat fra hele verden',
 
 /* ================================================================ 3. kroppen */
 add({ sovBarn: ['et barn som sover', 's:sover#1'], godteri: ['godteri', 'At the Supermarket/candy'], krone: ['ei krone', 'accessories/crown'], sokk: ['en sokk', 'accessories/sock'], tepet: ['et teppe', 'x:teppe'] });
-const TRENGER = [['Dette barnet er sultent.', 'a:hungrig', 'brodskive', ['saape', 'lue', 'ball']], ['Dette barnet er tørst.', 'a:torstig', 'vannglass', ['pute', 'skjerf', 'bok']], ['Dette barnet fryser.', 'a:fryser', 'vinterjakke', ['badedrakt', 'glass', 'vannkanne']], ['Dette barnet er trøtt og gjesper.', 'x:moe', 'seng', ['tromme', 'sykkel', 'spade']], ['Dette barnet er skittent på hendene.', 'a:smutsiga', 'saape', ['eple', 'blyant', 'hjelm']], ['Dette barnet er vått etter regnet.', 'a:blot', 'haandkle', ['solhatt', 'gitar', 'skje']], ['Dette barnet har et sår på fingeren.', 'x:snee', 'plaster', ['kam', 'teip', 'sokk']]];
+const TRENGER = [['Dette barnet er sultent.', 'a:hungrig', 'brodskive', ['saape', 'lue', 'ball']], ['Dette barnet er tørst.', 'a:torstig', 'vannglass', ['pute', 'skjerf', 'bok']], ['Dette barnet fryser.', 'a:fryser', 'vinterjakke', ['badedrakt', 'glass', 'vannkanne']], ['Dette barnet er trøtt og gjesper.', 'x:moe', 'seng', ['tromme', 'sykkel', 'spade']], ['Dette barnet er skittent på hendene.', 'a:smutsiga', 'saape', ['eple', 'blyant', 'hjelm']], ['Dette barnet er vått etter regnet.', 'a:blot', 'haandkle', ['solhatt', 'gitar', 'skje']], ['Dette barnet har et sår på fingeren.', 'x:snee', 'plaster', ['kam', 'ball', 'sokk']]];
 p('K-687', 'trenger', 'Hva trenger kroppen min hver dag?',
   ['Hva trenger alle kropper hver dag? Sett ring rundt fire bilder.', 'Hva trenger dette barnet? Sett ring rundt det.', 'Hør spørsmålet. Sett ring rundt riktig tall. Tegn noe som er godt for deg.'],
   'Fortelle hva kroppen trenger hver dag: mat, drikke, søvn og lek.',
@@ -248,7 +248,7 @@ p('K-687', 'trenger', 'Hva trenger kroppen min hver dag?',
   });
 
 const HINDRE = [['a:hostut', 'Barnet hoster i albuen. Er det lurt?'], ['a:tvatta', 'Barnet vasker hendene med såpe. Er det lurt?'], ['x:smitte#kast', 'Barnet kaster papiret i søpla etterpå. Er det lurt?'], ['a:hemmasjuk', 'Barnet har feber og er hjemme i dag. Er det lurt?']].map(([q, say]) => ({ p: q, say, ok: true }));
-const PASSER = [['x:smitte#nys', 'Barnet nyser rett ut i lufta. Er det lurt?', 'nys i papir eller i albuen'], ['x:smitte#kopp', 'To barn drikker av samme kopp. Er det lurt?', 'hver sin kopp'], ['x:smitte#neshand', 'Barnet tørker nesa med hånda og tar på lekene. Er det lurt?', 'bruk papir og vask hendene'], ['x:smitte#skje', 'To barn spiser med samme skje. Er det lurt?', 'hver sin skje']].map(([q, say, key]) => ({ p: q, say, key, ok: false }));
+const PASSER = [['x:smitte#nys', 'Barnet nyser rett ut i lufta. Er det lurt?', 'nys i papir eller i albuen'], ['x:smitte#kopp', 'To barn drikker av samme kopp. Er det lurt?', 'hver sin kopp'], ['x:smitte#neshand', 'Barnet tørker nesa med hånden og tar på lekene. Er det lurt?', 'bruk papir og vask hendene'], ['x:smitte#skje', 'To barn spiser med samme skje. Er det lurt?', 'hver sin skje']].map(([q, say, key]) => ({ p: q, say, key, ok: false }));
 const VASK = [{ w: 'skylle hendene i vann', p: 'x:vask#1' }, { w: 'såpe på hendene', p: 'x:vask#2' }, { w: 'gni godt, også mellom fingrene', p: 'x:vask#3' }, { w: 'skylle bort såpa', p: 'x:vask#4' }, { w: 'tørke hendene', p: 'x:vask#5' }];
 p('K-901', 'smitte', 'Hvordan smitter forkjølelse?',
   ['Er det lurt når vi er forkjølet? Sett ring rundt tommel opp eller ned.', 'Hvordan vasker vi hendene? Skriv 2, 3 og 4.', 'Er det lurt? Sett ring rundt tommelen. Skriv så 2, 3 og 4 på håndvasken.'],

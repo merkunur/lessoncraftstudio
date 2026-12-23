@@ -6117,7 +6117,7 @@
     },
     {
      "id": "ch-2",
-     "text": "Mon chien aime le chocolat.",
+     "text": "Mon chien a ma chaussure.",
      "target": "ch",
      "hits": 2,
      "tokens": [
@@ -6137,30 +6137,27 @@
        ]
       },
       {
-       "w": "aime",
+       "w": "a",
        "seg": [
-        "ai",
+        "a"
+       ]
+      },
+      {
+       "w": "ma",
+       "seg": [
         "m",
-        "e"
+        "a"
        ]
       },
       {
-       "w": "le",
-       "seg": [
-        "l",
-        "e"
-       ]
-      },
-      {
-       "w": "chocolat",
+       "w": "chaussure",
        "seg": [
         "ch",
-        "o",
-        "c",
-        "o",
-        "l",
-        "a",
-        "t"
+        "au",
+        "ss",
+        "u",
+        "r",
+        "e"
        ]
       }
      ]

@@ -75,7 +75,7 @@ module.exports = (K) => {
     safe: 'Se aldri rett på sola, heller ikke med solbriller.',
     lv: (lv, c) => {
       const natt = [['w:stjarnorna', 'stjerner'], ['w:norrsken', 'nordlys'], ['w:stjarnfall', 'stjerneskudd'], ['w:karlavagnen', 'Karlsvogna']], dag = [['w:dagsol', 'sola'], ['w:regnbage', 'regnbue'], ['w:blahimmel', 'blå himmel']];
-      const s = ['Sola er en stjerne.', 'Månen kan synes om dagen også.', 'Sola er mye større enn jorda.', 'Vi ser nordlys når det er mørkt.', 'Stjernene er der om dagen også.'], u = ['Månen er større enn sola.', 'Månen er en stjerne.', 'Stjernene faller ned om dagen.', 'Vi ser nordlys midt på en solrik dag.', 'Sola er et stort dyr.'];
+      const s = ['Sola er en stjerne.', 'Månen kan synes om dagen også.', 'Sola er mye større enn jorda.', 'Vi kan bare se nordlys når det er mørkt.', 'Stjernene er der om dagen også.'], u = ['Månen er større enn sola.', 'Månen er en stjerne.', 'Stjernene faller ned om dagen.', 'Nordlys er skyer som lyser.', 'Sola er et stort dyr.'];
       const to = (h, a, b) => c.dessine(h, ['om dagen', 'om natta'], { min: a, max: b });
       if (lv === 1) return [c.tri('Når ser vi det best? Kryss av.', [['o:sol', 'om dagen'], ['o:stjarnor', 'om natta']], [dag, natt], 4, { min: 62, max: 82 }), to('Tegn himmelen.', 180, 300)];
       if (lv === 2) return [to('Tegn himmelen.', 170, 280), c.vf('Sant eller usant? Kryss av.', s, u, 5, { min: 44, max: 56 })];
@@ -162,7 +162,7 @@ module.exports = (K) => {
     lv: (lv, c) => {
       const S = [['!bt1', 'Lag et hull i bunnen.'], ['!bt2', 'Tre snora gjennom og knyt en knute.'], ['2:burkspant', 'Stram snora og snakk.']], st = c.ordre('Hva gjør vi først? Skriv 1, 2 og 3.', S, { max: 210 });
       const best = c.coche('Når hører vi best? Kryss av ett bilde.', [['2:burkspant', 'snora er stram']], [['2:burkslak', 'snora er slakk'], ['2:burkstol', 'snora ligger mot stolen']], 1, 2, { cols: 3, min: 130, max: 180 });
-      const s = ['Vi holder begeret mot øret når vi lytter.', 'Én snakker, og én lytter.', 'Bunnen i begeret dirrer.', 'Dirringen går gjennom snora.'], u = ['Boksetelefonen virker best uten snor.', 'Begge må rope samtidig.', 'Boksetelefonen trenger batteri.', 'Snora må være våt.'];
+      const s = ['Vi holder begeret mot øret når vi lytter.', 'Én snakker, og én lytter.', 'Bunnen i begeret dirrer.', 'Dirringen går gjennom snora.'], u = ['Boksetelefonen virker best uten snor.', 'Begge snakker samtidig.', 'Boksetelefonen trenger batteri.', 'Snora virker best når den er våt.'];
       const maal = c.mots('Mål snora med målebånd.', [['', 'Snora var så mange meter:', '']], 1, { nobank: true, min: 52, max: 60 }); maal.key = 'gruppas egen måling';
       if (lv === 1) return [st, best, c.dessine('Tegn boksetelefonen din.', '', { min: 110, max: 230 })];
       if (lv === 2) return [st, c.vf('Sant eller usant? Kryss av.', s, u, 4, { min: 44, max: 56 }), maal];
@@ -192,7 +192,7 @@ module.exports = (K) => {
     lv: (lv, c) => {
       const flyt = [['w:korkar', 'korker'], ['w:pinnar', 'pinner'], ['P:mjolk', 'lukket, tom kartong'], ['2:planka', 'planke']], synk = [['w:sten', 'stein'], ['!nokkel', 'nøkkel'], ['2:spikar', 'spiker'], ['!mutter', 'mutter']];
       const ting = [['w:korkar', 'korker'], ['w:pinnar', 'pinner'], ['P:mjolk', 'melkekartong'], ['w:snore', 'hyssing'], ['w:tejp', 'teip'], ['2:sugror', 'sugerør']];
-      const s = ['En bred flåte ligger godt på vannet.', 'Kork flyter.', 'Snora holder pinnene sammen.', 'En tom, lukket kartong flyter.'], u = ['En stein flyter som en kork.', 'En smal flåte velter aldri.', 'Vi legger på alle myntene med en gang.', 'Flåten må være laget av stein.'];
+      const s = ['En bred flåte ligger godt på vannet.', 'Kork flyter.', 'Snora holder pinnene sammen.', 'En tom, lukket kartong flyter.'], u = ['En stein flyter som en kork.', 'Flåten flyter høyere med mynter på.', 'Vi legger på alle myntene med en gang.', 'En spiker av jern flyter.'];
       const ant = c.mots('Legg på én mynt om gangen.', [['', 'Så mange mynter bar flåten:', '']], 1, { nobank: true, min: 52, max: 60 }); ant.key = 'gruppas eget tall';
       if (lv === 1) return [c.coche('Hva flyter? Kryss av.', flyt, synk, 2, 2, { cols: 4, min: 120, max: 160 }), c.dessine('Bygg en flåte. Tegn den.', '', { min: 230, max: 380 }), ant];
       if (lv === 2) return [c.liste('Hva bruker dere? Kryss av.', c.melange(ting), { cols: 3, min: 58, max: 74 }), c.dessine('Tegn flåten før dere bygger.', '', { min: 150, max: 260 }), c.vf('Sant eller usant? Kryss av.', s, u, 3, { min: 42, max: 50 }), ant];

@@ -16874,6 +16874,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "SCI.K.12.B",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "rows": [
     {
@@ -17313,6 +17323,21 @@
    ],
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "SCI.3.12.B",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.5.8.B",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "rows": [
     {
@@ -17536,6 +17561,21 @@
     {
      "id": "SCI.3.11.C",
      "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "SCI.3.11.B",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.11.A",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -18461,6 +18501,16 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "SS.K.10",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -21016,6 +21066,16 @@
    ],
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "SS.3.9.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "rows": [
     {
@@ -21394,6 +21454,10 @@
    ],
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "the goals of these grades on a constitution name that of the United States; this page is about the Norwegian one of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "rows": [
     {
@@ -21634,6 +21698,21 @@
    ],
    "by": "authored"
   },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "SCI.3.11.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.4.11.A",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -21796,6 +21875,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -21841,6 +21930,21 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "HE.3.3.G",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.3.E",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -21916,6 +22020,16 @@
    "none": "no goal of the documents registered here for these grades names human rights",
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "SS.3.9.A",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -21951,6 +22065,14 @@
    ],
    "by": "authored"
   },
+  "3:humanism": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for humanism as a view of life",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the holy buildings, books and leaders of the religions",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -21976,6 +22098,16 @@
    ],
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "rows": [
     {
@@ -21986,6 +22118,16 @@
     {
      "id": "SS.3.10.B",
      "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "SS.3.10.B",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -22003,6 +22145,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for art and patterns of the religions",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -24051,6 +24197,16 @@
    ],
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "HE.3.2.E",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "rows": [
     {
@@ -24106,6 +24262,16 @@
   },
   "3:regional-food": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "SS.3.2.B",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -24365,6 +24531,16 @@
    ],
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "HE.5.22.D",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "rows": [
     {
@@ -24479,6 +24655,21 @@
      "id": "HE.3.3.F",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "HE.3.5.E",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "SS.K.10",
+     "rel": "extends",
+     "grade": "K"
     },
     {
      "id": "HE.3.5.E",

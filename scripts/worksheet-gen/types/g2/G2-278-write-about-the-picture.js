@@ -49,6 +49,8 @@ module.exports = {
     const L = LABELS[loc] && LABELS[loc].pictureWriting;
     if (!L) throw new Error(`G2-278: no starters for ${loc}`);
     let pool = distinctByWord(entriesFor(theme, loc).map((e) => ({ ...e, word: displayWord(e.singular, loc) })), (e) => e.word);
+    // de: a colour is an adjective and small («grau»), as on the word cards K-324
+    if (loc === 'de' && theme === 'colors') pool = pool.map((e) => ({ ...e, word: e.word.toLocaleLowerCase('de') }));
     // Level Set 2026-09-29 (new pages only — the published pages are level 2, copy 1): the native panels found pictures
     // a child names as something else (the reindeer reads as a deer, the peach as an apple) and three spotted cats a
     // child cannot tell apart — at most one of them per page, so "tick the word you used" is never ambiguous; and
@@ -61,7 +63,13 @@ module.exports = {
     // sv, 2026-12-22: «Skogsdjur» shows animals a Swedish child can meet in the woods (review of the sub days: gopher and cardinal on a page of forest animals)
     if (loc === 'sv' && theme === 'forest creatures') pool = pool.filter((e) => !NOT_IN_SWEDISH_WOODS.includes(e.vocabKey));
     if (pool.length < d.nouns) throw new Error(`G2-278: theme ${theme}/${loc} has ${pool.length} nouns < ${d.nouns}`);
-    const picks = slot.pictures(ctx, rng.sample(pool, d.nouns), pool, theme);   // a teacher's pictures (maker): the scene and its word bank follow
+    let drawn = rng.sample(pool, d.nouns);
+    // the red and the scarlet drop look the same to a child: never both in one word bank
+    if (theme === 'colors' && ['en', 'de', 'sv', 'fr', 'nl'].includes(loc) && drawn.some((e) => e.vocabKey === 'red') && drawn.some((e) => e.vocabKey === 'scarlet')) {
+      const other = pool.find((e) => e.vocabKey !== 'scarlet' && !drawn.includes(e));
+      if (other) drawn = drawn.map((e) => (e.vocabKey === 'scarlet' ? other : e));
+    }
+    const picks = slot.pictures(ctx, drawn, pool, theme);   // a teacher's pictures (maker): the scene and its word bank follow
     // live fix round 5 (2026-11-30, in place): a scene the stage cannot place (the round-4 refusals changed which nouns a
     // copy draws) drops one mirrored repeat at a time — every word of the bank still stands in the picture. A scene that
     // places at the first try keeps its draw byte for byte.

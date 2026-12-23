@@ -9,15 +9,13 @@
 'use strict';
 // a theme's name on the page: the internal marks of the picture folders (SV, S/V, S&V) are never shown
 const NAMES = { thanksgivinng: 'Skördefest', dessert_bw: 'Efterrätter', home_and_nature_bw: 'Hem och natur', travel_and_holiday_bw: 'Resor och semester', objects_bw: 'Saker' };
-// black-and-white folders whose colour twin has the same Swedish name: the two series must not carry the same title
-const COLOUR_TWIN = new Set(['Djur', 'Kläder', 'Strand', 'Fåglar', 'Jul', 'Klassrum', 'Påsk', 'Bondgårdsdjur', 'Frukter', 'Möbler', 'Havsliv', 'Rymden', 'Verktyg', 'Leksaker', 'Grönsaker', 'Fordon', 'Djurparksdjur']);
 function themeName(key, raw) {
   if (!key || !raw) return raw || null;
-  if (NAMES[key]) return NAMES[key];
+  if (NAMES[key]) return NAMES[key] + (/_bw$/.test(key) ? ', svartvitt' : '');
   if (!/_bw(_\d+)?$/.test(key)) return raw;
   const n = (/_bw_(\d+)$/.exec(key) || [])[1];
   const base = raw.replace(/\s*\(?S\s*[/&]?\s*V\)?/i, '').replace(/\s+\d+$/, '').trim();
-  return base + (COLOUR_TWIN.has(base) ? ', svartvitt' : '') + (n ? ' ' + n : '');
+  return base + ', svartvitt' + (n ? ' ' + n : '');   // (2026-12-23) always said: a teacher looks for outline pictures
 }
 /** What a page trains where the sentence of its whole family speaks of something else (native review 2026-12-22). */
 const SKILL = {
@@ -37,6 +35,19 @@ const SKILL = {
   'G1-668': 'Gör en sparplan för något du vill köpa.',
   'G2-698': 'Bygg en näringskedja: vem äter vem?',
   'K-741': 'Hitta titel, författare och illustratör på bokens framsida.',
+  // (native review 2026-12-23)
+  'G3-216': 'Tränar på att mäta och jämföra pulsen.',
+  'G3-422': 'Tränar på att undersöka jämvikt.',
+  'G3-215': 'Tränar på skelettets och musklernas namn.',
+  'G1-447': 'Tränar på att hitta och rätta fel.',
+  'G3-781': 'Tränar på att skriva och redigera på dator.',
+  'G2-747': 'Tränar på att läsa resultatet av en omröstning.',
+  'G2-710': 'Tränar på att läsa med flyt.',
+  'G1-722': 'Tränar på att läsa med flyt.',
+  'G1-423': 'Tränar på att följa ett trassligt snöre med blicken.',
+  'G1-427': 'Tränar på att räkna sig genom en labyrint.',
+  'G2-393': 'Tränar på att räkna sig genom en labyrint.',
+  ...Object.fromEntries('G1-420 G1-424 G1-425 K-405 K-406 K-407 K-409 K-410'.split(' ').map((t) => [t, 'Tränar på att hitta vägen genom en labyrint.'])),
 };
 const NAMED = { 'G1-263': 'Alfabetisk ordning: numrera och skriv av orden', 'G2-319': 'Logikpussel: två ledtrådar, ett svar' };
 /** the name of a page as a Swedish title writes it: a capital after ? and !, the letter of the week as a capital, a single word quoted */
@@ -50,7 +61,10 @@ function pageName(title, type) {
   if (type === 'K-328') t = t.replace(/^(Börjar ordet på )(\p{L})( eller )(\p{L})(?=\?)/u, (m, a, b, c, d) => a + b.toLocaleUpperCase('sv') + c + d.toLocaleUpperCase('sv'));
   return t.replace(/([!?] )(\p{Ll})(?=\p{L})/gu, (m, a, b) => a + b.toLocaleUpperCase('sv'));
 }
-const straight = (s) => String(s || '').replace(/ — /g, ' – ').replace(/"([^"]*)"/g, '”$1”');
+/** a first step cut out of an instruction says something of its own, or it is left out (« Kryssa. », « Tre uppgifter. ») */
+const STUB = /(^|[.!?…] )(?:Lyssna|Räkna|Säg ordet|Orden är långa|Tre uppgifter|Åtta bilder|Ett tal står på varje bit|Fyra kort med fyra olika frågor|Svara på de fem frågorna)\.(?= |$)/g;
+const whole = (s) => String(s || '').replace(/(^|[.!?…] )Kryssa\.(?= |$)/g, '$1Kryssa rätt svar.').replace(STUB, '$1').replace(/ {2,}/g, ' ').trim();
+const straight = (s) => whole(s).replace(/ — /g, ' – ').replace(/"([^"]*)"/g, '”$1”');
 const lc = (s) => s.charAt(0).toLocaleLowerCase('sv') + s.slice(1);
 const len = (s) => [...s].length;
 const dot = (s) => { const t = String(s || '').trim(); return !t || /[.!?…]$/.test(t) ? t : t + '.'; };
@@ -69,14 +83,14 @@ function svHead(o) {
   const base = lead + ' Arbetsblad för ' + forWhom + ' att skriva ut.';
   const S = dot(o.short), F = dot(o.full), I = dot(straight(o.instruction)), I1 = I.split(/(?<=[.!?])\s+/)[0] || '';
   const cand = o.own ? [S + ' ' + F, S, F] : [S + ' ' + I, S + ' ' + I1, S, I, I1, F];
-  const PDF = ' Ladda ner som pdf.', KEY = ' Ladda ner som pdf och skriv ut.';
+  const PDF = ' Ladda ner som pdf.', KEY = ' Ladda ner som pdf. För skolan och hemmet.';
   const fits = (d) => len(d) >= 120 && len(d) <= 160;
   const bases = [base, lead + ' Arbetsblad för ' + forWhom + '.', lead + ' För ' + forWhom + '.'];
   let description = null;
   const pick = (list) => { for (const b of bases) for (const c of list) { const m = c.trim(); if (!m) continue; const d = [b + ' ' + m, b + ' ' + m + PDF, b + ' ' + m + KEY].find(fits); if (d) return d; } return null; };
   // a type with its own short sentence borrows the page's instruction only when its own sentences do not reach the length
   description = pick(cand) || (o.own ? pick([S + ' ' + I, S + ' ' + I1, I]) : null);
-  if (!description) description = [base + PDF, base + KEY, lead + ' Arbetsblad.' + PDF, base + ' Ladda ner som pdf, för skolan och hemmet.'].sort((a, b) => Math.abs(140 - len(a)) - Math.abs(140 - len(b)))[0];
+  if (!description) description = [base + PDF, base + KEY, lead + ' Arbetsblad.' + PDF].sort((a, b) => Math.abs(140 - len(a)) - Math.abs(140 - len(b)))[0];
   return { title, description };
 }
-module.exports = { svHead, themeName, pageName, SKILL };
+module.exports = { svHead, themeName, pageName, SKILL, whole };

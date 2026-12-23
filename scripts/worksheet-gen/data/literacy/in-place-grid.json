@@ -6802,7 +6802,7 @@
   "grid": {
    "cards": 6,
    "rows": 3,
-   "pic": 104
+   "pic": 92
   },
   "why": "smaller grid: 8 → 6 (the level-1 grid of G1-259, the task kept)",
   "slug": "write-the-word-hard-weather-g1259",
@@ -9635,5 +9635,39 @@
   "why": "sv-fr-defects-3 2026-12-23: crab, fish and antelope are no farm animals; no two farm animals left have second letters one or two apart",
   "slug": "alphabetisch-ordnen-schwer-bauernhoftiere-sw-g1264-4",
   "loc": "de"
+ },
+ "G2-235|en|At the Supermarket|1||3|": {
+  "drop": [
+   "at the supermarket/ham"
+  ],
+  "why": "2026-12-23 (closing): the ham drawn again is flatter; 3 units long it fills 24 % of its card, under the card-fill rule",
+  "slug": "measurement-easy-at-the-supermarket-g2235-3",
+  "loc": "en"
+ },
+ "G1-373|de||2||6|7": {
+  "reseed": 1,
+  "why": "2026-12-23 (closing): « Düsenflugzeuge » ran over three lines in its card",
+  "slug": "w-fragen-g1373-6",
+  "loc": "de"
+ },
+ "K-324|de|colors|3||226|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept): the words of a flower, a sea animal and a fruit left the colours",
+  "slug": "bildkarten-schwer-farben-k324-226",
+  "loc": "de"
+ },
+ "K-324|no|colors|3||228|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept): the words of a flower, a sea animal and a fruit left the colours",
+  "slug": "bildekort-vanskelig-farger-k324-228",
+  "loc": "no"
  }
 }

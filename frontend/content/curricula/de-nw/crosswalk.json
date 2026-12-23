@@ -12931,6 +12931,16 @@
    ],
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "SU.3.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -13189,6 +13199,16 @@
    ],
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "SU.3.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "rows": [
     {
@@ -13333,6 +13353,16 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "SU.3.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -14153,6 +14183,22 @@
     {
      "id": "BG.4.4.1",
      "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "BG.4.4.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "BG.6.3.3",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
@@ -15570,6 +15616,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "SU.4.2.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "rows": [
     {
@@ -15861,6 +15917,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no expectation of the North Rhine-Westphalian plans registered here asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "rows": [
     {
@@ -16047,6 +16107,21 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "SU.3.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.5.3.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -16363,6 +16438,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "rows": [
+    {
+     "id": "SU.6.3.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16403,6 +16488,21 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "SU.1.1.k5",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.1.s1",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -16489,6 +16589,21 @@
    ],
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "SU.1.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.1.k4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -16519,6 +16634,20 @@
    ],
    "by": "authored"
   },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "SU.1.3.k2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -16533,8 +16662,27 @@
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "SU.1.3.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.3.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -16549,6 +16697,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -17830,6 +17982,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "SU.2.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17866,6 +18028,21 @@
    "rows": [
     {
      "id": "SU.3.1.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "SU.1.3.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.3.k1",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -18012,6 +18189,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "SU.2.2.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "rows": [
     {
@@ -18089,6 +18276,21 @@
     },
     {
      "id": "SU.4.2.k1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "SU.1.3.k3",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.3.k4",
      "rel": "prepares",
      "grade": "3-4"
     }

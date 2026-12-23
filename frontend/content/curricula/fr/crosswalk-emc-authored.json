@@ -1187,6 +1187,24 @@
     }
    ],
    "why": "The child reads traffic signs, says who goes first at a crossing and explains why. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what is allowed on a trip in the wild, what is not and what needs asking first, names a duty and judges a trip. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

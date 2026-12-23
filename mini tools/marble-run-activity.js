@@ -39,7 +39,7 @@ var MarbleRunActivity = {
     hintOther:     {en:'The marble read: {read}. One piece does not belong to the word.',fi:'Kuula luki: {read}. Yksi pala ei kuulu sanaan.'},
     hintShort:     {en:'The marble read: {read}. The track ended too soon.',fi:'Kuula luki: {read}. Rata loppui liian aikaisin.'},
     hintOrder:     {en:'The marble read: {read}. Change the order of the pieces.',fi:'Kuula luki: {read}. Vaihda palojen järjestystä.'},
-    hintShadow:    {en:'Look at the grey lines: one piece for each syllable.',fi:'Katso harmaita viivoja: yksi pala jokaista tavua kohti.'},
+    hintShadow:    {en:'Look at the gray lines: one piece for each syllable.',fi:'Katso harmaita viivoja: yksi pala jokaista tavua kohti.'},
     okWord:        {en:'{dash}: {word}! You built the word from syllables.',fi:'{dash}: {word}! Rakensit sanan tavuista.'},
     okOne:         {en:'{word}: one piece, one syllable!',fi:'{word}: yksi pala, yksi tavu!'},
     setLevel:      {en:'Level',fi:'Taso'},

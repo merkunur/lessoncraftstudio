@@ -75,7 +75,7 @@ const WRONG_WORD = { nl: ['post office/stamp', 'toys/scooter'], sv: ['post offic
 const NOT_KNOWN = { en: ['tools/pliers'] };
 const NOT_KNOWN_SPEC = { en: ['tools/pliers'] };
 const leftOut = (L, task) => new Set([...(WRONG_WORD[L] || []), ...(NOT_KNOWN[L] || []), ...(task === 'write' ? [...(NAMED_OTHERWISE[L] || []), ...NAMED_OTHERWISE_ALL] : [])]);
-const picKey = (src) => { const m = /\/themes(?:-512)?\/([^/]+)\/([^/?#@]+)(?:@\dx)?\.(?:webp|png)/.exec(src || ''); return m ? decodeURIComponent(m[1]) + '/' + decodeURIComponent(m[2]) : null; };
+const picKey = (src) => { const m = /\/(?:themes(?:-512)?|overlay-512\/[0-9a-f]{12})\/([^/]+)\/([^/?#@]+)(?:@\dx)?\.(?:webp|png)/.exec(src || ''); return m ? decodeURIComponent(m[1]) + '/' + decodeURIComponent(m[2]) : null; };
 
 module.exports = {
   id: 'G1-493',

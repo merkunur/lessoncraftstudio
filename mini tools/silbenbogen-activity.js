@@ -42,7 +42,7 @@ var SilbenbogenActivity = {
     lvKurz:      {en:'Short',de:'Kurz'},
     lvMittel:    {en:'Medium',de:'Mittel'},
     lvLang:      {en:'Long',de:'Lang'},
-    setColours:  {en:'Syllable colours',de:'Silbenfarben'},
+    setColours:  {en:'Syllable colors',de:'Silbenfarben'},
     colAus:      {en:'Off',de:'Aus'},
     colBlauRot:  {en:'Blue – red',de:'Blau – Rot'},
     ariaPicture: {en:'{Wort} — tap to hear the word',de:'{Wort} – antippen, dann hörst du das Wort'},

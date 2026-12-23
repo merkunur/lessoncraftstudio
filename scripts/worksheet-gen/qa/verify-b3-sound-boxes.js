@@ -414,7 +414,7 @@ async function main() {
         let r;
         try { r = await renderCheck(page, type, null, job); } catch (e) { r = { thrown: e.message }; }
         // (nl-defects, 2026-12-23) a small Dutch theme borrows from its kindred themes (checked in D, N1)
-        if (expectRefusal && loc === 'nl' && !r.thrown) { note(r.fails.length === 0, `${job.baseName}: ${r.fails.join(' | ')}`); console.log(`[C] ${job.baseName}: filled up from another theme`); continue; }
+        if (expectRefusal && (loc === 'nl' || loc === 'en' || loc === 'pt') && !r.thrown) { note(r.fails.length === 0, `${job.baseName}: ${r.fails.join(' | ')}`); console.log(`[C] ${job.baseName}: filled up from another theme`); continue; }
         if (expectRefusal) { note(!!r.thrown, `${job.baseName}: rendered although the pool is ${p.length} (should refuse)`); console.log(`[C] ${job.baseName}: REFUSED (${p.length} eligible)`); continue; }
         // (the redraw pool measured exactly: the gate's own pool with the shared pools switched to the redraw — lib/b2-common.js askOff)
         // (2026-12-06, REVIEW-10E/10F: a word whose boxes would teach a sound the child does not hear — en x/qu, nl devoiced b/d,
@@ -463,7 +463,7 @@ async function main() {
         }
         // a below-floor theme must REFUSE, never fill
         const dead = themes.find((t) => !cells[t].ok);
-        if (dead && loc !== 'nl') {   // (nl borrows, N1)
+        if (dead && !['nl', 'en', 'pt'].includes(loc)) {   // (they borrow, N1 + N1b)
           let thrown = null;
           try { await renderCheck(page, f.type, null, { theme: dead, difficulty: 2, locale: loc, baseName: `${f.id}-${dead}-d2-${loc}-refusal` }, { face: f.face, ap }); } catch (e) { thrown = e.message; }
           note(!!thrown && /refused|eligible|distractors/.test(thrown), `${f.id}/${dead}: rendered although the face pool is ${cells[dead].pool.length} (should refuse)`);
@@ -557,6 +557,8 @@ async function main() {
       const kat = w('kat', ['k', 'a', 't']), hond = w('hond', ['h', 'o', 'n', 'd']), krab = w('krab', ['k', 'r', 'a', 'b']);
       const fit = { theme: 'farm animals', cfg: nl, d: type.difficulty[1], inner: 302 };
       poisons.push({ name: 'N1 a Dutch page borrows from a strange theme', run: async () => { const o = K.swapMistaught([hond, kat, krab], [kat], 'nl', 'base', fit).filter((e) => e.fromTheme); let alone = ''; try { K.swapMistaught([hond], [], 'nl', 'base', { ...fit, theme: 'no kin at all' }); } catch (e) { alone = e.message; } return o.length === 2 && o.every((e) => ['pets', 'easter'].includes(e.fromTheme) && !K.mistaught(e, 'nl', 'base')) && /refused/.test(alone) ? null : 'silent'; } });
+      // (2026-12-23) English and Portuguese borrow too: only from the theme's own relatives, black and white never beside colour, never a word that mis-teaches
+      poisons.push({ name: 'N1b an English page borrows from a strange theme or mixes black and white with colour', run: async () => { const fox = w('fox', ['f', 'o', 'x']), en = loadBank().en, f = (theme) => ({ theme, cfg: en, d: type.difficulty[1], inner: 302 }); const g = (theme) => K.swapMistaught([fox, w('cat', ['c', 'a', 't'])], [], 'en', 'base', f(theme)).filter((e) => e.fromTheme); let alone = ''; try { g('no kin at all'); } catch (e) { alone = e.message; } const c = g('animals'), b = g('animals bw'); return c.length === 1 && ['farm animals', 'pets'].includes(c[0].fromTheme) && b.length === 1 && / bw/.test(b[0].fromTheme) && !K.mistaught(c[0], 'en', 'base') && /refused/.test(alone) ? null : 'silent'; } });
       poisons.push({ name: 'N2 hond or zeemeeuw on a Dutch counting page', run: async () => (K.mistaught(hond, 'nl', 'count') === 'hard' && K.mistaught(w('zeemeeuw', ['z', 'ee', 'm', 'eeuw'], 'seagull'), 'nl', 'count') === 'hard' && !K.mistaught(w('zeemeeuw', ['z', 'ee', 'm', 'eeuw'], 'seagull'), 'nl', 'base') && !K.mistaught(kat, 'nl', 'count') ? null : 'silent') });
       for (const [name, key, rows, want] of [['N3a sch in one Dutch box', 'ship', [['sch', 'i', 'p']], /"sch" is not whitelisted/], ['N3b nk in one Dutch box', 'bench', [['b', 'a', 'nk']], /"nk" is not whitelisted/], ['N3c ng in two Dutch boxes', 'ring', [['r', 'i', 'n', 'g']], /ng is one sound/]])
         poisons.push({ name, run: async () => { if (checkBank(nl, 'nl', apNl).some((x) => want.test(x))) return 'the live bank carries it'; const c = clone(nl); c.bank[key] = rows; return checkBank(c, 'nl', apNl).some((x) => want.test(x)) ? null : 'silent'; } });

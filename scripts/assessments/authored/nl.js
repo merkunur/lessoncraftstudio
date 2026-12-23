@@ -114,7 +114,9 @@ P['year-1-math-end|nl1-verdubbelen-en-halveren|1:near-doubles'] = { cols: 2, ins
 const MM = 'nlk-meer-minder-evenveel|K:compare-groups';
 for (const c of ['', 'year-k-math-beginning|', 'year-k-math-middle|', 'year-k-math-end|', 'year-1-math-beginning|']) pak(c + MM, ['→ top$', '→ same$'], ['→ bottom$', '→ same$']);
 // even/oneven en meer/minder dan: versie B staat in een andere volgorde dan versie A
-for (const c of ['nl1-verdubbelen-en-halveren|', 'year-2-math-beginning|nl1-verdubbelen-en-halveren|']) pak(c + '1:odd-even-pairs', ['→ oneven$', '→ even$'], ['→ even$', '→ oneven$']);
+pak('nl1-verdubbelen-en-halveren|1:odd-even-pairs', ['→ oneven$', '→ even$'], ['→ even$', '→ oneven$']);
+// the check of the year: one box a form (two boxes a form, odd and even in both, ask the same item in A and in B: gate T11)
+pak('year-2-math-beginning|nl1-verdubbelen-en-halveren|1:odd-even-pairs', ['→ oneven$'], ['→ even$']);
 // het midden van groep 3: verdubbelen en halveren met getallen die geen andere toets vraagt
 const dubbelVan = (n) => calc('Het dubbele van ' + n + ' is [' + 2 * n + ']', { fs: 25 }), helft = (n) => calc('De helft van ' + n + ' is [' + n / 2 + ']', { fs: 25 });
 P['year-1-math-middle|nl1-verdubbelen-en-halveren|1:doubles-halves'] = { cols: 2, instr: 'Verdubbelen of halveren? Lees de zin en schrijf het getal op.', A: [dubbelVan(4), helft(12)], B: [dubbelVan(5), helft(8)] };

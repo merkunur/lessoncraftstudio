@@ -63,6 +63,7 @@ function fiForm(key) {
 
 const PROPER = { pt: ['Natal', 'Páscoa'], fr: ['Noël', 'Pâques'], it: ['Natale', 'Befana', 'Pasqua'], es: ['Navidad', 'Pascua'] };
 /** The nouns a NEW page may count on this theme in this locale: [{noun, vocabKey, text, gender}] (throws on an un-listed theme). */
+const SV_HEADS = { cabbage: 'kålhuvuden', cauliflower: 'blomkålshuvuden' };
 function nounsFor(theme, loc) {
   const allow = ALLOW_SET[theme];
   if (!allow) throw new Error(`word-problems Level Set: theme "${theme}" is not on the allow-list`);
@@ -76,7 +77,8 @@ function nounsFor(theme, loc) {
     if (!en || !en[0] || !en[1] || en[0].trim().toLowerCase() === en[1].trim().toLowerCase()) continue;   // dice, chess, lego
     const l = labels(n.vocabKey, loc);
     if (!l || !l[1]) continue;
-    let text = loc === 'fi' ? fiForm(n.vocabKey) : l[1];
+    // (sv «12 kål» is no Swedish: the heads are counted)
+    let text = loc === 'fi' ? fiForm(n.vocabKey) : loc === 'sv' && SV_HEADS[n.vocabKey] ? SV_HEADS[n.vocabKey] : l[1];
     if (!text) continue;
     if (loc !== 'de') text = text.toLocaleLowerCase(loc);
     // (a holiday or a name keeps its capital: "enfeites de Natal", "boules de Noël", "calze della Befana"; native reader 2026-11-14)

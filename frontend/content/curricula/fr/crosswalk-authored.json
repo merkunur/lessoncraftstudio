@@ -18517,28 +18517,6 @@
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-7, 2026-12-23"
   },
-  "K:emergency-numbers": {
-   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
-   "review": "crosswalk-new-8, 2026-12-23"
-  },
-  "3:double-halve-two-digit": {
-   "rows": [
-    {
-     "id": "M.CE1.34",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child doubles and halves two-digit numbers in the head and uses it to multiply by 4, 8 and 5 and to divide by 4.",
-   "review": "gaps-nl-no, 2026-12-23"
-  },
-  "3:coordinate-points": {
-   "none": "the programme of cycle 2 places cells of a grid, not points in a coordinate system",
-   "review": "gaps-nl-no, 2026-12-23"
-  },
-  "1:numbers-in-play-nature-music": {
-   "none": "counting small sets of the surroundings belongs to the programme of the maternelle",
-   "review": "gaps-nl-no, 2026-12-23"
-  },
   "K:fish-to-table": {
    "rows": [
     {
@@ -18559,6 +18537,14 @@
    "why": "The child puts the stages of a human life in order from baby to old age, finds who is as old as itself, says what each age can do and draws itself as a grown-up. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-8, 2026-12-23"
   },
+  "K:national-minorities": {
+   "none": "no goal of the French programmes registered here asks for the national minorities of Norway",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:emergency-numbers": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
   "K:constitution-day": {
    "none": "no goal of the French programmes registered here asks for the national day of Norway",
    "review": "crosswalk-new-8, 2026-12-23"
@@ -18574,6 +18560,128 @@
   "K:goodbye-kindergarten": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:right-to-roam": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "ST.CE2.V13",
+     "rel": "prepares"
+    },
+    {
+     "id": "ST.CE2.V10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a harvest calendar, says where things grow, decides whether enough is left for next year and plans a harvest near the school. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:animal-welfare": {
+   "none": "no goal of the French programmes registered here asks for the welfare of farm animals and pets",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "QM.2.C15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches skin, mucus, eyelashes, tears and stomach acid to their jobs, labels them, explains a case and names what we do ourselves to keep germs out. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "QM.2.C3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from egg and sperm cell to birth in order, names the main parts and writes a question for the question box. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:alike-and-different": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "ST.CE2.V8",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.C8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts two energy chains in order, from mountain water to a lamp and from the sun over grass and a cow to a child, and draws a chain of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "none": "no goal of the French programmes registered here asks for meals and table customs in different countries",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:being-left-out": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:what-norway-lives-off": {
+   "none": "the goals of this class on economic activity name the landscapes and regions of France",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:eidsvoll-1814": {
+   "none": "no goal of the French programmes registered here asks for the Norwegian constitution of 1814",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:words-of-religions": {
+   "none": "no goal of the French programmes registered here asks for the holy buildings, books and leaders of the religions",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:birth-and-name": {
+   "none": "no goal of the French programmes registered here asks for how religions and views of life welcome a new child",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:art-in-religions": {
+   "none": "no goal of the French programmes registered here asks for art and patterns of the religions",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:olav-and-stiklestad": {
+   "none": "no goal of the French programmes registered here asks for king Olav and the coming of Christianity to Norway",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:siddhartha-four-sights": {
+   "none": "no goal of the French programmes registered here asks for the story of the Buddha",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:humanism": {
+   "none": "no goal of the French programmes registered here asks for humanism as a view of life",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:human-dignity": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "M.CE1.34",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child doubles and halves two-digit numbers in the head and uses it to multiply by 4, 8 and 5 and to divide by 4.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "3:coordinate-points": {
+   "none": "the programme of cycle 2 places cells of a grid, not points in a coordinate system",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "1:numbers-in-play-nature-music": {
+   "none": "counting small sets of the surroundings belongs to the programme of the maternelle",
+   "review": "gaps-nl-no, 2026-12-23"
   }
  }
 }

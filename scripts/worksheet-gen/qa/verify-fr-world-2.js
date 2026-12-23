@@ -199,6 +199,8 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
   /* poison */
   let poisons = 0; if (!args.includes('--no-poison') && !ONLY.length && PN === 1) await require('./_fr-world-2-poison.js')({ clean, faults, ok, count: () => { poisons++; } });
   if (args.includes('--poison-only')) { /* run with --seeds=1 --no-render */ }
+  /* no word and no rhythm tells the answer in the rows of statements (qa/_vf-words.js, 23 December 2026): signal words and careful words stand as often in true as in false ones */
+  if (PN === 1 || ONLY.length) { const v = require('./_vf-words.js').gate('wave-yqc-fr', { only: ONLY, poison: !args.includes('--no-poison') }); ok(true); v.faults.forEach((x) => ok(false, x)); v.poisons.forEach(([name, found]) => { poisons++; ok(found, 'poison: not found: ' + name); }); }
   console.log(`verify-fr-world-2: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);
   fails.slice(0, Number(opt('show', 60))).forEach((f) => console.log('  FAIL ' + f.slice(0, 700))); process.exit(fails.length ? 1 : 0);
 })();

@@ -143,7 +143,7 @@ add('G2-912',
   Q('Hoeveel jaar zit er tussen lopen en school?', '3 jaar | 4 jaar | 5 jaar', 'tl:1=lopen,4=school,6=tand eruit'),
   Q('Wat gebeurde er het laatst?', 'de verhuizing | de eerste schooldag | leren lopen', 'tl:1=lopen,4=school,8=verhuizing'),
   Q('Waar staat vroeger op een tijdlijn?', 'links | rechts | in het midden'),
-  V(true, 'Op een tijdlijn staat alles in de volgorde van de tijd.'), V(false, 'Van 3 naar 6 jaar is vier jaar later.'), V(false, 'Op een tijdlijn kan maar één ding staan.'), V(true, 'Even grote stukken op de lijn betekenen evenveel tijd.'));
+  V(true, 'Een tijdlijn zet dingen in de volgorde van de tijd.'), V(false, 'Van 3 naar 6 jaar is vier jaar later.'), V(false, 'Op een tijdlijn staan alleen koningen.'), V(true, 'Even grote stukken op de lijn betekenen evenveel tijd.'));
 add('G2-362',
   Q('Wie is de broer van je moeder?', 'je oom | je opa | je neef'),
   Q('Wie is de moeder van je vader?', 'je oma | je tante | je zus'),
@@ -271,13 +271,13 @@ add('G2-360',
   P('Welk bord verbiedt iets?', 'sg:nietfietsen=(verboden te fietsen) | sg:voetpad=(voetpad) | sg:licht=(verkeerslicht)'),
   P('Welk bord zegt wat je moet doen?', 'sg:fiets=(fietspad) | sg:nietlopen=(verboden te lopen) | sg:kinderen=(let op, kinderen)'),
   Q('Een bord is rond en heeft een rode rand. Wat betekent dat?', 'Hier mag iets niet. | Let op, gevaar. | Hier moet je iets doen.'),
-  V(true, 'Een driehoek met de punt omhoog waarschuwt.'), V(false, 'Een rond blauw bord betekent: verboden.'), V(true, 'Aan vorm en kleur herken je de soort van een bord.'), V(false, 'Verkeersborden zijn voor auto’s, een fietser mag gewoon doorrijden.'));
+  V(true, 'Een driehoek met de punt omhoog waarschuwt.'), V(false, 'Een rond blauw bord betekent: verboden.'), V(true, 'Aan vorm en kleur herken je de soort van een bord.'), V(false, 'Verkeersborden zijn alleen voor auto’s, een fietser mag doorrijden.'));
 add('G2-361',
   P('Je mag hier niet fietsen. Welk bord staat er?', 'sg:nietfietsen=(verboden te fietsen) | sg:fiets=(fietspad) | sg:nietlopen=(verboden te lopen)'),
   P('Straks komt er een stoplicht. Welk bord staat er?', 'sg:licht=(verkeerslicht) | sg:stop=(stop) | sg:kinderen=(let op, kinderen)'),
   P('Dit pad is om te lopen. Welk bord staat er?', 'sg:voetpad=(voetpad) | sg:nietlopen=(verboden te lopen) | sg:zebra=(zebrapad)'),
   P('Er is een school in de buurt. Welk bord staat er?', 'sg:kinderen=(let op, kinderen) | sg:voetpad=(voetpad) | sg:voorrang=(voorrang geven)'),
-  V(true, 'Bij een stopbord sta je even helemaal stil.'), V(false, 'Een leeg rond bord met een rode rand betekent dat je er mag rijden.'), V(true, 'Bij een zebrapad moeten auto’s je laten oversteken.'), V(false, 'Waar een bord staat, hoef je niet meer te kijken.'));
+  V(true, 'Bij een stopbord stop je, ook als er niets aankomt.'), V(false, 'Een leeg rond bord met een rode rand betekent dat je er mag rijden.'), V(true, 'Bij een zebrapad moeten auto’s je laten oversteken.'), V(false, 'Waar een bord staat, hoef je niet meer te kijken.'));
 add('G2-680',
   Q('Waar wacht je op de bus?', 'een stap van de stoeprand af | vlak op de rand van de stoep | op de weg, bij de streep'),
   Q('Je moet bij de volgende halte eruit. Wat doe je?', 'op de stopknop drukken | naar de chauffeur rennen | vast bij de deur gaan springen'),
@@ -295,7 +295,7 @@ add('G2-118',
   Q('Je wilt iemand in het water helpen. Hoe doe je dat?', 'op mijn buik een stok aanreiken | staand mijn hand geven | hem achterna zwemmen'),
   Q('Er hangt een rode vlag op het strand. Wat betekent dat?', 'Je mag niet zwemmen. | Hier is het ondiep. | De reddingsbrigade is er.'),
   Q('Je bal drijft weg in zee. Wat doe je?', 'Ik laat hem gaan en vertel het. | Ik zwem erachteraan. | Ik loop tot mijn nek het water in.'),
-  V(true, 'Ook met een zwemdiploma zwem je niet alleen.'), V(false, 'Op nat ijs van één nacht kun je veilig schaatsen.'), V(true, 'Bij onweer ga je het water uit.'), V(false, 'Op de rand van het zwembad mag je rennen.'));
+  V(true, 'Ook met een zwemdiploma zwem je samen met iemand.'), V(false, 'Op nat ijs van één nacht kun je veilig schaatsen.'), V(true, 'Bij onweer ga je het water uit.'), V(false, 'Op de rand van het zwembad mag je rennen.'));
 
 /* hulp en gemeente */
 add('G2-684',

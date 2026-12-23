@@ -27,7 +27,7 @@
     "taught": 12,
     "near": 0,
     "open": 1,
-    "lessons": 281,
+    "lessons": 287,
     "parts": 9,
     "partsTaught": 8
    },
@@ -1364,6 +1364,25 @@
            "title": "Sorteren met twee cirkels"
           }
          ]
+        },
+        {
+         "unit": "weer-en-klimaat-groep-5",
+         "unitTitle": "Weer en klimaat",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ons weerstation: tabel en staafgrafiek"
+          },
+          {
+           "n": 3,
+           "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht"
+          },
+          {
+           "n": 4,
+           "title": "De temperatuur door het jaar"
+          }
+         ]
         }
        ]
       },
@@ -1647,6 +1666,17 @@
          ]
         },
         {
+         "unit": "thema-op-reis-groep-2",
+         "unitTitle": "Op reis: Nederland en de wereld",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Van boven gezien: ik maak een plattegrond"
+          }
+         ]
+        },
+        {
          "unit": "start-groep-3-samen-in-de-klas",
          "unitTitle": "Wij zijn groep 3",
          "unitGrade": "1",
@@ -1696,6 +1726,17 @@
           {
            "n": 3,
            "title": "Noord, oost, zuid, west"
+          }
+         ]
+        },
+        {
+         "unit": "topografie-provincies-groep-5",
+         "unitTitle": "Topografie: Nederland en Europa",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Vakken en letters: onze plaats op de kaart"
           }
          ]
         }
@@ -1900,6 +1941,17 @@
           {
            "n": 4,
            "title": "Logigram met twee kenmerken: drie roosters"
+          }
+         ]
+        },
+        {
+         "unit": "apparaten-programmeren-en-vuur-groep-5",
+         "unitTitle": "Hoe werkt het? Apparaten, programma's en vuur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Programmeer een verkeerslicht"
           }
          ]
         }
@@ -2152,7 +2204,7 @@
     "taught": 17,
     "near": 0,
     "open": 1,
-    "lessons": 288,
+    "lessons": 291,
     "parts": 9,
     "partsTaught": 8
    },
@@ -2644,6 +2696,17 @@
            "title": "Twee verhalen over dezelfde dag"
           }
          ]
+        },
+        {
+         "unit": "mediawijsheid-en-kopen-groep-5",
+         "unitTitle": "Mediawijs en bewust kopen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Nieuws lezen en schrijven: de vijf W-vragen"
+          }
+         ]
         }
        ]
       },
@@ -3050,6 +3113,28 @@
            "title": "Een fabel als strip tekenen"
           }
          ]
+        },
+        {
+         "unit": "mediawijsheid-en-kopen-groep-5",
+         "unitTitle": "Mediawijs en bewust kopen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Nieuws lezen en schrijven: de vijf W-vragen"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-koninkrijk-groep-5",
+         "unitTitle": "Feesten, het Koninkrijk en verhuizen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Feest op je bord: onderzoek en presentatie"
+          }
+         ]
         }
        ]
       },
@@ -3166,6 +3251,17 @@
           {
            "n": 5,
            "title": "De klassenvergadering: praten en stemmen"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechten-en-samenleven-groep-5",
+         "unitTitle": "Kinderrechten en samenleven",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Echt luisteren: samenvatten en vragen"
           }
          ]
         }
@@ -4375,10 +4471,10 @@
    "metaDescription": "De rekendoelen voor kleuters in groep 1-2, geordend zoals SLO dat doet: bij elk onderdeel onze lessen en werkbladen en hoeveel doelen ze behandelen.",
    "counts": {
     "objectives": 97,
-    "taught": 92,
+    "taught": 97,
     "near": 0,
     "open": 0,
-    "lessons": 111,
+    "lessons": 130,
     "parts": 18,
     "partsTaught": 18
    },
@@ -5075,24 +5171,27 @@
        "state": "taught",
        "counts": {
         "objectives": 1,
-        "taught": 0
+        "taught": 1
        },
-       "papers": [
+       "units": [
         {
-         "title": "Warm en koud",
-         "core": "natuur-sorteren-k211-5"
-        },
-        {
-         "title": "Weersymbolen",
-         "core": "weersymbolen-k356"
-        },
-        {
-         "title": "Weerkaart: het weer bijhouden van maandag tot zondag",
-         "core": "weersymbolen-k364"
-        },
-        {
-         "title": "Hoe warm is het? Koud, warm of heet",
-         "core": "weersymbolen-k365"
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Onze weerkaart: wat voor weer is het vandaag?"
+          },
+          {
+           "n": 2,
+           "title": "Koud, warm of heet? Kijken op de thermometer"
+          },
+          {
+           "n": 7,
+           "title": "IJs onderzoeken: waar smelt het het eerst?"
+          }
+         ]
         }
        ]
       },
@@ -5206,6 +5305,80 @@
          ]
         },
         {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Welk seizoen is het?"
+          }
+         ]
+        },
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Pepernoten bakken: wat doe je eerst?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat trek je aan? Winterkleren en zomerkleren"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sinterklaas: schoen zetten, gedicht en cadeautjes"
+          }
+         ]
+        },
+        {
+         "unit": "vroeger-en-nu-groep-2",
+         "unitTitle": "Dag, week en heel lang geleden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "De dagen van de week"
+          },
+          {
+           "n": 2,
+           "title": "Nog hoeveel nachtjes slapen? De kalender"
+          },
+          {
+           "n": 3,
+           "title": "Hoelang duurt het?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Verhuizen: een nieuwe plek"
+          }
+         ]
+        },
+        {
          "unit": "het-bos-in-de-herfst-groep-3",
          "unitTitle": "Het bos in de herfst",
          "unitGrade": "1",
@@ -5229,7 +5402,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -5246,6 +5419,17 @@
            "title": "Winkeltje spelen: precies betalen"
           }
          ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Winkeltje spelen: wat mag het zijn?"
+          }
+         ]
         }
        ]
       },
@@ -5256,7 +5440,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -5298,6 +5482,39 @@
          ]
         },
         {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Onze school van boven"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wandeling door de buurt: we maken een kaart"
+          }
+         ]
+        },
+        {
+         "unit": "thema-op-reis-groep-2",
+         "unitTitle": "Op reis: Nederland en de wereld",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Van boven gezien: ik maak een plattegrond"
+          }
+         ]
+        },
+        {
          "unit": "school-buurt-en-plattegrond-groep-3",
          "unitTitle": "De buurt en de plattegrond",
          "unitGrade": "1",
@@ -5317,7 +5534,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -5357,6 +5574,21 @@
            "title": "Er ontbreken er twee"
           }
          ]
+        },
+        {
+         "unit": "bouwen-en-techniek-groep-2",
+         "unitTitle": "Bouwen, repareren en uitvinden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Torens en bruggen die blijven staan"
+          },
+          {
+           "n": 2,
+           "title": "Bouwen met een stappenplan"
+          }
+         ]
         }
        ]
       },
@@ -5367,7 +5599,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -5432,6 +5664,28 @@
           {
            "n": 2,
            "title": "Sorteren in drie groepen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Herfstwandeling: wat hebben we gevonden?"
+          }
+         ]
+        },
+        {
+         "unit": "licht-en-donker-groep-2",
+         "unitTitle": "Licht en donker",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Schaduwtoneel met de zaklamp"
           }
          ]
         }
@@ -5513,7 +5767,7 @@
     "taught": 73,
     "near": 0,
     "open": 0,
-    "lessons": 90,
+    "lessons": 92,
     "parts": 10,
     "partsTaught": 10
    },
@@ -5744,6 +5998,17 @@
            "title": "Prentenboek, scherm of luisterboek?"
           }
          ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hoe zeg je het? Gezicht, stem en handen"
+          }
+         ]
         }
        ]
       },
@@ -5919,6 +6184,17 @@
           {
            "n": 6,
            "title": "Wij zoeken het uit: vragen, kijken, vinden"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "We stemmen: wat doen we vrijdag?"
           }
          ]
         }
@@ -6505,19 +6781,19 @@
    "year": "2006",
    "officialDocument": "https://wetten.overheid.nl/BWBR0018844/",
    "grade": "1-8",
-   "gradeLabel": "groep 3 en 4",
+   "gradeLabel": "groep 2, 3, 4 en 5",
    "subject": "science",
-   "title": "Kerndoelen oriëntatie op jezelf en de wereld: onze lessen voor groep 3 en 4",
-   "metaTitle": "Kerndoelen wereldoriëntatie: lessen voor groep 3 en 4",
-   "metaDescription": "Kerndoel 34 tot en met 53, met bij elk kerndoel onze lessen natuur en techniek en mens en maatschappij voor groep 3 en 4 en wat er ontbreekt.",
+   "title": "Kerndoelen oriëntatie op jezelf en de wereld: onze lessen voor groep 2, 3, 4 en 5",
+   "metaTitle": "Kerndoelen wereldoriëntatie: lessen voor groep 2, 3, 4 en 5",
+   "metaDescription": "Kerndoel 34 tot en met 53, met bij elk kerndoel onze lessen natuur en techniek en mens en maatschappij voor groep 2, 3, 4 en 5 en wat er ontbreekt.",
    "counts": {
     "objectives": 20,
-    "taught": 18,
-    "near": 2,
+    "taught": 20,
+    "near": 0,
     "open": 0,
-    "lessons": 195,
+    "lessons": 344,
     "parts": 20,
-    "partsTaught": 18
+    "partsTaught": 20
    },
    "groups": [
     {
@@ -6534,6 +6810,52 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "gezond-en-schoon-groep-2",
+         "unitTitle": "Gezond en schoon",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Handen wassen, stap voor stap"
+          },
+          {
+           "n": 2,
+           "title": "Tandenpoetsen: ’s morgens en ’s avonds"
+          },
+          {
+           "n": 4,
+           "title": "Elke dag of af en toe?"
+          },
+          {
+           "n": 5,
+           "title": "Slapen, spelen en bewegen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Blij, boos, bang, verdrietig: welk gezicht?"
+          },
+          {
+           "n": 2,
+           "title": "Wat gebeurde er? Zo voelde ik me"
+          },
+          {
+           "n": 4,
+           "title": "Jij bang, ik blij: wat helpt jou?"
+          },
+          {
+           "n": 5,
+           "title": "Weer rustig worden"
+          }
+         ]
+        },
         {
          "unit": "lichaam-zintuigen-gezond-eten-groep-3",
          "unitTitle": "Mijn lichaam, zintuigen en gezond eten",
@@ -6678,6 +7000,47 @@
            "title": "Mijn week: wat doe ik na school?"
           }
          ]
+        },
+        {
+         "unit": "het-menselijk-lichaam-groep-5",
+         "unitTitle": "Het menselijk lichaam",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Het etiket lezen: suiker en allergenen"
+          },
+          {
+           "n": 7,
+           "title": "Slapen, scherm, bewegen: mijn dag in kleuren"
+          },
+          {
+           "n": 8,
+           "title": "EHBO: schaafwond, brandwond, bloedneus"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechten-en-samenleven-groep-5",
+         "unitTitle": "Kinderrechten en samenleven",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Grote gevoelens: wat helpt jou?"
+          }
+         ]
+        },
+        {
+         "unit": "relaties-en-grenzen-groep-5",
+         "unitTitle": "Relaties, geheimen en grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Een fijn geheim of een naar geheim"
+          }
+         ]
         }
        ]
       },
@@ -6692,6 +7055,37 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rood is stop, groen mag: het stoplicht"
+          },
+          {
+           "n": 2,
+           "title": "Veilig oversteken"
+          },
+          {
+           "n": 3,
+           "title": "Mijn weg naar school"
+          },
+          {
+           "n": 4,
+           "title": "Achterop, in de auto, op de fiets: goed vast"
+          },
+          {
+           "n": 6,
+           "title": "Dit kan pijn doen: heet, scherp, puntig"
+          },
+          {
+           "n": 8,
+           "title": "Hulp halen: 112 en “mag ik iets zeggen?”"
+          }
+         ]
+        },
         {
          "unit": "start-groep-3-samen-in-de-klas",
          "unitTitle": "Wij zijn groep 3",
@@ -6889,6 +7283,138 @@
            "title": "Ontruimen: wat doen we op school?"
           }
          ]
+        },
+        {
+         "unit": "magneten-en-stroom-groep-5",
+         "unitTitle": "Magneten en elektriciteit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Veilig met stroom"
+          }
+         ]
+        },
+        {
+         "unit": "het-menselijk-lichaam-groep-5",
+         "unitTitle": "Het menselijk lichaam",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Het etiket lezen: suiker en allergenen"
+          }
+         ]
+        },
+        {
+         "unit": "apparaten-programmeren-en-vuur-groep-5",
+         "unitTitle": "Hoe werkt het? Apparaten, programma's en vuur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Vuur doven: water of blusdeken?"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechten-en-samenleven-groep-5",
+         "unitTitle": "Kinderrechten en samenleven",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat doet een vriendschap goed?"
+          },
+          {
+           "n": 5,
+           "title": "Een ruzie eerlijk oplossen"
+          },
+          {
+           "n": 6,
+           "title": "Pesten en online pesten: wat doe je?"
+          }
+         ]
+        },
+        {
+         "unit": "mediawijsheid-en-kopen-groep-5",
+         "unitTitle": "Mediawijs en bewust kopen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Waarvoor gebruik ik media?"
+          },
+          {
+           "n": 2,
+           "title": "Dat houd ik privé"
+          },
+          {
+           "n": 4,
+           "title": "Echt of bewerkt? Reclamefoto’s"
+          },
+          {
+           "n": 5,
+           "title": "Tweedehands, repareren of nieuw?"
+          }
+         ]
+        },
+        {
+         "unit": "relaties-en-grenzen-groep-5",
+         "unitTitle": "Relaties, geheimen en grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Grenzen aangeven en respecteren"
+          },
+          {
+           "n": 3,
+           "title": "Een fijn geheim of een naar geheim"
+          },
+          {
+           "n": 4,
+           "title": "Groepsdruk: durf nee te zeggen"
+          }
+         ]
+        },
+        {
+         "unit": "verkeer-fietsen-en-voorrang-groep-5",
+         "unitTitle": "Verkeer: fietsen en voorrang",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Is mijn fiets veilig?"
+          },
+          {
+           "n": 2,
+           "title": "Borden en voorrang op de fiets"
+          },
+          {
+           "n": 3,
+           "title": "De dode hoek en andere gevaren"
+          },
+          {
+           "n": 4,
+           "title": "Lopen, fietsen, bus, trein of auto?"
+          }
+         ]
+        },
+        {
+         "unit": "eten-en-handel-groep-5",
+         "unitTitle": "Eten, landbouw en handel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "De code op het ei: hoe leeft de kip?"
+          },
+          {
+           "n": 3,
+           "title": "Weggooien is zonde: kijk, ruik, proef"
+          }
+         ]
         }
        ]
       },
@@ -6913,6 +7439,29 @@
            "title": "Wat doet de gemeente voor ons?"
           }
          ]
+        },
+        {
+         "unit": "gemeente-en-democratie-groep-5",
+         "unitTitle": "De gemeente: meepraten en meebeslissen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Burgemeester, wethouders en gemeenteraad"
+          },
+          {
+           "n": 2,
+           "title": "Belasting: wat betalen we samen?"
+          },
+          {
+           "n": 3,
+           "title": "Verkiezingen: kies een leerlingenraad"
+          },
+          {
+           "n": 5,
+           "title": "Een probleem in de buurt: schrijf de wethouder"
+          }
+         ]
         }
        ]
       },
@@ -6927,6 +7476,28 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Per ongeluk of expres? En dan goedmaken"
+          }
+         ]
+        },
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Thuis, op school, op straat: waarom zijn er regels?"
+          }
+         ]
+        },
         {
          "unit": "start-groep-3-samen-in-de-klas",
          "unitTitle": "Wij zijn groep 3",
@@ -6946,6 +7517,28 @@
           {
            "n": 1,
            "title": "Mijn mening, jouw mening, onze afspraak"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechten-en-samenleven-groep-5",
+         "unitTitle": "Kinderrechten en samenleven",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Een ruzie eerlijk oplossen"
+          }
+         ]
+        },
+        {
+         "unit": "relaties-en-grenzen-groep-5",
+         "unitTitle": "Relaties, geheimen en grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Houden van: verliefd, bevriend, samen"
           }
          ]
         }
@@ -7003,6 +7596,32 @@
            "title": "De ark van Noach: een verhaal in vier platen"
           }
          ]
+        },
+        {
+         "unit": "feesten-en-koninkrijk-groep-5",
+         "unitTitle": "Feesten, het Koninkrijk en verhuizen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Van Pasen tot Holi: welk feest hoort waarbij?"
+          },
+          {
+           "n": 2,
+           "title": "Feest op je bord: onderzoek en presentatie"
+          }
+         ]
+        },
+        {
+         "unit": "relaties-en-grenzen-groep-5",
+         "unitTitle": "Relaties, geheimen en grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Houden van: verliefd, bevriend, samen"
+          }
+         ]
         }
        ]
       },
@@ -7017,6 +7636,32 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "bouwen-en-techniek-groep-2",
+         "unitTitle": "Bouwen, repareren en uitvinden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kapot? We repareren het!"
+          }
+         ]
+        },
+        {
+         "unit": "aarde-zon-en-water-groep-2",
+         "unitTitle": "Zon, zand, water en onze aarde",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Afval scheiden: in welke bak?"
+          },
+          {
+           "n": 6,
+           "title": "Goed voor de aarde: wat kunnen wij doen?"
+          }
+         ]
+        },
         {
          "unit": "drijven-zinken-en-materialen-groep-3",
          "unitTitle": "Materialen, drijven en zinken",
@@ -7079,6 +7724,69 @@
            "title": "Water en stroom besparen"
           }
          ]
+        },
+        {
+         "unit": "magneten-en-stroom-groep-5",
+         "unitTitle": "Magneten en elektriciteit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Stroom uit wind, zon en gas"
+          }
+         ]
+        },
+        {
+         "unit": "water-in-drie-vormen-groep-5",
+         "unitTitle": "Water: ijs, damp en drinkwater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Van bron tot kraan: ons drinkwater"
+          },
+          {
+           "n": 6,
+           "title": "Zuinig met drinkwater"
+          },
+          {
+           "n": 7,
+           "title": "Wat hoort niet in de wc of de sloot?"
+          }
+         ]
+        },
+        {
+         "unit": "sloot-weiland-en-wad-groep-5",
+         "unitTitle": "Leven in sloot, weiland en wad",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "De grutto: vogel van het natte weiland"
+          }
+         ]
+        },
+        {
+         "unit": "mediawijsheid-en-kopen-groep-5",
+         "unitTitle": "Mediawijs en bewust kopen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Tweedehands, repareren of nieuw?"
+          }
+         ]
+        },
+        {
+         "unit": "eten-en-handel-groep-5",
+         "unitTitle": "Eten, landbouw en handel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Weggooien is zonde: kijk, ruik, proef"
+          }
+         ]
         }
        ]
       }
@@ -7114,6 +7822,74 @@
           {
            "n": 7,
            "title": "Twee dieren vergelijken: hetzelfde en anders"
+          }
+         ]
+        },
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Onze boom door het jaar"
+          },
+          {
+           "n": 4,
+           "title": "Egel, eekhoorn, grutto: wat doen dieren in de winter?"
+          }
+         ]
+        },
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Groente en fruit sorteren"
+          }
+         ]
+        },
+        {
+         "unit": "dieren-en-hun-jongen-groep-2",
+         "unitTitle": "Dieren en hun jongen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Huisdier, boerderijdier of wild dier?"
+          },
+          {
+           "n": 2,
+           "title": "Wie woont waar? Nest, hol, burcht en web"
+          },
+          {
+           "n": 3,
+           "title": "Wat eten dieren?"
+          },
+          {
+           "n": 5,
+           "title": "Schaap en lam: wie hoort bij wie?"
+          }
+         ]
+        },
+        {
+         "unit": "moestuin-en-kriebelbeestjes-groep-2",
+         "unitTitle": "Moestuin en kriebelbeestjes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wat heeft een plant nodig?"
+          },
+          {
+           "n": 3,
+           "title": "Zaaien, water geven, oogsten in de schooltuin"
+          },
+          {
+           "n": 4,
+           "title": "Kriebelbeestjes: worm, slak, kever"
           }
          ]
         },
@@ -7305,6 +8081,83 @@
            "title": "Van ei tot volwassen dier: gedaanteverwisseling"
           }
          ]
+        },
+        {
+         "unit": "het-bos-groep-5",
+         "unitTitle": "Het bos: lagen, dieren en voedselweb",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "De lagen van het bos"
+          },
+          {
+           "n": 2,
+           "title": "Het voedselweb van het bos"
+          },
+          {
+           "n": 3,
+           "title": "Bos, weiland en vijver vergelijken"
+          },
+          {
+           "n": 4,
+           "title": "Schutkleur: wie zie je niet?"
+          },
+          {
+           "n": 5,
+           "title": "Zo past een dier bij zijn plek"
+          },
+          {
+           "n": 6,
+           "title": "Winterslaap, trek of blijven"
+          },
+          {
+           "n": 7,
+           "title": "De wolf en de hond"
+          }
+         ]
+        },
+        {
+         "unit": "levenscyclus-en-kenmerken-groep-5",
+         "unitTitle": "Levenscyclus en kenmerken",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Meelwormen kweken: een onderzoek"
+          },
+          {
+           "n": 2,
+           "title": "Vlinder en kikker: vergelijk hun levenscyclus"
+          }
+         ]
+        },
+        {
+         "unit": "sloot-weiland-en-wad-groep-5",
+         "unitTitle": "Leven in sloot, weiland en wad",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Planten in en langs de sloot"
+          },
+          {
+           "n": 2,
+           "title": "Slootjesonderzoek met het schepnet"
+          },
+          {
+           "n": 3,
+           "title": "Vis, kikker, libel: hoe halen ze adem?"
+          },
+          {
+           "n": 4,
+           "title": "De grutto: vogel van het natte weiland"
+          },
+          {
+           "n": 5,
+           "title": "De Waddenzee: eb en vloed"
+          }
+         ]
         }
        ]
       },
@@ -7331,6 +8184,59 @@
           {
            "n": 5,
            "title": "Schrijf drie zinnen over een dier"
+          }
+         ]
+        },
+        {
+         "unit": "thema-mijn-lichaam-groep-2",
+         "unitTitle": "Mijn lichaam en mijn zintuigen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dit is mijn lichaam"
+          },
+          {
+           "n": 2,
+           "title": "Wat ontbreekt er? En hoeveel heb je er?"
+          },
+          {
+           "n": 3,
+           "title": "Kleur het lichaam"
+          },
+          {
+           "n": 4,
+           "title": "Zien, horen, ruiken, proeven, voelen"
+          },
+          {
+           "n": 5,
+           "title": "Handen, poten, vleugels: ik en de dieren"
+          },
+          {
+           "n": 6,
+           "title": "Wat doet mijn lichaam? Hart, longen, spieren en botten"
+          }
+         ]
+        },
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Groente en fruit sorteren"
+          }
+         ]
+        },
+        {
+         "unit": "moestuin-en-kriebelbeestjes-groep-2",
+         "unitTitle": "Moestuin en kriebelbeestjes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kriebelbeestjes: worm, slak, kever"
           }
          ]
         },
@@ -7455,6 +8361,71 @@
            "title": "Kieuwen, snavel en zwemvliezen: waarvoor?"
           }
          ]
+        },
+        {
+         "unit": "het-bos-groep-5",
+         "unitTitle": "Het bos: lagen, dieren en voedselweb",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "De lagen van het bos"
+          },
+          {
+           "n": 4,
+           "title": "Schutkleur: wie zie je niet?"
+          },
+          {
+           "n": 5,
+           "title": "Zo past een dier bij zijn plek"
+          }
+         ]
+        },
+        {
+         "unit": "het-menselijk-lichaam-groep-5",
+         "unitTitle": "Het menselijk lichaam",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skelet en spieren"
+          },
+          {
+           "n": 2,
+           "title": "Hart en hartslag: voor en na het springen"
+          },
+          {
+           "n": 3,
+           "title": "De reis van je boterham"
+          },
+          {
+           "n": 5,
+           "title": "Het oog"
+          },
+          {
+           "n": 6,
+           "title": "Als een zintuig minder werkt"
+          }
+         ]
+        },
+        {
+         "unit": "sloot-weiland-en-wad-groep-5",
+         "unitTitle": "Leven in sloot, weiland en wad",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Planten in en langs de sloot"
+          },
+          {
+           "n": 3,
+           "title": "Vis, kikker, libel: hoe halen ze adem?"
+          },
+          {
+           "n": 4,
+           "title": "De grutto: vogel van het natte weiland"
+          }
+         ]
         }
        ]
       },
@@ -7469,6 +8440,28 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "IJs onderzoeken: waar smelt het het eerst?"
+          }
+         ]
+        },
+        {
+         "unit": "duwen-trekken-magneten-groep-2",
+         "unitTitle": "Duwen, trekken en magneten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat trekt de magneet aan?"
+          }
+         ]
+        },
         {
          "unit": "licht-spiegels-en-schaduw-groep-3",
          "unitTitle": "Licht, spiegels en schaduw",
@@ -7654,6 +8647,93 @@
            "title": "Bouw een dijk: houd het land droog"
           }
          ]
+        },
+        {
+         "unit": "magneten-en-stroom-groep-5",
+         "unitTitle": "Magneten en elektriciteit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Noordpool en zuidpool: aantrekken of afstoten?"
+          },
+          {
+           "n": 2,
+           "title": "Hoe ver werkt een magneet?"
+          },
+          {
+           "n": 3,
+           "title": "Trucs met een ballon: statische elektriciteit"
+          },
+          {
+           "n": 4,
+           "title": "Een stroomkring: brandt het lampje?"
+          }
+         ]
+        },
+        {
+         "unit": "water-in-drie-vormen-groep-5",
+         "unitTitle": "Water: ijs, damp en drinkwater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Smelten, stollen, verdampen, condenseren"
+          },
+          {
+           "n": 4,
+           "title": "Zinken of drijven: mijn onderzoeksverslag"
+          }
+         ]
+        },
+        {
+         "unit": "krachten-en-bruggen-groep-5",
+         "unitTitle": "Krachten en bruggen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Zwaartekracht: welke bal is er eerst?"
+          },
+          {
+           "n": 2,
+           "title": "Hoe ver rolt het autootje? Een eerlijke proef"
+          },
+          {
+           "n": 3,
+           "title": "Wrijving remt"
+          },
+          {
+           "n": 4,
+           "title": "Wip en balans: in evenwicht"
+          },
+          {
+           "n": 5,
+           "title": "Papier wordt sterk: vouwen en rollen"
+          }
+         ]
+        },
+        {
+         "unit": "apparaten-programmeren-en-vuur-groep-5",
+         "unitTitle": "Hoe werkt het? Apparaten, programma's en vuur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tandwielen, hefbomen en de fiets"
+          }
+         ]
+        },
+        {
+         "unit": "leven-met-water-groep-5",
+         "unitTitle": "Nederland en het water",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Water verandert het land: rivier, bocht en zand"
+          }
+         ]
         }
        ]
       },
@@ -7668,6 +8748,29 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Onze weerkaart: wat voor weer is het vandaag?"
+          },
+          {
+           "n": 2,
+           "title": "Koud, warm of heet? Kijken op de thermometer"
+          },
+          {
+           "n": 3,
+           "title": "De regenmeter: hoeveel regen viel er?"
+          },
+          {
+           "n": 5,
+           "title": "Hoe hard waait het? Kijk naar de linten"
+          }
+         ]
+        },
         {
          "unit": "winter-weer-en-vogels-groep-3",
          "unitTitle": "Winter: het weer en de vogels",
@@ -7691,6 +8794,33 @@
           {
            "n": 3,
            "title": "De thermometer aflezen: hoeveel graden?"
+          }
+         ]
+        },
+        {
+         "unit": "weer-en-klimaat-groep-5",
+         "unitTitle": "Weer en klimaat",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ons weerstation: tabel en staafgrafiek"
+          },
+          {
+           "n": 2,
+           "title": "Een weerbericht lezen en gebruiken"
+          },
+          {
+           "n": 3,
+           "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht"
+          },
+          {
+           "n": 4,
+           "title": "De temperatuur door het jaar"
+          },
+          {
+           "n": 5,
+           "title": "Woestijn, regenwoud, poolgebied: klimaten"
           }
          ]
         }
@@ -7752,6 +8882,36 @@
           {
            "n": 4,
            "title": "Hefboom, wiel en helling"
+          }
+         ]
+        },
+        {
+         "unit": "krachten-en-bruggen-groep-5",
+         "unitTitle": "Krachten en bruggen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Papier wordt sterk: vouwen en rollen"
+          },
+          {
+           "n": 6,
+           "title": "Balk, boog, hangbrug, ophaalbrug"
+          }
+         ]
+        },
+        {
+         "unit": "apparaten-programmeren-en-vuur-groep-5",
+         "unitTitle": "Hoe werkt het? Apparaten, programma's en vuur",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tandwielen, hefbomen en de fiets"
+          },
+          {
+           "n": 2,
+           "title": "Hoe werkt een fietsbel? En een zaklamp?"
           }
          ]
         }
@@ -7843,6 +9003,17 @@
            "title": "Waarom is het dag en nacht?"
           }
          ]
+        },
+        {
+         "unit": "zon-aarde-en-ruimte-groep-5",
+         "unitTitle": "Zon, aarde en ruimte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Een model van zon, aarde en maan"
+          }
+         ]
         }
        ]
       }
@@ -7913,6 +9084,47 @@
            "title": "Banaan, kaas, rijst: waar komt het vandaan?"
           }
          ]
+        },
+        {
+         "unit": "topografie-provincies-groep-5",
+         "unitTitle": "Topografie: Nederland en Europa",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Waar wonen veel mensen? De Randstad en de rest"
+          }
+         ]
+        },
+        {
+         "unit": "leven-met-water-groep-5",
+         "unitTitle": "Nederland en het water",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wonen bij water, in de bergen, in de woestijn"
+          }
+         ]
+        },
+        {
+         "unit": "eten-en-handel-groep-5",
+         "unitTitle": "Eten, landbouw en handel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Uit de streek of van ver?"
+          },
+          {
+           "n": 5,
+           "title": "De haven van Rotterdam"
+          },
+          {
+           "n": 6,
+           "title": "De reis van een T-shirt"
+          }
+         ]
         }
        ]
       },
@@ -7937,6 +9149,21 @@
            "title": "Bouw een dijk: houd het land droog"
           }
          ]
+        },
+        {
+         "unit": "leven-met-water-groep-5",
+         "unitTitle": "Nederland en het water",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Van meer tot polder"
+          },
+          {
+           "n": 3,
+           "title": "De watersnood van 1953 en de Deltawerken"
+          }
+         ]
         }
        ]
       },
@@ -7945,58 +9172,20 @@
        "title": "De wereld verdeeld",
        "key": "part-kd49",
        "numbered": true,
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 1,
-        "taught": 0
+        "taught": 1
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "zon-maan-en-water-groep-3",
-         "unitTitle": "Zon, maan, bodem en water",
-         "unitGrade": "1",
+         "unit": "weer-en-klimaat-groep-5",
+         "unitTitle": "Weer en klimaat",
+         "unitGrade": "3",
          "lessons": [
           {
            "n": 5,
-           "title": "Van plas naar sloot, rivier en zee"
-          }
-         ]
-        },
-        {
-         "unit": "kinderen-in-de-wereld-groep-3",
-         "unitTitle": "Hier en ver weg: kinderen in de wereld",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 2,
-           "title": "Warme plek, koude plek"
-          }
-         ]
-        },
-        {
-         "unit": "water-onderzoeken-groep-4",
-         "unitTitle": "Water onderzoeken",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 5,
-           "title": "Zoet of zout, ijs of water: water op aarde"
-          }
-         ]
-        },
-        {
-         "unit": "werelddelen-en-de-wereld-groep-4",
-         "unitTitle": "De wereld: werelddelen en landen",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 2,
-           "title": "Vang de globe: land of water?"
-          },
-          {
-           "n": 3,
-           "title": "Zo leven kinderen op vier plekken"
+           "title": "Woestijn, regenwoud, poolgebied: klimaten"
           }
          ]
         }
@@ -8013,6 +9202,39 @@
         "taught": 1
        },
        "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Onze school van boven"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wandeling door de buurt: we maken een kaart"
+          }
+         ]
+        },
+        {
+         "unit": "thema-op-reis-groep-2",
+         "unitTitle": "Op reis: Nederland en de wereld",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Landen en werelddelen: waar wonen wij?"
+          }
+         ]
+        },
         {
          "unit": "start-groep-3-samen-in-de-klas",
          "unitTitle": "Wij zijn groep 3",
@@ -8102,6 +9324,67 @@
            "title": "Banaan, kaas, rijst: waar komt het vandaan?"
           }
          ]
+        },
+        {
+         "unit": "zon-aarde-en-ruimte-groep-5",
+         "unitTitle": "Zon, aarde en ruimte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kompas en zon: waar is het zuiden?"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-koninkrijk-groep-5",
+         "unitTitle": "Feesten, het Koninkrijk en verhuizen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Het Koninkrijk in het Caribisch gebied"
+          }
+         ]
+        },
+        {
+         "unit": "topografie-provincies-groep-5",
+         "unitTitle": "Topografie: Nederland en Europa",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Van model naar kaart: schaal en legenda"
+          },
+          {
+           "n": 2,
+           "title": "Welke kaart kies je voor je vraag?"
+          },
+          {
+           "n": 3,
+           "title": "Vakken en letters: onze plaats op de kaart"
+          },
+          {
+           "n": 4,
+           "title": "De twaalf provincies"
+          },
+          {
+           "n": 5,
+           "title": "Hoofdsteden, steden en grote wateren"
+          },
+          {
+           "n": 6,
+           "title": "Waar wonen veel mensen? De Randstad en de rest"
+          },
+          {
+           "n": 7,
+           "title": "Buurlanden en Europa"
+          },
+          {
+           "n": 8,
+           "title": "Werelddelen en oceanen"
+          }
+         ]
         }
        ]
       }
@@ -8148,6 +9431,43 @@
           {
            "n": 4,
            "title": "Hoeveel dagen ertussen?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Welk seizoen is het?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat trek je aan? Winterkleren en zomerkleren"
+          }
+         ]
+        },
+        {
+         "unit": "vroeger-en-nu-groep-2",
+         "unitTitle": "Dag, week en heel lang geleden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "De dagen van de week"
+          },
+          {
+           "n": 4,
+           "title": "Van baby tot kleuter: mijn levenslijn"
           }
          ]
         },
@@ -8241,6 +9561,70 @@
            "title": "Ons jaar in groep 4: herinneringsboek"
           }
          ]
+        },
+        {
+         "unit": "zon-aarde-en-ruimte-groep-5",
+         "unitTitle": "Zon, aarde en ruimte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mensen in de ruimte: een tijdlijn"
+          }
+         ]
+        },
+        {
+         "unit": "jagers-en-boeren-groep-5",
+         "unitTitle": "Tijd van jagers en boeren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jaar, decennium, eeuw"
+          },
+          {
+           "n": 2,
+           "title": "Voor en na Christus: een heel lange tijdlijn"
+          },
+          {
+           "n": 5,
+           "title": "Sporen van vroeger in onze omgeving"
+          }
+         ]
+        },
+        {
+         "unit": "romeinen-en-ridders-groep-5",
+         "unitTitle": "Romeinen en ridders",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "De ridder in de film: was het echt zo?"
+          },
+          {
+           "n": 4,
+           "title": "Museum en archief: bronnen bewaren"
+          }
+         ]
+        },
+        {
+         "unit": "oorlog-en-vrijheid-groep-5",
+         "unitTitle": "Oorlog, bevrijding en vrijheid",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Voor wie is deze bron gemaakt?"
+          },
+          {
+           "n": 3,
+           "title": "Waaraan herinnert ons monument?"
+          },
+          {
+           "n": 4,
+           "title": "Twee bronnen over de bevrijding"
+          }
+         ]
         }
        ]
       },
@@ -8249,43 +9633,69 @@
        "title": "Tijdvakken",
        "key": "part-kd52",
        "numbered": true,
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 1,
-        "taught": 0
+        "taught": 1
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "familie-en-vroeger-groep-3",
-         "unitTitle": "Mijn familie, mijn dag en vroeger",
-         "unitGrade": "1",
-         "lessons": [
-          {
-           "n": 7,
-           "title": "Naar school en spelen, vroeger en nu"
-          }
-         ]
-        },
-        {
-         "unit": "vroeger-en-nu-groep-4",
-         "unitTitle": "Vroeger, nu en later",
-         "unitGrade": "2",
-         "lessons": [
-          {
-           "n": 5,
-           "title": "Wonen rond 1900: bedstee, waterpomp en olielamp"
-          }
-         ]
-        },
-        {
-         "unit": "koningsdag-4-en-5-mei-groep-4",
-         "unitTitle": "Vrij en gelijk: Koningsdag, 4 en 5 mei",
-         "unitGrade": "2",
+         "unit": "jagers-en-boeren-groep-5",
+         "unitTitle": "Tijd van jagers en boeren",
+         "unitGrade": "3",
          "lessons": [
           {
            "n": 3,
-           "title": "4 mei stil zijn, 5 mei vrijheid vieren"
+           "title": "Van jagers naar boeren"
+          },
+          {
+           "n": 4,
+           "title": "Hunebedden in Drenthe"
+          }
+         ]
+        },
+        {
+         "unit": "romeinen-en-ridders-groep-5",
+         "unitTitle": "Romeinen en ridders",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Romeinen langs de Rijn"
+          },
+          {
+           "n": 2,
+           "title": "Ridders en kastelen"
+          }
+         ]
+        },
+        {
+         "unit": "kinderarbeid-en-uitvindingen-groep-5",
+         "unitTitle": "Van fabriek tot uitvinding: werk door de tijd",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Van wever tot fabriek: zo ontstaat kleding"
+          },
+          {
+           "n": 2,
+           "title": "Kinderen in de fabriek: de wet van 1874"
+          },
+          {
+           "n": 3,
+           "title": "Leven rond 1900 en nu"
+          }
+         ]
+        },
+        {
+         "unit": "oorlog-en-vrijheid-groep-5",
+         "unitTitle": "Oorlog, bevrijding en vrijheid",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Oorlog en bevrijding: 1940-1945"
           }
          ]
         }
@@ -8310,6 +9720,2450 @@
           {
            "n": 3,
            "title": "4 mei stil zijn, 5 mei vrijheid vieren"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-koninkrijk-groep-5",
+         "unitTitle": "Feesten, het Koninkrijk en verhuizen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Het Koninkrijk in het Caribisch gebied"
+          }
+         ]
+        },
+        {
+         "unit": "leven-met-water-groep-5",
+         "unitTitle": "Nederland en het water",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "De watersnood van 1953 en de Deltawerken"
+          }
+         ]
+        },
+        {
+         "unit": "kinderarbeid-en-uitvindingen-groep-5",
+         "unitTitle": "Van fabriek tot uitvinding: werk door de tijd",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kinderen in de fabriek: de wet van 1874"
+          }
+         ]
+        },
+        {
+         "unit": "oorlog-en-vrijheid-groep-5",
+         "unitTitle": "Oorlog, bevrijding en vrijheid",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Oorlog en bevrijding: 1940-1945"
+          },
+          {
+           "n": 4,
+           "title": "Twee bronnen over de bevrijding"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonge-kind-wereld",
+   "slug": "doelen-orientatie-op-de-wereld-kleuters-groep-1-2",
+   "status": "live",
+   "mode": "parts",
+   "registry": "nl",
+   "framework": "slo-jonge-kind",
+   "frameworkShort": "SLO Jonge kind",
+   "frameworkTitle": "Doelen jonge kind: inhoudskaarten met aanbodsdoelen voor peuters (pre-fase) en kleuters (fase 1)",
+   "publisher": "SLO, nationaal expertisecentrum leerplanontwikkeling (Amersfoort)",
+   "year": "2023",
+   "officialDocument": "https://www.slo.nl/thema/meer/jonge-kind/doelen-jonge-kind/",
+   "grade": "K",
+   "gradeLabel": "groep 1-2",
+   "subject": "science",
+   "title": "Oriëntatie op jezelf en de wereld voor kleuters: de doelen van SLO met onze lessen",
+   "metaTitle": "Oriëntatie op de wereld kleuters: doelen en lessen",
+   "metaDescription": "De doelen voor oriëntatie op jezelf en de wereld in groep 1-2 zoals SLO ze ordent: natuur, techniek, tijd, verkeer en buurt, met onze lessen.",
+   "counts": {
+    "objectives": 98,
+    "taught": 93,
+    "near": 0,
+    "open": 0,
+    "lessons": 130,
+    "parts": 24,
+    "partsTaught": 24
+   },
+   "groups": [
+    {
+     "title": "Oriëntatie op jezelf en de wereld (kleuters)",
+     "items": [
+      {
+       "code": "",
+       "title": "Gevoelens, wensen en opvattingen",
+       "key": "part-jk-k-ojw-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Iedereen doet het anders, en dat is goed"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Wat gebeurde er? Zo voelde ik me"
+          },
+          {
+           "n": 4,
+           "title": "Jij bang, ik blij: wat helpt jou?"
+          },
+          {
+           "n": 5,
+           "title": "Weer rustig worden"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Een grote vraag, veel antwoorden"
+          }
+         ]
+        },
+        {
+         "unit": "kinderen-in-de-wereld-groep-3",
+         "unitTitle": "Hier en ver weg: kinderen in de wereld",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lepel, stokjes of je hand: zo eet je"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Samen leven en samenwerken",
+       "key": "part-jk-k-ojw-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Iedereen doet het anders, en dat is goed"
+          },
+          {
+           "n": 8,
+           "title": "Ieder leert op zijn eigen manier"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Allerlei gezinnen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-vriendschap-groep-2",
+         "unitTitle": "Vrienden en samen spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lieve woorden, zachte handen"
+          },
+          {
+           "n": 7,
+           "title": "Samen maken we iets groots"
+          },
+          {
+           "n": 8,
+           "title": "Bij welke groepen hoor ik?"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Allebei dezelfde fiets: wat nu?"
+          },
+          {
+           "n": 4,
+           "title": "Stop, hou op! Opkomen voor jezelf"
+          },
+          {
+           "n": 6,
+           "title": "Eerlijk voor iedereen"
+          }
+         ]
+        },
+        {
+         "unit": "gevoelens-vrienden-grenzen-groep-3",
+         "unitTitle": "Gevoelens, vrienden en grenzen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nee zeggen, weglopen, vertellen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Relaties en seksualiteit",
+       "key": "part-jk-k-ojw-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Allerlei gezinnen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-vriendschap-groep-2",
+         "unitTitle": "Vrienden en samen spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vrienden blijven: wat doen vrienden?"
+          },
+          {
+           "n": 3,
+           "title": "Verliefd zijn: kriebels in je buik"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Eerst vragen: een knuffel, een high five of zwaaien?"
+          }
+         ]
+        },
+        {
+         "unit": "gevoelens-vrienden-grenzen-groep-3",
+         "unitTitle": "Gevoelens, vrienden en grenzen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nee zeggen, weglopen, vertellen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "(Veilige) leefomgeving",
+       "key": "part-jk-k-ojw-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Alles op zijn plek: opruimen met plaatjes"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "We stemmen: wat doen we vrijdag?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Dit kan pijn doen: heet, scherp, puntig"
+          },
+          {
+           "n": 9,
+           "title": "Eerst vragen: op de tablet en op internet"
+          },
+          {
+           "n": 10,
+           "title": "Een naar filmpje? Stop en vertel het"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Organisatie van de samenleving",
+       "key": "part-jk-k-ojw-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Onze groepsafspraken"
+          }
+         ]
+        },
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Thuis, op school, op straat: waarom zijn er regels?"
+          },
+          {
+           "n": 8,
+           "title": "Hulp halen: 112 en “mag ik iets zeggen?”"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wie doet wat? De kok, de dokter, de brandweer"
+          }
+         ]
+        },
+        {
+         "unit": "start-groep-3-samen-in-de-klas",
+         "unitTitle": "Wij zijn groep 3",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Onze klassenregels"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Wonen, werken en recreëren",
+       "key": "part-jk-k-ojw-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Wie werken er op onze school?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Stad of dorp?"
+          },
+          {
+           "n": 4,
+           "title": "Verhuizen: een nieuwe plek"
+          },
+          {
+           "n": 5,
+           "title": "Wie doet wat? De kok, de dokter, de brandweer"
+          },
+          {
+           "n": 8,
+           "title": "Zaterdag! Wat doen mensen als ze vrij zijn?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Deelnemen aan het verkeer",
+       "key": "part-jk-k-ojw-7",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rood is stop, groen mag: het stoplicht"
+          },
+          {
+           "n": 2,
+           "title": "Veilig oversteken"
+          },
+          {
+           "n": 3,
+           "title": "Mijn weg naar school"
+          },
+          {
+           "n": 4,
+           "title": "Achterop, in de auto, op de fiets: goed vast"
+          }
+         ]
+        },
+        {
+         "unit": "veilig-naar-school-groep-3",
+         "unitTitle": "Veilig naar school",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Waar steek je veilig over?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Consument zijn",
+       "key": "part-jk-k-ojw-8",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ik mag één ding kiezen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Winkeltje spelen: wat mag het zijn?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Culturen, leefgewoonten en levensbeschouwingen",
+       "key": "part-jk-k-ojw-9",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "kennismaken-en-kringgesprek-groep-2",
+         "unitTitle": "Ik en mijn groep: kennismaken in de kring",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Eén ding, veel woorden: mijn talen thuis"
+          }
+         ]
+        },
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Waar groeit het? In de grond, aan de plant, aan de boom"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sinterklaas: schoen zetten, gedicht en cadeautjes"
+          },
+          {
+           "n": 4,
+           "title": "Feesten bij ons en bij jou"
+          },
+          {
+           "n": 5,
+           "title": "Bijzondere plekken: kerk, moskee, synagoge en tempel"
+          }
+         ]
+        },
+        {
+         "unit": "kinderen-in-de-wereld-groep-3",
+         "unitTitle": "Hier en ver weg: kinderen in de wereld",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lepel, stokjes of je hand: zo eet je"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Bouw en processen van de aarde",
+       "key": "part-jk-k-ojw-10",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "aarde-zon-en-water-groep-2",
+         "unitTitle": "Zon, zand, water en onze aarde",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hoog water, windhoos, aardbeving: wat gebeurt er?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-op-reis-groep-2",
+         "unitTitle": "Op reis: Nederland en de wereld",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Land en water op de globe"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Weer, klimaat en hemellichamen",
+       "key": "part-jk-k-ojw-11",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Welk seizoen is het?"
+          }
+         ]
+        },
+        {
+         "unit": "licht-en-donker-groep-2",
+         "unitTitle": "Licht en donker",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dag en nacht: zon, maan en sterren"
+          },
+          {
+           "n": 4,
+           "title": "De zon komt op, de zon gaat onder"
+          }
+         ]
+        },
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Onze weerkaart: wat voor weer is het vandaag?"
+          },
+          {
+           "n": 2,
+           "title": "Koud, warm of heet? Kijken op de thermometer"
+          },
+          {
+           "n": 3,
+           "title": "De regenmeter: hoeveel regen viel er?"
+          },
+          {
+           "n": 4,
+           "title": "Wat trek je aan? Winterkleren en zomerkleren"
+          },
+          {
+           "n": 5,
+           "title": "Hoe hard waait het? Kijk naar de linten"
+          },
+          {
+           "n": 6,
+           "title": "Regen, storm, gladheid: wat doe je?"
+          }
+         ]
+        },
+        {
+         "unit": "het-bos-in-de-herfst-groep-3",
+         "unitTitle": "Het bos in de herfst",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Dieren in de winter: slapen, blijven of vertrekken"
+          },
+          {
+           "n": 7,
+           "title": "Teken de boom in vier seizoenen"
+          }
+         ]
+        },
+        {
+         "unit": "kinderen-in-de-wereld-groep-3",
+         "unitTitle": "Hier en ver weg: kinderen in de wereld",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Warme plek, koude plek"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Inrichting en indeling van de ruimte",
+       "key": "part-jk-k-ojw-12",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "bouwen-en-techniek-groep-2",
+         "unitTitle": "Bouwen, repareren en uitvinden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kapot? We repareren het!"
+          }
+         ]
+        },
+        {
+         "unit": "aarde-zon-en-water-groep-2",
+         "unitTitle": "Zon, zand, water en onze aarde",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Afval scheiden: in welke bak?"
+          },
+          {
+           "n": 6,
+           "title": "Goed voor de aarde: wat kunnen wij doen?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Stad of dorp?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-op-reis-groep-2",
+         "unitTitle": "Op reis: Nederland en de wereld",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Landen en werelddelen: waar wonen wij?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Landbouw, industrie en logistiek",
+       "key": "part-jk-k-ojw-13",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Waar groeit het? In de grond, aan de plant, aan de boom"
+          },
+          {
+           "n": 2,
+           "title": "Groente en fruit sorteren"
+          },
+          {
+           "n": 3,
+           "title": "Van de koe naar de tafel: melk komt niet uit de fabriek"
+          }
+         ]
+        },
+        {
+         "unit": "bouwen-en-techniek-groep-2",
+         "unitTitle": "Bouwen, repareren en uitvinden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Pakjes, water en stroom: hoe komt het bij ons?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-op-reis-groep-2",
+         "unitTitle": "Op reis: Nederland en de wereld",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Over de weg, over het water, door de lucht"
+          }
+         ]
+        },
+        {
+         "unit": "het-bos-in-de-herfst-groep-3",
+         "unitTitle": "Het bos in de herfst",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wat is er wanneer rijp? De oogstkalender"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kaart en kaartbeeld",
+       "key": "part-jk-k-ojw-14",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Onze school van boven"
+          }
+         ]
+        },
+        {
+         "unit": "thema-onze-buurt-groep-2",
+         "unitTitle": "Onze buurt: wonen, werken, spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wandeling door de buurt: we maken een kaart"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Omgaan met de natuur",
+       "key": "part-jk-k-ojw-15",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Buiten met al je zintuigen"
+          },
+          {
+           "n": 3,
+           "title": "Onze boom door het jaar"
+          },
+          {
+           "n": 5,
+           "title": "Welk seizoen is het?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat trek je aan? Winterkleren en zomerkleren"
+          }
+         ]
+        },
+        {
+         "unit": "dieren-en-hun-jongen-groep-2",
+         "unitTitle": "Dieren en hun jongen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Zorgen voor dieren: wat vindt het dier fijn?"
+          }
+         ]
+        },
+        {
+         "unit": "moestuin-en-kriebelbeestjes-groep-2",
+         "unitTitle": "Moestuin en kriebelbeestjes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Zaaien, water geven, oogsten in de schooltuin"
+          },
+          {
+           "n": 4,
+           "title": "Kriebelbeestjes: worm, slak, kever"
+          }
+         ]
+        },
+        {
+         "unit": "het-bos-in-de-herfst-groep-3",
+         "unitTitle": "Het bos in de herfst",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Dieren in de winter: slapen, blijven of vertrekken"
+          },
+          {
+           "n": 7,
+           "title": "Teken de boom in vier seizoenen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Planten en dieren",
+       "key": "part-jk-k-ojw-16",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "thema-mijn-lichaam-groep-2",
+         "unitTitle": "Mijn lichaam en mijn zintuigen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Handen, poten, vleugels: ik en de dieren"
+          }
+         ]
+        },
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Herfstwandeling: wat hebben we gevonden?"
+          },
+          {
+           "n": 4,
+           "title": "Egel, eekhoorn, grutto: wat doen dieren in de winter?"
+          }
+         ]
+        },
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Van de koe naar de tafel: melk komt niet uit de fabriek"
+          }
+         ]
+        },
+        {
+         "unit": "dieren-en-hun-jongen-groep-2",
+         "unitTitle": "Dieren en hun jongen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Huisdier, boerderijdier of wild dier?"
+          },
+          {
+           "n": 2,
+           "title": "Wie woont waar? Nest, hol, burcht en web"
+          },
+          {
+           "n": 3,
+           "title": "Wat eten dieren?"
+          }
+         ]
+        },
+        {
+         "unit": "moestuin-en-kriebelbeestjes-groep-2",
+         "unitTitle": "Moestuin en kriebelbeestjes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kriebelbeestjes: worm, slak, kever"
+          },
+          {
+           "n": 5,
+           "title": "Een plek voor de kikker"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "De mens",
+       "key": "part-jk-k-ojw-17",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "thema-mijn-lichaam-groep-2",
+         "unitTitle": "Mijn lichaam en mijn zintuigen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dit is mijn lichaam"
+          },
+          {
+           "n": 2,
+           "title": "Wat ontbreekt er? En hoeveel heb je er?"
+          },
+          {
+           "n": 3,
+           "title": "Kleur het lichaam"
+          },
+          {
+           "n": 4,
+           "title": "Zien, horen, ruiken, proeven, voelen"
+          },
+          {
+           "n": 5,
+           "title": "Handen, poten, vleugels: ik en de dieren"
+          },
+          {
+           "n": 6,
+           "title": "Wat doet mijn lichaam? Hart, longen, spieren en botten"
+          }
+         ]
+        },
+        {
+         "unit": "lichaam-zintuigen-gezond-eten-groep-3",
+         "unitTitle": "Mijn lichaam, zintuigen en gezond eten",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mijn gezicht: woorden erbij schrijven"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Groeien, bloeien en voortplanten",
+       "key": "part-jk-k-ojw-18",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "van-het-land-op-je-bord-groep-2",
+         "unitTitle": "Van het land op je bord",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Pepernoten bakken: wat doe je eerst?"
+          }
+         ]
+        },
+        {
+         "unit": "dieren-en-hun-jongen-groep-2",
+         "unitTitle": "Dieren en hun jongen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Schaap en lam: wie hoort bij wie?"
+          },
+          {
+           "n": 6,
+           "title": "Van ei tot kuiken"
+          },
+          {
+           "n": 7,
+           "title": "De baby in de buik"
+          }
+         ]
+        },
+        {
+         "unit": "moestuin-en-kriebelbeestjes-groep-2",
+         "unitTitle": "Moestuin en kriebelbeestjes",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wat heeft een plant nodig?"
+          },
+          {
+           "n": 2,
+           "title": "Mijn bonendagboek: ik denk, ik zie"
+          },
+          {
+           "n": 3,
+           "title": "Zaaien, water geven, oogsten in de schooltuin"
+          },
+          {
+           "n": 5,
+           "title": "Een plek voor de kikker"
+          }
+         ]
+        },
+        {
+         "unit": "van-bol-en-zaad-tot-bloem-groep-3",
+         "unitTitle": "Lente: van bol en zaad tot bloem",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Proef met tuinkers: wat heeft een plant nodig?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Gezondheid en hygiëne",
+       "key": "part-jk-k-ojw-19",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "gezond-en-schoon-groep-2",
+         "unitTitle": "Gezond en schoon",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Handen wassen, stap voor stap"
+          },
+          {
+           "n": 2,
+           "title": "Tandenpoetsen: ’s morgens en ’s avonds"
+          },
+          {
+           "n": 3,
+           "title": "Naar de huisarts en de tandarts"
+          },
+          {
+           "n": 4,
+           "title": "Elke dag of af en toe?"
+          },
+          {
+           "n": 5,
+           "title": "Slapen, spelen en bewegen"
+          },
+          {
+           "n": 6,
+           "title": "Luizen en teken: wie zoekt er mee?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Besef van tijd",
+       "key": "part-jk-k-ojw-20",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "dag-week-en-klok-groep-2",
+         "unitTitle": "Dag, week en klok",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "De kalender: hoeveel nachtjes slapen?"
+          },
+          {
+           "n": 4,
+           "title": "Hoelang duurt het?"
+          }
+         ]
+        },
+        {
+         "unit": "vroeger-en-nu-groep-2",
+         "unitTitle": "Dag, week en heel lang geleden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "De dagen van de week"
+          },
+          {
+           "n": 2,
+           "title": "Nog hoeveel nachtjes slapen? De kalender"
+          },
+          {
+           "n": 3,
+           "title": "Hoelang duurt het?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Historisch tijdsbesef",
+       "key": "part-jk-k-ojw-21",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Wie hoort bij wie? Mijn familie"
+          }
+         ]
+        },
+        {
+         "unit": "vroeger-en-nu-groep-2",
+         "unitTitle": "Dag, week en heel lang geleden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Van baby tot kleuter: mijn levenslijn"
+          },
+          {
+           "n": 5,
+           "title": "Vroeger en nu: wat doet hetzelfde?"
+          },
+          {
+           "n": 6,
+           "title": "Heel, heel lang geleden: de tijdlijn aan de muur"
+          }
+         ]
+        },
+        {
+         "unit": "familie-en-vroeger-groep-3",
+         "unitTitle": "Mijn familie, mijn dag en vroeger",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mijn levenslijn: van baby tot groep 3"
+          },
+          {
+           "n": 3,
+           "title": "Familiewoorden schrijven"
+          },
+          {
+           "n": 6,
+           "title": "Vraag het aan opa, oma of de buurvrouw"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Natuurkundige verschijnselen",
+       "key": "part-jk-k-ojw-22",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "luisteren-en-rijmen-groep-2",
+         "unitTitle": "Luisteren en rijmen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wat hoor je? Geluiden herkennen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-mijn-lichaam-groep-2",
+         "unitTitle": "Mijn lichaam en mijn zintuigen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Zien, horen, ruiken, proeven, voelen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-herfst-groep-2",
+         "unitTitle": "Herfst: bladeren, vruchten en dieren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Buiten met al je zintuigen"
+          }
+         ]
+        },
+        {
+         "unit": "licht-en-donker-groep-2",
+         "unitTitle": "Licht en donker",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Licht, schemer, donker: licht helpt je zien"
+          },
+          {
+           "n": 3,
+           "title": "Schaduwtoneel met de zaklamp"
+          },
+          {
+           "n": 5,
+           "title": "Stroomspeurders: wat heeft stroom nodig?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-weer-en-winter-groep-2",
+         "unitTitle": "Weer en winter",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "IJs onderzoeken: waar smelt het het eerst?"
+          }
+         ]
+        },
+        {
+         "unit": "duwen-trekken-magneten-groep-2",
+         "unitTitle": "Duwen, trekken en magneten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Zo onderzoek je veilig"
+          },
+          {
+           "n": 2,
+           "title": "Duwen of trekken?"
+          },
+          {
+           "n": 4,
+           "title": "Wat trekt de magneet aan?"
+          }
+         ]
+        },
+        {
+         "unit": "aarde-zon-en-water-groep-2",
+         "unitTitle": "Zon, zand, water en onze aarde",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Zon of schaduw: wat is warmer?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Materialen, stoffen en voorwerpen",
+       "key": "part-jk-k-ojw-23",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "duwen-trekken-magneten-groep-2",
+         "unitTitle": "Duwen, trekken en magneten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat trekt de magneet aan?"
+          }
+         ]
+        },
+        {
+         "unit": "bouwen-en-techniek-groep-2",
+         "unitTitle": "Bouwen, repareren en uitvinden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Waar is het voor? Dingen uit de keuken en de klas"
+          },
+          {
+           "n": 7,
+           "title": "We bouwen een instrument"
+          }
+         ]
+        },
+        {
+         "unit": "drijven-zinken-bootjes-groep-2",
+         "unitTitle": "Drijven, zinken en bootjes bouwen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wat drijft en wat zinkt?"
+          },
+          {
+           "n": 2,
+           "title": "Ik ontwerp een bootje voor de beer"
+          },
+          {
+           "n": 3,
+           "title": "Blijft de beer droog? We testen onze bootjes"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Technische principes en systemen",
+       "key": "part-jk-k-ojw-24",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "vormen-en-figuren-groep-2",
+         "unitTitle": "Vormen en figuren",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Bouwen van een bouwkaart"
+          }
+         ]
+        },
+        {
+         "unit": "bouwen-en-techniek-groep-2",
+         "unitTitle": "Bouwen, repareren en uitvinden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Torens en bruggen die blijven staan"
+          },
+          {
+           "n": 2,
+           "title": "Bouwen met een stappenplan"
+          },
+          {
+           "n": 3,
+           "title": "De hijskraan en het scharnier"
+          },
+          {
+           "n": 6,
+           "title": "Kapot? We repareren het!"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonge-kind-sociaal",
+   "slug": "doelen-sociaal-emotionele-ontwikkeling-kleuters-groep-1-2",
+   "status": "live",
+   "mode": "parts",
+   "registry": "nl",
+   "framework": "slo-jonge-kind",
+   "frameworkShort": "SLO Jonge kind",
+   "frameworkTitle": "Doelen jonge kind: inhoudskaarten met aanbodsdoelen voor peuters (pre-fase) en kleuters (fase 1)",
+   "publisher": "SLO, nationaal expertisecentrum leerplanontwikkeling (Amersfoort)",
+   "year": "2023",
+   "officialDocument": "https://www.slo.nl/thema/meer/jonge-kind/doelen-jonge-kind/",
+   "grade": "K",
+   "gradeLabel": "groep 1-2",
+   "subject": "social",
+   "title": "Sociaal-emotionele ontwikkeling van kleuters: de doelen van SLO met onze lessen",
+   "metaTitle": "Sociaal-emotionele ontwikkeling kleuters: doelen, lessen",
+   "metaDescription": "De doelen voor sociaal-emotionele ontwikkeling in groep 1-2 zoals SLO ze ordent: gevoelens, samen spelen, ruzie en kiezen, met onze lessen.",
+   "counts": {
+    "objectives": 87,
+    "taught": 68,
+    "near": 0,
+    "open": 0,
+    "lessons": 52,
+    "parts": 14,
+    "partsTaught": 14
+   },
+   "groups": [
+    {
+     "title": "Sociaal-emotionele ontwikkeling (kleuters)",
+     "items": [
+      {
+       "code": "",
+       "title": "Omgaan met behoeften, gevoelens en emoties van zichzelf",
+       "key": "part-jk-k-seo-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "vertellen-in-de-kring-groep-2",
+         "unitTitle": "Vertellen in de kring",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ik voel me …, omdat …"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Blij, boos, bang, verdrietig: welk gezicht?"
+          },
+          {
+           "n": 2,
+           "title": "Wat gebeurde er? Zo voelde ik me"
+          },
+          {
+           "n": 4,
+           "title": "Jij bang, ik blij: wat helpt jou?"
+          },
+          {
+           "n": 5,
+           "title": "Weer rustig worden"
+          }
+         ]
+        },
+        {
+         "unit": "start-groep-3-samen-in-de-klas",
+         "unitTitle": "Wij zijn groep 3",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hoe voel ik me vandaag?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Herkennen en omgaan met eigen kwaliteiten en krachten",
+       "key": "part-jk-k-seo-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Dit kan ik al, dit leer ik nog"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Eerst vragen: een knuffel, een high five of zwaaien?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Herkennen van en omgaan met verschillen tussen zichzelf en de ander",
+       "key": "part-jk-k-seo-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "kennismaken-en-kringgesprek-groep-2",
+         "unitTitle": "Ik en mijn groep: kennismaken in de kring",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dit ben ik"
+          }
+         ]
+        },
+        {
+         "unit": "klaar-voor-groep-3-taal",
+         "unitTitle": "Klaar voor groep 3: ons boek en wat ik al kan",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Dit kan ik al"
+          }
+         ]
+        },
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wie zitten er in onze groep?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dit ben ik: wat ik leuk vind"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Wat gebeurde er? Zo voelde ik me"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Leren omgaan met een ander",
+       "key": "part-jk-k-seo-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "kennismaken-en-kringgesprek-groep-2",
+         "unitTitle": "Ik en mijn groep: kennismaken in de kring",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hallo, ik heet …: begroeten en vragen"
+          },
+          {
+           "n": 4,
+           "title": "Praten in de kring: onze afspraken"
+          },
+          {
+           "n": 5,
+           "title": "Luisteren doe je met je hele lijf"
+          }
+         ]
+        },
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wie zitten er in onze groep?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dit ben ik: wat ik leuk vind"
+          },
+          {
+           "n": 6,
+           "title": "Een compliment geven en krijgen"
+          },
+          {
+           "n": 8,
+           "title": "Ieder leert op zijn eigen manier"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hoe zeg je het? Gezicht, stem en handen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-vriendschap-groep-2",
+         "unitTitle": "Vrienden en samen spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mag ik meedoen? Een nieuwe vriend maken"
+          },
+          {
+           "n": 2,
+           "title": "Vrienden blijven: wat doen vrienden?"
+          },
+          {
+           "n": 5,
+           "title": "Goed luisteren naar elkaar in de kring"
+          },
+          {
+           "n": 6,
+           "title": "Wie heeft hulp nodig?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Samenwerken met andere kinderen",
+       "key": "part-jk-k-seo-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "kennismaken-en-kringgesprek-groep-2",
+         "unitTitle": "Ik en mijn groep: kennismaken in de kring",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Praten in de kring: onze afspraken"
+          }
+         ]
+        },
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Om de beurt en samen delen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ieder leert op zijn eigen manier"
+          }
+         ]
+        },
+        {
+         "unit": "thema-vriendschap-groep-2",
+         "unitTitle": "Vrienden en samen spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lieve woorden, zachte handen"
+          },
+          {
+           "n": 5,
+           "title": "Goed luisteren naar elkaar in de kring"
+          },
+          {
+           "n": 7,
+           "title": "Samen maken we iets groots"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Allebei dezelfde fiets: wat nu?"
+          },
+          {
+           "n": 6,
+           "title": "Eerlijk voor iedereen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Zichzelf staande houden of aanpassen in een groep",
+       "key": "part-jk-k-seo-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "kennismaken-en-kringgesprek-groep-2",
+         "unitTitle": "Ik en mijn groep: kennismaken in de kring",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hallo, ik heet …: begroeten en vragen"
+          }
+         ]
+        },
+        {
+         "unit": "samen-praten-gesprekken-voeren-groep-2",
+         "unitTitle": "Samen in gesprek",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wie kan mij helpen? Ik vraag het"
+          }
+         ]
+        },
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Onze groepsafspraken"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Vandaag gaat het anders"
+          }
+         ]
+        },
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Thuis, op school, op straat: waarom zijn er regels?"
+          },
+          {
+           "n": 7,
+           "title": "Bij wie kan ik terecht? Fijne en nare geheimen"
+          },
+          {
+           "n": 8,
+           "title": "Hulp halen: 112 en “mag ik iets zeggen?”"
+          }
+         ]
+        },
+        {
+         "unit": "start-groep-3-samen-in-de-klas",
+         "unitTitle": "Wij zijn groep 3",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Onze klassenregels"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Herkennen, praten over en oplossen van conflicten",
+       "key": "part-jk-k-seo-7",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Allebei dezelfde fiets: wat nu?"
+          },
+          {
+           "n": 2,
+           "title": "Een ruzie oplossen, stap voor stap"
+          },
+          {
+           "n": 4,
+           "title": "Stop, hou op! Opkomen voor jezelf"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Beheersen van eigen gevoelens",
+       "key": "part-jk-k-seo-8",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "klaar-voor-groep-3-taal",
+         "unitTitle": "Klaar voor groep 3: ons boek en wat ik al kan",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mijn lievelingsboek, omdat …"
+          }
+         ]
+        },
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Om de beurt en samen delen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Weer rustig worden"
+          },
+          {
+           "n": 6,
+           "title": "Stop, denk, doe: ook als je moet wachten"
+          },
+          {
+           "n": 7,
+           "title": "Vandaag gaat het anders"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Realiseren van gestelde (eigen) doelen",
+       "key": "part-jk-k-seo-9",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Alles op zijn plek: opruimen met plaatjes"
+          }
+         ]
+        },
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Dit kan ik al, dit leer ik nog"
+          },
+          {
+           "n": 3,
+           "title": "Zelf omkleden voor gym"
+          },
+          {
+           "n": 4,
+           "title": "Nog niet gelukt? Ik probeer het nog eens"
+          },
+          {
+           "n": 7,
+           "title": "Dat wil ik weten! Onze onderzoeksvraag"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Als ik dit kies, dan …"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Herkennen, begrijpen van en aanpassen aan emoties van anderen",
+       "key": "part-jk-k-seo-10",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "sprookjes-verhalen-en-poppenkast-groep-2",
+         "unitTitle": "Verhalen, sprookjes en poppenkast",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Hoe voelt de kleine eend zich nu?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Een compliment geven en krijgen"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Blij, boos, bang, verdrietig: welk gezicht?"
+          },
+          {
+           "n": 3,
+           "title": "Hoe zeg je het? Gezicht, stem en handen"
+          },
+          {
+           "n": 4,
+           "title": "Jij bang, ik blij: wat helpt jou?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-vriendschap-groep-2",
+         "unitTitle": "Vrienden en samen spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Wie heeft hulp nodig?"
+          }
+         ]
+        },
+        {
+         "unit": "start-groep-3-samen-in-de-klas",
+         "unitTitle": "Wij zijn groep 3",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hoe voel ik me vandaag?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Rekening houden met zichzelf binnen een groep",
+       "key": "part-jk-k-seo-11",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "samen-praten-gesprekken-voeren-groep-2",
+         "unitTitle": "Samen in gesprek",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wat vind jij? Wat vindt de ander?"
+          }
+         ]
+        },
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wie zitten er in onze groep?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Dit ben ik: wat ik leuk vind"
+          },
+          {
+           "n": 5,
+           "title": "Iedereen doet het anders, en dat is goed"
+          }
+         ]
+        },
+        {
+         "unit": "feesten-en-familie-groep-2",
+         "unitTitle": "Mijn familie en onze feesten",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Een grote vraag, veel antwoorden"
+          }
+         ]
+        },
+        {
+         "unit": "thema-vriendschap-groep-2",
+         "unitTitle": "Vrienden en samen spelen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mag ik meedoen? Een nieuwe vriend maken"
+          },
+          {
+           "n": 8,
+           "title": "Bij welke groepen hoor ik?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Herkennen en perspectief nemen op het gedrag van een ander",
+       "key": "part-jk-k-seo-12",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wie zitten er in onze groep?"
+          }
+         ]
+        },
+        {
+         "unit": "thema-gevoelens-groep-2",
+         "unitTitle": "Wat voel ik, wat voel jij?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Blij, boos, bang, verdrietig: welk gezicht?"
+          },
+          {
+           "n": 3,
+           "title": "Hoe zeg je het? Gezicht, stem en handen"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Per ongeluk of expres? En dan goedmaken"
+          },
+          {
+           "n": 4,
+           "title": "Stop, hou op! Opkomen voor jezelf"
+          }
+         ]
+        },
+        {
+         "unit": "thema-verkeer-en-veiligheid-groep-2",
+         "unitTitle": "Veilig op straat en thuis",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Bij wie kan ik terecht? Fijne en nare geheimen"
+          }
+         ]
+        },
+        {
+         "unit": "start-groep-3-samen-in-de-klas",
+         "unitTitle": "Wij zijn groep 3",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hoe voel ik me vandaag?"
+          }
+         ]
+        },
+        {
+         "unit": "gevoelens-vrienden-grenzen-groep-3",
+         "unitTitle": "Gevoelens, vrienden en grenzen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nee zeggen, weglopen, vertellen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Nadenken over keuzes/ keuzemogelijkheden",
+       "key": "part-jk-k-seo-13",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "samen-in-de-groep-groep-2",
+         "unitTitle": "Samen in groep 2",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kiezen op het kiesbord: plannen, doen, terugkijken"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Als ik dit kies, dan …"
+          },
+          {
+           "n": 8,
+           "title": "Ik mag één ding kiezen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Nadenken over gevolgen van eigen handelen",
+       "key": "part-jk-k-seo-14",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "thema-dit-ben-ik-groep-2",
+         "unitTitle": "Dit ben ik, dit kan ik",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Nog niet gelukt? Ik probeer het nog eens"
+          }
+         ]
+        },
+        {
+         "unit": "ruzie-oplossen-en-kiezen-groep-2",
+         "unitTitle": "Ruzie oplossen en zelf kiezen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Een ruzie oplossen, stap voor stap"
+          },
+          {
+           "n": 3,
+           "title": "Per ongeluk of expres? En dan goedmaken"
           }
          ]
         }

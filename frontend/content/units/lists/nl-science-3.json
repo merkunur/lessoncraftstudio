@@ -2,6 +2,64 @@
  "$comment": "Dutch natuur en techniek year, groep 5 (grade 3), from docs/daily-teaching-system/year/YEAR-ADAPT.nl.science.md (2026-12-21). A lesson with \"needs\" waits for the new page of that number (its point is new when points.json does not hold it); kind sibling = a type that must first be made native for nl. kind and line are notes for the builder. draft-defs is run with --repeat --routines: a lesson with one page carries a hands-on routine in its note.",
  "units": [
   {
+   "id": "nl3-nt-zon-aarde-ruimte",
+   "slug": "zon-aarde-en-ruimte-groep-5",
+   "title": "Zon, aarde en ruimte",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Planeten en ruimte groep 5: zonnestelsel",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 zet de planeten op volgorde, draait zelf een model van zon, aarde en maan en volgt de ruimtevaart tot André Kuipers.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "id": "kompas-en-zon",
+     "title": "Kompas en zon: waar is het zuiden?",
+     "kind": "sibling",
+     "line": "KD50",
+     "prepares": "KD46",
+     "planDays": 1
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "id": "een-model-van-zon-aarde",
+     "title": "Een model van zon, aarde en maan",
+     "kind": "sibling",
+     "line": "KD46",
+     "planDays": 1
+    },
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "id": "de-acht-planeten",
+     "title": "De acht planeten",
+     "kind": "existing",
+     "planDays": 2
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "types": [
+      "G3-220"
+     ],
+     "id": "mensen-in-de-ruimte",
+     "title": "Mensen in de ruimte: een tijdlijn",
+     "kind": "sibling",
+     "line": "KD51",
+     "prepares": "KD53",
+     "planDays": 1
+    }
+   ]
+  },
+  {
    "id": "nl3-nt-het-bos",
    "slug": "het-bos-groep-5",
    "title": "Het bos: lagen, dieren en voedselweb",
@@ -19,7 +77,8 @@
      "id": "de-lagen-van-het-bos",
      "title": "De lagen van het bos",
      "kind": "sibling",
-     "line": "KD40 KD41"
+     "line": "KD40 KD41",
+     "planDays": 1
     },
     {
      "point": "3:forest-food-web",
@@ -29,7 +88,9 @@
      "id": "het-voedselweb-van-het-bos",
      "title": "Het voedselweb van het bos",
      "kind": "sibling",
-     "line": "KD40 KD39"
+     "line": "KD40",
+     "prepares": "KD39",
+     "planDays": 1
     },
     {
      "point": "3:compare-habitats",
@@ -39,17 +100,9 @@
      "id": "bos-weiland-en-vijver-vergelijken",
      "title": "Bos, weiland en vijver vergelijken",
      "kind": "sibling",
-     "line": "KD40 KD43"
-    },
-    {
-     "point": "2:habitats-adaptations",
-     "types": [
-      "G2-380"
-     ],
-     "id": "zo-past-een-dier-bij-zijn",
-     "title": "Zo past een dier bij zijn plek",
-     "kind": "existing",
-     "line": "KD41 KD40"
+     "line": "KD40",
+     "prepares": "KD43",
+     "planDays": 2
     },
     {
      "point": "3:camouflage",
@@ -59,7 +112,19 @@
      "id": "schutkleur",
      "title": "Schutkleur: wie zie je niet?",
      "kind": "sibling",
-     "line": "KD41 KD40"
+     "line": "KD41 KD40",
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380"
+     ],
+     "id": "zo-past-een-dier-bij-zijn",
+     "title": "Zo past een dier bij zijn plek",
+     "kind": "existing",
+     "line": "KD40 KD41",
+     "planDays": 1
     },
     {
      "point": "3:migration-hibernation-dormancy",
@@ -69,7 +134,9 @@
      "id": "winterslaap-trek-of-blijven",
      "title": "Winterslaap, trek of blijven",
      "kind": "sibling",
-     "line": "KD40 KD46"
+     "line": "KD40",
+     "prepares": "KD46",
+     "planDays": 1
     },
     {
      "point": "3:wolf-and-dog",
@@ -79,190 +146,9 @@
      "id": "de-wolf-en-de-hond",
      "title": "De wolf en de hond",
      "kind": "sibling",
-     "line": "KD40 KD41"
-    }
-   ]
-  },
-  {
-   "id": "nl3-nt-sloot-weiland-wad",
-   "slug": "sloot-weiland-en-wad-groep-5",
-   "title": "Leven in sloot, weiland en wad",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Sloot en Waddenzee groep 5: natuurlessen",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt slootplanten en waterdiertjes, leert de grutto kennen en ontdekt hoe eb en vloed het wad veranderen.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "3:water-plants",
-     "types": [
-      "G3-929"
-     ],
-     "id": "planten-in-en-langs-de-sloot",
-     "title": "Planten in en langs de sloot",
-     "kind": "sibling",
-     "line": "KD40 KD41"
-    },
-    {
-     "point": "3:pond-dipping-field-sheet",
-     "types": [
-      "G3-226"
-     ],
-     "id": "slootjesonderzoek-met-het-schepnet",
-     "title": "Slootjesonderzoek met het schepnet",
-     "kind": "sibling",
-     "line": "KD40 KD42"
-    },
-    {
-     "point": "3:animals-in-water",
-     "types": [
-      "G3-412"
-     ],
-     "id": "vis-kikker-libel",
-     "title": "Vis, kikker, libel: hoe halen ze adem?",
-     "kind": "sibling",
-     "line": "KD41 KD40"
-    },
-    {
-     "point": "3:meadow-birds",
-     "needs": "nl-science-17",
-     "id": "de-grutto",
-     "title": "De grutto: vogel van het natte weiland",
-     "kind": "needs",
-     "line": "KD40 KD39"
-    },
-    {
-     "point": "3:wadden-sea-tides",
-     "needs": "nl-science-18",
-     "id": "de-waddenzee",
-     "title": "De Waddenzee: eb en vloed",
-     "kind": "needs",
-     "line": "KD40 KD49 KD46"
-    }
-   ]
-  },
-  {
-   "id": "nl3-nt-magneten-en-stroom",
-   "slug": "magneten-en-stroom-groep-5",
-   "title": "Magneten en elektriciteit",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Elektriciteit groep 5: stroomkring en magneten",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt de polen van een magneet, bouwt een stroomkring, test wat stroom geleidt en vergelijkt windenergie met andere bronnen.",
-   "weeks": 5,
-   "points": [
-    {
-     "point": "3:magnet-poles",
-     "types": [
-      "G3-722"
-     ],
-     "id": "noordpool-en-zuidpool",
-     "title": "Noordpool en zuidpool: trekken of afstoten?",
-     "kind": "sibling",
-     "line": "KD42"
-    },
-    {
-     "point": "3:magnet-distance",
-     "types": [
-      "G3-863"
-     ],
-     "id": "hoe-ver-werkt-een-magneet",
-     "title": "Hoe ver werkt een magneet?",
-     "kind": "sibling",
-     "line": "KD42"
-    },
-    {
-     "point": "3:static-electricity",
-     "types": [
-      "G3-584"
-     ],
-     "id": "trucs-met-een-ballon",
-     "title": "Trucs met een ballon: statische elektriciteit",
-     "kind": "sibling",
-     "line": "KD42"
-    },
-    {
-     "point": "3:electric-circuit",
-     "types": [
-      "G3-723"
-     ],
-     "id": "een-stroomkring",
-     "title": "Een stroomkring: brandt het lampje?",
-     "kind": "sibling",
-     "line": "KD42 KD45"
-    },
-    {
-     "point": "3:electricity-safety",
-     "types": [
-      "G3-724"
-     ],
-     "id": "veilig-met-stroom",
-     "title": "Veilig met stroom",
-     "kind": "sibling",
-     "line": "KD42 KD35"
-    },
-    {
-     "point": "3:energy-sources",
-     "types": [
-      "G3-725"
-     ],
-     "id": "stroom-uit-wind-zon-en-gas",
-     "title": "Stroom uit wind, zon en gas",
-     "kind": "sibling",
-     "line": "KD39 KD42 KD49"
-    }
-   ]
-  },
-  {
-   "id": "nl3-nt-zon-aarde-ruimte",
-   "slug": "zon-aarde-en-ruimte-groep-5",
-   "title": "Zon, aarde en ruimte",
-   "grade": "3",
-   "subject": "science",
-   "metaTitle": "Planeten en ruimte groep 5: zonnestelsel",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 zet de planeten op volgorde, draait zelf een model van zon, aarde en maan en volgt de ruimtevaart tot André Kuipers.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "3:planets",
-     "types": [
-      "G3-394",
-      "G3-395"
-     ],
-     "id": "de-acht-planeten",
-     "title": "De acht planeten",
-     "kind": "existing",
-     "line": "KD46"
-    },
-    {
-     "point": "3:models-sun-earth-moon",
-     "types": [
-      "G3-916"
-     ],
-     "id": "een-model-van-zon-aarde",
-     "title": "Een model van zon, aarde en maan",
-     "kind": "sibling",
-     "line": "KD46"
-    },
-    {
-     "point": "3:people-in-space-timeline",
-     "types": [
-      "G3-220"
-     ],
-     "id": "mensen-in-de-ruimte",
-     "title": "Mensen in de ruimte: een tijdlijn",
-     "kind": "sibling",
-     "line": "KD51 KD53"
-    },
-    {
-     "point": "3:compass-and-sun",
-     "types": [
-      "G3-432"
-     ],
-     "id": "kompas-en-zon",
-     "title": "Kompas en zon: waar is het zuiden?",
-     "kind": "sibling",
-     "line": "KD46 KD50"
+     "line": "KD40",
+     "prepares": "KD41",
+     "planDays": 1
     }
    ]
   },
@@ -284,17 +170,8 @@
      "id": "ons-weerstation",
      "title": "Ons weerstation: tabel en staafgrafiek",
      "kind": "sibling",
-     "line": "KD43"
-    },
-    {
-     "point": "3:weather-in-german-cities",
-     "types": [
-      "G3-903"
-     ],
-     "id": "het-weer-in-den-helder",
-     "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht",
-     "kind": "sibling",
-     "line": "KD43 KD50"
+     "line": "KD43 K12.A",
+     "planDays": 2
     },
     {
      "point": "3:weather-forecast-online",
@@ -304,7 +181,20 @@
      "id": "een-weerbericht-lezen-en-gebruiken",
      "title": "Een weerbericht lezen en gebruiken",
      "kind": "sibling",
-     "line": "KD43"
+     "line": "KD43",
+     "planDays": 1
+    },
+    {
+     "point": "3:weather-in-german-cities",
+     "types": [
+      "G3-903"
+     ],
+     "id": "het-weer-in-den-helder",
+     "title": "Het weer in Den Helder, De Bilt, Eelde en Maastricht",
+     "kind": "sibling",
+     "line": "KD43 K12.A",
+     "prepares": "KD50",
+     "planDays": 1
     },
     {
      "point": "3:seasons-weather",
@@ -314,7 +204,9 @@
      "id": "de-temperatuur-door-het-jaar",
      "title": "De temperatuur door het jaar",
      "kind": "sibling",
-     "line": "KD43 KD46"
+     "line": "KD43 K12.A",
+     "prepares": "KD46",
+     "planDays": 1
     },
     {
      "point": "3:climates-of-the-world",
@@ -324,7 +216,89 @@
      "id": "woestijn-regenwoud-poolgebied",
      "title": "Woestijn, regenwoud, poolgebied: klimaten",
      "kind": "sibling",
-     "line": "KD49 KD43"
+     "line": "KD49 KD43",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl3-nt-magneten-en-stroom",
+   "slug": "magneten-en-stroom-groep-5",
+   "title": "Magneten en elektriciteit",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Elektriciteit groep 5: stroomkring en magneten",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt de polen van een magneet, bouwt een stroomkring, test wat stroom geleidt en vergelijkt windenergie met andere bronnen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "id": "noordpool-en-zuidpool",
+     "title": "Noordpool en zuidpool: aantrekken of afstoten?",
+     "kind": "sibling",
+     "line": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "3:magnet-distance",
+     "types": [
+      "G3-863"
+     ],
+     "id": "hoe-ver-werkt-een-magneet",
+     "title": "Hoe ver werkt een magneet?",
+     "kind": "sibling",
+     "line": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "3:static-electricity",
+     "types": [
+      "G3-584"
+     ],
+     "id": "trucs-met-een-ballon",
+     "title": "Trucs met een ballon: statische elektriciteit",
+     "kind": "sibling",
+     "line": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "id": "een-stroomkring",
+     "title": "Een stroomkring: brandt het lampje?",
+     "kind": "sibling",
+     "line": "KD42",
+     "prepares": "KD44",
+     "planDays": 2
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "id": "veilig-met-stroom",
+     "title": "Veilig met stroom",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "id": "stroom-uit-wind-zon-en-gas",
+     "title": "Stroom uit wind, zon en gas",
+     "kind": "sibling",
+     "line": "KD39",
+     "prepares": "KD49",
+     "planDays": 1
     }
    ]
   },
@@ -346,7 +320,8 @@
      "id": "skelet-en-spieren",
      "title": "Skelet en spieren",
      "kind": "sibling",
-     "line": "KD41"
+     "line": "KD41",
+     "planDays": 1
     },
     {
      "point": "3:measure-pulse",
@@ -354,9 +329,11 @@
       "G3-216"
      ],
      "id": "hart-en-hartslag",
-     "title": "Hart en hartslag: meten voor en na het springen",
+     "title": "Hart en hartslag: voor en na het springen",
      "kind": "sibling",
-     "line": "KD41 KD42"
+     "line": "KD41",
+     "prepares": "K12.A",
+     "planDays": 2
     },
     {
      "point": "3:way-of-the-food",
@@ -366,27 +343,8 @@
      "id": "de-reis-van-je-boterham",
      "title": "De reis van je boterham",
      "kind": "sibling",
-     "line": "KD41"
-    },
-    {
-     "point": "3:the-eye",
-     "types": [
-      "G3-726"
-     ],
-     "id": "het-oog",
-     "title": "Het oog",
-     "kind": "sibling",
-     "line": "KD41"
-    },
-    {
-     "point": "3:what-our-senses-do",
-     "types": [
-      "G3-212"
-     ],
-     "id": "als-een-zintuig-minder-werkt",
-     "title": "Als een zintuig minder werkt",
-     "kind": "sibling",
-     "line": "KD41 KD38"
+     "line": "KD41",
+     "planDays": 1
     },
     {
      "point": "3:read-the-label",
@@ -396,7 +354,32 @@
      "id": "het-etiket-lezen",
      "title": "Het etiket lezen: suiker en allergenen",
      "kind": "sibling",
-     "line": "KD34 KD35"
+     "line": "KD35 KD34",
+     "planDays": 1
+    },
+    {
+     "point": "3:the-eye",
+     "types": [
+      "G3-726"
+     ],
+     "id": "het-oog",
+     "title": "Het oog",
+     "kind": "sibling",
+     "line": "KD41",
+     "prepares": "KD34",
+     "planDays": 1
+    },
+    {
+     "point": "3:what-our-senses-do",
+     "types": [
+      "G3-212"
+     ],
+     "id": "als-een-zintuig-minder-werkt",
+     "title": "Als een zintuig minder werkt",
+     "kind": "sibling",
+     "line": "KD41",
+     "prepares": "KD38",
+     "planDays": 1
     },
     {
      "point": "3:sleep-screens-play",
@@ -406,7 +389,8 @@
      "id": "slapen-scherm-bewegen",
      "title": "Slapen, scherm, bewegen: mijn dag in kleuren",
      "kind": "sibling",
-     "line": "KD34"
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "3:first-aid-small-injuries",
@@ -416,7 +400,9 @@
      "id": "ehbo",
      "title": "EHBO: schaafwond, brandwond, bloedneus",
      "kind": "sibling",
-     "line": "KD34 KD35"
+     "line": "KD34",
+     "prepares": "KD35",
+     "planDays": 2
     }
    ]
   },
@@ -428,7 +414,7 @@
    "subject": "science",
    "metaTitle": "Water groep 5: waterkringloop en drinkwater",
    "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt ijs, water en damp, beschrijft de waterkringloop, volgt drinkwater tot de kraan en ziet wat niet door de wc mag.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "3:states-of-matter-changes",
@@ -438,7 +424,8 @@
      "id": "vast-vloeibaar-gas",
      "title": "Vast, vloeibaar, gas",
      "kind": "sibling",
-     "line": "KD42"
+     "prepares": "KD42",
+     "planDays": 1
     },
     {
      "point": "3:changes-of-state",
@@ -448,7 +435,8 @@
      "id": "smelten-stollen-verdampen-condenseren",
      "title": "Smelten, stollen, verdampen, condenseren",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "3:water-cycle",
@@ -459,25 +447,8 @@
      "id": "de-kringloop-van-het-water",
      "title": "De kringloop van het water",
      "kind": "sibling",
-     "line": "KD43 KD42"
-    },
-    {
-     "point": "3:drinking-water",
-     "needs": "nl-science-19",
-     "id": "hoe-komt-ons-drinkwater-uit",
-     "title": "Hoe komt ons drinkwater uit de kraan?",
-     "kind": "needs",
-     "line": "KD44 KD39 KD48"
-    },
-    {
-     "point": "3:save-water",
-     "types": [
-      "G3-721"
-     ],
-     "id": "zuinig-met-drinkwater",
-     "title": "Zuinig met drinkwater",
-     "kind": "sibling",
-     "line": "KD39"
+     "prepares": "KD42",
+     "planDays": 2
     },
     {
      "point": "3:investigation",
@@ -487,7 +458,32 @@
      "id": "zinken-of-drijven",
      "title": "Zinken of drijven: mijn onderzoeksverslag",
      "kind": "existing",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
+    },
+    {
+     "point": "3:drinking-water",
+     "id": "hoe-komt-ons-drinkwater-uit",
+     "title": "Van bron tot kraan: ons drinkwater",
+     "kind": "sibling",
+     "line": "KD39",
+     "types": [
+      "G3-067"
+     ],
+     "prepares": "KD44 KD48",
+     "planDays": 1
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "id": "zuinig-met-drinkwater",
+     "title": "Zuinig met drinkwater",
+     "kind": "sibling",
+     "line": "KD39",
+     "prepares": "K11.A",
+     "planDays": 1
     },
     {
      "point": "3:water-pollution",
@@ -497,7 +493,8 @@
      "id": "wat-hoort-niet-in-de-wc",
      "title": "Wat hoort niet in de wc of de sloot?",
      "kind": "sibling",
-     "line": "KD39"
+     "line": "KD39",
+     "planDays": 1
     }
    ]
   },
@@ -512,16 +509,6 @@
    "weeks": 3,
    "points": [
     {
-     "point": "3:life-cycles-compare",
-     "types": [
-      "G3-393"
-     ],
-     "id": "vlinder-en-kikker",
-     "title": "Vlinder en kikker: vergelijk hun levenscyclus",
-     "kind": "existing",
-     "line": "KD40"
-    },
-    {
      "point": "3:mealworm-life-cycle",
      "types": [
       "G3-594"
@@ -529,7 +516,20 @@
      "id": "meelwormen-kweken",
      "title": "Meelwormen kweken: een onderzoek",
      "kind": "sibling",
-     "line": "KD40 KD42"
+     "line": "KD40",
+     "prepares": "KD42",
+     "planDays": 2
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "id": "vlinder-en-kikker",
+     "title": "Vlinder en kikker: vergelijk hun levenscyclus",
+     "kind": "existing",
+     "line": "KD40",
+     "planDays": 1
     },
     {
      "point": "3:traits-from-parents",
@@ -539,7 +539,8 @@
      "id": "dat-heeft-hij-van-zijn-ouders",
      "title": "Dat heeft hij van zijn ouders",
      "kind": "sibling",
-     "line": "KD40"
+     "prepares": "KD40 KD41",
+     "planDays": 1
     },
     {
      "point": "3:traits-environment",
@@ -549,7 +550,8 @@
      "id": "geerfd-of-door-de-omgeving",
      "title": "Geërfd of door de omgeving?",
      "kind": "sibling",
-     "line": "KD40"
+     "prepares": "KD40 KD41",
+     "planDays": 1
     },
     {
      "point": "3:fossils",
@@ -559,7 +561,8 @@
      "id": "fossielen-vertellen-over-vroeger",
      "title": "Fossielen vertellen over vroeger",
      "kind": "sibling",
-     "line": "KD40 KD51"
+     "prepares": "KD51 KD40",
+     "planDays": 1
     }
    ]
   },
@@ -574,6 +577,17 @@
    "weeks": 4,
    "points": [
     {
+     "point": "3:gravity-falling-balls",
+     "types": [
+      "G3-218"
+     ],
+     "id": "zwaartekracht",
+     "title": "Zwaartekracht: welke bal is er eerst?",
+     "kind": "sibling",
+     "line": "KD42",
+     "planDays": 1
+    },
+    {
      "point": "3:fair-test-ramp",
      "types": [
       "G3-219"
@@ -581,17 +595,8 @@
      "id": "hoe-ver-rolt-het-autootje",
      "title": "Hoe ver rolt het autootje? Een eerlijke proef",
      "kind": "sibling",
-     "line": "KD42"
-    },
-    {
-     "point": "3:gravity-falling-balls",
-     "types": [
-      "G3-218"
-     ],
-     "id": "zwaartekracht",
-     "title": "Zwaartekracht: welke bal is het eerst beneden?",
-     "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 2
     },
     {
      "point": "3:friction",
@@ -601,7 +606,8 @@
      "id": "wrijving-remt",
      "title": "Wrijving remt",
      "kind": "sibling",
-     "line": "KD42"
+     "line": "KD42",
+     "planDays": 1
     },
     {
      "point": "3:balance-devices",
@@ -611,17 +617,9 @@
      "id": "wip-en-balans",
      "title": "Wip en balans: in evenwicht",
      "kind": "sibling",
-     "line": "KD42 KD44"
-    },
-    {
-     "point": "3:bridge-types",
-     "types": [
-      "G3-420"
-     ],
-     "id": "balk-boog-hangbrug-ophaalbrug",
-     "title": "Balk, boog, hangbrug, ophaalbrug",
-     "kind": "sibling",
-     "line": "KD44 KD45 KD56"
+     "line": "KD42",
+     "prepares": "KD44",
+     "planDays": 1
     },
     {
      "point": "3:paper-profiles",
@@ -631,7 +629,89 @@
      "id": "papier-wordt-sterk",
      "title": "Papier wordt sterk: vouwen en rollen",
      "kind": "sibling",
-     "line": "KD44 KD45"
+     "line": "KD42 KD44",
+     "planDays": 2
+    },
+    {
+     "point": "3:bridge-types",
+     "types": [
+      "G3-420"
+     ],
+     "id": "balk-boog-hangbrug-ophaalbrug",
+     "title": "Balk, boog, hangbrug, ophaalbrug",
+     "kind": "sibling",
+     "line": "KD44",
+     "prepares": "KD45",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl3-nt-sloot-weiland-wad",
+   "slug": "sloot-weiland-en-wad-groep-5",
+   "title": "Leven in sloot, weiland en wad",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Sloot en Waddenzee groep 5: natuurlessen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt slootplanten en waterdiertjes, leert de grutto kennen en ontdekt hoe eb en vloed het wad veranderen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:water-plants",
+     "types": [
+      "G3-929"
+     ],
+     "id": "planten-in-en-langs-de-sloot",
+     "title": "Planten in en langs de sloot",
+     "kind": "sibling",
+     "line": "KD40 KD41",
+     "planDays": 1
+    },
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "id": "slootjesonderzoek-met-het-schepnet",
+     "title": "Slootjesonderzoek met het schepnet",
+     "kind": "sibling",
+     "line": "KD40",
+     "prepares": "KD42",
+     "planDays": 2
+    },
+    {
+     "point": "3:animals-in-water",
+     "types": [
+      "G3-412"
+     ],
+     "id": "vis-kikker-libel",
+     "title": "Vis, kikker, libel: hoe halen ze adem?",
+     "kind": "sibling",
+     "line": "KD41 KD40",
+     "planDays": 1
+    },
+    {
+     "point": "3:meadow-birds",
+     "id": "de-grutto",
+     "title": "De grutto: vogel van het natte weiland",
+     "kind": "sibling",
+     "line": "KD40 KD41 KD39",
+     "types": [
+      "G3-065"
+     ],
+     "planDays": 1
+    },
+    {
+     "point": "3:wadden-sea-tides",
+     "id": "de-waddenzee",
+     "title": "De Waddenzee: eb en vloed",
+     "kind": "sibling",
+     "line": "KD40",
+     "types": [
+      "G3-066"
+     ],
+     "prepares": "KD50",
+     "planDays": 1
     }
    ]
   },
@@ -643,7 +723,7 @@
    "subject": "science",
    "metaTitle": "Techniek groep 5: apparaten en programmeren",
    "metaDescription": "{L} lessen in {W} weken: groep 5 bekijkt tandwielen en hefbomen, ontdekt hoe een fietsbel werkt, programmeert een verkeerslicht en leert hoe je vuur dooft.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "3:levers-spin-and-gears",
@@ -653,7 +733,8 @@
      "id": "tandwielen-hefbomen-en-de-fiets",
      "title": "Tandwielen, hefbomen en de fiets",
      "kind": "sibling",
-     "line": "KD44 KD42"
+     "line": "KD44 KD42",
+     "planDays": 1
     },
     {
      "point": "3:how-a-device-works",
@@ -663,17 +744,8 @@
      "id": "hoe-werkt-een-fietsbel",
      "title": "Hoe werkt een fietsbel? En een zaklamp?",
      "kind": "sibling",
-     "line": "KD44 KD42"
-    },
-    {
-     "point": "3:program-a-traffic-light",
-     "types": [
-      "G3-223"
-     ],
-     "id": "programmeer-een-verkeerslicht",
-     "title": "Programmeer een verkeerslicht",
-     "kind": "sibling",
-     "line": "KD45 KD44"
+     "line": "KD44",
+     "planDays": 1
     },
     {
      "point": "3:controlled-by-a-program",
@@ -683,7 +755,20 @@
      "id": "wat-werkt-met-een-programma",
      "title": "Wat werkt met een programma?",
      "kind": "sibling",
-     "line": "KD44"
+     "prepares": "KD44 K15.C",
+     "planDays": 1
+    },
+    {
+     "point": "3:program-a-traffic-light",
+     "types": [
+      "G3-223"
+     ],
+     "id": "programmeer-een-verkeerslicht",
+     "title": "Programmeer een verkeerslicht",
+     "kind": "sibling",
+     "line": "K15.C",
+     "prepares": "KD45",
+     "planDays": 1
     },
     {
      "point": "3:fire-triangle",
@@ -693,7 +778,8 @@
      "id": "wat-heeft-vuur-nodig",
      "title": "Wat heeft vuur nodig? De branddriehoek",
      "kind": "sibling",
-     "line": "KD42 KD35"
+     "prepares": "KD42 KD35",
+     "planDays": 1
     },
     {
      "point": "3:extinguish",
@@ -701,24 +787,26 @@
       "G3-424"
      ],
      "id": "vuur-doven",
-     "title": "Vuur doven: water, deksel of blusdeken?",
+     "title": "Vuur doven: water of blusdeken?",
      "kind": "sibling",
-     "line": "KD42 KD35"
+     "line": "KD35",
+     "prepares": "KD42",
+     "planDays": 1
     }
    ]
   }
  ],
  "plans": {
   "3": [
-   "nl3-nt-het-bos",
-   "nl3-nt-sloot-weiland-wad",
-   "nl3-nt-magneten-en-stroom",
    "nl3-nt-zon-aarde-ruimte",
+   "nl3-nt-het-bos",
    "nl3-nt-weer-en-klimaat",
+   "nl3-nt-magneten-en-stroom",
    "nl3-nt-het-lichaam",
    "nl3-nt-water",
    "nl3-nt-levenscyclus-en-erven",
    "nl3-nt-krachten-en-bruggen",
+   "nl3-nt-sloot-weiland-wad",
    "nl3-nt-apparaten-en-vuur"
   ]
  }

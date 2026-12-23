@@ -7,13 +7,13 @@ add('K-712',
   P('Wie doet wat we op de gang hebben afgesproken?', '6:couloir=(rustig lopen) | 6:couloircourt=(rennen)'),
   P('Wie ruimt op?', '6:range-caisse=(spullen in de bak doen) | 6:feutresparterre=(stiften laten liggen) | k:kastar=(met een boek gooien)'),
   P('Wie luistert er in de kring?', 'P:samling=(luisteren) | 6:parlenttous=(allemaal tegelijk praten) | k:knuffar=(duwen)'),
-  V(true, 'Een klassenregel geldt ook voor de juf of meester.'), V(false, 'Een regel geldt alleen als er iemand kijkt.'), V(true, 'We kunnen samen een nieuwe regel bedenken.'), V(false, 'Regels zijn er om straf te geven.'));
+  V(true, 'Een klassenregel geldt voor iedereen, ook voor de juf of meester.'), V(false, 'Op de gang gelden geen regels.'), V(true, 'We kunnen samen een nieuwe regel bedenken.'), V(false, 'Regels zijn er om straf te geven.'));
 add('G1-852',
   P('Waar ligt de bal links van de tafel?', 'st:l=(links van de tafel) | st:r=(rechts van de tafel) | st:onder=(onder de tafel)'),
   P('Waar ligt de bal tussen de dozen?', 'st:tussen=(tussen de dozen) | st:naast=(naast de dozen)'),
   P('Waar ligt de bal achter de doos?', 'st:achter=(achter de doos) | st:voor=(voor de doos)'),
   P('Waar ligt de bal rechts van de tafel?', 'st:r=(rechts van de tafel) | st:l=(links van de tafel) | st:op=(op de tafel)'),
-  V(false, 'Links is altijd de kant van het raam.'), V(true, 'Het raam is links van mij. Ik draai me om. Nu is het raam rechts van mij.'), V(false, 'Wie tegenover mij zit, zit naast mij.'), V(true, 'Achter de kast kun je iets verstoppen.'));
+  V(false, 'Links en rechts zijn dezelfde kant.'), V(true, 'Het raam is links van mij. Ik draai me om. Nu is het raam rechts van mij.'), V(false, 'Wie tegenover mij zit, zit naast mij.'), V(true, 'Achter de kast kun je iets verstoppen.'));
 add('G1-773',
   P('Je wilt iets zeggen in de kring. Wat doe je?', 'c:handupp=(mijn hand opsteken) | 6:parlenttous=(erdoorheen praten) | k:skrattar=(iemand uitlachen)'),
   P('Een ander vertelt iets. Wat doe je?', 'P:samling=(luisteren) | 6:coupeparole=(door hem heen praten) | k:skrattar=(hem uitlachen)'),
@@ -25,7 +25,7 @@ add('G1-654',
   P('Er is afgesproken: om de beurt. Wie houdt zich daaraan?', 'k:b6=(om de beurt) | k:tarallt=(alles zelf houden) | k:tarmossan=(een muts afpakken)'),
   P('Wie troost een ander?', 'k:trostar=(troosten) | k:skrattar=(uitlachen) | k:river=(een toren omgooien)'),
   P('Wie deelt eerlijk?', 'k:delar=(samen delen) | k:tarallt=(alles zelf houden)'),
-  V(false, 'Een afspraak geldt alleen als ik er zin in heb.'), V(true, 'Als ik iets kapot heb gemaakt, vertel ik het.'), V(true, 'Een boek dat ik leen, breng ik terug.'), V(false, 'Als niemand zag dat ik iets kapotmaakte, hoef ik niets te zeggen.'));
+  V(false, 'Een afspraak geldt alleen als ik er zin in heb.'), V(true, 'Als ik iets kapot heb gemaakt, vertel ik het.'), V(true, 'Een boek dat ik leen, moet ik terugbrengen.'), V(false, 'Als niemand zag dat ik iets kapotmaakte, hoef ik niets te zeggen.'));
 add('G1-653',
   P('Waar praat je zacht omdat anderen lezen?', '!bieb=(in de bieb) | !gymzaal=(in de gymzaal) | !zwembad=(in het zwembad)'),
   P('Waar loop je rustig omdat de vloer nat is?', '!zwembad=(in het zwembad) | !bieb=(in de bieb) | c:buss=(in de bus)'),
@@ -39,19 +39,19 @@ add('G1-384',
   P('Welk bord zegt: dit pad is voor fietsers?', 'sg:fiets=(het bord van het fietspad) | sg:dicht=(verboden in te rijden) | sg:zebra=(het bord van het zebrapad)'),
   P('Welk bord zegt: hier is een zebrapad?', 'sg:zebra=(het bord van het zebrapad) | sg:kinderen=(let op: kinderen) | sg:fiets=(het bord van het fietspad)'),
   P('Welk bord zegt: hier mag je niet in rijden?', 'sg:dicht=(verboden in te rijden) | sg:stop=(het stopbord) | sg:zebra=(het bord van het zebrapad)'),
-  V(false, 'Verkeersborden zijn er alleen voor auto\'s.'), V(true, 'Een driehoek met een rode rand waarschuwt je.'), V(true, 'Ook bij een zebrapad kijk je eerst goed uit.'), V(false, 'Als er een bord staat, houdt iedereen zich eraan.'));
+  V(false, 'Verkeersborden zijn er alleen voor auto\'s.'), V(true, 'Een driehoek met een rode rand waarschuwt je.'), V(true, 'Ook bij een zebrapad kijk je eerst goed uit.'), V(false, 'Verkeersborden staan er omdat ze mooi zijn.'));
 add('G1-777',
   P('Noor loopt langs de kerk, de brievenbus en de speeltuin. Wat ziet zij het eerst?', '!kerktoren=(de kerk) | !brievenbus=(de brievenbus) | 6:toboggan=(de speeltuin)'),
   P('Wat kun je goed onthouden als punt op je route?', '!brug=(een brug) | vehicles/car=(een auto) | animals/cat=(een kat)'),
   P('Sem loopt langs de brug, de supermarkt en de bushalte. Wat ligt in het midden?', '!supermarkt=(de supermarkt) | !brug=(de brug) | !bushalte=(de bushalte)'),
   P('Lina loopt langs de bieb, de brug en de kerk. Wat ziet zij het laatst?', '!kerktoren=(de kerk) | !bieb=(de bieb) | !brug=(de brug)'),
-  V(false, 'Alle kinderen van de klas hebben dezelfde route.'), V(true, 'Op de terugweg kom je dezelfde dingen andersom tegen.'), V(false, 'Je vertelt je adres aan iedereen die erom vraagt.'), V(true, 'Een route kun je tekenen.'));
+  V(false, 'Een route begint op de plek waar je aankomt.'), V(true, 'Op de terugweg kom je dezelfde dingen andersom tegen.'), V(false, 'Je vertelt je adres aan een vreemde op straat.'), V(true, 'Een route kun je tekenen.'));
 add('G1-758',
   P('Het is donker. Welk kind valt het eerst op?', 'su/barn-reflex=(het kind met reflectoren) | su/barn-morkt=(het kind met de donkere jas)'),
   P('Wat maakt je goed zichtbaar?', '5:giletjaune3=(een geel hesje) | !donkerejas=(een donkere jas) | !donkeretas=(een donkere tas)'),
   P('Wat kaatst het licht van een auto terug?', 'P:reflexband=(een reflecterende band) | !zwarteschoen=(een zwarte schoen) | !donkerejas=(een donkere jas)'),
   P('Wat heeft een fiets in het donker nodig?', '!fietslamp=(een lamp die brandt) | !donkeretas=(een donkere tas) | !zwarteschoen=(een zwarte schoen)'),
-  V(true, 'Achter op de fiets brandt een rood licht.'), V(false, 'Als ik de auto zie, ziet de chauffeur mij ook.'), V(true, 'Ook met een hesje aan kijk je goed uit.'), V(false, 'Als het een beetje donker is, heb je nog geen licht nodig.'));
+  V(true, 'Achter op de fiets brandt een rood licht.'), V(false, 'Als ik de auto zie, ziet de chauffeur mij ook.'), V(true, 'Ook met een hesje aan moet je goed uitkijken.'), V(false, 'Als het een beetje donker is, heb je nog geen licht nodig.'));
 
 /* 3 gevoelens, vrienden en grenzen (week 9 tot en met 15) */
 add('G1-836',
@@ -59,7 +59,7 @@ add('G1-836',
   P('Er is ruzie. Wat komt eerst?', 'k:b2=(rustig worden) | k:b4=(een plan bedenken) | k:b6=(doen wat je afspreekt)'),
   P('Jullie zijn weer rustig. Wat doen jullie nu?', 'k:b3=(om de beurt vertellen) | k:slar=(slaan) | k:stangerute=(de ander wegsturen)'),
   P('Wat maakt een ruzie groter?', 'k:slar=(slaan) | k:trostar=(helpen) | k:b3=(om de beurt vertellen)'),
-  V(true, 'Boos zijn mag, slaan niet.'), V(false, 'Echte vrienden hebben nooit ruzie.'), V(true, 'Een goed plan is voor allebei de kinderen fijn.'), V(true, 'Je mag vragen of je mee mag doen.'));
+  V(true, 'Boos zijn mag, slaan niet.'), V(false, 'Als je ruzie hebt, ben je geen vrienden meer.'), V(true, 'Een goed plan is voor allebei de kinderen fijn.'), V(true, 'Je mag vragen of je mee mag doen.'));
 add('G1-838',
   P('Waar hebben alle kinderen plezier?', 'k:haret=(gekke haren maken) | k:stangerute=(iemand buitensluiten) | k:tarmossan=(een muts afpakken)'),
   P('Waar wordt een kind buitengesloten?', 'k:stangerute=(iemand mag niet meedoen) | k:leker=(de bal overgooien) | k:high=(een high five geven)'),
@@ -71,12 +71,12 @@ add('G1-652',
   P('Dit kind heeft dorst. Wat helpt?', 'o:glasvatten=(een glas water) | winter/coat=(een warme jas) | bakery/bread=(een boterham)', 'k:torstig'),
   P('Dit kind is alleen. Wat helpt?', 'k:hej=(iemand die komt spelen) | k:skrattar=(iemand die lacht om hem)', 'k:ensam'),
   P('Dit kind heeft honger. Wat helpt?', 'bakery/bread=(een boterham) | winter/coat=(een warme jas) | toys/ball=(een bal)', 'k:hungrig'),
-  V(true, 'Voordat ik help, vraag ik of de ander dat wil.'), V(false, 'Helpen is alles voor de ander doen.'), V(false, 'Wie hulp nodig heeft, zegt dat altijd zelf.'), V(true, 'De ander mag nee zeggen tegen mijn hulp.'));
+  V(true, 'Voordat ik help, vraag ik of de ander dat wil.'), V(false, 'Helpen is doen wat jij zelf het leukst vindt.'), V(false, 'Wie hulp nodig heeft, zegt dat altijd zelf.'), V(true, 'De ander mag nee zeggen tegen mijn hulp.'));
 add('G1-651',
   P('Welk kind zegt: stop?', 'k:sagerstopp=(stop zeggen) | k:hej=(zwaaien) | k:dansar=(dansen)'),
   P('Er is iets naars gebeurd. Wie kan je helpen?', 'occupations/teacher=(een volwassene op school) | toys/teddy_bear=(de knuffel) | animals/cat=(de kat)'),
   P('Welk kind vertelt het aan een volwassene?', 'k:berattar=(vertellen) | 1:jepars=(weglopen) | k:sagerstopp=(stop zeggen)'),
-  V(false, 'Als iemand bij jou iets naars doet, is dat jouw schuld.'), V(true, 'Een geheim dat naar voelt, vertel je.'), V(true, 'Een verrassing voor een verjaardag mag je stilhouden.'), V(false, 'Tegen een volwassene mag je nooit nee zeggen.'));
+  V(false, 'Als iemand bij jou iets naars doet, is dat jouw schuld.'), V(true, 'Een geheim dat naar voelt, vertel je.'), V(true, 'Een verrassing voor een verjaardag mag je stilhouden.'), V(false, 'Tegen een volwassene mag je geen nee zeggen.'));
 add('G1-841',
   P('Wat mag je zelf pakken als je trek hebt?', 'fruits/apple=(een appel) | 6:medicament=(pillen) | 6:capsules=(wascapsules)'),
   P('Waar blijf je van af?', '6:lessive=(wasmiddel) | o:glasvatten=(een glas water) | classroom/crayon=(een krijtje)'),
@@ -88,7 +88,7 @@ add('G1-950',
   P('Waar heeft iemand meteen hulp nodig?', 'k:medvetslos=(iemand wordt niet wakker) | k:hungrig=(iemand heeft honger) | k:tappat=(de beer is gevallen)'),
   P('Er is brand. Welke wagen komt?', 'vehicles/fire_truck=(de brandweerwagen) | vehicles/garbage_truck=(de vuilniswagen) | vehicles/taxi=(de taxi)'),
   P('Iemand is zwaar gewond. Welke wagen komt?', 'su/ziekenauto-nl=(de ambulance) | vehicles/garbage_truck=(de vuilniswagen) | vehicles/taxi=(de taxi)'),
-  V(true, 'Als je 112 belt, zeg je waar je bent.'), V(false, 'Een kind mag 112 nooit bellen.'), V(false, 'Een keer voor de grap 112 bellen mag.'), V(true, 'Je blijft aan de telefoon tot je mag ophangen.'));
+  V(true, 'Als je 112 belt, moet je zeggen waar je bent.'), V(false, 'Als je speelgoed kapot is, bel je 112.'), V(false, 'Een keer voor de grap 112 bellen mag.'), V(true, 'Je blijft aan de telefoon tot je mag ophangen.'));
 add('G1-896',
   P('Je schrikt van iets op de tablet. Wat doe je met de tablet?', 'k:sk2=(wegleggen) | k:sk1=(blijven kijken)'),
   P('Je hebt de tablet weggelegd, maar je bent nog bang. Wat doe je?', 'k:sk3=(naar een volwassene gaan) | k:sk1=(weer gaan kijken)'),
@@ -106,7 +106,7 @@ add('G1-766',
   P('Welke dag is in oktober?', 'animals/dog=Dierendag | su/oranje-kroon=Koningsdag | o:jul=Kerst'),
   P('Welk feest is in december?', 'o:jul=Kerst | animals/dog=Dierendag | su/martinslaterne=Sint-Maarten'),
   P('Welk feest komt meteen na Sint-Maarten?', '!mijter=Sinterklaas | su/oranje-kroon=Koningsdag | animals/dog=Dierendag'),
-  V(true, 'Na december komt weer januari.'), V(true, 'Een jaar heeft twaalf maanden.'), V(true, 'Sommige feesten vallen elk jaar op een andere dag.'), V(false, 'Koningsdag is in de winter.'));
+  V(true, 'Na december komt altijd januari.'), V(true, 'Een jaar heeft altijd twaalf maanden.'), V(true, 'Sommige feesten vallen elk jaar op een andere dag.'), V(false, 'Koningsdag is in de winter.'));
 add('G1-933',
   P('Op welk feest tellen mensen af tot twaalf uur?', '!klok12=oud en nieuw | easter/egg=Pasen | !lampjes=Divali'),
   P('Op welk feest komt er acht dagen lang een kaars bij?', '!kaarsen8=Chanoeka | easter/egg=Pasen | !klok12=oud en nieuw'),
@@ -123,7 +123,7 @@ add('G2-910',
   P('Wat eten veel mensen op oudejaarsavond?', '!oliebol=(oliebollen) | !chocoletter=(een chocoladeletter) | easter/egg=(een paasei)'),
   P('Wat hoort bij twaalf uur op oudejaarsavond?', '!klok12=(aftellen) | !schoen=(je schoen zetten) | su/lampion=(met een lampion lopen)'),
   P('Wat bakken veel mensen op oudejaarsdag?', '!appelflap=(appelflappen) | !tompouce=(een tompouce) | !chocoletter=(een chocoladeletter)'),
-  V(false, 'Alle families vieren oud en nieuw op dezelfde manier.'), V(true, 'Vuurwerk dat op straat ligt, laat je liggen.'), V(false, 'Naar vuurwerk kijk je van heel dichtbij.'), V(true, 'Op 1 januari begint het nieuwe jaar.'));
+  V(false, 'Met oud en nieuw vieren we dat de zomer begint.'), V(true, 'Vuurwerk dat op straat ligt, laat je liggen.'), V(false, 'Naar vuurwerk kijk je van heel dichtbij.'), V(true, 'Op 1 januari begint het nieuwe jaar.'));
 
 /* 5 mijn familie en vroeger (week 17 tot en met 22) */
 add('G1-755',
@@ -137,13 +137,13 @@ add('G1-385',
   P('Wie hoort bij de jongste generatie?', 'fam:child.m=(het broertje) | fam:adult.f=(mama) | fam:elder.m=(opa)'),
   Q('Wie horen bij dezelfde generatie?', 'papa en tante | oma en mama | opa en het broertje'),
   P('Wie zit tussen de oudste en de jongste generatie?', 'fam:adult.f=(mama) | fam:elder.f=(oma) | fam:child.m=(het broertje)'),
-  V(true, 'Een opa is ook ooit een kind geweest.'), V(false, 'Wie het langst is, is altijd het oudst.'), V(true, 'Een oom hoort bij de generatie van je ouders.'), V(false, 'Een broer en een zus zijn twee generaties.'));
+  V(true, 'Alle opa’s zijn ooit een kind geweest.'), V(false, 'Wie het langst is, is het oudst.'), V(true, 'Een oom hoort bij de generatie van je ouders.'), V(false, 'Een broer en een zus zijn twee generaties.'));
 add('G1-386',
   Q('Hoe noem je de moeder van je vader?', 'oma | tante | nicht'),
   Q('Hoe noem je de broer van je moeder?', 'oom | opa | broertje'),
   Q('Hoe noem je de zus van je vader?', 'tante | oma | zusje'),
   Q('Hoe noem je de vader van je moeder?', 'opa | oom | neef'),
-  V(false, 'Elke familie ziet er hetzelfde uit.'), V(true, 'In een stamboom zie je wie de kinderen van wie zijn.'), V(true, 'Een stamboom kun je lezen met aanwijzingen.'), V(false, 'In een stamboom staan alleen mensen die in één huis wonen.'));
+  V(false, 'Elke familie ziet er hetzelfde uit.'), V(true, 'In een stamboom zie je wie de kinderen van wie zijn.'), V(true, 'Een stamboom kun je lezen met aanwijzingen.'), V(false, 'In een stamboom staan ook je vrienden van school.'));
 add('G1-658',
   P('Waarop schreven kinderen honderd jaar geleden?', '1:ardoise=(op een lei) | su/tablet-klick=(op een tablet) | !digibord=(op een digibord)'),
   P('Waarmee werd de klas vroeger warm?', '1:poele=(met een kachel) | 1:radiateur=(met de verwarming) | w:fotogen=(met een petroleumlamp)'),
@@ -175,7 +175,7 @@ add('G1-379',
   P('Welk teken past bij de brievenbus?', '!t-brief=(het teken van de brievenbus) | !t-brug=(het teken van de brug) | !t-bieb=(het teken van de bieb)', '!brievenbus'),
   Q('Wat vertelt de legenda?', 'wat de tekens betekenen | hoe oud de kaart is | wie de kaart tekende'),
   Q('Welke kleur heeft water op bijna elke kaart?', 'blauw | groen | geel'),
-  V(false, 'Op een kaart staat alles wat er buiten te zien is.'), V(true, 'Een teken betekent op dezelfde kaart steeds hetzelfde.'), V(false, 'Een teken is op de kaart net zo groot als in het echt.'), V(true, 'Zonder legenda is een kaart moeilijk te lezen.'));
+  V(false, 'Op een kaart staat alles wat er buiten te zien is.'), V(true, 'Een teken betekent op dezelfde kaart altijd hetzelfde.'), V(false, 'Een teken is op de kaart net zo groot als in het echt.'), V(true, 'Zonder legenda is een kaart moeilijk te lezen.'));
 add('G1-528',
   Q('Je staat op een vak en loopt drie vakken. Welk vak is één?', 'het vak na het begin | het vak waar je staat | het laatste vak'),
   Q('Je gaat twee vakken naar rechts en dan twee naar links. Waar ben je?', 'weer bij het begin | vier vakken verder | twee vakken hoger'),
@@ -187,13 +187,13 @@ add('G1-959',
   P('Papa heeft een nieuw paspoort nodig. Waar gaat hij heen?', '!gemeentehuis=(naar het gemeentehuis) | !huisarts=(naar de huisarts) | !supermarkt=(naar de supermarkt)'),
   P('Waar stap je in de trein?', '!station=(op het station) | !bieb=(bij de bieb) | !gemeentehuis=(bij het gemeentehuis)'),
   P('Waar kun je een boek lenen?', '!bieb=(in de bieb) | !supermarkt=(in de supermarkt) | !station=(op het station)'),
-  V(false, 'In de bieb moet een kind elk boek kopen.'), V(true, 'Niet elk dorp heeft een station.'), V(true, 'Een geboren baby wordt aangemeld bij de gemeente.'), V(false, 'De huisarts is alleen voor kinderen.'));
+  V(false, 'In de bieb moet een kind elk boek kopen.'), V(true, 'Niet elk dorp heeft een station.'), V(true, 'Een baby die geboren is, moet je aanmelden bij de gemeente.'), V(false, 'De huisarts is alleen voor kinderen.'));
 add('G1-661',
   P('Wie zorgt goed voor het park?', '!prikker=(afval prikken) | !takbreken=(takken breken) | !blikjesloot=(een blikje in de sloot gooien)'),
   P('Wat mag in het park?', '!bankje=(op het bankje zitten) | 6:dechetparc=(afval laten liggen) | !takbreken=(takken breken)'),
   Q('Je ziet een spuit of glas in het gras. Wat doe je?', 'ik haal een volwassene | ik pak het op | ik leg er bladeren op'),
   Q('Waarin gooi je een lege chipszak?', 'in de afvalbak | in het gras | in de vijver'),
-  V(true, 'Dieren kunnen gewond raken door afval.'), V(false, 'Een blikje in het gras is na een week verdwenen.'), V(false, 'Het park is van niemand, dus niemand hoeft ervoor te zorgen.'), V(true, 'Op veel flesjes en blikjes zit statiegeld.'));
+  V(true, 'Dieren kunnen gewond raken door afval.'), V(false, 'Een blikje in het gras is na een week verdwenen.'), V(false, 'In het park mag je je afval op de grond gooien.'), V(true, 'Op veel flesjes en blikjes zit statiegeld.'));
 
 /* 7 dit is Nederland (week 28 tot en met 31) */
 add('G1-935',
@@ -219,7 +219,7 @@ add('G1-934',
   P('Welk gebak eten veel mensen op Koningsdag?', '!tompouce=(een tompouce) | !oliebol=(een oliebol) | su/kruidnoten=(kruidnoten)'),
   Q('Waarom is het op 27 april feest?', 'de koning is jarig | de lente begint | de koning gaat trouwen'),
   Q('Wat doen kinderen op de vrijmarkt?', 'oude spullen verkopen | alles gratis weggeven | nieuwe kleren passen'),
-  V(false, 'Op Koningsdag moet iedereen oranje dragen.'), V(true, 'De vlag is rood, wit en blauw.'), V(false, 'De koning beslist in zijn eentje alles in Nederland.'), V(true, 'De koning heet Willem-Alexander.'));
+  V(false, 'De Nederlandse vlag is rood, geel en blauw.'), V(true, 'De vlag is rood, wit en blauw.'), V(false, 'De koning beslist in zijn eentje alles in Nederland.'), V(true, 'De koning heet Willem-Alexander.'));
 
 /* 8 werken, kopen en sparen (week 32 tot en met 36) */
 add('G1-666',
@@ -227,13 +227,13 @@ add('G1-666',
   P('Na welk werk heb je niets om mee te nemen?', '!buschauffeur=(de buschauffeur) | occupations/baker=(de bakker) | occupations/tailor=(de kleermaker)'),
   P('Wie maakt een jas?', 'occupations/tailor=(de kleermaker) | occupations/doctor=(de dokter) | occupations/mail_carrier=(de postbode)'),
   Q('De kapper is klaar. Waarvoor betaal je?', 'voor het knippen | voor de schaar | voor de stoel'),
-  V(true, 'Een kok kan eten maken en het ook naar je tafel brengen.'), V(false, 'Werk telt alleen als je iets maakt.'), V(false, 'Een dokter is altijd een man.'), V(true, 'Voor allebei kun je betaald worden: iets maken en iets doen.'));
+  V(true, 'Een kok kan eten maken en het ook naar je tafel brengen.'), V(false, 'Een juf heeft geen werk, want ze maakt niets.'), V(false, 'Een vrouw kan geen dokter worden.'), V(true, 'Voor allebei kun je betaald worden: iets maken en iets doen.'));
 add('G1-855',
   P('Wie werkt van deze drie het eerst aan het brood?', '!boer=(de boer) | occupations/baker=(de bakker) | occupations/cashier=(de kassière)'),
   P('Wie maalt het graan tot meel?', '!molenaar=(de molenaar) | !vrachtwagen=(de chauffeur) | occupations/baker=(de bakker)'),
   P('Het meel is klaar. Wie is nu aan de beurt?', 'occupations/baker=(de bakker) | !boer=(de boer) | occupations/cashier=(de kassière)'),
   Q('Wat haalt de boer van het land?', 'graan | meel | deeg'),
-  V(false, 'Voor één brood is alleen een bakker nodig.'), V(true, 'Meel wordt nu meestal in een fabriek gemalen.'), V(true, 'De chauffeur helpt ook mee om brood in de winkel te krijgen.'), V(false, 'De molenaar bakt het brood.'));
+  V(false, 'Een brood is klaar zodra het graan van het land komt.'), V(true, 'Meel wordt nu meestal in een fabriek gemalen.'), V(true, 'De chauffeur helpt ook mee om brood in de winkel te krijgen.'), V(false, 'De molenaar bakt het brood.'));
 add('G1-667',
   Q('Wat is loon?', 'geld dat je krijgt voor werk | geld dat je leent | geld dat je spaart'),
   Q('Wat is een vrijwilliger?', 'iemand die helpt zonder loon | iemand die vrij heeft | iemand die nog werk zoekt'),
@@ -245,7 +245,7 @@ add('G2-905',
   Q('Het brood kost 3 euro en de haring 2 euro. Wat betaal je samen?', '5 euro | 6 euro | 1 euro'),
   P('De meloen kost 4 euro en de ananas 2 euro. Wat is goedkoper?', 'fruits/pineapple=(de ananas) | fruits/watermelon=(de meloen)'),
   Q('Je koopt iets van 6 euro en betaalt met 10 euro. Wat krijg je terug?', '4 euro | 16 euro | 6 euro'),
-  V(true, 'Op een andere markt kan dezelfde kaas een andere prijs hebben.'), V(false, 'Het grootste ding op de markt is altijd het duurst.'), V(true, 'Als iets goedkoper is, betaal je minder euro’s.'), V(false, 'Drie munten zijn altijd meer waard dan één munt.'));
+  V(true, 'Op een andere markt kan dezelfde kaas een andere prijs hebben.'), V(false, 'Het grootste ding op de markt is het duurst.'), V(true, 'Als iets goedkoper is, betaal je minder euro’s.'), V(false, 'Drie munten zijn altijd meer waard dan één munt.'));
 add('G2-914',
   P('Wat heeft iedereen nodig?', 'bakery/bread=(eten) | toys/kite=(een vlieger) | toys/robot=(een robot)'),
   P('Wat is leuk om te hebben, maar niet nodig?', 'toys/balloon=(een ballon) | furniture/bed=(een bed) | o:glasvatten=(water)'),

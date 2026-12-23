@@ -393,7 +393,7 @@
   "complexUnits": [
     {
       "id": "r1",
-      "label": "ord med dobbel konsonant",
+      "label": "ord med to konsonanter etter hverandre",
       "cells": [
         "katt",
         "ball",
@@ -486,7 +486,7 @@
     },
     {
       "id": "r2",
-      "label": "ord som begynner med to konsonanter",
+      "label": "ord som begynner eller slutter med to konsonanter",
       "cells": [
         "fly",
         "sko",
@@ -651,7 +651,7 @@
     },
     {
       "id": "r4",
-      "label": "flere ord med dobbel konsonant",
+      "label": "flere ord som slutter med to konsonanter",
       "cells": [
         "buss",
         "egg",

@@ -107,20 +107,20 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Dutch (nl)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Year coverage**
+**Not complete. Open: Curriculum lines**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | literacy 67, math 45, thinking 4, science 20, social 19, theme 40 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 195 of 203 units, 1207 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 232/375 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 515 of 620 objectives taught or ruled out in 4 frameworks | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 155 of 155 | ✅ |
-| Checks of the year | math 12, literacy 12, science 5, social 5 | ✅ |
+| Units (live, by subject) | literacy 67, math 45, thinking 4, science 42, social 42, theme 40 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 240 of 203 units, 1476 of 1327 lessons | ✅ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 615 of 620 objectives taught or ruled out in 4 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 200 of 200 | ✅ |
+| Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | math 172, literacy 172, science 86, social 86 | ✅ |
-| Checklist / curriculum pages | 5 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 2 gaps: year 2. | ❌ |
+| Sub plans (Vertretung etc.) | math 172, literacy 172, science 172, social 172 | ✅ |
+| Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none

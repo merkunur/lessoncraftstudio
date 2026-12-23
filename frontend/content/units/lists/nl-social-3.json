@@ -8,18 +8,31 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Burgerschap groep 5: kinderrechten en ruzie",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 kent kinderrechten, luistert actief, lost een conflict eerlijk op en weet wat je doet bij pesten in de klas en online.",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 oefent luisteren, geeft gevoelens een naam, lost een ruzie eerlijk op, weet wat je doet bij pesten en kent kinderrechten.",
    "weeks": 4,
    "points": [
     {
-     "point": "3:childrens-rights",
+     "point": "3:active-listening",
      "types": [
-      "G3-708"
+      "G3-813"
      ],
-     "id": "kinderen-hebben-rechten",
-     "title": "Kinderen hebben rechten",
+     "id": "echt-luisteren",
+     "title": "Echt luisteren: samenvatten en vragen",
      "kind": "sibling",
-     "line": "KD36 KD37"
+     "line": "K4.A",
+     "prepares": "KD37",
+     "planDays": 1
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "id": "grote-gevoelens",
+     "title": "Grote gevoelens: wat helpt jou?",
+     "kind": "sibling",
+     "line": "KD34",
+     "planDays": 1
     },
     {
      "point": "3:civic-virtues",
@@ -27,29 +40,10 @@
       "G3-612"
      ],
      "id": "eerlijk-moedig-behulpzaam",
-     "title": "Eerlijk, moedig, behulpzaam: wat past hier?",
+     "title": "Goede eigenschappen: wat past hier?",
      "kind": "sibling",
-     "line": "KD37"
-    },
-    {
-     "point": "3:solve-a-conflict",
-     "types": [
-      "G3-610"
-     ],
-     "id": "een-ruzie-eerlijk-oplossen",
-     "title": "Een ruzie eerlijk oplossen",
-     "kind": "sibling",
-     "line": "KD37 KD34"
-    },
-    {
-     "point": "3:active-listening",
-     "types": [
-      "G3-813"
-     ],
-     "id": "echt-luisteren",
-     "title": "Echt luisteren: samenvatten en doorvragen",
-     "kind": "sibling",
-     "line": "KD37"
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "3:healthy-unhealthy-friendships",
@@ -59,7 +53,20 @@
      "id": "wat-doet-een-vriendschap-goed",
      "title": "Wat doet een vriendschap goed?",
      "kind": "sibling",
-     "line": "KD37 KD34"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "id": "een-ruzie-eerlijk-oplossen",
+     "title": "Een ruzie eerlijk oplossen",
+     "kind": "sibling",
+     "line": "KD37 KD35",
+     "planDays": 1
     },
     {
      "point": "3:respond-to-bullying",
@@ -69,17 +76,20 @@
      "id": "pesten-en-online-pesten",
      "title": "Pesten en online pesten: wat doe je?",
      "kind": "sibling",
-     "line": "KD37 KD35"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 2
     },
     {
-     "point": "3:big-feelings",
+     "point": "3:childrens-rights",
      "types": [
-      "G3-609"
+      "G3-708"
      ],
-     "id": "grote-gevoelens",
-     "title": "Grote gevoelens: naam geven en rustig worden",
+     "id": "kinderen-hebben-rechten",
+     "title": "Kinderen hebben rechten",
      "kind": "sibling",
-     "line": "KD34"
+     "prepares": "KD36 KD37",
+     "planDays": 1
     }
    ]
   },
@@ -101,7 +111,8 @@
      "id": "jaar-decennium-eeuw",
      "title": "Jaar, decennium, eeuw",
      "kind": "sibling",
-     "line": "KD51"
+     "line": "KD51",
+     "planDays": 1
     },
     {
      "point": "3:timeline-thousands-of-years",
@@ -111,7 +122,9 @@
      "id": "voor-en-na-christus",
      "title": "Voor en na Christus: een heel lange tijdlijn",
      "kind": "sibling",
-     "line": "KD51 KD52"
+     "line": "KD51",
+     "prepares": "KD52",
+     "planDays": 1
     },
     {
      "point": "3:stone-age",
@@ -121,15 +134,20 @@
      "id": "van-jagers-naar-boeren",
      "title": "Van jagers naar boeren",
      "kind": "sibling",
-     "line": "KD52"
+     "line": "KD52",
+     "planDays": 1
     },
     {
      "point": "3:hunebedden",
-     "needs": "nl-social-33",
      "id": "hunebedden",
-     "title": "Hunebedden: graven van grote stenen",
-     "kind": "needs",
-     "line": "KD52 KD53 KD56"
+     "title": "Hunebedden in Drenthe",
+     "kind": "sibling",
+     "line": "KD52 KD56",
+     "types": [
+      "G3-068"
+     ],
+     "prepares": "KD51 KD53",
+     "planDays": 1
     },
     {
      "point": "3:primary-secondary",
@@ -139,7 +157,8 @@
      "id": "sporen-van-vroeger-in-onze-omgeving",
      "title": "Sporen van vroeger in onze omgeving",
      "kind": "sibling",
-     "line": "KD51 KD56"
+     "line": "KD51",
+     "planDays": 2
     }
    ]
   },
@@ -155,19 +174,26 @@
    "points": [
     {
      "point": "3:romans-along-the-rhine",
-     "needs": "nl-social-34",
      "id": "de-romeinen-langs-de-rijn",
-     "title": "De Romeinen langs de Rijn",
-     "kind": "needs",
-     "line": "KD52 KD53 KD56"
+     "title": "Romeinen langs de Rijn",
+     "kind": "sibling",
+     "line": "KD52",
+     "types": [
+      "G3-069"
+     ],
+     "prepares": "KD53 KD56",
+     "planDays": 1
     },
     {
      "point": "3:knights-and-castles",
-     "needs": "nl-social-35",
      "id": "ridders-en-kastelen",
      "title": "Ridders en kastelen",
-     "kind": "needs",
-     "line": "KD52 KD56"
+     "kind": "sibling",
+     "line": "KD52 KD56",
+     "types": [
+      "G3-070"
+     ],
+     "planDays": 2
     },
     {
      "point": "3:history-in-media",
@@ -177,17 +203,9 @@
      "id": "de-ridder-in-de-film",
      "title": "De ridder in de film: was het echt zo?",
      "kind": "sibling",
-     "line": "KD51 KD52"
-    },
-    {
-     "point": "3:who-made-a-source",
-     "types": [
-      "G3-861"
-     ],
-     "id": "voor-wie-is-deze-bron-gemaakt",
-     "title": "Voor wie is deze bron gemaakt?",
-     "kind": "sibling",
-     "line": "KD51"
+     "line": "KD51",
+     "prepares": "KD52",
+     "planDays": 1
     },
     {
      "point": "3:museum-and-archive",
@@ -197,19 +215,90 @@
      "id": "museum-en-archief",
      "title": "Museum en archief: bronnen bewaren",
      "kind": "sibling",
-     "line": "KD51 KD56"
+     "line": "KD51 KD56",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl3-mrt-media-en-kopen",
+   "slug": "mediawijsheid-en-kopen-groep-5",
+   "title": "Mediawijs en bewust kopen",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Mediawijsheid groep 5: nieuws, privacy, reclame",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt waarvoor je media gebruikt, houdt gegevens privé, prikt door reclamefoto's heen, leest nieuws en koopt bewust.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:media-functions",
+     "types": [
+      "G3-889"
+     ],
+     "id": "waarvoor-gebruik-ik-media",
+     "title": "Waarvoor gebruik ik media?",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "id": "dat-houd-ik-prive",
+     "title": "Dat houd ik privé",
+     "kind": "sibling",
+     "line": "KD35",
+     "planDays": 1
+    },
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "id": "nieuws-lezen-en-schrijven",
+     "title": "Nieuws lezen en schrijven: de vijf W-vragen",
+     "kind": "sibling",
+     "line": "K2.A K3.A",
+     "prepares": "KD36",
+     "planDays": 1
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "id": "echt-of-bewerkt",
+     "title": "Echt of bewerkt? Reclamefoto’s",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "id": "tweedehands-repareren-of-nieuw",
+     "title": "Tweedehands, repareren of nieuw?",
+     "kind": "sibling",
+     "line": "KD39 KD35",
+     "planDays": 1
     }
    ]
   },
   {
    "id": "nl3-mrt-feesten-en-geloven",
-   "slug": "feesten-en-geloven-groep-5",
-   "title": "Feesten en geloven in Nederland",
+   "slug": "feesten-en-koninkrijk-groep-5",
+   "title": "Feesten, het Koninkrijk en verhuizen",
    "grade": "3",
    "subject": "social",
-   "metaTitle": "Wereldgodsdiensten groep 5: feesten in Nederland",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 verbindt feesten met godsdienst of traditie, zoekt uit wat mensen dan eten en leest hoe verschillend families vieren.",
-   "weeks": 2,
+   "metaTitle": "Feesten en Koninkrijk groep 5: lessen",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 vergelijkt feesten van Pasen tot Holi, wijst de zes eilanden van het Koninkrijk aan en leest waarom mensen verhuizen.",
+   "weeks": 3,
    "points": [
     {
      "point": "3:festivals-religions",
@@ -219,7 +308,8 @@
      "id": "van-pasen-tot-holi",
      "title": "Van Pasen tot Holi: welk feest hoort waarbij?",
      "kind": "sibling",
-     "line": "KD38"
+     "line": "KD38",
+     "planDays": 1
     },
     {
      "point": "3:research-customs-and-food",
@@ -229,7 +319,32 @@
      "id": "feest-op-je-bord",
      "title": "Feest op je bord: onderzoek en presentatie",
      "kind": "sibling",
-     "line": "KD38 KD47 KD56"
+     "line": "KD38 K3.C",
+     "prepares": "KD47",
+     "planDays": 2
+    },
+    {
+     "point": "3:kingdom-in-the-caribbean",
+     "id": "het-koninkrijk",
+     "title": "Het Koninkrijk in het Caribisch gebied",
+     "kind": "sibling",
+     "line": "KD50 KD53",
+     "types": [
+      "G3-081"
+     ],
+     "prepares": "KD36 KD47",
+     "planDays": 2
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "id": "waarom-verhuizen-mensen-naar-een-ander",
+     "title": "Waarom verhuizen mensen naar een ander land?",
+     "kind": "sibling",
+     "prepares": "KD47 KD49 KD38",
+     "planDays": 1
     }
    ]
   },
@@ -241,7 +356,7 @@
    "subject": "social",
    "metaTitle": "Topografie groep 5: provincies en hoofdsteden",
    "metaDescription": "{L} lessen in {W} weken: groep 5 leert de twaalf provincies en hun hoofdsteden, werkt met schaal en legenda en vindt de buurlanden en de werelddelen op de kaart.",
-   "weeks": 5,
+   "weeks": 4,
    "points": [
     {
      "point": "3:map-scale",
@@ -251,7 +366,9 @@
      "id": "van-model-naar-kaart",
      "title": "Van model naar kaart: schaal en legenda",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "KD50",
+     "prepares": "K10.C",
+     "planDays": 1
     },
     {
      "point": "3:map-types",
@@ -259,9 +376,10 @@
       "G3-888"
      ],
      "id": "stadsplattegrond-fietskaart-weerkaart",
-     "title": "Stadsplattegrond, fietskaart, weerkaart: welke kaart?",
+     "title": "Welke kaart kies je voor je vraag?",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "KD50",
+     "planDays": 1
     },
     {
      "point": "3:grid-map",
@@ -271,23 +389,31 @@
      "id": "vakken-en-letters",
      "title": "Vakken en letters: onze plaats op de kaart",
      "kind": "sibling",
-     "line": "KD50"
+     "line": "KD50 K14.A",
+     "planDays": 1
     },
     {
      "point": "3:dutch-provinces",
-     "needs": "nl-social-36",
      "id": "de-twaalf-provincies",
      "title": "De twaalf provincies",
-     "kind": "needs",
-     "line": "KD50"
+     "kind": "sibling",
+     "line": "KD50",
+     "types": [
+      "G3-071"
+     ],
+     "planDays": 2
     },
     {
      "point": "3:dutch-capitals-and-waters",
-     "needs": "nl-social-37",
      "id": "hoofdsteden-grote-steden-en-water",
-     "title": "Hoofdsteden, grote steden en water",
-     "kind": "needs",
-     "line": "KD50"
+     "title": "Hoofdsteden, steden en grote wateren",
+     "kind": "sibling",
+     "line": "KD50",
+     "types": [
+      "G3-072"
+     ],
+     "prepares": "KD47",
+     "planDays": 2
     },
     {
      "point": "3:where-people-live",
@@ -297,15 +423,21 @@
      "id": "waar-wonen-veel-mensen",
      "title": "Waar wonen veel mensen? De Randstad en de rest",
      "kind": "sibling",
-     "line": "KD47 KD49 KD50"
+     "line": "KD47 KD50",
+     "prepares": "KD49",
+     "planDays": 1
     },
     {
      "point": "3:neighbours-and-europe",
-     "needs": "nl-social-38",
      "id": "buurlanden-en-europa",
      "title": "Buurlanden en Europa",
-     "kind": "needs",
-     "line": "KD50 KD47"
+     "kind": "sibling",
+     "line": "KD50",
+     "types": [
+      "G3-073"
+     ],
+     "prepares": "KD36 KD47",
+     "planDays": 1
     },
     {
      "point": "3:continents-oceans",
@@ -315,7 +447,8 @@
      "id": "werelddelen-en-oceanen",
      "title": "Werelddelen en oceanen",
      "kind": "existing",
-     "line": "KD50 KD49"
+     "line": "KD50",
+     "planDays": 1
     }
    ]
   },
@@ -326,25 +459,9 @@
    "grade": "3",
    "subject": "social",
    "metaTitle": "Nederland en water groep 5: polders en dijken",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 ontdekt hoe van een meer land werd gemaakt en leest over de watersnood van 1953 en de Deltawerken.",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 ziet hoe een rivier het land verandert, hoe een meer land werd en wat er na de watersnood van 1953 is gebouwd.",
    "weeks": 3,
    "points": [
-    {
-     "point": "3:polder-and-mill",
-     "needs": "nl-social-39",
-     "id": "van-meer-naar-polder",
-     "title": "Van meer naar polder: molens malen het droog",
-     "kind": "needs",
-     "line": "KD48 KD52 KD47"
-    },
-    {
-     "point": "3:flood-1953-delta-works",
-     "needs": "nl-social-40",
-     "id": "de-watersnood-van-1953-en",
-     "title": "De watersnood van 1953 en de Deltawerken",
-     "kind": "needs",
-     "line": "KD48 KD53"
-    },
     {
      "point": "2:water-shapes-land",
      "types": [
@@ -353,7 +470,32 @@
      "id": "water-verandert-het-land",
      "title": "Water verandert het land: rivier, bocht en zand",
      "kind": "sibling",
-     "line": "KD47 KD42"
+     "line": "KD42",
+     "prepares": "KD47",
+     "planDays": 1
+    },
+    {
+     "point": "3:polder-and-mill",
+     "id": "van-meer-naar-polder",
+     "title": "Van meer tot polder",
+     "kind": "sibling",
+     "line": "KD48",
+     "types": [
+      "G3-074"
+     ],
+     "prepares": "KD53 KD52 KD44 KD47",
+     "planDays": 2
+    },
+    {
+     "point": "3:flood-1953-delta-works",
+     "id": "de-watersnood-van-1953-en",
+     "title": "De watersnood van 1953 en de Deltawerken",
+     "kind": "sibling",
+     "line": "KD48 KD53",
+     "types": [
+      "G3-075"
+     ],
+     "planDays": 1
     },
     {
      "point": "3:adapt-or-modify",
@@ -363,57 +505,9 @@
      "id": "wonen-bij-water-in-de-bergen",
      "title": "Wonen bij water, in de bergen, in de woestijn",
      "kind": "sibling",
-     "line": "KD47 KD49"
-    }
-   ]
-  },
-  {
-   "id": "nl3-mrt-verkeer",
-   "slug": "verkeer-fietsen-en-voorrang-groep-5",
-   "title": "Verkeer: fietsen en voorrang",
-   "grade": "3",
-   "subject": "social",
-   "metaTitle": "Verkeer groep 5: fietsen, voorrang, dode hoek",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 controleert de fiets, kent borden en voorrangsregels, ziet de dode hoek van een vrachtwagen en vergelijkt manieren van reizen.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "3:safe-bicycle",
-     "types": [
-      "G3-731"
-     ],
-     "id": "is-mijn-fiets-veilig",
-     "title": "Is mijn fiets veilig?",
-     "kind": "sibling",
-     "line": "KD35 KD44"
-    },
-    {
-     "point": "3:cycling-priority-rules",
-     "needs": "nl-social-41",
-     "id": "borden-en-voorrang-voor-fietsers",
-     "title": "Borden en voorrang voor fietsers",
-     "kind": "needs",
-     "line": "KD35"
-    },
-    {
-     "point": "3:anticipate-traffic-dangers",
-     "types": [
-      "G3-732"
-     ],
-     "id": "de-dode-hoek-en-andere-gevaren",
-     "title": "De dode hoek en andere gevaren",
-     "kind": "sibling",
-     "line": "KD35"
-    },
-    {
-     "point": "3:compare-transport",
-     "types": [
-      "G3-430"
-     ],
-     "id": "lopen-fietsen-bus-trein-of-auto",
-     "title": "Lopen, fietsen, bus, trein of auto?",
-     "kind": "sibling",
-     "line": "KD35 KD39 KD47"
+     "line": "KD47",
+     "prepares": "KD49",
+     "planDays": 1
     }
    ]
   },
@@ -429,11 +523,15 @@
    "points": [
     {
      "point": "3:love-and-relationships",
-     "needs": "nl-social-42",
      "id": "verliefd-vrienden-samen",
-     "title": "Verliefd, vrienden, samen: allerlei relaties",
-     "kind": "needs",
-     "line": "KD38 KD34"
+     "title": "Houden van: verliefd, bevriend, samen",
+     "kind": "sibling",
+     "line": "KD38 KD37",
+     "types": [
+      "G3-077"
+     ],
+     "prepares": "KD34",
+     "planDays": 1
     },
     {
      "point": "3:boundaries",
@@ -443,7 +541,9 @@
      "id": "grenzen-aangeven-en-respecteren",
      "title": "Grenzen aangeven en respecteren",
      "kind": "sibling",
-     "line": "KD34 KD37"
+     "line": "KD35",
+     "prepares": "KD37",
+     "planDays": 1
     },
     {
      "point": "3:good-and-bad-secrets",
@@ -453,7 +553,8 @@
      "id": "een-fijn-geheim-of-een-naar",
      "title": "Een fijn geheim of een naar geheim",
      "kind": "sibling",
-     "line": "KD34 KD35"
+     "line": "KD35 KD34",
+     "planDays": 1
     },
     {
      "point": "3:friends-pressure-say-no",
@@ -463,7 +564,195 @@
      "id": "groepsdruk",
      "title": "Groepsdruk: durf nee te zeggen",
      "kind": "sibling",
-     "line": "KD34 KD37"
+     "line": "KD35",
+     "prepares": "KD34",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl3-mrt-werk-en-uitvindingen",
+   "slug": "kinderarbeid-en-uitvindingen-groep-5",
+   "title": "Van fabriek tot uitvinding: werk door de tijd",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Industriële tijd groep 5: kinderarbeid, stoom",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 leest over kinderen in de fabriek, volgt uitvindingen van trein tot computer en vergelijkt het leven rond 1900 met nu.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:craft-to-factory",
+     "types": [
+      "G3-427"
+     ],
+     "id": "van-wever-tot-fabriek",
+     "title": "Van wever tot fabriek: zo ontstaat kleding",
+     "kind": "sibling",
+     "line": "KD52",
+     "prepares": "KD44",
+     "planDays": 1
+    },
+    {
+     "point": "3:child-labour-law",
+     "id": "kinderen-in-de-fabriek-en",
+     "title": "Kinderen in de fabriek: de wet van 1874",
+     "kind": "sibling",
+     "line": "KD52 KD53",
+     "types": [
+      "G3-079"
+     ],
+     "prepares": "KD36",
+     "planDays": 1
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "id": "leven-rond-1900-en-nu",
+     "title": "Leven rond 1900 en nu",
+     "kind": "sibling",
+     "line": "KD52",
+     "prepares": "KD51",
+     "planDays": 1
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "id": "uitvindingen",
+     "title": "Uitvindingen: van trein tot smartphone",
+     "kind": "sibling",
+     "prepares": "KD52 KD44",
+     "planDays": 1
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "id": "beroepen-zijn-voor-iedereen",
+     "title": "Beroepen zijn voor iedereen",
+     "kind": "sibling",
+     "prepares": "KD37 KD38",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl3-mrt-oorlog-en-vrijheid",
+   "slug": "oorlog-en-vrijheid-groep-5",
+   "title": "Oorlog, bevrijding en vrijheid",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Tweede Wereldoorlog groep 5: lessen over vrijheid",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 vraagt wie een bron maakte, leert wat er van 1940 tot 1945 in Nederland gebeurde en onderzoekt een monument.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:who-made-a-source",
+     "types": [
+      "G3-861"
+     ],
+     "id": "voor-wie-is-deze-bron-gemaakt",
+     "title": "Voor wie is deze bron gemaakt?",
+     "kind": "sibling",
+     "line": "KD51",
+     "planDays": 1
+    },
+    {
+     "point": "3:war-and-liberation",
+     "id": "nederland-in-oorlog-en-bevrijd-1940",
+     "title": "Oorlog en bevrijding: 1940-1945",
+     "kind": "sibling",
+     "line": "KD52 KD53",
+     "types": [
+      "G3-078"
+     ],
+     "prepares": "KD36",
+     "planDays": 2
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "id": "waaraan-herinnert-ons-monument",
+     "title": "Waaraan herinnert ons monument?",
+     "kind": "sibling",
+     "line": "KD56 KD51",
+     "prepares": "KD53",
+     "planDays": 1
+    },
+    {
+     "point": "3:two-sources-one-event",
+     "types": [
+      "G3-798"
+     ],
+     "id": "twee-bronnen-over-de-bevrijding",
+     "title": "Twee bronnen over de bevrijding",
+     "kind": "sibling",
+     "line": "KD51 KD53",
+     "planDays": 1
+    }
+   ]
+  },
+  {
+   "id": "nl3-mrt-verkeer",
+   "slug": "verkeer-fietsen-en-voorrang-groep-5",
+   "title": "Verkeer: fietsen en voorrang",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Verkeer groep 5: fietsen, voorrang, dode hoek",
+   "metaDescription": "{L} lessen in {W} weken: groep 5 controleert de fiets, kent borden en voorrangsregels, ziet de dode hoek van een vrachtwagen en vergelijkt manieren van reizen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "id": "is-mijn-fiets-veilig",
+     "title": "Is mijn fiets veilig?",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD44",
+     "planDays": 1
+    },
+    {
+     "point": "3:cycling-priority-rules",
+     "id": "borden-en-voorrang-voor-fietsers",
+     "title": "Borden en voorrang op de fiets",
+     "kind": "sibling",
+     "line": "KD35",
+     "types": [
+      "G3-076"
+     ],
+     "planDays": 2
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "id": "de-dode-hoek-en-andere-gevaren",
+     "title": "De dode hoek en andere gevaren",
+     "kind": "sibling",
+     "line": "KD35",
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-transport",
+     "types": [
+      "G3-430"
+     ],
+     "id": "lopen-fietsen-bus-trein-of-auto",
+     "title": "Lopen, fietsen, bus, trein of auto?",
+     "kind": "sibling",
+     "line": "KD35",
+     "prepares": "KD39",
+     "planDays": 1
     }
    ]
   },
@@ -485,17 +774,8 @@
      "id": "burgemeester-wethouders-en-gemeenteraad",
      "title": "Burgemeester, wethouders en gemeenteraad",
      "kind": "sibling",
-     "line": "KD36"
-    },
-    {
-     "point": "3:ways-to-decide",
-     "types": [
-      "G3-709"
-     ],
-     "id": "verkiezingen",
-     "title": "Verkiezingen: zo kies je een leerlingenraad",
-     "kind": "sibling",
-     "line": "KD36"
+     "line": "KD36",
+     "planDays": 1
     },
     {
      "point": "3:taxes-services",
@@ -505,7 +785,19 @@
      "id": "belasting",
      "title": "Belasting: wat betalen we samen?",
      "kind": "sibling",
-     "line": "KD36"
+     "line": "KD36",
+     "planDays": 1
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "id": "verkiezingen",
+     "title": "Verkiezingen: kies een leerlingenraad",
+     "kind": "sibling",
+     "line": "KD36",
+     "planDays": 1
     },
     {
      "point": "3:see-a-question-differently",
@@ -513,9 +805,10 @@
       "G3-789"
      ],
      "id": "skatebaan-of-parkeerplaats",
-     "title": "Skatebaan of parkeerplaats? Ieder kijkt anders",
+     "title": "Wat komt er op die plek? Ieder kijkt anders",
      "kind": "sibling",
-     "line": "KD36 KD37"
+     "prepares": "KD36 KD37",
+     "planDays": 1
     },
     {
      "point": "3:community-problem",
@@ -525,7 +818,9 @@
      "id": "een-probleem-in-de-buurt",
      "title": "Een probleem in de buurt: schrijf de wethouder",
      "kind": "sibling",
-     "line": "KD36 KD45 KD39"
+     "line": "KD36",
+     "prepares": "K3.A",
+     "planDays": 2
     },
     {
      "point": "3:nonprofits-civic-groups",
@@ -535,107 +830,8 @@
      "id": "verenigingen-en-vrijwilligers",
      "title": "Verenigingen en vrijwilligers",
      "kind": "sibling",
-     "line": "KD36 KD37"
-    }
-   ]
-  },
-  {
-   "id": "nl3-mrt-oorlog-en-vrijheid",
-   "slug": "oorlog-en-vrijheid-groep-5",
-   "title": "Oorlog, bevrijding en vrijheid",
-   "grade": "3",
-   "subject": "social",
-   "metaTitle": "Tweede Wereldoorlog groep 5: lessen over vrijheid",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 leert wat er tussen 1940 en 1945 in Nederland gebeurde, onderzoekt een monument in de buurt en vergelijkt twee bronnen.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "3:war-and-liberation",
-     "needs": "nl-social-43",
-     "id": "nederland-in-oorlog-en-bevrijd-1940",
-     "title": "Nederland in oorlog en bevrijd, 1940-1945",
-     "kind": "needs",
-     "line": "KD52 KD53 KD36"
-    },
-    {
-     "point": "3:what-our-place-remembers",
-     "types": [
-      "G3-201"
-     ],
-     "id": "waaraan-herinnert-ons-monument",
-     "title": "Waaraan herinnert ons monument?",
-     "kind": "sibling",
-     "line": "KD56 KD51 KD53"
-    },
-    {
-     "point": "3:two-sources-one-event",
-     "types": [
-      "G3-798"
-     ],
-     "id": "twee-bronnen-over-de-bevrijding",
-     "title": "Twee bronnen over de bevrijding",
-     "kind": "sibling",
-     "line": "KD51 KD53"
-    }
-   ]
-  },
-  {
-   "id": "nl3-mrt-werk-en-uitvindingen",
-   "slug": "kinderarbeid-en-uitvindingen-groep-5",
-   "title": "Van fabriek tot uitvinding: werk door de tijd",
-   "grade": "3",
-   "subject": "social",
-   "metaTitle": "Industriële tijd groep 5: kinderarbeid, stoom",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 leest over kinderen in de fabriek, volgt uitvindingen van trein tot computer en vergelijkt het leven rond 1900 met nu.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "3:child-labour-law",
-     "needs": "nl-social-44",
-     "id": "kinderen-in-de-fabriek-en",
-     "title": "Kinderen in de fabriek en de wet van 1874",
-     "kind": "needs",
-     "line": "KD52 KD53 KD36"
-    },
-    {
-     "point": "3:inventions",
-     "types": [
-      "G3-736"
-     ],
-     "id": "uitvindingen",
-     "title": "Uitvindingen: van stoomtrein tot smartphone",
-     "kind": "sibling",
-     "line": "KD52 KD44"
-    },
-    {
-     "point": "3:then-and-now",
-     "types": [
-      "G3-626"
-     ],
-     "id": "leven-rond-1900-en-nu",
-     "title": "Leven rond 1900 en nu",
-     "kind": "sibling",
-     "line": "KD52 KD51"
-    },
-    {
-     "point": "3:craft-to-factory",
-     "types": [
-      "G3-427"
-     ],
-     "id": "van-wever-tot-fabriek",
-     "title": "Van wever tot fabriek: zo ontstaat kleding",
-     "kind": "sibling",
-     "line": "KD52 KD44"
-    },
-    {
-     "point": "3:jobs-for-everyone",
-     "types": [
-      "G3-429"
-     ],
-     "id": "beroepen-zijn-voor-iedereen",
-     "title": "Beroepen zijn voor iedereen",
-     "kind": "sibling",
-     "line": "KD37 KD38"
+     "prepares": "KD36 KD37",
+     "planDays": 1
     }
    ]
   },
@@ -657,7 +853,8 @@
      "id": "van-graan-tot-brood",
      "title": "Van graan tot brood",
      "kind": "sibling",
-     "line": "KD44 KD47"
+     "prepares": "KD44 KD47",
+     "planDays": 1
     },
     {
      "point": "3:production-and-price",
@@ -667,7 +864,9 @@
      "id": "de-code-op-het-ei",
      "title": "De code op het ei: hoe leeft de kip?",
      "kind": "sibling",
-     "line": "KD35 KD39"
+     "line": "KD35",
+     "prepares": "KD39",
+     "planDays": 1
     },
     {
      "point": "3:food-waste",
@@ -677,7 +876,8 @@
      "id": "weggooien-is-zonde",
      "title": "Weggooien is zonde: kijk, ruik, proef",
      "kind": "sibling",
-     "line": "KD39 KD35"
+     "line": "KD39 KD35",
+     "planDays": 1
     },
     {
      "point": "3:regional-food",
@@ -687,15 +887,21 @@
      "id": "uit-de-streek-of-van-ver",
      "title": "Uit de streek of van ver?",
      "kind": "sibling",
-     "line": "KD47 KD39"
+     "line": "KD47",
+     "prepares": "KD39",
+     "planDays": 1
     },
     {
      "point": "3:rotterdam-port",
-     "needs": "nl-social-45",
      "id": "de-haven-van-rotterdam",
      "title": "De haven van Rotterdam",
-     "kind": "needs",
-     "line": "KD47 KD49 KD50"
+     "kind": "sibling",
+     "line": "KD47",
+     "types": [
+      "G3-080"
+     ],
+     "prepares": "KD50",
+     "planDays": 1
     },
     {
      "point": "3:mass-production-and-resources",
@@ -705,99 +911,9 @@
      "id": "de-reis-van-een-t-shirt",
      "title": "De reis van een T-shirt",
      "kind": "sibling",
-     "line": "KD47 KD49 KD39"
-    }
-   ]
-  },
-  {
-   "id": "nl3-mrt-de-wereld",
-   "slug": "koninkrijk-en-wereld-groep-5",
-   "title": "Nederland in de wereld",
-   "grade": "3",
-   "subject": "social",
-   "metaTitle": "Koninkrijk en wereld groep 5: eilanden, verhuizen",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 vindt de zes Caribische eilanden van het Koninkrijk en Suriname op de kaart en leest waarom mensen verhuizen naar een ander land.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "3:kingdom-in-the-caribbean",
-     "needs": "nl-social-46",
-     "id": "het-koninkrijk",
-     "title": "Het Koninkrijk: zes eilanden in de Caribische Zee",
-     "kind": "needs",
-     "line": "KD50 KD47 KD53"
-    },
-    {
-     "point": "3:why-people-move",
-     "types": [
-      "G3-239"
-     ],
-     "id": "waarom-verhuizen-mensen-naar-een-ander",
-     "title": "Waarom verhuizen mensen naar een ander land?",
-     "kind": "sibling",
-     "line": "KD47 KD49 KD38"
-    }
-   ]
-  },
-  {
-   "id": "nl3-mrt-media-en-kopen",
-   "slug": "mediawijsheid-en-kopen-groep-5",
-   "title": "Mediawijs en bewust kopen",
-   "grade": "3",
-   "subject": "social",
-   "metaTitle": "Mediawijsheid groep 5: nieuws, privacy, reclame",
-   "metaDescription": "{L} lessen in {W} weken: groep 5 onderzoekt waarvoor je media gebruikt, houdt gegevens privé, prikt door reclamefoto's heen, leest nieuws en koopt bewust.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "3:media-functions",
-     "types": [
-      "G3-889"
-     ],
-     "id": "waarvoor-gebruik-ik-media",
-     "title": "Waarvoor gebruik ik media?",
-     "kind": "sibling",
-     "line": "KD35"
-    },
-    {
-     "point": "3:media-safety",
-     "types": [
-      "G3-882"
-     ],
-     "id": "dat-houd-ik-prive",
-     "title": "Dat houd ik privé",
-     "kind": "sibling",
-     "line": "KD35"
-    },
-    {
-     "point": "3:beauty-ideals",
-     "types": [
-      "G3-902"
-     ],
-     "id": "echt-of-bewerkt",
-     "title": "Echt of bewerkt? Reclamefoto's",
-     "kind": "sibling",
-     "line": "KD35 KD34"
-    },
-    {
-     "point": "3:news-five-questions",
-     "types": [
-      "G3-241"
-     ],
-     "id": "nieuws-lezen-en-schrijven",
-     "title": "Nieuws lezen en schrijven: wie, wat, waar, wanneer, waarom?",
-     "kind": "sibling",
-     "line": "KD35 KD36"
-    },
-    {
-     "point": "3:sustainable-shopping",
-     "types": [
-      "G3-901"
-     ],
-     "id": "tweedehands-repareren-of-nieuw",
-     "title": "Tweedehands, repareren of nieuw?",
-     "kind": "sibling",
-     "line": "KD39 KD35"
+     "line": "KD47",
+     "prepares": "KD39",
+     "planDays": 1
     }
    ]
   }
@@ -807,17 +923,16 @@
    "nl3-mrt-samen-en-rechten",
    "nl3-mrt-jagers-en-boeren",
    "nl3-mrt-romeinen-en-ridders",
+   "nl3-mrt-media-en-kopen",
    "nl3-mrt-feesten-en-geloven",
    "nl3-mrt-topografie",
    "nl3-mrt-leven-met-water",
-   "nl3-mrt-verkeer",
    "nl3-mrt-lichaam-en-grenzen",
-   "nl3-mrt-de-gemeente",
-   "nl3-mrt-oorlog-en-vrijheid",
    "nl3-mrt-werk-en-uitvindingen",
-   "nl3-mrt-eten-en-handel",
-   "nl3-mrt-de-wereld",
-   "nl3-mrt-media-en-kopen"
+   "nl3-mrt-oorlog-en-vrijheid",
+   "nl3-mrt-verkeer",
+   "nl3-mrt-de-gemeente",
+   "nl3-mrt-eten-en-handel"
   ]
  }
 }

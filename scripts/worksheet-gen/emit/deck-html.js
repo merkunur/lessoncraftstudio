@@ -36,6 +36,7 @@ const { buildInteractive } = require('./interactive-runtime.js');
 const { insertShareRow } = require('./deck-share.js');
 const svHead = require('../lib/sv-head.js');
 const locHead = require('../lib/locale-head.js');   // fr, nl, no
+const deHead = require('../lib/de-head.js');   // de: title and description
 
 // Per-family skill sentences (the printable analogue of publish-cli's
 // seo-skill-sentences.json): join bandedDescription's middle pool so
@@ -192,8 +193,11 @@ function buildDeckHtml(o) {
     ? composer({ locale, type: spec.id, title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN,
       instruction: strings.instruction, full: (manifest.indexable === false && skill.levelSetFull) || skill.full, short: (manifest.indexable === false && skill.levelSetShort) || skill.short, own: !!(spec.skillSentence && spec.skillSentence[locale]), keyed: !!o.keyed })
     : null;
+  const de = locale !== 'de' ? null : { type: spec.id, title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN, instruction: strings.instruction,
+    skill: (manifest.indexable === false && skill.levelSetShort) || skill.short || skill.full || '', own: !!(spec.skillSentence && spec.skillSentence[locale]), book: !!spec.noWorksheetWord };
   const seoFor = (mode, wWord, omitWorksheetWord) => seoHead.buildSeoHead({
     ...(own ? { titleText: own.title, descriptionText: own.description } : {}),
+    ...(de ? { titleText: deHead.deTitle(de), descriptionText: deHead.deDescription(de) } : {}),
     // a type may drop the worksheet word and name itself for the title (a reader is a book, no "worksheet"); absent = as before
     omitWorksheetWord: !!omitWorksheetWord || !!spec.noWorksheetWord,
     noWorksheetWordInDescription: !!spec.noWorksheetWord,

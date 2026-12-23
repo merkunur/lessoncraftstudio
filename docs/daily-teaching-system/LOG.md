@@ -3109,3 +3109,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Dutch tool names are now Klankvakjes and Weetwoorden (tools, texts); nk is two sounds in Klankvakjes.
 - Corrected pages in the making: typeface nl/fr 5,057, nl 3,487, K-344 in 11 languages; reviewed and in the fix round: no 3,7xx; in review: sv, fr, de, en 3,823. TRAP: selections of agents said "hidden from search" for 799 visible pages: always run `ren/setvis.js` (live visibility) over a selection.
 - New guard: `qa/page-fonts.js` in the renderer refuses a sheet whose typeface does not load.
+
+## 2026-12-23 (7) — PARALLEL ROUND 21 (DUTCH: all years complete; French checks round 3; topic texts of 11 languages)
+
+- Readers: 300 live in sv, fr, no, nl.
+- Dutch live with this release: 240 units / 1,476 lessons (was 195 / 1,207): natuur en techniek + mens en maatschappij of groep 2 and groep 5, with checks, checks of the year, placement, 688 substitute lessons, checklist pages. Coverage 0 gaps, breadth >= 80 % everywhere, every owed curriculum line taught or ruled out: DUTCH COMPLETE by every measured row (renewals of older pages still run).
+- French: checks round 3 (balanced true/false, teacher pages), 0 gaps.
+- Topic texts, tool texts, hub texts of 11 languages: no "everything is free", the real limits (1 download a month, 10 plays a day), whole sentences, no calques; new HARD gate `scripts/teacher-gate/free-texts-gate.js` (817,987 texts, 0 findings).
+- Pages published: yql (no 3. trinn, 1,755), typeface fr 3,255 + nl 1,800. In the queue: d3n (nl 3,487), f4 (sv fr de en 4,051), f5 (no 3,897 + 255), f6-f9 (true/false sentences without give-away words, 2,300), g1 (closing 1,400).
+- New rule in every world gate (`qa/_vf-words.js`): words like "always, never, only" stand as often in true as in false sentences.
+- Duty to report (barnevernet): texts now follow barnehageloven § 46 / opplæringslova § 24-3.
+- `apply-texts.js` has `--loc=` and names every text it would remove; every Norwegian script text has a source file now.

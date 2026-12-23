@@ -734,11 +734,11 @@
   "nl2-mrt-vroeger|G2-912": {
    "A": [
     "^Wat\\sgebeurde\\ser\\shet\\slaatst\\?.* → de\\sverhuizing$",
-    "^Op\\seen\\stijdlijn\\sstaat\\salles\\sin\\sde\\svolgorde\\svan\\sde\\stijd\\..* → waar$"
+    "^Een\\stijdlijn\\szet\\sdingen\\sin\\sde\\svolgorde\\svan\\sde\\stijd\\..* → waar$"
    ],
    "B": [
     "^Waar\\sstaat\\svroeger\\sop\\seen\\stijdlijn\\?.* → links$",
-    "^Op\\seen\\stijdlijn\\skan\\smaar\\séén\\sding\\sstaan\\..* → niet\\swaar$"
+    "^Op\\seen\\stijdlijn\\sstaan\\salleen\\skoningen\\..* → niet\\swaar$"
    ]
   },
   "nl2-mrt-vroeger|G2-362": {
@@ -938,13 +938,13 @@
    ],
    "B": [
     "^Welk\\sbord\\szegt\\swat\\sje\\smoet\\sdoen\\?.* → fietspad$",
-    "^Verkeersborden\\szijn\\svoor\\sauto['’]s,\\seen\\sfietser\\smag\\sgewoon\\sdoorrijden\\..* → niet\\swaar$"
+    "^Verkeersborden\\szijn\\salleen\\svoor\\sauto’s,\\seen\\sfietser\\smag\\sdoorrijden\\..* → niet\\swaar$"
    ]
   },
   "nl2-mrt-verkeer|G2-361": {
    "A": [
     "^Je\\smag\\shier\\sniet\\sfietsen\\.\\sWelk\\sbord\\sstaat\\ser\\?.* → verboden\\ste\\sfietsen$",
-    "^Bij\\seen\\sstopbord\\ssta\\sje\\seven\\shelemaal\\sstil\\..* → waar$"
+    "^Bij\\seen\\sstopbord\\sstop\\sje,\\sook\\sals\\ser\\sniets\\saankomt\\..* → waar$"
    ],
    "B": [
     "^Dit\\spad\\sis\\som\\ste\\slopen\\.\\sWelk\\sbord\\sstaat\\ser\\?.* → voetpad$",
@@ -974,7 +974,7 @@
   "nl2-mrt-verkeer|G2-118": {
    "A": [
     "^Je\\sbal\\sdrijft\\sweg\\sin\\szee\\.\\sWat\\sdoe\\sje\\?.* → Ik\\slaat\\shem\\sgaan\\sen\\svertel\\shet\\.$",
-    "^Ook\\smet\\seen\\szwemdiploma\\szwem\\sje\\sniet\\salleen\\..* → waar$"
+    "^Ook\\smet\\seen\\szwemdiploma\\szwem\\sje\\ssamen\\smet\\siemand\\..* → waar$"
    ],
    "B": [
     "^Er\\shangt\\seen\\srode\\svlag\\sop\\shet\\sstrand\\.\\sWat\\sbetekent\\sdat\\?.* → Je\\smag\\sniet\\szwemmen\\.$",
@@ -1364,7 +1364,7 @@
   "year-2-science-beginning|G1-772": {
    "A": [
     "^Wie\\sliep\\shier\\sdoor\\sde\\ssneeuw\\?.* → de\\smerel$",
-    "^In\\shet\\sspoor\\svan\\seen\\skat\\szie\\sje\\saltijd\\sde\\snagels\\..* → niet\\swaar$"
+    "^In\\shet\\sspoor\\svan\\seen\\skat\\szie\\sje\\sde\\snagels\\..* → niet\\swaar$"
    ],
    "B": [
     "^Wie\\sheeft\\sdit\\sspoor\\sgemaakt\\?.* → de\\skat$",

@@ -129,6 +129,6 @@ module.exports = { loc: 'nl', points: {
     'De kinderen kijken terug op wat ze geleerd hebben, zijn trots op iets en kiezen een doel voor groep 6.',
     'Dag 1: leg het schrift van september naast dat van nu. Zoek drie dingen die veranderd zijn en vertel ze aan je maatje. Wat lijkt nu makkelijk en was toen moeilijk? Dag 2: het blad: kleur de rondjes groen, geel of rood en maak de zinnen af. Loop daarna met uw eigen kaart de klas rond: ook de juf of meester heeft iets geleerd. Bespreek met elk kind twee minuten waar het trots op is.',
     'Sommige kinderen kleuren alles groen, andere alles rood. Beide zeggen meer over durf dan over wat ze kunnen.',
-    'Vraag: “Laat me eens zien waar dat blijkt.” Bij te veel rood: “Kon je dit in september al? Wat is er sindsdien bij gekomen?”',
+    'Vraag: “Laat me eens zien waar dat blijkt.” Bij te veel rood: “Kon je dit in september al? Wat is er sindsdien bijgekomen?”',
     'Dit is geen rapport en er hoort geen cijfer bij. Zegt een kind iets wat u niet verwacht, kijk er dan samen naar in zijn eigen werk. Geef de kaart aan de leerkracht van groep 6, als het kind dat goed vindt. Op het makkelijke blad tekenen kinderen een moment dat ze willen onthouden, op het moeilijke schrijven ze een tip voor wie nu naar groep 5 gaat. Lees die tips na de vakantie voor aan de nieuwe klas.'),
 } };

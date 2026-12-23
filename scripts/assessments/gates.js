@@ -390,7 +390,7 @@ function yearFails(loc, L, fail) {
   // the page of each grade and subject: its title and its description (what a search engine shows)
   for (const [gs, slug] of slugOf) {
     const [g, s] = gs.split('-');
-    const title = fillS(ui['yearPageMetaTitle_' + s] || ui['yearPageMetaTitle_' + g] || ui.yearPageMetaTitle, { grade: ui['yearGrade_' + g], subject: ui['yearSubject_' + s] }), desc = ui['yearMeta_' + g + '_' + s] || '';
+    const title = fillS(ui['yearPageMetaTitle_' + g + '_' + s] || ui['yearPageMetaTitle_' + s] || ui['yearPageMetaTitle_' + g] || ui.yearPageMetaTitle, { grade: ui['yearGrade_' + g], subject: ui['yearSubject_' + s] }), desc = ui['yearMeta_' + g + '_' + s] || '';
     if (/\{\w+\}/.test(title) || title.length > 65) fail('T15', w0 + ' page ' + slug + ': the title "' + title + '" is longer than 65 characters or has an unfilled name');
     if (desc.length < 120 || desc.length > 160) fail('T15', w0 + ' page ' + slug + ': the description has ' + desc.length + ' characters (120 to 160)');
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) fail('T15', w0 + ' page ' + slug + ': not a plain slug');

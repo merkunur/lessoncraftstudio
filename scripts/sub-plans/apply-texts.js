@@ -5,6 +5,7 @@
  *
  *   node scripts/sub-plans/apply-texts.js            writes
  *   node scripts/sub-plans/apply-texts.js --check    exit 1 when the committed scripts file is not the merge
+ *   … --loc=no                                       this language only (no other file is read or written)
  *
  * A text file owns the parts it gives: say, first and stuck replace what the scripts file holds for the point; a
  * `byType` entry replaces the entry of that worksheet type and leaves the point's other types alone (a point of the
@@ -12,6 +13,8 @@
  * true of ONE page of the point's types (the picture words of a sound task) and comes over the type's script. A point
  * may stand in two text files when they give different parts (a week-days file adds types and pages to a point whose
  * script lives in the file of the first packs). A point the scripts file holds and no text file names is kept.
+ * byPage and byPack texts come from the text files ONLY: one that stands only in the scripts file is taken out by a run
+ * (each is named, « REMOVED »), so never write such a text straight into the scripts file.
  * Refused: a part two files both give (the script, or one type or one page), an id that is no teaching point, a type
  * or a page that does not belong to its point, a script or a type entry without the text it needs.
  */
@@ -20,16 +23,19 @@ const fs = require('fs');
 const path = require('path');
 const REPO = path.join(__dirname, '..', '..');
 const CHECK = process.argv.includes('--check');
+const ONLY = (process.argv.find((a) => a.startsWith('--loc=')) || '').slice(6);
 const DIR = path.join(__dirname, 'texts');
 const points = new Map(JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'teaching-graph', 'points.json'), 'utf8')).points.map((p) => [p.id, p]));
 const KEYS = ['say', 'first', 'stuck'];
+// the worksheet types of a point, with those another point owns and this one uses too (points.json, sharedTypes)
+const typesOf = (p) => p.types.concat(p.sharedTypes || []);
 // the worksheet type a page's address carries (…-k224-2 → K-224), as scripts/units/catalog.js reads it
 const typeOfSlug = (slug) => { const all = slug.match(/-(?:k|g[0-9])[0-9]{3}(?=-|$)/g); if (!all) return null; const c = all[all.length - 1].slice(1); return c[0] === 'k' ? 'K-' + c.slice(1) : c.slice(0, 2).toUpperCase() + '-' + c.slice(2); };
 const byLoc = {};
 let bad = 0;
 const err = (m) => { bad++; console.log('ERROR  ' + m); };
 const partsOk = (where, o) => { if (!Object.keys(o).length || Object.keys(o).some((k) => !KEYS.includes(k) || !o[k])) { err(where + ' holds something other than say, first, stuck'); return false; } return true; };
-for (const f of fs.readdirSync(DIR).filter((x) => /^[a-z]{2}-[a-z0-9]+(?:-weeks)?\.js$/.test(x)).sort()) {
+for (const f of fs.readdirSync(DIR).filter((x) => /^[a-z]{2}-[a-z0-9]+(?:-weeks)?\.js$/.test(x) && (!ONLY || x.startsWith(ONLY + '-'))).sort()) {
   const m = require(path.join(DIR, f));
   const L = (byLoc[m.loc] = byLoc[m.loc] || { points: {}, base: {}, part: {} });
   for (const [id, t] of Object.entries(m.points)) {
@@ -44,12 +50,12 @@ for (const f of fs.readdirSync(DIR).filter((x) => /^[a-z]{2}-[a-z0-9]+(?:-weeks)
     for (const [type, o] of Object.entries(t.byType || {})) {
       // '<type>+' is the script for the type's harder page where a pack hands that page to everyone
       // '<type>@w' is the type's script for the week days (Part 5.4): true of every page of the type
-      if (!p.types.includes(type.replace(/@w$/, '').replace(/[+]$/, ''))) err(f + ': ' + id + ' has no worksheet type ' + type);
+      if (!typesOf(p).includes(type.replace(/@w$/, '').replace(/[+]$/, ''))) err(f + ': ' + id + ' has no worksheet type ' + type);
       if (L.part[id + ' ' + type]) err(id + ' ' + type + ': in ' + L.part[id + ' ' + type] + ' and in ' + f);
       if (partsOk(f + ': ' + id + ' ' + type, o)) { L.part[id + ' ' + type] = f; P.byType[type] = o; }
     }
     for (const [slug, o] of Object.entries(t.byPage || {})) {
-      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !p.types.includes(typeOfSlug(slug))) err(f + ': ' + id + ' page ' + slug + ' is no page of the point\'s types');
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !typesOf(p).includes(typeOfSlug(slug))) err(f + ': ' + id + ' page ' + slug + ' is no page of the point\'s types');
       if (L.part[id + ' @' + slug]) err(id + ' ' + slug + ': in ' + L.part[id + ' @' + slug] + ' and in ' + f);
       if (partsOk(f + ': ' + id + ' ' + slug, o)) { L.part[id + ' @' + slug] = f; P.byPage[slug] = o; }
     }
@@ -71,6 +77,7 @@ for (const loc of Object.keys(byLoc)) {
     const have = j.points[id] || {};
     const out = {};
     for (const k of KEYS) { const v = t[k] || have[k]; if (v) out[k] = v; }
+    if (have.for) out.for = have.for;   // the types the point's script was written beside (assemble.js)
     const types = Object.assign({}, have.byType || {}, t.byType);
     if (Object.keys(types).length) out.byType = types;
     // the scripts of single pages come from the text files only (every byPage text is written there), so a page
@@ -79,7 +86,10 @@ for (const loc of Object.keys(byLoc)) {
     if (Object.keys(pages).length) out.byPage = pages;
     const lessons = Object.assign({}, t.byPack);
     if (Object.keys(lessons).length) out.byPack = lessons;
-    if (!out.say || !out.first || !out.stuck) { bad++; console.log('ERROR  ' + id + ': only worksheet types or pages are given and the scripts file holds no script for the point'); continue; }
+    for (const b of ['byPage', 'byPack']) for (const k of Object.keys(have[b] || {})) if (!(out[b] || {})[k]) console.log('REMOVED  ' + loc + ' ' + id + ' ' + b + ' ' + k + ': in no text file');
+    // (assemble.js refuses a type of the point that has no script of its own then)
+    const typed = Object.values(types).some((o) => o.say && o.first && o.stuck);
+    if ((!out.say || !out.first || !out.stuck) && !typed) { bad++; console.log('ERROR  ' + id + ': only parts of a script are given, and there is no full script for the point or for one of its types'); continue; }
     j.points[id] = out;
   }
   if (bad) continue;

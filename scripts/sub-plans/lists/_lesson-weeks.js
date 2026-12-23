@@ -121,7 +121,7 @@ for (const [what, grade, subject] of ORDER) {
   for (const e of pool) {
     const p = points.get(e.point);
     if (!p) { problems.push(grade + ' ' + subject + ' pool: no teaching point ' + e.point); continue; }
-    if (!p.types.includes(e.type)) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is no type of ' + e.point);
+    if (!p.types.includes(e.type) && !(p.sharedTypes || []).includes(e.type)) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is no type of ' + e.point);
     if (EXCLUDED[e.type]) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' is on the list of types left out (' + EXCLUDED[e.type] + ')');
     if (!pages.get(e.type) || !strings[e.type]) problems.push(grade + ' ' + subject + ' pool: ' + e.type + ' has no published page or no strings');
     else if (!e.pin && /\{[A-Za-z_]+\}/.test(strings[e.type].printTitle || strings[e.type].title)) problems.push(grade + ' ' + subject + ' pool: the title of ' + e.type + ' carries a placeholder');
@@ -152,7 +152,7 @@ for (const [what, grade, subject] of ORDER) {
         // (no, 2026-12-22) cfg.typeCap: a worksheet type at most this many times a school year, so a class does not hear the same speech week after week
         // (nl-units-1, 2026-12-22) typeCap and preferFresh may be a function of the subject: the rulings of one subject's review do not move another's weeks
         if (perSubject(cfg.typeCap) && (typeUses.get(e.type) || 0) >= perSubject(cfg.typeCap)) continue;
-        if (grade === '3' && !e.type.startsWith('G3-') && ktu >= CAP_LOWER_G3) continue;
+        if (grade === '3' && !e.type.startsWith('G3-') && ktu >= ((e.kind === 'closing' && cfg.capClosing && cfg.capClosing(grade, subject, e)) || CAP_LOWER_G3)) continue;   // (nl-units-world-3) a quiet spare sheet follows capClosing
         const clash = familyClash(e.type, todayTypes);
         if (typeof clash === 'string') { problems.push(grade + ' pool: ' + clash); continue; }
         if (clash) continue;

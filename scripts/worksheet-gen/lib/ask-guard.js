@@ -20,7 +20,7 @@ const { makeRng } = require('./rng.js');
 // written `%40` (lib/platform/browser.js assetUrl) — the guard must see that page's pictures too (2026-12-03: it matched the
 // literal `@` only, so every maker page skipped the check — Node refused the fr lamb-like sheep on G1-306, the browser
 // printed it: a parity-gate difference)
-const PIC_SRC = /themes-512\/([^/"'()]+)\/([^/"'()@]+?)(?:@|%40)/.source;
+const PIC_SRC = /(?:themes-512|overlay-512\/[0-9a-f]{12})\/([^/"'()]+)\/([^/"'()@]+?)(?:@|%40)/.source;
 const PIC_RE = new RegExp(PIC_SRC, 'g');
 const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const htmlOf = (r) => [r && r.bodyHtml, ...((r && r.extraPages) || []).map((x) => x && x.bodyHtml)].filter(Boolean).join('');
@@ -96,7 +96,7 @@ function unnamedAsk(built, loc, extra) {
   let text = null;
   for (const m of html.matchAll(PIC_RE)) {
     const key = decodeURIComponent(m[1]) + '/' + decodeURIComponent(m[2]);
-    if (!A[key] || out.includes(key)) continue;
+    if (!A[key] || out.includes(key) || require('./colour-art.js').standIn(key)) continue;
     if (noHelp(loc, key)) { out.push(key); continue; }   // (refused on these pages whatever is printed — REVIEW-11 «refuse on letter pages»)
     // (a traced word — the trace-word primitive, data-lcs-text — is printed: the child traces it)
     // (live fix round 7: and a word the Fibel prints as letter paths — stamped data-fd-read / -write / -sentence — is printed; the
@@ -179,7 +179,7 @@ function guard(spec, ids, opts) {
   const VW = typeof o.view === 'function' ? o.view : (x) => x;
   const guarded = function (params, ctx) {
     const loc = String((params && params.locale) || 'en').slice(0, 2);
-    const extra = o.extra ? require('./colour-art.js').liftNamed(o.extra(loc), loc) : null;   // (round 10: a passed redraw's line goes)
+    const extra = o.extra ? require('./colour-art.js').withStandIns(require('./colour-art.js').liftNamed(o.extra(loc), loc), loc) : null;   // (round 10: a passed redraw's line goes)
     const needs = (x) => (askOn && unnamedAsk(VW(x, loc), loc).length > 0) || unnamedAnswer(x, loc, extra).length > 0 || (clashOn && !!clashOf(x, loc)) || (namedOn && namedShown(x, loc).length > 0);
     const seed = ctx && ctx.rng && typeof ctx.rng.seed === 'string' ? ctx.rng.seed : null;
     const plain = !(ctx && (ctx.answerKey || ctx.interactive || ctx.screen || ctx.keyFill));

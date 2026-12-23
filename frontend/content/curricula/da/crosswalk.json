@@ -9030,6 +9030,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9203,6 +9213,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9315,6 +9340,16 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -9706,6 +9741,10 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "none": "the page is about the national minorities of Norway, and no goal of the documents registered here names national minorities",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -10777,6 +10816,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the right of public access to nature, which belongs to the law of the Nordic countries",
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10959,6 +11002,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11061,6 +11108,16 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -11280,6 +11337,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11332,6 +11393,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:nonprofits-civic-groups": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11382,6 +11453,10 @@
    "none": "no goal of the documents registered here for these grades names human rights",
    "by": "authored"
   },
+  "3:human-dignity": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for human dignity, respect and tolerance",
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -11394,6 +11469,14 @@
   },
   "3:festivals-religions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:humanism": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:good-samaritan": {
@@ -11410,8 +11493,16 @@
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -11420,6 +11511,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -12241,6 +12336,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "SSF.3.K1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12263,6 +12373,10 @@
   },
   "3:regional-food": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for meals and table customs in different countries",
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -12377,6 +12491,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12434,6 +12558,16 @@
    "by": "authored"
   },
   "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "SSF.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
    "rows": [
     {
      "id": "SSF.3.K2",

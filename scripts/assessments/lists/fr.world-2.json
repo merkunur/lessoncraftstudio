@@ -69,7 +69,7 @@
    ],
    "B": [
     "^Où\\sle\\smédecin\\snote-\\u2060?t-\\u2060?il\\sles\\svaccins\\s\\?.* → dans\\sle\\scarnet\\sde\\ssanté$",
-    "^L['’]eau\\sseule\\snettoie\\saussi\\sbien\\sque\\sle\\ssavon\\..* → faux$"
+    "^Se\\srincer\\sles\\smains\\sà\\sl['’]eau\\sremplace\\sle\\ssavon\\..* → faux$"
    ]
   },
   "fr2-sci-bien-manger-se-concentrer|G2-612": {
@@ -135,7 +135,7 @@
   "fr2-sci-circuit-electrique|G3-724": {
    "A": [
     "^Le\\sfil\\sde\\sla\\slampe\\sest\\sabîmé\\.\\sQue\\sfais-\\u2060?tu\\s\\?.* → je\\spréviens\\sun\\sadulte$",
-    "^On\\stouche\\stout\\sde\\ssuite\\sune\\spersonne\\sélectrisée\\spour\\sl['’]aider\\..* → faux$"
+    "^On\\stire\\spar\\sle\\sbras\\sune\\spersonne\\sélectrisée\\spour\\sl['’]aider\\..* → faux$"
    ],
    "B": [
     "^Quel\\sgeste\\sest\\ssans\\sdanger\\s\\?.* → allumer\\savec\\sles\\smains\\ssèches$",
@@ -165,7 +165,7 @@
   "fr2-sci-glace-et-eau|G2-069": {
    "A": [
     "^Le\\sflacon\\sa\\spassé\\sla\\snuit\\sau\\scongélateur\\.\\sLequel\\sest-\\u2060?ce\\s\\?.* → la\\sglace\\sdépasse\\sle\\strait$",
-    "^On\\slaisse\\sde\\sla\\splace\\sdans\\sle\\sflacon\\savant\\sde\\sle\\smettre\\sà\\sgeler\\..* → vrai$"
+    "^Il\\sfaut\\slaisser\\sde\\sla\\splace\\sdans\\sle\\sflacon\\savant\\sde\\sle\\smettre\\sà\\sgeler\\..* → vrai$"
    ],
    "B": [
     "^Quel\\sobjet\\ssert\\sà\\scomparer\\sdeux\\smasses\\s\\?.* → une\\sbalance$",
@@ -485,7 +485,7 @@
   "fr2-sci-regimes-relations-sens|G2-068": {
    "A": [
     "^L['’]écureuil\\soublie\\sdes\\sglands\\.\\sQue\\speut-\\u2060?il\\sarriver\\s\\?.* → un\\schêne\\spousse$",
-    "^Le\\smulot\\sn['’]a\\srien\\sà\\scraindre\\sdu\\shibou\\..* → faux$"
+    "^Le\\smulot\\schasse\\sle\\shibou\\..* → faux$"
    ],
    "B": [
     "^La\\sgraine\\ss['’]accroche\\sau\\spoil\\sdu\\schien\\.\\sQue\\slui\\sdonne\\sle\\schien\\s\\?.* → un\\stransport$",
@@ -605,7 +605,7 @@
   "fr2-soc-egaux-et-amis|G2-097": {
    "A": [
     "^Deux\\sélèves\\sde\\ssept\\sans\\sn['’]ont\\spas\\sla\\smême\\staille\\.\\sQue\\sdit-\\u2060?on\\s\\?.* → chacun\\sgrandit\\sà\\sson\\srythme$",
-    "^Il\\sn['’]y\\sa\\spas\\sdeux\\scorps\\stout\\sà\\sfait\\spareils\\..* → vrai$"
+    "^Chaque\\scorps\\sest\\sdifférent\\..* → vrai$"
    ],
    "B": [
     "^On\\sse\\smoque\\sdes\\soreilles\\sd['’]un\\sélève\\.\\sQue\\sdis-\\u2060?tu\\s\\?.* → on\\sne\\sse\\smoque\\spas\\sdu\\scorps$",
@@ -909,7 +909,7 @@
    ],
    "B": [
     "^«\\sIl\\sy\\sa\\sdeux\\srangs\\sd['’]élèves\\.\\s»\\sJe\\sle\\svois\\sou\\sje\\sle\\spense\\s\\?.* → je\\sle\\svois$",
-    "^Une\\sphoto\\smontre\\sseulement\\sun\\smoment\\..* → vrai$"
+    "^Une\\sphoto\\sne\\smontre\\squ['’]un\\smoment\\..* → vrai$"
    ]
   },
   "fr2-soc-traces-du-passe|G2-092": {
@@ -1195,7 +1195,7 @@
   "year-2-social-end|G2-748": {
    "A": [
     "^«\\sPas\\stoi,\\stu\\sas\\sun\\saccent\\s!\\s»\\sQu['’]est-\\u2060?ce\\sque\\sc['’]est\\s\\?.* → une\\sinjustice$",
-    "^Être\\ségaux,\\sc['’]est\\sêtre\\stous\\spareils\\..* → faux$"
+    "^Être\\ségaux,\\sc['’]est\\savoir\\sla\\smême\\staille\\..* → faux$"
    ],
    "B": [
     "^Sami\\svoit\\smal\\sde\\sloin\\.\\sQu['’]est-\\u2060?ce\\squi\\sest\\sjuste\\s\\?.* → l['’]asseoir\\sdevant$",
@@ -1209,7 +1209,7 @@
    ],
    "B": [
     "^«\\sÊtre\\slibre\\s»,\\squ['’]est-\\u2060?ce\\sque\\scela\\sveut\\sdire\\s\\?.* → choisir\\ssans\\sgêner\\sles\\sautres$",
-    "^L['’]égalité\\sveut\\sdire\\sque\\stout\\sle\\smonde\\sse\\sressemble\\..* → faux$"
+    "^L['’]égalité\\sveut\\sdire\\sque\\sles\\sgens\\sse\\sressemblent\\..* → faux$"
    ]
   },
   "year-2-social-end|G2-092": {
@@ -1315,7 +1315,7 @@
   "year-2-social-middle|G2-817": {
    "A": [
     "^Chaque\\sjour,\\son\\scache\\sle\\sbonnet\\sde\\sLina\\spour\\sla\\sfaire\\spleurer\\.\\sQu['’]est-\\u2060?ce\\sque\\sc['’]est\\s\\?.* → du\\sharcèlement$",
-    "^Si\\sl['’]on\\srit\\sseulement,\\son\\sne\\sfait\\spas\\sde\\smal\\..* → faux$"
+    "^Si\\sl['’]on\\srit,\\son\\sne\\speut\\spas\\sblesser\\squelqu['’]un\\..* → faux$"
    ],
    "B": [
     "^Quel\\snuméro\\saide\\sles\\sélèves\\sharcelés\\s\\?.* → le\\s3018$",
@@ -1359,7 +1359,7 @@
    ],
    "B": [
     "^Que\\sfait-\\u2060?on\\sen\\sdernier\\s\\?.* → le\\scouvercle\\spercé$",
-    "^On\\sgarde\\sles\\sescargots\\sdans\\sla\\sclasse\\stoute\\sl['’]année\\..* → faux$"
+    "^Les\\sescargots\\srestent\\sen\\sclasse\\spendant\\sles\\svacances\\..* → faux$"
    ]
   },
   "year-2-science-beginning|G1-074": {
@@ -1405,7 +1405,7 @@
   "year-2-science-beginning|G1-763": {
    "A": [
     "^Que\\srécolte-\\u2060?t-\\u2060?on\\sen\\shiver,\\sdans\\sles\\schamps\\sd['’]ici\\s\\?.* → le\\spoireau$",
-    "^Toutes\\sles\\ssaisons\\sdonnent\\sles\\smêmes\\slégumes\\..* → faux$"
+    "^Le\\spotager\\sdonne\\sles\\smêmes\\slégumes\\sen\\sété\\set\\sen\\shiver\\..* → faux$"
    ],
    "B": [
     "^Que\\slit-\\u2060?on\\ssur\\sl['’]étiquette\\sdu\\smarché\\s\\?.* → le\\spays\\sd['’]origine$",
@@ -1429,7 +1429,7 @@
    ],
    "B": [
     "^Un\\scamarade\\sest\\stombé\\.\\sQue\\sfait-\\u2060?on\\s\\?.* → on\\sl['’]aide$",
-    "^Avant\\sd['’]aider,\\sje\\sdemande\\s:\\stu\\sveux\\sde\\sl['’]aide\\s\\?.* → vrai$"
+    "^Avant\\sd['’]aider,\\sje\\sdemande\\stoujours\\s:\\stu\\sveux\\sde\\sl['’]aide\\s\\?.* → vrai$"
    ]
   },
   "year-2-social-beginning|G1-852": {
@@ -1479,13 +1479,13 @@
    ],
    "B": [
     "^Qu['’]est-\\u2060?ce\\squi\\sarrive\\svers\\ssix\\sans\\s\\?.* → on\\sperd\\sune\\sdent$",
-    "^Tous\\sles\\senfants\\smarchent\\sau\\smême\\sâge\\..* → faux$"
+    "^Un\\sbébé\\smarche\\sdès\\sle\\sjour\\sde\\ssa\\snaissance\\..* → faux$"
    ]
   },
   "year-2-social-beginning|G1-836": {
    "A": [
     "^Que\\sfait-\\u2060?on\\sen\\spremier\\saprès\\sune\\sdispute\\s\\?.* → on\\sse\\sparle$",
-    "^Il\\sfaut\\stoujours\\sfaire\\sun\\scâlin\\saprès\\sune\\sdispute\\..* → faux$"
+    "^Après\\sune\\sdispute,\\sun\\scâlin\\sest\\sobligatoire\\..* → faux$"
    ],
    "B": [
     "^Quelle\\sphrase\\saide\\sà\\sfaire\\sla\\spaix\\s\\?.* → Et\\stoi,\\sque\\svoulais-\\u2060?tu\\s\\?$",

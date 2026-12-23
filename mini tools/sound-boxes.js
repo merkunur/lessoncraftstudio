@@ -52,7 +52,7 @@ var SoundBoxes = {
     shapeDot:     {en:'Dot',de:'Punkt',fr:'Rond',it:'Punto',es:'Punto',pt:'Bolinha',nl:'Stip',sv:'Prick',da:'Prik',no:'Prikk',fi:'Piste'},
     shapeHeart:   {en:'Heart',de:'Herz',fr:'Cœur',it:'Cuore',es:'Corazón',pt:'Coração',nl:'Hart',sv:'Hjärta',da:'Hjerte',no:'Hjerte',fi:'Sydän'},
     shapeStar:    {en:'Star',de:'Stern',fr:'Étoile',it:'Stella',es:'Estrella',pt:'Estrela',nl:'Ster',sv:'Stjärna',da:'Stjerne',no:'Stjerne',fi:'Tähti'},
-    chipColor:    {en:'Chip colour',de:'Plättchen-Farbe',fr:'Couleur du jeton',it:'Colore gettone',es:'Color de la ficha',pt:'Cor da ficha',nl:'Kleur van de fiche',sv:'Brickfärg',da:'Brikfarve',no:'Brikkefarge',fi:'Nappulan väri'},
+    chipColor:    {en:'Chip color',de:'Plättchen-Farbe',fr:'Couleur du jeton',it:'Colore gettone',es:'Color de la ficha',pt:'Cor da ficha',nl:'Kleur van de fiche',sv:'Brickfärg',da:'Brikfarve',no:'Brikkefarge',fi:'Nappulan väri'},
     showImage:    {en:'Show picture',de:'Bild anzeigen',fr:'Afficher l’image',it:'Mostra immagine',es:'Mostrar imagen',pt:'Mostrar imagem',nl:'Plaatje tonen',sv:'Visa bild',da:'Vis billede',no:'Vis bilde',fi:'Näytä kuva'},
     autoSpeak:    {en:'Say new words aloud',de:'Neue Wörter vorsprechen',fr:'Prononcer les nouveaux mots',it:'Pronuncia le parole nuove',es:'Pronunciar las palabras nuevas',pt:'Falar palavras novas',nl:'Nieuwe woorden uitspreken',sv:'Läs upp nya ord',da:'Sig nye ord højt',no:'Si nye ord høyt',fi:'Sano uudet sanat ääneen'},
 

@@ -1427,6 +1427,42 @@
     }
    ],
    "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say."
+  },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches skin, mucus, eyelashes, tears and stomach acid to their jobs, labels them, explains a case and names what we do ourselves to keep germs out. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which sentences about bodies and interests hold for everybody and which for some, and corrects a sentence that says what girls or boys have to like. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sees who is with the others and who is outside, chooses and writes sentences that invite, names feelings in a story and writes its ending."
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class."
   }
  }
 }

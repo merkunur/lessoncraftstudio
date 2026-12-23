@@ -5,7 +5,8 @@
  * instruction of its own in OTHER languages only (a native page gave its language a better sentence). They print the
  * instruction of the face, as they did when they were published; without this list withLevelInstruction refuses them and
  * they can never be renewed (2026-12-23: 76 live Swedish pages of 17 types).
- * Copies 1-5 of a set are level 2 (the face), 6-10 level 1, 11-15 level 3. Source of the live pages:
+ * The level is the difficulty the catalogue gives the page: - level 2 (the face), easy level 1, hard level 3. The number of the copy does
+ * not tell it: 2-4 are level 1 in a set of five, level 2 in a set of fifteen (2026-12-23: 156 pages of 90 levels were missing). Source of the live pages:
  * out/teaching-graph/decks.tsv (scripts/teaching-graph/pull-decks.sh). A NEW page is never added here by hand: it gets
  * its own native entry in level-instructions.json. An entry already in the list stays.
  */
@@ -20,13 +21,12 @@ const put = (t, lv, loc) => { ((set[t] = set[t] || {})[lv] = set[t][lv] || new S
 for (const t of Object.keys(old)) for (const lv of Object.keys(old[t])) for (const loc of old[t][lv]) if (!((instr[t] || {})[lv] || {})[loc]) put(t, lv, loc);
 let pages = 0;
 for (const row of fs.readFileSync(path.join(ROOT, '..', '..', 'out', 'teaching-graph', 'decks.tsv'), 'utf8').split(/\r?\n/)) {
-  const [loc, slug] = row.split('\t');
-  const m = /-(k|g[123])(\d{3})-(\d{1,2})$/.exec(slug || '');
+  const [loc, slug, , difficulty] = row.split('\t');
+  const m = /-(k|g[123])(\d{3})(?:-\d{1,3})?$/.exec(slug || '');
   if (!m) continue;
-  const copy = Number(m[3]);
-  if (copy < 1 || copy > 15) continue;
   const t = m[1].toUpperCase() + '-' + m[2];
-  const lv = copy <= 5 ? '2' : copy <= 10 ? '1' : '3';
+  const lv = { '-': '2', easy: '1', hard: '3' }[difficulty];
+  if (!lv) throw new Error('level-base: ' + loc + ' ' + slug + ' has the difficulty ' + difficulty);
   const own = instr[t] && instr[t][lv];
   if (!own || own[loc]) continue;
   put(t, lv, loc);

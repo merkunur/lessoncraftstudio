@@ -93,6 +93,43 @@ function fitStarters(html, lineW) {
 /** Nouns never put in a fix sentence (2026-11-15, see build): their pictures read as another fruit, or the word is rare. */
 const NOT_IN_A_SENTENCE = new Set(['peach', 'plum', 'persimmon', 'apricot', 'nectarine', 'lime']);
 
+/** English colour words that are a thing on a drop of paint ("two violets", "a big orange" beside a paint drop): never in a sentence
+ *  of the theme colors (the other languages leave those words out of the theme altogether: lib/b2-common.js OFF_THEME). */
+const EN_COLOUR_OR_THING = new Set(['violet', 'orange', 'peach', 'coral', 'lime']);
+/** A word with a capital of its own (T-shirt, Christmas tree, sapin de Noël): the broken sentence prints it small, and the checklist
+ *  names no rule for it but « Names » at the best: another noun of the theme takes its place. (de: every noun has its capital.) */
+const ownCapital = (e, loc) => loc !== 'de' && [e.singular, e.plural].some((w) => w && displayWord(w, loc, 'lower') !== String(w).toLocaleLowerCase(loc));
+
+/** Two sentences run together: a sentence that begins with a time, a place or a clause («i morgon ska liam …», «demain lina …») can
+ *  be read as the end of the sentence before it, so the pair has two right splits. Such a sentence is only ever the FIRST of its
+ *  pair, and never two of them share a pair (review of 2026-12-23). */
+const ADVERB_START = { sv: /^(I|På|När) /, no: /^(I|På|Når) /, nl: /^(Op|In) /, de: /^(Auf|Im|Am) /, fr: /^(Ce matin|Demain|Comme) / };
+function adverbsFirst(frames, loc, pool) {
+  const re = ADVERB_START[loc];
+  if (!re) return frames;
+  const adv = (f) => re.test(f.text), f = frames.slice(), n = f.length / 2;
+  const swap = (a, b) => { const x = f[a]; f[a] = f[b]; f[b] = x; };
+  for (let i = 0; i < n; i++) if (adv(f[2 * i]) && adv(f[2 * i + 1])) {
+    const j = Array.from({ length: n }, (_, k) => k).find((k) => !adv(f[2 * k]) && !adv(f[2 * k + 1]));
+    if (j !== undefined) { swap(2 * i + 1, 2 * j); continue; }
+    // more such sentences than lines: an ordinary one of the bank with the same mark takes the place (the one without a name goes)
+    const k = /\{name\}/.test(f[2 * i].text) ? 2 * i + 1 : 2 * i;
+    const r = pool.find((x) => !adv(x) && !f.includes(x) && !/\{name\}/.test(x.text) && SB.endMark(x.text) === SB.endMark(f[k].text));
+    if (!r) throw new Error('G2-274: two sentences with an adverb first on one line');
+    f[k] = r;
+  }
+  for (let i = 0; i < n; i++) if (adv(f[2 * i + 1])) swap(2 * i, 2 * i + 1);
+  return f;
+}
+
+/** (review 2026-12-23) Parts of the body in the general sentences are grammatical and senseless (« our class counted five necks in the story »,
+ *  « i colored the toe on my page »): this theme has its own English sentences, each one right for every part. */
+const THEME_FRAMES = { en: { 'body parts': [
+  'The doctor looked at my {noun}.', 'We learned about the {noun} today.', 'The arrow points to the {noun}.', 'I can spell the word {noun}.', 'This chart shows the {noun}.', 'Our teacher asked us about the {noun}.', 'I read a page about the {noun}.', 'My brother drew the {noun} on the chart.',
+  '{name} pointed to the {noun} on the chart.', '{name} knows what the {noun} does.', '{name} asked the nurse about the {noun}.', '{name} put a label on the {noun}.', '{name} told {name} about the {noun}.', '{name} and {name} found the {noun} on the chart.', '{name} wrote the word {noun}.', '{name} read a book about the {noun}.',
+  'What does the {noun} do?', 'Where is the {noun} on this chart?', 'Who can spell the word {noun}?', 'Why do we need the {noun}?', 'What a good drawing of the {noun} that is!',
+].map((text, i) => ({ id: 'body-' + (i + 1), kind: 'simple', text, noun: 'sg', uses: ['fix'], ...(/!$/.test(text) ? { exclaimStrict: true } : {}) })) } };
+
 let _lsFrames = null;
 /** The Level Set fix frames (native-authored ×11, 2026-09-28); lazy — data/ is gitignored. */
 function levelSetFrames() {
@@ -181,7 +218,8 @@ module.exports = {
     const entries = entriesFor(theme, loc).filter(countable)
       .filter((e) => published || tables.every((t) => t[e.vocabKey]));
     const extra = published ? [] : (levelSetFrames()[loc] || []);
-    const pool = bank.frames.concat(extra).map(forFix).filter((f) => f.kind === 'simple' && (f.uses || []).includes('fix'))
+    const own = (THEME_FRAMES[loc] || {})[String(theme).replace(/_/g, ' ').toLowerCase()];
+    const pool = (own || bank.frames.concat(extra)).map(forFix).filter((f) => f.kind === 'simple' && (f.uses || []).includes('fix'))
       .filter((f) => { const end = SB.endMark(f.text); if (!d.ends.includes(end)) return false; if (end === '!' && !f.exclaimStrict) return false; return true; })
       // ⚠ A question the child must MARK has to be recognisable as a question
       // once its mark is stripped. English/Germanic/Nordic questions invert
@@ -240,7 +278,9 @@ module.exports = {
     // sv "tre limer"): fruits whose picture a child names otherwise (an apple, a tomato, an orange, a pear) or whose word
     // is a rare one never stand in a sentence. A page that drew one takes the first unused clean noun instead — no extra
     // draw, so only those pages change.
-    const odd = (e) => NOT_IN_A_SENTENCE.has(e.vocabKey) || NOT_IN_A_SENTENCE.has(e.noun);
+    const odd = (e) => NOT_IN_A_SENTENCE.has(e.vocabKey) || NOT_IN_A_SENTENCE.has(e.noun)
+      || (loc === 'en' && theme === 'colors' && EN_COLOUR_OR_THING.has(e.noun))
+      || ownCapital(e, loc);
     // a theme with fewer nouns than lanes (colors at level 3: four nouns, five sentences) draws all of them; the borrow below fills
     const drawn = rng.sample(entries, Math.min(d.lanes, entries.length));
     // … and a theme with too few clean nouns of its own (colors: orange, lime, peach, violet — 2026-11-15, live Level Set
@@ -269,6 +309,7 @@ module.exports = {
       drawn.push(r);
     }
     const nouns = slot.pictures(ctx, drawn, entries.filter((x) => !odd(x)), theme);   // a teacher's pictures (maker): each lane's sentence is made with its noun
+    if (d.joinPairs) frames = adverbsFirst(frames, loc, pool);
     // In joinPairs mode `frames` holds 2 per lane, so walk it in pairs.
     const laneFrames = d.joinPairs
       ? Array.from({ length: d.lanes }, (_, i) => [frames[i * 2], frames[i * 2 + 1]])
@@ -334,15 +375,19 @@ module.exports = {
     // the truth. Found by the Norwegian panel reading the source, not a gate.
     const glyphs = { capital: 'A', name: 'Aa', end: d.ends.join('') };
     // hideChips (L3 of G2-282): no checklist — the child must remember what to check
-    const chips = d.hideChips ? '' : fixChecklist({ chips: d.chips.map((k) => ({ key: k, glyph: glyphs[k], label: bank.fixLabels[k] })) });
+    // de: a noun has a capital in every German sentence, so the checklist always names it, also at the levels without names and
+    // at the level that shows no checklist (the child would otherwise lose the mark for a rule the page never mentions)
+    const kinds = loc === 'de' && !d.chips.includes('name') ? ['capital', 'name', 'end'] : d.chips;
+    const hide = !!d.hideChips && loc !== 'de';
+    const chips = hide ? '' : fixChecklist({ chips: kinds.map((k) => ({ key: k, glyph: glyphs[k], label: bank.fixLabels[k] })) });
     if (screen) {
       return {
-        bodyHtml: `<div style="flex:1;display:flex;flex-direction:column;gap:10px" data-ws-content data-lcs-marks="${d.ends.join('')}"${d.hideChips ? ' data-lcs-nochips="1"' : ''}>${chips}${lanes.join('')}</div>`,
+        bodyHtml: `<div style="flex:1;display:flex;flex-direction:column;gap:10px" data-ws-content data-lcs-marks="${d.ends.join('')}"${hide ? ' data-lcs-nochips="1"' : ''}>${chips}${lanes.join('')}</div>`,
         meta: { canonical: canonList },
       };
     }
     return {
-      bodyHtml: `<div style="flex:1;display:flex;flex-direction:column;gap:10px;justify-content:space-evenly" data-ws-content${d.hideChips ? ' data-lcs-nochips="1"' : ''}>${chips}${lanes.join('')}</div>`,
+      bodyHtml: `<div style="flex:1;display:flex;flex-direction:column;gap:10px;justify-content:space-evenly" data-ws-content${hide ? ' data-lcs-nochips="1"' : ''}>${chips}${lanes.join('')}</div>`,
       meta: { canonical: canonList },
     };
   },

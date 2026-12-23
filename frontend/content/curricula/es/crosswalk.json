@@ -9268,6 +9268,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "F4.SPC.6.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9424,6 +9434,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "F4.SPC.4.G4.3",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9524,6 +9544,21 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.5",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.2.G3.4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -10006,6 +10041,16 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -11124,6 +11169,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.5",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11307,6 +11362,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no content of the Mexican programme for these grades asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11403,6 +11462,21 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "F4.HC.11.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -11545,6 +11619,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no content of the Mexican programme for these grades asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11590,6 +11668,16 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "F4.ENS.12.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -11653,6 +11741,21 @@
    ],
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "F4.ENS.12.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.13.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -11667,6 +11770,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:humanism": {
+   "none": "no content of the Mexican programme for these grades asks for humanism as a view of life",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "no content of the Mexican programme for these grades asks for the holy buildings, books and leaders of the religions",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "authored"
@@ -11675,8 +11786,16 @@
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "no content of the Mexican programme for these grades asks for the story of the Buddha",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "none": "no content of the Mexican programme for these grades asks for how religions and views of life welcome a new child",
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -11685,6 +11804,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "no content of the Mexican programme for these grades asks for art and patterns of the religions",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -12615,6 +12738,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "F3.HC.14.G1.1",
+     "rel": "extends",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12637,6 +12770,16 @@
   },
   "3:regional-food": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "F4.ENS.7.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -12762,6 +12905,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "none": "no content of the Mexican programme for these grades asks for how a baby comes to be",
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12827,6 +12974,21 @@
     },
     {
      "id": "F4.HC.8.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "F3.ENS.15.G2.2",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "F4.HC.5.G3.1",
      "rel": "prepares",
      "grade": "3"
     }

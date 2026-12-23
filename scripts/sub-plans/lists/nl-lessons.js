@@ -46,11 +46,11 @@ module.exports = {
   // blad, vijf minuten samen afsluiten; het blad van begin en eind is een reserveblad (lists/nl-rings-rekenen.js)
   SLOTS: { ...require('./_lesson-slots.js'), math: [['morning', false, 10], ['math', true, 15], ['numbers|problems|logic', false, 15], ['closing', false, 5]] },
   // (nl-units-world-1) een rustig reserveblad heeft steeds een nieuwe tekening
-  capClosing: (g, s) => (g === '2' && /^(science|social)$/.test(s) ? 5 : g === '1' && /^(science|social)$/.test(s) ? 5 : 0),
-  typeCap: (g, s) => (g === '2' && /^(science|social)$/.test(s) ? 0 : g === '1' && /^(science|social)$/.test(s) ? 0 : s === 'math' ? 5 : 0),
+  capClosing: (g, s) => (g === 'K' ? 12 : g === '3' && /^(science|social)$/.test(s) ? 5 : g === '2' && /^(science|social)$/.test(s) ? 5 : g === '1' && /^(science|social)$/.test(s) ? 5 : 0),
+  typeCap: (g, s) => (g === '3' && /^(science|social)$/.test(s) ? 0 : g === '2' && /^(science|social)$/.test(s) ? 0 : g === '1' && /^(science|social)$/.test(s) ? 0 : s === 'math' ? 5 : 0),
   preferFresh: (g, s) => (s === 'math' ? 230 : 0),
-  pause: (grade, subject, week, key) => require('./nl-rings-taal-2.js').pause(grade, subject, week, key) || require('./nl-rings-rekenen.js').pause(grade, subject, week, key),
-  oral: (grade, subject, week, key) => require('./nl-rings-wereld-4.js')(grade, subject, week, key) || require('./nl-rings-wereld-3.js')(grade, subject, week, key) || require('./nl-rings-taal-5.js')(grade, subject, week, key) || require('./nl-rings-taal-2.js')(grade, subject, week, key) || require('./nl-rings-taal-4.js')(grade, subject, week, key) || (subject === 'literacy' ? require('./nl-rings.js')(grade, subject, week, key) : require('./nl-rings-rekenen.js').oral(grade, subject, week, key)),
+  pause: (grade, subject, week, key) => require('./nl-rings-wereld-2.js').pause(grade, subject, week, key) || require('./nl-rings-taal-2.js').pause(grade, subject, week, key) || require('./nl-rings-rekenen.js').pause(grade, subject, week, key),
+  oral: (grade, subject, week, key) => require('./nl-rings-wereld-2.js')(grade, subject, week, key) || require('./nl-rings-wereld-5.js')(grade, subject, week, key) || require('./nl-rings-wereld-4.js')(grade, subject, week, key) || require('./nl-rings-wereld-3.js')(grade, subject, week, key) || require('./nl-rings-taal-5.js')(grade, subject, week, key) || require('./nl-rings-taal-2.js')(grade, subject, week, key) || require('./nl-rings-taal-4.js')(grade, subject, week, key) || (subject === 'literacy' ? require('./nl-rings.js')(grade, subject, week, key) : require('./nl-rings-rekenen.js').oral(grade, subject, week, key)),
   // taal groep 3: a task with pictures only is not called Lezen (ui.nl.json block_sprache)
   keyOf: (s, e) => (s === 'literacy' && require('./nl-rings-taal-2.js').KEY[e.type]) || (s === 'literacy' && e.kind === 'reading' && ['K-043', 'K-235', 'K-351', 'K-379', 'K-288'].includes(e.type) ? 'sprache' : null),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
@@ -70,14 +70,26 @@ module.exports = {
     ['fixed', '1', 'science'], ['weeks', '1', 'science'], ['fixed', '1', 'social'], ['weeks', '1', 'social'],
     // (nl-units-world-2) natuur en techniek en mens en maatschappij van groep 4 kwamen later: achteraan, zodat de lessen ervoor hun bladen houden
     ['fixed', '2', 'science'], ['weeks', '2', 'science'], ['fixed', '2', 'social'], ['weeks', '2', 'social'],
+    // (nl-units-world-3) natuur en techniek en mens en maatschappij van groep 5 kwamen later: achteraan, zodat de lessen ervoor hun bladen houden
+    ['fixed', '3', 'science'], ['weeks', '3', 'science'], ['fixed', '3', 'social'], ['weeks', '3', 'social'],
+    // (nl-units-world-k) natuur en techniek en mens en maatschappij van groep 2 kwamen later: achteraan, zodat de lessen ervoor hun bladen houden
+    ['fixed', 'K', 'science'], ['weeks', 'K', 'science'], ['fixed', 'K', 'social'], ['weeks', 'K', 'social'],
   ],
   EXCLUDED: { ...require('./_lesson-excluded.js') },
   // LESSONS[school year][subject][early|middle|late] = [[kind, minutes, teaching point, worksheet type] × 4]; the first block
   // opens the lesson, the last one closes it, 35 to 45 minutes. Every block is review (scripts/sub-plans/position.js). Model:
   // LESSONS in lists/build-sv-defs.js
   LESSONS: {
-    K: { literacy: {
-      early: [['morning', 10, 'K:animal-groups-homes', 'K-209'], ['reading', 15, 'K:talk-rules', 'K-923'], ['writing', 10, 'K:pre-writing-strokes', 'K-387'], ['closing', 10, 'K:pre-writing-strokes', 'K-420']],
+    K: { science: {
+      early: [['morning', 10, 'K:what-is-in-the-wrong-place', 'K-140'], ['science', 15, 'P:birds-that-leave', 'K-158'], ['logic', 10, 'K:five-senses', 'K-355'], ['closing', 10, 'K:pre-writing-strokes', 'K-431']],
+      middle: [['morning', 10, 'K:what-is-missing', 'K-768'], ['science', 15, 'K:weather-ready', 'K-690'], ['logic', 10, 'K:sleep-play', 'K-706'], ['closing', 10, 'K:pre-writing-strokes', 'K-431']],
+      late: [['morning', 10, 'K:draw-shapes', 'K-372'], ['science', 15, 'K:garden-minibeasts', 'K-973'], ['logic', 10, 'K:repair-not-throw-away', 'K-976'], ['closing', 10, 'K:pre-writing-strokes', 'K-424']],
+    }, social: {
+      early: [['morning', 10, 'P:how-many-are-we', 'K-157'], ['social', 15, 'K:kita-group-rules', 'K-960'], ['logic', 10, 'K:picture-signs-for-order', 'K-782'], ['closing', 10, 'K:pre-writing-strokes', 'K-419']],
+      middle: [['morning', 10, 'K:arrow-code-paths', 'K-958'], ['social', 15, 'K:feelings-and-what-helps', 'K-872'], ['logic', 10, 'K:long-ago-today', 'K-716'], ['closing', 10, 'K:pre-writing-strokes', 'K-422']],
+      late: [['morning', 10, 'K:draw-shapes', 'K-372'], ['social', 15, 'K:road-safety', 'K-369'], ['logic', 10, 'K:town-and-country', 'K-777'], ['closing', 10, 'K:pre-writing-strokes', 'K-423']],
+    }, literacy: {
+      early: [['morning', 10, 'K:what-is-missing', 'K-768'], ['reading', 15, 'K:talk-rules', 'K-923'], ['writing', 10, 'K:pre-writing-strokes', 'K-387'], ['closing', 10, 'K:pre-writing-strokes', 'K-420']],
       middle: [['morning', 10, 'K:mazes', 'K-413'], ['phonics', 15, 'K:long-and-short-words', 'K-904'], ['reading', 10, 'K:category-sort', 'K-235'], ['closing', 10, 'K:pre-writing-strokes', 'K-418']],
       late: [['morning', 10, 'K:dot-to-dot-sequence', 'K-285'], ['reading', 15, 'K:retell-beginning-middle-end', 'K-941'], ['phonics', 10, 'K:onset-rime-blend', 'K-908'], ['closing', 10, 'K:pre-writing-strokes', 'K-425']],
     }, math: {
@@ -116,7 +128,15 @@ module.exports = {
       middle: [['morning', 10, '1:mental-math-to-100', 'G1-558'], ['math', 15, '1:open-number-line', 'G2-500'], ['numbers', 15, '2:number-line-not-from-zero', 'G2-305'], ['closing', 5, '1:find-the-differences', 'G1-413']],
       late: [['morning', 10, '3:times-tables', 'G3-365'], ['math', 15, '1:coins', 'G1-229'], ['numbers', 15, '2:equal-shares-shapes', 'G2-232'], ['closing', 5, '2:grid-coordinates', 'G2-279']],
     } },
-    3: { literacy: {
+    3: { science: {
+      early: [['morning', 10, '2:small-animals-in-the-grass', 'G2-743'], ['science', 15, '2:food-chains', 'G2-698'], ['logic', 10, '2:meadow-and-hedge-adaptations', 'G2-414'], ['closing', 10, '1:find-the-differences', 'G1-412']],
+      middle: [['morning', 10, '2:habitats-adaptations', 'G3-712'], ['science', 15, '3:weather-data', 'G3-864'], ['logic', 10, '3:camouflage', 'G3-598'], ['closing', 10, '2:logic-grid', 'G2-345']],
+      late: [['morning', 10, '3:water-cycle', 'G3-720'], ['science', 15, '3:skeleton-muscles', 'G3-215'], ['logic', 10, '3:magnet-poles', 'G3-722'], ['closing', 10, '1:find-the-differences', 'G1-413']],
+    }, social: {
+      early: [['morning', 10, '2:map-key-route', 'G2-833'], ['social', 15, '2:make-a-timeline', 'G2-912'], ['logic', 10, '2:tools-and-skills', 'G2-627'], ['closing', 10, '1:find-the-differences', 'G1-414']],
+      middle: [['morning', 10, '3:civic-virtues', 'G3-612'], ['social', 15, '3:primary-secondary', 'G3-735'], ['logic', 10, '3:timeline-decades', 'G3-733'], ['closing', 10, '2:grid-coordinates', 'G2-303']],
+      late: [['morning', 10, '3:grid-map', 'G3-616'], ['social', 15, '3:polder-and-mill', 'G3-074'], ['logic', 10, '3:map-types', 'G3-888'], ['closing', 10, '2:find-differences', 'G2-389']],
+    }, literacy: {
       early: [['morning', 10, '2:word-classes', 'G2-286'], ['reading', 15, '2:read-and-answer', 'G2-270'], ['writing', 10, '2:sentence-boundaries', 'G2-307'], ['closing', 10, '2:describe-a-picture', 'G2-300']],
       middle: [['morning', 10, '3:subject', 'G3-661'], ['phonics', 15, '2:lengthen-to-spell', 'G3-448'], ['reading', 10, '3:check-statements-against-text', 'G3-465'], ['closing', 10, '2:synonyms~doing-stage', 'G2-374']],
       late: [['morning', 10, '3:comparing-adjectives-adverbs', 'G3-657'], ['reading', 15, '3:main-idea-key-details', 'G3-672'], ['writing', 10, '3:dialogue-and-description', 'G3-663'], ['closing', 10, '3:superordinate-words', 'G3-442']],

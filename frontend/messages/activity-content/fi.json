@@ -10,7 +10,7 @@
     "byStrand": {
       "Counting & Cardinality": {
         "about": [
-          "Tämä on vuorovaikutteinen laskemistehtävä pienille oppijoille, ja siinä käsitellään lukuja {max} asti. Tehtävä toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla – mitään ei tarvitse asentaa, tiliä ei tarvitse luoda eikä opettajan tarvitse tehdä valmisteluja.",
+          "Tämä on vuorovaikutteinen laskemistehtävä pienille oppijoille, ja siinä käsitellään lukuja {max} asti. Tehtävä toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla – mitään ei tarvitse asentaa eikä opettajan tarvitse tehdä valmisteluja.",
           "Tehtävä on linjassa OPS 2014:n kanssa lukumäärän ja laskemisen osa-alueella. Lapset saavat lempeää ja välitöntä palautetta edetessään, joten he voivat yrittää uudelleen, kunnes vastaus tuntuu oikealta. Tehtävässä ei ole ajastinta eikä pisteitä – vain rauhallista ja konkreettista harjoittelua."
         ],
         "practices": [
@@ -98,7 +98,7 @@
       },
       "Measurement & Data": {
         "about": [
-          "Tämä vuorovaikutteinen mittausharjoitus auttaa pieniä lapsia vertailemaan esineitä koon mukaan — pidempi, lyhyempi ja korkeampi — ilman lainkaan laskemista. Se toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla, eikä mitään tarvitse asentaa tai luoda tiliä.",
+          "Tämä vuorovaikutteinen mittausharjoitus auttaa pieniä lapsia vertailemaan esineitä koon mukaan — pidempi, lyhyempi ja korkeampi — ilman lainkaan laskemista. Se toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla, eikä mitään tarvitse asentaa.",
           "Harjoitus on OPS 2014:n mukainen osa-alueella {strand}. Lapset vertailevat omaan tahtiinsa lempeän ja välittömän palautteen kanssa — ei ajastinta, ei pisteitä, vain leikkisää harjoittelua, jossa katsotaan tarkasti, millainen koko esineillä on."
         ],
         "practices": [
@@ -120,7 +120,7 @@
       },
       "Reading: Foundational Skills": {
         "about": [
-          "Tämä vuorovaikutteinen lukemistehtävä tarjoaa lapsille konkreettista harjoitusta äänteiden tunnistamisessa ja sanojen rakentamisessa. Tehtävä toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla, ilman mitään asennettavaa ja ilman luotavaa tiliä.",
+          "Tämä vuorovaikutteinen lukemistehtävä tarjoaa lapsille konkreettista harjoitusta äänteiden tunnistamisessa ja sanojen rakentamisessa. Tehtävä toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla, ilman mitään asennettavaa.",
           "Tehtävä on linjassa OPS 2014:n kanssa lukemisen perustaitojen osa-alueella. Jokainen sana tarkistetaan oikean, lapsille turvallisen jaon varmistamiseksi, ja palaute on lempeää ja välitöntä – ei ajastinta eikä pisteitä."
         ],
         "practices": [
@@ -165,7 +165,7 @@
     },
     "generic": {
       "about": [
-        "Tämä on vuorovaikutteinen oppimistehtävä pienille lapsille, ja se toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla. Mitään ei tarvitse asentaa, tiliä ei tarvitse luoda eikä opettajan tarvitse tehdä valmisteluja.",
+        "Tämä on vuorovaikutteinen oppimistehtävä pienille lapsille, ja se toimii suoraan selaimessa tableteilla, puhelimilla ja luokan tietokoneilla. Mitään ei tarvitse asentaa eikä opettajan tarvitse tehdä valmisteluja.",
         "Tehtävä on linjassa OPS 2014:n kanssa osa-alueella {strand}. Lapset työskentelevät omaan tahtiinsa lempeän ja välittömän palautteen kanssa, eikä ole ajastinta eikä pisteitä – vain rauhallista ja konkreettista harjoittelua."
       ],
       "practices": [

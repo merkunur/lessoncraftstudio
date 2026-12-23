@@ -2715,7 +2715,7 @@ export const LANDING_STRINGS: Record<string, {
     pageIntro: "Ferramentas interativas para explorar livremente. Sem tarefas, sem verificações — só a ferramenta.",
     tryItLink: "Experimentar",
     metaTitle: "Manipuláveis",
-    metaDescription: "Manipuláveis interativos K-3 para explorar livremente: quadro de dez, reta numérica, régua. Em qualquer navegador; sem registo.",
+    metaDescription: "Manipuláveis interativos K-3 para explorar livremente: quadro de dez, reta numérica, régua. Em qualquer navegador.",
   },
   nl: {
     pageTitle: "Hulpmiddelen",

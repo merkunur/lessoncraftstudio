@@ -50,6 +50,22 @@ function fig(k) {
 const lines = (s) => [].concat(s || []).filter(Boolean);
 /** k things for this copy, whatever they are (take() of the kit below joins lists) */
 const some = (pool, k, ctx, tag) => S.take(pool.map((_, i) => i), k, ctx, tag).map((i) => pool[i]);
+/** vrai / faux and oui / non: no rhythm may give the answers away (coordinator, 23 December 2026; the limits of scripts/assessments/vf-pattern.js: no row
+ *  that alternates, no two blocks, no pattern that comes again). A row without a rhythm stays as S.T deals it. Four rows with one are dealt again, three of
+ *  one answer and one of the other, the two copies of a pair the other way round; longer rows only change places; of rows of three, one copy in five may alternate */
+const suiteMax = (r) => { let m = 0, k = 0; r.forEach((x, i) => { k = i && x === r[i - 1] ? k + 1 : 1; m = Math.max(m, k); }); return m; };
+const rythme = (r) => { const n = r.length, v = r.filter(Boolean).length, tours = r.filter((x, i) => i && x !== r[i - 1]).length; if (n < 3) return false;
+  return tours === n - 1 || suiteMax(r) > 3 || suiteMax(r.map((x, i) => (i % 2 ? 1 - x : x))) > (n > 6 ? 4 : n > 3 ? 3 : 2) || Math.min(v, n - v) < Math.floor(n / 3) || [1, 2, 3].some((p) => n >= 2 * p && r.every((x, i) => i < p || x === r[i - p])) || (n > 3 && tours === 1 && Math.min(v, n - v) > 1); };
+function places(n, k) { const L = []; for (let b = 0; b < 1 << n; b++) { const r = Array.from({ length: n }, (_, i) => (b >> i) & 1); if (r.filter((x) => !x).length === k && !rythme(r)) L.push(r); } return L; }
+function T2(pools, n, ctx, key, size = null) {
+  const deal = (no) => S.T(pools, n, { ...ctx, seedVariant: no }, key, size), no = S.noOf(ctx), rows = deal(no), r = rows.map((x) => x.c), rng = (t) => S.B.makeRng(`fr1|${key}|${t}`); if (!rythme(r)) return rows;
+  const range = (seat) => { const q = [0, 1].map((c) => rows.filter((x) => x.c === c)); return seat.map((c) => q[c].shift()); };
+  if (n === 3) { const un = Math.floor((no - 1) / 5) * 5 + 1; for (let i = un; i < no; i++) if (rythme(deal(i).map((x) => x.c))) return range(rng('t' + no).shuffle([[r[0], r[0], r[1]], [r[1], r[0], r[0]]])[0]); return rows; }
+  if (n === 4 && !size && pools.every((q) => q.length >= 3)) { const { p, half } = S.pairOf(ctx), plus = (rng('p' + p).int(0, 1) + half) % 2, seat = rng('p' + p + 's').shuffle(places(4, 3))[half].map((c) => (plus ? 1 - c : c));
+    const q = pools.map((L, c) => { const a = rng(`p${p}${c}`).shuffle(L.slice()); return half ? a.reverse() : a; }); return seat.map((c) => ({ c, x: q[c].shift() })); }
+  const seats = places(n, r.filter((c) => !c).length); return seats.length ? range(rng('s' + S.pairOf(ctx).p).shuffle(seats)[S.pairOf(ctx).half % seats.length]) : rows;
+}
+const OUI = /^(vrai|oui)$/, NON = /^(faux|non)$/;
 const swKey = (p) => { p.key = p.key.replace(/\bbild (\d)/g, 'image $1').replace(/\brad (\d)/g, 'ligne $1'); return p; };
 function at(id, lv, ctx) {
   let i = 0; const key = () => `fr1-${id}-${lv}-${i++}`;
@@ -60,9 +76,11 @@ function at(id, lv, ctx) {
     un: (list) => list[(S.noOf(ctx) - 1) % list.length],
     prends: (pool, n) => some(pool, n, ctx, key()),
     melange: (list) => S.perm(list.length, ctx, key()).map((k) => list[k]),
-    tri: (h, cols, pools, n, o = {}) => S.sort(h, cols.map((x) => (Array.isArray(x) ? { f: fig(x[0]), text: x[1], key: x[2] } : x)), S.T(pools, n, ctx, key(), o.sizes || null).map(({ c: j, x }) => ({ ...row(x), key: j })), o),
+    tri: (h, cols, pools, n, o = {}) => S.sort(h, cols.map((x) => (Array.isArray(x) ? { f: fig(x[0]), text: x[1], key: x[2] } : x)), (cols.length === 2 && OUI.test(cols[0]) && NON.test(cols[1]) ? T2 : S.T)(pools, n, ctx, key(), o.sizes || null).map(({ c: j, x }) => ({ ...row(x), key: j })), o),
     relie: (h, pairs, n, o = {}) => { const P = pairs.map((p) => ({ l: { f: fig(p[0]), text: p[1] || '', key: p[4] || p[1] || p[5] || p[3] }, r: { f: fig(p[2]), text: p[3] || '', key: p[5] || p[3] } })); return swKey(S.match(h, ...S.board(P, n, ctx, key()), o)); },
-    vf: (h, yes, no, n, o = {}) => S.tf(h, S.TF(...[yes, no].map((L) => L.map((x) => (Array.isArray(x) ? [x[1], fig(x[0])] : x))), n, ctx, key()), { labels: ['vrai', 'faux'], ...o }),
+    vf: (h, yes, no, n, o = {}) => { const P = [yes, no].map((L) => L.map((x) => (Array.isArray(x) ? [x[1], fig(x[0])] : x))), jn = !o.labels || (OUI.test(o.labels[0]) && NON.test(o.labels[1])); return S.tf(h, (jn ? T2 : S.T)(P, n, ctx, key()).map(({ c: k, x }) => (Array.isArray(x) ? [x[0], k === 0, x[1]] : [x, k === 0])), { labels: ['vrai', 'faux'], ...o }); },
+    /** things of two kinds (yes, no) in a row without a rhythm */
+    meler: (yes, no, n) => T2([yes, no], n, ctx, key()).map(({ x }) => x),
     q: (h, pool, n, o = {}) => S.ask(h, S.Q(pool.map(([q, a, w, f]) => ({ q, a, w, f: fig(f) })), n, ctx, key(), o.k || 0), o),
     coche: (h, yes, no, nr, nw, o = {}) => { const f = (L) => L.map((x) => (Array.isArray(x) ? { f: fig(x[0]), text: x[1] } : { text: x })); return S.pick(h, S.mix(f(yes), f(no), nr, nw, ctx, key()), o); },
     ordre: (h, L, o = {}) => S.order(h, L.map(row), S.perm(L.length, ctx, key()), o),
@@ -98,8 +116,8 @@ function compose(p, lv, out) {
   const html = P.map((q, i) => `<div data-w1-part="${q.kind}" style="flex:${q.w || 0} 0 auto;display:flex;flex-direction:column;gap:7px">${q.h ? `<div style="display:flex;align-items:center;gap:8px;width:${W}px">${k > 1 && nums[i] ? K.num(nums[i]) : ''}${K.head(q.h, '', 'font-size:18px;line-height:22px')}</div>` : ''}<div class="w1-body"${q.attrs ? ' ' + q.attrs : ''} style="flex:1 0 auto;min-height:${Math.floor(px[i])}px;gap:${GAP[q.kind] || 6}px">${q.body(Math.floor(px[i]))}</div></div>`).join('');
   const cle = P.map((q, i) => (q.key ? `${k > 1 && nums[i] ? nums[i] + '. ' : ''}${q.key}` : '')).filter(Boolean).concat(lines(out.key)).join('\n').replace(/([^\s\u00a0\u202f]): /g, '$1 : ').replace(/’ (?=[a-zà-ÿœA-ZÀ-Þ])/g, '’');
   const parts = [{ label: 'Comment faire', text: lines(out.how).concat(p.per <= 2 && !out.muet ? [PETITS] : []).join(' ') }, ...(out.read ? [{ label: 'À lire à voix haute', text: lines(out.read).join('\n'), read: true, pre: true }] : []), ...(cle ? [{ label: 'Corrigé', text: cle, pre: true }] : []), ...(out.know ? [{ label: 'Bon à savoir', text: out.know, small: true }] : []), ...(out.safe ? [{ label: 'Attention', text: out.safe, small: true }] : [])];
-  const t = N.K.teacherPage(p.title, parts);
-  return { html: typo(html), meta: { mode: p.id, level: lv, fr1: true, left: Math.round(left), ord: P.flatMap((q) => q.words || []).concat(out.words || []) }, extraPages: [{ ...t, title: ty('Pour l’enseignant : ' + p.title), bodyHtml: typo(t.bodyHtml || '') }] };
+  const title = (p.titleOf && p.titleOf[lv]) || p.title, t = N.K.teacherPage(title, parts);   // titleOf: a level that shows less than the title names
+  return { html: typo(html), meta: { mode: p.id, level: lv, fr1: true, left: Math.round(left), ord: P.flatMap((q) => q.words || []).concat(out.words || []) }, extraPages: [{ ...t, title: ty('Pour l’enseignant : ' + title), bodyHtml: typo(t.bodyHtml || '') }] };
 }
 function buildPage(p, difficulty, ctx) {
   const lv = Number(difficulty) || 2; N.S.startPage(S.noOf(ctx));

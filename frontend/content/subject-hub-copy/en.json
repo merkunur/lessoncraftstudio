@@ -5,7 +5,7 @@
       "Every sheet works two ways: print the PDF for crayon-and-paper practice, or open the interactive version and let your child tap the answers on a tablet. Answer keys are included, so you can check together — many families print the sheet and keep the online version for the waiting room or the car ride."
     ],
     "faq": [
-      { "q": "Are these preschool math worksheets really free?", "a": "Yes — every worksheet on this page is free with a free account. You can print the PDF, download the answer key, and play the interactive version in the browser with a free account." },
+      { "q": "Are these preschool math worksheets really free?", "a": "Yes, with a free account: 10 plays a day on screen and 1 PDF download a month. You can print the PDF, download the answer key, and play the interactive version in the browser with a free account." },
       { "q": "My child can't read numbers yet. Can they still use these?", "a": "That's exactly who these are for. The preschool sheets use pictures — comparing groups and counting objects in scenes — so children practice quantity and one-to-one counting before they ever write a numeral." },
       { "q": "Should we print the worksheets or play them online?", "a": "Both work, and many families alternate. Printing supports pencil control and taking time over a page; the interactive version gives instant feedback and is handy on a tablet. The content is identical either way." }
     ]
@@ -13,7 +13,7 @@
   "math.kindergarten": {
     "paragraphs": [
       "Kindergarten math lives in the number range up to 10 and then up to 20: adding small groups, taking away, and connecting a quantity to its numeral. The biggest collections here are picture addition and subtraction sheets, code-addition puzzles where pictures stand in for numbers, mixed arithmetic pages, and bar-chart counting sheets where children count objects and fill in a simple graph.",
-      "Because every worksheet exists as both a printable PDF with an answer key and a playable browser exercise, you can use the same material twice: once on paper for careful writing, once online for quick, self-checking repetition. Nothing requires an account, a subscription, or an app."
+      "Because every worksheet exists as both a printable PDF with an answer key and a playable browser exercise, you can use the same material twice: once on paper for careful writing, once online for quick, self-checking repetition. There is no app to install, and a free account is all you need to start."
     ],
     "faq": [
       { "q": "What math should a kindergartner practice at home?", "a": "Short, frequent sessions of counting, adding and subtracting within 10, and comparing groups. One printed sheet or one online round a day is plenty — the goal is fluency and confidence, not speed." },
@@ -35,18 +35,18 @@
   "math.grade-2": {
     "paragraphs": [
       "Second grade stretches into new territory: first fraction ideas (halves, thirds, and fourths of shapes), clocks to five minutes, plane shapes and their properties, arrays that prepare multiplication, measuring, and place value with tens and ones. Each of those strands has its own worksheet family on this page, so you can target exactly the topic your child is working on.",
-      "The array sheets are the bridge to multiplication: children see equal rows, count them as repeated addition, and only later attach the × symbol. Combined with the fraction and geometry pages, this collection covers the visual side of grade-2 math that textbooks often rush. Everything prints free as PDF with answers, and everything plays online."
+      "The array sheets are the bridge to multiplication: children see equal rows, count them as repeated addition, and only later attach the × symbol. Combined with the fraction and geometry pages, this collection covers the visual side of grade-2 math that textbooks often rush. Everything prints as a PDF with answers, and everything plays online; a free account is all you need to start."
     ],
     "faq": [
       { "q": "How do these sheets introduce fractions?", "a": "Visually. Children see shapes cut into equal parts and identify halves, thirds, and fourths — no fraction arithmetic yet. That matches how fractions first appear in second grade." },
       { "q": "What is an array worksheet and why does it matter?", "a": "An array shows objects in equal rows and columns. Counting them as repeated addition is the standard on-ramp to multiplication, so these sheets prepare the times tables before they are formally introduced." },
-      { "q": "Can I use these for tutoring or a small group?", "a": "Yes — print as many copies as you need. The PDFs are free for classroom and home use, and each one has an answer key so helpers can check work without doing every problem themselves." }
+      { "q": "Can I use these for tutoring or a small group?", "a": "Yes — print as many copies as you need. The PDFs are made for classroom and home use, and each one has an answer key so helpers can check work without doing every problem themselves." }
     ]
   },
   "math.grade-3": {
     "paragraphs": [
       "By third grade, children consolidate the clock down to the minute, work confidently with fractions on shapes and number lines, classify shapes by their properties, and use arrays as genuine multiplication. The biggest collection here is telling time, followed by fractions, geometry, and array-multiplication practice — the visual strands of grade-3 math.",
-      "Use the printable PDFs for homework-style practice with answer keys, or the browser versions for fast self-checking rounds. Because the same exercise families run from kindergarten upward, a child who needs review can drop a level without meeting an unfamiliar format — and nothing on this page costs anything or asks for an account."
+      "Use the printable PDFs for homework-style practice with answer keys, or the browser versions for fast self-checking rounds. Because the same exercise families run from kindergarten upward, a child who needs review can drop a level without meeting an unfamiliar format — and a free account is all you need to start."
     ],
     "faq": [
       { "q": "What time-telling skills should a third grader have?", "a": "Reading analog clocks to five minutes and then to the minute, and working simple elapsed-time questions. The sheets here cover the reading practice; do elapsed time verbally alongside them for best results." },
@@ -57,7 +57,7 @@
   "letters.preschool": {
     "paragraphs": [
       "Before children read, they need to know the alphabet as a sequence and letters as shapes. The alphabet-train sheets on this page do exactly that: children put letter wagons in order, spot missing letters, and connect the sequence to pictures — a format young children genuinely enjoy repeating.",
-      "Print the trains as free PDFs for cut-and-paste or pencil work, or let your child solve them in the browser with instant feedback. If your child loves trains, print the whole set."
+      "Print the trains as PDFs for cut-and-paste or pencil work, or let your child solve them in the browser with instant feedback. If your child loves trains, print the whole set."
     ],
     "faq": [
       { "q": "In what order should a preschooler learn letters?", "a": "There is no single correct order — many families start with the child's own name, then high-frequency letters. The alphabet-train format practices the full A-to-Z sequence, which supports whatever order you introduce individual letters in." },
@@ -68,7 +68,7 @@
   "letters.kindergarten": {
     "paragraphs": [
       "Kindergarten literacy is sound-and-letter work, and this page collects its most effective formats: picture cryptograms where children crack a symbol-to-letter code to reveal words, missing-letter word-guess sheets, preposition pages that build position language, picture bingo for vocabulary, and dedicated phonological-awareness and letter-knowledge exercises.",
-      "The cryptograms are the quiet star: to decode a word, a child must attend to every single letter in order — exactly the letter-by-letter attention early reading requires, wrapped in a puzzle children ask to repeat. All of it prints free with answer keys and plays online with a free account."
+      "The cryptograms are the quiet star: to decode a word, a child must attend to every single letter in order — exactly the letter-by-letter attention early reading requires, wrapped in a puzzle children ask to repeat. All of it prints with answer keys and plays online; a free account is all you need to start."
     ],
     "faq": [
       { "q": "How do cryptogram worksheets help a beginning reader?", "a": "Decoding a symbol key forces the child to process each letter position individually — the same skill used in sounding out words. It feels like a secret-agent game, which is why children happily do the repetition that phonics needs." },
@@ -79,7 +79,7 @@
   "letters.grade-1": {
     "paragraphs": [
       "First graders consolidate reading by looking at words closely, and two formats do that better than almost anything: word scrambles, where children rearrange letters into a word that matches a picture, and word searches, where they scan a letter grid for hidden words. Both force careful letter-order attention — the difference between 'was' and 'saw'.",
-      "Each sheet pairs pictures with words, so children always decode toward meaning. Print the free PDFs with their answer keys for quiet seatwork, or play the same puzzles in the browser — the interactive word searches let children drag across the grid and get instant confirmation."
+      "Each sheet pairs pictures with words, so children always decode toward meaning. Print the PDFs with their answer keys for quiet seatwork, or play the same puzzles in the browser — the interactive word searches let children drag across the grid and get instant confirmation."
     ],
     "faq": [
       { "q": "Are word searches actually educational?", "a": "For this age, yes. Scanning a grid for a specific letter sequence trains visual word-form recognition — a first grader searching for 'ship' must repeatedly compare letter patterns, which strengthens the same memory reading uses." },
@@ -90,7 +90,7 @@
   "letters.grade-2": {
     "paragraphs": [
       "By second grade, children can handle the classic crossword — and this page holds a large collection of picture crosswords, where every clue is an image and the answer is its word spelled into the grid. Crossing words check each other: one wrong letter breaks a neighbor, so children learn to verify spelling instead of guessing.",
-      "Picture clues keep the format accessible to seven- and eight-year-olds while the grid demands accurate spelling of every word. Print any crossword free as a PDF with its solution page, or solve it in the browser where each letter can be checked instantly. A free account is all you need."
+      "Picture clues keep the format accessible to seven- and eight-year-olds while the grid demands accurate spelling of every word. Print any crossword as a PDF with its solution page, or solve it in the browser where each letter can be checked instantly. A free account is all you need."
     ],
     "faq": [
       { "q": "Why picture crosswords instead of definition crosswords?", "a": "At this age the goal is spelling, not vocabulary lookup. A picture clue removes the reading burden of definitions so all the effort goes into spelling the word correctly into the crossing grid." },
@@ -101,7 +101,7 @@
   "science.kindergarten": {
     "paragraphs": [
       "Early science is classification: which of these are animals? What belongs in the kitchen? What lives in water? The sorting and matching sheets on this page use real vocabulary pictures — animals, plants, foods, everyday objects — and ask children to group them by category, the foundational move of scientific thinking.",
-      "Sorting works beautifully both on paper and on screen: print the free PDF and let children cut and glue items into columns, or use the browser version where they drag each picture into its bin and get instant feedback. Answer keys included."
+      "Sorting works beautifully both on paper and on screen: print the PDF and let children cut and glue items into columns, or use the browser version where they drag each picture into its bin and get instant feedback. Answer keys included."
     ],
     "faq": [
       { "q": "What does science look like for a five-year-old?", "a": "Observing and categorizing. Deciding that a whale and a mouse are both animals — but a rock is not — is genuine scientific reasoning at this age. The sorting sheets exercise exactly that judgment." },
@@ -117,13 +117,13 @@
     "faq": [
       { "q": "How is this different from the kindergarten science page?", "a": "The categories get more precise. Kindergarten sorts broad groups; first grade distinguishes subtler sets — and children should now explain the rule behind each group in a full sentence." },
       { "q": "Are the sheets language-heavy?", "a": "No — the tasks are picture-based, so the science thinking isn't blocked by reading level. That also makes them suitable for multilingual classrooms and children learning the language of instruction." },
-      { "q": "Can these support a unit on living things?", "a": "Yes — the sorting sheets slot naturally into living/non-living and animal-group units as practice or assessment. Print a class set free, or run the interactive version on the board as a warm-up." }
+      { "q": "Can these support a unit on living things?", "a": "Yes — the sorting sheets slot naturally into living/non-living and animal-group units as practice or assessment. Print a class set, or run the interactive version on the board as a warm-up." }
     ]
   },
   "logic.preschool": {
     "paragraphs": [
       "The big-and-small comparison sheets on this page train the first logical operation children master: comparing along a dimension. Which is bigger? Which is smaller? With familiar pictures at two sizes, children make a judgment, explain it, and move on — dozens of times per sheet.",
-      "Size comparison sounds simple, but it is the root of ordering, measuring, and eventually number comparison. Print the free PDFs or use the tap-to-answer browser version; both give young children a satisfying run of right answers that builds reasoning confidence."
+      "Size comparison sounds simple, but it is the root of ordering, measuring, and eventually number comparison. Print the PDFs or use the tap-to-answer browser version; both give young children a satisfying run of right answers that builds reasoning confidence."
     ],
     "faq": [
       { "q": "Why is comparing sizes considered logic?", "a": "Because it's a judgment along a rule — 'bigger than' — applied consistently. Holding a rule steady across many examples is the core of logical thinking, and size is the dimension three-to-five-year-olds grasp first." },
@@ -134,7 +134,7 @@
   "logic.kindergarten": {
     "paragraphs": [
       "This is the platform's largest reasoning collection: matching pairs, sorting pictures into categories, kid-friendly sudoku with pictures instead of digits, missing-piece puzzles, hidden-object scenes, odd-one-out sheets, and grid puzzles. Each format isolates a different reasoning move — pairing, classifying, constraint-checking, spotting the exception.",
-      "Picture sudoku deserves a note: a 4×4 grid where each picture may appear once per row and column introduces constraint satisfaction — real deductive logic — with zero arithmetic. Like everything here, each puzzle prints free as a PDF with its solution and plays in the browser with a free account."
+      "Picture sudoku deserves a note: a 4×4 grid where each picture may appear once per row and column introduces constraint satisfaction — real deductive logic — with zero arithmetic. Like everything here, each puzzle prints as a PDF with its solution and plays in the browser with a free account."
     ],
     "faq": [
       { "q": "What does sudoku teach a kindergartner?", "a": "Deduction. 'This row already has a cat, so the cat must go elsewhere' is a genuine logical inference. The picture format makes that reasoning available years before children could do a number sudoku." },
@@ -145,7 +145,7 @@
   "spatial-reasoning.kindergarten": {
     "paragraphs": [
       "Visual perception — seeing precisely — is a school skill of its own, and this page trains it three ways: pattern trains where children continue a repeating sequence, shadow-matching sheets where they pair an object with its silhouette, and picture paths where they trace a route through a grid following a picture sequence.",
-      "Pattern work is pre-math (AB, AAB, ABC patterns are the structure under skip counting and multiplication), while shadow matching sharpens the shape discrimination that separates b from d in reading. Every sheet is a free PDF with an answer key and a playable browser exercise."
+      "Pattern work is pre-math (AB, AAB, ABC patterns are the structure under skip counting and multiplication), while shadow matching sharpens the shape discrimination that separates b from d in reading. Every sheet is a PDF with an answer key and a playable browser exercise; a free account is all you need to start."
     ],
     "faq": [
       { "q": "How do patterns prepare a child for math?", "a": "A repeating pattern is structure the child must detect and extend — the same mental operation behind skip counting, number patterns, and later multiplication tables. Pattern fluency at five predicts easier math at seven." },
@@ -156,7 +156,7 @@
   "spatial-reasoning.grade-1": {
     "paragraphs": [
       "For six- to eight-year-olds, spatial work gets directional: treasure-hunt sheets give a start square and a list of moves — up, down, left, right — and the child follows the route across a picture grid to find the treasure. Alongside them, pattern worksheets continue sequences that have grown longer and trickier than the kindergarten versions.",
-      "Following a written direction sequence exactly is early algorithmic thinking — the same follow-the-steps discipline behind coding, map reading, and multi-step math procedures. Print the free PDFs with answer keys, or let children run the routes in the browser with instant feedback."
+      "Following a written direction sequence exactly is early algorithmic thinking — the same follow-the-steps discipline behind coding, map reading, and multi-step math procedures. Print the PDFs with answer keys, or let children run the routes in the browser with instant feedback."
     ],
     "faq": [
       { "q": "What do treasure-hunt worksheets actually teach?", "a": "Precise execution of a sequence of directions — left/right discrimination, keeping your place in a list of steps, and checking the result. It is the paper version of a first programming exercise." },

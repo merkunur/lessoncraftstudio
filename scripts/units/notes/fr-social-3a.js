@@ -102,7 +102,7 @@ module.exports = { loc: 'fr', points: {
   routine: `Un tabouret à trois pieds au milieu de la classe. Que se passe-t-il si l'on en retire un ? Collez une étiquette sur chaque pied : mon corps, ma tête, les autres. Les élèves apportent des gestes écrits sur des bandelettes, dormir, dessiner ce que je ressens, inviter quelqu'un à jouer, et choisissent un pied. Certains gestes pourraient aller sur deux. Lisez alors la journée d'Hugo sur la fiche, qui a joué jusqu'à minuit et se retrouve seul à la récréation. Que lui conseiller ? Un conseil pour le corps, un pour la tête ou pour les autres. Chacun retient un geste à essayer cette semaine et le garde pour lui.`,
   note: { mistake: `La santé, ce serait seulement ne pas être malade. Une personne en fauteuil ou avec un diabète peut se sentir bien ; dites-le.`,
     words: `« Est-ce surtout pour le corps, pour la tête, pour les autres ? » « Que pourrait-il essayer demain ? »`,
-    watch: `Aucune remarque sur le poids ou l'apparence, même gentille. « Il faut cacher sa tristesse » est faux, et certains entendent le contraire tous les jours. Une tristesse qui dure se signale à un adulte. Les horaires de coucher de la classe ne se comparent pas, Hugo suffit.` } },
+    watch: `Aucune remarque sur le poids ou l'apparence, même gentille. « Être triste, c'est être malade » est faux : tout le monde est triste un jour ou l'autre, et on a le droit de le dire. Une tristesse qui dure se signale à un adulte. Les horaires de coucher de la classe ne se comparent pas, Hugo suffit.` } },
 '3:support-and-acceptance#chacun-a-sa-place': {
   title: `Chacune, chacun a sa place : changer la règle`,
   objective: `Les élèves reconnaissent ce qui accueille ou exclut et transforment une règle pour que tout le monde participe.`,

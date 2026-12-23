@@ -26058,6 +26058,192 @@
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "K:national-minorities": {
+   "rows": [
+    {
+     "id": "SS.K.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child listens and finds the pictures that belong to the five national minorities of Norway, solves riddles about them and draws something its own family keeps. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "SS.3.9.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts what is allowed on a trip in the wild, what is not and what needs asking first, names a duty and judges a trip. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "SCI.3.11.B",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.11.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a harvest calendar, says where things grow, decides whether enough is left for next year and plans a harvest near the school. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "SCI.K.12.B",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child says what a cow, a salmon, a hen and a dog need, judges whether an animal has a good life, suggests an improvement and says why there is a law. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "HE.3.2.E",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches skin, mucus, eyelashes, tears and stomach acid to their jobs, labels them, explains a case and names what we do ourselves to keep germs out. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "HE.5.22.D",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way from egg and sperm cell to birth in order, names the main parts and writes a question for the question box. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "SS.K.10",
+     "rel": "extends"
+    },
+    {
+     "id": "HE.3.5.E",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells which sentences about bodies and interests hold for everybody and which for some, and corrects a sentence that says what girls or boys have to like. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "SCI.3.12.B",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.5.8.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts two energy chains in order, from mountain water to a lamp and from the sun over grass and a cow to a child, and draws a chain of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "SS.3.2.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a table of meals from five countries, matches meals and customs, compares with home and says how to be a good guest. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "HE.3.3.G",
+     "rel": "prepares"
+    },
+    {
+     "id": "HE.3.3.E",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sees who is with the others and who is outside, chooses and writes sentences that invite, names feelings in a story and writes its ending. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "SCI.3.11.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.4.11.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches six kinds of work to what they bring, reads a table of work and places, sorts resources into those that run out and those that grow again and looks at the work where it lives. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:eidsvoll-1814": {
+   "none": "the goals of these grades on a constitution name that of the United States; this page is about the Norwegian one of 1814",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:words-of-religions": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the holy buildings, books and leaders of the religions",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "SS.3.10.B",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads how a christening, a humanist naming and Muslim and Hindu families welcome a new child, fills in a table and says what is alike. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:art-in-religions": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for art and patterns of the religions",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:olav-and-stiklestad": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the events about king Olav in order, tells history from legend and finds traces of him today. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "SS.3.14.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the story of Siddhartha and the four sights in order, says what Buddhists learn from it and draws a place to think. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:humanism": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for humanism as a view of life",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "SS.3.9.A",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the words dignity, respect and tolerance to what they mean, finds them in everyday scenes, explains the first sentence of the human rights and writes rules for the class. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
   }
  }
 }

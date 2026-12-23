@@ -161,7 +161,7 @@ module.exports = {
       return { fails, seen, lang: document.documentElement.lang || 'en' };
     });
     const fails = got.fails, L = A.loc2(got.lang), ALL = P.LEVEL_PREPS[3];
-    const picOfSrc = (src) => { const m = /\/themes(?:-512)?\/([^/]+)\/([^/?#@]+)(?:@\dx)?\.(?:webp|png)/.exec(src); return m ? { theme: decodeURIComponent(m[1]), noun: decodeURIComponent(m[2]) } : null; };
+    const picOfSrc = (src) => { const m = /\/(?:themes(?:-512)?|overlay-512\/[0-9a-f]{12})\/([^/]+)\/([^/?#@]+)(?:@\dx)?\.(?:webp|png)/.exec(src); return m ? { theme: decodeURIComponent(m[1]), noun: decodeURIComponent(m[2]) } : null; };
     const inkOfSrc = (src) => { const p = picOfSrc(src); return p ? inkOf(p) : null; };
     for (const r of got.seen) {
       const n = r.i + 1;

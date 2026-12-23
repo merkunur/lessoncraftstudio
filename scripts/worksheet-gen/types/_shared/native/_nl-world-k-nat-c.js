@@ -372,7 +372,7 @@ p('K-704', 'schaduwdak', 'Een dakje voor het ijsblokje',
     ],
   });
 
-add({ gGlas: ['iets te drinken', 'o:verreeau'], gBad: ['een bad', 'w:badkar'], gBoot: ['een boot op de rivier', 'n:rivier'], gGieter: ['planten water geven', 'spring/watering_can'], gZwembad: ['het zwembad', 'n:zwembad'], gMuur: ['een bakstenen muur', 'o:brique1'], gStraat: ['de straatstenen', 'x:voel#tegels'], gHunebed: ['een hunebed', 'x:hunebed'], gToren: ['een kerktoren', 'n:kerktoren'], gZandbak: ['de zandbak', 'o:rep-sable'], gMoes: ['de moestuin', 'a:o3'], gPot: ['een plant in een pot', 'a:planta'], gKasteel: ['een zandkasteel', 'o:chateausable'], gKlei: ['een kleipot', 'w:krukan'], gAkker: ['een akker met graan', 'a:falt'] });
+add({ gGlas: ['iets te drinken', 'o:verreeau'], gBad: ['een bad', 'w:badkar'], gBoot: ['een boot op de rivier', 'n:rivier'], gGieter: ['planten water geven', 'spring/watering_can'], gZwembad: ['het zwembad', 'n:zwembad'], gMuur: ['een bakstenen muur', 'x:voel#muur'], gStraat: ['de straatstenen', 'x:voel#tegels'], gHunebed: ['een hunebed', 'x:hunebed'], gToren: ['een kerktoren', 'n:kerktoren'], gZandbak: ['de zandbak', 'o:rep-sable'], gMoes: ['de moestuin', 'a:o3'], gPot: ['een plant in een pot', 'a:planta'], gKasteel: ['een zandkasteel', 'o:chateausable'], gKlei: ['een kleipot', 'w:krukan'], gAkker: ['een akker met graan', 'a:falt'] });
 p('K-850', 'aardewater', 'Steen, zand en water: waar gebruiken we het voor?',
   ['Heb je hier water voor nodig? Kleur het rondje.', 'Steen, zand of aarde, of water? Kleur het rondje.', 'Hoe zijn we zuinig op de aarde? Omcirkel het nummer. Teken wat jij gebruikt.'],
   'Vertellen waar we steen, zand, aarde en water elke dag voor gebruiken.',

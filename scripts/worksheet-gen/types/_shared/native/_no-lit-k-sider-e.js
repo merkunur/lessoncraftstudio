@@ -37,7 +37,7 @@ module.exports = {
     maal: 'Å oppdage at bokstaver til sammen blir et ord eller en beskjed.', vite: FELLES,
     l: [
       { i: 'Finn bildet øverst. Skriv bokstaven under bildet.', zo: 'Pek på det første bildet i ordet. Hvor er det samme bildet øverst? Barnet skriver av bokstaven. Når ordet er ferdig, leser du det høyt, og barnet tegner det i ruta ved siden av.', etter: 'Skriv navnet ditt med den samme nøkkelen. Hvilke bokstaver mangler?', d: (e) => [del(e)] },
-      { i: 'Løs koden. Skriv bokstavene. Hvilke tre ord er det?', zo: 'Barnet finner hvert bilde i nøkkelen og skriver av bokstaven. Les ordene høyt til slutt. Barnet tegner hvert ord i ruta ved siden av.', etter: 'Lag en egen kode for ordet «MOR» med tre nye bilder.', d: (e) => [del(e)] },
+      { i: 'Løs koden. Skriv bokstavene, og tegn hvert ord.', zo: 'Barnet finner hvert bilde i nøkkelen og skriver av bokstaven. Les ordene høyt til slutt. Barnet tegner hvert ord i ruta ved siden av.', etter: 'Lag en egen kode for ordet «MOR» med tre nye bilder.', d: (e) => [del(e)] },
       { i: 'Løs koden og finn den hemmelige beskjeden.', t: 'Hemmelig beskjed: hva står det?', zo: 'Nå blir de tre ordene til én beskjed. Barnet finner bokstavene, og du leser beskjeden høyt. Hva vil dere svare?', etter: 'Gjem beskjeden et sted der en venn kan finne den.', d: (e) => [del(e), tegn('Svaret mitt', 130)] },
     ],
   },

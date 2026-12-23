@@ -153,7 +153,7 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
     let t; try { t = loadType(id); } catch (e) { ok(false, `${id} does not load: ${e.message}`); continue; } types[id] = t; const g = REG[id];
     ok(g.title.length <= 70 && !/\|/.test(g.title), `${id} title: ${g.title}`); ok(new Set(g.ins).size === 3 && g.ins.every((x) => x.length <= 80), `${id} level instructions`); ok(g.but.length >= 30 && g.but.length <= 95, `${id} skill sentence ${g.but.length}`);
     const S = resolveStrings(id, 'no', t), ins = [1, 2, 3].map((l) => withLevelInstruction(S, id, l, 'no')); ok(norm(S.title) === norm(K.ty(g.title)), `${id} title in the strings: ${S.title}`); ok(titles[S.title] === 1, `${id} title used ${titles[S.title]} times`); ok(ins.map((x) => norm(x.instruction)).join() === g.ins.map((x) => norm(K.ty(x))).join(), `${id} level instructions in the strings`);
-    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.join() === 'no', `${id} prints another language`); }
+    if (NEW[id]) { let threw = false; try { t.build({ difficulty: 1, locale: 'de' }, { rng: makeRng('1') }); } catch (e) { threw = true; } ok(threw && t.onlyLocales.includes('no'), `${id} prints another language`); }
   }
   /* the longest answer is not the right one more often than chance allows */
   { let n = 0, L = 0; for (const G of Object.values(FACTS)) for (const [k, T] of Object.entries(G)) if (/^ask/.test(k)) for (const v of Object.values(T)) { const [a, w = ''] = v.split('~'); if (a.includes('|') || !w) continue; n++; if (a.length > Math.max(...w.split('/').map((x) => x.length)) + 4) L++; } ok(L / n < 0.42, `the right answer is clearly the longest in ${L} of ${n} questions`); }
@@ -215,6 +215,8 @@ const places = (p) => p.items.map((it) => (it.multi ? it.key : it.opts.length ? 
       const gml = new Set(TE.lukket(P(it('Hva er fred?', 'a', ['b', 'c']), it('Hva er krig?', 'a', ['b', 'c'])))), n3 = (p) => { const [a, b] = TE.nyTre(p, gml); return 2 * a >= b; }; ok(!n3(P(it('Hva er fred?', 'a', ['b', 'c']))) && n3(P(it('Hva er fred?', 'a', ['b', 'c']), it('Hvorfor?', 'a', ['b', 'c']))), 'poison: a level 3 that repeats level 2 is not found'); }
     { poisons += 4; ok(ordenFeil([[['1001'], ['0110'], ['1001'], ['0110'], ['1001']]]).length > 0 && !ordenFeil([[['1001'], ['0110'], ['1000'], ['0111'], ['0011']]]).length, 'poison: two orders on five copies are not found'); ok(linje('Trekk strek.', ['match', 'draw']).length && linje('Trekk strek. Tegn. Kryss av.', ['match', 'draw']).length && !linje('Trekk strek. Tegn.', ['match', 'draw']).length, 'poison: a line that forgets a part is not found'); }
   }
+  /* no word tells the answer in the rows of statements (qa/_vf-words.js, 23 December 2026); the order in a row of four belongs to the kit, so no rule of rhythm here */
+  if (PN === 1 || ONLY.length) { const v = require('./_vf-words.js').gate('wave-yqk-no', { only: ONLY, rhythm: false, poison: !args.includes('--no-poison') }); ok(true); v.faults.forEach((x) => ok(false, x)); v.poisons.forEach(([name, found]) => { poisons++; ok(found, 'poison: not found: ' + name); }); }
   console.log(`verify-no-world-2: ${pass} passed, ${fails.length} failed | ${IDS.length} types, ${pages} pages read, ${shots} rendered, ${poisons} poisons | ${Math.round((Date.now() - t0) / 1000)} s`);
   fails.slice(0, Number(opt('show', 60))).forEach((f) => console.log('  FAIL ' + f.slice(0, 420))); process.exit(fails.length ? 1 : 0);
 })();

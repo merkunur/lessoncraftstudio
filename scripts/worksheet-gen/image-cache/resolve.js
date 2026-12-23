@@ -104,7 +104,7 @@ const retiredPicture = (theme, noun) => RETIRED_PICTURES.has((String(theme) + '/
 // print no word beside them. The types with words leave them out through OFF_THEME in lib/b2-common.js. The makers follow with their next release
 // (parity: the browser build draws what Node draws).
 const NOT_ON_A_FARM = new Set(['antelope', 'camel', 'crab', 'fish', 'unicorn', 'yak']);
-const FARM_LOCALES = new Set(['sv', 'fr', 'de', 'en']);
+const FARM_LOCALES = new Set(['sv', 'fr', 'de', 'en', 'no', 'nl']);   // (no and nl: closing, 2026-12-23)
 function labelSafeNouns(theme) {
   const t = themeEntry(theme);
   const C = require('../lib/colour-art.js');

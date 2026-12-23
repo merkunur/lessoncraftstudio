@@ -277,7 +277,7 @@ function solidSvg(kind, px) {
   if (kind === 'cube' || kind === 'rectangular_box') {
     const [w, h, d] = kind === 'cube' ? [60, 60, 26] : [42, 78, 22];
     const x0 = (120 - w - d) / 2, yb = (120 + h + d) / 2 - d;   // front face bottom-left
-    const A = [x0, yb + d / 2], B = [x0 + w, yb + d / 2], Cc = [x0 + w, yb + d / 2 - h], D = [x0, yb + d / 2 - h];
+    const A = [x0, yb + d], B = [x0 + w, yb + d], Cc = [x0 + w, yb + d - h], D = [x0, yb + d - h];   // in the middle: box 10-110, cube 17-103 (2026-12-23: the top edge of the box was cut off at y = -1)
     const o = (q) => [q[0] + d, q[1] - d];
     const [A2, B2, C2, D2] = [A, B, Cc, D].map(o);
     parts = [face([A, B, Cc, D], C.tealSoft), face([D, Cc, C2, D2], C.creamDeep), face([B, B2, C2, Cc], C.coralSoft),

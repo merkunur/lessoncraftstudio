@@ -21,22 +21,22 @@
   },
   "K-008": {
     "title": "Meer of minder?",
-    "instruction": "Kijk naar beide groepen. Omcirkel de groep met MEER."
+    "instruction": "Kijk naar beide groepen. Omcirkel de groep waar er MEER zijn."
   },
   "K-009": {
-    "title": "Welke heeft minder?",
-    "instruction": "Kijk naar beide groepen. Omcirkel de groep met MINDER."
+    "title": "Waar zijn er minder?",
+    "instruction": "Kijk naar beide groepen. Omcirkel de groep waar er MINDER zijn."
   },
   "K-010": {
-    "title": "Vind gelijke groepen",
-    "instruction": "Twee groepen hebben evenveel. Omcirkel ze allebei."
+    "title": "Zoek de groepen met evenveel",
+    "instruction": "In twee groepen zijn er evenveel. Omcirkel ze allebei."
   },
   "K-011": {
     "title": "Tellen en kleuren",
     "instruction": "Kleur precies zoveel plaatjes als het getal aangeeft."
   },
   "K-012": {
-    "title": "Eén voor elk",
+    "title": "Elk een maatje",
     "instruction": "Geef elk plaatje een maatje. Verbind ze één voor één met een lijn.",
     "printTitle": "Elk een maatje"
   },
@@ -45,11 +45,11 @@
     "instruction": "Tel elke soort plaatje. Schrijf op hoeveel je er vindt."
   },
   "K-014": {
-    "title": "Maak je turfjes",
+    "title": "Turven: tellen met streepjes",
     "instruction": "Tel de plaatjes. Teken turfstreepjes in het vak."
   },
   "K-015": {
-    "title": "Lees de turfjes",
+    "title": "Turfstreepjes lezen",
     "instruction": "Tel de turfstreepjes. Schrijf het getal op."
   },
   "K-016": {
@@ -58,11 +58,11 @@
   },
   "K-017": {
     "title": "Snel kijken",
-    "instruction": "Tel niet één voor één! Kijk snel en omcirkel hoeveel."
+    "instruction": "Tel niet één voor één! Kijk snel en omcirkel hoeveel het er zijn."
   },
   "K-018": {
     "title": "Hoeveel zie je snel?",
-    "instruction": "Kijk snel en omcirkel hoeveel je ziet."
+    "instruction": "Kijk snel en omcirkel hoeveel het er zijn."
   },
   "K-019": {
     "title": "Ontbrekende getallen tot 10",
@@ -86,11 +86,11 @@
   },
   "K-024": {
     "title": "Tienraam zoeken",
-    "instruction": "Trek een lijn van elk getal naar het bijbehorende tienraam."
+    "instruction": "Trek een lijn van elk getal naar het tienraam dat erbij hoort."
   },
   "K-025": {
-    "title": "Turfjes zoeken",
-    "instruction": "Trek een lijn van elk getal naar de bijbehorende turfstreepjes."
+    "title": "Turfstreepjes bij het getal zoeken",
+    "instruction": "Trek een lijn van elk getal naar de turfstreepjes die erbij horen."
   },
   "K-027": {
     "title": "Tel het rooster",
@@ -117,12 +117,12 @@
     "instruction": "Omcirkel het GROOTSTE in elke rij."
   },
   "K-033": {
-    "title": "Klein, midden, groot",
+    "title": "Klein, middel, groot",
     "instruction": "Nummer de plaatjes van 1 (kleinste) tot 3 (grootste).",
     "printTitle": "Klein, middel, groot"
   },
   "K-034": {
-    "title": "Kleinste tot grootste",
+    "title": "Van klein naar groot",
     "instruction": "Nummer de plaatjes van 1 (kleinste) tot 5 (grootste).",
     "printTitle": "Van klein naar groot"
   },
@@ -131,7 +131,7 @@
     "instruction": "Omcirkel het HOOGSTE in elke rij."
   },
   "K-036": {
-    "title": "Laag tot hoog",
+    "title": "Van laag naar hoog",
     "instruction": "Nummer de plaatjes van 1 (laagste) tot 4 (hoogste).",
     "printTitle": "Van laag naar hoog"
   },
@@ -152,7 +152,7 @@
     "instruction": "Omcirkel elk GROOT plaatje. De kleine plaatjes omcirkel je niet."
   },
   "K-042": {
-    "title": "Goed sorteren",
+    "title": "Plaatjes sorteren: in welke bak hoort het?",
     "instruction": "Trek een lijn van elk plaatje naar de bak waar het in hoort."
   },
   "K-043": {
@@ -160,7 +160,7 @@
     "instruction": "Kijk naar elke rij. Omcirkel het plaatje dat er niet bij hoort."
   },
   "K-044": {
-    "title": "Vind het andere formaat",
+    "title": "Zoek de andere grootte",
     "instruction": "Kijk naar elke rij. Omcirkel het plaatje met een andere grootte.",
     "printTitle": "Zoek de andere grootte"
   },
@@ -197,13 +197,13 @@
     "instruction": "Trek een lijn van elk plaatje naar zijn schaduw."
   },
   "K-058": {
-    "title": "Vind de paren",
+    "title": "Zoek de paren",
     "instruction": "Elk plaatje heeft een tweeling. Verbind de twee plaatjes van elk paar met een lijn.",
     "printTitle": "Zoek de paren"
   },
   "K-059": {
-    "title": "Vinden en omcirkelen",
-    "instruction": "Vind elk plaatje dat hetzelfde is als dat in het vak. Omcirkel ze allemaal."
+    "title": "Zoek hetzelfde plaatje",
+    "instruction": "Kijk naar het plaatje in het vak. Zoek alle plaatjes die hetzelfde zijn en omcirkel ze."
   },
   "K-060": {
     "title": "Ik zie, ik zie",
@@ -214,13 +214,13 @@
     "instruction": "Vergelijk de twee plaatjes. Omcirkel wat er rechts veranderd is."
   },
   "K-062": {
-    "title": "Vind de tweelingen",
+    "title": "Zoek de tweelingen",
     "instruction": "Twee plaatjes zijn precies gelijk. Zoek ze en omcirkel ze allebei.",
     "printTitle": "Zoek de tweelingen"
   },
   "K-063": {
     "title": "Spiegeltje, spiegeltje",
-    "instruction": "Omcirkel het plaatje dat het spiegelbeeld toont."
+    "instruction": "Omcirkel het plaatje dat het spiegelbeeld is."
   },
   "K-064": {
     "title": "Op, onder, naast",
@@ -240,7 +240,7 @@
   },
   "K-068": {
     "title": "Wat past in het gat?",
-    "instruction": "Elke rij toont één soort plaatje. Omcirkel het stuk dat in het lege vak past."
+    "instruction": "In elke rij staat één soort plaatje. Omcirkel het stuk dat in het lege vak past."
   },
   "K-069": {
     "title": "Wat is het?",
@@ -248,7 +248,7 @@
   },
   "K-070": {
     "title": "Vormen zoeken",
-    "instruction": "Vind elke vorm zoals die in het vak. Omcirkel ze allemaal."
+    "instruction": "Zoek alle vormen die hetzelfde zijn als die in het vak. Omcirkel ze allemaal."
   },
   "K-075": {
     "title": "Tel de zijden",
@@ -296,7 +296,7 @@
   },
   "G1-106": {
     "title": "Maak er 10 van",
-    "instruction": "Hoeveel stippen erbij om 10 te maken? Schrijf het ontbrekende getal op."
+    "instruction": "Hoeveel stippen moeten erbij om 10 te maken? Schrijf het ontbrekende getal op."
   },
   "G1-110": {
     "title": "Dominorekenen",
@@ -315,7 +315,7 @@
     "instruction": "Gebruik de twee groepen om alle vier de sommen af te maken."
   },
   "G1-114": {
-    "title": "Meer, minder of gelijk?",
+    "title": "Meer, minder of evenveel?",
     "instruction": "Vergelijk de twee groepen. Omcirkel het juiste teken."
   },
   "G1-115": {
@@ -331,11 +331,11 @@
     "instruction": "Begin bij de stip. Spring achteruit en schrijf op waar je landt."
   },
   "G1-118": {
-    "title": "Springen langs de lijn",
+    "title": "Optellen op de getallenlijn",
     "instruction": "Begin bij de stip. Tel de sprongen. Schrijf het antwoord van de optelsom op."
   },
   "G1-119": {
-    "title": "Spring terug en trek af",
+    "title": "Aftrekken op de getallenlijn",
     "instruction": "Volg de sprongen achteruit. Schrijf het antwoord van de aftreksom op."
   },
   "G1-120": {
@@ -343,8 +343,8 @@
     "instruction": "Tel de tientallen en eenheden. Schrijf het getal op."
   },
   "G1-121": {
-    "title": "Bouw het goed",
-    "instruction": "Omcirkel de blokken die het getal tonen."
+    "title": "Getallen bouwen met blokken",
+    "instruction": "Omcirkel de blokken die bij het getal horen."
   },
   "G1-122": {
     "title": "Hoeveel tientallen?",
@@ -371,8 +371,8 @@
     "instruction": "Sommige getallen zijn verstopt. Schrijf elk ontbrekend getal in zijn vak."
   },
   "G1-130": {
-    "title": "Kleur het telpad",
-    "instruction": "Twee vakken zijn alvast gekleurd. Kleur elk getal in hetzelfde telpatroon."
+    "title": "Tel met sprongen en kleur het pad",
+    "instruction": "Twee vakken zijn al gekleurd. Tel met dezelfde sprong verder en kleur die getallen ook."
   },
   "G1-131": {
     "title": "1 meer, 1 minder",
@@ -383,33 +383,33 @@
     "instruction": "Schrijf het getal dat 10 minder is en het getal dat 10 meer is."
   },
   "G1-133": {
-    "title": "Rek het getal uit",
-    "instruction": "Kijk naar de blokken. Omcirkel de bijbehorende splitsvorm."
+    "title": "Getallen splitsen in tientallen en eenheden",
+    "instruction": "Kijk naar de blokken. Omcirkel de splitsing die erbij hoort."
   },
   "G1-135": {
-    "title": "Kleinste eerst",
-    "instruction": "Nummer ze 1, 2, 3 van kleinste naar grootste."
+    "title": "Van klein naar groot",
+    "instruction": "Nummer de getallen 1, 2, 3 van klein naar groot."
   },
   "G1-136": {
-    "title": "Grootste eerst",
-    "instruction": "Nummer ze 1, 2, 3 van grootste naar kleinste."
+    "title": "Van groot naar klein",
+    "instruction": "Nummer de getallen 1, 2, 3 van groot naar klein."
   },
   "G1-137": {
-    "title": "Meer of minder?",
+    "title": "Groter of kleiner?",
     "instruction": "Vergelijk de getallen. Omcirkel het juiste teken.",
     "printTitle": "Groter of kleiner?"
   },
   "G1-138": {
-    "title": "Waar woont het?",
-    "instruction": "Vind het getal op de lijn. Omcirkel zijn stip."
+    "title": "Waar hoort het getal op de lijn?",
+    "instruction": "Zoek het getal op de getallenlijn. Omcirkel de goede stip."
   },
   "G1-139": {
-    "title": "Hokje voor hokje",
-    "instruction": "Elk voorwerp ligt op hokjes. Tel ze en schrijf de lengte op."
+    "title": "Meten met hokjes",
+    "instruction": "Elk plaatje ligt op hokjes. Tel ze en schrijf de lengte op."
   },
   "G1-140": {
-    "title": "Kort tot lang",
-    "instruction": "Meet elk voorwerp met zijn hokjes. Nummer ze 1 (kortste) tot 3 (langste).",
+    "title": "Van kort naar lang",
+    "instruction": "Tel bij elk plaatje de hokjes. Nummer ze van 1 (het kortst) tot en met 3 (het langst).",
     "printTitle": "Van kort naar lang"
   },
   "G1-141": {
@@ -417,12 +417,12 @@
     "instruction": "Tel de plaatjes in elke rij. Schrijf de getallen op."
   },
   "G1-142": {
-    "title": "De allermeeste",
-    "instruction": "Kijk naar de grafiek. Omcirkel degene met de MEESTE."
+    "title": "Wat komt het vaakst voor?",
+    "instruction": "Kijk naar de grafiek. Omcirkel het plaatje dat het vaakst voorkomt."
   },
   "G1-143": {
     "title": "Lees de staafgrafiek",
-    "instruction": "Lees elke staaf. Schrijf zijn getal op."
+    "instruction": "Lees elke staaf af. Schrijf het getal op."
   },
   "G1-144": {
     "title": "De hoogste staaf",
@@ -433,24 +433,24 @@
     "instruction": "Tel elke soort in de strook. Schrijf de totalen in de tabel."
   },
   "G1-147": {
-    "title": "Tellen en grafiek maken",
-    "instruction": "Lees de aantallen. Kleur in de grafiek evenveel vakjes als het aantal."
+    "title": "Kleur de grafiek",
+    "instruction": "Lees de aantallen. Kleur in de grafiek evenveel vakjes."
   },
   "G1-148": {
     "title": "Op het hele uur",
     "instruction": "Lees elke klok. Omcirkel de juiste tijd."
   },
   "G1-149": {
-    "title": "Half hoe laat?",
+    "title": "Halve uren: hoe laat is het?",
     "instruction": "Lees elke klok. Omcirkel de juiste tijd."
   },
   "G1-150": {
-    "title": "Klokmaatjes",
-    "instruction": "Trek een lijn van elke klok naar zijn digitale tijd."
+    "title": "Klokken verbinden met de digitale tijd",
+    "instruction": "Trek een lijn van elke klok naar de digitale tijd die erbij hoort."
   },
   "G1-155": {
-    "title": "Er ontbreken er twee",
-    "instruction": "Twee plaatjes ontbreken. Trek een lijn van elk plaatje naar zijn lege vak."
+    "title": "Welke twee plaatjes ontbreken?",
+    "instruction": "Twee plaatjes ontbreken. Trek een lijn van elk plaatje naar het lege vak waar het hoort."
   },
   "G1-157": {
     "title": "Plaatjespuzzels",
@@ -461,7 +461,7 @@
     "instruction": "In elke rij, elke kolom en elk blok staan alle vier de plaatjes één keer. Vul elk leeg vakje in."
   },
   "G1-160": {
-    "title": "Drie groepen",
+    "title": "Sorteren in drie groepen",
     "instruction": "Trek een lijn van elk plaatje naar de bak waar het in hoort."
   },
   "G2-203": {
@@ -485,11 +485,11 @@
     "instruction": "Tel met sprongen van 4. Schrijf elk ontbrekend getal op."
   },
   "G2-209": {
-    "title": "Tel nog eens op",
-    "instruction": "Elke ring heeft evenveel. Maak de optelsom af."
+    "title": "Herhaald optellen",
+    "instruction": "In elke ring zitten er evenveel. Maak de optelsom af."
   },
   "G2-210": {
-    "title": "Van optellen naar keer",
+    "title": "Van optellen naar keersommen",
     "instruction": "Tel de gelijke groepen. Maak de keersom af."
   },
   "G2-211": {
@@ -497,16 +497,16 @@
     "instruction": "Tel de rijen en kolommen. Maak de keersom af."
   },
   "G2-212": {
-    "title": "Kies het rooster",
+    "title": "Welk rooster hoort bij de keersom?",
     "instruction": "Omcirkel het rooster dat bij de keersom past."
   },
   "G2-213": {
-    "title": "Makkelijke groepen",
+    "title": "Keersommen met groepjes",
     "instruction": "Tel de gelijke groepen. Maak de keersom af."
   },
   "G2-216": {
     "title": "Eerlijk delen",
-    "instruction": "Verdeel de stapel eerlijk over de bakken. Schrijf op hoeveel elk krijgt."
+    "instruction": "Verdeel de stapel eerlijk over de bakken. Schrijf op hoeveel er in elke bak komen."
   },
   "G2-217": {
     "title": "Hoeveel groepen?",
@@ -517,35 +517,35 @@
     "instruction": "Omcirkel elk ONEVEN getal. Kijk naar het laatste cijfer om te beslissen."
   },
   "G2-219": {
-    "title": "Grote getallen strijd",
+    "title": "Grote getallen vergelijken",
     "instruction": "Vergelijk de getallen. Omcirkel het juiste teken.",
     "printTitle": "De strijd van de grote getallen"
   },
   "G2-220": {
-    "title": "Op een rij zetten",
-    "instruction": "Nummer ze 1 tot 4 van kleinste naar grootste."
+    "title": "Getallen op volgorde van klein naar groot",
+    "instruction": "Nummer de getallen van 1 tot en met 4, van klein naar groot."
   },
   "G2-221": {
-    "title": "Afronden op tiental",
-    "instruction": "Kijk naar de stip. Omcirkel het tiental waar het dichter bij ligt."
+    "title": "Afronden op het dichtstbijzijnde tiental",
+    "instruction": "Kijk naar de stip. Omcirkel het tiental dat het dichtst bij de stip ligt."
   },
   "G2-222": {
     "title": "Lees de blokken",
-    "instruction": "Tel de honderdtallen, tientallen en eenheden. Schrijf het getal op dat ze tonen."
+    "instruction": "Tel de honderdtallen, tientallen en eenheden. Schrijf het getal op."
   },
   "G2-223": {
-    "title": "Honderd, tien, één",
-    "instruction": "Kijk naar de blokken. Omcirkel de bijbehorende splitsvorm.",
+    "title": "Honderdtallen, tientallen en eenheden",
+    "instruction": "Kijk naar de blokken. Omcirkel de splitsing die erbij hoort.",
     "printTitle": "Honderdtallen, tientallen en eenheden"
   },
   "G2-224": {
-    "title": "Sorteer de plaatsen",
+    "title": "Blokken in de plaatswaardetabel",
     "instruction": "Tel de blokken. Vul de plaatswaardetabel in.",
     "printTitle": "Blokken in de plaatswaardetabel"
   },
   "G2-225": {
-    "title": "Cijferdetective",
-    "instruction": "Kijk naar het onderstreepte cijfer. Omcirkel zijn waarde."
+    "title": "Wat is het cijfer waard?",
+    "instruction": "Kijk naar het onderstreepte cijfer. Omcirkel hoeveel dat cijfer waard is."
   },
   "G2-226": {
     "title": "100 meer, 100 minder",
@@ -553,35 +553,35 @@
   },
   "G2-227": {
     "title": "Zoek de blokken",
-    "instruction": "Omcirkel de blokken die het getal tonen."
+    "instruction": "Omcirkel de blokken die bij het getal horen."
   },
   "G2-228": {
-    "title": "Half om half",
+    "title": "Kleur de helft",
     "instruction": "Kleur de helft van elke vorm."
   },
   "G2-229": {
-    "title": "Derden en kwarten",
-    "instruction": "Kleur de breuk van elke vorm."
+    "title": "Kleur de breuk: derde delen en kwarten",
+    "instruction": "Lees de breuk. Kleur dat deel van de vorm."
   },
   "G2-230": {
-    "title": "Vind de breuk",
-    "instruction": "Omcirkel de vorm die de breuk toont."
+    "title": "Welke vorm hoort bij de breuk?",
+    "instruction": "Omcirkel de vorm die bij de breuk past."
   },
   "G2-231": {
-    "title": "Breukmaatjes",
-    "instruction": "Trek een lijn van elk plaatje naar zijn breuk."
+    "title": "Breuken en plaatjes verbinden",
+    "instruction": "Trek een lijn van elk plaatje naar de breuk die erbij hoort."
   },
   "G2-232": {
-    "title": "Eerlijke stukken?",
+    "title": "In gelijke stukken verdeeld?",
     "instruction": "Omcirkel elke vorm die in GELIJKE stukken is gedeeld."
   },
   "G2-233": {
-    "title": "Verdeel de verzameling",
-    "instruction": "Omcirkel de breuk van de plaatjes. Schrijf op hoeveel dat is."
+    "title": "Een deel van de plaatjes",
+    "instruction": "Lees de breuk. Omcirkel dat deel van de plaatjes. Schrijf op hoeveel het er zijn."
   },
   "G2-234": {
-    "title": "Goed snijden",
-    "instruction": "Omcirkel de vorm die de breuk toont."
+    "title": "In gelijke delen: zoek de goede breuk",
+    "instruction": "Omcirkel de vorm die bij de breuk past."
   },
   "G2-235": {
     "title": "Meten met de liniaal",
@@ -592,54 +592,54 @@
     "instruction": "Meet beide voorwerpen. Schrijf op hoeveel eenheden het ene voorwerp langer is dan het andere."
   },
   "G2-237": {
-    "title": "Grafiekdetective",
-    "instruction": "Gebruik de grafiek om beide plaatjesvragen op te lossen."
+    "title": "Vragen bij de grafiek",
+    "instruction": "Kijk in de grafiek en beantwoord de twee vragen."
   },
   "G2-238": {
     "title": "Elk plaatje telt dubbel",
-    "instruction": "Elk plaatje staat voor 2! Schrijf het echte aantal voor elke rij."
+    "instruction": "Elk plaatje staat voor 2! Schrijf bij elke rij op hoeveel het er echt zijn."
   },
   "G2-239": {
     "title": "Van turfjes naar grafiek",
     "instruction": "Lees de turftabel. Kleur voor elk aantal een staaf."
   },
   "G2-240": {
-    "title": "Lees de lijngrafiek",
-    "instruction": "Tel de kruisjes boven elk getal. Schrijf op hoeveel.",
+    "title": "Lees de kruisjesgrafiek",
+    "instruction": "Tel de kruisjes boven elk getal. Schrijf op hoeveel het er zijn.",
     "printTitle": "Lees de kruisjesgrafiek"
   },
   "G2-241": {
-    "title": "Vormensorteerder",
+    "title": "Vormen sorteren op zijden",
     "instruction": "Trek een lijn van elke vorm naar het aantal zijden."
   },
   "G2-242": {
     "title": "Tel de vlakken",
-    "instruction": "Schrijf op hoeveel platte vlakken elk lichaam heeft."
+    "instruction": "Schrijf op hoeveel platte vlakken elke ruimtefiguur heeft."
   },
   "G2-243": {
-    "title": "Lichamen om ons heen",
-    "instruction": "Trek een lijn van elk lichaam naar het voorwerp met die vorm."
+    "title": "Ruimtefiguren om ons heen",
+    "instruction": "Trek een lijn van elke ruimtefiguur naar het voorwerp met die vorm."
   },
   "G2-244": {
     "title": "Plat of ruimtelijk?",
-    "instruction": "Trek een lijn van elke vorm naar zijn bak: platte vormen links, lichamen rechts."
+    "instruction": "Trek een lijn van elke vorm naar de goede bak: platte vormen links, ruimtefiguren rechts."
   },
   "G2-245": {
     "title": "Tel de ribben",
-    "instruction": "Schrijf op hoeveel ribben elk lichaam heeft."
+    "instruction": "Schrijf op hoeveel ribben elke ruimtefiguur heeft."
   },
   "G2-246": {
     "title": "Tel de hoekpunten",
-    "instruction": "Schrijf op hoeveel hoekpunten elk lichaam heeft."
+    "instruction": "Schrijf op hoeveel hoekpunten elke ruimtefiguur heeft."
   },
   "G2-247": {
     "title": "Spiegellijn?",
     "instruction": "Is de stippellijn een spiegellijn? Omcirkel het vinkje of het kruisje."
   },
   "G2-248": {
-    "title": "Vind het spiegelplaatje",
+    "title": "Zoek het symmetrische plaatje",
     "instruction": "Omcirkel het plaatje dat aan beide kanten gelijk is.",
-    "printTitle": "Vind het symmetrische plaatje"
+    "printTitle": "Zoek het symmetrische plaatje"
   },
   "G2-249": {
     "title": "Hoe laat is het?",
@@ -654,7 +654,7 @@
     "instruction": "Tel alle plaatjes. Schrijf op hoeveel het er in totaal zijn."
   },
   "G3-302": {
-    "title": "Lastige groepen",
+    "title": "Keersommen met grotere groepen",
     "instruction": "Tel de gelijke groepen. Maak de keersom af."
   },
   "G3-308": {
@@ -662,8 +662,8 @@
     "instruction": "Volg de gelijke sprongen vanaf nul. Schrijf bij elke sprong het getal op waar je landt."
   },
   "G3-309": {
-    "title": "Verdeel het",
-    "instruction": "Verdeel de stapel eerlijk over de bakken. Schrijf op hoeveel elk krijgt."
+    "title": "Eerlijk verdelen: grote aantallen",
+    "instruction": "Verdeel de stapel eerlijk over de bakken. Schrijf op hoeveel er in elke bak komen."
   },
   "G3-310": {
     "title": "Spring terug naar nul",
@@ -674,107 +674,108 @@
     "instruction": "Gebruik het rooster om alle vier de sommen af te maken."
   },
   "G3-312": {
-    "title": "De ontbrekende factor",
-    "instruction": "Kijk naar het rooster. Schrijf de ontbrekende factor op."
+    "title": "Welk getal ontbreekt in de keersom?",
+    "instruction": "Kijk naar het rooster. Schrijf het getal op dat in de keersom ontbreekt."
   },
   "G3-313": {
     "title": "Tel de vierkanten",
     "instruction": "Tel de vierkanten in de rechthoek. Maak de keersom af."
   },
   "G3-314": {
-    "title": "Draai het om",
-    "instruction": "Beide roosters tonen hetzelfde totaal. Maak beide sommen af."
+    "title": "Draai de keersom om",
+    "instruction": "In beide roosters zijn het er evenveel. Maak beide sommen af."
   },
   "G3-315": {
-    "title": "Noem die breuk",
-    "instruction": "Schrijf de breuk op die de gekleurde delen tonen."
+    "title": "Welke breuk is gekleurd?",
+    "instruction": "Schrijf op welke breuk gekleurd is."
   },
   "G3-316": {
     "title": "Kleur de breuk",
-    "instruction": "Kleur het juiste aantal delen om elke breuk te tonen."
+    "instruction": "Kleur bij elke breuk het goede aantal delen."
   },
   "G3-317": {
-    "title": "Breuken op de lijn",
-    "instruction": "De stip wijst een breuk aan. Omcirkel die breuk.",
-    "printTitle": "Breuken op de getallenlijn"
+    "title": "Breuken aflezen op de getallenlijn",
+    "instruction": "De stip staat bij een breuk. Omcirkel die breuk.",
+    "printTitle": "Breuken aflezen op de getallenlijn"
   },
   "G3-318": {
-    "title": "Tweelingbreuken",
+    "title": "Breuken die evenveel zijn",
     "instruction": "Trek een lijn van elk plaatje naar de breuk die evenveel is."
   },
   "G3-319": {
-    "title": "Welke is groter?",
-    "instruction": "Kijk naar beide staven. Omcirkel de grotere breuk."
+    "title": "Welke breuk is groter?",
+    "instruction": "Kijk naar beide staven. Omcirkel de grootste breuk."
   },
   "G3-320": {
-    "title": "Breuk van de groep",
-    "instruction": "Omcirkel de breuk van de plaatjes. Schrijf op hoeveel dat is."
+    "title": "Breuken: deel van een hoeveelheid",
+    "instruction": "Lees de breuk. Omcirkel dat deel van de plaatjes. Schrijf op hoeveel het er zijn."
   },
   "G3-321": {
-    "title": "Vind het geheel",
-    "instruction": "De kleine staaf is één deel. Omcirkel de staaf die het GEHEEL toont."
+    "title": "Hoe groot is het geheel?",
+    "instruction": "De kleine staaf is één deel. Omcirkel de staaf die het GEHEEL is."
   },
   "G3-322": {
-    "title": "Gelijke maatjes",
+    "title": "Gelijkwaardige breuken zoeken",
     "instruction": "Trek een lijn van elk plaatje naar de breuk die evenveel is."
   },
   "G3-323": {
-    "title": "Afronden op honderdtal",
-    "instruction": "Kijk naar de stip. Omcirkel het honderdtal waar het dichter bij ligt."
+    "title": "Afronden op het dichtstbijzijnde honderdtal",
+    "instruction": "Kijk naar de stip. Omcirkel het honderdtal dat het dichtst bij de stip ligt."
   },
   "G3-325": {
-    "title": "Duizendtallen strijd",
+    "title": "Duizendtallen vergelijken",
     "instruction": "Vergelijk de getallen. Omcirkel het juiste teken.",
     "printTitle": "De strijd van de duizendtallen"
   },
   "G3-326": {
     "title": "Kraak het patroon",
-    "instruction": "Vind de regel van elke rij. Schrijf de ontbrekende getallen op."
+    "instruction": "Zoek de regel van elke rij. Schrijf de ontbrekende getallen op."
   },
   "G3-327": {
-    "title": "Naar beneden",
-    "instruction": "De getallen worden steeds evenveel kleiner. Schrijf de ontbrekende op."
+    "title": "Getallenrijen terug: steeds evenveel minder",
+    "instruction": "De getallen worden steeds evenveel kleiner. Schrijf de getallen op die ontbreken."
   },
   "G3-328": {
     "title": "Getalmachines",
-    "instruction": "Elke machine past zijn regel op elk getal toe. Vul de ontbrekende in."
+    "instruction": "Elke machine doet met elk getal hetzelfde. Vul de getallen in die ontbreken."
   },
   "G3-329": {
-    "title": "Grote sprongen tellen",
-    "instruction": "Vind de telregel. Schrijf elk ontbrekend getal op."
+    "title": "Tellen met grote sprongen",
+    "instruction": "Met welke sprong wordt geteld? Schrijf elk ontbrekend getal op."
   },
   "G3-332": {
-    "title": "Grote schaalstaven",
-    "instruction": "Let op — de schaal gaat met sprongen van 5! Schrijf de waarde van elke staaf op.",
+    "title": "Staven in sprongen van 5",
+    "instruction": "Let op: de schaal gaat met sprongen van 5. Lees elke staaf af en schrijf het getal op.",
     "printTitle": "Staven in sprongen van 5"
   },
   "G3-333": {
-    "title": "Elk plaatje is 5",
-    "instruction": "Elk plaatje staat voor 5! Schrijf het echte aantal voor elke rij."
+    "title": "Elk plaatje staat voor 5",
+    "instruction": "Elk plaatje staat voor 5! Schrijf bij elke rij op hoeveel het er echt zijn."
   },
   "G3-334": {
-    "title": "Bouw de grafiek",
-    "instruction": "Gebruik de tabel. Kleur voor elke waarde een staaf."
+    "title": "Maak de staafgrafiek",
+    "instruction": "Gebruik de tabel. Kleur voor elk getal een staaf."
   },
   "G3-335": {
-    "title": "Halverwegemarkeringen",
-    "instruction": "Tel de kruisjes boven elk getal. Schrijf op hoeveel.",
-    "printTitle": "Halven"
+    "title": "Kruisjesgrafiek met halven",
+    "instruction": "Tel de kruisjes boven elk getal. Schrijf op hoeveel het er zijn.",
+    "printTitle": "Kruisjesgrafiek met halven"
   },
   "G3-337": {
-    "title": "Loop langs de rand",
-    "instruction": "Tel de hokjesranden rond elke rechthoek. Schrijf de omtrek op."
+    "title": "Omtrek: loop langs de rand",
+    "instruction": "Tel de hokjesranden rond elke rechthoek. Schrijf de omtrek op.",
+    "printTitle": "Loop langs de rand"
   },
   "G3-338": {
-    "title": "Zelfde ruimte, nieuwe vorm",
+    "title": "Oppervlakte: evenveel hokjes, andere vorm",
     "instruction": "Omcirkel de rechthoek die EVENVEEL hokjes bedekt."
   },
   "G3-339": {
-    "title": "Zelfde hek, nieuwe tuin",
-    "instruction": "Omcirkel de rechthoek met DEZELFDE afstand eromheen."
+    "title": "Dezelfde omtrek, een andere rechthoek",
+    "instruction": "Omcirkel de rechthoek met DEZELFDE omtrek."
   },
   "G3-340": {
-    "title": "Vierhoekenploeg",
+    "title": "Vierhoeken sorteren",
     "instruction": "Is het een rechthoek? Vierkanten zijn ook rechthoeken. Trek een lijn van elke vorm naar de goede bak."
   },
   "G3-341": {
@@ -790,13 +791,13 @@
     "instruction": "Omcirkel elke vorm die in GELIJKE stukken is gedeeld."
   },
   "G3-344": {
-    "title": "Hoeveel tijd verstreek?",
+    "title": "Hoeveel tijd is er voorbij?",
     "printTitle": "Hoeveel tijd is er voorbij?",
     "instruction": "Vergelijk de twee klokken. Schrijf op hoeveel uur er voorbij is."
   },
   "G3-345": {
     "title": "Warm of koud?",
-    "instruction": "Lees elke thermometer. Schrijf de temperatuur op die hij toont."
+    "instruction": "Lees elke thermometer af. Schrijf de temperatuur op."
   },
   "G3-346": {
     "title": "Blokkentorens",
@@ -807,7 +808,7 @@
     "instruction": "Lees elke klok. Omcirkel de juiste tijd."
   },
   "G3-355": {
-    "title": "12-uurs en 24-uurs tijd",
+    "title": "Digitale tijd: 12-uursnotatie en 24-uursnotatie",
     "instruction": "Zet elke tijd om naar de andere schrijfwijze. Omcirkel de juiste tijd."
   },
   "G3-356": {
@@ -823,7 +824,7 @@
     "instruction": "De getallen in elke rij en elke kolom zijn samen het magische getal. Vul de lege vakjes in."
   },
   "G3-350": {
-    "title": "Maak het in evenwicht",
+    "title": "Breng het in evenwicht",
     "instruction": "Beide kanten moeten even zwaar zijn. Schrijf het ontbrekende getal op.",
     "printTitle": "Breng het in evenwicht"
   },
@@ -840,8 +841,8 @@
     "instruction": "Trek een lijn van elk plaatje naar de groep waar het bij hoort."
   },
   "K-202": {
-    "title": "Fruit en groenten",
-    "instruction": "Trek een lijn van elk voedsel naar de groep waar het bij hoort."
+    "title": "Groente en fruit sorteren",
+    "instruction": "Trek een lijn van elk plaatje naar de groep waar het bij hoort."
   },
   "K-203": {
     "title": "Elke dag of af en toe? Eten en drinken sorteren",
@@ -880,7 +881,7 @@
     "instruction": "Trek een lijn van elk plaatje naar de groep waar het bij hoort."
   },
   "K-214": {
-    "title": "Natuurlijk en gemaakt",
+    "title": "Uit de natuur of door mensen gemaakt?",
     "instruction": "Trek een lijn van elk plaatje naar de groep waar het bij hoort."
   },
   "G1-201": {
@@ -904,9 +905,9 @@
     "instruction": "Trek een lijn van elk dier naar de groep waar het bij hoort."
   },
   "G1-207": {
-    "title": "Eten sorteren in voedselgroepen",
-    "instruction": "Trek een lijn van elk plaatje naar de goede voedselgroep.",
-    "printTitle": "Voedselgroepen"
+    "title": "Eten sorteren: de Schijf van Vijf",
+    "instruction": "Trek een lijn van elk plaatje naar de groep waar het bij hoort.",
+    "printTitle": "Eten sorteren: de Schijf van Vijf"
   },
   "G1-203": {
     "title": "De levenscyclus van een kip",
@@ -923,7 +924,7 @@
   },
   "K-221": {
     "title": "Beginklanken",
-    "instruction": "Schrijf de letter waarmee elk plaatje begint."
+    "instruction": "Zeg wat je ziet. Schrijf de letter waarmee het woord begint."
   },
   "K-222": {
     "title": "Hoofdletters en kleine letters",
@@ -943,7 +944,7 @@
   },
   "K-226": {
     "title": "Eindklanken",
-    "instruction": "Schrijf de letter waarmee elk plaatje eindigt."
+    "instruction": "Zeg wat je ziet. Schrijf de letter waarmee het woord eindigt."
   },
   "K-227": {
     "title": "Middenklanken",
@@ -951,7 +952,7 @@
   },
   "K-228": {
     "title": "Sorteren op beginklank",
-    "instruction": "Trek een lijn van elk plaatje naar de letter waarmee het begint."
+    "instruction": "Trek een lijn van elk plaatje naar de letter waarmee het woord begint."
   },
   "K-229": {
     "title": "Zoek de letter",
@@ -1597,7 +1598,7 @@
     "instruction": "Zes zinnen en zes kleuren: lees elke zin extra goed voor je kleurt."
   },
   "G1-255": {
-    "title": "Getal van de dag: tienergetallen",
+    "title": "Getal van de dag: getallen tussen 10 en 20",
     "instruction": "Kijk naar het grote getal. Vul alle vakken op het blad in bij dat getal.",
     "printTitle": "Getal van de dag: getallen tussen 10 en 20"
   },
@@ -1614,12 +1615,12 @@
     "instruction": "Zeg de naam van elk plaatje. Zoek het woord in de woordenlijst en schrijf het af na de beginletter."
   },
   "G1-259": {
-    "title": "Schrijf het woord: kies uit de woordbank",
+    "title": "Schrijf het woord: kies uit de woordenlijst",
     "instruction": "Zoek bij elk plaatje het woord in de woordenlijst en schrijf het op de lijn.",
     "printTitle": "Schrijf het woord: kies uit de woordenlijst"
   },
   "G1-260": {
-    "title": "Schrijf het woord: zonder woordbank",
+    "title": "Schrijf het woord: zonder woordenlijst",
     "instruction": "Er is geen woordenlijst. Zeg wat je op elk plaatje ziet en schrijf het woord op.",
     "printTitle": "Schrijf het woord: zonder woordenlijst"
   },
@@ -1872,7 +1873,8 @@
   },
   "K-313": {
     "title": "Enkelvoud en meervoud: van meer naar één",
-    "instruction": "Nu is het meervoud gegeven: trek het enkelvoud na."
+    "instruction": "Nu is het meervoud gegeven: trek het enkelvoud na.",
+    "printTitle": "Van meer naar één"
   },
   "G2-308": {
     "title": "Coördinaten in het rooster: schrijf de codes",
@@ -1903,7 +1905,7 @@
     "instruction": "Schrijf elk woord bij zelfstandig of bijvoeglijk naamwoord."
   },
   "G1-301": {
-    "title": "Schrijf het woord: woordbank en hokjes",
+    "title": "Schrijf het woord: woordenlijst en hokjes",
     "instruction": "Zoek het woord in de woordenlijst. Schrijf in elk hokje één letter.",
     "printTitle": "Schrijf het woord: woordenlijst en hokjes"
   },
@@ -1957,7 +1959,7 @@
   },
   "K-320": {
     "title": "Rangtelwoorden: op welke plaats?",
-    "instruction": "Begin bij de vlag. Tel tot het getal op elk fiche en zet het teken dat erop staat."
+    "instruction": "Begin bij de vlag. Tel tot het getal op elk kaartje en zet het teken dat erop staat."
   },
   "K-321": {
     "title": "Dagen van de week op volgorde",
@@ -1996,7 +1998,7 @@
     "instruction": "Zeg wat je op het eerste plaatje ziet. Omcirkel het plaatje dat erop rijmt en schrijf dat woord op de lijn."
   },
   "G1-310": {
-    "title": "Honderdveld puzzelstukken: vul de getallen in",
+    "title": "Puzzelstukken van het honderdveld: vul de getallen in",
     "instruction": "Op elk stuk staat één getal. Schrijf elk ontbrekend getal: 1 meer naar rechts, 1 minder naar links, 10 meer eronder en 10 minder erboven.",
     "printTitle": "Puzzelstukken van het honderdveld: vul de getallen in"
   },
@@ -2098,7 +2100,7 @@
   },
   "K-336": {
     "title": "Rangtelwoorden vanaf twee kanten: begin bij de vlag",
-    "instruction": "Zoek eerst de vlag: die kan aan beide kanten staan. Begin daar, tel tot het getal op het fiche en zet het teken dat erop staat."
+    "instruction": "Zoek eerst de vlag: die kan aan beide kanten staan. Begin daar, tel tot het getal op het kaartje en zet het teken dat erop staat."
   },
   "G1-318": {
     "title": "Wie wint de race? Schrijf de plaats",
@@ -2150,11 +2152,11 @@
   },
   "K-343": {
     "title": "Mijn gezin: teken en tel",
-    "instruction": "Teken je gezin. Laat dan in de tienvelden zien hoeveel mensen, broers, zussen en huisdieren er zijn en schrijf het getal."
+    "instruction": "Teken je gezin. Laat dan in de tienramen zien hoeveel mensen, broers, zussen en huisdieren er zijn en schrijf het getal op."
   },
   "K-344": {
     "title": "Dit is mijn gezicht: schrijf de woorden erbij",
-    "instruction": "Schrijf elk woord uit de woordenbank over op de lijn die naar dat deel van het gezicht wijst. Teken daarna je eigen gezicht."
+    "instruction": "Schrijf elk woord uit het kader over op de lijn die naar dat deel van het gezicht wijst. Teken daarna je eigen gezicht."
   },
   "K-345": {
     "title": "Ik kan: zet een vinkje bij wat je al kunt",
@@ -2225,8 +2227,9 @@
     "instruction": "Lees elk woord lettergreep voor lettergreep. Zoek het plaatje in het kader bovenaan en schrijf het nummer van het plaatje in het vakje."
   },
   "K-351": {
-    "title": "Tegenstellingen met plaatjes: verbind de tegenpolen",
-    "instruction": "Trek een lijn van elk plaatje links naar het plaatje en het woord rechts die samen het tegenovergestelde laten zien."
+    "title": "Tegenstellingen met plaatjes: verbind wat tegengesteld is",
+    "instruction": "Trek een lijn van elk plaatje links naar het plaatje en het woord rechts die samen het tegenovergestelde laten zien.",
+    "printTitle": "Tegenstellingen met plaatjes"
   },
   "G1-335": {
     "title": "Tegenstellingen in een zin",
@@ -2342,7 +2345,8 @@
   },
   "G2-335": {
     "title": "Werkwoordsvormen in zinnen met plaatjes",
-    "instruction": "Kijk naar het plaatje en lees het werkwoord in het vakje. Schrijf de vorm die in de zin past in het stippelvakje."
+    "instruction": "Kijk naar het plaatje en lees het werkwoord in het vakje. Schrijf de vorm die in de zin past in het stippelvakje.",
+    "printTitle": "Werkwoordsvormen in zinnen"
   },
   "G2-337": {
     "title": "Kies de goede werkwoordsvorm",
@@ -2357,7 +2361,7 @@
     "instruction": "Lees in elke rij de keuzes en omcirkel de keuze die klopt voor dit dier. Teken daarna waar het leeft en maak de zin af."
   },
   "G2-340": {
-    "title": "Dierenpaspoort {U} met woordenbank",
+    "title": "Dierenpaspoort {U} met woordenlijst",
     "instruction": "Zoek elk juist weetje in de woordenlijst en schrijf het over in de goede rij van het paspoort. Maak daarna de zin onderaan af.",
     "printTitle": "Dierenpaspoort {U} met woordenlijst"
   },
@@ -2431,7 +2435,7 @@
   },
   "K-357": {
     "title": "Afval scheiden",
-    "instruction": "Elk ding is leeg of op. Trek een lijn van het ding naar de bak waar het in hoort."
+    "instruction": "Alles op dit blad is afval. Trek een lijn van elk ding naar de goede bak."
   },
   "G1-350": {
     "title": "Zinnen aanvullen",
@@ -2474,8 +2478,8 @@
     "instruction": "Tel de driehoeken in elke figuur en schrijf het getal in het eerste vakje. Tel daarna de vierkanten voor het tweede."
   },
   "K-360": {
-    "title": "Het lichaam: hoeveel heb je er?",
-    "instruction": "Hoeveel heb je er van elk? Tel aan je eigen lichaam en schrijf het getal in het vakje."
+    "title": "Het lichaam: hoeveel zie je er?",
+    "instruction": "Hoeveel zie je er op de tekening? Tel ze en schrijf het getal in het vakje."
   },
   "K-361": {
     "title": "Kleur het lichaam: elk deel zijn eigen kleur",
@@ -2490,12 +2494,12 @@
     "instruction": "Bij elk lichaam ontbreekt een deel. Omcirkel het plaatje van het deel dat mist en teken het er daarna bij."
   },
   "K-363": {
-    "title": "Het lichaam: welke heb je twee keer?",
-    "instruction": "Omcirkel elk lichaamsdeel dat je twee keer hebt."
+    "title": "Het lichaam: wat zie je twee keer?",
+    "instruction": "Omcirkel wat het kind op de tekening twee keer heeft."
   },
   "G1-357": {
     "title": "De vijf zintuigen: sorteren op zintuig",
-    "instruction": "Kijk naar elk plaatje en trek een lijn van zijn stip naar het vak van het zintuig dat je ervoor gebruikt."
+    "instruction": "Welk zintuig gebruik je? Trek een lijn van elk plaatje naar het vak van dat zintuig."
   },
   "G1-358": {
     "title": "De vijf zintuigen: welk zintuig gebruik je?",
@@ -2527,7 +2531,7 @@
   },
   "G3-385": {
     "title": "De waterkringloop: zet de namen erbij",
-    "instruction": "Lees de vier woorden in het kader en schrijf elk woord op de lijn met hetzelfde nummer als op de tekening."
+    "instruction": "Lees wat er in het kader staat en schrijf het op de lijn met hetzelfde nummer als op de tekening."
   },
   "G1-363": {
     "title": "Lees de weersverwachting van de week",
@@ -2535,14 +2539,14 @@
   },
   "K-366": {
     "title": "Afval scheiden: welke bak?",
-    "instruction": "Kijk naar elk ding en omcirkel de bak waar het in hoort als het leeg of op is."
+    "instruction": "In welke bak gooi je dit weg? Kijk naar elk ding en omcirkel de bak."
   },
   "G1-364": {
     "title": "Afval scheiden: waarvan is het gemaakt?",
     "instruction": "Waarvan is elk ding gemaakt? Schrijf het woord uit het kader op de lijn."
   },
   "G2-348": {
-    "title": "Afval scheiden: welk ding hoort er niet bij?",
+    "title": "Materialen: welk ding is anders?",
     "instruction": "In elke rij zijn drie dingen van hetzelfde materiaal. Omcirkel het ding dat anders is."
   },
   "G1-365": {
@@ -2558,7 +2562,7 @@
     "instruction": "Kijk naar het plaatje en lees de zin. Omcirkel het woord dat past en schrijf het in het vakje."
   },
   "G2-349": {
-    "title": "Zinnen aanvullen met meer dan één",
+    "title": "Zinnen aanvullen met het meervoud",
     "instruction": "Kijk naar de plaatjes. Er is meer dan één. Schrijf het woord voor meer dan één in het vakje.",
     "printTitle": "Zinnen aanvullen met het meervoud"
   },
@@ -2672,8 +2676,8 @@
     "instruction": "Het ei is 1: schrijf 2, 3 en 4 in de vakjes zoals het groeit, en in het laatste vakje het nummer van het plaatje dat na de vlinder komt."
   },
   "G1-378": {
-    "title": "Zon, Aarde en Maan: wie zegt het?",
-    "instruction": "Lees elke zin en zet een kruisje bij wie dat zegt: de Zon, de Aarde of de Maan."
+    "title": "Zon, aarde en maan: wie zegt het?",
+    "instruction": "Lees elke zin en zet een kruisje bij wie dat zegt: de zon, de aarde of de maan."
   },
   "G1-379": {
     "title": "Een plattegrond lezen met de legenda",
@@ -2801,11 +2805,11 @@
   },
   "G2-368": {
     "title": "Waarom is het dag en nacht?",
-    "instruction": "Kijk waar de Zon is en omcirkel in de tabel bij elk nummer of het daar dag of nacht is."
+    "instruction": "Kijk waar de zon is en omcirkel in de tabel bij elk nummer of het daar dag of nacht is."
   },
   "G3-394": {
-    "title": "De planeten op volgorde vanaf de Zon",
-    "instruction": "Schrijf de naam van elke planeet op zijn lijn, begin naast de Zon en gebruik elke naam uit het kader één keer."
+    "title": "De planeten op volgorde vanaf de zon",
+    "instruction": "Schrijf de naam van elke planeet op de goede lijn. Begin naast de zon en gebruik elke naam uit het kader één keer."
   },
   "G3-395": {
     "title": "Reuzenplaneten en rotsplaneten sorteren",
@@ -2876,7 +2880,7 @@
     "instruction": "Omcirkel het stukje dat de drie woorden delen en schrijf dat stamwoord in de lege steen."
   },
   "G2-376": {
-    "title": "Voorvoegsels her-, mee- en uit-: kies op betekenis",
+    "title": "Woorden met her-, mee- en uit-: kies het goede woorddeel",
     "instruction": "Lees wat elk nieuw woord betekent, zoek het goede woorddeel in het kader en schrijf het in het lege stukje.",
     "printTitle": "Woorden met her-, mee- en uit-: kies op betekenis"
   },
@@ -2901,11 +2905,11 @@
     "instruction": "Schrijf onder elk dier de letter van het leefgebied waar het woont."
   },
   "G1-399": {
-    "title": "Drijven en zinken proefje: eerst voorspellen, dan testen",
+    "title": "Proefje drijven en zinken: eerst voorspellen, dan testen",
     "instruction": "Kleur vóór de proef een rondje in de eerste bak, na de proef een rondje in de tweede bak en de ster als je verrast was."
   },
   "G2-377": {
-    "title": "Aan elkaar schrijven groep 3: de letters i, u, t en w",
+    "title": "Aan elkaar schrijven: de letters i, u, t en w",
     "instruction": "Schrijf de grijze letters na en schrijf elke letter daarna zelf aan elkaar verder, tot het eind van de lijn en op de lege lijn eronder."
   },
   "K-381": {
@@ -2937,8 +2941,8 @@
     "instruction": "Omcirkel per plaatje: voor, bij of na het poetsen."
   },
   "G1-404": {
-    "title": "Stop de bacillen: wat houdt bacillen tegen?",
-    "instruction": "Omcirkel in elke rij het plaatje dat de bacillen tegenhoudt."
+    "title": "Stop de bacteriën: wat houdt bacteriën tegen?",
+    "instruction": "Omcirkel in elke rij het plaatje dat de bacteriën tegenhoudt."
   },
   "G2-379": {
     "title": "Goed voor jezelf zorgen: waarom doen we dat?",
@@ -2965,8 +2969,8 @@
     "instruction": "Omcirkel bij elk dier het eten dat het eet en het huis waarin het woont."
   },
   "G2-381": {
-    "title": "Mijn leefgebied onderzoeken: teken en schrijf",
-    "instruction": "Teken in het plaatje drie dieren die hier wonen, schrijf hun namen en een plant die hier groeit op en omcirkel het woord dat bij dit leefgebied past."
+    "title": "Mijn leefplek onderzoeken: teken en schrijf",
+    "instruction": "Teken in het plaatje drie dieren die hier wonen, schrijf hun namen en een plant die hier groeit op en omcirkel het woord dat bij deze leefplek past."
   },
   "G1-408": {
     "title": "Zwaar of licht? Drijven of zinken op de weegschaal",
@@ -3245,7 +3249,7 @@
     "printTitle": "Breng de kraan zijn getal"
   },
   "K-413": {
-    "title": "Doolhof kleurplaat: krab op het strand",
+    "title": "Doolhofkleurplaat: krab op het strand",
     "instruction": "Teken de weg van de krab naar het zandkasteel en kleur de hele weg. Kleur daarna de strandtekening.",
     "printTitle": "Los het doolhof op en kleur het strand"
   },
@@ -3332,7 +3336,7 @@
     "printTitle": "Eenden in de vijver"
   },
   "K-428": {
-    "title": "Stippellijn tekening: maak elk plaatje op de plank weer helemaal af",
+    "title": "Stippellijntekening: maak elk plaatje op de plank weer helemaal af",
     "instruction": "Trek de stippellijnen over en maak elk plaatje af: wielen, een tuit, twee handvatten, een punt en oren.",
     "printTitle": "Maak het af!"
   },
@@ -3483,7 +3487,7 @@
   },
   "G1-437": {
     "title": "Tellen met sprongen vanaf elk getal",
-    "instruction": "Vind de regel van elke rij. Schrijf de ontbrekende getallen op."
+    "instruction": "Zoek de regel van elke rij. Schrijf de ontbrekende getallen op."
   },
   "G2-394": {
     "title": "Getallenveld tot 1000",
@@ -3566,7 +3570,7 @@
     "instruction": "Zoek de cijfers die missen. Schrijf elk cijfer in een gestippeld vakje, zodat de som klopt."
   },
   "G1-449": {
-    "title": "Bijna-dubbelsommen",
+    "title": "Bijna-dubbelen",
     "instruction": "Gebruik een dubbelsom die je kent. Schrijf de dubbelsom op, tel er één bij en schrijf de uitkomst op."
   },
   "K-459": {
@@ -4822,11 +4826,11 @@
     "instruction": "Teken je sprongen terug op de lege lijn. Schrijf het antwoord op."
   },
   "G1-558": {
-    "title": "Tientallen erbij en eraf",
+    "title": "Hoofdrekenen met tientallen",
     "instruction": "Tel uit je hoofd tientallen erbij of haal ze eraf. Alleen de tientallen veranderen. Schrijf het antwoord in het vakje."
   },
   "G1-559": {
-    "title": "Eenheden erbij en eraf",
+    "title": "Hoofdrekenen met eenheden",
     "instruction": "Tel uit je hoofd eenheden erbij of haal ze eraf. Alleen de eenheden veranderen. Schrijf het antwoord in het vakje."
   },
   "G1-560": {
@@ -4835,7 +4839,7 @@
   },
   "K-627": {
     "title": "Tien en nog wat",
-    "instruction": "Omcirkel 10. Schrijf hoeveel er nog over zijn. Schrijf dan het getal."
+    "instruction": "Omcirkel er 10. Schrijf op hoeveel er nog over zijn. Schrijf dan het hele getal op."
   },
   "K-632": {
     "title": "Verder tellen tot 100",
@@ -4871,7 +4875,7 @@
   },
   "K-639": {
     "title": "Eén voor jou, één voor mij: eerlijk delen",
-    "instruction": "Verdeel de stapel eerlijk over de bakken. Schrijf op hoeveel elk krijgt."
+    "instruction": "Verdeel de stapel eerlijk over de bakken. Schrijf op hoeveel er in elke bak komen."
   },
   "G1-561": {
     "title": "Kleine som, grote som",
@@ -4879,7 +4883,7 @@
   },
   "G1-562": {
     "title": "Verwisselsommen",
-    "instruction": "Tel de twee groepen op. Draai daarna de getallen om en tel nog een keer op. Wat valt je op?"
+    "instruction": "Tel de twee groepen op. Draai daarna de getallen om en tel nog een keer op. Vertel wat je opvalt."
   },
   "G1-563": {
     "title": "Tel de tientallen: 10 tot 90",
@@ -4930,8 +4934,8 @@
     "instruction": "Volg de pijlen vanaf de vlag: elke pijl is één stap. Eén pijl is fout: de weg eindigt niet bij de ster. Omcirkel de foute pijl en teken de goede pijl in het vakje eronder."
   },
   "G2-506": {
-    "title": "Verhaalsommen tot 100: vraag, som, antwoord",
-    "instruction": "Lees elke verhaalsom. Ontbreekt de vraag? Bedenk dan zelf een vraag en schrijf die op. Schrijf daarna de som en het antwoord op."
+    "title": "Verhaaltjessommen tot 100: vraag, som, antwoord",
+    "instruction": "Lees elke verhaaltjessom. Ontbreekt de vraag? Bedenk dan zelf een vraag en schrijf die op. Schrijf daarna de som en het antwoord op."
   },
   "G2-507": {
     "title": "Zeker, mogelijk, onmogelijk",
@@ -4946,36 +4950,36 @@
     "instruction": "Vul een zak zoals op het plaatje. Omcirkel eerst wat jij denkt. Trek dan één figuurtje zonder te kijken, zet een streepje, streep een genummerd vakje door en doe het figuurtje terug. Doe dit één keer voor elk genummerd vakje. Tel de streepjes, teken de staven en maak het blad af."
   },
   "G1-567": {
-    "title": "Verhaalsommen: welk deel ontbreekt?",
-    "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het deel dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op."
+    "title": "Verhaaltjessommen: welk deel ontbreekt?",
+    "instruction": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het deel dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "G1-568": {
-    "title": "Verhaalsommen: wat gebeurde er in het midden?",
-    "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op."
+    "title": "Verhaaltjessommen: wat gebeurde er in het midden?",
+    "instruction": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "G1-569": {
-    "title": "Verhaalsommen: hoeveel waren er eerst?",
-    "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op."
+    "title": "Verhaaltjessommen: hoeveel waren er eerst?",
+    "instruction": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat ontbreekt. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "G1-570": {
-    "title": "Verhaalsommen met drie getallen",
-    "instruction": "Lees elke verhaalsom. Maak er een tekening bij in het vak. Schrijf de drie getallen op. Zoek eerst twee getallen die samen 10 zijn en reken dan uit."
+    "title": "Verhaaltjessommen met drie getallen",
+    "instruction": "Lees elke verhaaltjessom. Maak er een tekening bij in het vak. Schrijf de drie getallen op. Zoek eerst twee getallen die samen 10 zijn en reken dan uit."
   },
   "G1-571": {
-    "title": "Bedenk de vraag: verhaalsommen tot 20",
-    "instruction": "Lees elke verhaalsom. Ontbreekt de vraag? Bedenk dan zelf een vraag waarbij je moet rekenen en schrijf die op. Schrijf daarna de som en het antwoord op."
+    "title": "Bedenk de vraag: verhaaltjessommen tot 20",
+    "instruction": "Lees elke verhaaltjessom. Ontbreekt de vraag? Bedenk dan zelf een vraag waarbij je moet rekenen en schrijf die op. Schrijf daarna de som en het antwoord op."
   },
   "G1-572": {
-    "title": "Teken, reken, antwoord: verhaalsommen tot 20",
-    "instruction": "Lees elke verhaalsom. Maak er een tekening bij in het vak. Schrijf de som op. Schrijf daarna het antwoord op."
+    "title": "Teken, reken, antwoord: verhaaltjessommen tot 20",
+    "instruction": "Lees elke verhaaltjessom. Maak er een tekening bij in het vak. Schrijf de som op. Schrijf daarna het antwoord op."
   },
   "G2-509": {
-    "title": "Verhaalsommen tot 100 met het strookmodel",
-    "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op."
+    "title": "Verhaaltjessommen tot 100 met het strookmodel",
+    "instruction": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "G2-510": {
-    "title": "Hoeveel waren er eerst? Verhaalsommen tot 100",
-    "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op."
+    "title": "Hoeveel waren er eerst? Verhaaltjessommen tot 100",
+    "instruction": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "G2-511": {
     "title": "Verhaaltjessommen in twee stappen tot 100",
@@ -4983,7 +4987,7 @@
   },
   "G2-512": {
     "title": "Vergelijksommen met twee stroken tot 100",
-    "instruction": "Lees elke verhaalsom. Schrijf in de twee stroken en in het stuk met de stippellijn de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op."
+    "instruction": "Lees elke verhaaltjessom. Schrijf in de twee stroken en in het stuk met de stippellijn de twee getallen die je weet en een vraagteken voor het getal dat je zoekt. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "G3-485": {
     "title": "Verhaaltjessommen in twee stappen tot 1000",
@@ -5054,12 +5058,12 @@
     "instruction": "Luister naar elk rekenverhaal. Kleur de plaatjes zoals het verhaal zegt en laat de rest wit. Schrijf de getallen."
   },
   "K-644": {
-    "title": "Ruimtelijke figuren benoemen",
+    "title": "Ruimtefiguren benoemen",
     "instruction": "Verbind elke figuur met het voorwerp dat dezelfde vorm heeft. Kleur dan elke figuur volgens de kleurcode en zeg hoe hij heet."
   },
   "G2-518": {
-    "title": "Verhaalsommen met lengtes en het strookmodel",
-    "instruction": "Lees elke verhaalsom. Schrijf in het strookmodel de twee lengtes die je weet en een vraagteken voor de lengte die je zoekt. De grootste lengte komt in de bovenste strook. Schrijf een som. Schrijf daarna het antwoord op."
+    "title": "Verhaaltjessommen met lengtes en het strookmodel",
+    "instruction": "Lees elke verhaaltjessom. Schrijf in het strookmodel de twee lengtes die je weet en een vraagteken voor de lengte die je zoekt. De grootste lengte komt in de bovenste strook. Schrijf een som. Schrijf daarna het antwoord op."
   },
   "K-628": {
     "title": "{U}",
@@ -5166,8 +5170,8 @@
     "instruction": "Kies de goede zin, tel de woorden en schrijf over."
   },
   "K-664": {
-    "title": "Eén letter anders: zak of zaak?",
-    "instruction": "Lees precies. Eén letter is anders."
+    "title": "Eén klank anders: zak of zaak?",
+    "instruction": "Lees precies. Eén klank is anders."
   },
   "G1-692": {
     "title": "Een versje uit je hoofd",
@@ -5708,7 +5712,7 @@
   },
   "G3-449": {
     "title": "Samenstellingen: het laatste deel beslist",
-    "instruction": "Kijk naar het laatste deel: de of het?"
+    "instruction": "Kijk naar het laatste deel van het woord. Omcirkel de of het."
   },
   "G3-970": {
     "title": "Uitdrukkingen: wat betekent dat echt?",
@@ -5856,7 +5860,7 @@
   },
   "G3-469": {
     "title": "Slim zoeken op internet: zoekwoorden",
-    "instruction": "Bekijk de zoekresultaten: antwoord, advertentie of iets anders?"
+    "instruction": "Bekijk elk zoekresultaat. Is het een antwoord, een advertentie of iets anders? Omcirkel het."
   },
   "G3-763": {
     "title": "Wie schreef de tekst en waarom?",
@@ -5920,7 +5924,7 @@
   },
   "G3-263": {
     "title": "Zo bedoelde ik het niet: misverstanden oplossen",
-    "instruction": "Welke vraag helpt om het misverstand op te lossen?"
+    "instruction": "Welke vraag helpt om het misverstand op te lossen? Omcirkel die vraag."
   },
   "G3-458": {
     "title": "Ideeën verzamelen in een woordweb",
@@ -6376,9 +6380,9 @@
     "instruction": "Teken je boek en het mooiste stuk. Zeg waarom je het zo mooi vindt."
   },
   "K-951": {
-    "title": "Zelf een boek kiezen en alleen lezen",
+    "title": "Zelf een boek kiezen en bekijken",
     "instruction": "Kijk, blader en zoek een plek. Kleur bij elke stap een rondje.",
-    "printTitle": "Zelf een boek kiezen en alleen lezen"
+    "printTitle": "Zelf een boek kiezen en bekijken"
   },
   "K-920": {
     "title": "Dit heb ik meegemaakt: tekenen en schrijven",
@@ -6589,7 +6593,7 @@
   "G1-752": {
     "title": "Tandenpoetsen: binnenkant, buitenkant, bovenkant",
     "instruction": "Waar poetst de borstel? Schrijf op. Zet de stappen op volgorde.",
-    "printTitle": "Tandenpoetsen:|binnenkant, buitenkant, bovenkant"
+    "printTitle": "Tandenpoetsen: binnenkant, buitenkant, bovenkant"
   },
   "G1-753": {
     "title": "Dieren in de winter: slapen, blijven of vertrekken",
@@ -6639,7 +6643,7 @@
   "G1-765": {
     "title": "Sneeuwklokje, krokus, narcis: voorjaarsbloemen",
     "instruction": "Lees. Welke bloem is het? Trek een lijn. Wat doe je bij een bloem? Kruis aan.",
-    "printTitle": "Sneeuwklokje, krokus, narcis:|voorjaarsbloemen"
+    "printTitle": "Sneeuwklokje, krokus, narcis: voorjaarsbloemen"
   },
   "G1-766": {
     "title": "Feesten in de jaarkring",
@@ -6732,7 +6736,7 @@
   "G1-846": {
     "title": "Overal nodig: eten, een huis, water",
     "instruction": "Lees over drie kinderen. Wie is het? Kruis aan.",
-    "printTitle": "Overal nodig: eten, een huis, water"
+    "printTitle": "Overal nodig: eten, een huis, water"
   },
   "G1-852": {
     "title": "Waar staat het in ons lokaal?",

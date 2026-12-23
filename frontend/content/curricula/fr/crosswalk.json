@@ -16887,6 +16887,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "none": "no goal of the French programmes registered here asks for the welfare of farm animals and pets",
+   "by": "authored"
+  },
   "3:camouflage": {
    "rows": [
     {
@@ -17226,6 +17230,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "ST.CE2.V8",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "QM.2.C8",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "rows": [
     {
@@ -17388,6 +17407,21 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "ST.CE2.V13",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "ST.CE2.V10",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -18415,6 +18449,10 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: no goal of the documents registered here names national minorities or their festivals",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "none": "no goal of the French programmes registered here asks for the national minorities of Norway",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -20251,6 +20289,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "EMC.CE2.1.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -20532,6 +20581,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no goal of the French programmes registered here asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "rows": [
     {
@@ -20733,6 +20786,10 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "none": "the goals of this class on economic activity name the landscapes and regions of France",
    "by": "authored"
   },
   "3:first-humans": {
@@ -21081,6 +21138,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no goal of the French programmes registered here asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -21122,6 +21183,17 @@
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
    "by": "authored"
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "3:nonprofits-civic-groups": {
    "rows": [
@@ -21296,6 +21368,22 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "EMC.CE2.2.3",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "EV.CE2.3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -21322,6 +21410,14 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "3:humanism": {
+   "none": "no goal of the French programmes registered here asks for humanism as a view of life",
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "no goal of the French programmes registered here asks for the holy buildings, books and leaders of the religions",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -21336,8 +21432,16 @@
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "no goal of the French programmes registered here asks for the story of the Buddha",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "none": "no goal of the French programmes registered here asks for how religions and views of life welcome a new child",
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -21346,6 +21450,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "no goal of the French programmes registered here asks for art and patterns of the religions",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -23579,6 +23687,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "QM.2.C15",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "EV.CE2.1.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -23617,6 +23740,10 @@
   },
   "3:regional-food": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "none": "no goal of the French programmes registered here asks for meals and table customs in different countries",
    "by": "authored"
   },
   "3:sleep-screens-play": {
@@ -23851,6 +23978,16 @@
      "id": "ST.CE2.S5",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:new-life": {
+   "rows": [
+    {
+     "id": "QM.2.C3",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -24091,6 +24228,17 @@
     },
     {
      "id": "EV.CE2.2.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.3",
      "rel": "prepares",
      "grade": "3"
     }

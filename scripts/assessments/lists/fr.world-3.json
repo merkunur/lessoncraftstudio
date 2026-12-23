@@ -2149,7 +2149,7 @@
   },
   "year-3-science-end|G3-719": {
    "A": [
-    "^À\\squelle\\stempérature\\sl['’]eau\\sgèle-\\u2060?t-\\u2060?elle\\s\\?.* → à\\s0\\s°C$",
+    "^L['’]eau\\sde\\sla\\sflaque\\spart\\sdans\\sl['’]air\\..* → l['’]évaporation$",
     "^Le\\spetit\\snuage\\sblanc\\sau-\\u2060?dessus\\sde\\sla\\scasserole\\sest\\sde\\sla\\svapeur,\\sun\\sgaz\\..* → faux$"
    ],
    "B": [
@@ -2164,7 +2164,7 @@
    ],
    "B": [
     "^Je\\sverse\\s20\\scL\\sdu\\sverre\\sdans\\sle\\svase\\sétroit\\.\\sCombien\\sy\\sa-\\u2060?t-\\u2060?il\\sd['’]eau\\sdans\\sle\\svase\\s\\?.* → 20\\scL$",
-    "^Le\\sniveau\\sle\\splus\\shaut\\smontre\\stoujours\\sle\\splus\\sgrand\\svolume\\..* → faux$"
+    "^Dans\\sun\\sverre\\sétroit,\\sl['’]eau\\smonte\\splus\\shaut,\\sdonc\\sil\\sy\\sen\\sa\\splus\\..* → faux$"
    ]
   },
   "year-3-science-end|G3-215": {
@@ -2310,7 +2310,7 @@
   "year-3-social-end|G3-608": {
    "A": [
     "^Un\\senfant\\sest\\sen\\sdanger\\.\\sQuel\\snuméro\\sest\\sfait\\spour\\sles\\senfants\\s\\?.* → le\\s119$",
-    "^Il\\sfaut\\sêtre\\ssûr\\sde\\stout\\savant\\sde\\sdemander\\sde\\sl['’]aide\\..* → faux$"
+    "^Pour\\sdemander\\sde\\sl['’]aide,\\son\\sattend\\sd['’]être\\sblessé\\..* → faux$"
    ],
    "B": [
     "^À\\sl['’]école,\\squi\\speut\\sécouter\\ston\\sproblème\\s\\?.* → l['’]infirmière\\sou\\sla\\spsychologue$",
@@ -2390,7 +2390,7 @@
   "year-3-social-end|G3-214": {
    "A": [
     "^Au\\scarrefour,\\sil\\sn['’]y\\sa\\saucun\\spanneau\\.\\sQui\\spasse\\sen\\spremier\\s\\?.* → celui\\squi\\svient\\sde\\sdroite$",
-    "^Avant\\sde\\stourner,\\sje\\sregarde\\sderrière\\set\\sje\\stends\\sle\\sbras\\..* → vrai$"
+    "^Avant\\sde\\stourner,\\sje\\sregarde\\stoujours\\sderrière\\set\\sje\\stends\\sle\\sbras\\..* → vrai$"
    ],
    "B": [
     "^Quel\\spanneau\\smontre\\sune\\spiste\\scyclable\\s\\?.* → le\\srond\\sbleu$",
@@ -2424,7 +2424,7 @@
    ],
    "B": [
     "^Awa\\sa\\s11\\svoix,\\sLouise\\s8,\\sSamir\\s6\\.\\sCombien\\sde\\svoix\\sen\\stout\\s\\?.* → 25\\svoix$",
-    "^On\\scompte\\sles\\sbulletins\\sdevant\\stout\\sle\\smonde\\..* → vrai$"
+    "^On\\scompte\\sles\\sbulletins\\sdevant\\sla\\sclasse\\..* → vrai$"
    ]
   },
   "year-3-social-middle|G3-230": {
@@ -2564,7 +2564,7 @@
    ],
    "B": [
     "^Dans\\sune\\sfiche\\sd['’]identité,\\soù\\sécrit-\\u2060?on\\s«\\sdes\\sglands\\set\\sdes\\svers\\s»\\s\\?.* → nourriture$",
-    "^Deux\\sanimaux\\sde\\sla\\smême\\sforêt\\smangent\\sforcément\\sla\\smême\\schose\\..* → faux$"
+    "^Le\\slapin\\set\\sle\\srenard\\smangent\\sla\\smême\\schose\\..* → faux$"
    ]
   },
   "fr3-sci-classer-le-vivant|G3-120": {
@@ -2594,7 +2594,7 @@
    ],
    "B": [
     "^À\\squoi\\sservent\\sles\\sgaleries\\sdes\\svers\\sde\\sterre\\s\\?.* → à\\slaisser\\spasser\\sl['’]air\\set\\sl['’]eau$",
-    "^Le\\ssol\\sest\\sfait\\sseulement\\sde\\spierres\\set\\sde\\ssable\\..* → faux$"
+    "^Le\\ssol\\sne\\scontient\\sni\\seau\\sni\\spetites\\sbêtes\\..* → faux$"
    ]
   },
   "fr3-sci-classer-le-vivant|G2-023": {
@@ -2604,7 +2604,7 @@
    ],
    "B": [
     "^Que\\sdevient\\sla\\sfeuille\\sà\\sla\\sfin\\s\\?.* → de\\sl['’]humus$",
-    "^Une\\sfeuille\\smorte\\sne\\ssert\\splus\\sà\\srien\\sdans\\sla\\sforêt\\..* → faux$"
+    "^Une\\sfeuille\\smorte\\sreste\\sentière\\spendant\\scent\\sans\\..* → faux$"
    ]
   },
   "fr3-sci-corps-cerveau-bien-etre|G3-873": {
@@ -2630,7 +2630,7 @@
   "fr3-sci-corps-cerveau-bien-etre|G3-604": {
    "A": [
     "^Adam\\sse\\scouche\\sà\\s20\\sh\\s30\\set\\sse\\slève\\sà\\s7\\sh\\.\\sCombien\\sde\\stemps\\sdort-\\u2060?il\\sà\\speu\\sprès\\s\\?.* → 10\\sh\\s30\\smin$",
-    "^Le\\sweek-\\u2060?end\\sremplace\\stout\\sle\\ssommeil\\sde\\sla\\ssemaine\\..* → faux$"
+    "^Le\\sweek-\\u2060?end,\\son\\sfait\\sune\\sréserve\\sde\\ssommeil\\spour\\sla\\ssemaine\\..* → faux$"
    ],
    "B": [
     "^De\\scombien\\sd['’]heures\\sde\\ssommeil\\sun\\senfant\\sde\\ston\\sâge\\sa-\\u2060?t-\\u2060?il\\sbesoin\\spar\\snuit\\s\\?.* → 9\\sà\\s11\\sheures$",
@@ -2694,7 +2694,7 @@
    ],
    "B": [
     "^Quel\\sétage\\sest\\sentre\\sles\\sherbes\\set\\sles\\sgrands\\sarbres\\s\\?.* → les\\sarbustes$",
-    "^Les\\sétages\\sde\\sla\\sforêt\\sreçoivent\\stous\\sla\\smême\\slumière\\..* → faux$"
+    "^Au\\spied\\sdes\\sarbres,\\sil\\sy\\sa\\splus\\sde\\slumière\\squ['’]en\\shaut\\..* → faux$"
    ]
   },
   "fr3-sci-milieux-et-chaines|G3-224": {
@@ -2734,7 +2734,7 @@
    ],
    "B": [
     "^Lequel\\sest\\scaché\\ssur\\sle\\ssable\\s\\?.* → la\\ssole$",
-    "^Seuls\\sles\\sinsectes\\sse\\scamouflent\\..* → faux$"
+    "^Un\\sanimal\\sse\\scamoufle\\spour\\sse\\sfaire\\sremarquer\\..* → faux$"
    ]
   },
   "fr3-sci-milieux-et-chaines|G3-225": {
@@ -2790,7 +2790,7 @@
   "fr3-sci-naitre-grandir|G3-393": {
    "A": [
     "^Où\\sla\\sgrenouille\\spond-\\u2060?elle\\sses\\sœufs\\s\\?.* → dans\\sl['’]eau$",
-    "^La\\squeue\\sdu\\stêtard\\sdisparaît\\speu\\sà\\speu\\..* → vrai$"
+    "^La\\squeue\\sdu\\stêtard\\sfinit\\spar\\sdisparaître\\sentièrement\\..* → vrai$"
    ],
    "B": [
     "^Qu['’]ont\\sen\\scommun\\sle\\spapillon\\set\\sla\\sgrenouille\\s\\?.* → ils\\schangent\\sde\\sforme$",
@@ -2814,7 +2814,7 @@
    ],
    "B": [
     "^Sur\\sle\\sgraphique,\\sla\\sligne\\sest\\splate\\.\\sQue\\sfait\\sla\\splante\\s\\?.* → elle\\sne\\sgrandit\\spas$",
-    "^Pour\\ssuivre\\sla\\scroissance,\\sune\\sseule\\smesure\\ssuffit\\..* → faux$"
+    "^Pour\\ssuivre\\sla\\scroissance,\\son\\smesure\\sune\\splante\\sdifférente\\schaque\\sjour\\..* → faux$"
    ]
   },
   "fr3-sci-numerique|G3-221": {
@@ -2894,7 +2894,7 @@
    ],
    "B": [
     "^Le\\sminuteur,\\sla\\smontre\\set\\sle\\ssablier\\srépondent\\sau\\smême\\sbesoin\\.\\sLequel\\s\\?.* → mesurer\\sune\\sdurée$",
-    "^Un\\sobjet\\sancien\\sne\\srépond\\splus\\sà\\saucun\\sbesoin\\..* → faux$"
+    "^Avant\\sl['’]ampoule,\\son\\sn['’]avait\\spas\\sbesoin\\sde\\ss['’]éclairer\\..* → faux$"
    ]
   },
   "fr3-sci-objets-demonter-programmer|G3-421": {
@@ -2904,7 +2904,7 @@
    ],
    "B": [
     "^On\\steste\\strois\\sponts\\.\\sQue\\sgarde-\\u2060?t-\\u2060?on\\spareil\\s\\?.* → la\\sfeuille\\set\\sl['’]écart$",
-    "^Un\\sessai\\sraté\\sne\\ssert\\sà\\srien\\..* → faux$"
+    "^Un\\sessai\\sraté\\soblige\\sà\\sabandonner\\..* → faux$"
    ]
   },
   "fr3-sci-objets-demonter-programmer|G3-210": {
@@ -2964,7 +2964,7 @@
    ],
    "B": [
     "^Pourquoi\\strace-\\u2060?t-\\u2060?on\\sle\\sbord\\sde\\sla\\sflaque\\sà\\sla\\scraie\\s\\?.* → pour\\svoir\\ssi\\selle\\srétrécit$",
-    "^L['’]eau\\ss['’]évapore\\sseulement\\squand\\selle\\sbout\\..* → faux$"
+    "^L['’]eau\\sd['’]une\\sflaque\\sbout\\savant\\sde\\ss['’]évaporer\\..* → faux$"
    ]
   },
   "fr3-sci-solides-liquides-eau|G3-385": {
@@ -3004,7 +3004,7 @@
    ],
    "B": [
     "^Lequel\\sest\\sutile\\sà\\sbeaucoup\\sd['’]habitants\\s\\?.* → un\\sjardin\\spublic$",
-    "^L['’]intérêt\\sgénéral,\\sc['’]est\\sce\\sque\\sveut\\sune\\sseule\\spersonne\\..* → faux$"
+    "^L['’]intérêt\\sgénéral,\\sc['’]est\\sce\\sque\\sveut\\sle\\splus\\sriche\\..* → faux$"
    ]
   },
   "fr3-soc-bien-commun|G3-238": {
@@ -3034,13 +3034,13 @@
    ],
    "B": [
     "^Que\\sdemande\\sla\\sloi\\sde\\s2005\\s\\?.* → d['’]accueillir\\sles\\sélèves\\shandicapés$",
-    "^L['’]école\\sest\\sun\\sdroit\\spour\\sles\\sfilles\\set\\sles\\sgarçons\\..* → vrai$"
+    "^L['’]école\\sest\\sun\\sdroit\\spour\\stoutes\\sles\\sfilles\\set\\stous\\sles\\sgarçons\\..* → vrai$"
    ]
   },
   "fr3-soc-bien-commun|G3-241": {
    "A": [
     "^«\\sSamedi,\\s80\\spersonnes\\sont\\snettoyé\\sla\\splage\\.\\s»\\sÀ\\squelle\\squestion\\srépond\\s«\\ssamedi\\s»\\s\\?.* → Quand\\s\\?$",
-    "^Le\\stitre\\sd['’]un\\sarticle\\ssuffit\\spour\\stout\\ssavoir\\..* → faux$"
+    "^On\\sconnaît\\sun\\sarticle\\squand\\son\\sa\\slu\\sson\\stitre\\..* → faux$"
    ],
    "B": [
     "^«\\sSamedi,\\s80\\spersonnes\\sont\\snettoyé\\sla\\splage\\.\\s»\\sÀ\\squelle\\squestion\\srépond\\s«\\s80\\spersonnes\\s»\\s\\?.* → Qui\\s\\?$",
@@ -3050,11 +3050,11 @@
   "fr3-soc-en-securite|G3-731": {
    "A": [
     "^À\\squoi\\ssert\\sle\\scatadioptre\\s\\?.* → à\\srenvoyer\\sla\\slumière$",
-    "^Un\\scasque\\sdoit\\sêtre\\sattaché\\..* → vrai$"
+    "^Un\\scasque\\sse\\sporte\\sattaché\\..* → vrai$"
    ],
    "B": [
     "^Avant\\squel\\sâge\\sle\\scasque\\sest-\\u2060?il\\sobligatoire\\sà\\svélo\\s\\?.* → avant\\s12\\sans$",
-    "^La\\ssonnette\\sn['’]est\\spas\\sutile\\sen\\sville\\..* → faux$"
+    "^La\\ssonnette\\ssert\\sseulement\\sà\\sjouer\\..* → faux$"
    ]
   },
   "fr3-soc-en-securite|G3-214": {
@@ -3104,13 +3104,13 @@
    ],
    "B": [
     "^Qui\\scommande\\sles\\sGaulois\\s\\?.* → Vercingétorix$",
-    "^Tous\\sles\\sGaulois\\sétaient\\scontre\\sCésar\\..* → faux$"
+    "^À\\sAlésia,\\sVercingétorix\\sse\\sbat\\spour\\sCésar\\..* → faux$"
    ]
   },
   "fr3-soc-gaule-romaine|G3-141": {
    "A": [
     "^Quel\\sbâtiment\\savait\\sdes\\sbassins\\schauds\\set\\sfroids\\s\\?.* → les\\sthermes$",
-    "^Les\\sRomains\\sont\\sbâti\\sles\\svilles\\sde\\sGaule\\sen\\sbois\\sseulement\\..* → faux$"
+    "^Une\\sville\\sromaine\\sn['’]avait\\sni\\srue\\sni\\splace\\..* → faux$"
    ],
    "B": [
     "^Lequel\\sservait\\saux\\scombats\\sde\\sgladiateurs\\s\\?.* → l['’]amphithéâtre$",
@@ -3170,11 +3170,11 @@
   "fr3-soc-mes-droits-mon-corps|G3-728": {
    "A": [
     "^«\\sNe\\sle\\sdis\\sà\\spersonne,\\ssinon\\stu\\sseras\\spuni\\.\\s»\\sQuel\\ssecret\\sest-\\u2060?ce\\s\\?.* → un\\smauvais\\ssecret$",
-    "^Un\\ssecret\\ssur\\sle\\scorps\\sdoit\\srester\\scaché\\..* → faux$"
+    "^Un\\ssecret\\ssur\\sle\\scorps,\\sje\\sle\\sgarde\\spour\\smoi\\..* → faux$"
    ],
    "B": [
     "^Un\\ssecret\\ste\\sfait\\smal\\sau\\sventre\\.\\sQue\\sfais-\\u2060?tu\\s\\?.* → je\\sle\\sraconte\\sà\\sun\\sadulte$",
-    "^On\\sdoit\\sgarder\\stous\\sles\\ssecrets\\..* → faux$"
+    "^On\\sgarde\\sun\\ssecret,\\smême\\ss['’]il\\sfait\\speur\\..* → faux$"
    ]
   },
   "fr3-soc-mes-droits-mon-corps|G3-608": {
@@ -3260,7 +3260,7 @@
   "fr3-soc-prehistoire|G3-231": {
    "A": [
     "^Où\\sdormaient\\sles\\snomades\\sdu\\sPaléolithique\\s\\?.* → sous\\sune\\stente\\sde\\speaux$",
-    "^Les\\snomades\\sdu\\sPaléolithique\\svivaient\\stoujours\\sau\\sfond\\sdes\\sgrottes\\..* → faux$"
+    "^Les\\snomades\\sdu\\sPaléolithique\\slabouraient\\sdes\\schamps\\..* → faux$"
    ],
    "B": [
     "^Pourquoi\\sles\\snomades\\schangeaient-\\u2060?ils\\sde\\scampement\\s\\?.* → pour\\ssuivre\\sle\\sgibier$",
@@ -3300,7 +3300,7 @@
   "fr3-soc-prehistoire|G3-734": {
    "A": [
     "^Lequel\\sva\\savec\\sle\\sPaléolithique\\s\\?.* → la\\stente\\sde\\speaux$",
-    "^Au\\sNéolithique,\\son\\sne\\schassait\\splus\\sdu\\stout\\..* → faux$"
+    "^Au\\sNéolithique,\\son\\sne\\ssait\\splus\\sfaire\\sdu\\sfeu\\..* → faux$"
    ],
    "B": [
     "^La\\shache\\spolie\\sva\\savec\\s:.* → le\\sNéolithique$",
@@ -3334,7 +3334,7 @@
    ],
    "B": [
     "^Quel\\sest\\sle\\spremier\\sgeste\\sdu\\ssacre\\s\\?.* → la\\spromesse\\sdu\\sroi$",
-    "^Le\\ssacre\\sse\\spasse\\sen\\ssecret,\\ssans\\spersonne\\..* → faux$"
+    "^Le\\ssacre\\sse\\spasse\\sen\\ssecret,\\sla\\snuit\\..* → faux$"
    ]
   },
   "fr3-soc-premiers-capetiens|G3-148": {
@@ -3344,7 +3344,7 @@
    ],
    "B": [
     "^Comment\\sle\\sdomaine\\sdu\\sroi\\ss['’]est-\\u2060?il\\sagrandi\\s\\?.* → par\\sdes\\sguerres,\\sdes\\smariages,\\sdes\\sachats$",
-    "^En\\s987,\\sle\\sroi\\sa\\splus\\sde\\sterres\\sque\\stous\\sles\\sseigneurs\\..* → faux$"
+    "^En\\s987,\\sle\\sroi\\spossède\\splus\\sde\\sterres\\sque\\sles\\sgrands\\sseigneurs\\..* → faux$"
    ]
   },
   "fr3-soc-premiers-capetiens|G3-149": {
@@ -3364,7 +3364,7 @@
    ],
    "B": [
     "^Je\\speux\\sdire\\sque\\sje\\sne\\ssuis\\spas\\sd['’]accord\\.\\sQuel\\smot\\sde\\sla\\sdevise\\sest-\\u2060?ce\\s\\?.* → Liberté$",
-    "^Pour\\sêtre\\ségaux,\\sil\\sfaut\\savoir\\sle\\smême\\sâge\\..* → faux$"
+    "^Deux\\sélèves\\sd['’]âge\\sdifférent\\sne\\ssont\\spas\\ségaux\\..* → faux$"
    ]
   },
   "fr3-soc-president-maire-devise|G3-709": {
@@ -3390,7 +3390,7 @@
   "fr3-soc-president-maire-devise|G3-415": {
    "A": [
     "^Pour\\squi\\sles\\shabitants\\svotent-\\u2060?ils\\saux\\sélections\\smunicipales\\s\\?.* → le\\sconseil\\smunicipal$",
-    "^Le\\smaire\\sdécide\\sseul\\sde\\stoutes\\sles\\slois\\sdu\\spays\\..* → faux$"
+    "^Le\\smaire\\sécrit\\sles\\slois\\sdu\\spays\\..* → faux$"
    ],
    "B": [
     "^Pour\\scombien\\sd['’]années\\sle\\sconseil\\smunicipal\\sest-\\u2060?il\\sélu\\s\\?.* → 6\\sans$",
@@ -3424,7 +3424,7 @@
    ],
    "B": [
     "^Quels\\srois\\sse\\sbattent\\spendant\\sla\\sguerre\\sde\\sCent\\sAns\\s\\?.* → ceux\\sde\\sFrance\\set\\sd['’]Angleterre$",
-    "^La\\sguerre\\sde\\sCent\\sAns\\ss['’]est\\spassée\\ssans\\saucune\\spause\\..* → faux$"
+    "^Pendant\\sla\\sguerre\\sde\\sCent\\sAns,\\son\\ss['’]est\\sbattu\\schaque\\sjour\\..* → faux$"
    ]
   },
   "fr3-soc-roi-et-guerre-de-cent-ans|G3-149": {
@@ -3454,7 +3454,7 @@
    ],
    "B": [
     "^Comment\\ssait-\\u2060?on\\squ['’]il\\sy\\savait\\sdes\\stournois\\s\\?.* → par\\sdes\\stextes\\sde\\sl['’]époque$",
-    "^Tout\\sce\\sque\\smontre\\sun\\sfilm\\shistorique\\sest\\svrai\\..* → faux$"
+    "^Un\\sfilm\\shistorique\\sa\\sété\\stourné\\sà\\sl['’]époque\\sdes\\schevaliers\\..* → faux$"
    ]
   },
   "fr3-soc-se-loger-en-france|G3-144": {
@@ -3470,7 +3470,7 @@
   "fr3-soc-se-loger-en-france|G3-145": {
    "A": [
     "^Quartier\\sA\\s:\\simmeubles\\shauts,\\sgare\\.\\sQuartier\\sB\\s:\\smaisons,\\sjardins\\.\\sOù\\sy\\sa-\\u2060?t-\\u2060?il\\sle\\splus\\sd['’]habitants\\spour\\sla\\smême\\ssurface\\s\\?.* → dans\\sle\\squartier\\sA$",
-    "^La\\sphotographie\\sd['’]un\\squartier\\smontre\\stout\\sle\\squartier\\..* → faux$"
+    "^La\\sphotographie\\smontre\\saussi\\sce\\squi\\sest\\sderrière\\sle\\sphotographe\\..* → faux$"
    ],
    "B": [
     "^Pour\\scomparer\\sdeux\\spaysages,\\sque\\sregarde-\\u2060?t-\\u2060?on\\s\\?.* → les\\smêmes\\schoses\\sdans\\sles\\sdeux$",
@@ -3520,7 +3520,7 @@
   "fr3-soc-vivre-a-rome|G3-139": {
    "A": [
     "^Quelle\\sest\\sla\\scapitale\\sde\\sl['’]Empire\\sromain\\s\\?.* → Rome$",
-    "^Tout\\sle\\smonde\\sparlait\\sseulement\\slatin\\sdans\\sl['’]Empire\\..* → faux$"
+    "^À\\sl['’]époque\\sde\\sl['’]Empire,\\sle\\slatin\\sn['’]existait\\spas\\sencore\\..* → faux$"
    ],
    "B": [
     "^Quelle\\smer\\sest\\sau\\smilieu\\sde\\sl['’]Empire\\s\\?.* → la\\sMéditerranée$",
@@ -3534,7 +3534,7 @@
    ],
    "B": [
     "^Où\\savaient\\slieu\\sles\\scourses\\sde\\schars\\s\\?.* → au\\scirque$",
-    "^À\\sRome,\\stoutes\\sles\\sfamilles\\savaient\\sun\\sjardin\\..* → faux$"
+    "^À\\sRome,\\sune\\sfamille\\spauvre\\savait\\sune\\sgrande\\smaison\\savec\\sun\\sjardin\\..* → faux$"
    ]
   },
   "fr3-soc-vivre-a-rome|G3-137": {
@@ -3620,7 +3620,7 @@
   "year-3-science-beginning|G2-699": {
    "A": [
     "^Le\\smanche\\sdu\\smarteau\\sbouge\\.\\sQue\\sfais-\\u2060?tu\\s\\?.* → je\\spréviens\\sl['’]adulte$",
-    "^Le\\sbois\\sest\\sbien\\sfixé\\savant\\squ['’]on\\sle\\sscie\\..* → vrai$"
+    "^Il\\sfaut\\sbien\\sfixer\\sle\\sbois\\savant\\sde\\sle\\sscier\\..* → vrai$"
    ],
    "B": [
     "^Quel\\soutil\\stourne\\sune\\svis\\s\\?.* → le\\stournevis$",
@@ -3650,7 +3650,7 @@
   "year-3-social-beginning|G2-830": {
    "A": [
     "^Avant\\sles\\strains\\srapides,\\savec\\squoi\\svoyageait-\\u2060?on\\s\\?.* → des\\strains\\sà\\svapeur$",
-    "^Les\\senfants\\sd['’]autrefois\\sn['’]avaient\\saucun\\sjeu\\..* → faux$"
+    "^Les\\senfants\\sd['’]autrefois\\sne\\sconnaissaient\\spas\\sles\\sjeux\\..* → faux$"
    ],
    "B": [
     "^Lequel\\sservait\\sautrefois\\sà\\stéléphoner\\s\\?.* → le\\stéléphone\\smural$",

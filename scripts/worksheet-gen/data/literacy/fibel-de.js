@@ -69,7 +69,7 @@ const PICS = {
   Möwen: { pic: 'beach/seagull', n: 3, apart: true }, Flöten: { pic: 'music/flute', n: 3 }, Sägen: { pic: 'tools/handsaw', n: 3 }, Schüsseln: { pic: 'kitchen tools/bowl', n: 3 },
   Hunde: { pic: 'pets/dog', n: 3 }, Autos: { pic: 'toys/car', n: 3 }, Katzen: { pic: 'pets/cat', n: 3 }, Enten: { pic: 'animals/duck', n: 3 }, Kerzen: { pic: 'christmas/candle', n: 3 },
   Eule: { pic: 'birds/owl' }, Mäuse: { pic: 'pets/mouse', n: 2, apart: true }, Jacke: { pic: 'clothing/jacket' }, Kreuz: { pic: 'easter/cross' }, Feuer: { pic: 'camping/campfire' },
-  Flugzeug: { pic: 'vehicles/airplane' }, Häuser: { pic: 'miscellaneous/house', n: 2 }, Leuchtturm: { pic: 'beach/lighthouse' }, Pflaster: { pic: 'hospital/bandage' }, Tropfen: { pic: 'weather/raindrop' }, Feuerwehr: { pic: 'vehicles/fire_truck' },
+  Flugzeug: { pic: 'vehicles/airplane' }, Häuser: { pic: 'miscellaneous/house', n: 2 }, Leuchtturm: { pic: 'beach/lighthouse' }, Tropfen: { pic: 'weather/raindrop' }, Feuerwehr: { pic: 'vehicles/fire_truck' },
   Biene: { pic: 'Things That Fly/bee' }, Vogel: { pic: 'spring/bird' }, Ziege: { pic: 'farm animals/goat' }, Brief: { pic: 'post office/letter' }, Papier: { pic: 'classroom/paper' },
   Klavier: { pic: 'music/piano' }, Knie: { pic: 'body parts/knee' }, Stiefel: { pic: 'clothing/boots' }, Spiegel: { pic: 'furniture/mirror' }, Radieschen: { pic: 'vegetables/radish' },
   Vase: { pic: 'around the house/vase' }, Pullover: { pic: 'clothing/sweater' }, Verband: { pic: 'hospital/bandage' }, Veilchen: { pic: 'flowers/violet' }, Oval: { pic: 'shapes/oval' },
@@ -293,7 +293,7 @@ const STAGES = [
   { n: 17, lesson: 'Pf pf und ck',
     units: [{ id: 'pf', card: 'Pf pf', lanes: ['Pf', 'pf'], anlaut: 'Pferd', wide: true }, { id: 'ck', card: 'ck', lanes: ['ck'], anlaut: 'Jacke', wide: true }],
     hunt: { kind: 'chips', options: [
-      { chip: 'pf', pieces: ['pf'], pos: 'any', pool: ['Apfel', 'Topf', 'Pfanne', 'Pfau', 'Pfeife', 'Pflaster', 'Tropfen'] },
+      { chip: 'pf', pieces: ['pf'], pos: 'any', pool: ['Apfel', 'Topf', 'Pfanne', 'Pfau', 'Pfeife', 'Tropfen'] },   // (review 2026-12-23) not Pflaster: the drawing is a gauze bandage, a Verband
       { chip: 'ck', pieces: ['ck'], pos: 'any', pool: ['Socke', 'Glocke', 'Schnecke', 'Rock', 'Rucksack', 'Mücke', 'Hocker', 'Wecker'] }] },
     read: ['Ap-fel', 'Pfan-ne', 'So-cke', 'Glo-cke', 'Topf', 'Schne-cke', 'Pfau', 'Rock', 'Mü-cke', 'Pfei-fe', 'We-cker', 'Trop-fen'],
     gaps: [['Ap-fel', 'pf'], ['So-cke', 'ck'], ['Topf', 'pf'], ['Glo-cke', 'ck'], ['Rock', 'ck'], ['Trop-fen', 'pf'], ['Mü-cke', 'ck'], ['Schne-cke', 'ck'], ['We-cker', 'ck']],

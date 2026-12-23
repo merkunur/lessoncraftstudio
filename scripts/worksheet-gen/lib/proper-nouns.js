@@ -34,6 +34,7 @@ const PROPER = {
   rudolph: { en: ['Rudolph', 'Rudolphs'], fr: ['Rudolph', 'Rudolphs'], es: ['Rodolfo', 'Rodolfos'], pt: ['Rudolph', 'Rudolphs'], it: ['Rudolph'], nl: ['Rudolph'], sv: ['Rudolf'], da: ['Rudolf', 'Rudolfer'], no: ['Rudolf', 'Rudolfer'], fi: ['Rudolf', 'Rudolfit'] },
   'uncle-sam': { en: ['Uncle Sam', 'Uncle Sams'], fr: ['Oncle Sam', 'Oncles Sams'], es: ['Tío Sam', 'Tíos Sames'], pt: ['Tio Sam', 'Tios Sam'], it: ['Zio Sam', 'Zii Sam'], nl: ['Oom Sam'], sv: ['Farbror Sam'], da: ['Onkel Sam', 'Onkel Samer'], no: ['Onkel Sam', 'Onkel Samer'], fi: ['Setä Sam', 'Setä Samit'] },
   us: { en: ['US'], fr: ['États-Unis'], es: ['EE. UU.'], pt: ['EUA'], it: ['USA'], nl: ['VS'], sv: ['USA'], da: ['USA'], no: ['USA'], fi: ['USA'] },
+  't-shirt': { en: ['T-shirt', 'T-shirts'] }, ufo: { en: ['UFO', 'UFOs'] },   // (2026-12-23; the other languages write ufo / ovni / t-shirt small)
   'french-fries': { en: ['French fries', 'French fries'] },
   'native-american': { en: ['Native American', 'Native Americans'], fr: ['Amérindien', 'Amérindiens'], nl: ['Indiaan', 'Indianen'] },
   lego: { en: ['Lego', 'Legos'], fr: ['Lego', 'Legos'], es: ['Lego', 'Legos'], pt: ['Lego', 'Legos'], it: ['Lego'] },

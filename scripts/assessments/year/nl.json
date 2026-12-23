@@ -789,6 +789,530 @@
    "firstWeeks": 14
   },
   {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "toets-natuur-en-techniek-groep-2",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "nlk-nt-van-het-land",
+     "lesson": "K:from-the-farm-not-the-factory#van-de-koe-naar-de-tafel",
+     "n": 3,
+     "title": "Van de koe naar de tafel: melk komt niet uit de fabriek",
+     "type": "K-094",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-gezond-en-schoon",
+     "lesson": "K:sleep-play#slapen-spelen-en-bewegen",
+     "n": 5,
+     "title": "Slapen, spelen en bewegen",
+     "type": "K-706",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-dieren-en-hun-jongen",
+     "lesson": "K:caring-for-animals#zorgen-voor-dieren",
+     "n": 4,
+     "title": "Zorgen voor dieren: wat vindt het dier fijn?",
+     "type": "K-971",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-duwen-trekken-magneten",
+     "lesson": "K:push-pull#duwen-of-trekken",
+     "n": 2,
+     "title": "Duwen of trekken?",
+     "type": "K-694",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-moestuin-en-kriebelbeestjes",
+     "lesson": "K:garden-minibeasts#kriebelbeestjes",
+     "n": 4,
+     "title": "Kriebelbeestjes: worm, slak, kever",
+     "type": "K-973",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-bouwen-en-techniek",
+     "lesson": "K:repair-not-throw-away#kapot",
+     "n": 6,
+     "title": "Kapot? We repareren het!",
+     "type": "K-976",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-water-en-bootjes",
+     "lesson": "K:boat-compare#welk-bootje-draagt-het-meest",
+     "n": 4,
+     "title": "Welk bootje draagt het meest?",
+     "type": "K-974",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-aarde-en-zon",
+     "lesson": "K:good-for-tomorrow#goed-voor-de-aarde",
+     "n": 6,
+     "title": "Goed voor de aarde: wat kunnen wij doen?",
+     "type": "K-778",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-nt-herfst",
+     "lesson": "K:autumn-finds-sort#herfstwandeling",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lesson": "K:light-helps-us-see#licht-schemer-donker",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lesson": "K:wind-watch#hoe-hard-waait",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "toets-natuur-en-techniek-groep-2",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:people-and-animal-bodies#handen-poten-vleugels",
+     "n": 5,
+     "title": "Handen, poten, vleugels: ik en de dieren",
+     "type": "K-215",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+       "n": 4,
+       "title": "Zien, horen, ruiken, proeven, voelen",
+       "type": "K-355"
+      },
+      {
+       "lesson": "K:body-needs#wat-heeft-mijn-lichaam-nodig",
+       "n": 7,
+       "title": "Wat heeft mijn lichaam nodig?",
+       "type": "K-687"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-nt-herfst",
+     "lesson": "K:animals-prepare-for-winter#egel-eekhoorn-grutto",
+     "n": 4,
+     "title": "Egel, eekhoorn, grutto: wat doen dieren in de winter?",
+     "type": "K-963",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lesson": "K:light-helps-us-see#licht-schemer-donker",
+     "n": 2,
+     "title": "Licht, schemer, donker: licht helpt je zien",
+     "type": "K-898",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lesson": "K:electricity-detectives#stroomspeurders",
+     "n": 5,
+     "title": "Stroomspeurders: wat heeft stroom nodig?",
+     "type": "K-975",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January."
+    },
+    {
+     "unit": "nlk-nt-van-het-land",
+     "lesson": "K:harvest-festival#waar-groeit",
+     "n": 1,
+     "title": "Waar groeit het? In de grond, aan de plant, aan de boom",
+     "type": "K-964",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lesson": "K:wind-watch#hoe-hard-waait",
+     "n": 5,
+     "title": "Hoe hard waait het? Kijk naar de linten",
+     "type": "K-688",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "taughtBy": {
+    "half": 56.5,
+    "of": 113,
+    "units": [
+     {
+      "unit": "nlk-nt-mijn-lichaam",
+      "lastDay": 10
+     },
+     {
+      "unit": "nlk-nt-herfst",
+      "lastDay": 20
+     },
+     {
+      "unit": "nlk-nt-licht-en-donker",
+      "lastDay": 29
+     },
+     {
+      "unit": "nlk-nt-van-het-land",
+      "lastDay": 38
+     },
+     {
+      "unit": "nlk-nt-weer-en-winter",
+      "lastDay": 49
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "reason": "A look at a child of groep 2 is short: this unit is looked at by its own kijkmoment."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "toets-natuur-en-techniek-groep-2",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "n": 4,
+     "title": "Zien, horen, ruiken, proeven, voelen",
+     "type": "K-355",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-nt-bouwen-en-techniek",
+     "lesson": "K:what-things-are-for#waar-is-het-voor",
+     "n": 4,
+     "title": "Waar is het voor? Dingen uit de keuken en de klas",
+     "type": "K-748",
+     "rank": null,
+     "ruled": "What a child brings to groep 2 from home and groep 1.",
+     "level": 1
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lesson": "K:weather-ready#regen-storm-gladheid",
+     "n": 6,
+     "title": "Regen, storm, gladheid: wat doe je?",
+     "type": "K-690",
+     "rank": null,
+     "ruled": "What a child brings to groep 2 from home and groep 1.",
+     "level": 1
+    },
+    {
+     "unit": "nlk-nt-dieren-en-hun-jongen",
+     "lesson": "K:animal-food#wat-eten-dieren",
+     "n": 3,
+     "title": "Wat eten dieren?",
+     "type": "K-691",
+     "rank": null,
+     "ruled": "What a child brings to groep 2 from home and groep 1.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "toets-mens-en-maatschappij-groep-2",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "nlk-mrt-vrienden",
+     "lesson": "K:good-science-listeners#goed-luisteren-naar-elkaar-in",
+     "n": 5,
+     "title": "Goed luisteren naar elkaar in de kring",
+     "type": "K-827",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-ruzie-en-kiezen",
+     "lesson": "K:by-accident-or-on-purpose#per-ongeluk-of-expres",
+     "n": 3,
+     "title": "Per ongeluk of expres? En dan goedmaken",
+     "type": "K-301",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-ruzie-en-kiezen",
+     "lesson": "K:children-conference#we-stemmen",
+     "n": 9,
+     "title": "We stemmen: wat doen we vrijdag?",
+     "type": "K-966",
+     "rank": null,
+     "ruled": "A second goal of a unit groep 3 builds on."
+    },
+    {
+     "unit": "nlk-mrt-veilig",
+     "lesson": "K:safety-gear#achterop-in-de-auto-op",
+     "n": 4,
+     "title": "Achterop, in de auto, op de fiets: goed vast",
+     "type": "K-803",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-veilig",
+     "lesson": "K:emergency-112#hulp-halen",
+     "n": 8,
+     "title": "Hulp halen: 112 en “mag ik iets zeggen?”",
+     "type": "K-970",
+     "rank": null,
+     "ruled": "A second goal of a unit groep 3 builds on."
+    },
+    {
+     "unit": "nlk-mrt-onze-buurt",
+     "lesson": "K:town-and-country#stad-of-dorp",
+     "n": 3,
+     "title": "Stad of dorp?",
+     "type": "K-777",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-op-reis",
+     "lesson": "K:land-and-water#land-en-water-op-de-globe",
+     "n": 2,
+     "title": "Land en water op de globe",
+     "type": "K-980",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:picture-signs-for-order#alles-op-zijn-plek",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lesson": "P:dressing-order#zelf-omkleden-voor-gym",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lesson": "K:face-voice-body#hoe-zeg-je",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-feesten-en-familie",
+     "lesson": "K:many-kinds-of-families#allerlei-gezinnen",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lesson": "1:my-timeline#van-baby-tot-kleuter",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "toets-mens-en-maatschappij-groep-2",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:kita-group-rules#onze-groepsafspraken",
+     "n": 3,
+     "title": "Onze groepsafspraken",
+     "type": "K-960",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:picture-signs-for-order#alles-op-zijn-plek",
+       "n": 2,
+       "title": "Alles op zijn plek: opruimen met plaatjes",
+       "type": "K-782"
+      },
+      {
+       "lesson": "K:school-helpers#wie-werken-er-op-onze-school",
+       "n": 6,
+       "title": "Wie werken er op onze school?",
+       "type": "K-961"
+      }
+     ]
+    },
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lesson": "K:we-found-out#dat-wil-ik-weten-onze-onderzoeksvraag",
+     "n": 7,
+     "title": "Dat wil ik weten! Onze onderzoeksvraag",
+     "type": "K-890",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lesson": "K:face-voice-body#hoe-zeg-je",
+     "n": 3,
+     "title": "Hoe zeg je het? Gezicht, stem en handen",
+     "type": "K-874",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-feesten-en-familie",
+     "lesson": "K:special-places-of-faith#bijzondere-plekken",
+     "n": 5,
+     "title": "Bijzondere plekken: kerk, moskee, synagoge en tempel",
+     "type": "K-780",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lesson": "1:my-timeline#van-baby-tot-kleuter",
+     "n": 4,
+     "title": "Van baby tot kleuter: mijn levenslijn",
+     "type": "G1-756",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lesson": "K:long-ago-today#vroeger-en-nu",
+     "n": 5,
+     "title": "Vroeger en nu: wat doet hetzelfde?",
+     "type": "K-716",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January."
+    }
+   ],
+   "taughtBy": {
+    "half": 54.5,
+    "of": 109,
+    "units": [
+     {
+      "unit": "nlk-mrt-samen-in-groep-2",
+      "lastDay": 11
+     },
+     {
+      "unit": "nlk-mrt-dit-ben-ik",
+      "lastDay": 23
+     },
+     {
+      "unit": "nlk-mrt-gevoelens",
+      "lastDay": 33
+     },
+     {
+      "unit": "nlk-mrt-feesten-en-familie",
+      "lastDay": 43
+     },
+     {
+      "unit": "nlk-mrt-tijd-en-vroeger",
+      "lastDay": 52
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:picture-signs-for-order#alles-op-zijn-plek",
+     "reason": "A look at a child of groep 2 is short: this unit is looked at by its own kijkmoment."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "toets-mens-en-maatschappij-groep-2",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:picture-signs-for-order#alles-op-zijn-plek",
+     "n": 2,
+     "title": "Alles op zijn plek: opruimen met plaatjes",
+     "type": "K-782",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lesson": "P:dressing-order#zelf-omkleden-voor-gym",
+     "n": 3,
+     "title": "Zelf omkleden voor gym",
+     "type": "K-991",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lesson": "K:feelings-and-what-helps#jij-bang-ik-blij",
+     "n": 4,
+     "title": "Jij bang, ik blij: wat helpt jou?",
+     "type": "K-872",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nlk-mrt-vrienden",
+     "lesson": "K:helping-others#wie-heeft-hulp-nodig",
+     "n": 6,
+     "title": "Wie heeft hulp nodig?",
+     "type": "K-786",
+     "rank": null,
+     "ruled": "What a child brings to groep 2 from home and groep 1.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -2200,6 +2724,118 @@
    }
   },
   {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "toets-natuur-en-techniek-groep-3",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "n": 4,
+     "title": "Zien, horen, ruiken, proeven, voelen",
+     "type": "K-355",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-herfst",
+     "lesson": "K:our-tree-through-the-year#onze-boom-door-het-jaar",
+     "n": 3,
+     "title": "Onze boom door het jaar",
+     "type": "K-962",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lesson": "K:light-helps-us-see#licht-schemer-donker",
+     "n": 2,
+     "title": "Licht, schemer, donker: licht helpt je zien",
+     "type": "K-898",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-van-het-land",
+     "lesson": "K:harvest-festival#waar-groeit",
+     "n": 1,
+     "title": "Waar groeit het? In de grond, aan de plant, aan de boom",
+     "type": "K-964",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lesson": "K:weather-ready#regen-storm-gladheid",
+     "n": 6,
+     "title": "Regen, storm, gladheid: wat doe je?",
+     "type": "K-690",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-gezond-en-schoon",
+     "lesson": "K:visit-the-doctor#naar-de-huisarts-en-de-tandarts",
+     "n": 3,
+     "title": "Naar de huisarts en de tandarts",
+     "type": "K-994",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-dieren-en-hun-jongen",
+     "lesson": "K:from-egg-to-chick#van-ei-tot-kuiken",
+     "n": 6,
+     "title": "Van ei tot kuiken",
+     "type": "K-996",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-moestuin-en-kriebelbeestjes",
+     "lesson": "K:kita-garden#zaaien-water-geven-oogsten-in",
+     "n": 3,
+     "title": "Zaaien, water geven, oogsten in de schooltuin",
+     "type": "K-972",
+     "rank": null,
+     "ruled": "What a child brings to groep 2 from home and groep 1."
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "nlk-nt-moestuin-en-kriebelbeestjes",
+     "lesson": "K:kita-garden#zaaien-water-geven-oogsten-in",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-nt-bouwen-en-techniek",
+     "lesson": "K:build-towers-bridges#torens-en-bruggen-die-blijven-staan",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-nt-water-en-bootjes",
+     "lesson": "K:sink-float#wat-drijft-en-wat-zinkt",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-nt-aarde-en-zon",
+     "lesson": "K:sun-warms#zon-of-schaduw",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nlk-nt-duwen-trekken-magneten",
+     "lesson": "K:safe-scientists#zo-onderzoek-je-veilig",
+     "reason": "Asked where groep 3 begins: eight parts, one of each kind."
+    }
+   ]
+  },
+  {
    "id": "year-1-social-end",
    "grade": "1",
    "subject": "social",
@@ -2387,6 +3023,101 @@
      "unit": "nl1-mrt-wij-zijn-groep-3",
      "lesson": "1:where-in-the-classroom#waar-staat-het-in-ons-lokaal",
      "reason": "The end of the year asks this lesson; January takes another one of the unit, so no question comes twice."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "toets-mens-en-maatschappij-groep-3",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:kita-group-rules#onze-groepsafspraken",
+     "n": 3,
+     "title": "Onze groepsafspraken",
+     "type": "K-960",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lesson": "P:dressing-order#zelf-omkleden-voor-gym",
+     "n": 3,
+     "title": "Zelf omkleden voor gym",
+     "type": "K-991",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lesson": "K:feelings-and-what-helps#jij-bang-ik-blij",
+     "n": 4,
+     "title": "Jij bang, ik blij: wat helpt jou?",
+     "type": "K-872",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-feesten-en-familie",
+     "lesson": "K:festivals-of-the-world#feesten-bij-ons-en-bij-jou",
+     "n": 4,
+     "title": "Feesten bij ons en bij jou",
+     "type": "K-965",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lesson": "K:long-ago-today#vroeger-en-nu",
+     "n": 5,
+     "title": "Vroeger en nu: wat doet hetzelfde?",
+     "type": "K-716",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-vrienden",
+     "lesson": "K:kind-words#lieve-woorden-zachte-handen",
+     "n": 4,
+     "title": "Lieve woorden, zachte handen",
+     "type": "K-709",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-ruzie-en-kiezen",
+     "lesson": "K:by-accident-or-on-purpose#per-ongeluk-of-expres",
+     "n": 3,
+     "title": "Per ongeluk of expres? En dan goedmaken",
+     "type": "K-301",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-veilig",
+     "lesson": "K:safety-gear#achterop-in-de-auto-op",
+     "n": 4,
+     "title": "Achterop, in de auto, op de fiets: goed vast",
+     "type": "K-803",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "from": "end-of-K",
+   "cut": [
+    {
+     "unit": "nlk-mrt-onze-buurt",
+     "lesson": "K:my-home-address#mijn-adres-ken-ik",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
+    {
+     "unit": "nlk-mrt-op-reis",
+     "lesson": "K:transport-flying#over-de-weg-over-het-water",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
     }
    ]
   },
@@ -4760,12 +5491,6 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
-       "n": 3,
-       "title": "Verhaaltjessommen: alles door elkaar",
-       "type": "G3-376"
-      },
-      {
        "lesson": "3:two-step-word-problems#verhaaltjessommen-en-geld",
        "n": 5,
        "title": "Twee stappen: keer en delen",
@@ -5073,12 +5798,6 @@
      "type": "G3-371",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
-       "n": 3,
-       "title": "Verhaaltjessommen: alles door elkaar",
-       "type": "G3-376"
-      },
       {
        "lesson": "3:two-step-word-problems#verhaaltjessommen-en-geld",
        "n": 5,
@@ -5839,6 +6558,1045 @@
      "unit": "nl2-taal-verhalen-begrijpen",
      "lesson": "2:predict-and-check#voor-het-lezen-titel-plaatje-en-soort",
      "reason": "Titles and pictures come back when the child reads the texts of this check."
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-end",
+   "grade": "3",
+   "subject": "science",
+   "time": "end",
+   "slug": "toets-natuur-en-techniek-groep-5",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "nl3-nt-zon-aarde-ruimte",
+     "lesson": "3:models-sun-earth-moon#een-model-van-zon-aarde",
+     "n": 2,
+     "title": "Een model van zon, aarde en maan",
+     "type": "G3-916",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lesson": "3:forest-food-web#het-voedselweb-van-het-bos",
+     "n": 2,
+     "title": "Het voedselweb van het bos",
+     "type": "G3-713",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-weer-en-klimaat",
+     "lesson": "3:climates-of-the-world#woestijn-regenwoud-poolgebied",
+     "n": 5,
+     "title": "Woestijn, regenwoud, poolgebied: klimaten",
+     "type": "G3-865",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-magneten-en-stroom",
+     "lesson": "3:electric-circuit#een-stroomkring",
+     "n": 4,
+     "title": "Een stroomkring: brandt het lampje?",
+     "type": "G3-723",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-het-lichaam",
+     "lesson": "3:skeleton-muscles#skelet-en-spieren",
+     "n": 1,
+     "title": "Skelet en spieren",
+     "type": "G3-215",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-water",
+     "lesson": "3:water-cycle#de-kringloop-van-het-water",
+     "n": 3,
+     "title": "De kringloop van het water",
+     "type": "G3-385",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-levenscyclus-en-erven",
+     "lesson": "3:traits-from-parents#dat-heeft-hij-van-zijn-ouders",
+     "n": 3,
+     "title": "Dat heeft hij van zijn ouders",
+     "type": "G3-595",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-krachten-en-bruggen",
+     "lesson": "3:gravity-falling-balls#zwaartekracht",
+     "n": 1,
+     "title": "Zwaartekracht: welke bal is er eerst?",
+     "type": "G3-218",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-sloot-weiland-wad",
+     "lesson": "3:wadden-sea-tides#de-waddenzee",
+     "n": 5,
+     "title": "De Waddenzee: eb en vloed",
+     "type": "G3-066",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-apparaten-en-vuur",
+     "lesson": "3:fire-triangle#wat-heeft-vuur-nodig",
+     "n": 5,
+     "title": "Wat heeft vuur nodig? De branddriehoek",
+     "type": "G3-423",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-middle",
+   "grade": "3",
+   "subject": "science",
+   "time": "middle",
+   "slug": "toets-natuur-en-techniek-groep-5",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "nl3-nt-zon-aarde-ruimte",
+     "lesson": "3:compass-and-sun#kompas-en-zon",
+     "n": 1,
+     "title": "Kompas en zon: waar is het zuiden?",
+     "type": "G3-432",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lesson": "3:camouflage#schutkleur",
+     "n": 4,
+     "title": "Schutkleur: wie zie je niet?",
+     "type": "G3-598",
+     "rank": null,
+     "ruled": "A sixth part: a lesson the end of the year does not ask."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lesson": "3:migration-hibernation-dormancy#winterslaap-trek-of-blijven",
+     "n": 6,
+     "title": "Winterslaap, trek of blijven",
+     "type": "G3-924",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-weer-en-klimaat",
+     "lesson": "3:weather-forecast-online#een-weerbericht-lezen-en-gebruiken",
+     "n": 2,
+     "title": "Een weerbericht lezen en gebruiken",
+     "type": "G3-904",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-magneten-en-stroom",
+     "lesson": "3:magnet-poles#noordpool-en-zuidpool",
+     "n": 1,
+     "title": "Noordpool en zuidpool: aantrekken of afstoten?",
+     "type": "G3-722",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-magneten-en-stroom",
+     "lesson": "3:energy-sources#stroom-uit-wind-zon-en-gas",
+     "n": 6,
+     "title": "Stroom uit wind, zon en gas",
+     "type": "G3-725",
+     "rank": null,
+     "ruled": "A sixth part: where electricity comes from, which the end of the year does not ask."
+    }
+   ],
+   "taughtBy": {
+    "half": 50,
+    "of": 100,
+    "units": [
+     {
+      "unit": "nl3-nt-zon-aarde-ruimte",
+      "lastDay": 8
+     },
+     {
+      "unit": "nl3-nt-het-bos",
+      "lastDay": 19
+     },
+     {
+      "unit": "nl3-nt-weer-en-klimaat",
+      "lastDay": 28
+     },
+     {
+      "unit": "nl3-nt-magneten-en-stroom",
+      "lastDay": 38
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nl3-nt-zon-aarde-ruimte",
+     "lesson": "3:models-sun-earth-moon#een-model-van-zon-aarde",
+     "reason": "Asked at the end of the year."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lesson": "3:forest-food-web#het-voedselweb-van-het-bos",
+     "reason": "Asked at the end of the year."
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-beginning",
+   "grade": "3",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "toets-natuur-en-techniek-groep-5",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "nl2-nt-sloot-en-weiland",
+     "lesson": "2:meadow-plants#welke-plant-groeit-hier",
+     "n": 1,
+     "title": "Welke plant groeit hier? Berm en weiland",
+     "type": "G2-696",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:schoolyard-survey#hoeveel-soorten-leven-er-op-ons",
+       "n": 2,
+       "title": "Hoeveel soorten leven er op ons schoolplein?",
+       "type": "G2-602"
+      },
+      {
+       "lesson": "2:small-animals-in-the-grass#insect-of-niet",
+       "n": 3,
+       "title": "Insect of niet? Tel de poten",
+       "type": "G2-743"
+      },
+      {
+       "lesson": "1:habitats-needs#wie-ben-ik",
+       "n": 4,
+       "title": "Wie ben ik? Dieren in weiland en heg",
+       "type": "G2-697"
+      },
+      {
+       "lesson": "2:food-chains#wie-eet-wie",
+       "n": 6,
+       "title": "Wie eet wie? Van gras tot reiger",
+       "type": "G2-698"
+      },
+      {
+       "lesson": "2:meadow-and-hedge-adaptations#handig-gebouwd",
+       "n": 7,
+       "title": "Handig gebouwd: snavel, vacht, stekels",
+       "type": "G2-414"
+      },
+      {
+       "lesson": "2:seeds-on-the-move#zaden-op-reis",
+       "n": 8,
+       "title": "Zaden op reis: met wind, water en vacht",
+       "type": "G2-600"
+      },
+      {
+       "lesson": "2:forest-species-hunt#met-de-zoekkaart-naar-het-bos",
+       "n": 9,
+       "title": "Met de zoekkaart naar het bos",
+       "type": "G2-742"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-lucht-en-wind",
+     "lesson": "2:air-takes-space#lucht-is-niet-niets",
+     "n": 1,
+     "title": "Lucht is niet niets",
+     "type": "G2-682",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:windmill-at-work#de-molen",
+       "n": 2,
+       "title": "De molen: wind die werkt",
+       "type": "G2-115"
+      },
+      {
+       "lesson": "2:thermometer-celsius#de-thermometer-aflezen-in-graden-celsius",
+       "n": 3,
+       "title": "De thermometer aflezen: hoeveel graden?",
+       "type": "G2-902"
+      },
+      {
+       "lesson": "K:weather-ready#onweer-hitte-gladheid-en-storm",
+       "n": 4,
+       "title": "Onweer, hitte, gladheid en storm: wat doe je?",
+       "type": "G2-683"
+      },
+      {
+       "lesson": "2:clean-air#schone-lucht",
+       "n": 5,
+       "title": "Schone lucht: wat maakt de lucht vies?",
+       "type": "G2-900"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-licht-donker-magneten",
+     "lesson": "2:day-and-night#waarom-is-het-dag-en-nacht",
+     "n": 1,
+     "title": "Waarom is het dag en nacht?",
+     "type": "G2-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:shadows-near-far#zo-ontstaat-een-schaduw",
+       "n": 2,
+       "title": "Zo ontstaat een schaduw",
+       "type": "G2-689"
+      },
+      {
+       "lesson": "2:moon-phases#nieuwe-maan-halve-maan-volle-maan",
+       "n": 3,
+       "title": "Maanfasen benoemen",
+       "type": "G2-367"
+      },
+      {
+       "lesson": "2:sun-moon-telescopes#zon-en-maan-door-de-telescoop",
+       "n": 4,
+       "title": "Zon en maan van dichtbij",
+       "type": "G2-860"
+      },
+      {
+       "lesson": "3:what-magnets-pull#wat-trekt-een-magneet-aan",
+       "n": 5,
+       "title": "Wat trekt een magneet aan?",
+       "type": "G3-585"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-materialen",
+     "lesson": "2:materials#hout-metaal-glas-plastic",
+     "n": 1,
+     "title": "Hout, metaal, glas, plastic: wat hoort er niet bij?",
+     "type": "G2-348",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:describe-materials#hard-of-zacht-stug-of-buigzaam",
+       "n": 2,
+       "title": "Hard of zacht, stijf of buigzaam?",
+       "type": "G2-584"
+      },
+      {
+       "lesson": "2:best-material#het-beste-materiaal-voor-een-paraplu",
+       "n": 3,
+       "title": "Het beste materiaal voor een paraplu",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:sink-float#een-klomp-klei-zinkt-een-bootje",
+       "n": 4,
+       "title": "Een klomp klei zinkt, een bootje van klei drijft",
+       "type": "G2-382"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-warm-en-koud",
+     "lesson": "2:ice-melt-fastest#waar-smelt-ijs-het-snelst",
+     "n": 1,
+     "title": "Waar smelt ijs het snelst?",
+     "type": "G2-595",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:melt-freeze-back#smelten-en-weer-hard-worden",
+       "n": 2,
+       "title": "Smelten en weer hard worden",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:changes-cannot-undo#kan-het-terug",
+       "n": 3,
+       "title": "Kan het terug? Ei, brood, papier",
+       "type": "G2-597"
+      },
+      {
+       "lesson": "2:sun-heat-cold#zon-hitte-en-kou",
+       "n": 4,
+       "title": "Zon, hitte en kou: zo bescherm je jezelf",
+       "type": "G2-612"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-water-onderzoeken",
+     "lesson": "2:water-is-liquid#druppels-stromen-opzuigen",
+     "n": 1,
+     "title": "Water stroomt, druppelt en trekt in papier",
+     "type": "G2-690",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:dissolving#wat-lost-op-in-water",
+       "n": 2,
+       "title": "Wat lost op in water?",
+       "type": "G2-691"
+      },
+      {
+       "lesson": "2:evaporation-diary#waar-blijft-het-water",
+       "n": 3,
+       "title": "Waar blijft het water? Een meetdagboek",
+       "type": "G2-744"
+      },
+      {
+       "lesson": "2:filter-water#we-filteren-slootwater",
+       "n": 4,
+       "title": "We filteren slootwater",
+       "type": "G2-745"
+      },
+      {
+       "lesson": "2:water-on-earth#zoet-of-zout-ijs-of-water",
+       "n": 5,
+       "title": "Zoet of zout, ijs of water: water op aarde",
+       "type": "G2-589"
+      },
+      {
+       "lesson": "1:ask-a-grown-up#pas",
+       "n": 6,
+       "title": "Pas op: gevaarlijke vloeistoffen",
+       "type": "G2-692"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-gezond-blijven",
+     "lesson": "2:three-ways-healthy#gezond",
+     "n": 1,
+     "title": "Gezond: je lijf, je gevoel, je vrienden",
+     "type": "G2-605",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:healthy-habits-why#waarom-doen-we-dat",
+       "n": 2,
+       "title": "Waarom doen we dat? Gezonde gewoonten",
+       "type": "G2-379"
+      },
+      {
+       "lesson": "2:nutrients-and-healthier-choices#wat-geeft-eten-aan-je-lijf",
+       "n": 3,
+       "title": "Wat geeft eten aan je lijf?",
+       "type": "G2-803"
+      },
+      {
+       "lesson": "2:germs-and-vaccines#bacterien-virussen-en-de-prik",
+       "n": 5,
+       "title": "Bacteriën, virussen en de prik",
+       "type": "G2-800"
+      },
+      {
+       "lesson": "2:doctor-or-dentist#huisarts-tandarts-of-pleister",
+       "n": 6,
+       "title": "Huisarts, tandarts of pleister?",
+       "type": "G2-904"
+      },
+      {
+       "lesson": "2:signs-after-a-bite#tekencheck",
+       "n": 7,
+       "title": "Tekencheck: wat doe je met een teek?",
+       "type": "G2-802"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-nt-planten-bloeien",
+     "lesson": "2:plant-parts#wat-doet-elk-deel-van",
+     "n": 1,
+     "title": "Wat doet elk deel van de plant?",
+     "type": "G2-364",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plants-light-water#tuinkers-in-het-licht-en",
+       "n": 2,
+       "title": "Tuinkers in het licht en in het donker",
+       "type": "G2-903"
+      },
+      {
+       "lesson": "3:flower-parts#de-bloem-van-dichtbij",
+       "n": 3,
+       "title": "De bloem van dichtbij",
+       "type": "G3-392"
+      },
+      {
+       "lesson": "2:be-a-pollinator#speel-voor-bij",
+       "n": 4,
+       "title": "Speel voor bij: bestuiven",
+       "type": "G2-601"
+      },
+      {
+       "lesson": "2:life-cycles#van-ei-tot-volwassen-dier",
+       "n": 5,
+       "title": "Van ei tot volwassen dier: gedaanteverwisseling",
+       "type": "G2-365"
+      },
+      {
+       "lesson": "2:body-parts-food-water-air#kieuwen-snuit-snavel",
+       "n": 6,
+       "title": "Kieuwen, snavel en zwemvliezen: waarvoor?",
+       "type": "G2-857"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "nl2-nt-bouwen-en-techniek",
+     "lesson": "2:tool-safety#veilig-werken-met-gereedschap",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-nt-zuinig-op-de-aarde",
+     "lesson": "2:reduce-reuse-recycle-replant#minder-nog-een-keer-opnieuw",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-end",
+   "grade": "3",
+   "subject": "social",
+   "time": "end",
+   "slug": "toets-mens-en-maatschappij-groep-5",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "nl3-mrt-samen-en-rechten",
+     "lesson": "3:childrens-rights#kinderen-hebben-rechten",
+     "n": 7,
+     "title": "Kinderen hebben rechten",
+     "type": "G3-708",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-jagers-en-boeren",
+     "lesson": "3:timeline-thousands-of-years#voor-en-na-christus",
+     "n": 2,
+     "title": "Voor en na Christus: een heel lange tijdlijn",
+     "type": "G3-232",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-romeinen-en-ridders",
+     "lesson": "3:knights-and-castles#ridders-en-kastelen",
+     "n": 2,
+     "title": "Ridders en kastelen",
+     "type": "G3-070",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-media-en-kopen",
+     "lesson": "3:news-five-questions#nieuws-lezen-en-schrijven",
+     "n": 3,
+     "title": "Nieuws lezen en schrijven: de vijf W-vragen",
+     "type": "G3-241",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-feesten-en-geloven",
+     "lesson": "3:kingdom-in-the-caribbean#het-koninkrijk",
+     "n": 3,
+     "title": "Het Koninkrijk in het Caribisch gebied",
+     "type": "G3-081",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-topografie",
+     "lesson": "3:neighbours-and-europe#buurlanden-en-europa",
+     "n": 7,
+     "title": "Buurlanden en Europa",
+     "type": "G3-073",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-leven-met-water",
+     "lesson": "3:polder-and-mill#van-meer-naar-polder",
+     "n": 2,
+     "title": "Van meer tot polder",
+     "type": "G3-074",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-lichaam-en-grenzen",
+     "lesson": "3:good-and-bad-secrets#een-fijn-geheim-of-een-naar",
+     "n": 3,
+     "title": "Een fijn geheim of een naar geheim",
+     "type": "G3-728",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-werk-en-uitvindingen",
+     "lesson": "3:child-labour-law#kinderen-in-de-fabriek-en",
+     "n": 2,
+     "title": "Kinderen in de fabriek: de wet van 1874",
+     "type": "G3-079",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-oorlog-en-vrijheid",
+     "lesson": "3:war-and-liberation#nederland-in-oorlog-en-bevrijd-1940",
+     "n": 2,
+     "title": "Oorlog en bevrijding: 1940-1945",
+     "type": "G3-078",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-verkeer",
+     "lesson": "3:cycling-priority-rules#borden-en-voorrang-voor-fietsers",
+     "n": 2,
+     "title": "Borden en voorrang op de fiets",
+     "type": "G3-076",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-de-gemeente",
+     "lesson": "3:mayor-and-council#burgemeester-wethouders-en-gemeenteraad",
+     "n": 1,
+     "title": "Burgemeester, wethouders en gemeenteraad",
+     "type": "G3-415",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-eten-en-handel",
+     "lesson": "3:food-waste#weggooien-is-zonde",
+     "n": 3,
+     "title": "Weggooien is zonde: kijk, ruik, proef",
+     "type": "G3-868",
+     "rank": null,
+     "placed": "The goal of the unit groep 6 builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-middle",
+   "grade": "3",
+   "subject": "social",
+   "time": "middle",
+   "slug": "toets-mens-en-maatschappij-groep-5",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "nl3-mrt-samen-en-rechten",
+     "lesson": "3:solve-a-conflict#een-ruzie-eerlijk-oplossen",
+     "n": 5,
+     "title": "Een ruzie eerlijk oplossen",
+     "type": "G3-610",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-jagers-en-boeren",
+     "lesson": "3:stone-age#van-jagers-naar-boeren",
+     "n": 3,
+     "title": "Van jagers naar boeren",
+     "type": "G3-734",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-romeinen-en-ridders",
+     "lesson": "3:romans-along-the-rhine#de-romeinen-langs-de-rijn",
+     "n": 1,
+     "title": "Romeinen langs de Rijn",
+     "type": "G3-069",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-media-en-kopen",
+     "lesson": "3:media-safety#dat-houd-ik-prive",
+     "n": 2,
+     "title": "Dat houd ik privé",
+     "type": "G3-882",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-feesten-en-geloven",
+     "lesson": "3:festivals-religions#van-pasen-tot-holi",
+     "n": 1,
+     "title": "Van Pasen tot Holi: welk feest hoort waarbij?",
+     "type": "G3-710",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-topografie",
+     "lesson": "3:dutch-provinces#de-twaalf-provincies",
+     "n": 4,
+     "title": "De twaalf provincies",
+     "type": "G3-071",
+     "rank": null,
+     "placed": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "taughtBy": {
+    "half": 58,
+    "of": 116,
+    "units": [
+     {
+      "unit": "nl3-mrt-samen-en-rechten",
+      "lastDay": 11
+     },
+     {
+      "unit": "nl3-mrt-jagers-en-boeren",
+      "lastDay": 20
+     },
+     {
+      "unit": "nl3-mrt-romeinen-en-ridders",
+      "lastDay": 28
+     },
+     {
+      "unit": "nl3-mrt-media-en-kopen",
+      "lastDay": 36
+     },
+     {
+      "unit": "nl3-mrt-feesten-en-geloven",
+      "lastDay": 45
+     },
+     {
+      "unit": "nl3-mrt-topografie",
+      "lastDay": 58
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-social-beginning",
+   "grade": "3",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "toets-mens-en-maatschappij-groep-5",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "nl2-mrt-samen-afspreken",
+     "lesson": "2:majority-decides-vote#stemmen-tellen",
+     "n": 2,
+     "title": "Stemmen tellen: de meeste stemmen gelden",
+     "type": "G2-747",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:respectful-words-kindness#vriendelijk-voor-een-ander-en-voor",
+       "n": 3,
+       "title": "Vriendelijk voor een ander en voor jezelf",
+       "type": "G2-811"
+      },
+      {
+       "lesson": "2:learning-strategies#zo-leer-ik-het-best",
+       "n": 4,
+       "title": "Zo leer ik het best",
+       "type": "G2-812"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-gevoelens-en-vriendschap",
+     "lesson": "2:reading-feelings-clues#aan-je-gezicht-te-zien",
+     "n": 2,
+     "title": "Aan je gezicht te zien: gevoelens lezen",
+     "type": "G2-809",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:good-friends-fix-a-friendship#een-goede-vriend-en-weer-goedmaken",
+       "n": 3,
+       "title": "Een goede vriend en weer goedmaken",
+       "type": "G2-810"
+      },
+      {
+       "lesson": "2:reporting-or-tattling#klikken-of-hulp-halen",
+       "n": 4,
+       "title": "Klikken of hulp halen?",
+       "type": "G2-817"
+      },
+      {
+       "lesson": "2:my-two-trusted-adults#mijn-twee-mensen-om-te-vertrouwen",
+       "n": 5,
+       "title": "Mijn twee mensen om te vertrouwen",
+       "type": "G2-815"
+      },
+      {
+       "lesson": "2:strangers-and-unsafe-situations#ga-nooit-mee-zonder-het-te",
+       "n": 6,
+       "title": "Ga nooit mee zonder het eerst te vragen",
+       "type": "G2-813"
+      },
+      {
+       "lesson": "2:online-safety-requests#rare-vraag-op-internet",
+       "n": 7,
+       "title": "Rare vraag op internet? Zeg het",
+       "type": "G2-816"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-kaart-en-landschap",
+     "lesson": "K:birds-eye-view#ons-lokaal-op-de-plattegrond",
+     "n": 1,
+     "title": "Ons lokaal op de plattegrond",
+     "type": "G2-678",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:map-key-route#een-kaart-met-legenda-en",
+       "n": 2,
+       "title": "Een kaart met legenda en een route",
+       "type": "G2-833"
+      },
+      {
+       "lesson": "2:cardinal-directions#noord-oost-zuid-west",
+       "n": 3,
+       "title": "Noord, oost, zuid, west",
+       "type": "G2-369"
+      },
+      {
+       "lesson": "2:dutch-landscapes#duinen-polder-heide-bos-en-heuvels",
+       "n": 4,
+       "title": "Duinen, polder, heide, bos en heuvels",
+       "type": "G2-120"
+      },
+      {
+       "lesson": "2:natural-cultural-landscape#natuur-of-door-mensen-gemaakt",
+       "n": 5,
+       "title": "Natuur of door mensen gemaakt?",
+       "type": "G2-753"
+      },
+      {
+       "lesson": "1:city-suburb-town#stad-of-dorp",
+       "n": 6,
+       "title": "Stad of dorp: hoe wonen wij?",
+       "type": "G2-679"
+      },
+      {
+       "lesson": "2:places-change#zo-verandert-een-plek",
+       "n": 7,
+       "title": "Zo verandert een plek",
+       "type": "G2-618"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-feesten-en-verhalen",
+     "lesson": "2:dutch-holidays#feest-en-gedenkdagen-in-nederland",
+     "n": 1,
+     "title": "Feest- en gedenkdagen in Nederland",
+     "type": "G2-121",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:religions-symbols-places#kerk-moskee-synagoge-tempel",
+       "n": 2,
+       "title": "Kerk, moskee, synagoge, tempel: wat hoort waar?",
+       "type": "G2-751"
+      },
+      {
+       "lesson": "2:winter-traditions#lichtjes-in-het-donker",
+       "n": 3,
+       "title": "Lichtjes in het donker: Kerst, Chanoeka, Divali",
+       "type": "G2-620"
+      },
+      {
+       "lesson": "2:bible-stories-order#de-ark-van-noach",
+       "n": 4,
+       "title": "De ark van Noach: een verhaal in vier platen",
+       "type": "G2-750"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-vroeger",
+     "lesson": "2:past-present-future#verleden-heden-toekomst",
+     "n": 1,
+     "title": "Verleden, heden, toekomst",
+     "type": "G2-911",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:make-a-timeline#een-tijdlijn-lezen-en-maken",
+       "n": 2,
+       "title": "Een tijdlijn lezen en maken",
+       "type": "G2-912"
+      },
+      {
+       "lesson": "2:family-relationships#opa-tante-neef",
+       "n": 3,
+       "title": "Opa, tante, neef: familieraadsels",
+       "type": "G2-362"
+      },
+      {
+       "lesson": "2:living-around-1900#wonen-rond-1900",
+       "n": 5,
+       "title": "Wonen rond 1900: bedstee, waterpomp en olielamp",
+       "type": "G2-119"
+      },
+      {
+       "lesson": "2:technology-then-now#bellen-reizen-spelen",
+       "n": 6,
+       "title": "Bellen, reizen, spelen: techniek toen en nu",
+       "type": "G2-830"
+      },
+      {
+       "lesson": "2:money-then-now#van-ruilen-tot-pinnen",
+       "n": 7,
+       "title": "Van ruilen tot pinnen: geld door de tijd",
+       "type": "G2-754"
+      },
+      {
+       "lesson": "2:two-accounts#twee-verhalen-over-dezelfde-dag",
+       "n": 8,
+       "title": "Twee verhalen over dezelfde dag",
+       "type": "G2-624"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-werk-en-geld",
+     "lesson": "K:community-helpers#beroepen-in-onze-buurt",
+     "n": 1,
+     "title": "Beroepen in onze buurt",
+     "type": "G2-687",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:tools-and-skills#gereedschap-of-vaardigheid",
+       "n": 2,
+       "title": "Gereedschap of vaardigheid?",
+       "type": "G2-627"
+      },
+      {
+       "lesson": "2:producers-consumers#wie-maakt-het-wie-gebruikt",
+       "n": 3,
+       "title": "Wie maakt het, wie gebruikt het?",
+       "type": "G2-835"
+      },
+      {
+       "lesson": "2:from-milk-to-cheese#van-melk-tot-kaas",
+       "n": 4,
+       "title": "Van melk tot kaas",
+       "type": "G2-123"
+      },
+      {
+       "lesson": "2:earn-spend-save#verdienen-uitgeven-sparen",
+       "n": 5,
+       "title": "Verdienen, uitgeven, sparen",
+       "type": "G2-836"
+      },
+      {
+       "lesson": "2:pocket-money#zakgeld",
+       "n": 6,
+       "title": "Zakgeld: genoeg voor wat ik wil?",
+       "type": "G2-676"
+      },
+      {
+       "lesson": "2:ad-detective#reclamedetective",
+       "n": 7,
+       "title": "Reclamedetective: wat willen ze van mij?",
+       "type": "G2-677"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-de-wereld",
+     "lesson": "2:continents#de-zeven-werelddelen",
+     "n": 1,
+     "title": "De zeven werelddelen",
+     "type": "G2-370",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:globe-toss#vang-de-globe",
+       "n": 2,
+       "title": "Vang de globe: land of water?",
+       "type": "G2-590"
+      },
+      {
+       "lesson": "2:where-it-comes-from#banaan-kaas-rijst",
+       "n": 4,
+       "title": "Banaan, kaas, rijst: waar komt het vandaan?",
+       "type": "G2-621"
+      }
+     ]
+    },
+    {
+     "unit": "nl2-mrt-koningsdag-4-en-5-mei",
+     "lesson": "2:community-laws#regels-en-wetten-in-onze-buurt",
+     "n": 1,
+     "title": "Regels en wetten in onze buurt",
+     "type": "G2-615",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:class-flea-market#onze-vrijmarkt",
+       "n": 2,
+       "title": "Onze vrijmarkt: kopen en verkopen",
+       "type": "G2-906"
+      },
+      {
+       "lesson": "2:remembrance-and-liberation#4-mei-stil-zijn-5-mei",
+       "n": 3,
+       "title": "4 mei stil zijn, 5 mei vrijheid vieren",
+       "type": "G2-122"
+      },
+      {
+       "lesson": "2:equal-worth#iedereen-is-evenveel-waard",
+       "n": 4,
+       "title": "Iedereen is evenveel waard",
+       "type": "G2-748"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "nl2-mrt-verkeer",
+     "lesson": "2:road-signs#gebod-verbod-waarschuwing",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "nl2-mrt-hulp-en-gemeente",
+     "lesson": "2:fire-useful-dangerous#vuur",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     }
    ]
   }
@@ -7297,6 +9055,732 @@
      "reason": "The goal of the unit groep 5 builds on."
     }
    ]
+  },
+  "year-3-science-middle": {
+   "place": [
+    {
+     "unit": "nl3-nt-zon-aarde-ruimte",
+     "lessons": [
+      "3:compass-and-sun#kompas-en-zon"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lessons": [
+      "3:migration-hibernation-dormancy#winterslaap-trek-of-blijven"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-weer-en-klimaat",
+     "lessons": [
+      "3:weather-forecast-online#een-weerbericht-lezen-en-gebruiken"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-nt-magneten-en-stroom",
+     "lessons": [
+      "3:magnet-poles#noordpool-en-zuidpool"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "nl3-nt-zon-aarde-ruimte",
+     "lesson": "3:models-sun-earth-moon#een-model-van-zon-aarde",
+     "reason": "Asked at the end of the year."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lesson": "3:forest-food-web#het-voedselweb-van-het-bos",
+     "reason": "Asked at the end of the year."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nl3-nt-het-bos",
+     "lesson": "3:camouflage#schutkleur",
+     "reason": "A sixth part: a lesson the end of the year does not ask."
+    },
+    {
+     "unit": "nl3-nt-magneten-en-stroom",
+     "lesson": "3:energy-sources#stroom-uit-wind-zon-en-gas",
+     "reason": "A sixth part: where electricity comes from, which the end of the year does not ask."
+    }
+   ]
+  },
+  "year-3-science-end": {
+   "place": [
+    {
+     "unit": "nl3-nt-zon-aarde-ruimte",
+     "lessons": [
+      "3:models-sun-earth-moon#een-model-van-zon-aarde"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-het-bos",
+     "lessons": [
+      "3:forest-food-web#het-voedselweb-van-het-bos"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-weer-en-klimaat",
+     "lessons": [
+      "3:climates-of-the-world#woestijn-regenwoud-poolgebied"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-magneten-en-stroom",
+     "lessons": [
+      "3:electric-circuit#een-stroomkring"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-het-lichaam",
+     "lessons": [
+      "3:skeleton-muscles#skelet-en-spieren"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-water",
+     "lessons": [
+      "3:water-cycle#de-kringloop-van-het-water"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-levenscyclus-en-erven",
+     "lessons": [
+      "3:traits-from-parents#dat-heeft-hij-van-zijn-ouders"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-krachten-en-bruggen",
+     "lessons": [
+      "3:gravity-falling-balls#zwaartekracht"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-sloot-weiland-wad",
+     "lessons": [
+      "3:wadden-sea-tides#de-waddenzee"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-nt-apparaten-en-vuur",
+     "lessons": [
+      "3:fire-triangle#wat-heeft-vuur-nodig"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    }
+   ]
+  },
+  "year-3-social-middle": {
+   "place": [
+    {
+     "unit": "nl3-mrt-samen-en-rechten",
+     "lessons": [
+      "3:solve-a-conflict#een-ruzie-eerlijk-oplossen"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-jagers-en-boeren",
+     "lessons": [
+      "3:stone-age#van-jagers-naar-boeren"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-romeinen-en-ridders",
+     "lessons": [
+      "3:romans-along-the-rhine#de-romeinen-langs-de-rijn"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-media-en-kopen",
+     "lessons": [
+      "3:media-safety#dat-houd-ik-prive"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-feesten-en-geloven",
+     "lessons": [
+      "3:festivals-religions#van-pasen-tot-holi"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    },
+    {
+     "unit": "nl3-mrt-topografie",
+     "lessons": [
+      "3:dutch-provinces#de-twaalf-provincies"
+     ],
+     "reason": "Asked in the unit check and, with another worksheet, at the end of the year; January asks this one."
+    }
+   ]
+  },
+  "year-3-social-end": {
+   "place": [
+    {
+     "unit": "nl3-mrt-samen-en-rechten",
+     "lessons": [
+      "3:childrens-rights#kinderen-hebben-rechten"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-jagers-en-boeren",
+     "lessons": [
+      "3:timeline-thousands-of-years#voor-en-na-christus"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-romeinen-en-ridders",
+     "lessons": [
+      "3:knights-and-castles#ridders-en-kastelen"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-media-en-kopen",
+     "lessons": [
+      "3:news-five-questions#nieuws-lezen-en-schrijven"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-feesten-en-geloven",
+     "lessons": [
+      "3:kingdom-in-the-caribbean#het-koninkrijk"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-topografie",
+     "lessons": [
+      "3:neighbours-and-europe#buurlanden-en-europa"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-leven-met-water",
+     "lessons": [
+      "3:polder-and-mill#van-meer-naar-polder"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-lichaam-en-grenzen",
+     "lessons": [
+      "3:good-and-bad-secrets#een-fijn-geheim-of-een-naar"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-werk-en-uitvindingen",
+     "lessons": [
+      "3:child-labour-law#kinderen-in-de-fabriek-en"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-oorlog-en-vrijheid",
+     "lessons": [
+      "3:war-and-liberation#nederland-in-oorlog-en-bevrijd-1940"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-verkeer",
+     "lessons": [
+      "3:cycling-priority-rules#borden-en-voorrang-voor-fietsers"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-de-gemeente",
+     "lessons": [
+      "3:mayor-and-council#burgemeester-wethouders-en-gemeenteraad"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    },
+    {
+     "unit": "nl3-mrt-eten-en-handel",
+     "lessons": [
+      "3:food-waste#weggooien-is-zonde"
+     ],
+     "reason": "The goal of the unit groep 6 builds on."
+    }
+   ]
+  },
+  "year-k-science-beginning": {
+   "add": [
+    {
+     "unit": "nlk-nt-bouwen-en-techniek",
+     "lesson": "K:what-things-are-for#waar-is-het-voor",
+     "level": 1,
+     "reason": "What a child brings to groep 2 from home and groep 1."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lesson": "K:weather-ready#regen-storm-gladheid",
+     "level": 1,
+     "reason": "What a child brings to groep 2 from home and groep 1."
+    },
+    {
+     "unit": "nlk-nt-dieren-en-hun-jongen",
+     "lesson": "K:animal-food#wat-eten-dieren",
+     "level": 1,
+     "reason": "What a child brings to groep 2 from home and groep 1."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "K:what-things-are-for#waar-is-het-voor",
+     "K:weather-ready#regen-storm-gladheid",
+     "K:animal-food#wat-eten-dieren"
+    ]
+   }
+  },
+  "year-k-science-middle": {
+   "drop": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "reason": "A look at a child of groep 2 is short: this unit is looked at by its own kijkmoment."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-nt-herfst",
+     "lessons": [
+      "K:animals-prepare-for-winter#egel-eekhoorn-grutto"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lessons": [
+      "K:light-helps-us-see#licht-schemer-donker"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-van-het-land",
+     "lessons": [
+      "K:harvest-festival#waar-groeit"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lessons": [
+      "K:wind-watch#hoe-hard-waait"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lesson": "K:electricity-detectives#stroomspeurders",
+     "reason": "A second goal of a unit that is finished before January."
+    }
+   ]
+  },
+  "year-k-science-end": {
+   "drop": [
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lesson": "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-nt-herfst",
+     "lesson": "K:autumn-finds-sort#herfstwandeling",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lesson": "K:light-helps-us-see#licht-schemer-donker",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lesson": "K:wind-watch#hoe-hard-waait",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-nt-van-het-land",
+     "lessons": [
+      "K:from-the-farm-not-the-factory#van-de-koe-naar-de-tafel"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-gezond-en-schoon",
+     "lessons": [
+      "K:sleep-play#slapen-spelen-en-bewegen"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-dieren-en-hun-jongen",
+     "lessons": [
+      "K:caring-for-animals#zorgen-voor-dieren"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-duwen-trekken-magneten",
+     "lessons": [
+      "K:push-pull#duwen-of-trekken"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-moestuin-en-kriebelbeestjes",
+     "lessons": [
+      "K:garden-minibeasts#kriebelbeestjes"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-bouwen-en-techniek",
+     "lessons": [
+      "K:repair-not-throw-away#kapot"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-water-en-bootjes",
+     "lessons": [
+      "K:boat-compare#welk-bootje-draagt-het-meest"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-aarde-en-zon",
+     "lessons": [
+      "K:good-for-tomorrow#goed-voor-de-aarde"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ]
+  },
+  "year-k-social-beginning": {
+   "add": [
+    {
+     "unit": "nlk-mrt-vrienden",
+     "lesson": "K:helping-others#wie-heeft-hulp-nodig",
+     "level": 1,
+     "reason": "What a child brings to groep 2 from home and groep 1."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:picture-signs-for-order#alles-op-zijn-plek",
+     "P:dressing-order#zelf-omkleden-voor-gym",
+     "K:feelings-and-what-helps#jij-bang-ik-blij",
+     "K:helping-others#wie-heeft-hulp-nodig"
+    ]
+   }
+  },
+  "year-k-social-middle": {
+   "drop": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:picture-signs-for-order#alles-op-zijn-plek",
+     "reason": "A look at a child of groep 2 is short: this unit is looked at by its own kijkmoment."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lessons": [
+      "K:we-found-out#dat-wil-ik-weten-onze-onderzoeksvraag"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-feesten-en-familie",
+     "lessons": [
+      "K:special-places-of-faith#bijzondere-plekken"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lessons": [
+      "K:face-voice-body#hoe-zeg-je"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lessons": [
+      "1:my-timeline#van-baby-tot-kleuter"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lesson": "K:long-ago-today#vroeger-en-nu",
+     "reason": "A second goal of a unit that is finished before January."
+    }
+   ]
+  },
+  "year-k-social-end": {
+   "drop": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lesson": "K:picture-signs-for-order#alles-op-zijn-plek",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lesson": "P:dressing-order#zelf-omkleden-voor-gym",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lesson": "K:face-voice-body#hoe-zeg-je",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-feesten-en-familie",
+     "lesson": "K:many-kinds-of-families#allerlei-gezinnen",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lesson": "1:my-timeline#van-baby-tot-kleuter",
+     "reason": "A look at a child of groep 2 is short: the end of the year asks the units whose goals groep 3 builds on; this one keeps its own kijkmoment."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nlk-mrt-vrienden",
+     "lessons": [
+      "K:good-science-listeners#goed-luisteren-naar-elkaar-in"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-onze-buurt",
+     "lessons": [
+      "K:town-and-country#stad-of-dorp"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-op-reis",
+     "lessons": [
+      "K:land-and-water#land-en-water-op-de-globe"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-ruzie-en-kiezen",
+     "lessons": [
+      "K:by-accident-or-on-purpose#per-ongeluk-of-expres"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-veilig",
+     "lessons": [
+      "K:safety-gear#achterop-in-de-auto-op"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nlk-mrt-ruzie-en-kiezen",
+     "lesson": "K:children-conference#we-stemmen",
+     "reason": "A second goal of a unit groep 3 builds on."
+    },
+    {
+     "unit": "nlk-mrt-veilig",
+     "lesson": "K:emergency-112#hulp-halen",
+     "reason": "A second goal of a unit groep 3 builds on."
+    }
+   ]
+  },
+  "year-1-science-beginning": {
+   "place": [
+    {
+     "unit": "nlk-nt-herfst",
+     "lessons": [
+      "K:our-tree-through-the-year#onze-boom-door-het-jaar"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-weer-en-winter",
+     "lessons": [
+      "K:weather-ready#regen-storm-gladheid"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-dieren-en-hun-jongen",
+     "lessons": [
+      "K:from-egg-to-chick#van-ei-tot-kuiken"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-mijn-lichaam",
+     "lessons": [
+      "K:five-senses#zien-horen-ruiken-proeven-voelen"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-licht-en-donker",
+     "lessons": [
+      "K:light-helps-us-see#licht-schemer-donker"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-van-het-land",
+     "lessons": [
+      "K:harvest-festival#waar-groeit"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-nt-gezond-en-schoon",
+     "lessons": [
+      "K:visit-the-doctor#naar-de-huisarts-en-de-tandarts"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "nlk-nt-duwen-trekken-magneten",
+     "lesson": "K:safe-scientists#zo-onderzoek-je-veilig",
+     "reason": "Asked where groep 3 begins: eight parts, one of each kind."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nlk-nt-moestuin-en-kriebelbeestjes",
+     "lesson": "K:kita-garden#zaaien-water-geven-oogsten-in",
+     "reason": "What a child brings to groep 2 from home and groep 1."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:five-senses#zien-horen-ruiken-proeven-voelen",
+     "K:our-tree-through-the-year#onze-boom-door-het-jaar",
+     "K:light-helps-us-see#licht-schemer-donker",
+     "K:harvest-festival#waar-groeit",
+     "K:weather-ready#regen-storm-gladheid",
+     "K:visit-the-doctor#naar-de-huisarts-en-de-tandarts",
+     "K:from-egg-to-chick#van-ei-tot-kuiken",
+     "K:kita-garden#zaaien-water-geven-oogsten-in"
+    ]
+   }
+  },
+  "year-1-social-beginning": {
+   "place": [
+    {
+     "unit": "nlk-mrt-samen-in-groep-2",
+     "lessons": [
+      "K:kita-group-rules#onze-groepsafspraken"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-gevoelens",
+     "lessons": [
+      "K:feelings-and-what-helps#jij-bang-ik-blij"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-feesten-en-familie",
+     "lessons": [
+      "K:festivals-of-the-world#feesten-bij-ons-en-bij-jou"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-tijd-en-vroeger",
+     "lessons": [
+      "K:long-ago-today#vroeger-en-nu"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-dit-ben-ik",
+     "lessons": [
+      "P:dressing-order#zelf-omkleden-voor-gym"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-vrienden",
+     "lessons": [
+      "K:kind-words#lieve-woorden-zachte-handen"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-ruzie-en-kiezen",
+     "lessons": [
+      "K:by-accident-or-on-purpose#per-ongeluk-of-expres"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    },
+    {
+     "unit": "nlk-mrt-veilig",
+     "lessons": [
+      "K:safety-gear#achterop-in-de-auto-op"
+     ],
+     "reason": "The goal of the unit that shows most in a picture question; the other look of the year asks another lesson."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:kita-group-rules#onze-groepsafspraken",
+     "P:dressing-order#zelf-omkleden-voor-gym",
+     "K:feelings-and-what-helps#jij-bang-ik-blij",
+     "K:festivals-of-the-world#feesten-bij-ons-en-bij-jou",
+     "K:long-ago-today#vroeger-en-nu",
+     "K:kind-words#lieve-woorden-zachte-handen",
+     "K:by-accident-or-on-purpose#per-ongeluk-of-expres",
+     "K:safety-gear#achterop-in-de-auto-op"
+    ]
+   }
   }
  }
 }

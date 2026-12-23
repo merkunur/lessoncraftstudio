@@ -91,7 +91,7 @@ var LightLeakActivity = {
     lvMissing:    {en:'The missing piece',de:'Das fehlende Teil',nl:'Het ontbrekende stukje',da:'Det manglende stykke',sv:'Biten som fattas',no:'Biten som mangler',es:'La pieza que falta',it:'Il pezzo mancante',pt:'A peça que falta',fr:'La pièce manquante',fi:'Puuttuva pala'},
     lvTangram:    {en:'Tangram',de:'Tangram',nl:'Tangram',da:'Tangram',sv:'Tangram',no:'Tangram',es:'Tangram',it:'Tangram',pt:'Tangram',fr:'Tangram',fi:'Tangram'},
     setGlass:     {en:'Glass',de:'Glas',nl:'Glas',da:'Glas',sv:'Glas',no:'Glass',es:'Vidrio',it:'Vetro',pt:'Vidro',fr:'Verre',fi:'Lasi'},
-    glColour:     {en:'Coloured',de:'Farbig',nl:'Gekleurd',da:'Farvet',sv:'Färgat',no:'Farget',es:'De colores',it:'Colorato',pt:'Colorido',fr:'Coloré',fi:'Värillinen'},
+    glColour:     {en:'Colored',de:'Farbig',nl:'Gekleurd',da:'Farvet',sv:'Färgat',no:'Farget',es:'De colores',it:'Colorato',pt:'Colorido',fr:'Coloré',fi:'Värillinen'},
     glClear:      {en:'Clear',de:'Durchsichtig',nl:'Doorzichtig',da:'Klart',sv:'Klart',no:'Klart',es:'Transparente',it:'Trasparente',pt:'Transparente',fr:'Transparent',fi:'Kirkas'},
     setTurn:      {en:'Turning',de:'Drehen',nl:'Draaien',da:'Drejning',sv:'Vridning',no:'Vridning',es:'Girar',it:'Girare',pt:'Girar',fr:'Rotation',fi:'Kääntäminen'},
     tuTap:        {en:'By tap',de:'Durch Tippen',nl:'Met een tik',da:'Med et tryk',sv:'Med ett tryck',no:'Med et trykk',es:'Al tocar',it:'Con un tocco',pt:'Com um toque',fr:'D’une touche',fi:'Napauttamalla'},

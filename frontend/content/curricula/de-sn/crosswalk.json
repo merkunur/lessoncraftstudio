@@ -14096,6 +14096,21 @@
    ],
    "by": "authored"
   },
+  "3:animal-welfare": {
+   "rows": [
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "SU.1-2.3.5.4",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14280,6 +14295,16 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "3:energy-chains": {
+   "rows": [
+    {
+     "id": "SU.3.4.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:changes-of-state": {
    "rows": [
     {
@@ -14428,6 +14453,21 @@
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sustainable-harvest": {
+   "rows": [
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "SU.3.3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -15122,6 +15162,10 @@
   },
   "K:sami-national-day": {
    "none": "the Sami national day: the goal of this curriculum on a minority names the one of its own region",
+   "by": "authored"
+  },
+  "K:national-minorities": {
+   "none": "the goal of this curriculum on a minority names the one of its own region, not those of Norway",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -16408,6 +16452,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:right-to-roam": {
+   "rows": [
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16610,6 +16664,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:eidsvoll-1814": {
+   "none": "no goal of the Saxon plans registered here asks for the Norwegian constitution of 1814",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16723,6 +16781,16 @@
   },
   "3:economic-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:what-norway-lives-off": {
+   "rows": [
+    {
+     "id": "SU.3.5.3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:first-humans": {
@@ -16841,6 +16909,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:olav-and-stiklestad": {
+   "none": "no goal of the Saxon plans registered here asks for king Olav and the coming of Christianity to Norway",
+   "by": "authored"
+  },
   "3:norse-and-greek-gods": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16881,6 +16953,10 @@
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:being-left-out": {
+   "none": "no goal of the Saxon plans registered here asks for what it is like to be left out and how to include somebody",
    "by": "authored"
   },
   "3:nonprofits-civic-groups": {
@@ -16945,6 +17021,16 @@
    "none": "no goal of the documents registered here for these grades names human rights",
    "by": "authored"
   },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:freedom-of-opinion": {
    "rows": [
     {
@@ -16970,6 +17056,20 @@
    ],
    "by": "authored"
   },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:words-of-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -16984,8 +17084,27 @@
    "none": "religion is a subject of its own and is not among the documents registered here",
    "by": "authored"
   },
+  "3:siddhartha-four-sights": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
+   "by": "authored"
+  },
   "3:cultural-celebrations": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "SU.3.1.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:research-customs-and-food": {
@@ -16994,6 +17113,10 @@
   },
   "3:writers-artists-heritage": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:art-in-religions": {
+   "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
   "3:citizens-take-part": {
@@ -18345,6 +18468,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:outer-defence": {
+   "rows": [
+    {
+     "id": "SU.3.2.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:myplate-day": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18382,6 +18515,21 @@
     {
      "id": "SU.3.3.2",
      "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:meals-in-norway-sapmi-world": {
+   "rows": [
+    {
+     "id": "SU.3.1.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SU.3.1.1.1",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -18540,6 +18688,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:new-life": {
+   "none": "no goal of the Saxon plans registered here asks for how a baby comes to be",
+   "by": "authored"
+  },
   "3:four-body-systems": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18598,6 +18750,16 @@
   },
   "3:love-and-relationships": {
    "none": "no goal of the Saxon plans registered here asks for the kinds of relationships between people",
+   "by": "authored"
+  },
+  "3:alike-and-different": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.3",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:support-and-acceptance": {

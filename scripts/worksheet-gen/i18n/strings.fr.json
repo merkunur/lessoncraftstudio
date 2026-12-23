@@ -846,7 +846,7 @@
   },
   "K-203": {
     "title": "Aliments de tous les jours, aliments de temps en temps",
-    "instruction": "Relie chaque aliment à la bonne boîte : on en mange tous les jours, ou seulement de temps en temps.",
+    "instruction": "On en mange ou on en boit tous les jours, ou seulement de temps en temps ? Relie chaque image à la bonne boîte.",
     "printTitle": "Tous les jours ou de temps en temps ?"
   },
   "K-204": {
@@ -2419,7 +2419,7 @@
   },
   "K-357": {
     "title": "Le tri des déchets",
-    "instruction": "Chaque objet est vide ou usé. Trace un trait entre cet objet et la poubelle où il faut le jeter."
+    "instruction": "On n’a plus besoin de ces choses. Trace un trait entre chaque chose et la poubelle où il faut la jeter."
   },
   "G1-350": {
     "title": "Phrases à trous : choisis le mot dans la liste",
@@ -2515,7 +2515,7 @@
   },
   "G3-385": {
     "title": "Cycle de l'eau : écris chaque étape",
-    "instruction": "Lis les quatre mots de la liste et écris chacun sur la ligne qui porte le même numéro que sur le schéma."
+    "instruction": "Lis les étiquettes de la liste. Écris chacune sur la ligne qui porte le même numéro que sur le schéma."
   },
   "G1-363": {
     "title": "Lis les prévisions de la semaine",
@@ -2523,7 +2523,7 @@
   },
   "K-366": {
     "title": "Le tri des déchets : dans quelle poubelle ?",
-    "instruction": "Regarde chaque objet et entoure la poubelle où il va quand il est vide ou usé."
+    "instruction": "Regarde chaque objet et entoure la poubelle où il va quand on le jette."
   },
   "G1-364": {
     "title": "De quelle matière est chaque objet ?",

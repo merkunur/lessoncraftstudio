@@ -26,6 +26,19 @@ const typo = (html) => html.replace(/>([^<>]+)</g, (m, t) => { let x = t; for (c
 const NB = '\u00a0', bind = (t) => t.replace(/ (?=\S{1,3}$)/, NB).replace(/((?:^| )(?:de|het|een|en|in|op|van|voor|bij|met|naar|je|jouw|is|wat|wie|of)) /g, '$1' + NB);
 function brk(t0) { const t = ty(t0), m = t.match(/^(.*?[:?!]) (.+)$/); if (!m) return bind(t); const hold = (s) => (s.length <= 24 ? s.replace(/ /g, NB) : bind(s)); return hold(m[1]) + ' ' + hold(m[2]); }
 
+/* ---------------------------------------------------------------- waar / niet waar */
+/** rows of statements [text, yes, fig]: when their answers have a rhythm (vf-pattern.js), the same rows in an order without one; other rows stay as they are */
+const { vfBad } = require('../../../../assessments/vf-pattern.js');
+function takt(rows, at = 0, yes = (x) => !!x[1]) {
+  const n = rows.length, r = rows.map(yes), y = r.filter(Boolean).length; if (!vfBad(r)) return rows;
+  const ok = Array.from({ length: 2 ** n }, (_, b) => Array.from({ length: n }, (_u, i) => !!((b >> i) & 1))).filter((a) => a.filter(Boolean).length === y && !vfBad(a)); if (!ok.length) return rows;
+  const L = [rows.filter((x) => !yes(x)), rows.filter(yes)]; return ok[(at * 7) % ok.length].map((v) => L[v ? 1 : 0].shift());
+}
+/** types whose first two copies would get the same row of answers take the next order */
+const DRAAI = { 'G1-631': 1, 'G1-654': 1, 'G1-761': 1, 'G1-769': 1 };
+/** a table with the columns ja and nee is judged like waar / niet waar */
+const jaNee = (cols, rows, at) => (cols.length === 2 && cols[0] === 'ja' && cols[1] === 'nee' ? takt(rows, at, (x) => x.key === 0) : rows);
+
 /* ---------------------------------------------------------------- figures */
 const cache = {};
 function reg(kind, name, fn) { const id = `nl1-${kind}-${name}`; const at = kind.startsWith('s') ? ART.OSC : ART.OWN; if (!at[id]) at[id] = fn; return id; }
@@ -64,9 +77,9 @@ function at(id, lv, ctx) {
     un: (list) => list[(S.noOf(ctx) - 1) % list.length],
     prends: (pool, n) => some(pool, n, ctx, key()),
     melange: (list) => S.perm(list.length, ctx, key()).map((k) => list[k]),
-    tri: (h, cols, pools, n, o = {}) => groot(S.sort(h, cols.map((x) => (Array.isArray(x) ? { f: fig(x[0]), text: x[1], key: x[2] } : x)), S.T(pools, n, ctx, key(), o.sizes || null).map(({ c: j, x }) => ({ ...row(x), key: j })), o)),
+    tri: (h, cols, pools, n, o = {}) => groot(S.sort(h, cols.map((x) => (Array.isArray(x) ? { f: fig(x[0]), text: x[1], key: x[2] } : x)), jaNee(cols, S.T(pools, n, ctx, key(), o.sizes || null).map(({ c: j, x }) => ({ ...row(x), key: j })), lv * 5 + S.noOf(ctx)), o)),
     relie: (h, pairs, n, o = {}) => { const P = pairs.map((p) => ({ l: { f: fig(p[0]), text: p[1] || '', key: p[4] || p[1] || p[5] || p[3] }, r: { f: fig(p[2]), text: p[3] || '', key: p[5] || p[3] || p[4] } })); return swKey(S.match(h, ...S.board(P, n, ctx, key()), o)); },
-    vf: (h, yes, no, n, o = {}) => S.tf(h, S.TF(...[yes, no].map((L) => L.map((x) => (Array.isArray(x) ? [x[1], fig(x[0])] : x))), n, ctx, key()), { labels: ['waar', 'niet waar'], ...o }),
+    vf: (h, yes, no, n, o = {}) => S.tf(h, takt(S.TF(...[yes, no].map((L) => L.map((x) => (Array.isArray(x) ? [x[1], fig(x[0])] : x))), n, ctx, key()), lv * 5 + S.noOf(ctx) + (DRAAI[id] || 0)), { labels: ['waar', 'niet waar'], ...o }),
     q: (h, pool, n, o = {}) => S.ask(h, S.Q(pool.map(([q, a, w, f]) => ({ q, a, w, f: fig(f) })), n, ctx, key(), o.k || 0), o),
     coche: (h, yes, no, nr, nw, o = {}) => { const f = (L) => L.map((x) => (Array.isArray(x) ? { f: fig(x[0]), text: x[1] } : { text: x })); return S.pick(h, S.mix(f(yes), f(no), nr, nw, ctx, key()), o); },
     ordre: (h, L, o = {}) => { const q = S.order(h, L.map(row), S.perm(L.length, ctx, key()), o); if (!o.cols || L.length % o.cols === 0) return q; const b = q.body; return { ...q, body: (px) => { const t = b(px), i = t.lastIndexOf('justify-content:space-between'); return t.slice(0, i) + 'justify-content:center' + t.slice(i + 29); } }; }, // a last row that is not full stands in the middle
@@ -121,4 +134,4 @@ const CSS = `
 /** no Swedish and no French may be left on a Dutch page */
 function nlVerifyInPage() { const R = document.querySelector('[data-dk^="c3-s1-noso-w1-nl-"]'); if (!R) return ['no nl-world-1 root']; const t = R.textContent, f = []; const m = t.match(/.{0,12}[åäÅÄøæÀÂÇÊÎÔÛçêîôûàâ].{0,12}/); if (m) f.push('a foreign letter on the page: ' + m[0]); const w = t.match(/\b(och|inte|rätt|rad \d|Facit|läraren|vrai|faux|MAIRIE|avec|coche|les|une|dans|POSTE|SKOLA)\b/i); if (w) f.push('a foreign word on the page: ' + w[0]); if (/'/.test(t)) f.push('a straight apostrophe'); if (/undefined|NaN|\[object/.test(t)) f.push('a broken text'); return f; }
 async function verify(page) { return [].concat(await S.verify(page), await page.evaluate(nlVerifyInPage)); }
-module.exports = { ...S, S, ty, typo, brk, fig, at, big, ME, PT, compose, buildPage, verify, nlVerifyInPage, levelSetWords: S.levelSetWords };
+module.exports = { ...S, S, ty, typo, brk, fig, takt, jaNee, at, big, ME, PT, compose, buildPage, verify, nlVerifyInPage, levelSetWords: S.levelSetWords };

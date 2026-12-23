@@ -431,7 +431,7 @@ module.exports = {
       objective: 'De leerlingen zien dat een gedraaid rooster hetzelfde totaal heeft en maken bij beide roosters de keersom af, zoals 3 × 4 = 12 en 4 × 3 = 12.',
       note: {
         mistake: 'Kinderen tellen beide roosters opnieuw als twee aparte opgaven en zien niet dat de totalen gelijk zijn. Sommigen denken dat 3 × 7 en 7 × 3 twee verschillende sommen zijn die je allebei moet leren.',
-        words: 'Laat een rooster van papier zien en draai het een kwartslag: “Zijn er stippen bij gekomen of weggegaan?” Zeg: “3 rijen van 4 of 4 rijen van 3: het zijn er evenveel. Dat noemen we een wisselsom.” Vraag: “Welke van de twee kun jij het makkelijkst uitrekenen?”',
+        words: 'Laat een rooster van papier zien en draai het een kwartslag: “Zijn er stippen bijgekomen of weggegaan?” Zeg: “3 rijen van 4 of 4 rijen van 3: het zijn er evenveel. Dat noemen we een wisselsom.” Vraag: “Welke van de twee kun jij het makkelijkst uitrekenen?”',
         watch: 'Kijk of het kind bij het tweede rooster opnieuw telt of meteen het eerste totaal gebruikt. Leg uit dat de tafels daardoor de helft minder werk zijn. Wie het vlot kan, noemt bij een tafelsom meteen de wisselsom.',
       },
     },

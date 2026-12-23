@@ -209,7 +209,7 @@ p('K-708', 'rustig', 'Rustig worden: wat helpt mij?',
   });
 
 const NADENK = [
-  { say: 'Iemand pakt je krijtje af.', lead: 's:arrache', r: ['zeggen dat je dat niet wilt', 'a:sagerstopp'], x: [['slaan', 'a:slar']] },
+  { say: 'Iemand pakt je autootje af.', lead: 's:arrache', r: ['zeggen dat je dat niet wilt', 'a:sagerstopp'], x: [['slaan', 'a:slar']] },
   { say: 'De schommel is bezet.', lead: 's:balancoire2', r: ['tellen terwijl je wacht', 'a:rakna'], x: [['duwen', 'a:knuffar']] },
   { say: 'Je toren is omgevallen.', lead: 'a:t2', r: ['opnieuw bouwen', 'a:t3'], x: [['met een blok gooien', 'a:kastar']] },
   { say: 'Je jas gaat niet aan.', lead: 's:manchecoincee', r: ['een volwassene om hulp vragen', 'o:ph-aide'], x: [['de jas weggooien', 'x:jasweg']] },

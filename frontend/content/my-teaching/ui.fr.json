@@ -22,7 +22,7 @@
  "accountTitle": "Ce que vous offre votre compte",
  "accountBody": "Vous pouvez lire chaque séquence et chaque leçon, et télécharger des fiches : {n} par mois.",
  "planLead": "L’abonnement {plan} lève cette limite et vous donne les fichiers avec lesquels vous faites classe :",
- "collectionsNote": "Vos collections et vos fiches enregistrées apparaitront ici dès que vous aurez l’abonnement {plan}.",
+ "collectionsNote": "Vos collections et vos fiches enregistrées apparaîtront ici dès que vous aurez l’abonnement {plan}.",
  "teachHeading": "{grade} : les séquences",
  "teachHeading_P": "{grade} : les thèmes de l’année"
 }

@@ -392,11 +392,11 @@
       "es": "Diez Más, Diez Menos",
       "it": "Dieci in Più, Dieci in Meno",
       "pt": "Dez a Mais, Dez a Menos",
-      "fr": "Dix de Plus, Dix de Moins",
-      "nl": "Tien Meer, Tien Minder",
-      "sv": "Tio Mer, Tio Mindre",
+      "fr": "Dix de plus, dix de moins",
+      "nl": "Tien meer, tien minder",
+      "sv": "Tio mer, tio mindre",
       "da": "Ti Mere, Ti Mindre",
-      "no": "Ti Mer, Ti Mindre",
+      "no": "Ti mer, ti mindre",
       "fi": "Kymmenen Enemmän, Kymmenen Vähemmän"
     },
     "page_intro": {
@@ -488,11 +488,11 @@
       "es": "Lee la Regla y Mide en Centímetros",
       "it": "Leggi il Righello in Centimetri",
       "pt": "Ler a Régua: Medindo em Centímetros",
-      "fr": "Lire la Règle en Centimètres",
-      "nl": "Lees de Liniaal: Meten in Centimeters",
-      "sv": "Läs Linjalen – Mät i Centimeter",
+      "fr": "Lire la règle en centimètres",
+      "nl": "Lees de liniaal: meten in centimeters",
+      "sv": "Läs av linjalen – mät i centimeter",
       "da": "Læs Linealen: Mål i Centimeter",
-      "no": "Les Linjalen – Mål i Centimeter",
+      "no": "Les av linjalen – mål i centimeter",
       "fi": "Lue Viivainta: Mittaa Senttimetreinä"
     },
     "page_intro": {
@@ -617,8 +617,8 @@
       "it": "Suoni Iniziali",
       "pt": "Sons Iniciais",
       "fr": "Conscience phonologique – jeu des sons du début en ligne (GS)",
-      "nl": "Beginklanken Oefenen",
-      "sv": "Första Ljudet",
+      "nl": "Beginklanken oefenen",
+      "sv": "Första ljudet",
       "da": "Begyndelseslyde",
       "no": "Begynnelseslyder",
       "fi": "Alkuäänteet — Mikä Kuva Alkaa Tällä Äänteellä?"

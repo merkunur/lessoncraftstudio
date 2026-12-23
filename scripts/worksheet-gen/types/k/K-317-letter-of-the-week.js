@@ -140,6 +140,7 @@ const beginsWithLetter = (item, L) => (Array.isArray(item.graphemes) && item.gra
 function soundFoil(item, L, hitPos) {
   if (_uRead || !item || !item.word) return false;
   const pos = hitPos || 'initial';
+  if (_uLoc === 'nl' && L === 'g' && item.word === 'kruis') return true;   // (review 2026-12-23) the wooden cross on its mound is a « graf » to a child
   if ((pos === 'initial' || pos === 'any') && FS.soundsLike(item.word, L, _uLoc)) return true;
   return pos !== 'initial' && FS.carriesSound(item.word, L, _uLoc);
 }
@@ -469,6 +470,12 @@ function pickPositions(rng, block, cfg, mode) {
     if (!r) throw new Error(`K-317: no once-only word left in which ${L} is heard at the ${['beginning', 'middle', 'end'][x.pos3]}, to replace "${x.word}" (refuse)`);
     used2.add(r.word);
     return { ...r, pos3: x.pos3 };
+  });
+  // (review 2026-12-23) en A: a word with the clear short a stands at the start before acorn / angel / apron / airplane, as long as one is left
+  if (_uLoc === 'en' && L === 'a') out2.forEach((x, i) => {
+    const long = (y) => ['acorn', 'angel', 'apron', 'airplane'].includes(y.word), have = new Set(out2.map((y) => y.word));
+    const r = x.pos3 === 0 && long(x) && once.find((y) => positionOf(y, L, mode) === 0 && !long(y) && !deaf(y, L, 'initial') && !have.has(y.word));
+    if (r) out2[i] = { ...r, pos3: 0 };
   });
   return rng.shuffle(out2);
 }

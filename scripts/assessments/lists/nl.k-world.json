@@ -1,0 +1,1643 @@
+{
+ "$comment": "Rulings for the looks of groep 2, natuur en techniek and mens en maatschappij (batch nl-units-world-k); laid over lists/nl.json by build-checks.js.",
+ "sheetTitle": {
+  "Onze buurt: wonen, werken, spelen": "Onze buurt",
+  "Wat voel ik, wat voel jij?": "Wat voel ik, wat voel jij"
+ },
+ "drop": {
+  "nlk-nt-mijn-lichaam": {
+   "K:human-body#dit-is-mijn-lichaam": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:human-body#wat-ontbreekt-er": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:human-body#kleur-het-lichaam": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:what-my-body-does#wat-doet-mijn-lichaam": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-nt-herfst": {
+   "K:nature-with-all-senses#buiten-met-al-je-zintuigen": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:seasons#welk-seizoen-is": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:living-nonliving#leeft-het-of-leeft-het-niet": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-nt-licht-en-donker": {
+   "K:day-night#dag-en-nacht": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:flashlight-shadows#schaduwtoneel-met-de-zaklamp": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:sun-day-night-seasons#de-zon-komt-op-de-zon": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-nt-van-het-land": {
+   "K:fruit-vegetable#groente-en-fruit-sorteren": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "P:baking-steps#pepernoten-bakken": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:shared-meal#samen-lunchen": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-nt-weer-en-winter": {
+   "K:weather-temperature#onze-weerkaart": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:weather-temperature#zon-wolk-regen-sneeuw": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:rain-gauge#de-regenmeter": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:seasons#wat-trek-je-aan": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-nt-gezond-en-schoon": {
+   "K:hygiene-habits#handen-wassen-stap-voor-stap": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:tooth-brushing#tandenpoetsen": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:healthy-food#elke-dag-of-soms": "[nl-units-world-k] What a child eats at home is not asked of a child."
+  },
+  "nlk-nt-dieren-en-hun-jongen": {
+   "K:animal-groups-homes#huisdier-boerderijdier-of-wild-dier": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:animal-groups-homes#wie-woont-waar": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:animal-babies#schaap-en-lam": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:baby-in-the-belly#de-baby-in-de-buik": "[nl-units-world-k] A private subject: it is talked about, never asked of a child for a record."
+  },
+  "nlk-nt-duwen-trekken-magneten": {
+   "K:compare-ramps#welke-helling-werkt-het-best": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-nt-moestuin-en-kriebelbeestjes": {
+   "K:plant-needs#wat-heeft-een-plant-nodig": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:predict-and-observe#mijn-bonendagboek": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  },
+  "nlk-nt-bouwen-en-techniek": {
+   "K:build-by-steps#bouwen-met-een-stappenplan": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:crane-and-hinge#de-hijskraan-en-het-scharnier": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:natural-made#uit-de-natuur-of-door-mensen": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:build-instruments#we-bouwen-een-instrument": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:what-travels#pakjes-water-en-stroom": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-nt-water-en-bootjes": {
+   "K:boat-plan#ik-ontwerp-een-bootje-voor": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:boat-test#blijft-de-beer-droog": "[nl-units-world-k] The boats of the children give different results: nothing is keyed."
+  },
+  "nlk-nt-aarde-en-zon": {
+   "K:make-shade#schaduw-voor-een-ijsblokje": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:when-the-earth-moves#hoog-water-windhoos-aardbeving": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:recycling#afval-scheiden": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-mrt-samen-in-groep-2": {
+   "K:everyone-in-our-group#wie-zitten-er-in-onze-groep": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:take-turns-share#om-de-beurt-en-samen-delen": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:plan-do-review#kiezen-op-het-kiesbord": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:places-on-the-school-map#onze-school-van-boven": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most."
+  },
+  "nlk-mrt-dit-ben-ik": {
+   "K:me-and-a-friend#dit-ben-ik": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:i-can#dit-kan-ik-al-dit-leer": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:keep-trying#nog-niet-gelukt": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:everyone-does-it-differently#iedereen-doet-het-anders-en-dat": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:everyone-learns-their-way#ieder-leert-op-zijn-eigen-manier": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-gevoelens": {
+   "K:feelings#blij-boos-bang-verdrietig": "[nl-units-world-k] The four feelings are asked in the lesson Jij bang, ik blij, by the faces.",
+   "K:what-made-me-feel#wat-gebeurde-er": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:calm-down#weer-rustig-worden": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:a-new-situation#vandaag-gaat-het-anders": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-feesten-en-familie": {
+   "K:sinterklaas-feast#sinterklaas": "[nl-units-world-k] What a family celebrates is not asked of a child.",
+   "K:family#wie-hoort-bij-wie": "[nl-units-world-k] The next lesson hands out the same pages; its look asks who lives together on the picture.",
+   "K:songs-from-around-the-world#hallo-merhaba-salam": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:many-answers-to-big-questions#een-grote-vraag-veel-antwoorden": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-tijd-en-vroeger": {
+   "K:days-of-week#de-dagen-van-de-week": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:simple-calendar#nog-hoeveel-nachtjes-slapen": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:how-long-does-it-take#hoelang-duurt": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-vrienden": {
+   "K:making-a-new-friend#mag-ik-meedoen": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:staying-friends#vrienden-blijven": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:being-in-love#verliefd-zijn": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:make-it-together#samen-maken-we-iets-groots": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:my-groups#bij-welke-groepen-hoor-ik": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-ruzie-en-kiezen": {
+   "K:solve-a-toy-problem#allebei-dezelfde-fiets": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:solve-it-in-six-steps#een-ruzie-oplossen-stap-voor-stap": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:bullying-say-stop-help-tell#stop-hou-op-opkomen-voor-jezelf": "[nl-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:space-bubble#eerst-vragen": "[nl-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:fair-for-everyone#eerlijk-voor-iedereen": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:choosing-one-thing#ik-mag-een-ding-kiezen": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-veilig": {
+   "K:road-safety#rood-is-stop-groen-mag": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:road-safety#oversteken": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:school-way-practice#mijn-weg-naar-school": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:rules-at-home-school-street#thuis-op-school-op-straat": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:trusted-adults#bij-wie-kan-ik-terecht": "[nl-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:what-to-share-online#eerst-vragen-op-de-tablet": "[nl-units-world-k] A private subject: it is talked about, never asked of a child for a record.",
+   "K:screen-feels-bad-get-help#een-naar-filmpje": "[nl-units-world-k] A private subject: it is talked about, never asked of a child for a record."
+  },
+  "nlk-mrt-onze-buurt": {
+   "K:neighborhood-map#wandeling-door-de-buurt": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch.",
+   "K:moving-house#verhuizen": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:community-helpers#wat-doet-de-bakker-wat-doet": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:wants-needs#nodig-hebben-of-graag-willen": "[nl-units-world-k] Every answer of the child is right here: there is no key.",
+   "K:free-time#zaterdag-wat-doen-mensen-als-ze": "[nl-units-world-k] Every answer of the child is right here: there is no key."
+  },
+  "nlk-mrt-op-reis": {
+   "K:our-country-on-the-map#landen-en-werelddelen": "[nl-units-world-k] Length: a look at a child of groep 2 has two or three small parts with pictures and one part in which the child does something; this lesson practises the same kind of thing or is not among those that show most.",
+   "K:birds-eye-view#van-boven-gezien": "[nl-units-world-k] What this lesson is about is seen while the child plays, builds or tells; the part in which the teacher watches looks at it, or the unit text says what to watch."
+  }
+ },
+ "instruction": {
+  "K-355": "Luister en denk na. Zet een kring om waarmee je het merkt.",
+  "K-215": "Luister. Kijk bij elk dier wat er in het oranje rondje zit. Zet een kring om het goede plaatje.",
+  "K-687": "Kijk naar het kind. Zet een kring om wat helpt.",
+  "K-745": "Kijk wat we vonden. Zet een kring om het goede plaatje.",
+  "K-963": "Luister naar het raadsel. Zet een kring om het dier.",
+  "K-962": "Luister en kijk naar de bomen. Zet een kring om de goede boom.",
+  "K-898": "Kijk naar het plaatje. Zet een kring om het goede plaatje.",
+  "K-975": "Kijk naar het plaatje. Zet een kring om het goede plaatje.",
+  "K-964": "Kijk naar het plaatje. Zet een kring om waar het groeit.",
+  "K-094": "Kijk naar het eten. Zet een kring om waar het begint.",
+  "K-690": "Luister naar het weer. Zet een kring om het goede plaatje.",
+  "K-688": "Kijk hoe hard het waait. Zet een kring om het goede plaatje.",
+  "K-747": "Luister en kijk. Zet een kring om het goede plaatje.",
+  "K-706": "Kijk wat het kind doet. Zet een kring om het goede plaatje.",
+  "K-994": "Luister wat er is. Zet een kring om wie of wat helpt.",
+  "K-800": "Luister en kijk. Zet een kring om de duim omhoog of omlaag.",
+  "K-691": "Kijk naar het dier. Zet een kring om wat het eet.",
+  "K-971": "Luister en kijk. Zet een kring om de duim omhoog of omlaag.",
+  "K-996": "Luister en kijk naar het kuikentje. Zet een kring om het goede plaatje.",
+  "K-694": "Kijk naar het plaatje. Zet een kring om het goede plaatje.",
+  "K-897": "Luister waar het van is. Zet een kring om het goede plaatje.",
+  "K-825": "Luister. Zet een kring om wat je pakt.",
+  "K-972": "Luister. Zet een kring om wat je nodig hebt.",
+  "K-973": "Luister en kijk naar de poten. Zet een kring om het goede diertje.",
+  "K-692": "Kijk naar het dier. Zet een kring om de goede plek.",
+  "K-749": "Kijk goed naar het bouwwerk. Zet een kring om de duim omhoog of omlaag.",
+  "K-748": "Luister. Zet een kring om wat je pakt.",
+  "K-976": "Kijk wat er kapot is. Zet een kring om wat je pakt.",
+  "K-384": "Kijk naar het plaatje. Zet een kring om het goede plaatje.",
+  "K-974": "Luister en tel. Zet een kring om het goede bootje.",
+  "K-703": "Kijk naar het plaatje. Zet een kring om het goede plaatje.",
+  "K-850": "Kijk en luister. Zet een kring om het goede plaatje.",
+  "K-778": "Luister en kijk. Zet een kring om de duim omhoog of omlaag.",
+  "K-782": "Kijk naar het plaatje. Zet een kring om de goede bak.",
+  "K-960": "Luister en kijk. Zet een kring om de duim omhoog of omlaag.",
+  "K-961": "Luister wat er is. Zet een kring om wie kan helpen.",
+  "K-991": "Luister en kijk naar de kleren. Zet een kring om het goede plaatje.",
+  "K-081": "Luister naar de zin. Zet een kring om de duim omhoog of omlaag.",
+  "K-890": "Luister naar de vraag. Zet een kring om het goede plaatje.",
+  "K-874": "Luister. Zet een kring om het goede plaatje.",
+  "K-872": "Kijk naar het kind onder de pijl. Zet een kring om het gezicht dat past.",
+  "K-219": "Luister wat er gebeurt. Zet een kring om wat je kunt doen.",
+  "K-714": "Luister naar het hele zinnetje. Zet een kring om het goede plaatje.",
+  "K-965": "Luister naar de naam van het feest. Zet een kring om het goede plaatje.",
+  "K-780": "Luister en kijk naar de gebouwen. Zet een kring om het goede plaatje.",
+  "G1-756": "Luister en kijk hoe een mens groeit. Zet een kring om het goede plaatje.",
+  "K-716": "Kijk naar het plaatje. Zet een kring om vroeger of nu.",
+  "K-095": "Luister en denk aan onze tijdlijn. Zet een kring om het goede plaatje.",
+  "K-709": "Luister naar de woorden. Zet een kring om de duim omhoog of omlaag.",
+  "K-827": "Luister heel precies. Zet een kring om het goede huis.",
+  "K-786": "Kijk wat er is. Zet een kring om wat helpt.",
+  "K-301": "Luister en kijk. Zet een kring om het gezicht dat past.",
+  "K-304": "Luister wat er gebeurt. Zet een kring om wat er dan komt.",
+  "K-966": "Kijk naar de stemmen en tel. Zet een kring om het goede plaatje.",
+  "K-803": "Luister en kijk. Zet een kring om de duim omhoog of omlaag.",
+  "K-902": "Kijk naar het plaatje. Zet een kring om wat er kan gebeuren.",
+  "K-970": "Luister wat er is. Zet een kring om het goede plaatje.",
+  "K-983": "Luister naar het nummer. Zet een kring om het goede huis.",
+  "K-777": "Kijk naar het plaatje. Zet een kring om het goede plaatje.",
+  "K-888": "Luister naar de klant. Zet een kring om wat je geeft.",
+  "K-980": "Kijk naar de speld op de wereldkaart. Zet een kring om het goede plaatje.",
+  "K-210": "Kijk waarmee we reizen. Zet een kring om het goede plaatje."
+ },
+ "take": {
+  "K-355": 3,
+  "K-215": 2,
+  "K-687": 2,
+  "K-745": 2,
+  "K-963": 2,
+  "K-962": 2,
+  "K-898": 2,
+  "K-975": 2,
+  "K-964": 2,
+  "K-094": 2,
+  "K-690": 2,
+  "K-688": 2,
+  "K-747": 2,
+  "K-706": 2,
+  "K-994": 2,
+  "K-800": 2,
+  "K-691": 2,
+  "K-971": 2,
+  "K-996": 2,
+  "K-694": 2,
+  "K-897": 2,
+  "K-825": 2,
+  "K-972": 2,
+  "K-973": 2,
+  "K-692": 2,
+  "K-749": 2,
+  "K-748": 2,
+  "K-976": 2,
+  "K-384": 2,
+  "K-974": 2,
+  "K-703": 2,
+  "K-850": 2,
+  "K-778": 2,
+  "K-782": 2,
+  "K-960": 2,
+  "K-961": 2,
+  "K-991": 2,
+  "K-081": 2,
+  "K-890": 2,
+  "K-874": 2,
+  "K-872": 2,
+  "K-219": 2,
+  "K-714": 2,
+  "K-965": 2,
+  "K-780": 2,
+  "G1-756": 2,
+  "K-716": 2,
+  "K-095": 2,
+  "K-709": 2,
+  "K-827": 2,
+  "K-786": 2,
+  "K-301": 2,
+  "K-304": 2,
+  "K-966": 2,
+  "K-803": 2,
+  "K-902": 2,
+  "K-970": 2,
+  "K-983": 2,
+  "K-777": 2,
+  "K-888": 2,
+  "K-980": 2,
+  "K-210": 2
+ },
+ "shapesOk": [
+  "K-355",
+  "K-215",
+  "K-687",
+  "K-745",
+  "K-963",
+  "K-962",
+  "K-898",
+  "K-975",
+  "K-964",
+  "K-094",
+  "K-690",
+  "K-688",
+  "K-747",
+  "K-706",
+  "K-994",
+  "K-800",
+  "K-691",
+  "K-971",
+  "K-996",
+  "K-694",
+  "K-897",
+  "K-825",
+  "K-972",
+  "K-973",
+  "K-692",
+  "K-749",
+  "K-748",
+  "K-976",
+  "K-384",
+  "K-974",
+  "K-703",
+  "K-850",
+  "K-778",
+  "K-782",
+  "K-960",
+  "K-961",
+  "K-991",
+  "K-081",
+  "K-890",
+  "K-874",
+  "K-872",
+  "K-219",
+  "K-714",
+  "K-965",
+  "K-780",
+  "G1-756",
+  "K-716",
+  "K-095",
+  "K-709",
+  "K-827",
+  "K-786",
+  "K-301",
+  "K-304",
+  "K-966",
+  "K-803",
+  "K-902",
+  "K-970",
+  "K-983",
+  "K-777",
+  "K-888",
+  "K-980",
+  "K-210"
+ ],
+ "checks": {
+  "year-k-science-beginning": {
+   "instruction": {},
+   "level": {
+    "K-355": 1,
+    "K-748": 1,
+    "K-690": 1,
+    "K-691": 1
+   }
+  },
+  "year-k-science-middle": {
+   "instruction": {},
+   "level": {
+    "K-215": 1,
+    "K-963": 1,
+    "K-898": 1,
+    "K-975": 1,
+    "K-964": 1,
+    "K-688": 1
+   }
+  },
+  "year-k-science-end": {
+   "instruction": {
+    "K-971": "Luister en kijk. Zet een kring om het goede plaatje of om de goede duim."
+   },
+   "level": {
+    "K-094": 1,
+    "K-706": 1,
+    "K-971": 1,
+    "K-694": 1,
+    "K-973": 1,
+    "K-976": 1,
+    "K-974": 1,
+    "K-778": 1
+   }
+  },
+  "year-k-social-beginning": {
+   "instruction": {},
+   "level": {
+    "K-782": 1,
+    "K-991": 1,
+    "K-872": 1,
+    "K-786": 1
+   }
+  },
+  "year-k-social-middle": {
+   "instruction": {},
+   "level": {
+    "K-960": 1,
+    "K-890": 1,
+    "K-874": 1,
+    "K-780": 1,
+    "G1-756": 1,
+    "K-716": 1
+   }
+  },
+  "year-k-social-end": {
+   "instruction": {
+    "K-980": "Kijk naar het plaatje. Zet een kring om land of water."
+   },
+   "level": {
+    "K-827": 1,
+    "K-301": 1,
+    "K-966": 1,
+    "K-803": 1,
+    "K-970": 1,
+    "K-777": 1,
+    "K-980": 1
+   }
+  },
+  "year-1-science-beginning": {
+   "instruction": {
+    "K-355": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-962": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-898": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-964": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-690": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-994": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-996": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-972": "Luister. Zet een kring om het goede plaatje of om de goede duim."
+   },
+   "level": {
+    "K-355": 3,
+    "K-962": 3,
+    "K-898": 3,
+    "K-964": 3,
+    "K-690": 3,
+    "K-994": 3,
+    "K-996": 3,
+    "K-972": 3
+   }
+  },
+  "year-1-social-beginning": {
+   "instruction": {
+    "K-960": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-991": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-872": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-965": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-716": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-709": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-301": "Luister. Zet een kring om het goede plaatje of om de goede duim.",
+    "K-803": "Luister. Zet een kring om het goede plaatje of om de goede duim."
+   },
+   "level": {
+    "K-960": 3,
+    "K-991": 3,
+    "K-872": 3,
+    "K-965": 3,
+    "K-716": 3,
+    "K-709": 3,
+    "K-301": 3,
+    "K-803": 3
+   }
+  }
+ },
+ "keyAttr": {
+  "K-355": "item",
+  "K-215": "item",
+  "K-687": "item",
+  "K-745": "item",
+  "K-963": "item",
+  "K-962": "item",
+  "K-898": "item",
+  "K-975": "item",
+  "K-964": "item",
+  "K-094": "item",
+  "K-690": "item",
+  "K-688": "item",
+  "K-747": "item",
+  "K-706": "item",
+  "K-994": "item",
+  "K-800": "item",
+  "K-691": "item",
+  "K-971": "item",
+  "K-996": "item",
+  "K-694": "item",
+  "K-897": "item",
+  "K-825": "item",
+  "K-972": "item",
+  "K-973": "item",
+  "K-692": "item",
+  "K-749": "item",
+  "K-748": "item",
+  "K-976": "item",
+  "K-384": "item",
+  "K-974": "item",
+  "K-703": "item",
+  "K-850": "item",
+  "K-778": "item",
+  "K-782": "item",
+  "K-960": "item",
+  "K-961": "item",
+  "K-991": "item",
+  "K-081": "item",
+  "K-890": "item",
+  "K-874": "item",
+  "K-872": "item",
+  "K-219": "item",
+  "K-714": "item",
+  "K-965": "item",
+  "K-780": "item",
+  "G1-756": "item",
+  "K-716": "item",
+  "K-095": "item",
+  "K-709": "item",
+  "K-827": "item",
+  "K-786": "item",
+  "K-301": "item",
+  "K-304": "item",
+  "K-966": "item",
+  "K-803": "item",
+  "K-902": "item",
+  "K-970": "item",
+  "K-983": "item",
+  "K-777": "item",
+  "K-888": "item",
+  "K-980": "item",
+  "K-210": "item"
+ },
+ "pickCards": {
+  "nlk-nt-mijn-lichaam|K-355": {
+   "A": [
+    "^(\\d+ )?De trommel klinkt op de gang\\. Waarmee merk je dat\\?.*→ het oor$",
+    "^(\\d+ )?Je weet dat de citroen zuur is\\. Waarmee merk je dat\\?.*→ de tong$",
+    "^(\\d+ )?De regenboog heeft veel kleuren\\. Waarmee merk je dat\\?.*→ het oog$"
+   ],
+   "B": [
+    "^(\\d+ )?Je ogen zijn dicht\\. Het kussen is zacht\\. Waarmee merk je dat\\?.*→ de hand$",
+    "^(\\d+ )?De roos ruikt lekker\\. Waarmee merk je dat\\?.*→ de neus$",
+    "^(\\d+ )?De telefoon gaat over in de keuken\\. Waarmee merk je dat\\?.*→ het oor$"
+   ]
+  },
+  "nlk-nt-mijn-lichaam|K-215": {
+   "A": [
+    "^(\\d+ )?Jij eet met je mond\\. Waarmee eet een dier\\?.*→ de snavel van een eend$",
+    "^(\\d+ )?Jij loopt op je voeten\\. Waarop loopt een dier\\?.*→ de hoef van een paard$"
+   ],
+   "B": [
+    "^(\\d+ )?Jij pakt iets met je hand\\. Waarmee pakt een dier iets\\?.*→ de slurf van een olifant$",
+    "^(\\d+ )?Jij hoort met je oren\\. Waarmee hoort een dier\\?.*→ de oren van een konijn$"
+   ]
+  },
+  "nlk-nt-mijn-lichaam|K-687": {
+   "A": [
+    "^(\\d+ )?Dit kind heeft honger\\. Wat helpt\\?.*→ een boterham$",
+    "^(\\d+ )?Dit kind heeft het koud\\. Wat helpt\\?.*→ een winterjas$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit kind is moe en gaapt\\. Wat helpt\\?.*→ een bed$",
+    "^(\\d+ )?Dit kind heeft dorst\\. Wat helpt\\?.*→ een glas water$"
+   ]
+  },
+  "nlk-nt-herfst|K-745": {
+   "A": [
+    "^(\\d+ )?Dit vonden we bij de wandeling\\. Is het een blad, een vrucht of iets anders\\?.*→ vrucht$",
+    "^(\\d+ )?Dit vonden we bij de wandeling\\. Is het een blad, een vrucht of iets anders\\?.*→ blad$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit lag onder de boom\\. Is het een blad, een vrucht of iets anders\\?.*→ iets anders$",
+    "^(\\d+ )?Dit lag onder de boom\\. Is het een blad, een vrucht of iets anders\\?.*→ vrucht$"
+   ]
+  },
+  "nlk-nt-herfst|K-963": {
+   "A": [
+    "^(\\d+ )?Dit dier slaapt de hele winter, opgerold onder een hoop bladeren\\. Wie is dat\\?.*→ een egel$",
+    "^(\\d+ )?Dit dier vliegt voor de winter naar Afrika\\. Wie is dat\\?.*→ een zwaluw$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit dier heeft nootjes verstopt\\. Het zoekt ze op als het honger heeft\\. Wie is dat\\?.*→ een eekhoorn$",
+    "^(\\d+ )?Dit dier slaapt onder de modder in de sloot of onder een stapel hout\\. Wie is dat\\?.*→ een kikker$"
+   ]
+  },
+  "nlk-nt-herfst|K-962": {
+   "A": [
+    "^(\\d+ )?Er hangen rijpe appels aan de boom\\. Welke is dat\\?.*→ de appelboom in de herfst$",
+    "^(\\d+ )?De kastanjeboom is kaal\\. Welke is dat\\?.*→ de kastanjeboom in de winter$"
+   ],
+   "B": [
+    "^(\\d+ )?De bladeren van de kastanjeboom worden geel en bruin\\. Welke is dat\\?.*→ de kastanjeboom in de herfst$",
+    "^(\\d+ )?Er zit geen blad meer aan de appelboom\\. Welke is dat\\?.*→ de appelboom in de winter$"
+   ]
+  },
+  "nlk-nt-licht-en-donker|K-898": {
+   "A": [
+    "^(\\d+ )?Een zaklamp\\. Geeft dit zelf licht\\?.*→ geeft zelf licht$",
+    "^(\\d+ )?Een spiegel\\. Geeft dit zelf licht\\?.*→ geeft geen licht$"
+   ],
+   "B": [
+    "^(\\d+ )?Een knuffel\\. Geeft dit zelf licht\\?.*→ geeft geen licht$",
+    "^(\\d+ )?De zon\\. Geeft dit zelf licht\\?.*→ geeft zelf licht$"
+   ]
+  },
+  "nlk-nt-licht-en-donker|K-975": {
+   "A": [
+    "^(\\d+ )?Een koelkast\\. Een stekker, een batterij of geen stroom\\?.*→ stekker$",
+    "^(\\d+ )?Een zaklamp\\. Een stekker, een batterij of geen stroom\\?.*→ batterij$"
+   ],
+   "B": [
+    "^(\\d+ )?Een schaar\\. Een stekker, een batterij of geen stroom\\?.*→ geen stroom$",
+    "^(\\d+ )?Een stofzuiger\\. Een stekker, een batterij of geen stroom\\?.*→ stekker$"
+   ]
+  },
+  "nlk-nt-van-het-land|K-964": {
+   "A": [
+    "^(\\d+ )?Een wortel\\. Waar groeit dit\\?.*→ onder de grond$",
+    "^(\\d+ )?Een appel\\. Waar groeit dit\\?.*→ aan een boom$"
+   ],
+   "B": [
+    "^(\\d+ )?Een peer\\. Waar groeit dit\\?.*→ aan een boom$",
+    "^(\\d+ )?Een komkommer\\. Waar groeit dit\\?.*→ aan een plant$"
+   ]
+  },
+  "nlk-nt-van-het-land|K-094": {
+   "A": [
+    "^(\\d+ )?Waar begint kaas\\?.*→ de koe in de wei$",
+    "^(\\d+ )?Waar begint brood\\?.*→ het graan op het land$"
+   ],
+   "B": [
+    "^(\\d+ )?Waar begint appelmoes\\?.*→ de appelboom$",
+    "^(\\d+ )?Waar begint een ei\\?.*→ een kip$"
+   ]
+  },
+  "nlk-nt-weer-en-winter|K-690": {
+   "A": [
+    "^(\\d+ )?Het regent hard\\. Wat trek je aan\\?.*→ een regenjas$",
+    "^(\\d+ )?De zon brandt\\. Wat zet je op\\?.*→ een zonnehoed$"
+   ],
+   "B": [
+    "^(\\d+ )?Het vriest en er waait een koude wind\\. Wat houdt je lekker warm\\?.*→ een sjaal$",
+    "^(\\d+ )?Er staan diepe plassen\\. Wat trek je aan je voeten\\?.*→ regenlaarzen$"
+   ]
+  },
+  "nlk-nt-weer-en-winter|K-688": {
+   "A": [
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de vlag\\..*→ harde wind$",
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de was\\..*→ geen wind$"
+   ],
+   "B": [
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de windzak\\..*→ een beetje wind$",
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de boom\\..*→ harde wind$"
+   ]
+  },
+  "nlk-nt-weer-en-winter|K-747": {
+   "A": [
+    "^(\\d+ )?Het ijsblokje ligt in de zon\\. Smelt het of blijft het ijs\\?.*→ het smelt$",
+    "^(\\d+ )?Het ijsblokje ligt in de vriezer\\. Smelt het of blijft het ijs\\?.*→ het blijft ijs$"
+   ],
+   "B": [
+    "^(\\d+ )?De schaatsbaan is glad en het vriest\\. Smelt het of blijft het ijs\\?.*→ het blijft ijs$",
+    "^(\\d+ )?Je houdt het ijsblokje in je hand\\. Smelt het of blijft het ijs\\?.*→ het smelt$"
+   ]
+  },
+  "nlk-nt-gezond-en-schoon|K-706": {
+   "A": [
+    "^(\\d+ )?Fietsen\\. Beweegt het lichaam flink of rust het uit\\?.*→ flink bewegen$",
+    "^(\\d+ )?Slapen\\. Beweegt het lichaam flink of rust het uit\\?.*→ uitrusten$"
+   ],
+   "B": [
+    "^(\\d+ )?Voorlezen op de bank\\. Beweegt het lichaam flink of rust het uit\\?.*→ uitrusten$",
+    "^(\\d+ )?Voetballen\\. Beweegt het lichaam flink of rust het uit\\?.*→ flink bewegen$"
+   ]
+  },
+  "nlk-nt-gezond-en-schoon|K-994": {
+   "A": [
+    "^(\\d+ )?Er zit een gaatje in mijn kies\\. Wie maakt mijn kies weer heel\\?.*→ de tandarts$",
+    "^(\\d+ )?Mijn oor doet al drie dagen pijn\\. Wie kijkt in mijn oor\\?.*→ de huisarts$"
+   ],
+   "B": [
+    "^(\\d+ )?Mijn arm is gebroken en er moet gips om\\. Waar ga ik naartoe\\?.*→ het ziekenhuis$",
+    "^(\\d+ )?Ik laat mijn tanden nakijken, ook als ze geen pijn doen\\. Bij wie\\?.*→ de tandarts$"
+   ]
+  },
+  "nlk-nt-gezond-en-schoon|K-800": {
+   "A": [
+    "^(\\d+ )?Het kind koelt de prik met een nat washandje\\. Is dat slim\\?.*→ duim omhoog$",
+    "^(\\d+ )?Er is hoofdluis in de klas\\. De kinderen ruilen hun mutsen\\. Is dat slim\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?De bult jeukt\\. Het kind krabt hem open\\. Is dat slim\\?.*→ duim omlaag$",
+    "^(\\d+ )?Een volwassene kamt het haar van het kind met een netenkam\\. Is dat slim\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-nt-dieren-en-hun-jongen|K-691": {
+   "A": [
+    "^(\\d+ )?Wat eet een koe\\?.*→ gras$",
+    "^(\\d+ )?Wat eet een reiger\\?.*→ een visje$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat eet een uil\\?.*→ een muis$",
+    "^(\\d+ )?Wat eet een merel\\?.*→ een regenworm$"
+   ]
+  },
+  "nlk-nt-dieren-en-hun-jongen|K-971": {
+   "A": [
+    "^(\\d+ )?Het kind geeft de slak een blaadje sla\\. Is dat fijn voor de slak\\?.*→ duim omhoog$",
+    "^(\\d+ )?Het kind schudt met de bak\\. Is dat fijn voor de slak\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?De bak blijft in de volle zon staan\\. Is dat fijn voor de slak\\?.*→ duim omlaag$",
+    "^(\\d+ )?Het kind zet de slak voorzichtig neer\\. Is dat fijn voor de slak\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-nt-dieren-en-hun-jongen|K-996": {
+   "A": [
+    "^(\\d+ )?Wat gebeurt er het eerst\\?.*→ de kip op het ei$",
+    "^(\\d+ )?Er is een barstje in het ei gekomen\\. Wat komt daarna\\?.*→ het natte kuikentje$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat komt als laatste\\?.*→ het droge, gele kuikentje$",
+    "^(\\d+ )?De kip broedt al dagen\\. Wat gebeurt er nu in het ei\\?.*→ het kuikentje in het ei$"
+   ]
+  },
+  "nlk-nt-duwen-trekken-magneten|K-694": {
+   "A": [
+    "^(\\d+ )?Kijk naar de winkelwagen\\. Is dat duwen of trekken\\?.*→ duwen$",
+    "^(\\d+ )?Kijk naar de slee\\. Is dat duwen of trekken\\?.*→ trekken$"
+   ],
+   "B": [
+    "^(\\d+ )?Kijk naar het touw\\. Is dat duwen of trekken\\?.*→ trekken$",
+    "^(\\d+ )?Kijk naar de kinderwagen\\. Is dat duwen of trekken\\?.*→ duwen$"
+   ]
+  },
+  "nlk-nt-duwen-trekken-magneten|K-897": {
+   "A": [
+    "^(\\d+ )?De spijker is van ijzer\\. Blijft hij hangen aan de magneet\\?.*→ blijft hangen$",
+    "^(\\d+ )?Het blok is van hout\\. Blijft het hangen aan de magneet\\?.*→ blijft liggen$"
+   ],
+   "B": [
+    "^(\\d+ )?Een kurk\\. Blijft die hangen aan de magneet\\?.*→ blijft liggen$",
+    "^(\\d+ )?De schroef is van ijzer\\. Blijft hij hangen aan de magneet\\?.*→ blijft hangen$"
+   ]
+  },
+  "nlk-nt-duwen-trekken-magneten|K-825": {
+   "A": [
+    "^(\\d+ )?We willen de poten van een mier goed zien\\. Wat pak je\\?.*→ een loep$",
+    "^(\\d+ )?We willen weten hoe lang het lint is\\. Wat pak je\\?.*→ een liniaal$"
+   ],
+   "B": [
+    "^(\\d+ )?We willen in een donker hoekje kijken\\. Wat pak je\\?.*→ een zaklamp$",
+    "^(\\d+ )?We willen weten of een kind koorts heeft\\. Wat pak je\\?.*→ een thermometer$"
+   ]
+  },
+  "nlk-nt-moestuin-en-kriebelbeestjes|K-972": {
+   "A": [
+    "^(\\d+ )?De aarde is droog\\. Wat heb je nodig\\?.*→ een gieter$",
+    "^(\\d+ )?We oogsten de radijsjes\\. Waar leggen we ze in\\?.*→ een mandje$"
+   ],
+   "B": [
+    "^(\\d+ )?We halen de bladeren bij elkaar\\. Waarmee\\?.*→ een hark$",
+    "^(\\d+ )?We zetten het kleine plantje op de vensterbank\\. Waarin\\?.*→ een pot met aarde$"
+   ]
+  },
+  "nlk-nt-moestuin-en-kriebelbeestjes|K-973": {
+   "A": [
+    "^(\\d+ )?Wie heeft er zes poten\\?.*→ een mier$",
+    "^(\\d+ )?Ik heb acht poten\\. Wie ben ik\\?.*→ een spin$"
+   ],
+   "B": [
+    "^(\\d+ )?Ik heb geen poten en ik draag mijn huis mee\\. Wie ben ik\\?.*→ een huisjesslak$",
+    "^(\\d+ )?Ik heb veertien poten en ik zit graag onder een natte steen\\. Wie ben ik\\?.*→ een pissebed$"
+   ]
+  },
+  "nlk-nt-moestuin-en-kriebelbeestjes|K-692": {
+   "A": [
+    "^(\\d+ )?Waar woont een eekhoorn\\?.*→ het bos$",
+    "^(\\d+ )?Waar legt een kikker haar eitjes\\?.*→ de sloot$"
+   ],
+   "B": [
+    "^(\\d+ )?Waar woont een regenworm\\?.*→ onder de grond$",
+    "^(\\d+ )?Waar woont een haas\\?.*→ het weiland$"
+   ]
+  },
+  "nlk-nt-bouwen-en-techniek|K-749": {
+   "A": [
+    "^(\\d+ )?Kijk goed naar deze toren\\. Blijft hij staan\\?.*→ duim omhoog$",
+    "^(\\d+ )?Kijk waar de toren op staat\\. Blijft hij staan\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Kijk goed naar deze toren\\. Blijft hij staan\\?.*→ duim omlaag$",
+    "^(\\d+ )?Kijk goed naar dit huis\\. Blijft het staan\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-nt-bouwen-en-techniek|K-748": {
+   "A": [
+    "^(\\d+ )?Je knipt een strook papier af\\. Wat pak je\\?.*→ een schaar$",
+    "^(\\d+ )?Je geeft de plantjes water\\. Wat pak je\\?.*→ een gieter$"
+   ],
+   "B": [
+    "^(\\d+ )?Je doet de voordeur op slot\\. Wat pak je\\?.*→ een sleutel$",
+    "^(\\d+ )?Je veegt de kruimels van de vloer\\. Wat pak je\\?.*→ een bezem$"
+   ]
+  },
+  "nlk-nt-bouwen-en-techniek|K-976": {
+   "A": [
+    "^(\\d+ )?Er zit een gat in de sok\\. Wat pak je\\?.*→ naald en draad$",
+    "^(\\d+ )?De bal is zacht\\. Er moet lucht in\\. Wat pak je\\?.*→ een pomp$"
+   ],
+   "B": [
+    "^(\\d+ )?De stoel wiebelt\\. Er zit een schroef los\\. Wat pak je\\?.*→ een schroevendraaier$",
+    "^(\\d+ )?Het oor is van de mok af\\. Wat pak je\\?.*→ een lijmpot$"
+   ]
+  },
+  "nlk-nt-water-en-bootjes|K-384": {
+   "A": [
+    "^(\\d+ )?Een appel\\. Drijft dit of zinkt dit\\?.*→ drijft$",
+    "^(\\d+ )?Een steen\\. Drijft dit of zinkt dit\\?.*→ zinkt$"
+   ],
+   "B": [
+    "^(\\d+ )?Een sleutel van ijzer\\. Drijft dit of zinkt dit\\?.*→ zinkt$",
+    "^(\\d+ )?Een kurk\\. Drijft dit of zinkt dit\\?.*→ drijft$"
+   ]
+  },
+  "nlk-nt-water-en-bootjes|K-974": {
+   "A": [
+    "^(\\d+ )?Welk bootje draagt de meeste knikkers\\?.*→ een bootje met 7 knikkers$",
+    "^(\\d+ )?Welk bootje draagt de minste knikkers\\?.*→ een bootje met 3 knikkers$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk bootje draagt de minste knikkers\\?.*→ een bootje met 4 knikkers$",
+    "^(\\d+ )?Welk bootje draagt de meeste knikkers\\?.*→ een bootje met 6 knikkers$"
+   ]
+  },
+  "nlk-nt-aarde-en-zon|K-703": {
+   "A": [
+    "^(\\d+ )?Kijk naar de bank\\. In de zon of in de schaduw\\?.*→ in de schaduw$",
+    "^(\\d+ )?Kijk naar de steen\\. In de zon of in de schaduw\\?.*→ in de zon$"
+   ],
+   "B": [
+    "^(\\d+ )?Kijk naar de zandbak\\. In de zon of in de schaduw\\?.*→ in de zon$",
+    "^(\\d+ )?Kijk naar het ijsblokje\\. In de zon of in de schaduw\\?.*→ in de schaduw$"
+   ]
+  },
+  "nlk-nt-aarde-en-zon|K-850": {
+   "A": [
+    "^(\\d+ )?Waar is de muur van\\? Steen, zand of aarde, of water\\?.*→ steen$",
+    "^(\\d+ )?Waar vaart de boot op\\? Steen, zand of aarde, of water\\?.*→ water$"
+   ],
+   "B": [
+    "^(\\d+ )?Waar groeit de plant in\\? Steen, zand of aarde, of water\\?.*→ zand of aarde$",
+    "^(\\d+ )?Waar is het hunebed van\\? Steen, zand of aarde, of water\\?.*→ steen$"
+   ]
+  },
+  "nlk-nt-aarde-en-zon|K-778": {
+   "A": [
+    "^(\\d+ )?Het kind draait de kraan goed dicht\\. Is dat zuinig\\?.*→ duim omhoog$",
+    "^(\\d+ )?Er staat één streepje op het papier\\. Het kind gooit het weg\\. Is dat zuinig\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Het kind loopt weg\\. De kraan loopt nog\\. Is dat zuinig\\?.*→ duim omlaag$",
+    "^(\\d+ )?Het kind tekent ook op de achterkant van het papier\\. Is dat zuinig\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-mrt-samen-in-groep-2|K-782": {
+   "A": [
+    "^(\\d+ )?Een potlood\\. In welke bak hoort dit\\?.*→ tekenen$",
+    "^(\\d+ )?Een vergiet\\. In welke bak hoort dit\\?.*→ keuken$"
+   ],
+   "B": [
+    "^(\\d+ )?Een lepel\\. In welke bak hoort dit\\?.*→ keuken$",
+    "^(\\d+ )?Een dakblok\\. In welke bak hoort dit\\?.*→ blokken$"
+   ]
+  },
+  "nlk-mrt-samen-in-groep-2|K-960": {
+   "A": [
+    "^(\\d+ )?Kijk wie er iets wil zeggen\\. Gaat het zoals afgesproken\\?.*→ duim omhoog$",
+    "^(\\d+ )?Kijk naar de gang\\. Gaat het zoals afgesproken\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Het tekenen is klaar\\. Kijk naar de stiften\\. Gaat het zoals afgesproken\\?.*→ duim omlaag$",
+    "^(\\d+ )?Kijk naar de schommel\\. Gaat het zoals afgesproken\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-mrt-samen-in-groep-2|K-961": {
+   "A": [
+    "^(\\d+ )?De lamp in de klas is kapot\\. Wie kan helpen\\?.*→ de conciërge met gereedschap$",
+    "^(\\d+ )?Ik zoek een boek over dieren\\. Wie kan helpen\\?.*→ de hulp in de schoolbibliotheek$"
+   ],
+   "B": [
+    "^(\\d+ )?Ik wil leren klimmen in het wandrek\\. Wie kan helpen\\?.*→ de gymleraar$",
+    "^(\\d+ )?Er rijden veel auto’s\\. Wie houdt ze tegen, zodat we kunnen oversteken\\?.*→ de verkeersouder$"
+   ]
+  },
+  "nlk-mrt-dit-ben-ik|K-991": {
+   "A": [
+    "^(\\d+ )?Wat doe je het eerst aan\\?.*→ een onderbroek$",
+    "^(\\d+ )?Wat doe je het laatst aan\\?.*→ een winterjas$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat doe je het laatst aan\\?.*→ schoenen$",
+    "^(\\d+ )?Wat doe je het eerst aan\\?.*→ een T-shirt$"
+   ]
+  },
+  "nlk-mrt-dit-ben-ik|K-081": {
+   "A": [
+    "^(\\d+ )?‘Wat heb jij goed opgeruimd!’ Is dat een compliment\\?.*→ duim omhoog$",
+    "^(\\d+ )?‘Schiet eens op\\.’ Is dat een compliment\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?‘Dat kan ik veel beter dan jij\\.’ Is dat een compliment\\?.*→ duim omlaag$",
+    "^(\\d+ )?‘Wat kun jij goed luisteren\\.’ Is dat een compliment\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-mrt-dit-ben-ik|K-890": {
+   "A": [
+    "^(\\d+ )?Hoeveel stoelen staan er in de kring\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ tellen$",
+    "^(\\d+ )?Hoe groot wordt een walvis\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ opzoeken$"
+   ],
+   "B": [
+    "^(\\d+ )?Trekt de magneet deze paperclip aan\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ uitproberen$",
+    "^(\\d+ )?Hoeveel jassen hangen er aan de kapstok\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ tellen$"
+   ]
+  },
+  "nlk-mrt-gevoelens|K-874": {
+   "A": [
+    "^(\\d+ )?Welk gebaar zegt: stop!.*→ twee handen vooruit$",
+    "^(\\d+ )?Welk gebaar zegt: ik luister\\?.*→ een hand achter het oor$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk gebaar zegt: ik wil iets zeggen\\?.*→ een vinger opsteken$",
+    "^(\\d+ )?Welk gebaar zegt: bravo\\?.*→ in de handen klappen$"
+   ]
+  },
+  "nlk-mrt-gevoelens|K-872": {
+   "A": [
+    "^(\\d+ )?De hond komt dichterbij\\. Het ene kind juicht\\. Hoe voelt het andere kind zich\\?.*→ bang$",
+    "^(\\d+ )?Het ene kind heeft gewonnen\\. Hoe voelt het andere kind zich\\?.*→ verdrietig$"
+   ],
+   "B": [
+    "^(\\d+ )?Het ene kind zit al heel lang op de schommel\\. Hoe voelt het andere kind zich\\?.*→ boos$",
+    "^(\\d+ )?Er is een cadeautje\\. Het ene kind krijgt niets\\. Hoe voelt het andere kind zich\\?.*→ blij$"
+   ]
+  },
+  "nlk-mrt-gevoelens|K-219": {
+   "A": [
+    "^(\\d+ )?Iemand pakt je auto af\\. Wat kun je doen\\?.*→ zeggen dat je dat niet wilt$",
+    "^(\\d+ )?De schommel is bezet\\. Wat kun je doen\\?.*→ tellen terwijl je wacht$"
+   ],
+   "B": [
+    "^(\\d+ )?Je toren is omgevallen\\. Wat kun je doen\\?.*→ opnieuw bouwen$",
+    "^(\\d+ )?Twee kinderen spelen met de auto\\. Jij wilt ook\\. Wat kun je doen\\?.*→ vragen of je mee mag doen$"
+   ]
+  },
+  "nlk-mrt-feesten-en-familie|K-714": {
+   "A": [
+    "^(\\d+ )?Luister goed\\. Hier wonen twee vaders en twee kinderen\\. Welk plaatje is het\\?.*→ twee vaders met twee kinderen$",
+    "^(\\d+ )?Luister goed\\. Dit kind woont bij opa en oma\\. Welk plaatje is het\\?.*→ een opa en een oma met een kind$"
+   ],
+   "B": [
+    "^(\\d+ )?Luister goed\\. Hier wonen één volwassene en drie kinderen\\. Welk plaatje is het\\?.*→ één volwassene met drie kinderen$",
+    "^(\\d+ )?Luister goed\\. Hier wonen twee moeders en één kind\\. Welk plaatje is het\\?.*→ twee moeders met een kind$"
+   ]
+  },
+  "nlk-mrt-feesten-en-familie|K-965": {
+   "A": [
+    "^(\\d+ )?Welk plaatje hoort bij Divali\\?.*→ kleine olielampjes$",
+    "^(\\d+ )?Welk plaatje hoort bij Sint-Maarten\\?.*→ een lampion$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk plaatje hoort bij Chanoeka\\?.*→ een kandelaar met kaarsen op een rij$",
+    "^(\\d+ )?Welk plaatje hoort bij het Suikerfeest\\?.*→ koekjes en thee$"
+   ]
+  },
+  "nlk-mrt-feesten-en-familie|K-780": {
+   "A": [
+    "^(\\d+ )?Welk gebouw is een moskee\\?.*→ een moskee$",
+    "^(\\d+ )?Welk gebouw is een synagoge\\?.*→ een synagoge$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk gebouw is een tempel van hindoes\\?.*→ een tempel van hindoes$",
+    "^(\\d+ )?Welk gebouw is een kerk\\?.*→ een kerk$"
+   ]
+  },
+  "nlk-mrt-tijd-en-vroeger|G1-756": {
+   "A": [
+    "^(\\d+ )?Wie is het jongst\\?.*→ de baby in de wieg$",
+    "^(\\d+ )?Deze baby kruipt\\. Wat leert het kind daarna\\?.*→ de peuter die loopt$"
+   ],
+   "B": [
+    "^(\\d+ )?Wie is het oudst\\?.*→ de volwassene$",
+    "^(\\d+ )?Deze peuter loopt\\. Wat komt daarna\\?.*→ de kleuter die naar school gaat$"
+   ]
+  },
+  "nlk-mrt-tijd-en-vroeger|K-716": {
+   "A": [
+    "^(\\d+ )?Een wasbord\\. Is dit van vroeger of van nu\\?.*→ vroeger$",
+    "^(\\d+ )?Een mobiele telefoon\\. Is dit van vroeger of van nu\\?.*→ nu$"
+   ],
+   "B": [
+    "^(\\d+ )?Een digibord\\. Is dit van vroeger of van nu\\?.*→ nu$",
+    "^(\\d+ )?Een paard en wagen\\. Is dit van vroeger of van nu\\?.*→ vroeger$"
+   ]
+  },
+  "nlk-mrt-tijd-en-vroeger|K-095": {
+   "A": [
+    "^(\\d+ )?Wat was er het eerst, heel lang geleden\\?.*→ dinosaurussen$",
+    "^(\\d+ )?Welk plaatje is van nu\\?.*→ nu$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat was er het eerst: de mammoet, de ridder of oma als kind\\?.*→ jagers en een mammoet$",
+    "^(\\d+ )?Wat kwam het laatst: dinosaurussen, een ridder of oma als kind\\?.*→ oma als kind$"
+   ]
+  },
+  "nlk-mrt-vrienden|K-709": {
+   "A": [
+    "^(\\d+ )?‘Zal ik je helpen\\?’ Zijn dat lieve woorden\\?.*→ duim omhoog$",
+    "^(\\d+ )?‘Jij hoort er niet bij\\.’ Zijn dat lieve woorden\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?‘Wat ben jij dom\\.’ Zijn dat lieve woorden\\?.*→ duim omlaag$",
+    "^(\\d+ )?‘Fijn dat je er bent\\.’ Zijn dat lieve woorden\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-mrt-vrienden|K-827": {
+   "A": [
+    "^(\\d+ )?Ik bedoel het huis met een rode deur en een kat\\..*→ het huis met een rode deur, de boom staat links, de zon schijnt, er zit een kat$",
+    "^(\\d+ )?Ik bedoel het huis met een groene deur en een wolk\\..*→ het huis met een groene deur, de boom staat links, er is een wolk$"
+   ],
+   "B": [
+    "^(\\d+ )?Ik bedoel het huis met een blauwe deur en een hond\\..*→ het huis met een blauwe deur, de boom staat rechts, er is een wolk, er loopt een hond$",
+    "^(\\d+ )?Ik bedoel het huis met een rode deur en een hond\\..*→ het huis met een rode deur, de boom staat rechts, er is een wolk, er loopt een hond$"
+   ]
+  },
+  "nlk-mrt-vrienden|K-786": {
+   "A": [
+    "^(\\d+ )?Dit kind is gevallen en heeft een schaafwond\\. Wat helpt\\?.*→ een pleister$",
+    "^(\\d+ )?De tassen zijn te zwaar\\. Wat helpt\\?.*→ samen dragen$"
+   ],
+   "B": [
+    "^(\\d+ )?De melk is omgevallen\\. Wat helpt\\?.*→ een doek$",
+    "^(\\d+ )?Dit kind wordt helemaal nat\\. Wat helpt\\?.*→ samen onder de paraplu$"
+   ]
+  },
+  "nlk-mrt-ruzie-en-kiezen|K-301": {
+   "A": [
+    "^(\\d+ )?Dit kind struikelt en valt tegen de toren\\. Per ongeluk of expres\\?.*→ per ongeluk$",
+    "^(\\d+ )?Dit kind scheurt de tekening van een ander stuk\\. Per ongeluk of expres\\?.*→ expres$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit kind duwt\\. Per ongeluk of expres\\?.*→ expres$",
+    "^(\\d+ )?Dit kind wil drinken en de melk valt om\\. Per ongeluk of expres\\?.*→ per ongeluk$"
+   ]
+  },
+  "nlk-mrt-ruzie-en-kiezen|K-304": {
+   "A": [
+    "^(\\d+ )?Je laat je ijsje in de zon liggen\\. Wat gebeurt er\\?.*→ een gesmolten ijsje$",
+    "^(\\d+ )?Je geeft de plant elke week water\\. Wat gebeurt er\\?.*→ een frisse plant$"
+   ],
+   "B": [
+    "^(\\d+ )?Je gaat veel te laat slapen\\. Wat gebeurt er\\?.*→ moe zijn$",
+    "^(\\d+ )?Je vergeet je paraplu en het gaat regenen\\. Wat gebeurt er\\?.*→ nat worden$"
+   ]
+  },
+  "nlk-mrt-ruzie-en-kiezen|K-966": {
+   "A": [
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ schommelen$",
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ peren$"
+   ],
+   "B": [
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ in de zandbak$",
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ voetballen$"
+   ]
+  },
+  "nlk-mrt-veilig|K-803": {
+   "A": [
+    "^(\\d+ )?Dit kind gaat fietsen\\. Is dat veilig\\?.*→ duim omhoog$",
+    "^(\\d+ )?De auto rijdt\\. Kijk naar het kind\\. Is dat veilig\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Kijk naar de helm van dit kind\\. Is dat veilig\\?.*→ duim omlaag$",
+    "^(\\d+ )?Kijk hoe dit kind in de auto zit\\. Is dat veilig\\?.*→ duim omhoog$"
+   ]
+  },
+  "nlk-mrt-veilig|K-902": {
+   "A": [
+    "^(\\d+ )?Een groot mes\\. Kun je je snijden, branden of prikken\\?.*→ snijden$",
+    "^(\\d+ )?De pan komt net van het vuur\\. Kun je je snijden, branden of prikken\\?.*→ branden$"
+   ],
+   "B": [
+    "^(\\d+ )?Het strijkijzer staat aan\\. Kun je je snijden, branden of prikken\\?.*→ branden$",
+    "^(\\d+ )?Een naald\\. Kun je je snijden, branden of prikken\\?.*→ prikken$"
+   ]
+  },
+  "nlk-mrt-veilig|K-970": {
+   "A": [
+    "^(\\d+ )?Dit kind heeft een geschaafde knie\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ geen 112 nodig$",
+    "^(\\d+ )?Iemand ligt op de grond en wordt niet wakker\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ 112 bellen$"
+   ],
+   "B": [
+    "^(\\d+ )?Er staat een huis in brand\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ 112 bellen$",
+    "^(\\d+ )?De melk is omgevallen\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ geen 112 nodig$"
+   ]
+  },
+  "nlk-mrt-onze-buurt|K-983": {
+   "A": [
+    "^(\\d+ )?De brief is voor nummer drie\\. Welk huis is dat\\?.*→ het huis met nummer 3$",
+    "^(\\d+ )?De brief is voor nummer zeven\\. Welk huis is dat\\?.*→ het huis met nummer 7$"
+   ],
+   "B": [
+    "^(\\d+ )?De brief is voor nummer vier\\. Welk huis is dat\\?.*→ het huis met nummer 4$",
+    "^(\\d+ )?De brief is voor nummer negen\\. Welk huis is dat\\?.*→ het huis met nummer 9$"
+   ]
+  },
+  "nlk-mrt-onze-buurt|K-777": {
+   "A": [
+    "^(\\d+ )?Een metro\\. Stad, platteland of allebei\\?.*→ vooral stad$",
+    "^(\\d+ )?Een koe in de wei\\. Stad, platteland of allebei\\?.*→ vooral platteland$"
+   ],
+   "B": [
+    "^(\\d+ )?Een veld met graan\\. Stad, platteland of allebei\\?.*→ vooral platteland$",
+    "^(\\d+ )?Een fiets\\. Stad, platteland of allebei\\?.*→ allebei$"
+   ]
+  },
+  "nlk-mrt-onze-buurt|K-888": {
+   "A": [
+    "^(\\d+ )?Ik wil graag drie broodjes, alstublieft\\..*→ drie broodjes$",
+    "^(\\d+ )?Ik wil graag vijf koekjes, alstublieft\\..*→ vijf koekjes$"
+   ],
+   "B": [
+    "^(\\d+ )?Ik wil graag twee croissants, alstublieft\\..*→ twee croissants$",
+    "^(\\d+ )?Ik wil graag vier broodjes, alstublieft\\..*→ vier broodjes$"
+   ]
+  },
+  "nlk-mrt-op-reis|K-980": {
+   "A": [
+    "^(\\d+ )?Kijk naar de punt van de speld\\. Staat hij op het land of in het water\\?.*→ op het land$",
+    "^(\\d+ )?Kijk naar de punt van de speld\\. Staat hij op het land of in het water\\?.*→ in het water$"
+   ],
+   "B": [
+    "^(\\d+ )?Zoek de punt van de speld\\. Wat zie je daar: land of water\\?.*→ in het water$",
+    "^(\\d+ )?Zoek de punt van de speld\\. Wat zie je daar: land of water\\?.*→ op het land$"
+   ]
+  },
+  "nlk-mrt-op-reis|K-210": {
+   "A": [
+    "^(\\d+ )?Een zeilboot\\. Reis je daarmee over land, over het water of door de lucht\\?.*→ over het water$",
+    "^(\\d+ )?Een trein\\. Reis je daarmee over land, over het water of door de lucht\\?.*→ over land$"
+   ],
+   "B": [
+    "^(\\d+ )?Een helikopter\\. Reis je daarmee over land, over het water of door de lucht\\?.*→ door de lucht$",
+    "^(\\d+ )?Een veerboot\\. Reis je daarmee over land, over het water of door de lucht\\?.*→ over het water$"
+   ]
+  },
+  "year-k-science-beginning|K-355": {
+   "A": [
+    "^(\\d+ )?De maan staat hoog aan de hemel\\. Waarmee merk je dat\\?.*→ het oog$",
+    "^(\\d+ )?Het ijsje smaakt naar aardbei\\. Waarmee merk je dat\\?.*→ de tong$"
+   ],
+   "B": [
+    "^(\\d+ )?Er brandt iets aan in de oven\\. Je staat in de gang\\. Waarmee merk je dat\\?.*→ de neus$",
+    "^(\\d+ )?Je hand zit in je rugzak\\. Je zoekt je sleutel en je kijkt niet\\. Waarmee vind je hem\\?.*→ de hand$"
+   ]
+  },
+  "year-k-science-beginning|K-748": {
+   "A": [
+    "^(\\d+ )?Je zoekt iets in het donker\\. Wat pak je\\?.*→ een zaklamp$",
+    "^(\\d+ )?Je wilt een schilderij maken met verf\\. Wat pak je\\?.*→ een kwast$"
+   ],
+   "B": [
+    "^(\\d+ )?Je slaat met een volwassene een spijker in het hout\\. Wat pak je\\?.*→ een hamer$",
+    "^(\\d+ )?Je eet een kom soep\\. Wat pak je\\?.*→ een lepel$"
+   ]
+  },
+  "year-k-science-beginning|K-690": {
+   "A": [
+    "^(\\d+ )?Het vriest\\. Wat zet je op je hoofd\\?.*→ een muts$",
+    "^(\\d+ )?Het is heet\\. Wat laat je thuis\\?.*→ een winterjas$"
+   ],
+   "B": [
+    "^(\\d+ )?Het is een koele herfstdag\\. Wat trek je over je T-shirt aan\\?.*→ een warme trui$",
+    "^(\\d+ )?Het sneeuwt\\. Wat laat je thuis\\?.*→ sandalen$"
+   ]
+  },
+  "year-k-science-beginning|K-691": {
+   "A": [
+    "^(\\d+ )?Wat eet een konijn\\?.*→ gras$",
+    "^(\\d+ )?Wat eet een bij\\?.*→ een bloem met nectar$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat eet een vos\\?.*→ een muis$",
+    "^(\\d+ )?Dit zijn bladluizen, hooi en een visje\\. Wat eet een lieveheersbeestje\\?.*→ bladluizen$"
+   ]
+  },
+  "year-k-science-middle|K-215": {
+   "A": [
+    "^(\\d+ )?Jij eet met je mond\\. Waarmee eet een dier\\?.*→ de bek van een koe$",
+    "^(\\d+ )?Jij hebt een warme trui\\. Wat houdt een dier warm\\?.*→ de veren van een vogel$"
+   ],
+   "B": [
+    "^(\\d+ )?Jij pakt iets met je hand\\. Waarmee pakt een dier iets\\?.*→ de scharen van een krab$",
+    "^(\\d+ )?Jij hoort met je oren\\. Waarmee hoort een dier\\?.*→ het grote oor van een olifant$"
+   ]
+  },
+  "year-k-science-middle|K-963": {
+   "A": [
+    "^(\\d+ )?Dit dier kruipt in zijn huisje en maakt de deur dicht met slijm\\. Wie is dat\\?.*→ een huisjesslak$",
+    "^(\\d+ )?Dit dier zoekt ook in de sneeuw naar muizen\\. Wie is dat\\?.*→ een vos$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit dier houdt geen winterslaap\\. Wie zie je ook als het vriest\\?.*→ een haas$",
+    "^(\\d+ )?Dit dier is er in de winter niet\\. Het vliegt weg naar een warm land\\. Wie is dat\\?.*→ een grutto$"
+   ]
+  },
+  "year-k-science-middle|K-898": {
+   "A": [
+    "^(\\d+ )?Een straatlantaarn\\. Geeft dit zelf licht\\?.*→ geeft zelf licht$",
+    "^(\\d+ )?Een stoel\\. Geeft dit zelf licht\\?.*→ geeft geen licht$"
+   ],
+   "B": [
+    "^(\\d+ )?Een paraplu\\. Geeft dit zelf licht\\?.*→ geeft geen licht$",
+    "^(\\d+ )?Een fietslamp\\. Geeft dit zelf licht\\?.*→ geeft zelf licht$"
+   ]
+  },
+  "year-k-science-middle|K-975": {
+   "A": [
+    "^(\\d+ )?Een horloge\\. Een stekker, een batterij of geen stroom\\?.*→ batterij$",
+    "^(\\d+ )?Een fluit\\. Een stekker, een batterij of geen stroom\\?.*→ geen stroom$"
+   ],
+   "B": [
+    "^(\\d+ )?Een garde\\. Een stekker, een batterij of geen stroom\\?.*→ geen stroom$",
+    "^(\\d+ )?Een wasmachine\\. Een stekker, een batterij of geen stroom\\?.*→ stekker$"
+   ]
+  },
+  "year-k-science-middle|K-964": {
+   "A": [
+    "^(\\d+ )?Een pompoen\\. Waar groeit dit\\?.*→ aan een plant$",
+    "^(\\d+ )?Een radijs\\. Waar groeit dit\\?.*→ onder de grond$"
+   ],
+   "B": [
+    "^(\\d+ )?Een biet\\. Waar groeit dit\\?.*→ onder de grond$",
+    "^(\\d+ )?Een pruim\\. Waar groeit dit\\?.*→ aan een boom$"
+   ]
+  },
+  "year-k-science-middle|K-688": {
+   "A": [
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de windzak\\..*→ geen wind$",
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de was\\..*→ harde wind$"
+   ],
+   "B": [
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de boom\\..*→ geen wind$",
+    "^(\\d+ )?Hoe hard waait het\\? Kijk naar de vlag\\..*→ een beetje wind$"
+   ]
+  },
+  "year-k-science-end|K-094": {
+   "A": [
+    "^(\\d+ )?Waar begint honing\\?.*→ de bij$",
+    "^(\\d+ )?Waar begint boter\\?.*→ de koe$"
+   ],
+   "B": [
+    "^(\\d+ )?Waar begint aardbeienjam\\?.*→ de aardbeienplant$",
+    "^(\\d+ )?Waar beginnen chips\\?.*→ de aardappelplant$"
+   ]
+  },
+  "year-k-science-end|K-706": {
+   "A": [
+    "^(\\d+ )?Dansen\\. Beweegt het lichaam flink of rust het uit\\?.*→ flink bewegen$",
+    "^(\\d+ )?Rustig een boek kijken\\. Beweegt het lichaam flink of rust het uit\\?.*→ uitrusten$"
+   ],
+   "B": [
+    "^(\\d+ )?Een verhaaltje in bed\\. Beweegt het lichaam flink of rust het uit\\?.*→ uitrusten$",
+    "^(\\d+ )?Klimmen\\. Beweegt het lichaam flink of rust het uit\\?.*→ flink bewegen$"
+   ]
+  },
+  "year-k-science-end|K-971": {
+   "A": [
+    "^(\\d+ )?Het kind kijkt alleen, met een loep\\. Is dat goed voor de slak\\?.*→ duim omhoog$",
+    "^(\\d+ )?De kat moet plassen\\. Waar gaat ze heen\\?.*→ een kattenbak$"
+   ],
+   "B": [
+    "^(\\d+ )?Het kind geeft de slak een snoepje\\. Is dat fijn voor de slak\\?.*→ duim omlaag$",
+    "^(\\d+ )?Het is een warme dag\\. Wat heeft de hond nodig\\?.*→ een bak vers water$"
+   ]
+  },
+  "year-k-science-end|K-694": {
+   "A": [
+    "^(\\d+ )?Kijk naar de kruiwagen\\. Is dat duwen of trekken\\?.*→ duwen$",
+    "^(\\d+ )?Kijk naar het wagentje\\. Is dat duwen of trekken\\?.*→ trekken$"
+   ],
+   "B": [
+    "^(\\d+ )?Kijk naar de la\\. Is dat duwen of trekken\\?.*→ trekken$",
+    "^(\\d+ )?Kijk naar de zware doos\\. Is dat duwen of trekken\\?.*→ duwen$"
+   ]
+  },
+  "year-k-science-end|K-973": {
+   "A": [
+    "^(\\d+ )?Ik heb zes poten en ik ben rood met stippen\\. Wie ben ik\\?.*→ een lieveheersbeestje$",
+    "^(\\d+ )?Wie heeft er geen poten\\?.*→ een naaktslak$"
+   ],
+   "B": [
+    "^(\\d+ )?Tel goed\\. Wie heeft er meer dan zes poten\\?.*→ een spin$",
+    "^(\\d+ )?Ik heb zes poten en ik spring heel ver\\. Wie ben ik\\?.*→ een sprinkhaan$"
+   ]
+  },
+  "year-k-science-end|K-976": {
+   "A": [
+    "^(\\d+ )?De knoop is van de jas\\. Wat pak je\\?.*→ naald en draad$",
+    "^(\\d+ )?Er zit een schroef los in de kast\\. Wat pak je\\?.*→ een schroevendraaier$"
+   ],
+   "B": [
+    "^(\\d+ )?Het dakje van het vogelhuisje is los\\. Wat pak je\\?.*→ een hamer$",
+    "^(\\d+ )?De zaklamp doet het niet meer\\. De stroom is op\\. Wat pak je\\?.*→ nieuwe batterijen$"
+   ]
+  },
+  "year-k-science-end|K-974": {
+   "A": [
+    "^(\\d+ )?Welk bootje draagt de meeste knikkers\\?.*→ een bootje met 9 knikkers$",
+    "^(\\d+ )?Welk bootje draagt de minste knikkers\\?.*→ een bootje met 2 knikkers$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk bootje draagt de minste knikkers\\?.*→ een bootje met 5 knikkers$",
+    "^(\\d+ )?Welk bootje draagt de meeste knikkers\\?.*→ een bootje met 8 knikkers$"
+   ]
+  },
+  "year-k-science-end|K-778": {
+   "A": [
+    "^(\\d+ )?Er is niemand in de kamer\\. De lamp brandt\\. Is dat zuinig\\?.*→ duim omlaag$",
+    "^(\\d+ )?Het kind gooit het snoeppapiertje in de prullenbak\\. Is dat goed voor de natuur\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?De kinderen sorteren het afval\\. Is dat goed voor de natuur\\?.*→ duim omhoog$",
+    "^(\\d+ )?Het kind laat het lege pakje op de grond liggen\\. Is dat goed voor de natuur\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-k-social-beginning|K-782": {
+   "A": [
+    "^(\\d+ )?Een houten blok\\. In welke bak hoort dit\\?.*→ blokken$",
+    "^(\\d+ )?Een kopje\\. In welke bak hoort dit\\?.*→ keuken$"
+   ],
+   "B": [
+    "^(\\d+ )?Een stift\\. In welke bak hoort dit\\?.*→ tekenen$",
+    "^(\\d+ )?Een bord\\. In welke bak hoort dit\\?.*→ keuken$"
+   ]
+  },
+  "year-k-social-beginning|K-991": {
+   "A": [
+    "^(\\d+ )?Wat doe je het eerst aan\\?.*→ een broek$",
+    "^(\\d+ )?Wat doe je het laatst aan\\?.*→ regenlaarzen$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat doe je het laatst aan\\?.*→ een trui$",
+    "^(\\d+ )?Wat doe je het eerst aan\\?.*→ een trui$"
+   ]
+  },
+  "year-k-social-beginning|K-872": {
+   "A": [
+    "^(\\d+ )?Er hangt een spin\\. Het ene kind wijst ernaar\\. Hoe voelt het andere kind zich\\?.*→ bang$",
+    "^(\\d+ )?Er klinkt een trommel\\. Het ene kind doet de handen op de oren\\. Hoe voelt het andere kind zich\\?.*→ blij$"
+   ],
+   "B": [
+    "^(\\d+ )?Het ene kind eet een ijsje\\. Het andere ijsje ligt op de grond\\. Hoe voelt het andere kind zich\\?.*→ verdrietig$",
+    "^(\\d+ )?Er is maar één rood krijtje\\. Het ene kind tekent ermee\\. Hoe voelt het andere kind zich\\?.*→ boos$"
+   ]
+  },
+  "year-k-social-beginning|K-786": {
+   "A": [
+    "^(\\d+ )?Dit kind is alleen en wil graag meespelen\\. Wat helpt\\?.*→ meenemen naar het spel$",
+    "^(\\d+ )?De arm van de jas zit vast\\. Wat helpt\\?.*→ helpen met de mouw$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit kind heeft dorst\\. Wat helpt\\?.*→ een glas water$",
+    "^(\\d+ )?De verf is omgevallen\\. Wat helpt\\?.*→ een doek$"
+   ]
+  },
+  "year-k-social-middle|K-960": {
+   "A": [
+    "^(\\d+ )?Het spelen is klaar\\. Kijk naar de blokken\\. Gaat het zoals afgesproken\\?.*→ duim omhoog$",
+    "^(\\d+ )?Kijk naar de rij\\. Gaat het zoals afgesproken\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Eén kind houdt alle stiften voor zichzelf\\. Gaat het zoals afgesproken\\?.*→ duim omlaag$",
+    "^(\\d+ )?Kijk naar de gang\\. Gaat het zoals afgesproken\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-k-social-middle|K-890": {
+   "A": [
+    "^(\\d+ )?Past dit blok door het gat\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ uitproberen$",
+    "^(\\d+ )?Hoe zag een dinosaurus eruit\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ opzoeken$"
+   ],
+   "B": [
+    "^(\\d+ )?Hoeveel fietsen staan er in het rek\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ tellen$",
+    "^(\\d+ )?Kan een magneet door papier heen trekken\\? Hoe kom je dat te weten: tellen, uitproberen of opzoeken\\?.*→ uitproberen$"
+   ]
+  },
+  "year-k-social-middle|K-874": {
+   "A": [
+    "^(\\d+ )?‘Blijf je bij me\\? Het is zo donker\\.’ Wie praat zo\\?.*→ bang$",
+    "^(\\d+ )?‘Nu is het genoeg! Ga van mijn stoel af!’ Wie praat zo\\?.*→ boos$"
+   ],
+   "B": [
+    "^(\\d+ )?‘Hoera, het is gelukt!’ Wie praat zo\\?.*→ vrolijk$",
+    "^(\\d+ )?‘Mijn knuffel is kwijt en ik kan hem nergens vinden\\.’ Wie praat zo\\?.*→ verdrietig$"
+   ]
+  },
+  "year-k-social-middle|K-780": {
+   "A": [
+    "^(\\d+ )?Welk teken zie je op dit gebouw\\?.*→ een halve maan$",
+    "^(\\d+ )?Welk teken zie je op dit gebouw\\?.*→ een oranje vlaggetje$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk teken zie je op dit gebouw\\?.*→ een ster$",
+    "^(\\d+ )?Welk teken zie je op dit gebouw\\?.*→ een haan$"
+   ]
+  },
+  "year-k-social-middle|G1-756": {
+   "A": [
+    "^(\\d+ )?Wie is het oudst\\?.*→ de peuter$",
+    "^(\\d+ )?Wie is het jongst\\?.*→ de kruipende baby$"
+   ],
+   "B": [
+    "^(\\d+ )?Wie is het jongst\\?.*→ de peuter$",
+    "^(\\d+ )?Wie is het oudst\\?.*→ de kleuter$"
+   ]
+  },
+  "year-k-social-middle|K-716": {
+   "A": [
+    "^(\\d+ )?Een olielamp\\. Is dit van vroeger of van nu\\?.*→ vroeger$",
+    "^(\\d+ )?Een balpen\\. Is dit van vroeger of van nu\\?.*→ nu$"
+   ],
+   "B": [
+    "^(\\d+ )?Een vrachtwagen\\. Is dit van vroeger of van nu\\?.*→ nu$",
+    "^(\\d+ )?Een telefoon met een draaischijf\\. Is dit van vroeger of van nu\\?.*→ vroeger$"
+   ]
+  },
+  "year-k-social-end|K-827": {
+   "A": [
+    "^(\\d+ )?Ik bedoel het huis met de rode deur\\..*→ het huis met een rode deur, de boom staat links, de zon schijnt$",
+    "^(\\d+ )?Ik bedoel het huis met de hond ervoor\\..*→ het huis met een blauwe deur, de boom staat rechts, de zon schijnt, er loopt een hond$"
+   ],
+   "B": [
+    "^(\\d+ )?Ik bedoel het huis met de kat ervoor\\..*→ het huis met een rode deur, de boom staat links, er is een wolk, er zit een kat$",
+    "^(\\d+ )?Ik bedoel het huis met de wolk\\..*→ het huis met een blauwe deur, de boom staat links, er is een wolk$"
+   ]
+  },
+  "year-k-social-end|K-301": {
+   "A": [
+    "^(\\d+ )?Dit kind schopt de bal\\. Een ander kind loopt er net langs\\. Per ongeluk of expres\\?.*→ per ongeluk$",
+    "^(\\d+ )?Dit kind trekt aan iemands haar\\. Per ongeluk of expres\\?.*→ expres$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit kind gooit een blok naar iemand toe\\. Per ongeluk of expres\\?.*→ expres$",
+    "^(\\d+ )?Dit kind danst en staat ineens op iemands voet\\. Per ongeluk of expres\\?.*→ per ongeluk$"
+   ]
+  },
+  "year-k-social-end|K-966": {
+   "A": [
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ bananen$",
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ van de glijbaan$"
+   ],
+   "B": [
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ naar het bos$",
+    "^(\\d+ )?Waar stemden de meeste kinderen voor\\? Tel de stippen\\..*→ appels$"
+   ]
+  },
+  "year-k-social-end|K-803": {
+   "A": [
+    "^(\\d+ )?De auto rijdt\\. Kijk hoe het kind zit\\. Is dat veilig\\?.*→ duim omlaag$",
+    "^(\\d+ )?Het is donker\\. Kijk naar de fiets\\. Is dat veilig\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Dit kind gaat steppen\\. Is dat veilig\\?.*→ duim omhoog$",
+    "^(\\d+ )?Dit kind loopt op straat\\. Kijk waar het naar kijkt\\. Is dat veilig\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-k-social-end|K-970": {
+   "A": [
+    "^(\\d+ )?Er is een ongeluk op straat en iemand is gewond\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ 112 bellen$",
+    "^(\\d+ )?Het potlood is gebroken\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ geen 112 nodig$"
+   ],
+   "B": [
+    "^(\\d+ )?De veter van dit kind zit los\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ geen 112 nodig$",
+    "^(\\d+ )?Iemand is door het ijs gezakt\\. Is dit voor 112, of kan een volwassene het zelf oplossen\\?.*→ 112 bellen$"
+   ]
+  },
+  "year-k-social-end|K-777": {
+   "A": [
+    "^(\\d+ )?Een tram\\. Stad, platteland of allebei\\?.*→ vooral stad$",
+    "^(\\d+ )?Een trekker\\. Stad, platteland of allebei\\?.*→ vooral platteland$"
+   ],
+   "B": [
+    "^(\\d+ )?Een boerderij\\. Stad, platteland of allebei\\?.*→ vooral platteland$",
+    "^(\\d+ )?Een groot station\\. Stad, platteland of allebei\\?.*→ vooral stad$"
+   ]
+  },
+  "year-k-social-end|K-980": {
+   "A": [
+    "^(\\d+ )?Een walvis\\. Leeft die op het land of in het water\\?.*→ in of op het water$",
+    "^(\\d+ )?Een paard\\. Leeft dat op het land of in het water\\?.*→ op het land$"
+   ],
+   "B": [
+    "^(\\d+ )?Een trekker\\. Rijdt die op het land of in het water\\?.*→ op het land$",
+    "^(\\d+ )?Een zeester\\. Leeft die op het land of in het water\\?.*→ in of op het water$"
+   ]
+  },
+  "year-1-science-beginning|K-355": {
+   "A": [
+    "^(\\d+ )?Waarmee ruik je\\?.*→ met de neus$",
+    "^(\\d+ )?‘Met je tong proef je of iets zout is\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Waarmee hoor je\\?.*→ met het oor$",
+    "^(\\d+ )?‘Met je ellebogen kun je zien\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-science-beginning|K-962": {
+   "A": [
+    "^(\\d+ )?Wat hoort bij de herfst\\?.*→ een eikel$",
+    "^(\\d+ )?‘In de herfst vallen er bladeren van de bomen\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat hoort bij de winter\\?.*→ een sneeuwpop$",
+    "^(\\d+ )?‘Na de zomer komt de lente\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-science-beginning|K-898": {
+   "A": [
+    "^(\\d+ )?Welk dier wordt wakker als het donker wordt\\?.*→ een vleermuis$",
+    "^(\\d+ )?‘Achter de wolken is de zon uit\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat doen de meeste mensen in de nacht\\?.*→ slapen$",
+    "^(\\d+ )?‘Als de zon ondergaat, wordt het donker\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-science-beginning|K-964": {
+   "A": [
+    "^(\\d+ )?Zet een kring om het fruit\\..*→ een peer$",
+    "^(\\d+ )?‘Een wortel groeit onder de grond\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Zet een kring om de groente\\..*→ een bloemkool$",
+    "^(\\d+ )?‘Aardappels groeien aan een boom\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-science-beginning|K-690": {
+   "A": [
+    "^(\\d+ )?Het sneeuwt\\. Wat trek je aan\\?.*→ een warme jas$",
+    "^(\\d+ )?‘Als er ijs op de stoep ligt, ren je extra hard\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Het is heel warm buiten\\. Wat trek je aan\\?.*→ een korte broek$",
+    "^(\\d+ )?‘Bij storm blijf je uit de buurt van grote bomen\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-science-beginning|K-994": {
+   "A": [
+    "^(\\d+ )?Waarmee poets je je tanden\\?.*→ met een tandenborstel$",
+    "^(\\d+ )?‘Naar de tandarts ga je alleen als je pijn hebt\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Wie kijkt of je tanden gezond zijn\\?.*→ de tandarts$",
+    "^(\\d+ )?‘Je poetst je tanden ook ’s avonds\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-science-beginning|K-996": {
+   "A": [
+    "^(\\d+ )?Welk jong komt uit een ei\\?.*→ het kuikentje$",
+    "^(\\d+ )?‘Een eend legt eieren\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk dier legt eieren\\?.*→ de eend$",
+    "^(\\d+ )?‘Een lammetje komt uit een ei\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-science-beginning|K-972": {
+   "A": [
+    "^(\\d+ )?Wat heeft een plant nodig\\?.*→ water$",
+    "^(\\d+ )?‘Een zaadje stop je in de aarde\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat kun je oogsten in de schooltuin\\?.*→ een radijs$",
+    "^(\\d+ )?‘Een plant groeit goed zonder licht\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-social-beginning|K-960": {
+   "A": [
+    "^(\\d+ )?Twee kinderen willen op dezelfde schommel\\. Wat is eerlijk\\?.*→ om de beurt$",
+    "^(\\d+ )?‘Als we opruimen, helpt iedereen mee\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Het spelen is klaar\\. Wat doen we met de blokken\\?.*→ opruimen$",
+    "^(\\d+ )?‘Wie het hardst duwt, mag eerst\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-social-beginning|K-991": {
+   "A": [
+    "^(\\d+ )?Je kleedt je aan\\. Wat trek je van deze drie het eerst aan\\?.*→ de onderbroek$",
+    "^(\\d+ )?‘Iets moeilijks leer je door te oefenen\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Je gaat naar buiten\\. Wat trek je van deze drie het laatst aan\\?.*→ de jas$",
+    "^(\\d+ )?‘Wat ik nu nog niet kan, leer ik nooit\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-social-beginning|K-872": {
+   "A": [
+    "^(\\d+ )?Welk gezicht is blij\\?.*→ blij$",
+    "^(\\d+ )?‘Alle kinderen zijn bang voor dezelfde dingen\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Welk gezicht is bang\\?.*→ bang$",
+    "^(\\d+ )?‘Iedereen is weleens verdrietig\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-social-beginning|K-965": {
+   "A": [
+    "^(\\d+ )?Welk plaatje hoort bij Sinterklaas\\?.*→ een schoen$",
+    "^(\\d+ )?‘Iedereen viert precies dezelfde feesten\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat hoort bij een verjaardag\\?.*→ een taart$",
+    "^(\\d+ )?‘Op Koningsdag hangt de vlag uit\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-social-beginning|K-716": {
+   "A": [
+    "^(\\d+ )?Wat gebruikten mensen vroeger, toen er nog geen stroom was\\?.*→ de petroleumlamp$",
+    "^(\\d+ )?‘Een week heeft vijf dagen\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Wat duurt maar heel even\\?.*→ niezen$",
+    "^(\\d+ )?‘Na maandag komt dinsdag\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-social-beginning|K-709": {
+   "A": [
+    "^(\\d+ )?Wie doet vriendelijk\\?.*→ een high five geven$",
+    "^(\\d+ )?‘Een vriend moet altijd doen wat jij wilt\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ],
+   "B": [
+    "^(\\d+ )?Een mevrouw heeft een zware kist\\. Wie doet lief\\?.*→ samen dragen$",
+    "^(\\d+ )?‘Je kunt vrienden zijn met meer kinderen tegelijk\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ]
+  },
+  "year-1-social-beginning|K-301": {
+   "A": [
+    "^(\\d+ )?Iemand doet iets wat jij niet wilt\\. Wat doe je\\?.*→ stop zeggen$",
+    "^(\\d+ )?‘Je vraagt eerst of de ander een knuffel wil\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Je stoot per ongeluk de blokken van een ander om\\. Wat doe je\\?.*→ helpen opruimen$",
+    "^(\\d+ )?‘Als iets per ongeluk ging, hoef je niet te helpen\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  },
+  "year-1-social-beginning|K-803": {
+   "A": [
+    "^(\\d+ )?Wie helpt je bij het oversteken\\?.*→ de verkeersbrigadier$",
+    "^(\\d+ )?‘Bij een rood licht blijf je staan\\.’ Klopt dat\\?.*→ duim omhoog$"
+   ],
+   "B": [
+    "^(\\d+ )?Waarmee mag je niet spelen\\?.*→ met pillen$",
+    "^(\\d+ )?‘Als mijn bal de straat op rolt, ren ik erachteraan\\.’ Klopt dat\\?.*→ duim omlaag$"
+   ]
+  }
+ },
+ "listenMark": "^(nlk-(nt|mrt)-|year-k-(science|social)-|year-1-(science|social)-beginning$)",
+ "otherOrder": "^(nlk-(nt|mrt)-|year-k-(science|social)-|year-1-(science|social)-beginning$)",
+ "otherKinds": "^(nlk-(nt|mrt)-|year-k-(science|social)-|year-1-(science|social)-beginning$)"
+}

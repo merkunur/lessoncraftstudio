@@ -90,7 +90,8 @@ function resolveNoun(bank, frame, entry, loc, fallback) {
     if (!text) throw new Error(`sentence-bank: ${loc} nounForms.${frame.noun} has no entry for ${entry.vocabKey}`);
   }
   if (!text) throw new Error(`sentence-bank: no ${frame.noun} form for ${entry.vocabKey} in ${loc}`);
-  if (bank.nounCase === 'lower') text = text.toLocaleLowerCase(loc || 'en');
+  // (a word with a capital of its own keeps it: T-shirt, Christmas tree, sapin de Noël — lib/proper-nouns.js)
+  if (bank.nounCase === 'lower') text = require('./proper-nouns.js').lowerLabel(text, loc || 'en');
   return text;
 }
 

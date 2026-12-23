@@ -46,6 +46,8 @@ function rewrite(html, r) {
     const n = JSON.stringify(walk(o, '')); return n === JSON.stringify(o) ? m : a + n.replace(/</g, '\\u003c') + c;
   });
   head = ld(head); body = ld(body);
+  // the label screen readers hear on <main> repeats the description (2026-12-23)
+  if (r.description) body = body.replace(/(<main\b[^>]*\saria-label=")([^"]*)(")/, (m, a, v, c) => a + v.split(d0).join(esc(r.description)) + c);
   if (r.h1) body = body.replace(/(<h1[^>]*>)([\s\S]*?)(<\/h1>)/, (m, a, v, c) => a + esc(r.h1) + c);
   if (TILES) { const s = body.indexOf('class="lcs-deckend-suggestions"'); if (s >= 0) body = body.slice(0, s) + body.slice(s).replace(/(class="lcs-deckend-title"[^>]*>)([^<]*)/g, (m, a, v) => a + v.split(TILES[0]).join(TILES[1])).replace(/(<img[^>]* alt=")([^"]*)(")/g, (m, a, v, c) => a + v.split(TILES[0]).join(TILES[1]) + c); }
   const out = head + body; return out === html ? null : { out, t0: un(t0), d0: un(d0) };
